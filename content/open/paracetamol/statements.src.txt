@@ -1,0 +1,24 @@
+# Paracetamol: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-paracetamol-about, pmc12149667, mhra-paracetamol-pregnancy, mhra-paracetamol-acetylcysteine.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,2 | indications | always | core | nhs-paracetamol-about | b1.s1+b3+b4+b5+b6+b7+b8 | Paracetamol | is | a painkiller that also helps with a high temperature, used for headache, toothache, sore throat, joint swelling and stiffness, and cold or flu symptoms.
+3p | mechanism | most | core | pmc12149667 | b4.s1+b5.s2 | Most paracetamol (acetaminophen) | is cleared by | conjugation to glucuronide and sulfate forms, which are excreted in the urine.
+3p | mechanism | always | core | pmc12149667 | b4.s1+b5.s3-s4 | A smaller amount of paracetamol (acetaminophen) | is oxidised by | a liver cytochrome enzyme to NAPQI, a highly toxic metabolite that is then made harmless by binding to glutathione.
+4 | mechanism | always | core | pmc12149667 | b5.s5 | In paracetamol (acetaminophen) overdose, too much NAPQI | overwhelms | the liver's glutathione, which leads to oxidative stress, mitochondrial injury and death of liver cells.
+5p | side effects | rarely | core | nhs-paracetamol-about | b55 | Paracetamol | very rarely causes | side effects if it is taken correctly.
+5p | side effects | rarely | core | nhs-paracetamol-about | b56+b57+b58+b59 | Serious side effects of paracetamol, which are rare, | can include | anaphylaxis, liver problems and a problem with the blood cells that causes easy bruising and nosebleeds.
+6 | cautions | may | core | nhs-paracetamol-about | b65+b66+b67+b68 | Paracetamol | may not be suitable for | people with a past allergic reaction to it, a kidney or liver condition, or alcohol dependence or binge drinking.
+7p | cautions | usually | core | nhs-paracetamol-about | b70+b72.s1 | In pregnancy and breastfeeding, paracetamol | is usually | the best painkiller to use.
+7p | cautions | do not | core | mhra-paracetamol-pregnancy | b12 | Pregnant patients taking paracetamol | should not swap to | alternatives such as ibuprofen, because NSAIDs are generally not recommended in pregnancy.
+8 | interactions | may | core | nhs-paracetamol-about | b74+b75+b76+b77+b78+b79 | Medicines that may not mix well with paracetamol | include | other medicines containing paracetamol, metoclopramide and domperidone, warfarin and flucloxacillin.
+9 | cautions | should | core | nhs-paracetamol-about | b49 | People taking paracetamol | should avoid | other medicines that contain it, such as cold and flu remedies, because they may take too much.
+10p,14,15 | clinical features | usually | core | pmc12149667 | b6.s2-s3 | In the first stage of paracetamol (acetaminophen) liver toxicity, | there are | nonspecific symptoms like a viral illness, such as malaise, nausea and vomiting, usually with normal AST and ALT.
+10p | clinical features | always | core | pmc12149667 | b6.s2+b6.s4 | In the second stage of paracetamol (acetaminophen) liver toxicity, | there is | a rise in AST and ALT, jaundice and a tender, enlarged liver.
+10p | complications | always | core | pmc12149667 | b6.s2+b6.s5-s6 | In the third stage of paracetamol (acetaminophen) liver toxicity, when injury and risk of death are greatest, | features include | jaundice, encephalopathy, coagulopathy and lactic acidosis.
+11p | management | should | core | mhra-paracetamol-acetylcysteine | b2.s2 | The antidote for paracetamol overdose | is | intravenous acetylcysteine.
+11p | management | should | core | mhra-paracetamol-acetylcysteine | b1+b9 | After an overdose, patients with a timed plasma paracetamol level on or above the single treatment line | should receive | acetylcysteine, regardless of risk factors.
+12 | management | should | core | mhra-paracetamol-acetylcysteine | b1+b10 | When the timing of a paracetamol overdose is in doubt, or it was staggered, | acetylcysteine should be given | without delay, and the nomogram should not be used.
+13p | prognosis | always | core | mhra-paracetamol-acetylcysteine | b2.s2-s3 | Acetylcysteine for paracetamol overdose | is virtually fully effective at preventing liver damage if given | within 8 hours; after this time its effect falls substantially.
+16 | mechanism | always | core | pmc12149667 | b7.s1-s2 | In paracetamol (acetaminophen) toxicity, acetylcysteine | works by | providing cysteine and replenishing glutathione in the liver, so that NAPQI can be detoxified.
+13p | prognosis | always | core | pmc12149667 | b7.s3 | The severity of paracetamol (acetaminophen) toxicity | is determined by | the dose taken and the time from ingestion to acetylcysteine.

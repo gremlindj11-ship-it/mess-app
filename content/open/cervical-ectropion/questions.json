@@ -1,0 +1,273 @@
+{
+ "topic": "Cervical ectropion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ectrop-sba-leave",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or treat it",
+   "stem": "A 24-year-old woman attends for a coil check. She takes no medicines now but used the combined pill until last month. She has no bleeding after sex, no discharge and no pain. On speculum examination there is a smooth red ring around the external os that does not bleed on touch. The coil threads are visible, and recent infection tests were negative.",
+   "task": "What is the most appropriate management of the red area?",
+   "options": [
+    {
+     "t": "Reassure her; no treatment is needed",
+     "role": "key",
+     "rows": [
+      21,
+      4
+     ]
+    },
+    {
+     "t": "Cauterise the area as an outpatient",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "This is used to relieve symptoms, and she has none."
+    },
+    {
+     "t": "Refer her to colposcopy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Referral is for people with symptoms."
+    },
+    {
+     "t": "Refer her urgently for suspected cancer",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      4
+     ],
+     "why": "This is for a cervix that looks suspicious; a smooth red ring is a normal change."
+    },
+    {
+     "t": "Give a course of doxycycline",
+     "role": "do not",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Infection tests were negative, and the change itself needs no treatment."
+    }
+   ],
+   "idea": "Cervical ectropion is a normal change and does not require treatment unless there are symptoms."
+  },
+  {
+   "id": "ectrop-sba-susp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is not an ectropion",
+   "stem": "A 46-year-old woman is seen for bleeding after sex for 3 months and an offensive, watery discharge. She has missed her last two screening invitations. On speculum examination there is a hard, irregular, ulcerated area on the front of the cervix that bleeds freely when touched. She asks if she can have her overdue smear now.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent gynaecology referral, no smear",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Take the smear and refer if it is abnormal",
+     "role": "do not",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "The smear is not a diagnostic tool, and a normal result could falsely reassure."
+    },
+    {
+     "t": "Routine referral to colposcopy for ectropion",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "This is for a symptomatic ectropion; this cervix looks suspicious of cancer."
+    },
+    {
+     "t": "Swab for chlamydia and review the result",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      26
+     ],
+     "why": "Infection can cause bleeding, but the appearance calls for urgent referral."
+    },
+    {
+     "t": "Reassure her that this is a normal change",
+     "role": "do not",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "An ectropion is normal, but bleeding after sex can sometimes be a sign of cancer."
+    }
+   ],
+   "idea": "A cervix that looks suspicious of cancer must be referred urgently, and a cervical sample should not be taken."
+  },
+  {
+   "id": "ectrop-sba-normal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look for other causes",
+   "stem": "A 31-year-old woman has had bleeding after sex on most occasions for 4 months and a persistent watery discharge. Her cervical screening test 8 months ago was normal. She is not pregnant, and swabs for infection are negative. The cervix has a wide red area around the os with no ulcer or lump.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to colposcopy",
+     "role": "key",
+     "rows": [
+      22,
+      18
+     ]
+    },
+    {
+     "t": "Reassure, since screening was normal",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A normal screening result could falsely reassure; symptoms need investigation."
+    },
+    {
+     "t": "Repeat the screening test now",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The screening test is not a diagnostic tool, and referral should not wait for it."
+    },
+    {
+     "t": "Treat for chlamydia",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      27
+     ],
+     "why": "Chlamydia can cause bleeding after sex, but her swabs are negative."
+    },
+    {
+     "t": "Arrange a hysterectomy",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Symptoms are referred to colposcopy first, and ablation is effective if bleeding persists."
+    }
+   ],
+   "idea": "A person with symptoms from an ectropion should be referred to colposcopy, whatever the last screening result."
+  },
+  {
+   "id": "ectrop-sba-cause",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look for other causes",
+   "stem": "A 22-year-old woman has noticed spotting after sex for 5 weeks. She has had a new partner for 3 months, and they do not use condoms. She has used a progestogen-only implant for 2 years. Her last period-type bleed was 10 days ago. There is yellow discharge from the os, and the cervix bleeds when swabbed. A pregnancy test is negative.",
+   "task": "Which cause is most likely?",
+   "options": [
+    {
+     "t": "Chlamydia infection",
+     "role": "key",
+     "rows": [
+      13,
+      27
+     ]
+    },
+    {
+     "t": "Uncomplicated cervical ectropion",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "It is associated with mucus; a yellow discharge with a new partner points to infection."
+    },
+    {
+     "t": "Ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is suggested by a missed period and tummy pain, and her pregnancy test is negative."
+    },
+    {
+     "t": "Cervical cancer",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Bleeding can sometimes be a sign of cancer, but her age, new partner and discharge fit infection better."
+    },
+    {
+     "t": "Vaginal dryness",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dryness can cause bleeding after sex but does not cause a yellow discharge."
+    }
+   ],
+   "idea": "Bleeding after sex can be caused by an ectropion, polyps, dryness or a sexually transmitted infection such as chlamydia."
+  },
+  {
+   "id": "ectrop-sba-preg",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 27-year-old woman who is 20 weeks pregnant has a red area around the external os on speculum examination. It was not there when she was examined two years ago. She has no bleeding or discharge. Swabs are negative, and her cervical screening is up to date and normal.",
+   "task": "What best explains the change?",
+   "options": [
+    {
+     "t": "The action of oestrogen",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Persistent infection with HPV",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This drives dysplasia; it does not cause an ectropion, and her screening is normal."
+    },
+    {
+     "t": "Damage from the acid of the vagina",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "The columnar epithelium is exposed to acid once it is there; acid does not bring it out."
+    },
+    {
+     "t": "Early invasive cervical cancer",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      4
+     ],
+     "why": "This makes the cervix look suspicious; this is a normal change in pregnancy."
+    },
+    {
+     "t": "Overgrowth of vaginal bacteria",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Ectropion is associated with a hormone, and her swabs are negative."
+    }
+   ],
+   "idea": "Cervical ectropion is associated with oestrogen and is more common in pregnancy."
+  }
+ ]
+}

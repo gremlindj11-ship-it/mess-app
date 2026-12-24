@@ -1,0 +1,276 @@
+{
+ "topic": "Post-traumatic stress disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ptsd-sba-debrief",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What to avoid after a trauma",
+   "stem": "A coach crash is seen by 14 uninjured passengers. The next morning they are shaken but none has symptoms of a mental health condition or any thoughts of self-harm. A manager suggests that all of them attend a single group session that day to go over the crash in detail.",
+   "task": "What is the most appropriate advice about the group session?",
+   "options": [
+    {
+     "t": "It should not be offered routinely",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "It should be made compulsory for all",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Early preventive psychotherapy for everyone exposed is not effective and may be harmful."
+    },
+    {
+     "t": "It should be replaced by an SSRI for all",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "No medicine can be recommended after trauma to prevent PTSD."
+    },
+    {
+     "t": "It should be replaced by a benzodiazepine",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "No medicine can be recommended after trauma to prevent PTSD."
+    },
+    {
+     "t": "It should be replaced by EMDR for all",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "EMDR is a treatment for PTSD; these passengers have no symptoms, and severe trauma does not always lead to PTSD."
+    }
+   ],
+   "idea": "Early preventive psychotherapy for everyone exposed to a trauma does not prevent PTSD effectively and may be harmful."
+  },
+  {
+   "id": "ptsd-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 34-year-old paramedic has had nightmares and flashbacks since attending a fatal fire 7 months ago. He avoids the street and is always on edge. PTSD is diagnosed. He has no thoughts of self-harm, takes no medicines and says he would prefer not to take tablets.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "Trauma-focused CBT",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Sertraline",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "An SSRI may be a first choice among medicines, but he prefers not to take tablets and trauma therapy is available."
+    },
+    {
+     "t": "Venlafaxine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "It may be a first choice among medicines, but he prefers not to take tablets and trauma therapy is available."
+    },
+    {
+     "t": "Single-session debriefing",
+     "role": "do not",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "Debriefing is an attempt at prevention straight after an event and may do harm; he has established PTSD."
+    },
+    {
+     "t": "Admission to hospital",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This may be needed when there is a risk of self-harm, suicide or harm to others."
+    }
+   ],
+   "idea": "Treatments for PTSD include trauma therapy such as trauma-focused CBT."
+  },
+  {
+   "id": "ptsd-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 45-year-old woman has PTSD after a serious road accident. She has declined trauma-focused therapy after a full discussion and asks for a medicine instead. She has no other illness, takes no medicines, is not pregnant and has no thoughts of self-harm.",
+   "task": "Which medicine is the most appropriate first choice?",
+   "options": [
+    {
+     "t": "Sertraline",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Mirtazapine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Among medicines, an SSRI or venlafaxine may be considered a first choice."
+    },
+    {
+     "t": "Amitriptyline",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "It is a later option, with more side effects and a higher risk in overdose than SSRIs."
+    },
+    {
+     "t": "Risperidone",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "It is considered only after other options, because of side effects such as akathisia."
+    },
+    {
+     "t": "Lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Among medicines, an SSRI or venlafaxine may be considered a first choice."
+    }
+   ],
+   "idea": "Among medicines for PTSD, an SSRI such as sertraline, or venlafaxine, may be considered a first choice."
+  },
+  {
+   "id": "ptsd-sba-complex",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complex PTSD and look-alikes",
+   "stem": "A 28-year-old woman lived for years with a violent partner. She has flashbacks and nightmares of the assaults and avoids her old neighbourhood. She also feels constantly worthless and ashamed, often feels disconnected from the world, and has not been able to trust anyone since.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Complex PTSD",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "PTSD without complex features",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      10
+     ],
+     "why": "She has the main symptoms of PTSD, but her lasting shame, dissociation and relationship problems point to complex PTSD."
+    },
+    {
+     "t": "Major depression",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "This must be told apart from PTSD; flashbacks and nightmares of the assaults point to a trauma disorder."
+    },
+    {
+     "t": "Adjustment disorder",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "This must be told apart from PTSD; her flashbacks, dissociation and lasting shame point to complex PTSD."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "Anxiety disorders must be told apart from PTSD; her symptoms replay a specific trauma."
+    }
+   ],
+   "idea": "Complex PTSD has the symptoms of PTSD plus difficulty with emotions or dissociation, negative beliefs about oneself and relationship problems."
+  },
+  {
+   "id": "ptsd-sba-switch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 50-year-old man takes sertraline for PTSD. He has taken it reliably for an adequate time at the highest tolerated dose with almost no benefit. He has already completed trauma-focused CBT, and has no psychotic symptoms, other illness or thoughts of self-harm.",
+   "task": "Which change to his medicine is the most appropriate?",
+   "options": [
+    {
+     "t": "Switch to venlafaxine",
+     "role": "key",
+     "rows": [
+      28,
+      24
+     ]
+    },
+    {
+     "t": "Stop sertraline without a replacement",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "When a medicine is not working, other standard medicines can be tried."
+    },
+    {
+     "t": "Continue sertraline for another year",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "When a medicine is not working, a switch to another standard medicine is tried."
+    },
+    {
+     "t": "Switch to a course of benzodiazepines",
+     "role": "do not",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "Venlafaxine or another SSRI is the usual switch when an SSRI has not worked."
+    },
+    {
+     "t": "Switch to a single debriefing session",
+     "role": "do not",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "Debriefing has been tried as prevention after trauma, and may do harm."
+    }
+   ],
+   "idea": "When an SSRI is not working for PTSD, options include switching to an SNRI such as venlafaxine, or to a different SSRI."
+  }
+ ]
+}

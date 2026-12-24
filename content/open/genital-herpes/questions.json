@@ -1,0 +1,278 @@
+{
+ "topic": "Genital herpes",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gh-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What an outbreak looks like",
+   "stem": "A 22-year-old woman has had four days of vulval pain and stinging when she passes urine. She feels feverish and achy. There are several small, shallow, very tender ulcers on both labia, and a few intact blisters. The groin lymph nodes are tender. She takes no medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Primary genital herpes",
+     "role": "key",
+     "rows": [
+      8,
+      9,
+      12
+     ]
+    },
+    {
+     "t": "Primary syphilis",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A syphilitic chancre is painless, firm and typically single."
+    },
+    {
+     "t": "Fixed drug eruption",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      8
+     ],
+     "why": "This can cause genital ulcers, but she takes no medicines and has blisters with fever."
+    },
+    {
+     "t": "Crohn's disease of the vulva",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      8
+     ],
+     "why": "This causes fissures; grouped blisters that burst into sores fit herpes."
+    },
+    {
+     "t": "Recurrent genital herpes",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Recurrent outbreaks are usually milder; fever and widespread ulcers fit a primary episode."
+    }
+   ],
+   "idea": "A primary episode of genital herpes is often more extensive than a recurrence, with fever, malaise and muscle pain; tender regional lymph nodes are common."
+  },
+  {
+   "id": "gh-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it, and what else it could be",
+   "stem": "A 27-year-old man has had painful blisters on his penis for two days. Some have burst to leave shallow ulcers. He has never had this before. Genital herpes is suspected.",
+   "task": "Which test is most appropriate to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "PCR on a swab from a lesion",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Herpes simplex serology",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This may help to show past exposure, but is less useful for managing acute lesions."
+    },
+    {
+     "t": "Dark-ground microscopy of the sore",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "This looks for syphilis, whose chancre is painless, firm and typically single."
+    },
+    {
+     "t": "PCR on a first-catch urine sample",
+     "role": "do not",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "The swab must come from a blister or sore."
+    },
+    {
+     "t": "Biopsy of the ulcer edge",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A swab from the lesion is the gold standard; an invasive test is not needed for typical lesions."
+    }
+   ],
+   "idea": "PCR on a swab from the lesion is the gold standard test for acute herpes simplex lesions."
+  },
+  {
+   "id": "gh-sba-suppress",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating an outbreak",
+   "stem": "A 34-year-old woman with confirmed genital herpes has had an outbreak almost every month for the past year. Each one is painful and keeps her off work, although she starts aciclovir as soon as the tingling begins. She is not pregnant.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Suppressive antiviral therapy",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "No treatment, as outbreaks settle",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Outbreaks usually settle without treatment, but hers are frequent and disabling."
+    },
+    {
+     "t": "A single course to clear the virus",
+     "role": "do not",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "Antivirals reduce symptoms but do not remove the latent virus."
+    },
+    {
+     "t": "Anaesthetic cream alone at each outbreak",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "Cream may help pain in an episode, but does not prevent the next one."
+    },
+    {
+     "t": "Repeat swabs at each outbreak",
+     "role": "do not",
+     "rows": [
+      14,
+      20
+     ],
+     "why": "The diagnosis is already confirmed, and more swabs would not reduce her outbreaks."
+    }
+   ],
+   "idea": "In genital herpes, suppressive antiviral therapy can be given when recurrences are frequent."
+  },
+  {
+   "id": "gh-sba-spread",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Stopping it spreading",
+   "stem": "A 29-year-old man had his first outbreak of genital herpes three months ago. His skin has fully healed and he feels well. His new partner has never had herpes. He asks what to do now that he has no sores.",
+   "task": "What is the most accurate advice?",
+   "options": [
+    {
+     "t": "He may pass it on without symptoms",
+     "role": "key",
+     "rows": [
+      22,
+      24
+     ]
+    },
+    {
+     "t": "He is infectious only during outbreaks",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "It is very contagious during outbreaks, but may also be passed on without symptoms."
+    },
+    {
+     "t": "Condoms will fully protect his partner",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Condoms reduce spread, but the virus can still pass on if the infected area is not covered."
+    },
+    {
+     "t": "The virus has now left his body",
+     "role": "do not",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "The virus stays latent in nerve cells after the skin heals."
+    },
+    {
+     "t": "A negative swab now would prove he is clear",
+     "role": "do not",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "The swab cannot be done without visible blisters or sores."
+    }
+   ],
+   "idea": "Genital herpes may be passed on even when the person has no symptoms, blisters or sores."
+  },
+  {
+   "id": "gh-sba-latent",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A virus that hides in the nerve",
+   "stem": "A 31-year-old woman was treated with aciclovir for a first episode of genital herpes. Eight months later, during a stressful week, blisters return on the same patch of the left labium. She has had no new sexual partner.",
+   "task": "What best explains the return of the blisters?",
+   "options": [
+    {
+     "t": "Reactivation of virus latent in nerve cells",
+     "role": "key",
+     "rows": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "t": "A new infection from her current partner",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "The same patch is affected, which fits virus that stayed in a nearby nerve."
+    },
+    {
+     "t": "Virus that stayed active in the skin",
+     "role": "do not",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "The virus becomes latent in the sensory ganglia, not in the skin."
+    },
+    {
+     "t": "Spread through the blood from another site",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Later blisters appear in the same area because the virus stays in a nearby nerve."
+    },
+    {
+     "t": "A reaction to stopping the antiviral",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Antivirals reduce symptoms but do not remove the virus; stress is a trigger."
+    }
+   ],
+   "idea": "After genital herpes, the virus stays in a nearby nerve, so later blisters appear in the same area."
+  }
+ ]
+}

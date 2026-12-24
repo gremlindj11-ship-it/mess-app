@@ -1,0 +1,276 @@
+{
+ "topic": "Acute stress reaction",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "asr-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look, listen, link",
+   "stem": "A 34-year-old woman is brought to the emergency department after a train crash 2 hours ago. She has no injuries. She is shaking and tearful, with a fast heart rate, and keeps asking where her brother is. She is orientated and follows instructions.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Calm support and help to reach her family",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "t": "A single debriefing session about the crash",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Debriefing straight after trauma does not prevent PTSD and may interfere with natural recovery."
+    },
+    {
+     "t": "Diazepam tablets for the next two weeks",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Routine benzodiazepines after trauma are discouraged and may be linked with a higher risk of PTSD."
+    },
+    {
+     "t": "Trauma-focused CBT starting this week",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is for people whose symptoms persist with loss of function, not for everyone after a trauma."
+    },
+    {
+     "t": "Sertraline started before she goes home",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Medicines are kept for selected people, such as those with a clear additional psychiatric illness."
+    }
+   ],
+   "idea": "Psychological first aid gives calm, practical support and links the person to family, information and care."
+  },
+  {
+   "id": "asr-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reaction, panic or PTSD?",
+   "stem": "A 29-year-old man was held up at knifepoint yesterday evening. For several hours he was dazed, sweating and slow to answer. Today he slept poorly but is calmer, is eating and has gone to work. He has had no similar episodes before.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Acute stress reaction",
+     "role": "key",
+     "rows": [
+      2,
+      9,
+      3
+     ]
+    },
+    {
+     "t": "Post-traumatic stress disorder",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      9
+     ],
+     "why": "This needs symptoms that last for more than a month, and his are settling within a day."
+    },
+    {
+     "t": "Panic disorder",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Panic attacks tend to recur and often lack a clear outside trigger."
+    },
+    {
+     "t": "Acute stress disorder",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is a disorder whose symptoms persist for days or weeks and impair functioning."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      2
+     ],
+     "why": "His symptoms began straight after one threatening event and are already settling."
+    }
+   ],
+   "idea": "An acute stress reaction is temporary and is expected to settle within a few days of the event."
+  },
+  {
+   "id": "asr-sba-debrief",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Look, listen, link",
+   "stem": "Ward staff are upset after an unexpected cardiac arrest in a young patient. A manager proposes a compulsory session for the whole team that night, in which each person must describe the event in detail, to prevent PTSD. Two nurses would prefer to go home to their families.",
+   "task": "What is the best advice to the manager?",
+   "options": [
+    {
+     "t": "Offer practical support to those who want it",
+     "role": "key",
+     "rows": [
+      21,
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Hold the session, but wait until the next morning",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Changing the time does not alter the finding that debriefing does not prevent PTSD."
+    },
+    {
+     "t": "Hold it only for staff who are visibly distressed",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Repeated exposure to the event may interfere with their natural recovery."
+    },
+    {
+     "t": "Give staff a short course of sleeping tablets",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Medicines are kept for selected people with severe symptoms, not given routinely."
+    },
+    {
+     "t": "Refer the whole team for trauma-focused CBT",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This should not be used as prevention for everyone exposed to trauma."
+    }
+   ],
+   "idea": "Debriefing straight after trauma is no better than inactive control conditions and was sometimes linked with worse outcomes."
+  },
+  {
+   "id": "asr-sba-persist",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it does not settle",
+   "stem": "A 41-year-old bus driver was in a fatal collision 3 weeks ago. He has nightmares, avoids his usual route and is easily startled. He has not been able to work or care for his children, and is getting worse. He has no suicidal thoughts and drinks no alcohol.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer for trauma-focused CBT",
+     "role": "key",
+     "rows": [
+      24,
+      29,
+      10
+     ]
+    },
+    {
+     "t": "Prescribe a month of diazepam",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Routine benzodiazepines are discouraged after trauma and do not reliably prevent PTSD."
+    },
+    {
+     "t": "Arrange a one-off debriefing",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Debriefing has not been shown to help and may be linked with worse outcomes."
+    },
+    {
+     "t": "Reassure him that it will pass",
+     "role": "do not",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "A temporary reaction settles within days; his symptoms are worsening after 3 weeks."
+    },
+    {
+     "t": "Start olanzapine at night",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Medicines are for selected severe symptoms, and he has no sign of psychosis."
+    }
+   ],
+   "idea": "Clear worsening and loss of function after a trauma should lead to referral, and trauma-focused CBT may be considered."
+  },
+  {
+   "id": "asr-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A normal reaction to an extreme event",
+   "stem": "A 22-year-old student is pulled from a house fire without injury. Ten minutes later he is pale and sweating, with a pulse of 124 beats per minute and a fine tremor. He is staring ahead and slow to answer. Oxygen saturation, carboxyhaemoglobin and glucose are normal.",
+   "task": "What best explains his fast pulse and sweating?",
+   "options": [
+    {
+     "t": "Sympathetic nervous activation",
+     "role": "key",
+     "rows": [
+      4,
+      7
+     ]
+    },
+    {
+     "t": "Low cortisol from adrenal failure",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The hypothalamic-pituitary-adrenal axis is strongly activated, not failing."
+    },
+    {
+     "t": "Overactivity of the vagus nerve",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Vagal overactivity slows the heart, whereas the sympathetic system speeds it up."
+    },
+    {
+     "t": "Withdrawal from regular alcohol use",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "The onset within minutes of an extreme threat fits an acute stress reaction."
+    },
+    {
+     "t": "Overactivity of the thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      2
+     ],
+     "why": "This develops over weeks and is not set off by one event within minutes."
+    }
+   ],
+   "idea": "An acute stress reaction strongly activates the sympathetic system and the hypothalamic-pituitary-adrenal axis."
+  }
+ ]
+}

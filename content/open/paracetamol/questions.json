@@ -1,0 +1,219 @@
+{
+ "topic": "Paracetamol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "para-sba-staggered",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The antidote",
+   "stem": "A 34-year-old woman comes to the emergency department with nausea. She has taken more paracetamol than the packet allows, at several separate times since yesterday, for dental pain. She is alert, and her ALT and INR are normal. A plasma paracetamol level has been sent.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start intravenous acetylcysteine now",
+     "role": "key",
+     "rows": [
+      18,
+      16
+     ]
+    },
+    {
+     "t": "Plot the level on the nomogram first",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "The treatment line needs a timed level from a single overdose; hers was staggered."
+    },
+    {
+     "t": "Repeat the ALT tomorrow before treating",
+     "role": "do not",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "Early liver enzymes are usually normal, and waiting delays the antidote."
+    },
+    {
+     "t": "Discharge her because her ALT is normal",
+     "role": "do not",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "A normal ALT is usual in the first stage and does not rule out toxicity."
+    },
+    {
+     "t": "Treat only if she has liver risk factors",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "The decision to give acetylcysteine does not depend on risk factors."
+    }
+   ],
+   "idea": "After a staggered paracetamol overdose, acetylcysteine should be given without delay and the nomogram should not be used."
+  },
+  {
+   "id": "para-sba-nac",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The antidote",
+   "stem": "A 22-year-old man is having intravenous acetylcysteine after a single paracetamol overdose. His plasma level was above the treatment line. A medical student asks how the infusion protects his liver.",
+   "task": "Which action best explains the benefit?",
+   "options": [
+    {
+     "t": "Replenishing liver glutathione",
+     "role": "key",
+     "rows": [
+      20,
+      5
+     ]
+    },
+    {
+     "t": "Blocking conjugation of paracetamol",
+     "role": "do not",
+     "rows": [
+      3,
+      20
+     ],
+     "why": "Conjugation is the safe route that clears most paracetamol; blocking it would not help."
+    },
+    {
+     "t": "Increasing oxidation to NAPQI",
+     "role": "do not",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "This would make more of the toxic metabolite."
+    },
+    {
+     "t": "Reversing established coagulopathy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "Coagulopathy is a feature of late, severe injury; acetylcysteine acts earlier, on glutathione."
+    },
+    {
+     "t": "Speeding excretion of sulfate forms",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      20
+     ],
+     "why": "Sulfate forms are already harmless products that leave in the urine."
+    }
+   ],
+   "idea": "Acetylcysteine replenishes glutathione in the liver, so that NAPQI can be detoxified."
+  },
+  {
+   "id": "para-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 29-year-old woman who is 30 weeks pregnant has a tension headache. She has been taking paracetamol, but after reading a news story she plans to change to ibuprofen. She has no other symptoms, and her blood pressure and urine are normal.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Stay on paracetamol and avoid ibuprofen",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Change to ibuprofen until she delivers",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "NSAIDs are generally not recommended in pregnancy."
+    },
+    {
+     "t": "Take ibuprofen and paracetamol together",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Adding ibuprofen still exposes the pregnancy to an NSAID."
+    },
+    {
+     "t": "Stop all painkillers and accept the pain",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Paracetamol is usually the best painkiller in pregnancy, so she does not need to go without."
+    },
+    {
+     "t": "Add a cold and flu remedy to paracetamol",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "These remedies can contain paracetamol, so she may take too much."
+    }
+   ],
+   "idea": "Paracetamol is usually the best painkiller in pregnancy, and patients should not swap to ibuprofen."
+  },
+  {
+   "id": "para-sba-stage",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 19-year-old man took a single paracetamol overdose two days ago and told nobody. He now has pain under his right ribs. He is alert and jaundiced, with a tender, enlarged liver. His ALT is very high, and his INR and lactate are normal.",
+   "task": "Which feature would suggest that he has moved to the most dangerous stage?",
+   "options": [
+    {
+     "t": "Encephalopathy",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Tender hepatomegaly",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This belongs to the second stage, which he is in now."
+    },
+    {
+     "t": "Malaise",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a nonspecific symptom of the first stage."
+    },
+    {
+     "t": "Vomiting",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a nonspecific symptom of the first stage."
+    },
+    {
+     "t": "Raised AST",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "AST and ALT already rise in the second stage."
+    }
+   ],
+   "idea": "In the third stage of paracetamol liver toxicity, features include encephalopathy, coagulopathy and lactic acidosis."
+  }
+ ]
+}

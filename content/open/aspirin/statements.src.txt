@@ -1,0 +1,27 @@
+# Aspirin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc11054228, nhs-low-dose-aspirin-about, pmc11099229, pmc7408729, pmc12491073.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc11054228 | b6.s2 | Aspirin | irreversibly blocks | the cyclo-oxygenase enzymes COX-1 and COX-2, so less prostaglandin and thromboxane is made.
+1p | mechanism | always | core | pmc11054228 | b7.s1-s2 | Aspirin's antithrombotic effect | comes mainly from | stopping platelets making thromboxane A2, which promotes platelet clumping.
+2 | mechanism | always | core | pmc11054228 | b50.s2 | Aspirin's effect on a platelet | is | permanent; it wears off only as the bone marrow makes new platelets.
+3 | indications | may | core | nhs-low-dose-aspirin-about | b3+b4 | Low-dose aspirin taken regularly | can be used to | prevent blood clots, lower the chance of a heart attack or stroke, and prevent high blood pressure in pregnancy (pre-eclampsia).
+5,14p | indications | do not | core | pmc11099229 | b10.s4 | In healthy older people without cardiovascular disease, low-dose aspirin | raised | major bleeding without improving prevention of cardiovascular disease in a large trial.
+5p,14p | management | should | extension | pmc11099229 | b10.s5 | After confirmed upper gastrointestinal bleeding, aspirin for primary prevention | should be | stopped, but aspirin for secondary prevention should be continued.
+4 | indications | may | core | nhs-low-dose-aspirin-about | b59+b60 | In pregnancy, low-dose aspirin | may be recommended to | prevent pre-eclampsia, but higher doses for pain relief are not recommended at any stage.
+6p | side effects | always | core | pmc7408729 | b78.s1 | Aspirin | causes | gastrointestinal bleeding by blocking cyclo-oxygenase-1, which reduces the protective effect of prostaglandins.
+6p,11 | monitoring | may | core | pmc11054228 | b88.s7-s8 | The risk of serious bleeding with aspirin | is higher in | older people and may rise with other antithrombotic drugs; a proton pump inhibitor or H2-receptor antagonist can markedly lower the risk of gut complications.
+7p | side effects | may | core | pmc11054228 | b89.s1-s2 | Aspirin | can trigger | bronchospasm, asthma attacks and other hypersensitivity reactions, probably at any dose.
+7p,9p | cautions | may | core | nhs-low-dose-aspirin-about | b47+b48+b49+b50+b51+b52+b53 | Aspirin | may not be suitable for | people with a past reaction to an NSAID, a stomach ulcer now or before, asthma, heart failure, a liver or kidney condition, or a blood clotting problem.
+8p | cautions | do not | core | nhs-low-dose-aspirin-about | b46 | Aspirin | should not be given to | children, because in rare cases it can cause a serious condition called Reye's syndrome.
+10 | interactions | may | core | nhs-low-dose-aspirin-about | b64+b65+b66+b67+b68+b70+b71 | Aspirin | may not mix well with | anticoagulants, other NSAIDs, methotrexate, some steroids and some antidepressants.
+11p | prevention | should | core | nhs-low-dose-aspirin-about | b35.s2 | People regularly taking low-dose aspirin | should keep | taking it unless they are advised to stop.
+12p | clinical features | often | core | pmc12491073 | b25.s1 | Salicylate poisoning | commonly follows | an intentional overdose, or an accidental overdose in people who regularly use products containing aspirin.
+12p | clinical features | may | core | pmc12491073 | b1.s5 | Acute salicylate poisoning | can cause | nausea, vomiting, tinnitus, confusion, agitation, seizures, pulmonary oedema and coma.
+16p | mechanism | always | core | pmc12491073 | b9.s3-s5 | Salicylate poisoning | can first cause | a respiratory alkalosis, by acting directly on the brainstem and arterial chemoreceptors; metabolic acidosis and low potassium follow as it worsens.
+16p | mechanism | always | extension | pmc12491073 | b7.s1+b7.s3-s4 | The metabolic acidosis of salicylate poisoning | comes mainly from | uncoupled oxidative phosphorylation, which impairs energy production and generates excess acid.
+15 | investigations | must | core | pmc12491073 | b36.s1 | In acute salicylate poisoning, one salicylate level | is often | not enough; repeated levels are needed to show whether toxicity will develop.
+13p | management | always | core | pmc12491073 | b39.s4 | In salicylate poisoning, a sodium bicarbonate infusion | corrects | metabolic acidosis, helps the urine clear salicylate and moves salicylate out of cells.
+13p | management | must | core | pmc12491073 | b40.s6 | In salicylate poisoning, a normal potassium | must be kept | because the urine cannot be made alkaline while potassium is low.
+13p | management | should | core | pmc12491073 | b42.s2 | In salicylate poisoning with coma or seizures, haemodialysis | should be carried out | whatever the blood level, unless another drug taken or low brain glucose explains them.
+8p | cautions | do not | core | nhs-low-dose-aspirin-about | b46 | Aspirin | should not be given to | anyone aged 15 years or under, because of the risk of Reye's syndrome.

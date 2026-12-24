@@ -1,0 +1,270 @@
+{
+ "topic": "Necrotising fasciitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "necrotising-fasciitis-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests that must not delay surgery",
+   "stem": "A 54-year-old man with type 2 diabetes has severe thigh pain 1 day after a small graze. The skin is red with a grey patch, and the redness has spread 10 cm in 2 hours. His temperature is 39.1°C, pulse 128 and blood pressure 88/50. Intravenous fluids and broad-spectrum antibiotics have been given.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency surgical exploration",
+     "role": "key",
+     "rows": [
+      25,
+      20
+     ]
+    },
+    {
+     "t": "Urgent MRI of the thigh",
+     "role": "do not",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "MRI is not the first choice in an emergency, and imaging must not delay surgery."
+    },
+    {
+     "t": "Plain X-ray of the thigh",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "A plain X-ray should not be used to exclude the diagnosis."
+    },
+    {
+     "t": "Review after a day of antibiotics",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Antibiotics alone are not enough; late surgery increases mortality."
+    },
+    {
+     "t": "Ultrasound to exclude thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This helps with a swollen limb when suspicion is low; his skin is dying and he is in shock."
+    }
+   ],
+   "idea": "When suspicion of necrotising fasciitis is high, surgery should not wait for imaging."
+  },
+  {
+   "id": "necrotising-fasciitis-sba-lrinec",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests that must not delay surgery",
+   "stem": "A 47-year-old woman has a red, swollen forearm after an insect bite yesterday. She is crying with pain despite morphine, yet the redness is mild. Her temperature is 38.8°C and pulse 118. Her LRINEC score is low. The team is considering discharge on oral flucloxacillin.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Urgent review by a surgeon",
+     "role": "key",
+     "rows": [
+      19,
+      25,
+      13
+     ]
+    },
+    {
+     "t": "Discharge, as the score is low",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "A low LRINEC score does not exclude a necrotising infection."
+    },
+    {
+     "t": "Discharge if an X-ray is normal",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A plain X-ray should not be used to exclude it."
+    },
+    {
+     "t": "Repeat the score in the morning",
+     "role": "do not",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Blood tests are not sensitive enough to wait for."
+    },
+    {
+     "t": "Admit for intravenous flucloxacillin alone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "This suits cellulitis; suspected necrotising infection needs surgical review and broader cover."
+    }
+   ],
+   "idea": "Severe pain out of proportion to the skin signs needs surgical review, whatever the LRINEC score."
+  },
+  {
+   "id": "necrotising-fasciitis-sba-tellapart",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain worse than it looks",
+   "stem": "A 61-year-old woman has had a red, swollen calf for 18 hours. The pain is so severe that she cannot bear the sheet on it, though the skin looks only slightly red. Her temperature is 38.9°C, pulse 124 and blood pressure 94/58. She is newly confused.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Necrotising fasciitis",
+     "role": "key",
+     "rows": [
+      13,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "It also causes redness and swelling, but this pain and her shock are out of proportion."
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It causes a swollen calf, but not shock with a high fever and extreme pain."
+    },
+    {
+     "t": "Superficial thrombophlebitis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "It causes a tender cord along a vein, without severe systemic illness."
+    },
+    {
+     "t": "Ruptured Baker's cyst",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "It causes sudden calf pain and swelling, but not fever and confusion."
+    }
+   ],
+   "idea": "Pain out of proportion to the skin signs, in a very unwell patient, suggests necrotising fasciitis."
+  },
+  {
+   "id": "necrotising-fasciitis-sba-clindamycin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Surgery, antibiotics and recovery",
+   "stem": "A 36-year-old man has had surgery for necrotising fasciitis. Deep samples grow group A streptococcus that is sensitive to penicillin. He is receiving benzylpenicillin, and the team adds clindamycin.",
+   "task": "Why is clindamycin added?",
+   "options": [
+    {
+     "t": "To reduce toxin production",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "To cover Gram-negative bacteria",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "First antibiotics need this cover, but clindamycin does not provide it."
+    },
+    {
+     "t": "To treat fungal infection",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      28
+     ],
+     "why": "Clindamycin acts on bacteria, not fungi."
+    },
+    {
+     "t": "To dissolve small-vessel clots",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Thrombosis helps to kill the tissue, but antibiotics do not dissolve clots."
+    },
+    {
+     "t": "To avoid another operation",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Re-exploration is still needed until little or no dead tissue remains."
+    }
+   ],
+   "idea": "Clindamycin may help because it can reduce toxin production by Gram-positive bacteria."
+  },
+  {
+   "id": "necrotising-fasciitis-sba-repeat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery, antibiotics and recovery",
+   "stem": "A 49-year-old woman had debridement for necrotising fasciitis of her leg yesterday. Much dead tissue was removed. She is in intensive care, her noradrenaline dose is falling and she is on broad-spectrum antibiotics. The wound is packed.",
+   "task": "What should happen next?",
+   "options": [
+    {
+     "t": "Planned return to theatre",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Early skin graft over the wound",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Closing the wound comes later, once no more dead tissue needs removing."
+    },
+    {
+     "t": "Daily CT to guide surgery",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "CT can support diagnosis, but it does not replace looking at the wound again."
+    },
+    {
+     "t": "Theatre only if she gets worse",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Re-exploration is repeated even when the patient is improving."
+    },
+    {
+     "t": "Antibiotics alone from now on",
+     "role": "do not",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "Surgery remains the mainstay until little or no dead tissue is left."
+    }
+   ],
+   "idea": "Re-exploration should be repeated until little or no more dead tissue needs removing."
+  }
+ ]
+}

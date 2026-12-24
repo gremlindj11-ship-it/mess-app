@@ -1,0 +1,336 @@
+{
+ "topic": "Pneumothorax",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ptx-sba-tension",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it becomes a tension pneumothorax",
+   "stem": "A 24-year-old man is brought to the emergency department after a motorcycle crash. He is awake, severely breathless and distressed. Respiratory rate is 38/min, pulse 136/min, blood pressure 82/50 mmHg and oxygen saturation 84% on high-flow oxygen. Breath sounds are absent on the right. His trachea is central.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Immediate needle decompression",
+     "role": "key",
+     "rows": [
+      33,
+      34,
+      21
+     ]
+    },
+    {
+     "t": "Urgent portable chest X-ray",
+     "role": "do not",
+     "rows": [
+      33,
+      24
+     ],
+     "why": "Chest X-ray is the primary test in suspected spontaneous pneumothorax, but here it would cause avoidable delay."
+    },
+    {
+     "t": "CT scan of the thorax",
+     "role": "do not",
+     "rows": [
+      33,
+      29
+     ],
+     "why": "CT helps when a complex case is uncertain; these findings should be treated without further tests."
+    },
+    {
+     "t": "Observation with oxygen therapy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "This suits a stable primary spontaneous pneumothorax, not life-threatening compromise."
+    },
+    {
+     "t": "Video-assisted thoracoscopic surgery",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      34
+     ],
+     "why": "Surgery is for persistent air leaks, recurrence or failed conservative measures; decompression comes first here."
+    }
+   ],
+   "idea": "Tension pneumothorax should be diagnosed from the signs and decompressed at once, without waiting for further tests."
+  },
+  {
+   "id": "ptx-sba-shock",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it becomes a tension pneumothorax",
+   "stem": "A 31-year-old woman has a stab wound to the left chest. Over ten minutes she becomes very breathless. Pulse is 140/min and blood pressure 78/46 mmHg. Breath sounds are absent on the left, percussion is hyperresonant and the trachea is pushed to the right. A tension pneumothorax is diagnosed.",
+   "task": "What best explains her low blood pressure?",
+   "options": [
+    {
+     "t": "Reduced venous return to the heart",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Rupture of an apical bulla",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      17
+     ],
+     "why": "Bulla rupture lets air leak in secondary spontaneous pneumothorax; it does not explain the fall in blood pressure."
+    },
+    {
+     "t": "Diffusion of nitrogen into capillaries",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This is how pleural air is slowly reabsorbed, not how the circulation fails."
+    },
+    {
+     "t": "Adhesion of the two pleural layers",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      17
+     ],
+     "why": "This is the aim of pleurodesis; it does not happen in tension pneumothorax."
+    },
+    {
+     "t": "Prolonged air leak after drainage",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      17
+     ],
+     "why": "This is a risk of chest drains, and she has not had one."
+    }
+   ],
+   "idea": "In tension pneumothorax, rising intrathoracic pressure displaces the mediastinum, which reduces venous return to the heart."
+  },
+  {
+   "id": "ptx-sba-copd",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 71-year-old man with severe COPD has had sudden right-sided chest pain and worsening breathlessness for three hours. Respiratory rate is 32/min, pulse 118/min, blood pressure 124/76 mmHg and oxygen saturation 83%. He is tiring. Chest X-ray shows a large right pneumothorax with no mediastinal shift.",
+   "task": "What is the most appropriate management of the pneumothorax?",
+   "options": [
+    {
+     "t": "Insert a chest drain",
+     "role": "key",
+     "rows": [
+      41,
+      42
+     ]
+    },
+    {
+     "t": "Observe with regular review",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      42
+     ],
+     "why": "This suits a stable primary spontaneous pneumothorax; conservative management is rarely recommended in secondary disease."
+    },
+    {
+     "t": "Arrange chemical pleurodesis first",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      41
+     ],
+     "why": "Pleurodesis reduces the risk of further pneumothoraces; the air has to be drained now."
+    },
+    {
+     "t": "Discharge with safety-net advice",
+     "role": "do not",
+     "rows": [
+      39,
+      42
+     ],
+     "why": "Safety-net advice goes with observation; he is unstable and has underlying lung disease."
+    },
+    {
+     "t": "Advise him to stop smoking only",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      41
+     ],
+     "why": "Stopping smoking lowers the risk of recurrence but does not treat this episode."
+    }
+   ],
+   "idea": "In unstable secondary spontaneous pneumothorax, a chest drain is placed to evacuate air and allow the lung to re-expand."
+  },
+  {
+   "id": "ptx-sba-psp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 22-year-old tall, thin man has had mild left-sided chest pain since yesterday. He is not breathless and has no lung disease. Respiratory rate is 14/min, pulse 72/min, blood pressure 126/78 mmHg and oxygen saturation 98% on air. Chest X-ray shows a small left apical pneumothorax. This is his first episode.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Conservative management with observation",
+     "role": "key",
+     "rows": [
+      37,
+      38
+     ]
+    },
+    {
+     "t": "Immediate needle decompression",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      37
+     ],
+     "why": "This is the first treatment for tension pneumothorax; he is stable."
+    },
+    {
+     "t": "Insertion of a large chest drain",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      47
+     ],
+     "why": "A drain is for failed aspiration or unstable secondary disease, and carries risks such as infection and bleeding."
+    },
+    {
+     "t": "Video-assisted thoracoscopic surgery",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      37
+     ],
+     "why": "Surgery is for persistent air leaks, recurrence or failed conservative measures; this is his first episode."
+    },
+    {
+     "t": "Chemical pleurodesis through a drain",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      37
+     ],
+     "why": "Pleurodesis aims to reduce further pneumothoraces; it is not needed for a stable first episode."
+    }
+   ],
+   "idea": "In stable primary spontaneous pneumothorax, conservative management is a safe and effective alternative."
+  },
+  {
+   "id": "ptx-sba-bulla",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms and signs",
+   "stem": "A 66-year-old man with emphysema has a routine chest X-ray before cataract surgery. He is no more breathless than usual and his oxygen saturation is unchanged. The film shows a lucent area at the right apex with a convex inner margin and faint septations within it.",
+   "task": "What is the most likely explanation for the lucent area?",
+   "options": [
+    {
+     "t": "Apical bulla",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Loculated pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      25
+     ],
+     "why": "A bulla is often mistaken for this, but the convex inner margin and septations favour a bulla."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      30
+     ],
+     "why": "Awake patients usually have respiratory distress and tachycardia, and he is well."
+    },
+    {
+     "t": "Overlying skin fold",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "A skin fold makes a false pleural line that often extends beyond the thoracic cavity, not a lucency with septations."
+    },
+    {
+     "t": "Catamenial pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      30
+     ],
+     "why": "This comes from thoracic endometriosis and affects women of reproductive age."
+    }
+   ],
+   "idea": "On chest X-ray, a convex inner margin and faint lung markings or septations within the lucency favour a bulla over a loculated pneumothorax."
+  },
+  {
+   "id": "ptx-sba-oxygen",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 27-year-old woman with a stable primary spontaneous pneumothorax is being managed conservatively. High-flow oxygen is started although her oxygen saturation is 98% on air. She asks why she needs it.",
+   "task": "How does the oxygen help the pneumothorax resolve?",
+   "options": [
+    {
+     "t": "It increases the diffusion gradient for nitrogen",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "It makes the two pleural layers adhere",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      15
+     ],
+     "why": "This is how pleurodesis works."
+    },
+    {
+     "t": "It closes the ruptured bleb on the lung surface",
+     "role": "do not",
+     "rows": [
+      46,
+      15
+     ],
+     "why": "Conservative management does not address underlying blebs; they may rupture again."
+    },
+    {
+     "t": "It forces the lung open with positive pressure",
+     "role": "do not",
+     "rows": [
+      15,
+      36
+     ],
+     "why": "Oxygen works by diffusion; patients ventilated under pressure have a higher risk of progression."
+    },
+    {
+     "t": "It moves the mediastinum back to the midline",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Mediastinal shift is a feature of tension pneumothorax, which she does not have."
+    }
+   ],
+   "idea": "High-flow oxygen lowers the partial pressure of nitrogen, which increases the diffusion gradient and speeds reabsorption of pleural air."
+  }
+ ]
+}

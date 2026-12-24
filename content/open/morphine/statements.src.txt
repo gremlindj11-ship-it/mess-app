@@ -1,0 +1,26 @@
+# Morphine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-morphine-about, pmc10933112, pmc12476432, pmc10144480, mhra-opioid-dependence, mhra-benzo-opioid.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,3 | indications | always | core | nhs-morphine-about | b2+b3+b4+b5+b6 | Morphine | is | an opioid painkiller used for severe pain, such as pain after an operation or injury, from cancer or during end of life care.
+2 | mechanism | always | core | pmc10933112 | b8.s1 | Opioids | bind to | mu, kappa and delta opioid receptors, and mu receptors are the main mediators of euphoria, sedation, effects on gut movement and respiratory depression.
+4 | side effects | may | core | nhs-morphine-about | b28+b29+b30+b31+b32+b33+b34+b35 | Common side effects of morphine | include | constipation, nausea or vomiting, sleepiness, dizziness, confusion, headaches and itchy skin or rash.
+5,16 | pathophysiology | always | core | pmc12476432 | b4.s5 | Opioid-induced constipation | is mainly due to | activation of mu receptors in the gut, which reduces movement, increases fluid absorption and raises sphincter tone.
+5p | side effects | often | core | pmc12476432 | b4.s6 | Constipation from opioids, unlike sedation or nausea, | often | persists with continued opioid use.
+5p | prevention | should | core | pmc12476432 | b14.s1 | When opioids are prescribed for long-term use, laxative treatment | is strongly recommended | at the same time, as a preventive measure.
+5p | management | should | core | pmc12476432 | b16.s1 | For opioid-induced constipation, osmotic laxatives, in particular macrogol, | are regarded as | the preferred first-line treatment.
+5p | cautions | usually | core | pmc12476432 | b15.s3 | Fibre-based bulking agents | may worsen bloating and are generally | contraindicated in opioid-induced constipation.
+6p | clinical features | may | core | pmc10933112 | b12.s2 | Opioid-induced respiratory depression | begins with | lethargy, depressed consciousness and small pupils, and can progress to unconsciousness, seizures and shallow or slow breathing leading to hypoxia.
+7p | management | always | core | pmc10933112 | b13.s1 | Treatment of opioid-induced respiratory depression | involves | naloxone, together with airway management and continuous assessment of oxygenation and ventilation.
+7p | mechanism | always | core | pmc10933112 | b13.s2 | Naloxone | is | an antagonist that competes for opioid receptors, reversing opioid effects including respiratory depression, sedation and hypotension.
+15 | monitoring | may | core | pmc10933112 | b41.s3-s4 | After naloxone, a patient | may | revive and then fall back into respiratory depression, because naloxone has a short half-life and opioid still present can rebind, so another dose may be needed.
+8 | cautions | may | core | nhs-morphine-about | b50+b51+b52+b53+b54+b55+b56 | Morphine | may not be suitable for | people with a past allergic reaction to an opioid, a liver or heart condition, a lung condition such as asthma, a past addiction, a bowel obstruction or a head injury.
+9 | cautions | should | core | pmc10144480 | b40.s5-s6 | In advanced chronic kidney disease, one review suggests that codeine, morphine, oxycodone, tramadol and hydrocodone | should be | avoided, with buprenorphine, hydromorphone, fentanyl and methadone as the suggested alternatives.
+10p | cautions | usually | core | nhs-morphine-about | b58 | Morphine | is not usually used | while breastfeeding, because it could cause side effects in the baby.
+10p | complications | may | extension | mhra-opioid-dependence | b30.s1 | Opioids | readily cross | the placenta, so if they are used in pregnancy the newborn may become dependent and have neonatal abstinence syndrome at birth.
+11p | interactions | always | core | mhra-benzo-opioid | b1 | Benzodiazepines and opioids | have additive effects on | the central nervous system when used together, increasing the risks of sedation, respiratory depression, coma and death.
+11p | management | must | core | mhra-benzo-opioid | b2+b3 | Benzodiazepines and opioids | should be prescribed together only if | there is no alternative, at the lowest doses for the shortest time, with careful monitoring for respiratory depression.
+12 | side effects | may | core | mhra-opioid-dependence | b20.s1-s2 | Prolonged use of opioids | may lead to | dependence, and in some patients addiction, even at therapeutic doses, with a higher risk after substance misuse or with a mental health disorder.
+13p | clinical features | always | core | mhra-opioid-dependence | b27 | Withdrawal from an opioid | is characterised by | shivers, diarrhoea, insomnia, sweating, body aches, more pain, irritability and agitation, and nausea and vomiting, and other signs include yawning, a runny nose and dilated pupils.
+13p | management | should | core | mhra-opioid-dependence | b28.s1-s2 | At the end of treatment, the dose of an opioid | should be | tapered slowly, which can take weeks or months, to minimise withdrawal reactions.
+14 | differential | consider | core | mhra-opioid-dependence | b7 | If a patient on long-term opioid treatment has increased sensitivity to pain, | consider | hyperalgesia.
