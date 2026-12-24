@@ -1,0 +1,599 @@
+{
+ "topic": "Sepsis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "sepsis-sba-treatment",
+   "kind": "next step",
+   "story_step": "Treatment in hospital",
+   "stem": "A 68-year-old man is brought to the emergency department with a cough, confusion and fast breathing. He is cold and clammy, his skin is mottled and he has passed very little urine today. The team suspect sepsis from a chest infection. Blood cultures have been taken, but the organism will not be known for some time.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    {
+     "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later",
+     "role": "key",
+     "rows": [
+      12,
+      17
+     ]
+    },
+    {
+     "t": "Wait for the organism to be confirmed before giving any antibiotics",
+     "role": "do not",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Sepsis can progress to septic shock within hours; antibiotics may start general and be narrowed once the cause is confirmed."
+    },
+    {
+     "t": "Oral antibiotics and discharge home with advice to return if worse",
+     "role": "do not",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Sepsis is treated in hospital, and without treatment it can progress to potentially fatal septic shock."
+    },
+    {
+     "t": "Physiotherapy and counselling to support his recovery",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "These help post-sepsis syndrome after the illness, not the acute treatment of sepsis."
+    },
+    {
+     "t": "Surgical debridement of the infected tissue",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Source control such as debridement is essential for soft-tissue or intra-abdominal sources, but his source is a chest infection."
+    }
+   ],
+   "idea": "Sepsis is treated in hospital with antibiotics, which may start general and be narrowed once the cause is confirmed, plus oxygen and intravenous fluids."
+  },
+  {
+   "id": "sepsis-sba-source",
+   "kind": "next step",
+   "story_step": "Treatment in hospital",
+   "stem": "A 54-year-old woman is in hospital with sepsis. She has been started on intravenous antibiotics, oxygen and fluids. A CT scan of her abdomen shows a collection of pus next to her appendix.",
+   "task": "What is the most important additional step?",
+   "options": [
+    {
+     "t": "Drainage of the abscess",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Physiotherapy and counselling",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "These treat post-sepsis syndrome; with an abdominal abscess, source control is essential."
+    },
+    {
+     "t": "Stopping the antibiotics once she feels better",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Antibiotics may be narrowed once the cause is confirmed, but the abscess still needs source control."
+    },
+    {
+     "t": "Discharge with oral antibiotics",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Sepsis is treated in hospital, and an abscess needs source control such as drainage."
+    },
+    {
+     "t": "Close monitoring alone without drainage",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Monitoring may be needed, but in sepsis from an intra-abdominal infection source control is essential."
+    }
+   ],
+   "idea": "In sepsis from intra-abdominal or soft-tissue infections, source control such as surgical debridement or abscess drainage is essential."
+  },
+  {
+   "id": "sepsis-sba-definition",
+   "kind": "why",
+   "story_step": "The body's response to infection goes wrong",
+   "stem": "A 45-year-old man with a urinary tract infection becomes confused, and his blood tests show that his kidneys have started to fail. A medical student asks why this is now called sepsis rather than just an infection.",
+   "task": "What best explains why this is sepsis?",
+   "options": [
+    {
+     "t": "His response to infection is damaging his organs",
+     "role": "key",
+     "rows": [
+      3,
+      16
+     ]
+    },
+    {
+     "t": "Bacteria are the most frequent cause",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "Bacteria are the commonest cause, but sepsis is defined by organ dysfunction from a dysregulated host response, not by the organism."
+    },
+    {
+     "t": "The infection started in the urinary tract",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "Any infection can lead to sepsis; what makes it sepsis is life-threatening organ dysfunction."
+    },
+    {
+     "t": "He will need weeks or months to recover",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "Recovery can take weeks or months, but that does not define sepsis."
+    },
+    {
+     "t": "He needs care in a specialist unit",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      3
+     ],
+     "why": "Some people need a specialist unit, but sepsis is defined by organ dysfunction from a dysregulated response to infection."
+    }
+   ],
+   "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection."
+  },
+  {
+   "id": "sepsis-sba-recovery",
+   "kind": "next step",
+   "story_step": "Recovery",
+   "stem": "A 39-year-old woman was treated in intensive care for sepsis from pneumonia. Four months later she sees her GP with ongoing tiredness, weakness and low mood. Her infection has fully cleared.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Physiotherapy, counselling and extra support",
+     "role": "key",
+     "rows": [
+      15,
+      13
+     ]
+    },
+    {
+     "t": "A further course of general antibiotics",
+     "role": "do not",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Her infection has cleared; post-sepsis syndrome treatment addresses symptoms rather than infection."
+    },
+    {
+     "t": "Admission for intravenous fluids and oxygen",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Fluids and oxygen treat acute sepsis, not post-sepsis syndrome."
+    },
+    {
+     "t": "Surgical drainage to look for a hidden abscess",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Drainage is source control in acute sepsis; her symptoms fit post-sepsis syndrome."
+    },
+    {
+     "t": "Urgent referral to the emergency department",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "Suspected sepsis needs help straight away, but slow recovery after sepsis is expected and treated by symptoms."
+    }
+   ],
+   "idea": "Recovery from sepsis can take weeks or months, and post-sepsis syndrome treatment addresses symptoms with physiotherapy, counselling and extra support."
+  },
+  {
+   "id": "sepsis-sba-cultures",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 74-year-old woman is brought to the emergency department with two days of loin pain and shivering. She is newly confused. Temperature 38.9 °C, pulse 118/min, blood pressure 88/50 mmHg. Sepsis from a kidney infection is suspected and intravenous access is in place. The nurse has the first dose of empirical antibiotics ready.",
+   "task": "What should be done next?",
+   "options": [
+    {
+     "t": "Take blood and urine cultures, then give the antibiotics",
+     "role": "key",
+     "rows": [
+      23,
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Hold the antibiotics until the organism is identified",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Cultures are collected before antibiotics, but prompt empirical treatment follows straight after collection, not after the result."
+    },
+    {
+     "t": "Wait for a procalcitonin level to decide on antibiotics",
+     "role": "do not",
+     "rows": [
+      31,
+      24
+     ],
+     "why": "Adding procalcitonin was less effective than clinical evaluation alone for deciding when to start antimicrobials."
+    },
+    {
+     "t": "Give paracetamol and reassess once her fever settles",
+     "role": "do not",
+     "rows": [
+      52,
+      24
+     ],
+     "why": "Paracetamol only treats symptoms and is not a pillar of sepsis treatment; prompt antimicrobials are the crucial step."
+    },
+    {
+     "t": "Infuse albumin first to improve her chance of survival",
+     "role": "do not",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Albumin did not improve mortality in multiple randomised trials and meta-analyses, and it would delay antimicrobials."
+    }
+   ],
+   "idea": "In sepsis, take cultures before antibiotics, then give prompt empirical antimicrobials."
+  },
+  {
+   "id": "sepsis-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 61-year-old man with sepsis from pneumonia has a blood pressure of 86/48 mmHg and cool hands. He has no history of heart or kidney disease. He is likely to need a large volume of intravenous fluid.",
+   "task": "Which fluid plan is most appropriate?",
+   "options": [
+    {
+     "t": "A balanced crystalloid",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "A chloride-rich solution",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Chloride-rich solutions carry a high risk of hyperchloraemic acidosis, especially in large volumes."
+    },
+    {
+     "t": "A synthetic colloid",
+     "role": "do not",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "In sepsis, colloids have been linked to tubular necrosis and acute kidney injury."
+    },
+    {
+     "t": "Human albumin alone",
+     "role": "do not",
+     "rows": [
+      35,
+      32
+     ],
+     "why": "Albumin has a theoretical advantage in maintaining oncotic pressure, but it did not improve mortality in trials; balanced crystalloids are the fluid of choice."
+    },
+    {
+     "t": "No intravenous fluid",
+     "role": "do not",
+     "rows": [
+      36,
+      12,
+      32
+     ],
+     "why": "Fluid overload is harmful in sepsis, but intravenous fluid is still part of treatment, and balanced crystalloids are the fluid of choice."
+    }
+   ],
+   "idea": "Balanced crystalloids are the fluid of choice in sepsis, because chloride-rich solutions risk hyperchloraemic acidosis."
+  },
+  {
+   "id": "sepsis-sba-second-pressor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 58-year-old man is in intensive care with septic shock from a perforated bowel, which has been repaired. He has had enough fluid. Despite an increasing noradrenaline (norepinephrine) infusion, his mean arterial pressure is still too low. His pulse is 124/min.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "Vasopressin",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "Adrenaline (epinephrine)",
+     "role": "do not",
+     "rows": [
+      42,
+      44
+     ],
+     "why": "Vasopressin, rather than adrenaline, should be combined with noradrenaline; adrenaline may also cause more tachycardia and raise blood lactate."
+    },
+    {
+     "t": "A synthetic colloid",
+     "role": "do not",
+     "rows": [
+      34,
+      42
+     ],
+     "why": "Colloids have been linked to acute kidney injury in sepsis, and he needs better pressure control, not more volume."
+    },
+    {
+     "t": "Albumin",
+     "role": "do not",
+     "rows": [
+      35,
+      42
+     ],
+     "why": "Albumin did not improve mortality in sepsis trials; vasopressin should be combined with noradrenaline to control the pressure."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      42
+     ],
+     "why": "Paracetamol can be given for symptoms, but it does not treat refractory shock."
+    }
+   ],
+   "idea": "In refractory septic shock, add vasopressin, rather than adrenaline, to noradrenaline."
+  },
+  {
+   "id": "sepsis-sba-narrow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 49-year-old woman is on day 2 of a broad-spectrum intravenous antibiotic for sepsis from a urinary tract infection. She is improving. Her blood cultures have grown Escherichia coli, which is sensitive to all the antibiotics tested.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Switch to a narrower antibiotic that covers the organism",
+     "role": "key",
+     "rows": [
+      28,
+      12
+     ]
+    },
+    {
+     "t": "Continue the broad-spectrum antibiotic for the full course",
+     "role": "do not",
+     "rows": [
+      28,
+      12
+     ],
+     "why": "Treatment should be re-evaluated daily, aiming to de-escalate as soon as culture results are available."
+    },
+    {
+     "t": "Stop all antibiotics now that she is improving",
+     "role": "do not",
+     "rows": [
+      28,
+      12
+     ],
+     "why": "Culture results are used to narrow antibiotic treatment, not to end it on day 2."
+    },
+    {
+     "t": "Add a second broad-spectrum antibiotic to the first",
+     "role": "do not",
+     "rows": [
+      28,
+      12
+     ],
+     "why": "She is improving and the organism is known, so the aim is to de-escalate, not to broaden."
+    },
+    {
+     "t": "Leave treatment unchanged and review it in one week",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Antimicrobial treatment for sepsis should be re-evaluated daily."
+    }
+   ],
+   "idea": "Re-evaluate sepsis antibiotics daily and de-escalate as soon as culture results allow."
+  },
+  {
+   "id": "sepsis-sba-rrt",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 66-year-old man in intensive care with septic shock has developed acute kidney injury. His creatinine is rising and he is passing little urine. The team discuss whether he needs renal replacement therapy.",
+   "task": "Which additional finding would be the strongest reason to start it?",
+   "options": [
+    {
+     "t": "Fluid overload that does not respond to treatment",
+     "role": "key",
+     "rows": [
+      50
+     ]
+    },
+    {
+     "t": "Confirmation that his kidney injury is due to sepsis",
+     "role": "do not",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Sepsis alone is not an indication for renal replacement therapy; other absolute indications for dialysis are needed."
+    },
+    {
+     "t": "Escherichia coli growing in his blood cultures",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28,
+      50
+     ],
+     "why": "This is a common organism in sepsis and guides the choice of antibiotic, not the decision to dialyse."
+    },
+    {
+     "t": "The need to add vasopressin to noradrenaline",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      50
+     ],
+     "why": "This reflects refractory shock, which is treated with vasopressors; it is not itself an indication for dialysis."
+    },
+    {
+     "t": "A fever that persists despite paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      50
+     ],
+     "why": "Paracetamol treats the symptom; a fever is not an indication for renal replacement therapy."
+    }
+   ],
+   "idea": "Septic kidney injury needs renal replacement therapy when there is an absolute indication, such as refractory fluid overload or severe metabolic acidosis."
+  },
+  {
+   "id": "sepsis-sba-vte",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 70-year-old woman is admitted with sepsis from cellulitis and is confined to bed. She has no bleeding, a normal platelet count and normal kidney function. She takes no anticoagulant.",
+   "task": "What is the most appropriate way to prevent venous thromboembolism?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      48
+     ]
+    },
+    {
+     "t": "Unfractionated heparin",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Low-molecular-weight heparin is preferred over unfractionated heparin for prophylaxis in sepsis."
+    },
+    {
+     "t": "Mechanical prophylaxis alone",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This may be advised when heparin is absolutely contraindicated, which is not the case here."
+    },
+    {
+     "t": "Early walking alone",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, preferably low-molecular-weight heparin."
+    },
+    {
+     "t": "No prophylaxis until she is well",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, so it should not wait for recovery."
+    }
+   ],
+   "idea": "Patients with sepsis should be given VTE prophylaxis, preferably low-molecular-weight heparin."
+  },
+  {
+   "id": "sepsis-sba-leak",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The body's response to infection goes wrong",
+   "stem": "A 63-year-old man with septic shock becomes increasingly oedematous. His heart function is normal on echocardiography. A student asks how sepsis itself makes fluid leave his blood vessels.",
+   "task": "Which process best explains this?",
+   "options": [
+    {
+     "t": "Shedding of the endothelial glycocalyx",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Loss of vasomotor tone",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "Loss of vasomotor tone causes vasodilation and hypotension; the leak comes from glycocalyx shedding, which raises vascular permeability."
+    },
+    {
+     "t": "Suppression of fibrinolysis",
+     "role": "elsewhere",
+     "rows": [
+      51,
+      38
+     ],
+     "why": "This is a feature of disseminated intravascular coagulation, not the cause of increased vascular permeability."
+    },
+    {
+     "t": "Hyperchloraemic acidosis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "This is a risk of large volumes of chloride-rich fluid, not the process that makes vessels leak."
+    },
+    {
+     "t": "Tubular necrosis",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      38
+     ],
+     "why": "This is a kidney injury linked to colloid treatment, not a change in the vessel lining."
+    }
+   ],
+   "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema."
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "topic": "Varices",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "var-sba-vasoactive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Acute bleed: medicines",
+   "stem": "A 54-year-old man with known alcohol-related cirrhosis vomits a large amount of fresh blood. He has two wide-bore cannulas and is being resuscitated. The endoscopy team has been called. He has had no medicines so far.",
+   "task": "Which medicine should be given now to lower his portal pressure?",
+   "options": [
+    {
+     "t": "Terlipressin",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Tranexamic acid",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "It is not recommended in acute variceal bleeding."
+    },
+    {
+     "t": "Carvedilol",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      40
+     ],
+     "why": "Non-selective beta blockers prevent decompensation and recurrent bleeding; he needs a vasoactive medicine now."
+    },
+    {
+     "t": "Fresh frozen plasma",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "It is not recommended, and it may make portal hypertension worse."
+    },
+    {
+     "t": "Recombinant factor VIIa",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "It is not recommended in acute variceal bleeding."
+    }
+   ],
+   "idea": "In suspected variceal bleeding, vasoactive medicine should be started as soon as possible."
+  },
+  {
+   "id": "var-sba-ffp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Acute bleed: blood products and clotting",
+   "stem": "A 61-year-old woman with cirrhosis is having an acute bleed from oesophageal varices. Terlipressin and antibiotics have been started and endoscopy is being arranged. Her INR is raised. A colleague suggests fresh frozen plasma to correct it before the scope.",
+   "task": "What is the main reason to avoid this?",
+   "options": [
+    {
+     "t": "Portal hypertension may worsen",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Bacterial infection may follow",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Infection risk comes from her liver disease; plasma is avoided because of overload and higher portal pressure."
+    },
+    {
+     "t": "The oesophagus may perforate",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This is a complication of band ligation."
+    },
+    {
+     "t": "The splanchnic arteries may constrict",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is how beta blockers lower portal blood flow."
+    },
+    {
+     "t": "The varix may become necrotic",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This follows band ligation, and is part of how it works."
+    }
+   ],
+   "idea": "Fresh frozen plasma will not correct the coagulopathy and may lead to volume overload and worse portal hypertension."
+  },
+  {
+   "id": "var-sba-tips",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Acute bleed: endoscopy and rescue",
+   "stem": "A 49-year-old man with cirrhosis has an oesophageal variceal bleed. He has had terlipressin, antibiotics and band ligation. He bleeds heavily again, and a second banding does not stop it. A balloon now holds the bleeding for the moment.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Transjugular portosystemic shunt",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "Longer balloon tamponade",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "This gives only temporary control until definitive treatment."
+    },
+    {
+     "t": "Cyanoacrylate injection",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is the endoscopic treatment for isolated gastric varices."
+    },
+    {
+     "t": "Carvedilol tablets",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "Beta blockers help to prevent bleeding; they are not a rescue treatment."
+    },
+    {
+     "t": "Tranexamic acid infusion",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "This is not recommended in acute variceal bleeding."
+    }
+   ],
+   "idea": "TIPS is recommended as a salvage option when medicines and endoscopic treatment together fail to control variceal bleeding."
+  },
+  {
+   "id": "var-sba-primary",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Preventing the first bleed",
+   "stem": "A 58-year-old woman with compensated cirrhosis has large oesophageal varices with red wale marks on endoscopy. She has never bled. She has severe asthma, so beta blockers are contraindicated.",
+   "task": "What should she be offered to prevent a first bleed?",
+   "options": [
+    {
+     "t": "Endoscopic band ligation",
+     "role": "key",
+     "rows": [
+      22,
+      20
+     ]
+    },
+    {
+     "t": "Carvedilol",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is first choice for many patients, but beta blockers are contraindicated for her."
+    },
+    {
+     "t": "Transjugular portosystemic shunt",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is a salvage option when medicines and endoscopy fail to control bleeding."
+    },
+    {
+     "t": "Terlipressin infusion",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Vasoactive medicine is for a suspected acute bleed; she has never bled."
+    },
+    {
+     "t": "Balloon tamponade",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This gives temporary control of an acute bleed."
+    }
+   ],
+   "idea": "Band ligation is recommended to prevent a first variceal bleed in compensated patients with high-risk varices who cannot take non-selective beta blockers."
+  },
+  {
+   "id": "var-sba-gastric",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Acute bleed: endoscopy and rescue",
+   "stem": "A 63-year-old man with cirrhosis vomits blood. Terlipressin and antibiotics are started. Endoscopy shows a normal oesophagus and an isolated varix in the gastric fundus that is actively bleeding.",
+   "task": "Which endoscopic treatment is recommended?",
+   "options": [
+    {
+     "t": "Tissue adhesive injection",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Elastic band ligation",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "This is preferred for oesophageal varices; isolated gastric varices need a different treatment."
+    },
+    {
+     "t": "Balloon tamponade",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is a temporary measure until more definitive treatment."
+    },
+    {
+     "t": "Portosystemic shunt",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is a salvage option when medicines and endoscopic treatment fail."
+    },
+    {
+     "t": "Diagnostic endoscopy alone",
+     "role": "do not",
+     "rows": [
+      36,
+      15
+     ],
+     "why": "Endoscopy makes the diagnosis, but a bleeding gastric varix needs treatment."
+    }
+   ],
+   "idea": "For acute bleeding from isolated gastric varices, the recommended endoscopic treatment is injection of tissue adhesive, such as cyanoacrylate."
+  },
+  {
+   "id": "var-sba-betablocker",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Preventing the first bleed",
+   "stem": "A 66-year-old man with cirrhosis takes carvedilol to prevent variceal bleeding. He now has tense ascites. His systolic blood pressure has stayed low for two weeks, and he has developed hepatorenal syndrome with acute kidney injury. He has never had a variceal bleed.",
+   "task": "What should happen to his carvedilol?",
+   "options": [
+    {
+     "t": "Reduce or stop it",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Continue it unchanged",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Persistently low blood pressure with ascites and kidney injury is a reason to reduce or stop it."
+    },
+    {
+     "t": "Raise it to lower portal flow",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "It does lower portal flow, but he already has low blood pressure and kidney injury."
+    },
+    {
+     "t": "Continue it and add banding",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      23
+     ],
+     "why": "This combination prevents recurrent bleeding after a first bleed; he has not bled."
+    },
+    {
+     "t": "Replace it with terlipressin",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This is started when variceal bleeding is suspected; he is not bleeding."
+    }
+   ],
+   "idea": "Beta blockers should be reduced or stopped in patients with ascites who have persistently low blood pressure, hepatorenal syndrome with acute kidney injury, or both."
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "topic": "Peritonitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "perit-sba-tap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cirrhosis: tap the ascites",
+   "stem": "A 57-year-old man with alcohol-related cirrhosis and ascites has been drowsy and muddled for 24 hours. His abdomen is distended but not tender. Temperature is 38.1°C, heart rate 104 beats per minute and blood pressure 108/64 mmHg. INR is 1.7 and platelet count is 88 × 10⁹/L.",
+   "task": "What is the most appropriate investigation to perform first?",
+   "options": [
+    {
+     "t": "Diagnostic ascitic tap",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "CT scan of the head",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "He has had no fall or focal signs; fever with ascites points to infection."
+    },
+    {
+     "t": "Ascitic tap after correcting the INR",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A prolonged clotting time does not rule out the tap, and waiting delays treatment."
+    },
+    {
+     "t": "Serum ammonia level",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A high level would not find the infection that may have triggered his confusion."
+    },
+    {
+     "t": "Laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      17
+     ],
+     "why": "This looks for a surgical source, but his picture fits spontaneous infection."
+    }
+   ],
+   "idea": "People with cirrhosis and ascites who have fever or altered mental status should have a diagnostic paracentesis."
+  },
+  {
+   "id": "perit-sba-source",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate and control the source",
+   "stem": "A 71-year-old woman has severe generalised abdominal pain. Her abdomen is rigid. CT shows free gas, faecal contamination and a perforated sigmoid diverticulum. She has had intravenous fluids and piperacillin-tazobactam. Blood pressure is 102/60 mmHg and lactate is 3.8 mmol/L.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency laparotomy",
+     "role": "key",
+     "rows": [
+      28,
+      27,
+      29
+     ]
+    },
+    {
+     "t": "Antibiotics and review tomorrow",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Antibiotics do not stop the leak; the source must be controlled."
+    },
+    {
+     "t": "Colonoscopy to confirm diverticula",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "CT has shown the cause, and colonoscopy could worsen the perforation."
+    },
+    {
+     "t": "Percutaneous drainage of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "This suits a contained abscess, not generalised faecal contamination."
+    },
+    {
+     "t": "Diagnostic ascitic tap for culture",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      4
+     ],
+     "why": "This is for suspected spontaneous infection in ascites, not a known perforation."
+    }
+   ],
+   "idea": "Intervention for peritonitis aims to find the cause, drain fluid collections and control the origin of the sepsis."
+  },
+  {
+   "id": "perit-sba-leak",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look for the source",
+   "stem": "A 64-year-old man had an anterior resection for rectal cancer 6 days ago. He now has increasing lower abdominal pain, vomiting and a distended, tender abdomen. Temperature is 38.4°C, heart rate 118 beats per minute and C-reactive protein is 286 mg/L, up from 90 mg/L yesterday.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Anastomotic leak",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Postoperative ileus",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      14
+     ],
+     "why": "This can cause distension and vomiting, but not fever with a sharp rise in C-reactive protein."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This can cause a fast heart rate, but not a tender, distended abdomen."
+    },
+    {
+     "t": "Wound infection",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This causes local redness and discharge, not generalised illness with distension."
+    },
+    {
+     "t": "Clostridioides difficile colitis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This usually causes profuse diarrhoea, which he does not have."
+    }
+   ],
+   "idea": "The most common cause of postoperative peritonitis is an anastomotic leak."
+  },
+  {
+   "id": "perit-sba-alb",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat spontaneous infection early",
+   "stem": "A 62-year-old woman with cirrhosis and ascites has fever and abdominal pain. Her ascitic neutrophil count is diagnostic of spontaneous bacterial peritonitis. She has been given intravenous antibiotics. Creatinine is 142 µmol/L; it was 78 µmol/L last month.",
+   "task": "Which treatment should be added to reduce her risk of further kidney injury?",
+   "options": [
+    {
+     "t": "Intravenous human albumin solution",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Higher dose of oral spironolactone",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "A diuretic could reduce kidney perfusion further."
+    },
+    {
+     "t": "Intravenous furosemide infusion",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "This could worsen her kidney injury; it does not treat the infection."
+    },
+    {
+     "t": "Immediate surgical peritoneal washout",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      3
+     ],
+     "why": "There is no perforation to repair in spontaneous infection."
+    },
+    {
+     "t": "Oral propranolol twice a day",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This helps to prevent variceal bleeding, not kidney injury in infection."
+    }
+   ],
+   "idea": "In spontaneous bacterial peritonitis, albumin plus antibiotics reduces renal impairment and in-hospital mortality."
+  },
+  {
+   "id": "perit-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Three types of peritonitis",
+   "stem": "A 45-year-old man has sudden, severe upper abdominal pain. He is taken to theatre an hour later. The surgeon finds a perforated duodenal ulcer with inflamed peritoneum, but peritoneal fluid taken at the time grows no bacteria.",
+   "task": "What best explains the early inflammation of his peritoneum?",
+   "options": [
+    {
+     "t": "Chemical injury from acid and enzymes",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Spread of bacteria from the bloodstream",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      3
+     ],
+     "why": "He has a perforation, and leaked gastric contents explain the inflammation."
+    },
+    {
+     "t": "Heavy contamination with colonic bacteria",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This follows perforation of the colon or distal ileum, not the duodenum."
+    },
+    {
+     "t": "Infection of ascites in chronic liver disease",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "He has no cirrhosis or ascites."
+    },
+    {
+     "t": "Allergic reaction to swallowed food proteins",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Allergy does not cause peritonitis after a perforated ulcer."
+    }
+   ],
+   "idea": "In peritonitis from a stomach or duodenal perforation, gastric acid, chyme and digestive enzymes cause an initial chemical injury to the peritoneum."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "topic": "Chronic glaucoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cgl-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Safe follow-up",
+   "stem": "A 66-year-old man has newly diagnosed primary open-angle glaucoma. He has asthma that has needed two courses of oral steroids this year. His ophthalmologist is choosing eye drops.",
+   "task": "Which eye drop is most likely to be unsuitable for him?",
+   "options": [
+    {
+     "t": "Timolol",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Dorzolamide",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This is a carbonic anhydrase inhibitor; it is not a beta blocker."
+    },
+    {
+     "t": "Brinzolamide",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This is a carbonic anhydrase inhibitor; it is not a beta blocker."
+    },
+    {
+     "t": "Brimonidine",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This is an alpha-2 agonist; it is not a beta blocker."
+    },
+    {
+     "t": "Hypromellose",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This lubricates dry eyes. It does not lower pressure and is not a hazard in asthma."
+    }
+   ],
+   "idea": "Beta blocker eye drops can cause bronchospasm, so timolol may not be suitable for people with asthma."
+  },
+  {
+   "id": "cgl-sba-slt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lowering the pressure",
+   "stem": "A 58-year-old woman has raised pressure in both eyes, open angles on gonioscopy, early optic disc cupping and small visual field defects. She has had no treatment and would prefer to avoid daily drops.",
+   "task": "Which treatment is most appropriate to offer first?",
+   "options": [
+    {
+     "t": "Selective laser trabeculoplasty",
+     "role": "key",
+     "rows": [
+      17,
+      15,
+      13
+     ]
+    },
+    {
+     "t": "Laser peripheral iridotomy",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      29,
+      13
+     ],
+     "why": "This relieves angle closure; her angles are open."
+    },
+    {
+     "t": "Trabeculectomy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      17
+     ],
+     "why": "Surgery is for more advanced or refractory disease."
+    },
+    {
+     "t": "Oral acetazolamide",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      29
+     ],
+     "why": "This is used for the rapid pressure rise of acute angle closure."
+    },
+    {
+     "t": "Observation without treatment",
+     "role": "do not",
+     "rows": [
+      15,
+      17,
+      16
+     ],
+     "why": "She already has nerve damage, and treatment can slow it."
+    }
+   ],
+   "idea": "Selective laser trabeculoplasty is an effective and safe alternative to eye drops as primary therapy in open-angle glaucoma."
+  },
+  {
+   "id": "cgl-sba-diag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Found at the optician",
+   "stem": "A 63-year-old man attends a routine eye test. He has no symptoms and reads the bottom line of the chart with each eye. His mother lost her sight in old age. Both optic discs have large, deep cups, and perimetry shows defects in both eyes.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Primary open-angle glaucoma",
+     "role": "key",
+     "rows": [
+      13,
+      8,
+      10,
+      4
+     ]
+    },
+    {
+     "t": "Age-related macular degeneration",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      8,
+      13
+     ],
+     "why": "This affects central vision and the macula, not the optic disc cup."
+    },
+    {
+     "t": "Acute angle-closure glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      8
+     ],
+     "why": "This causes sudden pain, redness and blurred vision."
+    },
+    {
+     "t": "Age-related cataract",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "This clouds the lens and blurs vision; it does not cup the disc."
+    },
+    {
+     "t": "Anterior uveitis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      8
+     ],
+     "why": "This usually causes a painful red eye with photophobia."
+    }
+   ],
+   "idea": "Primary open-angle glaucoma is identified by an open angle, raised pressure, disc cupping and visual field defects, and it does not usually have symptoms."
+  },
+  {
+   "id": "cgl-sba-acute",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blindness and emergency",
+   "stem": "A 70-year-old woman rings her GP surgery at 6 pm. For two hours she has had severe pain in her right eye, which is red. She sees haloes around lights and has vomited twice.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Go to the emergency department now",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Book an optician visit for tomorrow",
+     "role": "do not",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "Routine eye tests find silent glaucoma; a sudden painful red eye is an emergency."
+    },
+    {
+     "t": "Start latanoprost drops tonight",
+     "role": "do not",
+     "rows": [
+      29,
+      19
+     ],
+     "why": "These treat long-term raised pressure; she needs emergency assessment."
+    },
+    {
+     "t": "Buy chloramphenicol from a pharmacy",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "This treats bacterial conjunctivitis, which does not explain her pain and vomiting."
+    },
+    {
+     "t": "Rest in a dark room with paracetamol",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "This treats a migraine; a painful red eye with haloes suggests acute glaucoma."
+    }
+   ],
+   "idea": "Glaucoma that develops suddenly is a medical emergency that needs 999 or A&E."
+  },
+  {
+   "id": "cgl-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Safe follow-up",
+   "stem": "A 61-year-old man with open-angle glaucoma feels well and sees clearly. He asks why he should keep using latanoprost, because the drops make his eyes sting.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "Lower eye pressure slows further nerve damage",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "The drops repair nerve fibres that have been lost",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Lost nerve function does not return; treatment slows further damage."
+    },
+    {
+     "t": "The drops stop his eyes from becoming infected",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "Latanoprost lowers pressure; it is not an antibiotic."
+    },
+    {
+     "t": "Clear vision shows that his glaucoma has been cured",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "Glaucoma cannot be cured, and it does not usually have symptoms."
+    },
+    {
+     "t": "Stinging shows that the drops are draining the eye",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Irritation is a common side effect; it does not show that treatment works."
+    }
+   ],
+   "idea": "Glaucoma cannot be cured, but lowering intraocular pressure slows the damage and helps to stop vision getting worse."
+  }
+ ]
+}

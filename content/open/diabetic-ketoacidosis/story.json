@@ -1,0 +1,339 @@
+{
+  "trim": true,
+  "topic": "Diabetic ketoacidosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how insulin deficiency leads to ketones, dehydration and acidosis, who gets DKA and what triggers it, how it can look, choosing and reading the tests, conditions that look similar, hospital treatment and its risks, and going home.",
+  "not_covered": "The gaps list ketone reading bands, when to call 999 or the diabetes team, drug and fluid doses, and the hyperosmolar hyperglycaemic state.",
+  "idea": "Without enough insulin, harmful ketones build up in the blood. It can be life-threatening, and needs urgent fluids and insulin in hospital.",
+  "idea_rows": [
+    2,
+    11
+  ],
+  "steps": [
+    {
+      "h": "No insulin, so fat becomes ketones",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Without insulin, fat breaks down freely. The liver turns the fatty acids into ketones."
+        },
+        {
+          "row": 28,
+          "short": "Beta-hydroxybutyrate adds most to the acidosis. Acetone gives the fruity smell."
+        },
+        {
+          "row": 16,
+          "short": "The liver and kidneys also make more glucose while the tissues use less, so glucose climbs."
+        },
+        {
+          "row": 17,
+          "short": "High glucose and ketones pull water and electrolytes out in the urine, causing dehydration."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Lactic acid from poor perfusion adds to the acidosis."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it, and what sets it off",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Usually type 1 diabetes, sometimes as its first sign, especially in children. It can also occur in type 2 diabetes that needs insulin."
+        },
+        {
+          "row": 24,
+          "short": "The commonest trigger is missed treatment in type 1, and infection in type 2."
+        },
+        {
+          "row": 26,
+          "short": "Suspect it in anyone with diabetes and a serious illness such as infection, stroke or heart attack. Look for the illness and treat it too."
+        },
+        {
+          "row": 13,
+          "short": "Possible triggers also include surgery, injury and menstruation."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Other causes include excess alcohol, cocaine, methamphetamine and antipsychotics such as clozapine, risperidone and olanzapine."
+        },
+        {
+          "row": 23,
+          "short": "Badly given insulin injections can be the cause too."
+        }
+      ]
+    },
+    {
+      "h": "How it looks",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Deep, fast Kussmaul breathing may be present, a response to the acidosis."
+        },
+        {
+          "row": 31,
+          "short": "Nausea, vomiting and abdominal pain are common."
+        },
+        {
+          "row": 32,
+          "short": "A tender abdomen may settle as the DKA is treated, or be the acute problem that set it off."
+        },
+        {
+          "row": 33,
+          "short": "Look for dehydration: poor skin turgor, a dry axilla, a postural drop in blood pressure."
+        },
+        {
+          "row": 30,
+          "short": "The breath may smell fruity. No smell does not rule it out."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Symptoms usually evolve over 24 hours but can develop faster. They include thirst, passing more urine, sleepiness, confusion and blurred vision."
+        }
+      ]
+    },
+    {
+      "h": "Proving it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 22,
+          "short": "DKA is three things together: high glucose, ketones in the blood and metabolic acidosis."
+        },
+        {
+          "row": 52,
+          "short": "All three must be present: glucose of 11.1 mmol/L or more (or known diabetes at any glucose), raised ketones and metabolic acidosis."
+        },
+        {
+          "row": 38,
+          "short": "Measure pH or bicarbonate, for the diagnosis and the severity. A venous sample is probably enough unless breathing also needs assessing."
+        },
+        {
+          "row": 34,
+          "short": "A urine dipstick misses beta-hydroxybutyrate, the main ketone. If suspicion is high, a negative one does not exclude DKA."
+        },
+        {
+          "row": 51,
+          "short": "Glucose can be normal (euglycaemic DKA) in people taking SGLT2 inhibitors and in pregnancy."
+        },
+        {
+          "row": 41,
+          "short": "Think too of starvation or alcoholic ketoacidosis, lactic acidosis, uraemia, pancreatitis and heart attack (full list in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 53,
+          "short": "Blood beta-hydroxybutyrate of 3.0 mmol/L or more has over 90% sensitivity and specificity."
+        },
+        {
+          "row": 54,
+          "short": "UK guidelines use a venous pH below 7.3 for the acidosis."
+        },
+        {
+          "row": 36,
+          "short": "Blood beta-hydroxybutyrate is preferred to urine for diagnosis and monitoring (American Diabetes Association)."
+        },
+        {
+          "row": 35,
+          "short": "As DKA clears, beta-hydroxybutyrate turns into acetoacetate, so a urine dipstick can wrongly suggest no improvement."
+        },
+        {
+          "row": 59,
+          "short": "SGLT2 inhibitors now account for most cases of euglycaemic DKA."
+        },
+        {
+          "row": 39,
+          "short": "DKA without high glucose is reported chiefly in pregnancy and after prolonged vomiting or starvation."
+        }
+      ],
+      "table": {
+        "cap": "Two ways to test for ketones",
+        "head": [
+          "Test",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Blood beta-hydroxybutyrate",
+            "The American Diabetes Association recommends it as preferable to urine for diagnosing and monitoring DKA"
+          ],
+          [
+            "Urine dipstick",
+            "Does not measure beta-hydroxybutyrate, so a negative result does not exclude DKA when suspicion is high. As DKA resolves, relying on it alone might give the impression of no improvement."
+          ]
+        ],
+        "claims": [
+          34,
+          35,
+          36
+        ]
+      }
+    },
+    {
+      "h": "First treatment",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Treat it at once: it can lead to cerebral oedema, acute respiratory distress syndrome and sepsis."
+        },
+        {
+          "row": 43,
+          "short": "Fluid first, to restore the circulation and urine flow."
+        },
+        {
+          "row": 44,
+          "short": "Fluid for the first hour, before insulin, gives time to get the potassium result."
+        },
+        {
+          "row": 45,
+          "short": "Then insulin, best as a continuous intravenous infusion."
+        },
+        {
+          "row": 42,
+          "short": "Bring glucose and osmolality down gradually, correct the electrolytes and treat the trigger."
+        }
+      ],
+      "more": [
+        {
+          "row": 58,
+          "short": "People already on basal or basal-bolus insulin can continue their usual dose, adjusted as needed."
+        }
+      ]
+    },
+    {
+      "h": "Watch the potassium",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 46,
+          "short": "Serum potassium is usually mildly or moderately high at first, because of the acidosis and lack of insulin."
+        },
+        {
+          "row": 47,
+          "short": "Insulin therapy then lowers it."
+        },
+        {
+          "row": 48,
+          "short": "So a normal potassium at the start is a warning: severe hypokalaemia can follow."
+        },
+        {
+          "row": 55,
+          "short": "Monitor potassium carefully and add replacement to the fluids."
+        },
+        {
+          "row": 56,
+          "short": "If potassium is below 3.5 mmol/L, replace it and delay insulin until it is above that, to avoid arrhythmias and weak breathing muscles."
+        },
+        {
+          "row": 49,
+          "short": "Glucose can fall fast too, so watch for hypoglycaemia."
+        }
+      ],
+      "more": [
+        {
+          "row": 57,
+          "short": "Once glucose falls below 13.9 mmol/L, add dextrose to the fluids so insulin can continue until the ketones clear."
+        }
+      ]
+    },
+    {
+      "h": "Going home, and preventing the next one",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "They can go home when ketones are at a safe level and they can eat and drink normally. Go over what caused it."
+        },
+        {
+          "row": 14,
+          "short": "People should keep taking insulin even when not eating, and avoid missing doses."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Diabetic ketoacidosis",
+          "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Insulin lowers potassium, so a normal level at the start is not safe.",
+    "A negative urine dipstick for ketones does not exclude DKA when suspicion is high.",
+    "Look for the trigger, such as infection, and treat it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Fluid, insulin and potassium doses"
+    },
+    {
+      "t": "How children are treated differently"
+    },
+    {
+      "t": "How cerebral oedema is recognised and treated"
+    },
+    {
+      "t": "Hyperosmolar hyperglycaemic state"
+    }
+  ],
+  "predict": {
+    "q": "In DKA the potassium comes back normal. Can you stop thinking about it?",
+    "opts": [
+      "Yes: the body's potassium is fine",
+      "Yes: insulin will raise it",
+      "No: insulin will lower it"
+    ],
+    "a": 2,
+    "step": 5,
+    "why": "Insulin lowers the serum potassium, so a normal level at the start can still become severe hypokalaemia.",
+    "rows": [
+      48,
+      47
+    ]
+  },
+  "explain": {
+    "q": "Why does a normal potassium at the start of DKA treatment not reassure you?",
+    "check": [
+      "Acidosis and lack of insulin usually push serum potassium up",
+      "Insulin therapy lowers it",
+      "So a normal start can become severe hypokalaemia: be cautious and keep checking"
+    ],
+    "rows": [
+      46,
+      47,
+      48
+    ]
+  },
+  "remember_rows": [
+    [
+      47,
+      48
+    ],
+    [
+      34
+    ],
+    [
+      26
+    ]
+  ]
+}

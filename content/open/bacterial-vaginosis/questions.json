@@ -1,0 +1,279 @@
+{
+ "topic": "Bacterial vaginosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bv-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A smell without an itch",
+   "stem": "A 28-year-old woman has had a thin, greyish-white vaginal discharge for two weeks. The smell is worse after sex. She has no itching, soreness, pelvic pain or bleeding. The vulva and vagina look normal apart from the discharge.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Bacterial vaginosis",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Vulvovaginal candidiasis (thrush)",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Thrush itches, and its discharge is often like cottage cheese and does not usually smell."
+    },
+    {
+     "t": "Trichomoniasis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      9
+     ],
+     "why": "The discharge can smell of fish, but it is yellow-green and there is often itching or soreness."
+    },
+    {
+     "t": "Pelvic inflammatory disease",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "Women with bacterial vaginosis are at higher risk of this, but she has no pelvic pain."
+    },
+    {
+     "t": "Normal physiological discharge",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "A strong smell and a change in colour and consistency point to bacterial vaginosis."
+    }
+   ],
+   "idea": "Symptoms of bacterial vaginosis include a discharge with a strong fishy smell, particularly after sex, which may become greyish-white, thin and watery."
+  },
+  {
+   "id": "bv-sba-clue",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 32-year-old woman has a thin white vaginal discharge. The vaginal pH is raised, and there is a fishy smell when potassium hydroxide is added to the sample. The clinician looks at the discharge under a microscope.",
+   "task": "Which microscopy finding best supports the likely diagnosis?",
+   "options": [
+    {
+     "t": "Clue cells",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Yeast with branching threads",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "This would suggest thrush, whose discharge does not usually smell."
+    },
+    {
+     "t": "Motile organisms with flagella",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "This would suggest trichomoniasis, which causes a yellow-green discharge with itching or soreness."
+    },
+    {
+     "t": "A field full of lactobacilli",
+     "role": "do not",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "Lactobacilli decline in bacterial vaginosis."
+    },
+    {
+     "t": "Normal epithelial cells alone",
+     "role": "do not",
+     "rows": [
+      16,
+      3
+     ],
+     "why": "The other findings are Amsel criteria, so epithelial cells coated with bacteria are expected."
+    }
+   ],
+   "idea": "The Amsel criteria for bacterial vaginosis include thin white discharge, clue cells on microscopy, a raised vaginal pH and a fishy smell when potassium hydroxide is added."
+  },
+  {
+   "id": "bv-sba-rx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating it",
+   "stem": "A 25-year-old woman has a fishy-smelling vaginal discharge. Swabs confirm bacterial vaginosis and show no sexually transmitted infection. She is not pregnant, takes no medicines and has no allergies. She asks for treatment.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral metronidazole",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Oral fluconazole",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "This antifungal treats thrush, which causes itching and a discharge that does not usually smell."
+    },
+    {
+     "t": "A vaginal probiotic",
+     "role": "do not",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Commercially available probiotics have too little evidence to be recommended."
+    },
+    {
+     "t": "A vaginal antiseptic wash",
+     "role": "do not",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "Washes and douches should not be used, because they can help it to return."
+    },
+    {
+     "t": "Clotrimazole pessary",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "This treats thrush, not an overgrowth of bacteria."
+    }
+   ],
+   "idea": "First-line treatment for bacterial vaginosis is antibiotics: oral or vaginal metronidazole, or vaginal clindamycin."
+  },
+  {
+   "id": "bv-sba-recur",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why it comes back",
+   "stem": "A 35-year-old woman has her sixth episode of bacterial vaginosis in a year, confirmed on a swab. Each episode cleared with a course of tablets and then came back. She does not douche or use perfumed products, and she does not smoke.",
+   "task": "What is the most appropriate treatment to help to stop it returning?",
+   "options": [
+    {
+     "t": "Vaginal antibiotic gel for several months",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "A probiotic capsule daily for several months",
+     "role": "do not",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "Commercially available probiotics have too little evidence to be recommended."
+    },
+    {
+     "t": "Antiseptic liquid in the bath each week",
+     "role": "do not",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Antiseptic liquids in the bath should not be used."
+    },
+    {
+     "t": "Change from condoms to a copper coil",
+     "role": "do not",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Copper intrauterine devices may raise the risk, whereas condoms may lower it."
+    },
+    {
+     "t": "Antifungal pessaries for several months",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "These treat thrush, which causes itching and no smell; her swab shows bacterial vaginosis."
+    }
+   ],
+   "idea": "When bacterial vaginosis keeps coming back, an antibiotic gel may be used in the vagina for a few months to help to stop it returning."
+  },
+  {
+   "id": "bv-sba-ph",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The bacterial balance shifts",
+   "stem": "A 30-year-old woman has bacterial vaginosis. The vaginal pH is higher than normal. She asks what has changed in her vagina.",
+   "task": "What best explains the raised pH?",
+   "options": [
+    {
+     "t": "Loss of bacteria that make lactic acid",
+     "role": "key",
+     "rows": [
+      4,
+      3
+     ]
+    },
+    {
+     "t": "Overgrowth of yeast on the vaginal wall",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      4
+     ],
+     "why": "Yeast causes thrush, with itching and a thick white discharge."
+    },
+    {
+     "t": "Infection with a sexually transmitted parasite",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      2
+     ],
+     "why": "This describes trichomoniasis; bacterial vaginosis is not classed as sexually transmitted."
+    },
+    {
+     "t": "Overgrowth of lactobacilli in the vagina",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Lactobacilli decline in bacterial vaginosis; they make the acid that keeps the pH low."
+    },
+    {
+     "t": "Antibiotics trapped in a bacterial biofilm",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      4
+     ],
+     "why": "A biofilm may reduce how well antibiotics penetrate, which affects recurrence and not the pH."
+    }
+   ],
+   "idea": "In bacterial vaginosis, loss of lactobacilli and their lactic acid raises the vaginal pH."
+  }
+ ]
+}

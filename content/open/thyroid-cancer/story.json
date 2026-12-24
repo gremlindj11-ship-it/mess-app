@@ -1,0 +1,179 @@
+{
+  "topic": "Thyroid cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the painless neck lump, features that raise suspicion, stridor, ultrasound and needle cytology, surgery, radioactive iodine, hormone tablets, medullary and anaplastic cancer, and follow-up.",
+  "not_covered": "The gaps list the size cut-offs for total thyroidectomy, how far to suppress TSH and targeted drugs.",
+  "idea": "Thyroid cancer is usually a painless hard lump: ultrasound guides needle sampling, surgery is the main treatment, and stridor needs an immediate opinion.",
+  "idea_rows": [
+    7,
+    14,
+    20,
+    12
+  ],
+  "steps": [
+    {
+      "h": "A lump in the neck",
+      "bridge": "Thyroid nodules are common, but thyroid cancer is rare.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The lump usually feels hard, slowly gets bigger and is not painful."
+        },
+        {
+          "row": 8,
+          "short": "Other symptoms: a hoarse voice, difficulty swallowing or breathing, and pain in the front of the neck or a feeling of something pressing against it."
+        },
+        {
+          "row": 6,
+          "short": "It is more common in women, and may be more likely with an affected close relative or past radiation, especially in childhood."
+        },
+        {
+          "row": 3,
+          "short": "Papillary thyroid cancer is the most common type."
+        }
+      ]
+    },
+    {
+      "h": "Who to refer",
+      "bridge": "Some features of a nodule are linked to a higher risk of malignancy.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "A firm or fixed nodule, rapid growth, vocal cord paralysis, lymphadenopathy, and a history of neck irradiation or family history of thyroid cancer."
+        },
+        {
+          "row": 13,
+          "short": "Refer urgently: voice change with a nodule or goitre, a child with a nodule, neck lymph nodes with a nodule, or a painless mass rapidly enlarging over weeks."
+        },
+        {
+          "row": 12,
+          "short": "Airway compromise, including stridor, with a thyroid nodule or goitre should be referred for an immediate opinion."
+        }
+      ]
+    },
+    {
+      "h": "Ultrasound, then needle",
+      "bridge": "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Recommended investigations include clinical evaluation of the nodes, thyroid-stimulating hormone and ultrasound of the nodule."
+        },
+        {
+          "row": 15,
+          "short": "Fine needle aspiration cytology should be considered for all nodules with suspicious ultrasound features (U3–U5)."
+        },
+        {
+          "row": 17,
+          "short": "Serum thyroglobulin should not be used at this stage."
+        },
+        {
+          "row": 18,
+          "short": "The majority of patients with follicular cancer will be undiagnosed at the time of the initial surgery."
+        }
+      ]
+    },
+    {
+      "h": "Surgery and radioactive iodine",
+      "bridge": "Surgery is the most common treatment for thyroid cancer.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Surgery may be diagnostic, such as hemithyroidectomy following Thy 3 or Thy 4 cytology."
+        },
+        {
+          "row": 22,
+          "short": "Radioactive iodine may be used to kill remaining cells, or to treat cancer that has come back or spread."
+        },
+        {
+          "row": 23,
+          "short": "Exclude pregnancy before giving it."
+        },
+        {
+          "row": 24,
+          "short": "After the thyroid is removed, people usually need hormone tablets, which can also help stop the cancer coming back."
+        }
+      ]
+    },
+    {
+      "h": "Medullary and anaplastic cancer",
+      "bridge": "Medullary thyroid cancer arises from parafollicular C cells, which produce calcitonin.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Flushing, loose stools or diarrhoea suggest medullary thyroid cancer."
+        },
+        {
+          "row": 21,
+          "short": "Before surgery, all patients should have serum calcitonin and biochemical screening for phaeochromocytoma."
+        },
+        {
+          "row": 5,
+          "short": "RET mutation testing of all patients with medullary thyroid cancer is mandatory; twenty-five per cent of cases are familial."
+        },
+        {
+          "row": 11,
+          "short": "Many patients with anaplastic cancer present with a rapidly enlarging mass in a long-standing goitre, and the prognosis is poor."
+        }
+      ]
+    },
+    {
+      "h": "After treatment",
+      "bridge": "Long-term prognosis in differentiated thyroid cancer is excellent.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "After thyroidectomy, calcium should be checked soon, and hypocalcaemia treated."
+        },
+        {
+          "row": 28,
+          "short": "Persistent voice dysfunction should be investigated and referral for assessment and speech therapy sought."
+        },
+        {
+          "row": 26,
+          "short": "Rising thyroglobulin levels are highly suspicious of recurrent disease."
+        },
+        {
+          "row": 25,
+          "short": "Long-term TSH suppression can cause atrial fibrillation and osteoporosis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Thyroid cancer",
+          "url": "https://www.nhs.uk/conditions/thyroid-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Airway compromise, including stridor, with a thyroid nodule or goitre should be referred for an immediate opinion.",
+    "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+    "Before surgery for medullary thyroid cancer, everyone should have biochemical screening for phaeochromocytoma."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What tumour size needs total thyroidectomy"
+    },
+    {
+      "t": "How far to suppress thyroid-stimulating hormone, and for how long"
+    },
+    {
+      "t": "Which targeted drugs to use in advanced disease"
+    }
+  ]
+}

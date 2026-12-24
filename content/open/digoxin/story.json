@@ -1,0 +1,179 @@
+{
+  "trim": true,
+  "topic": "Digoxin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how digoxin strengthens the heartbeat and slows the rate, its uses, who needs care, interactions, the features of toxicity and its treatment.",
+  "not_covered": "The gaps list ECG changes, when to take a digoxin level, and the level at which antibody fragments are given.",
+  "idea": "Digoxin blocks the sodium-potassium pump; the calcium this leaves inside heart cells strengthens the beat but also raises the risk of arrhythmia.",
+  "idea_rows": [
+    3,
+    5
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Digoxin is a cardiac glycoside.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks the sodium-potassium ATPase pump, so sodium rises inside the cell, less calcium leaves, and the heart contracts more strongly."
+        },
+        {
+          "row": 4,
+          "short": "It increases vagal tone, which slows conduction through the atrioventricular node."
+        },
+        {
+          "row": 5,
+          "short": "The extra calcium also increases automaticity, which raises the risk of arrhythmia, more so in toxicity."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Digoxin helps the heart beat more strongly and can help control its rate.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Used for heart failure and some arrhythmias, such as atrial fibrillation and atrial flutter."
+        },
+        {
+          "row": 24,
+          "short": "People should not stop it unless their doctor tells them to, because their condition may get worse."
+        }
+      ]
+    },
+    {
+      "h": "Who needs care",
+      "bridge": "Digoxin has a narrow therapeutic range.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "May not be suitable for everyone with low potassium, low magnesium or high calcium, or with kidney, thyroid or severe lung problems."
+        },
+        {
+          "row": 26,
+          "short": "The kidney is the main route of elimination, so accumulation is a particular risk in elderly patients and with impaired renal function."
+        },
+        {
+          "row": 27,
+          "short": "In a Japanese study in atrial fibrillation and heart failure, the dose should be reduced if creatinine clearance is below 30 mL/min or with amiodarone."
+        },
+        {
+          "row": 10,
+          "short": "May not suit people after a recent heart attack, or with cardiomyopathy, myocarditis or Wolff-Parkinson-White syndrome."
+        },
+        {
+          "row": 14,
+          "short": "Patients have regular blood tests to see how the body is responding."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Other medicines can raise digoxin levels.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "The P-glycoprotein inhibitors amiodarone, verapamil and quinidine can raise digoxin concentrations above the safe upper limit."
+        },
+        {
+          "row": 28,
+          "short": "With these P-glycoprotein inhibitors, reducing the digoxin dose by 50% is recommended, while closely monitoring its serum concentration."
+        },
+        {
+          "row": 13,
+          "short": "Others that may not mix well include diuretics, steroids, some laxatives, some antibiotics such as clarithromycin, and beta-blockers."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Patients need close observation for signs of toxicity.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Toxicity can cause a fast, slow or unsteady heartbeat, nausea, vomiting, loss of appetite, confusion, dizziness, or yellow vision."
+        },
+        {
+          "row": 8,
+          "short": "Atrial bradyarrhythmias or tachyarrhythmias often present as presyncope or syncope."
+        },
+        {
+          "row": 16,
+          "short": "Chronic toxicity is gradual accumulation from renal or hepatic dysfunction or drug interaction, over days to weeks; acute typically occurs within hours."
+        },
+        {
+          "row": 11,
+          "short": "Risk factors for build-up include impaired renal function, older age and other medicines."
+        },
+        {
+          "row": 25,
+          "short": "Combining digoxin with furosemide can contribute to toxicity: hypokalaemia induced by furosemide exacerbates digoxin's toxic effects."
+        },
+        {
+          "row": 17,
+          "short": "In chronic toxicity, gut symptoms are less pronounced and neurological features are typically more common."
+        }
+      ]
+    },
+    {
+      "h": "Treating toxicity",
+      "bridge": "Digoxin-specific antibody fragments bind digoxin, which restores the pump's activity.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Indications include a life-threatening arrhythmia, cardiac arrest, potassium greater than 5 mmol/L and end-organ dysfunction."
+        },
+        {
+          "row": 20,
+          "short": "For bradyarrhythmia, first management should involve the antibodies and consideration of atropine."
+        },
+        {
+          "row": 21,
+          "short": "Patients need careful electrolyte replacement, and any medicine that contributed should be stopped."
+        },
+        {
+          "row": 22,
+          "short": "Isoprenaline may be considered if the antibodies fail, but it is generally avoided because of the risk of malignant ventricular ectopy."
+        },
+        {
+          "row": 23,
+          "short": "Haemodialysis has not proved effective, because digoxin is spread widely through the tissues."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Digoxin",
+          "url": "https://www.nhs.uk/medicines/digoxin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Digoxin blocks the sodium-potassium ATPase pump.",
+    "Impaired renal function lets digoxin build up; low potassium worsens its toxic effects.",
+    "Digoxin-specific antibodies treat life-threatening arrhythmia from digoxin toxicity."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "ECG changes with digoxin"
+    },
+    {
+      "t": "When to take a blood level"
+    },
+    {
+      "t": "The digoxin level at which antibodies are given"
+    },
+    {
+      "t": "How low potassium makes toxicity worse"
+    }
+  ]
+}

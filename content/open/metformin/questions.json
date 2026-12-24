@@ -1,0 +1,215 @@
+{
+ "topic": "Metformin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "metformin-sba-b12test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 71-year-old woman has taken metformin for type 2 diabetes for 11 years. She has had numbness and pins and needles in both feet for four months and feels tired. Vibration sense is reduced at the ankles. Haemoglobin is 98 g/L (normal 115 to 165) and mean cell volume 108 fL (normal 80 to 100).",
+   "task": "Which blood test is most likely to show how metformin has contributed?",
+   "options": [
+    {
+     "t": "Vitamin B12",
+     "role": "key",
+     "rows": [
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Lactate",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Lactic acidosis is a rare acute illness with vomiting, cramps and breathing problems."
+    },
+    {
+     "t": "Creatinine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Kidney function is checked in people taking metformin, but it would not explain large red cells with neuropathy."
+    },
+    {
+     "t": "Glucose",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Low glucose is mainly a concern when metformin is combined with other glucose-lowering medicines."
+    },
+    {
+     "t": "Liver enzymes",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Liver problems may make metformin unsuitable, but do not explain this picture."
+    }
+   ],
+   "idea": "Vitamin B12 should be tested in people taking metformin who present with anaemia or neuropathy."
+  },
+  {
+   "id": "metformin-sba-mala",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 67-year-old man with type 2 diabetes has had vomiting and diarrhoea for four days and has kept taking metformin. He drinks no alcohol. He is drowsy and breathing deeply. Creatinine is 410 µmol/L (90 last month), pH 7.05, lactate 14 mmol/L (normal below 2), glucose 8 mmol/L and ketones are normal.",
+   "task": "What best explains how metformin caused this?",
+   "options": [
+    {
+     "t": "Reduced clearance by the kidneys",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Increased uptake of glucose by muscle",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is part of how metformin lowers glucose, not why the drug has built up."
+    },
+    {
+     "t": "Reduced uptake of vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Metformin can lower vitamin B12, which leads to anaemia or neuropathy rather than acidosis."
+    },
+    {
+     "t": "Reduced breakdown by the liver",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Metformin leaves the body almost entirely through the kidneys."
+    },
+    {
+     "t": "Interaction with recent alcohol",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Alcohol can raise the risk of serious side effects, but he does not drink."
+    }
+   ],
+   "idea": "Acute illness that reduces kidney clearance lets metformin build up, which can cause lactic acidosis."
+  },
+  {
+   "id": "metformin-sba-b12treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 64-year-old man with type 2 diabetes has taken metformin for nine years. Blood tests for tiredness show macrocytic anaemia and a low vitamin B12. No other cause is found. His glucose control is good, he has no side effects from the tablets, and his kidney and liver function are normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Replace vitamin B12 and continue metformin",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Replace vitamin B12 and stop metformin",
+     "role": "do not",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "He tolerates metformin and has no contraindication; stopping may let his glucose rise."
+    },
+    {
+     "t": "Continue metformin and recheck in a year",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Deficiency caused by metformin needs corrective treatment, not observation alone."
+    },
+    {
+     "t": "Raise metformin and replace vitamin B12",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "A higher dose increases the risk of low vitamin B12."
+    },
+    {
+     "t": "Change metformin for insulin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      6
+     ],
+     "why": "There is no need to give up a medicine that he tolerates and that is not contraindicated."
+    }
+   ],
+   "idea": "In vitamin B12 deficiency due to metformin, give corrective treatment and continue metformin while it is tolerated and not contraindicated."
+  },
+  {
+   "id": "metformin-sba-gut",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 52-year-old man started metformin tablets for type 2 diabetes ten days ago. He has mild nausea and loose stools soon after each dose, which he takes on an empty stomach. He is drinking well, has no fever and looks well. Kidney function last week was normal.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Take the tablets with or after food",
+     "role": "key",
+     "rows": [
+      8,
+      7
+     ]
+    },
+    {
+     "t": "Stop the tablets until his next review",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Stopping may let his glucose rise, and a simple change may settle these common effects."
+    },
+    {
+     "t": "Go to hospital for a lactate level",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Lactic acidosis is rare and occurs mostly in acute illness with poor kidney clearance; he is well."
+    },
+    {
+     "t": "Start vitamin B12 replacement",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Low vitamin B12 is linked to longer treatment and does not explain early gut upset."
+    },
+    {
+     "t": "Take ibuprofen for the discomfort",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "NSAIDs may not mix well with metformin."
+    }
+   ],
+   "idea": "Metformin tablets should be taken with or after a meal to avoid side effects affecting digestion."
+  }
+ ]
+}

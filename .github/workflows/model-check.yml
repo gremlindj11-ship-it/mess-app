@@ -1,0 +1,27 @@
+name: Model check
+# Open models (12 Dec 2026): loads the real on-device models in a real Chrome on a runner, because the cloud machine that
+# builds Mess can't reach huggingface.co. Runs on a push to an app/read-aloud* or app/on-device-ai* branch that changes
+# tests/models/ or the model code, and commits tests/models/out/ back to that branch.
+on:
+  push:
+    branches: ['app/read-aloud*', 'app/on-device-ai*']
+    paths: ['tests/models/*.cjs', 'app/index.html', 'app/js/readaloud.js', 'app/js/ondevice.js', 'app/assets/kk/**', 'app/assets/webllm/**', '.github/workflows/model-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i playwright@1 --no-audit --no-fund --prefix /tmp/pw
+      - run: |
+          (node tests/serve.mjs $GITHUB_WORKSPACE/app 8790 &) ; sleep 2
+          for f in tests/models/*.cjs; do NODE_PATH=/tmp/pw/node_modules timeout 900 node $f || true; done
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/models/out && git commit -m "Model check report (runner)" && git push || echo "nothing to commit"

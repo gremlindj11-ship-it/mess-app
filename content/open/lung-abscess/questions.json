@@ -1,0 +1,281 @@
+{
+ "topic": "Lung abscess",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lunabs-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weeks of fever and sweats",
+   "stem": "A 54-year-old man with alcohol dependence has had 5 weeks of fever, night sweats, weight loss and foul-smelling sputum. He has several broken, decayed teeth. Chest X-ray shows a single thick-walled cavity with an air-fluid level in the right lung. Sputum is negative for acid-fast bacilli on 3 samples.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Lung abscess",
+     "role": "key",
+     "rows": [
+      17,
+      12,
+      5
+     ]
+    },
+    {
+     "t": "Necrotising pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "This has a rapid onset, often with sepsis, and frequently shows multiple micro-abscesses."
+    },
+    {
+     "t": "Bronchiectasis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This can cause purulent sputum, but not one thick-walled cavity with a fluid level."
+    },
+    {
+     "t": "Septic pulmonary emboli",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "These can cavitate, but usually cause several lesions and need a source of emboli."
+    },
+    {
+     "t": "Empyema",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18,
+      17
+     ],
+     "why": "This is pus in the pleural space; his cavity is within the lung."
+    }
+   ],
+   "idea": "People with lung abscess usually have weeks of fever and sweats, and a cavity with an air-fluid level on X-ray."
+  },
+  {
+   "id": "lunabs-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look for a fluid level",
+   "stem": "A 67-year-old woman who smokes has had 4 weeks of fever, purulent sputum and weight loss. Chest X-ray shows a cavitating lesion in the left upper lobe with an air-fluid level. She has started intravenous antibiotics and is stable.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "CT scan of the chest",
+     "role": "key",
+     "rows": [
+      18,
+      15
+     ]
+    },
+    {
+     "t": "Lung function tests",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "These measure airflow and volumes; they do not show what the cavity is."
+    },
+    {
+     "t": "Ventilation-perfusion scan",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "This looks for pulmonary embolism, which does not explain her purulent sputum."
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "This would look for a source of septic emboli, but she has a single cavity."
+    },
+    {
+     "t": "Repeat chest X-ray next year",
+     "role": "do not",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Some features can mimic cancer, so waiting could delay a diagnosis."
+    }
+   ],
+   "idea": "CT can help to tell a lung abscess from malignancy and from empyema."
+  },
+  {
+   "id": "lunabs-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibiotics first",
+   "stem": "A 6-year-old boy has had fever and a wet cough for 10 days. Chest X-ray shows a 3 cm cavity with a fluid level in the right lower lobe. He was previously well. His oxygen saturation is 97% on air and he is stable.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Intravenous antibiotics alone",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Removal of the lobe",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "Surgery might be needed when antibiotics alone do not work."
+    },
+    {
+     "t": "Percutaneous needle aspiration",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "This is advisable if initial antibiotics fail or work poorly."
+    },
+    {
+     "t": "Chest physiotherapy alone",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "He has a bacterial infection that needs antibiotics."
+    },
+    {
+     "t": "Oral corticosteroids",
+     "role": "do not",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "Immunosuppressive medicines contribute to lung abscess and do not treat it."
+    }
+   ],
+   "idea": "In children with lung abscess, intravenous antibiotics alone are recommended as initial treatment."
+  },
+  {
+   "id": "lunabs-sba-fail",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If antibiotics fail",
+   "stem": "A 9-year-old girl has had 2 weeks of appropriate intravenous antibiotics for a lung abscess. She still has a fever, and the cavity on CT is the same size, with fluid close to the chest wall. There is no airway obstruction or lung malformation. She is stable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Percutaneous aspiration",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Removal of the affected lobe",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Less invasive aspiration is advisable first."
+    },
+    {
+     "t": "Change to an oral antibiotic and discharge",
+     "role": "do not",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "She still has a fever and the cavity has not improved."
+    },
+    {
+     "t": "Insertion of a pleural drain",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This is for pus in the pleural space, which can complicate an abscess; hers is within the lung."
+    },
+    {
+     "t": "No change, with repeat CT later",
+     "role": "do not",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "Treatment has not worked, so she needs a further step now."
+    }
+   ],
+   "idea": "If antibiotics for a child's lung abscess fail or work poorly, percutaneous aspiration is advisable before more invasive procedures."
+  },
+  {
+   "id": "lunabs-sba-org",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Aspiration, infection, cavity",
+   "stem": "A 61-year-old man with severe gum disease vomited while heavily intoxicated 3 weeks ago. He now has foul-smelling sputum and a cavity with a fluid level in his right lung.",
+   "task": "Which organisms most likely contributed to this abscess?",
+   "options": [
+    {
+     "t": "Fusobacterium and Bacteroides",
+     "role": "key",
+     "rows": [
+      8,
+      3,
+      5
+     ]
+    },
+    {
+     "t": "Mycoplasma and Chlamydophila species",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "These cause atypical pneumonia, not the usual mixed infection of an abscess after aspiration."
+    },
+    {
+     "t": "Influenza A and rhinovirus",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "These are viruses; infection in an abscess is usually a mix of bacteria."
+    },
+    {
+     "t": "Aspergillus and Candida",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "Fungi are more likely with severe immunocompromise, which he does not have."
+    },
+    {
+     "t": "Nocardia and Mycobacterium",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "These can cause an abscess, usually as a single organism, but his history suggests aspiration."
+    }
+   ],
+   "idea": "Primary lung abscess occurs in people at risk of aspiration, and its anaerobes include Fusobacterium, Peptostreptococcus and Bacteroides."
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "topic": "Sinusitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sin-sba-orbit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it spreads",
+   "stem": "A 9-year-old boy has had a cold with fever and thick nasal discharge for a week. Today his left eyelids are red and swollen. The eye bulges slightly, it hurts to look sideways, and he sees double. His temperature is 38.9°C and his neck is supple.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Admit for contrast CT and intravenous antibiotics",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Start oral antibiotics and review tomorrow",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Eye signs suggest an orbital complication, which needs hospital care now."
+    },
+    {
+     "t": "Start a steroid nasal spray and saline rinses",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18,
+      27
+     ],
+     "why": "These suit uncomplicated or chronic disease, not spread to the orbit."
+    },
+    {
+     "t": "Arrange an outpatient ENT appointment",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Referral suits persistent symptoms; his sight is at risk today."
+    },
+    {
+     "t": "Request a sinus X-ray and wait for the result",
+     "role": "do not",
+     "rows": [
+      11,
+      27
+     ],
+     "why": "X-rays are not recommended, and contrast CT is the test for orbital spread."
+    }
+   ],
+   "idea": "A suspected orbital complication of rhinosinusitis needs hospital admission, contrast CT and intravenous antibiotics."
+  },
+  {
+   "id": "sin-sba-viral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 32-year-old woman has had a blocked nose, green nasal discharge and pressure over both cheeks for 4 days after a cold. Her temperature is 37.6°C. Her eyes and neurological examination are normal. She is otherwise well and asks for antibiotics.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Pain relief, fluids and salt water nasal rinses",
+     "role": "key",
+     "rows": [
+      18,
+      5,
+      9
+     ]
+    },
+    {
+     "t": "Immediate course of oral antibiotics for a week",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      9
+     ],
+     "why": "Early symptoms with coloured mucus do not mean bacterial infection."
+    },
+    {
+     "t": "Contrast CT of the sinuses and orbits today",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      11
+     ],
+     "why": "CT is for suspected complications; she has no eye or neurological signs."
+    },
+    {
+     "t": "X-ray of the sinuses to confirm the diagnosis",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Uncomplicated acute disease is diagnosed clinically."
+    },
+    {
+     "t": "Referral for functional endoscopic sinus surgery",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Surgery is for chronic disease that persists despite full medical treatment."
+    }
+   ],
+   "idea": "Mild sinusitis is usually viral and can be managed with rest, fluids, pain relief and salt water rinses."
+  },
+  {
+   "id": "sin-sba-uni",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it lasts",
+   "stem": "A 61-year-old man has had a blocked right nostril for five months, with some blood-stained discharge. Nasal endoscopy shows a polyp-like mass on the right side only. The left side is normal. He has no asthma and tolerates aspirin.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent imaging and biopsy to look for a tumour",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Steroid nasal spray and review in several months",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This treats ordinary polyps, which are usually on both sides."
+    },
+    {
+     "t": "A biologic medicine such as dupilumab",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "This may help severe polyps on both sides, not an unexplained mass on one side."
+    },
+    {
+     "t": "Reassurance that this is a simple nasal polyp",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "A polyp on one side needs another cause ruled out."
+    },
+    {
+     "t": "Salt water nasal rinses and pain relief only",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "These suit mild acute sinusitis."
+    }
+   ],
+   "idea": "Nasal polyps on one side only should prompt a search for another cause, such as inverted papilloma or a nasal tumour."
+  },
+  {
+   "id": "sin-sba-chronic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Longer treatment",
+   "stem": "A 45-year-old woman with asthma has had blockage of both nostrils, loss of smell and facial pressure for eight months. Nasal endoscopy shows small pale polyps on both sides. She has used only salt water rinses so far. She has no eye symptoms.",
+   "task": "What is the most appropriate medicine to add first?",
+   "options": [
+    {
+     "t": "Nasal corticosteroid",
+     "role": "key",
+     "rows": [
+      22,
+      14
+     ]
+    },
+    {
+     "t": "Oral antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "Antibiotics are for clear and severe bacterial disease."
+    },
+    {
+     "t": "Injected dupilumab",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "A biologic may help severe or recurrent disease; she has not yet had a nasal steroid."
+    },
+    {
+     "t": "Intravenous antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for suspected orbital or other complications."
+    },
+    {
+     "t": "Oral antifungal",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "There is nothing to suggest fungal disease; a nasal corticosteroid is first-line."
+    }
+   ],
+   "idea": "A nasal corticosteroid is the first-line medicine in chronic rhinosinusitis, with or without polyps."
+  },
+  {
+   "id": "sin-sba-dental",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it lasts",
+   "stem": "A 50-year-old man has had foul-smelling discharge from his right nostril for four months. Nasal steroids and antibiotics have not helped. CT shows a blocked right maxillary sinus, while all other sinuses are clear. He has had pain on biting on the same side.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "A dental infection",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Chronic disease with nasal polyps",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This usually causes blockage and loss of smell on both sides."
+    },
+    {
+     "t": "Allergic rhinitis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This would not explain a single blocked maxillary sinus with pain on biting."
+    },
+    {
+     "t": "A prolonged viral cold",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "A cold would not explain a single maxillary sinus that resists treatment for months."
+    },
+    {
+     "t": "Cystic fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "This is linked to polyps on both sides, not disease of a single sinus."
+    }
+   ],
+   "idea": "Chronic sinusitis of a single maxillary sinus that resists treatment should prompt a search for a dental cause."
+  }
+ ]
+}

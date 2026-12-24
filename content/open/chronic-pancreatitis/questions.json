@@ -1,0 +1,266 @@
+{
+ "topic": "Chronic pancreatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chp-sba-elastase",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "No single test",
+   "stem": "A 53-year-old man with known chronic pancreatitis has pale, greasy stools that are hard to flush. He has lost 6 kg in four months while eating normally. His abdomen is soft. CT two weeks ago showed calcification and a dilated duct, with no mass.",
+   "task": "Which test would best support the cause of his weight loss?",
+   "options": [
+    {
+     "t": "Faecal elastase",
+     "role": "key",
+     "rows": [
+      16,
+      9
+     ]
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This looks for loss of endocrine function, not poor digestion of fat."
+    },
+    {
+     "t": "ERCP",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This is now mainly kept for treatment, not diagnosis."
+    },
+    {
+     "t": "Vitamin D level",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This looks for a result of poor fat absorption, not its cause."
+    },
+    {
+     "t": "Repeat CT",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "CT shows structure; his recent scan already shows advanced disease."
+    }
+   ],
+   "idea": "In chronic pancreatitis, low faecal elastase suggests pancreatic insufficiency."
+  },
+  {
+   "id": "chp-sba-enzymes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replace what is lost",
+   "stem": "A 49-year-old woman with chronic pancreatitis has bulky, oily stools and a BMI of 18.5. Faecal elastase is very low. HbA1c is 39 mmol/mol. She has stopped drinking and smoking, and paracetamol controls her pain.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Pancreatic enzymes with meals",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "A diet low in fat",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A balanced diet without fat restriction is recommended."
+    },
+    {
+     "t": "A diet high in fibre",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "High fibre can make enzyme treatment less effective."
+    },
+    {
+     "t": "Insulin with each meal",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "This treats diabetes; her HbA1c is normal."
+    },
+    {
+     "t": "A course of oral steroids",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Steroids can help when the cause is autoimmune."
+    }
+   ],
+   "idea": "In chronic pancreatitis with confirmed exocrine insufficiency, enzyme replacement works best with meals."
+  },
+  {
+   "id": "chp-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain, then loss of function",
+   "stem": "A 56-year-old man has had bouts of upper abdominal pain for three years. The pain is worse after eating and eases when he leans forward. He drinks 60 units of alcohol a week. Bilirubin is normal. CT shows calcification and an irregular, dilated duct in a small pancreas.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic pancreatitis",
+     "role": "key",
+     "rows": [
+      14,
+      7,
+      4
+     ]
+    },
+    {
+     "t": "Acute pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is sudden inflammation, not years of pain with scarring."
+    },
+    {
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Symptoms can be similar, but this does not explain the scan."
+    },
+    {
+     "t": "Gallstones",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Symptoms can be similar, but the scan shows a scarred pancreas."
+    },
+    {
+     "t": "Pancreatic pseudocyst",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      14
+     ],
+     "why": "This is a complication of the disease and is not seen on his scan."
+    }
+   ],
+   "idea": "Advanced chronic pancreatitis typically shows a dilated duct, atrophy and calcification on imaging."
+  },
+  {
+   "id": "chp-sba-hypo",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Replace what is lost",
+   "stem": "A 60-year-old man has diabetes caused by long-standing chronic pancreatitis. He started insulin six weeks ago and takes enzymes with meals. He has had three episodes of glucose below 3.0 mmol/L, despite eating regularly and using the correct technique. Kidney function is normal.",
+   "task": "What best explains why he is prone to these episodes?",
+   "options": [
+    {
+     "t": "His glucagon response is impaired",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "His insulin is broken down by his enzymes",
+     "role": "do not",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "The enzymes treat exocrine insufficiency; impaired glucagon explains the risk."
+    },
+    {
+     "t": "His own insulin output has recovered",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Loss of endocrine function is irreversible."
+    },
+    {
+     "t": "His disease is really type 2 diabetes",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Type 3c diabetes is often misdiagnosed as type 2."
+    },
+    {
+     "t": "His pancreas has formed a pseudocyst",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "This is a complication, but impaired glucagon explains the low glucose."
+    }
+   ],
+   "idea": "In diabetes caused by chronic pancreatitis, insulin needs caution because glucagon function is impaired."
+  },
+  {
+   "id": "chp-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Slow the damage and treat the pain",
+   "stem": "A 45-year-old man with chronic pancreatitis has daily upper abdominal pain. Regular paracetamol at full dose no longer helps. He has stopped alcohol. Examination is unchanged, and a recent CT shows calcification but no cyst, mass or blocked duct.",
+   "task": "What is the most appropriate next step for his pain?",
+   "options": [
+    {
+     "t": "Add a weak opioid",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Start intravenous morphine",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The analgesic ladder is followed, and a weak opioid comes next."
+    },
+    {
+     "t": "Arrange pancreatic surgery",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Surgery may be needed to remove cysts or unblock ducts, which he does not have."
+    },
+    {
+     "t": "Give a course of steroids",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "These can help when the cause is autoimmune."
+    },
+    {
+     "t": "Allow small amounts of alcohol",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Alcohol can damage the pancreas further, whatever the cause."
+    }
+   ],
+   "idea": "Pain relief in chronic pancreatitis follows the analgesic ladder, with weak opioids if first-line medicines fail."
+  }
+ ]
+}

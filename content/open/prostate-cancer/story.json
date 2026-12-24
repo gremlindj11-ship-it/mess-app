@@ -1,0 +1,305 @@
+{
+  "topic": "Prostate cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers where prostate cancer grows, its risks, urinary and advanced symptoms, what a PSA test can and cannot show, MRI, biopsy and Gleason score, surveillance, surgery, radiotherapy and hormone therapy, and bone spread.",
+  "not_covered": "The gaps list PSA referral cut-offs, tumour flare with hormone injections, emergency treatment of cord compression and radiotherapy side effects.",
+  "idea": "Most prostate cancer starts in the outer part of the gland, away from the urethra, so it is often silent early on. Androgens drive it, which is why lowering testosterone treats it.",
+  "idea_rows": [
+    4,
+    8,
+    37
+  ],
+  "predict": {
+    "q": "A man has a raised PSA. Does that mean he has prostate cancer?",
+    "opts": [
+      "Yes, PSA is only made by cancer",
+      "Yes, if the rectal examination is abnormal too",
+      "No, benign conditions raise it too, and only a biopsy confirms cancer"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "A PSA test cannot show whether someone has prostate cancer, and an enlarged prostate or prostatitis can raise it. Cancer can't be diagnosed from symptoms, examination, imaging or PSA alone.",
+    "rows": [
+      18,
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why can't a raised PSA diagnose prostate cancer, and what does?",
+    "check": [
+      "An enlarged prostate or prostatitis can raise PSA",
+      "Histology of a biopsy is the gold standard",
+      "Symptoms, examination and imaging are not enough either"
+    ],
+    "rows": [
+      18,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why is it silent early on?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Most start in the peripheral zone, which a finger can generally reach on rectal examination."
+        },
+        {
+          "row": 4,
+          "short": "That zone doesn't press on the urethra until the cancer has grown or spread."
+        },
+        {
+          "row": 2,
+          "short": "Most are adenocarcinomas, which are often multifocal."
+        },
+        {
+          "row": 6,
+          "short": "It may be more likely with a Black African or African Caribbean background, a family history, or a faulty BRCA2 gene."
+        },
+        {
+          "row": 5,
+          "short": "The risk of prostate cancer rises with age."
+        },
+        {
+          "row": 7,
+          "short": "BRCA mutations are strongly associated with high-risk disease, advanced stage at diagnosis, lymph node invasion and distant metastases."
+        }
+      ]
+    },
+    {
+      "h": "What might he notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Once it has grown or spread: trouble starting to pee, a weak or stop-start flow, or needing to go urgently or often."
+        },
+        {
+          "row": 10,
+          "short": "Blood in urine or semen and erectile dysfunction are possible. Low back pain and weight loss may mean advanced disease."
+        },
+        {
+          "row": 11,
+          "short": "These symptoms more commonly come from something benign, such as benign prostatic hyperplasia or a urinary infection."
+        },
+        {
+          "row": 12,
+          "short": "Occasionally bone pain comes first, because bones are a common site of spread."
+        }
+      ]
+    },
+    {
+      "h": "What does the PSA tell you?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The first assessment typically includes a PSA and a rectal examination."
+        },
+        {
+          "row": 18,
+          "short": "It cannot show whether someone has cancer: an enlarged prostate or prostatitis can raise it."
+        },
+        {
+          "row": 17,
+          "short": "Rectal examination, ejaculation, cystoscopy and biopsy can raise it temporarily."
+        },
+        {
+          "row": 19,
+          "short": "Five-alpha-reductase inhibitors, such as those for an enlarged prostate, can lower it."
+        },
+        {
+          "row": 20,
+          "short": "Screening everyone lowers deaths in some groups, but finds slow-growing cancers and leads to harm from needless procedures."
+        },
+        {
+          "row": 15,
+          "short": "Rectal examination should not be used as a stand-alone test, because its performance on its own is limited."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In cancer, the gland architecture is disrupted and the basal cell layer is lost, so more PSA leaks into the blood."
+        },
+        {
+          "row": 21,
+          "short": "People worried about prostate cancer can ask their GP about a PSA test even without symptoms, and the GP considers their risk and explains the benefits and risks of the test."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "People may get an urgent referral if the GP thinks symptoms could be cancer, or if the PSA result is higher than normal."
+        },
+        {
+          "row": 22,
+          "short": "MRI of the prostate now usually comes first, before any biopsy."
+        },
+        {
+          "row": 23,
+          "short": "In men with suspected prostate cancer, MRI followed by targeted biopsies detects more clinically significant cancers and fewer clinically insignificant ones than systematic biopsies alone."
+        },
+        {
+          "row": 24,
+          "short": "Only a biopsy confirms it."
+        },
+        {
+          "row": 26,
+          "short": "The Gleason score adds the two most common patterns under the microscope, and grades how differentiated the tumour is."
+        },
+        {
+          "row": 28,
+          "short": "After diagnosis, more tests can include CT, MRI, PET and bone scans."
+        }
+      ],
+      "bridge": "PSA raises the question, so what answers it?",
+      "more": [
+        {
+          "row": 27,
+          "short": "TNM stage is used with the PSA level and histological grade to assess risk and decide treatment."
+        },
+        {
+          "row": 25,
+          "short": "Transperineal prostate biopsy, used to look for prostate cancer, has fewer infectious complications than the transrectal approach."
+        },
+        {
+          "row": 29,
+          "short": "PSMA PET-CT is a valuable test for staging prostate cancer that can detect metastases and local recurrence even at low PSA levels."
+        }
+      ]
+    },
+    {
+      "h": "Does it need treating?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "If small and silent it may just be monitored: it often grows slowly, and treatment can have lasting side effects."
+        },
+        {
+          "row": 31,
+          "short": "Watchful waiting means check-ups and blood tests at the GP. Active surveillance means regular tests and scans in hospital."
+        },
+        {
+          "row": 33,
+          "short": "Definitive treatment is generally recommended for intermediate- or high-risk disease."
+        },
+        {
+          "row": 35,
+          "short": "Radical prostatectomy can cause incontinence and erectile dysfunction, and afterwards he can't have children through sex."
+        },
+        {
+          "row": 34,
+          "short": "Radiotherapy for prostate cancer may be used to treat cancer that has not spread very far or is advanced, or to help symptoms or slow the cancer if it has spread."
+        }
+      ],
+      "more": [
+        {
+          "row": 32,
+          "short": "Active surveillance may suit low- to intermediate-risk prostate cancer, and allows radical treatment to be deferred without compromising oncological outcomes."
+        }
+      ]
+    },
+    {
+      "h": "What does lowering testosterone do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36,
+          "short": "GnRH analogues switch off the pituitary's signal, so testosterone falls."
+        },
+        {
+          "row": 38,
+          "short": "Hormone therapy alone does not cure it, but can slow it and help symptoms."
+        },
+        {
+          "row": 40,
+          "short": "Used long term, it thins bone and raises the risk of fracture."
+        },
+        {
+          "row": 39,
+          "short": "It can also cause sexual dysfunction and insulin resistance, and reduce quality of life."
+        },
+        {
+          "row": 41,
+          "short": "The cancer often becomes resistant in time."
+        },
+        {
+          "row": 42,
+          "short": "Then docetaxel, abiraterone or enzalutamide can work, and lowering testosterone continues."
+        }
+      ]
+    },
+    {
+      "h": "What if it spreads or comes back?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 43,
+          "short": "It spreads to bone most of all, which can lead to fractures and spinal cord compression."
+        },
+        {
+          "row": 44,
+          "short": "After treatment meant to cure it, a rising PSA with no other sign of disease is called biochemical recurrence."
+        }
+      ],
+      "more": [
+        {
+          "row": 45,
+          "short": "Advanced prostate cancer may not be curable, but chemotherapy, hormone therapy or both, and sometimes steroids, may reduce symptoms and help people live longer."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Prostate cancer",
+          "url": "https://www.nhs.uk/conditions/prostate-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A PSA test cannot show whether someone has prostate cancer.",
+    "Only a biopsy confirms prostate cancer.",
+    "Hormone therapy alone does not cure prostate cancer."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      24
+    ],
+    [
+      38
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which PSA level should prompt referral at each age"
+    },
+    {
+      "t": "The testosterone flare when a GnRH agonist is started"
+    },
+    {
+      "t": "Emergency treatment of spinal cord compression"
+    },
+    {
+      "t": "Side effects of pelvic radiotherapy"
+    }
+  ],
+  "trim": true
+}

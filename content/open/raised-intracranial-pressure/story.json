@@ -1,0 +1,207 @@
+{
+  "topic": "Raised intracranial pressure",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers why the pressure rises, how it shows, what to do first, when a scan must come before a lumbar puncture, and why hyperventilation is only a bridge. Several lines are about people with a brain tumour or a head injury and say so.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The total volume of blood, brain and cerebrospinal fluid inside the skull stays constant, so a rise in one must be matched by a fall in another. When the brain can no longer compensate, small increases in volume make the pressure climb fast.",
+  "idea_rows": [
+    4,
+    6
+  ],
+  "predict": {
+    "q": "A patient with a brain tumour is getting drowsy with a worsening headache and vomiting. The pupils are still normal. What should you do?",
+    "opts": [
+      "Act now, without waiting for the pupils to change",
+      "Wait for a fixed dilated pupil",
+      "Wait for the scan before doing anything"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A fixed dilated pupil, posturing and the Cushing response are late signs, so do not wait for them or for imaging.",
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why don't you wait for a fixed dilated pupil in suspected raised intracranial pressure?",
+    "check": [
+      "It is a late sign",
+      "Once the brain can't compensate, small increases in volume can cause rapid rises in pressure",
+      "That may lead to herniation"
+    ],
+    "rows": [
+      9,
+      6
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does the pressure climb?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Monro-Kellie: the total volume of blood, brain and cerebrospinal fluid stays constant, so a rise in one must be matched by an equal fall in another."
+        },
+        {
+          "row": 6,
+          "short": "Once the brain can't compensate for a slowly enlarging mass, small increases in volume can cause rapid rises in pressure, which may lead to herniation."
+        },
+        {
+          "row": 5,
+          "short": "Cerebral perfusion pressure is mean arterial pressure minus intracranial pressure, so a rise in intracranial pressure lowers it."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "The reference range now used for normal pressure is 7 to 15 mmHg, though few direct measurements in healthy people support it."
+        },
+        {
+          "row": 23,
+          "short": "In a systematic review, the reference range was 0.9 to 16.3 mmHg lying on the back and minus 5.9 to 8.3 mmHg upright."
+        },
+        {
+          "row": 3,
+          "short": "In adults, over 20 or 22 mmHg is abnormal and should be treated step by step, or by removing any haematoma, aiming for a cerebral perfusion pressure of 60 to 70 mmHg."
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "Rising pressure gives headache and vomiting, and can lower consciousness.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "With papilloedema from raised pressure, typical complaints are headache, nausea, vomiting and a range of visual symptoms."
+        },
+        {
+          "row": 10,
+          "short": "In a patient with a brain tumour, suspect it with worsening headache or vomiting, falling consciousness, or a new or progressing focal deficit."
+        }
+      ]
+    },
+    {
+      "h": "What must you not wait for?",
+      "section": "Presentation",
+      "bridge": "Worsening headache and falling consciousness come before a fixed dilated pupil, which is a late sign.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "In a patient with a brain tumour, a fixed dilated pupil, posturing and the Cushing response are late signs. Do not wait for them, or for imaging."
+        },
+        {
+          "row": 20,
+          "short": "After traumatic brain injury, raised pressure left untreated can end in cerebral herniation in the worst case."
+        },
+        {
+          "row": 2,
+          "short": "The Cushing triad: a slow heart rate, irregular breathing and high blood pressure."
+        },
+        {
+          "row": 21,
+          "short": "In a patient with a brain tumour, an urgent CT head is the scan to get, but it should not delay treatment of suspected herniation."
+        }
+      ]
+    },
+    {
+      "h": "Stabilise first",
+      "section": "Management",
+      "bridge": "Low blood pressure and hypoxia are avoided while neurosurgery is called.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "In a patient with a brain tumour: head of the bed up, neck neutral, airway secure, and no hypoxia or low blood pressure (angle in the full wording)."
+        },
+        {
+          "row": 12,
+          "short": "Raising the head from 0 to 30 degrees lowers the pressure, probably by shifting cerebrospinal fluid and helping blood drain."
+        },
+        {
+          "row": 17,
+          "short": "When a brain tumour is the cause, referral to neurosurgery should be immediate: steroids and osmotherapy only buy time."
+        },
+        {
+          "row": 19,
+          "short": "Corticosteroids, preferably dexamethasone, are the mainstay for symptomatic swelling around a brain tumour."
+        },
+        {
+          "row": 14,
+          "short": "After traumatic brain injury, with the pressure being measured, mannitol and hypertonic saline should be given as on-demand boluses, strictly guided by intracranial pressure."
+        }
+      ]
+    },
+    {
+      "h": "Why is hyperventilation only a bridge?",
+      "section": "Management",
+      "bridge": "Hyperventilation lowers the pressure by narrowing blood vessels, which is also its risk.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A low carbon dioxide narrows the brain's blood vessels, which reduces blood flow and blood volume, so the pressure falls."
+        },
+        {
+          "row": 15,
+          "short": "It is a short-term bridge for impending herniation in a patient with a brain tumour, because a sustained low carbon dioxide risks cerebral ischaemia."
+        },
+        {
+          "row": 18,
+          "short": "Decompressive craniectomy removes part of the skull when raised pressure has not responded to other treatment."
+        }
+      ]
+    },
+    {
+      "h": "Before a lumbar puncture",
+      "section": "Investigations",
+      "bridge": "Herniation is also the danger with a lumbar puncture.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "In suspected idiopathic intracranial hypertension, neuroimaging is vital before lumbar puncture, to avoid brainstem herniation and rule out a mass or hydrocephalus."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "With a brain tumour, a fixed dilated pupil, posturing and the Cushing response are late signs. Do not wait for them.",
+    "Hyperventilation is only a short-term bridge, because a sustained low carbon dioxide risks cerebral ischaemia.",
+    "In suspected idiopathic intracranial hypertension, neuroimaging comes before lumbar puncture."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      15
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    },
+    {
+      "move": "sequence",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Whether steroids have a place after a head injury"
+    },
+    {
+      "t": "A plain list of causes"
+    },
+    {
+      "t": "UK doses of mannitol, hypertonic saline and dexamethasone"
+    }
+  ]
+}

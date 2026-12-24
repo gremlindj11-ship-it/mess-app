@@ -1,0 +1,161 @@
+{
+  "topic": "Prednisolone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how prednisolone works, its uses, side effects, bone and stomach protection, cautions, interactions, monitoring and why it is not stopped suddenly.",
+  "not_covered": "The gaps list doses, tapering schedules and the length of treatment that raises risk.",
+  "idea": "Prednisolone reduces inflammation; long treatment suppresses the adrenal glands, so it should not be stopped suddenly.",
+  "idea_rows": [
+    2,
+    24,
+    25
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Prednisolone is a steroid that helps reduce swelling and inflammation.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Glucocorticoids bind a receptor that moves to the nucleus and controls many genes, such as those for proinflammatory mediators."
+        },
+        {
+          "row": 24,
+          "short": "In excess, they suppress the hypothalamus and pituitary, so the adrenal cortex atrophies and releases less cortisol."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Prednisolone can help with inflammatory and autoimmune conditions.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "These include asthma, COPD, allergies, lupus, rheumatoid arthritis, inflammatory bowel disease and atopic eczema."
+        },
+        {
+          "row": 5,
+          "short": "It can be used to prevent rejection of a transplanted organ, or to help manage Addison's disease."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Common effects include mood changes, a bigger appetite, weight gain and insomnia.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Possible serious effects include low mood, suicidal thoughts, and high moods (mania or hypomania)."
+        },
+        {
+          "row": 9,
+          "short": "Cushing's syndrome can cause weight gain, a puffy face, muscle weakness and excessive hair growth."
+        },
+        {
+          "row": 10,
+          "short": "Blood glucose rises: less insulin is secreted, tissues resist it and the liver makes more glucose."
+        },
+        {
+          "row": 11,
+          "short": "Bone mass falls: bone formation is inhibited, resorption increases and less calcium is absorbed."
+        },
+        {
+          "row": 14,
+          "short": "Glaucoma and cataracts are the most frequent eye changes with chronic use."
+        },
+        {
+          "row": 8,
+          "short": "Chronic treatment can also cause peptic ulcer, myopathy, skin changes and a greater tendency to infections."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Prednisolone may not be suitable for people with an untreated infection.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Other cautions: heart failure, a recent heart attack, diabetes, epilepsy and past mental health problems."
+        },
+        {
+          "row": 19,
+          "short": "Taken with non-steroidal anti-inflammatory drugs, glucocorticoids increase the risk of ulcers and bleeding considerably."
+        },
+        {
+          "row": 20,
+          "short": "Everyone taking both should have stomach protection, preferably with a proton pump inhibitor."
+        },
+        {
+          "row": 21,
+          "short": "It may not mix well with erythromycin, rifampicin, insulin, metformin or warfarin."
+        },
+        {
+          "row": 17,
+          "short": "It can be used in pregnancy if needed, but may affect the baby's growth."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Prednisolone should not be stopped without talking to a doctor first.",
+      "pts": [
+        {
+          "row": 23,
+          "short": "People taking glucocorticoids need blood glucose monitoring and advice about the symptoms of diabetes."
+        },
+        {
+          "row": 15,
+          "short": "They should report any blurred vision or other visual disturbance."
+        },
+        {
+          "row": 12,
+          "short": "With a prior fragility fracture, bone protection should start at the same time as oral glucocorticoids, without waiting for a bone density scan."
+        },
+        {
+          "row": 13,
+          "short": "First-line options for bone protection are oral bisphosphonates or intravenous zoledronate."
+        },
+        {
+          "row": 27,
+          "short": "Adrenal crisis may cause hypotension, a reduced level of consciousness, seizures, hypoglycaemia and coma."
+        },
+        {
+          "row": 28,
+          "short": "In glucocorticoid-induced adrenal insufficiency, the dose should go up during illness, and be injected if vomiting persists."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Prednisolone",
+          "url": "https://www.nhs.uk/medicines/prednisolone/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Prednisolone should not be stopped suddenly.",
+    "Bone protection starts with the steroid in anyone with a prior fragility fracture.",
+    "A glucocorticoid with a non-steroidal anti-inflammatory drug needs stomach protection."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and tapering schedules"
+    },
+    {
+      "t": "How long treatment lasts before adrenal suppression is likely"
+    },
+    {
+      "t": "Age limits for bone protection"
+    },
+    {
+      "t": "How often to check blood glucose"
+    }
+  ]
+}

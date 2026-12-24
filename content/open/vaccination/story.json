@@ -1,0 +1,243 @@
+{
+  "topic": "Vaccination",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "GOV.UK",
+  "covers": "It covers the routine schedule from 1 September 2026 and the extra vaccines for people at higher risk.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The schedule follows risk. Everyone gets vaccines at set ages, and some people need extra ones because of pregnancy or a health condition.",
+  "idea_rows": [
+    2,
+    11,
+    14,
+    19
+  ],
+  "predict": {
+    "q": "A woman with hepatitis B has just given birth. When does her baby need the first hepatitis B vaccine?",
+    "opts": [
+      "With the first routine vaccines",
+      "At birth",
+      "At one year old"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "These babies need hepatitis B vaccine at birth and again before the routine schedule starts.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "How does the plan differ for a baby born to a woman with hepatitis B?",
+    "check": [
+      "Hepatitis B vaccine at birth and at 4 weeks, as well as the 6 in 1 vaccine",
+      "Blood for HBsAg at 12 to 18 months, to test for infection"
+    ],
+    "rows": [
+      15,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "The first months",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The 6 in 1 covers diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B."
+        },
+        {
+          "row": 2,
+          "short": "Eight weeks: 6 in 1, MenB and rotavirus."
+        },
+        {
+          "row": 4,
+          "short": "Twelve weeks: 6 in 1, MenB and rotavirus."
+        },
+        {
+          "row": 5,
+          "short": "Sixteen weeks: 6 in 1 and pneumococcal (PCV)."
+        }
+      ],
+      "table": {
+        "cap": "The first two years (schedule from 1 September 2026)",
+        "head": [
+          "Age",
+          "Vaccines"
+        ],
+        "rows": [
+          [
+            "Eight weeks",
+            "6 in 1, MenB, rotavirus"
+          ],
+          [
+            "Twelve weeks",
+            "6 in 1, MenB, rotavirus"
+          ],
+          [
+            "Sixteen weeks",
+            "6 in 1, PCV"
+          ],
+          [
+            "One year",
+            "PCV, MenB, MMRV"
+          ],
+          [
+            "Eighteen months (born on or after 1 July 2024)",
+            "6 in 1, MMRV"
+          ]
+        ],
+        "claims": [
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "h": "Childhood and school",
+      "bridge": "The baby doses are only the start.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "One year: PCV, MenB and MMRV (measles, mumps, rubella and varicella)."
+        },
+        {
+          "row": 7,
+          "short": "Eighteen months, if born on or after 1 July 2024: 6 in 1 and MMRV."
+        },
+        {
+          "row": 8,
+          "short": "Three years four months: dTaP/IPV, with MMRV too if born on or before 31 December 2024."
+        },
+        {
+          "row": 9,
+          "short": "Age twelve to thirteen: HPV for boys and girls, against cancers and genital warts caused by certain types."
+        },
+        {
+          "row": 10,
+          "short": "Age fourteen: Td/IPV and MenACWY."
+        }
+      ]
+    },
+    {
+      "h": "Later life and pregnancy",
+      "bridge": "After school the timetable goes quiet, until age or pregnancy changes the risk.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Turning 65: pneumococcal, yearly flu and shingles."
+        },
+        {
+          "row": 12,
+          "short": "RSV vaccine: at 75, and for all residents in care homes for older adults. Other groups are eligible too."
+        },
+        {
+          "row": 14,
+          "short": "Pregnancy: inactivated flu at any stage in flu season, whooping cough from 16 weeks, RSV from 28 weeks."
+        },
+        {
+          "row": 13,
+          "short": "Shingles vaccine: people aged 70 to 79, and those over 18 who are severely immunosuppressed."
+        }
+      ]
+    },
+    {
+      "h": "Babies who need more",
+      "bridge": "Some babies start life with a risk that the routine schedule does not cover in time.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Born to a woman with hepatitis B: vaccine at birth and at 4 weeks, as well as the 6 in 1."
+        },
+        {
+          "row": 16,
+          "short": "Babies born to women with hepatitis B should have blood taken for HBsAg between 12 and 18 months, to test for infection."
+        },
+        {
+          "row": 17,
+          "short": "BCG within 28 days of birth is for babies with a higher risk of TB, by area or by family (rules in the full wording)."
+        },
+        {
+          "row": 18,
+          "short": "Check the SCID screening result before giving rotavirus vaccine or BCG."
+        }
+      ]
+    },
+    {
+      "h": "Conditions that add vaccines",
+      "bridge": "The last group is defined by illness, not age.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "No spleen or a poorly working one, including homozygous sickle cell disease: MenACWY, MenB, PCV20 and yearly flu."
+        },
+        {
+          "row": 25,
+          "short": "Immunosuppression: PCV20, yearly flu and RSV."
+        },
+        {
+          "row": 22,
+          "short": "Chronic kidney disease: flu yearly from stage 3, pneumococcal and hepatitis B at stages 4 and 5."
+        },
+        {
+          "row": 23,
+          "short": "Chronic liver conditions: PCV20, yearly flu, hepatitis A and hepatitis B."
+        },
+        {
+          "row": 21,
+          "short": "People with diabetes need PCV20 and a yearly flu vaccine."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Chronic respiratory and heart conditions, such as severe asthma and heart failure: PCV20 and yearly flu, and RSV if aged 65 to 74."
+        },
+        {
+          "row": 26,
+          "short": "From 1 October 2026, people aged 16 and above who are experiencing homelessness need a yearly flu vaccine and a pneumococcal vaccine (PCV20)."
+        },
+        {
+          "row": 24,
+          "short": "Intramuscular vaccines in the routine schedule are injected into the deltoid muscle in the upper arm or the anterolateral aspect of the thigh."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Hepatitis B in the mother: vaccinate the baby at birth.",
+    "Whooping cough vaccine from 16 weeks of pregnancy, and RSV from 28.",
+    "No spleen: meningococcal, pneumococcal and flu."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      14
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "threshold ladder",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Reasons not to give a vaccine, and what is not a reason"
+    },
+    {
+      "t": "Live vaccines in people with weak immunity"
+    },
+    {
+      "t": "Why pregnant women are vaccinated"
+    }
+  ]
+}

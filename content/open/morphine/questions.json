@@ -1,0 +1,212 @@
+{
+ "topic": "Morphine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "morp-sba-renarc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 71-year-old man on a surgical ward was given the opioid antidote for drowsiness and slow breathing after morphine. His breathing recovered and he became easy to rouse. Forty minutes later he is hard to rouse, his pupils are small and his respiratory rate is 7. His airway is being supported.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give a further dose of naloxone",
+     "role": "key",
+     "rows": [
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Give a dose of diazepam",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A benzodiazepine would add to the sedation and respiratory depression."
+    },
+    {
+     "t": "Restart morphine at a lower dose",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "He has opioid-induced respiratory depression, which needs reversing first."
+    },
+    {
+     "t": "Start a macrogol laxative",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This treats opioid-induced constipation, not slow breathing."
+    },
+    {
+     "t": "Plan a slow opioid taper",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Tapering prevents withdrawal at the end of treatment. It does not treat slow breathing."
+    }
+   ],
+   "idea": "Naloxone has a short half-life, so breathing may slow again and another dose may be needed."
+  },
+  {
+   "id": "morp-sba-laxative",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 66-year-old woman with bone pain from breast cancer is starting regular modified-release morphine, which she is expected to need for months. She opens her bowels daily. Kidney function and calcium are normal, and she takes no other regular medicines.",
+   "task": "What should be prescribed alongside her morphine?",
+   "options": [
+    {
+     "t": "A macrogol laxative",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "A bulk-forming fibre laxative",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bulking agents may worsen bloating and are generally contraindicated in opioid-induced constipation."
+    },
+    {
+     "t": "A regular benzodiazepine",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This combination should be used only if there is no alternative."
+    },
+    {
+     "t": "Regular naloxone injections",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Naloxone is for respiratory depression, which she does not have."
+    },
+    {
+     "t": "Codeine as a second painkiller",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is another opioid and would add to the constipation and sedation."
+    }
+   ],
+   "idea": "Laxative treatment is strongly recommended when an opioid is started for long-term use."
+  },
+  {
+   "id": "morp-sba-withdrawal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 52-year-old man took morphine for four months after major trauma. He ran out two days ago while travelling. He now has sweating, diarrhoea, body aches, yawning and a runny nose. His pupils are large and his temperature is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Opioid withdrawal",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Opioid-induced respiratory depression",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes drowsiness, small pupils and slow breathing."
+    },
+    {
+     "t": "Opioid-induced hyperalgesia",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is increased sensitivity to pain during long-term treatment."
+    },
+    {
+     "t": "Tolerance to morphine",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Long-term use can bring this too, but it would not cause sweating, diarrhoea and large pupils."
+    },
+    {
+     "t": "Opioid-induced bowel dysfunction",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Opioids slow the gut and cause constipation, not diarrhoea."
+    }
+   ],
+   "idea": "Withdrawal follows sudden stopping, with sweating, diarrhoea, aches, yawning and dilated pupils."
+  },
+  {
+   "id": "morp-sba-diazepam",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 58-year-old woman takes regular morphine for cancer pain, which is well controlled. She asks her GP for diazepam because she is sleeping badly. She is alert, breathing normally, and her kidney function is normal.",
+   "task": "What is the main reason to avoid adding diazepam?",
+   "options": [
+    {
+     "t": "Additive respiratory depression",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Precipitated opioid withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21
+     ],
+     "why": "An antagonist such as naloxone blocks opioid effects. Diazepam does not."
+    },
+    {
+     "t": "Worse opioid-induced constipation",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Constipation comes from opioid receptors in the gut."
+    },
+    {
+     "t": "Opioid-induced hyperalgesia",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is linked with long-term opioid treatment, not with diazepam."
+    },
+    {
+     "t": "Neonatal abstinence syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This affects newborns after opioid use in pregnancy."
+    }
+   ],
+   "idea": "Benzodiazepines and opioids together increase the risks of sedation, respiratory depression, coma and death."
+  }
+ ]
+}

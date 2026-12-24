@@ -1,0 +1,270 @@
+{
+ "topic": "Actinic keratosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "actk-sba-field",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Choosing treatment",
+   "stem": "A 72-year-old retired roofer has many rough, scaly pink patches across his bald scalp and forehead. Some are itchy. None is indurated, ulcerated or growing. Dermoscopy supports actinic keratoses on a background of severe sun damage.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Fluorouracil cream",
+     "role": "key",
+     "rows": [
+      24,
+      22,
+      25
+     ]
+    },
+    {
+     "t": "Hydrocortisone cream",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "The topical options for a field are fluorouracil, imiquimod, diclofenac and photodynamic therapy."
+    },
+    {
+     "t": "Watchful waiting",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Waiting may suit a single patch; these are multiple and itchy."
+    },
+    {
+     "t": "Wide local excision",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Surgery is an option for patches, but here a whole field needs treating."
+    },
+    {
+     "t": "Sunlamp treatment",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Sunlamps can damage the skin further."
+    }
+   ],
+   "idea": "Topical treatment such as fluorouracil can treat a whole field of actinic keratoses."
+  },
+  {
+   "id": "actk-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it still only a keratosis?",
+   "stem": "A 78-year-old woman with known actinic keratoses has a scaly patch on her left ear. Over two months it has grown quickly, and it now bleeds. It is firm and thickened at the base. She has no enlarged neck lymph nodes.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the lesion",
+     "role": "key",
+     "rows": [
+      16,
+      19
+     ]
+    },
+    {
+     "t": "Cryotherapy to the patch",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "Cryotherapy treats keratoses, but rapid growth, bleeding and induration need histology first."
+    },
+    {
+     "t": "Imiquimod cream",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "This treats a field of keratoses; a suspicious lesion needs histology first."
+    },
+    {
+     "t": "Review after a period of waiting",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Waiting may suit a single unchanging patch."
+    },
+    {
+     "t": "Diclofenac gel",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "This treats keratoses; it would delay the diagnosis here."
+    }
+   ],
+   "idea": "Bleeding, induration and rapid growth are major reasons to biopsy an actinic keratosis."
+  },
+  {
+   "id": "actk-sba-reaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Choosing treatment",
+   "stem": "A 69-year-old man started fluorouracil cream for actinic keratoses on his forehead two weeks ago. The treated skin is now red, crusted and sore, with small erosions. He is well, has no fever, and the redness stays within the treated area.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Expected effect of the cream",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Progression to skin cancer",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Rapid growth, induration or ulceration of a lesion would suggest this, not a reaction across the treated area."
+    },
+    {
+     "t": "Spreading bacterial cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "He is well without fever, and the change is limited to treated skin."
+    },
+    {
+     "t": "New plaque psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Psoriasis is a look-alike of keratoses, but the timing fits the cream."
+    },
+    {
+     "t": "Sunburn from daylight",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "The change matches the area and timing of treatment."
+    }
+   ],
+   "idea": "Redness, crusting and erosion are commonly expected with fluorouracil."
+  },
+  {
+   "id": "actk-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Rough patches on exposed skin",
+   "stem": "A 74-year-old woman who worked outdoors for years has a patch on the back of her hand. It is hard to see but feels like sandpaper. It is pink with dry, adherent scale and a poorly defined border. It has not changed in a year.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Actinic keratosis",
+     "role": "key",
+     "rows": [
+      10,
+      9,
+      12
+     ]
+    },
+    {
+     "t": "Squamous cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Induration, bleeding, ulceration or rapid growth would raise this concern."
+    },
+    {
+     "t": "Seborrhoeic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "It is a recognised look-alike, but a barely visible sandpaper patch on exposed skin fits sun damage."
+    },
+    {
+     "t": "Viral wart",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Warts are a look-alike; an ill-defined scaly patch fits less well."
+    },
+    {
+     "t": "Chronic plaque psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Psoriasis is a look-alike; a single ill-defined patch on sun-exposed skin fits less well."
+    }
+   ],
+   "idea": "A rough patch on sun-exposed skin that is easier to feel than see suggests actinic keratosis."
+  },
+  {
+   "id": "actk-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Sun damage that can turn malignant",
+   "stem": "A 65-year-old man with a kidney transplant has several actinic keratoses on his scalp. He takes long-term tacrolimus. He asks why he is being followed up more closely than his brother, who has similar patches and takes no medicines.",
+   "task": "Which reason best explains the closer follow-up?",
+   "options": [
+    {
+     "t": "A higher risk of progression to cancer",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "A higher risk of infection from the scale",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The recorded concern in immunosuppression is progression to cancer."
+    },
+    {
+     "t": "A greater chance that patches will clear alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "Immunosuppression raises the risk of progression."
+    },
+    {
+     "t": "A need to confirm each patch by histology",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Most actinic keratoses are diagnosed clinically."
+    },
+    {
+     "t": "A stronger reaction to cryotherapy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      8
+     ],
+     "why": "Cryotherapy is one treatment option; the reason here is cancer risk."
+    }
+   ],
+   "idea": "Immunosuppressed people have more actinic keratoses and a higher risk of progression."
+  }
+ ]
+}

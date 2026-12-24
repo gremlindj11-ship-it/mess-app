@@ -1,0 +1,212 @@
+{
+  "topic": "Hyperthermia and heat stroke",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers the two types of heat stroke, heat exhaustion, measuring temperature, cooling, organ damage and malignant hyperthermia.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Heat stroke is a high core temperature with abnormal brain function and damage to several organs. Slow cooling raises the risk of death. Malignant hyperthermia, set off by some anaesthetics, has its own antagonist.",
+  "idea_rows": [
+    2,
+    11,
+    19
+  ],
+  "predict": {
+    "q": "Someone collapses with exertional heat stroke. Which treatment brings the temperature down fastest?",
+    "opts": [
+      "Aspirin",
+      "Indometacin",
+      "Cold-water immersion"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Cold-water immersion cools fastest in exertional heat stroke.",
+    "rows": [
+      12,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why is exertional heat stroke cooled fast, and not with aspirin?",
+    "check": [
+      "Slow or poor cooling raises the risk of death and lasting brain damage",
+      "Cold-water immersion cools fastest",
+      "Aspirin and indometacin can add to the risk of liver harm"
+    ],
+    "rows": [
+      11,
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is it heat stroke?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Heat stroke: a high core temperature (cut-off in the full wording) with abnormal brain function, such as seizures or coma, and life-threatening damage to several organs."
+        },
+        {
+          "row": 8,
+          "short": "Heat exhaustion is too little circulating blood volume from losing fluid in the heat."
+        }
+      ]
+    },
+    {
+      "h": "Which type?",
+      "section": "Presentation",
+      "bridge": "Classic and exertional heat stroke happen to different people.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Classic: infants, older people, those with long-term illness or long bed rest, and people with obesity."
+        },
+        {
+          "row": 7,
+          "short": "It comes on gradually, with early symptoms that are easy to miss, then confusion, delirium and coma after 1 to 2 days."
+        },
+        {
+          "row": 5,
+          "short": "Exertional: mainly from intense activity, and common in healthy young people such as soldiers, athletes, firefighters and construction workers."
+        },
+        {
+          "row": 6,
+          "short": "It is likelier in hot, humid weather, but can sometimes happen without it."
+        }
+      ],
+      "table": {
+        "cap": "Classic or exertional?",
+        "head": [
+          "Question",
+          "Classic",
+          "Exertional"
+        ],
+        "rows": [
+          [
+            "Who?",
+            "Infants, older people, long-term illness",
+            "Healthy young people"
+          ],
+          [
+            "A clue in the story?",
+            "Comes on gradually, with early symptoms that are easy to miss",
+            "Mainly caused by intense activity"
+          ]
+        ],
+        "claims": [
+          4,
+          5,
+          7
+        ],
+        "rule": "Ask what they were doing when it started."
+      }
+    },
+    {
+      "h": "Cool fast",
+      "section": "Management",
+      "bridge": "Slow cooling raises the risk of death, so the temperature has to come down fast.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "In exertional heat stroke, slow or poor cooling raises the risk of death and lasting brain damage (target in the full wording)."
+        },
+        {
+          "row": 12,
+          "short": "Cold-water immersion cools fastest, but many emergency departments do not have it."
+        },
+        {
+          "row": 13,
+          "short": "Aspirin and indometacin are not recommended for rapid cooling in early heat stroke, and can add to the risk of liver harm."
+        },
+        {
+          "row": 9,
+          "short": "In hospital, do not use ear, mouth, armpit or forehead temperatures to estimate core temperature: they can mislead."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "A Chinese expert consensus recommends rectal temperature to follow core temperature."
+        }
+      ]
+    },
+    {
+      "h": "Watch the organs",
+      "section": "Complications",
+      "bridge": "Damage to several organs is part of heat stroke.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Exertional heat stroke often comes with severe rhabdomyolysis, and early kidney injury, liver injury and DIC, within hours of onset."
+        }
+      ]
+    },
+    {
+      "h": "When it happens under anaesthetic",
+      "section": "Presentation",
+      "bridge": "Rhabdomyolysis and a high temperature also happen in malignant hyperthermia, which starts in the muscle.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Malignant hyperthermia is a genetic muscle disorder: some anaesthetic gases or suxamethonium let calcium rise unchecked in muscle (rarely, hard exercise or heat)."
+        },
+        {
+          "row": 18,
+          "short": "An early clue is end-tidal carbon dioxide that keeps rising although ventilation has been turned up."
+        },
+        {
+          "row": 17,
+          "short": "Signs: high temperature, fast heart rate and breathing, rising carbon dioxide, acidosis, high potassium, stiff muscles and rhabdomyolysis."
+        },
+        {
+          "row": 19,
+          "short": "It is likely to kill if untreated, so dantrolene should be available wherever general anaesthetics are given."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In humans it is autosomal dominant, and in most cases the ryanodine receptor is faulty."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Heat stroke means a high core temperature with abnormal brain function.",
+    "Exertional heat stroke: cold-water immersion cools fastest. Aspirin is not recommended.",
+    "End-tidal carbon dioxide that keeps rising under anaesthetic is an early clue to malignant hyperthermia."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    },
+    {
+      "move": "cause first",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK first aid for heat exhaustion and heat stroke"
+    },
+    {
+      "t": "Serotonin syndrome and neuroleptic malignant syndrome, which can look similar"
+    }
+  ]
+}

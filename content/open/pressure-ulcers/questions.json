@@ -1,0 +1,267 @@
+{
+ "topic": "Pressure ulcers",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "prul-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Take the pressure off",
+   "stem": "An 84-year-old woman with a fractured hip has been in bed on a standard foam mattress. The skin over her sacrum is intact but red, and it does not blanch when pressed. She is afebrile and there is no pus. She cannot turn without help.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Relieve the pressure on the area",
+     "role": "key",
+     "rows": [
+      23,
+      20,
+      14
+     ]
+    },
+    {
+     "t": "Start oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "Antibiotics are for infected ulcers, and there are no signs of infection."
+    },
+    {
+     "t": "Arrange negative pressure therapy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for deep, full-thickness ulcers; her skin is intact."
+    },
+    {
+     "t": "Request a surgical opinion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for advancing cellulitis, suspected sepsis, tunnelling or extensive necrosis."
+    },
+    {
+     "t": "Sit her upright in bed all day",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Keeping the head of the bed as flat as possible limits shear over the sacrum."
+    }
+   ],
+   "idea": "Healing of a pressure ulcer first requires pressure relief."
+  },
+  {
+   "id": "prul-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it goes wrong",
+   "stem": "A 58-year-old man with paraplegia has a sacral ulcer with extensive black necrotic tissue and a tunnel at one edge. He is febrile, hypotensive and tachycardic, and the redness around the ulcer is spreading. Sepsis treatment has been started.",
+   "task": "What else does he need most urgently?",
+   "options": [
+    {
+     "t": "Surgical review for debridement",
+     "role": "key",
+     "rows": [
+      27,
+      24
+     ]
+    },
+    {
+     "t": "A foam dressing over the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "A dressing leaves extensive necrotic tissue and the source of sepsis in place."
+    },
+    {
+     "t": "Negative pressure wound therapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "This helps deep ulcers, but the necrotic, infected tissue comes first."
+    },
+    {
+     "t": "A nutritional supplement",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Nutrition matters over time but does not treat the source of sepsis."
+    },
+    {
+     "t": "A repeat Braden score",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This estimates risk; he already has a severe ulcer."
+    }
+   ],
+   "idea": "A pressure ulcer with suspected sepsis, tunnelling or extensive necrosis needs surgical consultation."
+  },
+  {
+   "id": "prul-sba-skin",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Find it early",
+   "stem": "A 79-year-old man with dark brown skin has been in bed for three days after a stroke. A nurse finds a purple patch over his heel. The skin is intact, feels spongy and warm, and does not change colour when pressed. His foot pulses are normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Early pressure damage",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Simple bruising from a fall",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "A bruise is possible, but a spongy patch over a bony point in an immobile person fits pressure."
+    },
+    {
+     "t": "Arterial insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Poor circulation raises the risk, but his foot pulses are normal."
+    },
+    {
+     "t": "Contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This would be itchy and scaly, and would blanch."
+    },
+    {
+     "t": "Fungal skin infection",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This usually affects skin folds and toe webs, not the heel in this way."
+    }
+   ],
+   "idea": "On darker skin, an early pressure ulcer is usually purple or blue and does not change colour when pressed."
+  },
+  {
+   "id": "prul-sba-osteo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it goes wrong",
+   "stem": "A 63-year-old woman with multiple sclerosis has a deep ischial ulcer that has failed to heal for months despite pressure relief and good wound care. Inflammatory markers are raised and X-ray suggests bone destruction. She is stable and the surgeons are about to debride the ulcer.",
+   "task": "Which test best confirms the suspected diagnosis?",
+   "options": [
+    {
+     "t": "Bone biopsy and culture",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Surface swab of the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "A surface swab does not show what is growing in the bone."
+    },
+    {
+     "t": "Repeat white cell count",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Blood tests can support the diagnosis; the reference test is bone biopsy."
+    },
+    {
+     "t": "Braden scale score",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This estimates the risk of an ulcer, not bone infection."
+    },
+    {
+     "t": "Skin biopsy of the edge",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Skin does not show whether bone is infected."
+    }
+   ],
+   "idea": "The reference test for osteomyelitis under a pressure ulcer is bone biopsy with microbiology."
+  },
+  {
+   "id": "prul-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pressure starves the tissue",
+   "stem": "A 45-year-old man with a complete thoracic spinal cord injury has a full-thickness ulcer over his ischium. He sits in his wheelchair for long periods and did not notice anything wrong. His nutrition is good and he does not smoke.",
+   "task": "Which mechanism best explains why the ulcer formed?",
+   "options": [
+    {
+     "t": "Lost sensation, so pressure was not relieved",
+     "role": "key",
+     "rows": [
+      4,
+      3
+     ]
+    },
+    {
+     "t": "Infection that spread from the urinary tract",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Infection can follow an ulcer; the starting point is ischaemia under pressure."
+    },
+    {
+     "t": "Narrowed arteries supplying the skin",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      7
+     ],
+     "why": "Poor circulation adds risk, but capillaries are closed here by external pressure."
+    },
+    {
+     "t": "Low protein, so the skin became thin",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "His nutrition is good."
+    },
+    {
+     "t": "An allergic reaction to the cushion",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Pressure over bone, not allergy, causes ischaemia and necrosis."
+    }
+   ],
+   "idea": "Without sensation and mobility, pressure does not prompt a change of position, so the skin breaks down."
+  }
+ ]
+}

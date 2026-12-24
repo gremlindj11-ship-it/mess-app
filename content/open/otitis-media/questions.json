@@ -1,0 +1,332 @@
+{
+ "topic": "Otitis media",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "otitis-media-sba-waiting",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pain relief and waiting",
+   "stem": "A 5-year-old girl has had pain in her left ear since last night, after three days of a cold. Her temperature is 38.1 C. She is drinking and talking normally. The left eardrum is red and bulging but intact, with no discharge. She has no other medical conditions.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Pain relief and later reassessment",
+     "role": "key",
+     "rows": [
+      28,
+      29,
+      27
+     ]
+    },
+    {
+     "t": "Immediate oral amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "This is a first-line antibiotic when one is needed; she has no discharge, perforation or severe symptoms."
+    },
+    {
+     "t": "Immediate oral clarithromycin",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      29
+     ],
+     "why": "This is most often advised for penicillin allergy when an antibiotic is needed."
+    },
+    {
+     "t": "Decongestant and antihistamine",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These have no evidence of helping in ear infections."
+    },
+    {
+     "t": "Hospital intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "These are the first treatment for mastoiditis, and she has no signs of it."
+    }
+   ],
+   "idea": "Watchful waiting in a child with acute otitis media means observing, treating the symptoms with pain relief, and then reassessing."
+  },
+  {
+   "id": "otitis-media-sba-discharge",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "When antibiotics are used",
+   "stem": "A 4-year-old boy has had severe pain in his right ear for a day, with a temperature of 39.2 C. Pus began to run from the ear this morning. The eardrum is inflamed and perforated. There is no swelling behind the ear. He has no allergies.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Immediate oral amoxicillin",
+     "role": "key",
+     "rows": [
+      30,
+      32
+     ]
+    },
+    {
+     "t": "Watchful waiting alone",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This is often right, but ear discharge, perforation and severe symptoms are common reasons for immediate antibiotics."
+    },
+    {
+     "t": "Immediate oral clarithromycin",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "This is most often advised for penicillin allergy, which he does not have."
+    },
+    {
+     "t": "Early insertion of grommets",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "Grommets are a treatment for glue ear."
+    },
+    {
+     "t": "Emergency mastoidectomy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "Surgery may be needed for mastoiditis, but he has no swelling behind the ear."
+    }
+   ],
+   "idea": "The most common reasons for immediate antibiotics in acute otitis media are a perforated eardrum or ear discharge, and severe symptoms."
+  },
+  {
+   "id": "otitis-media-sba-mastoiditis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it spreads",
+   "stem": "A 3-year-old boy was given oral antibiotics for acute otitis media last week. His pain eased, but he is now feverish and miserable again. The skin behind his right ear is red, swollen and tender. He is alert, with normal facial movement.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute mastoiditis",
+     "role": "key",
+     "rows": [
+      36,
+      38
+     ]
+    },
+    {
+     "t": "Acute otitis externa",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      36
+     ],
+     "why": "The clue to this is pain on moving the pinna or tragus, not swelling behind the ear after a middle ear infection."
+    },
+    {
+     "t": "Glue ear",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      36
+     ],
+     "why": "Glue ear mainly causes temporary hearing loss, not fever with swelling behind the ear."
+    },
+    {
+     "t": "Recurrent acute otitis media",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "Recurrence is common, but swelling and tenderness behind the ear point to mastoiditis."
+    },
+    {
+     "t": "Facial nerve palsy",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "This is a rare complication, and his facial movement is normal."
+    }
+   ],
+   "idea": "Mastoiditis, a complication of acute otitis media, can present with swelling and tenderness behind the ear, and earlier antibiotics can mask it."
+  },
+  {
+   "id": "otitis-media-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the middle ear fills",
+   "stem": "A 2-year-old girl has had a runny nose for four days. She now has fever and is tugging her left ear. The left eardrum is hazy and bulging with fluid behind it. The ear canal is normal.",
+   "task": "What best explains the fluid behind her eardrum?",
+   "options": [
+    {
+     "t": "Impaired eustachian tube drainage",
+     "role": "key",
+     "rows": [
+      16,
+      18
+     ]
+    },
+    {
+     "t": "Water entering through the ear canal",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      16
+     ],
+     "why": "Keeping water out is advised in ear infections, but the fluid is behind an eardrum and the canal is normal."
+    },
+    {
+     "t": "Spread of infection from the mastoid",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      16
+     ],
+     "why": "Mastoiditis is a complication of acute otitis media, not its usual starting point."
+    },
+    {
+     "t": "Perforation of the tympanic membrane",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      16
+     ],
+     "why": "Perforation is a complication; her eardrum is bulging with fluid behind it."
+    },
+    {
+     "t": "Direct spread from the ear canal skin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Inflammation of the ear canal is otitis externa, and her canal is normal."
+    }
+   ],
+   "idea": "In acute otitis media, inflammation of the eustachian tube prevents fluid draining from the middle ear, and the retained fluid becomes purulent."
+  },
+  {
+   "id": "otitis-media-sba-externa",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it is confused with",
+   "stem": "A 28-year-old man has had pain in his right ear for two days after a week of daily swimming. Pressing on the tragus makes the pain much worse. The ear canal is swollen. The eardrum looks normal and there is no swelling behind the ear.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute otitis externa",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Acute otitis media",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This causes an inflamed eardrum with an effusion; his eardrum is normal and moving the tragus hurts."
+    },
+    {
+     "t": "Acute mastoiditis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      24
+     ],
+     "why": "This can cause swelling and tenderness behind the ear, which he does not have."
+    },
+    {
+     "t": "Glue ear",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      24
+     ],
+     "why": "Its most common symptom is temporary hearing loss, not pain on pressing the tragus."
+    },
+    {
+     "t": "Perforated eardrum",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      24
+     ],
+     "why": "This is a complication of acute otitis media, and his eardrum looks normal."
+    }
+   ],
+   "idea": "To tell acute otitis externa from acute otitis media, moving the pinna or tragus makes the pain worse in otitis externa."
+  },
+  {
+   "id": "otitis-media-sba-allergy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When antibiotics are used",
+   "stem": "A 6-year-old boy with acute otitis media was managed with pain relief alone. Three days later his ear pain and fever are worse. The eardrum is still inflamed and bulging, and there is no swelling behind the ear. He had a severe allergic reaction to penicillin last year.",
+   "task": "Which treatment is most appropriate now?",
+   "options": [
+    {
+     "t": "Oral clarithromycin",
+     "role": "key",
+     "rows": [
+      33,
+      29
+     ]
+    },
+    {
+     "t": "Oral amoxicillin",
+     "role": "do not",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "This is a first-line option for most people, but he has a penicillin allergy."
+    },
+    {
+     "t": "Further pain relief alone",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Antibiotics are prescribed when symptoms persist or there is any deterioration."
+    },
+    {
+     "t": "Oral antihistamine",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Antihistamines have no evidence of helping in ear infections."
+    },
+    {
+     "t": "Grommet insertion",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "Grommets are a treatment for glue ear."
+    }
+   ],
+   "idea": "For acute otitis media in people with penicillin allergy, the antibiotic most often advised in European guidelines is oral clarithromycin."
+  }
+ ]
+}

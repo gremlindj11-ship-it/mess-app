@@ -1,0 +1,322 @@
+{
+ "topic": "Coeliac disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "coel-sba-before",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test while still eating gluten",
+   "stem": "A 29-year-old woman sees her GP with bloating, tiredness and iron deficiency anaemia. Her anti-tTG IgA is clearly raised. She is keen to feel better and plans to throw out all her bread and pasta this evening.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stay on gluten and refer to a specialist",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Start the diet tonight and refer to a dietitian",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "Dietitian referral comes at diagnosis; the diet waits until a specialist confirms it."
+    },
+    {
+     "t": "Start the diet and repeat the blood test",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Avoiding gluten could make further tests inaccurate."
+    },
+    {
+     "t": "Cut down on gluten until the biopsy",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Gluten should be eaten during testing so that the results are accurate."
+    },
+    {
+     "t": "Take iron and return if still tired",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "A positive antibody test leads to referral to gastroenterology."
+    }
+   ],
+   "idea": "In suspected coeliac disease, gluten should be eaten until a specialist confirms the diagnosis, even if the blood test is positive."
+  },
+  {
+   "id": "coel-sba-iga",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test while still eating gluten",
+   "stem": "A 41-year-old man has had loose stools and bloating for five months and eats a normal diet that includes bread. His anti-tTG IgA is negative. The laboratory adds that his total IgA is almost undetectable.",
+   "task": "Which blood test is most useful next?",
+   "options": [
+    {
+     "t": "IgG-based coeliac antibodies",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Anti-endomysial IgA",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This follows a low positive anti-tTG IgA. It is also an IgA test, so his deficiency affects it too."
+    },
+    {
+     "t": "Anti-gliadin antibodies",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "These have been dismissed as a test because of low specificity."
+    },
+    {
+     "t": "Repeat anti-tTG IgA",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "The result cannot be relied on in someone who makes almost no IgA."
+    },
+    {
+     "t": "Blood film for Howell-Jolly bodies",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "These show functional hyposplenism in patients who have the disease."
+    }
+   ],
+   "idea": "In coeliac testing, IgG markers are kept for patients with IgA deficiency."
+  },
+  {
+   "id": "coel-sba-persist",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Follow-up and symptoms that linger",
+   "stem": "A 36-year-old woman was diagnosed with coeliac disease 14 months ago. She felt better at first, but bloating and loose stools have returned. Her weight is steady. Anti-tTG IgA is still raised. She says she follows the diet and often eats lunch at a work canteen.",
+   "task": "What is the most likely cause of her symptoms?",
+   "options": [
+    {
+     "t": "Continuing gluten exposure",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Refractory coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "This is considered only once more frequent causes have been ruled out."
+    },
+    {
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "This can cause symptoms on a strict diet, but would not explain antibodies that are still raised."
+    },
+    {
+     "t": "Small bowel lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is a rare complication; her weight is steady and a common cause has not been excluded."
+    },
+    {
+     "t": "Vitamin and trace metal deficiency",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This can follow a poorly supported diet, but does not explain raised antibodies."
+    }
+   ],
+   "idea": "When coeliac disease stays active despite a gluten-free diet, the most frequent cause is continuing gluten exposure."
+  },
+  {
+   "id": "coel-sba-atrophy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Biopsy, and when the picture does not fit",
+   "stem": "A 67-year-old man has had watery diarrhoea and weight loss for three months. He takes olmesartan for high blood pressure. Duodenal biopsy shows villous atrophy. Anti-tTG IgA is negative while eating gluten, and total IgA is normal. Genetic testing for HLA-DQ2 and HLA-DQ8 is negative. Stool tests for parasites are negative.",
+   "task": "What is the most likely cause of the villous atrophy?",
+   "options": [
+    {
+     "t": "Drug-induced enteropathy",
+     "role": "key",
+     "rows": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "Seronegative coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "A negative genetic test rules this out."
+    },
+    {
+     "t": "Refractory coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "This needs a diagnosis of coeliac disease that has not improved on a strict diet."
+    },
+    {
+     "t": "Giardia infection",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This can cause villous atrophy, but his stool tests for parasites are negative."
+    },
+    {
+     "t": "Common variable immunodeficiency",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This can cause villous atrophy, but his normal IgA and his drug history point elsewhere."
+    }
+   ],
+   "idea": "Villous atrophy with negative coeliac serology and a negative genetic test has another cause, such as olmesartan."
+  },
+  {
+   "id": "coel-sba-lymphoma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rare complications",
+   "stem": "A 61-year-old woman has had coeliac disease for 12 years and was well on her diet. Over two months she has lost 7 kg and has had fevers and cramping pain with vomiting after meals. Anti-tTG IgA is negative. A dietitian has reviewed her and finds no gluten in her diet.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Investigate for small bowel lymphoma",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Repeat the dietitian review",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Gluten exposure is the most frequent cause of active disease, but it has just been looked for and not found."
+    },
+    {
+     "t": "Treat as irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "This can occur on a strict diet, but fever and weight loss suggest a complication."
+    },
+    {
+     "t": "Reassure her as antibodies are negative",
+     "role": "do not",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "Negative antibodies do not show that the bowel has healed, and these symptoms suggest a complication."
+    },
+    {
+     "t": "Arrange a DEXA scan",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This looks for bone loss, which does not explain her symptoms."
+    }
+   ],
+   "idea": "In coeliac disease, unexplained return of symptoms with weight loss, fever or partial obstruction despite the diet should raise suspicion of a complication."
+  },
+  {
+   "id": "coel-sba-spleen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rare complications",
+   "stem": "A 52-year-old man with coeliac disease has a blood film as part of his follow-up. It shows Howell-Jolly bodies. He has never had an operation. He feels well and his anti-tTG IgA is negative.",
+   "task": "What should be offered because of this finding?",
+   "options": [
+    {
+     "t": "Pneumococcal and meningococcal vaccines",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Vitamin and trace metal supplements",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      39
+     ],
+     "why": "These treat a proven deficiency; Howell-Jolly bodies point to an underactive spleen."
+    },
+    {
+     "t": "A repeat duodenal biopsy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      39
+     ],
+     "why": "Biopsy is for diagnosis; this film shows an underactive spleen."
+    },
+    {
+     "t": "A stricter gluten-free diet",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      39
+     ],
+     "why": "His antibodies are negative and he is well, so there is no sign of gluten exposure."
+    },
+    {
+     "t": "Treatment with dapsone tablets",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This is for dermatitis herpetiformis, which he does not have."
+    }
+   ],
+   "idea": "In coeliac disease with functional hyposplenism, vaccination against encapsulated bacteria is recommended."
+  }
+ ]
+}

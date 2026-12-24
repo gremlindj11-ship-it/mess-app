@@ -1,0 +1,321 @@
+{
+ "topic": "Anaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "anaemia-sba-dat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 44-year-old woman with lupus has two weeks of breathlessness and dark urine. She is pale and slightly jaundiced. Her haemoglobin is low, her reticulocytes, lactate dehydrogenase and indirect bilirubin are raised, and her haptoglobin is undetectable. Platelets are normal.",
+   "task": "What is the most useful next test?",
+   "options": [
+    {
+     "t": "Direct antiglobulin test",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      10
+     ]
+    },
+    {
+     "t": "Faecal immunochemical test",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This looks for blood in the stool when the reason for anaemia is not clear; her results show haemolysis."
+    },
+    {
+     "t": "Serum vitamin B12 and folate",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "These are tested when red cells are large."
+    },
+    {
+     "t": "Serum erythropoietin level",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "A relative lack of erythropoietin contributes to anaemia in chronic kidney disease."
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Her raised reticulocyte count shows that the marrow is responding."
+    }
+   ],
+   "idea": "The direct antiglobulin test is the most important blood test for autoimmune haemolytic anaemia."
+  },
+  {
+   "id": "anaemia-sba-reaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it turns dangerous",
+   "stem": "A 70-year-old man is having a red cell transfusion for symptomatic anaemia. Ten minutes after it starts he has fever, back and muscle pain, and breathlessness, and his blood pressure falls to 84/50 mmHg.",
+   "task": "What is the most appropriate first action?",
+   "options": [
+    {
+     "t": "Stop the transfusion",
+     "role": "key",
+     "rows": [
+      38,
+      39
+     ]
+    },
+    {
+     "t": "Slow the transfusion",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "The transfusion must be stopped whenever a reaction is suspected."
+    },
+    {
+     "t": "Give glucocorticoids",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "These are the usual first treatment for warm-antibody autoimmune haemolytic anaemia."
+    },
+    {
+     "t": "Start chelation therapy",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This removes the excess iron that builds up with regular transfusions."
+    },
+    {
+     "t": "Remove the intravenous line",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "The line is kept open with fluid."
+    }
+   ],
+   "idea": "When a transfusion reaction is suspected, the transfusion is stopped, the line kept open, and the bag and identity checked."
+  },
+  {
+   "id": "anaemia-sba-retic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Reading the blood count",
+   "stem": "A 24-year-old man has severe anaemia with a very low reticulocyte count. His white cells and platelets are also low. He has no bleeding, and his lactate dehydrogenase and bilirubin are normal.",
+   "task": "What best explains his anaemia?",
+   "options": [
+    {
+     "t": "Impaired red cell production",
+     "role": "key",
+     "rows": [
+      19,
+      17
+     ]
+    },
+    {
+     "t": "Destruction by autoantibodies",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      24
+     ],
+     "why": "Haemolysis raises lactate dehydrogenase, bilirubin and the reticulocyte count."
+    },
+    {
+     "t": "Blood loss from the bowel",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Bleeding generally raises the reticulocyte count, because the marrow responds."
+    },
+    {
+     "t": "Iron trapped by hepcidin",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is anaemia of inflammation; it does not explain low white cells and platelets."
+    },
+    {
+     "t": "Relative lack of erythropoietin",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This contributes to anaemia in chronic kidney disease, not low counts of every cell line."
+    }
+   ],
+   "idea": "Severe anaemia with a very low reticulocyte count suggests markedly impaired red cell production, as in aplastic anaemia."
+  },
+  {
+   "id": "anaemia-sba-carrier",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What people notice",
+   "stem": "A 27-year-old woman of south Asian origin has mild anaemia with small red cells. She feels well. Her ferritin and inflammatory markers are normal, and three months of iron tablets have made no difference. Her brother needs regular transfusions.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Thalassaemia carrier",
+     "role": "key",
+     "rows": [
+      40,
+      14
+     ]
+    },
+    {
+     "t": "Iron deficiency anaemia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      30
+     ],
+     "why": "This is the most common type, but her ferritin is normal and iron has not helped."
+    },
+    {
+     "t": "Anaemia of inflammation",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Hepcidin traps iron in macrophages, but she is well with normal inflammatory markers."
+    },
+    {
+     "t": "Vitamin B12 deficiency",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is looked for when red cells are large."
+    },
+    {
+     "t": "Aplastic anaemia",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This causes severe anaemia with a very low reticulocyte count."
+    }
+   ],
+   "idea": "A thalassaemia carrier may have mild anaemia with small red cells, which is not iron deficiency and does not need treatment."
+  },
+  {
+   "id": "anaemia-sba-tma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it turns dangerous",
+   "stem": "A 36-year-old woman has a day of headache and confusion. She has bruises on her legs. Her haemoglobin and platelets are low. Lactate dehydrogenase is very high, haptoglobin is undetectable, and the blood film shows fragmented red cells.",
+   "task": "Which diagnosis should be suspected first?",
+   "options": [
+    {
+     "t": "Thrombotic microangiopathy",
+     "role": "key",
+     "rows": [
+      41,
+      42
+     ]
+    },
+    {
+     "t": "Aplastic anaemia",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is a failure of red cell production, with a very low reticulocyte count."
+    },
+    {
+     "t": "Cold agglutinin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is haemolysis after an infection such as Mycoplasma pneumoniae, and it usually resolves."
+    },
+    {
+     "t": "Iron deficiency anaemia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "This is the most common type of anaemia, but her blood tests show haemolysis."
+    },
+    {
+     "t": "Anaemia of inflammation",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Here iron is trapped and the marrow is suppressed; red cells are not fragmented."
+    }
+   ],
+   "idea": "Anaemia with a low platelet count and signs of haemolysis should raise suspicion of thrombotic microangiopathy."
+  },
+  {
+   "id": "anaemia-sba-older",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 78-year-old man has mild anaemia on a routine blood test. He feels well. His MCV is normal. He takes lansoprazole and aspirin, and has heart failure. Last year his haemoglobin was normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Investigate the cause, including iron deficiency",
+     "role": "key",
+     "rows": [
+      15,
+      23,
+      28,
+      43
+     ]
+    },
+    {
+     "t": "Reassure him that it is due to ageing",
+     "role": "do not",
+     "rows": [
+      43,
+      28
+     ],
+     "why": "Anaemia in older people is wrongly seen as minor, and a first finding must be investigated."
+    },
+    {
+     "t": "Exclude iron deficiency on his cell size",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "In older people the MCV is often normal in iron deficiency."
+    },
+    {
+     "t": "Arrange a transfusion of red cells",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Transfusion is kept for severe, symptomatic anaemia."
+    },
+    {
+     "t": "Start an erythropoiesis-stimulating agent",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "These are used for anaemia in chronic kidney disease."
+    }
+   ],
+   "idea": "A first finding of anaemia must be carefully investigated, and a normal cell size does not rule out iron deficiency in older people."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "topic": "Aciclovir",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "acic-sba-aki",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 60-year-old man has had intravenous aciclovir for 2 days for suspected herpes encephalitis. He has been drinking little. His creatinine has risen from 79 to 265 micromol/L, and he is passing less urine. His blood pressure has been normal and he has no rash. Urine microscopy shows needle-shaped crystals.",
+   "task": "What is the most likely mechanism of the kidney injury?",
+   "options": [
+    {
+     "t": "Obstruction of the tubules by the drug",
+     "role": "key",
+     "rows": [
+      11,
+      20
+     ]
+    },
+    {
+     "t": "Obstruction of the ureters by a stone",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Needle-shaped crystals soon after starting aciclovir point to the drug blocking the tubules."
+    },
+    {
+     "t": "Obstruction of the bladder outlet",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "Less urine fits acute kidney injury, and the crystals point to the tubules."
+    },
+    {
+     "t": "Blocked secretion of creatinine alone",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "Less urine and crystals show true kidney injury, not just a change in creatinine handling."
+    },
+    {
+     "t": "Immune damage to the glomeruli",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Crystals in the tubules explain this; aciclovir is not described as harming the glomeruli."
+    }
+   ],
+   "idea": "Aciclovir is relatively insoluble in urine and forms crystals in the distal tubules, which can obstruct nephrons, especially when the patient is dehydrated."
+  },
+  {
+   "id": "acic-sba-neuro",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "New confusion on treatment",
+   "stem": "A 71-year-old woman with chronic kidney disease started aciclovir tablets for shingles 2 days ago. Today she is seeing animals in the room, her speech is slurred and her limbs jerk. Her temperature is 36.8°C. She has no focal weakness. Her creatinine is well above her usual level.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Aciclovir neurotoxicity",
+     "role": "key",
+     "rows": [
+      15,
+      14,
+      19
+     ]
+    },
+    {
+     "t": "Herpes simplex encephalitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This typically presents with high fever, seizures and personality changes, usually before treatment is started."
+    },
+    {
+     "t": "Anaphylaxis to aciclovir",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This would cause swelling, a raised itchy rash or difficulty breathing."
+    },
+    {
+     "t": "Crystals in the distal tubules",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "This may explain her creatinine, but crystals in the kidney do not cause the hallucinations directly."
+    },
+    {
+     "t": "Common side effects of aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "These are headache, dizziness, nausea, diarrhoea and rash, not hallucinations and jerking."
+    }
+   ],
+   "idea": "Sudden visual hallucinations, slurred speech or myoclonus soon after starting aciclovir, with impaired kidney function, strongly suggest neurotoxicity."
+  },
+  {
+   "id": "acic-sba-prevent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 34-year-old woman with suspected herpes encephalitis is about to start intravenous aciclovir. She has a fever, has been vomiting and has a dry mouth. Her creatinine is slightly raised.",
+   "task": "Which action best lowers the risk of kidney damage from the treatment?",
+   "options": [
+    {
+     "t": "Give fluids and infuse the drug slowly",
+     "role": "key",
+     "rows": [
+      21,
+      20,
+      23
+     ]
+    },
+    {
+     "t": "Give ibuprofen for her fever",
+     "role": "do not",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "NSAIDs increase the risk of aciclovir toxicity."
+    },
+    {
+     "t": "Give the dose as a rapid injection",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Rapid intravenous administration is a risk factor for kidney damage."
+    },
+    {
+     "t": "Give probenecid with each dose",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Probenecid blocks the secretion of aciclovir and raises its blood level."
+    },
+    {
+     "t": "Give tablets instead of the infusion",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Oral aciclovir has poor bioavailability, so it is unsuitable for encephalitis."
+    }
+   ],
+   "idea": "Slow infusion and good hydration are suggested ways to prevent aciclovir toxicity, along with the right dose."
+  },
+  {
+   "id": "acic-sba-kinase",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 29-year-old man with advanced HIV has genital herpes that keeps growing despite intravenous aciclovir at the right dose. Laboratory tests show that his strain of the virus no longer makes thymidine kinase.",
+   "task": "Why is aciclovir failing?",
+   "options": [
+    {
+     "t": "The drug is not being activated",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "The drug is not being absorbed",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "Oral bioavailability is poor, but he is having it into a vein."
+    },
+    {
+     "t": "The drug is being cleared too fast",
+     "role": "do not",
+     "rows": [
+      18,
+      3
+     ],
+     "why": "It leaves through the kidneys, but the laboratory finding is about activation."
+    },
+    {
+     "t": "The viral DNA polymerase is missing",
+     "role": "do not",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "The virus needs its polymerase to multiply; the missing enzyme is thymidine kinase."
+    },
+    {
+     "t": "The drug is crystallising in urine",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      3
+     ],
+     "why": "This damages the kidneys; it does not explain a virus that lacks thymidine kinase."
+    }
+   ],
+   "idea": "Viral thymidine kinase adds the first phosphate to aciclovir, so a virus without it cannot switch the drug on."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# Olanzapine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-olanzapine-about, nhs-olanzapine-side, pmc12653644, mhra-antipsychotics, pmc6944154, nhs-olanzapine-who, mhra-smoking-interactions, nhs-olanzapine-inter, nhs-olanzapine-questions.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-olanzapine-about | b1+b5.s1 | Olanzapine, an antipsychotic, | works by | affecting chemicals in the brain, such as dopamine and serotonin.
+2 | indications | always | core | nhs-olanzapine-about | b1+b2+b3+b4 | Olanzapine | helps to manage | schizophrenia and the mania of bipolar disorder, and can stop mania coming back.
+3 | side effects | often | core | nhs-olanzapine-side | b2+b6 | Weight gain or increased appetite | is | a common side effect of olanzapine.
+3p | side effects | usually | core | pmc12653644 | b92.s6 | Olanzapine and clozapine | cause | the most weight gain of the antipsychotics; quetiapine and risperidone cause less.
+16 | mechanism | usually | core | pmc12653644 | b1.s5-s6 | Blockade of 5-HT2C and histamine H1 receptors by olanzapine | is linked to | its metabolic effects, such as weight gain and insulin resistance.
+4 | side effects | sometimes | core | nhs-olanzapine-side | b40.s1 | Olanzapine | can raise | blood sugar, and this sometimes leads to diabetes.
+4p | side effects | sometimes | core | nhs-olanzapine-side | b43.s1 | Long-term olanzapine | can affect | cholesterol.
+5 | side effects | often | core | nhs-olanzapine-about | b10 | Common side effects of olanzapine | include | sleepiness, dizziness and constipation.
+6 | side effects | rarely | core | nhs-olanzapine-side | b18+b19+b22+b23 | Olanzapine | can cause | movement disorders, such as shuffling, trembling, and jerking movements of the face or tongue.
+6p | side effects | usually | core | mhra-antipsychotics | b14.s2+b15+b20 | Newer antipsychotics, such as olanzapine, | are less likely than | older ones to cause movement disorders, although they still can at higher doses.
+7 | complications | rarely | core | nhs-olanzapine-side | b18+b26 | High temperature, muscle stiffness and sweating in someone taking olanzapine | can be signs of | neuroleptic malignant syndrome.
+14 | differential | usually | core | pmc6944154 | b21.s4+b21.s6+b21.s9 | Neuroleptic malignant syndrome | follows | dopamine blockade, develops gradually and causes lead-pipe rigidity; serotonin syndrome starts abruptly and causes myoclonus and tremor.
+8 | complications | rarely | core | nhs-olanzapine-side | b18+b21+b24 | Leg swelling and pain, chest pain or breathlessness in someone taking olanzapine | may be signs of | a blood clot.
+8p | complications | rarely | core | nhs-olanzapine-side | b18+b20 | Infections in someone taking olanzapine | can be signs of | a low white blood cell count.
+9 | cautions | do not | core | mhra-antipsychotics | b59.s1+b60 | In older people with dementia, olanzapine | clearly increases | the risk of stroke, and this risk outweighs any likely benefit for behaviour.
+10 | cautions | may | core | nhs-olanzapine-who | b2+b4+b6+b7+b10+b11+b13+b14+b17 | Olanzapine | may not be suitable for | people with heart problems, a past stroke or blood clot, Parkinson's disease, dementia, diabetes, epilepsy or glaucoma.
+11,15p | interactions | always | core | mhra-smoking-interactions | b2.s1-s3+b3.s1 | Tobacco smoke | speeds up | the breakdown of olanzapine and clozapine, because it induces the liver enzyme CYP1A2.
+11p,15 | interactions | may | core | mhra-smoking-interactions | b2.s4+b3.s1 | When someone taking olanzapine stops smoking, | the dose | may need to be reduced to prevent side effects.
+11p | interactions | may | core | nhs-olanzapine-inter | b1+b2+b3+b4+b5+b6 | Carbamazepine, fluvoxamine and ciprofloxacin | may affect | how olanzapine works, and sedatives can make people more sleepy with it.
+12 | monitoring | should | core | pmc12653644 | b58.s1 | Before starting olanzapine, weight, body mass index, blood pressure, fasting blood sugar and fasting lipids | should be | checked.
+12p | monitoring | should | core | pmc12653644 | b58.s3-s4 | During olanzapine treatment, weight, blood sugar and lipids | should be | checked again at intervals, with weight checked more often in the first few months.
+13 | cautions | do not | core | nhs-olanzapine-questions | b29+b30 | Olanzapine | should not be stopped | suddenly, because symptoms may come back; the dose is reduced gradually, which helps prevent withdrawal symptoms.

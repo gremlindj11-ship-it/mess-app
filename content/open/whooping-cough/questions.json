@@ -1,0 +1,274 @@
+{
+ "topic": "Whooping cough",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "whooping-cough-sba-baby",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who does not fit the picture",
+   "stem": "A 6-week-old girl has had a runny nose and cough for 8 days. Today her parents saw her stop breathing twice for several seconds and turn blue around the lips. There is no whoop. Her brother has had a cough for 4 weeks. She is now pink and her temperature is 36.9°C.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency hospital admission",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Oral antibiotics and care at home",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      22
+     ],
+     "why": "Antibiotics may be needed, but pauses in breathing in a baby are an emergency."
+    },
+    {
+     "t": "Reassurance, as there is no whoop",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Young babies may not whoop, so its absence is not reassuring."
+    },
+    {
+     "t": "A cough suppressant and early review",
+     "role": "do not",
+     "rows": [
+      23,
+      11
+     ],
+     "why": "Cough suppressants do not work in pertussis, and she needs help now."
+    },
+    {
+     "t": "Wait for the PCR result",
+     "role": "do not",
+     "rows": [
+      21,
+      11
+     ],
+     "why": "A PCR can be sent, but care must not wait for it."
+    }
+   ],
+   "idea": "Babies with whooping cough may pause in breathing or turn blue, which is an emergency."
+  },
+  {
+   "id": "whooping-cough-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat, report and prevent",
+   "stem": "A 9-year-old boy has had 12 days of coughing fits that end in vomiting and keep him awake. He missed his vaccines. He is well between fits, with oxygen saturation 98% on air. A nasopharyngeal swab has been sent for PCR.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Start clarithromycin now",
+     "role": "key",
+     "rows": [
+      21,
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Start clarithromycin if PCR is positive",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Antibiotics should be given for suspected pertussis before it is confirmed."
+    },
+    {
+     "t": "Codeine linctus at night",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Cough suppressants do not work in pertussis."
+    },
+    {
+     "t": "Pertussis vaccine now",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      22
+     ],
+     "why": "Vaccination prevents the illness; it does not treat it or stop him passing it on now."
+    },
+    {
+     "t": "Rest and fluids without antibiotics",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "These help him feel better but do nothing to stop spread to other people."
+    }
+   ],
+   "idea": "Suspected pertussis should be treated with a macrolide before confirmation, mainly to stop spread."
+  },
+  {
+   "id": "whooping-cough-sba-tests",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 34-year-old teacher has had a cough in bouts for 3 weeks. Two pupils in her class have confirmed pertussis. She was vaccinated as a child. Her white cell count is normal and one throat swab is negative on PCR.",
+   "task": "How should these results be interpreted?",
+   "options": [
+    {
+     "t": "Pertussis is still possible",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "The PCR excludes pertussis",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "A negative PCR on its own is not enough to rule it out."
+    },
+    {
+     "t": "The blood count excludes pertussis",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The lymphocyte count may be normal in partly immunised patients."
+    },
+    {
+     "t": "Her vaccines exclude pertussis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      19
+     ],
+     "why": "Immunised people can still have it, often with atypical illness."
+    },
+    {
+     "t": "The lack of a whoop excludes pertussis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "Some adults do not whoop."
+    }
+   ],
+   "idea": "Neither a negative PCR nor a normal lymphocyte count excludes pertussis."
+  },
+  {
+   "id": "whooping-cough-sba-tellapart",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "From a cold to coughing bouts",
+   "stem": "A 7-year-old girl had a runny nose and mild cough 2 weeks ago. She now has fits of coughing, mostly at night, that leave her red in the face and end in vomiting. Between fits she is well, with a clear chest and no fever. She has had no vaccines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Whooping cough",
+     "role": "key",
+     "rows": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Cough-variant asthma",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "It also causes a night cough, but the cold-like start and vomiting after fits fit pertussis better."
+    },
+    {
+     "t": "Inhaled foreign body",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "There is usually a history of inhaling an object."
+    },
+    {
+     "t": "Gastro-oesophageal reflux",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      8
+     ],
+     "why": "It can cause a long cough, but the staged illness in an unvaccinated child points to pertussis."
+    },
+    {
+     "t": "Pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      9
+     ],
+     "why": "This can complicate pertussis, but she has no fever, a clear chest and is well between fits."
+    }
+   ],
+   "idea": "A cold followed by night-time coughing fits with vomiting, in a child well between fits, suggests whooping cough."
+  },
+  {
+   "id": "whooping-cough-sba-lymph",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A toxin illness of the airways",
+   "stem": "A 3-month-old boy in hospital with confirmed pertussis has a very high white count, made up mostly of lymphocytes. Blood cultures are negative.",
+   "task": "Which mechanism best explains the blood count?",
+   "options": [
+    {
+     "t": "Toxin keeping white cells in the vessels",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Bacteria multiplying in the bloodstream",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The bacteria do not invade the bloodstream; they act in the airways."
+    },
+    {
+     "t": "Bacteria invading the lymph nodes",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The bacteria do not invade tissues."
+    },
+    {
+     "t": "Uncontrolled growth of a leukaemia clone",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Leukaemia can raise the count, but confirmed pertussis explains it."
+    },
+    {
+     "t": "Antibodies rising during recovery",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Antibody levels rise late, but they do not raise the lymphocyte count."
+    }
+   ],
+   "idea": "Pertussis toxin may trap lymphocytes in the blood vessels, which raises the count."
+  }
+ ]
+}
