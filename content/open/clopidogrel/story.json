@@ -1,0 +1,149 @@
+{
+  "topic": "Clopidogrel",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how clopidogrel is activated and blocks platelets, when it is used, its side effects, the interaction with omeprazole, and why it should not be stopped without advice.",
+  "not_covered": "The gaps list doses, timing before surgery and the place of genetic testing.",
+  "idea": "Clopidogrel must be activated by the liver, so anything that blocks this can weaken its protection against clots.",
+  "idea_rows": [
+    2,
+    4,
+    15
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Clopidogrel has to be switched on by liver enzymes.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Once activated, it binds irreversibly to platelet P2Y12 receptors, so ADP cannot activate more platelets there."
+        },
+        {
+          "row": 4,
+          "short": "People with loss-of-function CYP2C19 variants have a higher risk of cardiovascular events on clopidogrel, especially stent thrombosis."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Clopidogrel may be used after a heart attack, stroke, TIA or coronary stent, or in peripheral arterial disease.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "After a stroke, ticagrelor is not approved for preventing further strokes; clopidogrel may be prescribed instead."
+        },
+        {
+          "row": 9,
+          "short": "Aspirin–clopidogrel is recommended for acute short-term treatment of minor ischaemic stroke and high-risk TIA, not for long-term stroke prevention."
+        },
+        {
+          "row": 7,
+          "short": "In acute coronary syndrome treated with PCI, clopidogrel is recommended if the more potent P2Y12 inhibitors are contraindicated."
+        },
+        {
+          "row": 8,
+          "short": "If dual antiplatelet therapy is combined with an anticoagulant, clopidogrel should be the P2Y12 inhibitor, for as short a time as possible."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "The main risk is bleeding.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It may cause nosebleeds, bleeding gums, heavier periods, bruising and longer bleeding from cuts."
+        },
+        {
+          "row": 13,
+          "short": "Symptoms of serious bleeding or anaphylaxis need a 999 call or A&E straight away."
+        },
+        {
+          "row": 11,
+          "short": "It may also cause diarrhoea, stomach pain and indigestion."
+        },
+        {
+          "row": 12,
+          "short": "Blood cell problems can cause a sudden sore throat, high temperature or feeling very tired; liver problems can also occur."
+        },
+        {
+          "row": 14,
+          "short": "It may not suit people with kidney or liver problems, or a condition that raises bleeding risk."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Omeprazole blocks CYP2C19, so clopidogrel works less well.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Omeprazole or esomeprazole is discouraged unless essential; consider another proton pump inhibitor."
+        },
+        {
+          "row": 17,
+          "short": "Taking them at different times of day does not prevent the problem."
+        },
+        {
+          "row": 18,
+          "short": "Doctors should check whether people also buy omeprazole over the counter."
+        },
+        {
+          "row": 19,
+          "short": "Clopidogrel may not mix well with NSAIDs, some antidepressants and anticoagulants."
+        },
+        {
+          "row": 20,
+          "short": "Do not drink grapefruit juice with it, because this reduces its effect."
+        }
+      ]
+    },
+    {
+      "h": "Stopping safely",
+      "bridge": "Do not stop clopidogrel without talking to a doctor, even if you feel well.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "After a recent coronary stent, stopping early is the strongest predictor of stent thrombosis."
+        },
+        {
+          "row": 23,
+          "short": "It may need to be paused before surgery or dental work, but only on a doctor's or dentist's advice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clopidogrel",
+          "url": "https://www.nhs.uk/medicines/clopidogrel/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "The liver must activate clopidogrel before it works.",
+    "Omeprazole and esomeprazole can weaken clopidogrel.",
+    "Stopping early after a coronary stent risks stent thrombosis."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How long to stop it before surgery"
+    },
+    {
+      "t": "The place of genetic testing"
+    },
+    {
+      "t": "How long to take it after a stent"
+    }
+  ]
+}

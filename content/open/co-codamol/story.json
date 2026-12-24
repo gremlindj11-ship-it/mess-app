@@ -1,0 +1,129 @@
+{
+  "topic": "Co-codamol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the two painkillers in co-codamol, its uses and side effects, the danger of doubled paracetamol, and long-term problems with codeine.",
+  "not_covered": "The gaps list strengths, doses and how warfarin is affected.",
+  "idea": "Co-codamol carries the risks of two medicines, slow breathing and dependence from codeine and liver damage from paracetamol.",
+  "idea_rows": [
+    2,
+    18
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Co-codamol combines two painkillers, paracetamol and codeine.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The liver converts codeine to morphine."
+        },
+        {
+          "row": 5,
+          "short": "Poor metabolisers convert very little, so the codeine gives them little or no pain relief."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Co-codamol is used when everyday painkillers alone have not worked.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Aches and pains it treats include period pain, muscle pain and toothache."
+        },
+        {
+          "row": 25,
+          "short": "It can be taken with ibuprofen or aspirin, but not with other medicines that contain paracetamol unless a doctor advises it."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "The most common side effects of co-codamol are constipation, nausea and sleepiness.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Rare but serious side effects include shallow breathing, seizures and difficulty passing urine."
+        },
+        {
+          "row": 18,
+          "short": "Too much can be very dangerous, because its paracetamol can damage the liver."
+        },
+        {
+          "row": 20,
+          "short": "Excessive NAPQI surpasses the liver's glutathione detoxification capacity, resulting in liver cell necrosis."
+        },
+        {
+          "row": 19,
+          "short": "Anyone who takes more than the recommended dose needs urgent advice, even if they feel well."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Co-codamol should not be taken with other medicines that contain paracetamol, unless a doctor advises it.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Some migraine, cough and cold remedies contain it, so labels should be checked."
+        },
+        {
+          "row": 17,
+          "short": "Used together, benzodiazepines and opioids increase the risks of sedation, respiratory depression, coma and death."
+        },
+        {
+          "row": 10,
+          "short": "People with liver problems may need a lower dose."
+        },
+        {
+          "row": 12,
+          "short": "Breastfeeding mothers should not use codeine."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "With long-term use, people may become tolerant or addicted to the codeine.",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Some become more sensitive to pain (hyperalgesia), which is managed by reducing the dose gradually."
+        },
+        {
+          "row": 24,
+          "short": "After more than a few weeks, people should not stop it without speaking to their doctor."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Co-codamol for adults",
+          "url": "https://www.nhs.uk/medicines/co-codamol-for-adults/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check labels for hidden paracetamol.",
+    "Too much needs urgent advice, even if the person feels well.",
+    "Long-term use can bring tolerance, addiction and hyperalgesia."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Strengths and doses"
+    },
+    {
+      "t": "How co-codamol affects warfarin"
+    },
+    {
+      "t": "How to reduce the dose step by step"
+    }
+  ]
+}

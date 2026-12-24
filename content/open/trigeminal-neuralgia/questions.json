@@ -1,0 +1,277 @@
+{
+ "topic": "Trigeminal neuralgia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "trigem-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 62-year-old woman has had six weeks of stabbing pain in her right cheek and jaw. Each attack lasts a few seconds and is set off by brushing her teeth or a light breeze. Her dentist has found no cause. Examination is normal. Paracetamol and codeine have not helped. MRI is booked.",
+   "task": "Which drug should be started first?",
+   "options": [
+    {
+     "t": "Carbamazepine",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Morphine",
+     "role": "do not",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Opioids are generally ineffective in trigeminal neuralgia and should be avoided."
+    },
+    {
+     "t": "Lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "This is a second-line medicine for trigeminal neuralgia."
+    },
+    {
+     "t": "Baclofen",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "This is a second-line medicine for trigeminal neuralgia."
+    },
+    {
+     "t": "Pregabalin",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "This is a second-line medicine for trigeminal neuralgia."
+    }
+   ],
+   "idea": "Carbamazepine is usually the first treatment recommended for trigeminal neuralgia."
+  },
+  {
+   "id": "trigem-sba-bilateral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scan everyone",
+   "stem": "A 35-year-old woman has brief electric shock-like pains in both cheeks, set off by chewing. Eighteen months ago she had two weeks of numbness in one leg that settled on its own. Examination today is normal.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "MRI of the brain",
+     "role": "key",
+     "rows": [
+      16,
+      11,
+      8
+     ]
+    },
+    {
+     "t": "Dental X-rays",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "Triggered pain in both cheeks should prompt a search for a secondary cause, such as multiple sclerosis."
+    },
+    {
+     "t": "X-ray of the sinuses",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "MRI is the gold-standard test to exclude secondary causes."
+    },
+    {
+     "t": "Nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Her facial pain needs a search for a secondary cause, for which MRI is the gold standard."
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "MRI is the gold-standard test to exclude a secondary cause, so it comes first."
+    }
+   ],
+   "idea": "MRI of the brain is the gold-standard test to exclude secondary causes of trigeminal neuralgia."
+  },
+  {
+   "id": "trigem-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and living with it",
+   "stem": "A 59-year-old man has had trigeminal neuralgia for four years. MRI shows an artery indenting the trigeminal nerve on the painful side. Carbamazepine controlled the attacks but made him too drowsy to work, and oxcarbazepine, lamotrigine and baclofen have failed. He is otherwise well.",
+   "task": "Which procedure is the first choice?",
+   "options": [
+    {
+     "t": "Microvascular decompression",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Stereotactic radiosurgery",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "An ablative procedure is preferred when no vessel touches the nerve or there are significant comorbidities; neither applies here."
+    },
+    {
+     "t": "Glycerol rhizolysis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "An ablative procedure is preferred when no vessel touches the nerve or there are significant comorbidities; neither applies here."
+    },
+    {
+     "t": "Balloon compression",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "An ablative procedure is preferred when no vessel touches the nerve or there are significant comorbidities; neither applies here."
+    },
+    {
+     "t": "Radiofrequency thermocoagulation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "An ablative procedure is preferred when no vessel touches the nerve or there are significant comorbidities; neither applies here."
+    }
+   ],
+   "idea": "In classical trigeminal neuralgia the surgery of first choice is microvascular decompression."
+  },
+  {
+   "id": "trigem-sba-tac",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to another diagnosis",
+   "stem": "A 45-year-old man has daily attacks of severe pain around his left eye. During every attack the eye turns red and waters heavily and his nose runs. Touching his face, chewing and brushing his teeth never bring on an attack.",
+   "task": "Which type of disorder is most likely?",
+   "options": [
+    {
+     "t": "Trigeminal autonomic cephalalgia",
+     "role": "key",
+     "rows": [
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Classical trigeminal neuralgia",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "Triggered attacks are a hallmark; their complete absence points to another diagnosis."
+    },
+    {
+     "t": "Secondary trigeminal neuralgia",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "This follows nerve damage such as multiple sclerosis or a tumour; attacks that are never triggered point elsewhere."
+    },
+    {
+     "t": "Post-herpetic neuralgia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "This usually develops where shingles has been, and there is no history of shingles."
+    },
+    {
+     "t": "Diabetic neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Prominent autonomic symptoms with each attack fit a trigeminal autonomic cephalalgia."
+    }
+   ],
+   "idea": "Trigeminal autonomic cephalalgias have prominent cranial autonomic symptoms, and lack of triggers argues against trigeminal neuralgia."
+  },
+  {
+   "id": "trigem-sba-sodium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 74-year-old woman started carbamazepine for trigeminal neuralgia five weeks ago and her pain has gone. Her daughter reports three days of increasing confusion and unsteadiness. She takes no other medicines. She is afebrile and her capillary glucose is 6.1 mmol/L.",
+   "task": "Which blood test is most likely to show the cause?",
+   "options": [
+    {
+     "t": "Serum sodium",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "HLA-B typing",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is used before treatment to look for risk of severe skin reactions, not to explain confusion."
+    },
+    {
+     "t": "Serum bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Liver tests can become cholestatic, but confusion and unsteadiness suggest hyponatraemia."
+    },
+    {
+     "t": "Serum ferritin",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "New confusion soon after starting carbamazepine suggests an adverse effect such as hyponatraemia."
+    },
+    {
+     "t": "Autoantibody screen",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "New confusion soon after starting carbamazepine suggests an adverse effect such as hyponatraemia."
+    }
+   ],
+   "idea": "Patients taking carbamazepine can develop hyponatraemia and need regular blood test monitoring."
+  }
+ ]
+}

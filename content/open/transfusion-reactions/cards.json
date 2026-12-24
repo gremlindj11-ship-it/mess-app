@@ -1,0 +1,90 @@
+{
+ "topic": "Transfusion reactions",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "transf-first",
+   "kind": "recall",
+   "front": "What is the first action when any transfusion reaction is suspected?",
+   "back": "Stop the transfusion, keeping the intravenous line open.",
+   "rows": [
+    3
+   ],
+   "story_step": "First steps"
+  },
+  {
+   "id": "transf-triad",
+   "kind": "recall",
+   "front": "What is the classic triad of an acute haemolytic transfusion reaction?",
+   "back": "Fever, kidney pain and haemoglobinuria.",
+   "rows": [
+    7
+   ],
+   "story_step": "Fever after a transfusion"
+  },
+  {
+   "id": "transf-misid",
+   "kind": "why",
+   "front": "Why does ABO incompatibility in a transfusion usually happen?",
+   "back": "The patient or the blood sample was misidentified.",
+   "rows": [
+    6,
+    4
+   ],
+   "story_step": "What goes wrong"
+  },
+  {
+   "id": "transf-diuretic",
+   "kind": "trap",
+   "front": "Which drug group helps in TACO but should be avoided in TRALI?",
+   "back": "Diuretics: in TRALI they may cause low blood pressure.",
+   "rows": [
+    21,
+    22
+   ],
+   "story_step": "Treating each reaction"
+  },
+  {
+   "id": "transf-bnp",
+   "kind": "recall",
+   "front": "Which blood test is typically normal in TRALI and raised in TACO?",
+   "back": "BNP or NT-proBNP.",
+   "rows": [
+    19,
+    20
+   ],
+   "story_step": "Breathlessness after a transfusion"
+  },
+  {
+   "id": "transf-aboseverity",
+   "kind": "why",
+   "front": "Why may ABO incompatibility cause a more severe transfusion reaction than other antigens?",
+   "back": "Red cells carry more ABO antigens, giving more sites for complement activation.",
+   "rows": [
+    5
+   ],
+   "story_step": "What goes wrong"
+  },
+  {
+   "id": "transf-cultures",
+   "kind": "recall",
+   "front": "In a suspected septic transfusion reaction, where should culture samples be taken from?",
+   "back": "The patient and every transfused blood product.",
+   "rows": [
+    24
+   ],
+   "story_step": "First steps"
+  },
+  {
+   "id": "transf-exclusion",
+   "kind": "trap",
+   "front": "Which dangerous reaction must be ruled out before calling a fever a febrile non-haemolytic transfusion reaction?",
+   "back": "An acute haemolytic transfusion reaction.",
+   "rows": [
+    12
+   ],
+   "story_step": "Treating each reaction"
+  }
+ ]
+}

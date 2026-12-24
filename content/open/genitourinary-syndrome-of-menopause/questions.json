@@ -1,0 +1,273 @@
+{
+ "topic": "Genitourinary syndrome of menopause",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gsm-sba-tx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Moisturisers and vaginal oestrogen",
+   "stem": "A 61-year-old woman has vaginal dryness, burning and pain during sex. She has used a vaginal moisturiser and a lubricant for 4 months with little benefit. She has no hot flushes and no bleeding. She has not had a hysterectomy. Examination shows pale, dry mucosa with loss of rugae.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "Low-dose vaginal oestrogen",
+     "role": "key",
+     "rows": [
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Oral oestrogen without progestogen",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Systemic oestrogen is not needed, and with a womb it also needs progestogen."
+    },
+    {
+     "t": "Transdermal combined HRT",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Systemic treatment helps hot flushes, but she has only local symptoms."
+    },
+    {
+     "t": "Clotrimazole vaginal pessary",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This treats thrush, which causes lumpy white discharge."
+    },
+    {
+     "t": "Vaginal laser treatment",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "This is not an established alternative to approved treatment."
+    }
+   ],
+   "idea": "Low-dose vaginal oestrogen has the strongest evidence for persistent genitourinary syndrome of menopause."
+  },
+  {
+   "id": "gsm-sba-pmb",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Do not blame bleeding on atrophy",
+   "stem": "A 64-year-old woman has had vaginal dryness for 2 years. Last week she had light vaginal bleeding for one day. She takes no hormones. Examination shows a pale, thin vaginal wall with small petechiae. The cervix looks normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral to exclude endometrial cancer",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Vaginal oestrogen and review in three months",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "This may treat the dryness, but the bleeding must be investigated first."
+    },
+    {
+     "t": "Reassurance that atrophy explains the bleeding",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Atrophy is a common cause, but bleeding is still a red flag."
+    },
+    {
+     "t": "Cervical screening test at the practice today",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Screening is for people without symptoms and does not exclude endometrial cancer."
+    },
+    {
+     "t": "Swabs for infection and a course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "She has no discharge or other sign of infection."
+    }
+   ],
+   "idea": "Even a single episode of bleeding after the menopause should prompt tests for endometrial hyperplasia or cancer."
+  },
+  {
+   "id": "gsm-sba-uti",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Moisturisers and vaginal oestrogen",
+   "stem": "A 67-year-old woman has had four urinary tract infections in the past year, each confirmed on culture and treated. She also has vaginal dryness and urgency. Renal tract ultrasound and bladder emptying are normal. She has no history of cancer.",
+   "task": "Which treatment is most appropriate to reduce further infections and help her other symptoms?",
+   "options": [
+    {
+     "t": "Vaginal oestrogen",
+     "role": "key",
+     "rows": [
+      30,
+      23,
+      2
+     ]
+    },
+    {
+     "t": "Oral combined HRT",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Systemic treatment is not needed for local symptoms alone."
+    },
+    {
+     "t": "Oral oxybutynin",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      2
+     ],
+     "why": "This may ease urgency, but does not prevent infection and can worsen dryness."
+    },
+    {
+     "t": "Perfumed antiseptic wash",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Perfumed washes can cause dryness and irritation."
+    },
+    {
+     "t": "Long-term catheter",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Her bladder empties normally, and a catheter would increase infection."
+    }
+   ],
+   "idea": "Vaginal oestrogen may reduce recurrent urinary tract infection in peri- and postmenopausal women."
+  },
+  {
+   "id": "gsm-sba-safe",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Is vaginal oestrogen safe?",
+   "stem": "A 59-year-old woman is prescribed estradiol vaginal tablets for genitourinary syndrome of menopause. She still has her womb. She has read that women with a womb must take a second hormone with oestrogen. She has had no bleeding.",
+   "task": "What is the most appropriate advice about progestogen?",
+   "options": [
+    {
+     "t": "It is not needed with low-dose vaginal oestrogen",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "It is needed every day while she uses the tablets",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This applies to systemic oestrogen in someone with a womb."
+    },
+    {
+     "t": "It is needed for two weeks of each month",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is a pattern for systemic HRT, not vaginal treatment."
+    },
+    {
+     "t": "It should be given as a hormonal coil",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "A coil can protect the womb during systemic oestrogen treatment."
+    },
+    {
+     "t": "It is needed only if she gets hot flushes",
+     "role": "do not",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "Hot flushes do not decide this; the route and dose of oestrogen do."
+    }
+   ],
+   "idea": "Low-dose vaginal oestrogen can be used without progestogen, even in someone who still has a womb."
+  },
+  {
+   "id": "gsm-sba-ls",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A clinical diagnosis",
+   "stem": "A 66-year-old woman has severe vulval itching, worse at night, and pain during sex. Examination shows white, crinkled patches around the vulva and anus with small bruises. The labia minora have partly fused. The vaginal walls look normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Lichen sclerosus",
+     "role": "key",
+     "rows": [
+      15,
+      12
+     ]
+    },
+    {
+     "t": "Genitourinary syndrome of menopause",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      2
+     ],
+     "why": "This causes dryness, pallor and loss of rugae inside the vagina, not white crinkled patches."
+    },
+    {
+     "t": "Vulvovaginal candidiasis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This causes itching with lumpy white discharge, not scarring."
+    },
+    {
+     "t": "Contact dermatitis from soap",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "This can cause itching and redness, but not fused labia."
+    },
+    {
+     "t": "Trichomoniasis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This usually causes yellow or green, smelly discharge."
+    }
+   ],
+   "idea": "Clinicians should always exclude similar conditions, such as lichen sclerosus, before diagnosing genitourinary syndrome of menopause."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "topic": "Indapamide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "indapamide-sba-sodium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring and warning signs",
+   "stem": "An 80-year-old woman is brought to the emergency department after a fall. Her daughter says she has been muddled and has vomited twice since yesterday. Three weeks ago she started indapamide for high blood pressure. She has no focal weakness, fever or head injury. Capillary glucose is 6.4 mmol/L.",
+   "task": "Which blood result is most likely to explain her presentation?",
+   "options": [
+    {
+     "t": "Low sodium",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "High calcium",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "The class can raise calcium, but confusion, a fall and vomiting soon after starting point first to low sodium."
+    },
+    {
+     "t": "High urate",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "The class can raise urate, but this does not cause confusion."
+    },
+    {
+     "t": "Low potassium",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Low potassium causes cramps, tiredness and arrhythmia; it does not usually cause confusion."
+    },
+    {
+     "t": "High cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "The class can raise lipids, but this does not cause sudden symptoms."
+    }
+   ],
+   "idea": "In an older woman with confusion, a fall or vomiting soon after starting a thiazide, low sodium should be a leading possibility."
+  },
+  {
+   "id": "indapamide-sba-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 62-year-old man has taken indapamide for four months. He has leg cramps and new constipation. Potassium is 2.9 mmol/L (normal 3.5 to 5.3), sodium is 138 mmol/L and creatinine is normal. He has had no vomiting or diarrhoea.",
+   "task": "Which mechanism best explains this result?",
+   "options": [
+    {
+     "t": "More sodium delivered to the distal nephron",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Less sodium delivered to the distal nephron",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Thiazides increase distal sodium delivery, which drives potassium secretion."
+    },
+    {
+     "t": "Impaired dilution of the urine in the distal tubule",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This explains low sodium, not low potassium."
+    },
+    {
+     "t": "Reduced insulin release from the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This follows from low potassium and explains raised glucose."
+    },
+    {
+     "t": "Reduced aldosterone action in the kidney",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Aldosterone promotes the potassium loss, so less action would keep potassium in."
+    }
+   ],
+   "idea": "Thiazides cause hypokalaemia through increased distal sodium delivery and aldosterone-mediated potassium secretion."
+  },
+  {
+   "id": "indapamide-sba-history",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 58-year-old man needs treatment for high blood pressure. He has migraine, hay fever, an enlarged prostate and mild eczema. Twice in the past year he has had sudden severe pain and swelling of his big toe, with urate crystals in the joint fluid. Indapamide is being considered.",
+   "task": "Which condition in his history is the main reason for caution with indapamide?",
+   "options": [
+    {
+     "t": "Gout",
+     "role": "key",
+     "rows": [
+      15,
+      7
+     ]
+    },
+    {
+     "t": "Migraine",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Migraine is not on the list of reasons for caution; the class can raise urate."
+    },
+    {
+     "t": "Hay fever",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Hay fever is not on the list of reasons for caution; the class can raise urate."
+    },
+    {
+     "t": "Enlarged prostate",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "He may pass urine more often at first, but this should settle; it is not on the list of reasons for caution."
+    },
+    {
+     "t": "Eczema",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Indapamide can cause a rash, but eczema is not on the list of reasons for caution."
+    }
+   ],
+   "idea": "Indapamide may not be suitable for people with gout, and the class can raise urate."
+  },
+  {
+   "id": "indapamide-sba-interaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 49-year-old woman with bipolar disorder has stable mood on lithium. Her blood pressure has been about 156/96 mmHg for three months. She has mild asthma and no other illness. A GP trainee suggests starting indapamide and asks for a second opinion.",
+   "task": "What is the main concern with this plan?",
+   "options": [
+    {
+     "t": "Lithium may build up to toxic levels",
+     "role": "key",
+     "rows": [
+      17,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Indapamide is likely to raise her potassium",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Indapamide can lower potassium."
+    },
+    {
+     "t": "Indapamide may narrow her airways",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Asthma is not on the list of reasons for caution with indapamide."
+    },
+    {
+     "t": "Indapamide does not treat high blood pressure",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "High blood pressure is what it is used for."
+    },
+    {
+     "t": "Indapamide should be taken with a calcium supplement",
+     "role": "do not",
+     "rows": [
+      17,
+      7
+     ],
+     "why": "Calcium supplements may not mix well with it, as the class can raise calcium."
+    }
+   ],
+   "idea": "Thiazides reduce lithium clearance, which may lead to lithium poisoning, so the combination is generally not recommended."
+  }
+ ]
+}

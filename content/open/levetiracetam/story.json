@@ -1,0 +1,167 @@
+{
+ "trim": true,
+ "topic": "Levetiracetam",
+ "shape": "mechanism",
+ "writer": "claude",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers how levetiracetam works, its place in epilepsy and status epilepticus, side effects including mood change, pregnancy, interactions and how to stop it.",
+ "not_covered": "The gaps list blood level testing, dose changes in kidney disease and how often mood changes happen.",
+ "idea": "Levetiracetam binds a synaptic vesicle protein, which makes nerve cells less excitable; irritability and low mood are the side effects to ask about.",
+ "idea_rows": [
+  3,
+  8
+ ],
+ "steps": [
+  {
+   "h": "How it works",
+   "bridge": "Levetiracetam is a second-generation antiseizure medicine.",
+   "pts": [
+    {
+     "row": 2,
+     "short": "It modulates a synaptic vesicle protein, which is different from the way most other antiseizure medicines work."
+    },
+    {
+     "row": 3,
+     "short": "Binding this protein reduces neurotransmitter release; the net effect appears to be less neuronal excitability."
+    }
+   ]
+  },
+  {
+   "h": "When it is used",
+   "bridge": "Levetiracetam is used to prevent seizures and in status epilepticus.",
+   "pts": [
+    {
+     "row": 4,
+     "short": "Used to stop seizures from happening in people with epilepsy."
+    },
+    {
+     "row": 5,
+     "short": "In status epilepticus, a benzodiazepine comes first, given fast and at an adequate dose."
+    },
+    {
+     "row": 6,
+     "short": "If seizures persist, a second-line intravenous medication is recommended: levetiracetam, valproic acid or fosphenytoin/phenytoin."
+    }
+   ]
+  },
+  {
+   "h": "Side effects and why",
+   "bridge": "Most serious side effects of levetiracetam are rare.",
+   "pts": [
+    {
+     "row": 8,
+     "short": "Common: dizziness, sleepiness, headache, unsteady movements, nausea, tremor, and feeling agitated, irritable or aggressive."
+    },
+    {
+     "row": 9,
+     "short": "The effects on mood and behaviour likely reflect the protein's role in regulating dopamine, serotonin and noradrenaline."
+    },
+    {
+     "row": 10,
+     "short": "Possible serious effects: anaphylaxis, skin reactions such as Stevens-Johnson syndrome, and kidney problems."
+    },
+    {
+     "row": 11,
+     "short": "May not suit people with kidney problems, or past low mood or thoughts of self-harm or suicide."
+    }
+   ]
+  },
+  {
+   "h": "Driving",
+   "bridge": "",
+   "pts": [
+    {
+     "row": 21,
+     "short": "People who feel tired, sleepy or dizzy on it should not drive, cycle or use machinery until this has gone."
+    },
+    {
+     "row": 24,
+     "short": "Separately, a car driver or motorcyclist who has any epileptic seizure must stop driving at once and notify DVLA, unless DVLA has accepted a special exception."
+    },
+    {
+     "row": 25,
+     "short": "With epilepsy, a person may qualify for a car or motorcycle licence after 1 year free from any seizure, including minor ones."
+    }
+   ]
+  },
+  {
+   "h": "Pregnancy",
+   "bridge": "Levetiracetam can be used in pregnancy, with the lowest effective dose.",
+   "pts": [
+    {
+     "row": 12,
+     "short": "Data at usual maintenance doses do not suggest an increased risk of major congenital malformations."
+    },
+    {
+     "row": 13,
+     "short": "Data do not suggest more neurodevelopmental disorders, but this cannot be definitively ruled out."
+    },
+    {
+     "row": 14,
+     "short": "Plasma concentrations decrease during pregnancy, so clinical management needs care."
+    },
+    {
+     "row": 15,
+     "short": "In pregnancy, monotherapy is recommended whenever possible, at the lowest effective dose."
+    },
+    {
+     "row": 16,
+     "short": "Carbamazepine, phenobarbital, phenytoin and topiramate are linked with more major malformations."
+    }
+   ]
+  },
+  {
+   "h": "Interactions and stopping",
+   "bridge": "Levetiracetam is not broken down by the liver's cytochrome enzymes, which contributes to its favourable drug interaction profile.",
+   "pts": [
+    {
+     "row": 19,
+     "short": "Macrogol and methotrexate may not mix well with it."
+    },
+    {
+     "row": 20,
+     "short": "People should not use St John's wort with it, and it is best not to drink alcohol."
+    },
+    {
+     "row": 23,
+     "short": "People with side effects that bother them should speak to a pharmacist or doctor, and keep taking it unless advised to stop."
+    },
+    {
+     "row": 22,
+     "short": "The dose usually needs to be reduced gradually when it is stopped."
+    }
+   ],
+   "read_more": [
+    {
+     "t": "NHS: Levetiracetam",
+     "url": "https://www.nhs.uk/medicines/levetiracetam/"
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Levetiracetam can make people agitated, irritable or aggressive.",
+  "In status epilepticus, a benzodiazepine comes before levetiracetam.",
+  "Levetiracetam concentrations fall during pregnancy."
+ ],
+ "moves": [
+  {
+   "move": "cause first",
+   "step": 1
+  }
+ ],
+ "gaps": [
+  {
+   "t": "When to measure a blood level"
+  },
+  {
+   "t": "How the dose changes in kidney disease"
+  },
+  {
+   "t": "How often mood changes happen"
+  },
+  {
+   "t": "Which seizure types respond best"
+  }
+ ]
+}
