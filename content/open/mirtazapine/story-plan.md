@@ -1,0 +1,19 @@
+# Mirtazapine: story plan
+
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+
+**The question that runs through it:** Someone on mirtazapine has a fever, a sore throat and mouth ulcers. What might the drug have done? Asked first (predict), answered in step 3 (13) and asked again a week later (explain: 7, 13, 23). Those rows also rule out the wrong options. No source shows that students pick them.
+
+1. **What kind of thing is this?** Mirtazapine blocks histamine and some serotonin receptors, so it makes people sleepy and hungry. Sometimes that is the trouble, and it is one reason it is a second-line choice.
+2. **The one idea.** Mirtazapine blocks histamine and some serotonin receptors, so it makes people sleepy and hungry. Sometimes that is the trouble, and it is one reason it is a second-line choice. (4, 6)
+3. **Shape.** Mechanism. How does it work?; When do you use it?; What goes wrong?; What must you check before you add it?; How do you stop it?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Doses, and how the dose changes sedation; When to check a blood count; Switching from or combining with other antidepressants; Use for poor appetite without depression.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 24. "trim" drops them until they are agreed.

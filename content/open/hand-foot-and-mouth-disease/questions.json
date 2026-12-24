@@ -1,0 +1,275 @@
+{
+ "topic": "Hand foot and mouth disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hfmd-sba-care",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Care at home",
+   "stem": "A 3-year-old boy has had a fever and sore mouth for 2 days. He has small ulcers on his tongue and grey blisters on his palms and soles. He is drinking, passing urine as usual and playing.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Fluids and paracetamol at home",
+     "role": "key",
+     "rows": [
+      17,
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Oral flucloxacillin",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Antibiotics cannot cure this viral illness."
+    },
+    {
+     "t": "Oral aciclovir",
+     "role": "do not",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "It is caused by enteroviruses, and no medicine cures it."
+    },
+    {
+     "t": "Fruit juice and salty snacks",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Acidic drinks and salty foods should be avoided with a sore mouth."
+    },
+    {
+     "t": "Hospital admission for fluids",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "He is drinking and passing urine as usual."
+    }
+   ],
+   "idea": "Hand foot and mouth disease usually gets better on its own; fluids prevent dehydration and paracetamol eases the sore mouth."
+  },
+  {
+   "id": "hfmd-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 2-year-old girl who goes to nursery has been off her food with a temperature. She now has painful mouth ulcers, and spots on her palms, soles and buttocks. Some have become small blisters. They are not itchy.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hand foot and mouth disease",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Chickenpox infection",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This rash is itchy and can be anywhere on the body."
+    },
+    {
+     "t": "Herpes simplex of the mouth",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      10
+     ],
+     "why": "This gives mouth ulcers, but does not explain spots on both palms and soles."
+    },
+    {
+     "t": "Papular urticaria from bites",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      10
+     ],
+     "why": "This does not cause mouth ulcers."
+    },
+    {
+     "t": "Rubella infection",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      11
+     ],
+     "why": "This does not usually cause blisters."
+    }
+   ],
+   "idea": "Mouth ulcers with a rash on the hands, feet and bottom, which can blister, fit hand foot and mouth disease."
+  },
+  {
+   "id": "hfmd-sba-school",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Care at home",
+   "stem": "A 4-year-old boy had hand foot and mouth disease diagnosed 5 days ago. He is now eating and has no temperature. He still has dry blisters on his feet. His mother asks when he can return to nursery.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "He can go back now",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "He can go back once all blisters have healed",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "There is no need to wait until all the blisters have healed."
+    },
+    {
+     "t": "He can go back after a course of antibiotics",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Antibiotics do not treat this illness."
+    },
+    {
+     "t": "He can go back after a negative stool test",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "Tests are not needed; he can return once he feels better."
+    },
+    {
+     "t": "He can go back once his brother is clear",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Keeping him away for longer is unlikely to stop spread."
+    }
+   ],
+   "idea": "A child should stay off nursery only while feeling too unwell to go."
+  },
+  {
+   "id": "hfmd-sba-severe",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is not mild",
+   "stem": "A 20-month-old girl has had hand foot and mouth disease for 3 days. She now has a high fever, has vomited four times and is hardly moving. Her hands and feet are cold, and her breathing is fast. Her rash is faint.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Arrange emergency hospital assessment",
+     "role": "key",
+     "rows": [
+      28,
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Give ibuprofen and review her in the morning",
+     "role": "do not",
+     "rows": [
+      28,
+      19
+     ],
+     "why": "Pain relief is for mild illness; she has features of severe disease."
+    },
+    {
+     "t": "Reassure her parents because the rash is fading",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Brain complications were less likely to come with a rash."
+    },
+    {
+     "t": "Send a stool sample and wait for the result",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "A test can find the virus, but she needs care at once."
+    },
+    {
+     "t": "Prescribe oral antibiotics and see her in 2 days",
+     "role": "do not",
+     "rows": [
+      20,
+      28
+     ],
+     "why": "Antibiotics do not treat this virus, and a delay is unsafe."
+    }
+   ],
+   "idea": "High fever, vomiting, reduced movement, cold limbs and abnormal breathing suggest severe disease with nervous system or circulation problems."
+  },
+  {
+   "id": "hfmd-sba-again",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 3-year-old boy has hand foot and mouth disease for the second time in a year. He is otherwise healthy and growing well. His parents ask why he was not immune.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "A different enterovirus caused this illness",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "He has an inherited immune deficiency",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Repeat illness is expected in healthy children."
+    },
+    {
+     "t": "The first virus stayed dormant in his nerves",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This happens with chickenpox virus, not with this illness."
+    },
+    {
+     "t": "He was not given antibiotics the first time",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Antibiotics do not cure it and do not give immunity."
+    },
+    {
+     "t": "He caught it from infected farm animals",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "It spreads between people; the farm animal disease is a separate illness."
+    }
+   ],
+   "idea": "Immunity to one enterovirus gives almost no protection against other types, so the illness can be caught again."
+  }
+ ]
+}

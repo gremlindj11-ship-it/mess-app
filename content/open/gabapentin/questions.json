@@ -1,0 +1,211 @@
+{
+ "topic": "Gabapentin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gaba-sba-antacid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 58-year-old man has had good relief of post-herpetic neuralgia with gabapentin for five months. His burning pain has returned over two weeks. He takes his capsules on time, but now swallows an antacid with each dose for heartburn. His kidney function is normal.",
+   "task": "What best explains the return of his pain?",
+   "options": [
+    {
+     "t": "Less of the drug is absorbed",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Faster clearance by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Gabapentin is excreted by the kidney, but his kidney function has not changed."
+    },
+    {
+     "t": "Sudden withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This follows stopping gabapentin, and he takes it on time."
+    },
+    {
+     "t": "Opioid interaction",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This causes sleepiness and slow breathing. He takes no opioid."
+    },
+    {
+     "t": "Drug dependence",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is watched for, but the new antacid explains the timing."
+    }
+   ],
+   "idea": "Antacids can reduce the amount of gabapentin the body takes in, so it works less well."
+  },
+  {
+   "id": "gaba-sba-opioid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 69-year-old woman with COPD takes gabapentin for painful diabetic neuropathy. On the ward she has just started morphine after a hip fracture. She is now sleepy but rousable, with a respiratory rate of 10. Her blood glucose is normal.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Reduce one of the two doses and observe",
+     "role": "key",
+     "rows": [
+      18,
+      11
+     ]
+    },
+    {
+     "t": "Add an antacid with each capsule",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This lowers gabapentin uptake in an unreliable way and does not monitor her breathing."
+    },
+    {
+     "t": "Stop gabapentin suddenly today",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Stopping suddenly may cause severe withdrawal symptoms."
+    },
+    {
+     "t": "Add pregabalin to spare morphine",
+     "role": "do not",
+     "rows": [
+      4,
+      11
+     ],
+     "why": "Pregabalin works in the same way and adds to the sedation."
+    },
+    {
+     "t": "Continue both doses unchanged",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "She already has signs of central nervous system depression."
+    }
+   ],
+   "idea": "With an opioid, patients on gabapentin are observed for sedation and slow breathing, and one of the doses is reduced as needed."
+  },
+  {
+   "id": "gaba-sba-abrupt",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 24-year-old man with focal epilepsy has been free of seizures on gabapentin for three years. He is going travelling for a month and plans to leave his capsules at home because he feels well. He takes no other medicines.",
+   "task": "What is the main danger of his plan?",
+   "options": [
+    {
+     "t": "Seizures that will not stop",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Slow, shallow breathing",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is a risk of taking gabapentin, not of stopping it."
+    },
+    {
+     "t": "An inflamed pancreas",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is a rare side effect of taking gabapentin."
+    },
+    {
+     "t": "Swelling of the arms and legs",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is a common side effect of taking gabapentin."
+    },
+    {
+     "t": "New absence seizures",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Gabapentin itself can induce these. Stopping it does not."
+    }
+   ],
+   "idea": "In epilepsy, stopping gabapentin suddenly can cause seizures that will not stop."
+  },
+  {
+   "id": "gaba-sba-anx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 42-year-old woman has painful diabetic neuropathy and generalised anxiety disorder. Her GP wants one medicine that acts on calcium channels in nerves and could help with both. She is not pregnant, and her kidney function is normal.",
+   "task": "Which medicine fits best?",
+   "options": [
+    {
+     "t": "Pregabalin",
+     "role": "key",
+     "rows": [
+      5,
+      4
+     ]
+    },
+    {
+     "t": "Gabapentin",
+     "role": "do not",
+     "rows": [
+      2,
+      5
+     ],
+     "why": "This acts on the same channels, but anxiety is not one of its uses here."
+    },
+    {
+     "t": "Morphine",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This is a strong painkiller, not a medicine that acts on calcium channels."
+    },
+    {
+     "t": "Olanzapine",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This is an antipsychotic that needs checking before gabapentin is taken."
+    },
+    {
+     "t": "Amitriptyline",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This is an antidepressant, not a medicine that acts on calcium channels."
+    }
+   ],
+   "idea": "Pregabalin works in a similar way to gabapentin, but it can also be taken for anxiety."
+  }
+ ]
+}

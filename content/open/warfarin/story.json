@@ -1,0 +1,205 @@
+{
+  "topic": "Warfarin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how warfarin blocks vitamin K recycling, its uses, bleeding, who needs care, the interactions that raise the INR, INR testing and reversal.",
+  "not_covered": "The gaps list INR targets, planning around surgery, skin necrosis and the early clotting risk.",
+  "idea": "Warfarin has a low therapeutic index, so other medicines can tip it over. When they do, the main danger is bleeding.",
+  "idea_rows": [
+    4,
+    7,
+    13
+  ],
+  "predict": {
+    "q": "Someone on warfarin wants to buy miconazole gel for thrush in their mouth. What do you say?",
+    "opts": [
+      "Don't use it, it can raise the INR",
+      "It's fine, a gel only works in the mouth",
+      "It's fine, but it may weaken the warfarin"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Miconazole blocks enzymes that clear warfarin, so the INR can rise and cause bleeding. People on warfarin should not use the over-the-counter gel.",
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why does miconazole gel matter for someone on warfarin?",
+    "check": [
+      "It blocks enzymes that clear warfarin",
+      "The INR can rise, with bleeding",
+      "They should not use the over-the-counter gel"
+    ],
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It stops vitamin K being recycled to its active form."
+        },
+        {
+          "row": 3,
+          "short": "Clotting factors II, VII, IX and X need vitamin K to work properly."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "To treat and prevent clots, such as DVT and PE, or to lower the risk in atrial fibrillation, a mechanical heart valve or after a TIA."
+        },
+        {
+          "row": 6,
+          "short": "In antiphospholipid syndrome, review anyone on a DOAC, and consider switching them to a vitamin K antagonist such as warfarin."
+        },
+        {
+          "row": 8,
+          "short": "It may not suit people with liver or kidney problems, high blood pressure, a recent stroke, recent or planned surgery, or a bleeding tendency."
+        },
+        {
+          "row": 9,
+          "short": "It isn't usually used in pregnancy, because it can affect the baby."
+        }
+      ]
+    },
+    {
+      "h": "What pushes the INR?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Miconazole blocks enzymes that clear warfarin, so the INR can rise, with bleeding."
+        },
+        {
+          "row": 12,
+          "short": "So over-the-counter miconazole oral gel should not be used."
+        },
+        {
+          "row": 10,
+          "short": "Tramadol may raise the INR and the risk of bleeding."
+        },
+        {
+          "row": 13,
+          "short": "Some NSAIDs, antibiotics, antidepressants and antifungals may not mix well with it."
+        },
+        {
+          "row": 14,
+          "short": "St John's wort and vitamin K supplements should not be taken with it."
+        },
+        {
+          "row": 4,
+          "short": "Its therapeutic index is low, so take care with any drug you add."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "They should not drink large amounts of alcohol, drink grapefruit juice, or have cranberry juice or cranberry products."
+        },
+        {
+          "row": 16,
+          "short": "Foods high in vitamin K, such as broccoli, spinach and other green leafy vegetables, can affect how warfarin works; people taking warfarin can still eat these foods, but should talk to their warfarin clinic for advice."
+        },
+        {
+          "row": 17,
+          "short": "Acute illness may exaggerate its effect and necessitate a dose reduction."
+        }
+      ]
+    },
+    {
+      "h": "What does bleeding look like?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Blood in the urine, stool, sputum or vomit, unexplained bruises, nosebleeds, or a sudden bad headache with confusion or slurred speech."
+        },
+        {
+          "row": 19,
+          "short": "In a severe upper gut bleed, stop warfarin and reverse it."
+        },
+        {
+          "row": 20,
+          "short": "Vitamin K reverses warfarin, but slowly, because the body has to make new clotting factors."
+        },
+        {
+          "row": 21,
+          "short": "If bleeding is life-threatening, vitamin K must go with prothrombin complex concentrate."
+        }
+      ]
+    },
+    {
+      "h": "How do you keep it safe?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Regular INR tests, most often when starting, to get the dose right."
+        },
+        {
+          "row": 23,
+          "short": "A DOAC doesn't need this routine monitoring."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Warfarin",
+          "url": "https://www.nhs.uk/medicines/warfarin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "People on warfarin should not use over-the-counter miconazole oral gel.",
+    "Take care when any other drug is added to warfarin.",
+    "On warfarin, a sudden bad headache with confusion can be serious bleeding."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      4
+    ],
+    [
+      7
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What INR range to aim for"
+    },
+    {
+      "t": "What to do with warfarin around surgery"
+    },
+    {
+      "t": "Skin necrosis when starting warfarin"
+    },
+    {
+      "t": "Which antibiotics raise the INR most"
+    },
+    {
+      "t": "How to switch from warfarin to a DOAC safely, which depends on the INR"
+    }
+  ],
+  "trim": true
+}

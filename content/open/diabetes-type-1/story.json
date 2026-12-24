@@ -1,0 +1,232 @@
+{
+  "topic": "Diabetes type 1",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why insulin is lost, the 4 Ts, warning signs of ketoacidosis, how type 1 is told apart from type 2 using antibodies and C-peptide, insulin treatment and check-ups.",
+  "not_covered": "The gaps list treatment of ketoacidosis, insulin types and doses, glucose targets and hypo treatment steps.",
+  "idea": "The immune system usually destroys the cells that make insulin. Without insulin, glucose builds up in the blood and the body can't manage.",
+  "idea_rows": [
+    2,
+    11,
+    12
+  ],
+  "steps": [
+    {
+      "h": "The beta cells are destroyed",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11,
+          "short": "The beta cells in the pancreas are destroyed, so there is no insulin at all."
+        },
+        {
+          "row": 12,
+          "short": "It is usually autoimmune. In some people no autoimmune cause is found."
+        },
+        {
+          "row": 17,
+          "short": "Islet autoantibodies are a marker. They aren't thought to do the damage themselves."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "It isn't only a childhood disease: over half of cases start in adulthood."
+        }
+      ]
+    },
+    {
+      "h": "Toilet, thirsty, tired, thinner",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Passing more urine, especially at night, great thirst, tiredness and weight loss. Children may start wetting the bed."
+        },
+        {
+          "row": 4,
+          "short": "Blurred sight, fruity breath, slow-healing cuts and thrush that keeps coming back are clues too."
+        },
+        {
+          "row": 25,
+          "short": "Getting worse quickly, or with tummy pain, vomiting, drowsiness, confusion or fast deep breathing: that can be ketoacidosis, an emergency."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Even without those, it needs urgent assessment."
+        }
+      ]
+    },
+    {
+      "h": "Is it really type 1?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A high finger-prick glucose raises the suspicion. Then a hospital specialist review, usually the same day."
+        },
+        {
+          "row": 14,
+          "short": "No single feature proves it. It overlaps with type 2 and other kinds."
+        },
+        {
+          "row": 22,
+          "short": "An adult labelled type 2 who rapidly needs insulin: that is a key clue to missed type 1."
+        },
+        {
+          "row": 18,
+          "short": "In adults, strongly consider confirming it with a blood test, especially if something doesn't fit."
+        },
+        {
+          "row": 19,
+          "short": "Negative islet autoantibodies near diagnosis strongly suggest something else, such as type 2 or MODY."
+        },
+        {
+          "row": 20,
+          "short": "C-peptide shows how much insulin they still make. It helps most in long-standing diabetes."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Ketoacidosis doesn't prove type 1. It can happen in type 2."
+        },
+        {
+          "row": 16,
+          "short": "Most children with type 1 have islet autoantibodies at diagnosis."
+        },
+        {
+          "row": 21,
+          "short": "A low C-peptide confirms they need insulin."
+        }
+      ]
+    },
+    {
+      "h": "Replace the insulin",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Insulin is the main treatment."
+        },
+        {
+          "row": 8,
+          "short": "Different types are taken at different times, by pen or pump. Too much causes a hypo, so teach them to spot and treat one."
+        },
+        {
+          "row": 28,
+          "short": "They learn to match the dose to what they eat and drink (carbohydrate counting)."
+        },
+        {
+          "row": 27,
+          "short": "They check their glucose regularly and adjust the dose to stay in range."
+        },
+        {
+          "row": 29,
+          "short": "A pump gives tiny amounts day and night. It can mean fewer hypos and better control than injections."
+        },
+        {
+          "row": 30,
+          "short": "In a hybrid closed loop, a glucose monitor steers the pump. It can cut hypos and the daily effort."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "In an adult, always test C-peptide before thinking of stopping insulin."
+        }
+      ]
+    },
+    {
+      "h": "Look for trouble early",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Check-ups cover HbA1c, weight, blood pressure, cholesterol, kidneys, thyroid and mental health, plus eyes and feet."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Reviews happen at least once a year, and HbA1c every 3 to 6 months."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Type 1 diabetes",
+          "url": "https://www.nhs.uk/conditions/type-1-diabetes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Toilet, thirsty, tired, thinner.",
+    "Insulin is the treatment.",
+    "It isn't always a child: rapid need for insulin in an adult is a clue."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How ketoacidosis is treated"
+    },
+    {
+      "t": "Insulin types and doses"
+    },
+    {
+      "t": "Glucose targets"
+    },
+    {
+      "t": "How to treat a hypo"
+    }
+  ],
+  "predict": {
+    "q": "A 45-year-old is told they have type 2 diabetes, but soon needs insulin to control it. What should you wonder?",
+    "opts": [
+      "Whether it was type 1 all along",
+      "Whether they are missing tablets",
+      "Nothing, type 2 often moves this fast"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A rapid need for insulin in an adult first labelled type 2 is a key clue to misdiagnosed type 1.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "How do you check whether an adult's diabetes is really type 1?",
+    "check": [
+      "A rapid need for insulin is a clue",
+      "No single feature confirms it",
+      "Test islet autoantibodies, close to diagnosis",
+      "C-peptide is most useful when it is long-standing"
+    ],
+    "rows": [
+      22,
+      14,
+      19,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      26
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

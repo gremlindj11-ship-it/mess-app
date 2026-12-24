@@ -1,0 +1,143 @@
+{
+  "topic": "Hydroxychloroquine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what hydroxychloroquine treats, retinopathy and who is at risk, effects on the heart and mood, macrolide and antacid interactions, and eye monitoring.",
+  "not_covered": "The gaps list doses, when eye screening starts, how it works inside cells and treatment of overdose.",
+  "idea": "Hydroxychloroquine helps control lupus and rheumatoid arthritis, but long exposure can damage the macula, so eyes are checked before harm is obvious.",
+  "idea_rows": [
+    3,
+    8,
+    12
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Hydroxychloroquine is a DMARD: these drugs calm the immune system or change the way it responds.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It takes several weeks to start working, and people should keep taking it unless told to stop."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Hydroxychloroquine is mainly used for autoimmune conditions such as rheumatoid arthritis and systemic lupus erythematosus.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In lupus, it is associated with fewer flares and better long-term outcomes."
+        },
+        {
+          "row": 4,
+          "short": "It is also used for sarcoidosis and lichen planus of the skin, and for skin conditions caused or made worse by sunlight."
+        }
+      ]
+    },
+    {
+      "h": "Retinopathy",
+      "bridge": "Hydroxychloroquine retinopathy mainly affects the macula and may cause irreversible vision loss if it is found late.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "The best supported risk factors are a higher daily dose for body weight, longer treatment, higher total exposure and poor kidney function."
+        },
+        {
+          "row": 10,
+          "short": "It can cause constant blurred vision, changes in how colours are seen, or sensitivity to light."
+        },
+        {
+          "row": 11,
+          "short": "Bull's-eye maculopathy is a late sign: by then, significant and often irreversible photoreceptor loss has occurred."
+        }
+      ]
+    },
+    {
+      "h": "Other side effects and why",
+      "bridge": "Common side effects of hydroxychloroquine include stomach ache, nausea, vomiting, diarrhoea, headache, an itchy rash and mood changes.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It can prolong the QT interval, especially in overdose or with other medicines that can cause arrhythmias."
+        },
+        {
+          "row": 15,
+          "short": "It has been linked with cardiomyopathy leading to heart failure, and should be stopped if signs or symptoms occur."
+        },
+        {
+          "row": 17,
+          "short": "Depression, anxiety, hallucinations and psychosis have been reported, including in people with no psychiatric history."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Hydroxychloroquine may not be suitable for people with liver, kidney, blood, heart or eye problems, diabetes or psoriasis.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Giving a macrolide, such as clarithromycin, needs careful thought: use with azithromycin has been linked with more cardiovascular events."
+        },
+        {
+          "row": 21,
+          "short": "Antacids and other indigestion medicines may stop it from being absorbed properly."
+        },
+        {
+          "row": 19,
+          "short": "It can be used during pregnancy if needed, at the lowest possible effective dose."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and advice",
+      "bridge": "People at higher risk of eye problems, or who have taken hydroxychloroquine for a long time, have regular eye check-ups.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Screening combines retinal imaging with tests of function. Optical coherence tomography is much more sensitive for early change than looking at the fundus."
+        },
+        {
+          "row": 23,
+          "short": "Tablets should be swallowed whole with a meal or a glass of milk."
+        },
+        {
+          "row": 24,
+          "short": "Too much can be dangerous, so anyone who has taken more than the prescribed dose needs urgent advice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hydroxychloroquine",
+          "url": "https://www.nhs.uk/medicines/hydroxychloroquine/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Kidney disease raises the risk of hydroxychloroquine retinopathy.",
+    "Bull's-eye maculopathy is a late sign, so screening looks for earlier change.",
+    "Macrolide antibiotics need careful thought in people taking hydroxychloroquine."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The dose for each body weight"
+    },
+    {
+      "t": "How many years before eye screening starts"
+    },
+    {
+      "t": "How it acts inside cells"
+    },
+    {
+      "t": "How overdose is treated"
+    }
+  ]
+}

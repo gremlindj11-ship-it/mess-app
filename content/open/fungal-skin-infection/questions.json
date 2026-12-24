@@ -1,0 +1,265 @@
+{
+ "topic": "Fungal skin infection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fungskin-sba-scalp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cream or tablets",
+   "stem": "A 6-year-old boy has had an itchy, scaly patch on his scalp for five weeks. Hairs over the patch are broken off and there is a round area of hair loss. He is otherwise well. Fungal culture of the scale grows a Trichophyton species.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral terbinafine",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Oral griseofulvin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "A review favoured griseofulvin for Microsporum; terbinafine was preferable for Trichophyton."
+    },
+    {
+     "t": "Clotrimazole cream",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Topical antifungals suit localised skin disease; they penetrate hair and scalp poorly."
+    },
+    {
+     "t": "Antifungal shampoo alone",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Shampoo is not recommended as the only treatment for confirmed scalp ringworm."
+    },
+    {
+     "t": "Hydrocortisone cream",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A steroid can suppress the inflammation that limits the fungus and may help it spread."
+    }
+   ],
+   "idea": "Scalp ringworm needs oral antifungal treatment, and a review preferred terbinafine for Trichophyton."
+  },
+  {
+   "id": "fungskin-sba-incognito",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When steroids hide it",
+   "stem": "A 34-year-old woman has had a rash on her thigh for two months. It began as a small itchy ring. Betamethasone cream, given for presumed eczema, eased the itch, but the rash is now much larger. It is faintly pink with a blurred, slightly pustular edge and little scale.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Tinea incognito",
+     "role": "key",
+     "rows": [
+      13,
+      15
+     ]
+    },
+    {
+     "t": "Untreated tinea corporis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "Untreated ringworm usually has a raised, scaly border; steroid treatment has changed this one."
+    },
+    {
+     "t": "Psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Psoriasis is suggested by silvery or greyish scaly plaques on knees and elbows, or pitted nails."
+    },
+    {
+     "t": "Kerion",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Kerion is a boggy, inflamed plaque on the scalp."
+    },
+    {
+     "t": "Tinea capitis",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Tinea capitis affects the scalp and hair, not the thigh."
+    }
+   ],
+   "idea": "Steroid treatment can make tinea atypical, with a less raised, less scaly margin and no clear ring."
+  },
+  {
+   "id": "fungskin-sba-steroidwhy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When steroids hide it",
+   "stem": "A 41-year-old man used a potent steroid cream for three weeks on a small, ring-shaped, scaly rash on his forearm. The itching settled, but the rash has tripled in size. Skin scrapings now show hyphal filaments.",
+   "task": "Which effect of the cream best explains this course?",
+   "options": [
+    {
+     "t": "Damping of local immunity",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Delayed immune reaction to the fungus",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "A delayed immune response causes kerion; the steroid has damped the response here."
+    },
+    {
+     "t": "Poor penetration through hair",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Poor penetration explains why topical antifungals fail on the scalp, not why a steroid spreads tinea."
+    },
+    {
+     "t": "Spread from infected bedding",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "Objects can pass ringworm on, but they do not explain less itch with a growing rash."
+    },
+    {
+     "t": "Skin damage from sweating",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Wet or damaged skin raises the risk of athlete's foot; it does not mask itch."
+    }
+   ],
+   "idea": "Steroids can suppress the inflammation that limits tinea, so the infection may spread while itch and redness are masked."
+  },
+  {
+   "id": "fungskin-sba-local",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cream or tablets",
+   "stem": "A 27-year-old man who wrestles at a local club has a single itchy, ring-shaped patch on his upper arm. It is 3 cm across with a raised, scaly red edge. He is well, takes no medicines, and has no scalp or nail changes.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Topical terbinafine",
+     "role": "key",
+     "rows": [
+      19,
+      5
+     ]
+    },
+    {
+     "t": "Oral terbinafine",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Oral treatment may be used when tinea is severe, widespread or in hair-bearing areas."
+    },
+    {
+     "t": "Oral griseofulvin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Griseofulvin was favoured for scalp infection with Microsporum."
+    },
+    {
+     "t": "Topical betamethasone",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A steroid can mask the signs and may help the fungus spread."
+    },
+    {
+     "t": "Ketoconazole shampoo",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Antifungal shampoo is an add-on for scalp ringworm."
+    }
+   ],
+   "idea": "A topical antifungal is typically first line for mild, localised tinea."
+  },
+  {
+   "id": "fungskin-sba-nail",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cream or tablets",
+   "stem": "A 58-year-old man has had two thick, yellow, brittle toenails for a year. He has used an antifungal nail lacquer from the pharmacy for ten months without improvement. He has no other illness and asks for tablets.",
+   "task": "What is the most appropriate step before starting an oral antifungal?",
+   "options": [
+    {
+     "t": "Nail sample and liver blood test",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Start terbinafine now and test later",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "A nail sample might be tested first to find the type of infection, and a liver blood test may be needed."
+    },
+    {
+     "t": "Confirm with fungal culture of scalp hair",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Scalp culture is for suspected scalp ringworm."
+    },
+    {
+     "t": "Try a steroid cream around the nails",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A steroid can suppress the response that limits the fungus."
+    },
+    {
+     "t": "Repeat pharmacy lacquer for another year",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Tablets can be prescribed once pharmacy treatments have not worked."
+    }
+   ],
+   "idea": "Before antifungal tablets for nails, a sample might be tested and a liver blood test may be needed."
+  }
+ ]
+}

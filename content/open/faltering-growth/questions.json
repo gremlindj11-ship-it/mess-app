@@ -1,0 +1,267 @@
+{
+ "topic": "Faltering growth",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fg-sba-breast",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Feed the child",
+   "stem": "A 7-week-old girl is brought to clinic because her weight has crossed downwards on her growth chart since birth. She is exclusively breastfed, feeds take over an hour, and her mother has sore, cracked nipples. She is alert, with no vomiting or diarrhoea, and her examination is otherwise normal.",
+   "task": "What is the most appropriate first step?",
+   "options": [
+    {
+     "t": "Observe a breastfeed and check attachment",
+     "role": "key",
+     "rows": [
+      23,
+      4
+     ]
+    },
+    {
+     "t": "Start tube feeding on the ward",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Admission is for children with alarm signs; she is well and has a likely feeding problem."
+    },
+    {
+     "t": "Replace breastfeeds with infant formula",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Breastfeeding should be supported by checking technique and supply first."
+    },
+    {
+     "t": "Send bloods for a malabsorption screen",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "She has no extra symptoms, so few investigations are needed."
+    },
+    {
+     "t": "Fortify her milk before observing a feed",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is considered where appropriate, after technique and supply have been checked."
+    }
+   ],
+   "idea": "In faltering growth, breastfeeding should be supported by checking technique and supply first."
+  },
+  {
+   "id": "fg-sba-tests",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look, then test",
+   "stem": "A 14-month-old boy has had slow weight gain for several months. He eats small amounts of a limited range of foods and grazes on snacks. He is active and developing normally, with no cough, vomiting or diarrhoea. History and full examination show no other concerns.",
+   "task": "Which investigations are most appropriate now?",
+   "options": [
+    {
+     "t": "Urine testing and coeliac screen",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Chest X-ray and sweat test",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      9
+     ],
+     "why": "These would suit a child with a cough or other features of cystic fibrosis."
+    },
+    {
+     "t": "Upper endoscopy and biopsies",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "There are no additional symptoms to suggest a gut disorder that needs this."
+    },
+    {
+     "t": "Echocardiogram and thyroid tests",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      10
+     ],
+     "why": "There is no sign of heart or endocrine disease on history or examination."
+    },
+    {
+     "t": "Admission for a full blood screen",
+     "role": "do not",
+     "rows": [
+      26,
+      18
+     ],
+     "why": "He has no alarm signs, and a well child needs few investigations."
+    }
+   ],
+   "idea": "An otherwise well, asymptomatic child with faltering growth needs few investigations beyond screening for urinary tract infection and coeliac disease."
+  },
+  {
+   "id": "fg-sba-coeliac",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why growth falters",
+   "stem": "A 15-month-old girl has lost weight over 4 months, having grown steadily until she was 8 months old. She has pale, bulky, offensive stools, a swollen abdomen and wasted buttocks. She eats well at regular mealtimes. She has had no chest infections.",
+   "task": "Which mechanism best explains her poor growth?",
+   "options": [
+    {
+     "t": "Malabsorption from coeliac disease",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Low intake from a swallowing disorder",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This reduces the amount taken in, but she eats well."
+    },
+    {
+     "t": "High requirements from heart disease",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This would not explain bulky, offensive stools."
+    },
+    {
+     "t": "Low intake from chaotic mealtimes",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      5
+     ],
+     "why": "Her meals are regular and her intake is good."
+    },
+    {
+     "t": "Normal variation in family height",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is considered when there is no sign of disease."
+    }
+   ],
+   "idea": "In disease-related faltering growth, losses may come from vomiting, malabsorption such as untreated coeliac disease, or protein-losing enteropathy."
+  },
+  {
+   "id": "fg-sba-neglect",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Do not miss",
+   "stem": "A 10-month-old boy has been losing weight for 3 months despite support from a dietitian, health visitor and paediatrician. He has missed four appointments and the feeding plan has not been followed. He has severe untreated nappy rash and dirty clothes. He gained weight quickly during a recent hospital stay.",
+   "task": "Which possible cause most needs to be addressed now?",
+   "options": [
+    {
+     "t": "Neglect",
+     "role": "key",
+     "rows": [
+      27,
+      17
+     ]
+    },
+    {
+     "t": "Coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "This would not explain quick weight gain in hospital on a usual diet or the missed care."
+    },
+    {
+     "t": "Cystic fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "He has no chest or bowel symptoms and gained weight easily in hospital."
+    },
+    {
+     "t": "Constitutional delay",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is a normal variant, considered when nothing else is wrong."
+    },
+    {
+     "t": "Cow's milk allergy",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is an important cause, but nothing here suggests a reaction to milk."
+    }
+   ],
+   "idea": "Neglect should always be considered in faltering growth, especially if the child worsens despite multidisciplinary care or the plan is not followed."
+  },
+  {
+   "id": "fg-sba-normal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weight falls first",
+   "stem": "A 9-month-old boy was born at term weighing 4.6 kg. His weight has moved down from a high centile to one near the middle, and has followed that centile for the last 3 months. His parents are of average height. He feeds eagerly, is thriving developmentally and has a normal examination.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Catch-down growth",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Constitutional growth delay",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is another normal variant, but a large baby settling to a family-appropriate centile fits catch-down growth better."
+    },
+    {
+     "t": "Familial short stature",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "His parents are of average height."
+    },
+    {
+     "t": "Undernutrition from poor feeding",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "He feeds eagerly and is now growing steadily along a centile."
+    },
+    {
+     "t": "Malabsorption of nutrients",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "He has no bowel symptoms and his weight is no longer falling."
+    }
+   ],
+   "idea": "In children with no sign of disease, apparent faltering growth may be explained by normal variation such as catch-down growth."
+  }
+ ]
+}

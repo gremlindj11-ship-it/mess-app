@@ -1,0 +1,242 @@
+{
+  "topic": "Zoledronic acid",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how zoledronic acid works, its uses in osteoporosis and cancer, the reaction after an infusion, low calcium, kidney damage, dental care, thigh pain and review.",
+  "not_covered": "The gaps list doses, infusion times, kidney function limits and the length of treatment.",
+  "idea": "Zoledronic acid shuts down the cells that dissolve bone. That protects the skeleton, but it can also drop the calcium and leave the jaw at risk.",
+  "idea_rows": [
+    3,
+    15,
+    24
+  ],
+  "predict": {
+    "q": "Someone is about to have their first zoledronic acid infusion. What do you check in the blood besides kidney function?",
+    "opts": [
+      "Calcium",
+      "Amylase",
+      "Troponin"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Bisphosphonates are contraindicated in hypocalcaemia. Kidney function should be measured before each infusion.",
+    "rows": [
+      17,
+      19
+    ]
+  },
+  "explain": {
+    "q": "What do you check before a zoledronic acid infusion?",
+    "check": [
+      "Kidney function, every time",
+      "Calcium, because low calcium is a contraindication",
+      "Teeth, and that they are well hydrated"
+    ],
+    "rows": [
+      19,
+      17,
+      25,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Fewer osteoclasts are made and more of them die, so less bone is dissolved."
+        },
+        {
+          "row": 4,
+          "short": "It sticks to bone and stays there for a long time."
+        }
+      ]
+    },
+    {
+      "h": "What do you check first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Kidney function, before each infusion."
+        },
+        {
+          "row": 17,
+          "short": "Calcium. If it is low, the drug is contraindicated, as it is in pregnancy and breastfeeding."
+        },
+        {
+          "row": 20,
+          "short": "They should be well hydrated, above all if they are older or on a diuretic."
+        },
+        {
+          "row": 25,
+          "short": "Everyone should have a dental check-up first, or as soon as possible if treatment can't wait."
+        },
+        {
+          "row": 23,
+          "short": "In severe kidney impairment it is generally not recommended."
+        },
+        {
+          "row": 22,
+          "short": "Take care with other drugs that affect the kidneys."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Pre-existing hypocalcaemia must be investigated before treatment and, where due to vitamin D deficiency, treated with vitamin D."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In osteoporosis after the menopause, it cuts fractures of the spine and hip."
+        },
+        {
+          "row": 9,
+          "short": "In bone metastases, it helps to prevent fractures and cord compression."
+        },
+        {
+          "row": 11,
+          "short": "In high calcium from cancer, give intravenous fluids as well."
+        },
+        {
+          "row": 10,
+          "short": "A bisphosphonate takes days to bring the calcium down."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Zoledronic acid is a nitrogen-containing bisphosphonate, used for bone disease associated with cancer."
+        },
+        {
+          "row": 5,
+          "short": "It is recommended once yearly for postmenopausal osteoporosis, osteoporosis in men, and glucocorticoid-induced osteoporosis in men and postmenopausal women."
+        },
+        {
+          "row": 6,
+          "short": "Zoledronic acid for osteoporosis is given once a year."
+        },
+        {
+          "row": 8,
+          "short": "It is also used in Paget's disease of the bone, tumour-induced hypercalcaemia and advanced malignancies involving bone."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "A flu-like reaction, usually only after the first infusion. Paracetamol can ease it."
+        },
+        {
+          "row": 14,
+          "short": "Calcium can fall, because less bone is being dissolved."
+        },
+        {
+          "row": 15,
+          "short": "That is likelier with poor kidneys or low vitamin D."
+        },
+        {
+          "row": 18,
+          "short": "Kidney function can fall, above all if it was already poor."
+        },
+        {
+          "row": 24,
+          "short": "Osteonecrosis of the jaw is a greater risk with infusions for cancer than with tablets for osteoporosis."
+        },
+        {
+          "row": 27,
+          "short": "Pain in the thigh, hip or groin? Look for an incomplete fracture of the femur."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "About 10%–30% have an acute phase reaction to the first infusion: headache, arthralgia and myalgia with transient pyrexia."
+        },
+        {
+          "row": 29,
+          "short": "Atrial fibrillation is a possible side effect, although the risk seems to be low."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them to report?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Loose teeth, pain or swelling in the mouth. Keep up dental check-ups."
+        },
+        {
+          "row": 28,
+          "short": "Ear symptoms, such as repeated infections, because the bone of the ear canal can be affected."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Consider checking renal function afterwards in people at risk, such as those with renal dysfunction or dehydration."
+        },
+        {
+          "row": 30,
+          "short": "The need for continued treatment should be re-evaluated periodically, particularly after 5 or more years of use."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Osteoporosis treatment",
+          "url": "https://www.nhs.uk/conditions/osteoporosis/treatment/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Measure kidney function before each infusion.",
+    "Low calcium is a contraindication.",
+    "Everyone should have a dental check-up before treatment, or as soon as possible if it is urgent."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      17
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and infusion times"
+    },
+    {
+      "t": "Creatinine clearance limits and dose reduction"
+    },
+    {
+      "t": "How long treatment lasts before review"
+    },
+    {
+      "t": "The interval between infusions in cancer"
+    }
+  ],
+  "trim": true
+}

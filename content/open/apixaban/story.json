@@ -1,0 +1,159 @@
+{
+  "topic": "Apixaban",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how apixaban works, its uses, bleeding, who should not have it, how kidney function changes the dose, interactions, and what to monitor.",
+  "not_covered": "The gaps list reversal agents, stopping before surgery, switching from other anticoagulants and creatinine clearance cut-offs.",
+  "idea": "Apixaban directly inhibits factor Xa, and its main harm is bleeding, which is more likely when the kidneys are impaired.",
+  "idea_rows": [
+    2,
+    5,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Apixaban is a direct-acting oral anticoagulant (DOAC).",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It directly inhibits factor Xa, as edoxaban and rivaroxaban do; dabigatran inhibits thrombin instead."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Apixaban treats and prevents blood clots.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Used for deep vein thrombosis and pulmonary embolism, to prevent stroke in atrial fibrillation, and to prevent clots after knee or hip replacement."
+        },
+        {
+          "row": 4,
+          "short": "DOACs prevent stroke in non-valvular atrial fibrillation with one or more risk factors, such as heart failure, hypertension, older age, diabetes, or a prior stroke or TIA."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding",
+      "bridge": "Bleeding more than usual is one of the most common side effects.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Heavy or internal bleeding might show as blood in urine, stool or vomit, coughing up blood, or a sudden bad headache with confusion."
+        },
+        {
+          "row": 7,
+          "short": "Other side effects could include anaemia, nausea and a rash."
+        }
+      ]
+    },
+    {
+      "h": "Who needs care",
+      "bridge": "DOACs should be used with caution in patients at increased risk of bleeding.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Take care in older people and in patients with low body weight or renal impairment."
+        },
+        {
+          "row": 9,
+          "short": "May not suit people with a stomach or bowel ulcer, a recent brain bleed, or liver or kidney disease."
+        },
+        {
+          "row": 10,
+          "short": "Exposure to DOACs is increased in renal impairment, so it is important that the dose suits renal function."
+        },
+        {
+          "row": 15,
+          "short": "DOACs are not recommended in antiphospholipid syndrome."
+        },
+        {
+          "row": 16,
+          "short": "Apixaban is not recommended with a prosthetic heart valve."
+        },
+        {
+          "row": 14,
+          "short": "In pregnancy, low-molecular-weight heparin is the usual choice for venous thromboembolism; DOACs and vitamin K antagonists cross the placenta and are avoided."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Some medicines raise DOAC levels, and others add to the bleeding risk.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Strong inhibitors of P-glycoprotein, CYP3A4 or both increase DOAC levels, so they may be not recommended or the DOAC dose may need reducing."
+        },
+        {
+          "row": 18,
+          "short": "DOACs should not be taken with other anticoagulants."
+        },
+        {
+          "row": 19,
+          "short": "NSAIDs, SSRIs, antifungals, St John's wort and ritonavir may also not mix well with apixaban."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "DOACs do not need the routine anticoagulant monitoring that vitamin K antagonists need.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Patients should know the bleeding risk and be examined routinely for signs of bleeding or anaemia."
+        },
+        {
+          "row": 11,
+          "short": "Creatinine clearance should guide the dose, because eGFR can overestimate renal function and increase the risk of bleeding."
+        },
+        {
+          "row": 22,
+          "short": "An anti-factor Xa assay may help in exceptional situations, such as overdose or emergency surgery."
+        },
+        {
+          "row": 21,
+          "short": "The DOAC should be stopped if severe bleeding occurs."
+        },
+        {
+          "row": 23,
+          "short": "Patients should always carry an anticoagulant alert card and show it before medical or dental procedures."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Apixaban",
+          "url": "https://www.nhs.uk/medicines/apixaban/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Apixaban directly inhibits factor Xa.",
+    "Creatinine clearance, not eGFR, should guide the dose of a DOAC.",
+    "DOACs are not recommended in antiphospholipid syndrome."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which reversal agent can be used"
+    },
+    {
+      "t": "When to stop apixaban before surgery"
+    },
+    {
+      "t": "How to switch from another anticoagulant"
+    },
+    {
+      "t": "The creatinine clearance cut-offs"
+    }
+  ]
+}

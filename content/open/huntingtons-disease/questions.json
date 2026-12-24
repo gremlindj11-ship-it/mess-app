@@ -1,0 +1,279 @@
+{
+ "topic": "Huntington's disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hunt-sba-atrisk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The genetic test",
+   "stem": "A 24-year-old woman attends her GP. Her father has recently been diagnosed with Huntington's disease. She feels well and examination is normal. She is unsure whether she wants to know if she carries the gene.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Referral for genetic counselling",
+     "role": "key",
+     "rows": [
+      18,
+      17
+     ]
+    },
+    {
+     "t": "Genetic blood test taken today",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Testing is her choice, and she has not decided; a genetic counsellor can help."
+    },
+    {
+     "t": "Reassurance unless symptoms develop",
+     "role": "do not",
+     "rows": [
+      3,
+      17
+     ],
+     "why": "The condition is autosomal dominant, so she is at risk and can choose to be tested."
+    },
+    {
+     "t": "MRI of the brain to look for atrophy",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      17
+     ],
+     "why": "Striatal atrophy is a feature of the disease; the genetic test shows whether she has the altered gene."
+    },
+    {
+     "t": "Starting tetrabenazine as prevention",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Tetrabenazine treats chorea; no treatment prevents the disease."
+    }
+   ],
+   "idea": "Genetic testing is the person's own choice, and a genetic counsellor can help them decide."
+  },
+  {
+   "id": "hunt-sba-mood",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating symptoms",
+   "stem": "A 49-year-old man with Huntington's disease has troublesome chorea. He was admitted to a psychiatric ward six months ago after a suicide attempt and still has low mood. His wife has read about tetrabenazine and asks for it to be started.",
+   "task": "Which concern is most relevant to this request?",
+   "options": [
+    {
+     "t": "It can cause depression",
+     "role": "key",
+     "rows": [
+      23,
+      27
+     ]
+    },
+    {
+     "t": "It can speed up loss of striatal neurones",
+     "role": "do not",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "It works by depleting monoamines; nothing suggests it speeds up the disease."
+    },
+    {
+     "t": "It can cause seizures",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "The effects to worry about are depression and parkinsonism."
+    },
+    {
+     "t": "It can worsen chorea",
+     "role": "do not",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "It treats chorea, although it can worsen bradykinesia and rigidity."
+    },
+    {
+     "t": "It can expand the CAG repeat",
+     "role": "do not",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "Repeats may expand when passed to the next generation, not because of treatment."
+    }
+   ],
+   "idea": "Tetrabenazine can cause depression, which matters because people with Huntington's disease are already at higher risk of it."
+  },
+  {
+   "id": "hunt-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 43-year-old woman has become irritable and impulsive over two years and has lost her job because she cannot plan tasks. For six months her family has noticed brief, jerky movements of her face and arms. Her mother died at 55 after years of similar symptoms. She takes no medicines.",
+   "task": "Which diagnosis is most likely?",
+   "options": [
+    {
+     "t": "Huntington's disease",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      3
+     ]
+    },
+    {
+     "t": "Parkinson's disease",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Slowness can occur in Huntington's disease, but involuntary jerks with an affected parent point to it."
+    },
+    {
+     "t": "Bipolar disorder",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "A psychiatric label can be a mistake early on; the movements and family history explain more."
+    },
+    {
+     "t": "Motor neurone disease",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Chorea with loss of planning and an affected parent points to Huntington's disease."
+    },
+    {
+     "t": "Multiple sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      3
+     ],
+     "why": "An affected parent and chorea fit an autosomal dominant disorder."
+    }
+   ],
+   "idea": "Early Huntington's disease can cause poor planning, irritability or impulsivity and chorea, with an affected parent."
+  },
+  {
+   "id": "hunt-sba-anticip",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "An expanded repeat",
+   "stem": "A 33-year-old man is diagnosed with Huntington's disease. His father developed symptoms at 52 and his paternal grandmother at 64.",
+   "task": "What best explains the earlier onset in each generation?",
+   "options": [
+    {
+     "t": "Further expansion of the CAG repeat",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Build-up of new mutations in other genes",
+     "role": "do not",
+     "rows": [
+      3,
+      7
+     ],
+     "why": "The disease comes from one repeat expansion, which can lengthen when passed on."
+    },
+    {
+     "t": "Loss of the normal copy of the gene",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "It is autosomal dominant: one altered copy is enough."
+    },
+    {
+     "t": "Earlier exposure to an environmental trigger",
+     "role": "do not",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "It is inherited; earlier onset is thought to be associated with more repeats."
+    },
+    {
+     "t": "Inheritance of two altered copies",
+     "role": "do not",
+     "rows": [
+      3,
+      7
+     ],
+     "why": "It is autosomal dominant and came through one parent."
+    }
+   ],
+   "idea": "In Huntington's disease the CAG repeat may expand further in later generations, especially when passed on by the father, and more repeats are linked with earlier onset."
+  },
+  {
+   "id": "hunt-sba-swallow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Later stages and risk",
+   "stem": "A 58-year-old man with advanced Huntington's disease coughs at every meal, has lost 6 kg in three months and has just recovered from pneumonia. His chorea is mild and unchanged.",
+   "task": "Which referral is most important now?",
+   "options": [
+    {
+     "t": "Speech and language therapy",
+     "role": "key",
+     "rows": [
+      21,
+      16,
+      28
+     ]
+    },
+    {
+     "t": "Genetic counselling",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "This helps with understanding inheritance and testing, not with coughing at meals."
+    },
+    {
+     "t": "Occupational therapy",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This helps with daily activities; his main risk now is from swallowing."
+    },
+    {
+     "t": "Talking therapy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Nothing here suggests low mood; his main risk now is from swallowing."
+    },
+    {
+     "t": "Physiotherapy for his chorea",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Physiotherapy helps with movement problems, and his chorea is mild and unchanged."
+    }
+   ],
+   "idea": "Later Huntington's disease can cause difficulty swallowing, and aspiration pneumonia is the most common cause of death."
+  }
+ ]
+}

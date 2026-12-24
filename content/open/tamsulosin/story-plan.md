@@ -1,0 +1,19 @@
+# Tamsulosin: story plan
+
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+
+**The question that runs through it:** Someone on tamsulosin is booked for an operation. Which one needs the surgeon to know? Asked first (predict), answered in step 4 (13) and asked again a week later (explain: 13, 14). Those rows also rule out the wrong options. No source shows that students pick them.
+
+1. **What kind of thing is this?** Tamsulosin relaxes the muscle around the prostate and bladder, so passing urine gets easier. It acts in other places too, and that is where the trouble comes from.
+2. **The one idea.** Tamsulosin relaxes the muscle around the prostate and bladder, so passing urine gets easier. It acts in other places too, and that is where the trouble comes from. (2, 8, 15)
+3. **Shape.** Mechanism. How does it work?; When do you use it?; What goes wrong?; What do you ask before you prescribe it?.
+4. **Mixed up with.** Finasteride (22).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Doses; How long to try it before judging whether it helps; How strong the evidence is for its use in kidney stones; Why some antibiotics and antifungals interact with it.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 3, 5, 7, 14, 18, 20, 21, 22, 23. "trim" drops them until they are agreed.

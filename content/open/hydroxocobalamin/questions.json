@@ -1,0 +1,218 @@
+{
+ "topic": "Hydroxocobalamin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hydroxo-sba-folate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Not missing nerve damage",
+   "stem": "A 71-year-old woman is tired and pale. She has large red blood cells and a low folate level. Her vitamin B12 result is still awaited. She takes levothyroxine, and her ferritin and kidney function are normal. A colleague suggests starting folic acid today.",
+   "task": "What is the main reason to wait for the vitamin B12 result?",
+   "options": [
+    {
+     "t": "Folic acid may mask a deficiency that harms nerves",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Folic acid may stop vitamin B12 from being absorbed",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      23
+     ],
+     "why": "Loss of intrinsic factor stops absorption; folic acid hides the deficiency by improving symptoms."
+    },
+    {
+     "t": "Folic acid may cause anaphylaxis if B12 is low",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      23
+     ],
+     "why": "Anaphylaxis is a rare effect of hydroxocobalamin; the concern with folic acid is masking."
+    },
+    {
+     "t": "Folic acid may turn the red blood cells larger still",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      23
+     ],
+     "why": "Folic acid is needed to make red cells and can improve the anaemia, which is how it masks."
+    },
+    {
+     "t": "Folic acid may do nothing until B12 is replaced",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "It can improve symptoms so much that a vitamin B12 deficiency goes unnoticed."
+    }
+   ],
+   "idea": "Vitamin B12 should be checked before folic acid is started, because folic acid can mask a deficiency."
+  },
+  {
+   "id": "hydroxo-sba-pernicious",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it is given",
+   "stem": "A 63-year-old woman with vitiligo has pernicious anaemia. She has finished her first weeks of hydroxocobalamin injections, and her blood count is normal. She eats meat and fish daily, has no nerve symptoms, and asks whether she can stop treatment.",
+   "task": "Which plan is best?",
+   "options": [
+    {
+     "t": "Continue spaced injections for life",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Stop, as her blood count is normal",
+     "role": "do not",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "Her cause is not dietary, so the level would fall again without injections."
+    },
+    {
+     "t": "Stop, and eat more dairy and eggs",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "She lacks intrinsic factor, so vitamin B12 from food cannot be absorbed."
+    },
+    {
+     "t": "Change to daily folic acid tablets",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This treats folate deficiency and could mask a return of her vitamin B12 deficiency."
+    },
+    {
+     "t": "Change to a daily thiamine tablet",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      5
+     ],
+     "why": "Thiamine is vitamin B1; she lacks vitamin B12."
+    }
+   ],
+   "idea": "Vitamin B12 deficiency that is not caused by diet usually needs injections for life."
+  },
+  {
+   "id": "hydroxo-sba-fire",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 36-year-old man is pulled from a burning flat. He has soot around his mouth, is deeply drowsy and has a low blood pressure and a very high lactate despite oxygen and fluids. The team suspects cyanide poisoning as well as carbon monoxide exposure.",
+   "task": "Which antidote takes up cyanide without lowering the oxygen the blood can carry?",
+   "options": [
+    {
+     "t": "Intravenous hydroxocobalamin",
+     "role": "key",
+     "rows": [
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Intravenous sodium nitrite",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Older antidotes can cause methaemoglobinaemia, which lowers the oxygen the blood can carry."
+    },
+    {
+     "t": "Intramuscular cyanocobalamin",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is what forms once cyanide has been bound; it is not the binding drug."
+    },
+    {
+     "t": "Intravenous thiamine",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is vitamin B1 and does not bind cyanide."
+    },
+    {
+     "t": "Oral folic acid",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This treats folate deficiency anaemia."
+    }
+   ],
+   "idea": "Hydroxocobalamin binds cyanide and, unlike older antidotes, does not cause methaemoglobinaemia."
+  },
+  {
+   "id": "hydroxo-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it is given",
+   "stem": "A 58-year-old man has antibodies to intrinsic factor and a low vitamin B12 level. He eats plenty of meat and eggs. He is offered hydroxocobalamin injections and asks why diet or an ordinary multivitamin tablet would not put this right.",
+   "task": "Which explanation is best?",
+   "options": [
+    {
+     "t": "His gut cannot absorb vitamin B12",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "His diet has too little vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "He eats meat and eggs, and his antibodies point to a failure of absorption."
+    },
+    {
+     "t": "His kidneys lose too much vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Loss of intrinsic factor prevents absorption; the kidneys are not the cause."
+    },
+    {
+     "t": "His stomach acid destroys vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "The stomach fails to supply intrinsic factor; it does not destroy the vitamin."
+    },
+    {
+     "t": "His body cannot store vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "The fault is in absorption, and an injection stays in the body for a long time."
+    }
+   ],
+   "idea": "In pernicious anaemia the cells that make intrinsic factor are attacked, so vitamin B12 cannot be absorbed."
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+  "topic": "Propranolol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers beta-1 and beta-2 block, the heart and non-heart uses, asthma, low blood sugar, heart block, pregnancy, overdose and stopping.",
+  "not_covered": "The gaps list how an overdose is treated, the heart rate at which a dose is withheld, and which medicine comes first for migraine.",
+  "idea": "Propranolol slows the heart, and it helps with anxiety, migraine and an overactive thyroid too. It catches people out when it is stopped suddenly, or when it hides a hypo.",
+  "idea_rows": [
+    3,
+    5,
+    6,
+    17,
+    21
+  ],
+  "predict": {
+    "q": "Someone with a phaeochromocytoma has a fast heart rate. Can you start with propranolol?",
+    "opts": [
+      "Yes, it slows the heart",
+      "Yes, it blocks the adrenaline by itself",
+      "No, an alpha blocker must come first"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "A beta blocker alone may cause a hypertensive crisis, because the alpha receptors are left unopposed. It should only be given after an alpha blocker.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why does the order matter when you treat a phaeochromocytoma with an alpha and a beta blocker?",
+    "check": [
+      "The alpha blocker comes first",
+      "A beta blocker alone leaves alpha stimulation unopposed",
+      "That may cause a hypertensive crisis"
+    ],
+    "rows": [
+      14
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It blocks both beta-1 and beta-2 receptors, so it isn't selective."
+        },
+        {
+          "row": 3,
+          "short": "The heart beats more slowly and pumps more easily."
+        },
+        {
+          "row": 12,
+          "short": "It reaches beyond the heart, to the lungs for example."
+        },
+        {
+          "row": 25,
+          "short": "Cardioselective beta blockers favour beta-1, but only up to a point: it depends on the dose."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "High blood pressure, atrial fibrillation, and to prevent angina, heart attacks and strokes."
+        },
+        {
+          "row": 5,
+          "short": "Some symptoms of anxiety, and to prevent migraine."
+        },
+        {
+          "row": 6,
+          "short": "The symptoms of thyrotoxicosis, usually with a drug that treats the thyroid itself."
+        },
+        {
+          "row": 7,
+          "short": "In cirrhosis, it lowers the pressure in the portal vein."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "It helps block the effects of chemical messengers that make the heart beat faster and make people sweat or shake."
+        }
+      ]
+    },
+    {
+      "h": "Who shouldn't have it, and who needs care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Asthma: it should be avoided, because bronchospasm can be fatal. The same worry applies in COPD."
+        },
+        {
+          "row": 10,
+          "short": "Heart block: it slows conduction through the AV node, above all with digoxin or a calcium channel blocker."
+        },
+        {
+          "row": 14,
+          "short": "Phaeochromocytoma, unless an alpha blocker has been given first."
+        },
+        {
+          "row": 17,
+          "short": "On insulin or other diabetes drugs, they may not notice the warning signs of a hypo."
+        },
+        {
+          "row": 13,
+          "short": "Take care with low blood pressure, a slow heart, worsening heart failure, or poor circulation in the limbs."
+        },
+        {
+          "row": 18,
+          "short": "Take care with other blood pressure drugs, and with amiodarone, digoxin and flecainide."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "It can be taken in pregnancy, with extra growth scans."
+        },
+        {
+          "row": 16,
+          "short": "Propranolol can be taken during breastfeeding if the baby is healthy, after checking with a pharmacist or doctor."
+        },
+        {
+          "row": 19,
+          "short": "NSAIDs such as ibuprofen may increase blood pressure, so they are best kept to a minimum by people taking propranolol."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Not suddenly. The original problem may get worse, and the heart rhythm may be upset."
+        },
+        {
+          "row": 20,
+          "short": "On long treatment for migraine or anxiety, blood pressure needs regular checks."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "When a person's propranolol dose is reduced, their doctor will usually reduce it gradually over 1 to 2 weeks."
+        },
+        {
+          "row": 23,
+          "short": "Gradual reduction of propranolol usually takes 1 to 2 weeks."
+        }
+      ]
+    },
+    {
+      "h": "What if they take too much?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "An overdose can be very serious: a slow heart, low blood pressure, seizures and trouble breathing."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Common side effects include feeling tired or dizzy, cold fingers or toes, feeling sick and nightmares."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Propranolol",
+          "url": "https://www.nhs.uk/medicines/propranolol/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In phaeochromocytoma, a beta blocker comes only after an alpha blocker.",
+    "Propranolol may hide the warning signs of a hypo.",
+    "Stopping propranolol suddenly may make the original problem worse."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      17
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How an overdose is treated"
+    },
+    {
+      "t": "The heart rate at which a dose is withheld"
+    },
+    {
+      "t": "Which medicine comes first for migraine"
+    }
+  ],
+  "trim": true
+}

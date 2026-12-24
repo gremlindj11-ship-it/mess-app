@@ -1,0 +1,224 @@
+{
+  "topic": "Opioid use disorder and withdrawal",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers how dependence develops, signs of addiction, withdrawal and overdose, naloxone, and how to stop opioids safely.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Prolonged use of opioids may lead to dependence, even at therapeutic doses. Stopping suddenly brings withdrawal, and overdose can kill.",
+  "idea_rows": [
+    2,
+    5,
+    9
+  ],
+  "predict": {
+    "q": "Which finding points to opioid overdose rather than withdrawal?",
+    "opts": [
+      "Wide pupils and yawning",
+      "Slow breathing with small pupils",
+      "Watery eyes and a raised heart rate"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Small pupils and slow or shallow breathing are signs of overdose; the others are signs of withdrawal.",
+    "rows": [
+      7,
+      8
+    ]
+  },
+  "explain": {
+    "q": "How do you tell opioid withdrawal from overdose, and why does overdose kill?",
+    "check": [
+      "Withdrawal: wide pupils and a raised breathing rate",
+      "Overdose: small pupils and slow or shallow breathing",
+      "Death is mainly from cardiac arrest after respiratory arrest"
+    ],
+    "rows": [
+      7,
+      8,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does dependence start?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Prolonged use may lead to dependence, and in some patients addiction, even at therapeutic doses."
+        },
+        {
+          "row": 3,
+          "short": "Needing a higher dose for the same pain relief could be a sign of developing tolerance and dependence."
+        },
+        {
+          "row": 4,
+          "short": "A current or past substance use disorder (including alcohol misuse) or a mental health disorder raises the risk."
+        },
+        {
+          "row": 5,
+          "short": "Typical signs of addiction: craving despite harm, needing more or extra pain relief, taking it for reasons other than pain, and withdrawal when it stops suddenly."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Long-term use can also increase sensitivity to pain (hyperalgesia), which may improve as the dose is gradually reduced."
+        }
+      ]
+    },
+    {
+      "h": "What if it stops suddenly?",
+      "section": "Presentation",
+      "bridge": "Withdrawal effects when the opioid is stopped suddenly are a typical sign of addiction.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Withdrawal: shivers, diarrhoea, insomnia, sweating, aches, increased pain, irritability and agitation, nausea and vomiting."
+        },
+        {
+          "row": 7,
+          "short": "Other signs: restlessness, watery eyes, runny nose, yawning, wide pupils, tremor, abdominal cramps, and a raised blood pressure, breathing rate and heart rate."
+        }
+      ]
+    },
+    {
+      "h": "What if there is too much?",
+      "section": "Presentation",
+      "bridge": "Overdose gives small pupils and slow or shallow breathing, where withdrawal gives wide pupils and a raised breathing rate.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "First signs range from lethargy, reduced consciousness and small pupils to general depression of the nervous system, then unconsciousness, seizures and slow or shallow breathing."
+        },
+        {
+          "row": 9,
+          "short": "The main cause of death is cardiac arrest after respiratory arrest and asphyxia."
+        },
+        {
+          "row": 17,
+          "short": "Risk factors include mixing with other sedatives, changes in potency or purity, high prescribed doses, and using opioids alone."
+        }
+      ],
+      "table": {
+        "cap": "Withdrawal or overdose?",
+        "head": [
+          "Sign",
+          "Withdrawal",
+          "Overdose"
+        ],
+        "rows": [
+          [
+            "Pupils",
+            "Wide",
+            "Small"
+          ],
+          [
+            "Breathing",
+            "Rate raised",
+            "Slow or shallow"
+          ]
+        ],
+        "claims": [
+          7,
+          8
+        ],
+        "rule": "Look at the pupils and the breathing."
+      }
+    },
+    {
+      "h": "Reverse it",
+      "section": "Management",
+      "bridge": "Respiratory arrest leads to death in overdose, so treatment supports breathing as well as giving naloxone.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Overdose with respiratory depression: naloxone, airway management, and continuous assessment of oxygenation and ventilation."
+        },
+        {
+          "row": 11,
+          "short": "Naloxone competes for opioid receptors, reversing respiratory depression, sedation and low blood pressure."
+        },
+        {
+          "row": 12,
+          "short": "It can be given intravenously, intramuscularly, subcutaneously or into the nose."
+        },
+        {
+          "row": 20,
+          "short": "After naloxone, a person may overdose again later, because naloxone has a short half-life and fentanyl and its analogues last longer."
+        }
+      ]
+    },
+    {
+      "h": "Prescribe with a way out",
+      "section": "Management",
+      "bridge": "A slow taper at the end of treatment lowers the risk of withdrawal, so the plan is made before prescribing.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Before prescribing an opioid, a plan for withdrawing it should be discussed with the patient and put in place."
+        },
+        {
+          "row": 14,
+          "short": "At the end of treatment, an opioid should be tapered slowly, which can take weeks or months."
+        },
+        {
+          "row": 18,
+          "short": "Methadone with a benzodiazepine or similar drug: monitor closely for respiratory depression for at least 2 weeks after starting or changing it, because its effect on breathing may be delayed."
+        },
+        {
+          "row": 13,
+          "short": "Opioid agonist treatment has reduced new cases of HIV and hepatitis C caused by sharing needles."
+        },
+        {
+          "row": 16,
+          "short": "Babies of women who use opioids in pregnancy may have neonatal abstinence syndrome, because opioids readily cross the placenta."
+        },
+        {
+          "row": 21,
+          "short": "Buprenorphine, a partial opioid agonist with a ceiling effect on breathing and euphoria, is particularly valuable in opioid replacement therapy for opioid use disorder."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Wide pupils and yawning point to withdrawal; small pupils and slow or shallow breathing point to overdose.",
+    "Overdose with respiratory depression: naloxone, airway management, and continuous assessment of oxygenation and ventilation.",
+    "Opioids should be tapered slowly at the end of treatment, to lower the risk of withdrawal."
+  ],
+  "remember_rows": [
+    [
+      7,
+      8
+    ],
+    [
+      10
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 3
+    },
+    {
+      "move": "mechanism first",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK naloxone doses and repeat dosing"
+    },
+    {
+      "t": "How methadone or buprenorphine is chosen and started in the UK"
+    },
+    {
+      "t": "What opioid substitution treatment involves"
+    }
+  ]
+}

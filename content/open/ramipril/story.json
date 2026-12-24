@@ -1,0 +1,204 @@
+{
+  "topic": "Ramipril",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ACE inhibitors work, when ramipril is used, cough and angioedema, high potassium, pregnancy, interactions, blood tests and what to do on days of illness.",
+  "not_covered": "The gaps list how far creatinine may rise before treatment changes, dose steps, and how ACE inhibitor angioedema is treated.",
+  "idea": "Ramipril protects against high blood pressure and heart failure, but it can raise potassium and upset the kidneys. That is what the blood tests are for.",
+  "idea_rows": [
+    4,
+    9,
+    19
+  ],
+  "predict": {
+    "q": "Someone taking ramipril has just found out they are pregnant. What do you do?",
+    "opts": [
+      "Stop it as soon as possible",
+      "Switch to candesartan",
+      "Carry on until the second trimester"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "ACE inhibitors and angiotensin receptor blockers should both be stopped as soon as possible once pregnancy is diagnosed, with an alternative if appropriate.",
+    "rows": [
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why does ramipril stop when pregnancy is diagnosed, and what about an ARB?",
+    "check": [
+      "It can affect the baby's kidneys",
+      "An ARB should be stopped too",
+      "Start an alternative if appropriate"
+    ],
+    "rows": [
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "ACE turns angiotensin I into angiotensin II, which tightens blood vessels. Ramipril blocks that."
+        },
+        {
+          "row": 2,
+          "short": "So vessels relax, blood pressure falls, and the heart pumps more easily."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "High blood pressure, heart failure, and after a heart attack."
+        },
+        {
+          "row": 11,
+          "short": "It may not suit people with past angioedema, on dialysis, with low blood pressure, or with recent vomiting or diarrhoea."
+        },
+        {
+          "row": 21,
+          "short": "The first dose may be taken before bed, because it can make them dizzy."
+        },
+        {
+          "row": 19,
+          "short": "Check kidney function and potassium before starting, and when the dose changes."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Angioedema is infrequent but life-threatening: the face, lips and tongue swell, and in severe cases the person can suffocate."
+        },
+        {
+          "row": 9,
+          "short": "Kidney function can fall and potassium can rise."
+        },
+        {
+          "row": 10,
+          "short": "Kidney disease and diabetes make high potassium likelier, and dehydration may add to it."
+        },
+        {
+          "row": 5,
+          "short": "A dry, persistent cough is common. So is dizziness on standing."
+        },
+        {
+          "row": 7,
+          "short": "If the cough means they can't take it, the switch is usually to an ARB, such as candesartan or losartan."
+        },
+        {
+          "row": 6,
+          "short": "Nobody knows exactly why it causes a cough. Bradykinin building up is the leading idea."
+        }
+      ]
+    },
+    {
+      "h": "What should you not mix it with?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "An ARB: more high potassium, low blood pressure and kidney trouble."
+        },
+        {
+          "row": 14,
+          "short": "Spironolactone needs caution: severe high potassium is likelier, above all with poor kidneys."
+        },
+        {
+          "row": 18,
+          "short": "Salt substitutes such as Lo-Salt: no, because they are full of potassium."
+        },
+        {
+          "row": 16,
+          "short": "NSAIDs for pain may affect how it works."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Some medicines may affect the way ramipril works, including medicines that affect the kidneys, blood pressure or how much potassium is in the blood; patients should tell their doctor if they are taking medicines that can lower blood pressure, such as some antidepressants, nitrates (for chest pain), baclofen (a muscle relaxant), anaesthetics or medicines for an enlarged prostate gland."
+        }
+      ]
+    },
+    {
+      "h": "When do you stop it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "When pregnancy is diagnosed: as soon as possible, with an alternative if appropriate."
+        },
+        {
+          "row": 12,
+          "short": "It can affect the baby's kidneys, especially later in pregnancy."
+        },
+        {
+          "row": 20,
+          "short": "With vomiting, severe diarrhoea or a fever, they may be advised to stop until they are eating and drinking normally."
+        },
+        {
+          "row": 22,
+          "short": "Otherwise, stopping it may let blood pressure climb, with more risk of a heart attack or stroke."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Taking more ramipril than prescribed can cause dizziness, sleepiness and palpitations."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ramipril",
+          "url": "https://www.nhs.uk/medicines/ramipril/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check kidney function and potassium before starting ramipril and when the dose changes.",
+    "A swollen face or tongue on an ACE inhibitor can be life-threatening angioedema.",
+    "When pregnancy is diagnosed, stop an ACE inhibitor or an ARB as soon as possible."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      8
+    ],
+    [
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How far creatinine may rise before treatment is changed"
+    },
+    {
+      "t": "Dose steps for each use"
+    },
+    {
+      "t": "How ACE inhibitor angioedema is treated"
+    }
+  ],
+  "trim": true
+}

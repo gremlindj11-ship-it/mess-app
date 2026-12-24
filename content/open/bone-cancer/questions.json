@@ -1,0 +1,277 @@
+{
+ "topic": "Bone cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bone-sba-normal-xray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "X-ray, MRI, then biopsy",
+   "stem": "A 15-year-old boy has had pain just above his left knee for 7 weeks, worse at night. It began around the time of a football tackle. He is tender over the distal femur, with a full range of knee movement. A plain X-ray of the femur and knee is reported as normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent MRI of the femur",
+     "role": "key",
+     "rows": [
+      17,
+      8,
+      11
+     ]
+    },
+    {
+     "t": "Physiotherapy and a later review",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "A recent injury and a normal X-ray do not exclude a bone tumour, so waiting risks delay."
+    },
+    {
+     "t": "Serum alkaline phosphatase level",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "It may help with prognosis, but no blood test is specific for diagnosing bone cancer."
+    },
+    {
+     "t": "Core needle biopsy of the femur",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Biopsy comes after referral to a bone sarcoma centre, because a poor biopsy can compromise treatment."
+    },
+    {
+     "t": "CT of the chest, abdomen and pelvis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "This suits an older adult, in whom spread from another cancer is likely."
+    }
+   ],
+   "idea": "A normal X-ray does not exclude a primary bone tumour, so persistent pain needs an urgent MRI or referral to a bone sarcoma centre."
+  },
+  {
+   "id": "bone-sba-refer",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "X-ray, MRI, then biopsy",
+   "stem": "A 17-year-old girl attends a district general hospital with 2 months of pain and swelling below her right knee. X-ray shows bone destruction in the proximal tibia with new bone formation and periosteal swelling. The local orthopaedic team has a free theatre slot tomorrow.",
+   "task": "What should the team arrange?",
+   "options": [
+    {
+     "t": "Urgent bone sarcoma centre referral",
+     "role": "key",
+     "rows": [
+      22,
+      16
+     ]
+    },
+    {
+     "t": "Open biopsy on tomorrow's list",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Referral comes before biopsy, because a poorly performed biopsy can compromise treatment."
+    },
+    {
+     "t": "Wide excision on tomorrow's list",
+     "role": "do not",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "The type must be confirmed first, and osteosarcoma has chemotherapy before surgery."
+    },
+    {
+     "t": "Myeloma screen before any referral",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "This suits an older adult with a bone lesion; it would delay referral at this age."
+    },
+    {
+     "t": "Radiotherapy to the proximal tibia",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "It can be used in Ewing sarcoma, but only once a biopsy has confirmed the type."
+    }
+   ],
+   "idea": "Patients with a suspected primary bone tumour should be referred urgently to a bone sarcoma centre before any biopsy."
+  },
+  {
+   "id": "bone-sba-mets",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Primary or spread from elsewhere",
+   "stem": "A 71-year-old woman has had worsening pain in her right thigh for 2 months, including at night. She had treatment for breast cancer 6 years ago. X-ray shows an area of bone destruction in the shaft of the femur.",
+   "task": "What is the most likely cause of the bone lesion?",
+   "options": [
+    {
+     "t": "Metastatic carcinoma",
+     "role": "key",
+     "rows": [
+      12,
+      20
+     ]
+    },
+    {
+     "t": "Conventional osteosarcoma",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      12
+     ],
+     "why": "This is a main bone cancer of childhood; in older adults, spread from another cancer is far more common."
+    },
+    {
+     "t": "Primary chondrosarcoma",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      12
+     ],
+     "why": "This is the most common primary bone cancer, but spread from another cancer is far more common than any primary."
+    },
+    {
+     "t": "Ewing sarcoma of bone",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      12
+     ],
+     "why": "This is a main bone cancer of childhood; spread from another cancer is far more common at her age."
+    },
+    {
+     "t": "Metastatic neuroblastoma",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This is a cause of bone lesions in very young children."
+    }
+   ],
+   "idea": "In older adults, metastatic carcinoma in bone considerably outnumbers primary bone cancer."
+  },
+  {
+   "id": "bone-sba-fracture",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment depends on the type",
+   "stem": "A 16-year-old boy hears a crack while climbing stairs and cannot stand. He has had thigh pain at night for 3 months. X-ray shows a fracture through a destructive lesion of the distal femur with new bone formation. His pulses and sensation are normal, and the bone sarcoma centre has been called.",
+   "task": "How should the fracture be managed while the diagnosis is made?",
+   "options": [
+    {
+     "t": "External splintage and pain control",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Intramedullary nailing this evening",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Internal fixation is contraindicated when a fracture runs through a suspected primary bone cancer."
+    },
+    {
+     "t": "Plate and screw fixation tomorrow",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This is also internal fixation, which is contraindicated here."
+    },
+    {
+     "t": "Early weight-bearing as tolerated",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The limb needs splintage or immobilisation until the diagnosis is made."
+    },
+    {
+     "t": "Excision with wide margins today",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is how chondrosarcoma is managed once biopsy has given the diagnosis."
+    }
+   ],
+   "idea": "A fracture through a suspected primary bone tumour needs external splintage and pain control; internal fixation is contraindicated."
+  },
+  {
+   "id": "bone-sba-osteo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment depends on the type",
+   "stem": "A 14-year-old girl is seen at a bone sarcoma centre. Biopsy of a distal femoral tumour shows high-grade osteosarcoma. MRI suggests it can be removed with the limb saved. Chest CT and whole-body imaging show no spread.",
+   "task": "Which treatment plan is most appropriate?",
+   "options": [
+    {
+     "t": "Chemotherapy, surgery, then chemotherapy",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Surgery, then radiotherapy to the thigh",
+     "role": "do not",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Radiotherapy after surgery is not routine in osteosarcoma, and this plan leaves out chemotherapy."
+    },
+    {
+     "t": "Wide surgical excision with no other treatment",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is the usual treatment of chondrosarcoma; high-grade osteosarcoma also needs chemotherapy."
+    },
+    {
+     "t": "Chemotherapy, then definitive radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "Radiotherapy can be the definitive local treatment in Ewing sarcoma; this tumour can be resected."
+    },
+    {
+     "t": "Surgery now, with chemotherapy if it recurs",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Curative treatment includes chemotherapy both before and after surgery."
+    }
+   ],
+   "idea": "Curative treatment for high-grade osteosarcoma is chemotherapy, surgical resection, then more chemotherapy."
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "topic": "Joint dislocation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "disl-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Nerves and vessels first",
+   "stem": "A 24-year-old rugby player falls on his outstretched arm. His right shoulder is very painful and looks out of shape. He holds the arm still and cannot move it. He is stable, has had pain relief, and is waiting for an X-ray in the emergency department.",
+   "task": "What should be done before the shoulder is put back?",
+   "options": [
+    {
+     "t": "Record nerve and pulse findings",
+     "role": "key",
+     "rows": [
+      14,
+      13,
+      15
+     ]
+    },
+    {
+     "t": "Arrange an MRI for a cuff tear",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "A cuff tear may be looked for later; it should not delay care of a dislocated joint."
+    },
+    {
+     "t": "Start physiotherapy exercises",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "Exercises come after the joint has been put back."
+    },
+    {
+     "t": "List him for surgical stabilisation",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      14
+     ],
+     "why": "Surgery is sometimes used to prevent another dislocation, not as the first step."
+    },
+    {
+     "t": "Pull the arm into place at once",
+     "role": "do not",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Baseline findings and X-rays are needed before the joint is moved."
+    }
+   ],
+   "idea": "Nerve and blood supply findings must be recorded before any reduction or manipulation."
+  },
+  {
+   "id": "disl-sba-nerve",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Nerves and vessels first",
+   "stem": "A 57-year-old woman has a left anterior shoulder dislocation after a fall on ice. Before reduction she has a patch of numbness over the outer upper arm. Her radial pulse is strong, and she can extend her wrist and spread her fingers.",
+   "task": "Which structure is most likely to be injured?",
+   "options": [
+    {
+     "t": "Axillary nerve",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Radial nerve",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The radial nerve extends the wrist, which she can do; the axillary nerve is the one linked to this injury."
+    },
+    {
+     "t": "Ulnar nerve",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Spreading the fingers is normal, and the axillary nerve is the one linked to shoulder dislocation."
+    },
+    {
+     "t": "Median nerve",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This supplies the hand, and her numbness is over the outer upper arm."
+    },
+    {
+     "t": "Axillary artery",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "Her radial pulse is strong, and an artery injury does not cause a patch of numbness alone."
+    }
+   ],
+   "idea": "Shoulder dislocation is associated with injury to the axillary nerve."
+  },
+  {
+   "id": "disl-sba-knee",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Putting it back",
+   "stem": "A 33-year-old motorcyclist has a deformed left knee after a collision. The joint is reduced at once in the emergency department. X-ray shows good alignment. His foot is now warm but the pedal pulses are weaker than on the right. Several ligaments are lax on examination.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "CT angiography of the leg",
+     "role": "key",
+     "rows": [
+      18,
+      16
+     ]
+    },
+    {
+     "t": "MRI of the knee as an outpatient",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "MRI shows the ligaments, but a possible artery injury has to be dealt with first."
+    },
+    {
+     "t": "A knee brace and early physiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Weak pulses after knee dislocation may mean popliteal artery injury, which is an emergency."
+    },
+    {
+     "t": "Repeat X-rays in a week's time",
+     "role": "do not",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Delay risks prolonged ischaemia, which makes amputation more likely."
+    },
+    {
+     "t": "Nerve conduction studies of the leg",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "These assess nerve injury, such as a cause of foot drop, but the pulses are the urgent problem."
+    }
+   ],
+   "idea": "Knee dislocation threatens the popliteal artery, so there is a low threshold for CT angiography."
+  },
+  {
+   "id": "disl-sba-seizure",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Out of the socket",
+   "stem": "A 45-year-old man is found confused after a tonic-clonic seizure. When he recovers he has pain in both shoulders and cannot turn either arm outwards. There was no fall. His shoulders are bruised, with no open wound, and both radial pulses are present.",
+   "task": "What is the most likely cause of his shoulder pain?",
+   "options": [
+    {
+     "t": "Bilateral posterior dislocation",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Dislocated acromioclavicular joints",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "These usually follow a direct blow, and he did not fall."
+    },
+    {
+     "t": "Bilateral anterior dislocation",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "A single dislocation is typically anterior; two together after a seizure tend to be posterior."
+    },
+    {
+     "t": "Bilateral rotator cuff tears",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "Tears may accompany a dislocation, but a seizure with loss of outward rotation points to dislocation."
+    },
+    {
+     "t": "Brachial plexus injury",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "A nerve injury would cause weakness and numbness, and he has pain and a blocked movement."
+    }
+   ],
+   "idea": "When both shoulders dislocate, the dislocation tends to be posterior and is often linked to a seizure or electrical injury."
+  },
+  {
+   "id": "disl-sba-xray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Putting it back",
+   "stem": "A 28-year-old climber has had an anterior shoulder dislocation reduced under sedation. The shoulder has a normal shape and she is comfortable. Sensation and pulses are unchanged from before the procedure. The arm is resting in a sling.",
+   "task": "What should be done next?",
+   "options": [
+    {
+     "t": "Repeat the shoulder X-rays",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Discharge her on simple pain relief",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "X-rays after reduction confirm the position and look for additional fractures."
+    },
+    {
+     "t": "Arrange an ultrasound of the joint",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "X-rays are the usual test after reduction, with CT if there is uncertainty."
+    },
+    {
+     "t": "Start full overhead exercise",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "The arm is supported in a sling for the first few weeks before activity is built up."
+    },
+    {
+     "t": "Book an open stabilisation operation",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      19
+     ],
+     "why": "Surgery is sometimes used to prevent another dislocation; the position must be confirmed first."
+    }
+   ],
+   "idea": "X-rays should be taken before and after reduction of a shoulder dislocation."
+  }
+ ]
+}

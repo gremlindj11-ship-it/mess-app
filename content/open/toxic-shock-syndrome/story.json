@@ -1,0 +1,234 @@
+{
+  "topic": "Toxic shock syndrome",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers superantigens, menstrual and non-menstrual illness, streptococcal disease with severe pain, finding the source, resuscitation, antibiotics and prevention.",
+  "not_covered": "The gaps list antibiotic choice in MRSA, immunoglobulin dose and the full case definition.",
+  "idea": "A bacterial toxin sets off a huge immune response. Vessels leak, blood pressure falls and organs fail, sometimes after a tampon, a birth or a small cut.",
+  "idea_rows": [
+    4,
+    5
+  ],
+  "predict": {
+    "q": "Someone has a fever, low blood pressure and severe leg pain, but the leg looks almost normal. Does that make a serious infection less likely?",
+    "opts": [
+      "No, it should make you more suspicious",
+      "Yes, it would show by now",
+      "Yes, unless there is a wound"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Severe pain with a normal or nearly normal examination should raise suspicion of streptococcal toxic shock syndrome, which most often comes with a necrotising soft tissue infection.",
+    "rows": [
+      13,
+      12
+    ]
+  },
+  "explain": {
+    "q": "How do you recognise toxic shock syndrome, and what does treatment need besides antibiotics?",
+    "check": [
+      "Sudden fever, aches and a sandpaper rash, or pain far worse than the examination",
+      "Resuscitate straight away",
+      "Take out the tampon, cup or coil",
+      "Urgent surgery to explore and clean the site, if it isn't menstrual"
+    ],
+    "rows": [
+      9,
+      13,
+      21,
+      22,
+      23
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It comes on quickly: fever, muscle aches and a rash that feels like sandpaper."
+        },
+        {
+          "row": 10,
+          "short": "Vomiting, diarrhoea, confusion, and very red eyes, tongue, palms or soles."
+        },
+        {
+          "row": 13,
+          "short": "Severe pain when there is little to see: think streptococcal."
+        },
+        {
+          "row": 14,
+          "short": "It gets mistaken for a clot, gastroenteritis, peritonitis, a heart attack or meningitis."
+        },
+        {
+          "row": 8,
+          "short": "It is likelier in someone who has had it before."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "It needs urgent hospital treatment."
+        },
+        {
+          "row": 24,
+          "short": "Give intravenous antibiotics that kill the bacteria as soon as you suspect it."
+        },
+        {
+          "row": 21,
+          "short": "Resuscitate, remove the source, and give antibiotics that both kill the bacteria and stop the toxin."
+        },
+        {
+          "row": 22,
+          "short": "Take out a tampon, cup or coil as soon as possible."
+        },
+        {
+          "row": 23,
+          "short": "Otherwise urgent surgery: explore, take samples, remove dead tissue and drain any abscess."
+        },
+        {
+          "row": 25,
+          "short": "In the streptococcal type, clindamycin is usually added to penicillin, because it may cut the toxin."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "In streptococcal disease, antibiotics alone are not enough to cure the illness."
+        },
+        {
+          "row": 27,
+          "short": "The benefit of intravenous immunoglobulin is still uncertain."
+        }
+      ]
+    },
+    {
+      "h": "How do you find the source?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "If it is menstrual, a vaginal or cervical sample must be taken for S. aureus."
+        },
+        {
+          "row": 16,
+          "short": "If it is streptococcal, CT or MRI usually helps to find it, and to separate skin infection from fasciitis."
+        },
+        {
+          "row": 17,
+          "short": "Negative blood cultures don't rule it out, above all in the menstrual type."
+        },
+        {
+          "row": 18,
+          "short": "No bedside test finds the toxin, so don't wait for one."
+        }
+      ]
+    },
+    {
+      "h": "Where does it come from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Nearly always S. aureus or S. pyogenes that makes a toxin."
+        },
+        {
+          "row": 5,
+          "short": "Tampons, cups, diaphragms, childbirth, or an infected cut or burn."
+        },
+        {
+          "row": 7,
+          "short": "It can follow even simple surgery."
+        },
+        {
+          "row": 3,
+          "short": "The toxin is a superantigen: it switches on huge numbers of T cells at once."
+        },
+        {
+          "row": 4,
+          "short": "They flood the body with cytokines, so vessels leak and organs fail."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Tampons favour growth of S. aureus and production of its toxin, TSST-1."
+        },
+        {
+          "row": 12,
+          "short": "The streptococcal form is most often linked to a necrotising soft tissue infection."
+        }
+      ]
+    },
+    {
+      "h": "What happens afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "The streptococcal type still kills many people."
+        },
+        {
+          "row": 29,
+          "short": "They may be told not to use tampons, caps or diaphragms again."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "In the staphylococcal form, desquamation of the palms and soles occurs 8 to 21 days after the onset of the illness."
+        },
+        {
+          "row": 19,
+          "short": "In a series of 14 streptococcal cases, 93% had acute kidney failure, 57% liver failure and 64% disseminated intravascular coagulation."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Toxic shock syndrome",
+          "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Severe pain with little to see should make you think of streptococcal toxic shock.",
+    "Take out a tampon, cup or coil as soon as possible.",
+    "In the streptococcal type, antibiotics alone are not enough."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      22
+    ],
+    [
+      26
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic choice when MRSA is likely"
+    },
+    {
+      "t": "Immunoglobulin dose"
+    },
+    {
+      "t": "Antibiotic duration"
+    }
+  ],
+  "trim": true
+}

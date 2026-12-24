@@ -1,0 +1,237 @@
+{
+  "topic": "Seborrhoeic keratosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the look of seborrhoeic keratosis, dermoscopy, when to biopsy, when to leave it alone, removal, and sudden crops linked with internal cancer.",
+  "not_covered": "The gaps list NHS funding for removal, referral routes and which cancers to look for.",
+  "idea": "It looks stuck on, it is benign, and it usually needs nothing. The skill is spotting the one that isn't what it seems.",
+  "idea_rows": [
+    7,
+    21,
+    19
+  ],
+  "predict": {
+    "q": "An older person has had a warty brown patch on the back for years. Now it is bleeding. What do you do?",
+    "opts": [
+      "Biopsy it or cut it out",
+      "Freeze it off today",
+      "Nothing, these are benign"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "One that is inflamed, bleeding, ulcerated or irritated should be biopsied or excised to rule out malignancy. Cryotherapy is for when the diagnosis is certain.",
+    "rows": [
+      17,
+      25
+    ]
+  },
+  "explain": {
+    "q": "When does a seborrhoeic keratosis need more than reassurance?",
+    "check": [
+      "Inflamed, bleeding, ulcerated or irritated: biopsy or excise",
+      "Doubt on dermoscopy: excise, with histology",
+      "A sudden crop of itchy ones: look for an internal tumour"
+    ],
+    "rows": [
+      17,
+      18,
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "A brown, velvety or warty patch with clear edges that looks stuck on."
+        },
+        {
+          "row": 8,
+          "short": "It can also be black, white, yellow, maroon or grey-blue."
+        },
+        {
+          "row": 10,
+          "short": "Mostly on the face and upper trunk, but it can be anywhere."
+        },
+        {
+          "row": 9,
+          "short": "It may start flat and turn warty."
+        },
+        {
+          "row": 12,
+          "short": "On darker skin, many tiny ones may be dermatosis papulosa nigra, which looks the same under the microscope."
+        },
+        {
+          "row": 14,
+          "short": "Small white or yellow ones around the ankles are stucco keratosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Dermatosis papulosa nigra (DPN) primarily affects individuals with darker skin types and clinically appears as hyperpigmented, round or filiform papules with a smooth surface, measuring approximately 1 to 5 mm; it is more commonly observed in women and typically affects the face and upper trunk."
+        }
+      ]
+    },
+    {
+      "h": "Is it really benign?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Inflamed, bleeding, ulcerated or irritated? Biopsy it or cut it out."
+        },
+        {
+          "row": 16,
+          "short": "Dermoscopy helps to tell it from melanoma."
+        },
+        {
+          "row": 15,
+          "short": "On dermoscopy: fissures and ridges, small white cysts, and hairpin vessels with a white halo."
+        },
+        {
+          "row": 18,
+          "short": "If it could be squamous cell carcinoma, cut it out and send it for histology."
+        },
+        {
+          "row": 11,
+          "short": "In the genital area it may be mistaken for warts or Paget's disease."
+        },
+        {
+          "row": 19,
+          "short": "It can mimic cancer, so some are cut out needlessly."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Look-alikes include melanoma, basal cell carcinoma, pigmented Bowen's disease and common warts."
+        }
+      ]
+    },
+    {
+      "h": "What if a lot appear at once?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 28,
+          "short": "A sudden, itchy crop with a cancer underneath is the Leser-Trélat sign."
+        },
+        {
+          "row": 29,
+          "short": "Screening for an internal tumour is recommended."
+        }
+      ]
+    },
+    {
+      "h": "Does it need treating?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Usually not, because it is benign."
+        },
+        {
+          "row": 22,
+          "short": "Most are removed for looks."
+        },
+        {
+          "row": 23,
+          "short": "Some itch, rub or embarrass people."
+        },
+        {
+          "row": 24,
+          "short": "It can be frozen, shaved, burnt or scraped off."
+        },
+        {
+          "row": 25,
+          "short": "Freeze it only when you are certain what it is."
+        },
+        {
+          "row": 26,
+          "short": "Treatment can leave marks, above all on darker skin."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Cryotherapy, excision, electrodesiccation and laser for seborrhoeic keratosis may cause post-inflammatory hypopigmentation (loss of skin colour)."
+        }
+      ]
+    },
+    {
+      "h": "Why does it grow?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a common, benign growth of the epidermis, mostly in older people."
+        },
+        {
+          "row": 3,
+          "short": "The cells often have growth gene mutations, but these do not make it cancerous."
+        },
+        {
+          "row": 5,
+          "short": "Sunlight has been implicated, but a direct link is unclear."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Seborrhoeic keratoses become more common with increasing age."
+        },
+        {
+          "row": 6,
+          "short": "Seborrhoeic keratosis can also develop in younger people."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Melanoma skin cancer",
+          "url": "https://www.nhs.uk/conditions/melanoma-skin-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Inflamed, bleeding or ulcerated: biopsy it or cut it out.",
+    "A sudden crop of itchy ones needs a search for an internal tumour.",
+    "Freeze it only when the diagnosis is certain."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      29
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When the NHS funds removal of benign lesions"
+    },
+    {
+      "t": "How to refer a lesion that might be melanoma"
+    },
+    {
+      "t": "Which tests to use when screening for an internal cancer"
+    },
+    {
+      "t": "How recurrence after removal is managed"
+    }
+  ],
+  "trim": true
+}

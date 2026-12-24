@@ -1,0 +1,214 @@
+{
+ "topic": "Thiamine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "thia-sba-wernicke",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Route",
+   "stem": "A 54-year-old man with alcohol dependence is brought in confused. He walks unsteadily and his eyes do not move fully to either side. His blood glucose and temperature are normal, and a scan of his head shows no bleed. He has not eaten properly for weeks.",
+   "task": "Which treatment should be given now?",
+   "options": [
+    {
+     "t": "Intravenous thiamine",
+     "role": "key",
+     "rows": [
+      8,
+      24
+     ]
+    },
+    {
+     "t": "Oral thiamine",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "The gut may absorb very little in alcohol dependence, and suspected Wernicke's encephalopathy needs an injection."
+    },
+    {
+     "t": "Intravenous glucose",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Pure glucose can use up the last thiamine reserves and make this worse; his glucose is normal."
+    },
+    {
+     "t": "Hydroxocobalamin",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This treats vitamin B12 deficiency, not a lack of vitamin B1."
+    },
+    {
+     "t": "Oral multivitamins",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      11
+     ],
+     "why": "Suspected Wernicke's encephalopathy needs thiamine by injection in hospital."
+    }
+   ],
+   "idea": "Wernicke's encephalopathy should be treated in hospital with thiamine by injection, preferably intravenous."
+  },
+  {
+   "id": "thia-sba-magnesium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Harms and interactions",
+   "stem": "A 49-year-old woman with alcohol dependence is treated in hospital for Wernicke's encephalopathy. After several days of intravenous thiamine, given as planned, she is still confused and unsteady. There is no infection, a repeat brain scan is normal, and she has had no alcohol or sedatives.",
+   "task": "Which blood level is most important to check now?",
+   "options": [
+    {
+     "t": "Magnesium",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "Lack of vitamin B12 is a separate deficiency; low magnesium is what stops thiamine working properly."
+    },
+    {
+     "t": "Uric acid",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This has no part in how thiamine works."
+    },
+    {
+     "t": "Ferritin",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Iron stores do not explain a poor response to thiamine; low magnesium can."
+    },
+    {
+     "t": "Cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This has no part in how thiamine works."
+    }
+   ],
+   "idea": "Magnesium deficiency can prevent thiamine from working properly, so treatment may fail until it is corrected."
+  },
+  {
+   "id": "thia-sba-pregnant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 27-year-old woman who is 11 weeks pregnant has vomited everything for three weeks. She drinks no alcohol. She has become muddled over two days and has jerky eye movements. Her gait is normal and her blood glucose is normal.",
+   "task": "Which deficiency best explains her new symptoms?",
+   "options": [
+    {
+     "t": "Thiamine",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "Prolonged vomiting in pregnancy is a documented cause of lack of thiamine, which fits confusion with eye signs."
+    },
+    {
+     "t": "Iron",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Lack of iron does not cause confusion with unusual eye movements."
+    },
+    {
+     "t": "Vitamin D",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Lack of vitamin D does not cause confusion with unusual eye movements."
+    },
+    {
+     "t": "None, as her gait is normal",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "The main symptoms of Wernicke's encephalopathy are not always all present."
+    }
+   ],
+   "idea": "Hyperemesis gravidarum can cause thiamine deficiency and Wernicke's encephalopathy, and the main symptoms are not always all present."
+  },
+  {
+   "id": "thia-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 61-year-old man who drinks heavily eats mostly white bread and takes no vitamins. He develops confusion and unsteadiness that improve with one intravenous vitamin. A student asks why the lack of this vitamin harmed his brain even though he was taking in plenty of starch.",
+   "task": "Which explanation is best?",
+   "options": [
+    {
+     "t": "His cells could not release enough energy from glucose",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "His red blood cells could not carry enough oxygen",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "Vitamin B12, not thiamine, is the vitamin tied to making red blood cells."
+    },
+    {
+     "t": "His gut could not break the starch down into sugar",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The active form of thiamine works inside cells, in glucose metabolism."
+    },
+    {
+     "t": "His kidneys could not hold on to enough glucose",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The problem is the use of glucose inside cells, not its loss in urine."
+    },
+    {
+     "t": "His liver could not make enough of the vitamin",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "The body cannot make thiamine in health either; it comes from food."
+    }
+   ],
+   "idea": "The active form of thiamine is a cofactor for enzymes in glucose metabolism, so lack of it limits the energy supply of cells."
+  }
+ ]
+}

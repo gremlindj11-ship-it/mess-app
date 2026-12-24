@@ -1,0 +1,282 @@
+{
+ "topic": "Epididymo-orchitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "eo-sba-torsion",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Do not miss torsion",
+   "stem": "A 15-year-old boy woke four hours ago with severe pain in his left testicle, and has vomited twice. The testicle is high, swollen and very tender. Stroking his inner thigh does not lift the testicle, and raising it does not ease the pain. He has no fever or discharge, and his urine dipstick is clear.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Immediate referral to urology",
+     "role": "key",
+     "rows": [
+      15,
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Doppler ultrasound before any referral",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "When torsion is suspected, referral is immediate, while imaging results are awaited."
+    },
+    {
+     "t": "Ceftriaxone with doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      14
+     ],
+     "why": "This treats epididymitis from gonorrhoea or chlamydia; his signs suggest torsion."
+    },
+    {
+     "t": "Scrotal elevation and pain relief",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      14
+     ],
+     "why": "These ease epididymitis, but his signs suggest torsion."
+    },
+    {
+     "t": "Urine culture and review tomorrow",
+     "role": "do not",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Culture helps in epididymitis, but waiting risks his testicle."
+    }
+   ],
+   "idea": "When testicular torsion is suspected, the patient needs immediate referral to urology while imaging results are awaited."
+  },
+  {
+   "id": "eo-sba-sti",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 23-year-old man has had increasing pain and swelling behind his right testicle for two days, with burning on passing urine and a yellow discharge from his penis. He has a new sexual partner. The testicle itself is not tender, and lifting it eases the pain. The cremasteric reflex is present. Swabs and urine have been sent. He has no allergies.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Ceftriaxone with doxycycline",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      5
+     ]
+    },
+    {
+     "t": "Ofloxacin alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      5
+     ],
+     "why": "This may be preferred for enteric organisms; his age, new partner and discharge suggest a sexually transmitted cause."
+    },
+    {
+     "t": "No antibiotic until results are back",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Treatment should start on the likely organism, before laboratory results are complete."
+    },
+    {
+     "t": "Pain relief and cold compresses alone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "These help symptoms but are used besides antibiotics."
+    },
+    {
+     "t": "Immediate surgical exploration",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This would be for possible torsion; his gradual onset, discharge and normal reflex point to epididymitis."
+    }
+   ],
+   "idea": "When gonorrhoea or chlamydia is the suspected cause of acute epididymitis, ceftriaxone with doxycycline is recommended."
+  },
+  {
+   "id": "eo-sba-coli",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it starts",
+   "stem": "A 72-year-old man has had pain and swelling behind his left testicle for three days, with fever, frequency and burning on passing urine. He has a large prostate and had a urinary catheter last week. He has not been sexually active for several years. Dipstick shows leucocytes and nitrites.",
+   "task": "Which organism is the most likely cause?",
+   "options": [
+    {
+     "t": "Escherichia coli",
+     "role": "key",
+     "rows": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Chlamydia trachomatis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This is a leading cause in sexually active younger males."
+    },
+    {
+     "t": "Neisseria gonorrhoeae",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This is a leading cause in sexually active younger males."
+    },
+    {
+     "t": "Mumps virus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This is a less common cause, and he has a urinary infection."
+    },
+    {
+     "t": "Mycobacterium tuberculosis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Tuberculosis is a less common cause of epididymitis."
+    }
+   ],
+   "idea": "In older men, acute epididymitis is mainly caused by Escherichia coli."
+  },
+  {
+   "id": "eo-sba-mumps",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 19-year-old man has a painful, swollen right testicle. Five days ago he developed fever and swelling of both cheeks, and mumps has been confirmed. Doppler ultrasound shows a swollen testis with increased blood flow and a normal epididymis. Urine dipstick is clear.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Rest, cooling and pain relief",
+     "role": "key",
+     "rows": [
+      26,
+      24
+     ]
+    },
+    {
+     "t": "Ceftriaxone with doxycycline",
+     "role": "do not",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "Antibiotics do not work in viral orchitis."
+    },
+    {
+     "t": "Levofloxacin",
+     "role": "do not",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Antibiotics do not work in viral orchitis, and his urine is clear."
+    },
+    {
+     "t": "Immediate surgical exploration",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Torsion typically reduces blood flow, and his is increased."
+    },
+    {
+     "t": "Testing his sexual partners",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This applies when a sexually transmitted infection is the cause."
+    }
+   ],
+   "idea": "In viral orchitis antibiotics are ineffective, and most mumps cases settle with supportive care."
+  },
+  {
+   "id": "eo-sba-naat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 27-year-old man has had gradually increasing pain and swelling at the back of his scrotum for three days. He has had three new partners this year. The epididymis is thickened and tender, the testicle lies normally and the cremasteric reflex is present. Urinalysis and culture have been sent, and antibiotics are about to start.",
+   "task": "Which further test should be sent today?",
+   "options": [
+    {
+     "t": "Nucleic acid amplification tests",
+     "role": "key",
+     "rows": [
+      18,
+      5
+     ]
+    },
+    {
+     "t": "Mumps antibody test",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "Mumps is a less common cause and usually affects the testicle alone."
+    },
+    {
+     "t": "Tuberculosis cultures",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "Tuberculosis is a less common cause of epididymitis; his history points to a sexually transmitted infection."
+    },
+    {
+     "t": "Testicular tumour markers",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "A lump in the testicle can mean cancer, but his swelling is in the epididymis and is painful and recent."
+    },
+    {
+     "t": "CT scan for gas in the scrotum",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      18
+     ],
+     "why": "Gas-forming infection is rare and life-threatening; nothing here suggests it."
+    }
+   ],
+   "idea": "Younger sexually active men with suspected epididymitis should have nucleic acid amplification tests for gonorrhoea and chlamydia."
+  }
+ ]
+}

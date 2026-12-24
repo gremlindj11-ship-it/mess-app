@@ -1,0 +1,234 @@
+{
+  "topic": "Rhesus disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers sensitisation, harm to the fetus and newborn, blood group and fetal testing, anti-D prophylaxis, and treatment before and after birth.",
+  "not_covered": "The gaps list anti-D doses, antibody levels that prompt referral and bilirubin treatment lines.",
+  "idea": "Anti-D stops an RhD-negative woman making antibodies against her baby's red cells. The trick is to give it before she makes them, every time blood could have mixed.",
+  "idea_rows": [
+    17,
+    18
+  ],
+  "predict": {
+    "q": "An RhD-negative woman has surgery for an ectopic pregnancy. Does she need anti-D?",
+    "opts": [
+      "No, the pregnancy has ended",
+      "Only if she wants more children",
+      "Yes, after the surgery"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "After surgery for an ectopic pregnancy, an RhD-negative woman is given anti-D. It is recommended after events that could cause sensitisation.",
+    "rows": [
+      20,
+      18
+    ]
+  },
+  "explain": {
+    "q": "When does an RhD-negative woman need anti-D, and why?",
+    "check": [
+      "Routinely in pregnancy, if she has no antibodies",
+      "After events that could sensitise her, such as surgery for an ectopic pregnancy",
+      "It stops her making antibodies"
+    ],
+    "rows": [
+      18,
+      20,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Some of the baby's RhD-positive cells get into her blood, and she makes anti-D antibodies."
+        },
+        {
+          "row": 6,
+          "short": "It can happen at any time, but most often late in pregnancy or at birth."
+        },
+        {
+          "row": 5,
+          "short": "That baby is usually fine. In the next pregnancy, the antibodies can cross and break down the baby's red cells."
+        },
+        {
+          "row": 7,
+          "short": "A past transfusion can sensitise her as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Haemolytic disease of the fetus and newborn (HDFN), sometimes called rhesus disease, is a rare blood disorder where the mother's immune system attacks her baby's blood cells; it can happen during pregnancy or just after the baby is born."
+        },
+        {
+          "row": 4,
+          "short": "IgG antibodies are actively transported across the placenta and can cause fetal haemolysis and anaemia."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Her blood group is tested at the first antenatal visit. If she is D negative, her blood can also show the baby's."
+        },
+        {
+          "row": 18,
+          "short": "It is recommended routinely, and after events that could sensitise her."
+        },
+        {
+          "row": 15,
+          "short": "If the baby is D negative as well, there is no risk from anti-D antibodies."
+        },
+        {
+          "row": 17,
+          "short": "If the baby is D positive, offer her anti-D."
+        },
+        {
+          "row": 20,
+          "short": "Give it after surgery for an ectopic pregnancy too."
+        },
+        {
+          "row": 23,
+          "short": "If she already has antibodies, anti-D won't work."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "This test detects cell-free fetal DNA in the mother's plasma."
+        },
+        {
+          "row": 19,
+          "short": "After some miscarriages, depending on the stage of pregnancy, a D-negative woman may be offered anti-D to help prevent haemolytic disease in later pregnancies."
+        },
+        {
+          "row": 21,
+          "short": "After birth, anti-D reduced sensitisation in trials when it was given within 72 hours."
+        },
+        {
+          "row": 22,
+          "short": "Postnatal prophylaxis does not prevent antenatal sensitisation."
+        }
+      ]
+    },
+    {
+      "h": "What can it do to the baby?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Before birth: anaemia, which can lead to hydrops and death if it isn't treated."
+        },
+        {
+          "row": 9,
+          "short": "After birth: anaemia and jaundice. Untreated, that can damage the brain (kernicterus)."
+        },
+        {
+          "row": 12,
+          "short": "On brown or black skin, look for jaundice on the palms and soles."
+        },
+        {
+          "row": 11,
+          "short": "For anaemia, check the fingernails and inside the eyelids."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "If she has antibodies, she needs extra scans and blood tests."
+        },
+        {
+          "row": 25,
+          "short": "Before birth, it is mainly a transfusion into the womb, often repeated."
+        },
+        {
+          "row": 27,
+          "short": "After birth, intensive phototherapy and exchange transfusion protect the brain."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "After birth, a baby with haemolytic disease of the fetus and newborn will continue to be monitored for signs of jaundice and anaemia; symptoms of jaundice include skin or whites of the eyes turning yellow (on brown or black skin, this is easier to see on the palms of the hands or soles of the feet), being sleepy, and not wanting to feed or not feeding as well as usual."
+        },
+        {
+          "row": 26,
+          "short": "If the baby develops anaemia later on in the pregnancy, a C-section may be needed before the due date."
+        },
+        {
+          "row": 28,
+          "short": "Haemoglobin and reticulocytes may be monitored throughout the first 3 months of life, and anaemia may be treated with transfusion if needed."
+        }
+      ]
+    },
+    {
+      "h": "Could it be something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "ABO and other antibodies can do it too, even when the mother is RhD positive."
+        },
+        {
+          "row": 29,
+          "short": "A negative direct antiglobulin test doesn't rule it out, above all with ABO."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemolytic disease of the fetus and newborn",
+          "url": "https://www.nhs.uk/conditions/rhesus-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Offer anti-D to a D-negative woman carrying a D-positive baby.",
+    "Anti-D is also given after surgery for an ectopic pregnancy.",
+    "In an affected newborn, phototherapy and exchange transfusion prevent permanent harm."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      20
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The dose of anti-D and how the size of a bleed is measured"
+    },
+    {
+      "t": "The antibody level that prompts referral to fetal medicine"
+    },
+    {
+      "t": "The bilirubin levels at which phototherapy or exchange transfusion starts"
+    },
+    {
+      "t": "The full list of events that need anti-D"
+    }
+  ],
+  "trim": true
+}
