@@ -1,0 +1,320 @@
+{
+ "topic": "B12 deficiency",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "b12-sba-folic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Missed or late: what goes wrong",
+   "stem": "A 69-year-old man has macrocytic anaemia and a low folate level. He drinks heavily and eats few vegetables. His GP plans to prescribe folic acid tablets today. No other blood results are available yet.",
+   "task": "What should be done before he starts folic acid?",
+   "options": [
+    {
+     "t": "Check his vitamin B12 level",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Check his methotrexate level",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Methotrexate can cause folate deficiency, but he is not said to take it."
+    },
+    {
+     "t": "Arrange a gastroscopy with biopsies",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is for people diagnosed with pernicious anaemia."
+    },
+    {
+     "t": "Check his reticulocytes in ten days",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This checks the response after treatment has started."
+    },
+    {
+     "t": "Give a course of iron tablets",
+     "role": "do not",
+     "rows": [
+      24,
+      44
+     ],
+     "why": "Iron deficiency can hide large red cells; his cells are large, and nothing suggests low iron."
+    }
+   ],
+   "idea": "Folic acid can improve symptoms so much that it masks vitamin B12 deficiency, which could then affect the nervous system."
+  },
+  {
+   "id": "b12-sba-scd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What people notice",
+   "stem": "A 58-year-old woman with vitiligo has had tingling in both hands and feet for six months and now feels unsteady in the dark. Vibration sense is lost at both ankles, Romberg's test is positive, and both plantar responses are extensor. Her haemoglobin is normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Vitamin B12 deficiency",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      15
+     ]
+    },
+    {
+     "t": "Folate deficiency",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      20
+     ],
+     "why": "This causes large red cells too, but damage to the posterior and lateral columns is a feature of low B12."
+    },
+    {
+     "t": "Iron deficiency",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This makes red cells small and can hide macrocytosis; it does not explain these cord signs."
+    },
+    {
+     "t": "Side effects of hydroxocobalamin",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "These include nausea, headache, dizziness and pain where the injection was given."
+    },
+    {
+     "t": "Marrow failure",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This gives low counts of all blood cells, and her haemoglobin is normal."
+    }
+   ],
+   "idea": "Subacute combined degeneration causes spasticity, impaired vibration sense and proprioception with ataxia, and extensor plantar responses."
+  },
+  {
+   "id": "b12-sba-normal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "A 72-year-old man taking metformin has numb feet, poor balance and memory problems. His red cells are large. His serum vitamin B12 is just within the normal range. His folate, kidney function and thyroid function are normal.",
+   "task": "What is the most appropriate next test?",
+   "options": [
+    {
+     "t": "Methylmalonic acid",
+     "role": "key",
+     "rows": [
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Ferritin",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Iron deficiency can hide macrocytosis, but his red cells are large."
+    },
+    {
+     "t": "Reticulocyte count",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This helps to show whether treatment is working."
+    },
+    {
+     "t": "Gastroscopy",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This follows once pernicious anaemia has been diagnosed."
+    },
+    {
+     "t": "No further testing",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "People with nerve symptoms of vitamin B12 deficiency may have a normal serum level."
+    }
+   ],
+   "idea": "Methylmalonic acid or homocysteine can support the diagnosis when serum vitamin B12 is normal but the symptoms fit."
+  },
+  {
+   "id": "b12-sba-lifelong",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating it",
+   "stem": "A 63-year-old woman has pernicious anaemia with intrinsic factor antibodies. She has finished her first course of injections and her haemoglobin is normal. She has no nerve symptoms and eats meat, fish and eggs.",
+   "task": "What is the most appropriate long-term treatment?",
+   "options": [
+    {
+     "t": "Regular hydroxocobalamin injections for life",
+     "role": "key",
+     "rows": [
+      34,
+      4
+     ]
+    },
+    {
+     "t": "Daily vitamin B12 tablets between meals",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This may be used when diet is the cause; she cannot absorb the vitamin."
+    },
+    {
+     "t": "Regular cyanocobalamin injections for life",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "Hydroxocobalamin is preferred in the UK, because it stays in the body for longer."
+    },
+    {
+     "t": "Dietary advice without further injections",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      34
+     ],
+     "why": "Her diet has enough vitamin B12; without intrinsic factor she cannot absorb it."
+    },
+    {
+     "t": "Daily folic acid tablets for life",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "Folic acid can improve symptoms while the vitamin B12 deficiency goes on to affect the nervous system."
+    }
+   ],
+   "idea": "Vitamin B12 deficiency that is not caused by diet usually needs regular hydroxocobalamin injections for life."
+  },
+  {
+   "id": "b12-sba-gastrectomy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How B12 gets in, and what blocks it",
+   "stem": "A 55-year-old man had his whole stomach removed four years ago. He eats a mixed diet with plenty of meat and dairy, but has stopped attending for injections. He now has a sore tongue and macrocytic anaemia.",
+   "task": "What best explains his deficiency?",
+   "options": [
+    {
+     "t": "Loss of intrinsic factor",
+     "role": "key",
+     "rows": [
+      3,
+      10
+     ]
+    },
+    {
+     "t": "Loss of the distal ileum",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "The vitamin is absorbed here, and disease such as Crohn's can affect it; his ileum has not been removed."
+    },
+    {
+     "t": "Lack of animal foods",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A vegan diet without supplements puts people at risk, but he eats meat and dairy."
+    },
+    {
+     "t": "Immune attack on stomach cells",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is pernicious anaemia; his stomach has been removed."
+    },
+    {
+     "t": "Poor storage in the liver",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Large liver stores explain why deficiency takes years to appear."
+    }
+   ],
+   "idea": "Vitamin B12 combines with intrinsic factor in the stomach before it can be absorbed in the distal ileum."
+  },
+  {
+   "id": "b12-sba-neuro",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Missed or late: what goes wrong",
+   "stem": "A 47-year-old man who has eaten a strict vegan diet for ten years has three weeks of worsening leg weakness, unsteadiness and confusion. He has macrocytic anaemia, and severe vitamin B12 deficiency is suspected. The laboratory will take four days to report his B12 level.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Take blood, then start hydroxocobalamin now",
+     "role": "key",
+     "rows": [
+      36,
+      31
+     ]
+    },
+    {
+     "t": "Wait for the result, then start treatment",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "In suspected severe deficiency, treatment must not be delayed."
+    },
+    {
+     "t": "Advise fortified foods and review in a month",
+     "role": "do not",
+     "rows": [
+      40,
+      36
+     ],
+     "why": "The longer deficiency goes untreated, the higher the chance of permanent damage."
+    },
+    {
+     "t": "Start folic acid while awaiting the result",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "Folic acid can mask vitamin B12 deficiency, which could go on to affect the nervous system."
+    },
+    {
+     "t": "Start daily B12 tablets between meals",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      35
+     ],
+     "why": "Tablets may be used for deficiency caused by diet, but nerve symptoms need specialist referral and injections."
+    }
+   ],
+   "idea": "In suspected severe vitamin B12 deficiency, blood is taken first and treatment must not be delayed."
+  }
+ ]
+}

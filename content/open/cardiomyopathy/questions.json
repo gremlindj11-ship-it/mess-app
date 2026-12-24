@@ -1,0 +1,270 @@
+{
+ "topic": "Cardiomyopathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cm-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 34-year-old man has had chest tightness and breathlessness on hills for six months. His brother has hypertrophic cardiomyopathy. Blood pressure is 124/76 and pulse 82 regular. Echocardiography shows a thickened septum with outflow obstruction that increases on standing. He does not have asthma, and takes no medicines.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Metoprolol",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Verapamil",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This can help when beta-blockers are contraindicated, ineffective or not tolerated."
+    },
+    {
+     "t": "Furosemide",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Diuretics lower preload, which could promote obstruction, so they are used cautiously."
+    },
+    {
+     "t": "Septal myectomy",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Septal reduction is for symptoms that persist despite optimal medical therapy."
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      19
+     ],
+     "why": "This belongs to the treatment of dilated cardiomyopathy with reduced ejection fraction."
+    }
+   ],
+   "idea": "Non-vasodilating beta-blockers are considered first-line for symptomatic hypertrophic cardiomyopathy."
+  },
+  {
+   "id": "cm-sba-af",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 49-year-old woman with hypertrophic cardiomyopathy attends clinic with two weeks of palpitations. She has no hypertension, diabetes, heart failure or previous stroke. Pulse is 78 irregular and blood pressure 122/74. ECG confirms atrial fibrillation. Kidney function and blood count are normal, and she has no bleeding history. She already takes bisoprolol.",
+   "task": "What should be added to prevent stroke?",
+   "options": [
+    {
+     "t": "Oral anticoagulation",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "No added treatment",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Anticoagulation is for all patients with hypertrophic cardiomyopathy and atrial fibrillation, whatever the score."
+    },
+    {
+     "t": "Verapamil",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This can improve symptoms when beta-blockers are unsuitable; it is not stroke prevention."
+    },
+    {
+     "t": "Implantable defibrillator",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for prevention of dangerous arrhythmia and sudden death, not stroke."
+    },
+    {
+     "t": "Spironolactone",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This treats dilated cardiomyopathy with reduced ejection fraction."
+    }
+   ],
+   "idea": "All patients with hypertrophic cardiomyopathy and atrial fibrillation should receive oral anticoagulation."
+  },
+  {
+   "id": "cm-sba-scd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 17-year-old boy collapsed while sprinting in a football match and recovered within a minute. He has had chest pain on exertion this season. His uncle died suddenly at 29. Blood pressure is 118/70. ECG shows large left ventricular voltages, deep inferolateral Q waves and T-wave inversion.",
+   "task": "What is the most likely underlying diagnosis?",
+   "options": [
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "role": "key",
+     "rows": [
+      15,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Dilated cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      15
+     ],
+     "why": "This usually presents with progressive breathlessness, ankle swelling and orthopnoea."
+    },
+    {
+     "t": "Restrictive cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is rare and is a disorder of filling from a stiff myocardium."
+    },
+    {
+     "t": "Takotsubo cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This follows emotional or physical stress and resembles a heart attack."
+    },
+    {
+     "t": "Ischaemic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "This may mimic dilated disease; his ECG and family history suggest an inherited thick ventricle."
+    }
+   ],
+   "idea": "In hypertrophic cardiomyopathy, common ECG findings include left ventricular hypertrophy, prominent inferolateral Q waves and T-wave inversion."
+  },
+  {
+   "id": "cm-sba-family",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 41-year-old woman has newly diagnosed hypertrophic cardiomyopathy. Echocardiography and cardiac MRI are complete, and genetic testing has found a pathogenic sarcomere gene variant. She has two brothers and a teenage daughter, all well. None has ever been tested.",
+   "task": "What should be offered to her close relatives?",
+   "options": [
+    {
+     "t": "Cascade testing for the variant",
+     "role": "key",
+     "rows": [
+      18,
+      8
+     ]
+    },
+    {
+     "t": "Testing only if they develop symptoms",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "Most patients have no symptoms, and cascade testing is recommended once a variant is found."
+    },
+    {
+     "t": "Preventive beta-blocker treatment",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Beta-blockers are first-line for symptomatic disease, not for untested relatives."
+    },
+    {
+     "t": "Preventive implantable defibrillators",
+     "role": "do not",
+     "rows": [
+      26,
+      18
+     ],
+     "why": "Relatives first need testing; no dangerous arrhythmia has occurred."
+    },
+    {
+     "t": "Coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is considered when ischaemic disease may be mimicking dilated cardiomyopathy."
+    }
+   ],
+   "idea": "When a pathogenic variant is found in a patient with cardiomyopathy, cascade genetic testing of relatives is recommended."
+  },
+  {
+   "id": "cm-sba-ppcm",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 33-year-old woman is breathless three weeks after the birth of twins. She cannot lie flat and has swollen ankles. She was told this was normal after pregnancy. Pulse is 112, respiratory rate 24 and oxygen saturation 93% on air. There are crackles at both lung bases. CT pulmonary angiography shows no embolism, but the heart looks enlarged.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Peripartum cardiomyopathy",
+     "role": "key",
+     "rows": [
+      28,
+      6
+     ]
+    },
+    {
+     "t": "Normal recovery after birth",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Symptoms can mimic normal pregnancy, which delays diagnosis; crackles and low oxygen are not explained by it."
+    },
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      28
+     ],
+     "why": "This is a genetic thickening of the left ventricle, and her picture is new heart failure after birth."
+    },
+    {
+     "t": "Restrictive cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "This is rare, with a stiff myocardium that fills poorly."
+    },
+    {
+     "t": "Arrhythmogenic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "This usually causes heart rhythm problems."
+    }
+   ],
+   "idea": "Peripartum cardiomyopathy is systolic heart failure at the end of pregnancy or early after birth."
+  }
+ ]
+}

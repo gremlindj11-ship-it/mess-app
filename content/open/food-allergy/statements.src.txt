@@ -1,0 +1,32 @@
+# Food allergy: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-food-allergy, nhs-anaphylaxis, nhs-food-allergies-babies, pmc7991859, pmc13155647, mhra-adrenaline-auto-injectors.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc7991859 | b2.s1 | Food allergy | is | a harmful effect of a specific immune response that happens reproducibly each time a given food is eaten.
+2 | pathophysiology | always | core | pmc7991859 | b2.s3+b1.s4 | Food allergy | is classified as | IgE-mediated, which is the most common form, non-IgE-mediated or mixed.
+5 | mechanism | often | core | pmc13155647 | b3.s2-s3 | In anaphylaxis triggered by food and other allergens, often through IgE, mast cells and basophils | release | histamine and leukotrienes, which cause vasodilation, leaky vessels, bronchoconstriction and swelling.
+3 | risk factors | sometimes | core | nhs-food-allergy | b40 | The chance of a food allergy | is slightly higher in | people who have, or whose close relative has, other allergies, asthma or eczema.
+4 | risk factors | usually | core | nhs-food-allergy | b32+b33+b34+b35+b36+b37+b38 | The most common foods to cause food allergy | include | cows' milk, eggs, peanuts, soybeans, peas, chickpeas, tree nuts, shellfish and wheat.
+6 | clinical features | may | core | pmc7991859 | b8.s4 | Clues to food allergy soon after eating the food | include | urticaria, angioedema, runny nose, sneezing, stridor, wheeze, breathlessness, nausea, vomiting, abdominal pain, diarrhoea and hypotension or shock.
+7 | clinical features | usually | core | pmc7991859 | b37.s1 | Typical symptoms of IgE-mediated food allergy | usually develop | in 1 to 2 hours of eating the offending food.
+7p | clinical features | may | core | nhs-food-allergy | b12+b12.h | Symptoms of a food allergy | may come on | straight after eating the food, or days later.
+8 | clinical features | may | core | pmc7991859 | b52.s1 | Food-dependent exercise-induced anaphylaxis | is | an IgE-mediated food allergy made worse by cofactors such as exercise, NSAIDs or alcohol.
+9 | differential | usually | core | nhs-food-allergy | b13 | Food intolerance differs from food allergy because it | causes | symptoms such as bloating and tummy pain, usually a few hours after the food.
+9p | differential | should | core | pmc7991859 | b2.s2 | Food allergy | should be told apart from | non-immune reactions to food, such as lactose intolerance, the effects of caffeine and food poisoning.
+10 | differential | some | core | nhs-food-allergy | b41+b42 | Oral allergy syndrome (pollen food syndrome) | gives some people | an itchy mouth and throat after raw fruit, vegetables or nuts; it is not usually serious, and cooking the fruit and vegetables well helps.
+11 | investigations | always | core | pmc7991859 | b8.s1+b8.s6 | Clinical history and examination | are | the first and most important steps in diagnosing food allergy, but history alone is not enough for a diagnosis.
+12 | investigations | always | core | pmc7991859 | b9.s6-s7 | In food allergy, the skin prick test | has | a high negative but a low positive predictive value, so a negative result makes the diagnosis unlikely.
+12p,19 | investigations | always | core | pmc7991859 | b16.s1+b2.s1 | In food allergy testing, a positive specific IgE result, like a positive skin prick test, | shows | sensitivity to the allergen and has to be interpreted carefully.
+12p,19p | investigations | do not | core | pmc7991859 | b9.s13+b9.s12+b9.s7 | In skin prick testing for food allergy, a larger wheal | makes clinical reactivity more likely | but does not show how severe the reaction will be.
+12p | cautions | should | core | pmc7991859 | b9.s8+b9.s7 | Before a skin prick test for food allergy, H1 antihistamines | should be stopped | to avoid a false-negative result.
+13 | investigations | always | core | pmc7991859 | b7.s1-s2 | The double-blind placebo-controlled oral food challenge | is | the gold standard for diagnosing food allergy, but it carries a risk of systemic reactions including fatal anaphylaxis.
+13p | cautions | must | core | pmc7991859 | b25.s5+b25.s1 | In suspected IgE-mediated food allergy, an oral food challenge | must be done | in a clinic or hospital with the staff and equipment to treat a severe reaction.
+12p | investigations | do not | core | pmc7991859 | b7.s4 | IgG4 testing, kinesiology and hair analysis | are not recommended for | diagnosing food allergy.
+14 | management | must | core | nhs-food-allergy | b27+b29+b27.h+b1 | In a serious allergic reaction to food, an adrenaline auto-injector or adrenaline nasal spray | should be used immediately, | followed by a 999 call even if the person seems better.
+14p | management | should | core | nhs-anaphylaxis | b28+b1+b26+b29 | In anaphylaxis, which food can cause, the person | should | lie down (sitting up slowly if struggling to breathe), not stand or walk, and use a second auto-injector if symptoms have not improved minutes after the first.
+14p | management | should | core | mhra-adrenaline-auto-injectors | b9+b8 | Prescribers | should prescribe | two adrenaline auto-injectors to patients at risk of anaphylaxis, so that they have a backup.
+14p,15p | management | usually | core | nhs-food-allergy | b53+b54+b51 | Antihistamines | are used for | mild allergic reactions in food allergy.
+15 | management | always | core | pmc7991859 | b27.s1+b27.s3-s5 | Food allergy has no curative treatment, so management | rests on | elimination diets, education on food labels and cross-contamination, follow-up, and dietary advice to avoid nutritional deficits.
+16 | management | may | core | nhs-food-allergy | b57 | Children with a peanut allergy | may have | immunotherapy to make them less sensitive to peanuts, but should still avoid eating them.
+17 | prevention | may | core | nhs-food-allergies-babies | b21 | Delaying peanut and hen's eggs beyond 6 to 12 months of age | may increase | the risk of developing an allergy to these foods.
+18 | prognosis | most | core | pmc7991859 | b26.s1-s2 | Many children with cow's milk, egg, soy or wheat allergy come to tolerate the food, | whereas | peanut, tree nut and fish allergies are lifelong in most cases.

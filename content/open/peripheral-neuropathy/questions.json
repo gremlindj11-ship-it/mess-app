@@ -1,0 +1,279 @@
+{
+ "topic": "Peripheral neuropathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neurop-sba-b12",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 69-year-old man with type 2 diabetes has had four months of numbness and tingling in both feet. He has taken metformin for 12 years. His HbA1c has been stable and close to target. He drinks no alcohol. Vibration sense is reduced at both ankles and both ankle reflexes are absent.",
+   "task": "Which blood test should be requested to look for a treatable cause?",
+   "options": [
+    {
+     "t": "Vitamin B12",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Autoantibodies for vasculitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Vasculitis can cause neuropathy, but nothing here suggests it, and he takes metformin."
+    },
+    {
+     "t": "Lyme disease serology",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "Lyme disease is a cause, but there is no history to suggest it."
+    },
+    {
+     "t": "HIV test",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "HIV is a cause, but his metformin treatment points first to vitamin B12."
+    },
+    {
+     "t": "Coeliac serology",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "Coeliac disease is a cause, but the clue here is long-term metformin."
+    }
+   ],
+   "idea": "In patients taking metformin who present with neuropathy, vitamin B12 levels should be tested."
+  },
+  {
+   "id": "neurop-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the cause and the pain",
+   "stem": "A 58-year-old woman with type 2 diabetes has burning pain in both feet that keeps her awake. Paracetamol and ibuprofen have not helped. Light touch is reduced in both feet, the skin is intact and vitamin B12 is normal. She takes no other painkillers.",
+   "task": "What is the most appropriate treatment for her pain?",
+   "options": [
+    {
+     "t": "Duloxetine",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Regular co-codamol",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "It contains paracetamol, which does not usually treat neuropathic pain; duloxetine is a listed treatment."
+    },
+    {
+     "t": "Naproxen",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "An anti-inflammatory painkiller such as ibuprofen does not usually treat neuropathic pain."
+    },
+    {
+     "t": "Tramadol",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "It is sometimes used for short periods if other treatments are not working; she has not tried those yet."
+    },
+    {
+     "t": "Folic acid",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This treats folate deficiency, not neuropathic pain."
+    }
+   ],
+   "idea": "Treatments for pain in peripheral neuropathy include amitriptyline, gabapentin, pregabalin or duloxetine."
+  },
+  {
+   "id": "neurop-sba-gbs",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The pattern that cannot wait",
+   "stem": "A 34-year-old man has had tingling in his feet and hands for three days. Since yesterday he has struggled to climb stairs and this morning he cannot stand from a chair without help. Both ankle reflexes are absent.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Urgent hospital assessment",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Routine nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "These help in slower neuropathies when the picture is unclear; rapidly progressing weakness needs urgent hospital care."
+    },
+    {
+     "t": "Oral amitriptyline and review",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "This treats neuropathic pain; it does not address progressing weakness."
+    },
+    {
+     "t": "Outpatient physiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      11
+     ],
+     "why": "This helps weakness and balance in established neuropathy, but this may be Guillain-Barré syndrome."
+    },
+    {
+     "t": "Vitamin B12 level and review",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "B12 is tested in neuropathy, but tingling followed by weakness suggests Guillain-Barré syndrome."
+    }
+   ],
+   "idea": "Guillain-Barré syndrome often starts with tingling in the feet and hands, is usually followed by weakness, and needs urgent hospital treatment."
+  },
+  {
+   "id": "neurop-sba-small",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 52-year-old man with diabetes has burning feet and reduced sweating. Touch, vibration and ankle reflexes are normal. Nerve conduction studies are normal.",
+   "task": "What best explains these findings?",
+   "options": [
+    {
+     "t": "Small fibre neuropathy",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Alcohol-related neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8,
+      17
+     ],
+     "why": "This is length-dependent and mainly sensory, but diabetes, burning and normal nerve conduction suggest small fibres are affected."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      17
+     ],
+     "why": "This usually progresses to muscle weakness, which he does not have."
+    },
+    {
+     "t": "Tarsal tunnel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This is another cause to exclude, but it would not explain reduced sweating."
+    },
+    {
+     "t": "Vitamin B12 deficiency",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This can cause neuropathy, but normal vibration sense and nerve conduction fit small fibre disease."
+    }
+   ],
+   "idea": "In diabetic neuropathy that affects small fibres, nerve conduction studies are normal."
+  },
+  {
+   "id": "neurop-sba-foot",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Feet and falls",
+   "stem": "A 66-year-old man with diabetic neuropathy attends for a blood pressure check. He mentions a sore on his sole that he noticed on his sock two weeks ago. It is painless. It is now larger, with pus and warm, swollen skin around it. His temperature is 37.1°C.",
+   "task": "What is the most appropriate response?",
+   "options": [
+    {
+     "t": "Urgent assessment of the wound today",
+     "role": "key",
+     "rows": [
+      10,
+      24
+     ]
+    },
+    {
+     "t": "Reassurance, because it is painless",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Wounds may not be felt because of nerve damage, so lack of pain is not reassuring."
+    },
+    {
+     "t": "Routine podiatry referral",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "A wound that is not improving and looks infected needs urgent assessment."
+    },
+    {
+     "t": "Capsaicin cream around the wound",
+     "role": "do not",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "Capsaicin is a treatment for pain in neuropathy, not for an infected wound."
+    },
+    {
+     "t": "Review in two weeks",
+     "role": "do not",
+     "rows": [
+      24,
+      10
+     ],
+     "why": "Infected foot wounds can lead to sepsis or gangrene."
+    }
+   ],
+   "idea": "Foot wounds in peripheral neuropathy may not be felt and can become infected, causing sepsis or gangrene."
+  }
+ ]
+}

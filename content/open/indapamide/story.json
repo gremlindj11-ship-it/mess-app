@@ -1,0 +1,139 @@
+{
+  "trim": true,
+  "topic": "Indapamide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how thiazide and thiazide-like diuretics act, what indapamide treats, low potassium and sodium, glucose, calcium and urate changes, interactions and blood tests.",
+  "not_covered": "The gaps list how often sodium and potassium are checked, the kidney function at which it stops working, and how low sodium is corrected.",
+  "idea": "Indapamide is a diuretic for high blood pressure; low potassium is its main serious risk, and thiazide-type diuretics are a leading cause of low sodium.",
+  "idea_rows": [
+    4,
+    5,
+    9
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Indapamide is a diuretic, so it makes people pass more urine.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Thiazide and thiazide-like diuretics block the sodium-chloride transporter in the distal convoluted tubule, so more salt is excreted."
+        },
+        {
+          "row": 13,
+          "short": "Passing urine more often at first should settle."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Indapamide is used to manage high blood pressure.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Lowering blood pressure helps reduce the risk of heart attacks and stroke."
+        },
+        {
+          "row": 21,
+          "short": "It is taken in the morning."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Low potassium is a possible serious side effect of indapamide.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It can cause tiredness, constipation, muscle pain or cramps and arrhythmia."
+        },
+        {
+          "row": 6,
+          "short": "Thiazides cause it by sending more sodium to the distal nephron, with aldosterone-mediated potassium secretion."
+        },
+        {
+          "row": 9,
+          "short": "Thiazides also impair urinary dilution, so even a modest water intake can lower serum sodium."
+        },
+        {
+          "row": 7,
+          "short": "The class can raise glucose, calcium, lipids and urate."
+        },
+        {
+          "row": 8,
+          "short": "Low potassium keeps pancreatic beta cells hyperpolarised, so less insulin is released and glucose rises."
+        },
+        {
+          "row": 12,
+          "short": "Rash, headaches, nausea and dizziness on standing are common."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Indapamide is not suitable for some people.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "It may not suit people with diabetes, kidney or liver disease, gout, a heart rhythm problem, Addison's disease, low potassium or salt levels, or high calcium."
+        },
+        {
+          "row": 17,
+          "short": "NSAIDs, calcium supplements and lithium may not mix well with it."
+        },
+        {
+          "row": 18,
+          "short": "Nor may tricyclic antidepressants, allopurinol or some heart rhythm medicines."
+        },
+        {
+          "row": 16,
+          "short": "It is not usually recommended in pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and warning signs",
+      "bridge": "Blood tests may be needed to check potassium.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "In an older woman with confusion, a fall or vomiting soon after starting a thiazide, low sodium should be considered a leading possibility."
+        },
+        {
+          "row": 20,
+          "short": "Vomiting, diarrhoea or fever brings a risk of dehydration, and advice is needed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Indapamide",
+          "url": "https://www.nhs.uk/medicines/indapamide/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Thiazide and thiazide-like diuretics act in the distal convoluted tubule.",
+    "The class can lower potassium and raise glucose, calcium, lipids and urate.",
+    "Low sodium caused by a diuretic is more likely with a thiazide-type diuretic than with a loop diuretic."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often sodium and potassium are checked"
+    },
+    {
+      "t": "The kidney function at which it stops working well"
+    },
+    {
+      "t": "How low sodium is corrected"
+    }
+  ]
+}

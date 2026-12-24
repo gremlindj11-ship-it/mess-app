@@ -1,0 +1,269 @@
+{
+ "topic": "Multiple pregnancy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "twin-sba-chor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Count the placentas",
+   "stem": "A 34-year-old woman conceived with IVF has her first scan at 12 weeks. It shows two live fetuses of similar size with a normal amount of fluid around each. The sonographer cannot tell from the images whether there is one placenta or two. She feels well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Offer another scan to determine placental number",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Assume two placentas because she had IVF",
+     "role": "do not",
+     "rows": [
+      7,
+      11
+     ],
+     "why": "The type of placenta decides how the pregnancy is monitored, so it should not be guessed."
+    },
+    {
+     "t": "Wait and examine the placenta after the birth",
+     "role": "do not",
+     "rows": [
+      7,
+      11
+     ],
+     "why": "Problems from a shared placenta happen during the pregnancy."
+    },
+    {
+     "t": "Arrange a DNA test of the fetuses now",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      7
+     ],
+     "why": "A DNA test for twins being identical can only be done after birth, and it is not what guides scans."
+    },
+    {
+     "t": "Plan the same scans as for a single baby",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Twins that share a placenta need different surveillance."
+    }
+   ],
+   "idea": "If the first scan does not show clearly whether twins share a placenta, another scan should be offered."
+  },
+  {
+   "id": "twin-sba-ttts",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the blood is shared",
+   "stem": "A 30-year-old woman carrying monochorionic twins has a scan at 20 weeks. One twin has very little fluid and an empty bladder that does not fill. The other twin has a large amount of fluid and a full bladder. Umbilical artery Doppler is normal in both. Her abdomen has become tight over the past week.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Fetoscopic laser ablation of placental vessels",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Repeated drainage of the excess fluid",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This may ease pressure, but laser ablation is the gold standard fetal treatment."
+    },
+    {
+     "t": "Intrauterine transfusion of the smaller twin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is considered when one twin is anaemic, not for a fluid imbalance."
+    },
+    {
+     "t": "Immediate caesarean section of both twins",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "The twins are far too early, and the shared vessels can be treated in the womb."
+    },
+    {
+     "t": "Routine scans for a two-placenta pregnancy",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This is a severe complication of a shared placenta that needs treatment."
+    }
+   ],
+   "idea": "The gold standard fetal treatment for twin-twin transfusion syndrome is fetoscopic laser ablation of the connecting placental vessels."
+  },
+  {
+   "id": "twin-sba-pph",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The birth",
+   "stem": "A 37-year-old woman has just given birth vaginally to twins at 37 weeks, after a 14-hour labour. The second twin was born 2 minutes ago. Her blood pressure is 122/74 mmHg and there is little bleeding so far. The placentas have not yet been delivered.",
+   "task": "What is the most appropriate step to reduce her risk of heavy bleeding?",
+   "options": [
+    {
+     "t": "Give oxytocin promptly",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Wait for signs of blood loss",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Her stretched uterus may contract poorly, so prevention should start now."
+    },
+    {
+     "t": "Give iron intravenously",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This does not make the uterus contract."
+    },
+    {
+     "t": "Start magnesium sulphate",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This has a role in severe pre-eclampsia, and she has a normal blood pressure."
+    },
+    {
+     "t": "Give low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is used in pregnancy to lower the risk of pre-eclampsia."
+    }
+   ],
+   "idea": "Active management of the third stage, including prompt oxytocin, reduces postpartum haemorrhage, which is more likely after twins."
+  },
+  {
+   "id": "twin-sba-taps",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When the blood is shared",
+   "stem": "A 32-year-old woman carrying monochorionic twins had laser treatment for twin-twin transfusion syndrome at 19 weeks. At 27 weeks, the amount of fluid is normal around both twins and their weights are similar. Doppler shows a raised middle cerebral artery velocity in one twin and a low velocity in the other.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Twin anaemia polycythaemia sequence",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Recurrent twin-twin transfusion syndrome",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "This would show too little fluid around one twin and too much around the other."
+    },
+    {
+     "t": "Selective fetal growth restriction",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "In this, one twin is much smaller than the other."
+    },
+    {
+     "t": "Twin reversed arterial perfusion",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "In this, one twin has no working heart and is supplied by the other."
+    },
+    {
+     "t": "Single-twin brain injury after demise",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Both twins are alive."
+    }
+   ],
+   "idea": "In twin anaemia polycythaemia sequence, one twin becomes anaemic and the other polycythaemic without a fluid volume imbalance."
+  },
+  {
+   "id": "twin-sba-birth",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The birth",
+   "stem": "A 28-year-old woman with twins that have separate placentas is seen at 34 weeks to plan the birth. The first twin is head down and the second is breech. Both are growing normally and the placentas are clear of the cervix. This is her first pregnancy and she hopes to avoid an operation.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Plan a vaginal birth in hospital with monitoring",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Plan a caesarean section because twins need one",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Many twins are born vaginally, and she has no reason for a planned caesarean section."
+    },
+    {
+     "t": "Plan a birth in a midwife-led unit near home",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Women having twins are normally advised to give birth in hospital."
+    },
+    {
+     "t": "Plan a caesarean section as the second twin is breech",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "The position of the first twin is the one that matters most."
+    },
+    {
+     "t": "Plan a home birth with two midwives present",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Complications are more likely with twins, so hospital birth is advised."
+    }
+   ],
+   "idea": "Many twins are born vaginally, which is more likely if the first twin is head down, and hospital birth with monitoring is advised."
+  }
+ ]
+}

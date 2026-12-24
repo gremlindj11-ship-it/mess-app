@@ -1,0 +1,227 @@
+{
+ "topic": "Nitrofurantoin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nitro-sba-lung",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 72-year-old woman has taken nitrofurantoin every night for 8 months to prevent cystitis. She has had a dry cough and worsening breathlessness for 6 weeks. She has no fever and has never smoked. There are fine crackles at both lung bases, and her oxygen saturation is 93%.",
+   "task": "As well as arranging investigations, what is the most appropriate action?",
+   "options": [
+    {
+     "t": "Stop nitrofurantoin immediately",
+     "role": "key",
+     "rows": [
+      14,
+      18,
+      12
+     ]
+    },
+    {
+     "t": "Add an antibiotic for a chest infection",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "A long illness with no fever points to a drug reaction, and this would leave the cause in place."
+    },
+    {
+     "t": "Halve the nitrofurantoin dose",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The drug should be stopped, not reduced, when lung damage is suspected."
+    },
+    {
+     "t": "Wait for the results before changing treatment",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The drug should be stopped immediately, while the symptoms are investigated."
+    },
+    {
+     "t": "Take each dose with food or milk",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      14
+     ],
+     "why": "This helps the medicine to work, but does not treat a lung reaction."
+    }
+   ],
+   "idea": "New or worsening respiratory symptoms on nitrofurantoin may be a lung reaction, so it is stopped immediately and the symptoms are investigated."
+  },
+  {
+   "id": "nitro-sba-pyelo",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 29-year-old woman has 2 days of dysuria, and now has a fever of 38.9°C, rigors and left loin tenderness. She has nitrofurantoin at home from an earlier infection and asks if she can take it. She is not pregnant, and her kidney function is normal.",
+   "task": "Why is nitrofurantoin unsuitable for this infection?",
+   "options": [
+    {
+     "t": "It does not build up enough in tissue",
+     "role": "key",
+     "rows": [
+      8,
+      7,
+      5
+     ]
+    },
+    {
+     "t": "It is inactive in urine",
+     "role": "do not",
+     "rows": [
+      5,
+      8
+     ],
+     "why": "It reaches a high concentration in urine, which is why it suits cystitis."
+    },
+    {
+     "t": "Most urinary bacteria are now resistant to it",
+     "role": "do not",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "Resistance to nitrofurantoin is uncommon."
+    },
+    {
+     "t": "It only stops bacteria from multiplying",
+     "role": "do not",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "It is bactericidal in the lower urinary tract."
+    },
+    {
+     "t": "It damages the kidneys during a fever",
+     "role": "do not",
+     "rows": [
+      19,
+      8
+     ],
+     "why": "Poor kidney function makes it less effective; that is not her problem."
+    }
+   ],
+   "idea": "Her fever and loin tenderness suggest pyelonephritis, and nitrofurantoin reaches useful levels only in the urine."
+  },
+  {
+   "id": "nitro-sba-renal",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "An 81-year-old man has dysuria and frequency. He has no fever or loin pain. He has osteoarthritis, high blood pressure, constipation and an eGFR of 24 ml/min/1.73 m2. He had nausea with codeine last year. Nitrofurantoin is being considered.",
+   "task": "Which part of his history makes nitrofurantoin a poor choice?",
+   "options": [
+    {
+     "t": "Renal impairment",
+     "role": "key",
+     "rows": [
+      19,
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Osteoarthritis",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Joint disease is not one of the conditions that make nitrofurantoin unsuitable."
+    },
+    {
+     "t": "High blood pressure",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Lung, liver and severe kidney disease matter here; blood pressure does not."
+    },
+    {
+     "t": "Constipation",
+     "role": "do not",
+     "rows": [
+      9,
+      24
+     ],
+     "why": "Nitrofurantoin can cause diarrhoea; constipation does not rule it out."
+    },
+    {
+     "t": "Nausea with codeine",
+     "role": "do not",
+     "rows": [
+      9,
+      24
+     ],
+     "why": "Nausea is a side effect of nitrofurantoin too, but a reaction to codeine does not rule it out."
+    }
+   ],
+   "idea": "In renal impairment, less nitrofurantoin is secreted into the urine, which may cause treatment failure and more side effects."
+  },
+  {
+   "id": "nitro-sba-liver",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lung and liver reactions",
+   "stem": "A 66-year-old woman has taken nitrofurantoin for 14 months to prevent recurrent cystitis. She has been tired and itchy for a month, and her eyes are now yellow. Her ALT and alkaline phosphatase are raised. An ultrasound scan shows a normal gallbladder and bile ducts, and tests for viral hepatitis are negative.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "A hepatic reaction to nitrofurantoin",
+     "role": "key",
+     "rows": [
+      15,
+      17
+     ]
+    },
+    {
+     "t": "Haemolysis caused by nitrofurantoin",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      15
+     ],
+     "why": "The effect on red blood cells is a concern for babies, and it would not explain a raised ALT and alkaline phosphatase."
+    },
+    {
+     "t": "Harmless staining caused by nitrofurantoin",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "The drug can darken the urine, but it does not turn the eyes yellow."
+    },
+    {
+     "t": "An acute lung reaction to nitrofurantoin",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "This causes fever, cough and breathlessness."
+    },
+    {
+     "t": "A blocked bile duct from a gallstone",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The ultrasound scan shows a normal gallbladder and bile ducts."
+    }
+   ],
+   "idea": "Nitrofurantoin can rarely cause cholestatic jaundice and hepatitis, which may start gradually during long-term use."
+  }
+ ]
+}

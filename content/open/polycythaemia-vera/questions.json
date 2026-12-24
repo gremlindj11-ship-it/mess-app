@@ -1,0 +1,270 @@
+{
+ "topic": "Polycythaemia vera",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pv-sba-dx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 64-year-old woman has had headaches and itching after hot showers for six months. She has never smoked and takes no medicines. Her face is plethoric and the spleen tip is palpable. Haematocrit is 0.58 with raised platelets and white cells. Oxygen saturation is 98% on air.",
+   "task": "Which test is most likely to identify the cause?",
+   "options": [
+    {
+     "t": "JAK2 gene testing",
+     "role": "key",
+     "rows": [
+      3,
+      16
+     ]
+    },
+    {
+     "t": "Renal artery ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      4
+     ],
+     "why": "Kidney problems cause secondary disease; raised platelets and white cells fit a bone marrow cause."
+    },
+    {
+     "t": "Lung function tests",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Lung disease causes secondary erythrocytosis through low oxygen; her saturation is normal."
+    },
+    {
+     "t": "Plasma volume measurement",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Low plasma with a normal red cell count is apparent erythrocytosis; it is often linked to weight, smoking, alcohol or diuretics."
+    },
+    {
+     "t": "Serum urate measurement",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      3
+     ],
+     "why": "Gout is a feature of erythrocytosis; it does not identify the cause."
+    }
+   ],
+   "idea": "Polycythaemia vera is usually caused by a change in the JAK2 gene, which a blood test can find."
+  },
+  {
+   "id": "pv-sba-sec",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 69-year-old man with severe chronic obstructive pulmonary disease has a haematocrit of 0.56. Platelets and white cells are normal, and there is no splenomegaly. Oxygen saturation is 87% on air. Testing for a JAK2 change is negative.",
+   "task": "What is the most likely cause of the raised haematocrit?",
+   "options": [
+    {
+     "t": "Increased erythropoietin from hypoxia",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "A marrow cancer producing red cells",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Polycythaemia vera is usually caused by a JAK2 change, and may also raise platelets and white cells."
+    },
+    {
+     "t": "Reduced plasma from taking diuretics",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "In apparent erythrocytosis the plasma is low; his lung disease explains a true increase."
+    },
+    {
+     "t": "An inherited marrow cancer",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Polycythaemia vera is not usually inherited."
+    },
+    {
+     "t": "Scarring of the bone marrow",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Myelofibrosis leads to too few blood cells."
+    }
+   ],
+   "idea": "COPD can raise erythropoietin through low oxygen, causing secondary erythrocytosis."
+  },
+  {
+   "id": "pv-sba-low",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Venesection and aspirin",
+   "stem": "A 48-year-old man has just been diagnosed with polycythaemia vera. He has no history of thrombosis, has few symptoms and has no contraindications to any medicine. Haematocrit is 0.57.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Venesection with low-dose aspirin",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      22
+     ]
+    },
+    {
+     "t": "Hydroxycarbamide without venesection",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      19
+     ],
+     "why": "Cytoreduction is for high-risk disease or symptoms, and all patients need venesection."
+    },
+    {
+     "t": "Warfarin with regular monitoring",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "Low-dose aspirin is the medicine given to help prevent clots."
+    },
+    {
+     "t": "A JAK2 inhibitor as sole treatment",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This may be considered for itching or marked splenomegaly after other drugs fail."
+    },
+    {
+     "t": "Observation with repeat blood counts",
+     "role": "do not",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "All patients need venesection and aspirin because erythrocytosis raises the risk of heart attack and stroke."
+    }
+   ],
+   "idea": "All patients with polycythaemia vera need venesection, with low-dose aspirin unless contraindicated."
+  },
+  {
+   "id": "pv-sba-preg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to add a medicine",
+   "stem": "A 33-year-old woman with polycythaemia vera needs cytoreductive treatment after a deep vein thrombosis. She is trying to become pregnant. She has regular venesection and takes low-dose aspirin.",
+   "task": "Which medicine should be avoided?",
+   "options": [
+    {
+     "t": "Hydroxycarbamide",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Pegylated interferon",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Interferon can be taken in pregnancy and is an alternative to hydroxycarbamide."
+    },
+    {
+     "t": "Low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "Aspirin is part of treatment for all patients unless it is contraindicated."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "The warning is about hydroxycarbamide when trying to become pregnant."
+    },
+    {
+     "t": "Folic acid",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "The warning is about hydroxycarbamide when trying to become pregnant."
+    }
+   ],
+   "idea": "Hydroxycarbamide should not be taken by anyone who is pregnant or trying to become pregnant."
+  },
+  {
+   "id": "pv-sba-mf",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clots, scarring and leukaemia",
+   "stem": "A 74-year-old man has had polycythaemia vera for 16 years, controlled with hydroxycarbamide. He now has tiredness, weight loss and a spleen that has grown to the umbilicus. Haemoglobin has fallen to 88 g/L and he has needed no venesection for a year.",
+   "task": "What is the most likely complication?",
+   "options": [
+    {
+     "t": "Myelofibrosis",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Secondary erythrocytosis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This raises red cell production, but he is now anaemic."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Clots are a risk, but they would leave the anaemia and large spleen unexplained."
+    },
+    {
+     "t": "Apparent erythrocytosis",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Here the red cell count is normal and plasma is low."
+    },
+    {
+     "t": "Essential thrombocythaemia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      28
+     ],
+     "why": "This is a separate disease that bone marrow assessment helps to tell apart at diagnosis."
+    }
+   ],
+   "idea": "Polycythaemia vera can sometimes lead to scarring of the bone marrow, with too few blood cells."
+  }
+ ]
+}
