@@ -1,0 +1,237 @@
+{
+  "topic": "Heart failure",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and six open-access review papers",
+  "covers": "It covers reduced and preserved ejection fraction, the hormone response that makes it worse, the kidneys, tests and their limits, treatment, and when to call 999.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Heart failure means the heart cannot pump blood properly. It has two main patterns, one with a reduced ejection fraction and one with a preserved ejection fraction.",
+  "idea_rows": [
+    2,
+    19,
+    20
+  ],
+  "predict": {
+    "q": "The heart’s ejection fraction is normal. Can this still be heart failure?",
+    "opts": [
+      "Yes, with diastolic dysfunction",
+      "No, the ejection fraction must be low",
+      "Only after a heart attack"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Heart failure with preserved ejection fraction is predominantly characterised by diastolic dysfunction. It often results from comorbidities such as obesity, chronic kidney disease or chronic obstructive pulmonary disease.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "How can someone have heart failure with a normal ejection fraction?",
+    "check": [
+      "Heart failure with preserved ejection fraction is mainly diastolic dysfunction",
+      "It often follows comorbidities such as obesity or chronic kidney disease",
+      "Up to one-third of outpatients with it may have BNP below typical thresholds"
+    ],
+    "rows": [
+      19,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Weak pump or stiff pump?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4
+        }
+      ],
+      "table": {
+        "cap": "Two kinds of heart failure",
+        "head": [
+          "",
+          "Reduced ejection fraction",
+          "Preserved ejection fraction"
+        ],
+        "rows": [
+          [
+            "Main problem",
+            "Systolic dysfunction",
+            "Diastolic dysfunction"
+          ],
+          [
+            "Often follows",
+            "Direct damage, such as an acute coronary syndrome, cardiomyopathy or valve disease",
+            "Comorbidities such as obesity, chronic kidney disease or COPD, or disorders such as cardiac amyloidosis"
+          ]
+        ],
+        "claims": [
+          19,
+          20
+        ],
+        "rule": "Reduced is mainly systolic, and preserved is mainly diastolic."
+      },
+      "more": [
+        {
+          "row": 5,
+          "short": "Other possible causes include valve disease, cardiomyopathy, rhythm problems, chronic kidney disease, anaemia, haemochromatosis and thyroid problems."
+        }
+      ]
+    },
+    {
+      "h": "Why does the body make it worse?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "In reduced ejection fraction, sympathetic and renin–angiotensin–aldosterone activation is not adequately opposed by natriuretic peptides. The chambers thicken and dilate, which impairs pumping."
+        },
+        {
+          "row": 25,
+          "short": "Heart failure can cause chronic kidney disease through raised venous pressure and low output. In turn, poor kidney function may worsen heart failure through sodium and fluid retention (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Who gets missed?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Symptoms include breathlessness on everyday activity or lying down, tiredness, light-headedness, swollen legs or tummy, sudden weight gain and coughing at night (more in the full wording)."
+        },
+        {
+          "row": 23,
+          "short": "Older people with preserved ejection fraction may lack classic symptoms. Reduced exercise tolerance may also reflect ageing or noncardiac causes, and comorbidities can mimic the signs."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "It can be hard to diagnose early. Breathlessness and exercise intolerance overlap with chronic obstructive pulmonary disease, chronic kidney disease, anaemia and diabetes."
+        }
+      ]
+    },
+    {
+      "h": "Can you trust a low BNP?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Tests may include blood and urine samples, an ECG, a chest X-ray, echocardiogram or MRI, and lung tests such as peak flow and spirometry."
+        },
+        {
+          "row": 22,
+          "short": "BNP is produced mainly by ventricular cardiomyocytes in response to volume or pressure overload. BNP and NT-proBNP are normally very low, but increase significantly in heart failure."
+        },
+        {
+          "row": 24
+        }
+      ],
+      "more": [
+        {
+          "row": 7
+        }
+      ]
+    },
+    {
+      "h": "What does each treatment do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Medicines may include diuretics such as furosemide to reduce fluid, candesartan or enalapril to widen vessels so the heart does less work, and beta blockers to slow it so it needs less oxygen."
+        },
+        {
+          "row": 12,
+          "short": "Surgery may improve flow through blocked arteries, repair or replace valves, or fit a pacemaker or implantable cardioverter defibrillator."
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 14,
+          "short": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation, which may include safe-exercise advice and support (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 10
+        },
+        {
+          "row": 18,
+          "short": "Treatment should include referral to a palliative or symptom-control team. Palliative care focuses on quality of life for anyone with a lifelong incurable illness (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "When is it an emergency?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Call 999 for severe breathing difficulty with gasping, choking or inability to speak, pale, blue or grey lips or skin, or someone who has passed out (more in the full wording)."
+        },
+        {
+          "row": 30
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 32,
+          "short": "In cardiogenic pulmonary oedema, give oxygen for hypoxaemia (saturation below 90%), not as routine: without hypoxaemia it may narrow blood vessels and reduce cardiac output."
+        },
+        {
+          "row": 33,
+          "short": "If respiratory distress, respiratory acidosis or hypoxia persists on oxygen, the recommended step is a trial of non-invasive ventilation (CPAP or bilevel), if there are no contraindications."
+        },
+        {
+          "row": 34
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Heart failure with preserved ejection fraction is mainly diastolic dysfunction, and with reduced ejection fraction mainly systolic dysfunction.",
+    "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical diagnostic thresholds.",
+    "Heart failure and chronic kidney disease can each make the other worse."
+  ],
+  "remember_rows": [
+    [
+      19,
+      20
+    ],
+    [
+      24
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    },
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Treating acute pulmonary oedema in hospital"
+    },
+    {
+      "t": "The BNP level that makes heart failure unlikely"
+    },
+    {
+      "t": "The NYHA classes"
+    },
+    {
+      "t": "The medicines that improve survival, including SGLT2 inhibitors and mineralocorticoid receptor antagonists"
+    }
+  ],
+  "trim": true
+}

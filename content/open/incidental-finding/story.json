@@ -1,0 +1,141 @@
+{
+  "topic": "Incidental finding",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what an incidental finding can lead to, using an adrenal incidentaloma as the example.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Some lumps turn up on a scan done for another reason. The adrenal lump is the example here, and most are benign.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "A scan for something else shows a small adrenal lump. The patient feels well. What does every such patient need?",
+    "opts": [
+      "Surgery",
+      "Hormone tests",
+      "Nothing, as there are no symptoms"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Every patient with an adrenal incidentaloma needs hormone tests, with excess cortisol ruled out in all.",
+    "rows": [
+      4
+    ]
+  },
+  "explain": {
+    "q": "Why does an adrenal lump that causes no symptoms still need tests?",
+    "check": [
+      "It causes no symptoms by definition",
+      "Excess cortisol is ruled out in every patient",
+      "The two questions are whether it looks suspicious for cancer and whether it is making hormones"
+    ],
+    "rows": [
+      2,
+      4,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "What turned up?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "An adrenal incidentaloma is an adrenal lump that causes no symptoms, found on a scan done for another reason (size in the full wording)."
+        },
+        {
+          "row": 3,
+          "short": "Most are benign cortical adenomas that make no excess hormone."
+        },
+        {
+          "row": 7,
+          "short": "Two central questions guide the assessment: does it have features suspicious for cancer, and is it making hormones?"
+        }
+      ]
+    },
+    {
+      "h": "Is it making hormones?",
+      "section": "Investigations",
+      "bridge": "Most make no excess hormone, but every patient still needs testing.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Every patient needs hormone tests, with excess cortisol ruled out in all."
+        },
+        {
+          "row": 11,
+          "short": "A European guideline recommends testing for phaeochromocytoma only when the lump does not look like a typical benign adenoma on imaging (year in the full wording)."
+        },
+        {
+          "row": 8,
+          "short": "When testing for phaeochromocytoma is needed, the first test is plasma-free metanephrines."
+        },
+        {
+          "row": 5,
+          "short": "Primary aldosteronism is tested for in people with high blood pressure or low potassium."
+        }
+      ]
+    },
+    {
+      "h": "Does it look suspicious?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "On CT without contrast, benign nodules typically look even, with a low density (figure in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the patient?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "An incidental finding that could be serious may cause anxiety and change how the person sees their own health."
+        },
+        {
+          "row": 10,
+          "short": "What happens next does not always follow the evidence, partly because evidence is lacking and partly because of worry."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Every adrenal incidentaloma needs hormone tests.",
+    "Rule out excess cortisol in every patient.",
+    "An incidental finding that could be serious may cause anxiety."
+  ],
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      9
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When an adrenal lump is removed or followed up in the UK"
+    },
+    {
+      "t": "Following up lung nodules"
+    },
+    {
+      "t": "Consent and telling the patient about an incidental finding"
+    }
+  ]
+}

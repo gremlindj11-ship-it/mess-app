@@ -1,0 +1,331 @@
+{
+ "topic": "Testicular cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "testicular-sba-markers",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Scan, bloods, staging",
+   "stem": "A 29-year-old man has a hard, painless nodule in his left testicle. Ultrasound shows a solid mass within the testicle. The right testicle is normal. AFP, beta-hCG and LDH are all within the normal range. CT shows no enlarged lymph nodes. He has banked sperm.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Orchidectomy through the groin",
+     "role": "key",
+     "rows": [
+      32,
+      29,
+      14
+     ]
+    },
+    {
+     "t": "Biopsy through the scrotum",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "This alters lymphatic drainage to the inguinal nodes and is not recommended."
+    },
+    {
+     "t": "Repeat markers in several weeks",
+     "role": "do not",
+     "rows": [
+      29,
+      32
+     ],
+     "why": "Normal markers do not exclude a germ cell tumour, so waiting for them to rise only delays treatment."
+    },
+    {
+     "t": "BEP chemotherapy straight away",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "Chemotherapy comes first when markers are raised and metastases need urgent treatment; he has neither."
+    },
+    {
+     "t": "FDG-PET to assess the mass",
+     "role": "do not",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "Evidence does not support PET for staging, and it would not replace removal of the testicle."
+    }
+   ],
+   "idea": "Normal tumour markers do not exclude a germ cell tumour, and radical inguinal orchidectomy is needed to examine and control it."
+  },
+  {
+   "id": "testicular-sba-afp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Scan, bloods, staging",
+   "stem": "A 34-year-old man has an orchidectomy for a testicular mass. The first pathology report, based on a limited sample, describes seminoma. His AFP before surgery was clearly raised. He has normal liver function and no other illness.",
+   "task": "What does the AFP result suggest?",
+   "options": [
+    {
+     "t": "A non-seminoma component",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "A pure seminoma",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "AFP is not raised in pure seminoma."
+    },
+    {
+     "t": "A stromal cell tumour",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      30
+     ],
+     "why": "This is a separate, uncommon group of tumours; his pathology shows a germ cell tumour."
+    },
+    {
+     "t": "A benign cyst",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      30
+     ],
+     "why": "Cysts cause many testicular swellings, but his pathology shows a cancer."
+    },
+    {
+     "t": "A varicocele",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      30
+     ],
+     "why": "This is a common cause of swelling and would not explain a germ cell tumour with raised AFP."
+    }
+   ],
+   "idea": "AFP is not raised in pure seminoma, so a raised AFP indicates a non-seminoma component."
+  },
+  {
+   "id": "testicular-sba-bleomycin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After surgery",
+   "stem": "A 31-year-old man is receiving BEP chemotherapy for metastatic non-seminomatous germ cell cancer. He suddenly develops a dry cough and breathlessness. His temperature and neutrophil count are normal, and CT pulmonary angiography shows no clot. There are new changes at both lung bases.",
+   "task": "Which drug is the most likely cause?",
+   "options": [
+    {
+     "t": "Bleomycin",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Carboplatin",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      45
+     ],
+     "why": "This is a single-course option for stage I seminoma and is not part of his treatment."
+    },
+    {
+     "t": "Cisplatin",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      45
+     ],
+     "why": "This can worsen fertility, but a sudden cough or breathlessness points to bleomycin."
+    },
+    {
+     "t": "Etoposide",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      45
+     ],
+     "why": "BEP often causes myelosuppression, but his neutrophil count is normal and his problem is in the lungs."
+    },
+    {
+     "t": "Mitomycin",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "This is not part of BEP, the regimen he is receiving."
+    }
+   ],
+   "idea": "Sudden cough or breathlessness during chemotherapy for a testicular germ cell tumour should raise suspicion of bleomycin toxicity."
+  },
+  {
+   "id": "testicular-sba-gynaecomastia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A painless lump",
+   "stem": "A 27-year-old man sees his GP with three months of tender swelling of both breasts and low back pain. He takes no medicines or recreational drugs and drinks little alcohol. He had surgery for an undescended right testicle as a child.",
+   "task": "Which examination is most likely to reveal the cause?",
+   "options": [
+    {
+     "t": "Examination of the testicles",
+     "role": "key",
+     "rows": [
+      17,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Examination of the thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Hyperthyroidism can occur with these tumours, but he has no symptoms of it; his history points to the testicle."
+    },
+    {
+     "t": "Examination of the visual fields",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This looks for a pituitary cause, which would not explain back pain or fit his childhood surgery."
+    },
+    {
+     "t": "Examination of the liver and spleen",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "Liver disease can cause breast swelling, but he drinks little and his history points to the testicle."
+    },
+    {
+     "t": "Examination of the lumbar spine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This may assess the pain but would not explain the breast swelling."
+    }
+   ],
+   "idea": "A minority of patients with testicular germ cell tumours have symptoms of metastatic disease, such as lumbar back pain and gynaecomastia."
+  },
+  {
+   "id": "testicular-sba-urgentchemo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Taking out the testicle",
+   "stem": "A 24-year-old man is admitted with worsening breathlessness and needs high-flow oxygen. CT shows widespread lung metastases and enlarged retroperitoneal nodes. Ultrasound shows a mass in the right testicle. AFP and beta-hCG are very high.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Start chemotherapy and delay orchidectomy",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Perform inguinal orchidectomy before chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "This is the usual order, but his metastases are life-threatening and need urgent treatment."
+    },
+    {
+     "t": "Take a trans-scrotal biopsy before chemotherapy",
+     "role": "do not",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "This is not recommended, and would delay urgent treatment."
+    },
+    {
+     "t": "Give radiotherapy to the abdominal nodes",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      33
+     ],
+     "why": "This may be used for a certain type that has spread to abdominal nodes; his lungs are the threat."
+    },
+    {
+     "t": "Begin active surveillance after orchidectomy",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      40
+     ],
+     "why": "This is for stage I disease, not widespread metastases."
+    }
+   ],
+   "idea": "With raised markers and life-threatening metastases, chemotherapy may be started immediately and orchidectomy delayed until the patient is stable."
+  },
+  {
+   "id": "testicular-sba-residual",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "After surgery",
+   "stem": "A 26-year-old man had a radical inguinal orchidectomy for a non-seminomatous germ cell tumour. His AFP was high before surgery. On repeated tests afterwards it falls slightly, then stays well above normal. He has no liver disease.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Residual disease",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Pure seminoma histology",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "AFP is not raised in pure seminoma."
+    },
+    {
+     "t": "Expected fall after surgery",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "A progressive fall to normal is expected once all tumour has been removed; his AFP has levelled off."
+    },
+    {
+     "t": "Low sensitivity of the test",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "Low sensitivity explains normal results in people with cancer, not a result that stays high."
+    },
+    {
+     "t": "Damage to spermatogenesis",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      31
+     ],
+     "why": "This is common in testicular cancer and affects fertility; it does not explain the marker."
+    }
+   ],
+   "idea": "Markers that do not fall progressively to normal after orchidectomy are early evidence of residual disease or recurrence."
+  }
+ ]
+}

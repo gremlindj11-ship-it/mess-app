@@ -1,0 +1,235 @@
+{
+  "topic": "Mitral regurgitation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary and secondary causes, why the ejection fraction misleads, symptoms, echocardiography, acute regurgitation after a heart attack, and surgery.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "In mitral regurgitation, some of the blood pumped by the left ventricle flows backward through the mitral valve instead of forward into the aorta.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Severe mitral regurgitation, but the ejection fraction is normal. Is the ventricle still healthy?",
+    "opts": [
+      "Not necessarily, ejection fraction overestimates contractility here",
+      "Yes, a normal ejection fraction proves it",
+      "Yes, unless there is a murmur"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "In mitral regurgitation, reduced left ventricular afterload keeps ejection fraction normal or above normal until advanced disease. Ejection fraction therefore overestimates contractility.",
+    "rows": [
+      2
+    ]
+  },
+  "explain": {
+    "q": "Why can the ejection fraction mislead in mitral regurgitation?",
+    "check": [
+      "Total stroke volume includes backward flow through the mitral valve",
+      "Reduced afterload keeps ejection fraction normal or above normal until advanced disease",
+      "So it overestimates left ventricular contractility"
+    ],
+    "rows": [
+      2
+    ]
+  },
+  "steps": [
+    {
+      "h": "Bad leaflets or a stretched heart?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 7
+        }
+      ],
+      "table": {
+        "cap": "Two kinds of leak",
+        "head": [
+          "",
+          "Primary",
+          "Secondary"
+        ],
+        "rows": [
+          [
+            "Where the problem is",
+            "Organic leaflet abnormalities",
+            "Left ventricular dysfunction and/or high left atrial pressure"
+          ],
+          [
+            "Example",
+            "Prolapse, perforation, a flail leaflet or papillary muscle rupture",
+            "Left ventricular remodelling that tethers the leaflets"
+          ]
+        ],
+        "claims": [
+          3,
+          8
+        ],
+        "rule": "Primary is a leaflet problem, and secondary is a chamber problem."
+      },
+      "more": [
+        {
+          "row": 10,
+          "short": "Losing the atrial kick in atrial fibrillation leaves a larger annulus and delayed leaflet closure. This is proposed to cause and worsen atrial functional regurgitation (more in the full wording)."
+        },
+        {
+          "row": 4,
+          "short": "Secondary regurgitation is mainly due to functional abnormalities of the left heart chambers. Its two main forms are atrial and ventricular (more in the full wording)."
+        },
+        {
+          "row": 9,
+          "short": "Atrial functional regurgitation, the less common form, comes from annular enlargement with marked left atrial dilatation, while left ventricular size and function are preserved."
+        }
+      ]
+    },
+    {
+      "h": "Why does the ejection fraction look good?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Reduced afterload keeps the ejection fraction normal or above normal until advanced disease, even though some of each beat flows backward. It therefore overestimates contractility (more in the full wording)."
+        },
+        {
+          "row": 11,
+          "short": "Chronic primary regurgitation overloads the left atrium. The ventricle has to raise its stroke volume to keep forward flow, which gradually dilates it (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Would they tell you they are breathless?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Initial assessment includes a full history, examination with auscultation and an ECG. Older people are likely to limit daily activities without reporting complaints (more in the full wording)."
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 28,
+          "short": "Symptoms can include shortness of breath, tiredness, dizziness, palpitations, swollen ankles and feet, and chest pain or discomfort."
+        },
+        {
+          "row": 27
+        }
+      ]
+    },
+    {
+      "h": "What does the echo decide?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14
+        },
+        {
+          "row": 16,
+          "short": "If the first echo is inconclusive, cardiac MRI or transoesophageal echocardiography can help. The transoesophageal scan is best for detail of the lesions, especially before surgery (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "A triangular Doppler signal with an early peak and low velocity supports severe regurgitation. It can occur when acute regurgitation overwhelms the left atrium (more in the full wording)."
+        },
+        {
+          "row": 15,
+          "short": "Qualitative red flags are highly specific for severe regurgitation but lack sensitivity. Quantitative measures estimate orifice area, regurgitant volume and regurgitant fraction (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Suddenly breathless after a heart attack?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 36,
+          "short": "Acute mitral regurgitation after a heart attack, typically papillary muscle rupture, needs immediate vasodilators, diuretics and mechanical circulatory support, then urgent surgery (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In advanced regurgitation, or after it worsens acutely (for example sudden chordal rupture), symptoms occur with left ventricular systolic dysfunction and/or pulmonary hypertension."
+        }
+      ]
+    },
+    {
+      "h": "Repair, replace or clip?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33
+        },
+        {
+          "row": 34,
+          "short": "When surgery is indicated, valve repair is generally preferred over replacement if the result can be durable, because it is linked to better long-term survival."
+        },
+        {
+          "row": 35,
+          "short": "Transcatheter edge-to-edge repair is generally kept for symptomatic severe primary regurgitation when surgical risk is high or prohibitive and the valve anatomy is favourable."
+        },
+        {
+          "row": 19
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "After surgery for degenerative regurgitation, a dilated left atrium, atrial fibrillation, high pulmonary pressure or at least moderate tricuspid regurgitation could be linked with survival (more in the full wording)."
+        },
+        {
+          "row": 24,
+          "short": "With heart valve disease, get heart specialist advice in or before pregnancy. A safe pregnancy is usually possible, though extra monitoring and treatment may be needed."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In mitral regurgitation, a normal ejection fraction overestimates how well the left ventricle contracts.",
+    "When surgery is indicated for primary mitral regurgitation, repair is generally preferred over replacement if the result can be durable.",
+    "Primary mitral regurgitation is a leaflet problem, and secondary is mainly due to the left heart chambers."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      34
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    },
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The heart size and function at which surgery is advised without symptoms"
+    },
+    {
+      "t": "Treating secondary mitral regurgitation"
+    },
+    {
+      "t": "The murmur"
+    },
+    {
+      "t": "Rheumatic disease in detail"
+    }
+  ],
+  "trim": true
+}

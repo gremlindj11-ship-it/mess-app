@@ -1,0 +1,325 @@
+{
+ "topic": "Psoriasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "psoriasis-sba-guttate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other patterns and emergencies",
+   "stem": "A 15-year-old girl has had a rash for five days. Two weeks ago she had tonsillitis. She has dozens of small, round, scaly pink spots over her trunk and upper arms that appeared together. No single larger patch came first. The creases of her elbows and knees are clear and she is afebrile.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Guttate psoriasis",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Pityriasis rosea",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      18
+     ],
+     "why": "This has fine scaling and a herald patch that appears before the generalised eruption; she had no such patch."
+    },
+    {
+     "t": "Atopic dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "This typically occurs in flexural areas, and hers are clear."
+    },
+    {
+     "t": "Inverse psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "This typically presents as smooth, moist patches without scale in the skin folds."
+    },
+    {
+     "t": "Generalised pustular psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This causes widespread sterile pustules, often with chills and high fever."
+    }
+   ],
+   "idea": "Guttate psoriasis is usually triggered by streptococcal infection and presents with numerous small, scaly, drop-like papules and plaques."
+  },
+  {
+   "id": "psoriasis-sba-trigger",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What sets it off",
+   "stem": "A 58-year-old man has had mild plaque psoriasis for twenty years. Over the past two months it has become much more widespread. Three months ago, after a heart attack, he started several new medicines. He does not smoke or drink alcohol, and he has had no recent infection or skin injury.",
+   "task": "Which of his new medicines is most likely to have worsened his psoriasis?",
+   "options": [
+    {
+     "t": "Bisoprolol",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The medicines associated with worsening psoriasis here are lithium, antimalarial drugs and beta-blockers, not statins."
+    },
+    {
+     "t": "Clopidogrel",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The medicines associated with worsening psoriasis here are lithium, antimalarial drugs and beta-blockers, not antiplatelets."
+    },
+    {
+     "t": "Lansoprazole",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The medicines associated with worsening psoriasis here are lithium, antimalarial drugs and beta-blockers, not proton pump inhibitors."
+    },
+    {
+     "t": "Glyceryl trinitrate",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The medicines associated with worsening psoriasis here are lithium, antimalarial drugs and beta-blockers, not nitrates."
+    }
+   ],
+   "idea": "Lithium, antimalarial drugs and beta-blockers have been associated with triggering or worsening psoriasis."
+  },
+  {
+   "id": "psoriasis-sba-erythroderma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Other patterns and emergencies",
+   "stem": "A 49-year-old man with psoriasis feels shivery and unwell. Over four days his skin has become red and hot from his face to his feet, with scale coming off in sheets. His temperature is 38.4°C, pulse 118 and blood pressure 98/60. He recently finished a course of oral prednisolone for asthma.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency hospital admission",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Outpatient phototherapy referral",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      23
+     ],
+     "why": "Phototherapy is for moderate-to-severe psoriasis after topical treatment has failed, not for an unstable patient with a medical emergency."
+    },
+    {
+     "t": "Potent topical steroid to all areas",
+     "role": "do not",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Large quantities of topical steroid are associated with a risk of more severe disease, and he needs hospital care."
+    },
+    {
+     "t": "Calcipotriol and review in a month",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      23
+     ],
+     "why": "Calcipotriol is commonly used for plaque psoriasis; this is a medical emergency."
+    },
+    {
+     "t": "Weekly methotrexate started at home",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      24
+     ],
+     "why": "Systemic medicines are part of treatment, but with hospital admission and supportive care."
+    }
+   ],
+   "idea": "Erythrodermic psoriasis is a medical emergency, and treatment typically involves hospital admission, systemic medicines and supportive care."
+  },
+  {
+   "id": "psoriasis-sba-phototherapy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 28-year-old woman has moderate plaque psoriasis on her trunk, arms and legs. It has not improved with correctly used topical steroids, calcipotriol and coal tar. She has never had any other treatment for it. She has no joint pain. She has chronic kidney disease and is not using contraception.",
+   "task": "Which treatment is the most appropriate to offer next?",
+   "options": [
+    {
+     "t": "Phototherapy",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Oral acitretin",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Acitretin is contraindicated in women of childbearing potential, because it is teratogenic."
+    },
+    {
+     "t": "Oral ciclosporin",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Nephrotoxicity is a major adverse effect, and she already has chronic kidney disease."
+    },
+    {
+     "t": "Subcutaneous secukinumab",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      36
+     ],
+     "why": "Biologics could be considered in moderate-to-severe psoriasis, but phototherapy is a first-line option once topical treatment has failed."
+    },
+    {
+     "t": "Larger amounts of topical steroid",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Large quantities of topical steroid are associated with a risk of more severe disease, such as generalised pustular psoriasis."
+    }
+   ],
+   "idea": "Phototherapy is considered a first-line option for moderate-to-severe psoriasis after topical treatments have failed."
+  },
+  {
+   "id": "psoriasis-sba-koebner",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What sets it off",
+   "stem": "A 33-year-old man with stable plaque psoriasis on his elbows had his appendix removed six weeks ago. He now has a red, scaly, well-demarcated plaque along the healed wound and nowhere else new. He is well, takes no medicines and has had no recent illness.",
+   "task": "What best explains the new plaque?",
+   "options": [
+    {
+     "t": "Local injury to the skin",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Streptococcal infection",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "This usually triggers guttate psoriasis, with numerous small, drop-like lesions."
+    },
+    {
+     "t": "Withdrawal of corticosteroids",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "This may trigger acute generalised pustular psoriasis; he takes no medicines and has no pustules."
+    },
+    {
+     "t": "Fungal infection of a skin fold",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      11
+     ],
+     "why": "This is often confused with inverse psoriasis, which affects skin folds."
+    },
+    {
+     "t": "An effect of a medicine",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Lithium, antimalarials and beta-blockers are associated with worsening, but he takes no medicines."
+    }
+   ],
+   "idea": "In psoriasis, local injury to the skin such as scratching or surgery may lead to typical psoriatic lesions at that site: the Koebner phenomenon."
+  },
+  {
+   "id": "psoriasis-sba-ustekinumab",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 45-year-old woman has severe plaque psoriasis that has not been controlled by topical treatment, phototherapy or methotrexate. Her dermatologist starts ustekinumab. She asks how it differs from the treatments she has already tried.",
+   "task": "What does ustekinumab target?",
+   "options": [
+    {
+     "t": "IL-12 and IL-23",
+     "role": "key",
+     "rows": [
+      44
+     ]
+    },
+    {
+     "t": "IL-17A",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is the target of secukinumab and ixekizumab."
+    },
+    {
+     "t": "Calcineurin",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      44
+     ],
+     "why": "This is the target of ciclosporin."
+    },
+    {
+     "t": "Dihydrofolate reductase",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      44
+     ],
+     "why": "This is inhibited by methotrexate, which she has already tried."
+    },
+    {
+     "t": "Vitamin D receptors",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      44
+     ],
+     "why": "Calcipotriol binds these receptors on keratinocytes."
+    }
+   ],
+   "idea": "Among biologics for psoriasis, ustekinumab targets IL-12 and IL-23."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "topic": "Glomerulonephritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gn-sba-rpgn",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The emergency",
+   "stem": "A 64-year-old man has had three weeks of fatigue, fever, joint pain and weight loss. His blood pressure is 172/98 mmHg. Urine dipstick shows blood and protein, and microscopy shows red cell casts. His creatinine was 84 µmol/L a month ago, 190 µmol/L last week and is 320 µmol/L today. An ultrasound scan shows normal-sized kidneys with no blockage.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Immediate referral to the kidney team for treatment",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      18
+     ]
+    },
+    {
+     "t": "Ramipril, with a repeat blood test in four weeks",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "Blood pressure treatment helps protect the kidneys, but this falling function needs immediate treatment."
+    },
+    {
+     "t": "Routine outpatient referral for a kidney biopsy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "A biopsy may be needed, but a routine wait risks irreversible kidney failure."
+    },
+    {
+     "t": "Supportive care alone, with repeat urine tests",
+     "role": "do not",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "Supportive care alone suits IgA nephropathy without a rapid fall in kidney function."
+    },
+    {
+     "t": "Antibiotics for a presumed urinary tract infection",
+     "role": "do not",
+     "rows": [
+      9,
+      16
+     ],
+     "why": "Red cell casts with a rising creatinine point to nephritic syndrome."
+    }
+   ],
+   "idea": "Rapidly progressive glomerulonephritis is a kidney emergency needing immediate treatment to prevent irreversible kidney failure."
+  },
+  {
+   "id": "gn-sba-iga",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two common patterns",
+   "stem": "A 24-year-old man passes cola-coloured urine on the second day of a sore throat and runny nose. The same thing happened with a cold last winter. He has no oedema, rash or joint pain. His blood pressure is 124/76 mmHg, and his creatinine and complement levels are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "IgA nephropathy",
+     "role": "key",
+     "rows": [
+      12,
+      10,
+      20
+     ]
+    },
+    {
+     "t": "Post-streptococcal glomerulonephritis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This typically follows weeks after the infection, not alongside it."
+    },
+    {
+     "t": "Anti-GBM disease",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "This typically causes a rapid fall in kidney function; his creatinine is normal."
+    },
+    {
+     "t": "ANCA-associated vasculitis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This commonly causes fever, weight loss and joint pain, with a rapid fall in kidney function."
+    },
+    {
+     "t": "Alport syndrome",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      12
+     ],
+     "why": "This is considered when haematuria comes with features such as hearing loss; his bleeding comes with colds."
+    }
+   ],
+   "idea": "In IgA nephropathy, visible haematuria appears at the same time as an upper respiratory infection."
+  },
+  {
+   "id": "gn-sba-ace",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 38-year-old woman has IgA nephropathy confirmed by biopsy. She feels well. Her blood pressure is 148/92 mmHg on repeated readings. Her urine shows persistent protein. Her creatinine has been stable for a year and her potassium is normal. She is not pregnant and takes no medicines.",
+   "task": "What is the most appropriate treatment to start?",
+   "options": [
+    {
+     "t": "An ACE inhibitor",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "High-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Immunosuppression is kept for people who stay at high risk despite maximal supportive care, which she has not had."
+    },
+    {
+     "t": "Cyclophosphamide",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This is part of treatment for ANCA-associated vasculitis, not first-line for stable IgA nephropathy."
+    },
+    {
+     "t": "Rituximab",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This is part of treatment for ANCA-associated vasculitis, not first-line for stable IgA nephropathy."
+    },
+    {
+     "t": "No treatment until creatinine rises",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Supportive care, including blood pressure treatment, is the first-line treatment."
+    }
+   ],
+   "idea": "Supportive care is first-line in stable IgA nephropathy, and an ACE inhibitor lowers blood pressure and helps protect the kidneys."
+  },
+  {
+   "id": "gn-sba-anca",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 58-year-old woman has had several weeks of fever, weight loss and aching joints. Her creatinine has doubled in ten days. Urine microscopy shows dysmorphic red cells and red cell casts. Her C3 and C4 are normal, and an ultrasound scan of her kidneys is normal. The kidney team is on the way to see her.",
+   "task": "Which blood test is most likely to identify the cause?",
+   "options": [
+    {
+     "t": "Antineutrophil cytoplasmic antibodies",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      20
+     ]
+    },
+    {
+     "t": "Hepatitis B and C serology",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "These infections can cause glomerulonephritis, but her rapid fall in function with systemic symptoms fits ANCA-associated vasculitis."
+    },
+    {
+     "t": "HIV antibody and antigen test",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      17
+     ],
+     "why": "HIV can cause glomerulonephritis, but her picture fits ANCA-associated vasculitis."
+    },
+    {
+     "t": "Serum cholesterol and triglycerides",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "High cholesterol is a complication of glomerulonephritis and does not show its cause."
+    },
+    {
+     "t": "Repeat complement levels",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Complement is already normal, which is typical of ANCA-type disease."
+    }
+   ],
+   "idea": "ANCA serology is an essential test when rapidly progressive glomerulonephritis is suspected."
+  },
+  {
+   "id": "gn-sba-oedema",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What goes wrong",
+   "stem": "A 9-year-old boy has puffy ankles and dark urine two weeks after treatment for impetigo. His blood pressure is high for his age. Urine microscopy shows red cell casts. His serum albumin is normal, and his creatinine is slightly raised.",
+   "task": "What best explains his oedema?",
+   "options": [
+    {
+     "t": "Salt and fluid retention from a low GFR",
+     "role": "key",
+     "rows": [
+      6,
+      5,
+      13
+     ]
+    },
+    {
+     "t": "Low oncotic pressure from albumin loss",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "His albumin is normal and his urine shows a nephritic picture; its oedema mainly comes from raised hydrostatic pressure."
+    },
+    {
+     "t": "Blockage of the ureters by blood clots",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      6
+     ],
+     "why": "Ultrasound looks for blockages, but red cell casts and hypertension point to nephritic syndrome."
+    },
+    {
+     "t": "Venous clots in both of his legs",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      6
+     ],
+     "why": "Blood clots are a complication of glomerulonephritis, but do not explain his high blood pressure and red cell casts."
+    },
+    {
+     "t": "Acute interstitial inflammation of the kidney",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "This can mimic glomerulonephritis, but red cell casts after a skin infection fit nephritic syndrome."
+    }
+   ],
+   "idea": "Oedema in nephritic syndrome mainly results from raised hydrostatic pressure, caused by a low GFR and activation of the renin-angiotensin-aldosterone system."
+  }
+ ]
+}

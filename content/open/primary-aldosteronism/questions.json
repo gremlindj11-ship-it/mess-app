@@ -1,0 +1,273 @@
+{
+ "topic": "Primary aldosteronism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pa-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test the ratio, then confirm",
+   "stem": "A 45-year-old woman has blood pressure of 168/102 mmHg despite taking three antihypertensives as prescribed. Sodium is 143 mmol/L and potassium 3.2 mmol/L. She has no weight gain, sweating or palpitations. Renal ultrasound is normal.",
+   "task": "Which test should be done first to look for the likely cause?",
+   "options": [
+    {
+     "t": "Aldosterone-to-renin ratio",
+     "role": "key",
+     "rows": [
+      14,
+      12
+     ]
+    },
+    {
+     "t": "Adrenal CT",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "This is for finding the subtype, after the biochemical diagnosis."
+    },
+    {
+     "t": "Adrenal vein sampling",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This follows CT in patients who could have surgery."
+    },
+    {
+     "t": "Saline infusion test",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This confirms the diagnosis after a positive screening ratio."
+    },
+    {
+     "t": "Trial of spironolactone",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      26
+     ],
+     "why": "This is a treatment, and it would interfere with the test she needs."
+    }
+   ],
+   "idea": "The aldosterone-to-renin ratio is the case-detection test for primary aldosteronism."
+  },
+  {
+   "id": "pa-sba-avs",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "One side or both?",
+   "stem": "A 52-year-old man has confirmed primary aldosteronism. CT shows a 12 mm nodule in the left adrenal gland and a normal right gland. He is fit and would like an operation if it could cure him.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Adrenal vein sampling",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Left adrenal removal",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "The nodule may be a non-secreting incidentaloma, so the source must be shown first."
+    },
+    {
+     "t": "Lifelong spironolactone",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for bilateral disease, or when surgery is not possible."
+    },
+    {
+     "t": "Repeat CT in a year",
+     "role": "do not",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "This leaves his disease untreated and does not show which gland is overactive."
+    },
+    {
+     "t": "Fludrocortisone suppression test",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This is a confirmatory test, and his diagnosis is already confirmed."
+    }
+   ],
+   "idea": "CT accuracy is limited, so adrenal vein sampling is the accepted next step for surgical candidates."
+  },
+  {
+   "id": "pa-sba-bilat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Operate or block",
+   "stem": "A 58-year-old woman has primary aldosteronism. Adrenal vein sampling shows equal excess aldosterone from both glands. Blood pressure is 156/94 mmHg, potassium 3.3 mmol/L and kidney function normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Spironolactone",
+     "role": "key",
+     "rows": [
+      26,
+      21
+     ]
+    },
+    {
+     "t": "Laparoscopic adrenalectomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is the best treatment for one-sided disease."
+    },
+    {
+     "t": "Potassium tablets alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "These correct the potassium but do not block the excess aldosterone."
+    },
+    {
+     "t": "Bendroflumethiazide",
+     "role": "do not",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "A thiazide is a diuretic that would lower her potassium further."
+    },
+    {
+     "t": "Doxazosin alone",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "This is useful during testing, but does not block aldosterone."
+    }
+   ],
+   "idea": "Bilateral primary aldosteronism is treated with a mineralocorticoid receptor antagonist."
+  },
+  {
+   "id": "pa-sba-falseneg",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Test the ratio, then confirm",
+   "stem": "A 49-year-old man has resistant hypertension and a potassium of 3.4 mmol/L. His aldosterone-to-renin ratio is normal. He takes ramipril, amlodipine and indapamide.",
+   "task": "Which factor is most likely to have made the ratio misleading?",
+   "options": [
+    {
+     "t": "Medicines that raise renin",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Autonomous aldosterone production",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "This raises aldosterone and suppresses renin, so the ratio would be high."
+    },
+    {
+     "t": "Expansion of the blood volume",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      29
+     ],
+     "why": "This happens in the disease and goes with a suppressed renin."
+    },
+    {
+     "t": "A non-secreting adrenal nodule",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This may confuse the CT, not the blood ratio."
+    },
+    {
+     "t": "Hydrogen ion loss in the urine",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This causes a metabolic alkalosis and does not explain a normal ratio."
+    }
+   ],
+   "idea": "Diuretics, ACE inhibitors and dihydropyridines stimulate renin and may cause a false negative ratio."
+  },
+  {
+   "id": "pa-sba-post",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is worth finding",
+   "stem": "A 50-year-old man had a left laparoscopic adrenalectomy for an aldosterone-producing adenoma. He is going home the next day. Before surgery he took spironolactone and potassium chloride. Potassium is 4.6 mmol/L.",
+   "task": "What is the most appropriate plan for these two medicines?",
+   "options": [
+    {
+     "t": "Stop both and monitor potassium",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Continue both for four weeks",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "The other gland is suppressed, so potassium may rise dangerously."
+    },
+    {
+     "t": "Stop spironolactone only",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Potassium supplements also add to the risk of hyperkalaemia."
+    },
+    {
+     "t": "Stop potassium chloride only",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Spironolactone also adds to the risk of hyperkalaemia."
+    },
+    {
+     "t": "Halve the dose of both",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Both should stop directly after surgery, not be reduced."
+    }
+   ],
+   "idea": "After adrenalectomy, the other gland is suppressed and hyperkalaemia may occur, so mineralocorticoid antagonists and potassium supplements are stopped."
+  }
+ ]
+}

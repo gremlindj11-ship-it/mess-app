@@ -1,0 +1,265 @@
+{
+ "topic": "Prematurity",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "prem-sba-antenatal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before the birth",
+   "stem": "A 29-year-old woman is in established preterm labour at 26 weeks. Contractions are regular and her cervix is 5 cm dilated. Her observations are normal and the fetal heart rate is reassuring. She has been given her first steroid injection and is in a hospital with a neonatal unit.",
+   "task": "Which additional treatment helps protect the baby's brain?",
+   "options": [
+    {
+     "t": "Magnesium sulphate",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Vaginal progesterone",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      19
+     ],
+     "why": "Treatment to prevent early labour is considered before labour starts, not when it is established."
+    },
+    {
+     "t": "Caffeine citrate",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is given to the baby after birth for apnoea or when coming off a ventilator."
+    },
+    {
+     "t": "Exogenous surfactant",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "This treats the baby's lungs after birth."
+    },
+    {
+     "t": "A cervical stitch",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This aims to prevent early labour in women at risk."
+    }
+   ],
+   "idea": "Magnesium sulphate in very premature labour can help protect the baby's brain development."
+  },
+  {
+   "id": "prem-sba-cpap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The first minutes",
+   "stem": "A boy is born at 29 weeks after spontaneous labour. Cord clamping was deferred and he has been wrapped in a polythene bag under a radiant warmer. At 2 minutes he is breathing regularly with mild sternal recession. His heart rate is 140 beats per minute.",
+   "task": "What is the most appropriate respiratory support?",
+   "options": [
+    {
+     "t": "CPAP by mask or nasal prongs",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Elective intubation and ventilation",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "He is breathing for himself, so support without a tube comes first."
+    },
+    {
+     "t": "Immediate intubation for surfactant",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is for babies with RDS who need it, and a less invasive method is preferred."
+    },
+    {
+     "t": "Free-flow oxygen without pressure",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "A preterm infant breathing spontaneously should be stabilised with pressure support."
+    },
+    {
+     "t": "Observation in room air alone",
+     "role": "do not",
+     "rows": [
+      23,
+      9
+     ],
+     "why": "He has recession and is at risk of RDS, so support should start now."
+    }
+   ],
+   "idea": "Preterm infants who are breathing spontaneously should be stabilised with CPAP."
+  },
+  {
+   "id": "prem-sba-rds",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lungs without surfactant",
+   "stem": "A girl is born at 28 weeks by emergency caesarean section, before antenatal steroids could be given. Within an hour she is grunting with marked sternal recession, and needs increasing oxygen on CPAP. Her temperature is normal, there was no prolonged rupture of membranes, and infection markers are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Respiratory distress syndrome",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Bronchopulmonary dysplasia",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a chronic disease that follows ventilation or oxygen treatment."
+    },
+    {
+     "t": "Pulmonary oedema from an open duct",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This follows increased blood flow to the lungs and would not be the usual cause in the first hour."
+    },
+    {
+     "t": "Late-onset neonatal sepsis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is usually picked up from contact in hospital, and her infection markers are normal."
+    },
+    {
+     "t": "Apnoea of prematurity",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is pauses in breathing, not grunting and recession with rising oxygen needs."
+    }
+   ],
+   "idea": "In preterm babies RDS is caused by immature lungs and a lack of surfactant, with increased work of breathing from soon after birth."
+  },
+  {
+   "id": "prem-sba-nec",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Gut, brain and heart",
+   "stem": "A 12-day-old boy born at 27 weeks has been on increasing formula feeds. Over 6 hours he develops bile-stained vomiting, a tense, distended abdomen and blood in his stools. He is pale and mottled with repeated apnoeas. Abdominal X-ray shows gas under the diaphragm.",
+   "task": "What is the most likely underlying condition?",
+   "options": [
+    {
+     "t": "Necrotising enterocolitis",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Patent ductus arteriosus",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This can reduce blood flow to the gut but does not itself cause free gas."
+    },
+    {
+     "t": "Intraventricular haemorrhage",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This may cause pallor and apnoea, but not a perforated bowel."
+    },
+    {
+     "t": "Coagulase-negative staphylococcal sepsis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This may cause apnoea at this age, but not free gas in the abdomen."
+    },
+    {
+     "t": "Hypothermia with poor feeding",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This may cause apnoea, but not bloody stools and perforation."
+    }
+   ],
+   "idea": "Necrotising enterocolitis in premature infants causes rapid necrosis of the bowel wall with perforation and secondary peritonitis."
+  },
+  {
+   "id": "prem-sba-oxygen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Later on",
+   "stem": "A girl born at 25 weeks is 3 weeks old and needs supplemental oxygen. Her saturations are within the unit's target range. Her father has read that oxygen can damage the eyes and asks for the target to be lowered.",
+   "task": "What is the main risk of choosing a lower saturation target?",
+   "options": [
+    {
+     "t": "Higher risk of death",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Higher risk of severe retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      14
+     ],
+     "why": "This risk falls with a lower target."
+    },
+    {
+     "t": "Higher risk of surfactant deficiency",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This results from lung immaturity, not from the oxygen target."
+    },
+    {
+     "t": "Higher risk of coagulase-negative sepsis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is an infection of hospitalised babies and is not the known harm of a lower target."
+    },
+    {
+     "t": "Higher risk of low blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This may follow hypothermia, not a lower oxygen target."
+    }
+   ],
+   "idea": "Lower saturation targets reduce severe retinopathy of prematurity but increase deaths and necrotising enterocolitis."
+  }
+ ]
+}

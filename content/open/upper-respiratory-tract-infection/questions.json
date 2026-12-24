@@ -1,0 +1,278 @@
+{
+ "topic": "Upper respiratory tract infection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "urti-sba-cold",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the symptoms",
+   "stem": "A 31-year-old teacher has had a runny nose, sneezing and a mild cough for 4 days. Her nasal discharge has turned green. Temperature is 37.4 °C, her chest is clear and her sinuses are not tender. She asks for something to clear it before the weekend.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Fluids, rest and paracetamol",
+     "role": "key",
+     "rows": [
+      22,
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Oral phenoxymethylpenicillin",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Antibiotics do not help a viral infection, even when nasal discharge is purulent."
+    },
+    {
+     "t": "CT scan of the paranasal sinuses",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Imaging is not part of uncomplicated acute rhinosinusitis; sinuses are often opaque in a cold."
+    },
+    {
+     "t": "Nasal swab for a full virus panel",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A routine virus panel is not needed because most of these illnesses settle by themselves."
+    },
+    {
+     "t": "Decongestant spray for four weeks",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Decongestant sprays should be used only for a short time, as longer use can cause rebound congestion."
+    }
+   ],
+   "idea": "A cold can usually be treated at home with rest, fluids and paracetamol or ibuprofen; antibiotics do not help."
+  },
+  {
+   "id": "urti-sba-airway",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Danger signs and complications",
+   "stem": "A 44-year-old man has had a severe sore throat for a day and can no longer swallow. He is sitting forward and drooling, with a muffled voice and a harsh noise on breathing in. Temperature is 39.2 °C.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency airway assessment in hospital",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      32
+     ]
+    },
+    {
+     "t": "Throat swab with review later this week",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Drooling and stridor are an emergency; waiting for a swab is unsafe."
+    },
+    {
+     "t": "Oral antibiotics with a review tomorrow",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "He cannot swallow tablets, and his airway may be at risk."
+    },
+    {
+     "t": "Ibuprofen and salt water gargles at home",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Simple measures suit a cold or mild sore throat, not signs of a threatened airway."
+    },
+    {
+     "t": "Blood test for glandular fever and rest",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This would not address his stridor, which needs emergency care."
+    }
+   ],
+   "idea": "Difficulty breathing, inability to swallow, drooling or stridor with a sore throat needs emergency care."
+  },
+  {
+   "id": "urti-sba-double",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else could it be?",
+   "stem": "A 38-year-old woman had a cold with a blocked nose and sneezing. She was improving by day 5. On day 8 she has severe pain over her left cheek, a high fever and thick yellow discharge from the left nostril.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Acute bacterial rhinosinusitis",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Prolonged viral rhinosinusitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      17
+     ],
+     "why": "A viral illness usually improves gradually; she improved and then became much worse."
+    },
+    {
+     "t": "Reaction to a decongestant spray",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Overuse can worsen symptoms, but it does not explain fever and one-sided pain."
+    },
+    {
+     "t": "A second common cold",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      17
+     ],
+     "why": "A new cold brings a runny nose, sneezing and sore throat, not severe one-sided facial pain."
+    },
+    {
+     "t": "Influenza",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Flu is more severe than a cold, but improvement followed by one-sided facial pain does not fit."
+    }
+   ],
+   "idea": "Significant worsening after initial improvement, or double worsening, should raise suspicion of acute bacterial rhinosinusitis."
+  },
+  {
+   "id": "urti-sba-spray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the symptoms",
+   "stem": "A 32-year-old man had a cold 5 weeks ago. The sneezing, cough and sore throat went, but his nose is still blocked on both sides. He has used xylometazoline spray from a supermarket several times a day since the cold began. He has no fever, facial pain or discharge.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stop using the spray",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Add an oral antibiotic",
+     "role": "do not",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "He has no sign of bacterial infection, and antibiotics do not relieve cold symptoms."
+    },
+    {
+     "t": "Use the spray more often",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Using it for longer than recommended causes rebound congestion, so more would not help."
+    },
+    {
+     "t": "Book a CT scan of his sinuses",
+     "role": "do not",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Imaging is not part of diagnosing uncomplicated acute rhinosinusitis, and long use of the spray explains his blockage."
+    },
+    {
+     "t": "Request a virus panel",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "A routine virus panel is not needed, and his other cold symptoms have settled."
+    }
+   ],
+   "idea": "Decongestant nasal sprays should be used only for a short time, because longer use can cause rebound congestion."
+  },
+  {
+   "id": "urti-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treating the symptoms",
+   "stem": "A 26-year-old man with a common cold for 3 days asks for amoxicillin because a previous cold got better while he was taking it. He has a runny nose, sneezing and a sore throat. Examination of his ears, throat and chest is normal.",
+   "task": "What best explains why the drug would be ineffective?",
+   "options": [
+    {
+     "t": "His illness is caused by a virus",
+     "role": "key",
+     "rows": [
+      5,
+      26
+     ]
+    },
+    {
+     "t": "His bacteria are likely to be resistant",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "Colds are caused by viruses, so resistance is not the reason."
+    },
+    {
+     "t": "Tablets do not reach the nasal lining",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "The problem is the cause of the illness, not where the drug goes."
+    },
+    {
+     "t": "Amoxicillin needs to be started on day one",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "Starting earlier would not help, because the infection is not bacterial."
+    },
+    {
+     "t": "His immune system blocks the antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "Antibiotics fail in a cold because it is viral."
+    }
+   ],
+   "idea": "Colds are caused by viruses, and antibiotics do not relieve symptoms or speed recovery."
+  }
+ ]
+}

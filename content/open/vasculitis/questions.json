@@ -1,0 +1,281 @@
+{
+ "topic": "Vasculitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vasc-sba-pr3",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Antibody, then tissue",
+   "stem": "A 58-year-old man has had nosebleeds, nasal crusting and hearing loss for 4 months. He now has haemoptysis, fever and weight loss. He has never had asthma. Urine dipstick shows blood and protein. Chest X-ray shows several cavitating nodules, and creatinine has doubled since last year. His eosinophil count is normal.",
+   "task": "Which finding is most likely?",
+   "options": [
+    {
+     "t": "Raised PR3-ANCA",
+     "role": "key",
+     "rows": [
+      18,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Raised MPO-ANCA",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "This is more typical of microscopic polyangiitis; nasal and ear disease with lung nodules fits granulomatosis with polyangiitis."
+    },
+    {
+     "t": "Raised eosinophil count",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "This goes with eosinophilic granulomatosis with polyangiitis, which is linked to asthma, and his count is normal."
+    },
+    {
+     "t": "Diminished arm pulses",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "This fits Takayasu arteritis, which primarily affects large arteries in young women."
+    },
+    {
+     "t": "Glomerular complement deposits",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      12
+     ],
+     "why": "Kidney vasculitis linked to ANCA shows little or no complement staining."
+    }
+   ],
+   "idea": "Most people with granulomatosis with polyangiitis have PR3-ANCA."
+  },
+  {
+   "id": "vasc-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibody, then tissue",
+   "stem": "A 66-year-old woman has had fatigue, joint pain and a purpuric rash on her legs for 6 weeks. Creatinine is 212 micromol/L, up from 78 micromol/L 3 months ago. Urine shows red cell casts and protein. MPO-ANCA is positive. Blood pressure is 148/86 mmHg, platelets and clotting are normal, and ultrasound shows two normal-sized kidneys.",
+   "task": "Which test should be done to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Kidney biopsy",
+     "role": "key",
+     "rows": [
+      21,
+      12,
+      20
+     ]
+    },
+    {
+     "t": "Temporal artery biopsy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This is a test for giant cell arteritis, which does not fit purpura with failing kidneys."
+    },
+    {
+     "t": "Repeat ANCA by immunofluorescence",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Immunoassays are recommended for screening, and an ANCA result alone cannot confirm the diagnosis."
+    },
+    {
+     "t": "Imaging of the aorta",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "This is used in Takayasu arteritis, a disease of large vessels."
+    },
+    {
+     "t": "Skin prick testing",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      21
+     ],
+     "why": "She has no asthma, and allergy testing would not show the cause of her kidney disease."
+    }
+   ],
+   "idea": "In ANCA-associated vasculitis with kidney involvement, a kidney biopsy is preferred, when possible, to confirm the diagnosis."
+  },
+  {
+   "id": "vasc-sba-induction",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Induce, then maintain",
+   "stem": "A 61-year-old man has biopsy-confirmed granulomatosis with polyangiitis affecting his lungs and kidneys. Creatinine is 180 micromol/L. He has started a high-dose glucocorticoid today. He has no infection, and his hepatitis B tests are negative.",
+   "task": "What should be added now to induce remission?",
+   "options": [
+    {
+     "t": "Rituximab",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Azathioprine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This has been used to keep remission once it is achieved, not to induce it in severe disease."
+    },
+    {
+     "t": "Co-trimoxazole alone",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This helps prevent infection during treatment; it does not control the vasculitis."
+    },
+    {
+     "t": "No other immunosuppressant",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Adding cyclophosphamide or rituximab to a glucocorticoid gives better control than a glucocorticoid alone."
+    },
+    {
+     "t": "Alendronic acid",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Bone protection should be considered with prolonged glucocorticoids, but it does not treat the vasculitis."
+    }
+   ],
+   "idea": "To induce remission in ANCA-associated vasculitis, a glucocorticoid is combined with cyclophosphamide or rituximab."
+  },
+  {
+   "id": "vasc-sba-pjp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Harm from treatment",
+   "stem": "A 57-year-old woman with microscopic polyangiitis is about to start rituximab with high-dose prednisolone. She has no drug allergies. Kidney function, potassium and full blood count are normal. She already takes a proton pump inhibitor and bone protection.",
+   "task": "Which additional medicine should be considered to prevent a serious lung infection?",
+   "options": [
+    {
+     "t": "Co-trimoxazole",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Azathioprine",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This is an immunosuppressant, so it would add to the infection risk."
+    },
+    {
+     "t": "Cyclophosphamide",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "This is another way to induce remission; adding it would increase immunosuppression."
+    },
+    {
+     "t": "Nystatin",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This can protect against candida in the mouth, not Pneumocystis jirovecii pneumonia."
+    },
+    {
+     "t": "Methylprednisolone",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "More glucocorticoid adds to the risk of harm and does not prevent infection."
+    }
+   ],
+   "idea": "With rituximab for ANCA-associated vasculitis, prophylactic co-trimoxazole should be considered."
+  },
+  {
+   "id": "vasc-sba-takayasu",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Types by vessel size",
+   "stem": "A 27-year-old woman has had tiredness, night sweats and weight loss for 5 months. Her left arm aches when she hangs out washing and recovers with rest. Her left radial pulse is weak, and blood pressure is 34 mmHg lower in the left arm. ESR is raised. Urine dipstick is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Takayasu arteritis",
+     "role": "key",
+     "rows": [
+      16,
+      6
+     ]
+    },
+    {
+     "t": "Giant cell arteritis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This is also a large vessel vasculitis, but it is a disease of older adults."
+    },
+    {
+     "t": "Polyarteritis nodosa",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      16
+     ],
+     "why": "This involves medium-sized arteries; new hypertension with systemic symptoms is the clue."
+    },
+    {
+     "t": "Microscopic polyangiitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      9
+     ],
+     "why": "This affects small vessels, most often in the lungs and kidneys, and her urine is normal."
+    },
+    {
+     "t": "Eosinophilic polyangiitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "This is associated with asthma and eosinophilia."
+    }
+   ],
+   "idea": "Takayasu arteritis primarily affects young women and can cause arm claudication and diminished pulses."
+  }
+ ]
+}

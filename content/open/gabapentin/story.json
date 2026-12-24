@@ -1,0 +1,129 @@
+{
+  "topic": "Gabapentin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how gabapentin acts on nerves, its uses, side effects including slow breathing, kidney disease, antacids, opioids, and how to stop.",
+  "not_covered": "The gaps list doses and kidney dosing.",
+  "idea": "Gabapentin quietens nerves by reducing transmitter release, and the kidney clears it, so sedation builds up when the kidney fails.",
+  "idea_rows": [
+    3,
+    12
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Gabapentin is a gabapentinoid that acts on calcium channels in nerves.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds a subunit of presynaptic calcium channels, which reduces calcium currents and neurotransmitter release."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Gabapentin is used for focal seizures and for peripheral neuropathic pain in adults.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Pregabalin works in a similar way, but it can also be taken for anxiety."
+        },
+        {
+          "row": 23,
+          "short": "Both can induce or worsen myoclonic and absence seizures."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Common side effects of gabapentin include sleepiness, dizziness, nausea and swollen limbs.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Weight gain, dry mouth and memory problems are also common."
+        },
+        {
+          "row": 8,
+          "short": "Rare serious side effects include an inflamed pancreas, hallucinations, and thoughts of self-harm or suicide."
+        },
+        {
+          "row": 10,
+          "short": "It carries a risk of severe respiratory depression, which has been reported even without opioids."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Some patients need more care with gabapentin.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A dose change should be considered in elderly people and those with lung disease, neurological disease or renal impairment."
+        },
+        {
+          "row": 12,
+          "short": "It is excreted by the kidneys, so the dose should be titrated to the glomerular filtration rate."
+        },
+        {
+          "row": 16,
+          "short": "Antacids can reduce the amount that the body takes in, so it does not work as well."
+        },
+        {
+          "row": 17,
+          "short": "People who need an antacid are advised to take it at least 2 hours before or after gabapentin."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Patients taking gabapentin should be watched for sedation, misuse and dependence.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "With an opioid, patients should be observed for somnolence, sedation and respiratory depression, and the dose of either drug reduced appropriately."
+        },
+        {
+          "row": 15,
+          "short": "Healthcare professionals are asked to evaluate patients carefully for a history of drug abuse before prescribing."
+        },
+        {
+          "row": 20,
+          "short": "In epilepsy, stopping suddenly can cause seizures that will not stop."
+        },
+        {
+          "row": 22,
+          "short": "Gradually reducing the dose can prevent withdrawal seizures and other symptoms."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gabapentin",
+          "url": "https://www.nhs.uk/medicines/gabapentin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Slow breathing can happen without an opioid.",
+    "Antacids can make it work less well.",
+    "Reduce the dose gradually when stopping."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How far to lower the dose in kidney disease"
+    },
+    {
+      "t": "How to swap to pregabalin"
+    }
+  ]
+}

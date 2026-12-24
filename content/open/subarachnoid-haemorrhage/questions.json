@@ -1,0 +1,334 @@
+{
+ "topic": "Subarachnoid haemorrhage",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sah-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving there is blood",
+   "stem": "A 53-year-old man with migraine is woken by the worst headache of his life, at the back of his head and unlike his usual attacks. It began two hours ago. He has vomited twice. He is alert, his neck is stiff, and there are no focal neurological signs.",
+   "task": "What is the most appropriate first investigation?",
+   "options": [
+    {
+     "t": "CT scan of the head",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Lumbar puncture for xanthochromia",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This has a critical role when imaging is inconclusive; imaging comes first."
+    },
+    {
+     "t": "Digital subtraction angiography",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      18
+     ],
+     "why": "This is the most definitive test for characterising an aneurysm, but it is invasive and not routinely first-line."
+    },
+    {
+     "t": "Lumbar puncture for red cell count",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23,
+      18
+     ],
+     "why": "Imaging comes first, and red cells alone can come from a traumatic tap."
+    },
+    {
+     "t": "Transcranial Doppler ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      18
+     ],
+     "why": "Looking for narrowed arteries matters later, for vasospasm; the first need is to show the bleed."
+    }
+   ],
+   "idea": "If symptoms and signs suggest aneurysmal subarachnoid haemorrhage, immediate cerebral imaging is essential, preferably CT."
+  },
+  {
+   "id": "sah-sba-lp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving there is blood",
+   "stem": "A 44-year-old woman had a sudden, severe headache while lifting a box two days ago. It has eased but not gone, and her neck feels stiff. She is alert with no focal signs. CT head today is reported as normal, but the team still suspects a bleed.",
+   "task": "Which test best shows whether she has bled?",
+   "options": [
+    {
+     "t": "Cerebrospinal fluid for xanthochromia",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "CT angiography of the cerebral vessels",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This looks for a source such as an aneurysm; it does not directly test for subarachnoid blood."
+    },
+    {
+     "t": "Digital subtraction angiography",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24,
+      21
+     ],
+     "why": "This characterises an aneurysm. An aneurysm alone would not prove that she has bled."
+    },
+    {
+     "t": "Clearing of red cells across the tubes",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "This is unreliable for telling a true bleed from a traumatic tap."
+    },
+    {
+     "t": "Troponin and a twelve-lead ECG",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      21
+     ],
+     "why": "These can be abnormal after a bleed, but they do not show blood in the subarachnoid space."
+    }
+   ],
+   "idea": "Lumbar puncture tests for blood rather than for the aneurysm, and xanthochromia can remain detectable for several days."
+  },
+  {
+   "id": "sah-sba-nimodipine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protecting the brain",
+   "stem": "A 49-year-old woman is admitted with a subarachnoid haemorrhage confirmed on CT. CT angiography shows a ruptured anterior communicating artery aneurysm, and coiling is planned. She is drowsy but swallowing safely. Blood pressure is 128/76 mmHg.",
+   "task": "Which medicine should be started now to improve her neurological outcome?",
+   "options": [
+    {
+     "t": "Oral nimodipine",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Oral dexamethasone",
+     "role": "do not",
+     "rows": [
+      41,
+      29
+     ],
+     "why": "There is no evidence that steroids reduce early brain injury or improve outcome."
+    },
+    {
+     "t": "Long-term tranexamic acid",
+     "role": "do not",
+     "rows": [
+      42,
+      29
+     ],
+     "why": "This reduced rebleeding but did not improve functional outcome, because of more ischaemic complications."
+    },
+    {
+     "t": "Oral codeine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Pain relief may be part of her care, but it is nimodipine that improves neurological outcome."
+    },
+    {
+     "t": "Oral ondansetron",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Medicine for nausea may be part of her care, but it is nimodipine that improves neurological outcome."
+    }
+   ],
+   "idea": "All patients with aneurysmal subarachnoid haemorrhage should be given oral nimodipine from the beginning, because it improves neurological outcome."
+  },
+  {
+   "id": "sah-sba-hydro",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why patients get worse",
+   "stem": "A 58-year-old man is in intensive care the day after a subarachnoid haemorrhage. Over six hours he has become steadily harder to rouse. His pupils are small and react poorly, and he has had no seizure. Repeat CT shows enlarged ventricles and no new blood.",
+   "task": "What is the most likely cause of his deterioration?",
+   "options": [
+    {
+     "t": "Acute hydrocephalus",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Rebleeding from the aneurysm",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      34
+     ],
+     "why": "The aneurysm is prone to bleed again early on, but the repeat CT shows no new blood."
+    },
+    {
+     "t": "Vasospasm of cerebral arteries",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Vasospasm can cause delayed ischaemia, but it would not explain enlarged ventricles."
+    },
+    {
+     "t": "Delayed cerebral ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "This is a recognised complication, but enlarged ventricles with a gradual decline fit hydrocephalus."
+    },
+    {
+     "t": "Medicine-related drowsiness",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      34
+     ],
+     "why": "He may be having medicines for symptoms, but these do not explain enlarged ventricles."
+    }
+   ],
+   "idea": "Acute hydrocephalus is a decreased level of consciousness with enlarged ventricles, typically developing gradually over hours."
+  },
+  {
+   "id": "sah-sba-sodium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why patients get worse",
+   "stem": "A 61-year-old woman is eight days on from a subarachnoid haemorrhage treated by coiling. She takes nimodipine. Her sodium has fallen from 138 to 129 mmol/L. She is alert with no new neurological signs, and appears euvolaemic.",
+   "task": "Which action is most likely to cause her harm?",
+   "options": [
+    {
+     "t": "Restricting her fluid intake",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Continuing her nimodipine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      38
+     ],
+     "why": "Nimodipine improves neurological outcome and should be given to all patients with an aneurysmal bleed."
+    },
+    {
+     "t": "Maintaining a normal blood volume",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "This is a goal of haemodynamic care after a subarachnoid haemorrhage."
+    },
+    {
+     "t": "Maintaining a normal blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "This is a goal of haemodynamic care after a subarachnoid haemorrhage."
+    },
+    {
+     "t": "Watching for arterial narrowing",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      38
+     ],
+     "why": "Vasospasm is a common complication, so watching for it is helpful."
+    }
+   ],
+   "idea": "Fluid restriction for hyponatraemia after a subarachnoid haemorrhage increases the risk of delayed cerebral ischaemia."
+  },
+  {
+   "id": "sah-sba-seizure",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why patients get worse",
+   "stem": "A 47-year-old man with a subarachnoid haemorrhage is being transferred to a neurosurgical centre. His aneurysm has not yet been treated. In the ambulance he has a generalised seizure and is less responsive afterwards. He has no history of epilepsy.",
+   "task": "Which complication should be suspected first?",
+   "options": [
+    {
+     "t": "Early rebleeding",
+     "role": "key",
+     "rows": [
+      33,
+      31
+     ]
+    },
+    {
+     "t": "Vasospasm of cerebral arteries",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      33
+     ],
+     "why": "Vasospasm is common after a bleed, but a seizure before the aneurysm is treated should raise suspicion of rebleeding."
+    },
+    {
+     "t": "Late-onset epilepsy",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      33
+     ],
+     "why": "A small number develop epilepsy in the long term; an early seizure points to rebleeding."
+    },
+    {
+     "t": "Myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      33
+     ],
+     "why": "Heart complications are common after a bleed, but they are not what an early seizure should suggest first."
+    },
+    {
+     "t": "Chronic hydrocephalus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      33
+     ],
+     "why": "Hydrocephalus can need treatment during follow-up; an early seizure should raise suspicion of rebleeding."
+    }
+   ],
+   "idea": "A seizure before the aneurysm is closed off should always raise suspicion of rebleeding, because the clot sealing the tear is unstable."
+  }
+ ]
+}

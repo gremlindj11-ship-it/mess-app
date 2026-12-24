@@ -1,0 +1,226 @@
+{
+ "topic": "Clarithromycin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "clari-sba-simva",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 67-year-old man with a penicillin allergy is prescribed 5 days of clarithromycin for a chest infection. He takes simvastatin, ramipril, paracetamol and a thiazide-like diuretic. His ECG and potassium are normal.",
+   "task": "What should be done about his regular medicines?",
+   "options": [
+    {
+     "t": "Do not give simvastatin during the course",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Continue simvastatin at the usual dose",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The two are contraindicated together because of the risk of myopathy and rhabdomyolysis."
+    },
+    {
+     "t": "Change simvastatin to usual-dose atorvastatin",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Atorvastatin should also be avoided with clarithromycin if possible."
+    },
+    {
+     "t": "Continue simvastatin and take it with food",
+     "role": "do not",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "The problem is a blocked enzyme, so food does not help."
+    },
+    {
+     "t": "Continue simvastatin and report dark urine",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Warning about muscle damage is not enough when the combination is contraindicated."
+    }
+   ],
+   "idea": "Potent CYP3A4 inhibitors, including clarithromycin, are contraindicated with simvastatin."
+  },
+  {
+   "id": "clari-sba-qt",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The heart",
+   "stem": "A 78-year-old woman with heart failure starts clarithromycin for pneumonia. Two days later she collapses. Her monitor shows a polymorphic broad-complex tachycardia that stops by itself. Her ECG shows a QT interval that is much longer than on admission. Her potassium is 3.0 mmol/L.",
+   "task": "Which action of clarithromycin best explains this?",
+   "options": [
+    {
+     "t": "Blockade of a delayed rectifier current",
+     "role": "key",
+     "rows": [
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Inhibition of bacterial protein synthesis",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "This is how it treats infection; it does not act on the heart."
+    },
+    {
+     "t": "Inhibition of cytochrome P450 3A4",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "This raises levels of other drugs; it does not itself lengthen the QT interval."
+    },
+    {
+     "t": "Inhibition of P-glycoprotein transport",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      11
+     ],
+     "why": "This helps to raise rivaroxaban levels; it is not the cause of torsades here."
+    },
+    {
+     "t": "Worsening of neuromuscular weakness",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This is the concern in myasthenia gravis, not a cause of arrhythmia."
+    }
+   ],
+   "idea": "Clarithromycin blocks the cardiac delayed rectifier potassium current, which explains its tendency to cause torsades de pointes."
+  },
+  {
+   "id": "clari-sba-azithro",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 59-year-old man takes atorvastatin after a stroke. He needs a macrolide for a chest infection. His ECG is normal. A pharmacist says that one macrolide is less likely than clarithromycin to raise the level of his statin.",
+   "task": "Which property of azithromycin explains this?",
+   "options": [
+    {
+     "t": "It does not inhibit CYP3A4",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "It does not act on the ribosome",
+     "role": "do not",
+     "rows": [
+      26,
+      3
+     ],
+     "why": "Azithromycin works in the same way as clarithromycin."
+    },
+    {
+     "t": "It does not affect the QT interval",
+     "role": "do not",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "Azithromycin should also be avoided in people with a prolonged QT interval."
+    },
+    {
+     "t": "It does not belong to the macrolides",
+     "role": "do not",
+     "rows": [
+      26,
+      2
+     ],
+     "why": "Azithromycin is a macrolide, like clarithromycin and erythromycin."
+    },
+    {
+     "t": "It does not treat chest infections",
+     "role": "do not",
+     "rows": [
+      26,
+      18
+     ],
+     "why": "It works in the same way as clarithromycin and has wider uses, including sexually transmitted infections."
+    }
+   ],
+   "idea": "Clarithromycin inhibits CYP3A4, whereas azithromycin does not."
+  },
+  {
+   "id": "clari-sba-mg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and advice",
+   "stem": "A 44-year-old woman with cellulitis has a penicillin allergy, and clarithromycin is being considered. She has hay fever, migraine, ocular and limb weakness that worsens through the day and is treated with pyridostigmine, and a family history of coeliac disease.",
+   "task": "Which condition is the main concern with clarithromycin?",
+   "options": [
+    {
+     "t": "Myasthenia gravis",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Penicillin allergy",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "This is a reason to use clarithromycin, which is sometimes used in penicillin allergy."
+    },
+    {
+     "t": "Cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      14
+     ],
+     "why": "Clarithromycin is used to treat skin problems such as cellulitis."
+    },
+    {
+     "t": "Family history of coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Past diarrhoea on antibiotics would matter; a family history of coeliac disease is not a listed concern."
+    },
+    {
+     "t": "Migraine",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Heart rhythm problems are a concern with clarithromycin; migraine is not one of the listed conditions."
+    }
+   ],
+   "idea": "Clarithromycin can make the symptoms of myasthenia gravis worse."
+  }
+ ]
+}

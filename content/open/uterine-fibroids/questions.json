@@ -1,0 +1,285 @@
+{
+ "topic": "Uterine fibroids",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fib-sba-conceive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Shrink, remove or block",
+   "stem": "A 34-year-old woman has heavy periods despite tranexamic acid and has had two miscarriages. Ultrasound shows several large fibroids that distort the uterine cavity. She wants to stop the bleeding but hopes to become pregnant next year.",
+   "task": "Which procedure is most appropriate?",
+   "options": [
+    {
+     "t": "Myomectomy",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Uterine artery embolisation",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This shrinks fibroids, but some studies link it with miscarriage and placental problems, so myomectomy is preferred for someone who wishes to conceive."
+    },
+    {
+     "t": "Hysterectomy",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This removes the womb, so pregnancy would not be possible."
+    },
+    {
+     "t": "Levonorgestrel intrauterine system",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "This reduces blood loss but not fibroid volume, and it is a contraceptive."
+    },
+    {
+     "t": "Long-term GnRH analogue",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24,
+      25
+     ],
+     "why": "This creates a temporary menopause, and the fibroids can grow back once it stops."
+    }
+   ],
+   "idea": "For people with fibroids who wish to conceive, myomectomy remains preferred over uterine artery embolisation."
+  },
+  {
+   "id": "fib-sba-asym",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines first",
+   "stem": "A 41-year-old woman has a pelvic ultrasound as a volunteer in a research study. It shows a small subserosal fibroid with well-defined margins. Her periods are light and regular. She has no pain, bladder symptoms or bowel symptoms, and she has completed her family.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "No treatment for now",
+     "role": "key",
+     "rows": [
+      20,
+      6
+     ]
+    },
+    {
+     "t": "Arrange a myomectomy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Surgery is for fibroids that are too large, or symptoms that are worsening or not helped by medicine."
+    },
+    {
+     "t": "Start a GnRH analogue",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "This shrinks fibroids before surgery, and she needs no surgery."
+    },
+    {
+     "t": "Request a pelvic MRI",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "MRI is used only in complex or doubtful cases, and this scan is typical."
+    },
+    {
+     "t": "Start tranexamic acid",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "This treats heavy bleeding, and her periods are light."
+    }
+   ],
+   "idea": "Fibroids that are not causing symptoms do not always need treatment."
+  },
+  {
+   "id": "fib-sba-necrosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Position decides the symptoms",
+   "stem": "A 32-year-old woman who is 18 weeks pregnant has two days of severe, constant pain over one side of the uterus. She has no vaginal bleeding. A large fibroid was seen at her first scan. The uterus is tender at that point. Ultrasound shows a live fetus, a normally placed placenta and a much larger fibroid with no blood flow in its centre.",
+   "task": "What is the most likely cause of her pain?",
+   "options": [
+    {
+     "t": "Necrosis of the fibroid",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Torsion of a pedunculated fibroid",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "This also causes acute pain, but the loss of blood flow in the centre of a fast-growing fibroid fits necrosis."
+    },
+    {
+     "t": "Placental abruption",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      11
+     ],
+     "why": "This is associated with fibroids, but the tenderness is over a fibroid that has outgrown its blood supply."
+    },
+    {
+     "t": "Miscarriage",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      11
+     ],
+     "why": "The fetus is alive and there is no bleeding."
+    },
+    {
+     "t": "Leiomyosarcoma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "This is suspected with growth after the menopause; growth in pregnancy is typical of a degenerating fibroid."
+    }
+   ],
+   "idea": "Necrosis of a fibroid usually follows rapid growth that outstrips the blood supply to its centre, typically in large fibroids during pregnancy."
+  },
+  {
+   "id": "fib-sba-sarcoma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding them, and what else it could be",
+   "stem": "A 63-year-old woman has had vaginal bleeding for three weeks. Her last period was 11 years ago and she has never taken hormone replacement therapy. A scan six years ago showed one fibroid. Examination now finds a much larger, firm uterus.",
+   "task": "Which diagnosis most needs to be excluded in the enlarging mass?",
+   "options": [
+    {
+     "t": "Leiomyosarcoma",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Adenomyosis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This is in the differential of fibroids, but new growth after the menopause without hormones raises suspicion of malignancy."
+    },
+    {
+     "t": "Fibroid necrosis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "This typically happens in large fibroids during pregnancy."
+    },
+    {
+     "t": "Submucosal fibroid",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      3,
+      19
+     ],
+     "why": "This causes abnormal bleeding, but fibroid growth is driven by hormones, which are low after the menopause."
+    },
+    {
+     "t": "Pedunculated fibroid torsion",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      19
+     ],
+     "why": "This causes acute pain, which she does not have."
+    }
+   ],
+   "idea": "Malignancy may be suspected from abnormal uterine bleeding or tumour growth after the menopause without hormone replacement therapy."
+  },
+  {
+   "id": "fib-sba-gnrh",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Shrink, remove or block",
+   "stem": "A 45-year-old woman with large fibroids is given a GnRH analogue for the months before surgery. A repeat scan shows that the fibroids are smaller. She now has hot flushes and vaginal dryness.",
+   "task": "What best explains both the smaller fibroids and her new symptoms?",
+   "options": [
+    {
+     "t": "A low oestrogen level",
+     "role": "key",
+     "rows": [
+      23,
+      25,
+      3
+     ]
+    },
+    {
+     "t": "Blocked uterine arteries",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "This is how embolisation shrinks fibroids; it does not explain hot flushes."
+    },
+    {
+     "t": "A high progesterone level",
+     "role": "do not",
+     "rows": [
+      3,
+      23
+     ],
+     "why": "Progesterone receptors help to drive fibroid growth, and these drugs suppress the ovaries."
+    },
+    {
+     "t": "Thinning of the endometrium alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Reducing blood loss without shrinking the fibroids is what the levonorgestrel system does."
+    },
+    {
+     "t": "Degeneration of the fibroids",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      23
+     ],
+     "why": "This follows rapid growth beyond the blood supply, and does not cause hot flushes."
+    }
+   ],
+   "idea": "GnRH analogues create a temporary, low-oestrogen menopause by suppressing the pituitary-ovarian axis, which reduces fibroid size."
+  }
+ ]
+}

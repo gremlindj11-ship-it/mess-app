@@ -1,0 +1,329 @@
+{
+ "topic": "Postpartum haemorrhage",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pph-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "First treatment together",
+   "stem": "A 30-year-old woman has heavy vaginal bleeding 20 minutes after a vaginal birth. The uterus is soft and poorly contracted. Bleeding continues despite uterine massage and an oxytocin infusion. Her blood pressure is 104/62 mmHg. She has asthma and uses a daily preventer inhaler.",
+   "task": "Which treatment is contraindicated for her?",
+   "options": [
+    {
+     "t": "Carboprost",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Methylergometrine",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This is contraindicated in hypertension; her blood pressure is not raised."
+    },
+    {
+     "t": "Tranexamic acid",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This is given early alongside uterotonics to reduce deaths from bleeding."
+    },
+    {
+     "t": "Further oxytocin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Oxytocin is the usual first uterotonic and is not the drug contraindicated in asthma."
+    },
+    {
+     "t": "Red cell transfusion",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This should be considered when bleeding is ongoing."
+    }
+   ],
+   "idea": "Carboprost, a second-line uterotonic for persistent postpartum haemorrhage, is contraindicated in asthma."
+  },
+  {
+   "id": "pph-sba-atony",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment together",
+   "stem": "A 36-year-old woman has just given birth to twins vaginally and is bleeding heavily. Her pulse is 116 beats per minute. The uterus feels soft and enlarged. The placenta is complete, the bladder has been emptied and no tear is seen. Help has been called, and intravenous access and fluids are in place.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Uterine massage and oxytocin infusion",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Intrauterine balloon tamponade",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is used if initial compression fails."
+    },
+    {
+     "t": "B-Lynch compression suture",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      26
+     ],
+     "why": "This compresses the uterus surgically; management of atony begins with massage and uterotonics."
+    },
+    {
+     "t": "Uterine artery embolisation",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      26
+     ],
+     "why": "This is for refractory bleeding, as an alternative to hysterectomy."
+    },
+    {
+     "t": "Manual exploration of the uterine cavity",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is for retained placental tissue; her placenta is complete."
+    }
+   ],
+   "idea": "Management of uterine atony begins with bimanual uterine massage and uterotonics, typically starting with an oxytocin infusion."
+  },
+  {
+   "id": "pph-sba-trauma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 28-year-old woman has steady, bright red vaginal bleeding after a forceps birth of a large baby. The uterus is firm and well contracted. The placenta and membranes have been checked and are complete. Platelets, clotting tests and fibrinogen are normal, and she has no history of bleeding.",
+   "task": "What is the most likely cause of the bleeding?",
+   "options": [
+    {
+     "t": "Genital tract laceration",
+     "role": "key",
+     "rows": [
+      7,
+      33
+     ]
+    },
+    {
+     "t": "Uterine atony",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      25
+     ],
+     "why": "This is the primary cause overall, but her uterus is firm and well contracted."
+    },
+    {
+     "t": "Retained placental tissue",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      25
+     ],
+     "why": "The placenta and membranes have been checked and are complete."
+    },
+    {
+     "t": "Disseminated intravascular coagulation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "A low or falling fibrinogen would suggest this; her clotting tests are normal."
+    },
+    {
+     "t": "Normal lochia",
+     "role": "do not",
+     "rows": [
+      44,
+      20
+     ],
+     "why": "Lochia can be quite heavy at first, but steady bright bleeding after an instrumental birth needs a cause to be found."
+    }
+   ],
+   "idea": "In postpartum haemorrhage, the Four Ts are tone, trauma, tissue and thrombin; trauma includes lacerations."
+  },
+  {
+   "id": "pph-sba-balloon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When bleeding goes on",
+   "stem": "A 32-year-old woman is still bleeding from an atonic uterus after a vaginal birth, despite massage, several uterotonics and tranexamic acid. The placenta is complete, ultrasound shows an empty uterine cavity and no tear is found. After fluids and blood, her pulse is 104 beats per minute and her blood pressure is 108/66 mmHg. She hopes for more children.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Intrauterine balloon tamponade",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Peripartum hysterectomy",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      38
+     ],
+     "why": "This is for when conservative measures fail or she becomes unstable; a balloon has not been tried."
+    },
+    {
+     "t": "Manual exploration with curettage",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      24
+     ],
+     "why": "This is for retained tissue; the placenta is complete and the cavity is empty."
+    },
+    {
+     "t": "Repair under general anaesthetic",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This is for trauma; no tear has been found."
+    },
+    {
+     "t": "Observation until haemoglobin falls",
+     "role": "do not",
+     "rows": [
+      37,
+      5
+     ],
+     "why": "Decisions should not rest on haemoglobin alone, and deterioration may come before laboratory changes."
+    }
+   ],
+   "idea": "If initial compression fails in postpartum haemorrhage, an intrauterine balloon should be used, as a bridge to surgery or as definitive treatment."
+  },
+  {
+   "id": "pph-sba-dic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 34-year-old woman has a massive haemorrhage after giving birth. She is now oozing from her cannula sites. Her platelets are falling, her clotting times are prolonged and her fibrinogen has dropped sharply between two samples. She had no bleeding problems with two earlier births and a dental extraction.",
+   "task": "Which complication do these results suggest?",
+   "options": [
+    {
+     "t": "Disseminated intravascular coagulation",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Inherited von Willebrand disease",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      22
+     ],
+     "why": "This can present with unexplained severe haemorrhage, but she had no earlier bleeding and her fibrinogen is falling."
+    },
+    {
+     "t": "Sheehan syndrome",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      22
+     ],
+     "why": "This is a recognised complication, but falling fibrinogen signals a clotting problem."
+    },
+    {
+     "t": "Placenta accreta spectrum",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "This is a cause of severe bleeding and hysterectomy; it does not explain the clotting results."
+    },
+    {
+     "t": "Haematoma of the birth canal",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      22
+     ],
+     "why": "This is a form of trauma that can bleed; falling fibrinogen signals a clotting problem."
+    }
+   ],
+   "idea": "A low or falling fibrinogen in postpartum haemorrhage is a critical marker that disseminated intravascular coagulation is developing."
+  },
+  {
+   "id": "pph-sba-compensated",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Recognising it early",
+   "stem": "A fit 22-year-old woman has bled heavily after a vaginal birth. Weighed pads and a collector bag show a much larger loss than the team had thought. She is chatting and looks well. Her blood pressure is 118/74 mmHg and her pulse is 112 beats per minute.",
+   "task": "What best explains her normal blood pressure?",
+   "options": [
+    {
+     "t": "Good compensation for acute blood loss",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Overestimation by weighing the pads",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Weighing avoids underestimation; it is visual estimates that mislead, by being too low."
+    },
+    {
+     "t": "Normal lochia with little true loss",
+     "role": "do not",
+     "rows": [
+      44,
+      21
+     ],
+     "why": "The measured loss is large, and her fast pulse is an initial sign of hypovolaemia."
+    },
+    {
+     "t": "Early clotting failure slowing the flow",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Clotting failure is shown by a low or falling fibrinogen and does not maintain blood pressure."
+    },
+    {
+     "t": "Bleeding that has now stopped",
+     "role": "do not",
+     "rows": [
+      17,
+      5
+     ],
+     "why": "Looking well does not show that bleeding has stopped; deterioration may still follow."
+    }
+   ],
+   "idea": "Young, healthy women compensate well for acute blood loss, so early warning signs of postpartum haemorrhage can be missed until severe shock."
+  }
+ ]
+}

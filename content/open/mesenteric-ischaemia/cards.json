@@ -1,0 +1,87 @@
+{
+ "topic": "Mesenteric ischaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "mes-test",
+   "kind": "recall",
+   "front": "Which investigation should be done without delay in suspected acute mesenteric ischaemia?",
+   "back": "CT angiography.",
+   "rows": [
+    14
+   ],
+   "story_step": "Scan at once"
+  },
+  {
+   "id": "mes-aki",
+   "kind": "trap",
+   "front": "What should you do about CT angiography if a patient with suspected acute mesenteric ischaemia has acute kidney injury?",
+   "back": "Scan anyway: a delayed or missed diagnosis does more harm than the contrast.",
+   "rows": [
+    15
+   ],
+   "story_step": "Scan at once"
+  },
+  {
+   "id": "mes-proportion",
+   "kind": "recall",
+   "front": "What pattern of pain and signs is acute mesenteric ischaemia until disproven?",
+   "back": "Severe abdominal pain out of proportion to the examination findings.",
+   "rows": [
+    8
+   ],
+   "story_step": "Pain out of proportion"
+  },
+  {
+   "id": "mes-why",
+   "kind": "why",
+   "front": "Why is the abdominal examination unrevealing in early acute mesenteric ischaemia?",
+   "back": "Ischaemia starts in the mucosa and moves outwards towards the serosa.",
+   "rows": [
+    9
+   ],
+   "story_step": "Pain out of proportion"
+  },
+  {
+   "id": "mes-periton",
+   "kind": "recall",
+   "front": "What do signs of peritonitis suggest in acute mesenteric ischaemia?",
+   "back": "Irreversible ischaemia with bowel necrosis.",
+   "rows": [
+    11
+   ],
+   "story_step": "Pain out of proportion"
+  },
+  {
+   "id": "mes-nomi",
+   "kind": "recall",
+   "front": "Which type of mesenteric ischaemia should be suspected in a critically ill patient on vasopressors with a distended abdomen?",
+   "back": "Non-occlusive mesenteric ischaemia.",
+   "rows": [
+    20
+   ],
+   "story_step": "Pain out of proportion"
+  },
+  {
+   "id": "mes-venous",
+   "kind": "recall",
+   "front": "What is the first-line treatment of mesenteric venous thrombosis without peritonitis?",
+   "back": "Anticoagulation.",
+   "rows": [
+    27
+   ],
+   "story_step": "Restore flow, remove dead bowel"
+  },
+  {
+   "id": "mes-amylase",
+   "kind": "trap",
+   "front": "Which condition can acute mesenteric ischaemia be mistaken for when amylase is raised?",
+   "back": "Acute pancreatitis.",
+   "rows": [
+    18
+   ],
+   "story_step": "Scan at once"
+  }
+ ]
+}

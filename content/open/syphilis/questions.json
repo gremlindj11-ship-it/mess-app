@@ -1,0 +1,273 @@
+{
+ "topic": "Syphilis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "syphilis-sba-rash",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Ulcer, then rash",
+   "stem": "A 29-year-old man has had a rash for 2 weeks. It does not itch and covers his trunk, palms and soles. He has patchy hair loss and swollen lymph nodes. He remembers a painless sore on his penis 2 months ago that healed by itself.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Secondary syphilis",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      6
+     ]
+    },
+    {
+     "t": "Guttate psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It can look similar, but it does not explain the earlier painless sore or the hair loss."
+    },
+    {
+     "t": "Pityriasis rosea",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It causes a trunk rash, but usually spares the palms and soles."
+    },
+    {
+     "t": "Primary HIV infection",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      9
+     ],
+     "why": "It can cause a rash and swollen nodes, and he should be tested, but the healed painless sore points to syphilis."
+    },
+    {
+     "t": "Scabies",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It is very itchy, and this rash does not itch."
+    }
+   ],
+   "idea": "A non-itchy rash on the palms and soles after a painless genital ulcer suggests secondary syphilis."
+  },
+  {
+   "id": "syphilis-sba-pregnancy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the patient, partners and pregnancy",
+   "stem": "A 26-year-old woman who is 14 weeks pregnant has a positive syphilis screen, confirmed on a second sample. She has no symptoms and has never been treated. She has no drug allergies. Her examination is normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Benzathine penicillin now",
+     "role": "key",
+     "rows": [
+      30,
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Doxycycline now",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      30
+     ],
+     "why": "It is an option in penicillin allergy outside pregnancy; in pregnancy penicillin is the only recommended treatment."
+    },
+    {
+     "t": "Benzathine penicillin after delivery",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Infection can pass to the baby before birth, so waiting is unsafe."
+    },
+    {
+     "t": "No treatment unless symptoms appear",
+     "role": "do not",
+     "rows": [
+      11,
+      28
+     ],
+     "why": "Latent syphilis has no symptoms, but it can still harm the baby."
+    },
+    {
+     "t": "Treatment of the baby alone at birth",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Treating in pregnancy aims to prevent miscarriage, stillbirth and infection of the baby."
+    }
+   ],
+   "idea": "Syphilis in pregnancy is treated with penicillin without waiting, to protect the baby."
+  },
+  {
+   "id": "syphilis-sba-followup",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Two kinds of blood test",
+   "stem": "A 41-year-old man had benzathine penicillin for early syphilis 12 months ago. He has no symptoms and no new partners. His RPR was high at diagnosis and is now negative. His treponemal test is still positive.",
+   "task": "What is the best interpretation of these results?",
+   "options": [
+    {
+     "t": "Past infection, now cured",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Failed treatment",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "The RPR follows the response, and it has become negative."
+    },
+    {
+     "t": "New infection since his injection",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "The RPR would be expected to rise again, and he has had no new partners."
+    },
+    {
+     "t": "Latent infection needing more penicillin",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "A reactive test can show latent infection in an untreated person, but he has been treated."
+    },
+    {
+     "t": "False positive from the first test",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The treponemal test usually stays positive for life after true infection."
+    }
+   ],
+   "idea": "Treponemal tests usually stay positive for life, so response is followed with non-treponemal tests such as RPR."
+  },
+  {
+   "id": "syphilis-sba-reaction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treat the patient, partners and pregnancy",
+   "stem": "A 33-year-old woman was given intramuscular benzathine penicillin for secondary syphilis this morning. Six hours later she has a temperature of 38.4°C, a headache and aching muscles. She has no wheeze, swelling or itching. Her blood pressure is 122/76.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Flu-like reaction to treatment",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Anaphylaxis to penicillin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "It usually starts within minutes, with wheeze, swelling or low blood pressure."
+    },
+    {
+     "t": "Neurosyphilis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "It can cause headache at any stage, but the timing after treatment fits a reaction."
+    },
+    {
+     "t": "Injection site abscess",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "This would cause local pain and swelling, and takes longer to develop."
+    },
+    {
+     "t": "Sepsis from resistant infection",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Penicillin remains the cornerstone, and she is otherwise stable."
+    }
+   ],
+   "idea": "Treatment for syphilis can cause a flu-like reaction, with fever and headache."
+  },
+  {
+   "id": "syphilis-sba-partner",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the patient, partners and pregnancy",
+   "stem": "A 38-year-old man has primary syphilis, confirmed on a swab from an ulcer. He has been given benzathine penicillin. He has had two partners in the last 2 months. Neither has symptoms, and he does not want them to know his name.",
+   "task": "What should be arranged for his partners?",
+   "options": [
+    {
+     "t": "Testing and treatment, without naming him",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Testing only if they develop an ulcer",
+     "role": "do not",
+     "rows": [
+      8,
+      11
+     ],
+     "why": "Ulcers may go unnoticed, and latent infection has no symptoms."
+    },
+    {
+     "t": "No action, as he has been treated",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Treating him does not treat partners who may already be infected."
+    },
+    {
+     "t": "Testing only of his regular partner",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Current and recent partners all need testing and treatment."
+    },
+    {
+     "t": "Nothing until he agrees to be named",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The clinic can contact partners without giving his name."
+    }
+   ],
+   "idea": "Current and recent sexual partners need testing and treatment, even without symptoms."
+  }
+ ]
+}

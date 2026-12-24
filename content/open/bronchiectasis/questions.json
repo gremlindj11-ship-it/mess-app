@@ -1,0 +1,274 @@
+{
+ "topic": "Bronchiectasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bx-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 58-year-old woman who has never smoked has coughed up yellow-green sputum daily for four years, with five chest infections in the past year. She was told she had asthma, but inhalers have not helped. There are coarse crackles at both bases. Chest X-ray shows no mass or consolidation. Spirometry shows mild obstruction.",
+   "task": "Which test is most likely to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "High-resolution CT of the chest",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Repeat spirometry in clinic",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "Spirometry has no pattern specific to bronchiectasis."
+    },
+    {
+     "t": "Serum immunoglobulin levels",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "Immunoglobulins belong to the tests for a cause, done once bronchiectasis is confirmed."
+    },
+    {
+     "t": "Sputum for mycobacterial culture",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "This looks for one infection; dilated bronchi on CT make the diagnosis."
+    },
+    {
+     "t": "Aspergillus serology",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This belongs to the tests for a cause, done once bronchiectasis is confirmed."
+    }
+   ],
+   "idea": "Bronchiectasis is diagnosed by finding dilated bronchi on high-resolution CT of the chest."
+  },
+  {
+   "id": "bx-sba-pseu",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Danger signs",
+   "stem": "A 66-year-old man with bronchiectasis attends his GP practice for an annual review. He feels no worse than usual, and his chest examination is unchanged from last year. The sputum sample taken last week has grown a scanty amount of Pseudomonas aeruginosa. It has never been found in his sputum before.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the culture and call the specialist team",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Reassure him and review in three months",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Waiting to see is never appropriate after Pseudomonas is isolated."
+    },
+    {
+     "t": "Start a long-term macrolide",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "This is for a high risk of exacerbations despite standard care."
+    },
+    {
+     "t": "Start an inhaled corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "This is not suggested in bronchiectasis without coexisting COPD or asthma."
+    },
+    {
+     "t": "Teach a new airway clearance technique alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      22
+     ],
+     "why": "Clearance matters, but the new isolate needs specialist discussion now."
+    }
+   ],
+   "idea": "In bronchiectasis, any isolation of Pseudomonas should prompt a repeat culture and immediate discussion with secondary care."
+  },
+  {
+   "id": "bx-sba-ics",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Everyday treatment",
+   "stem": "A 61-year-old man has bronchiectasis confirmed on CT. Asthma and COPD have been excluded. He clears his chest well twice a day and has had one infection this year. He is now breathless on hills and has stopped his daily walk. Oxygen saturation is 96% on air, and echocardiography is normal.",
+   "task": "Which treatment should he be offered?",
+   "options": [
+    {
+     "t": "Pulmonary rehabilitation",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Inhaled corticosteroid",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is not suggested in bronchiectasis without coexisting COPD or asthma."
+    },
+    {
+     "t": "Long-term azithromycin",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Long-term macrolides are for a high risk of exacerbations despite standard care."
+    },
+    {
+     "t": "Inhaled antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "These are for a high risk of exacerbations with chronic Pseudomonas infection."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Oral corticosteroids are not routinely used, even in exacerbations, without asthma or COPD."
+    }
+   ],
+   "idea": "Patients with bronchiectasis who have breathlessness or impaired exercise capacity should be offered pulmonary rehabilitation."
+  },
+  {
+   "id": "bx-sba-exac",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Exacerbations and prevention",
+   "stem": "A 54-year-old woman with bronchiectasis has had more cough for four days, with thicker, greener sputum and tiredness. She does not have asthma or COPD. Temperature is 37.6°C, respiratory rate 18 and oxygen saturation 95% on air. There are crackles at the left base, as before, and no wheeze. Her last sputum grew Haemophilus influenzae.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Send sputum, then start antibiotics",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Start antibiotics with oral prednisolone",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Oral steroids are not routinely used in an exacerbation without asthma or COPD."
+    },
+    {
+     "t": "Send sputum and wait for the result",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antibiotics should be prescribed for an exacerbation, guided by previous microbiology."
+    },
+    {
+     "t": "Increase airway clearance alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Clearance matters, but antibiotics should be prescribed for an exacerbation."
+    },
+    {
+     "t": "Start long-term inhaled antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "These are for chronic Pseudomonas infection with a high risk of exacerbations."
+    }
+   ],
+   "idea": "In an exacerbation of bronchiectasis, sputum should ideally be obtained before antibiotics, which are guided by previous microbiology."
+  },
+  {
+   "id": "bx-sba-mac",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Exacerbations and prevention",
+   "stem": "A 63-year-old woman with bronchiectasis has had six exacerbations this year despite daily airway clearance. Pseudomonas has never been found in her sputum. Her specialist plans long-term azithromycin. Her ECG and blood tests are normal, and she has never coughed up blood. Standard sputum culture last month showed no growth, and no other cultures have been sent.",
+   "task": "Which test is needed before she starts?",
+   "options": [
+    {
+     "t": "Sputum for mycobacterial culture",
+     "role": "key",
+     "rows": [
+      26,
+      13
+     ]
+    },
+    {
+     "t": "Repeat routine sputum culture",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      26
+     ],
+     "why": "Non-tuberculous mycobacteria are missed unless mycobacterial culture is specifically requested."
+    },
+    {
+     "t": "Repeat high-resolution CT",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      26
+     ],
+     "why": "CT makes the diagnosis, which she already has."
+    },
+    {
+     "t": "Spirometry with reversibility",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Spirometry has no specific pattern here and does not look for infection."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "An X-ray is prompted by new haemoptysis, which she does not have."
+    }
+   ],
+   "idea": "Before long-term macrolides are started in bronchiectasis, sputum should be sent for non-tuberculous mycobacterial culture."
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "topic": "Kawasaki disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "kawasaki-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Fever and other features",
+   "stem": "A 3-year-old boy has had a high fever for seven days despite antibiotics. Both eyes are red without discharge. His lips are cracked and his tongue is bright red. He has a widespread rash, swollen hands and an enlarged neck gland on one side. He has no cough, vomiting or diarrhoea.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Kawasaki disease",
+     "role": "key",
+     "rows": [
+      17,
+      4
+     ]
+    },
+    {
+     "t": "Measles",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      17
+     ],
+     "why": "Measles can look similar with fever, rash and red eyes, but this full set of features fits classic Kawasaki disease."
+    },
+    {
+     "t": "Epstein-Barr virus infection",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      17
+     ],
+     "why": "This can resemble it, but red eyes, oral changes, rash, swollen hands and a neck node together fit Kawasaki disease."
+    },
+    {
+     "t": "Bacterial cervical lymphadenitis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      17
+     ],
+     "why": "A neck node can mislead; prolonged fever, poor response to antibiotics and the other features point away from this."
+    },
+    {
+     "t": "PIMS-TS after SARS-CoV-2",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      17
+     ],
+     "why": "Children are usually older, with fewer classic skin and mucosal signs and more gut and respiratory symptoms."
+    }
+   ],
+   "idea": "Classic Kawasaki disease is persistent high fever with most of: oral mucositis, non-exudative conjunctivitis, polymorphous rash, extremity changes and enlarged cervical nodes."
+  },
+  {
+   "id": "kawasaki-sba-normalecho",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 2-year-old girl has had a high fever for six days, with red eyes, cracked lips, a rash, swollen feet and an enlarged neck node. Classic Kawasaki disease is diagnosed. An echocardiogram today is normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Give immunoglobulin and aspirin now",
+     "role": "key",
+     "rows": [
+      25,
+      24,
+      26
+     ]
+    },
+    {
+     "t": "Wait for a repeat echocardiogram",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "An early normal scan does not rule the disease out, and inflammation should be reduced as early as possible."
+    },
+    {
+     "t": "Give aspirin without immunoglobulin",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "The standard treatment for acute disease is intravenous immunoglobulin and aspirin together."
+    },
+    {
+     "t": "Give infliximab as first-line therapy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      25
+     ],
+     "why": "Infliximab is an option when the disease does not respond to immunoglobulin."
+    },
+    {
+     "t": "Give antibiotics and review tomorrow",
+     "role": "do not",
+     "rows": [
+      36,
+      26
+     ],
+     "why": "Antibiotics do not treat Kawasaki disease, and delay raises the risk of coronary artery damage."
+    }
+   ],
+   "idea": "A normal echocardiogram early in the illness does not rule out Kawasaki disease; the standard treatment is intravenous immunoglobulin and aspirin."
+  },
+  {
+   "id": "kawasaki-sba-resistant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 4-year-old boy with Kawasaki disease was given intravenous immunoglobulin and aspirin two days ago. His fever settled for a few hours, then returned. His CRP has barely fallen. No other source of fever has been found. An echocardiogram shows mildly dilated coronary arteries.",
+   "task": "Which treatment is most appropriate now?",
+   "options": [
+    {
+     "t": "Repeat immunoglobulin",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "Low-dose aspirin alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Low doses inhibit platelet aggregation; they do not treat ongoing inflammation."
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "do not",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Returning fever with little fall in inflammatory markers shows resistance to first-line treatment, not a need for antibiotics."
+    },
+    {
+     "t": "Observation alone",
+     "role": "do not",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "The goal is to reduce inflammation as early as possible, and his disease is still active."
+    },
+    {
+     "t": "Aspirin withdrawal",
+     "role": "do not",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "Aspirin is part of standard treatment and is continued; stopping it does not treat resistant disease."
+    }
+   ],
+   "idea": "Patients with Kawasaki disease who are at increased risk of coronary artery lesions and do not respond to immunoglobulin may be treated with a second dose of immunoglobulin, corticosteroids, infliximab or other immunosuppressive agents."
+  },
+  {
+   "id": "kawasaki-sba-dilatation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the heart is harmed",
+   "stem": "A 3-year-old girl was not treated during an illness with prolonged fever, rash, red eyes and cracked lips. An echocardiogram three weeks later shows dilated coronary arteries with normal flow and normal ventricular function.",
+   "task": "Which process best explains the coronary artery change?",
+   "options": [
+    {
+     "t": "Destruction of the vessel's internal membranes",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Formation of a clot within the vessel lumen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Thrombosis is a later risk of an aneurysm; it is not what makes the vessel dilate."
+    },
+    {
+     "t": "Development of a stenotic lesion in the vessel",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Stenotic lesions can follow aneurysms and cause ischaemia; they narrow the vessel."
+    },
+    {
+     "t": "Failure of left ventricular systolic contraction",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      15
+     ],
+     "why": "This occurs in Kawasaki disease shock syndrome, and her ventricular function is normal."
+    },
+    {
+     "t": "Clumping of platelets along the vessel wall",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      15
+     ],
+     "why": "Low-dose aspirin is given to inhibit platelet aggregation, but this does not dilate the artery."
+    }
+   ],
+   "idea": "In Kawasaki disease, coronary arteritis is followed by dilatation because inflammation has destroyed the vessel's internal membranes."
+  },
+  {
+   "id": "kawasaki-sba-infant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 4-month-old boy has had a high fever for eight days. He is very irritable, with a rash and red eyes without discharge, but no other signs. CRP is high and urine is clear. A nasal swab is positive for adenovirus.",
+   "task": "Which investigation is most important now?",
+   "options": [
+    {
+     "t": "Echocardiogram",
+     "role": "key",
+     "rows": [
+      23,
+      35,
+      38
+     ]
+    },
+    {
+     "t": "Epstein-Barr virus serology",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This virus can look similar, but proving an infection would not rule out Kawasaki disease."
+    },
+    {
+     "t": "Repeat adenovirus swab",
+     "role": "do not",
+     "rows": [
+      35,
+      23
+     ],
+     "why": "A confirmed viral infection does not rule out Kawasaki disease, so repeating it does not help."
+    },
+    {
+     "t": "Lymph node aspiration",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      23
+     ],
+     "why": "He has no enlarged node; echocardiography should be done whenever Kawasaki disease is suspected."
+    },
+    {
+     "t": "SARS-CoV-2 antibody test",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      23
+     ],
+     "why": "PIMS-TS usually affects older children; suspected Kawasaki disease needs an echocardiogram."
+    }
+   ],
+   "idea": "Echocardiography should be done for everyone with suspected Kawasaki disease, and confirming a viral infection does not necessarily rule it out."
+  },
+  {
+   "id": "kawasaki-sba-aspirin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After treatment",
+   "stem": "A 5-year-old girl had Kawasaki disease two months ago and was treated with immunoglobulin and aspirin. She is well and her inflammatory markers are normal. An echocardiogram shows a coronary artery aneurysm.",
+   "task": "What is the most appropriate plan for her aspirin?",
+   "options": [
+    {
+     "t": "Continue a low dose long term",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Stop it as her markers are normal",
+     "role": "do not",
+     "rows": [
+      29,
+      16
+     ],
+     "why": "It may be continued indefinitely in children who develop coronary artery lesions, because aneurysms can clot."
+    },
+    {
+     "t": "Stop it now that the fever has gone",
+     "role": "do not",
+     "rows": [
+      29,
+      16
+     ],
+     "why": "The decision rests on coronary artery lesions, not on fever."
+    },
+    {
+     "t": "Increase it to a high dose long term",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Higher doses are used for their anti-inflammatory effect; low doses inhibit platelets."
+    },
+    {
+     "t": "Replace it with monthly immunoglobulin",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "Immunoglobulin treats the acute illness; it does not replace low-dose aspirin."
+    }
+   ],
+   "idea": "Low-dose aspirin may be continued indefinitely in children with Kawasaki disease who develop coronary artery lesions."
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "topic": "SIADH",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "siadh-sba-restrict",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 71-year-old man is having antibiotics for pneumonia. He is alert, with no headache or vomiting. Blood pressure is 132/78 mmHg lying and standing. Serum sodium is 126 mmol/L, serum osmolality 262 mOsm/kg, urine osmolality 440 mOsm/kg and urine sodium 58 mmol/L. Cortisol and thyroid function are normal, and he takes no regular medicines.",
+   "task": "What is the most appropriate first treatment for his low sodium?",
+   "options": [
+    {
+     "t": "Fluid restriction",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Isotonic saline infusion",
+     "role": "do not",
+     "rows": [
+      39,
+      30
+     ],
+     "why": "In SIADH this can lower serum sodium further."
+    },
+    {
+     "t": "Hypertonic saline bolus",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      30
+     ],
+     "why": "This is for severe hyponatraemia with delirium, seizures or coma; he is alert."
+    },
+    {
+     "t": "Oral tolvaptan",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This is a second-line treatment after fluid restriction, with a risk of too rapid correction."
+    },
+    {
+     "t": "Oral salt tablets",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      30
+     ],
+     "why": "These can also increase water clearance, but fluid restriction comes first."
+    }
+   ],
+   "idea": "Fluid restriction is the first-line treatment for hyponatraemia due to SIADH."
+  },
+  {
+   "id": "siadh-sba-saline",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 66-year-old woman with small cell lung cancer is admitted with tiredness. She has moist mucous membranes, no oedema and no postural drop. Serum sodium is 124 mmol/L. After eight hours of isotonic saline it is 120 mmol/L. She is alert. Urine osmolality is 590 mOsm/kg, and cortisol and thyroid function are normal.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Stop the infusion and restrict fluids",
+     "role": "key",
+     "rows": [
+      39,
+      30
+     ]
+    },
+    {
+     "t": "Double the rate of the infusion",
+     "role": "do not",
+     "rows": [
+      39,
+      30
+     ],
+     "why": "More isotonic saline can lower the sodium further in SIADH."
+    },
+    {
+     "t": "Continue the infusion at the same rate",
+     "role": "do not",
+     "rows": [
+      39,
+      30
+     ],
+     "why": "The sodium is falling on this treatment, as can happen in SIADH."
+    },
+    {
+     "t": "Stop the infusion and give a hypertonic saline bolus",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      30
+     ],
+     "why": "This is for delirium, seizures or coma; she is alert."
+    },
+    {
+     "t": "Stop the infusion and give tolvaptan",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      30
+     ],
+     "why": "This is second-line treatment, after fluid restriction."
+    }
+   ],
+   "idea": "Isotonic saline can lower serum sodium further in SIADH, and fluid restriction is the first-line treatment."
+  },
+  {
+   "id": "siadh-sba-tolvaptan",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 63-year-old man has SIADH due to small cell lung cancer. His serum sodium has stayed at 124 mmol/L despite a week of fluid restriction. The endocrinology team starts tolvaptan in hospital, with close monitoring of his sodium.",
+   "task": "How does this medicine raise serum sodium?",
+   "options": [
+    {
+     "t": "It blocks vasopressin at its kidney receptor",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "It reduces hormone production by the tumour",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      34
+     ],
+     "why": "The tumour is the source of the hormone, but the medicine acts in the kidney."
+    },
+    {
+     "t": "It acts as an osmotic diuretic in the urine",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "This is how urea increases free water excretion."
+    },
+    {
+     "t": "It increases the solute load each day",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This is how salt tablets or urea help."
+    },
+    {
+     "t": "It replaces sodium lost in the urine",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      34
+     ],
+     "why": "SIADH is a problem of retained water, not of sodium that needs replacing."
+    }
+   ],
+   "idea": "Tolvaptan blocks the action of vasopressin at the V2 receptor in the kidney, causing a water diuresis that raises sodium."
+  },
+  {
+   "id": "siadh-sba-pituitary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Proving the diagnosis",
+   "stem": "A 58-year-old man has had months of tiredness, low libido and headaches, and now has loss of vision at both sides. Blood pressure is 104/66 mmHg. He is not dehydrated and takes no medicines. Serum sodium is 125 mmol/L, serum osmolality 258 mOsm/kg, urine osmolality 380 mOsm/kg and urine sodium 48 mmol/L.",
+   "task": "What is the most likely cause of his low sodium?",
+   "options": [
+    {
+     "t": "Secondary adrenal insufficiency",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "SIADH from a lung tumour",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "SIADH cannot be diagnosed until adrenal insufficiency is excluded, and his other features suggest pituitary disease."
+    },
+    {
+     "t": "Cerebral salt wasting",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This causes hypovolaemia; he is not dehydrated."
+    },
+    {
+     "t": "Excess water intake",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This gives a very low urine osmolality; his urine is concentrated."
+    },
+    {
+     "t": "Diuretic treatment",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Recent diuretic use must be considered, but he takes no medicines."
+    }
+   ],
+   "idea": "Hypopituitarism with secondary adrenal insufficiency is an overlooked cause of hyponatraemia that often presents with a SIADH-like picture."
+  },
+  {
+   "id": "siadh-sba-drug",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Proving the diagnosis",
+   "stem": "A 34-year-old woman with epilepsy started carbamazepine six weeks ago. She has nausea and mild headache. She is not dehydrated and has no oedema. Serum sodium is 126 mmol/L, serum osmolality 260 mOsm/kg, urine osmolality 450 mOsm/kg and urine sodium 62 mmol/L. Cortisol, thyroid function and renal function are normal.",
+   "task": "What is the most likely explanation for these results?",
+   "options": [
+    {
+     "t": "Drug-induced SIADH",
+     "role": "key",
+     "rows": [
+      13,
+      20,
+      23
+     ]
+    },
+    {
+     "t": "Cerebral salt wasting",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "The results look similar, but patients with salt wasting are hypovolaemic."
+    },
+    {
+     "t": "Primary polydipsia",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "Excess water intake gives a very low urine osmolality."
+    },
+    {
+     "t": "Adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This must be excluded, but her cortisol is normal."
+    },
+    {
+     "t": "Hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This must be excluded, but her thyroid function is normal."
+    }
+   ],
+   "idea": "In SIADH, plasma osmolality is low, urine osmolality and urine sodium are high, and antiepileptic drugs are among those most often implicated."
+  },
+  {
+   "id": "siadh-sba-odes",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 69-year-old woman with SIADH due to pneumonia has a serum sodium of 112 mmol/L. As the infection clears she passes several litres of urine overnight, and by the next morning her sodium is 131 mmol/L. She is alert and feels better.",
+   "task": "Which complication is she now at most risk of?",
+   "options": [
+    {
+     "t": "Osmotic demyelination",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "Cerebral vasoconstriction",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      40
+     ],
+     "why": "This is the concern with fluid restriction after subarachnoid haemorrhage."
+    },
+    {
+     "t": "Hyponatraemic seizures",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      40
+     ],
+     "why": "Seizures were a risk while her sodium was very low; it has now risen fast."
+    },
+    {
+     "t": "Hypovolaemic salt wasting",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      41
+     ],
+     "why": "This is a separate cause of low sodium; her urine output follows recovery from SIADH."
+    },
+    {
+     "t": "Ectopic hormone secretion",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      41
+     ],
+     "why": "This is a cause of SIADH in small cell lung cancer, not a result of rapid correction."
+    }
+   ],
+   "idea": "Once the cause of SIADH resolves, an abrupt water diuresis can raise sodium too rapidly and cause osmotic demyelination."
+  }
+ ]
+}

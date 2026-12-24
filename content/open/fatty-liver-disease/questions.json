@@ -1,0 +1,275 @@
+{
+ "topic": "Fatty liver disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fld-sba-fib4",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look for fibrosis, not just fat",
+   "stem": "A 54-year-old woman with type 2 diabetes and a BMI of 34 has routine blood tests. ALT is 62, with normal bilirubin and albumin. She drinks one glass of wine a month. Hepatitis serology is negative, and ultrasound shows a bright, fatty liver. She feels well.",
+   "task": "What should be done next to assess her risk of fibrosis?",
+   "options": [
+    {
+     "t": "Calculate a FIB-4 score",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Arrange a liver biopsy",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Biopsy is generally reserved for uncertainty, suspected advanced fibrosis or trials."
+    },
+    {
+     "t": "Repeat the ALT in one year",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "ALT alone lacks sensitivity and specificity in this disease."
+    },
+    {
+     "t": "Grade the fat on ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "Ultrasound detects fat; fibrosis stage is what predicts outcome."
+    },
+    {
+     "t": "Take a second alcohol history",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "This helps rule out alcohol-related disease but does not assess fibrosis."
+    }
+   ],
+   "idea": "In people at high risk of fatty liver disease, FIB-4 should be used in primary care to assess fibrosis."
+  },
+  {
+   "id": "fld-sba-lifestyle",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Weight loss is the treatment",
+   "stem": "A 47-year-old man is found to have fatty liver disease on ultrasound. BMI is 33, HbA1c is 41 mmol/mol and he drinks no alcohol. His FIB-4 score shows a low risk of fibrosis, and his cardiovascular risk score is low.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Weight loss through diet and exercise",
+     "role": "key",
+     "rows": [
+      19,
+      22
+     ]
+    },
+    {
+     "t": "Pioglitazone started by his GP",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "This may be part of specialist treatment once the liver is damaged."
+    },
+    {
+     "t": "Referral for liver transplant assessment",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Transplant is for very severe cases."
+    },
+    {
+     "t": "Discharge without advice or follow-up",
+     "role": "do not",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "Lifestyle support and at least yearly check-ups are needed."
+    },
+    {
+     "t": "Exercise only if it leads to weight loss",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Exercise reduces liver fat even without weight loss."
+    }
+   ],
+   "idea": "Lifestyle change is the cornerstone of treatment, and nothing more is needed unless the liver is damaged."
+  },
+  {
+   "id": "fld-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Weight loss is the treatment",
+   "stem": "A 61-year-old man with obesity and type 2 diabetes has known fatty liver disease. His FIB-4 score is in the high-risk range and elastography shows a stiff liver. He feels well. Bilirubin, albumin and clotting are normal, and he has lost 3 kg with support from his GP practice.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer him to a liver specialist",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Repeat the tests in two years",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "People at high risk of advanced disease should be referred."
+    },
+    {
+     "t": "Reassure him, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      9,
+      26
+     ],
+     "why": "The disease does not usually cause symptoms."
+    },
+    {
+     "t": "Continue GP weight support alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "Weight loss remains important, but high fibrosis risk needs referral too."
+    },
+    {
+     "t": "Repeat ultrasound to confirm the fat",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "Ultrasound looks for fat; his fibrosis risk is already high."
+    }
+   ],
+   "idea": "People with fatty liver disease at high risk of advanced disease should be referred to a specialist."
+  },
+  {
+   "id": "fld-sba-statin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protect the heart and kidneys",
+   "stem": "A 58-year-old woman with fatty liver disease has an LDL cholesterol of 4.6 mmol/L and a 10-year cardiovascular risk of 18%. ALT is 58 and has been stable for two years. Her FIB-4 score shows a low risk of fibrosis. She asks if a statin would harm her liver.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "A statin is considered safe and lowers her cardiovascular risk",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "A statin should wait until her ALT returns to the normal range",
+     "role": "do not",
+     "rows": [
+      23,
+      13
+     ],
+     "why": "ALT is typically raised in this disease, and statins are considered safe."
+    },
+    {
+     "t": "A liver biopsy is needed before she can start taking a statin",
+     "role": "do not",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "Biopsy is generally reserved for uncertainty, suspected advanced fibrosis or trials."
+    },
+    {
+     "t": "Her cardiovascular risk matters only if she develops cirrhosis",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "People with fatty liver disease have a higher risk of cardiovascular disease."
+    },
+    {
+     "t": "Vitamin E should be used in place of a statin for her cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "Vitamin E may be part of specialist liver treatment, not lipid treatment."
+    }
+   ],
+   "idea": "In fatty liver disease, high lipids should be treated and statins are considered safe."
+  },
+  {
+   "id": "fld-sba-predictor",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Look for fibrosis, not just fat",
+   "stem": "A 52-year-old man with fatty liver disease has a biopsy because his other tests disagree. The report describes heavy steatosis, lobular inflammation, ballooned hepatocytes and bands of scar tissue. He asks which finding matters most for his future health.",
+   "task": "Which finding best predicts his outcome?",
+   "options": [
+    {
+     "t": "The stage of fibrosis",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "The amount of steatosis",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "Fat alone is the first stage, which does not usually cause problems."
+    },
+    {
+     "t": "The ballooned hepatocytes",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "These mark steatohepatitis; fibrosis is the stronger predictor."
+    },
+    {
+     "t": "The lobular inflammation",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "This is another feature of steatohepatitis, and predicts less than fibrosis."
+    },
+    {
+     "t": "The level of his ALT",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "ALT alone lacks sensitivity and specificity, and is not a biopsy finding."
+    }
+   ],
+   "idea": "Fibrosis stage is the strongest histological predictor of liver-related events and death from any cause."
+  }
+ ]
+}

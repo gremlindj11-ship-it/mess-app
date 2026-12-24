@@ -1,0 +1,214 @@
+{
+  "topic": "Acute limb ischaemia",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what counts as acute, the six Ps, embolism against thrombosis, first treatment, and prevention afterwards.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The blood supply to a limb falls suddenly and threatens its survival. Care aims for urgent restoration of blood flow, to prevent a disabling amputation or limit its level.",
+  "idea_rows": [
+    2,
+    13
+  ],
+  "predict": {
+    "q": "A leg has suddenly gone cold, pale and painful with no pulse. The pulses in the other leg are normal. What does that suggest as the cause?",
+    "opts": [
+      "An embolism",
+      "A complication of atherosclerosis"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "A missing pulse on one side with normal pulses on the other suggests an embolism; missing on both sides suggests a complication of atherosclerosis.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "How do the pulses help tell an embolus from atherosclerosis in acute limb ischaemia?",
+    "check": [
+      "Missing on one side with normal pulses on the other suggests an embolism",
+      "Missing on both sides suggests a complication of atherosclerosis",
+      "Atrial fibrillation or a previous embolism should also make you suspect an embolus"
+    ],
+    "rows": [
+      6,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes it acute?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A sudden fall in blood flow that threatens the limb's survival; it counts as acute within 14 days of symptoms starting."
+        },
+        {
+          "row": 19,
+          "short": "Critical (chronic) limb ischaemia has lasted more than 2 weeks, usually much longer."
+        },
+        {
+          "row": 3,
+          "short": "Causes include arterial embolism, thrombosis on a plaque, a clotted popliteal aneurysm, trauma and a clotted graft."
+        }
+      ]
+    },
+    {
+      "h": "Why so fast?",
+      "section": "Pathophysiology",
+      "bridge": "Acute and chronic limb ischaemia differ in time, and time is what new blood vessels need.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Unlike in chronic limb-threatening ischaemia, there is not enough time for new blood vessels to grow and make up for the lost flow."
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "A limb with too little blood becomes cold, pale, painful and pulseless.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The six Ps: pain, pallor, paralysis, pulse deficit, paraesthesia and poikilothermia (a cold limb)."
+        },
+        {
+          "row": 9,
+          "short": "If a pulse is doubtful, a Doppler probe should be used to look for arterial signals."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "The limb first looks marble white, then over the next hours becomes mottled and blanches on pressure."
+        },
+        {
+          "row": 20,
+          "short": "Aortic dissection involving the iliac vessels, a deep vein thrombosis with severe leg swelling, and compartment syndrome can mimic it."
+        }
+      ]
+    },
+    {
+      "h": "Embolus or thrombosis?",
+      "section": "Presentation",
+      "bridge": "An embolism and thrombosis on a plaque are both causes.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A missing pulse on one side with normal pulses on the other suggests an embolism; missing pulses on both sides suggest a complication of atherosclerosis."
+        },
+        {
+          "row": 7,
+          "short": "An embolus should be suspected with sudden severe onset, a previous embolism, an arrhythmia suggesting atrial fibrillation, or a known source such as the heart or an aneurysm."
+        },
+        {
+          "row": 8,
+          "short": "In one review, duplex ultrasound is the first imaging choice."
+        },
+        {
+          "row": 10,
+          "short": "The Rutherford classification grades severity from skin colour, venous filling, and motor and sensory function, and plays a major role in decisions."
+        },
+        {
+          "row": 22,
+          "short": "In that review, CT and MR angiography are kept for patients whose limb is not immediately threatened."
+        }
+      ]
+    },
+    {
+      "h": "Get the blood back",
+      "section": "Management",
+      "bridge": "Heparin stops the clot from spreading, and urgent treatment then restores the blood flow.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Urgent unfractionated heparin prevents the clot from spreading and preserves the small vessel circulation."
+        },
+        {
+          "row": 12,
+          "short": "Pain relief is often needed."
+        },
+        {
+          "row": 13,
+          "short": "The aim is urgent surgical or endovascular restoration of blood flow, to prevent a disabling amputation or limit its level."
+        },
+        {
+          "row": 14,
+          "short": "Operations include removing the clot with a balloon catheter (Fogarty) and bypass surgery."
+        },
+        {
+          "row": 23,
+          "short": "When blood flow returns, the breakdown products of muscle, including potassium and myoglobin, are released into the circulation."
+        },
+        {
+          "row": 24,
+          "short": "Cyanosis, paralysis and stiffness indicate irreversible ischaemia, which needs urgent amputation."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Compartment syndrome needs surgical fasciotomy, to prevent irreversible nerve and soft tissue damage."
+        },
+        {
+          "row": 18,
+          "short": "Even with early restoration of blood flow, 30-day death and amputation rates are between 10% and 15%."
+        }
+      ]
+    },
+    {
+      "h": "Stop the next one",
+      "section": "Management",
+      "bridge": "An embolus from the heart and a clot on a plaque need different long-term medicines.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "After an embolus from the heart in non-valvular atrial fibrillation, a direct oral anticoagulant should be considered."
+        },
+        {
+          "row": 16,
+          "short": "After thrombosis on an atherosclerotic plaque, long-term statin and antiplatelet treatment improves vessel patency and survival."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pain, pallor, paralysis, pulse deficit, paraesthesia and a cold limb: act urgently.",
+    "A missing pulse on one side with normal pulses on the other suggests an embolism.",
+    "Urgent unfractionated heparin prevents the clot from spreading, then blood flow is restored."
+  ],
+  "remember_rows": [
+    [
+      4,
+      13
+    ],
+    [
+      6
+    ],
+    [
+      11,
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    },
+    {
+      "move": "sequence",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK heparin dose"
+    },
+    {
+      "t": "How many hours there are to save the limb"
+    }
+  ]
+}

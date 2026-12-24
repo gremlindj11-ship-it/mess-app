@@ -1,0 +1,232 @@
+{
+  "topic": "Safeguarding adults",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers the kinds of abuse, what raises suspicion, how to ask, and what to do, mostly for England.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Abuse often stays hidden, because fear and shame can keep people quiet. So the history, the signs and how people behave together all matter.",
+  "idea_rows": [
+    18,
+    19,
+    22,
+    29
+  ],
+  "predict": {
+    "q": "You are worried that an older patient is being abused. Their son offers to stay and help with the history. What should you do?",
+    "opts": [
+      "Let the son stay, to keep the patient calm",
+      "See the patient in private",
+      "Ask the son whether there is abuse at home"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "The patient should be interviewed in private, with no relatives or carers present, because the abuser may be among them.",
+    "rows": [
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why should you see a patient alone if you suspect elder abuse?",
+    "check": [
+      "The abuser may be among the relatives or carers present",
+      "Coercive control, fear, shame and stigma can make people reluctant to disclose abuse"
+    ],
+    "rows": [
+      20,
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is it?",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In England, adult safeguarding means protecting adults at risk from abuse, mistreatment or neglect."
+        },
+        {
+          "row": 6,
+          "short": "Abuse of older people can be physical, psychological or emotional, sexual or financial, or it can be neglect."
+        },
+        {
+          "row": 14,
+          "short": "Domestic abuse is behaviour intended to cause physical, emotional, psychological or financial harm to a family member, or a current or former partner."
+        },
+        {
+          "row": 12,
+          "short": "Modern slavery: recruiting, moving, harbouring or receiving people by force, coercion, deception or other means, in order to exploit them."
+        },
+        {
+          "row": 10,
+          "short": "In Care Act guidance in England, self-neglect covers neglecting personal hygiene, health or surroundings, and hoarding."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Psychological or emotional abuse of an older person includes verbal threats, harassment, intimidation and isolation."
+        },
+        {
+          "row": 8,
+          "short": "Financial abuse of an older person means the abuser controls and misuses the victim's accounts, which can include changing a will or stealing from bank accounts."
+        },
+        {
+          "row": 9,
+          "short": "Neglect is when a carer does not adequately fulfil their duties, such as not taking an older person to appointments, or not helping with hygiene they cannot manage."
+        },
+        {
+          "row": 11,
+          "short": "Self-neglect differs from other kinds of abuse or neglect because there is no perpetrator, which makes its causes difficult to establish."
+        },
+        {
+          "row": 31,
+          "short": "Domestic abuse and modern slavery have no single agreed global definition, so they are framed and addressed differently in different countries."
+        }
+      ]
+    },
+    {
+      "h": "Who is at risk?",
+      "bridge": "Abuse takes many forms, so who should make you think of it?",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Being female, dementia, social isolation and physical disabilities are commonly associated with being a victim of elder abuse (full list in the full wording)."
+        },
+        {
+          "row": 16,
+          "short": "Commonly associated with committing elder abuse: high stress, a history of alcohol or drug abuse, a diagnosis of mental illness and lack of social support."
+        },
+        {
+          "row": 17,
+          "short": "Risk factors for elder abuse are only a starting point. They cannot be used on their own to raise clinical suspicion."
+        },
+        {
+          "row": 28,
+          "short": "In the UK, an estimated one in three victims of domestic abuse are male."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Around one in two people who present to services with self-harm have been affected by domestic abuse."
+        }
+      ]
+    },
+    {
+      "h": "What might you see?",
+      "bridge": "Risk factors alone are not enough. You need something in front of you.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "History that suggests elder abuse: missed follow-up appointments, frequent injuries, and delay in treating illness or injury."
+        },
+        {
+          "row": 19,
+          "short": "Common physical signs in an older person: welts, bite marks, fractures, dehydration, sexually transmitted infections and poor hygiene."
+        },
+        {
+          "row": 13,
+          "short": "Modern slavery: signs of control, frequent address changes, neglect or unexplained injuries (more in the full wording)."
+        },
+        {
+          "row": 26,
+          "short": "Other conditions can mimic elder abuse: contact dermatitis can look like burns, and osteoporosis can cause a fracture."
+        }
+      ]
+    },
+    {
+      "h": "How do you ask?",
+      "bridge": "Signs can mislead, so the person needs a safe chance to tell you.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "If elder abuse is possible, the patient should be interviewed in private, with no relatives or carers present: the abuser may be among them."
+        },
+        {
+          "row": 22,
+          "short": "Watch how the patient and carer interact, looking for anxiety or poor eye contact in the patient."
+        },
+        {
+          "row": 21,
+          "short": "Seeing someone alone, an independent interpreter where needed and a trauma-informed approach can help them to disclose modern slavery."
+        },
+        {
+          "row": 29,
+          "short": "Coercive control, fear, shame and stigma can make people reluctant to disclose domestic abuse or modern slavery."
+        }
+      ]
+    },
+    {
+      "h": "What happens next?",
+      "bridge": "Suspicion is the point where other organisations come in.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "In England, adult safeguarding is led by the local authority, which works with other organisations including health services and police."
+        },
+        {
+          "row": 5,
+          "short": "Care Act 2014, section 42: local authorities must make enquiries when an adult with care and support needs is believed to be at risk of, or experiencing, abuse or neglect."
+        },
+        {
+          "row": 23,
+          "short": "Suspected modern slavery: offer choice, address immediate health needs, arrange follow-up and follow local safeguarding procedures."
+        },
+        {
+          "row": 24,
+          "short": "If a possible victim of modern slavery is at urgent risk, encourage them to stay in your care, and contact the police."
+        },
+        {
+          "row": 25,
+          "short": "The NHS cannot itself refer someone into the National Referral Mechanism. Police, local authorities and some charities can (full list in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The Care Act 2014 placed adult safeguarding on a statutory basis."
+        },
+        {
+          "row": 30,
+          "short": "Older people who have been abused are almost three times as likely to be admitted to hospital, and have significantly higher mortality."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "See the person alone.",
+    "Risk factors alone are not grounds for suspicion.",
+    "In England, the local authority leads adult safeguarding."
+  ],
+  "remember_rows": [
+    [
+      20,
+      21
+    ],
+    [
+      17
+    ],
+    [
+      3
+    ]
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When you can share information without the person's consent"
+    },
+    {
+      "t": "What to do if someone with capacity does not want help"
+    },
+    {
+      "t": "Safeguarding law in Scotland, Wales and Northern Ireland"
+    }
+  ]
+}

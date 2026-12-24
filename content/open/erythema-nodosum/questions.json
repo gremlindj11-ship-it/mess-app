@@ -1,0 +1,276 @@
+{
+ "topic": "Erythema nodosum",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "enod-sba-ibd",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and outlook",
+   "stem": "A 29-year-old woman with Crohn's disease sees her GP with tender red nodules on both shins for five days. She has also had loose stools and cramping for a week. She has been resting with her legs raised and asks what else she can take for the pain.",
+   "task": "Which treatment needs particular caution in her?",
+   "options": [
+    {
+     "t": "Ibuprofen",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "The caution in inflammatory bowel disease applies to non-steroidal anti-inflammatory drugs."
+    },
+    {
+     "t": "Compression stockings",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Compression may help relieve symptoms and carries no bowel warning here."
+    },
+    {
+     "t": "Leg elevation",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Elevation may help relieve symptoms."
+    },
+    {
+     "t": "Treating the Crohn's flare",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      10
+     ],
+     "why": "Treatment should be aimed at the underlying cause, and her bowel symptoms suggest a flare."
+    }
+   ],
+   "idea": "Non-steroidal anti-inflammatory drugs need caution in erythema nodosum with inflammatory bowel disease because they may trigger or worsen a flare."
+  },
+  {
+   "id": "enod-sba-hilar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Diagnosis, then the cause",
+   "stem": "A 32-year-old man has had painful red lumps on both shins and swollen, aching ankles for ten days. He has a low-grade fever and no cough. He takes no medicines and has not travelled. Chest X-ray shows enlarged hilar lymph nodes on both sides and clear lungs.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Sarcoidosis",
+     "role": "key",
+     "rows": [
+      23,
+      9
+     ]
+    },
+    {
+     "t": "Tuberculosis",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      8
+     ],
+     "why": "It can present this way, but hilar enlargement is more commonly one-sided."
+    },
+    {
+     "t": "Brucellosis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Hilar enlargement is more commonly one-sided in brucellosis."
+    },
+    {
+     "t": "Ulcerative colitis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      6
+     ],
+     "why": "It is a common cause, but he has no bowel symptoms and it does not account for the chest X-ray."
+    },
+    {
+     "t": "Streptococcal infection",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "It is a common cause, but it does not account for the nodes on both sides of the chest X-ray."
+    }
+   ],
+   "idea": "Erythema nodosum with bilateral hilar lymph node enlargement suggests sarcoidosis."
+  },
+  {
+   "id": "enod-sba-bx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diagnosis, then the cause",
+   "stem": "A 45-year-old woman taking long-term immunosuppressants after a kidney transplant has tender nodules on her lower legs. Two have broken down into ulcers. She has no sore throat, cough or bowel symptoms, and her chest X-ray is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Deep incisional skin biopsy",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Superficial skin shave",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "The inflammation lies in the fat, so a biopsy has to be deep enough to reach the tissue under the skin."
+    },
+    {
+     "t": "Erythrocyte sedimentation rate",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "It is commonly raised whatever the cause, so it will not settle an atypical case."
+    },
+    {
+     "t": "Clinical diagnosis without tests",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This suits typical lesions; ulceration and immunosuppression make this presentation atypical."
+    },
+    {
+     "t": "Repeat chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "A chest X-ray looks for a cause and hers is normal; the lesions themselves are atypical."
+    }
+   ],
+   "idea": "In erythema nodosum, a biopsy should be performed when lesions are ulcerated or the patient is immunosuppressed, and it needs to be deep."
+  },
+  {
+   "id": "enod-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and outlook",
+   "stem": "A 38-year-old woman has severe, widespread erythema nodosum that has not settled with rest and naproxen. She has a cough and has lost weight. Her brother was treated for tuberculosis last year. A colleague suggests starting oral prednisolone today.",
+   "task": "What should be done before prednisolone is considered?",
+   "options": [
+    {
+     "t": "Exclude an infection",
+     "role": "key",
+     "rows": [
+      29,
+      8
+     ]
+    },
+    {
+     "t": "Biopsy a typical nodule",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "Biopsy is rarely required when the lesions are typical."
+    },
+    {
+     "t": "Wait for bruising to appear",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Bruising is part of normal healing and does not make steroids safer."
+    },
+    {
+     "t": "Measure inflammatory markers",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "They are commonly raised whatever the cause, so they do not rule out infection."
+    },
+    {
+     "t": "Switch to another painkiller",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This does not deal with the risk of giving steroids to someone with possible tuberculosis."
+    }
+   ],
+   "idea": "In severe erythema nodosum, corticosteroids may be considered with caution after infection has been excluded."
+  },
+  {
+   "id": "enod-sba-pill",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and outlook",
+   "stem": "A 24-year-old woman has tender red nodules on both shins. She feels well otherwise, and has no cough, sore throat, joint or bowel symptoms. She started a combined contraceptive pill two months ago. Chest X-ray and throat swab are normal, and she is not pregnant.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop the pill and offer another method",
+     "role": "key",
+     "rows": [
+      26,
+      6,
+      25
+     ]
+    },
+    {
+     "t": "Continue the pill and start prednisolone",
+     "role": "do not",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "Steroids may be considered for severe cases; the likely trigger should be removed first."
+    },
+    {
+     "t": "Continue the pill and arrange a skin biopsy",
+     "role": "do not",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "Her lesions are typical, so a biopsy is rarely required, and the likely trigger would remain."
+    },
+    {
+     "t": "Start antibiotics for a throat infection",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "This suits a proven streptococcal cause; she has no sore throat and a normal swab."
+    },
+    {
+     "t": "Start treatment for bowel inflammation",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      25
+     ],
+     "why": "This suits a flare of inflammatory bowel disease; she has no bowel symptoms."
+    }
+   ],
+   "idea": "In erythema nodosum, a careful review of all medicines is essential, with removal of the causative agent if present."
+  }
+ ]
+}

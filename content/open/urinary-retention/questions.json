@@ -1,0 +1,282 @@
+{
+ "topic": "Urinary retention",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "reten-sba-alpha",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Removing the catheter",
+   "stem": "A 72-year-old man had sudden, painful inability to pass urine yesterday. A urethral catheter drained 800 mL and he feels well. He has had a weak stream for two years. His prostate is smooth and enlarged. Creatinine, urine dipstick and PSA are normal. A trial without catheter is planned.",
+   "task": "What should be started before the catheter is removed?",
+   "options": [
+    {
+     "t": "Tamsulosin",
+     "role": "key",
+     "rows": [
+      28,
+      4
+     ]
+    },
+    {
+     "t": "Oxybutynin",
+     "role": "do not",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "This anticholinergic impairs bladder contraction and can itself cause retention."
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "Opioids disturb bladder signalling and contribute to retention."
+    },
+    {
+     "t": "Pseudoephedrine",
+     "role": "do not",
+     "rows": [
+      14,
+      5
+     ],
+     "why": "Sympathomimetics contract the internal urethral sphincter and can cause retention."
+    },
+    {
+     "t": "Amitriptyline",
+     "role": "do not",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "Its anticholinergic effect impairs bladder contraction and can cause retention."
+    }
+   ],
+   "idea": "When benign prostatic hyperplasia is the likely cause, an alpha-blocker before the trial without catheter reduces the risk of recurrence."
+  },
+  {
+   "id": "reten-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Acute and chronic pictures",
+   "stem": "A 76-year-old man is referred because he leaks urine day and night. He has no pain, fever or burning. He passes small amounts often and has had a slow stream for years. His lower abdomen is dull to percussion up to the umbilicus and is not tender. Creatinine is 212 µmol/L; it was 88 two years ago.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic urinary retention",
+     "role": "key",
+     "rows": [
+      3,
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Acute urinary retention",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      15,
+      3
+     ],
+     "why": "This is usually painful and no urine can be passed; he is comfortable and still passing some."
+    },
+    {
+     "t": "Acute bacterial prostatitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "Prostatitis is a cause of acute retention; he has no pain, fever or burning."
+    },
+    {
+     "t": "Post-obstructive diuresis",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      3
+     ],
+     "why": "This follows emptying of the bladder; his has not been drained."
+    },
+    {
+     "t": "Catheter-related infection",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      3
+     ],
+     "why": "He has never had a catheter and has no signs of infection."
+    }
+   ],
+   "idea": "Chronic urinary retention is not painful and can present with urinary incontinence and renal failure."
+  },
+  {
+   "id": "reten-sba-anticholinergic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Medicines that cause it",
+   "stem": "A 68-year-old woman cannot pass urine and has worsening lower abdominal pain. She started a medicine for an overactive bladder a week ago. She also has a dry mouth and blurred near vision. Her bladder is palpable. She has no back pain, and power, sensation and reflexes in her legs are normal.",
+   "task": "Which mechanism best explains her presentation?",
+   "options": [
+    {
+     "t": "Reduced contraction of the detrusor",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Contraction of the internal urethral sphincter",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Stimulating alpha-one receptors does this; dry mouth and blurred vision point to muscarinic blockade."
+    },
+    {
+     "t": "Compression of the urethra by prolapse",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "Prolapse can obstruct outflow, but the new medicine and its other effects explain this better."
+    },
+    {
+     "t": "Overactivity of the external sphincter",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "This describes Fowler's syndrome, which has no other identifiable cause."
+    },
+    {
+     "t": "Damage to the nerves of the spinal cord",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "Cord injury can cause retention, but her leg examination is normal."
+    }
+   ],
+   "idea": "Anticholinergics block muscarinic receptors and impair the acetylcholine-driven contraction of the bladder."
+  },
+  {
+   "id": "reten-sba-diuresis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When the kidneys are involved",
+   "stem": "An 80-year-old man with chronic urinary retention and a creatinine of 540 µmol/L is catheterised, and 1.6 litres drains. Over the next few hours he passes a very large volume of clear urine. He is now dizzy, with a pulse of 108/min and blood pressure of 98/60 mmHg. The catheter is draining freely.",
+   "task": "Which problem most needs to be looked for and corrected?",
+   "options": [
+    {
+     "t": "Dehydration and electrolyte imbalance",
+     "role": "key",
+     "rows": [
+      38,
+      39,
+      37
+     ]
+    },
+    {
+     "t": "Catheter blockage and bladder spasm",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      38
+     ],
+     "why": "These are catheter problems, but his is draining freely."
+    },
+    {
+     "t": "Urethral stricture and erosion",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      38
+     ],
+     "why": "These follow longer catheter use, not the first few hours."
+    },
+    {
+     "t": "Hydronephrosis from an enlarged prostate",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "This follows blocked flow; the blockage has been relieved and he is losing fluid."
+    },
+    {
+     "t": "Recurrent acute urinary retention",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      38
+     ],
+     "why": "This may follow early catheter removal; his is still in place."
+    }
+   ],
+   "idea": "Pathological post-obstructive diuresis carries a risk of dehydration and electrolyte and acid-base imbalance."
+  },
+  {
+   "id": "reten-sba-backpain",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Acute and chronic pictures",
+   "stem": "A 45-year-old woman has had low back pain for a month. Since this morning she has had difficulty passing urine and says that wiping after using the toilet feels numb. She has tingling in both legs. Her bladder is palpable but not very painful. She takes ibuprofen and no other medicines. She has no fever.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Same-day emergency hospital assessment",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Alpha-blocker and review in a week",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This helps when the prostate is the likely cause; her signs need emergency care."
+    },
+    {
+     "t": "Routine outpatient bladder ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "Ultrasound may confirm retention, but a routine scan would delay emergency care."
+    },
+    {
+     "t": "Laxatives and more fluids at home",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "Constipation can cause retention but would not explain numbness and leg symptoms."
+    },
+    {
+     "t": "Stop ibuprofen and review next week",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Waiting is unsafe: back pain with bladder change and loss of feeling needs emergency care."
+    }
+   ],
+   "idea": "Back pain with difficulty passing urine, loss of feeling around the genitals or anus, or symptoms in both legs needs emergency care."
+  }
+ ]
+}

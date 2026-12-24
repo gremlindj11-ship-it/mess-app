@@ -1,0 +1,25 @@
+# Pregabalin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-pregabalin-resp, pmc11070715, pmc10144480, nhs-pregabalin-about, nhs-pregabalin-side-effects, nhs-pregabalin-who, mhra-pregabalin-pregnancy, nhs-pregabalin-how.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+3 | indications | always | core | mhra-pregabalin-resp | b10 | In UK adults, pregabalin | is indicated for | neuropathic pain, generalised anxiety disorder, and focal seizures as an add-on treatment.
+1,2 | mechanism | always | core | pmc11070715 | b56.s1-s2 | Pregabalin, a gabapentinoid, | binds to | the alpha-2-delta-1 subunit of presynaptic calcium channels, which reduces calcium currents and neurotransmitter release.
+2p,14 | mechanism | always | core | pmc10144480 | b10.s1-s2 | Pregabalin and gabapentin | both act on | the alpha-2-delta subunit of calcium channels, reducing the release of substance P, glutamate and noradrenaline.
+14 | mechanism | always | extension | pmc11070715 | b56.s3 | Pregabalin | has | a higher affinity for the alpha-2-delta site than gabapentin, which explains why it is more potent in animal models.
+4 | side effects | most | core | nhs-pregabalin-about | b9 | The most common side effects of pregabalin | are | sleepiness, dizziness and headaches, which are usually mild and settle by themselves.
+4p | side effects | may | core | nhs-pregabalin-side-effects | b2+b10+b12+b15+b17+b21+b23+b25+b27+b31 | Other common side effects of pregabalin | include | insomnia, diarrhoea, mood changes, nausea or vomiting, swollen limbs, blurred vision, difficulty getting an erection, weight gain and memory problems.
+5 | side effects | rarely | core | nhs-pregabalin-side-effects | b35+b36+b37+b38+b39+b40+b41 | Rare serious side effects of pregabalin, needing a call to a doctor or 111 now, | include | severe dizziness or passing out, hallucinations, bowel or urinary problems, a faster or slower heartbeat, and thoughts of self-harm or suicide.
+6,15 | side effects | sometimes | core | mhra-pregabalin-resp | b1 | Pregabalin | has been associated with | respiratory depression, in some cases without an opioid.
+7p,6p | management | consider | core | mhra-pregabalin-resp | b2+b3+b4 | A change in pregabalin dose | should be considered for | patients at higher risk of respiratory depression: those with lung or neurological disease, renal impairment, older age, or who take other central nervous system depressants.
+7,16 | cautions | always | core | mhra-pregabalin-resp | b22 | Pregabalin clearance | falls in proportion to | creatinine clearance, so the dose should be reduced individually in renal impairment.
+10 | interactions | may | core | mhra-pregabalin-resp | b11.s1 | Pregabalin taken with opioids or other central nervous system depressants | has been associated with | respiratory failure, coma and death.
+5p,7p | cautions | should | core | nhs-pregabalin-who | b2+b3+b4+b5+b7+b8+b9 | People with a past drug allergy or addiction, breathing problems, heart, liver or kidney disease, or who are pregnant or breastfeeding, | should tell | their doctor before taking pregabalin.
+9 | risk factors | may | core | mhra-pregabalin-pregnancy | b17.s2 | Pregabalin in the first trimester | may slightly increase | the risk of major congenital malformations.
+9 | cautions | should | core | mhra-pregabalin-pregnancy | b4+b19 | Pregabalin | should be avoided in | pregnancy unless clearly necessary, and effective contraception should be used during treatment.
+9p | management | should | core | mhra-pregabalin-pregnancy | b9 | Anyone taking pregabalin for epilepsy who is planning a pregnancy, or may be pregnant, | should be referred | urgently for specialist advice on antiepileptic treatment.
+11 | monitoring | may | core | nhs-pregabalin-side-effects | b34.s1-s2 | In diabetes, pregabalin | can affect | blood sugar control, so blood sugar is checked more often in the first few weeks, and diabetes treatment adjusted if needed.
+8 | monitoring | should | core | mhra-pregabalin-resp | b25 | Before pregabalin is prescribed, patients | should be assessed for | a history of drug misuse, and then watched for signs of misuse and dependence.
+12 | cautions | always | core | mhra-pregabalin-resp | b24 | In the UK, pregabalin and gabapentin | are | controlled drugs, Class C under the Misuse of Drugs Act.
+13 | cautions | may | core | nhs-pregabalin-how | b30 | In epilepsy, stopping pregabalin suddenly | can cause | seizures that will not stop.
+13 | clinical features | may | core | nhs-pregabalin-how | b31+b32+b33+b34+b35+b36 | Stopping pregabalin suddenly, whatever it is taken for, | may cause | severe withdrawal symptoms, such as anxiety, difficulty sleeping, feeling sick, pain and sweating.
+13p | prevention | may | core | nhs-pregabalin-how | b37 | Gradually reducing the dose of pregabalin | can prevent | withdrawal seizures and other symptoms.

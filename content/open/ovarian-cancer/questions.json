@@ -1,0 +1,327 @@
+{
+ "topic": "Ovarian cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ovca-sba-ascites",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why it is missed",
+   "stem": "A 67-year-old woman sees her GP with six weeks of increasing abdominal girth and early fullness at meals. Her abdomen is distended with shifting dullness, and a firm, irregular mass arises from the pelvis. She is comfortable at rest. Her observations are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to a specialist immediately",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Measure CA125 and await the result",
+     "role": "do not",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This is the first test when symptoms alone need investigating; ascites or a mass needs immediate referral."
+    },
+    {
+     "t": "Arrange an ultrasound scan and review the report",
+     "role": "do not",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "Ultrasound follows a high CA125 in primary care; her signs already call for immediate referral."
+    },
+    {
+     "t": "Treat as irritable bowel syndrome and review",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "Symptoms are easily put down to other diseases, but ascites and a mass must not be."
+    },
+    {
+     "t": "Refer for BRCA gene testing first",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      19
+     ],
+     "why": "This is recommended for everyone found to have ovarian cancer, not as the first step here."
+    }
+   ],
+   "idea": "Ascites or an abdominal mass suggesting ovarian cancer needs immediate specialist referral, without waiting for tests in general practice."
+  },
+  {
+   "id": "ovca-sba-ca125",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First tests",
+   "stem": "A 58-year-old woman has had bloating and urinary frequency on most days for two months. Examination finds no mass or ascites, and her urine dipstick is negative. Her GP has requested a blood test, which shows a raised CA125.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Ultrasound of the abdomen and pelvis",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Repeat CA125 in three months",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "A high CA125 leads straight to an ultrasound scan."
+    },
+    {
+     "t": "CT-guided needle biopsy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      22
+     ],
+     "why": "A specialist may arrange this later to confirm the diagnosis."
+    },
+    {
+     "t": "Diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      22
+     ],
+     "why": "A specialist may arrange this after referral; it is not the next test in general practice."
+    },
+    {
+     "t": "BRCA gene testing",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      22
+     ],
+     "why": "This is recommended once ovarian cancer is diagnosed."
+    }
+   ],
+   "idea": "For symptoms that may be ovarian cancer, a high CA125 is followed by an ultrasound scan of the abdomen and pelvis."
+  },
+  {
+   "id": "ovca-sba-normal",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When a result misleads",
+   "stem": "A 62-year-old woman had a raised CA125 after several weeks of bloating. Her pelvic and abdominal ultrasound is normal. Her GP has examined her again and looked for other causes, and none is apparent. She still has the bloating, which is about the same.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Return if symptoms persist or become more frequent",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Ovarian cancer is excluded, so no review is needed",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "The ovaries are sometimes too small to show on ultrasound, so a normal scan does not close the question."
+    },
+    {
+     "t": "Start platinum-based chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "This treats confirmed ovarian cancer."
+    },
+    {
+     "t": "Have yearly screening scans with no other follow-up",
+     "role": "do not",
+     "rows": [
+      44,
+      24
+     ],
+     "why": "Screening is not justified in the population, and she has symptoms that need safety-netting."
+    },
+    {
+     "t": "Have both ovaries removed as a precaution",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      24
+     ],
+     "why": "Risk-reducing surgery is for women at high risk of ovarian cancer."
+    }
+   ],
+   "idea": "After a normal scan with no other cause found, women should be told to come back if symptoms continue or become more frequent."
+  },
+  {
+   "id": "ovca-sba-raised",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When a result misleads",
+   "stem": "A 29-year-old woman has painful periods and deep pain during sex. Laparoscopy two years ago showed deposits of womb-lining tissue in the pelvis. She has no bloating, weight loss or change in appetite. A CA125 taken privately is raised. Examination finds no mass or ascites, and a pregnancy test is negative.",
+   "task": "Which is the most likely cause of the raised CA125?",
+   "options": [
+    {
+     "t": "Endometriosis",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Epithelial ovarian cancer",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      8
+     ],
+     "why": "CA125 is raised in most epithelial tumours, but risk rises with age and she has a known benign cause."
+    },
+    {
+     "t": "Early pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Pregnancy can raise CA125, but her test is negative."
+    },
+    {
+     "t": "Malignant germ cell tumour",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "This typically causes abdominal pain and a palpable mass in young women; she has no mass."
+    },
+    {
+     "t": "Malignant bowel obstruction",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      26
+     ],
+     "why": "This is a late complication of recurrent ovarian cancer."
+    }
+   ],
+   "idea": "CA125 is not specific to ovarian cancer: endometriosis, pregnancy, ovarian cysts and inflammatory peritoneal illness can raise it."
+  },
+  {
+   "id": "ovca-sba-relapse",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it comes back",
+   "stem": "A 64-year-old woman finished treatment for advanced ovarian cancer a year ago. She feels well and walks daily. A routine CA125 has risen, and examination is normal. She asks whether having chemotherapy now, before any symptoms appear, would help her live longer.",
+   "task": "What does trial evidence suggest about treating now?",
+   "options": [
+    {
+     "t": "No survival advantage and worse quality of life",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Longer survival but worse quality of life",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "The trial found no survival advantage from early treatment."
+    },
+    {
+     "t": "Longer survival and better quality of life",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Neither was found; quality of life was worse."
+    },
+    {
+     "t": "No survival advantage but better quality of life",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Quality of life was worse with early treatment."
+    },
+    {
+     "t": "Prevention of later bowel obstruction",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      40
+     ],
+     "why": "Bowel obstruction is a late complication; the trial evidence here is about survival and quality of life."
+    }
+   ],
+   "idea": "In ovarian cancer, treating relapse early because of CA125 alone gave no survival advantage and worsened quality of life."
+  },
+  {
+   "id": "ovca-sba-parp",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Surgery and chemotherapy",
+   "stem": "A 55-year-old woman with high-grade serous ovarian cancer has responded to surgery and chemotherapy. Her tumour carries a BRCA mutation. Her oncologist offers a PARP inhibitor and explains why cancer cells like hers are especially vulnerable to it.",
+   "task": "Which mechanism explains this vulnerability?",
+   "options": [
+    {
+     "t": "Double-strand DNA breaks cannot be repaired efficiently",
+     "role": "key",
+     "rows": [
+      36,
+      35
+     ]
+    },
+    {
+     "t": "Tumour blood vessels are stopped from forming",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is not how PARP inhibitors work; they act on DNA repair."
+    },
+    {
+     "t": "Hormone production by the tumour is switched off",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      36
+     ],
+     "why": "Hormone production is a feature of sex cord-stromal tumours, not the target of PARP inhibitors."
+    },
+    {
+     "t": "Ovulation is suppressed, so fewer eggs are released",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "Fewer eggs released relates to risk of ovarian cancer, not to PARP inhibitors."
+    },
+    {
+     "t": "Single-strand DNA breaks are repaired more quickly",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "PARP inhibitors block this repair rather than speed it up."
+    }
+   ],
+   "idea": "PARP inhibitors block single-strand repair; the resulting double-strand breaks are what BRCA-mutated ovarian cancer cells cannot repair efficiently."
+  }
+ ]
+}

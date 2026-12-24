@@ -1,0 +1,279 @@
+{
+ "topic": "Turner syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "turner-sba-karyotype",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirm with a karyotype",
+   "stem": "A 15-year-old girl has not started her periods and has no breast development. She has always been the shortest in her class and had grommets twice. She does well at school. She is on the 0.4th centile for height, with a low posterior hairline. FSH is raised.",
+   "task": "Which investigation will confirm the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Karyotype",
+     "role": "key",
+     "rows": [
+      15,
+      10
+     ]
+    },
+    {
+     "t": "Thyroid antibodies",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "These help look for an autoimmune complication; they do not show the cause of her ovarian failure."
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This looks for associated heart defects once the condition is recognised."
+    },
+    {
+     "t": "Renal ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This looks for associated kidney abnormalities; it cannot confirm a missing X chromosome."
+    },
+    {
+     "t": "Bone density scan",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This is part of long-term checks, because low bone density is a complication."
+    }
+   ],
+   "idea": "Turner syndrome is diagnosed with a standard karyotype."
+  },
+  {
+   "id": "turner-sba-gh",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Growth, then puberty",
+   "stem": "A girl aged 9 has just been diagnosed with Turner syndrome. Her height is well below the 2nd centile and is falling further behind. She has no signs of puberty. Echocardiography, blood pressure and thyroid function are normal. Her parents ask what can be done about her height and about puberty.",
+   "task": "Which treatment should be started first?",
+   "options": [
+    {
+     "t": "Growth hormone",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Low-dose oestrogen",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This is used later to bring on puberty; starting growth hormone before it is important for growth."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "Autoimmune thyroid disease is common in Turner syndrome, but her thyroid function is normal."
+    },
+    {
+     "t": "Cyclical progestogen",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "This is added only after an initial period of oestrogen."
+    },
+    {
+     "t": "Combined oestrogen and progestogen",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This gives oestrogen before growth hormone, and progestogen before it is needed."
+    }
+   ],
+   "idea": "In girls with Turner syndrome, growth hormone is recommended and should start before low-dose oestrogen."
+  },
+  {
+   "id": "turner-sba-progestogen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Growth, then puberty",
+   "stem": "A 16-year-old girl with Turner syndrome has used an oestrogen patch for more than 2 years, with regular dose increases. She has good breast development and has started to have irregular vaginal bleeding. Ultrasound shows a normal uterus. She is not sexually active.",
+   "task": "What should be added to her treatment?",
+   "options": [
+    {
+     "t": "Oral progestogen",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Growth hormone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This supports height; it does not protect the lining of the womb."
+    },
+    {
+     "t": "A second oestrogen patch",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "More oestrogen without a progestogen adds to the risk of endometrial hyperplasia."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "This would suit hypothyroidism, a common complication, but would not protect the endometrium."
+    },
+    {
+     "t": "Donor egg treatment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "This may be offered to someone who wants a pregnancy."
+    }
+   ],
+   "idea": "After an initial period of oestrogen in Turner syndrome, a progestogen is needed to protect against irregular bleeding and endometrial hyperplasia."
+  },
+  {
+   "id": "turner-sba-prepregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy is high risk",
+   "stem": "A 31-year-old woman with Turner syndrome is referred for IVF with donated eggs. She feels well, runs twice a week and takes hormone replacement therapy. Her blood pressure is normal. She last saw a hospital specialist when she was 18.",
+   "task": "Which assessment is most important before treatment goes ahead?",
+   "options": [
+    {
+     "t": "Echocardiography, ECG and MRI",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Kidney ultrasound and urine culture",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      28
+     ],
+     "why": "Kidney malformations are common, but the main danger in pregnancy is aortic dissection."
+    },
+    {
+     "t": "Bone density scan and vitamin D",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      28
+     ],
+     "why": "Low bone density is common, but this will not show whether pregnancy is safe for her aorta."
+    },
+    {
+     "t": "Audiometry and ear examination",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      28
+     ],
+     "why": "Hearing problems are common in Turner syndrome, but do not decide the safety of pregnancy."
+    },
+    {
+     "t": "Repeat karyotype and FSH level",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      28
+     ],
+     "why": "These confirm the cause of ovarian failure, which is already known."
+    }
+   ],
+   "idea": "People with Turner syndrome should have cardiac screening with echocardiography, ECG and MRI before a pregnancy."
+  },
+  {
+   "id": "turner-sba-dissection",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pregnancy is high risk",
+   "stem": "A 34-year-old woman with Turner syndrome is 33 weeks pregnant after egg donation. She develops sudden, tearing chest pain that spreads between her shoulder blades. Her blood pressure is 168/94 mmHg in the right arm and 126/70 mmHg in the left. Urine dipstick shows no protein. There are no ST segment changes on ECG.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Aortic dissection",
+     "role": "key",
+     "rows": [
+      29,
+      17
+     ]
+    },
+    {
+     "t": "Coarctation of the aorta",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      29
+     ],
+     "why": "This is a congenital narrowing seen in Turner syndrome; it does not start with sudden tearing pain."
+    },
+    {
+     "t": "Bicuspid valve disease",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      29
+     ],
+     "why": "This is her most likely congenital defect, but it would not explain sudden tearing pain."
+    },
+    {
+     "t": "Pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "This is a risk of pregnancy in Turner syndrome, but it does not explain tearing pain with unequal arm pressures."
+    },
+    {
+     "t": "Thyrotoxic crisis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      29
+     ],
+     "why": "Autoimmune thyroid disease is common in Turner syndrome, but it does not cause unequal arm pressures."
+    }
+   ],
+   "idea": "Pregnancy increases cardiac output, which makes people with Turner syndrome susceptible to aortic dissection."
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "topic": "Hypercalcaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperca-sba-fluids",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 69-year-old woman with metastatic breast cancer has had four days of vomiting, constipation, thirst and increasing confusion. She has a dry mouth. Her pulse is 112/min and blood pressure 98/60 mmHg. Adjusted calcium is 3.7 mmol/L and creatinine 168 micromol/L.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Intravenous isotonic saline",
+     "role": "key",
+     "rows": [
+      34,
+      36
+     ]
+    },
+    {
+     "t": "Intravenous zoledronic acid",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      34
+     ],
+     "why": "This is the main medicine for hypercalcaemia of malignancy, but restoring volume comes first."
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "do not",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "This can cause volume depletion, and she is already dry."
+    },
+    {
+     "t": "Subcutaneous calcitonin",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      34
+     ],
+     "why": "This is added in severe cases for its rapid effect; it is not the first measure."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      34
+     ],
+     "why": "This is for hypercalcaemia caused by too much calcitriol, as in lymphoma or sarcoidosis."
+    }
+   ],
+   "idea": "The first measure in hypercalcaemia is restoring extracellular volume with isotonic saline, which also increases calcium excretion by the kidney."
+  },
+  {
+   "id": "hyperca-sba-zoledronate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 64-year-old man with squamous cell lung cancer was admitted with confusion and an adjusted calcium of 3.5 mmol/L. After two days of intravenous saline he is well hydrated. Calcium is now 3.3 mmol/L. Parathyroid hormone is suppressed and renal function is normal.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Intravenous zoledronic acid",
+     "role": "key",
+     "rows": [
+      38,
+      39
+     ]
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "do not",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is not recommended, because it can cause volume depletion and electrolyte abnormalities."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      38
+     ],
+     "why": "This helps when the cause is too much calcitriol, mainly in lymphomas and granulomatous disease."
+    },
+    {
+     "t": "Further saline alone",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      38
+     ],
+     "why": "Rehydration only relieves symptoms and does not replace the main treatment."
+    },
+    {
+     "t": "Calcitonin alone",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      38
+     ],
+     "why": "This acts fast, but its effect is soon lost, so it is added to other treatment."
+    }
+   ],
+   "idea": "Bisphosphonates are the first-line medicines for malignancy-associated hypercalcaemia, and zoledronic acid is one of the preferred ones."
+  },
+  {
+   "id": "hyperca-sba-pth",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 57-year-old woman is tired and constipated. Adjusted calcium is 2.84 mmol/L, and 2.86 mmol/L when repeated a week later. She takes no medicines or supplements. Examination is normal. Full blood count and renal function are normal.",
+   "task": "Which blood test should be done next to separate the likely causes?",
+   "options": [
+    {
+     "t": "Parathyroid hormone",
+     "role": "key",
+     "rows": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "Vitamin A level",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      29
+     ],
+     "why": "Too much vitamin A is a cause that does not depend on parathyroid hormone; she takes no supplements."
+    },
+    {
+     "t": "Active vitamin D (calcitriol)",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      13
+     ],
+     "why": "Vitamin D metabolites are measured when parathyroid hormone is suppressed."
+    },
+    {
+     "t": "Protein electrophoresis",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "This helps when bone disease such as myeloma is suspected."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      29
+     ],
+     "why": "Thyrotoxicosis is a cause that does not depend on parathyroid hormone, so it is looked for after the first branch."
+    }
+   ],
+   "idea": "Parathyroid hormone separates parathyroid from non-parathyroid causes of hypercalcaemia."
+  },
+  {
+   "id": "hyperca-sba-pthrp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How cancer raises calcium",
+   "stem": "A 66-year-old man who smokes has six weeks of weight loss, thirst and constipation. Chest X-ray shows a mass near the right hilum. Adjusted calcium is 3.3 mmol/L, phosphate is low, parathyroid hormone is suppressed and calcitriol is low. A bone scan is normal.",
+   "task": "What is the most likely mechanism of his raised calcium?",
+   "options": [
+    {
+     "t": "Tumour release of parathyroid hormone-related protein",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      30
+     ]
+    },
+    {
+     "t": "Autonomous hormone secretion by a parathyroid adenoma",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      6
+     ],
+     "why": "In primary hyperparathyroidism, parathyroid hormone is usually high, not suppressed."
+    },
+    {
+     "t": "Destruction of bone by metastatic cells and osteoclasts",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      31
+     ],
+     "why": "This is likely in myeloma or breast cancer with bone disease; his bone scan is normal."
+    },
+    {
+     "t": "Excess production of active vitamin D by macrophages",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This would give a raised calcitriol, as in lymphoma or sarcoidosis."
+    },
+    {
+     "t": "Interference with the parathyroid calcium-sensing receptor",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      30
+     ],
+     "why": "This is the effect of lithium, which gives a raised parathyroid hormone."
+    }
+   ],
+   "idea": "Parathyroid hormone-related protein raises calcium reabsorption and phosphate excretion in the kidneys, giving a high calcium with a low phosphate."
+  },
+  {
+   "id": "hyperca-sba-sarcoid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How cancer raises calcium",
+   "stem": "A 38-year-old woman has a dry cough, painful red lumps on her shins and enlarged lymph nodes at both hila. She has been thirsty since a sunny holiday. Adjusted calcium is 2.95 mmol/L and parathyroid hormone is suppressed. Biopsy shows non-caseating granulomas.",
+   "task": "Which process best explains her raised calcium?",
+   "options": [
+    {
+     "t": "Overactive conversion of vitamin D to its active form",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "Release of parathyroid hormone-related protein",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      14
+     ],
+     "why": "This is the humoral mechanism in cancer."
+    },
+    {
+     "t": "Bone destruction by cytokine-activated osteoclasts",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "This is the osteolytic mechanism, mainly in multiple myeloma and breast cancer."
+    },
+    {
+     "t": "Excess secretion by an enlarged parathyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      14
+     ],
+     "why": "Parathyroid hormone would usually be high; hers is suppressed."
+    },
+    {
+     "t": "Reduced urinary calcium loss from an inherited trait",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      14
+     ],
+     "why": "Familial hypocalciuric hypercalcaemia depends on parathyroid hormone, which is suppressed here."
+    }
+   ],
+   "idea": "In sarcoidosis, overactive 1-alpha-hydroxylase converts vitamin D into its active form."
+  },
+  {
+   "id": "hyperca-sba-fhh",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 31-year-old man has an adjusted calcium of 2.70 mmol/L on an insurance blood test, and the same result a month later. He feels well and takes no medicines. Parathyroid hormone is at the upper end of normal and renal function is normal. Urinary calcium excretion is very low. His father had an unsuccessful parathyroid operation.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Familial hypocalciuric hypercalcaemia",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "This also depends on parathyroid hormone, but the very low urinary calcium and the family history point elsewhere."
+    },
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      32
+     ],
+     "why": "This goes with advanced chronic kidney disease; his renal function is normal."
+    },
+    {
+     "t": "Hypercalcaemia of malignancy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "A low parathyroid hormone makes this most likely; his is not low."
+    },
+    {
+     "t": "Vitamin D toxicity",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      32
+     ],
+     "why": "This does not depend on parathyroid hormone, and he takes no supplements."
+    }
+   ],
+   "idea": "Familial hypocalciuric hypercalcaemia should be considered when mild, parathyroid hormone-dependent hypercalcaemia comes with a low urinary calcium excretion."
+  }
+ ]
+}

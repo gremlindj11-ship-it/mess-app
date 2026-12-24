@@ -1,0 +1,190 @@
+{
+  "topic": "Extradural haemorrhage",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers where the bleed is, the lucid interval, how it looks on CT, when it needs surgery and what happens without it.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "A head injury can rupture an artery, most often the middle meningeal artery, and blood collects between the skull and the dura. The expanding blood raises intracranial pressure and can cause brain herniation.",
+  "idea_rows": [
+    2,
+    3,
+    13
+  ],
+  "predict": {
+    "q": "Someone is knocked out briefly in sport, wakes up and seems fine, then slowly gets worse. What does this pattern suggest?",
+    "opts": [
+      "Full recovery, with no scan needed",
+      "An extradural haematoma",
+      "A bleed that never follows trauma"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A brief loss of consciousness, then recovery, then slowly worsening symptoms is the lucid interval.",
+    "rows": [
+      5
+    ]
+  },
+  "explain": {
+    "q": "Why can someone with an extradural haematoma seem well and then get worse?",
+    "check": [
+      "There is a brief loss of consciousness, then recovery, then slow worsening",
+      "The expanding blood raises intracranial pressure",
+      "That causes brain herniation"
+    ],
+    "rows": [
+      5,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where is the blood?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "An extradural haematoma lies between the dura mater and the inner surface of the skull."
+        },
+        {
+          "row": 3,
+          "short": "It frequently follows a traumatic head injury that ruptures an artery, most often the middle meningeal artery."
+        },
+        {
+          "row": 4,
+          "short": "75% of patients have a skull fracture at diagnosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Without trauma it is rare, with fewer than 100 reported cases."
+        }
+      ]
+    },
+    {
+      "h": "Why can they seem fine?",
+      "section": "Presentation",
+      "bridge": "The blood raises intracranial pressure as it expands, so symptoms can slowly get worse.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The lucid interval: a brief loss of consciousness, then recovery, then symptoms that slowly get worse."
+        },
+        {
+          "row": 6,
+          "short": "In a systematic review it occurred in 47% of cases, so not everyone has it."
+        },
+        {
+          "row": 13,
+          "short": "The expanding blood raises intracranial pressure, causing brain herniation and ultimately brain damage, coma and death."
+        }
+      ]
+    },
+    {
+      "h": "See it",
+      "section": "Investigations",
+      "bridge": "The blood lies between the skull and the dura, which gives the clot its shape on a scan.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Non-contrast CT is the gold standard for the first assessment, because it is fast, affordable and available."
+        },
+        {
+          "row": 9,
+          "short": "It has a characteristic biconvex shape."
+        },
+        {
+          "row": 8,
+          "short": "It looks lens shaped because the blood is held in by the dura's attachments to the skull sutures."
+        }
+      ]
+    },
+    {
+      "h": "Operate or watch?",
+      "section": "Management",
+      "bridge": "Brain compression and mass effect decide between urgent surgery and close monitoring.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Significant brain compression and mass effect need urgent surgery to remove the clot."
+        },
+        {
+          "row": 12,
+          "short": "An isolated haematoma with no symptoms and no mass effect may be closely monitored with repeated neurological examination and imaging."
+        },
+        {
+          "row": 14,
+          "short": "People who need surgery and get it in time have a good prognosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "The clot is removed through a craniotomy or a decompressive craniectomy, to relieve intracranial pressure."
+        }
+      ],
+      "flow": {
+        "cap": "Extradural haematoma on CT",
+        "claims": [
+          10,
+          12
+        ],
+        "steps": [
+          {
+            "ask": "Significant brain compression and mass effect?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Urgent surgery to remove the clot"
+              },
+              {
+                "if": "No symptoms and no mass effect",
+                "then": "May be closely monitored with repeated examination and imaging"
+              }
+            ]
+          },
+          {
+            "t": "If watching: look for whether it resolves or grows"
+          }
+        ]
+      }
+    }
+  ],
+  "remember": [
+    "A lucid interval is a brief loss of consciousness, then recovery, then symptoms that slowly get worse.",
+    "Non-contrast CT first: look for a lens shape.",
+    "Brain compression and mass effect need urgent surgery."
+  ],
+  "remember_rows": [
+    [
+      5
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      10
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "schema",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Danger signs after a head injury, and who needs a CT scan in the UK"
+    },
+    {
+      "t": "How a subdural haemorrhage looks on the scan, to compare"
+    }
+  ]
+}

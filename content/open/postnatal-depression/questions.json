@@ -1,0 +1,275 @@
+{
+ "topic": "Postnatal depression",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pnd-sba-psychosis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The emergency",
+   "stem": "A 30-year-old woman gave birth 5 days ago. Since yesterday she has hardly slept, talks very fast and is confused. She believes the midwives have swapped her baby. She has no fever and her observations and blood tests are normal. She says she is well. Her partner is with her.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Arrange emergency psychiatric assessment",
+     "role": "key",
+     "rows": [
+      27,
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Reassure them that this is the baby blues",
+     "role": "do not",
+     "rows": [
+      9,
+      25
+     ],
+     "why": "The baby blues are mild; confusion and false beliefs suggest postpartum psychosis."
+    },
+    {
+     "t": "Refer her for cognitive behavioural therapy",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "This suits mild to moderate postnatal depression, not a psychiatric emergency."
+    },
+    {
+     "t": "Start sertraline with a GP review next week",
+     "role": "do not",
+     "rows": [
+      19,
+      27
+     ],
+     "why": "An SSRI is for depression; this illness can worsen rapidly and cannot wait."
+    },
+    {
+     "t": "Ask her to complete the Edinburgh scale",
+     "role": "do not",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "The scale assesses depressive symptoms and would delay emergency care."
+    }
+   ],
+   "idea": "Postpartum psychosis must be treated as a medical emergency, because it can worsen rapidly and put mother and baby at risk."
+  },
+  {
+   "id": "pnd-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 28-year-old woman has felt low, tearful and guilty since her baby was born 9 weeks ago. She still cares for him well and enjoys some of her day. The GP diagnoses mild postnatal depression. She has no thoughts of harming herself or her baby and no past mental illness. She is breastfeeding.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Cognitive behavioural therapy",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Sertraline once a day",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "An SSRI is the usual first medicine for moderate to severe illness; hers is mild."
+    },
+    {
+     "t": "Fluoxetine once a day",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "Her illness is mild, and some guidelines advise against this drug because it may build up in breast milk."
+    },
+    {
+     "t": "Admission to a mother and baby unit",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "This is for illnesses such as postpartum psychosis; hers is mild with no risk identified."
+    },
+    {
+     "t": "Reassurance that it is the baby blues",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "The baby blues usually go away within days; hers has continued for weeks."
+    }
+   ],
+   "idea": "For mild to moderate postnatal depression, psychological therapy, usually cognitive behavioural therapy, is the first choice."
+  },
+  {
+   "id": "pnd-sba-ssri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 33-year-old woman has moderate to severe postnatal depression 4 months after birth. Therapy alone has not helped and she wants a medicine. She has never taken an antidepressant and plans to keep breastfeeding her healthy, term baby. She has no thoughts of harming herself or him.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Sertraline, while she continues to breastfeed",
+     "role": "key",
+     "rows": [
+      19,
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Sertraline, after she has stopped breastfeeding",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Sertraline is among the safest SSRIs during breastfeeding, so stopping is not needed."
+    },
+    {
+     "t": "Fluoxetine, while she continues to breastfeed",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Some guidelines advise against it because it may build up in breast milk."
+    },
+    {
+     "t": "Lithium, while she continues to breastfeed",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "An SSRI is the usual first medicine for moderate to severe postnatal depression."
+    },
+    {
+     "t": "No medicine until she has stopped breastfeeding",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Many antidepressants are safe to use while breastfeeding."
+    }
+   ],
+   "idea": "An SSRI is the usual first medicine, and sertraline is among the safest during breastfeeding."
+  },
+  {
+   "id": "pnd-sba-blues",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Baby blues or something more",
+   "stem": "A 26-year-old woman is visited by her midwife 4 days after a normal birth. Since yesterday she has been tearful and irritable for short spells, with cheerful periods between. She is bonding with her baby, sleeps when he sleeps and eats well. She has no past mental illness and no thoughts of harm.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Baby blues",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Postnatal depression",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "This causes lasting low mood, guilt and difficulty bonding; her short spells began a day ago."
+    },
+    {
+     "t": "Postpartum psychosis",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      9
+     ],
+     "why": "This causes hallucinations, delusions, mania or confusion, which she does not have."
+    },
+    {
+     "t": "Bipolar disorder",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      9
+     ],
+     "why": "This raises the risk of postpartum psychosis, but she has no past mental illness."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "Constant worry can be part of postnatal depression; she has brief tearful spells."
+    }
+   ],
+   "idea": "Feeling down, anxious or irritable for a few days after birth is very common and usually goes away."
+  },
+  {
+   "id": "pnd-sba-risk",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The emergency",
+   "stem": "A 31-year-old woman is planning a pregnancy. She has bipolar disorder, stable for three years on treatment. She has read about mental illness after birth and asks which illness she is most at risk of because of her diagnosis.",
+   "task": "For which condition is her risk raised most specifically?",
+   "options": [
+    {
+     "t": "Postpartum psychosis",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Baby blues",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "These are very common after any birth; bipolar disorder specifically raises the risk of psychosis."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Bipolar disorder is a named risk factor for postpartum psychosis."
+    },
+    {
+     "t": "Panic disorder",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Bipolar disorder is a named risk factor for postpartum psychosis."
+    },
+    {
+     "t": "Post-traumatic stress disorder",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Bipolar disorder is a named risk factor for postpartum psychosis."
+    }
+   ],
+   "idea": "The risk of postpartum psychosis is higher in someone with bipolar disorder."
+  }
+ ]
+}

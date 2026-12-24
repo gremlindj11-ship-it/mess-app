@@ -1,0 +1,169 @@
+{
+  "topic": "Alcohol withdrawal",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why withdrawal happens, early symptoms, seizures, delirium tremens, Wernicke's encephalopathy, benzodiazepine treatment, thiamine and who needs admission.",
+  "not_covered": "The gaps list doses, scoring with a withdrawal scale, fluids and medicines that help prevent relapse.",
+  "idea": "When someone dependent on alcohol stops suddenly, the nervous system becomes over-excited; benzodiazepines treat this and thiamine helps prevent Wernicke's encephalopathy.",
+  "idea_rows": [
+    2,
+    20,
+    30
+  ],
+  "steps": [
+    {
+      "h": "Why stopping is dangerous",
+      "bridge": "Alcohol withdrawal follows stopping alcohol after heavy long-term use.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Chronic or heavy use downregulates inhibitory GABA receptors and upregulates excitatory NMDA receptors; stopping results in CNS hyperexcitability."
+        },
+        {
+          "row": 17,
+          "short": "People who may be dependent and are not admitted should be advised not to stop drinking suddenly."
+        }
+      ]
+    },
+    {
+      "h": "Early symptoms",
+      "bridge": "Symptoms start after stopping drinking.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "They include sweating, shaking, palpitations, headache, nausea or vomiting, anxiety or agitation, and insomnia or disturbed sleep."
+        },
+        {
+          "row": 8,
+          "short": "Withdrawal seizures cause loss of consciousness and violent muscle contractions. Several may occur, but status epilepticus is rare."
+        },
+        {
+          "row": 9,
+          "short": "In severe dependence, a seizure can happen while alcohol is still detectable on a breathalyser."
+        }
+      ]
+    },
+    {
+      "h": "Delirium tremens",
+      "bridge": "Delirium tremens is a medical emergency.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "An agitated delirium: disorientation, fast heart rate, fever, hallucinations, marked tremor, sleeplessness and paranoid ideas, not always all together."
+        },
+        {
+          "row": 13,
+          "short": "Risk factors can include previous seizures or delirium, many physical illnesses, low potassium and thiamine deficiency."
+        },
+        {
+          "row": 15,
+          "short": "Look for subdural haematoma, Wernicke's or hepatic encephalopathy, hypoxia, sepsis, metabolic disturbance, and intoxication or withdrawal from drugs."
+        }
+      ]
+    },
+    {
+      "h": "Benzodiazepines",
+      "bridge": "The standard treatment is a benzodiazepine in a reducing regimen.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Hospitals should admit anyone with acute withdrawal or at high risk of withdrawal seizures or delirium tremens."
+        },
+        {
+          "row": 21,
+          "short": "Chlordiazepoxide and diazepam are used most often."
+        },
+        {
+          "row": 23,
+          "short": "In extensive liver disease or older age, one with a shorter half-life, such as oxazepam, can be chosen to avoid over-sedation."
+        },
+        {
+          "row": 24,
+          "short": "Where withdrawal seizures occur, they should be managed using adequate doses of benzodiazepines."
+        },
+        {
+          "row": 27,
+          "short": "In delirium tremens, haloperidol should only be an adjunct where adequate benzodiazepine doses have failed to manage the behavioural disturbance."
+        }
+      ]
+    },
+    {
+      "h": "Thiamine",
+      "bridge": "Thiamine should be part of medically assisted withdrawal.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "It is given to prevent Wernicke's encephalopathy, which results from thiamine deficiency."
+        },
+        {
+          "row": 31,
+          "short": "Oral thiamine will not be adequate for a significant proportion of people with alcohol dependence, as absorption can be negligible."
+        },
+        {
+          "row": 32,
+          "short": "For people at high risk, offer thiamine 200mg to 300mg IM or IV once per day for 3 to 5 days, with daily review and monitoring."
+        },
+        {
+          "row": 35,
+          "short": "Wernicke's encephalopathy should be treated in hospital with thiamine by injection, preferably intravenous."
+        }
+      ]
+    },
+    {
+      "h": "Signs not to miss",
+      "bridge": "The main signs of Wernicke's encephalopathy are not always all present.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Even one of confusion, ataxia or abnormal eye movements could mean Wernicke's encephalopathy in someone with alcohol use disorder."
+        },
+        {
+          "row": 36,
+          "short": "Korsakoff's syndrome is a lasting amnesic disorder with severe short-term memory impairment and sometimes confabulation."
+        },
+        {
+          "row": 37,
+          "short": "After acute withdrawal, patients should be offered referral to specialist services and informed of peer support organisations and mutual aid groups."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Alcohol-use disorder",
+          "url": "https://www.nhs.uk/conditions/alcohol-misuse/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Someone who may be alcohol dependent should not stop drinking suddenly.",
+    "Benzodiazepines, not antipsychotics alone, treat delirium tremens.",
+    "Even one sign of Wernicke's encephalopathy should raise suspicion."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Benzodiazepine and thiamine doses"
+    },
+    {
+      "t": "How to score a withdrawal scale"
+    },
+    {
+      "t": "Medicines that help prevent relapse"
+    },
+    {
+      "t": "Order of thiamine and glucose in low blood sugar"
+    }
+  ]
+}
