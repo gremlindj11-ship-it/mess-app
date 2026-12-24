@@ -1,0 +1,171 @@
+{
+ "topic": "Breast cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "breast-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Triple assessment",
+   "stem": "A 58-year-old woman attends a breast clinic with a painless lump in her left breast that she noticed 4 weeks ago. There is a firm 2 cm lump in the upper outer quadrant. Mammography and ultrasound both show a suspicious mass.",
+   "task": "Which test should she have next to confirm the diagnosis and guide treatment?",
+   "options": [
+    {
+     "t": "Core needle biopsy",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Fine needle aspiration",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "It cannot tell invasive from pre-invasive cancer or show HER2 status, so it would not guide treatment."
+    },
+    {
+     "t": "Magnetic resonance imaging of the breast",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "MRI adds to mammography in dense breasts or high-risk screening; it does not give a tissue diagnosis."
+    },
+    {
+     "t": "Positron emission tomography",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      27
+     ],
+     "why": "PET may be used after the diagnosis to look for spread."
+    },
+    {
+     "t": "Sentinel lymph node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      27
+     ],
+     "why": "This looks for spread once early breast cancer is known; the lump itself has not been sampled."
+    }
+   ],
+   "idea": "In suspected breast cancer, core needle biopsy is the diagnostic gold standard and gives the histology, grade and receptor status."
+  },
+  {
+   "id": "breast-sba-discordant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Triple assessment",
+   "stem": "A 49-year-old woman has a hard, irregular breast lump with skin tethering. Mammography is highly suspicious of cancer. Core needle biopsy is reported as normal breast tissue.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the biopsy",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Discharge with advice on self-checks",
+     "role": "do not",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "The benign result does not fit the examination and imaging, so it cannot be relied on."
+    },
+    {
+     "t": "Repeat the mammogram at her next screening",
+     "role": "do not",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "Screening is for cancers too small to see or feel; this lump is suspicious now."
+    },
+    {
+     "t": "Start chemotherapy to shrink the lump",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      27
+     ],
+     "why": "Chemotherapy may be given before surgery, but only once tissue has confirmed the cancer."
+    },
+    {
+     "t": "Send her for sentinel node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      29
+     ],
+     "why": "This looks for spread in early breast cancer that has been diagnosed."
+    }
+   ],
+   "idea": "A repeat biopsy is recommended when the pathology does not fit the clinical or imaging findings."
+  },
+  {
+   "id": "breast-sba-her2",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating early disease",
+   "stem": "A 55-year-old woman has had surgery for invasive breast cancer. Two armpit lymph nodes contain cancer. The tumour is HER2-positive and has no oestrogen or progesterone receptors. Her heart function is normal.",
+   "task": "Which drug treatment should she be offered?",
+   "options": [
+    {
+     "t": "Trastuzumab with chemotherapy",
+     "role": "key",
+     "rows": [
+      46,
+      39
+     ]
+    },
+    {
+     "t": "Tamoxifen with chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      46
+     ],
+     "why": "Tamoxifen works at the oestrogen receptor, which her tumour lacks."
+    },
+    {
+     "t": "Letrozole with chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      46
+     ],
+     "why": "Aromatase inhibitors are for hormone receptor-positive cancer."
+    },
+    {
+     "t": "Chemotherapy with no other drug",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      46
+     ],
+     "why": "This was the mainstay for triple-negative cancer; hers has HER2 to target."
+    },
+    {
+     "t": "Tamoxifen with no other drug",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      46
+     ],
+     "why": "Tamoxifen is for hormone receptor-positive cancer, and it would leave HER2 untreated."
+    }
+   ],
+   "idea": "Patients with HER2-positive breast cancer should receive trastuzumab combined with chemotherapy."
+  }
+ ]
+}

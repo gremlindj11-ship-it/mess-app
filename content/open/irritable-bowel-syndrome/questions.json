@@ -1,0 +1,58 @@
+{
+ "topic": "Irritable bowel syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ibs-sba-tca",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines for the main symptom",
+   "stem": "A 35-year-old man with diarrhoea-predominant irritable bowel syndrome still has daily cramps and loose stools. Dietitian advice and peppermint oil have not helped. Loperamide firms his stools but the pain continues. He has no warning signs and wants another medicine.",
+   "task": "Which class of medicine is most appropriate to offer?",
+   "options": [
+    {
+     "t": "Tricyclic antidepressant",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "SSRI antidepressant",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Trials have shown limited efficacy, with potential worsening of symptoms."
+    },
+    {
+     "t": "Osmotic laxative",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is for constipation-predominant IBS and does not significantly reduce abdominal pain."
+    },
+    {
+     "t": "Guanylate cyclase-C agonist",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is for constipation-predominant IBS; it stimulates fluid secretion and peristalsis."
+    },
+    {
+     "t": "Broad-spectrum antibiotic",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Regular antibiotic use can itself trigger flare-ups."
+    }
+   ],
+   "idea": "Tricyclic antidepressants are recommended for managing symptoms across all IBS subtypes."
+  }
+ ]
+}

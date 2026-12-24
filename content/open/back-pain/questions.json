@@ -1,0 +1,63 @@
+{
+ "topic": "Back pain",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "backpain-sba-cauda",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cauda equina syndrome",
+   "stem": "A 44-year-old man has had left-sided sciatica for three weeks. Since yesterday the pain has been in both legs. He has to strain to start passing urine, and the skin between his legs feels numb when he wipes. Ankle movements are weak on both sides.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency MRI in hospital today",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Physiotherapy and a review in two weeks",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      17
+     ],
+     "why": "This can help sciatica, but these signs suggest cauda equina syndrome, a surgical emergency."
+    },
+    {
+     "t": "Outpatient MRI if the pain persists",
+     "role": "do not",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "A later scan can suit persistent symptoms; this needs rapid identification."
+    },
+    {
+     "t": "Routine referral to discuss discectomy",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      17
+     ],
+     "why": "This suits sciatica that persists despite treatment, not new bladder and saddle symptoms."
+    },
+    {
+     "t": "A stronger painkiller and rest at home",
+     "role": "do not",
+     "rows": [
+      34,
+      18
+     ],
+     "why": "Bladder change, saddle numbness and symptoms in both legs need emergency care."
+    }
+   ],
+   "idea": "Cauda equina syndrome is a surgical emergency that needs rapid identification, most commonly using MRI."
+  }
+ ]
+}

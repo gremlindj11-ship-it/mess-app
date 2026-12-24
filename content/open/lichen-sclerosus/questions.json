@@ -1,0 +1,218 @@
+{
+ "topic": "Lichen sclerosus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ls-sba-tx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Strong steroid, gentle skin care",
+   "stem": "A 58-year-old woman has had severe vulval itching for 8 months. Two courses of clotrimazole have not helped. Examination shows white, crinkled skin around the vulva and anus with small fissures. There is no lump or ulcer, and swabs are negative.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Clobetasol propionate ointment",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Weak hydrocortisone cream or ointment",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is a mild steroid; first-line treatment is potent or ultrapotent."
+    },
+    {
+     "t": "Oral fluconazole",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This treats thrush, but her swabs are negative and the skin is scarred."
+    },
+    {
+     "t": "Estradiol vaginal tablets",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "These treat atrophy inside the vagina, which lichen sclerosus usually spares."
+    },
+    {
+     "t": "Imiquimod cream",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This treats some warts and early skin cancers; it could irritate this skin."
+    }
+   ],
+   "idea": "Potent or ultrapotent topical corticosteroids are the first-line treatment for lichen sclerosus."
+  },
+  {
+   "id": "ls-sba-boy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "White, itchy and fragile",
+   "stem": "A 9-year-old boy could retract his foreskin until last year, but now cannot. He has soreness and a weaker urinary stream. Examination shows a tight, white, scarred ring at the tip of the foreskin. He has had no fever or discharge.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Lichen sclerosus",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Normal foreskin development",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "A foreskin can be tight in young boys, but his used to retract and is now scarred."
+    },
+    {
+     "t": "Bacterial balanitis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This causes redness, swelling and discharge, not a white scarred ring."
+    },
+    {
+     "t": "Paraphimosis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "In this condition, a retracted foreskin is stuck behind the glans."
+    },
+    {
+     "t": "Hypospadias",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is a urethral opening in the wrong place, present from birth."
+    }
+   ],
+   "idea": "Scarring from lichen sclerosus leads to phimosis in a foreskin that used to retract."
+  },
+  {
+   "id": "ls-sba-circ",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Strong steroid, gentle skin care",
+   "stem": "A 34-year-old man has phimosis caused by lichen sclerosus. He has used clobetasol ointment as directed for 3 months. The foreskin still tears during sex and cannot be retracted. He passes urine normally, and there is no ulcer or lump.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Referral for circumcision",
+     "role": "key",
+     "rows": [
+      30,
+      16
+     ]
+    },
+    {
+     "t": "Forceful daily retraction",
+     "role": "do not",
+     "rows": [
+      8,
+      30
+     ],
+     "why": "This damages the skin, which can make lichen sclerosus worse."
+    },
+    {
+     "t": "Oral prednisolone course",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      23
+     ],
+     "why": "Topical, not oral, steroid is standard; topical treatment has now failed."
+    },
+    {
+     "t": "Miconazole cream course",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      30
+     ],
+     "why": "This treats candida, which does not explain the scarred foreskin."
+    },
+    {
+     "t": "Referral for urethroplasty",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "This may be needed for a urethral narrowing, but his urine flow is normal."
+    }
+   ],
+   "idea": "Circumcision is typically recommended for male lichen sclerosus when topical corticosteroids have failed."
+  },
+  {
+   "id": "ls-sba-asym",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Strong steroid, gentle skin care",
+   "stem": "A 63-year-old woman attends for a cervical screening test. The nurse sees pale, crinkled skin on the vulva and partial loss of the labia minora. A doctor confirms lichen sclerosus. She has no itching or pain, and there is no ulcer or lump. She asks if she needs treatment.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Treat with a potent topical steroid",
+     "role": "key",
+     "rows": [
+      36,
+      23
+     ]
+    },
+    {
+     "t": "Start only when itching begins",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Vulval lichen sclerosus should be treated even without symptoms."
+    },
+    {
+     "t": "Treat with an emollient but no steroid",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      23
+     ],
+     "why": "An emollient helps skin care, but does not control the inflammation."
+    },
+    {
+     "t": "Have the affected skin removed",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      36
+     ],
+     "why": "Surgery is for complications, not first-line treatment."
+    },
+    {
+     "t": "Avoid sex to prevent spread",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Lichen sclerosus cannot be passed on, including through sex."
+    }
+   ],
+   "idea": "All cases of vulval lichen sclerosus should be treated, even without symptoms, because it is progressive."
+  }
+ ]
+}

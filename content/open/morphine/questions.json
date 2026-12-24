@@ -1,0 +1,58 @@
+{
+ "topic": "Morphine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "morp-sba-laxative",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 66-year-old woman with bone pain from breast cancer is starting regular modified-release morphine, which she is expected to need for months. She opens her bowels daily. Kidney function and calcium are normal, and she takes no other regular medicines.",
+   "task": "What should be prescribed alongside her morphine?",
+   "options": [
+    {
+     "t": "A macrogol laxative",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "A bulk-forming fibre laxative",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bulking agents may worsen bloating and are generally contraindicated in opioid-induced constipation."
+    },
+    {
+     "t": "A regular benzodiazepine",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This combination should be used only if there is no alternative."
+    },
+    {
+     "t": "Regular naloxone injections",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Naloxone is for respiratory depression, which she does not have."
+    },
+    {
+     "t": "Codeine as a second painkiller",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is another opioid and would add to the constipation and sedation."
+    }
+   ],
+   "idea": "Laxative treatment is strongly recommended when an opioid is started for long-term use."
+  }
+ ]
+}

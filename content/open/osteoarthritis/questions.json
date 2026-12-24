@@ -1,0 +1,116 @@
+{
+ "topic": "Osteoarthritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osteoar-sba-septic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Diagnosis without tests",
+   "stem": "A 72-year-old man with long-standing osteoarthritis of both knees woke with severe pain in his left knee. He cannot put weight on it. The knee is hot, red and very swollen, and he will not let anyone bend it. His temperature is 38.6°C. His right knee feels the same as usual.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Same-day hospital assessment",
+     "role": "key",
+     "rows": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "Steroid injection into the knee",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      30
+     ],
+     "why": "This may be offered for osteoarthritis when other treatments fail; possible infection needs urgent help."
+    },
+    {
+     "t": "Topical NSAID and review in a week",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      30
+     ],
+     "why": "This suits the usual pain of knee osteoarthritis, not a sudden hot joint with fever."
+    },
+    {
+     "t": "Referral for strengthening exercises",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "Exercise helps osteoarthritis, but these symptoms suggest septic arthritis."
+    },
+    {
+     "t": "Routine X-ray to look for progression",
+     "role": "do not",
+     "rows": [
+      27,
+      30
+     ],
+     "why": "A routine X-ray would delay urgent care for possible septic arthritis."
+    }
+   ],
+   "idea": "Sudden severe pain in a hot, swollen joint that cannot take weight suggests septic arthritis, which needs urgent medical help."
+  },
+  {
+   "id": "osteoar-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 64-year-old man with hip osteoarthritis still has pain after trying a topical NSAID. His GP plans to prescribe naproxen tablets. He has no asthma, ulcer, heart disease or stroke, his kidney function is normal and he takes no other medicines.",
+   "task": "What should usually be prescribed with the tablets?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "A short course of codeine",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "This may help severe pain for a short time, but it does not protect the stomach."
+    },
+    {
+     "t": "A course of paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "This is only normally tried if the person cannot take other medicines."
+    },
+    {
+     "t": "A steroid injection",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      36
+     ],
+     "why": "This may be offered when other treatments have not worked."
+    },
+    {
+     "t": "A second NSAID gel",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      36
+     ],
+     "why": "Topical NSAIDs suit knees and hands best, and he has already tried one."
+    }
+   ],
+   "idea": "When a GP prescribes an oral NSAID for osteoarthritis, they usually also prescribe a proton pump inhibitor to protect the stomach lining."
+  }
+ ]
+}

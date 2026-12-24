@@ -1,0 +1,164 @@
+{
+ "topic": "Obsessive-compulsive disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ocd-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 24-year-old man sees his GP with a year of repeated fears that his hands are contaminated. He washes them many times a day, which calms him briefly. He knows it is excessive. He is managing at work and his symptoms are relatively mild. He has had no treatment and is not depressed.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "CBT with exposure and response prevention",
+     "role": "key",
+     "rows": [
+      18,
+      20
+     ]
+    },
+    {
+     "t": "Clomipramine with weekly GP review",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "Clomipramine is an option if the main treatments do not help; he has not had therapy yet."
+    },
+    {
+     "t": "An SSRI with an atypical antipsychotic",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This is an approach to treatment-resistant OCD, not to relatively mild, untreated OCD."
+    },
+    {
+     "t": "Referral to a specialist OCD team",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Specialist treatment may be needed when therapy and medicine have both been tried without control."
+    },
+    {
+     "t": "Reassurance that it will settle alone",
+     "role": "do not",
+     "rows": [
+      31,
+      20
+     ],
+     "why": "OCD is unlikely to get better on its own."
+    }
+   ],
+   "idea": "Relatively mild OCD is usually treated with a short course of therapy, usually CBT with exposure and response prevention."
+  },
+  {
+   "id": "ocd-sba-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If it does not work",
+   "stem": "A 38-year-old woman has severe OCD with hours of ordering rituals each day. She has completed a full course of CBT with exposure and response prevention alongside an adequate trial of sertraline, then an adequate trial of a second SSRI, with little change. She has no other illness and takes no other medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Offer clomipramine",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Offer a short course of therapy",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "A short course is usually for relatively mild OCD; hers is severe and a full course has not helped."
+    },
+    {
+     "t": "Return to the first SSRI alone",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "An alternative SSRI, or an SSRI with CBT, may be offered; she has already had both without benefit."
+    },
+    {
+     "t": "Offer an atypical antipsychotic alone",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "In treatment-resistant OCD it is combined with an SSRI, not used on its own."
+    },
+    {
+     "t": "Stop treatment and await recovery",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "OCD is unlikely to get better on its own."
+    }
+   ],
+   "idea": "When the main treatments for OCD do not help, the options may include the antidepressant clomipramine."
+  },
+  {
+   "id": "ocd-sba-stop",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "If it does not work",
+   "stem": "A 29-year-old man has taken an SSRI for OCD for 18 months. He now has few symptoms and no thoughts of self-harm. He tells his GP that he plans to throw the tablets away tonight because he feels well.",
+   "task": "What is the most appropriate plan for the SSRI?",
+   "options": [
+    {
+     "t": "Reduce it gradually with his GP",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Stop it tonight, as he has few symptoms",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Sudden stopping can cause unpleasant side effects."
+    },
+    {
+     "t": "Stop it tonight and restart if he feels unwell",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Sudden stopping can cause unpleasant side effects, so it is stopped gradually."
+    },
+    {
+     "t": "Switch to clomipramine straight away",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Clomipramine is an option when the main treatments have not helped; his OCD has responded."
+    },
+    {
+     "t": "Add an atypical antipsychotic before stopping",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "This is an approach for treatment-resistant OCD, and his OCD has responded."
+    }
+   ],
+   "idea": "An SSRI for OCD should not be stopped without medical advice; it is stopped gradually to reduce side effects."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "topic": "Dementia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dem-sba-lewy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to the other types",
+   "stem": "A 74-year-old man has had a year of slowly worsening difficulty with planning and judging distances. His wife says he is clear on some mornings and muddled on others. He describes seeing children in the garden who are not there. He has fallen three times. He is slow to rise and has stiff arms. Blood tests and urine are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Dementia with Lewy bodies",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12,
+      17
+     ],
+     "why": "This usually starts with minor memory problems; fluctuation, visual hallucinations and falls fit Lewy bodies."
+    },
+    {
+     "t": "Vascular dementia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Walking difficulty can occur, but this often follows vessel disease and may worsen in steps."
+    },
+    {
+     "t": "Frontotemporal dementia",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This tends to show early behaviour or language change rather than visual hallucinations and stiffness."
+    },
+    {
+     "t": "Mild cognitive impairment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "This describes minor problems that do not interfere with everyday life."
+    }
+   ],
+   "idea": "Dementia with Lewy bodies typically brings fluctuating alertness, visual hallucinations, slower movements, falls and sleep disturbance."
+  },
+  {
+   "id": "dem-sba-bloods",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rule out what can be treated",
+   "stem": "A 72-year-old woman has had eight months of forgetfulness and low energy. She is independent. Her GP has taken a history from her and her sister, reviewed her medicines and found reduced scores on a cognitive test. She is alert and attentive, with no recent sudden change. Examination is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Check thyroid function, B12 and folate",
+     "role": "key",
+     "rows": [
+      28,
+      23
+     ]
+    },
+    {
+     "t": "Start donepezil and review her scores",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      26
+     ],
+     "why": "Donepezil treats Alzheimer's disease; a cognitive test cannot diagnose it."
+    },
+    {
+     "t": "Diagnose dementia from the test scores",
+     "role": "do not",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Cognitive tests cannot diagnose dementia; it takes a combination of assessments."
+    },
+    {
+     "t": "Reassure her this is part of ageing",
+     "role": "do not",
+     "rows": [
+      2,
+      28
+     ],
+     "why": "Dementia is not a natural part of ageing, and treatable causes need excluding."
+    },
+    {
+     "t": "Request a SPECT scan of the brain",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Scans follow once simpler tests have ruled out other causes, and MRI is the one recommended."
+    }
+   ],
+   "idea": "Blood tests help exclude other causes of symptoms that can be confused with dementia, including thyroid, B12 and folate problems."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "topic": "Coeliac disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "coel-sba-before",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test while still eating gluten",
+   "stem": "A 29-year-old woman sees her GP with bloating, tiredness and iron deficiency anaemia. Her anti-tTG IgA is clearly raised. She is keen to feel better and plans to throw out all her bread and pasta this evening.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stay on gluten and refer to a specialist",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Start the diet tonight and refer to a dietitian",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "Dietitian referral comes at diagnosis; the diet waits until a specialist confirms it."
+    },
+    {
+     "t": "Start the diet and repeat the blood test",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Avoiding gluten could make further tests inaccurate."
+    },
+    {
+     "t": "Cut down on gluten until the biopsy",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Gluten should be eaten during testing so that the results are accurate."
+    },
+    {
+     "t": "Take iron and return if still tired",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "A positive antibody test leads to referral to gastroenterology."
+    }
+   ],
+   "idea": "In suspected coeliac disease, gluten should be eaten until a specialist confirms the diagnosis, even if the blood test is positive."
+  }
+ ]
+}

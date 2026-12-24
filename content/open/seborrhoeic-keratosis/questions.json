@@ -1,0 +1,171 @@
+{
+ "topic": "Seborrhoeic keratosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sebk-sba-leave",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or remove it?",
+   "stem": "A 71-year-old man asks about a brown lesion on his back that his wife noticed. It is well demarcated and looks stuck on, with a velvety surface. Dermoscopy shows milia-like cysts and comedo-like openings. It is not itchy or sore, and its appearance does not bother him.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Reassurance without treatment",
+     "role": "key",
+     "rows": [
+      21,
+      15,
+      7
+     ]
+    },
+    {
+     "t": "Cryotherapy to the lesion",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "Cryotherapy is an option when removal is wanted; it does not bother him."
+    },
+    {
+     "t": "Shave excision with histology",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Sampling is for doubtful, inflamed, bleeding or ulcerated lesions."
+    },
+    {
+     "t": "Curettage under local anaesthetic",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Curettage is an option when removal is wanted."
+    },
+    {
+     "t": "Screening for internal cancer",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is for many itchy lesions that appear abruptly."
+    }
+   ],
+   "idea": "Seborrhoeic keratosis is benign, so treatment is generally not necessary."
+  },
+  {
+   "id": "sebk-sba-bleed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it really benign?",
+   "stem": "A 68-year-old woman has had a brown warty lesion on her chest for years. Over the past month it has become inflamed and ulcerated, and it bleeds without being knocked. Dermoscopy no longer shows clear features. She would like it frozen off.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Excision for histology",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Cryotherapy as she requests",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "Cryotherapy is recommended when the clinical diagnosis is certain."
+    },
+    {
+     "t": "Reassurance and no follow-up",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "Leaving it suits a typical lesion, not one that bleeds and ulcerates."
+    },
+    {
+     "t": "Electrodesiccation alone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Destroying the lesion would lose the chance of a diagnosis."
+    },
+    {
+     "t": "Topical antifungal cream",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "A bleeding, ulcerated lesion needs malignancy ruled out."
+    }
+   ],
+   "idea": "An inflamed, bleeding or ulcerated lesion should be biopsied or excised to rule out malignancy."
+  },
+  {
+   "id": "sebk-sba-crop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A sudden crop",
+   "stem": "A 64-year-old man has developed dozens of itchy, brown, stuck-on lesions on his trunk over eight weeks. He had only two before. He has lost weight without trying. Dermoscopy of several lesions is typical of seborrhoeic keratosis.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Screening for internal malignancy",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Reassurance that these are benign",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      28
+     ],
+     "why": "The lesions are benign, but an abrupt itchy crop can signal cancer elsewhere."
+    },
+    {
+     "t": "Cryotherapy to the itchy lesions",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "This may ease the lesions but would miss a possible cause."
+    },
+    {
+     "t": "Advice to avoid sunlight",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      29
+     ],
+     "why": "Sunlight has been implicated, but it does not explain an abrupt itchy crop."
+    },
+    {
+     "t": "Excision of the largest lesion",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      29
+     ],
+     "why": "Typical lesions do not need sampling; the concern is an internal tumour."
+    }
+   ],
+   "idea": "Many itchy seborrhoeic keratoses developing abruptly should prompt tumour screening."
+  }
+ ]
+}

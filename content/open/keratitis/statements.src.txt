@@ -1,0 +1,32 @@
+# Keratitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc12297931, pmc12429233, pmc12981202, pmc11182260, pmc10057170, pmc10217501, nhs-red-eye.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc11182260 | b1.s2 | Microbial keratitis | is | a severe, dangerous condition that inflames the cornea.
+2p | pathophysiology | most | core | pmc11182260 | b1.s4 | Microbial keratitis | can be caused by | bacteria, fungi, protozoa or viruses, with bacteria the most common cause.
+3p | risk factors | always | core | pmc12297931 | b4 | Established risk factors for microbial keratitis | include | contact lens wear, a poor ocular surface (such as dry eye, diabetes, exposure or a cornea numbed by earlier herpetic infection), previous eye surgery or trauma, and pressure-lowering eye drops.
+2p,3p | risk factors | most | core | pmc12297931 | b151.s2 | In the UK, contact lens wear is the biggest risk factor for microbial keratitis, and | the leading cause of the contact lens-related form is | Pseudomonas aeruginosa.
+2p | pathophysiology | most | core | pmc12297931 | b8.s1+b9 | In microbial keratitis, the organisms most commonly reported | include | Pseudomonas aeruginosa and Staphylococcus species.
+4 | risk factors | always | core | pmc12981202 | b9.s6 | Exposing contact lenses to water while showering or swimming | increases | the risk of Acanthamoeba keratitis.
+5p | mechanism | may | core | pmc12297931 | b147.s1-s2 | Contact lens wear raises the risk of microbial keratitis: bacteria | may become | trapped between the back of the lens and the corneal epithelium, where they stagnate without tears washing over them.
+5p | mechanism | always | core | pmc12981202 | b14.s7-s8 | Contact lens wear is the greatest single factor for microbial keratitis: during sleep, lens-associated hypoxia | reduces | oxygen delivery to the cornea and makes it easier for bacteria, particularly Pseudomonas aeruginosa, to adhere.
+6p | clinical features | always | core | pmc11182260 | b6.s1 | Bacterial keratitis | shows itself as | eye discomfort and redness, eyelid swelling, reduced sight and photophobia.
+6p,8 | clinical features | always | core | pmc12981202 | b9.s8 | Microbial keratitis | is | an ophthalmic emergency: a painful epithelial defect with a corneal infiltrate that needs urgent treatment to preserve vision.
+7p | clinical features | should | core | pmc12981202 | b35.s4+b35.s6 | When the cornea is stained with fluorescein, a branching pattern | raises concern for | herpetic disease and warrants referral.
+7p | clinical features | may | core | pmc10057170 | b18.s2 | Herpes simplex virus | can cause | keratitis, anterior uveitis and acute retinal necrosis, as well as conjunctivitis.
+15 | differential | usually | core | pmc12981202 | b34 | Corneal infiltrates raise concern for infection and warrant urgent ophthalmology advice, whereas an uncomplicated corneal abrasion | typically has | a round, reactive pupil, conjunctival redness and localised epithelial disruption.
+16 | differential | always | core | pmc10217501 | b23.s1 | Conjunctivitis in someone who wears contact lenses | always needs | further investigation.
+8p,16p | management | should | core | nhs-red-eye | b12+b14+b26 | Someone with a red eye who wears contact lenses could have an eye infection, so they | should | ask for an urgent appointment and not wear the lenses until it is better.
+17 | investigations | do not | core | pmc12981202 | b33.s3 | Relief of eye pain after a drop of topical anaesthetic suggests a superficial source but | does not reliably exclude | disease inside the eye, such as uveitis or acute angle-closure glaucoma.
+9p | investigations | always | core | pmc12429233 | b1.s2 | Corneal scraping for smears and cultures | remains | the gold standard for diagnosing infectious keratitis.
+9p | investigations | should | core | pmc12429233 | b21.s4 | In contact lens wearers with infectious keratitis, | samples for culture should include | the contact lens, its case and the solution.
+9p | investigations | always | core | pmc12297931 | b21.s5 | In a study of hospitals in the South West of England, when viral or Acanthamoeba keratitis was suspected, | the sample | was sent for polymerase chain reaction (PCR) testing.
+9p | investigations | should | extension | pmc12429233 | b23.s1+b23.s3 | In patients referred with infectious keratitis that is getting worse, confocal microscopy | is recommended to | help identify atypical organisms such as fungi or Acanthamoeba.
+10 | investigations | often | core | pmc12429233 | b7.s3-s4 | In a US series of infectious keratitis with a low culture-positive rate, the likely reason | was | topical antimicrobial treatment before the corneal cultures were taken.
+11p | management | usually | core | pmc12297931 | b5.s1+b5.s4 | Initial treatment of microbial keratitis in the UK | is commonly | broad-spectrum antibacterial therapy, which can later be adapted to microscopy, culture and sensitivity results.
+11p | management | often | core | pmc12297931 | b5.s1-s2 | For microbial keratitis, many UK trusts | choose | a fluoroquinolone alone, because of its broad-spectrum cover, high ocular penetration, easy access and storage, and low toxicity to the eye surface.
+12 | management | should | core | pmc12429233 | b25.s4 | First-line treatment for Acanthamoeba keratitis | is | a biguanide (such as chlorhexidine) combined with a diamidine (propamidine).
+13p | cautions | do not | core | pmc12429233 | b25.s9 | Corticosteroids | are not recommended when | the cause of infectious keratitis is unknown, because of the risk of atypical organisms such as fungi, mycobacteria or Acanthamoeba.
+13p | cautions | do not | core | pmc12429233 | b25.s8 | In viral keratitis, topical corticosteroids | are contraindicated | in the initial management of epithelial disease, but are used with oral antiviral therapy for stromal and endothelial disease.
+14 | complications | may | core | pmc11182260 | b1.s2-s3 | Untreated microbial keratitis | can lead to | corneal scarring and perforation, or even endophthalmitis and visual loss.
+18 | pathophysiology | always | extension | pmc12297931 | b8.s1 | In microbial keratitis, fungi | predominate in | developing countries, whereas bacteria are the most common cause in developed countries. | @LMIC

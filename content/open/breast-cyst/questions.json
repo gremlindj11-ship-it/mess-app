@@ -1,0 +1,58 @@
+{
+ "topic": "Breast cyst",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bcyst-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 57-year-old woman develops two breast cysts, confirmed on ultrasound. She had none on earlier mammograms. Her periods stopped at 51. She has started one new medicine in the past year and has gained 3 kg. She does not smoke, and her breast examination was normal last year.",
+   "task": "Which new medicine best explains the cysts?",
+   "options": [
+    {
+     "t": "Oestrogen replacement therapy",
+     "role": "key",
+     "rows": [
+      6,
+      3
+     ]
+    },
+    {
+     "t": "Alendronic acid for osteoporosis",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Amlodipine for high blood pressure",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Atorvastatin for high cholesterol",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Vaginal moisturiser without hormones",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This contains no oestrogen, so it does not act on breast tissue."
+    }
+   ],
+   "idea": "Oestrogen replacement therapy is a known risk factor for breast cysts, which otherwise usually disappear after the menopause."
+  }
+ ]
+}

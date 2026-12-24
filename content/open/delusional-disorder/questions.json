@@ -1,0 +1,172 @@
+{
+ "topic": "Delusional disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "delu-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A life that looks intact",
+   "stem": "A 58-year-old accountant has been certain for 14 months that a neighbour is tampering with her water supply. She has installed cameras and written to the police. She works full time and dresses smartly. Her speech is clear, her mood is normal and she hears no voices.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Delusional disorder",
+     "role": "key",
+     "rows": [
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "t": "Paranoid schizophrenia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      3
+     ],
+     "why": "Schizophrenia can bring hallucinations, muddled thinking and withdrawal, and she has none of these."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      7
+     ],
+     "why": "Her belief is a fixed conviction, not an intrusive thought that she recognises as her own and tries to resist."
+    },
+    {
+     "t": "Bipolar disorder with mania",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Her mood is normal, with no signs of a manic episode."
+    },
+    {
+     "t": "Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "Dementia can cause psychosis, but she works full time with clear thinking."
+    }
+   ],
+   "idea": "A fixed belief with intact functioning, and no prominent hallucinations, mood symptoms or thought disorder, suggests delusional disorder."
+  },
+  {
+   "id": "delu-sba-jealous",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The assessment",
+   "stem": "A 49-year-old man has believed for a year that his wife is having an affair, despite no evidence. He follows her to work and checks her phone each night. Yesterday he said he would 'deal with' a male colleague of hers. He refuses to see a psychiatrist.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent assessment of risk to others",
+     "role": "key",
+     "rows": [
+      21,
+      12
+     ]
+    },
+    {
+     "t": "Couple therapy with his wife present",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This may have a later role, but the threat to the colleague needs attention first."
+    },
+    {
+     "t": "Advice to his wife to prove her fidelity",
+     "role": "do not",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "Evidence does not remove a delusion, and this leaves her and the colleague at risk."
+    },
+    {
+     "t": "Routine clinic review in eight weeks",
+     "role": "do not",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "A delay is unsafe because jealous delusions can endanger the partner and an imagined rival."
+    },
+    {
+     "t": "Written information about psychosis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "He does not see himself as ill, and this would not deal with the threat."
+    }
+   ],
+   "idea": "Jealous delusions can endanger the partner and an imagined rival, so the potential for violence must be assessed carefully."
+  },
+  {
+   "id": "delu-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines and therapy",
+   "stem": "A 71-year-old woman with delusional disorder has agreed to try medicine. She has lost sleep over a belief that a former employer is spying on her. She has no dementia. ECG, renal function and glucose are normal. She is worried about side effects.",
+   "task": "What is the most appropriate treatment plan?",
+   "options": [
+    {
+     "t": "A low-dose antipsychotic",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      27
+     ]
+    },
+    {
+     "t": "A long-term benzodiazepine",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "An antipsychotic is the usual first treatment recommended for psychosis."
+    },
+    {
+     "t": "Pimozide at a full dose",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Pimozide is now rarely used because of heart toxicity, and doses need to be kept low."
+    },
+    {
+     "t": "Donepezil at bedtime",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "This is a treatment for dementia, which she does not have."
+    },
+    {
+     "t": "Lithium with blood tests",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      24
+     ],
+     "why": "This is a mood stabiliser, and she has no mood disorder."
+    }
+   ],
+   "idea": "Antipsychotics are usually the first treatment recommended, with doses kept low in delusional disorder."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "writer": "claude",
+ "id": "joint1",
+ "title": "Painful joint",
+ "n": 1,
+ "who": {
+  "sprite": "syn",
+  "name": "M. Synergy",
+  "dob": "9 May 1972",
+  "age": 54,
+  "job": "hospital manager"
+ },
+ "door": "You are a foundation doctor in an urgent GP clinic. M. Synergy, 54, has come in with a painful joint.",
+ "first": "My big toe is extremely painful. It woke me up in the night.",
+ "hold": "Don't mention the drinking or your new tablet unless they ask about alcohol or medicines.",
+ "hx": [
+  [
+   "The joint",
+   [
+    [
+     "site",
+     "Which joint?",
+     "My left big toe, at the base."
+    ],
+    [
+     "when",
+     "When did it start?",
+     "About 3am today. I went to bed fine.",
+     "Gout comes on suddenly.",
+     "gout 3"
+    ],
+    [
+     "speed",
+     "How fast did it build up?",
+     "It was at its worst within a few hours."
+    ],
+    [
+     "char",
+     "What is it like?",
+     "Burning and throbbing, all the time."
+    ],
+    [
+     "score",
+     "How bad is it?",
+     "10 out of 10. I can't bear the sheet touching it."
+    ],
+    [
+     "mod",
+     "Better or worse with anything?",
+     "Any movement or touch makes it worse. Paracetamol did very little."
+    ],
+    [
+     "walk",
+     "Can you walk on it?",
+     "Only on my heel."
+    ],
+    [
+     "skin",
+     "Swelling, colour, heat?",
+     "Swollen, red, shiny and very hot.",
+     "Hot, swollen, red skin over the joint is typical of gout, and an infected joint can look the same.",
+     "gout 3; septic-arthritis 3"
+    ],
+    [
+     "other",
+     "Any other joints?",
+     "No, only this one. No morning stiffness."
+    ],
+    [
+     "inj",
+     "Injury or broken skin?",
+     "No injury and no cuts."
+    ]
+   ]
+  ],
+  [
+   "Is it infected?",
+   [
+    [
+     "fever",
+     "Fever or shivering?",
+     "No. I took my temperature and it was 36.8.",
+     "A fever or feeling hot, cold or shivery can mean the joint is infected.",
+     "gout 5"
+    ],
+    [
+     "gen",
+     "Do you feel unwell?",
+     "No. Apart from the toe I feel normal, and I'm eating.",
+     "Feeling sick or being unable to eat can also mean the joint is infected.",
+     "gout 5"
+    ],
+    [
+     "proc",
+     "Surgery or injections to a joint?",
+     "No, never.",
+     "Recent joint surgery raises the risk of an infected joint.",
+     "septic-arthritis 12"
+    ],
+    [
+     "sti",
+     "New partners, or discharge?",
+     "No new partners, no discharge and no pain passing urine.",
+     "Gonorrhoea raises the risk of an infected joint.",
+     "septic-arthritis 12"
+    ]
+   ]
+  ],
+  [
+   "Previous attacks and triggers",
+   [
+    [
+     "prev",
+     "Had this before?",
+     "Yes, the same toe in April. It lasted about a week. I didn't see anyone.",
+     "Gout often comes back, and more often if it is not treated.",
+     "gout 9"
+    ],
+    [
+     "lump",
+     "Any lumps under the skin?",
+     "A small hard lump on my right elbow for about a year. It doesn't hurt.",
+     "Hard lumps on the ears, fingers or elbows can be tophi, from repeated gout.",
+     "gout 15"
+    ],
+    [
+     "trig",
+     "Anything different before it started?",
+     "I had a big work dinner last night. Steak, and about eight drinks. I hardly drank any water.",
+     "Too much alcohol, a very large meal or dehydration can set off an attack.",
+     "gout 13"
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "pmh",
+     "Medical conditions?",
+     "High blood pressure for five years, and high cholesterol. No diabetes, no psoriasis.",
+     "High blood pressure and high cholesterol raise the risk of gout.",
+     "gout 12"
+    ],
+    [
+     "kid",
+     "Kidney problems or stones?",
+     "A kidney stone in 2019. A blood test last year said my kidneys were slightly below normal.",
+     "Kidney problems raise the risk of gout, and matter before giving an NSAID.",
+     "gout 12; ibuprofen 14"
+    ],
+    [
+     "ulcer",
+     "Stomach ulcers or bleeding?",
+     "No, never.",
+     "NSAIDs can cause ulcers and bleeding.",
+     "ibuprofen 6; diclofenac 5"
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines? Any new ones?",
+     "Ramipril 5 mg and atorvastatin 20 mg, once a day each. I started indapamide 2.5 mg every morning three months ago.",
+     "Diuretics (water tablets) and ACE inhibitors raise the risk of gout.",
+     "gout 12"
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Two 500 mg paracetamol tablets at 4am. No ibuprofen or aspirin."
+    ],
+    [
+     "all",
+     "Allergies?",
+     "None that I know of."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Joint problems in the family?",
+     "My dad had gout from his fifties.",
+     "Gout sometimes runs in families.",
+     "gout 12"
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "etoh",
+     "Alcohol?",
+     "About three pints, five nights a week. More at work events.",
+     "Alcohol raises the risk of gout.",
+     "gout 12"
+    ],
+    [
+     "diet",
+     "Diet?",
+     "Red meat most days, and a lot of eating out."
+    ],
+    [
+     "smoke",
+     "Smoking and drugs?",
+     "Never smoked. No drugs."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live with my wife. I have a desk job and I normally walk to work."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I wondered if I'd broken it."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "I have a big presentation on Thursday and I can't get a shoe on."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "Something that works quickly."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Is this because of my drinking?",
+ "dx": "An attack of gout",
+ "present": "M. Synergy is a 54-year-old manager with sudden, severe pain in his left big toe since 3am. The joint is hot, red, swollen and too tender to touch. He has no fever, feels well, and has had no injury or joint surgery. He had a similar attack in April, and has a painless lump on his elbow. He had a large meal and about eight drinks last night, and drinks around 15 pints a week. He has high blood pressure and mildly reduced kidney function, and started indapamide three months ago. His father had gout. I think this is acute gout. I want to be sure it is not an infected joint.",
+ "ddx": [
+  [
+   "Gout",
+   "Sudden severe big toe pain, a similar attack before, alcohol, a diuretic, family history",
+   "Nothing here rules it out",
+   "gout 3; gout 9; gout 12"
+  ],
+  [
+   "Septic arthritis",
+   "One hot, swollen, very painful joint. Not everyone has a fever",
+   "Feels well, no fever, no recent joint surgery",
+   "septic-arthritis 3"
+  ],
+  [
+   "Pseudogout",
+   "It can look like an infected joint",
+   "Gout is the one that usually affects the big toe",
+   "septic-arthritis 22; gout 3"
+  ],
+  [
+   "Fracture",
+   "He cannot put his full weight on the foot",
+   "No injury",
+   "soft-tissue-injury 9"
+  ]
+ ],
+ "qs": [
+  [
+   "What must you rule out, and how?",
+   [
+    [
+     "An infected joint. Ask about fever, shivering, feeling sick and not eating.",
+     "gout 5"
+    ],
+    [
+     "If you suspect an infected joint, send him to hospital the same day for a joint fluid sample.",
+     "septic-arthritis 4; septic-arthritis 18"
+    ]
+   ]
+  ],
+  [
+   "What test might a GP do?",
+   [
+    [
+     "A blood uric acid level.",
+     "gout 6"
+    ]
+   ]
+  ],
+  [
+   "How would you treat this attack?",
+   [
+    [
+     "The usual choices are an NSAID, colchicine or a short course of steroids.",
+     "gout 8; colchicine 4"
+    ],
+    [
+     "An NSAID is a poor choice for him. His kidneys are below normal, and an NSAID with ramipril and indapamide can harm them.",
+     "ibuprofen 14; ibuprofen 10; diclofenac 19"
+    ]
+   ]
+  ],
+  [
+   "How could he prevent another?",
+   [
+    [
+     "Look at what raised his risk: alcohol, the diuretic, his blood pressure and his kidneys.",
+     "gout 12"
+    ],
+    [
+     "Frequent attacks or a high uric acid may need regular medicine to lower it, taken even when he feels well.",
+     "gout 9"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "He talks as if somebody is taking minutes.",
+  "On the sheet: \"The duvet touched it. I've written to the duvet.\"",
+  "On alcohol: \"There was a toast. Then there were several supporting toasts.\""
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "topic": "Polymyalgia rheumatica",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "polymyal-sba-esr",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Blood tests and mimics",
+   "stem": "A 69-year-old man has had pain and stiffness in both shoulders and hips for three weeks, worst on waking and easier by late morning. Examination shows painful shoulder movement on both sides. CRP is 48 mg/L (normal below 5) and ESR is within the normal range.",
+   "task": "What is the best interpretation of his blood tests?",
+   "options": [
+    {
+     "t": "They still fit polymyalgia rheumatica",
+     "role": "key",
+     "rows": [
+      22,
+      18
+     ]
+    },
+    {
+     "t": "The ESR excludes polymyalgia rheumatica",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "The diagnosis is unlikely when both are normal; ESR alone may be normal while CRP is raised."
+    },
+    {
+     "t": "The CRP proves polymyalgia rheumatica",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Inflammation is a feature of many conditions, so a high level does not prove it."
+    },
+    {
+     "t": "The CRP confirms giant cell arteritis",
+     "role": "do not",
+     "rows": [
+      37,
+      23
+     ],
+     "why": "This is suspected from head, jaw or visual symptoms and confirmed by biopsy or ultrasound."
+    },
+    {
+     "t": "The ESR excludes any inflammatory disease",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "His raised CRP shows inflammation despite the normal ESR."
+    }
+   ],
+   "idea": "ESR may be normal while CRP is raised in polymyalgia rheumatica, which is why both are usually done together."
+  }
+ ]
+}

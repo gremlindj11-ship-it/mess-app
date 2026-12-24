@@ -1,0 +1,110 @@
+{
+ "topic": "Candesartan",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "candesartan-sba-migraine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy and other cautions",
+   "stem": "A 29-year-old woman takes candesartan to prevent migraine. It works well and her blood pressure is normal. At a review, she says that she stopped contraception last month because she wants to become pregnant.",
+   "task": "What is the most important advice about candesartan?",
+   "options": [
+    {
+     "t": "It is not used in pregnancy, so treatment needs changing",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "It is safe in pregnancy when taken for migraine",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "It is contraindicated for migraine prevention in pregnancy too."
+    },
+    {
+     "t": "It is safe if her blood pressure stays normal",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The risk is to the baby's development, whatever her blood pressure."
+    },
+    {
+     "t": "It should be changed to topiramate before she conceives",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Topiramate is also contraindicated in pregnancy."
+    },
+    {
+     "t": "It should be changed to ramipril before she conceives",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "ACE inhibitors carry the same warning in women planning pregnancy."
+    }
+   ],
+   "idea": "Candesartan is not used in pregnancy, and this includes women who take it to prevent migraine."
+  },
+  {
+   "id": "candesartan-sba-stopping",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 64-year-old man has taken candesartan for high blood pressure for three years. His blood pressure is 126/78 mmHg. He has lost weight, feels well and wants to stop the tablets today. His kidney function and potassium are normal.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Do not stop yet; a doctor can plan a gradual reduction",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Stop today, because blood pressure is normal",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "His blood pressure may rise again without the medicine."
+    },
+    {
+     "t": "Stop today and start losartan if it rises",
+     "role": "do not",
+     "rows": [
+      24,
+      2
+     ],
+     "why": "It should not be stopped without a doctor's advice."
+    },
+    {
+     "t": "Stop today and take potassium supplements",
+     "role": "do not",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "Potassium supplements do not replace treatment and may not mix well with candesartan."
+    },
+    {
+     "t": "Carry on for life, because it cannot be stopped safely",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "It can be stopped if a doctor advises it, with a gradual reduction."
+    }
+   ],
+   "idea": "Candesartan should not be stopped without talking to a doctor, who reduces the dose gradually."
+  }
+ ]
+}

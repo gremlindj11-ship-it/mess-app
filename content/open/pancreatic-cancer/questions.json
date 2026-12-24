@@ -1,0 +1,331 @@
+{
+ "topic": "Pancreatic cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "panca-sba-stent",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Relieving what it blocks",
+   "stem": "A 76-year-old man has two weeks of painless jaundice, dark urine, pale stools and severe itching. CT shows a mass in the head of the pancreas, dilated bile ducts and several liver metastases. Biopsy confirms adenocarcinoma. He is afebrile, and his bilirubin is 310 µmol/L.",
+   "task": "What is the most appropriate way to relieve his jaundice?",
+   "options": [
+    {
+     "t": "ERCP with a metallic stent",
+     "role": "key",
+     "rows": [
+      35,
+      36
+     ]
+    },
+    {
+     "t": "Endoscopic ultrasound-guided drainage",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This is the next option to consider when ERCP has failed."
+    },
+    {
+     "t": "Resection of the head of the pancreas",
+     "role": "do not",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "Surgery is only potentially curative at a resectable stage; he has metastases and needs drainage."
+    },
+    {
+     "t": "Coeliac plexus neurolysis",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      35
+     ],
+     "why": "This is an approach to pain, not to a blocked bile duct."
+    },
+    {
+     "t": "Oral pancreatic enzyme replacement",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      35
+     ],
+     "why": "This treats exocrine insufficiency, not bile duct obstruction."
+    }
+   ],
+   "idea": "For biliary drainage in cancer of the pancreatic head, the gold standard is ERCP with a self-expandable metallic stent."
+  },
+  {
+   "id": "panca-sba-enzymes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Relieving what it blocks",
+   "stem": "A 69-year-old woman is having palliative chemotherapy for cancer of the pancreatic head. For a month she has had bloating, pain after meals and pale, greasy stools that are hard to flush. She has lost another 5 kg. Her bilirubin is normal, and she is eating regular meals.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start oral pancreatic enzyme replacement",
+     "role": "key",
+     "rows": [
+      39,
+      38,
+      21
+     ]
+    },
+    {
+     "t": "Await faecal tests before any treatment",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "With typical symptoms and signs of malabsorption, treatment without testing first is justified."
+    },
+    {
+     "t": "Advise a strict low-fat diet",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Fat restriction should be avoided; the diet should be as normal as possible."
+    },
+    {
+     "t": "Advise a high-fibre diet",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "High-fibre diets should be avoided in pancreatic cancer."
+    },
+    {
+     "t": "Arrange a coeliac plexus block",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      21
+     ],
+     "why": "This is an approach to cancer pain; her symptoms suggest fat malabsorption."
+    }
+   ],
+   "idea": "In pancreatic cancer, typical symptoms and signs of exocrine insufficiency justify starting enzyme replacement without testing first."
+  },
+  {
+   "id": "panca-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 61-year-old man with long-standing chronic pancreatitis has more back pain and has lost 6 kg in three months. CT shows a new mass in the head of the pancreas. The radiologist cannot tell whether it is inflammatory or malignant. He has no jaundice.",
+   "task": "Which investigation is preferred to make the distinction?",
+   "options": [
+    {
+     "t": "Endoscopic ultrasound-guided fine-needle biopsy",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Endoscopic ultrasound without tissue sampling",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "It is sensitive for small tumours, but without a biopsy it may not separate benign from malignant."
+    },
+    {
+     "t": "Serum CA19-9 measured on its own",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "It is used in diagnosis, but its low sensitivity and specificity limit it."
+    },
+    {
+     "t": "ERCP with a self-expandable metallic stent",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      26
+     ],
+     "why": "This is for biliary drainage, and he has no jaundice."
+    },
+    {
+     "t": "Laparoscopy to look for peritoneal spread",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "It can be one of the tests in pancreatic cancer, but the preferred way to classify this mass is a guided biopsy."
+    }
+   ],
+   "idea": "To tell pancreatic cancer from an inflammatory mass in chronic pancreatitis, endoscopic ultrasound-guided fine-needle biopsy is preferred."
+  },
+  {
+   "id": "panca-sba-pancreatitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Early signs are easy to miss",
+   "stem": "A 73-year-old woman is recovering from a first episode of acute pancreatitis. She drinks no alcohol and takes no regular medicines. Ultrasound shows no gallstones, and her calcium and triglycerides are normal. She has lost 4 kg over the past two months.",
+   "task": "What is the most appropriate follow-up?",
+   "options": [
+    {
+     "t": "Imaging to look for pancreatic cancer",
+     "role": "key",
+     "rows": [
+      50
+     ]
+    },
+    {
+     "t": "Reassurance unless pancreatitis recurs",
+     "role": "do not",
+     "rows": [
+      50
+     ],
+     "why": "Unexplained pancreatitis in an older patient may be the first sign of pancreatic cancer."
+    },
+    {
+     "t": "CA19-9 as a stand-alone screening test",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "It is not useful for screening, and its sensitivity and specificity are low."
+    },
+    {
+     "t": "Pancreatic enzyme replacement only",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      50
+     ],
+     "why": "This suits typical malabsorption and malnutrition; it would leave the cause unexplained."
+    },
+    {
+     "t": "Palliative chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      50
+     ],
+     "why": "This is for unresectable or metastatic cancer that has been diagnosed."
+    }
+   ],
+   "idea": "Acute pancreatitis with no known cause in an older patient may be the first sign of pancreatic cancer, so surveillance imaging is warranted."
+  },
+  {
+   "id": "panca-sba-goo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Relieving what it blocks",
+   "stem": "A 66-year-old man with locally advanced pancreatic cancer had a biliary stent placed three months ago. For ten days he has had constant nausea, upper abdominal pressure and large vomits of food eaten hours before. He is not jaundiced. His stools are normal, and his amylase is normal.",
+   "task": "Which complication is most likely?",
+   "options": [
+    {
+     "t": "Gastric outlet obstruction",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Biliary obstruction",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      45
+     ],
+     "why": "This would typically cause jaundice, which he does not have."
+    },
+    {
+     "t": "Pancreatic exocrine insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      45
+     ],
+     "why": "This may cause pain after meals and steatorrhoea; his stools are normal."
+    },
+    {
+     "t": "Acute pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      45
+     ],
+     "why": "This can be linked with pancreatic cancer, but his amylase is normal and he is vomiting old food."
+    },
+    {
+     "t": "Venous thromboembolism",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "Pancreatic cancer carries a high risk of this, but it does not explain vomiting old food."
+    }
+   ],
+   "idea": "Gastric outlet obstruction in pancreatic cancer causes persistent nausea and epigastric pressure, because stomach contents cannot move on."
+  },
+  {
+   "id": "panca-sba-jaundice",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Site shapes the symptoms",
+   "stem": "A 70-year-old woman notices yellow eyes, dark urine and pale stools. She has no pain or fever. CT shows a small tumour in the head of the pancreas and dilated bile ducts. The liver looks normal, and there is no spread.",
+   "task": "Which mechanism best explains her presentation?",
+   "options": [
+    {
+     "t": "Compression of the bile duct",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Blockage of the main pancreatic duct",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      15
+     ],
+     "why": "This may cause fat malabsorption and pain after meals, not jaundice."
+    },
+    {
+     "t": "Invasion of the portal vein",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Local vessel invasion is a tendency of cancers of the pancreatic body, often with back pain."
+    },
+    {
+     "t": "Metastases replacing the liver",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Metastases often cause the symptoms of tail tumours; her liver looks normal and the tumour is in the head."
+    },
+    {
+     "t": "Obstruction of the gastric outlet",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      15
+     ],
+     "why": "This causes persistent nausea and epigastric pressure."
+    }
+   ],
+   "idea": "In cancer of the pancreatic head, painless jaundice arises because the tumour compresses the bile ducts from outside or grows inside them."
+  }
+ ]
+}

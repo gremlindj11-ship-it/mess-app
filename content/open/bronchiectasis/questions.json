@@ -1,0 +1,111 @@
+{
+ "topic": "Bronchiectasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bx-sba-ics",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Everyday treatment",
+   "stem": "A 61-year-old man has bronchiectasis confirmed on CT. Asthma and COPD have been excluded. He clears his chest well twice a day and has had one infection this year. He is now breathless on hills and has stopped his daily walk. Oxygen saturation is 96% on air, and echocardiography is normal.",
+   "task": "Which treatment should he be offered?",
+   "options": [
+    {
+     "t": "Pulmonary rehabilitation",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Inhaled corticosteroid",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is not suggested in bronchiectasis without coexisting COPD or asthma."
+    },
+    {
+     "t": "Long-term azithromycin",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Long-term macrolides are for a high risk of exacerbations despite standard care."
+    },
+    {
+     "t": "Inhaled antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "These are for a high risk of exacerbations with chronic Pseudomonas infection."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Oral corticosteroids are not routinely used, even in exacerbations, without asthma or COPD."
+    }
+   ],
+   "idea": "Patients with bronchiectasis who have breathlessness or impaired exercise capacity should be offered pulmonary rehabilitation."
+  },
+  {
+   "id": "bx-sba-exac",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Exacerbations and prevention",
+   "stem": "A 54-year-old woman with bronchiectasis has had more cough for four days, with thicker, greener sputum and tiredness. She does not have asthma or COPD. Temperature is 37.6°C, respiratory rate 18 and oxygen saturation 95% on air. There are crackles at the left base, as before, and no wheeze. Her last sputum grew Haemophilus influenzae.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Send sputum, then start antibiotics",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Start antibiotics with oral prednisolone",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Oral steroids are not routinely used in an exacerbation without asthma or COPD."
+    },
+    {
+     "t": "Send sputum and wait for the result",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antibiotics should be prescribed for an exacerbation, guided by previous microbiology."
+    },
+    {
+     "t": "Increase airway clearance alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Clearance matters, but antibiotics should be prescribed for an exacerbation."
+    },
+    {
+     "t": "Start long-term inhaled antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "These are for chronic Pseudomonas infection with a high risk of exacerbations."
+    }
+   ],
+   "idea": "In an exacerbation of bronchiectasis, sputum should ideally be obtained before antibiotics, which are guided by previous microbiology."
+  }
+ ]
+}

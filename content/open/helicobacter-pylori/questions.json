@@ -1,0 +1,112 @@
+{
+ "topic": "Helicobacter pylori",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hpy-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Clear it with a combination",
+   "stem": "A 44-year-old man has a duodenal ulcer seen at gastroscopy. It is not bleeding. The rapid urease test on his biopsy is positive. He takes no regular medicines, does not use NSAIDs and has no allergies. He has not been treated for this before.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Omeprazole, amoxicillin and clarithromycin",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Omeprazole alone until the ulcer has healed",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Acid suppression is only one part of treatment for this infection."
+    },
+    {
+     "t": "Amoxicillin alone at a high dose",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Resistance develops rapidly when a single antibiotic is used."
+    },
+    {
+     "t": "Omeprazole and a probiotic drink",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Standard treatment is a PPI with two antibiotics."
+    },
+    {
+     "t": "Treatment guided by culture results",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Culture is recommended when a second line of treatment has failed."
+    }
+   ],
+   "idea": "Standard triple therapy for H. pylori is a PPI and two antibiotics."
+  },
+  {
+   "id": "hpy-sba-failed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why clearing it matters",
+   "stem": "A 63-year-old man had a bleeding duodenal ulcer treated at endoscopy. H. pylori was found, and he completed triple therapy. Two months later he has no pain. A urea breath test, done after stopping his PPI, is positive.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give another course of eradication treatment",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Leave it, because he has no symptoms",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Eradication is recommended to prevent more bleeding."
+    },
+    {
+     "t": "Repeat the breath test while on a PPI",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "A recent PPI makes the test less accurate."
+    },
+    {
+     "t": "Check antibodies to confirm the result",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antibodies cannot show whether eradication worked."
+    },
+    {
+     "t": "Take a PPI alone from now on",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "Treatment should be renewed; it combines a PPI with several antibiotics."
+    }
+   ],
+   "idea": "After a bleeding ulcer, H. pylori eradication should be checked, and treatment renewed if it has failed."
+  }
+ ]
+}

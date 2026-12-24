@@ -1,0 +1,58 @@
+{
+ "topic": "Heart block",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hb-sba-mob",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the pattern",
+   "stem": "A 77-year-old woman has a routine ECG before cataract surgery. The sinus rate is steady. PR intervals are all the same length, but every so often a single P wave has no QRS complex after it. The PR interval of the beat after each pause is unchanged. QRS complexes are broad.",
+   "task": "What does the ECG show?",
+   "options": [
+    {
+     "t": "Mobitz type II block",
+     "role": "key",
+     "rows": [
+      5,
+      19
+     ]
+    },
+    {
+     "t": "Wenckebach block",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "In this pattern the PR interval lengthens progressively until a beat is dropped."
+    },
+    {
+     "t": "First-degree block",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a prolonged PR interval; here, some P waves are not conducted."
+    },
+    {
+     "t": "Complete heart block",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This shows complete dissociation of atria and ventricles, but most of her P waves conduct."
+    },
+    {
+     "t": "Block from vagal tone",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A vagal surge slows the sinus rate at the same time, but hers is steady."
+    }
+   ],
+   "idea": "In Mobitz type II block, the PR interval does not visibly change before and after a single non-conducted P wave."
+  }
+ ]
+}

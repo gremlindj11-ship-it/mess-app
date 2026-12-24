@@ -1,0 +1,64 @@
+{
+ "topic": "Basal cell carcinoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bcc-sba-nodular",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it looks",
+   "stem": "A 74-year-old retired gardener has a lump beside his nose that has grown slowly over 18 months. It sometimes bleeds but does not hurt. There is a pearly papule with a rolled edge, fine telangiectasias over it and a small central ulcer. There are no palpable lymph nodes.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Nodular basal cell carcinoma",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Superficial basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "This is a flat or slightly raised pink or red patch, mostly on the trunk, shoulders or upper arms."
+    },
+    {
+     "t": "Infiltrating basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13,
+      9
+     ],
+     "why": "This is usually ill defined and irregular, and can look like a scar."
+    },
+    {
+     "t": "Squamous cell carcinoma of the skin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9,
+      10
+     ],
+     "why": "It is less common, and a pearly papule with a rolled edge and telangiectasias is typical of nodular basal cell carcinoma."
+    },
+    {
+     "t": "Melanoma arising in a mole",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      9
+     ],
+     "why": "A new or changing mole suggests melanoma; this pearly papule with telangiectasias does not."
+    }
+   ],
+   "idea": "Nodular basal cell carcinoma typically presents as a pearly papule or nodule with raised, rolled borders, telangiectasias and often a central ulcer."
+  }
+ ]
+}

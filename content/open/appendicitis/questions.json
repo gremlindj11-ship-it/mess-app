@@ -1,0 +1,173 @@
+{
+ "topic": "Appendicitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "append-sba-peritoneum",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pain that moves",
+   "stem": "A 19-year-old man has had cramping pain around his umbilicus since last night. This morning it became sharp and constant in the right iliac fossa, and is worse when he coughs. He feels sick and has a temperature of 37.9°C. He is tender with guarding in the right iliac fossa.",
+   "task": "What best explains the change in site and character of his pain?",
+   "options": [
+    {
+     "t": "Irritation of the parietal peritoneum",
+     "role": "key",
+     "rows": [
+      14,
+      3
+     ]
+    },
+    {
+     "t": "Pressure rising within the appendix",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This happens early, when the lumen is blocked; the localised pain coincides with irritation of the parietal peritoneum."
+    },
+    {
+     "t": "Pus spreading through the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      12
+     ],
+     "why": "After rupture, severe pain usually spreads throughout the abdomen; his is localised."
+    },
+    {
+     "t": "Obstruction of the bowel lumen",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Bowel obstruction can follow perforation; it does not explain pain settling in the right iliac fossa."
+    },
+    {
+     "t": "Stretching of the right ureter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "Kidney stones can mimic appendicitis, but pain moving from the umbilicus fits appendicitis."
+    }
+   ],
+   "idea": "Early appendicitis pain is colicky and around the umbilicus; localised pain coincides with irritation of the parietal peritoneum."
+  },
+  {
+   "id": "append-sba-pregnant-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood tests and scans",
+   "stem": "A 27-year-old woman who is 16 weeks pregnant has 18 hours of pain that began centrally and is now in the right lower abdomen. She has vomited twice. Her temperature is 37.8°C, her blood pressure is normal and she is tender in the right iliac fossa. White cells are 15 x 10⁹/L. Urine dipstick is normal.",
+   "task": "Which imaging test is most appropriate first?",
+   "options": [
+    {
+     "t": "Abdominal ultrasound",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Contrast CT scan",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22,
+      21
+     ],
+     "why": "CT is the most accurate test in adults, but uses ionising radiation; ultrasound avoids this in pregnancy."
+    },
+    {
+     "t": "Low-dose CT scan",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "CT often follows an inconclusive ultrasound; it still uses ionising radiation."
+    },
+    {
+     "t": "Plain abdominal X-ray",
+     "role": "do not",
+     "rows": [
+      21,
+      8
+     ],
+     "why": "This uses ionising radiation, and ultrasound or CT are the scans that show appendix swelling."
+    },
+    {
+     "t": "Fluoroscopic enema",
+     "role": "do not",
+     "rows": [
+      21,
+      8
+     ],
+     "why": "This uses ionising radiation, and ultrasound or CT are the scans that show appendix swelling."
+    }
+   ],
+   "idea": "Ultrasound is widely used for appendicitis in pregnancy because it involves no ionising radiation."
+  },
+  {
+   "id": "append-sba-rupture",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Rupture and its results",
+   "stem": "A 34-year-old man has had two days of worsening right iliac fossa pain. An hour ago the pain suddenly eased and he thought he was recovering. It has now returned, is severe and is felt all over his abdomen. He lies completely still. His pulse is 118/min and temperature 38.9°C, and his abdomen is rigid.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Rupture of an inflamed appendix",
+     "role": "key",
+     "rows": [
+      5,
+      12
+     ]
+    },
+    {
+     "t": "Uncomplicated acute appendicitis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      5
+     ],
+     "why": "Uncomplicated disease has no perforation or diffuse peritonitis; he has signs of both."
+    },
+    {
+     "t": "A walled-off appendix abscess",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      5
+     ],
+     "why": "An abscess is a localised complication; his pain and rigidity involve the whole abdomen."
+    },
+    {
+     "t": "Passage of a right kidney stone",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Kidney stones can mimic appendicitis, but do not explain brief relief followed by a rigid abdomen."
+    },
+    {
+     "t": "A flare of Crohn's disease",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Crohn's disease can mimic appendicitis, but this sequence is typical of rupture."
+    }
+   ],
+   "idea": "After the appendix ruptures, pain may briefly improve, then usually becomes severe and spreads throughout the abdomen."
+  }
+ ]
+}

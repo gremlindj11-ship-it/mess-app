@@ -1,0 +1,113 @@
+{
+ "topic": "Toxic megacolon",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "toxmeg-sba-surg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Know when to operate",
+   "stem": "A 34-year-old woman with ulcerative colitis is on day 2 of intravenous hydrocortisone for a severe flare. Overnight she has become confused. Temperature is 39.1°C, heart rate 136 beats per minute and blood pressure 82/46 mmHg despite fluids. X-ray shows a transverse colon 8 cm wide. She has been given broad-spectrum antibiotics.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency subtotal colectomy",
+     "role": "key",
+     "rows": [
+      27,
+      31,
+      28
+     ]
+    },
+    {
+     "t": "Infliximab as rescue therapy",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for colitis not responding to steroids, not for shock with toxic megacolon."
+    },
+    {
+     "t": "Colonoscopic decompression",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This can treat pseudo-obstruction; in toxic megacolon the inflamed colon could perforate."
+    },
+    {
+     "t": "Doubling the dose of hydrocortisone",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "More steroid would delay the surgery that she needs."
+    },
+    {
+     "t": "Neostigmine infusion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This can treat pseudo-obstruction, not an inflamed colon in a patient with shock."
+    }
+   ],
+   "idea": "In toxic megacolon with signs of shock or clinical deterioration, surgery is mandatory."
+  },
+  {
+   "id": "toxmeg-sba-xray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "See the dilated colon",
+   "stem": "A 41-year-old woman with known ulcerative colitis has had 10 bloody stools a day for 5 days. Her abdomen is distended and tender without guarding. Temperature is 38.3°C and heart rate 118 beats per minute. Bloods, stool culture and Clostridioides difficile toxin have been sent.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "Plain abdominal X-ray",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      3
+     ]
+    },
+    {
+     "t": "Full colonoscopy with biopsies",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Bowel preparation and full colonoscopy risk harm in a severely inflamed colon."
+    },
+    {
+     "t": "Small bowel MRI",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This maps small bowel Crohn's disease, not an acutely dilated colon."
+    },
+    {
+     "t": "Barium enema",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This could perforate an inflamed colon."
+    },
+    {
+     "t": "Faecal calprotectin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This shows inflammation, which is already clear from her history."
+    }
+   ],
+   "idea": "In acute severe ulcerative colitis, a plain abdominal X-ray should be requested on admission."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "topic": "Cardiomyopathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cm-sba-scd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 17-year-old boy collapsed while sprinting in a football match and recovered within a minute. He has had chest pain on exertion this season. His uncle died suddenly at 29. Blood pressure is 118/70. ECG shows large left ventricular voltages, deep inferolateral Q waves and T-wave inversion.",
+   "task": "What is the most likely underlying diagnosis?",
+   "options": [
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "role": "key",
+     "rows": [
+      15,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Dilated cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      15
+     ],
+     "why": "This usually presents with progressive breathlessness, ankle swelling and orthopnoea."
+    },
+    {
+     "t": "Restrictive cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is rare and is a disorder of filling from a stiff myocardium."
+    },
+    {
+     "t": "Takotsubo cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This follows emotional or physical stress and resembles a heart attack."
+    },
+    {
+     "t": "Ischaemic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "This may mimic dilated disease; his ECG and family history suggest an inherited thick ventricle."
+    }
+   ],
+   "idea": "In hypertrophic cardiomyopathy, common ECG findings include left ventricular hypertrophy, prominent inferolateral Q waves and T-wave inversion."
+  },
+  {
+   "id": "cm-sba-ppcm",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 33-year-old woman is breathless three weeks after the birth of twins. She cannot lie flat and has swollen ankles. She was told this was normal after pregnancy. Pulse is 112, respiratory rate 24 and oxygen saturation 93% on air. There are crackles at both lung bases. CT pulmonary angiography shows no embolism, but the heart looks enlarged.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Peripartum cardiomyopathy",
+     "role": "key",
+     "rows": [
+      28,
+      6
+     ]
+    },
+    {
+     "t": "Normal recovery after birth",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Symptoms can mimic normal pregnancy, which delays diagnosis; crackles and low oxygen are not explained by it."
+    },
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      28
+     ],
+     "why": "This is a genetic thickening of the left ventricle, and her picture is new heart failure after birth."
+    },
+    {
+     "t": "Restrictive cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "This is rare, with a stiff myocardium that fills poorly."
+    },
+    {
+     "t": "Arrhythmogenic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "This usually causes heart rhythm problems."
+    }
+   ],
+   "idea": "Peripartum cardiomyopathy is systolic heart failure at the end of pregnancy or early after birth."
+  }
+ ]
+}
