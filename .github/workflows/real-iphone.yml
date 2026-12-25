@@ -1,0 +1,47 @@
+# Walks tests/iphone/journeys.js on a real iPhone, on the live site (GitHub Student Pack's BrowserStack plan, one phone at a time).
+# By hand only: Actions, Real iPhone, Run workflow. Never on a pull request, so a fork can't reach the two secrets.
+# Runs on the public copy (mess-app), which has the free minutes and the secrets; anywhere else it is skipped.
+# A green test runner is not proof a phone was used, so the last step asks BrowserStack what it ran.
+name: Real iPhone
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: real-iphone
+jobs:
+  walk:
+    if: github.repository == 'gremlindj11-ship-it/mess-app'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      BUILD: bsk-mess-iphone-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Are the keys there?
+        env:
+          U: ${{ secrets.BROWSERSTACK_USERNAME }}
+          K: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
+        run: |
+          if [ -z "$U" ] || [ -z "$K" ]; then echo "::error::Add BROWSERSTACK_USERNAME and BROWSERSTACK_ACCESS_KEY to this repository's Actions secrets first."; exit 1; fi
+      - name: Install
+        working-directory: tests/iphone
+        run: npm install --no-audit --no-fund
+      - name: Walk the journeys
+        working-directory: tests/iphone
+        env:
+          BROWSERSTACK_USERNAME: ${{ secrets.BROWSERSTACK_USERNAME }}
+          BROWSERSTACK_ACCESS_KEY: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
+        run: |
+          sed -i "s/^buildName:.*/buildName: $BUILD/" browserstack.yml
+          npx browserstack-node-sdk playwright test
+      - name: What BrowserStack says it ran
+        if: always()
+        env:
+          BROWSERSTACK_USERNAME: ${{ secrets.BROWSERSTACK_USERNAME }}
+          BROWSERSTACK_ACCESS_KEY: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
+        run: node tests/iphone/ran.mjs "$BUILD"
