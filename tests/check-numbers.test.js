@@ -38,7 +38,8 @@ const root = process.cwd(), tool = join(root, 'tools', 'check-numbers.mjs');
   for (const [t, v] of want) { const got = vals(t); if (JSON.stringify(got) !== JSON.stringify(v)) throw new Error(`figures("${t}") gave ${JSON.stringify(got)}, wanted ${JSON.stringify(v)}`); }
   // every topic that has a numbers.csv must have a current one
   const dirs = require('node:fs').readdirSync(join(root, 'content', 'open')).filter(d => existsSync(join(root, 'content', 'open', d, 'numbers.csv')));
-  for (const d of dirs) { const r = spawnSync(process.execPath, [tool, join('content', 'open', d), '--check'], { cwd: root, encoding: 'utf8' }); if (r.status !== 0) throw new Error(r.stdout); }
+  // one run for all of them: a process per topic took over three minutes for 566 topics (24 Dec 2026)
+  { const r = spawnSync(process.execPath, [tool, '--all', '--check'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26 }); if (r.status !== 0) throw new Error(r.stdout.split('\n').filter(l => l.startsWith('✗')).join('\n') || r.stderr); }
   // a stale file fails --check
   if (dirs.length) { const f = join(root, 'content', 'open', dirs[0], 'numbers.csv'), keep = readFileSync(f, 'utf8');
     try { writeFileSync(f, keep + 'x\n'); if (spawnSync(process.execPath, [tool, join('content', 'open', dirs[0]), '--check']).status === 0) throw new Error('--check passed a stale numbers.csv'); } finally { writeFileSync(f, keep); } }

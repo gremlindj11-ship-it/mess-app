@@ -2,20 +2,23 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 34. **Agreed by two: 26.**
+- Statements written: 40. Checked by at least one checker: 40. **Agreed by two: 26.**
 - Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc5504840 | 8 | 8 |
-| pmc12524210 | 10 | 6 |
+| pmc12524210 | 12 | 6 |
 | pmc11293018 | 4 | 4 |
 | nhs-stomach-ulcer-complications | 1 | 1 |
 | pmc6947898 | 11 | 7 |
+| nhs-peritonitis | 2 | 0 |
+| nhs-stomach-ulcer | 1 | 0 |
+| pmc10294486 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Causes | Peptic ulcer, NSAIDs and Helicobacter pylori | agreed | 2 |
+| 1 | Causes | Peptic ulcer, NSAIDs and Helicobacter pylori | agreed | 2, 38, 39, 40, 41 |
 | 2 | Causes | Bowel ischaemia, Crohn's disease, diverticulitis and cancer | agreed | 3, 4, 5 |
 | 3 | Causes | Endoscopy | agreed | 6, 7, 32 |
 | 4 | Pathophysiology | Leak and peritonitis | agreed | 8, 9, 10 |
@@ -29,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Management | Resuscitation and antibiotics | written, not agreed | 26 |
 | 13 | Management | Surgery for a perforated ulcer | written, not agreed | 27, 28, 30 |
 | 14 | Management | Bowel perforation | agreed | 31, 32 |
-| 15 | Management | Oesophageal perforation | agreed | 33, 34 |
+| 15 | Management | Oesophageal perforation | agreed | 33, 34, 36, 37 |
 | 16 | Management | When surgery can be avoided | agreed | 29 |
 | 17 | Why | Why delay matters | written, not agreed | 28 |
 | 18 | Elsewhere in the world | Typhoid perforation | agreed | 35 |

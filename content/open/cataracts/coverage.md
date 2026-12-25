@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 35. **Agreed by two: 31.**
-- Checklist items: 28. **With an agreed statement: 16.** Partly: 7. Written but not agreed: 0. Nothing found in the sources: 5.
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 31.**
+- Checklist items: 29. **With an agreed statement: 16.** Partly: 7. Written but not agreed: 1. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,11 +11,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-cataract-surgery | 8 | 6 |
 | pmc12193184 | 5 | 5 |
 | pmc6572121 | 2 | 2 |
-| pmc7784951 | 4 | 3 |
+| pmc7784951 | 5 | 3 |
 | pmc13694961 | 2 | 2 |
 | pmc9643356 | 3 | 3 |
 | pmc7465685 | 1 | 1 |
 | nhs-retinoblastoma-symptoms | 1 | 1 |
+| pmc8053629 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -33,8 +34,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Management | Lens options | nothing found |  |
 | 13 | Recovery | Aftercare and restrictions | partly | 13, 14 |
 | 14 | Recovery | Expected visual recovery | agreed | 14 |
-| 15 | Complications | Surgical complications | agreed | 15, 16, 27, 28, 29, 30, 32, 33 |
-| 16 | Complications | Warning signs following surgery | agreed | 17, 30, 31, 32 |
+| 15 | Complications | Surgical complications | agreed | 15, 16, 27, 28, 29, 30, 32, 33, 38, 40 |
+| 16 | Complications | Warning signs following surgery | agreed | 17, 30, 31, 32, 38, 39, 40 |
 | 17 | Prognosis | Long-term outlook | agreed | 8, 24 |
 | 18 | Prevention | Reducing risk | nothing found |  |
 | 19 | Confused with | Refractive error | partly | 14 |
@@ -47,3 +48,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 26 | Elsewhere in the world | Access to cataract surgery | nothing found |  |
 | 27 | Must know | A white pupil in a child | agreed | 34, 35 |
 | 28 | Must know | Stopping driving when sight falls below the standard | agreed | 36 |
+| 29 | Management | Anaesthetic for children | written, not agreed | 37 |

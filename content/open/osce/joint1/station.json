@@ -146,15 +146,15 @@
      "kid",
      "Kidney problems or stones?",
      "A kidney stone in 2019. A blood test last year said my kidneys were slightly below normal.",
-     "Kidney problems raise the risk of gout, and matter before giving an NSAID.",
-     "gout 12; ibuprofen 14"
+     "Kidney problems raise the risk of gout, and long-term use of NSAIDs can cause acute kidney injury.",
+     "gout 12; acute-kidney-injury 3"
     ],
     [
      "ulcer",
      "Stomach ulcers or bleeding?",
      "No, never.",
-     "NSAIDs can cause ulcers and bleeding.",
-     "ibuprofen 6; diclofenac 5"
+     "Regular use of NSAIDs is a main cause of stomach ulcers.",
+     "peptic-ulcer 3"
     ]
    ]
   ],
@@ -300,8 +300,12 @@
      "gout 8; colchicine 4"
     ],
     [
-     "An NSAID is a poor choice for him. His kidneys are below normal, and an NSAID with ramipril and indapamide can harm them.",
-     "ibuprofen 14; ibuprofen 10; diclofenac 19"
+     "An NSAID is a poor choice for him. His kidneys are already below normal, and long-term use of an NSAID, or of a diuretic such as his indapamide, can cause acute kidney injury.",
+     "acute-kidney-injury 3; indapamide 7"
+    ],
+    [
+     "Colchicine needs care too. It may not suit people with kidney problems, and it may not mix well with a statin such as his atorvastatin.",
+     "colchicine 17; colchicine 21"
     ]
    ]
   ],
@@ -309,8 +313,8 @@
    "How could he prevent another?",
    [
     [
-     "Look at what raised his risk: alcohol, the diuretic, his blood pressure and his kidneys.",
-     "gout 12"
+     "Look at what raised his risk: alcohol, his blood pressure, his kidneys and his medicines. Ask whoever prescribes the indapamide to review it, because it can raise uric acid.",
+     "gout 12; indapamide 7"
     ],
     [
      "Frequent attacks or a high uric acid may need regular medicine to lower it, taken even when he feels well.",

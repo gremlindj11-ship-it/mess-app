@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 19. **Agreed by two: 13.**
+- Statements written: 30. Checked by at least one checker: 27. **Agreed by two: 13.**
 - Checklist items: 19. **With an agreed statement: 7.** Partly: 3. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8965216 | 10 | 4 |
 | pmc13527836 | 16 | 7 |
 | pmc13267020 | 2 | 2 |
+| nhs-ptsd-overview | 1 | 0 |
+| nhs-psychosis-overview | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What an acute stress reaction is | written, not agreed | 2 |
+| 1 | Definition | What an acute stress reaction is | written, not agreed | 2, 30, 31 |
 | 2 | Definition | Normal reaction, not a disorder | written, not agreed | 3 |
 | 3 | Risk factors | Events and exposure | written, not agreed | 5, 6 |
 | 4 | Pathophysiology | Sympathetic and HPA activation | written, not agreed | 4 |

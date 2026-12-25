@@ -1,152 +1,187 @@
 {
   "topic": "Superior vena cava obstruction",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how the superior vena cava becomes blocked, the cancers and devices behind it, common and severe features, contrast CT, and first measures, stents, chemotherapy and clot treatment.",
   "not_covered": "The gaps list steroid doses, bedside tests, care after a stent and palliative care.",
-  "idea": "Superior vena cava obstruction raises venous pressure in the upper body; it is most often caused by cancer in the chest, so relieve the blockage and find the cause.",
+  "idea": "The main vein from the head and arms is blocked, so blood backs up and finds its way round through smaller veins. The cause is most often a cancer in the chest, sometimes one nobody knew about.",
   "idea_rows": [
     15,
-    8,
-    17
+    5,
+    10
   ],
+  "predict": {
+    "q": "Someone's face and arms are swollen from a blocked superior vena cava. Would furosemide help?",
+    "opts": [
+      "Yes, they have too much fluid",
+      "There is no clear evidence that it does",
+      "Yes, and it opens the vein"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Loop diuretics have no clear evidence of benefit, and are criticised because the problem is obstructed blood flow, not fluid overload.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why aren't diuretics the answer in superior vena cava obstruction, and what is?",
+    "check": [
+      "The problem is a blocked vein, not too much fluid",
+      "Endovascular treatment is the standard approach in many people with symptoms from cancer",
+      "If it is life-threatening: airway, breathing, circulation, and reopen the vein urgently"
+    ],
+    "rows": [
+      22,
+      24,
+      23
+    ]
+  },
   "steps": [
     {
-      "h": "A blocked vein",
-      "bridge": "Superior vena cava obstruction causes a recognisable group of symptoms and signs.",
-      "section": "Pathophysiology",
+      "h": "What does it look like?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 3,
-          "short": "In cancer, the vein can be blocked by tumour inside it, pressure from outside or thrombosis."
+          "row": 12,
+          "short": "A swollen face, neck or arms, breathlessness, a full head, and distended veins on the chest and neck."
         },
         {
-          "row": 15,
-          "short": "The features come from raised venous pressure in the upper body."
+          "row": 14,
+          "short": "It is generally worse lying flat."
         },
         {
-          "row": 5,
-          "short": "Pressure also rises in collateral veins, which form another route back to the right atrium."
+          "row": 13,
+          "short": "Stridor, confusion, headache, visual change or fainting mean a more severe blockage."
+        },
+        {
+          "row": 7,
+          "short": "How bad it is depends on where, how fast and how completely the vein blocks."
+        }
+      ],
+      "more": [
+        {
+          "row": 49,
+          "short": "A blockage below where the azygos vein joins typically causes more severe symptoms."
         }
       ]
     },
     {
-      "h": "What blocks it",
-      "bridge": "The most common cause of superior vena cava obstruction is cancer within the chest.",
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Laryngeal or brain swelling is rare but life-threatening: secure the airway and reopen the vein urgently."
+        },
+        {
+          "row": 47,
+          "short": "Raise the head: it reduces venous congestion."
+        },
+        {
+          "row": 22,
+          "short": "Loop diuretics have no clear evidence of benefit."
+        },
+        {
+          "row": 52,
+          "short": "Don't rely on steroids as the main treatment. They may be used if the airway is swollen."
+        }
+      ]
+    },
+    {
+      "h": "Which scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "CT with contrast. It shows the blockage and the collaterals, and tells a clot from outside pressure."
+        },
+        {
+          "row": 16,
+          "short": "A chest X-ray can hint at it: a wide mediastinum, a mass or an effusion."
+        },
+        {
+          "row": 18,
+          "short": "Ultrasound can find a clot in the neck and arm veins, but can't see the superior vena cava well."
+        },
+        {
+          "row": 53,
+          "short": "Get the diagnosis and a biopsy before emergency treatment, unless the larynx or brain is swollen."
+        },
+        {
+          "row": 54,
+          "short": "Finding the exact tissue type before radiotherapy allows the best treatment of the cancer."
+        }
+      ]
+    },
+    {
+      "h": "How do you open it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "In cancer with symptoms and a short to medium life expectancy, a stent is the standard approach."
+        },
+        {
+          "row": 43,
+          "short": "It has been linked with faster, more complete relief than traditional treatments."
+        },
+        {
+          "row": 26,
+          "short": "If it isn't life-threatening, chemotherapy can work well in small cell lung cancer, lymphoma or a germ cell tumour."
+        },
+        {
+          "row": 27,
+          "short": "With thrombosis, mild symptoms or incomplete thrombosis can be managed with anticoagulation alone; thrombectomy should be offered if highly symptomatic."
+        },
+        {
+          "row": 28,
+          "short": "With a pacemaker lead, take the lead out before putting in a stent."
+        }
+      ]
+    },
+    {
+      "h": "What blocks it?",
       "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 3,
+          "short": "A tumour can press on it, grow into it or make it clot."
+        },
+        {
+          "row": 10,
+          "short": "It can be the first sign of a cancer nobody knew about."
+        },
+        {
+          "row": 33,
+          "short": "The tumours most often linked to it include lung cancer, Hodgkin's lymphoma and metastases."
+        },
+        {
+          "row": 11,
+          "short": "Without cancer, it is usually a clot around a central line or pacemaker."
+        },
+        {
+          "row": 5,
+          "short": "Blood finds another way back through collateral veins."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Superior vena cava syndrome (SVCS) is a clinical entity characterised by signs and symptoms arising from the obstruction or occlusion of the thin-walled superior vena cava (SVC) and can result in significant morbidity and mortality."
+        },
+        {
+          "row": 48,
+          "short": "It has a thin wall and low pressure inside, so a mass next to it can easily squash it."
+        },
         {
           "row": 8,
           "short": "Lung cancer and non-Hodgkin lymphoma are responsible for 85% of malignancy-related cases."
         },
         {
-          "row": 9,
-          "short": "It is more common in patients with small cell lung cancer, but non-small cell lung cancer causes more cases overall."
-        },
-        {
-          "row": 11,
-          "short": "Non-malignant cases now arise from thrombosis around devices such as catheters and pacemakers."
-        },
-        {
-          "row": 10,
-          "short": "Mediastinal malignancies cause more than two-thirds of cases and can be the initial presentation of a previously undiagnosed tumour."
-        }
-      ]
-    },
-    {
-      "h": "Swollen face, full veins",
-      "bridge": "The presentation depends on how fast and how completely the vein is blocked.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 12,
-          "short": "Common: swelling of the face or neck, breathlessness, head fullness, cough, distended chest and neck veins, swollen arms, and dizziness worse on bending."
-        },
-        {
-          "row": 14,
-          "short": "Symptoms generally get worse when lying flat."
-        },
-        {
-          "row": 13,
-          "short": "More severe obstruction: upper body cyanosis, hoarseness, stridor, headache, visual change, confusion or syncope."
-        },
-        {
-          "row": 7,
-          "short": "The level, speed and degree of obstruction matter, and so does how extensive the collateral veins are."
-        }
-      ]
-    },
-    {
-      "h": "Image, then get tissue",
-      "bridge": "Confirming superior vena cava obstruction requires imaging.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 16,
-          "short": "A chest X-ray can show indirect signs: a widened mediastinum, pleural effusion, lung masses or enlarged right hilar nodes."
-        },
-        {
-          "row": 17,
-          "short": "Contrast-enhanced CT is the most helpful: it shows the extent and collaterals, and separates outside compression from thrombosis."
-        },
-        {
-          "row": 18,
-          "short": "Duplex ultrasound can find thrombus in the jugular, subclavian and axillary veins, but cannot show the superior vena cava adequately."
-        },
-        {
-          "row": 19,
-          "short": "A biopsy taken after radiotherapy is sometimes unable to give the diagnosis."
-        }
-      ]
-    },
-    {
-      "h": "First measures",
-      "bridge": "Raising the head should be the initial measure in all patients with superior vena cava obstruction.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 20,
-          "short": "Raising the head reduces head and neck swelling."
-        },
-        {
-          "row": 23,
-          "short": "Laryngeal or cerebral oedema is rare but life-threatening: stabilise airway, breathing and circulation, and urgently reopen the vein."
-        },
-        {
-          "row": 21,
-          "short": "Glucocorticoids can be effective in steroid-sensitive cancers such as lymphoma and thymoma."
-        },
-        {
-          "row": 29,
-          "short": "A biopsy should come before treatment, because the obstruction can be the first sign of an undiagnosed cancer."
-        },
-        {
-          "row": 22,
-          "short": "Loop diuretics have no clear evidence of benefit: the problem is obstruction, not fluid overload."
-        }
-      ]
-    },
-    {
-      "h": "Reopen the vein, treat the cause",
-      "bridge": "Treatment relieves the obstruction and treats the disease behind it.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 24,
-          "short": "Endovascular therapy should be considered the standard for symptomatic cancer-related obstruction with short to medium life expectancy."
-        },
-        {
-          "row": 25,
-          "short": "It relieves symptoms faster than radiotherapy, which is no longer considered the best option."
-        },
-        {
-          "row": 26,
-          "short": "If not life-threatening, chemotherapy can effectively relieve symptoms in sensitive cancers, such as small cell lung cancer, lymphoma or germ cell tumours."
-        },
-        {
-          "row": 27,
-          "short": "With thrombosis, mild symptoms or incomplete thrombosis can be managed with anticoagulation alone; thrombectomy should be offered if highly symptomatic."
+          "row": 15,
+          "short": "The features come from raised venous pressure in the upper body."
         }
       ],
       "read_more": [
@@ -158,9 +193,20 @@
     }
   ],
   "remember": [
-    "Cancer within the chest is the most common cause of superior vena cava obstruction.",
-    "Contrast-enhanced CT is the most helpful imaging.",
-    "Stridor or confusion suggests severe obstruction."
+    "Stridor, confusion or syncope mean more severe obstruction.",
+    "Contrast CT is the most helpful scan.",
+    "Loop diuretics have no clear evidence of benefit."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      17
+    ],
+    [
+      22
+    ]
   ],
   "moves": [
     {
@@ -181,5 +227,6 @@
     {
       "t": "Palliative care and what to tell the patient"
     }
-  ]
+  ],
+  "trim": true
 }

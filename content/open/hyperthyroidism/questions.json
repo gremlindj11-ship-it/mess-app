@@ -5,63 +5,59 @@
  "questions": [
   {
    "id": "hyperth-sba-agranulo",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Tablets first",
-   "stem": "A 34-year-old woman started carbimazole for Graves disease five weeks ago. She rings the surgery with a sore throat, mouth ulcers and a temperature of 38.6°C. Her palpitations have settled.",
-   "task": "What is the most appropriate advice?",
+   "story_step": "Drugs first, and their danger sign",
+   "stem": "A 34-year-old woman with Graves disease stopped her tablets two months ago. She now has a chest infection. Her temperature is 40.1°C and her pulse is 162 beats per minute and irregular. She is agitated and does not know where she is. She has a goitre, a fine tremor and normal muscle tone. She takes no other medicines.",
+   "task": "What is the most likely diagnosis?",
    "options": [
     {
-     "t": "Stop carbimazole and have an urgent white blood cell count",
+     "t": "Thyroid storm",
      "role": "key",
      "rows": [
-      14,
-      37
+      40
      ]
     },
     {
-     "t": "Continue carbimazole and take paracetamol until the fever settles",
-     "role": "do not",
-     "rows": [
-      14
-     ],
-     "why": "She should stop the drug, as these can be signs of a low white cell count."
-    },
-    {
-     "t": "Halve the carbimazole dose and attend for thyroid function tests",
-     "role": "do not",
-     "rows": [
-      14,
-      37
-     ],
-     "why": "The worry is agranulocytosis, which needs the drug stopped and a white cell count."
-    },
-    {
-     "t": "Add a beta blocker and book a routine review in two weeks",
+     "t": "Myxoedema coma",
      "role": "elsewhere",
      "rows": [
-      31,
-      37
+      40
      ],
-     "why": "A beta blocker relieves thyroid symptoms; it does nothing for a possible serious infection."
+     "why": "Graves disease with a fast pulse, tremor and confusion fits severe thyrotoxicosis."
     },
     {
-     "t": "Stop carbimazole and arrange radioiodine as an emergency",
+     "t": "Serotonin syndrome",
      "role": "elsewhere",
      "rows": [
-      35,
-      37
+      40
      ],
-     "why": "Radioiodine may be proposed when drugs cause significant side effects, but the white cell count comes first."
+     "why": "She takes no medicine that raises serotonin."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "She takes no antipsychotic and has normal muscle tone."
+    },
+    {
+     "t": "Panic attack",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "Thyrotoxicosis with an altered mental state is thyroid storm."
     }
    ],
-   "idea": "Fever, sore throat or mouth ulcers in a patient on carbimazole can mean agranulocytosis."
+   "idea": "Thyroid storm is a severe form of thyrotoxicosis with an altered mental state, and delayed treatment carries a high risk of death."
   },
   {
    "id": "hyperth-sba-af",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Complications",
+   "story_step": "The heart, and thyroid storm",
    "stem": "A 71-year-old woman has new palpitations. ECG shows atrial fibrillation at 118/min. She has lost weight and feels tired but has no goitre, tremor or eye signs. There is no history of heart disease and her full blood count is normal.",
    "task": "Which blood test is most likely to show the underlying cause?",
    "options": [
@@ -166,7 +162,7 @@
    "id": "hyperth-sba-radioiodine",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When tablets are not enough",
+   "story_step": "When drugs are not enough",
    "stem": "A 41-year-old woman has relapsed after two courses of carbimazole for Graves disease. She has a large goitre and severe active eye disease with double vision. She does not want to take antithyroid drugs for life. She is not pregnant.",
    "task": "What is the most appropriate definitive treatment?",
    "options": [
@@ -216,61 +212,60 @@
   },
   {
    "id": "hyperth-sba-pancreatitis",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Tablets first",
-   "stem": "A 52-year-old man started treatment for Graves disease with carbimazole two months ago. He now has severe upper abdominal pain spreading to his back, with a markedly raised serum lipase. He drinks no alcohol, and ultrasound shows no gallstones. His white blood cell count is normal.",
-   "task": "What should happen to his thyroid treatment?",
+   "story_step": "Drugs first, and their danger sign",
+   "stem": "A 41-year-old woman has a total thyroidectomy for Graves disease. The next day she has tingling around her mouth and cramps in her hands. Her voice is normal, she is breathing comfortably and there is no neck swelling.",
+   "task": "What is the most likely cause?",
    "options": [
     {
-     "t": "Stop the drug now and do not use it again",
+     "t": "Damage to the parathyroid glands",
      "role": "key",
      "rows": [
-      38
+      41
      ]
     },
     {
-     "t": "Stop the drug now and restart it once he recovers",
-     "role": "do not",
-     "rows": [
-      38
-     ],
-     "why": "It must not be used again, because re-exposure can bring the attack back."
-    },
-    {
-     "t": "Carry on, as his white blood cell count is normal",
-     "role": "do not",
-     "rows": [
-      38,
-      37
-     ],
-     "why": "The count helps with suspected agranulocytosis; this is acute pancreatitis."
-    },
-    {
-     "t": "Halve the dose until his abdominal pain has settled",
-     "role": "do not",
-     "rows": [
-      38
-     ],
-     "why": "The drug is stopped immediately, not reduced."
-    },
-    {
-     "t": "Carry on and add a beta blocker for his symptoms",
+     "t": "Recurrent laryngeal nerve injury",
      "role": "elsewhere",
      "rows": [
-      31,
-      38
+      41
      ],
-     "why": "A beta blocker relieves thyroid symptoms; it does not make the drug safe."
+     "why": "Her voice is normal; tingling and cramps fit a low calcium."
+    },
+    {
+     "t": "Bleeding into the neck",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "She has no neck swelling and is breathing comfortably."
+    },
+    {
+     "t": "Thyroid hormone deficiency",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      41
+     ],
+     "why": "Tingling and cramps the next day fit a low calcium."
+    },
+    {
+     "t": "Thyroid storm",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This causes an altered mental state, not tingling and cramps."
     }
    ],
-   "idea": "Acute pancreatitis during carbimazole treatment means stopping the drug at once and not using it again."
+   "idea": "Thyroidectomy can be complicated by hypoparathyroidism with low calcium."
   },
   {
    "id": "hyperth-sba-mechanism",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why the gland overacts",
+   "story_step": "Why there is too much hormone",
    "stem": "A 29-year-old woman has weight loss, tremor and a diffuse goitre. Her eyes look prominent and she sees double when she looks up. TSH is suppressed and free T4 is raised.",
    "task": "What is the mechanism of her raised hormone level?",
    "options": [

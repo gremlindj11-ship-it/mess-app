@@ -5,106 +5,174 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how the lung scars, known causes, symptoms and signs, lung function and CT patterns, how the diagnosis is made, antifibrotics and supportive care, and complications.",
   "not_covered": "The gaps list oxygen cut-offs, treatment of an acute exacerbation, and how to manage fibrosis with a known cause.",
-  "idea": "In idiopathic pulmonary fibrosis, repeated injury to the lung epithelium leads to scarring that antifibrotic medicines can slow but not reverse.",
+  "idea": "In idiopathic pulmonary fibrosis, repeated injury to the lung lining switches on cells that lay down collagen. The walls of the air sacs thicken and scar, so oxygen struggles to cross.",
   "idea_rows": [
     11,
     12,
-    32
+    13
   ],
+  "predict": {
+    "q": "Someone with idiopathic pulmonary fibrosis suddenly gets much more breathless. Is it an acute exacerbation?",
+    "opts": [
+      "Yes, sudden worsening always means that",
+      "Only once heart failure, fluid overload and pulmonary embolism are excluded",
+      "No, this disease never worsens suddenly"
+    ],
+    "a": 1,
+    "step": 5,
+    "why": "Other causes, such as cardiac failure, fluid overload and pulmonary embolism, must be systematically excluded before an acute exacerbation is diagnosed.",
+    "rows": [
+      49
+    ]
+  },
+  "explain": {
+    "q": "Someone with pulmonary fibrosis suddenly worsens. What must you exclude before calling it an exacerbation?",
+    "check": [
+      "Cardiac failure",
+      "Fluid overload",
+      "Pulmonary embolism"
+    ],
+    "rows": [
+      49
+    ]
+  },
   "steps": [
     {
-      "h": "How the lung scars",
-      "bridge": "Pulmonary fibrosis is an interstitial lung disease with fibroblast proliferation, a lot of extracellular matrix and destruction of tissue structure.",
+      "h": "How does the lung scar?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 11,
-          "short": "Current model of the idiopathic form: sustained or repetitive injury to the lung epithelium activates fibroblasts, which become myofibroblasts."
+          "short": "Repeated injury to the lining turns fibroblasts into myofibroblasts."
         },
         {
           "row": 12,
-          "short": "Myofibroblasts secrete large amounts of matrix, including collagen. This thickens the alveolar wall and leads to scarring and loss of function."
+          "short": "Myofibroblasts pour out collagen, which thickens the alveolar wall, scars it and stops it working."
         },
         {
           "row": 13,
-          "short": "Hypoxia comes from impaired diffusion, ventilation/perfusion mismatch and disease of the pulmonary vessels, in varying degrees."
+          "short": "Oxygen falls because diffusion is impaired and ventilation no longer matches blood flow."
         }
       ]
     },
     {
-      "h": "Who gets it and why",
-      "bridge": "In most cases of pulmonary fibrosis no cause can be found; this is idiopathic pulmonary fibrosis (IPF).",
+      "h": "Is there a cause you can find?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 4,
-          "short": "The history should cover dust, gas or chemical exposure, medication (e.g. amiodarone, nitrofurantoin, methotrexate) and underlying disease."
+          "row": 3,
+          "short": "In most cases there isn't one. That is idiopathic pulmonary fibrosis (IPF)."
         },
         {
-          "row": 6,
-          "short": "IPF mainly affects people aged 70 or over, but can sometimes start at a younger age."
+          "row": 4,
+          "short": "Ask about drugs (amiodarone, nitrofurantoin, methotrexate), dusts, gases and connective tissue disease."
+        },
+        {
+          "row": 5,
+          "short": "Connective tissue causes include rheumatoid arthritis, lupus and systemic sclerosis."
         },
         {
           "row": 8,
-          "short": "Smoking is the most significant risk factor associated with developing IPF."
+          "short": "Smoking is the most significant risk factor for IPF."
         },
         {
           "row": 9,
           "short": "IPF has been linked in some cases to long-term exposure to dusts such as metal, wood or asbestos. Risk may be higher if a close relative has had it."
+        },
+        {
+          "row": 56,
+          "short": "The idiopathic form mainly affects older people, but can sometimes start younger."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Idiopathic pulmonary fibrosis shows a notable male predominance."
+        },
+        {
+          "row": 10,
+          "short": "A polymorphism in the promoter of the MUC5B gene is the most significant common genetic variant in idiopathic pulmonary fibrosis, strongly associated with both familial and sporadic disease."
+        },
+        {
+          "row": 26,
+          "short": "Interstitial lung disease with a usual interstitial pneumonia (UIP) pattern may be secondary to connective tissue disease."
+        },
+        {
+          "row": 6,
+          "short": "IPF mainly affects people aged 70 or over, but can sometimes start at a younger age."
         }
       ]
     },
     {
-      "h": "Symptoms and signs",
-      "bridge": "The symptoms of IPF usually start slowly but continue to get worse over time.",
+      "h": "What do you find?",
       "section": "Presentation",
       "pts": [
+        {
+          "row": 16,
+          "short": "The symptoms of idiopathic pulmonary fibrosis usually start slowly but continue to get worse over time."
+        },
         {
           "row": 15,
           "short": "Symptoms can include shortness of breath, a dry cough that does not go away, tiredness and finger clubbing."
         },
         {
-          "row": 18,
-          "short": "In 90% of patients, small velcro rales can be heard at the end of inspiration at the base of both lungs."
+          "row": 55,
+          "short": "Listen for fine, velcro-like crackles at both lung bases, at the end of a breath in."
         },
         {
           "row": 14,
-          "short": "Hypoxia in IPF can be seen at first only during sleep or heavy exertion, but eventually occurs at rest."
+          "short": "Low oxygen can show at first only during sleep or heavy exertion, and eventually at rest."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Some people with idiopathic pulmonary fibrosis have no symptoms, and it is found by chance on a chest CT done for another reason."
+        },
+        {
+          "row": 19,
+          "short": "On examination, some patients with idiopathic pulmonary fibrosis may have signs of pulmonary hypertension."
+        },
+        {
+          "row": 18,
+          "short": "Listen for fine, velcro-like crackles at both lung bases, at the end of a breath in."
         }
       ]
     },
     {
-      "h": "Lung function and CT",
-      "bridge": "Hospital tests for suspected IPF include spirometry and a chest X-ray, followed by a chest CT scan.",
+      "h": "Which tests show it?",
       "section": "Investigations",
       "pts": [
         {
           "row": 20,
-          "short": "IPF patients typically demonstrate a reduced forced vital capacity (FVC) and a diminished DLCO."
+          "short": "Typically forced vital capacity and gas transfer (DLCO) are both reduced."
         },
         {
           "row": 21,
-          "short": "Respiratory function may be normal at early stages or if coexisting with emphysema, where only the DLCO is low."
+          "short": "Early on, or with emphysema, lung volumes may be normal and only the DLCO low."
         },
+        {
+          "row": 24,
+          "short": "If a chest X-ray suggests interstitial lung disease, a high-resolution CT should be done."
+        },
+        {
+          "row": 25,
+          "short": "The typical CT pattern is honeycombing and reticulation, under the pleura and at the bases."
+        },
+        {
+          "row": 28,
+          "short": "The diagnosis needs that CT pattern and other causes excluded."
+        },
+        {
+          "row": 30,
+          "short": "It should be made at a multidisciplinary meeting."
+        }
+      ],
+      "more": [
         {
           "row": 23,
           "short": "Chest X-ray shows reticular change in the outer, subpleural and basal lung; low sensitivity and specificity, but can be used as a preliminary screening test."
         },
-        {
-          "row": 24,
-          "short": "Chronic clinical signs and a chest X-ray suggesting ILD: patients should undergo high-resolution chest CT without contrast."
-        },
-        {
-          "row": 25,
-          "short": "Definite UIP is defined by honeycomb, bronchiectasis and reticulations, predominantly subpleural and basal."
-        }
-      ]
-    },
-    {
-      "h": "Making the diagnosis",
-      "bridge": "The diagnosis of IPF relies on a CT appearance of definite or probable UIP and exclusion of other diagnoses.",
-      "section": "Investigations",
-      "pts": [
         {
           "row": 27,
           "short": "Blood tests include a complete blood count, ANA, ANCA, rheumatoid factor, anti-CCP and the myositis panel (for ATS)."
@@ -114,16 +182,19 @@
           "short": "If the CT pattern is indeterminate, histology is needed, by surgical lung biopsy or cryobiopsy."
         },
         {
-          "row": 30,
-          "short": "The diagnosis should be made at a multidisciplinary meeting of respiratory physicians, radiologists, rheumatologists and pathologists."
+          "row": 53,
+          "short": "Combined pulmonary fibrosis and emphysema shows a reduced DLCO with preserved lung volumes, and CT reveals emphysema in the upper lobes and fibrosis in the lower lobes."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Pirfenidone and nintedanib only slow the decline in IPF; they do not halt the disease or reverse established fibrosis.",
+      "h": "What can you offer?",
       "section": "Management",
       "pts": [
+        {
+          "row": 32,
+          "short": "Pirfenidone and nintedanib only slow the decline. They don't halt the disease or undo scarring."
+        },
         {
           "row": 34,
           "short": "Nintedanib side effects: diarrhoea, nausea, anorexia, weight loss and liver toxicity, with very rare bleeding."
@@ -133,51 +204,86 @@
           "short": "Pirfenidone side effects: nausea, diarrhoea, rash, photosensitivity and liver toxicity."
         },
         {
-          "row": 36,
-          "short": "Both require monitoring of liver function tests, every month for 6 months and thereafter every 3 months."
-        },
-        {
           "row": 38,
-          "short": "Corticosteroids combined with azathioprine and N-acetylcysteine are no longer recommended for IPF."
+          "short": "Corticosteroids with azathioprine and N-acetylcysteine are no longer recommended for IPF."
         },
         {
           "row": 39,
-          "short": "Oxygen: long term for chronic respiratory failure. Ambulatory oxygen is preferred for patients who desaturate during activity."
+          "short": "Long-term oxygen is recommended for chronic respiratory failure, and portable oxygen if levels drop on exertion."
         },
         {
           "row": 40,
           "short": "Pulmonary rehabilitation has improved walking distance, breathlessness and quality of life in several studies."
         }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "Nintedanib, used in idiopathic pulmonary fibrosis, inhibits tyrosine kinase receptors for PDGF, FGF and VEGF, which inhibits fibroblast proliferation, migration and differentiation into myofibroblasts."
+        },
+        {
+          "row": 36,
+          "short": "Both require monitoring of liver function tests, every month for 6 months and thereafter every 3 months."
+        },
+        {
+          "row": 37,
+          "short": "In idiopathic pulmonary fibrosis, the choice of antifibrotic could follow the patient's risks: better to avoid nintedanib with bleeding risk factors, and to avoid pirfenidone and prefer nintedanib with skin problems."
+        },
+        {
+          "row": 41,
+          "short": "Everyone with idiopathic pulmonary fibrosis is recommended to have the annual influenza vaccination and the pneumococcal vaccination."
+        },
+        {
+          "row": 44,
+          "short": "The management of dyspnoea, the most disabling symptom of idiopathic pulmonary fibrosis (IPF), is multimodal and includes pulmonary rehabilitation, oxygen therapy to correct hypoxaemia, and the use of low-dose opioids to relieve the sensation of breathlessness in advanced stages."
+        }
       ]
     },
     {
-      "h": "What can go wrong",
-      "bridge": "IPF can eventually lead to chest infections, pulmonary hypertension and heart failure.",
+      "h": "What lies ahead?",
       "section": "Complications",
       "pts": [
         {
+          "row": 42,
+          "short": "IPF progresses, so patients should be referred to a specialist transplant centre as early as possible."
+        },
+        {
           "row": 48,
-          "short": "Acute exacerbation: acutely worse breathlessness with new ground-glass opacities, consolidation or both in both lungs on CT, on top of the fibrosis."
+          "short": "An acute exacerbation is sudden worsening breathlessness with new shadowing in both lungs on CT."
         },
         {
           "row": 49,
-          "short": "Cardiac failure, fluid overload and pulmonary embolism must be excluded before an acute exacerbation is diagnosed."
+          "short": "First exclude heart failure, fluid overload and pulmonary embolism. This must be done systematically."
+        },
+        {
+          "row": 45,
+          "short": "IPF can eventually lead to chest infections, pulmonary hypertension and heart failure."
         },
         {
           "row": 47,
           "short": "People with IPF have an increased risk of lung cancer compared with the general population."
         },
         {
+          "row": 51,
+          "short": "IPF gets worse over time, but how quickly varies from person to person."
+        }
+      ],
+      "more": [
+        {
+          "row": 43,
+          "short": "If idiopathic pulmonary fibrosis continues to get worse with treatment, a lung transplant may be recommended in rare cases by a specialist."
+        },
+        {
+          "row": 46,
+          "short": "In idiopathic pulmonary fibrosis, pulmonary hypertension is confirmed by right heart catheterisation."
+        },
+        {
           "row": 50,
           "short": "A low FVC with a reduced DLCO and a limited walking distance indicates a poor prognosis."
         },
         {
-          "row": 51,
-          "short": "IPF gets worse over time, but how quickly varies from person to person."
-        },
-        {
-          "row": 42,
-          "short": "Because IPF progresses to respiratory failure and death, patients should be referred to a specialist transplant centre as early as possible."
+          "row": 52,
+          "short": "Idiopathic pulmonary fibrosis has a median survival of only 3 to 5 years after diagnosis."
         }
       ],
       "read_more": [
@@ -189,9 +295,20 @@
     }
   ],
   "remember": [
-    "The diagnosis of IPF relies on a definite or probable UIP pattern on CT and exclusion of other diagnoses.",
-    "Pirfenidone and nintedanib slow IPF but do not reverse established fibrosis.",
-    "Lung function in IPF may be normal at an early stage."
+    "In most cases of pulmonary fibrosis, no cause can be identified.",
+    "Sudden worsening in pulmonary fibrosis: exclude heart failure, fluid overload and pulmonary embolism before calling it an exacerbation.",
+    "Idiopathic pulmonary fibrosis can eventually lead to pulmonary hypertension and heart failure."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      49
+    ],
+    [
+      45
+    ]
   ],
   "moves": [
     {
@@ -212,5 +329,6 @@
     {
       "t": "How sarcoidosis and hypersensitivity pneumonitis differ"
     }
-  ]
+  ],
+  "trim": true
 }

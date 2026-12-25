@@ -5,68 +5,125 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the cells of origin, attacks, hypertension, triggers, inherited syndromes, metanephrines, imaging, alpha and beta blockade, surgery, spread, complications and follow-up.",
   "not_covered": "The gaps list how many spread, blood pressure targets, emergency drug treatment of a crisis and pregnancy.",
-  "idea": "A phaeochromocytoma releases catecholamines in bursts; prove it with metanephrines, block alpha receptors first, then remove it.",
+  "idea": "This tumour is often missed, because its attacks look like panic, an overactive thyroid or low blood sugar. Once you find it, the order of treatment matters.",
   "idea_rows": [
-    15,
-    23,
-    19
+    10,
+    23
   ],
+  "predict": {
+    "q": "Someone with a confirmed phaeochromocytoma has a fast heart rate and high blood pressure. Which goes in first?",
+    "opts": [
+      "A beta blocker",
+      "Neither, just operate straight away",
+      "An alpha blocker"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "A beta blocker must never be given alone or before adequate alpha blockade. Alpha blockers are usually given for several weeks before surgery.",
+    "rows": [
+      23,
+      21
+    ]
+  },
+  "explain": {
+    "q": "Why must alpha blockade come before beta blockade in phaeochromocytoma?",
+    "check": [
+      "Blocking beta receptors first leaves vasoconstriction unopposed",
+      "Blood pressure can rise dramatically, or reach a hypertensive crisis",
+      "A beta blocker must never be given alone or before adequate alpha blockade"
+    ],
+    "rows": [
+      24,
+      23
+    ]
+  },
   "steps": [
     {
-      "h": "A tumour that releases catecholamines",
-      "bridge": "A phaeochromocytoma is a rare tumour of the adrenal glands.",
+      "h": "Where do the hormones come from?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "It is derived from catecholamine-producing chromaffin cells in the adrenal medulla; a paraganglioma arises from extra-adrenal chromaffin cells."
+          "short": "Chromaffin cells in the adrenal medulla. The same tumour outside the adrenal is a paraganglioma."
+        },
+        {
+          "row": 12,
+          "short": "It can come with medullary thyroid cancer and primary hyperparathyroidism, in the inherited syndrome MEN type 2A."
+        },
+        {
+          "row": 13,
+          "short": "Genetic testing may be recommended, to look for an inherited disorder."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "A phaeochromocytoma is a tumour that grows in the adrenal glands, above the kidneys, and it is rare."
         },
         {
           "row": 11,
           "short": "70% are sporadic; the remaining 30% are associated with syndromes such as multiple endocrine neoplasia type 2 and von Hippel-Lindau disease."
-        },
-        {
-          "row": 12,
-          "short": "Multiple endocrine neoplasia type 2A adds medullary thyroid carcinoma and primary hyperparathyroidism."
         }
       ]
     },
     {
-      "h": "Attacks and high blood pressure",
-      "bridge": "Symptoms of a phaeochromocytoma often come in sudden attacks.",
+      "h": "What does an attack look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 6,
-          "short": "Paroxysms of headache, palpitation and sweating are the most characteristic findings."
-        },
-        {
-          "row": 7,
-          "short": "Hypertension is the most frequent clinical manifestation, present in 90% of cases."
+          "short": "Headache, palpitations and sweating, all at once: the most characteristic picture."
         },
         {
           "row": 5,
-          "short": "A pale face, feeling or being sick, anxiety and tremor can also occur."
+          "short": "There can also be high blood pressure, a pale face, nausea, anxiety and tremor."
+        },
+        {
+          "row": 4,
+          "short": "Symptoms of a phaeochromocytoma tend to be unpredictable and often come in sudden attacks that last from minutes to an hour."
         },
         {
           "row": 8,
-          "short": "Triggers include exercise, abdominal pressure, passing urine, and drugs such as beta blockers, anaesthetics and metoclopramide."
+          "short": "Exercise, pressing on the abdomen, or drugs such as beta blockers and metoclopramide can set one off."
+        },
+        {
+          "row": 10,
+          "short": "It is often mistaken for panic, thyrotoxicosis, anxiety or hypoglycaemia."
+        },
+        {
+          "row": 9,
+          "short": "Some people have no symptoms at all."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Hypertension is the most frequent clinical manifestation, present in 90% of cases."
         }
       ]
     },
     {
-      "h": "Who should be tested",
-      "bridge": "Phaeochromocytoma is easy to miss.",
-      "section": "Presentation",
+      "h": "How do you prove it?",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 10,
-          "short": "It can resemble panic, thyrotoxicosis, anxiety or hypoglycaemia."
+          "row": 15,
+          "short": "Start with metanephrines, in blood or urine. They beat catecholamines, which come and go."
         },
         {
-          "row": 9,
-          "short": "Some people have no symptoms and are diagnosed only during tests for another problem."
+          "row": 16,
+          "short": "Normal plasma metanephrines virtually exclude a working tumour."
         },
+        {
+          "row": 17,
+          "short": "Prove the excess hormones first, and only then scan to find the tumour."
+        },
+        {
+          "row": 18,
+          "short": "Scans may be CT or MRI."
+        }
+      ],
+      "more": [
         {
           "row": 14,
           "short": "More attention is required for biochemical screening of adrenal incidentalomas."
@@ -74,54 +131,55 @@
       ]
     },
     {
-      "h": "Prove it, then find it",
-      "bridge": "In phaeochromocytoma, blood or urine tests come before scans.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 15,
-          "short": "The first diagnostic step is measurement of plasma or urinary free metanephrines."
-        },
-        {
-          "row": 16,
-          "short": "Normal plasma metanephrine virtually excludes a functioning tumour."
-        },
-        {
-          "row": 17,
-          "short": "Once there is evidence of excessive catecholamine release, imaging is necessary to locate the tumour."
-        },
-        {
-          "row": 13,
-          "short": "Genetic testing may be recommended after diagnosis."
-        }
-      ]
-    },
-    {
-      "h": "Alpha before beta, then surgery",
-      "bridge": "Most people with a phaeochromocytoma need surgery, after careful preparation.",
+      "h": "What has to happen before surgery?",
       "section": "Management",
       "pts": [
         {
           "row": 21,
-          "short": "Alpha blockers are usually given for several weeks first, with beta blockers in some cases."
-        },
-        {
-          "row": 22,
-          "short": "Phenoxybenzamine and doxazosin can both control blood pressure around surgery."
+          "short": "Alpha blockers are usually given for several weeks, with beta blockers in some cases."
         },
         {
           "row": 23,
-          "short": "A beta blocker must never be given alone or before adequate alpha blockade."
+          "short": "A beta blocker must never be given alone, or before adequate alpha blockade."
         },
         {
           "row": 24,
-          "short": "Blocking beta receptors first leaves vasoconstriction unopposed and can cause a hypertensive crisis."
+          "short": "On its own it leaves the vessels clamped down, and blood pressure can shoot up."
+        },
+        {
+          "row": 22,
+          "short": "Phenoxybenzamine and doxazosin can both do the job."
+        },
+        {
+          "row": 25,
+          "short": "The tumour causes low blood volume as well as high pressure. If they aren't treated first, surgery can be lethal."
         }
       ]
     },
     {
-      "h": "Risks and follow-up",
-      "bridge": "Most phaeochromocytomas can be removed successfully by surgery.",
+      "h": "What about the tumour?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Most people need surgery to remove it."
+        },
+        {
+          "row": 20,
+          "short": "Keyhole surgery is the most common operation."
+        },
+        {
+          "row": 28,
+          "short": "Most can be removed successfully, and most symptoms usually go."
+        },
+        {
+          "row": 26,
+          "short": "If it can't be removed, medicines are used to control the hormones."
+        }
+      ]
+    },
+    {
+      "h": "What if it's missed, or comes back?",
       "section": "Complications",
       "pts": [
         {
@@ -129,12 +187,8 @@
           "short": "Untreated, it risks arrhythmia, heart attack, stroke and organ failure."
         },
         {
-          "row": 26,
-          "short": "A cancerous tumour may need chemotherapy or radiotherapy as well as surgery."
-        },
-        {
           "row": 29,
-          "short": "Regular check-ups are needed because the tumour comes back in a small number of people."
+          "short": "It returns in a small number of people, so they need regular check-ups."
         }
       ],
       "read_more": [
@@ -146,9 +200,20 @@
     }
   ],
   "remember": [
-    "Headache, palpitations and sweating in attacks are the classic picture of phaeochromocytoma.",
-    "Measure metanephrines first, then scan.",
-    "In phaeochromocytoma, never give a beta blocker before adequate alpha blockade."
+    "Never give a beta blocker alone or before adequate alpha blockade.",
+    "Surgery without treating the pressure and low volume first can be lethal.",
+    "It is often mistaken for panic attacks, thyrotoxicosis or hypoglycaemia."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      25
+    ],
+    [
+      10
+    ]
   ],
   "moves": [
     {
@@ -169,5 +234,6 @@
     {
       "t": "Phaeochromocytoma in pregnancy"
     }
-  ]
+  ],
+  "trim": true
 }

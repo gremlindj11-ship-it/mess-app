@@ -1,15 +1,21 @@
 # Lymphoma: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A family of lymphocyte cancers in which the type decides the plan (2, 3, 33, 35).
-2. **The one idea.** A painless lump; tissue names the type; the type decides the treatment (17, 24, 33).
-3. **Shape.** Mechanism: types, causes, presentation, tissue and staging, treatment of each family, emergencies.
-4. **Mixed up with.** HIV, tuberculosis and infectious mononucleosis (44); lupus and sarcoidosis (45).
-5. **Often got wrong.** Relying on a needle aspirate (24).
-6. **Arbitrary lists.** Risk factors (13, 15) stay lists.
+**The question that runs through it:** You suspect non-Hodgkin lymphoma in a neck lump. Which sample do you need? Asked first (predict), answered in step 4 (24) and asked again a week later (explain: 24). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Lymphoma is a cancer of the lymphocytes, and usually shows itself as a painless lump. There are many kinds, and the kind decides everything. (2, 17, 18)
+3. **Shape.** Mechanism. The steps are: 1. A lump that doesn't hurt; 2. What kind is it?; 3. What sets it off?; 4. Get tissue, then stage it; 5. Treating Hodgkin; 6. Treating non-Hodgkin; 7. Emergencies and late effects.
+4. **Mixed up with.** Glandular fever, tuberculosis, HIV, lupus, rheumatoid arthritis and sarcoidosis (44, 45).
+5. **Often got wrong.** Settling for a needle sample (24).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** T-cell lymphomas, doses and cycles, irradiated blood, vaccination.
-9. **Which teaching moves, and why?** Cause first in step 1: which cell and how fast it grows explain the tests and the treatment.
+8. **Not told by the agreed rows.** T-cell lymphomas in detail; Number of treatment cycles and doses; When irradiated blood products are needed; Vaccination after treatment.
+9. **Which teaching moves, and why?** Illness script in step 1.
 
-**Statements not used:** 6, 11, 14, 23, 32, 41, 43, 47 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** Glands that hurt after a drink can be Hodgkin lymphoma (20), and a stomach infection is tied to one lymphoma (16).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 11, 23, 47. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 13.**
+- Statements written: 24. Checked by at least one checker: 24. **Agreed by two: 13.**
 - Checklist items: 14. **With an agreed statement: 5.** Partly: 6. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-fexofenadine-questions | 5 | 4 |
 | pmc11382105 | 3 | 1 |
-| nhs-fexofenadine-who | 13 | 8 |
+| nhs-fexofenadine-who | 15 | 8 |
 | pmc8139870 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | Class and how it blocks histamine | agreed | 2, 3 |
+| 1 | How it works | Class and how it blocks histamine | agreed | 2, 3, 24, 25 |
 | 2 | When it is used | Hay fever and hives | agreed | 7 |
 | 3 | Side effects | Common side effects | agreed | 8 |
 | 4 | Side effects | Serious side effects | partly | 9, 10 |

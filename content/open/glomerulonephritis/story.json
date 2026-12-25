@@ -5,152 +5,154 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what damages the glomeruli, the nephritic picture, IgA nephropathy, post-streptococcal and rapidly progressive disease, tests, supportive treatment and immunosuppression.",
   "not_covered": "The gaps list treatment of anti-GBM disease and lupus nephritis, care after a streptococcal infection and drug doses.",
-  "idea": "Glomerulonephritis is often immune damage to the kidney's filters; a rapid fall in kidney function is an emergency.",
+  "idea": "The kidneys' filters are damaged, often by the immune system. They let blood and protein out, and hold salt and water in.",
   "idea_rows": [
     2,
-    15,
-    16
+    5,
+    8
   ],
   "steps": [
     {
-      "h": "What goes wrong",
-      "bridge": "It is damage to the tiny filters inside the kidneys.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 2,
-          "short": "The immune system attacking healthy tissue is often the cause."
-        },
-        {
-          "row": 4,
-          "short": "Causes include SLE, vasculitis, infections such as HIV, hepatitis B, hepatitis C and endocarditis, some cancers and certain medicines."
-        },
-        {
-          "row": 5,
-          "short": "Salt and fluid are retained, which typically leads to dependent oedema and often to hypertension."
-        },
-        {
-          "row": 6,
-          "short": "A low GFR and an active renin-angiotensin-aldosterone system raise the pressure in the blood vessels."
-        }
-      ]
-    },
-    {
-      "h": "How it shows",
-      "bridge": "It ranges from silent to severe.",
+      "h": "How does it show?",
       "section": "Presentation",
       "pts": [
         {
           "row": 7,
-          "short": "Mild disease usually causes no noticeable symptoms, and is more likely to be found on tests done for another reason."
+          "short": "Mild disease has no symptoms. It turns up on a blood or urine test."
         },
         {
           "row": 8,
-          "short": "Severe disease may turn the urine dark with blood, or frothy with protein."
+          "short": "Severe: dark urine from blood, or frothy urine from protein."
+        },
+        {
+          "row": 5,
+          "short": "Salt and water are kept in, so the legs swell and blood pressure rises."
+        },
+        {
+          "row": 6,
+          "short": "The swelling comes mainly from raised pressure in the vessels: the GFR is low and renin-angiotensin-aldosterone is switched on."
         },
         {
           "row": 9,
-          "short": "Dysmorphic red cells and red cell casts in the urine are more common in nephritic than nephrotic syndrome; a raised creatinine is also more likely."
-        },
+          "short": "Misshapen red cells, red cell casts and a rising creatinine point to nephritic rather than nephrotic syndrome."
+        }
+      ],
+      "more": [
         {
           "row": 28,
-          "short": "Acute tubular injury and interstitial nephritis can mimic it, and should be excluded."
+          "short": "Acute tubular injury and interstitial nephritis can mimic it. The urine and the story tell them apart."
         }
       ]
     },
     {
-      "h": "Two common patterns",
-      "bridge": "The timing of an infection helps tell these apart.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 10,
-          "short": "IgA nephropathy is the most common primary type worldwide, with IgA deposits in the mesangium."
-        },
-        {
-          "row": 11,
-          "short": "In adults it most commonly shows as haematuria without symptoms, with or without proteinuria."
-        },
-        {
-          "row": 12,
-          "short": "Less often, visible haematuria appears at the same time as an upper respiratory infection."
-        },
-        {
-          "row": 13,
-          "short": "Post-streptococcal disease typically follows some time after the infection, and may cause haematuria, oedema and hypertension."
-        },
-        {
-          "row": 29,
-          "short": "In a young patient with haematuria, proteinuria and sensorineural hearing loss, Alport syndrome should be considered."
-        }
-      ]
-    },
-    {
-      "h": "The emergency",
-      "bridge": "In rapidly progressive disease, kidney function falls fast.",
+      "h": "Is it an emergency?",
       "section": "Presentation",
       "pts": [
         {
           "row": 15,
-          "short": "ANCA-associated and anti-GBM disease almost always present as acute or rapidly progressive glomerulonephritis: kidney function declines over days to weeks."
-        },
-        {
-          "row": 18,
-          "short": "Common presenting features of ANCA-associated vasculitis include fever, weight loss and fatigue, alongside arthralgia and myalgia."
+          "short": "Kidney function falling fast is rapidly progressive glomerulonephritis. ANCA and anti-GBM disease almost always come on fast."
         },
         {
           "row": 16,
-          "short": "Rapidly progressive glomerulonephritis requires immediate intervention to prevent irreversible renal failure."
+          "short": "Act immediately, or the kidneys may never recover."
+        },
+        {
+          "row": 18,
+          "short": "ANCA disease: kidney function falls fast. Look for fever, weight loss, tiredness, and joint or muscle pain."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Fast means over days to weeks."
         }
       ]
     },
     {
-      "h": "Finding the cause",
-      "bridge": "Urine and blood tests come first.",
+      "h": "What sets it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Often the immune system attacks the glomeruli, the tiny filters."
+        },
+        {
+          "row": 4,
+          "short": "Causes include lupus, vasculitis, HIV, hepatitis B and C, endocarditis, some cancers and some medicines."
+        }
+      ]
+    },
+    {
+      "h": "Which kind?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "IgA nephropathy is the most common worldwide. IgA settles in the mesangium."
+        },
+        {
+          "row": 11,
+          "short": "In adults it is most often found as blood in the urine without symptoms."
+        },
+        {
+          "row": 12,
+          "short": "Less often, the urine is visibly bloody at the same time as a cold or gut infection."
+        },
+        {
+          "row": 13,
+          "short": "After a streptococcal infection, it is typically weeks later instead."
+        },
+        {
+          "row": 29,
+          "short": "Young, with hearing loss as well: think of Alport syndrome, even without a family history."
+        },
+        {
+          "row": 22,
+          "short": "A biopsy confirms IgA nephropathy, but isn't usually done for blood in the urine alone."
+        }
+      ]
+    },
+    {
+      "h": "Find the cause",
       "section": "Investigations",
       "pts": [
         {
           "row": 19,
-          "short": "If glomerulonephritis is suspected, the GP will usually arrange blood tests for protein and creatinine, and a urine test for blood or protein."
-        },
-        {
-          "row": 17,
-          "short": "ANCA serology is essential to the evaluation of small-vessel vasculitis, particularly when rapidly progressive glomerulonephritis is suspected."
+          "short": "Start with creatinine, protein in the blood, and a urine test for blood and protein."
         },
         {
           "row": 20,
-          "short": "Low complement points towards immune complex or complement-mediated disease; it is typically normal in anti-GBM, ANCA-type and IgA disease."
+          "short": "C3 or C4 low: immune complexes or complement. Usually normal in IgA, ANCA and anti-GBM disease."
+        },
+        {
+          "row": 17,
+          "short": "Suspect vasculitis or a rapid fall: ANCA is essential."
         },
         {
           "row": 21,
-          "short": "Further tests may include an ultrasound scan and a kidney biopsy."
+          "short": "An ultrasound shows kidney size and blockage. A biopsy may be needed."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Treatment depends on the cause and severity.",
+      "h": "Treat it",
       "section": "Management",
       "pts": [
         {
           "row": 23,
-          "short": "An ACE inhibitor is commonly prescribed to lower blood pressure, because it helps protect the kidneys."
+          "short": "An ACE inhibitor or another blood pressure medicine helps protect the kidneys."
         },
         {
           "row": 24,
-          "short": "In IgA nephropathy without a rapid fall in kidney function, supportive care is first-line."
+          "short": "IgA nephropathy that isn't falling fast: supportive care comes first."
         },
         {
           "row": 25,
-          "short": "Immunosuppression is kept for IgA nephropathy that stays high risk despite maximal supportive care."
+          "short": "Keep immunosuppression for people still at high risk after that."
         },
         {
           "row": 26,
-          "short": "ANCA-associated vasculitis needs high-dose glucocorticoids with cyclophosphamide or rituximab."
-        },
-        {
-          "row": 27,
-          "short": "Complications include high blood pressure, high cholesterol, blood clots, chronic kidney disease and kidney failure."
+          "short": "ANCA disease: high-dose steroids with cyclophosphamide or rituximab."
         }
       ],
       "read_more": [
@@ -159,16 +161,26 @@
           "url": "https://www.nhs.uk/conditions/glomerulonephritis/"
         }
       ]
+    },
+    {
+      "h": "What to watch for",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Later: high blood pressure, high cholesterol, clots, chronic kidney disease and kidney failure."
+        }
+      ]
     }
   ],
   "remember": [
-    "Dysmorphic red cells and red cell casts point to nephritic syndrome.",
-    "A rapid fall in kidney function with blood in the urine needs immediate treatment.",
-    "ACE inhibitors are commonly used because they help protect the kidneys."
+    "Swelling, high blood pressure and blood in the urine: think of the glomeruli.",
+    "Blood in the urine without symptoms is how IgA nephropathy most often shows itself.",
+    "Kidney function falling fast is an emergency."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "illness script",
       "step": 1
     }
   ],
@@ -184,6 +196,53 @@
     },
     {
       "t": "When dialysis is needed"
+    },
+    {
+      "t": "Who to call when kidney function falls fast, and how soon"
+    },
+    {
+      "t": "How lung bleeding shows itself in anti-GBM disease"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone feels well, but a routine test finds blood in the urine and nothing else. Can glomerulonephritis be the cause?",
+    "opts": [
+      "No, it always makes the urine dark",
+      "No, it always causes swelling",
+      "Yes, IgA nephropathy most often shows up like this"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "In adults, IgA nephropathy most often presents as blood in the urine with no symptoms, with or without protein.",
+    "rows": [
+      11,
+      7
+    ]
+  },
+  "explain": {
+    "q": "How does the most common glomerulonephritis usually come to light?",
+    "check": [
+      "IgA nephropathy is the most common worldwide",
+      "It is usually blood in the urine without symptoms",
+      "Mild disease is found on tests done for another reason"
+    ],
+    "rows": [
+      10,
+      11,
+      7
+    ]
+  },
+  "remember_rows": [
+    [
+      5,
+      8
+    ],
+    [
+      11
+    ],
+    [
+      16
+    ]
+  ],
+  "trim": true
 }

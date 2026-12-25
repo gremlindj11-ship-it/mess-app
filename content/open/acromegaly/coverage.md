@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 24. **Agreed by two: 15.**
+- Statements written: 31. Checked by at least one checker: 26. **Agreed by two: 15.**
 - Checklist items: 21. **With an agreed statement: 11.** Partly: 1. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8902495 | 5 | 2 |
 | pmc10239382 | 3 | 1 |
 | pmc8036484 | 3 | 2 |
-| pmc10837217 | 6 | 0 |
+| pmc10837217 | 8 | 0 |
 | pmc9386525 | 2 | 1 |
 | pmc7864830 | 1 | 1 |
 
@@ -24,9 +24,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Headache and visual loss from the tumour | agreed | 9 |
 | 6 | Presentation | Gigantism in children and teenagers | agreed | 10 |
 | 7 | Presentation | Slow onset and old photographs | agreed | 11, 12 |
-| 8 | Investigations | IGF-I as the first blood test | written, not agreed | 13, 14 |
+| 8 | Investigations | IGF-I as the first blood test | written, not agreed | 13, 14, 31 |
 | 9 | Investigations | Growth hormone during a glucose tolerance test | written, not agreed | 15, 16 |
-| 10 | Investigations | Pituitary MRI | written, not agreed | 17 |
+| 10 | Investigations | Pituitary MRI | written, not agreed | 17, 32 |
 | 11 | Management | Transsphenoidal surgery | written, not agreed | 18, 19 |
 | 12 | Management | Somatostatin analogues and other medicines | written, not agreed | 20, 21, 30 |
 | 13 | Management | Radiotherapy and hypopituitarism | agreed | 22, 23 |

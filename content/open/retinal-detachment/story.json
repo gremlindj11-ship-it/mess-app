@@ -1,89 +1,166 @@
 {
   "topic": "Retinal detachment",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what retinal detachment is, its warning signs, when floaters are harmless, why it happens, surgery and recurrence.",
-  "not_covered": "The gaps list positioning and recovery after surgery (held by the figures check) and which surgery suits which tear.",
-  "idea": "Retinal detachment is when the retina comes loose and needs rapid treatment to protect vision; new floaters, flashes or a dark curtain across vision need urgent help, and surgery usually stops the eyesight getting worse.",
+  "covers": "It covers how a tear becomes a detachment, floaters and warning signs, why the macula decides urgency, choosing a repair, and problems afterwards.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Retinal detachment occurs when the retina, the thin layer at the back of the eye, comes loose. It needs rapid treatment to avoid permanent effects on vision.",
   "idea_rows": [
-    2,
-    3,
-    4,
-    6
+    2
   ],
+  "predict": {
+    "q": "The retina is detaching but central vision is still good. Is this one less urgent?",
+    "opts": [
+      "No, a detachment with the macula still on is an emergency",
+      "Yes, surgery can wait until vision drops",
+      "Yes, good vision means it is only floaters"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Retinal detachment without macular involvement (macula on), especially of recent onset, is considered a surgical emergency.",
+    "rows": [
+      23
+    ]
+  },
+  "explain": {
+    "q": "Why is a detachment with good central vision still an emergency?",
+    "check": [
+      "The macula is still on",
+      "Delay risks further detachment and worse function if the macula becomes involved",
+      "It can lead to blindness of the affected eye"
+    ],
+    "rows": [
+      23,
+      24
+    ]
+  },
   "steps": [
     {
-      "h": "The retina comes loose",
+      "h": "How does it come loose?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2
+          "row": 20
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 22
         },
         {
           "row": 12,
-          "short": "It usually follows posterior vitreous detachment, an ageing change in the eye gel; risk is higher with short sight, previous eye surgery, eye injury or a family history."
+          "short": "Risk is higher with short-sightedness, previous eye surgery such as cataract surgery, eye injury or a family history (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "As the vitreous separates it can tear the retina, often as a flap-shaped horseshoe tear, especially where it sticks firmly (where this happens is in the full wording)."
+        },
+        {
+          "row": 19
         }
       ]
     },
     {
-      "h": "Warning signs",
-      "bridge": "A detached retina can cause floaters, light flashes or a dark curtain or shadow.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 3
-        },
-        {
-          "row": 4
-        },
-        {
-          "row": 15,
-          "short": "Get urgent optician or NHS 111 help for new or sudden floaters or flashes, a moving dark curtain, blur or eye pain, or floaters after surgery or an injury."
-        }
-      ]
-    },
-    {
-      "h": "Harmless floaters",
-      "bridge": "Long-standing floaters that are not getting worse are usually harmless.",
+      "h": "Harmless floaters or not?",
       "section": "Presentation",
       "pts": [
         {
           "row": 14
         },
         {
-          "row": 17,
-          "short": "Floaters and flashes are common, especially in older people, and usually come from harmless gel changes, but sometimes from retinal detachment."
+          "row": 3
         },
         {
-          "row": 16,
-          "short": "An optician checks the eyes and decides if an ophthalmologist should see them; treatment is only needed if vision could be affected."
+          "row": 15,
+          "short": "First-time, sudden or increasing floaters or flashes, a dark curtain or shadow, or blur or eye pain with them, need urgent help from an optician or NHS 111 (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Floaters and flashes are common, particularly in older people, and usually come from harmless changes in the eye gel. Sometimes it is a detachment, which can permanently affect vision without treatment."
+        },
+        {
+          "row": 16
         }
       ]
     },
     {
-      "h": "Surgery",
-      "bridge": "Tests suggesting detachment lead to hospital referral for surgery.",
+      "h": "Vision is still good: can it wait?",
       "section": "Management",
       "pts": [
         {
-          "row": 5
+          "row": 23
         },
         {
-          "row": 6
+          "row": 24,
+          "short": "Delayed surgery risks further detachment, proliferative vitreoretinopathy, worse function if the macula becomes involved, and blindness of the affected eye."
         },
+        {
+          "row": 25
+        }
+      ]
+    },
+    {
+      "h": "Which repair suits which eye?",
+      "section": "Management",
+      "pts": [
         {
           "row": 7,
-          "short": "Surgery may replace the eye gel (vitrectomy), use a band (scleral buckling), a gas bubble (pneumatic retinopexy), or seal a tear with laser or freezing."
+          "short": "Surgery may replace the gel in the eye (vitrectomy), use a small band (scleral buckling), press the retina back with a gas bubble (pneumatic retinopexy), or seal the tear by laser or freezing."
+        },
+        {
+          "row": 26
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Scleral buckling is most often contraindicated by multiple tears a buckle cannot cover, very posterior breaks, proliferative vitreoretinopathy grade C, thin sclera and other findings in the full wording."
+        },
+        {
+          "row": 28,
+          "short": "Scleral buckling is chosen mainly for younger people who still have their natural lens, and by the number (preferably one), size and location of the breaks. How easily the buckle can be placed matters too."
+        },
+        {
+          "row": 32
         },
         {
           "row": 8
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 30,
+          "short": "Pneumatic retinopexy has a better prognosis if the natural lens is still there and the breaks are fresh, superior, and single or close together."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 33
         },
         {
           "row": 11
         },
         {
           "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 6
+        },
+        {
+          "row": 31
         }
       ],
       "read_more": [
@@ -95,19 +172,43 @@
     }
   ],
   "remember": [
-    "New floaters, flashes or a dark curtain across vision need urgent help.",
-    "Long-standing floaters that are not getting worse are usually harmless.",
-    "Surgery usually stops the eyesight getting worse."
+    "Retinal detachment with the macula still on, especially of recent onset, is considered a surgical emergency.",
+    "Floaters, light flashes, a dark curtain or shadow, or blurring can all come from a detached retina.",
+    "High myopia raises the risk of retinal detachment by thinning the retina and degenerating the vitreous."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      3
+    ],
+    [
+      22
+    ]
   ],
   "moves": [
     {
-      "move": "illness script",
-      "step": 2
+      "move": "cause first",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "Positioning and recovery after surgery"
+      "t": "The different types of detachment"
+    },
+    {
+      "t": "Positioning, flying and driving after surgery"
+    },
+    {
+      "t": "How quickly surgery should happen"
+    },
+    {
+      "t": "Detachment in diabetes"
+    },
+    {
+      "t": "What the macula does"
     }
-  ]
+  ],
+  "trim": true
 }

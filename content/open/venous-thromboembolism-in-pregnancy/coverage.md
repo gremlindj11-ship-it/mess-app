@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 9.**
+- Statements written: 30. Checked by at least one checker: 27. **Agreed by two: 9.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 7. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11433414 | 20 | 6 |
+| pmc11433414 | 21 | 6 |
 | pmc9037588 | 2 | 1 |
-| nhs-dvt-pregnancy | 3 | 0 |
+| nhs-dvt-pregnancy | 4 | 0 |
 | pmc8957783 | 3 | 2 |
 
 | # | Area | Item | State | Statement rows |
@@ -26,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Limits of D-dimer | agreed | 18 |
 | 11 | Management | Start heparin before the tests are back | written, not agreed | 19 |
 | 12 | Management | Which anticoagulant and which to avoid | partly | 20, 21, 22 |
-| 13 | Management | After birth and breastfeeding | partly | 22, 23, 24 |
+| 13 | Management | After birth and breastfeeding | partly | 22, 23, 24, 30, 31 |
 | 14 | Management | Pulmonary embolism with collapse | partly | 25, 26 |
 | 15 | Prevention | Assessing every woman early | written, not agreed | 27, 28 |
 | 16 | Confused with | Normal pregnancy symptoms | partly | 13 |

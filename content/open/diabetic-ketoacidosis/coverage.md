@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 58. Checked by at least one checker: 50. **Agreed by two: 40.**
+- Statements written: 60. Checked by at least one checker: 55. **Agreed by two: 40.**
 - Checklist items: 24. **With an agreed statement: 17.** Partly: 5. Written but not agreed: 0. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-diabetic-ketoacidosis | 13 | 9 |
 | pmc10416834 | 5 | 3 |
-| pmc10289692 | 30 | 28 |
+| pmc10289692 | 31 | 28 |
 | pmc5375966 | 3 | 0 |
-| pmc11343900 | 7 | 0 |
+| pmc11343900 | 8 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | Glucose and ketones | agreed | 5, 6, 7, 8, 34, 35, 36, 53 |
 | 8 | Investigations | Blood gas and electrolytes | agreed | 15, 37, 38, 54 |
 | 9 | Investigations | Diagnostic criteria | agreed | 15, 22, 50, 52, 53, 54 |
-| 10 | Management | Fluids and insulin | agreed | 11, 42, 43, 44, 45, 49, 56, 57, 58 |
-| 11 | Management | Potassium monitoring and replacement | agreed | 17, 42, 44, 46, 47, 48, 55, 56 |
+| 10 | Management | Fluids and insulin | agreed | 11, 42, 43, 44, 45, 49, 56, 57, 58, 60, 61 |
+| 11 | Management | Potassium monitoring and replacement | agreed | 17, 42, 44, 46, 47, 48, 55, 56, 60, 61 |
 | 12 | Management | Glucose and ketone monitoring | agreed | 12, 35, 36, 49, 57 |
 | 13 | Management | Addressing the precipitant | agreed | 12, 24, 25, 26, 42 |
 | 14 | Complications | Cerebral injury and other complications | partly | 11, 20 |

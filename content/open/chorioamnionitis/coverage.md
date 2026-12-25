@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 26. **Agreed by two: 18.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 12.** Partly: 2. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,14 +10,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10669668 | 12 | 8 |
 | pmc7177011 | 2 | 1 |
 | pmc6891229 | 6 | 4 |
-| nhs-premature-labour | 3 | 2 |
+| nhs-premature-labour | 4 | 2 |
 | pmc13560723 | 3 | 3 |
-| pmc10244675 | 1 | 0 |
+| pmc10244675 | 2 | 0 |
 | pmc12415792 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | Inflammation of the chorion or amnion | agreed | 2, 3 |
+| 1 | Definition | Inflammation of the chorion or amnion | agreed | 2, 3, 30, 31 |
 | 2 | Pathophysiology | Ascending infection and other routes | agreed | 4, 6 |
 | 3 | Pathophysiology | Organisms | written, not agreed | 5 |
 | 4 | Risk factors | Ruptured membranes, long labour and examinations | partly | 7, 8 |

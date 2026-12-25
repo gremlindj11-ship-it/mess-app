@@ -7,7 +7,7 @@
    "id": "dem-sba-lewy",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Clues to the other types",
+   "story_step": "When memory is not first",
    "stem": "A 74-year-old man has had a year of slowly worsening difficulty with planning and judging distances. His wife says he is clear on some mornings and muddled on others. He describes seeing children in the garden who are not there. He has fallen three times. He is slow to rise and has stiff arms. Blood tests and urine are normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -63,7 +63,7 @@
    "id": "dem-sba-ftd",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Clues to the other types",
+   "story_step": "When memory is not first",
    "stem": "A 56-year-old solicitor is brought by her husband. Over two years she has become tactless with clients, laughs when others are upset and eats whole packets of sweets at a time. She has stopped washing regularly. She sees nothing wrong. She recalls last week's news accurately. Neurological examination and blood tests are normal.",
    "task": "Shrinkage of which part of the brain would best fit this picture?",
    "options": [
@@ -158,13 +158,12 @@
      "why": "This may be used for persistent aggression or extreme distress, which she does not have."
     },
     {
-     "t": "Levothyroxine",
+     "t": "Citalopram",
      "role": "elsewhere",
      "rows": [
-      23,
-      28
+      35
      ],
-     "why": "Thyroid problems can cause memory symptoms, but nothing suggests one here."
+     "why": "Memantine is the medicine given for moderate Alzheimer's disease."
     }
    ],
    "idea": "Memantine suits people with moderate or severe Alzheimer's disease who cannot take or tolerate acetylcholinesterase inhibitors."
@@ -173,7 +172,7 @@
    "id": "dem-sba-bloods",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Rule out what can be treated",
+   "story_step": "Is it dementia at all?",
    "stem": "A 72-year-old woman has had eight months of forgetfulness and low energy. She is independent. Her GP has taken a history from her and her sister, reviewed her medicines and found reduced scores on a cognitive test. She is alert and attentive, with no recent sudden change. Examination is normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -228,7 +227,7 @@
    "id": "dem-sba-lewyanti",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Distress and later stages",
+   "story_step": "Distress: look before you sedate",
    "stem": "A 77-year-old man with dementia with Lewy bodies sees cats in his living room most evenings. They puzzle him but do not upset him, and he has not been aggressive. He takes no regular medicines. Examination shows mild stiffness and slowness, and there are no signs of infection or pain. His wife asks what might help.",
    "task": "Which treatment is most appropriate?",
    "options": [
@@ -265,13 +264,12 @@
      "why": "This may help behaviour that puts someone at risk of harm, but he is not at risk."
     },
     {
-     "t": "Oral antibiotics",
+     "t": "Clonazepam",
      "role": "elsewhere",
      "rows": [
-      21,
-      17
+      37
      ],
-     "why": "Delirium must be ruled out before dementia is assessed, but he has no sign of infection."
+     "why": "Rivastigmine may help hallucinations in this type of dementia."
     }
    ],
    "idea": "In dementia with Lewy bodies, acetylcholinesterase inhibitors may improve hallucinations, and antipsychotics should be avoided whenever possible."
@@ -280,7 +278,7 @@
    "id": "dem-sba-hippo",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Alzheimer's: memory first",
+   "story_step": "Alzheimer's: memory goes first",
    "stem": "A 78-year-old retired teacher keeps asking the same questions and forgets conversations from the day before. The change has been gradual over two years. She can describe her first classroom in detail. Her walking, speech and social manner are normal. Alzheimer's disease is diagnosed.",
    "task": "Which early change best explains why new information is lost first?",
    "options": [

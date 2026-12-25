@@ -1,15 +1,19 @@
 # Obesity in pregnancy: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A risk state across the whole pregnancy, so the story follows the timeline from before conception to after birth.
-2. **The one idea.** Risk rises with BMI; the aim is prevention, not weight loss in pregnancy.
-3. **Shape.** Why it matters, before and early, weight, tests, birth, after birth.
-4. **Mixed up with.** A normal scan or fundal height that is simply unreliable.
-5. **Often got wrong.** Advising a diet to lose weight, or forgetting higher-dose folic acid.
-6. **Arbitrary lists.** Risks to mother and to baby.
-7. **Pictures or tables.** A timeline of what changes at each stage would help.
-8. **Not told by the agreed rows.** Heparin thresholds, timing of birth, weight-gain targets, metformin.
-9. **Which teaching moves, and why?** Risks first, then each stage in time order.
+**The question that runs through it:** A pregnant woman with obesity has a normal anomaly scan. How sure can you be? Asked first (predict), answered in step 3 (11) and asked again a week later (explain: 10, 11, 22, 23). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 2, 6, 9, 19, 20 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** Most of these pregnancies end with a healthy baby. The care is about looking harder for the problems that are more likely, and planning ahead for them.
+2. **The one idea.** Most of these pregnancies end with a healthy baby. The care is about looking harder for the problems that are more likely, and planning ahead for them. (7, 3, 23)
+3. **Shape.** Mechanism. What is more likely?; What do you do before and during?; Which tests change?; How do you plan the birth?; What about afterwards?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** When heparin is offered to prevent clots; When birth should be planned or induced; How much weight gain is healthy in pregnancy; Whether metformin reduces hypertensive disease; The signs of a clot, see postnatal care; When heparin is offered to prevent clots; When birth should be planned or induced; How much weight gain is healthy in pregnancy; Whether metformin reduces hypertensive disease.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 5, 6, 12, 13, 14, 16, 18, 19, 21, 24, 25, 26, 27, 28, 29, 30, 31. "trim" drops them until they are agreed.

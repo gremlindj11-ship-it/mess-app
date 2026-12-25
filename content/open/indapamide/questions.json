@@ -7,7 +7,7 @@
    "id": "indapamide-sba-sodium",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Monitoring and warning signs",
+   "story_step": "What do you keep an eye on?",
    "stem": "An 80-year-old woman is brought to the emergency department after a fall. Her daughter says she has been muddled and has vomited twice since yesterday. Three weeks ago she started indapamide for high blood pressure. She has no focal weakness, fever or head injury. Capillary glucose is 6.4 mmol/L.",
    "task": "Which blood result is most likely to explain her presentation?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "indapamide-sba-potassium",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Side effects and why",
+   "story_step": "What can go wrong in the blood?",
    "stem": "A 62-year-old man has taken indapamide for four months. He has leg cramps and new constipation. Potassium is 2.9 mmol/L (normal 3.5 to 5.3), sodium is 138 mmol/L and creatinine is normal. He has had no vomiting or diarrhoea.",
    "task": "Which mechanism best explains this result?",
    "options": [
@@ -113,7 +113,7 @@
    "id": "indapamide-sba-history",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "Who should you worry about?",
    "stem": "A 58-year-old man needs treatment for high blood pressure. He has migraine, hay fever, an enlarged prostate and mild eczema. Twice in the past year he has had sudden severe pain and swelling of his big toe, with urate crystals in the joint fluid. Indapamide is being considered.",
    "task": "Which condition in his history is the main reason for caution with indapamide?",
    "options": [
@@ -166,54 +166,55 @@
    "id": "indapamide-sba-interaction",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
-   "stem": "A 49-year-old woman with bipolar disorder has stable mood on lithium. Her blood pressure has been about 156/96 mmHg for three months. She has mild asthma and no other illness. A GP trainee suggests starting indapamide and asks for a second opinion.",
-   "task": "What is the main concern with this plan?",
+   "story_step": "Who should you worry about?",
+   "stem": "A 49-year-old woman takes lithium, levothyroxine, lansoprazole, cetirizine and paracetamol. Her blood pressure has been about 156/96 mmHg for three months. Her kidney function, sodium and potassium are normal. A GP trainee suggests indapamide.",
+   "task": "Which of her medicines is the main reason to choose a different drug?",
    "options": [
     {
-     "t": "Lithium may build up to toxic levels",
+     "t": "Lithium",
      "role": "key",
      "rows": [
-      17,
-      24,
-      25
+      17
      ]
     },
     {
-     "t": "Indapamide is likely to raise her potassium",
-     "role": "do not",
-     "rows": [
-      5
-     ],
-     "why": "Indapamide can lower potassium."
-    },
-    {
-     "t": "Indapamide may narrow her airways",
+     "t": "Levothyroxine",
      "role": "elsewhere",
      "rows": [
-      15
+      17,
+      18
      ],
-     "why": "Asthma is not on the list of reasons for caution with indapamide."
+     "why": "This is not one of the medicines listed as interacting with indapamide."
     },
     {
-     "t": "Indapamide does not treat high blood pressure",
-     "role": "do not",
-     "rows": [
-      4
-     ],
-     "why": "High blood pressure is what it is used for."
-    },
-    {
-     "t": "Indapamide should be taken with a calcium supplement",
-     "role": "do not",
+     "t": "Lansoprazole",
+     "role": "elsewhere",
      "rows": [
       17,
-      7
+      18
      ],
-     "why": "Calcium supplements may not mix well with it, as the class can raise calcium."
+     "why": "This is not one of the medicines listed as interacting with indapamide."
+    },
+    {
+     "t": "Cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not one of the medicines listed as interacting with indapamide."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not an NSAID; NSAIDs may not mix well with indapamide."
     }
    ],
-   "idea": "Thiazides reduce lithium clearance, which may lead to lithium poisoning, so the combination is generally not recommended."
+   "idea": "Lithium is one of the medicines that may not mix well with indapamide."
   }
  ]
 }

@@ -7,7 +7,7 @@
    "id": "beclo-sba-adrenal",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects and why",
+   "story_step": "What can it do?",
    "stem": "A 47-year-old woman has used a high-dose beclometasone inhaler for many years. Over two months she has lost 5 kg, vomited on some mornings and felt faint when standing. She is tired and her muscles feel weak. Her chest is clear and peak flow is at her best.",
    "task": "Which side effect of her inhaler best explains this?",
    "options": [
@@ -60,60 +60,60 @@
   },
   {
    "id": "beclo-sba-hiv",
-   "kind": "safety",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
-   "stem": "A 39-year-old man with HIV has worsening asthma. He uses salbutamol as needed and takes cobicistat-boosted antiretroviral treatment, atorvastatin and cetirizine. He has no other illness. His doctor plans to start a beclometasone inhaler.",
-   "task": "Which of his medicines most needs an interaction check first?",
+   "story_step": "Who should you worry about?",
+   "stem": "An 8-year-old boy has used a regular beclometasone inhaler for 18 months. His asthma is well controlled and he feels well. His mother asks what will be checked at his reviews because he is taking a steroid.",
+   "task": "Which measurement should be checked regularly?",
    "options": [
     {
-     "t": "Cobicistat",
+     "t": "Height",
      "role": "key",
      "rows": [
-      20
+      15
      ]
     },
     {
-     "t": "Salbutamol",
+     "t": "Bone density",
      "role": "elsewhere",
      "rows": [
-      8,
-      20
+      15
      ],
-     "why": "Preventer and reliever inhalers have different jobs, and salbutamol is not a listed interaction."
+     "why": "The regular check for a child on this inhaler is height."
     },
     {
-     "t": "Atorvastatin",
+     "t": "Fasting glucose",
      "role": "elsewhere",
      "rows": [
-      20
+      15
      ],
-     "why": "Steroids and some HIV medicines are the ones that may not mix well with beclometasone."
+     "why": "The regular check for a child on this inhaler is height."
     },
     {
-     "t": "Cetirizine",
+     "t": "Morning cortisol",
      "role": "elsewhere",
      "rows": [
-      20
+      14,
+      15
      ],
-     "why": "Steroids and some HIV medicines are the ones that may not mix well with beclometasone."
+     "why": "Steroids can suppress cortisol, but height is what is checked regularly in a well child."
     },
     {
-     "t": "None of them",
-     "role": "do not",
+     "t": "Eye pressure",
+     "role": "elsewhere",
      "rows": [
-      20
+      15
      ],
-     "why": "Some HIV medicines, such as ritonavir or cobicistat, may not mix well with it."
+     "why": "The regular check for a child on this inhaler is height."
     }
    ],
-   "idea": "Some HIV medicines, such as ritonavir or cobicistat, may not mix well with beclometasone inhalers."
+   "idea": "Children prescribed beclometasone inhalers have their height checked regularly, because steroids can sometimes affect how children grow."
   },
   {
    "id": "beclo-sba-thrush",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Using it and stopping",
+   "story_step": "What do you tell them?",
    "stem": "A 58-year-old man started a beclometasone metered dose inhaler six weeks ago. His asthma is much better, but he has creamy white patches on his tongue that scrape off, and his voice is hoarse. He is given treatment for the patches.",
    "task": "Which change is most likely to stop this coming back?",
    "options": [
@@ -126,12 +126,12 @@
      ]
     },
     {
-     "t": "Stop the inhaler until his asthma returns",
-     "role": "do not",
+     "t": "Stop the inhaler once his symptoms settle",
+     "role": "elsewhere",
      "rows": [
       21
      ],
-     "why": "It should not be stopped suddenly, because this could make his asthma worse."
+     "why": "He should not stop a preventer without talking to a doctor."
     },
     {
      "t": "Use the inhaler only during an attack",
@@ -143,22 +143,22 @@
      "why": "It is a preventer, not the reliever inhaler used during an attack."
     },
     {
-     "t": "Swallow the rinse water after each use",
-     "role": "do not",
+     "t": "Take an antifungal tablet every week",
+     "role": "elsewhere",
      "rows": [
-      23,
-      5
+      22,
+      23
      ],
-     "why": "Drug that is swallowed can be absorbed from the gut; the rinse should be spat out."
+     "why": "This does not reduce the amount of drug that lands in his mouth and throat."
     },
     {
-     "t": "Add a steroid nasal spray to the inhaler",
-     "role": "do not",
+     "t": "Change to steroid tablets every morning",
+     "role": "elsewhere",
      "rows": [
-      20,
-      10
+      22,
+      23
      ],
-     "why": "This adds more steroid, and steroid nasal sprays may not mix well with the inhaler."
+     "why": "A spacer and rinsing reduce the drug left in his mouth and throat."
     }
    ],
    "idea": "Using a spacer, and rinsing the mouth and spitting after each use, reduces the steroid left in the mouth and throat."
@@ -167,7 +167,7 @@
    "id": "beclo-sba-stop",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Using it and stopping",
+   "story_step": "What do you tell them?",
    "stem": "A 31-year-old woman has used a beclometasone inhaler for a year. She has had no wheeze for four months and has not needed her reliever. She asks if she can stop beclometasone today, as she feels well and is 10 weeks pregnant.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -197,22 +197,22 @@
      "why": "It can usually be used in pregnancy, when it is important that asthma is controlled."
     },
     {
-     "t": "Change to using it only when wheezy",
-     "role": "do not",
+     "t": "Change it to a reliever inhaler alone",
+     "role": "elsewhere",
      "rows": [
-      8,
-      7
+      7,
+      21
      ],
-     "why": "It is a preventer; the reliever is the inhaler used for an attack."
+     "why": "It is the preventer that is controlling her asthma."
     },
     {
-     "t": "Take double doses, as she is pregnant",
-     "role": "do not",
+     "t": "Halve the dose each week until it stops",
+     "role": "elsewhere",
      "rows": [
-      14,
+      21,
       18
      ],
-     "why": "No extra dose is needed for pregnancy, and higher doses raise the risk of adrenal suppression."
+     "why": "She should not come off it without a doctor, and control matters in pregnancy."
     }
    ],
    "idea": "A beclometasone inhaler should not be stopped suddenly or without talking to a doctor, and can usually be used in pregnancy."

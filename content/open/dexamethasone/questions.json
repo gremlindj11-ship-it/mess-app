@@ -5,63 +5,59 @@
  "questions": [
   {
    "id": "dexa-sba-tumour",
-   "kind": "next step",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When it is used",
-   "stem": "A 61-year-old woman has had a worsening morning headache and vomiting for a week. She now has mild weakness of her left arm. She is alert, with equal pupils and stable observations. CT shows a right frontal mass with marked surrounding oedema and no bleeding. The neurosurgical team will review her today.",
-   "task": "Which medicine is most appropriate now?",
+   "story_step": "What is it for?",
+   "stem": "A 59-year-old man has taken dexamethasone for swelling around brain metastases for ten weeks. He now struggles to rise from a chair and climb stairs. His arms and legs are weak near the shoulders and hips. Sensation, reflexes, bladder function and creatine kinase are normal, and he has no pain.",
+   "task": "What is the most likely cause of his weakness?",
    "options": [
     {
-     "t": "Dexamethasone",
+     "t": "Steroid myopathy",
      "role": "key",
      "rows": [
-      6,
-      4
+      15
      ]
     },
     {
-     "t": "Hydrocortisone",
-     "role": "do not",
+     "t": "Polymyositis",
+     "role": "elsewhere",
      "rows": [
-      5,
-      4
+      15
      ],
-     "why": "It is less potent and has strong mineralocorticoid action."
+     "why": "His creatine kinase is normal."
     },
     {
-     "t": "Fludrocortisone",
-     "role": "do not",
+     "t": "Spinal cord compression",
+     "role": "elsewhere",
      "rows": [
-      4,
-      5
+      15
      ],
-     "why": "This is given for its mineralocorticoid action, which is unwanted here."
+     "why": "His sensation, reflexes and bladder function are normal, and his arms are weak too."
     },
     {
-     "t": "Furosemide",
-     "role": "do not",
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
      "rows": [
-      3,
-      6
+      15
      ],
-     "why": "It does not act on the leaking vessels around the tumour."
+     "why": "His reflexes are normal and the weakness is near the shoulders and hips."
     },
     {
-     "t": "Alteplase",
-     "role": "do not",
+     "t": "Growth of the metastases",
+     "role": "elsewhere",
      "rows": [
-      6
+      15
      ],
-     "why": "This dissolves clots in ischaemic stroke; the scan shows a mass."
+     "why": "Weakness near the shoulders and hips after weeks of dexamethasone fits a drug effect."
     }
    ],
-   "idea": "Corticosteroids, preferably dexamethasone, are the mainstay of treatment for swelling around a brain tumour that causes symptoms."
+   "idea": "Dexamethasone toxicity includes myopathy, and rises with cumulative dose and duration."
   },
   {
    "id": "dexa-sba-croup",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "What is it for?",
    "stem": "A 2-year-old boy has had a runny nose for two days and a barking cough since last night. He is playing and drinking. He has no stridor at rest and no chest recession. Temperature is 37.8 °C, respiratory rate 28 breaths per minute and oxygen saturation 98% in air.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -111,7 +107,7 @@
    "id": "dexa-sba-thirst",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Side effects and why",
+   "story_step": "What can it do?",
    "stem": "A 66-year-old man has taken dexamethasone for three weeks for a brain metastasis. He is thirsty, passing a lot of urine and getting up at night to do so. Capillary glucose is 19.4 mmol/L and ketones are normal. HbA1c was normal before treatment. Calcium and sodium are normal.",
    "task": "Which mechanism best explains his symptoms?",
    "options": [
@@ -163,7 +159,7 @@
    "id": "dexa-sba-chickenpox",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "Who should you worry about?",
    "stem": "A 57-year-old woman has taken dexamethasone daily for a month as part of treatment for myeloma. Her grandson stayed with her yesterday and has woken today with chickenpox. She does not think she has ever had it. She feels well, has no rash and phones the ward for advice.",
    "task": "What is the most appropriate advice?",
    "options": [

@@ -5,17 +5,65 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what makes an eardrum burst, how it feels, what else to look for, how it heals, and when it needs repair.",
   "not_covered": "The gaps list antibiotic choice, tuning fork findings and follow-up after injury.",
-  "idea": "A hole in the eardrum stops sound being passed on well. Most close by themselves if the ear is kept dry; the rest may need repair.",
+  "idea": "The outer layer of the eardrum is skin, and it can grow back over a hole. The job is to let it, and to spot the ear where something else is going on.",
   "idea_rows": [
-    7,
-    27
+    9,
+    13
   ],
+  "predict": {
+    "q": "Someone burst an eardrum. It already feels better, and they are going swimming this week. What do you say?",
+    "opts": [
+      "Yes, if the water is clean",
+      "Yes, with antibiotic drops first",
+      "Not until it has healed"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "They should not swim or get the ear wet until it heals, and should not use ear drops unless a doctor recommends them.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "What do you tell someone with a burst eardrum to avoid, and when would they need surgery?",
+    "check": [
+      "No swimming or getting it wet, and no cotton buds or drops unless a doctor says so",
+      "No hard nose blowing",
+      "Surgery if it does not heal by itself"
+    ],
+    "rows": [
+      19,
+      20,
+      24
+    ]
+  },
   "steps": [
     {
-      "h": "How it bursts",
-      "bridge": "A perforated eardrum is a hole or tear in the eardrum.",
-      "section": "Pathophysiology",
+      "h": "What do they notice?",
+      "section": "Presentation",
       "pts": [
+        {
+          "row": 4,
+          "short": "It starts suddenly: after an infection, a blow, a loud noise or a flight."
+        },
+        {
+          "row": 10,
+          "short": "Hearing loss, ringing, pain, itching, dizziness, fever, or fluid leaking from the ear."
+        },
+        {
+          "row": 7,
+          "short": "The hearing loss is usually conductive."
+        },
+        {
+          "row": 8,
+          "short": "The bigger the hole, the worse the hearing, above all for low sounds."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "A perforated eardrum is a hole or tear in the eardrum, also called a burst eardrum."
+        },
         {
           "row": 3,
           "short": "It occurs due to infectious, traumatic or iatrogenic causes."
@@ -23,98 +71,107 @@
         {
           "row": 5,
           "short": "Rupture of the eardrum occurs in about 2% of acute otitis media cases."
-        },
-        {
-          "row": 6,
-          "short": "A blast wave can produce tympanic membrane rupture, ossicular chain disruption, cochlear damage and vestibular injury."
-        },
-        {
-          "row": 7,
-          "short": "There may be hearing loss, usually conductive, with symptoms such as ear fullness, tinnitus, autophony and middle ear infections."
-        }
-      ]
-    },
-    {
-      "h": "What patients notice",
-      "bridge": "Symptoms usually start suddenly.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 4,
-          "short": "They usually start suddenly after an ear infection, an injury, a loud noise, or a sudden change in air pressure."
-        },
-        {
-          "row": 10,
-          "short": "They include hearing loss, tinnitus, ear pain, itching, dizziness, fever, and clear fluid, blood or pus from the ear."
-        },
-        {
-          "row": 8,
-          "short": "The larger the hole, the greater the hearing loss."
         }
       ]
     },
     {
       "h": "Is there more to find?",
-      "bridge": "Discharge or deafness can have another cause.",
       "section": "Presentation",
       "pts": [
         {
           "row": 12,
-          "short": "Cholesteatoma usually affects one ear, with watery, smelly discharge, gradual hearing loss and pain."
+          "short": "A smelly discharge with hearing that slowly gets worse: think of cholesteatoma."
+        },
+        {
+          "row": 13,
+          "short": "Cholesteatoma can also cause vertigo and damage the facial nerve."
         },
         {
           "row": 14,
-          "short": "After a blast, hearing loss is commonly mixed: conductive from the eardrum or ossicles, sensorineural from the cochlea."
+          "short": "After a blast, expect both kinds of loss: conductive from the eardrum, sensorineural from the cochlea."
         }
-      ]
-    },
-    {
-      "h": "Checking the ear",
-      "bridge": "Otoscopy and hearing tests show the hole and its effect.",
-      "section": "Investigations",
-      "pts": [
+      ],
+      "more": [
         {
-          "row": 16,
-          "short": "On tympanometry, a large ear canal volume with a flat trace shows a perforation."
+          "row": 6,
+          "short": "A blast wave can produce tympanic membrane rupture, ossicular chain disruption, cochlear damage and vestibular injury."
         },
         {
           "row": 11,
           "short": "Sudden or worsening hearing loss, or hearing loss with earache, a high temperature or discharge: ask for an urgent GP appointment or get help from NHS 111."
+        },
+        {
+          "row": 15,
+          "short": "After ear trauma, sensorineural hearing loss is the most common type reported, while conductive loss is seen especially early after a blast, when the eardrum may be perforated or the ossicles disrupted."
+        },
+        {
+          "row": 16,
+          "short": "On tympanometry, a large ear canal volume with a flat trace shows a perforation."
         }
       ]
     },
     {
-      "h": "Let it heal, keep it dry",
-      "bridge": "The first treatment is conservative.",
+      "h": "How do you help it heal?",
       "section": "Management",
       "pts": [
         {
           "row": 18,
-          "short": "Surgery is kept for traumatic perforations that have not healed by themselves."
+          "short": "After an injury, wait first. Surgery is for holes that haven't healed by themselves."
         },
         {
           "row": 19,
-          "short": "A person should not swim or get the ear wet until it heals, or use cotton buds, or drops unless a doctor recommends them."
+          "short": "Keep it dry. They should not swim, or use cotton buds or drops unless a doctor recommends them."
+        },
+        {
+          "row": 20,
+          "short": "No hard nose blowing."
         },
         {
           "row": 21,
-          "short": "Antibiotics may be needed to treat an ear infection, or to prevent one while the eardrum heals."
+          "short": "Antibiotics may be needed to treat an infection or prevent one."
         },
         {
           "row": 23,
-          "short": "Combined ear drops may be ototoxic when the eardrum is perforated."
+          "short": "Some combined ear drops can damage hearing or balance through the hole."
         },
         {
           "row": 25,
-          "short": "Flying is safe with a perforated eardrum, but after a repair a person should not fly until told it is safe."
+          "short": "Flying is safe, but not after a repair until they are told it is."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Small, uncomplicated traumatic tympanic membrane perforations justify watchful waiting for 4 to 8 weeks, because most close without surgery."
+        },
+        {
+          "row": 22,
+          "short": "In European guidelines for acute otitis media, a perforated eardrum or ear discharge is among the most common reasons for giving antibiotics immediately."
+        },
+        {
+          "row": 27,
+          "short": "A perforated eardrum usually heals by itself, and hearing returns to normal."
+        },
+        {
+          "row": 28,
+          "short": "Healing of a perforated eardrum without surgery usually happens within 2 months."
         }
       ]
     },
     {
-      "h": "If the hole stays",
-      "bridge": "A hole that does not close can cause further ear disease.",
-      "section": "Complications",
+      "h": "Why do some holes stay open?",
+      "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 9,
+          "short": "The outer skin grows round the edge of the hole, so it stops closing."
+        },
+        {
+          "row": 24,
+          "short": "If it isn't healing, it can be repaired: a myringoplasty."
+        }
+      ],
+      "more": [
         {
           "row": 26,
           "short": "Prolonged perforation increases the risk of recurrent otorrhoea, middle ear infection and cholesteatoma formation."
@@ -122,10 +179,6 @@
         {
           "row": 29,
           "short": "Larger perforations, and those involving the margins, are less likely to heal spontaneously."
-        },
-        {
-          "row": 24,
-          "short": "Myringoplasty may be needed if the eardrum is not healing."
         }
       ],
       "read_more": [
@@ -137,9 +190,20 @@
     }
   ],
   "remember": [
-    "Most perforated eardrums heal by themselves if kept dry.",
-    "Combined ear drops may be ototoxic when the eardrum is perforated.",
-    "Large or marginal perforations are less likely to heal and may benefit from earlier surgical review."
+    "Keep it dry until it heals.",
+    "No hard nose blowing.",
+    "Cholesteatoma can also cause repeated infections, vertigo and damage to the facial nerve."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      13
+    ]
   ],
   "moves": [
     {
@@ -156,6 +220,19 @@
     },
     {
       "t": "Follow-up after a traumatic perforation"
+    },
+    {
+      "t": "How quickly sudden hearing loss should be seen"
+    },
+    {
+      "t": "Which antibiotic is used, and for how long"
+    },
+    {
+      "t": "Rinne and Weber test findings"
+    },
+    {
+      "t": "Follow-up after a traumatic perforation"
     }
-  ]
+  ],
+  "trim": true
 }

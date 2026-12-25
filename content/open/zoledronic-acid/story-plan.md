@@ -1,15 +1,19 @@
 # Zoledronic acid: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A drug topic: an intravenous bisphosphonate.
-2. **The one idea.** It stops osteoclasts, so bone is kept and calcium falls.
-3. **Shape.** Mechanism, uses, side effects, checks before treatment and long-term safety.
-4. **Mixed up with.** Oral bisphosphonates.
-5. **Often got wrong.** Giving it with untreated vitamin D deficiency.
-6. **Arbitrary lists.** The list of cancers.
-7. **Pictures or tables.** None needed.
-8. **Not told by the agreed rows.** Doses, infusion times, kidney limits and treatment length.
-9. **Which teaching moves, and why?** One mechanism explains the benefit, the low calcium and the rare fracture.
+**The question that runs through it:** Someone is about to have their first zoledronic acid infusion. What do you check in the blood besides kidney function? Asked first (predict), answered in step 2 (17, 19) and asked again a week later (explain: 19, 17, 25, 20). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 6 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** Zoledronic acid shuts down the cells that dissolve bone. That protects the skeleton, but it can also drop the calcium and leave the jaw at risk.
+2. **The one idea.** Zoledronic acid shuts down the cells that dissolve bone. That protects the skeleton, but it can also drop the calcium and leave the jaw at risk. (3, 15, 24)
+3. **Shape.** Mechanism. How does it work?; What do you check first?; When do you use it?; What goes wrong?; What do you tell them to report?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Doses and infusion times; Creatinine clearance limits and dose reduction; How long treatment lasts before review; The interval between infusions in cancer; What low calcium feels like, and when to check calcium afterwards.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 5, 6, 7, 8, 10, 13, 14, 16, 18, 29, 30, 31, 32, 33. "trim" drops them until they are agreed.

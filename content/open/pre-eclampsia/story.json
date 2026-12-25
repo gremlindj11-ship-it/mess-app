@@ -5,42 +5,63 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how a poorly formed placenta leads to high blood pressure and organ damage, risk factors and aspirin, diagnosis, warning symptoms, blood pressure medicines, magnesium sulfate, birth and later health.",
   "not_covered": "The gaps list aspirin dose, drug doses, other causes of headache in pregnancy and how often to test mother and baby.",
-  "idea": "In pre-eclampsia, poor blood flow through the placenta comes first, then widespread endothelial dysfunction, and the only definite solution is delivery or ending the pregnancy.",
+  "idea": "Pre-eclampsia is thought to begin in the placenta. Shallow placentation and poor blood flow come first, then damage to blood vessels throughout the body, which is why it can affect so many organs.",
   "idea_rows": [
-    20,
-    38
+    20
   ],
+  "predict": {
+    "q": "A pregnant woman with pre-eclampsia has a seizure. Which drug works best to stop another?",
+    "opts": [
+      "Diazepam",
+      "Magnesium sulfate",
+      "Phenytoin"
+    ],
+    "a": 1,
+    "step": 5,
+    "why": "Magnesium sulfate is more effective than phenytoin and diazepam, with fewer side effects.",
+    "rows": [
+      35
+    ]
+  },
+  "explain": {
+    "q": "Which drug prevents seizures in pre-eclampsia, and what reverses too much of it?",
+    "check": [
+      "Magnesium sulfate",
+      "It is more effective than phenytoin and diazepam, with fewer side effects",
+      "Calcium gluconate can be given as the antidote"
+    ],
+    "rows": [
+      35,
+      37
+    ]
+  },
   "steps": [
     {
-      "h": "It starts in the placenta",
-      "bridge": "In the two-stage model of pre-eclampsia, poor placentation comes first and widespread endothelial dysfunction follows.",
+      "h": "What goes wrong in the placenta?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 19,
-          "short": "Trophoblast cells do not invade the spiral arteries enough, so these stay narrow, high-resistance vessels instead of widening to perfuse the placenta."
-        },
-        {
-          "row": 20,
-          "short": "The two-stage model, one of the most commonly accepted theories: shallow placentation and poor perfusion, then widespread endothelial dysfunction and the clinical features."
-        },
-        {
-          "row": 21,
-          "short": "Endothelial dysfunction is caused by an imbalance between angiogenic (VEGF, PlGF and TGFβ) and antiangiogenic (sFlt-1 and soluble endoglin) factors."
+          "short": "The spiral arteries stay narrow, because trophoblast cells do not invade them enough to widen them."
         },
         {
           "row": 22,
-          "short": "sFlt and soluble endoglin from the placenta bind VEGF, PlGF and TGF-beta, stop them reaching endothelial receptors and inhibit vasodilatory pathways."
+          "short": "The placenta releases proteins that mop up growth factors, so blood vessels can't relax properly."
         },
         {
           "row": 23,
-          "short": "Poor development of the uteroplacental circulation can result in placental infarcts and fetal growth restriction."
+          "short": "The baby can suffer too: poor placental circulation can cause infarcts and fetal growth restriction."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Endothelial dysfunction is caused by an imbalance between angiogenic (VEGF, PlGF and TGFβ) and antiangiogenic (sFlt-1 and soluble endoglin) factors."
         }
       ]
     },
     {
-      "h": "Who is at risk",
-      "bridge": "Some women have a higher risk of pre-eclampsia, and low-dose aspirin can help prevent it in those at high risk.",
+      "h": "Who is at risk?",
       "section": "Pathophysiology",
       "pts": [
         {
@@ -53,7 +74,7 @@
         },
         {
           "row": 28,
-          "short": "In women seen as at high risk, daily low-dose aspirin from early pregnancy is the most effective way to prevent pre-eclampsia."
+          "short": "Daily low-dose aspirin from early pregnancy is the most effective prevention in women at high risk."
         },
         {
           "row": 29,
@@ -62,133 +83,150 @@
       ]
     },
     {
-      "h": "Making the diagnosis",
-      "bridge": "Early signs of pre-eclampsia include high blood pressure and protein in the urine.",
+      "h": "How do you make the diagnosis?",
       "section": "Investigations",
       "pts": [
         {
-          "row": 4,
-          "short": "These early signs are unlikely to be noticed by the woman, so antenatal appointments offer regular blood pressure and urine checks."
-        },
-        {
           "row": 14,
-          "short": "Definition: new high blood pressure plus at least one new problem: proteinuria, acute kidney injury or other organ dysfunction, or uteroplacental dysfunction such as fetal growth restriction."
+          "short": "New high blood pressure plus another new problem: proteinuria, organ dysfunction, or a placenta problem such as fetal growth restriction."
         },
         {
-          "row": 16,
-          "short": "New onset of hypertension after 20 weeks in a previously normotensive pregnant woman is termed gestational hypertension."
+          "row": 43,
+          "short": "New high blood pressure alone, later in pregnancy, is gestational hypertension."
         },
         {
           "row": 17,
-          "short": "Oedema is not essential to the diagnosis and is often seen in normal pregnancies."
+          "short": "Oedema is not essential, and is often seen in normal pregnancies."
         },
         {
-          "row": 7,
-          "short": "Suspected pre-eclampsia usually leads to hospital referral for further tests, which can include a blood test and ultrasound scans of fetal growth."
+          "row": 4,
+          "short": "Women are unlikely to notice the early signs, so antenatal appointments check blood pressure and urine."
         },
         {
           "row": 27,
           "short": "The sFlt to PlGF ratio would strengthen the clinical diagnosis, but should not be the sole criterion for it."
         }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "A systolic of 140 mmHg or more, a diastolic of 90 mmHg or more, or both, at least twice, 4 hours apart, when it was normal before. It also needs another new problem, from 20 weeks."
+        },
+        {
+          "row": 16,
+          "short": "New high blood pressure alone, later in pregnancy, is gestational hypertension."
+        }
       ]
     },
     {
-      "h": "Warning symptoms",
-      "bridge": "Any of the other symptoms of pre-eclampsia can be serious and needs immediate assessment.",
+      "h": "Which symptoms worry you?",
       "section": "Presentation",
       "pts": [
-        {
-          "row": 5,
-          "short": "Severe headache that persists despite simple painkillers, blurred vision or flashing lights, pain below the ribs, sudden swelling of the face, hands or feet, feeling very unwell, persistent heartburn, or vomiting."
-        },
         {
           "row": 24,
           "short": "Headaches, visual disturbances, changes in consciousness and seizures suggest severe disease."
         },
         {
-          "row": 6,
-          "short": "Pre-eclampsia sometimes develops in the days or weeks after birth."
-        }
-      ]
-    },
-    {
-      "h": "Lowering blood pressure",
-      "bridge": "A person with pre-eclampsia is usually given medicine to lower blood pressure and reduce stroke risk.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 30,
-          "short": "The blood pressure medicines considered safe in pregnancy are labetalol, nifedipine and methyldopa."
-        },
-        {
-          "row": 31,
-          "short": "ACE inhibitors and angiotensin receptor antagonists are contraindicated, because they may be toxic to the fetus in the second and third trimesters."
-        },
-        {
-          "row": 32,
-          "short": "Labetalol's side effects are primarily related to the RAAS and respiratory system, so other alternatives should be contemplated for patients with asthma."
-        },
-        {
-          "row": 33,
-          "short": "Severe hypertension should be treated promptly with antihypertensive medicine while blood pressure is monitored."
-        }
-      ]
-    },
-    {
-      "h": "Seizures and timing of birth",
-      "bridge": "The only definite solution for pre-eclampsia is delivery or ending the pregnancy.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 35,
-          "short": "Magnesium sulfate prevents seizures in pre-eclampsia and recurrent seizures in eclampsia; it is more effective than phenytoin and diazepam, with fewer side effects."
-        },
-        {
-          "row": 36,
-          "short": "During magnesium treatment, the patellar reflex, breathing and urine output should be monitored: toxicity can cause loss of the reflex, then respiratory depression."
-        },
-        {
-          "row": 37,
-          "short": "Calcium gluconate can be given as the antidote to magnesium toxicity."
-        },
-        {
-          "row": 42,
-          "short": "It is often safer for the baby to be born early, in some cases before 37 weeks; labour may be induced or a caesarean section may be offered."
-        },
-        {
-          "row": 39,
-          "short": "In preterm pre-eclampsia, delivery should be considered, even early in the preterm period, once there are severe maternal complications or the baby's wellbeing is impaired."
-        }
-      ]
-    },
-    {
-      "h": "What can go wrong",
-      "bridge": "Pre-eclampsia can sometimes lead to serious, possibly life-threatening complications.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 8,
-          "short": "Complications include slower growth and premature birth for the baby, eclampsia, HELLP syndrome, stroke and stillbirth."
-        },
-        {
-          "row": 25,
-          "short": "A seizure in a woman with pre-eclampsia is almost certainly eclampsia once other known neurological causes have been excluded."
+          "row": 5,
+          "short": "Pain below the ribs, vomiting, sudden swelling and feeling very unwell can be signs too. Any of them needs immediate assessment."
         },
         {
           "row": 26,
           "short": "HELLP syndrome (haemolysis, elevated liver enzymes, low platelets) is a variant of severe pre-eclampsia."
         },
         {
+          "row": 25,
+          "short": "A seizure is almost certainly eclampsia, once other known neurological causes are excluded."
+        },
+        {
+          "row": 6,
+          "short": "Pre-eclampsia sometimes develops after birth."
+        }
+      ]
+    },
+    {
+      "h": "How do you bring the blood pressure down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Severe hypertension should be treated promptly with antihypertensive medicine while blood pressure is monitored."
+        },
+        {
+          "row": 30,
+          "short": "The blood pressure medicines considered safe in pregnancy are labetalol, nifedipine and methyldopa."
+        },
+        {
+          "row": 32,
+          "short": "Labetalol affects breathing, so other options should be considered in asthma."
+        },
+        {
+          "row": 31,
+          "short": "ACE inhibitors and angiotensin receptor blockers are contraindicated: they may be toxic to the fetus."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "In pre-eclampsia, severe hypertension means a systolic blood pressure of 160 mmHg or more, or a diastolic of 110 mmHg or more."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent a seizure?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Magnesium sulfate prevents seizures in pre-eclampsia and repeat seizures in eclampsia. It works better than phenytoin or diazepam."
+        },
+        {
+          "row": 36,
+          "short": "Reflexes, breathing and urine output should be monitored: loss of the patellar reflex comes before respiratory depression."
+        },
+        {
+          "row": 37,
+          "short": "Calcium gluconate can be given as the antidote."
+        }
+      ]
+    },
+    {
+      "h": "When does the baby need to be born?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Delivery, or ending the pregnancy, is the only definite solution."
+        },
+        {
+          "row": 39,
+          "short": "In preterm pre-eclampsia, delivery should be considered once there are severe complications for the mother or the baby's wellbeing is impaired."
+        },
+        {
+          "row": 44,
+          "short": "It is often safer for the baby to be born early, by induction or caesarean section."
+        },
+        {
           "row": 12,
-          "short": "Symptoms usually resolve after birth but sometimes continue; the woman is monitored in hospital and may need blood pressure medicine and regular checks after going home."
+          "short": "Afterwards the mother is monitored in hospital, and may still need blood pressure medicine."
+        },
+        {
+          "row": 41,
+          "short": "Later on, it is linked with kidney disease and hypertension."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Complications include slower growth and premature birth for the baby, eclampsia, HELLP syndrome, stroke and stillbirth."
         },
         {
           "row": 40,
           "short": "The American Heart Association has classified pre-eclampsia as an independent gender-specific risk factor for cardiovascular events."
         },
         {
-          "row": 41,
-          "short": "Pre-eclampsia, particularly early-onset, has a significant association with future chronic kidney, hypertensive, and glomerular or proteinuric diseases."
+          "row": 42,
+          "short": "It is often safer for the baby to be born early, in some cases before 37 weeks; labour may be induced or a caesarean section may be offered."
         }
       ],
       "read_more": [
@@ -200,9 +238,20 @@
     }
   ],
   "remember": [
-    "Oedema is not essential to the diagnosis of pre-eclampsia.",
-    "Pre-eclampsia sometimes develops in the days or weeks after birth.",
-    "Magnesium sulfate prevents seizures in pre-eclampsia and recurrent seizures in eclampsia."
+    "Oedema is not essential to diagnose pre-eclampsia, and is often seen in normal pregnancies.",
+    "Magnesium sulfate prevents seizures better than phenytoin or diazepam.",
+    "Pre-eclampsia sometimes develops after birth."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      35
+    ],
+    [
+      6
+    ]
   ],
   "moves": [
     {
@@ -223,5 +272,6 @@
     {
       "t": "How often to test the mother and monitor the baby"
     }
-  ]
+  ],
+  "trim": true
 }

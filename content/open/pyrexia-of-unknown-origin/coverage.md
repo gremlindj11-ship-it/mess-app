@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 15.**
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 15.**
 - Checklist items: 19. **With an agreed statement: 9.** Partly: 2. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-malaria-diagnosis | 1 | 1 |
 | pmc10223690 | 1 | 1 |
 | nhs-giant-cell-arteritis | 1 | 1 |
-| pmc10179263 | 1 | 0 |
+| pmc10179263 | 2 | 0 |
 | pmc10253974 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Confused with | Malaria in a returning traveller | agreed | 19 |
 | 11 | Confused with | Neutropenic sepsis | agreed | 20, 30 |
 | 12 | Confused with | Giant cell arteritis | agreed | 21 |
-| 13 | Management | Why treatment waits for a diagnosis | agreed | 22, 24, 29 |
+| 13 | Management | Why treatment waits for a diagnosis | agreed | 22, 24, 29, 31 |
 | 14 | Management | When treatment cannot wait | agreed | 23 |
 | 15 | Management | Medicines to lower the fever | agreed | 25, 26 |
 | 16 | Prognosis | When no cause is found | written, not agreed | 27, 28 |

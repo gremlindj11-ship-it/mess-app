@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 18.**
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 2.** Partly: 13. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9454625 | 13 | 7 |
+| pmc9454625 | 14 | 7 |
 | nhs-vulval-cancer-causes | 6 | 4 |
 | nhs-vulval-cancer-symptoms | 3 | 3 |
 | nhs-vulval-cancer-tests | 2 | 2 |
@@ -30,6 +30,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Management | Advanced cancer | written, not agreed | 27 |
 | 14 | Prevention | HPV vaccine, condoms and stopping smoking | partly | 28, 29 |
 | 15 | Confused with | Inflammatory skin conditions | partly | 17, 18 |
-| 16 | Often missed | Delay in diagnosis | written, not agreed | 19 |
+| 16 | Often missed | Delay in diagnosis | written, not agreed | 19, 30 |
 | 17 | Why | Why sentinel node biopsy is kinder | partly | 24 |
 | 18 | Elsewhere in the world | Differences outside the UK | nothing found |  |

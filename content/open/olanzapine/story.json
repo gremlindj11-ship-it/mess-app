@@ -1,46 +1,69 @@
 {
   "topic": "Olanzapine",
-  "shape": "mechanism",
+  "shape": "drug",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how olanzapine works, its uses, metabolic effects, movement disorders, neuroleptic malignant syndrome, dementia, smoking, monitoring and stopping.",
   "not_covered": "The gaps list doses, exact test intervals, injections and the choice between antipsychotics.",
-  "idea": "Olanzapine causes fewer movement problems than older antipsychotics, but more weight gain and metabolic problems.",
+  "idea": "Olanzapine is kinder to movement than the older antipsychotics, but hard on weight, sugar and lipids. So most of the monitoring is metabolic.",
   "idea_rows": [
-    5,
     11,
-    6
+    5,
+    22
   ],
+  "predict": {
+    "q": "A smoker on olanzapine quits and becomes very sleepy. Nobody changed the dose. Why?",
+    "opts": [
+      "Nicotine was cancelling its effect in the brain",
+      "They are now absorbing more from the gut",
+      "Smoke was speeding up its breakdown"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Tobacco smoke induces CYP1A2, which breaks olanzapine down. When someone stops smoking, the dose may need to come down.",
+    "rows": [
+      18,
+      19
+    ]
+  },
+  "explain": {
+    "q": "Why might someone who stops smoking need less olanzapine?",
+    "check": [
+      "Tobacco smoke induces the liver enzyme CYP1A2",
+      "That speeds up the breakdown of olanzapine",
+      "After stopping, the dose may need to be reduced"
+    ],
+    "rows": [
+      18,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "How it works and when it is used",
-      "bridge": "Olanzapine is a newer antipsychotic.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "It works by affecting chemicals in the brain, such as dopamine and serotonin."
+          "short": "It affects dopamine and serotonin in the brain."
         },
         {
           "row": 3,
-          "short": "Helps to manage schizophrenia and the mania of bipolar disorder, and can stop mania coming back."
+          "short": "It helps to manage schizophrenia and the mania of bipolar disorder, and can stop mania coming back."
+        },
+        {
+          "row": 6,
+          "short": "It also blocks histamine and 5-HT2C receptors, which is linked to the weight gain and insulin resistance."
         }
       ]
     },
     {
-      "h": "Weight, sugar and lipids",
-      "bridge": "Metabolic effects are the main long-term concern.",
+      "h": "What goes wrong?",
+      "section": "Complications",
       "pts": [
         {
-          "row": 4,
-          "short": "Weight gain or increased appetite is common."
-        },
-        {
           "row": 5,
-          "short": "Olanzapine and clozapine cause the most weight gain of the antipsychotics."
-        },
-        {
-          "row": 6,
-          "short": "Blockade of serotonin and histamine receptors is linked to weight gain and insulin resistance."
+          "short": "Weight: olanzapine and clozapine cause the most gain of the antipsychotics."
         },
         {
           "row": 7,
@@ -48,91 +71,137 @@
         },
         {
           "row": 8,
-          "short": "Long-term use can affect cholesterol."
-        }
-      ]
-    },
-    {
-      "h": "Other side effects",
-      "bridge": "Other effects range from common to rare.",
-      "pts": [
+          "short": "Long use can affect cholesterol."
+        },
         {
           "row": 9,
-          "short": "Common: sleepiness, dizziness and constipation."
+          "short": "Sleepiness, dizziness and constipation are common."
         },
         {
           "row": 11,
-          "short": "It is less likely than older antipsychotics to cause movement disorders, although it still can at higher doses."
+          "short": "Movement disorders are less likely than with older antipsychotics, but still happen at higher doses."
+        },
+        {
+          "row": 15,
+          "short": "Infections can be a sign of a low white cell count."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Weight gain or increased appetite is common."
         },
         {
           "row": 10,
           "short": "These include shuffling, trembling, and jerking movements of the face or tongue."
-        },
+        }
+      ]
+    },
+    {
+      "h": "Could it be neuroleptic malignant syndrome?",
+      "section": "Presentation",
+      "pts": [
         {
-          "row": 12,
-          "short": "High temperature, muscle stiffness and sweating can be signs of neuroleptic malignant syndrome."
+          "row": 27,
+          "short": "A high temperature, stiff muscles, sweating, anxiety or excess saliva: call 999 or go to A&E."
         },
         {
           "row": 13,
-          "short": "Serotonin syndrome starts abruptly with myoclonus; neuroleptic malignant syndrome develops gradually with rigidity."
-        },
+          "short": "It builds gradually with lead-pipe stiffness. Serotonin syndrome starts abruptly, with jerks and tremor."
+        }
+      ],
+      "more": [
         {
-          "row": 15,
-          "short": "Infections can be signs of a low white blood cell count."
+          "row": 12,
+          "short": "High temperature, muscle stiffness and sweating can be signs of neuroleptic malignant syndrome."
         }
       ]
     },
     {
-      "h": "Who should avoid it",
-      "bridge": "Some people face a higher risk of harm.",
+      "h": "Who should avoid it?",
+      "section": "Management",
       "pts": [
         {
           "row": 16,
-          "short": "In older people with dementia, the clear increase in stroke risk outweighs any likely benefit for behaviour."
+          "short": "Older people with dementia: it clearly raises the risk of stroke, which outweighs any likely benefit for behaviour."
         },
         {
           "row": 17,
-          "short": "May not suit people with heart problems, past stroke or clots, Parkinson's disease, diabetes, epilepsy or glaucoma."
+          "short": "It may not suit people with heart problems, a past stroke or clot, Parkinson's disease, diabetes, epilepsy or glaucoma."
         },
         {
-          "row": 14,
-          "short": "Leg swelling, chest pain or breathlessness may be signs of a blood clot."
-        }
-      ]
-    },
-    {
-      "h": "Smoking and other medicines",
-      "bridge": "The level of olanzapine changes with smoking.",
-      "pts": [
-        {
           "row": 18,
-          "short": "Tobacco smoke speeds up its breakdown by inducing a liver enzyme."
+          "short": "Smoking: tobacco smoke induces CYP1A2, so olanzapine is broken down faster."
         },
         {
           "row": 19,
-          "short": "When someone stops smoking, the dose may need to be reduced to prevent side effects."
+          "short": "So when someone stops smoking, the dose may need to come down."
         },
         {
           "row": 20,
-          "short": "Carbamazepine, fluvoxamine and ciprofloxacin may affect how it works."
+          "short": "Carbamazepine, fluvoxamine and ciprofloxacin may change how it works. Sedatives add to the sleepiness."
         }
       ]
     },
     {
-      "h": "Monitoring and stopping",
-      "bridge": "Checks begin before the first dose.",
+      "h": "What do you check?",
+      "section": "Investigations",
       "pts": [
         {
           "row": 21,
-          "short": "Before starting: weight, body mass index, blood pressure, fasting blood sugar and fasting lipids should be checked."
+          "short": "Before starting: weight, BMI, blood pressure, fasting sugar and fasting lipids."
         },
         {
           "row": 22,
-          "short": "These should be checked again at intervals, with weight checked more often at first."
+          "short": "Then weight, sugar and lipids again at intervals, with weight checked more often in the first few months."
         },
         {
           "row": 23,
-          "short": "It should not be stopped suddenly, because symptoms may come back; the dose is reduced gradually."
+          "short": "Don't stop it suddenly, because symptoms may come back. Bring the dose down gradually."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Swollen lips, mouth, throat or tongue, struggling to breathe or swallow, turning blue, grey or pale, suddenly very confused, drowsy or dizzy, or passed out: call 999. It can be anaphylaxis."
+        },
+        {
+          "row": 28,
+          "short": "Chest pain, trouble breathing, weakness on one side, trouble speaking or blurred eyesight: 999 or A&E. It can be a clot or a stroke."
+        },
+        {
+          "row": 31,
+          "short": "A painful erection that lasts for hours: 999 or A&E."
+        },
+        {
+          "row": 25,
+          "short": "Too much, and confused, drowsy, faint, having a seizure, or with a fast or irregular heartbeat: 999 or A&E."
+        },
+        {
+          "row": 25,
+          "short": "Too much, and struggling to breathe, having trouble speaking, or hot with stiff muscles: 999 or A&E."
+        },
+        {
+          "row": 29,
+          "short": "Gets an infection, even a cough or cold, a painful, swollen, red leg, or new jerking, shuffling or shaking: their doctor or NHS 111 now."
+        },
+        {
+          "row": 26,
+          "short": "Too much but no symptoms: still call NHS 111 now."
+        },
+        {
+          "row": 24,
+          "short": "Missed a dose: take it when they remember. If that is the next day, skip it."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Leg swelling, chest pain or breathlessness may be signs of a blood clot."
         }
       ],
       "read_more": [
@@ -144,9 +213,22 @@
     }
   ],
   "remember": [
-    "Olanzapine and clozapine cause the most weight gain of the antipsychotics.",
-    "Stopping smoking may mean that the olanzapine dose needs to be reduced.",
-    "Olanzapine increases the risk of stroke in older people with dementia."
+    "Fewer movement problems, more weight and sugar.",
+    "Fever, stiffness and sweating can be neuroleptic malignant syndrome: 999.",
+    "Ask about smoking, and ask again if they stop."
+  ],
+  "remember_rows": [
+    [
+      5,
+      11
+    ],
+    [
+      27
+    ],
+    [
+      18,
+      19
+    ]
   ],
   "moves": [
     {
@@ -167,5 +249,6 @@
     {
       "t": "Olanzapine in pregnancy"
     }
-  ]
+  ],
+  "trim": true
 }

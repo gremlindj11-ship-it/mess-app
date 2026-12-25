@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 11.**
+- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 11.**
 - Checklist items: 20. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 11. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10571000 | 8 | 1 |
-| pmc8383464 | 11 | 4 |
-| pmc10977530 | 5 | 4 |
+| pmc8383464 | 12 | 4 |
+| pmc10977530 | 6 | 4 |
 | pmc8393258 | 2 | 1 |
 | pmc10544533 | 1 | 0 |
 | pmc10487400 | 1 | 0 |
@@ -30,9 +30,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Management | Treating systemic disease | agreed | 20, 21 |
 | 12 | Management | Eye checks and eye treatment | written, not agreed | 25, 26 |
 | 13 | Complications | Uveitis | agreed | 22, 23, 24 |
-| 14 | Complications | Macrophage activation syndrome | written, not agreed | 27, 28 |
+| 14 | Complications | Macrophage activation syndrome | written, not agreed | 27, 28, 32 |
 | 15 | Complications | Growth problems | written, not agreed | 29 |
-| 16 | Confused with | Joint infection | written, not agreed | 14 |
+| 16 | Confused with | Joint infection | written, not agreed | 14, 31 |
 | 17 | Confused with | Leukaemia and other cancers | agreed | 15, 30 |
 | 18 | Often missed | Uveitis without symptoms | written, not agreed | 22 |
 | 19 | Why | Why joints are damaged | written, not agreed | 4 |

@@ -7,7 +7,7 @@
    "id": "infert-sba-semen",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Test both partners",
+   "story_step": "What do you test?",
    "stem": "A 31-year-old woman and her 33-year-old husband have been trying to conceive for 14 months, with regular unprotected sex. Her periods come every 28 days, and her blood progesterone, taken at the right time in her cycle, shows that she is ovulating. Chlamydia tests are negative in both partners. She has had no pelvic infection or surgery. He has had no tests of his own fertility.",
    "task": "Which investigation is most appropriate next?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "infert-sba-clomifene",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat the cause",
+   "story_step": "How do you treat it?",
    "stem": "A 29-year-old woman has been trying to conceive for 2 years. She has periods only every 2 to 3 months, acne and excess facial hair. Ultrasound shows many small follicles in both ovaries, and tests show that she is not ovulating. Her thyroid function is normal, her fallopian tubes are open, and her partner's semen analysis is normal.",
    "task": "Which treatment acts directly on the cause of her infertility?",
    "options": [
@@ -114,7 +114,7 @@
    "id": "infert-sba-unexplained",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Treat the cause",
+   "story_step": "How do you treat it?",
    "stem": "A 32-year-old woman and her partner have been trying to conceive for 2 years. She ovulates regularly, her tubes are open, and his semen analysis is normal. No cause has been found in either partner. She has read about clomifene and asks for a prescription.",
    "task": "What is the best explanation to give her about clomifene?",
    "options": [
@@ -169,7 +169,7 @@
    "id": "infert-sba-tubal",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Check the tubes",
+   "story_step": "What do you test?",
    "stem": "A 30-year-old woman has been trying to conceive for 18 months. She was treated for pelvic inflammatory disease twice in her early twenties. Her periods are regular, and a blood test shows that she is ovulating. Pelvic examination is normal. Her partner has a normal semen analysis.",
    "task": "What is the most likely cause of the infertility?",
    "options": [
@@ -182,40 +182,39 @@
      ]
     },
     {
-     "t": "Polyendocrine metabolic ovarian syndrome",
+     "t": "Polycystic ovary syndrome (PMOS)",
      "role": "elsewhere",
      "rows": [
-      5,
-      17
+      17,
+      24
      ],
-     "why": "This causes problems with ovulation, but she is ovulating."
+     "why": "Her periods are regular and a blood test shows that she is ovulating."
     },
     {
-     "t": "Undescended testicles",
+     "t": "Early ovarian failure",
      "role": "elsewhere",
      "rows": [
-      8,
-      19
+      17
      ],
-     "why": "These can harm semen quality, but his semen analysis is normal."
+     "why": "Her periods are regular and a blood test shows that she is ovulating."
     },
     {
      "t": "Underactive thyroid gland",
      "role": "elsewhere",
      "rows": [
-      5,
-      17
+      17,
+      6
      ],
-     "why": "This can prevent ovulation, but she is ovulating."
+     "why": "Her periods are regular and she is ovulating; her past infections point to the tubes."
     },
     {
-     "t": "Poor sperm movement",
+     "t": "Unexplained infertility",
      "role": "elsewhere",
      "rows": [
-      7,
-      19
+      9,
+      6
      ],
-     "why": "This is a common cause in men, but his semen analysis is normal."
+     "why": "This means that no cause can be found; her past infections make tubal damage likely."
     }
    ],
    "idea": "Pelvic inflammatory disease can damage and scar the fallopian tubes, making it virtually impossible for an egg to reach the womb."
@@ -224,7 +223,7 @@
    "id": "infert-sba-ohss",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "IVF and its risks",
+   "story_step": "When is it IVF?",
    "stem": "A 34-year-old woman is having IVF. She has been injecting medicine to increase her egg supply. She now has abdominal pain and bloating. She has no fever or vaginal bleeding, and no embryo has been transferred yet. Ultrasound shows that both ovaries are very large, with many follicles.",
    "task": "What is the most likely diagnosis?",
    "options": [

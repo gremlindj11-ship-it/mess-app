@@ -2,7 +2,7 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: nhs-non-melanoma-skin-cancer-symptoms, nhs-non-melanoma-skin-cancer-causes, nhs-non-melanoma-skin-cancer-tests-and-next-steps, nhs-non-melanoma-skin-cancer-treatment, pmc11394133, pmc9323313, pmc11941642.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1p | pathophysiology | always | core | pmc11394133 | b10.s1 | Squamous cell carcinoma (SCC) of the skin | is | a non-melanocytic skin cancer that originates from keratinocytes.
+1p | pathophysiology | always | core | pmc11394133 | b2.s1+b10.s1 | Squamous cell carcinoma (SCC) of the skin | is | a non-melanocytic skin cancer that originates from keratinocytes.
 1p | pathophysiology | always | core | pmc9323313 | b3.s1 | Cutaneous squamous cell carcinoma | is | the second most common skin cancer.
 2p | risk factors | always | core | pmc11394133 | b10.s3 | The main risk factor for the development of squamous cell carcinoma (SCC) of the skin | is | ultraviolet (UV) exposure.
 2 | risk factors | always | core | pmc11394133 | b5.s2-s3+b5.s5 | The chance of having squamous cell carcinoma (SCC) of the skin | increases dramatically with | age, one of the main risk factors; male sex is another risk factor, and the lower melanin levels in light skin types, especially those with pale complexions, freckles, and light-coloured eyes or hair, put them at greater risk because melanin offers some protection against ultraviolet (UV) radiation.
@@ -31,3 +31,8 @@
 15,18 | complications | often | core | pmc11394133 | b32.s1+b32.s3 | In high-risk cutaneous SCC, regional lymph nodes, particularly the cervical and parotid nodes, | are | the most frequent sites of metastasis.
 15 | prognosis | usually | core | pmc9323313 | b3.s5 | Primary common cutaneous squamous cell carcinoma (cSCC), which represents the majority of cSCCs and refers to localised cSCC with no metastasis at presentation, | has | overall very good prognosis and 5-year cure rates exceeding 90%.
 8p | clinical features | should | core | nhs-non-melanoma-skin-cancer-symptoms | b17+b19 | It is important to get any symptoms of non-melanoma skin cancer checked by a GP; these | include | a growth or area of skin that hurts, itches, bleeds, crusts or scabs for more than 4 weeks.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+8p | clinical features | should | core | nhs-non-melanoma-skin-cancer-symptoms | b17+b19 | A growth or area of skin that hurts, itches, bleeds, crusts or scabs and does not go away | should be | checked by a GP, as it can be a symptom of non-melanoma skin cancer.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+7p | prognosis | always | core | pmc9323313 | b6.s2 | High-risk factors in cutaneous squamous cell carcinoma | include | a large or deep tumour, a site on the lip, ear or temple, poor differentiation, invasion of nerve or bone, and immunosuppression.
+15 | prognosis | usually | core | pmc9323313 | b3.s5 | Common cutaneous squamous cell carcinoma that has not spread | has | a very good prognosis, and most cases are cured.

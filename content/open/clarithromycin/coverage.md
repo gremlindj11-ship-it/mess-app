@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 24. **Agreed by two: 16.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 16.**
 - Checklist items: 18. **With an agreed statement: 9.** Partly: 4. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-clarithromycin-about | 4 | 4 |
 | pmc10341596 | 2 | 1 |
-| nhs-clarithromycin-side-effects | 1 | 0 |
+| nhs-clarithromycin-side-effects | 2 | 0 |
 | gov-dsu-erythromycin | 2 | 2 |
 | pmc9996752 | 5 | 2 |
 | nhs-clarithromycin-who | 3 | 2 |
@@ -17,10 +17,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-dsu-atorvastatin-interactions | 2 | 1 |
 | nhs-clarithromycin-interactions | 1 | 1 |
 | nhs-clarithromycin-questions | 3 | 1 |
+| nhs-clarithromycin-how | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | Class and how it stops bacteria growing | partly | 2, 3 |
+| 1 | How it works | Class and how it stops bacteria growing | partly | 2, 3, 27, 28, 29 |
 | 2 | How it works | Resistance | written, not agreed | 4 |
 | 3 | When it is used | Common uses | agreed | 5 |
 | 4 | When it is used | Penicillin allergy | agreed | 6 |

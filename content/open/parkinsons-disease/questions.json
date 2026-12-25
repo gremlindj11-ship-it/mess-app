@@ -7,7 +7,7 @@
    "id": "pd-diagnosis",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "What might come before the tremor?",
    "stem": "A man asks which test will prove he has Parkinson's disease.",
    "task": "Which answer is most accurate?",
    "options": [
@@ -41,7 +41,7 @@
    "id": "pd-drug-cause",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "Is it really Parkinson’s?",
    "stem": "A woman develops tremor, rigidity and slowness after starting a new tablet for psychosis.",
    "task": "Which explanation fits best?",
    "options": [
@@ -75,7 +75,7 @@
    "id": "pd-levodopa",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "Why does levodopa wear off?",
    "stem": "A man with Parkinson's disease asks how levodopa helps his movement.",
    "task": "Which answer is most accurate?",
    "options": [
@@ -109,7 +109,7 @@
    "id": "pd-sba-nbm",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "No tablets today: can levodopa stop?",
    "stem": "A 74-year-old man with Parkinson's disease has a bowel obstruction. He is vomiting, has a nasogastric tube on free drainage and is waiting for surgery. His next levodopa dose is due now. He is likely to be nil by mouth for several days.",
    "task": "What is the best way to manage his Parkinson's treatment?",
    "options": [
@@ -163,7 +163,7 @@
    "id": "pd-sba-wearingoff",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "Why does levodopa wear off?",
    "stem": "A 68-year-old woman with Parkinson's disease takes immediate-release levodopa three times a day. Each dose works well for about four hours. She then becomes slow and stiff until an hour after her next dose. She has no involuntary movements, dizziness or hallucinations.",
    "task": "Which change to her treatment is most appropriate?",
    "options": [
@@ -217,7 +217,7 @@
    "id": "pd-sba-dyskinesia",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "Why does levodopa wear off?",
    "stem": "A 63-year-old man has taken levodopa for Parkinson's disease for eight years. About an hour after each dose, when he can walk freely, his arms and trunk make flowing, twisting movements that he cannot control. They fade before the next dose. He is alert and has no fever.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -272,7 +272,7 @@
    "id": "pd-sba-psp",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "Is it really Parkinson’s?",
    "stem": "A 67-year-old man has had slowness and stiffness for a year. He has fallen backwards six times, starting within months of his first symptoms. He looks permanently surprised and cannot look down when asked. Levodopa has not helped. He has no hallucinations, and his standing blood pressure is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -307,10 +307,10 @@
      "t": "Dementia with Lewy bodies",
      "role": "elsewhere",
      "rows": [
-      33,
+      30,
       29
      ],
-     "why": "This is suggested by visual hallucinations and fluctuating cognition, which he does not have."
+     "why": "This would not explain a vertical gaze palsy with early backward falls."
     },
     {
      "t": "Corticobasal syndrome",
@@ -328,7 +328,7 @@
    "id": "pd-sba-impulse",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "What else can help?",
    "stem": "A 54-year-old man with Parkinson's disease has lost his savings through online gambling, which he had never done before. It began two months after one of his medicines was increased. He also falls asleep suddenly in the day. He has no past mental health problems.",
    "task": "Which of his medicines is the most likely cause?",
    "options": [
@@ -383,7 +383,7 @@
    "id": "pd-sba-hyperpyrexia",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Replacing dopamine",
+   "story_step": "No tablets today: can levodopa stop?",
    "stem": "A 77-year-old woman with Parkinson's disease was admitted after a hip fracture. Her medicines were left off the drug chart for three days. She is now rigid, drowsy and sweating, with a temperature of 39.4°C and a very high creatine kinase. She has had no antipsychotics or antiemetics.",
    "task": "As well as supportive care, what is the most important step?",
    "options": [
@@ -399,10 +399,9 @@
      "t": "Give haloperidol if she becomes agitated",
      "role": "do not",
      "rows": [
-      28,
       25
      ],
-     "why": "Many antipsychotics block dopamine receptors and commonly worsen parkinsonism."
+     "why": "This leaves her without dopaminergic treatment, and mortality is substantial if that is not promptly restored."
     },
     {
      "t": "Withhold levodopa until her fever settles",
@@ -426,13 +425,65 @@
      "t": "Give metoclopramide to help absorption",
      "role": "do not",
      "rows": [
-      27,
-      25
+      25,
+      24
      ],
-     "why": "This dopamine antagonist may worsen her symptoms."
+     "why": "Her medicines were stopped, and this does not restore them. Dopaminergic treatment needs to be restored promptly."
     }
    ],
    "idea": "Parkinsonism-hyperpyrexia syndrome carries substantial mortality if dopaminergic therapy is not promptly restored."
+  },
+  {
+   "id": "pd-sba-antipsychotic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it really Parkinson’s?",
+   "stem": "A 52-year-old woman started an antipsychotic four months ago. Over the past two months she has become slow and stiff, with a tremor in both hands. She had no movement problems before. Her eye movements and balance are normal, and she has had no falls. Her mental health is stable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Review whether the drug can be stopped",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Start levodopa combined with carbidopa",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Levodopa treats Parkinson's disease. Her symptoms began after a medicine that can cause parkinsonism."
+    },
+    {
+     "t": "Start pramipexole at a low dose",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "Dopamine agonists treat Parkinson's disease. The likely cause here is a medicine, and symptoms usually improve after stopping it."
+    },
+    {
+     "t": "Add amantadine to control the movements",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Amantadine can be added for dyskinesia caused by levodopa, which she does not take."
+    },
+    {
+     "t": "Refer for deep brain stimulation",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This may be offered to some people with Parkinson's disease. A likely medicine cause should be dealt with first."
+    }
+   ],
+   "idea": "Certain antipsychotics can cause parkinsonism (tremor, rigidity and slowness), which usually improves after the medicine is stopped."
   }
  ]
 }

@@ -6,6 +6,7 @@
 // When a row is reworded, disputed or withdrawn, everything listed against it drops out until it is checked again:
 // links by their stamp (which carries the row's stamp), and stories, questions and cards because their builders take agreed
 // rows only. This list is how an editor sees that before making the change.
+import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -13,7 +14,7 @@ import vm from 'node:vm';
 import { objs, stamp } from './rights.mjs';
 import { heldRows } from './audit-holds.mjs';
 
-const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open');
+const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open');
 const args = process.argv.slice(2), ROWQ = args.includes('--row') ? args.slice(args.indexOf('--row') + 1, args.indexOf('--row') + 3) : null;
 const OUT = !ROWQ && args[0] && !args[0].startsWith('--') ? args[0] : OPEN;
 const read = (f) => existsSync(f) ? objs(readFileSync(f, 'utf8')) : [];

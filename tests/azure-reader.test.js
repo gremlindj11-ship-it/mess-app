@@ -21,7 +21,7 @@ for (const ep of ['https://mess-checks.services.ai.azure.com/models/chat/complet
 // a story DeepSeek wrote can't be read by DeepSeek on Azure: azure-deepseek is a file name, the writer is still deepseek
 { const tmp = mkdtempSync(path.join(os.tmpdir(), 'mess-az-')), dir = path.join(tmp, 'sarcoidosis'), log = path.join(tmp, 'log.txt');
   cpSync('content/open/sarcoidosis', dir, { recursive: true });
-  const sj = path.join(dir, 'story.json'); require('node:fs').writeFileSync(sj, readFileSync(sj, 'utf8').replace(/"writer": *"gpt"/, '"writer": "deepseek"'));
+  const sj = path.join(dir, 'story.json'); require('node:fs').writeFileSync(sj, readFileSync(sj, 'utf8').replace(/"writer": *"[^"]*"/, '"writer": "deepseek"'));
   const r = spawnSync(process.execPath, ['--import', fake, 'tools/ai-factcheck.mjs', dir, '--story', '--provider', 'azure'],
     { encoding: 'utf8', env: { ...process.env, AZURE_AI_KEY: 'test', AZURE_AI_ENDPOINT: 'https://mess-checks.services.ai.azure.com/models', FAKE_LOG: log }, timeout: 60000 });
   if (r.status === 0 || existsSync(path.join(dir, 'storycheck.azure-deepseek.csv'))) errs.push('DeepSeek on Azure read a story DeepSeek wrote:\n' + (r.stdout + r.stderr).slice(-400));

@@ -1,15 +1,21 @@
 # Acetazolamide: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A medicine: a carbonic anhydrase inhibitor.
-2. **The one idea.** One enzyme in several organs: less fluid in the eye, less bicarbonate in the blood.
-3. **Shape.** Mechanism, uses, side effects, cautions, look-alikes.
-4. **Mixed up with.** Dorzolamide; mannitol.
-5. **Often got wrong.** Missing the acidosis; carrying on when urine stops.
-6. **Arbitrary lists.** The trial figures; left out.
+**The question that runs through it:** Someone takes acetazolamide for months and gets tired, with an upset stomach. What is the likely link? Asked first (predict), answered in step 1 (14, 5) and asked again a week later (explain: 5, 14). 
+
+1. **What kind of thing is this?** A drug.
+2. **The one idea.** It blocks carbonic anhydrase, an enzyme used in the eye and the kidney. In the eye, less fluid is made, so the pressure falls. (3, 4)
+3. **Shape.** Mechanism. The steps are: 1. How does it work?; 2. What is it for?; 3. What can it do?; 4. Who should you worry about?; 5. What could they have instead?.
+4. **Mixed up with.** Mannitol, an osmotic diuretic (25).
+5. **Often got wrong.** Counting on it as a diuretic (6).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses, altitude advice, monitoring.
-9. **Which teaching moves, and why?** Cause first, because the enzyme explains both the benefit and the acidosis.
+8. **Not told by the agreed rows.** Whether anyone with a past sulfonamide reaction can have it; Doses; Checking bicarbonate and kidney function.
+9. **Which teaching moves, and why?** Mechanism first in step 1.
 
-**Statements not used:** 2, 7, 10, 13, 17, 19, 23, 24 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** An eye drug makes the blood acidic (5, 14).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 10, 21. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

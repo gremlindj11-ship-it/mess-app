@@ -1,15 +1,19 @@
 # Obstetric cholestasis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A liver disorder of pregnancy.
-2. **The one idea.** Bile acids rise: the mother itches and the baby is at risk.
-3. **Shape.** mechanism: build-up, itch, tests, baby, treatment, recovery.
-4. **Mixed up with.** Harmless itching in pregnancy and other liver disease.
-5. **Often got wrong.** Stopping at one set of normal blood tests; trusting a normal cardiotocograph; thinking ursodeoxycholic acid protects the baby.
-6. **Arbitrary lists.** Risk factors stay as one list.
-7. **Pictures or tables.** None needed.
-8. **Not told by the agreed rows.** Bile acid cut-offs, week of birth, vitamin K, contraception.
-9. **Which teaching moves, and why?** Cause first, because raised bile acids explain the itch, the test and the plan for birth.
+**The question that runs through it:** A woman with obstetric cholestasis has a normal cardiotocograph and a baby that is moving well. Does that rule out danger to the baby? Asked first (predict), answered in step 4 (25) and asked again a week later (explain: 25, 24). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 14, 24 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** The mother itches, but the danger is to the baby. Bile isn't moved out of her liver cells properly, so bile acids build up in her blood.
+2. **The one idea.** The mother itches, but the danger is to the baby. Bile isn't moved out of her liver cells properly, so bile acids build up in her blood. (3, 7, 25)
+3. **Shape.** Mechanism. What makes you suspect it?; How do you prove it?; How do you look after them?; Why is the baby at risk?; What else can happen?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Bile acid cut-offs for diagnosis and severity; The week of birth for each bile acid level; When to give vitamin K; Contraception afterwards.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 26, 29, 30. "trim" drops them until they are agreed.

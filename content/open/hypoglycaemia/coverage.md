@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 59. Checked by at least one checker: 46. **Agreed by two: 35.**
+- Statements written: 62. Checked by at least one checker: 58. **Agreed by two: 35.**
 - Checklist items: 19. **With an agreed statement: 8.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-low-blood-sugar-hypoglycaemia | 24 | 11 |
+| nhs-low-blood-sugar-hypoglycaemia | 26 | 11 |
 | pmc10887081 | 15 | 14 |
 | pmc12165273 | 5 | 3 |
 | pmc10606153 | 7 | 7 |
@@ -16,16 +16,16 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc5963053 | 1 | 0 |
 | gov-diabetes-driving | 2 | 0 |
 | gov-dvla-diabetes | 2 | 0 |
-| nhs-insulin | 1 | 0 |
+| nhs-insulin | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What low blood sugar is | written, not agreed | 2 |
 | 2 | Causes | Diabetes medicines and other risks | agreed | 3, 4, 5, 54, 55 |
 | 3 | Presentation | Symptoms and severe signs | agreed | 6, 7 |
-| 4 | Management | Treating a hypo yourself | written, not agreed | 8, 9, 10, 11, 20, 50, 51, 52, 53 |
+| 4 | Management | Treating a hypo yourself | written, not agreed | 8, 9, 10, 11, 20, 50, 51, 52, 53, 61, 62 |
 | 5 | Escalation | Severe hypo: glucagon and 999 | agreed | 12, 13, 14, 21, 22, 49 |
-| 6 | Prevention | Lowering the risk and when to see a GP | agreed | 15, 17, 18, 56, 57, 58, 60 |
+| 6 | Prevention | Lowering the risk and when to see a GP | agreed | 15, 17, 18, 56, 57, 58, 60, 63 |
 | 7 | Without diabetes | Causes in people without diabetes | agreed | 16, 19 |
 | 8 | Pathophysiology | How the body defends against low glucose | partly | 27, 28, 29 |
 | 9 | Presentation | Warning symptoms and symptoms from the brain | partly | 23, 24, 25, 26 |

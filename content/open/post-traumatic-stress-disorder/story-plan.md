@@ -1,15 +1,19 @@
 # Post-traumatic stress disorder: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A mental health condition that follows a traumatic event (2).
-2. **The one idea.** The event keeps returning, and trauma-focused therapy is among the treatments (10, 22).
-3. **Shape.** Mechanism: trauma and risk, symptoms, complex PTSD and look-alikes, treatment, what to avoid, outlook.
-4. **Mixed up with.** Acute stress disorder (17, 20); borderline personality disorder (19).
-5. **Often got wrong.** Offering debriefing to everyone after a trauma (30, 31); missing late onset (14).
-6. **Arbitrary lists.** Causes (3) and adult symptoms (11) stay lists.
+**The question that runs through it:** Someone has just been through a terrible accident. Which medicine prevents PTSD? Asked first (predict), answered in step 4 (32) and asked again a week later (explain: 32, 24, 29). Those rows also rule out the wrong options. No source shows that students pick them.
+
+1. **What kind of thing is this?** Most of us think of flashbacks. But PTSD can also show up as headaches, irritability, or a child replaying the event in their games.
+2. **The one idea.** Most of us think of flashbacks. But PTSD can also show up as headaches, irritability, or a child replaying the event in their games. (10, 11, 12, 13)
+3. **Shape.** Mechanism. What does it look like?; Is it something else?; How do you treat it?; What should you not do after a trauma?; Who gets it?; How does it turn out?.
+4. **Mixed up with.** Acute stress disorder, adjustment disorder and borderline personality disorder (17, 19, 20).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Formal criteria, questionnaires, doses, choice between therapies.
-9. **Which teaching moves, and why?** Cause first in step 1, then why early debriefing may do harm (31).
+8. **Not told by the rows.** The formal diagnostic criteria and time limits; Screening questionnaires; Medicine doses; Choice between trauma-focused CBT and EMDR.
+9. **Which teaching moves, and why?** Cause first in step 1. 
 
-**Statements not used:** 2, 9, 18, 20, 21, 25, 26, 27, 28, 30, 35 (disputed, held or detail kept for questions and cards).
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 3, 4, 6, 7, 8, 9, 15, 18, 21, 22, 23, 26, 27, 28, 30, 31. "trim" drops them until they are agreed.

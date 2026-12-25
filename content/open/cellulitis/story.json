@@ -1,67 +1,175 @@
 {
   "topic": "Cellulitis",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers cellulitis: how it starts, how it looks, where it occurs, treatment and self-care, emergency signs, complications and preventing it coming back.",
-  "not_covered": "The gaps list risk factors, how long antibiotics are taken, what to expect in the first days of treatment, and telling it apart from other red legs.",
-  "idea": "Cellulitis is a skin infection, usually from bacteria entering through broken skin, that causes painful, hot and swollen skin; early antibiotic treatment can prevent it becoming more serious.",
-  "idea_rows": [2, 3, 16],
+  "covers": "It covers how bacteria get in, how cellulitis looks, emergency signs, treatment and self-care, and preventing it coming back.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Cellulitis is an infection of the skin that can become serious without prompt antibiotic treatment.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "The skin is red, hot and spreading, but no cut can be found. Is cellulitis still possible?",
+    "opts": [
+      "Yes, the break may be too small to see",
+      "No, there must be a visible wound",
+      "No, unless they caught it from someone"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Cellulitis usually arises from bacteria infecting deeper layers through broken or cracked dry skin. The break may be too small to see, and it does not spread from person to person.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "How does cellulitis start, and why can you not catch it?",
+    "check": [
+      "Bacteria get into deeper layers through broken or cracked dry skin",
+      "The break may be too small to see",
+      "It affects deeper skin layers, so it does not spread from person to person"
+    ],
+    "rows": [
+      16
+    ]
+  },
   "steps": [
     {
-      "h": "Bacteria get in through broken skin",
+      "h": "How did it get in?",
       "section": "Pathophysiology",
       "pts": [
-        { "row": 2 },
-        { "row": 16, "short": "Cellulitis usually comes from bacteria infecting deeper skin layers through broken or cracked skin, such as a cut or bite; it does not spread between people." }
+        {
+          "row": 16,
+          "short": "It usually arises from bacteria infecting deeper layers through broken or cracked dry skin. The break may be too small to see. It does not spread from person to person (more in the full wording)."
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 17,
+          "short": "Risk is higher with poor circulation, weak immunity, lymphoedema, injecting drugs, a surgical wound or previous cellulitis. People at higher risk should treat athlete's foot promptly."
+        }
       ]
     },
     {
-      "h": "Red, hot, swollen skin",
-      "bridge": "Cellulitis causes painful, hot and swollen skin.",
+      "h": "What are you looking at?",
       "section": "Presentation",
-      "pts": [{ "row": 4 }, { "row": 6 }]
-    },
-    {
-      "h": "Antibiotics early",
-      "bridge": "Early antibiotic treatment can prevent cellulitis becoming more serious.",
-      "section": "Management",
       "pts": [
-        { "row": 3 },
-        { "row": 9 },
-        { "row": 11, "short": "Alongside antibiotics, painkillers, raising the affected part, moving the nearby joint and drinking enough can help recovery." }
+        {
+          "row": 4
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 23
+        }
       ]
     },
     {
-      "h": "When it is an emergency",
-      "bridge": "Some signs may indicate life-threatening complications.",
+      "h": "When is it more than skin?",
       "section": "Complications",
       "pts": [
-        { "row": 14, "short": "Call 999 or go to A&E for a very high temperature, rapid heartbeat or breathing, purple patches, dizziness, confusion or cold clammy skin." },
-        { "row": 13 }
+        {
+          "row": 14,
+          "short": "Call 999 or go to A&E for a very high temperature or shivering, fast heartbeat or breathing, purple patches, faintness, confusion, cold clammy skin or loss of consciousness (more in the full wording)."
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 18,
+          "short": "Necrotising fasciitis can look like cellulitis. Early on it may cause intense pain, which may seem much worse than the wound suggests, or loss of feeling, with redness, swelling and flu-like symptoms."
+        },
+        {
+          "row": 20
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Later signs of necrotising fasciitis, which is rare and life-threatening, can include vomiting and diarrhoea, confusion, and blisters or black, purple or grey blotches (less obvious on black or brown skin)."
+        }
       ]
     },
     {
-      "h": "Stopping it coming back",
-      "bridge": "People who have had cellulitis can reduce the risk of it coming back.",
+      "h": "What helps besides antibiotics?",
+      "section": "Management",
       "pts": [
-        { "row": 12, "short": "Keeping skin clean and moisturised, cleaning cuts and using antiseptic cream, and protecting skin from cuts can reduce the risk of it coming back." },
-        { "row": 10 }
+        {
+          "row": 3,
+          "short": "People with painful, hot and swollen skin should get an urgent GP appointment or NHS 111 help. Early antibiotic treatment can prevent it becoming more serious."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 11,
+          "short": "Alongside antibiotics, paracetamol or ibuprofen, raising the affected part, moving the nearby joint and drinking enough may help. Avoid compression stockings until recovered."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it coming back?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10
+        }
       ],
       "read_more": [
-        { "t": "NHS: Cellulitis", "url": "https://www.nhs.uk/conditions/cellulitis/" }
+        {
+          "t": "NHS: Cellulitis",
+          "url": "https://www.nhs.uk/conditions/cellulitis/"
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Keep the skin clean and moisturised, clean cuts and apply antiseptic cream, wear suitable clothes and shoes, and use gloves for outdoor work."
+        }
       ]
     }
   ],
   "remember": [
-    "Cellulitis is a skin infection treated with antibiotics.",
+    "The skin break that lets cellulitis in may be too small to see.",
     "Cellulitis does not spread from person to person.",
-    "It occurs more often on the lower limbs."
+    "Cellulitis with confusion, fast breathing or purple patches needs 999 or A&E."
   ],
-  "moves": [{ "move": "sequence", "step": 3 }],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      16
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
   "gaps": [
-    { "t": "Who is at higher risk" },
-    { "t": "How long antibiotics are taken, and what to expect in the first days" },
-    { "t": "Telling cellulitis apart from other causes of a red leg" }
-  ]
+    {
+      "t": "Necrotising fasciitis"
+    },
+    {
+      "t": "Which antibiotic, and for how long"
+    },
+    {
+      "t": "The bacteria that usually cause it"
+    },
+    {
+      "t": "Conditions that look like cellulitis"
+    }
+  ],
+  "trim": true
 }

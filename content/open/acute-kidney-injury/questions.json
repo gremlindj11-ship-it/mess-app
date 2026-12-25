@@ -7,7 +7,7 @@
    "id": "aki-silent",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Often silent",
+   "story_step": "How would you know?",
    "stem": "A 70-year-old in hospital after surgery feels well, but routine bloods show his creatinine is well above his usual level.",
    "task": "What is the most accurate interpretation?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "aki-dialysis",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Treat the cause",
+   "story_step": "When is dialysis needed?",
    "stem": "A woman with severe acute kidney injury needs dialysis. She asks if it will be for life.",
    "task": "Which answer is most accurate?",
    "options": [
@@ -76,7 +76,7 @@
    "id": "aki-sba-retention",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat the cause",
+   "story_step": "Before, inside or after the kidney?",
    "stem": "A 79-year-old man is brought to hospital drowsy after two days of dribbling urine. He has had a poor stream for a year. His blood pressure is 158/84 mmHg and he is not dehydrated. There is a smooth, dull swelling from his pubis to his umbilicus. His creatinine is 480 µmol/L, having been 92 µmol/L in the summer. His potassium is 5.4 mmol/L.",
    "task": "What is the most appropriate immediate management?",
    "options": [
@@ -109,10 +109,10 @@
      "t": "Urgent haemodialysis",
      "role": "elsewhere",
      "rows": [
-      35,
-      36
+      36,
+      31
      ],
-     "why": "Dialysis can wait while a reversible cause is treated, and he has no urgent indication."
+     "why": "Dialysis may be delayed in a stable person while a reversible cause is treated. A catheter treats his."
     },
     {
      "t": "Kidney biopsy",
@@ -130,7 +130,7 @@
    "id": "aki-sba-medicines",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Treat the cause",
+   "story_step": "Before, inside or after the kidney?",
    "stem": "A 74-year-old woman with high blood pressure has had vomiting and diarrhoea for three days. She takes ramipril, furosemide, atorvastatin and paracetamol. Her mouth is dry, pulse 104 beats per minute and blood pressure 94/58 mmHg. Her creatinine is 212 µmol/L, having been 88 µmol/L. Urine dipstick is normal and ultrasound shows no obstruction. Intravenous fluid is started.",
    "task": "Which change to her medicines is most appropriate?",
    "options": [
@@ -182,7 +182,7 @@
    "id": "aki-sba-longlie",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Kidneys that suddenly struggle",
+   "story_step": "Before, inside or after the kidney?",
    "stem": "An 81-year-old man is found on his kitchen floor, where he had lain for about 20 hours. His thigh is swollen and tender. His urine is dark brown. Dipstick is strongly positive for blood, but microscopy shows no red cells. His creatinine is 310 µmol/L and creatine kinase is very high. His bladder is empty on scanning.",
    "task": "What best explains his kidney injury?",
    "options": [
@@ -235,7 +235,7 @@
    "id": "aki-sba-interstitial",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Tests",
+   "story_step": "Before, inside or after the kidney?",
    "stem": "A 62-year-old woman feels tired three weeks after starting omeprazole for indigestion. She has a faint widespread rash and a temperature of 37.9°C. Her blood pressure is 128/74 mmHg and she is well hydrated. Her creatinine is 246 µmol/L, having been 71 µmol/L. Urine shows white cells, no red cells and a trace of protein. Urine culture is negative and ultrasound is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -288,15 +288,15 @@
    "id": "aki-sba-dialysis",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Treat the cause",
-   "stem": "A 70-year-old man in intensive care has acute kidney injury from sepsis. He has passed almost no urine for a day despite good blood pressure. He is now breathless with pulmonary oedema that has not improved with high-dose furosemide. His potassium is 6.9 mmol/L and remains high after repeated medical treatment.",
+   "story_step": "When is dialysis needed?",
+   "stem": "A 70-year-old man in intensive care has stage 3 acute kidney injury after a crush injury to both thighs. He has passed almost no urine for a day despite good blood pressure. He is now breathless with pulmonary oedema that has not improved with high-dose furosemide. His potassium is 6.9 mmol/L and remains high after repeated medical treatment.",
    "task": "What is the most appropriate management?",
    "options": [
     {
-     "t": "Start kidney replacement therapy",
+     "t": "Arrange emergency dialysis",
      "role": "key",
      "rows": [
-      35,
+      43,
       36
      ]
     },
@@ -328,18 +328,18 @@
      "t": "Arrange an urgent kidney biopsy",
      "role": "elsewhere",
      "rows": [
-      25
+      43
      ],
-     "why": "Sepsis is a likely cause of tubular necrosis. A biopsy would not treat his overload or potassium."
+     "why": "A biopsy would not lower his potassium or clear the fluid from his lungs."
     }
    ],
-   "idea": "Volume overload and electrolyte disturbance are common indications for dialysis, which can be delayed only if the person is stable."
+   "idea": "When severe hyperkalaemia comes with almost no urine, continuing potassium release and fluid overload that loop diuretics are unlikely to shift, emergency dialysis is needed."
   },
   {
    "id": "aki-sba-onekidney",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Tests",
+   "story_step": "Before, inside or after the kidney?",
    "stem": "A 45-year-old man has severe left loin pain. CT shows a stone completely blocking his left ureter, with swelling of the left kidney. He has no fever. He is surprised to hear that his creatinine is 78 µmol/L, the same as last year, because he has been told that the left kidney is blocked.",
    "task": "What best explains his normal creatinine?",
    "options": [
@@ -387,6 +387,57 @@
     }
    ],
    "idea": "Creatinine usually stays normal when only one of two kidneys is obstructed."
+  },
+  {
+   "id": "aki-sba-normalecg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The ECG is normal: is potassium safe?",
+   "stem": "A 66-year-old woman with acute kidney injury has a potassium of 7.2 mmol/L, confirmed on a repeat sample. She feels well. Her pulse is 78 beats per minute and her 12-lead ECG is normal. A colleague suggests that she can go to a ward without a monitor.",
+   "task": "Which conclusion about her heart is correct?",
+   "options": [
+    {
+     "t": "She may still be at risk of an arrhythmia",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "She is safe while the ECG stays normal",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "A normal ECG does not exclude dangerous hyperkalaemia."
+    },
+    {
+     "t": "She is safe because her pulse rate is normal",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "A slow rhythm identifies people who need immediate treatment, but a normal rate does not exclude danger."
+    },
+    {
+     "t": "She probably has a falsely high potassium",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "The result was confirmed on a repeat sample, and a normal ECG does not disprove it."
+    },
+    {
+     "t": "She will be at risk only if she passes no urine",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      38
+     ],
+     "why": "Passing little or no urine is part of the case for emergency dialysis. High potassium can be dangerous without it."
+    }
+   ],
+   "idea": "A normal ECG does not exclude dangerous hyperkalaemia."
   }
  ]
 }

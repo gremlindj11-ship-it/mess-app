@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 9.**
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 9.**
 - Checklist items: 21. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 12. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-vasculitis | 2 | 1 |
 | pmc11509434 | 4 | 3 |
-| pmc8037363 | 17 | 4 |
+| pmc8037363 | 18 | 4 |
 | pmc7505874 | 2 | 1 |
 | pmc9632681 | 1 | 0 |
 | nhs-giant-cell-arteritis | 1 | 0 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Presentation | Nose, lung, kidney, nerve and skin signs | written, not agreed | 9, 10, 11, 12, 13 |
 | 7 | Presentation | Clues to each type | agreed | 7, 14, 16 |
 | 8 | Confused with | Infection and other lung bleeding | written, not agreed | 17 |
-| 9 | Often missed | Months of vague illness, sinusitis or late-onset asthma | partly | 14, 15 |
+| 9 | Often missed | Months of vague illness, sinusitis or late-onset asthma | partly | 14, 15, 32 |
 | 10 | Investigations | ANCA types and their limits | agreed | 18, 19, 20 |
 | 11 | Investigations | Biopsy | agreed | 21, 22 |
 | 12 | Investigations | Imaging of large vessels | written, not agreed | 23 |

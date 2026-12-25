@@ -7,7 +7,7 @@
    "id": "cf-sba-sweat",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Finding it",
+   "story_step": "Is it definitely cystic fibrosis?",
    "stem": "A 3-week-old girl has a newborn blood spot result that suggests cystic fibrosis. She was born at term, is feeding well and is gaining weight. Examination is normal.",
    "task": "What is the most appropriate next test?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "cf-sba-enz",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Food and the channel itself",
+   "story_step": "Feed them, and fix the channel",
    "stem": "A 2-year-old boy with cystic fibrosis is hungry all the time but has dropped two centiles in weight. His stools are pale, greasy and hard to flush away. His chest is clear.",
    "task": "Which treatment is most likely to correct this problem?",
    "options": [
@@ -111,7 +111,7 @@
    "id": "cf-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How it shows",
+   "story_step": "What do you notice?",
    "stem": "A 14-year-old boy who moved to the UK last year has had a wet cough for years and several chest infections. He was told he had asthma, but inhalers have not helped. He is thin, has finger clubbing and often has sinusitis. His stools are bulky and greasy.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -167,7 +167,7 @@
    "id": "cf-sba-pseud",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Looking after the lungs",
+   "story_step": "Keep the lungs clear",
    "stem": "A 7-year-old girl with cystic fibrosis is well at her routine clinic visit. Her sputum culture grows Pseudomonas aeruginosa for the first time. Her lung function is unchanged.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -179,36 +179,38 @@
      ]
     },
     {
-     "t": "Repeat the culture in a year and treat if she is unwell",
-     "role": "do not",
+     "t": "Repeat the culture in three months before treating",
+     "role": "elsewhere",
      "rows": [
       22
      ],
-     "why": "Early eradication is a core part of care, even without symptoms."
+     "why": "A new Pseudomonas infection should be cleared early, even if she is well."
     },
     {
-     "t": "Stop airway clearance until cultures are clear",
-     "role": "do not",
+     "t": "Step up her airway clearance alone",
+     "role": "elsewhere",
      "rows": [
+      22,
       21
      ],
-     "why": "Airway clearance is part of the backbone of daily care."
+     "why": "This helps her lungs but won't clear the new infection."
     },
     {
-     "t": "Refer her for lung transplant",
+     "t": "Give a short course of oral steroids",
      "role": "elsewhere",
      "rows": [
-      31
+      22
      ],
-     "why": "This is for people whose symptoms are not controlled by other treatments."
+     "why": "Care includes clearing new Pseudomonas early."
     },
     {
-     "t": "Repeat her sweat test to confirm the diagnosis",
+     "t": "Start long-term dornase alfa alone",
      "role": "elsewhere",
      "rows": [
-      16
+      22,
+      21
      ],
-     "why": "Her diagnosis is known, and the test does not guide infection care."
+     "why": "This is part of daily lung care; the new infection needs clearing early."
     }
    ],
    "idea": "Early eradication of new Pseudomonas infection is a core part of infection care in cystic fibrosis."
@@ -217,7 +219,7 @@
    "id": "cf-sba-vas",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Complications and outlook",
+   "story_step": "What comes later",
    "stem": "A 31-year-old man with cystic fibrosis and his partner have been trying for a pregnancy for two years. He has normal erections and normal testosterone. Semen analysis shows no sperm.",
    "task": "What is the most likely reason?",
    "options": [

@@ -11,12 +11,13 @@
 //  3. New-process statements (content/open/**/statements.csv): every one cites a saved source
 //     (content/open-sources/*.json) that belongs to an entry a model may read, under an open licence.
 //  4. Every In practice source link in the app goes to a site in the register.
+import { fileURLToPath } from 'node:url';
 import { readFileSync, readdirSync, statSync, existsSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import vm from 'node:vm';
 import { REGISTER, OPEN, sourceFor, byId, mayWrite, maySecond, maySave, claimId, objs, permissionGap, licenceOk } from './rights.mjs';
 
-const args = process.argv.slice(2), root = resolve(args.find(a => !a.startsWith('--')) || new URL('../', import.meta.url).pathname), FREEZE = args.includes('--freeze');
+const args = process.argv.slice(2), root = resolve(args.find(a => !a.startsWith('--')) || fileURLToPath(new URL('../', import.meta.url))), FREEZE = args.includes('--freeze');
 const errs = [], warns = [], rel = (p) => relative(root, p);
 const walk = (dir, test, out = []) => { if (!existsSync(dir)) return out; for (const n of readdirSync(dir)) { const p = join(dir, n); if (statSync(p).isDirectory()) { if (n !== 'sources') walk(p, test, out); } else if (test(n)) out.push(p); } return out; };
 

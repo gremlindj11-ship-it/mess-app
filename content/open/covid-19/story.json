@@ -5,136 +5,130 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how SARS-CoV-2 infects the lungs, symptoms and emergency signs, testing, early antivirals, oxygen and dexamethasone, tocilizumab, blood clots and long COVID.",
   "not_covered": "The gaps list hospital anticoagulation, isolation times, vaccine dates and the choice of monoclonal antibody.",
-  "idea": "COVID-19 has an early viral phase, treated with antivirals in people at highest risk, and a later inflammatory phase, treated with dexamethasone when oxygen is needed.",
+  "idea": "COVID-19 has two phases, and each needs different treatment: antivirals for the virus first, anti-inflammatory drugs for the inflammation later.",
   "idea_rows": [
-    25,
-    15,
-    20
+    25
   ],
   "steps": [
     {
-      "h": "How the virus gets in",
-      "bridge": "SARS-CoV-2 enters by binding its spike protein to the ACE2 receptor on host cells.",
+      "h": "Could it be COVID-19?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Fever, a cough that won't stop, loss of smell or taste, breathlessness, aches, tiredness, an upset tummy."
+        },
+        {
+          "row": 10,
+          "short": "It looks a lot like a cold or flu."
+        },
+        {
+          "row": 12,
+          "short": "People at highest risk should do a lateral flow test as soon as symptoms start. They may be able to have treatment."
+        },
+        {
+          "row": 11,
+          "short": "Call an ambulance or go to A&E: sudden chest pain, too breathless to finish a sentence at rest, coughing up blood, a collapse or a first fit."
+        },
+        {
+          "row": 33,
+          "short": "Highest risk: some cancers, sickle cell disease, chronic kidney disease, weak immunity or an organ transplant."
+        },
+        {
+          "row": 31,
+          "short": "At highest risk and positive, or short of breath: urgent GP appointment."
+        }
+      ]
+    },
+    {
+      "h": "What does the virus do?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "It spreads very easily through close contact with people who have the virus, in small droplets released by breathing, speaking, coughing or sneezing."
-        },
-        {
-          "row": 4,
-          "short": "Lung and small intestine epithelial cells with high ACE2 expression are first infected."
+          "short": "It spreads in droplets when someone breathes, speaks, coughs or sneezes."
         },
         {
           "row": 5,
-          "short": "It most likely affects alveolar epithelial cells, leading to bilateral diffuse alveolar damage."
-        },
-        {
-          "row": 6,
-          "short": "Occasionally, aggressive inflammatory responses progress to severe pneumonia, cytokine storm and acute respiratory distress syndrome."
-        }
-      ]
-    },
-    {
-      "h": "Symptoms and who is at risk",
-      "bridge": "Most people recover on their own, but COVID-19 can make some people seriously ill.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 9,
-          "short": "Can include high temperature, continuous cough, loss or change of smell or taste, breathlessness, tiredness, aches, headaches, sore throat or diarrhoea."
-        },
-        {
-          "row": 10,
-          "short": "Symptoms are very similar to those of a cold or flu."
-        },
-        {
-          "row": 7,
-          "short": "People may be at highest risk with certain cancers, sickle cell disease, CKD stage 4 or 5, an organ transplant or a condition affecting the immune system."
-        },
-        {
-          "row": 11,
-          "short": "Call 999 or go to A&E for sudden chest pain, severe or suddenly worse breathlessness, coughing up blood, collapse, fainting or a first seizure."
-        }
-      ]
-    },
-    {
-      "h": "Tests",
-      "bridge": "Testing matters most for people who may be able to have treatment.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 12,
-          "short": "People at highest risk should take a rapid lateral flow test as soon as symptoms start."
+          "short": "In the lungs it damages the air sacs on both sides. They fill with fluid and inflammatory cells."
         },
         {
           "row": 13,
-          "short": "Lymphopenia is frequent and is associated with advanced disease stages and mortality."
+          "short": "Lymphocytes move into the tissues, so the blood count falls. A low count goes with worse disease."
         }
       ]
     },
     {
-      "h": "Early treatment",
-      "bridge": "For most people, rest, fluids and over-the-counter medicines are enough.",
+      "h": "Early: aim at the virus",
       "section": "Management",
       "pts": [
         {
-          "row": 16,
-          "short": "Oral antivirals are available for people at the highest risk of becoming seriously ill."
+          "row": 25,
+          "short": "The early phase gets antivirals, the later one anti-inflammatory drugs."
         },
         {
-          "row": 15,
-          "short": "In early disease, nirmatrelvir boosted with ritonavir should be considered as first-line therapy, but drug interactions may limit its use."
-        },
-        {
-          "row": 17,
-          "short": "It can interact with anti-rejection medicines in particular, and with lipid-lowering, antiarrhythmic and antipsychotic medicines."
+          "row": 14,
+          "short": "Most people need rest, fluids and simple medicines."
         },
         {
           "row": 30,
-          "short": "The other oral antiviral is molnupiravir; a doctor advises which treatment is most suitable."
+          "short": "Highest risk: nirmatrelvir with ritonavir, or molnupiravir."
+        },
+        {
+          "row": 17,
+          "short": "Check for interactions, above all with anti-rejection drugs, and also statins, antiarrhythmics and antipsychotics."
+        },
+        {
+          "row": 19,
+          "short": "If interactions rule it out, IV remdesivir is an option."
         },
         {
           "row": 21,
-          "short": "Corticosteroids are of no benefit in early disease and were linked to a higher risk of death in patients who did not need oxygen."
+          "short": "Steroids don't help here. Without a need for oxygen, they were linked with more deaths."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Ritonavir works by blocking the liver enzymes that break nirmatrelvir down."
         }
       ]
     },
     {
-      "h": "Severe disease in hospital",
-      "bridge": "Respiratory support is the primary focus in people who need hospital care.",
+      "h": "Later: aim at the inflammation",
       "section": "Management",
       "pts": [
         {
-          "row": 20,
-          "short": "Dexamethasone is strongly recommended for patients with hypoxaemia who need oxygen."
+          "row": 22,
+          "short": "In hospital, breathing support is the priority."
         },
         {
-          "row": 23,
-          "short": "Tocilizumab is recommended for hospitalised adults with progressive severe or critical disease and elevated inflammation markers (CRP > 75 mg/L)."
+          "row": 20,
+          "short": "Low oxygen and needing oxygen: dexamethasone is strongly recommended."
         },
         {
           "row": 24,
-          "short": "It blocks the interleukin-6 receptor; interleukin-6 levels are high in severe disease."
+          "short": "If it is severe, tocilizumab blocks the receptor for one of the main inflammatory signals."
+        },
+        {
+          "row": 26,
+          "short": "Watch for clots in the veins, and for DIC."
         }
       ]
     },
     {
-      "h": "What can follow",
-      "bridge": "COVID-19 can cause blood clots, and symptoms can last long after the infection.",
+      "h": "Protect them, and what can follow",
       "section": "Complications",
       "pts": [
         {
-          "row": 26,
-          "short": "Thrombotic events include disseminated intravascular coagulation and venous thromboembolism."
-        },
+          "row": 29,
+          "short": "The vaccine helps protect people at increased risk of serious illness."
+        }
+      ],
+      "more": [
         {
           "row": 27,
-          "short": "The most common symptoms of long COVID include extreme tiredness, shortness of breath, joint pain and aching muscles, and brain fog."
-        },
-        {
-          "row": 29,
-          "short": "The vaccine is usually offered on the NHS in spring and early winter to people who need extra protection."
+          "short": "Long COVID: over 12 weeks of tiredness, breathlessness, aches, and trouble with memory and concentration."
         }
       ],
       "read_more": [
@@ -146,13 +140,13 @@
     }
   ],
   "remember": [
-    "Dexamethasone is recommended for patients with COVID-19 who have hypoxaemia and need oxygen.",
-    "Corticosteroids do not help early COVID-19 and may harm patients who do not need oxygen.",
-    "Nirmatrelvir with ritonavir interacts with many medicines, especially anti-rejection medicines."
+    "Highest risk: test as soon as symptoms start.",
+    "Check for interactions before nirmatrelvir with ritonavir.",
+    "In hospital, breathing support comes first."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "illness script",
       "step": 1
     }
   ],
@@ -169,5 +163,44 @@
     {
       "t": "Which monoclonal antibody works against current variants"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone at high risk has mild COVID-19 and normal oxygen. Would dexamethasone help?",
+    "opts": [
+      "Yes, the earlier the better",
+      "Yes, with antibiotics",
+      "No, the early phase needs an antiviral"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Early on, the virus is the target, so people at highest risk get antivirals. Steroids belong to the later, inflammatory phase.",
+    "rows": [
+      16,
+      25
+    ]
+  },
+  "explain": {
+    "q": "Why are antivirals and steroids used at different times in COVID-19?",
+    "check": [
+      "Early on, the virus drives it: antivirals",
+      "Later, inflammation drives it: anti-inflammatory treatment",
+      "Oral antivirals are for people at the highest risk"
+    ],
+    "rows": [
+      16,
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      17
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
 }

@@ -3,95 +3,175 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what endometriosis is, where it grows, why it hurts, symptoms, why diagnosis is slow, tests and treatment.",
-  "not_covered": "The gaps list adenomyosis, staging, specific hormone medicines and fertility treatment.",
-  "idea": "In endometriosis, cells like those lining the womb grow elsewhere, most often around the womb; they break down and bleed but the blood cannot leave the body, which causes pain. There is no cure, but treatment helps manage symptoms.",
+  "covers": "It covers how endometriosis reaches the pelvis, why it follows the cycle, what to ask, what a normal scan means, hormonal treatment and surgery.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "In endometriosis, cells like those lining the womb grow in other parts of the body. Symptoms arise when these patches break down and bleed but the blood cannot leave the body.",
   "idea_rows": [
     2,
-    3,
-    4,
-    14
+    4
   ],
+  "predict": {
+    "q": "The ultrasound is normal, but the pelvic pain keeps coming back. Is endometriosis ruled out?",
+    "opts": [
+      "No, a normal scan should not exclude it",
+      "Yes, a normal scan rules it out",
+      "Yes, unless CA-125 is raised"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "A normal ultrasound or MRI should not exclude endometriosis. If clinical suspicion and symptoms persist, referral to a specialised unit is recommended.",
+    "rows": [
+      28
+    ]
+  },
+  "explain": {
+    "q": "Why can you not rule out endometriosis with a normal scan or a CA-125 test?",
+    "check": [
+      "A normal ultrasound or MRI should not exclude it",
+      "Refer to a specialised unit if suspicion and symptoms persist",
+      "CA-125 has low sensitivity and specificity as a standalone marker"
+    ],
+    "rows": [
+      28,
+      29
+    ]
+  },
   "steps": [
     {
-      "h": "Womb-like cells in the wrong place",
+      "h": "How does it get there?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2
+          "row": 20,
+          "short": "The best-supported theory is retrograde menstruation: womb contractions drive endometrial fragments through the fallopian tubes to the peritoneal cavity, where they implant."
         },
         {
           "row": 3
-        },
+        }
+      ],
+      "more": [
         {
-          "row": 4
-        },
-        {
-          "row": 9
+          "row": 35
         }
       ]
     },
     {
-      "h": "What it causes",
-      "bridge": "Endometriosis can cause symptoms at any time.",
+      "h": "Why does it follow the cycle?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21
+        }
+      ],
+      "more": [
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "What would make you think of it?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 6
+          "row": 22,
+          "short": "Suspect it in women of reproductive age with severe period pain, pelvic pain and abnormal uterine bleeding, especially with painful sex or defecation, or urinary or gastrointestinal symptoms."
+        },
+        {
+          "row": 23
         },
         {
           "row": 7
         },
         {
-          "row": 8
-        }
-      ]
-    },
-    {
-      "h": "Why diagnosis takes time",
-      "bridge": "Its symptoms look like several other conditions.",
-      "section": "Investigations",
-      "pts": [
-        {
           "row": 10
         },
         {
-          "row": 11,
-          "short": "A GP will ask about symptoms and relatives with endometriosis, and may examine the tummy and pelvis (including an internal exam) and do blood tests."
+          "row": 8
+        }
+      ],
+      "more": [
+        {
+          "row": 6
         },
         {
-          "row": 12,
-          "short": "Further tests include an ultrasound (of the tummy or inside the vagina), an MRI scan, and laparoscopy, a camera through a small cut, which can confirm the diagnosis."
+          "row": 25
         },
         {
-          "row": 13
+          "row": 26
+        },
+        {
+          "row": 24,
+          "short": "Staging does not reliably match symptoms. Some women with minimal disease have severe symptoms, while others with extensive disease have relatively few."
         }
       ]
     },
     {
-      "h": "Managing it",
-      "bridge": "The cause is not known and there is no cure, but treatment can help manage symptoms.",
+      "h": "The scan is normal: rule it out?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 27
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 30,
+          "short": "Diagnostic laparoscopy is no longer considered necessary before starting treatment, because it is invasive and of limited cost-effectiveness. Imaging now supports a mainly clinical diagnosis, which helps avoid delays."
+        }
+      ],
+      "more": [
+        {
+          "row": 12
+        }
+      ]
+    },
+    {
+      "h": "Why do hormones help?",
       "section": "Management",
       "pts": [
         {
-          "row": 14
+          "row": 15,
+          "short": "Medicines are often the first treatment. They include painkillers such as paracetamol and ibuprofen, and hormones such as the combined contraceptive pill, which can help ease pain."
         },
         {
-          "row": 15,
-          "short": "Medicines are often the first treatment: painkillers such as paracetamol and ibuprofen, and hormones such as the combined pill that can help ease pain."
+          "row": 32,
+          "short": "Continuous combined oral contraceptives or progestogens are first-line hormonal treatments in primary care. They aim to suppress oestrogen, reducing ectopic endometrial growth and inflammation."
+        },
+        {
+          "row": 33
         },
         {
           "row": 16
-        },
+        }
+      ]
+    },
+    {
+      "h": "When is surgery the answer?",
+      "section": "Management",
+      "pts": [
         {
           "row": 17
         },
         {
-          "row": 18,
-          "short": "Surgery can remove areas of endometriosis or the ovarian cysts it causes, the womb or ovaries, or part of the bladder or bowel if affected."
+          "row": 31
         },
         {
-          "row": 19
+          "row": 34,
+          "short": "Surgery often can't remove all the endometriotic tissue. So hormonal therapy afterwards is essential to suppress what is left, reduce the risk of recurrence and keep symptoms away long term."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Surgery can remove areas of endometriosis, the ovarian cysts it causes, the womb or ovaries, or part of the bladder or bowel if they are affected."
+        },
+        {
+          "row": 36
         }
       ],
       "read_more": [
@@ -103,29 +183,40 @@
     }
   ],
   "remember": [
-    "In endometriosis, cells like those lining the womb grow in other parts of the body.",
-    "The patches bleed but the blood cannot leave the body, which causes pain.",
-    "Laparoscopy can confirm the diagnosis; diagnosis often takes a long time."
+    "A normal ultrasound or MRI should not exclude endometriosis.",
+    "Diagnostic laparoscopy is no longer considered necessary before starting treatment for endometriosis.",
+    "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+  ],
+  "remember_rows": [
+    [
+      28
+    ],
+    [
+      30
+    ],
+    [
+      16
+    ]
   ],
   "moves": [
     {
-      "move": "mechanism first",
+      "move": "cause first",
       "step": 1
-    },
-    {
-      "move": "sequence",
-      "step": 4
     }
   ],
   "gaps": [
     {
-      "t": "Adenomyosis"
+      "t": "How heavy bleeding is measured"
     },
     {
-      "t": "Which hormone medicines are used"
+      "t": "The risks of second-line hormone treatment"
     },
     {
       "t": "Fertility treatment"
+    },
+    {
+      "t": "What is different in adolescents"
     }
-  ]
+  ],
+  "trim": true
 }

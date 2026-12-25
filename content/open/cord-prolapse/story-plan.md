@@ -1,15 +1,21 @@
 # Cord prolapse: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An obstetric emergency.
-2. **The one idea.** The cord comes down ahead of the baby and is squashed.
-3. **Shape.** mechanism: slip, squash, suspect, relieve, deliver, outcome.
-4. **Mixed up with.** Cord presentation with intact membranes, and other causes of a sudden slow fetal heart.
-5. **Often got wrong.** Waiting on a persistent deceleration; pushing the cord back.
-6. **Arbitrary lists.** Risk factors stay as one list.
-7. **Pictures or tables.** A picture of the presenting part held off the cord would help; none is drawn yet.
-8. **Not told by the agreed rows.** Womb-relaxing medicines, target times, home management.
-9. **Which teaching moves, and why?** Cause first, because the position of the cord explains the slow heart rate and every manoeuvre.
+**The question that runs through it:** The waters break and the baby's heart suddenly slows. What do you do first? Asked first (predict), answered in step 1 (11, 12) and asked again a week later (explain: 11, 12). 
 
-**Statements not used:** 4, 6, 8, 16, 24 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** An emergency: recognise, act, then why.
+2. **The one idea.** The cord slips out ahead of the baby, and the baby then squashes its own oxygen supply. (2, 11)
+3. **Shape.** Mechanism. The steps are: 1. When do you suspect it?; 2. Why is it an emergency?; 3. Take the pressure off; 4. Get the baby born; 5. Who is at risk?; 6. Before it happens.
+4. **Mixed up with.** Uterine rupture, placental abruption and low blood pressure after an epidural (17).
+5. **Often got wrong.** Trying to push the cord back (22).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Medicines that relax the womb; A target time from decision to delivery; What to do when it happens at home.
+9. **Which teaching moves, and why?** Illness script in step 1; Cause first in step 2.
+
+**Links students may not expect:** Filling the mother's bladder can rescue the baby (21).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 4, 8, 10, 24. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

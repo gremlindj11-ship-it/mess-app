@@ -7,7 +7,7 @@
    "id": "dpz-sba-syncope",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "What can it do?",
    "stem": "An 81-year-old woman with Alzheimer's disease started donepezil six weeks ago. She has fainted twice this week. She also takes atenolol for angina. Her pulse is 38 beats per minute and regular.",
    "task": "What is the most likely contributor to her collapses?",
    "options": [
@@ -60,62 +60,62 @@
   },
   {
    "id": "dpz-sba-alt",
-   "kind": "next step",
+   "kind": "why",
    "answer_first": true,
-   "story_step": "When it is used",
-   "stem": "A 77-year-old man has moderate Alzheimer's disease. He tried donepezil and then rivastigmine, but stopped both because of persistent vomiting. His family ask whether another medicine might help his symptoms.",
-   "task": "Which medicine is most appropriate?",
+   "story_step": "Who is it for?",
+   "stem": "A 78-year-old woman with Alzheimer's disease has her donepezil dose increased. A week later she has nausea, diarrhoea and light-headedness, and her pulse is 48 beats per minute.",
+   "task": "Which effect of donepezil best explains all of these?",
    "options": [
     {
-     "t": "Memantine",
+     "t": "Increased parasympathetic activity",
      "role": "key",
      "rows": [
-      22
+      10,
+      11
      ]
     },
     {
-     "t": "Galantamine",
-     "role": "do not",
+     "t": "Increased sympathetic activity",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "The side effects come from the parasympathetic system."
+    },
+    {
+     "t": "Blocked muscarinic receptors",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Donepezil raises parasympathetic activity, which can slow the pulse."
+    },
+    {
+     "t": "Blocked glutamate receptors",
+     "role": "elsewhere",
      "rows": [
       22,
-      10,
-      9
+      10
      ],
-     "why": "This is another acetylcholinesterase inhibitor, and he has not tolerated the class."
+     "why": "This is how memantine works."
     },
     {
-     "t": "Donepezil again, with ibuprofen",
-     "role": "do not",
+     "t": "Blocked dopamine receptors",
+     "role": "elsewhere",
      "rows": [
-      16,
-      9
+      10
      ],
-     "why": "He did not tolerate donepezil, and NSAIDs may not mix well with it."
-    },
-    {
-     "t": "Tolterodine",
-     "role": "do not",
-     "rows": [
-      17
-     ],
-     "why": "This is a bladder medicine that does not mix well with donepezil and does not treat dementia."
-    },
-    {
-     "t": "Amitriptyline",
-     "role": "do not",
-     "rows": [
-      17
-     ],
-     "why": "This does not treat Alzheimer's disease and may not mix well with donepezil."
+     "why": "The side effects come from too much parasympathetic activity."
     }
    ],
-   "idea": "Memantine is suitable for people who cannot take or tolerate acetylcholinesterase inhibitors."
+   "idea": "The side effects of acetylcholinesterase inhibitors come from too much activity in the parasympathetic nervous system."
   },
   {
    "id": "dpz-sba-expect",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it works",
+   "story_step": "How does it work?",
    "stem": "A 72-year-old woman has just been diagnosed with mild Alzheimer's disease and is offered donepezil. Her daughter asks what the tablets are expected to do.",
    "task": "Which statement is most accurate?",
    "options": [
@@ -167,7 +167,7 @@
    "id": "dpz-sba-ulcer",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who needs care",
+   "story_step": "Who should you worry about?",
    "stem": "A 79-year-old man takes donepezil for Alzheimer's disease, with clear benefit. He had a stomach ulcer ten years ago. He now has knee pain and asks to try ibuprofen tablets.",
    "task": "What is the main concern about adding ibuprofen?",
    "options": [

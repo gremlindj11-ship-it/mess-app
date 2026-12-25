@@ -1,15 +1,21 @@
 # Acute bronchitis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A common, self-limited infection of the large airways.
-2. **The one idea.** It is usually viral, so the work is to spot what is not bronchitis.
-3. **Shape.** Cause, symptoms, differentials, red flags, treatment.
-4. **Mixed up with.** Pneumonia, whooping cough, influenza and colds, chronic bronchitis.
-5. **Often got wrong.** Prescribing antibiotics because the sputum is coloured or the cough lingers.
-6. **Arbitrary lists.** The red flags, grouped by how fast help is needed.
-7. **Pictures or tables.** None is needed.
-8. **Not told by the agreed rows.** Antibiotic choice, C-reactive protein, inhalers.
-9. **Which teaching moves, and why?** Tell apart, because the danger is a missed pneumonia.
+**The question that runs through it:** Someone has acute bronchitis and asks for antibiotics. Will they help? Asked first (predict), answered in step 4 (22, 24) and asked again a week later (explain: 22, 24). 
 
-**Statements not used:** 5, 8, 12, 15, 17, 21, 28 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** It feels like a cold that has gone to the chest. The skill is making sure it isn't something else. (6, 12)
+3. **Shape.** Mechanism. The steps are: 1. What do they notice?; 2. Is it something worse?; 3. Why does it happen?; 4. Do antibiotics help?; 5. What does help?.
+4. **Mixed up with.** Pneumonia (14), COPD (19) and whooping cough (18).
+5. **Often got wrong.** Giving antibiotics because the cough is bad (22).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Which antibiotic is used when one is needed; How C-reactive protein testing guides treatment; Whether inhalers help; When a chest X-ray is needed after a long cough.
+9. **Which teaching moves, and why?** Illness script in step 1.
+
+**Links students may not expect:** A prescription they may never use can cut antibiotic use (26).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 8, 15, 16, 17. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

@@ -7,7 +7,7 @@
    "id": "toxmeg-sba-surg",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Know when to operate",
+   "story_step": "When must they have surgery?",
    "stem": "A 34-year-old woman with ulcerative colitis is on day 2 of intravenous hydrocortisone for a severe flare. Overnight she has become confused. Temperature is 39.1°C, heart rate 136 beats per minute and blood pressure 82/46 mmHg despite fluids. X-ray shows a transverse colon 8 cm wide. She has been given broad-spectrum antibiotics.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "toxmeg-sba-drug",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What tips the colon over",
+   "story_step": "What do you do first?",
    "stem": "A 27-year-old man is admitted with acute severe ulcerative colitis. He passes 11 bloody stools a day. His regular medicines and new prescriptions are reviewed. Potassium is 4.1 mmol/L. Abdominal X-ray shows no dilatation.",
    "task": "Which prescription should be stopped to reduce his risk of toxic megacolon?",
    "options": [
@@ -110,7 +110,7 @@
    "id": "toxmeg-sba-xray",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "See the dilated colon",
+   "story_step": "How do you see it?",
    "stem": "A 41-year-old woman with known ulcerative colitis has had 10 bloody stools a day for 5 days. Her abdomen is distended and tender without guarding. Temperature is 38.3°C and heart rate 118 beats per minute. Bloods, stool culture and Clostridioides difficile toxin have been sent.",
    "task": "Which investigation is most appropriate now?",
    "options": [
@@ -163,7 +163,7 @@
    "id": "toxmeg-sba-cdi",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat hard, together",
+   "story_step": "What do you do first?",
    "stem": "A 79-year-old man on a care of the elderly ward has Clostridioides difficile infection, treated with oral vancomycin for 3 days. His diarrhoea has stopped but his abdomen is swollen and tender. Heart rate is 124 beats per minute and white cell count is 31 × 10⁹/L. X-ray shows a dilated colon without free gas.",
    "task": "What is the most appropriate next step alongside medical treatment?",
    "options": [
@@ -176,13 +176,13 @@
      ]
     },
     {
-     "t": "Loperamide and discharge planning",
-     "role": "do not",
+     "t": "Change to oral metronidazole and wait",
+     "role": "elsewhere",
      "rows": [
-      12,
+      32,
       7
      ],
-     "why": "Less diarrhoea here is a sign of worsening, and slowing the bowel is harmful."
+     "why": "Toxic megacolon marks fulminant infection and needs urgent surgical assessment."
     },
     {
      "t": "Flexible sigmoidoscopy next week",
@@ -190,15 +190,16 @@
      "rows": [
       32
      ],
-     "why": "He is acutely unwell, and the diagnosis is known."
+     "why": "He needs urgent assessment now, not next week."
     },
     {
-     "t": "Macrogol for constipation",
-     "role": "do not",
+     "t": "Intravenous neostigmine",
+     "role": "elsewhere",
      "rows": [
+      32,
       7
      ],
-     "why": "His bowel is failing because of severe infection, not simple constipation."
+     "why": "Early surgical consultation is essential with toxic megacolon."
     },
     {
      "t": "Repeat stool toxin test",
@@ -206,7 +207,7 @@
      "rows": [
       7
      ],
-     "why": "The infection has been confirmed, and a repeat test would not change urgent care."
+     "why": "The infection is confirmed, and he needs urgent surgical assessment."
     }
    ],
    "idea": "In fulminant Clostridioides difficile infection with toxic megacolon, early surgical consultation is essential."
@@ -215,7 +216,7 @@
    "id": "toxmeg-sba-mask",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Know when to operate",
+   "story_step": "When must they have surgery?",
    "stem": "A 58-year-old man has had intravenous hydrocortisone for toxic megacolon for 2 days. He says that his pain is a little better, and his abdomen is only mildly tender. However, heart rate has risen from 96 to 128 beats per minute, and C-reactive protein has doubled.",
    "task": "What is the most important reason to repeat imaging today?",
    "options": [

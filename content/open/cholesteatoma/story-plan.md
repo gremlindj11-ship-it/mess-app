@@ -1,15 +1,21 @@
 # Cholesteatoma: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** Skin in the wrong place that eats bone.
-2. **The one idea.** A discharging ear that keeps coming back is an attic to be looked at.
-3. **Shape.** How it forms, how it shows, tests, surgery, erosion.
-4. **Mixed up with.** Chronic otitis media, otitis externa, Bell's palsy.
-5. **Often got wrong.** Repeating antibiotics; calling a facial palsy Bell's palsy without looking in the ear; stopping follow-up.
-6. **Arbitrary lists.** The list of eroded structures.
-7. **Pictures or tables.** A photograph of attic debris would help; none yet.
-8. **Not told by the agreed rows.** Referral time, choice of operation, scan timing.
-9. **Which teaching moves, and why?** Mechanism first, because it explains the site, the smell and the recurrence.
+**The question that runs through it:** You look in an ear and see pearly white clumps at the top of the eardrum. What is it? Asked first (predict), answered in step 1 (15) and asked again a week later (explain: 15). 
 
-**Statements not used:** 2, 3, 5, 9, 10, 12, 13, 21, 22, 30 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Dead skin cells get trapped in the middle ear and build up. It can damage the hearing bones, the skull and the balance organ. (3, 7, 10)
+3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. Why does skin get in there?; 3. What next?; 4. How do you treat it?; 5. What if it spreads?.
+4. **Mixed up with.** Other things that fill the middle ear and eat bone (30).
+5. **Often got wrong.** Treating a smelly ear without a good look (13, 15).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** How quickly a suspected cholesteatoma should be seen; Which operation suits which person; How often to scan after surgery.
+9. **Which teaching moves, and why?** Cause first in step 2.
+
+**Links students may not expect:** An ear can be behind a brain abscess (20).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 5, 12, 21. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

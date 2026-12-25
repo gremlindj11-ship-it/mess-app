@@ -41,7 +41,7 @@ const SEAT_FILE = new URL('./local-seat.json', import.meta.url);
 let seatDirs = null;
 export function localSeat(dir) {
   if (!seatDirs) seatDirs = new Set(existsSync(SEAT_FILE) ? JSON.parse(readFileSync(SEAT_FILE, 'utf8')).folders : []);
-  return seatDirs.has(String(dir).replace(/\/+$/, '').split('/').pop());
+  return seatDirs.has(String(dir).replace(/[\\/]+$/, '').split(/[\\/]/).pop());
 }
 
 // Sofia, 24 Dec 2026, after the spot check (274 facts): the self-run Qwen may count, "except missing numbers". It tends to pass a fact that

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 23.**
+- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 23.**
 - Checklist items: 23. **With an agreed statement: 3.** Partly: 13. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12733500 | 7 | 3 |
-| pmc13858569 | 29 | 15 |
+| pmc13858569 | 30 | 15 |
 | gov-hyperkalaemia-spironolactone | 4 | 1 |
 | pmc9137132 | 5 | 4 |
 
@@ -29,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Management | Removing potassium and dialysis | partly | 42, 43 |
 | 14 | Management | Long-term control and restarting medicines | written, not agreed | 44, 45 |
 | 15 | Complications | Arrhythmia and cardiac arrest | partly | 21, 23, 46 |
-| 16 | Monitoring | Glucose and rebound | written, not agreed | 38, 40, 41 |
+| 16 | Monitoring | Glucose and rebound | written, not agreed | 38, 40, 41, 47 |
 | 17 | Confused with | A falsely raised potassium | partly | 27, 28, 29 |
 | 18 | Confused with | ST elevation from other causes | agreed | 32 |
 | 19 | Often missed | A normal ECG in severe hyperkalaemia | partly | 24, 25, 33 |

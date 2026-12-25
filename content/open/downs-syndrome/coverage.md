@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 32. **Agreed by two: 13.**
+- Statements written: 35. Checked by at least one checker: 32. **Agreed by two: 13.**
 - Checklist items: 21. **With an agreed statement: 11.** Partly: 0. Written but not agreed: 10. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-downs-what | 2 | 2 |
 | nhs-trisomy-screening | 7 | 2 |
 | govuk-trisomy-screening | 1 | 0 |
-| nhs-downs-medical | 8 | 5 |
+| nhs-downs-medical | 9 | 5 |
 | pmc9462651 | 2 | 0 |
 | pmc7918365 | 1 | 0 |
 | pmc11036865 | 3 | 0 |
@@ -31,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Management | Infection and vaccination | agreed | 30, 31 |
 | 12 | Complications | Autoimmune disease and leukaemia | written, not agreed | 26, 27 |
 | 13 | Complications | Hearing, sight and sleep | agreed | 24, 25 |
-| 14 | Prognosis | Longer lives and early dementia | written, not agreed | 32, 34 |
+| 14 | Prognosis | Longer lives and early dementia | written, not agreed | 32, 34, 36 |
 | 15 | Confused with | Edwards' and Patau's syndromes | written, not agreed | 18 |
 | 16 | Confused with | Congenital hypothyroidism | written, not agreed | 8, 29 |
 | 17 | Often missed | Hypothyroidism hidden by usual features | written, not agreed | 29 |

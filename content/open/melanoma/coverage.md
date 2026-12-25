@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 50. **Agreed by two: 19.**
+- Statements written: 56. Checked by at least one checker: 51. **Agreed by two: 19.**
 - Checklist items: 27. **With an agreed statement: 2.** Partly: 10. Written but not agreed: 14. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12427887 | 23 | 5 |
 | nhs-melanoma-skin-cancer-causes | 4 | 1 |
 | nhs-melanoma-skin-cancer-symptoms | 7 | 1 |
-| pmc12571956 | 4 | 1 |
+| pmc12571956 | 5 | 1 |
 | nhs-melanoma-skin-cancer-tests-and-next-steps | 2 | 1 |
 | pmc12254041 | 1 | 0 |
 | pmc13587691 | 1 | 0 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Radial then vertical growth | written, not agreed | 3, 4 |
 | 3 | Pathophysiology | BRAF and other mutations | partly | 5, 42 |
 | 4 | Risk factors | Ultraviolet light, skin type, moles and family history | written, not agreed | 6, 7, 8, 9, 10 |
-| 5 | Presentation | Changing mole and the ABCDE features | written, not agreed | 12, 13, 14, 15, 17, 19 |
+| 5 | Presentation | Changing mole and the ABCDE features | written, not agreed | 12, 13, 14, 15, 17, 19, 57 |
 | 6 | Presentation | Main subtypes | written, not agreed | 20, 21, 22, 23 |
 | 7 | Presentation | Melanoma on palms, soles and nails | written, not agreed | 11, 16, 23 |
 | 8 | Investigations | Referral and dermoscopy | written, not agreed | 24, 25 |

@@ -3,7 +3,7 @@
 # Sources: pmc9442546, pmc9317617, pmc11597800.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
 1 | pathophysiology | always | core | pmc9317617 | b3.s1 | A lung abscess | is | a circumscribed, thick-walled cavity containing pus, formed when infected lung tissue suppurates and dies.
-2p,3p | pathophysiology | most | core | pmc9442546 | b9.s4-s5 | Primary lung abscesses | are | the predominant type of lung abscess, carrying 80% of cases, caused by patients being at increased risk of aspiration.
+2p,3p | pathophysiology | most | core | pmc9442546 | b9.s4-s5 | Primary lung abscesses | make up | about 80% of cases, and occur in people at increased risk of aspiration.
 2p,4p | pathophysiology | always | core | pmc9442546 | b9.s6 | Secondary lung abscesses | are caused by | underlying conditions such as immunocompromise, malignancy and complications of surgery.
 3 | risk factors | always | core | pmc9442546 | b9.s1+b9.s3 | Risk factors for lung abscess | are | alcohol abuse, gingival disease, advanced age, vomiting, gastric reflux, and underlying lung conditions such as bronchiectasis.
 4 | risk factors | may | extension | pmc9317617 | b22.s2 | Contributing factors to lung abscess in children | should be looked at carefully, including | lung malformation such as congenital cyst, gastro-oesophageal reflux disease, immunodeficiency, weak cough, and immunosuppressive agents.
@@ -30,3 +30,16 @@
 15 | management | may | core | pmc9442546 | b13.s1+b12.s4 | Surgical management of a lung abscess | is only necessary if | initial imaging suggests a large cavity of greater than 8 cm, obstructing neoplasm, antibiotic resistance, and massive haemoptysis.
 16 | complications | may | core | pmc9442546 | b9.s7 | Conditions associated with lung abscess | include | bronchopulmonary fistula, empyema and necrotising pneumonia.
 17 | prognosis | often | core | pmc9317617 | b33.s1+b34.s3 | In children, the prognosis of lung abscess | is often | excellent.
+# New sources for facts that rested on Cureus (Sofia, 24 Dec 2026: "Phase it out"). Writer: Claude (skills chat). Unchecked.
+2p,4p | pathophysiology | always | core | pmc9317617 | b3.s2 | In children, a lung abscess | is | primary when there is no predisposing factor, and secondary when there is one, either in the lung or affecting the whole body.
+5 | pathophysiology | usually | core | pmc9317617 | b3.s5 | In children, primary lung abscess | is | mainly caused by Streptococcus pneumoniae or Staphylococcus aureus, whereas secondary lung abscess can be caused by anaerobes, Pseudomonas aeruginosa and others.
+5 | pathophysiology | always | core | pmc9317617 | b1.s4 | In children, anaerobic bacteria such as Bacteroides | are | predominant in secondary lung abscesses.
+12,9p | investigations | may | core | pmc9317617 | b20.s1 | In children with a lung abscess, a chest X-ray | is often | the imaging of choice; CT is often needed when treatment is not working well, to tell an abscess from empyema and rule out a lung malformation.
+15 | management | may | core | pmc9317617 | b27.s2 | Children with a complicated lung abscess, or no improvement after intravenous antibiotics or simple drainage, | might | need surgery such as lobectomy.
+16 | complications | may | core | pmc12468505 | b17.s1 | A lung abscess | can | itself be a complication of pneumonia, along with a parapneumonic effusion, empyema or necrotising pneumonia.
+# 25 Dec 2026: from newly saved papers, to replace lines that rest on Cureus. Writer: Claude (BUILD chat). Unchecked.
+3 | pathophysiology | most | core | pmc11269266 | b5.s2-s3 | The main cause of primary lung abscess | is | aspiration of anaerobic bacteria from the mouth, and people with periodontal disease are at higher risk of anaerobic lung abscess.
+6 | investigations | often | core | pmc11269266 | b5.s2+b5.s4 | In lung abscess, conventional sputum culture | often misses | anaerobic bacteria, because they need special culture conditions.
+# Writer: Claude (gaps chat, 25 Dec 2026). Unchecked. Add to the end of the topic.
+6 | clinical features | most | core | pmc9317617 | b15.s1+b15.s3 | In children with a lung abscess, the most common symptoms | are | fever, cough and shortness of breath.
+6 | clinical features | may | extension | pmc9317617 | b16.s3 | In a case series of children with a lung abscess, the cough was dry at first but | became | wet and productive once the abscess communicated with the airway.

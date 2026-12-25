@@ -5,65 +5,113 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how warfarin blocks vitamin K recycling, its uses, bleeding, who needs care, the interactions that raise the INR, INR testing and reversal.",
   "not_covered": "The gaps list INR targets, planning around surgery, skin necrosis and the early clotting risk.",
-  "idea": "Warfarin stops vitamin K returning to its active form, so the clotting factors that need it cannot work properly.",
+  "idea": "Warfarin has a low therapeutic index, so other medicines can tip it over. When they do, the main danger is bleeding.",
   "idea_rows": [
-    2,
-    3
+    4,
+    7,
+    13
   ],
+  "predict": {
+    "q": "Someone on warfarin wants to buy miconazole gel for thrush in their mouth. What do you say?",
+    "opts": [
+      "Don't use it, it can raise the INR",
+      "It's fine, a gel only works in the mouth",
+      "It's fine, but it may weaken the warfarin"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Miconazole blocks enzymes that clear warfarin, so the INR can rise and cause bleeding. People on warfarin should not use the over-the-counter gel.",
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why does miconazole gel matter for someone on warfarin?",
+    "check": [
+      "It blocks enzymes that clear warfarin",
+      "The INR can rise, with bleeding",
+      "They should not use the over-the-counter gel"
+    ],
+    "rows": [
+      11,
+      12
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Warfarin is a vitamin K antagonist.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "It inhibits the enzyme VKOR, which reduces vitamin K epoxide back to active vitamin K; lack of active vitamin K prevents clotting."
+          "short": "It stops vitamin K being recycled to its active form."
         },
         {
           "row": 3,
-          "short": "Clotting factors II, VII, IX and X need vitamin K-dependent carboxylation to work properly."
-        },
-        {
-          "row": 4,
-          "short": "It has a low therapeutic index, so caution is needed when it is given with other drugs."
+          "short": "Clotting factors II, VII, IX and X need vitamin K to work properly."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Warfarin treats and prevents blood clots.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
           "row": 5,
-          "short": "Used for deep vein thrombosis and pulmonary embolism, and can lower clot risk in, for example, atrial fibrillation, a mechanical heart valve, a clotting disorder or after a TIA."
+          "short": "To treat and prevent clots, such as DVT and PE, or to lower the risk in atrial fibrillation, a mechanical heart valve or after a TIA."
         },
         {
           "row": 6,
-          "short": "In antiphospholipid syndrome treated with a DOAC, review the DOAC and consider switching to a vitamin K antagonist such as warfarin, particularly in high-risk patients."
-        }
-      ]
-    },
-    {
-      "h": "Bleeding",
-      "bridge": "The main side effect of warfarin is an increased risk of bleeding.",
-      "pts": [
-        {
-          "row": 7,
-          "short": "Serious bleeding can show as blood in urine, stool, sputum or vomit, unexplained bruising, nosebleeds, or a sudden bad headache with confusion or slurred speech."
-        }
-      ]
-    },
-    {
-      "h": "Who needs care",
-      "bridge": "Warfarin is not suitable for everyone.",
-      "pts": [
+          "short": "In antiphospholipid syndrome, review anyone on a DOAC, and consider switching them to a vitamin K antagonist such as warfarin."
+        },
         {
           "row": 8,
-          "short": "May not suit people with liver or kidney problems, high blood pressure, a recent stroke, recent or planned surgery, or a condition that makes them bleed more easily."
+          "short": "It may not suit people with liver or kidney problems, high blood pressure, a recent stroke, recent or planned surgery, or a bleeding tendency."
         },
         {
           "row": 9,
-          "short": "Not usually used in pregnancy, as it can affect the baby's development, but it can be used sometimes."
+          "short": "It isn't usually used in pregnancy, because it can affect the baby."
+        }
+      ]
+    },
+    {
+      "h": "What pushes the INR?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Miconazole blocks enzymes that clear warfarin, so the INR can rise, with bleeding."
+        },
+        {
+          "row": 12,
+          "short": "So over-the-counter miconazole oral gel should not be used."
+        },
+        {
+          "row": 10,
+          "short": "Tramadol may raise the INR and the risk of bleeding."
+        },
+        {
+          "row": 13,
+          "short": "Some NSAIDs, antibiotics, antidepressants and antifungals may not mix well with it."
+        },
+        {
+          "row": 14,
+          "short": "St John's wort and vitamin K supplements should not be taken with it."
+        },
+        {
+          "row": 4,
+          "short": "Its therapeutic index is low, so take care with any drug you add."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "They should not drink large amounts of alcohol, drink grapefruit juice, or have cranberry juice or cranberry products."
+        },
+        {
+          "row": 16,
+          "short": "Foods high in vitamin K, such as broccoli, spinach and other green leafy vegetables, can affect how warfarin works; people taking warfarin can still eat these foods, but should talk to their warfarin clinic for advice."
         },
         {
           "row": 17,
@@ -72,58 +120,44 @@
       ]
     },
     {
-      "h": "Interactions",
-      "bridge": "Many medicines, and some foods and drinks, interact with warfarin.",
+      "h": "What does bleeding look like?",
+      "section": "Complications",
       "pts": [
         {
-          "row": 11,
-          "short": "The antifungal miconazole inhibits CYP2C9 and other P450 enzymes, which can raise the INR and cause bleeding."
+          "row": 7,
+          "short": "Blood in the urine, stool, sputum or vomit, unexplained bruises, nosebleeds, or a sudden bad headache with confusion or slurred speech."
         },
         {
-          "row": 12,
-          "short": "Patients should not use over-the-counter miconazole oral gel."
+          "row": 19,
+          "short": "In a severe upper gut bleed, stop warfarin and reverse it."
         },
         {
-          "row": 10,
-          "short": "Tramadol with warfarin may raise the INR and the risk of bleeding."
+          "row": 20,
+          "short": "Vitamin K reverses warfarin, but slowly, because the body has to make new clotting factors."
         },
         {
-          "row": 13,
-          "short": "Types of NSAID, antibiotic, antidepressant and antifungal medicine may also not mix well with it."
-        },
+          "row": 24,
+          "short": "If bleeding is life-threatening, vitamin K must go with prothrombin complex concentrate, or plasma if there is none."
+        }
+      ],
+      "more": [
         {
-          "row": 14,
-          "short": "Patients should not take St John's wort or vitamin K supplements."
-        },
-        {
-          "row": 15,
-          "short": "They should not drink large amounts of alcohol, drink grapefruit juice, or have cranberry juice or cranberry products."
+          "row": 21,
+          "short": "In life-threatening bleeding, vitamin K must be accompanied by 4-factor prothrombin complex concentrate or, if not available, plasma."
         }
       ]
     },
     {
-      "h": "INR and reversal",
-      "bridge": "Warfarin needs regular INR blood tests, and its effect can be reversed.",
+      "h": "How do you keep it safe?",
+      "section": "Investigations",
       "pts": [
         {
           "row": 18,
-          "short": "INR tests are done every day or every few days at the start; they measure how quickly blood clots and check the dose is right."
+          "short": "Regular INR tests, most often when starting, to get the dose right."
         },
         {
           "row": 23,
-          "short": "Routine anticoagulant monitoring is required for vitamin K antagonists but not for DOACs."
-        },
-        {
-          "row": 20,
-          "short": "For warfarin overdose bleeding, vitamin K is a reversal agent but not a rapid one, as it only facilitates synthesis of vitamin K-dependent clotting factors."
-        },
-        {
-          "row": 21,
-          "short": "In life-threatening bleeding, vitamin K must be accompanied by 4-factor prothrombin complex concentrate or, if not available, plasma."
-        },
-        {
-          "row": 22,
-          "short": "When switching to a DOAC, warfarin should be stopped before the DOAC is started."
+          "short": "A DOAC doesn't need this routine monitoring."
         }
       ],
       "read_more": [
@@ -132,17 +166,66 @@
           "url": "https://www.nhs.uk/medicines/warfarin/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 30,
+          "short": "A sudden, extremely painful headache, slurred speech, confusion, or weakness on one side: call 999."
+        },
+        {
+          "row": 31,
+          "short": "Vomiting blood and feeling unwell, faint, confused or cold and clammy, or with black poo: 999 or A&E."
+        },
+        {
+          "row": 32,
+          "short": "A head injury while taking warfarin: go to A&E."
+        },
+        {
+          "row": 28,
+          "short": "Other signs of bleeding: call NHS 111."
+        },
+        {
+          "row": 27,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 25,
+          "short": "Missed a dose: take it when they remember. If that's the next day, skip it. Never double up."
+        },
+        {
+          "row": 26,
+          "short": "Often missing doses, or several in a row: contact their warfarin clinic."
+        }
+      ]
     }
   ],
   "remember": [
-    "Warfarin stops vitamin K returning to its active form.",
-    "Patients taking warfarin should not use over-the-counter miconazole oral gel.",
-    "In life-threatening bleeding, vitamin K must be accompanied by prothrombin complex concentrate."
+    "People on warfarin should not use over-the-counter miconazole oral gel.",
+    "Take care when any other drug is added to warfarin.",
+    "On warfarin, a sudden bad headache with confusion can be serious bleeding."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      4
+    ],
+    [
+      7
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -157,6 +240,10 @@
     },
     {
       "t": "Which antibiotics raise the INR most"
+    },
+    {
+      "t": "How to switch from warfarin to a DOAC safely, which depends on the INR"
     }
-  ]
+  ],
+  "trim": true
 }

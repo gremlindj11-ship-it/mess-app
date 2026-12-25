@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 28. **Agreed by two: 27.**
+- Statements written: 35. Checked by at least one checker: 33. **Agreed by two: 27.**
 - Checklist items: 18. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10682323 | 5 | 5 |
 | pmc8510921 | 1 | 1 |
 | pmc9737178 | 1 | 0 |
-| pmc11445290 | 3 | 0 |
+| pmc11445290 | 4 | 0 |
 | pmc13804544 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -27,11 +27,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | ECG in hypertrophic disease | agreed | 15 |
 | 8 | Investigations | Echocardiography and MRI | agreed | 16, 17 |
 | 9 | Investigations | Genetic and family testing | agreed | 18 |
-| 10 | Management | Obstructive hypertrophic cardiomyopathy | agreed | 19, 20, 23, 32, 33 |
+| 10 | Management | Obstructive hypertrophic cardiomyopathy | agreed | 19, 20, 23, 32, 33, 36 |
 | 11 | Management | Dilated cardiomyopathy | agreed | 24, 34, 35 |
 | 12 | Management | Atrial fibrillation | agreed | 25 |
 | 13 | Management | Defibrillator | agreed | 26 |
-| 14 | Drug safety | Drugs and states that worsen obstruction | agreed | 21, 22, 30, 31, 32, 33 |
+| 14 | Drug safety | Drugs and states that worsen obstruction | agreed | 21, 22, 30, 31, 32, 33, 36 |
 | 15 | Confused with | Coronary disease and constrictive pericarditis | agreed | 27 |
 | 16 | Special groups | Pregnancy and after birth | agreed | 28 |
 | 17 | Often missed | Takotsubo | agreed | 29 |

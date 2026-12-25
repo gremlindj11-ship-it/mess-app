@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 24. **Agreed by two: 16.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 16.**
 - Checklist items: 19. **With an agreed statement: 7.** Partly: 6. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10971508 | 8 | 1 |
+| pmc10971508 | 9 | 1 |
 | nhs-syphilis | 8 | 6 |
 | pmc11903563 | 10 | 6 |
 | pmc12064284 | 3 | 3 |
@@ -17,7 +17,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Definition | What syphilis is and how it spreads | written, not agreed | 2, 3 |
 | 2 | Pathophysiology | Spread through the body and stages | written, not agreed | 4 |
 | 3 | Risk factors | Who is at higher risk | written, not agreed | 5 |
-| 4 | Presentation | Primary stage | written, not agreed | 6, 7 |
+| 4 | Presentation | Primary stage | written, not agreed | 6, 7, 31 |
 | 5 | Presentation | Secondary stage | partly | 9, 10 |
 | 6 | Presentation | Latent and tertiary stages | partly | 11, 13, 14 |
 | 7 | Presentation | Neurosyphilis | partly | 15, 16 |

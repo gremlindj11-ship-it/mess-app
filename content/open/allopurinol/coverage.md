@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 19. **Agreed by two: 15.**
+- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 15.**
 - Checklist items: 18. **With an agreed statement: 9.** Partly: 2. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10383968 | 1 | 0 |
-| nhs-allopurinol-questions | 18 | 9 |
+| nhs-allopurinol-questions | 23 | 9 |
 | nhs-gout-treatment | 4 | 4 |
 | pmc9498246 | 1 | 1 |
 | pmc12263481 | 1 | 0 |
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | The enzyme it blocks and uric acid | agreed | 3, 4 |
+| 1 | How it works | The enzyme it blocks and uric acid | agreed | 3, 4, 29, 30 |
 | 2 | When it is used | Preventing gout attacks | partly | 5, 6 |
 | 3 | When it is used | Some kidney stones | written, not agreed | 7 |
 | 4 | When it is used | Tumour lysis during cancer treatment | partly | 8, 9 |
@@ -33,4 +33,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Confused with | NSAIDs for the attack | agreed | 26, 27 |
 | 16 | Often missed | More attacks when it is started | agreed | 23, 24 |
 | 17 | Often missed | A new rash | written, not agreed | 13 |
-| 18 | Why | Why blocking the enzyme lowers uric acid | written, not agreed | 2 |
+| 18 | Why | Why blocking the enzyme lowers uric acid | written, not agreed | 2, 31, 32, 33 |

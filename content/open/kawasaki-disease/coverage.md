@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Statements written: 40. Checked by at least one checker: 37. **Agreed by two: 18.**
 - Checklist items: 23. **With an agreed statement: 10.** Partly: 4. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-kawasaki-disease | 10 | 9 |
+| nhs-kawasaki-disease | 13 | 9 |
 | pmc10137588 | 7 | 1 |
 | pmc8669475 | 12 | 4 |
 | pmc10530964 | 8 | 4 |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What Kawasaki disease is | agreed | 2 |
-| 2 | Presentation | Fever and other features | agreed | 3, 4, 5 |
+| 2 | Presentation | Fever and other features | agreed | 3, 4, 5, 39, 40, 41 |
 | 3 | Investigations | No single test; bloods urine ECG echo | agreed | 6 |
 | 4 | Management | Aspirin IV medicine steroids | agreed | 7, 8 |
 | 5 | Complications | Coronary artery damage and follow-up | agreed | 9, 10 |

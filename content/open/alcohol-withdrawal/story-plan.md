@@ -1,15 +1,21 @@
 # Alcohol withdrawal: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An acute, dangerous state after stopping alcohol (2, 6).
-2. **The one idea.** The brain is over-excited, so a benzodiazepine is given, with thiamine to protect it (20, 30).
-3. **Shape.** Mechanism then pathway: receptors, early symptoms, delirium tremens, benzodiazepines, thiamine, signs not to miss.
-4. **Mixed up with.** Other causes of delirium (15); epilepsy (7, 25).
-5. **Often got wrong.** Giving haloperidol alone (27); relying on oral thiamine in high risk (31, 32); waiting for all three signs (34).
-6. **Arbitrary lists.** Symptoms (3) and risk factors (13) stay lists.
+**The question that runs through it:** Someone withdrawing from alcohol is confused, but walks steadily and has normal eye movements. Is Wernicke's encephalopathy ruled out? Asked first (predict), answered in step 5 (34, 33) and asked again a week later (explain: 34, 35). 
+
+1. **What kind of thing is this?** An emergency.
+2. **The one idea.** In someone dependent on alcohol, it is stopping suddenly that is dangerous. The complications are seizures, delirium tremens and brain damage from too little thiamine. (17, 6, 30)
+3. **Shape.** Mechanism. The steps are: 1. Why stopping is dangerous; 2. The first days; 3. Delirium tremens; 4. Calm the brain; 5. Give thiamine; 6. If it is missed.
+4. **Mixed up with.** Other causes of delirium, such as subdural haematoma and hepatic encephalopathy (15).
+5. **Often got wrong.** Waiting for all three signs of Wernicke's (34), and expecting the alcohol to have cleared before a seizure (9).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses, scales, relapse medicines, glucose and thiamine order.
-9. **Which teaching moves, and why?** Cause first in step 1: receptor changes explain symptoms and treatment (2).
+8. **Not told by the agreed rows.** Benzodiazepine and thiamine doses; How to score a withdrawal scale; Medicines that help prevent relapse; Order of thiamine and glucose in low blood sugar.
+9. **Which teaching moves, and why?** Mechanism first in step 1.
 
-**Statements not used:** 4, 5, 6, 7, 11, 12, 14, 16, 18, 20, 22, 25, 26, 28, 29, 33 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A missing vitamin can cost someone their memory (30, 36).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 14. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

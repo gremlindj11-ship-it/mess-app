@@ -1,15 +1,21 @@
 # Disseminated intravascular coagulation: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An acquired syndrome, always due to another disorder.
-2. **The one idea.** Clotting everywhere uses up what stops bleeding.
-3. **Shape.** Mechanism: trigger, clotting, consumption, tests, treat the cause.
-4. **Mixed up with.** TTP and other thrombotic microangiopathies.
-5. **Often got wrong.** Transfusing platelets or giving heparin without looking for bleeding.
-6. **Arbitrary lists.** The list of causes stays a list.
+**The question that runs through it:** Someone with sepsis is oozing from every drip site, and their fingers are turning blue. Bleeding or clotting? Asked first (predict), answered in step 1 (2, 9) and asked again a week later (explain: 2, 4). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Clotting runs out of control in small vessels everywhere. It uses up platelets and clotting factors, which leads to bleeding. (2, 4)
+3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. What sets it off?; 3. Which blood pattern?; 4. What do you do?; 5. What else could it be?.
+4. **Mixed up with.** TTP (24, 25) and immune thrombocytopenia (29).
+5. **Often got wrong.** Chasing the bleeding and leaving the cause (15).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Score cut-offs, transfusion triggers, heparin in sepsis, chronic DIC.
-9. **Which teaching moves, and why?** The paradox of clotting and bleeding is explained in step 1.
+8. **Not told by the agreed rows.** Points and cut-offs in DIC scoring systems; Platelet, plasma and fibrinogen transfusion triggers; Whether heparin helps DIC in sepsis; Chronic DIC in cancer.
+9. **Which teaching moves, and why?** Illness script in step 1.
 
-**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A complication of pregnancy can end in blue fingers (6, 9).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 19, 21, 27, 28. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

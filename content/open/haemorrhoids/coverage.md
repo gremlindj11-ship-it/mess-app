@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 24.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 25.**
 - Checklist items: 10. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-piles-haemorrhoids | 12 | 12 |
-| pmc13294052 | 9 | 5 |
+| pmc13294052 | 9 | 6 |
 | pmc13301189 | 7 | 7 |
 | nhs-bowel-cancer-symptoms | 1 | 0 |
 | nhs-bowel-cancer-tests-and-next-steps | 1 | 0 |

@@ -2,16 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 26.**
-- Checklist items: 26. **With an agreed statement: 17.** Partly: 3. Written but not agreed: 2. Nothing found in the sources: 4.
+- Statements written: 37. Checked by at least one checker: 35. **Agreed by two: 26.**
+- Checklist items: 31. **With an agreed statement: 17.** Partly: 3. Written but not agreed: 7. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-detached-retina-retinal-detachment | 12 | 10 |
-| nhs-floaters-and-flashes-in-the-eyes | 4 | 4 |
+| nhs-detached-retina-retinal-detachment | 13 | 10 |
+| nhs-floaters-and-flashes-in-the-eyes | 5 | 4 |
 | pmc11276041 | 12 | 8 |
 | pmc11354980 | 1 | 1 |
 | pmc9571044 | 3 | 3 |
+| pmc7434245 | 1 | 0 |
+| pmc10221983 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -41,3 +43,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | Why early treatment preserves vision | agreed | 2, 23, 24 |
 | 25 | Elsewhere in the world | Regional burden | nothing found |  |
 | 26 | Elsewhere in the world | Access to urgent retinal surgery | nothing found |  |
+| 27 | Clinical features | Painless loss of sight | written, not agreed | 34 |
+| 28 | Prevention | Sealing a tear early | written, not agreed | 35 |
+| 29 | Prevention | When freezing is used | written, not agreed | 36 |
+| 30 | Cautions | Flying with gas in the eye | written, not agreed | 37 |
+| 31 | Clinical features | New floaters or flashes | written, not agreed | 38 |

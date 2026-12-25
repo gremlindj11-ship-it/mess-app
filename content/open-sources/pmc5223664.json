@@ -1,0 +1,1160 @@
+{
+ "id": "pmc5223664",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC5223664",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5223664/fullTextXML",
+ "doi": "10.1136/bmjopen-2016-013182",
+ "title": "Eatwell Guide: modelling the dietary and cost implications of incorporating new sugar and fibre guidelines",
+ "authors": "Scarborough P, Kaur A, Cobiac L et al",
+ "journal": "BMJ Open",
+ "year": "2016",
+ "updated": "2016-12-21",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an Open Access article distributed in accordance with the terms of the Creative Commons Attribution (CC BY 4.0) license, which permits others to distribute, remix, adapt and build upon this work, for commercial use, provided the original work is properly cited. See: http://creativecommons.org/licenses/by/4.0/",
+ "credit": "Scarborough P, Kaur A, Cobiac L et al. Eatwell Guide: modelling the dietary and cost implications of incorporating new sugar and fibre guidelines. BMJ Open. 2016. https://doi.org/10.1136/bmjopen-2016-013182. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "367faac88554d47854dd69cedecdc3d94c9c4e828d1bcb5cd6a7a4b0b4a32c99",
+ "sentences": 270,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Objectives",
+   "kind": "p",
+   "s": [
+    "To model food group consumption and price of diet associated with achieving UK dietary recommendations while deviating as little as possible from the current UK diet, in order to support the redevelopment of the UK food-based dietary guidelines (now called the Eatwell Guide)."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Design",
+   "kind": "p",
+   "s": [
+    "Optimisation modelling, minimising an objective function of the difference between population mean modelled and current consumption of 125 food groups, and constraints of nutrient and food-based recommendations."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Setting",
+   "kind": "p",
+   "s": [
+    "The UK."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Population",
+   "kind": "p",
+   "s": [
+    "Adults aged 19 years and above from the National Diet and Nutrition Survey 2008–2011."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Main outcome measures",
+   "kind": "p",
+   "s": [
+    "Proportion of diet consisting of major foods groups and price of the optimised diet."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The optimised diet has an increase in consumption of ‘potatoes, bread, rice, pasta and other starchy carbohydrates’ (+69%) and ‘fruit and vegetables’ (+54%) and reductions in consumption of ‘beans, pulses, fish, eggs, meat and other proteins’ (−24%), ‘dairy and alternatives’ (−21%) and ‘foods high in fat and sugar’ (−53%).",
+    "Results within food groups show considerable variety (eg, +90% for beans and pulses, −78% for red meat).",
+    "The modelled diet would cost £5.99 (£5.93 to £6.05) per adult per day, very similar to the cost of the current diet: £6.02 (£5.96 to £6.08).",
+    "The optimised diet would result in increased consumption of n-3 fatty acids and most micronutrients (including iron and folate), but decreased consumption of zinc and small decreases in consumption of calcium and riboflavin."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "To achieve the UK dietary recommendations would require large changes in the average diet of UK adults, including in food groups where current average consumption is well within the recommended range (eg, processed meat) or where there are no current recommendations (eg, dairy).",
+    "These large changes in the diet will not lead to significant changes in the price of the diet."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "This paper provides the scientific rationale for the new proportions in the Eatwell Guide using optimisation modelling."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Although optimisation modelling can identify diets that achieve recommendations with minimal changes from current consumption, it does not take human behaviour into account, so it is unclear how achievable the modelled diets are."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Our price data are based on foods that are sold in supermarkets.",
+    "We have not adjusted for the popularity of different brands."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We also do not allow for preparing products from scratch, which may be a cheaper alternative when judged purely by economic cost but may not be when labour costs for preparation of food are considered."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "In July 2015 the UK Scientific Advisory Committee on Nutrition (SACN) produced a report on dietary carbohydrates based on a comprehensive review of the scientific literature, which incorporated its updated views about the recommended level of dietary carbohydrates for a healthy diet.",
+    "The report concluded that the level for the mean population intake of free sugars should be reduced from 11% to 5% of dietary energy (and that consumption of sugar-sweetened drinks should be minimised), and that the recommended level for the mean adult population of fibre intake should be increased from 23–24 to 30 g/day (as measured using the AOAC method).",
+    "Free sugars ‘include sugars added to foods and beverages by the manufacturer, cook or consumer, and sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates’."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The UK government adopted the new SACN recommendations and Public Health England (PHE) was asked to redevelop the UK's food guide (the eatwell plate) to incorporate the new recommendations.",
+    "PHE conducted consumer research to address how the format of the food guide should be updated to increase public understanding of the food guide, which led to various changes, including changing the name of the food categories to place emphasis on products that can be considered more environmentally sustainable; inclusion of health messaging and front-of-pack nutrition labels; removal of some foods that are high in fat or sugar from the main section of the guide.",
+    "The result was the Eatwell Guide, launched in March 2016, which splits the diet into five categories and provides a pie chart where the angles for each category represent the proportion of the diet that should consist of that category.",
+    "The five categories are ‘fruit and vegetables’; ‘potatoes, bread, rice, pasta and other starchy carbohydrates’; ‘beans, pulses, fish, eggs, meat and other proteins’; ‘dairy and alternatives’ and ‘oils and spreads’."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "In this paper, we describe the optimisation modelling that was used to calculate the angles of the new Eatwell Guide.",
+    "The angles are taken from a new modelled diet scenario (reported here) where the population mean consumption of food groups are altered such that all of the UK dietary recommendations for the average adult intake of foods and nutrients are achieved, but which deviates from the currently consumed UK diet as little as possible."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Food price is a key motivator for food choices.",
+    "Unhealthy diets have frequently been shown to be cheaper than healthy diets.",
+    "In this paper, we calculate the cost of attaining the diet represented by the Eatwell Guide (the ‘Eatwell Guide’ scenario) compared with the currently consumed diet.",
+    "Additionally, we have modelled a scenario where the old recommendations for free sugars and fibre were met (the ‘old recommendations’ scenario), in order to estimate the impact of the changes proposed by the latest SACN report."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "We conducted an optimisation modelling analysis using the non-linear generalised reduced gradient (GRG) algorithm (based on the work of Lasdon, Fox and Ratner).",
+    "The analyses were conducted in Excel using the Solver function.",
+    "The variables in the analysis were mean consumption levels of 125 food categories, and the constraints were achieving dietary recommendations in the UK, including daily recommended values for macronutrients proposed by the fore-runner of SACN—the Committee on Medical Aspects of Food and Nutrition Policy (COMA) and SACN itself.",
+    "The constraints are shown in table 1.",
+    "The objective function was the deviation of the modelled diet from current consumption in the UK.",
+    "For food category i, we calculated a deviation index as follows: where c mod is modelled consumption (in g/d) of i in the scenario and c base is current consumption of i.",
+    "The optimisation consisted of finding the diet that met all constraints while minimising the sum of D i across all food categories.",
+    "The objective function for the optimisation modelling was therefore This objective function was selected following previous work that has built objective functions on the assumption that individuals facing economic constraints will choose a diet as similar as possible to their current consumption patterns.",
+    "We used the square of the distance between the modelled and baseline consumption levels as this measure discriminates against large changes in single food categories in favour of small changes in many food categories, thereby discriminating against solutions with unrealistically large consumptions of a small number of food groups.",
+    "We chose to model on the basis of quantity of food consumed in grams per day rather than kilocalories per day as evidence suggests that individuals regulate food consumption by volume as well as energy consumed.",
+    "We conducted sensitivity analyses with two alternative objective functions—one where the difference in consumption in the modelled and baseline scenarios is based on kilocalories per day, and one where the difference is calculated as the absolute standardised percentage change in consumption in grams per day (an objective function previously used elsewhere)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Optimisation modelling",
+   "kind": "caption",
+   "s": [
+    "Table 1 Old and new recommendations used as constraints in the linear programming"
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Old recommendations | Individual target or population average | Source | Eatwell Guide | Individual target or population average | Source"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Nutrients"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Energy | No increase in kcal | No increase in kcal"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Carbohydrates | ≥50% of food energy | Population average | ≥50% of food energy | Population average"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Free sugars | ≤11% food energy | Population average | ≤5% food energy | Population average"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fat | ≤35% food energy | Population average | ≤35% food energy | Population average"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Saturated fat | ≤11% food energy | Population average | ≤11% food energy | Population average"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Protein | ≥14.5 and ≤15.5% of energy | ≥14.5 and ≤15.5% of energy"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Salt | ≤2363 mg sodium | Population average | ≤6 g/2363 mg sodium | Population average"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fibre | ≥23.5 g AOAC | Population average | ≥30 g (AOAC)* | Population average"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Foods"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fruits and vegetables† | ≥5 portions a day | Population average | ≥5 portions a day | Population average"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fish | ≥2 portions a week (2×20 g a day), one of which should be oily | Individual target | ≥2 portions a week (2×20 g a day), one of which should be oily | Individual target"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Methods > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Red and processed meat | ≤70 g/day | Individual target | ≤70 g/day | Individual target"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Methods > Optimisation modelling",
+   "kind": "note",
+   "s": [
+    "*Equivalent 18 g non-starch polysaccharide fibre. †Includes a maximum of: 1 portion of juice (from fruit juice or that in a smoothie); 1 portion beans.",
+    "Portion sizes: 30 g dried fruit; 150 mL fruit juice; smoothies assumed to contain 50% juice; 80 g all other fruits and vegetables.",
+    "NB.",
+    "AOAC, Association of Official Analytical Chemists method for total dietary fibre analysis."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "We modelled two sets of dietary constraints: the ‘Eatwell Guide’ scenario includes all of the current UK dietary recommendations; the ‘old recommendations’ scenario includes the recommendations for free sugars and fibre before they were updated by the recent SACN report.",
+    "To assess the relative stringency of the constraints, we conducted sensitivity analyses where each of the constraints was relaxed by 1% in turn and recorded the value of the objective function for each analysis.",
+    "The further the deviation from the value of the objective function in the primary analysis, the more difficult it was for the optimisation to meet the constraint."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "We used data collected for the National Diet and Nutrition Survey (NDNS) between 2008 and 2011 to calculate current mean adult intake of foods in the UK.",
+    "We removed all data collected on children and adolescents under the age of 19, and applied the NDNS survey weights to our analyses to account for differential response rate by age and sex.",
+    "We included data on all participants that collected food diary data for at least 3 days.",
+    "Our sample included 1491 adults; of which, 841 were women."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "The NDNS collected data by food diaries over 4 days.",
+    "The foods that were recorded in the food diaries were matched with food items from over 8000 foods in the UK Nutrient Databank food composition table, and portion size estimates were made using a list of standard portion sizes but also household measures, pack sizes and photos.",
+    "The NDNS categorises foods by allocating each food item into one of the 140 subfood groups, which in turn are categorised into 58 food groups.",
+    "For our analyses, we did not include data on vitamin and mineral supplements, alcoholic drinks (NB: this explains the small difference in kilocalories consumption from our analyses and those reported in the NDNS), artificial sweeteners and infant or baby food, which left us with 125 subfood groups.",
+    "In order to model the food-based recommendations shown in table 1 and to combine the results of the optimisation modelling into categories used by the Eatwell Guide, it was necessary to supplement the UK Nutrient Databank with estimates of the proportion of each food item that consisted of foods that are used for the constraints (table 1) or are included in the Eatwell Guide categories.",
+    "This was performed by applying the following methods to all food items from the 125 subfood groups included in our analysis: For non-composite foods, the classification system used for the eatwell plate (the predecessor of the Eatwell Guide) was applied, which is adopted equivalently in the Eatwell Guide."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "For commonly consumed composite products, that is, for lasagne, spaghetti bolognese, cottage pie, meat pies, fruit pies, pizza and soup, the information from the homemade recipe versions of these products in the NDNS was used to derive an approximate allocation of ingredient to Eatwell Guide categories."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "For commonly consumed foods and condiments that are not allocated to a group in the Eatwell Guide that is, for mayonnaise (full and low fat), salad cream, ketchup, chips, roast potatoes and custard online recipes were used to derive approximate allocation to Eatwell Guide categories."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Following the same method used for designing the eatwell plate, we halved the weight of beverages (but only for the calculation of their contribution to the percentages of diets by Eatwell Guide categories shown in figure 1.",
+    "For results reported in table 3 we included the full weight of beverages.)"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Methods > Optimisation modelling",
+   "kind": "caption",
+   "s": [
+    "Figure 1 Breakdown of the diet by Eatwell Guide categories for current consumption, the ‘Eatwell Guide’ scenario and the ‘old recommendations’ scenario.",
+    "NB: In the published Eatwell Guide, the foods high in fat and sugar category was replaced with ‘Oils and spreads’, and some of the foods were removed from the plate with the message ‘Eat less often and in small amounts’."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Note that after consumer research, the names of four of the eatwell plate food categories were changed in order to emphasise sustainable choices within those categories.",
+    "In this paper, we use the new Eatwell Guide names of these food categories.",
+    "For the remaining category (‘foods high in fat and sugar’), we use the older name from the eatwell plate.",
+    "This is because the Eatwell Guide uses the name ‘oils and spreads’ and moves many of the foods from this category to the bottom left-hand corner of the guide.",
+    "However, our analyses include these removed foods so we retain the older (more descriptive) name.",
+    "For clarity, the angle of the ‘oils and spreads’ segment of the published Eatwell Guide is 1% and represents merely the oils and spread of ‘foods high in fat and sugar’.",
+    "A full description of the definitions used for food categorisation is provided in online supplementary appendix 1."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Methods > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "For each NDNS participant, we averaged across food items to estimate the mean consumption (in g/day), mean nutritional quality (g per 100 g for macronutrients and micronutrients) and mean contribution to SACNs food-based recommendations and Eatwell Guide categories by subfood group.",
+    "We then averaged across participants (weighted by survey weights) to estimate the mean values of these variables in our data set.",
+    "This gave us a data set of 125 subfood groups with mean consumption for consumers and non-consumers combined, and mean nutritional quality and contribution to food-based recommendations and Eatwell Guide categories of consumed foods within the subfood groups.",
+    "This was the data set we used for the optimisation modelling."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Methods > Price of diets",
+   "kind": "p",
+   "s": [
+    "In order to put a price on the currently consumed diet and the modelled scenarios, we estimated the price (£ per kg) of each of the 125 subfood groups in the optimisation data set.",
+    "To do this, we collected 14 638 prices of 7575 food items on sale in 8 different UK online supermarkets in March 2016 using automated data collection techniques.",
+    "Inclusion criteria for the foods were: being part of the 125 NDNS subfood groups, being indicated in the NDNS list of examples for these groups, and being included in the UK Nutrient Databank food composition table.",
+    "Each of these foods was assigned to a single subfood group in the optimisation data set, and the mean price and SD of each subfood group was calculated.",
+    "The SDs were combined linearly across subfood groups to produce estimates of SD, SE and CIs around price estimates.",
+    "There was a wide variation in the number of foods with price data for each subfood group due to variations in the availability of products in the eight supermarkets.",
+    "Only one food was found for the ‘ready meals based on bacon and ham’ subfood group, whereas 305 foods were found for the ‘crisps and savoury snacks’ subfood group."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Methods > Price of diets",
+   "kind": "p",
+   "s": [
+    "The NDNS measures weight of food as consumed, whereas the price data are taken from food as sold, so we applied two transformations to convert the price data from £ per kg sold to £ per kg consumed.",
+    "First, we used category-specific estimates from the WRAP food waste report 2012 to adjust for unavoidable waste.",
+    "Second, we used category-specific conversion factors from raw to cooked weight from the McCance and Widdowson series of food composition tables.",
+    "Some of the subfood groups are explicitly homemade (eg, ‘Biscuits, homemade’)—for these subfood groups we assigned the price of equivalent foods that can be purchased readymade from supermarkets.",
+    "The homemade subfood groups contributed to 12.5% (by weight) of all consumed subfood groups."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Results > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Figure 1 shows the breakdown by Eatwell Guide food categories of the currently consumed diet, the ‘Eatwell Guide’ scenario and the ‘old recommendations’ scenario.",
+    "In order to meet the latest UK dietary recommendations, modelled consumption of ‘potatoes, bread, rice, pasta and other starchy carbohydrates’ and ‘fruit and vegetables’ increased from 27.2% to 36.7% (by weight) for the former and from 28.8% to 39.3% for the latter, with corresponding falls in the modelled proportion of food consumed from all other categories.",
+    "Much of this change has been prompted by the changes in recommendations for free sugars and fibre—under the ‘old recommendations’, dietary change from current consumption in all categories was much smaller: the biggest change was a 3.7 percentage-point decrease in ‘beans, pulses, fish, eggs, meat and other proteins’ from 20.3% to 16.6%."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Results > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Table 2 shows the nutrient composition of the currently consumed diet and the two dietary scenarios.",
+    "Many of the nutritional changes are directly mandated by the constraints of the optimisation (shown in table 1), for example, modelled consumption of free sugars falls from 11% to 5% of dietary energy in the ‘Eatwell Guide’ scenario.",
+    "The modelled consumption of n-3 fatty acids increases in both scenarios with an almost 50% increase in the ‘Eatwell Guide’ scenario.",
+    "Of the 15 micronutrients considered in these analyses, 11 increase in modelled consumption in the ‘Eatwell Guide’ scenario and 8 increase in modelled consumption in the ‘old recommendations’ scenario.",
+    "The four micronutrients that decrease in modelled consumption in the ‘Eatwell Guide’ scenario compared to current consumption are calcium, iodine, riboflavin and zinc.",
+    "Changes in calcium and iodine modelled consumption amount to <1% of current consumption.",
+    "Average consumption of zinc currently meets the recommended nutrient intake (RNI), but under the ‘Eatwell Guide’ scenario and the ‘old recommendations’, this would fall to just below the RNI."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results > Optimisation modelling",
+   "kind": "caption",
+   "s": [
+    "Table 2 The mean intake of nutrients and fruit and vegetable portions in the UK population, and results for the ‘Eatwell Guide’ and ‘old recommendations’ scenarios"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Current mean intake* | Old recommendations | Eatwell Guide"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Total energy, kcal/day | 1711 | 1711 | 1711"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Protein, g/day (% energy) | 73 (17%) | 66 (16%) | 66 (16%)"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Carbohydrate, g/day (% energy) | 213 (47%) | 244 (54%) | 264 (58%)"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Free sugars, g/day (% energy) | 50 (11%) | 50 (11%) | 23 (5%)"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Total sugars, g/day (% energy) | 89 (20%) | 94 (21%) | 81 (18%)"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fat, g/d (% energy) | 69 (36%) | 59 (31%) | 51 (27%)"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Saturated fatty acids, g/day (% energy) | 25 (13%) | 19 (10%) | 15 (8%)"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "AOAC fibre, g/day | 18 | 24 | 30"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Sodium, mg/day | 2266 | 2225 | 2070"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Calcium, mg/day (% RNI) | 800 (114%) | 771 (110%) | 794 (113%)"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "cis -n-3 fatty acids, g (% DRV) | 1.9 (17%) | 2.2 (19%) | 2.7 (24%)"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Iron, mg (% RNI) | 10 (99%) | 11 (111%) | 13 (126%)"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Folate, µg (% RNI) | 244 (122%) | 272 (136%) | 329 (165%)"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Iodine, µg (% RNI) | 148 (106%) | 146 (105%) | 147 (105%)"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Potassium, mg (% RNI) | 2664 (76%) | 2877 (82%) | 3411 (97%)"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Riboflavin, mg (% RNI) | 1.5 (124%) | 1.4 (118%) | 1.4 (120%)"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Thiamin, mg (% RNI) | 1.4 (161%) | 1.5 (174%) | 1.8 (203%)"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin A (retinol equivalents), µg (% RNI) | 1044 (161%) | 966 (149%) | 1211 (186%)"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin B12, mg/day (% RNI) | 5.4 (362%) | 4.7 (313%) | 5.4 (363%)"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin B6, mg (% RNI) | 2.1 (137%) | 2.0 (136%) | 2.4 (161%)"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin C, mg (% RNI) | 84 (209%) | 93 (233%) | 117 (292%)"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin D, µg (% RNI) | 2.9 (29%) | 3.2 (32%) | 4.2 (42%)"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vitamin E, mg (% EAR) | 8.8 (126%) | 9.3 (133%) | 9.6 (137%)"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Zinc, mg/day (% RNI) | 8.6 (104%) | 7.5 (91%) | 7.7 (93%)"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fruit and vegetables, portions/day | 4.2 | 5.0 | 6.9"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results > Optimisation modelling",
+   "kind": "note",
+   "s": [
+    "*Weighted average for all adults (>18 years) in the National Diet and Nutrition Survey 2008–2011.",
+    "AER, average estimated requirement.",
+    "All DRVs, RNIs and AERs are averages for adult population groups; DRV, daily recommended value; RNI, recommended nutrient intake."
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Table 3 shows the impact of the scenarios on food category consumption.",
+    "The modelled diets require large falls in red meat and processed meat consumption.",
+    "In the ‘Eatwell Guide’ scenario, red meat and processed meat are reduced by over 75% compared to current consumption but balanced with an increased modelled consumption of beans, pulses and other legumes by over 85%.",
+    "Modelled consumption from the dairy and alternatives category falls by 21% in the ‘Eatwell Guide’ scenario, due to large falls in consumption of cheese and yoghurt (modelled consumption of milk falls by only 9% in the ‘Eatwell Guide’ scenario).",
+    "Under the ‘old recommendations’, there was no need to reduce sugar-sweetened beverage (SSB) modelled consumption because the current consumption of free sugars is ∼11% of dietary energy, which is the same as the old recommendation.",
+    "However, under the ‘Eatwell Guide’ scenario, mean SSB modelled consumption more than halves, from 120 to 59 mL/day.",
+    "The increased fibre recommendation prompts huge increases in the ‘potatoes, bread, rice, pasta and other starchy carbohydrates’ category, with modelled consumption of wholemeal bread and high fibre breakfast cereals more than doubling compared to current consumption levels.",
+    "In contrast, the ‘old recommendations’ prompt increases in these food groups by only 45% and 40%, respectively."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results > Optimisation modelling",
+   "kind": "caption",
+   "s": [
+    "Table 3 The mean* price and intake of selected food groups in the UK population, and results for the ‘Eatwell Guide’ and ‘old recommendations’ scenarios"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Current mean diet g/day*, £/day (SE)† | Old Recommendations g/day, £/day (SE)† | Eatwell Guide g/day, £/day (SE)†"
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fruit and vegetables‡ | 342, £1.24 (0.01) | 400, £1.42 (0.01) | 526, £2.08 (0.02)"
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fruit§ | 102, £0.50 (0.08) | 115, £0.57 (0.09) | 205, £1.05 (0.12)"
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Fruit juice | 63, £0.22 (0.02) | 64, £0.22 (0.02) | 32, £0.11 (0.02)"
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Dried fruit | 4.6, £0.04 (0.04) | 5.6, £0.04 (0.04) | 7.9, £0.06 (0.05)"
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Vegetables¶ | 171, £0.58 (0.09) | 212, £0.66 (0.09) | 284, £0.91 (0.10)"
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Potatoes, bread, rice, pasta and other starchy carbohydrates‡ | 281, £0.73 (0.01) | 335, £0.89 (0.01) | 473, £1.18 (0.01)"
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Brown and wholemeal bread | 33, £0.06 (0.01) | 48, £0.09 (0.01) | 83, £0.15 (0.02)"
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "White bread | 49, £0.10 (0.02) | 51, £0.10 (0.02) | 68, £0.14 (0.02)"
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Rice | 27, £0.05 (0.01) | 28, £0.05 (0.01) | 28, £0.05 (0.01)"
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Pasta | 25, £0.09 (0.02) | 27, £0.09 (0.02) | 35, £0.12 (0.02)"
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Potatoes** | 91, £0.18 (0.03) | 105, £0.21 (0.03) | 173, £0.33 (0.04)"
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Breakfast cereals, high fibre | 20, £0.10 (0.02) | 28, £0.13 (0.03) | 52, £0.25 (0.04)"
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Breakfast cereals, not high fibre | 5.6, £0.03 (0.01) | 8.1, £0.04 (0.01) | 5.1, £0.03 (0.01)"
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Dairy and alternatives‡ | 221, £0.40 (0.00) | 197, £0.27 (0.00) | 173, £0.20 (0.00)"
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Milk†† | 170, £0.15 (0.01) | 163, £0.14 (0.01) | 155, £0.13 (0.01)"
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Cheese | 17, £0.14 (0.03) | 4.2, £0.03 (0.01) | 2.6, £0.02 (0.01)"
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Yoghurt‡‡ | 27, £0.09 (0.01) | 26, £0.09 (0.01) | 12, £0.04 (0.01)"
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Beans, pulses, fish, eggs, meat and other proteins‡ | 212, £2.13 (0.02) | 184, £1.67 (0.02) | 160, £1.44 (0.02)"
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Red meat§§ | 35, £0.54 (0.09) | 13, £0.21 (0.06) | 7.7, £0.08 (0.03)"
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Processed meat | 33, £0.36 (0.04) | 17, £0.17 (0.03) | 7.2, £0.06 (0.01)"
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "White meat¶¶ | 35, £0.33 (0.08) | 24, £0.22 (0.06) | 5.0, £0.05 (0.04)"
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Oily fish | 8.7, £0.10 (0.04) | 20, £0.23 (0.07) | 38, £0.47 (0.10)"
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Whitefish*** | 16, £0.23 (0.07) | 20, £0.30 (0.08) | 23, £0.33 (0.08)"
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Beans, pulses and other legumes | 14, £0.03 (0.02) | 25, £0.05 (0.02) | 26, £0.06 (0.02)"
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Nuts | 2.7, £0.04 (0.03) | 6.1, £0.09 (0.04) | 2.6, £0.03 (0.03)"
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Foods high in fat and sugar‡ | 216, £0.82 (0.01) | 213, £0.87 (0.01) | 103, £0.39 (0.01)"
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Sugar sweetened beverages | 120, £0.18 (0.02) | 119, £0.18 (0.02) | 59, £0.09 (0.02)"
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Low calorie beverages | 85, £0.11 (0.00) | 85, £0.11 (0.00) | 83, £0.11 (0.00)"
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Cakes, confectionary and biscuits††† | 71, £0.48 (0.09) | 76, £0.52 (0.09) | 31, £0.19 (0.06)"
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Crisps and savoury snacks | 6.1, £0.06 (0.03) | 10, £0.11 (0.04) | 6.0, £0.06 (0.03)"
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Oils and spreads | 14, £0.07 (0.02) | 4.4, £0.02 (0.01) | 5.5, £0.03 (0.02)"
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "Results > Optimisation modelling",
+   "kind": "row",
+   "s": [
+    "Total price of diet, £/d (95% CIs) | £6.02 (£5.96 to £6.08) | £5.81 (£5.75 to £5.87) | £5.99 (£5.93 to £6.05)"
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "Results > Optimisation modelling",
+   "kind": "note",
+   "s": [
+    "NB: for complete results of each 125 subfood groups (see online supplementary material appendix 2).",
+    "NB: Prices of the food groups do not add to give the total price of the diet due to foods that do not fit into any category (eg, tea, coffee, bottled water). *Weighted mean for all adults (>18 years) in the National Diet and Nutrition Survey 2008–2011. †SE refers to the variance around estimates of the price of each food category not to the current consumption. ‡Mean consumption of Eatwell food categories (in bold) reported here are inconsistent with proportions shown in figure 1.",
+    "This is because the proportions shown in figure 1 include 50% reduction of all drinks, whereas here no reduction is applied. §‘Fruit’ includes smoothie fruit and excludes fruit juice and dried fruit. ¶‘Vegetables’ includes tomatoes, tomato puree, brassica, yellow, red and green vegetables, and other vegetables. **‘Potatoes’ includes chips but excludes the fats used for making chips. ††‘Milk’ includes milk in cereal-based milk puddings (manufactured and homemade), coffee (made-up), semiskimmed milk, skimmed milk, whole milk and other milk. ‡‡‘Yoghurt’ does not include fromage frais and/or other dairy desserts. §§‘Red Meat’ includes beef, lamb and pork. ¶¶‘White meat’ includes chicken and other poultry. ***‘Whitefish’ includes canned (but not fresh) tuna and shellfish. †††‘Cakes, confectionary and biscuits’ includes biscuits, buns, cakes, pastries and fruit pies, puddings, chocolate confectionery, yogurt fromage frais and dairy desserts, sugar preserves and sweet spreads, and sugar confectionery.",
+    "SE, SEM."
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "Results > Optimisation modelling",
+   "kind": "p",
+   "s": [
+    "Full results of the optimisation modelling, with changes in consumption of each of the 125 subfood groups, is provided in online supplementary appendix 2."
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "Results > Price of diets",
+   "kind": "p",
+   "s": [
+    "Table 3 also shows the changes in the price for different Eatwell Guide food categories and the whole diet under the different dietary scenarios.",
+    "Achieving the ‘Eatwell Guide’ scenario has little effect on the price of the diet, which changes from £6.02 (95% CIs: £5.96 to £6.08) per adult per day in the current diet to £5.99 (£5.93 to £6.05) in the ‘Eatwell Guide’ scenario.",
+    "Large increases in the price of ‘fruit and vegetables’—£0.84 (£0.79 to £0.88)—are balanced by falls in the price of ‘beans, pulses, fish, eggs, meat and other proteins’—£0.69 (−£0.75 to −£0.63).",
+    "Inclusion of the updated sugar and fibre recommendations increase the price of only the recommended diet by 3%.",
+    "Using previous recommendations for sugar and fibre, the modelled cost of the diet that achieved dietary recommendations was £5.81 (£5.75 to £5.87) per adult per day."
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "Results > Sensitivity analyses",
+   "kind": "p",
+   "s": [
+    "Our results were sensitive to the choice of the objective function for the optimisation modelling.",
+    "When the difference in baseline and modelled consumption was measured by kcal/day rather than g/day, the resultant angles of the Eatwell Guide for the ‘fruit and vegetables’, ‘beans, pulses, fish, eggs, meat and alternatives’, ‘foods high in fat and sugar’, ‘dairy and alternatives’ and ‘potatoes, bread, rice, pasta and other starchy carbohydrates’ categories were 53%, 12%, 5%, 6% and 24%, respectively.",
+    "When the objective function was the absolute percentage difference in consumption, these angles were 50%, 12%, 5%, 7% and 26%, respectively.",
+    "Our analysis of the stringency of the constraints showed that the final model was not affected by small changes in the carbohydrate, fat, saturated fat, fruit and vegetable, fish and meat constraints, but were heavily affected (and to a similar extent) by small changes to the free sugar, fibre and salt constraints indicating that they were the most difficult to achieve."
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "To achieve the diet recommended by the Eatwell Guide will require large changes to the average diet of UK adults, including in food groups where current average consumption is already well within the recommended range (eg, red meat and processed meat) or where there are no current recommendations (eg, dairy and alternatives).",
+    "The ‘Eatwell Guide’ scenario would lead to improved nutritional quality of the diet and is likely to lead to substantial health benefits in the UK.",
+    "The price of healthy diets has previously been shown to be an important barrier to their uptake, but our analyses suggest that the changes in diet needed to achieve the Eatwell Guide do not necessarily need to result in increases in price."
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The dietary shifts that are needed, including large increases in dietary carbohydrates and decreases in fat, are considerable and largely unprecedented in recent UK history.",
+    "The various incarnations of the Living Cost and Food Survey have tracked food purchases since 1970s and shown that fruit and vegetable purchases increased by 30% between 1974 and 2007, and has been in decline since; meat and meat product purchases have shown small fluctuations since 1974 and are currently 7% lower; whereas milk and cheese sales have fallen by 34%.",
+    "In contrast, the Eatwell Guide scenario requires ‘fruit and vegetable’ consumption to increase by 54%, ‘beans, pulses, fish, eggs, meat and other proteins’ to fall by 24% and ‘dairy and alternatives’ to fall by 21% compared to current consumption.",
+    "Additionally, consumption of ‘foods high in fat and sugar’ needs to fall by 53%.",
+    "In order to achieve these ambitious targets, we need to learn from successful public health dietary interventions, implement and evaluate new and ongoing dietary interventions such as the proposed sugary drinks levy, and develop new interventions that impact on the whole diet as opposed to individual nutrients or food groups."
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "If the diet represented by the Eatwell Guide were to be achieved, there may be substantial environmental cobenefits.",
+    "The Carbon Trust has estimated that achieving the ‘Eatwell Guide’ scenario would result in reductions in greenhouse gas emissions, water use and land use, bringing all three within globally sustainable levels.",
+    "Under the Climate Change Act 2008, the Government has committed to achieving an 80% reduction from 1990 levels of carbon emissions by 2050.",
+    "Animal-based products generally contribute more to emissions than plant-based products, and consumption of more plant-based diets are associated with lower GHG emissions in the UK.",
+    "However, it is unclear whether the increase in fish consumption in the ‘Eatwell Guide’ scenario is compatible with sustainable management of marine and aquatic environments.",
+    "More than three-quarters of the world's fish stocks are fully exploited, overexploited or depleted.",
+    "While global aquaculture production of fish and other seafood products has grown substantially since the 1970s, particularly in Asia, there are concerns about their environmental impact.",
+    "The UK has moved to regulate aquacultural practices to minimise impact on the environment (eg, to manage escapes and control of diseases), but regulation in other countries may not be as rigorous."
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "This modelling project has provided an indication of the scale of dietary change that would be required in order to achieve the latest UK dietary recommendations.",
+    "While optimisation modelling can identify diets that achieve recommendations with minimal changes from current consumption, it does not take human behaviour into account, so it is unclear how achievable the modelled diets are.",
+    "Econometric studies that have investigated the relationship between price and demand for foods and drinks, for example, show that a reduction in demand for one product results in measurable effects on the demand for complementary or substitute products.",
+    "For example, a reduction in demand for meat is associated with reduced intake of complementary products such as fats and oils and increases in demand for substitute products such as fish.",
+    "Optimisation modelling does not take account of these behaviours."
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our sensitivity analyses have demonstrated that the results of our analyses are sensitive to choice of the objective function.",
+    "Recently what counts as ‘5 a day’ has slightly changed with respect to how much smoothies can contribute.",
+    "Incorporating the new advice makes no difference to the results reported here."
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The optimisation modelling conducted in this paper has been carried out at the population level.",
+    "An alternative approach would be to conduct individual diet modelling, where a separate optimisation model is constructed for each of the individuals in the NDNS and the aggregated results are combined to produce an optimised population model.",
+    "There are two advantages of the individual diet modelling approach.",
+    "First, the final population model is based on an aggregate of results at the individual-level models and, therefore, it is possible to calculate the variance (and hence CIs) around population-level results.",
+    "This would provide an assessment of the robustness of the results.",
+    "A second advantage of individual-level diet modelling is that baseline diets are actual diets whereas the average population diet used as the baseline for these analyses is a composite diet that is not actually consumed by anyone in the population.",
+    "However, the objective of this analysis was to construct an average diet for the UK population that meets the population goals set out in table 1.",
+    "The majority of these goals are population rather than individual-level goals, that is, they are targets for the mean level of consumption within a population as opposed to targets for individual-level consumption.",
+    "Using an individual-level approach would result in an average population diet where everyone in the population meets the population goals, whereas the population-level approach produces results where roughly half the population meet the population goals.",
+    "Conceptually, we believe that the population-level approach is better suited to optimisation modelling for meeting population dietary goals.",
+    "However, because of the advantages described above it would be useful to cross-validate these results against an individual-diet modelling approach."
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our price data are based on foods that are sold in supermarkets.",
+    "We have not adjusted for the popularity of different brands; in our analyses, all available foods are treated equally regardless of sales of the foods.",
+    "This may affect our estimate of the price of the diets, although a comprehensive analysis of a linked data set of purchases and prices (eg, the Living Cost and Food Survey) would be needed to evaluate which direction (if any) this may bias our results.",
+    "We also do not allow for preparing products from scratch, which may be a cheaper alternative when judged purely by economic cost but may not be when labour costs for preparation of food are considered.",
+    "However, our main interest was in the difference between the price of the currently consumed diet and the scenarios, where the proportion of homemade dishes did not substantially change.",
+    "Therefore, this limitation is unlikely to affect our conclusions."
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our results on micronutrient quality of the diet do not account for differences in the bioavailability of nutrients consumed from different foods.",
+    "For example, it has been estimated that bioavailability of iron in a mixed diet is ∼14–18% but only 5–12% for vegetarian diets with no iron stores.",
+    "Reductions in the bioavailability of this magnitude could impact on the nutritional adequacy of the diet for population subgroups.",
+    "Further work with individual diet modelling could explore this possibility further."
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The NDNS which provided the data for these analyses is subject to under-reporting, which explains why the energy levels of the baseline and modelled diets are fairly low.",
+    "It is likely that baseline levels of specific foods are also under-reported, which could exaggerate or underplay the changes in diet that are needed to meet the constraints depending on whether the constraints encourage greater consumption (eg, fruit and vegetables) or less consumption (eg, salt consumption).",
+    "This will have less of an impact on macronutrient constraints that are set as a percentage of total energy, unless there is differential under-reporting by nutrient.",
+    "The reductions in mean sodium intake in our modelled diets result from the constraint to reduce mean salt consumption to 6 g/day (table 1) and may mean that some individual diets fall well below this level.",
+    "Whether this would lead to adverse health consequences for some people is a subject of debate.",
+    "Estimates of salt consumption come from the NDNS food intake data and, therefore, do not include salt that is added during cooking or at the table."
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "We find that the ‘Eatwell Guide’ scenario would have a similar cost to the current average diet in the UK.",
+    "A recent systematic review compared the cost of healthy and unhealthy diets.",
+    "The review identified 14 studies that compared costs based on food group-level changes in the diet and found that the healthy diets were $1.48 ($1.01, $1.95) more expensive than less healthy diets.",
+    "When adjusted for kilocalories consumption (as our analyses are), this price difference increased slightly to $1.54.",
+    "Our lack of price increase for the ‘Eatwell Guide’ scenario is, therefore, not generally supported by the literature.",
+    "This difference is likely to be because the ‘Eatwell Guide’ scenario is a modelled diet rather than a real healthy diet that is achieved by a subgroup of the population.",
+    "What our analyses show is that it is possible to achieve the UK dietary recommendations without increasing the cost of the average UK diet.",
+    "This finding is supported by a pilot study in Australia which found that recommended healthy diets can be cheaper than currently consumed diets although Lee et al included takeaway sales and alcohol in their measures of currently consumed diets."
+   ]
+  },
+  {
+   "at": "b123",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Previous studies have applied optimisation modelling to identify diets that meet nutritional recommendations.",
+    "Minimising the difference from currently consumed diets from a small sample of adults in the United States, Masset et al found that achieving dietary recommendations issued by the World Cancer Research Fund and the American Institute of Cancer Research required substantial increases in fruit and vegetable consumption and reductions in meat and eggs.",
+    "However, in contrast to our results, they found that achieving the dietary recommendations required an increase in the consumption of dairy products and a reduction in the consumption of whole and refined grains.",
+    "A similar study using a French population found that achieving dietary recommendations while minimising differences to currently consumed diets required increases of fruit and vegetables by 62%, increases in starches and grains by 37% and reductions in meat, fish, poultry and eggs by 12%.",
+    "In contrast to our study, they found that an increase in dairy products by 19% was required.",
+    "Two optimisation modelling studies from the UK and New Zealand included greenhouse gas emission reductions as constraints alongside nutritional constraints and found that it is possible to achieve a diet that meets dietary recommendations and reduces emissions, but these diets require a reduction in consumption of meat and dairy and an increase in consumption of plant-based foods, consistent with the recommendations of the Eatwell Guide.",
+    "These comparisons are limited as the studies were conducted using different populations with differences in baseline diets and the set of nutritional constraints used in the modelling.",
+    "With the exception of salt, all of the constraints used in our modelling were based on macronutrients or foods, whereas the other modelling exercises included many more micronutrient recommendations.",
+    "Additionally, the French study used individual diet modelling, the studies used different objective function (our sensitivity analyses show that our results are sensitive to the choice of objective function) and used ‘acceptability constraints’ where consumption of individual food groups was constrained to high levels of consumption observed in the baseline data set.",
+    "Our choice of objective function mitigated against the need for acceptability constraints—in our main results, modelled consumption of each of the 125 food groups was never higher than 25% of the maximum consumption observed in the NDNS data set."
+   ]
+  },
+  {
+   "at": "b124",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The dietary scenarios that were modelled here resulted in some decreases in micronutrients (although only mean consumption of zinc moved to lower than the recommended intake).",
+    "Future work should model the potential impact of achieving the Eatwell Guide on distributions of micronutrient consumption in population subgroups, and assess the potential impact of reduced average meat and dairy consumption on micronutrient requirements.",
+    "This could be conducted with individual diet modelling that would contribute to the development of appropriate meal plans (such as those developed by the British Nutrition Foundation).",
+    "Future work could also investigate the difference in price of diets by different subgroups of the population, and could estimate the likely health impact of achieving the ‘Eatwell Guide’ scenario."
+   ]
+  }
+ ]
+}

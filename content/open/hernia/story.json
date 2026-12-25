@@ -3,65 +3,127 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what a hernia is, the types by site, symptoms, strangulation, when to get help and treatment.",
-  "not_covered": "The gaps list prevention (held by the figures check), direct and indirect inguinal hernias, and surgery types.",
+  "covers": "It covers what a hernia is, the types by site, why a small painful one is worrying, and treatment.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
   "idea": "A hernia is part of an internal organ, such as the bowel, pushing through a gap or weak area in the muscle that holds the organs in place.",
-  "idea_rows": [2],
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Which hernia worries you more: a large painless one, or a small painful one?",
+    "opts": [
+      "The small painful one",
+      "The large painless one",
+      "Neither, size and pain do not matter"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Pain in or around a hernia, usually with smaller hernias, can be a sign of strangulation. A large hernia may not be painful, because it passes through the stretched muscle easily.",
+    "rows": [
+      8,
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why can a small painful hernia be more worrying than a large painless one?",
+    "check": [
+      "Pain can be a sign of strangulation",
+      "The muscle tightens around the internal organs",
+      "A large hernia may pass through the stretched weak muscle easily"
+    ],
+    "rows": [
+      8,
+      9
+    ]
+  },
   "steps": [
     {
-      "h": "A gap in the muscle",
-      "section": "Pathophysiology",
+      "h": "Which gap has it come through?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 2
+          "row": 6,
+          "short": "Common signs are a bulge or lump that may get bigger on coughing, sneezing or crying and smaller on lying down, with tight, stretched skin over it."
         },
         {
-          "row": 3
-        },
-        {
-          "row": 4,
-          "short": "Types by site: hiatus (chest), umbilical (belly button), inguinal (groin where the leg joins the abdomen) and femoral (upper thigh near the groin)."
-        },
+          "row": 3,
+          "short": "Most hernias develop in the abdomen or groin. Some cause a lump under the skin, while others are internal and cannot be seen. Some improve on their own, while others may need surgery."
+        }
+      ],
+      "table": {
+        "cap": "Hernias by site",
+        "head": [
+          "Type",
+          "Where",
+          "What it can cause"
+        ],
+        "rows": [
+          [
+            "Hiatus",
+            "In the chest",
+            "Indigestion such as heartburn or reflux"
+          ],
+          [
+            "Umbilical",
+            "Under or near the belly button",
+            "A bulge or lump"
+          ],
+          [
+            "Inguinal",
+            "In the groin, where the leg joins the abdomen",
+            "A heavy, dragging feeling in the leg"
+          ],
+          [
+            "Femoral",
+            "In the upper thigh, near the groin",
+            "A heavy, dragging feeling in the leg"
+          ]
+        ],
+        "claims": [
+          4,
+          6,
+          7
+        ],
+        "rule": "Inguinal is in the groin, and femoral is in the upper thigh."
+      },
+      "more": [
         {
           "row": 5
         }
       ]
     },
     {
-      "h": "Symptoms",
-      "bridge": "Common symptoms of a hernia depend on its site and how long it has been there.",
-      "section": "Presentation",
+      "h": "Big and painless, or small and sore?",
+      "section": "Complications",
       "pts": [
-        {
-          "row": 6,
-          "short": "A bulge or lump, for example in the groin, upper thigh or tummy, that may get bigger on coughing, sneezing or crying and smaller on lying down, with tight, stretched skin over it."
-        },
-        {
-          "row": 7
-        },
         {
           "row": 8
         },
         {
           "row": 9
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 14
+        },
+        {
+          "row": 11,
+          "short": "Pain in or around it, a bloated tummy, vomiting, constipation or a high temperature: get help from NHS 111 urgently (full list in the full wording)."
         }
       ]
     },
     {
-      "h": "When to get help",
-      "bridge": "Anyone who thinks they have a hernia should see a GP (non-urgent), who may refer them for tests or treatment.",
+      "h": "Does it need an operation?",
       "section": "Management",
       "pts": [
         {
-          "row": 10
-        },
-        {
-          "row": 11,
-          "short": "Get urgent NHS 111 help for pain in or around a hernia, a bloated tummy, nausea or vomiting (including blood or coffee-ground vomit), constipation, a fever or shivers, or sudden confusion."
-        },
-        {
           "row": 12,
-          "short": "Treatment depends on the type, the cause and whether it is new or has come back, and may include medicines for hiatus hernia indigestion, weight loss if overweight, or surgery to repair it."
+          "short": "Treatment depends on the type, cause and whether it is new or has come back. It may include medicines for hiatus hernia indigestion, weight loss if overweight, or surgery to repair it."
         }
       ],
       "read_more": [
@@ -73,23 +135,40 @@
     }
   ],
   "remember": [
-    "A hernia is part of an internal organ, such as the bowel, pushing through a gap or weak area in the muscle that holds the organs in place.",
-    "Pain in or around a hernia can be a sign of strangulation.",
-    "A large hernia may not be painful."
+    "Pain in or around a hernia, usually a small one, can be a sign of strangulation.",
+    "A large hernia may not be painful, even if it looks uncomfortable.",
+    "An inguinal hernia is in the groin, and a femoral hernia is in the upper thigh near the groin."
   ],
-  "remember_rows": [[2], [8], [9]],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      4
+    ]
+  ],
   "moves": [
     {
-      "move": "illness script",
-      "step": 2
+      "move": "tell apart",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "Prevention"
+      "t": "What to do for a strangulated hernia"
     },
     {
-      "t": "Types of hernia surgery"
+      "t": "How often each type strangulates"
+    },
+    {
+      "t": "The landmarks that separate inguinal from femoral"
+    },
+    {
+      "t": "Hernias in children"
     }
-  ]
+  ],
+  "trim": true
 }

@@ -1,182 +1,262 @@
 {
- "trim": true,
- "topic": "Vasa praevia",
- "shape": "mechanism",
- "writer": "claude",
- "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
- "covers": "It covers how fetal vessels come to lie over the cervix, why their rupture is so dangerous for the baby, risk factors, diagnosis by ultrasound, planned caesarean section, and what to do when bleeding starts in labour.",
- "not_covered": "The gaps list tests for fetal blood, how the newborn is transfused and the exact distance that defines it.",
- "idea": "In vasa praevia, unprotected fetal vessels lie over the cervix; if they rupture in labour, the baby can bleed to death quickly, so caesarean section before labour is usual.",
- "idea_rows": [
-  2,
-  6,
-  18
- ],
- "steps": [
-  {
-   "h": "Vessels in the wrong place",
-   "bridge": "The fetal vessels lie over the cervix without protection.",
-   "section": "Pathophysiology",
-   "pts": [
+  "topic": "Vasa praevia",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how fetal vessels come to lie over the cervix, why their rupture is so dangerous for the baby, risk factors, diagnosis by ultrasound, planned caesarean section, and what to do when bleeding starts in labour.",
+  "not_covered": "The gaps list tests for fetal blood, how the newborn is transfused and the exact distance that defines it.",
+  "idea": "Blood vessels run bare across the cervix, with no placenta or cord to protect them. When nobody finds them before labour, the baby often does badly.",
+  "idea_rows": [
+    2,
+    24
+  ],
+  "predict": {
+    "q": "The waters break, blood follows, and the baby's heart tracing turns abnormal. Whose blood should you worry about?",
+    "opts": [
+      "The mother's, from normal labour",
+      "The baby's, from vasa praevia",
+      "Nobody's, a show is normal"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Bleeding and an abnormal heart tracing after the membranes rupture should make you consider vasa praevia. Ruptured vessels can lead to rapid fetal exsanguination.",
+    "rows": [
+      11,
+      6
+    ]
+  },
+  "explain": {
+    "q": "What does bleeding as the membranes rupture mean, and how is it best avoided?",
+    "check": [
+      "With an abnormal heart tracing, consider vasa praevia",
+      "The baby can bleed to death quickly",
+      "If it is suspected before labour, caesarean section before labour avoids the rupture"
+    ],
+    "rows": [
+      11,
+      6,
+      18
+    ]
+  },
+  "steps": [
     {
-     "row": 2,
-     "short": "Fetal vessels run through the membranes over the internal cervical os, below the presenting part, unprotected by placenta or cord."
+      "h": "When do you suspect it in labour?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Bleeding after the membranes rupture, with an abnormal heart tracing."
+        },
+        {
+          "row": 10,
+          "short": "In a UK study, most cases found at birth had bled, most often as the membranes ruptured."
+        },
+        {
+          "row": 27,
+          "short": "It can look like placental abruption."
+        },
+        {
+          "row": 28,
+          "short": "Abruption usually brings pain and frequent contractions as well."
+        },
+        {
+          "row": 36,
+          "short": "Placenta praevia and a low placenta can cause painless, bright red bleeding."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "In vasa praevia, the fetal vessels can be felt on digital examination only in rare situations."
+        },
+        {
+          "row": 29,
+          "short": "Placenta praevia covers the cervix; a low-lying placenta can cause painless, bright red bleeding."
+        }
+      ]
     },
     {
-     "row": 3,
-     "short": "This can follow a velamentous cord insertion, or vessels running between the lobes of a placenta with an accessory lobe."
+      "h": "What do you do about it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Found around the time of birth, nearly all the women in a UK study had a caesarean section, most in the most urgent category."
+        },
+        {
+          "row": 18,
+          "short": "If it is suspected before labour, a caesarean section before labour avoids the tear."
+        },
+        {
+          "row": 32,
+          "short": "The best week isn't known, but guidelines agree on a planned caesarean before full term."
+        },
+        {
+          "row": 33,
+          "short": "Guidelines advise considering antenatal steroids and a hospital stay later in pregnancy."
+        },
+        {
+          "row": 34,
+          "short": "Bleeding or other risk factors may mean an earlier caesarean section."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "For women without symptoms diagnosed before birth, the RCOG suggests planned caesarean section at 34 to 36 weeks is reasonable."
+        },
+        {
+          "row": 19,
+          "short": "In vasa praevia, all four guidelines compared agree that the best timing of birth is unknown, but they recommend birth by caesarean section at 34 to 37 weeks."
+        },
+        {
+          "row": 17,
+          "short": "Antenatal steroids and hospital admission are to be considered in the weeks before the planned birth."
+        },
+        {
+          "row": 20,
+          "short": "The authors of one study suggest an earlier caesarean section if there is vaginal bleeding or another risk factor."
+        },
+        {
+          "row": 21,
+          "short": "When it was found around birth, nearly all UK women had a caesarean section, mostly in the most urgent category."
+        }
+      ]
     },
     {
-     "row": 4,
-     "short": "In velamentous insertion, the cord attaches to the membranes instead of the central placenta."
+      "h": "How do you find it in time?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Transvaginal ultrasound with Doppler in the middle of pregnancy, confirmed in the third trimester."
+        },
+        {
+          "row": 15,
+          "short": "It can resolve as pregnancy goes on, so look again."
+        },
+        {
+          "row": 8,
+          "short": "Think of it after IVF, with twins, a low-lying placenta or a cord attached to the membranes."
+        },
+        {
+          "row": 31,
+          "short": "With risk factors, they should have another scan later in pregnancy."
+        },
+        {
+          "row": 25,
+          "short": "The UK doesn't advise routine screening, because it could do more harm than good."
+        },
+        {
+          "row": 13,
+          "short": "Bleeding earlier in pregnancy can be a missed chance to find it."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "In the USA, Canada and Australia, targeted screening for vasa praevia is advocated for women with risk factors, such as a low placenta."
+        },
+        {
+          "row": 16,
+          "short": "People with risk factors for vasa praevia, such as an IVF pregnancy or a low-lying placenta that has resolved, should have another transvaginal ultrasound after 30 weeks for reevaluation."
+        }
+      ]
     },
     {
-     "row": 8,
-     "short": "Risk factors: abnormal placentation, IVF, multiple pregnancy, placenta praevia or a low-lying placenta, and velamentous cord insertion."
+      "h": "How do vessels end up there?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The cord attaches to the membranes instead of the middle of the placenta."
+        },
+        {
+          "row": 5,
+          "short": "Those vessels have little Wharton's jelly to protect them."
+        },
+        {
+          "row": 3,
+          "short": "Or vessels run between the main placenta and an extra lobe."
+        },
+        {
+          "row": 7,
+          "short": "Even without a tear, the baby can press on them and cut its own oxygen."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Fetal vessels run through the membranes over the internal cervical os, below the presenting part, unprotected by placenta or cord."
+        },
+        {
+          "row": 9,
+          "short": "Velamentous cord insertion in singleton pregnancies is more likely with assisted reproductive technology, a first pregnancy, smoking and placenta praevia."
+        }
+      ]
+    },
+    {
+      "h": "Does finding it early matter?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "In a UK study, babies whose vasa praevia was missed before labour often did badly."
+        },
+        {
+          "row": 23,
+          "short": "In the same study, there were no deaths when it was found before labour."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Many of those babies needed a blood transfusion."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Placenta complications",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/placenta-complications/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "h": "Why the baby is in danger",
-   "bridge": "The vessels that can tear belong to the baby.",
-   "section": "Pathophysiology",
-   "pts": [
+  ],
+  "remember": [
+    "Bleeding as the membranes rupture with an abnormal tracing: consider vasa praevia.",
+    "The blood lost is the baby's, so it can be fatal quickly.",
+    "Found before labour, it usually means a caesarean section before labour."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      6
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
     {
-     "row": 6,
-     "short": "If they rupture in labour, the baby can lose blood rapidly and die."
-    },
-    {
-     "row": 7,
-     "short": "The baby's movements and compression may also cut the oxygen supply."
+      "move": "cause first",
+      "step": 1
     }
-   ]
-  },
-  {
-   "h": "Blood when the waters break",
-   "bridge": "It may not be known until labour.",
-   "section": "Presentation",
-   "pts": [
+  ],
+  "gaps": [
     {
-     "row": 10,
-     "short": "Among UK women diagnosed around birth, most had bleeding, most often when the membranes ruptured."
+      "t": "Tests that show the blood is fetal"
     },
     {
-     "row": 11,
-     "short": "Bleeding after the membranes rupture, with an abnormal fetal heart tracing, should bring vasa praevia to mind."
+      "t": "How the newborn is resuscitated and transfused"
     },
     {
-     "row": 13,
-     "short": "Bleeding earlier in pregnancy could be a missed opportunity to diagnose it."
+      "t": "How close to the cervix a vessel must be"
+    },
+    {
+      "t": "What to do in a planned vaginal birth after it resolves"
     }
-   ]
-  },
-  {
-   "h": "Tell it from other bleeding",
-   "bridge": "It may mimic other causes of bleeding late in pregnancy.",
-   "section": "Presentation",
-   "pts": [
-    {
-     "row": 27,
-     "short": "Ruptured vasa praevia may mimic placental abruption."
-    },
-    {
-     "row": 28,
-     "short": "Abruption can cause stomach pain, bleeding and frequent contractions."
-    },
-    {
-     "row": 29,
-     "short": "Placenta praevia covers the cervix; a low-lying placenta can cause painless, bright red bleeding."
-    }
-   ]
-  },
-  {
-   "h": "Find it before labour",
-   "bridge": "Finding it before labour changes the outcome.",
-   "section": "Investigations",
-   "pts": [
-    {
-     "row": 14,
-     "short": "Guidelines agree on transvaginal ultrasound with colour and pulsed Doppler in mid-pregnancy, confirmed in the third trimester."
-    },
-    {
-     "row": 15,
-     "short": "It can resolve in the second and early third trimesters."
-    },
-    {
-     "row": 25,
-     "short": "Routine screening is not advised in the UK, because it could do more harm than good, although evidence is scarce."
-    },
-    {
-     "row": 23,
-     "short": "In the UK study, there were no perinatal deaths when it was diagnosed or suspected before labour."
-    },
-    {
-     "row": 24,
-     "short": "Cases not diagnosed before labour had high perinatal mortality and morbidity."
-    }
-   ]
-  },
-  {
-   "h": "Deliver by caesarean",
-   "bridge": "The aim is birth before the membranes rupture.",
-   "section": "Management",
-   "pts": [
-    {
-     "row": 18,
-     "short": "A suspicion before labour usually leads to caesarean section before labour, avoiding rupture of the vessels."
-    },
-    {
-     "row": 30,
-     "short": "For women without symptoms diagnosed before birth, the RCOG suggests planned caesarean section at 34 to 36 weeks is reasonable."
-    },
-    {
-     "row": 17,
-     "short": "Antenatal steroids and hospital admission are to be considered in the weeks before the planned birth."
-    },
-    {
-     "row": 20,
-     "short": "It would seem sensible to perform earlier caesarean sections for cases with episodes of vaginal bleeding or other risk factors."
-    },
-    {
-     "row": 21,
-     "short": "When it was found around birth, nearly all UK women had a caesarean section, mostly in the most urgent category."
-    },
-    {
-     "row": 22,
-     "short": "Many of those babies needed a blood transfusion."
-    }
-   ],
-   "read_more": [
-    {
-     "t": "NHS: Placenta complications",
-     "url": "https://www.nhs.uk/pregnancy/labour-and-birth/placenta-complications/"
-    }
-   ]
-  }
- ],
- "remember": [
-  "In vasa praevia, the blood that is lost can be the baby's.",
-  "Bleeding as the membranes rupture, with an abnormal fetal heart tracing, should suggest vasa praevia.",
-  "When vasa praevia is suspected before labour, caesarean section before labour is usual."
- ],
- "moves": [
-  {
-   "move": "cause first",
-   "step": 1
-  }
- ],
- "gaps": [
-  {
-   "t": "Tests that show the blood is fetal"
-  },
-  {
-   "t": "How the newborn is resuscitated and transfused"
-  },
-  {
-   "t": "How close to the cervix a vessel must be"
-  },
-  {
-   "t": "What to do in a planned vaginal birth after it resolves"
-  }
- ]
+  ],
+  "trim": true
 }

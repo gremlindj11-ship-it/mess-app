@@ -1,15 +1,21 @@
 # Diabetes type 1: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A lifelong lack of insulin (2, 11).
-2. **The one idea.** Beta cells are destroyed, so insulin is the main treatment (2, 11, 26).
-3. **Shape.** Mechanism: lost beta cells explain the symptoms, the emergency and the treatment.
-4. **Mixed up with.** Type 2 diabetes (15, 19, 22).
-5. **Often got wrong.** Treating age, weight or ketoacidosis as proof of the type (13, 14, 15).
-6. **Arbitrary lists.** The 4 Ts have their own memory aid in the source (3).
+**The question that runs through it:** A 45-year-old is told they have type 2 diabetes, but soon needs insulin to control it. What should you wonder? Asked first (predict), answered in step 3 (22) and asked again a week later (explain: 22, 14, 19, 20). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** The immune system usually destroys the cells that make insulin. Without insulin, glucose builds up in the blood and the body can't manage. (2, 11, 12)
+3. **Shape.** Mechanism. The steps are: 1. The beta cells are destroyed; 2. Toilet, thirsty, tired, thinner; 3. Is it really type 1?; 4. Replace the insulin; 5. Look for trouble early.
+4. **Mixed up with.** Type 2 diabetes and MODY (19, 22).
+5. **Often got wrong.** Assuming an adult can't have type 1 (22).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Ketoacidosis treatment, insulin types and doses, glucose targets, hypo treatment.
-9. **Which teaching moves, and why?** Cause first in step 1: lost beta cells explain everything after.
+8. **Not told by the agreed rows.** How ketoacidosis is treated; Insulin types and doses; Glucose targets; How to treat a hypo.
+9. **Which teaching moves, and why?** Cause first in step 1.
 
-**Statements not used:** 5, 7, 9, 10, 18, 21, 30 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** Fruity breath and thrush that keeps coming back can be the clue (4).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 7, 9. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

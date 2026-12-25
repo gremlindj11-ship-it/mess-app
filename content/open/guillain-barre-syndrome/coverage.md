@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 11.**
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 11.**
 - Checklist items: 23. **With an agreed statement: 2.** Partly: 8. Written but not agreed: 12. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc6821638 | 36 | 11 |
+| pmc6821638 | 38 | 11 |
 | nhs-guillain-barre-syndrome | 4 | 0 |
 | pmc12092332 | 3 | 0 |
 
@@ -25,12 +25,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Presentation | Facial weakness, pain and autonomic signs | partly | 15, 16, 17 |
 | 11 | Confused with | Spinal cord compression or myelitis | partly | 21, 22 |
 | 12 | Confused with | Myasthenia gravis and CIDP | partly | 22, 23 |
-| 13 | Often missed | Failing breathing without breathlessness | written, not agreed | 30 |
+| 13 | Often missed | Failing breathing without breathlessness | written, not agreed | 30, 45 |
 | 14 | Often missed | Pain or odd gait in a young child | written, not agreed | 18 |
 | 15 | Investigations | Spinal fluid | partly | 24, 25, 26, 27, 29 |
 | 16 | Investigations | Nerve conduction and antibodies | partly | 20, 24, 28 |
-| 17 | Investigations | Breathing measurements | written, not agreed | 30 |
-| 18 | Management | IVIG or plasma exchange | written, not agreed | 32, 33, 34, 37 |
+| 17 | Investigations | Breathing measurements | written, not agreed | 30, 45 |
+| 18 | Management | IVIG or plasma exchange | written, not agreed | 32, 33, 34, 37, 46 |
 | 19 | Management | What does not work: corticosteroids | written, not agreed | 35, 36 |
 | 20 | Management | Intensive care and supportive care | partly | 31, 38 |
 | 21 | Complications | Blood clots, arrhythmia and pressure damage | written, not agreed | 38, 39, 40 |

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 43. **Agreed by two: 24.**
+- Statements written: 46. Checked by at least one checker: 43. **Agreed by two: 24.**
 - Checklist items: 25. **With an agreed statement: 3.** Partly: 16. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-ankylosing-spondylitis-symptoms | 11 | 6 |
+| nhs-ankylosing-spondylitis-symptoms | 12 | 6 |
 | nhs-ankylosing-spondylitis | 4 | 2 |
 | pmc8612900 | 19 | 9 |
 | pmc11944150 | 11 | 7 |
@@ -26,8 +26,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | X-ray of the sacroiliac joints | partly | 3, 20, 22, 23 |
 | 11 | Investigations | MRI | written, not agreed | 24, 25, 26 |
 | 12 | Management | Referral to rheumatology | written, not agreed | 27 |
-| 13 | Management | Exercise and physiotherapy | written, not agreed | 28, 30 |
-| 14 | Management | NSAIDs | partly | 28, 29 |
+| 13 | Management | Exercise and physiotherapy | written, not agreed | 28, 30, 47 |
+| 14 | Management | NSAIDs | partly | 28, 29, 47 |
 | 15 | Management | Biological and targeted medicines | partly | 6, 31, 32, 33, 34, 35 |
 | 16 | Management | Steroids conventional DMARDs and surgery | partly | 36, 37, 38 |
 | 17 | Complications | Osteoporosis fracture and cardiovascular disease | written, not agreed | 39 |

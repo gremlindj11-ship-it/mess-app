@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 12.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 12.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 6. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,15 +10,16 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | mhra-par-metformin | 4 | 2 |
 | pmc7915435 | 2 | 2 |
 | pmc7846086 | 1 | 1 |
-| nhs-metformin-questions | 10 | 4 |
+| nhs-metformin-questions | 14 | 4 |
 | gov-metformin-b12 | 5 | 3 |
 | pmc12845219 | 3 | 0 |
+| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and how it lowers glucose | partly | 2, 3 |
+| 1 | Mechanism | Class and how it lowers glucose | partly | 2, 3, 31 |
 | 2 | Mechanism | Effect on the muscles | agreed | 4 |
-| 3 | Uses | Type 2 and gestational diabetes and other uses | partly | 6 |
+| 3 | Uses | Type 2 and gestational diabetes and other uses | partly | 6, 27, 28, 29, 30 |
 | 4 | Side effects | Stomach and bowel effects | agreed | 7 |
 | 5 | Side effects | Vitamin B12 deficiency | partly | 9, 10, 11, 13 |
 | 6 | Side effects | Lactic acidosis | written, not agreed | 14, 15 |

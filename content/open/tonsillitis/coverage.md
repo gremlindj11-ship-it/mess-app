@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 25.**
-- Checklist items: 14. **With an agreed statement: 13.** Partly: 1. Written but not agreed: 0. Nothing found in the sources: 0.
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 25.**
+- Checklist items: 16. **With an agreed statement: 13.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -16,6 +16,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-glandular-fever | 3 | 2 |
 | pmc13612055 | 1 | 0 |
 | pmc11980012 | 1 | 1 |
+| nhs-epiglottitis | 1 | 0 |
+| nhs-sore-throat | 1 | 0 |
+| nhs-carbimazole-side-effects-of-carbimazole | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,5 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Who gets antibiotics and which one | agreed | 21, 22, 23, 24, 37 |
 | 11 | Complications | Quinsy: signs, drainage and spread | agreed | 26, 27, 28, 29 |
 | 12 | Confused with | Glandular fever | agreed | 30, 31, 32, 33 |
-| 13 | Must know | A sore throat in someone whose white cells may be low | agreed | 34 |
+| 13 | Must know | A sore throat in someone whose white cells may be low | agreed | 34, 40 |
 | 14 | Audit | Using a score to decide on antibiotics | agreed | 35, 36 |
+| 15 | Cautions | Signs of epiglottitis | written, not agreed | 38 |
+| 16 | Cautions | A lump or ulcer for more than 3 weeks | written, not agreed | 39 |

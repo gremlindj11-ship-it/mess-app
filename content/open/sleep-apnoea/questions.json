@@ -7,7 +7,7 @@
    "id": "osa-sba-driving",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Driving and long-term risks",
+   "story_step": "Can they drive?",
    "stem": "A 52-year-old man drives to work each day. He has fallen asleep in meetings and twice nearly dozed off at traffic lights. His wife says he stops breathing in his sleep. A home sleep study confirms severe obstructive sleep apnoea. CPAP will start next week.",
    "task": "What is the most appropriate advice about driving?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "osa-sba-central",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Central or obstructive",
+   "story_step": "What if the airway isn't the problem?",
    "stem": "A 73-year-old man with heart failure wakes often at night and is tired by day. He has a normal body mass index and does not snore. A sleep study shows cycles of deepening then fading breaths, followed by pauses with no airflow and no chest or abdominal movement.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "osa-sba-bp",
    "kind": "why",
    "answer_first": true,
-   "story_step": "The airway closes during sleep",
+   "story_step": "Why does the airway close?",
    "stem": "A 56-year-old woman has blood pressure of 164/98 mmHg despite taking three antihypertensives at full dose. She snores loudly, wakes with headaches and is sleepy by day. Kidney function, potassium and aldosterone-to-renin ratio are normal. A sleep study confirms obstructive sleep apnoea.",
    "task": "Which mechanism best links her sleep disorder to her blood pressure?",
    "options": [
@@ -169,7 +169,7 @@
    "id": "osa-sba-cpap",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "What helps?",
    "stem": "A 49-year-old man has severe obstructive sleep apnoea on a home sleep study. He is very sleepy by day. His body mass index is 36 kg/m² and his blood pressure is 152/94 mmHg. He has started a weight-loss programme. His tonsils are small.",
    "task": "What is the most appropriate treatment to start now?",
    "options": [
@@ -209,12 +209,13 @@
      "why": "This suits people who cannot tolerate CPAP and are not markedly obese."
     },
     {
-     "t": "A short course of sleeping tablets",
-     "role": "do not",
+     "t": "Oxygen by nasal tube overnight",
+     "role": "elsewhere",
      "rows": [
-      37
+      24,
+      25
      ],
-     "why": "Sleeping pills can make sleep apnoea worse."
+     "why": "CPAP is first line, because it splints his airway open."
     }
    ],
    "idea": "First-line therapy for obstructive sleep apnoea is CPAP."
@@ -223,7 +224,7 @@
    "id": "osa-sba-mad",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "What helps?",
    "stem": "A 44-year-old woman with moderate obstructive sleep apnoea has tried CPAP for six months. Despite three different masks, a humidifier and support from the sleep clinic, she takes it off every night and does not want to continue. Her body mass index is 26 kg/m². Her tonsils are small and she has healthy teeth.",
    "task": "What is the most appropriate alternative?",
    "options": [
@@ -276,7 +277,7 @@
    "id": "osa-sba-epworth",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Sleep studies",
+   "story_step": "How do you prove it?",
    "stem": "A 58-year-old man snores loudly. His partner has seen him stop breathing and then gasp several times a night. He wakes with headaches and has a neck circumference of 45 cm. He denies sleepiness, and his Epworth score is 5, which is normal.",
    "task": "What is the most appropriate next step?",
    "options": [

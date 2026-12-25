@@ -1,15 +1,20 @@
 # Overdose: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A group of emergencies that share the same first steps, so the story starts with support and then takes one substance at a time.
-2. **The one idea.** Support keeps people alive; the clue tells you which antidote fits.
-3. **Shape.** Shared first steps, then three short cause-to-treatment chains.
-4. **Mixed up with.** Other causes of reduced consciousness; opioid with stimulant pupils.
-5. **Often got wrong.** Using the nomogram for a staggered overdose; trusting early normal liver tests; relaxing after naloxone.
-6. **Arbitrary lists.** Clues to each substance.
-7. **Pictures or tables.** A table of substance, clue and antidote would help later.
-8. **Not told by the agreed rows.** Tricyclic treatment outside cardiac arrest, carbon monoxide, benzodiazepines alone and acetylcysteine schedules.
-9. **Which teaching moves, and why?** Cause before treatment for paracetamol, because the mechanism explains the antidote and its timing. Wording stays plain and respectful, with no amounts or methods.
+**The question that runs through it:** Someone who had a reaction to intravenous acetylcysteine last year has taken another paracetamol overdose that needs treating. Do they get it again? Asked first (predict), answered in step 4 (34, 35) and asked again a week later (explain: 34, 35). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 2, 5, 13, 15, 19, 30, 32, 36, 48 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** Most deaths from poisoning come from a lack of timely supportive care, not from a missing antidote. So keep the patient alive first, then work out what they took.
+2. **The one idea.** Most deaths from poisoning come from a lack of timely supportive care, not from a missing antidote. So keep the patient alive first, then work out what they took. (11, 6)
+3. **Shape.** Emergency. What comes first?; What did they take?; Why does paracetamol damage the liver?; How do you treat paracetamol?; What if it's opioids?; What if it's aspirin?; What do you do after any suicide attempt?.
+4. **Mixed up with.** Diabetes, stroke, head injury, epilepsy and meningitis as causes of reduced consciousness (7).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** How tricyclic antidepressant overdose is treated outside cardiac arrest; How carbon monoxide poisoning is recognised; How a benzodiazepine overdose on its own is managed; How to choose between acetylcysteine schedules.
+9. **Which teaching moves, and why?** Cause first in step 3. 
+
+**Statements not used:** 2, 3, 4, 5, 20, 55, 56. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 9, 10, 13, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 36, 42, 43, 52, 54. "trim" drops them until they are agreed.
+**25 Dec:** lines moved off never-agreed Cureus rows onto their replacement rows, both unchecked (tools/swap_mz.py).

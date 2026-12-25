@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 16.**
+- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 16.**
 - Checklist items: 17. **With an agreed statement: 3.** Partly: 11. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8013702 | 12 | 7 |
 | gov-schools-a-to-z | 2 | 2 |
-| nhs-mumps | 13 | 5 |
+| nhs-mumps | 14 | 5 |
 | gov-measles-case-management | 1 | 0 |
 | gov-notifiable-diseases | 1 | 1 |
 | nhs-testicle-pain | 1 | 1 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Management | Self-care at home | partly | 16, 17 |
 | 8 | Management | Treating orchitis | agreed | 18 |
 | 9 | Management | Emergency signs | partly | 20, 21, 31 |
-| 10 | Management | Staying away and notification | partly | 22, 23 |
+| 10 | Management | Staying away and notification | partly | 22, 23, 32 |
 | 11 | Complications | Orchitis and infertility | written, not agreed | 5, 24, 25 |
 | 12 | Complications | Meningitis, pancreatitis and hearing loss | written, not agreed | 26 |
 | 13 | Confused with | Bacterial epididymitis | agreed | 27, 28 |

@@ -1,15 +1,19 @@
 # Upper GI bleed: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** An emergency with several possible sources and one shared first response.
-2. **The one idea.** Resuscitate first, then find and treat the source at endoscopy.
-3. **Shape.** Causes, appearance, first steps, medicines, endoscopy, rebleeding.
-4. **Mixed up with.** Lower gastrointestinal bleeding, swallowed blood and dark stools from iron.
-5. **Often got wrong.** Giving tranexamic acid; stopping aspirin in everyone; treating every ulcer at endoscopy.
-6. **Arbitrary lists.** Risk factors and the items of the Glasgow Blatchford Score.
-7. **Pictures or tables.** A table of the Forrest classes against treatment would help.
-8. **Not told by the agreed rows.** Embolisation, surgery, acid medicine before endoscopy and restarting blood thinners; timing and cut-offs are held.
-9. **Which teaching moves, and why?** A path through the emergency, because the order of actions is what students need.
+**The question that runs through it:** Someone who takes aspirin because of a past heart attack has a confirmed upper gastrointestinal bleed. Do you stop the aspirin? Asked first (predict), answered in step 6 (40) and asked again a week later (explain: 40). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 8, 9, 14, 17, 20, 26, 29, 35 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** Upper gastrointestinal bleeding starts above the ligament of Treitz, in the oesophagus, stomach or duodenum. Assessing and resuscitating the patient comes first, whatever the source.
+2. **The one idea.** Upper gastrointestinal bleeding starts above the ligament of Treitz, in the oesophagus, stomach or duodenum. Assessing and resuscitating the patient comes first, whatever the source. (2, 23)
+3. **Shape.** Mechanism. Where is the blood coming from?; What does it look like?; What comes first?; Who can go home, and who can't?; Do you suspect varices?; What about their blood thinners?; What does endoscopy do?.
+4. **Mixed up with.** Lower gastrointestinal bleeding (11); iron, bismuth, liquorice and charcoal (16).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Embolisation and surgery when endoscopy fails; Exact endoscopy timing and transfusion cut-offs; Acid medicine before endoscopy; When to restart blood thinners.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** 8, 13, 14, 17. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 3, 4, 7, 19, 20, 21, 24, 25, 26, 27, 29, 30, 31, 32, 33, 35, 36, 38, 39, 42, 43, 44, 45. "trim" drops them until they are agreed.

@@ -7,7 +7,7 @@
    "id": "giperf-sba-xray",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Find the leak",
+   "story_step": "Find it",
    "stem": "A 58-year-old man has had sudden, severe upper abdominal pain for 3 hours. He takes naproxen for knee pain. His abdomen is rigid throughout. Temperature is 37.6°C, heart rate 112 beats per minute and blood pressure 118/70 mmHg. Serum amylase is mildly raised. An erect chest X-ray shows no free gas.",
    "task": "What is the most appropriate next investigation?",
    "options": [
@@ -116,7 +116,7 @@
    "id": "giperf-sba-op",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Resuscitate and operate",
+   "story_step": "Act now",
    "stem": "A 73-year-old woman has a perforated duodenal ulcer on CT, with a large volume of free gas. She has generalised peritonitis. She is being given intravenous fluids and broad-spectrum antibiotics. Blood pressure has improved from 84/50 to 104/62 mmHg.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -169,7 +169,7 @@
    "id": "giperf-sba-colon",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Resuscitate and operate",
+   "story_step": "Act now",
    "stem": "A 66-year-old man had a large polyp removed at colonoscopy this morning. He now has severe generalised abdominal pain. His abdomen is rigid and heart rate is 121 beats per minute. CT shows free gas and fluid throughout the abdomen. Fluids and antibiotics have been started.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -186,7 +186,7 @@
      "rows": [
       32
      ],
-     "why": "Clipping may suit a hole seen during the procedure, not diffuse peritonitis."
+     "why": "Diffuse peritonitis after a colonoscopy needs immediate surgery."
     },
     {
      "t": "Bowel rest with antibiotics on the ward",
@@ -194,24 +194,23 @@
      "rows": [
       32
      ],
-     "why": "This may suit a small leak without peritonitis, which he has."
+     "why": "He has diffuse peritonitis, so surgery should not wait."
     },
     {
-     "t": "Flatus tube to decompress the colon",
+     "t": "A drain placed under scan guidance",
      "role": "elsewhere",
      "rows": [
       32
      ],
-     "why": "This treats sigmoid volvulus, not a perforation."
+     "why": "Widespread peritonitis after a colonoscopy needs immediate surgery."
     },
     {
-     "t": "Oral analgesia for trapped gas",
-     "role": "do not",
+     "t": "A stent placed across the hole",
+     "role": "elsewhere",
      "rows": [
-      32,
-      11
+      32
      ],
-     "why": "Gas pain can follow colonoscopy, but does not cause a rigid abdomen."
+     "why": "He has widespread peritonitis, which needs surgery."
     }
    ],
    "idea": "People with diffuse peritonitis from a colonoscopic perforation should have immediate surgery."
@@ -220,7 +219,7 @@
    "id": "giperf-sba-contrast",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Find the leak",
+   "story_step": "Find it",
    "stem": "A 38-year-old woman has severe chest pain and neck swelling 2 hours after dilation of an oesophageal stricture. CT is unclear, and the surgeon asks for a contrast swallow. She is alert and swallowing safely.",
    "task": "Which contrast agent should be used first?",
    "options": [

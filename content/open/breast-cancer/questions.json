@@ -74,40 +74,36 @@
      ]
     },
     {
-     "t": "Discharge with advice on self-checks",
-     "role": "do not",
-     "rows": [
-      29,
-      26
-     ],
-     "why": "The benign result does not fit the examination and imaging, so it cannot be relied on."
-    },
-    {
-     "t": "Repeat the mammogram at her next screening",
-     "role": "do not",
-     "rows": [
-      29,
-      24
-     ],
-     "why": "Screening is for cancers too small to see or feel; this lump is suspicious now."
-    },
-    {
-     "t": "Start chemotherapy to shrink the lump",
+     "t": "Return to routine screening",
      "role": "elsewhere",
      "rows": [
-      39,
-      27
-     ],
-     "why": "Chemotherapy may be given before surgery, but only once tissue has confirmed the cancer."
-    },
-    {
-     "t": "Send her for sentinel node biopsy",
-     "role": "elsewhere",
-     "rows": [
-      37,
       29
      ],
-     "why": "This looks for spread in early breast cancer that has been diagnosed."
+     "why": "The normal biopsy does not fit the lump or the mammogram."
+    },
+    {
+     "t": "Repeat imaging in six months",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "A biopsy that does not fit the imaging should be repeated."
+    },
+    {
+     "t": "CT of the chest and abdomen",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Cancer has not been proven; the mismatch calls for another biopsy."
+    },
+    {
+     "t": "MRI of both breasts",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The biopsy does not fit imaging that is already highly suspicious, so it should be repeated."
     }
    ],
    "idea": "A repeat biopsy is recommended when the pathology does not fit the clinical or imaging findings."
@@ -116,7 +112,7 @@
    "id": "breast-sba-nipple",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Symptoms and changes",
+   "story_step": "Changes to notice",
    "stem": "A 63-year-old woman has had an itchy, scaly red rash on her right nipple for 3 months. The other nipple is normal. She has no skin disease elsewhere. No lump can be felt.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -156,13 +152,13 @@
      "why": "Screening is for people without symptoms; she has a symptom that needs investigating."
     },
     {
-     "t": "Start an aromatase inhibitor",
+     "t": "Send a skin swab and wait for the result",
      "role": "elsewhere",
      "rows": [
-      43,
-      26
+      18,
+      52
      ],
-     "why": "This treats hormone receptor-positive cancer after diagnosis; nothing has been diagnosed yet."
+     "why": "A nipple rash that looks like eczema can be a sign of breast cancer."
     }
    ],
    "idea": "Breast cancer may cause a nipple rash that looks like eczema, and symptoms that need investigating are referred to a breast clinic."
@@ -171,7 +167,7 @@
    "id": "breast-sba-tamoxifen",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating early disease",
+   "story_step": "Treatment",
    "stem": "A 41-year-old woman has had breast-conserving surgery for a small, slowly growing invasive ductal carcinoma. It is oestrogen receptor-positive and HER2-negative, and the lymph nodes are clear. She has regular periods and has had no ovarian suppression.",
    "task": "Which systemic treatment is most appropriate?",
    "options": [
@@ -225,7 +221,7 @@
    "id": "breast-sba-her2",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating early disease",
+   "story_step": "Treatment",
    "stem": "A 55-year-old woman has had surgery for invasive breast cancer. Two armpit lymph nodes contain cancer. The tumour is HER2-positive and has no oestrogen or progesterone receptors. Her heart function is normal.",
    "task": "Which drug treatment should she be offered?",
    "options": [

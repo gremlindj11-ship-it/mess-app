@@ -1,210 +1,214 @@
 {
-  "topic": "Adrenaline",
-  "writer": "claude",
-  "written": "2026-12-22",
-  "questions": [
+ "topic": "Adrenaline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "adre-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cardiac arrest",
+   "stem": "A 71-year-old woman collapses on a medical ward. She is unresponsive and not breathing normally, and has no pulse. Chest compressions are under way. The monitor shows an organised rhythm at 40 beats per minute, but there is still no pulse. Intravenous access is in place.",
+   "task": "When should adrenaline be given?",
+   "options": [
     {
-      "id": "adre-sba-first",
-      "kind": "next step",
-      "answer_first": true,
-      "story_step": "Anaphylaxis",
-      "stem": "A 31-year-old man on a medical ward becomes breathless ten minutes after his first intravenous antibiotic dose. He has a hoarse voice, a widespread wheeze and a blood pressure of 78/40 mmHg. The antibiotic has been stopped.",
-      "task": "What should be given first?",
-      "options": [
-        {
-          "t": "Adrenaline into the thigh muscle",
-          "role": "key",
-          "rows": [
-            5
-          ]
-        },
-        {
-          "t": "Adrenaline as an intravenous bolus",
-          "role": "elsewhere",
-          "rows": [
-            7,
-            18
-          ],
-          "why": "The intravenous route is not recommended for initial management on a ward; a bolus has a place if cardiac arrest is imminent or has occurred."
-        },
-        {
-          "t": "Adrenaline under the skin of the arm",
-          "role": "do not",
-          "rows": [
-            6
-          ],
-          "why": "The subcutaneous route is not recommended, as the intramuscular route gives higher blood levels."
-        },
-        {
-          "t": "Hydrocortisone into a vein",
-          "role": "do not",
-          "rows": [
-            13
-          ],
-          "why": "Corticosteroids are no longer routinely recommended in the emergency treatment of anaphylaxis."
-        },
-        {
-          "t": "Chlorphenamine into a vein",
-          "role": "do not",
-          "rows": [
-            13
-          ],
-          "why": "Antihistamines are recommended against for the acute management of anaphylaxis."
-        }
-      ],
-      "idea": "Intramuscular adrenaline into the anterolateral thigh is the first-line treatment for anaphylaxis."
+     "t": "As early as possible",
+     "role": "key",
+     "rows": [
+      16
+     ]
     },
     {
-      "id": "adre-sba-refractory",
-      "kind": "threshold",
-      "answer_first": true,
-      "story_step": "Anaphylaxis",
-      "stem": "A 44-year-old woman has anaphylaxis after a wasp sting. She has had two appropriate doses of intramuscular adrenaline, oxygen and an intravenous fluid bolus. She is still wheezing and her blood pressure is 74/38 mmHg. She has a pulse.",
-      "task": "What is the most appropriate next step?",
-      "options": [
-        {
-          "t": "Urgent expert help for an adrenaline infusion",
-          "role": "key",
-          "rows": [
-            11
-          ]
-        },
-        {
-          "t": "Subcutaneous adrenaline in the other arm",
-          "role": "do not",
-          "rows": [
-            6
-          ],
-          "why": "The subcutaneous route is not recommended."
-        },
-        {
-          "t": "Intravenous hydrocortisone and then review",
-          "role": "do not",
-          "rows": [
-            13
-          ],
-          "why": "Corticosteroids are not routinely recommended and would not treat refractory anaphylaxis."
-        },
-        {
-          "t": "Intravenous antihistamine and then review",
-          "role": "do not",
-          "rows": [
-            13
-          ],
-          "why": "Antihistamines are recommended against for acute management."
-        },
-        {
-          "t": "Defibrillation followed by adrenaline",
-          "role": "elsewhere",
-          "rows": [
-            27
-          ],
-          "why": "Defibrillation is for cardiac arrest with a shockable rhythm; she has a pulse."
-        }
-      ],
-      "idea": "Problems with breathing or circulation that persist despite two doses need urgent expert help to set up an intravenous infusion."
+     "t": "After the second shock",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This timing is for a shockable rhythm; pulseless electrical activity is not shocked."
     },
     {
-      "id": "adre-sba-arrest",
-      "kind": "why",
-      "answer_first": true,
-      "story_step": "Cardiac arrest",
-      "stem": "A 70-year-old man collapses in the emergency department. He has no pulse, and the monitor shows asystole. Chest compressions are started, and intravenous adrenaline is given as early as possible.",
-      "task": "How does adrenaline mainly help him?",
-      "options": [
-        {
-          "t": "It raises coronary perfusion pressure",
-          "role": "key",
-          "rows": [
-            15
-          ]
-        },
-        {
-          "t": "It reverses mucosal oedema",
-          "role": "elsewhere",
-          "rows": [
-            2
-          ],
-          "why": "This is how it helps in anaphylaxis."
-        },
-        {
-          "t": "It widens narrowed airways",
-          "role": "elsewhere",
-          "rows": [
-            4,
-            2
-          ],
-          "why": "This beta effect matters in anaphylaxis with bronchospasm."
-        },
-        {
-          "t": "It lowers the heart's oxygen use",
-          "role": "do not",
-          "rows": [
-            19
-          ],
-          "why": "It may increase the heart muscle's oxygen use."
-        },
-        {
-          "t": "It replaces the need for defibrillation",
-          "role": "do not",
-          "rows": [
-            27
-          ],
-          "why": "In shockable rhythms, adrenaline should not delay defibrillation."
-        }
-      ],
-      "idea": "In cardiac arrest, adrenaline raises coronary perfusion pressure to help the circulation return."
+     "t": "Once a cause has been found",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The search for a cause goes on alongside, but adrenaline should not wait for it."
     },
     {
-      "id": "adre-sba-pen",
-      "kind": "safety",
-      "answer_first": true,
-      "story_step": "Using an auto-injector",
-      "stem": "A 19-year-old student with a peanut allergy uses an adrenaline auto-injector after her lips and tongue swell and she feels faint. Two minutes later she feels much better. Her flatmate rings you for advice.",
-      "task": "What is the best advice?",
-      "options": [
-        {
-          "t": "Call 999 now and keep her lying down",
-          "role": "key",
-          "rows": [
-            21,
-            22
-          ]
-        },
-        {
-          "t": "Call 999 only if a second injection is needed",
-          "role": "do not",
-          "rows": [
-            21
-          ],
-          "why": "999 should be called immediately after the first injection."
-        },
-        {
-          "t": "Help her walk about now that she feels better",
-          "role": "do not",
-          "rows": [
-            22
-          ],
-          "why": "She should not stand up, even if she feels better."
-        },
-        {
-          "t": "Next time, wait until the reaction is clearly severe",
-          "role": "do not",
-          "rows": [
-            20
-          ],
-          "why": "An auto-injector should be used without delay, even if there is doubt about severity."
-        },
-        {
-          "t": "Keep the second auto-injector at home as a spare",
-          "role": "do not",
-          "rows": [
-            23
-          ],
-          "why": "Two should be carried at all times."
-        }
-      ],
-      "idea": "After using an auto-injector, call 999 immediately, lie flat with legs raised and do not stand up."
+     "t": "Only if asystole develops",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Pulseless electrical activity is already a non-shockable rhythm."
+    },
+    {
+     "t": "After a pulse returns",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Its key purpose is to help the pulse return."
     }
-  ]
+   ],
+   "idea": "In cardiac arrest with a non-shockable rhythm, adrenaline should be given as early as possible."
+  },
+  {
+   "id": "adre-sba-refractory",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can too much do?",
+   "stem": "A 46-year-old man has facial swelling and wheeze after a bee sting. By mistake, he is given his adrenaline as a rapid intravenous injection. Within a minute he has crushing chest pain. His pulse is 158 beats per minute and his blood pressure is 232/124 mmHg. His wheeze has gone.",
+   "task": "What is the most likely cause of his chest pain?",
+   "options": [
+    {
+     "t": "Toxicity from intravenous adrenaline",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Worsening anaphylactic shock",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      2
+     ],
+     "why": "His wheeze has gone and his blood pressure is very high, not low."
+    },
+    {
+     "t": "Acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The timing, within a minute of the injection, and the very high blood pressure point to adrenaline."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The very high blood pressure straight after the injection fits adrenaline."
+    },
+    {
+     "t": "Acute severe asthma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      2
+     ],
+     "why": "His wheeze has gone."
+    }
+   ],
+   "idea": "Too much adrenaline, particularly by the intravenous route, can cause tachyarrhythmias, severe hypertension, myocardial infarction and stroke."
+  },
+  {
+   "id": "adre-sba-arrest",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cardiac arrest",
+   "stem": "A 70-year-old man collapses in the emergency department. He has no pulse, and the monitor shows asystole. Chest compressions are started, and intravenous adrenaline is given as early as possible.",
+   "task": "How does adrenaline mainly help him?",
+   "options": [
+    {
+     "t": "It raises coronary perfusion pressure",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "It reverses mucosal oedema",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is how it helps in anaphylaxis."
+    },
+    {
+     "t": "It widens narrowed airways",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      2
+     ],
+     "why": "This beta effect matters in anaphylaxis with bronchospasm."
+    },
+    {
+     "t": "It lowers the heart's oxygen use",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "It may increase the heart muscle's oxygen use."
+    },
+    {
+     "t": "It replaces the need for defibrillation",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "In shockable rhythms, adrenaline should not delay defibrillation."
+    }
+   ],
+   "idea": "In cardiac arrest, adrenaline raises coronary perfusion pressure to help the circulation return."
+  },
+  {
+   "id": "adre-sba-pen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "They have an auto-injector",
+   "stem": "A 19-year-old student with a peanut allergy uses her adrenaline auto-injector in the canteen after her lips and tongue swell and she feels faint. You are with her. Two minutes later she feels much better and is lying down.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Call 999 and keep her lying flat",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Give cetirizine and watch her for an hour",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "999 should be called straight after the injection, even if she feels better."
+    },
+    {
+     "t": "Walk her to the campus health centre",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "She should not stand up, even if she feels better."
+    },
+    {
+     "t": "Sit her upright and offer a drink",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "She should lie flat with her legs raised unless she is struggling to breathe."
+    },
+    {
+     "t": "Book a same-day GP appointment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "999 should be called immediately after using an auto-injector."
+    }
+   ],
+   "idea": "After using an adrenaline auto-injector, call 999 immediately, lie flat with legs raised and do not stand up."
+  }
+ ]
 }
