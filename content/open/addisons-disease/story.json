@@ -3,205 +3,128 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what fails in Addison’s disease, how it shows, telling it from secondary adrenal insufficiency, adrenal crisis, finding the cause and lifelong replacement.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "In Addison’s disease (primary adrenal insufficiency), the adrenal glands do not produce enough hormones, including steroid hormones. The most common cause is the immune system attacking them.",
-  "idea_rows": [
-    2,
-    3,
-    4
-  ],
-  "predict": {
-    "q": "Someone is acutely unwell and you suspect Addison’s disease. Do you wait for the cortisol result?",
-    "opts": [
-      "No, take a baseline sample and start glucocorticoids and fluids",
-      "Yes, steroids would spoil the test",
-      "Yes, unless the skin has darkened"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Treatment of suspected primary adrenal insufficiency in an acutely unwell person should not be delayed. Glucocorticoids and prompt rehydration must start while results are awaited.",
-    "rows": [
-      31
-    ]
-  },
-  "explain": {
-    "q": "What do you do first when someone acutely unwell may have Addison’s disease?",
-    "check": [
-      "A baseline blood sample may be taken",
-      "Glucocorticoids and prompt rehydration start while results are awaited",
-      "Treatment should not be delayed"
-    ],
-    "rows": [
-      31
-    ]
-  },
+  "covers": "It covers what Addison's disease is, its causes, symptoms, tests, lifelong treatment, sick day rules, adrenal crisis and outlook.",
+  "not_covered": "The gaps list the hormone levels found, pigmentation mechanism, and secondary adrenal insufficiency.",
+  "idea": "In Addison's disease the adrenal glands do not make enough hormones, including steroid hormones, most often because the immune system damages them; people with Addison's disease usually need to take their medicine every day for life and may need extra medicine when unwell, and adrenal crisis is a medical emergency.",
+  "idea_rows": [3, 4, 12, 13, 17],
   "steps": [
     {
-      "h": "What has stopped working?",
+      "h": "Glands that stop working",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 22,
-          "short": "Low cortisol stimulates the hypothalamus and anterior pituitary through the feedback loop, so CRH and ACTH rise."
+          "row": 2
         },
         {
-          "row": 28,
-          "short": "Primary adrenal insufficiency usually brings low aldosterone and DHEA. Low aldosterone is linked with raised plasma renin activity, which helps in monitoring the mineralocorticoid dose."
+          "row": 3
+        },
+        {
+          "row": 4
         },
         {
           "row": 5,
-          "short": "Other causes include congenital adrenal hyperplasia, infections that damage the adrenal glands (such as tuberculosis, meningitis, flu, cytomegalovirus and HIV), and surgery to remove the glands."
+          "short": "Other causes include congenital adrenal hyperplasia, infections such as tuberculosis, meningitis, flu, cytomegalovirus and HIV, and surgery to remove the adrenal glands."
         }
       ]
     },
     {
-      "h": "Why is it easy to miss?",
+      "h": "Symptoms",
+      "bridge": "Addison's disease has many symptoms, and many are the same as in other conditions.",
       "section": "Presentation",
       "pts": [
         {
           "row": 6,
-          "short": "Symptoms include extreme tiredness, darker areas of skin (harder to see on brown or black skin), loss of appetite, weight loss, abdominal pain, nausea or vomiting, salt craving and dizziness on standing."
+          "short": "Symptoms include extreme tiredness, patches of darker skin, loss of appetite, weight loss, tummy pain, nausea or vomiting, salt craving and dizziness on standing."
         },
         {
-          "row": 26
+          "row": 7,
+          "short": "Other symptoms include joint pain, muscle weakness and cramps, headache, a slightly raised temperature, thirst, passing urine often, poor concentration, anxiety and depression."
         },
         {
-          "row": 25
-        }
-      ],
-      "more": [
-        {
-          "row": 7
+          "row": 8
         }
       ]
     },
     {
-      "h": "Adrenal or pituitary?",
+      "h": "Testing the glands",
+      "bridge": "A GP refers someone who may have Addison's disease to a specialist, and tests may include a Synacthen test.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 29
-        },
-        {
-          "row": 30,
-          "short": "If the basal cortisol is indeterminate (under 354 nmol/L), a confirmatory test is necessary. The short Synacthen (cosyntropin) test is the most widely used to prove or disprove primary adrenal insufficiency."
-        }
-      ],
-      "table": {
-        "cap": "Primary and secondary adrenal insufficiency",
-        "head": [
-          "",
-          "Primary (Addison’s disease)",
-          "Secondary"
-        ],
-        "rows": [
-          [
-            "Aldosterone",
-            "Usually low",
-            "Usually intact, because the renin-angiotensin system controls it"
-          ],
-          [
-            "Raised potassium and low sodium",
-            "Classically seen",
-            "Uncommon"
-          ],
-          [
-            "Hyperpigmentation",
-            "Notably specific to primary",
-            "Points to primary instead"
-          ],
-          [
-            "Adrenal crisis",
-            "The most serious complication",
-            "Rarely presents with one"
-          ]
-        ],
-        "claims": [
-          15,
-          23,
-          24,
-          27,
-          28
-        ],
-        "rule": "Hyperpigmentation is notably specific to primary adrenal insufficiency."
-      }
-    },
-    {
-      "h": "Very unwell: wait for the result?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 31,
-          "short": "Do not delay treatment of suspected primary adrenal insufficiency in an acutely unwell person. A baseline sample may be taken, and glucocorticoids and prompt rehydration must start while results are awaited."
-        },
-        {
-          "row": 32,
-          "short": "Adrenal crisis usually presents with marked loss of well-being, low blood pressure, nausea, vomiting and fever that respond to injected hydrocortisone. Infection is the most common trigger (others in the full wording)."
-        },
-        {
-          "row": 16
-        }
-      ],
-      "more": [
-        {
-          "row": 38,
-          "short": "Adrenal crisis: 100 mg IV hydrocortisone, then 200 mg per 24 hours by continuous infusion or 50 mg IV every 6 hours, with adequate isotonic saline."
-        },
-        {
-          "row": 40
+          "row": 9,
+          "short": "A specialist may do a Synacthen test (blood samples before and after a Synacthen injection show how well the adrenals work) and blood tests of hormone levels and thyroid function."
         }
       ]
     },
     {
-      "h": "What caused it?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 33,
-          "short": "In Western countries, check 21-hydroxylase antibodies. A positive result confirms autoimmune disease and requires screening for conditions such as autoimmune thyroid disease, coeliac disease and type 1 diabetes."
-        },
-        {
-          "row": 34
-        }
-      ],
-      "more": [
-        {
-          "row": 35
-        }
-      ]
-    },
-    {
-      "h": "How do you keep them safe?",
+      "h": "Replace the hormones, for life",
+      "bridge": "There is no cure, so the missing hormones are replaced.",
       "section": "Management",
       "pts": [
         {
-          "row": 37,
-          "short": "Prolonged glucocorticoid treatment raises the risk of adrenal insufficiency. Stopping or cutting it abruptly may precipitate symptoms or an adrenal crisis."
+          "row": 10
         },
         {
-          "row": 36
+          "row": 11
         },
-        {
-          "row": 14,
-          "short": "People taking steroids for Addison’s disease should carry a steroid emergency card at all times. It shows they take steroid medicine that should not be stopped suddenly."
-        },
-        {
-          "row": 17,
-          "short": "Adrenal crisis is an emergency, usually treated with a steroid injection. People should be given an emergency kit to inject themselves if needed."
-        },
-        {
-          "row": 13,
-          "short": "Extra medicine may be needed when unwell, before surgery or during stressful periods such as exams."
-        }
-      ],
-      "more": [
         {
           "row": 12
         },
         {
-          "row": 19
+          "row": 13
         },
+        {
+          "row": 14
+        }
+      ]
+    },
+    {
+      "h": "Adrenal crisis",
+      "bridge": "The most serious complication is adrenal crisis.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 18,
+          "short": "Call 999 for sudden worsening, a fast heart rate, feeling very dizzy on standing, severe tummy pain, vomiting, confusion or drowsiness, or loss of consciousness: signs of adrenal crisis."
+        },
+        {
+          "row": 19
+        }
+      ],
+      "flow": {
+        "cap": "Possible adrenal crisis",
+        "claims": [
+          17,
+          18,
+          19
+        ],
+        "steps": [
+          {
+            "t": "Symptoms suddenly worsen"
+          },
+          {
+            "t": "Inject emergency steroid if you have the kit"
+          },
+          {
+            "t": "Call 999 even after the injection"
+          }
+        ]
+      }
+    },
+    {
+      "h": "Living with it",
+      "bridge": "With treatment, outlook is good.",
+      "section": "Management",
+      "pts": [
         {
           "row": 20
         },
@@ -218,44 +141,29 @@
     }
   ],
   "remember": [
-    "In an acutely unwell person with suspected primary adrenal insufficiency, glucocorticoids and prompt rehydration must start while results are awaited.",
-    "Raised potassium and low sodium are classically seen in primary adrenal insufficiency, but are uncommon in secondary.",
-    "Infection is the most common trigger of an adrenal crisis."
-  ],
-  "remember_rows": [
-    [
-      31
-    ],
-    [
-      27
-    ],
-    [
-      32
-    ]
+    "In Addison's disease the adrenal glands do not make enough hormones, most often from immune damage.",
+    "Treatment is steroid replacement every day for life, with extra when unwell, and a steroid emergency card.",
+    "Adrenal crisis is an emergency: inject steroid and still call 999."
   ],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
+      "move": "mechanism first",
+      "step": 2
     },
     {
-      "move": "tell apart",
-      "step": 3
+      "move": "sequence",
+      "step": 5
     }
   ],
   "gaps": [
     {
-      "t": "Hydrocortisone doses in an adrenal crisis"
-    },
-    {
-      "t": "Exactly how to change the dose when unwell (sick day rules)"
-    },
-    {
-      "t": "Cut-offs for cortisol and the Synacthen test"
+      "t": "Sodium and potassium changes"
     },
     {
       "t": "Why the skin darkens"
+    },
+    {
+      "t": "Secondary adrenal insufficiency"
     }
-  ],
-  "trim": true
+  ]
 }

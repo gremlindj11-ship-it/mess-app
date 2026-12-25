@@ -13,14 +13,13 @@
 //   6 Signals     wrong answers and "this confused me" taps from students: not measured until the app collects them (BUILD-APP).
 // "Complete" = safety 100% and the other measured lists at or above the bar (BAR, raised over time).
 //   node tools/topic-quality.mjs
-import { fileURLToPath, pathToFileURL } from 'node:url';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import vm from 'node:vm';
 import { objs } from './rights.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open');
+const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open');
 export const BAR = 0.6, SAFETY = /\b(999|111|A&E|emergency department|urgent(ly)?|immediately|red flags?|call an ambulance|do not|should not|must not|never|life-threatening|medical emergency)\b/i;
 const load = (f, n) => { const c = {}; vm.runInNewContext(readFileSync(join(ROOT, f), 'utf8').replace(new RegExp(`^(const|let|var)\\s+${n}\\b`, 'm'), `this.${n}`) + `;this.${n}=${n}`, c); return c[n]; };
 const text = (r) => [r.subject, r.relation, r.object].join(' ').replace(/\s+/g, ' ').trim();
@@ -74,7 +73,7 @@ export function render(ts) {
   L.push('', '## Story slots missing in live stories', ''); for (const t of live.filter(t => t.slots.missing.length)) L.push(`- **${t.name}**: ${t.slots.missing.join(', ')}`);
   return L.join('\n') + '\n';
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const ts = build(); writeFileSync(join(OPEN, 'topic-quality.md'), render(ts));
   console.log(`✓ content/open/topic-quality.md: ${ts.length} topics, ${ts.filter(t => t.live).length} live, ${ts.filter(t => t.complete).length} complete`);
 }

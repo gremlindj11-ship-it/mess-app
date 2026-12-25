@@ -7,7 +7,7 @@
    "id": "recpro-sba-child",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "The child is different",
    "stem": "A 3-year-old girl has had a red, ring-shaped lump at her anus twice this week after straining. Each time it went back by itself. She opens her bowels every 4 or 5 days, and her stools are large and hard. She is growing well, has no cough, and had normal newborn screening. Her anus looks normal today.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -20,29 +20,31 @@
      ]
     },
     {
-     "t": "Injection sclerotherapy",
+     "t": "Laparoscopic ventral rectopexy",
      "role": "elsewhere",
      "rows": [
+      22,
       25
      ],
-     "why": "When no infection or anatomical cause is found, a bowel programme is preferred."
+     "why": "This is the operation of choice in adults; children start with treatment of the bowel habit."
     },
     {
-     "t": "Rubber band ligation",
+     "t": "Perineal proctosigmoidectomy",
      "role": "elsewhere",
      "rows": [
+      23,
       25
      ],
-     "why": "A bowel programme is the preferred treatment, and constipation is the cause here."
+     "why": "This is traditionally reserved for adults who are unfit for abdominal surgery."
     },
     {
-     "t": "Sweat test before any treatment",
+     "t": "Emergency reduction with sugar",
      "role": "elsewhere",
      "rows": [
-      25,
-      8
+      26,
+      24
      ],
-     "why": "She is growing well with no cough and normal screening, and constipation explains it."
+     "why": "This is for a prolapse that will not go back; hers went back by itself."
     },
     {
      "t": "Endoscopy with biopsy of the rectum",
@@ -57,63 +59,63 @@
   },
   {
    "id": "recpro-sba-tell",
-   "kind": "next step",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How do you tell what it is?",
-   "stem": "An 88-year-old woman has a full-thickness rectal prolapse that comes out each time she opens her bowels. It can be pushed back. She has severe heart failure and advanced COPD, and an anaesthetist advises against abdominal surgery. She wants it treated.",
-   "task": "Which operation is most suitable?",
+   "story_step": "Look while they strain",
+   "stem": "A 72-year-old woman has a lump that comes out when she opens her bowels and has to be pushed back. She leaks mucus and sometimes stool. She has had four vaginal births. When she strains on a commode, a red mass 6 cm long comes out, with rings of folds around it. There is no groove between the mass and the anal skin.",
+   "task": "What is the most likely diagnosis?",
    "options": [
     {
-     "t": "Delorme's operation",
+     "t": "Complete rectal prolapse",
      "role": "key",
      "rows": [
-      23
+      15,
+      10,
+      12
      ]
     },
     {
-     "t": "Laparoscopic ventral rectopexy",
+     "t": "Prolapsed haemorrhoids",
      "role": "elsewhere",
      "rows": [
-      22,
-      23
+      16
      ],
-     "why": "This is the operation of choice for people who are fit for abdominal surgery."
+     "why": "These have radial folds, not rings."
     },
     {
-     "t": "Rectopexy with sigmoid resection",
+     "t": "Mucosal rectal prolapse",
      "role": "elsewhere",
      "rows": [
-      21,
-      23
+      3,
+      15
      ],
-     "why": "This is abdominal surgery, suited to fitter, younger patients."
+     "why": "Only mucosa comes out, and its folds are not concentric."
     },
     {
-     "t": "Rubber band ligation",
+     "t": "Internal rectal prolapse",
      "role": "elsewhere",
      "rows": [
-      19,
-      23
+      4
      ],
-     "why": "Full-thickness prolapse needs surgery on the prolapse itself."
+     "why": "The rectum folds into itself above the sphincters and does not come out."
     },
     {
-     "t": "Lateral sphincterotomy",
-     "role": "elsewhere",
+     "t": "Anal cancer",
+     "role": "do not",
      "rows": [
-      23,
-      19
+      15,
+      18
      ],
-     "why": "A perineal operation on the prolapse suits frail patients."
+     "why": "Biopsy is needed when a lump is in doubt, but concentric folds point to complete prolapse."
     }
    ],
-   "idea": "Perineal surgery, such as Delorme's operation, is traditionally reserved for people unsuitable for abdominal surgery."
+   "idea": "Concentric folds, with no groove between the bowel and the anal skin, tell complete rectal prolapse from haemorrhoids and mucosal prolapse."
   },
   {
    "id": "recpro-sba-stuck",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Is it an emergency?",
+   "story_step": "When it will not go back",
    "stem": "An 80-year-old man has had a rectal prolapse for years and always pushes it back himself. Since this morning it has stayed out. It is swollen, dark purple and cold, with a grey patch at the tip. His pulse is 112/min and blood pressure 104/62 mmHg. Reduction under sedation, after sugar was applied, has failed.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -166,7 +168,7 @@
    "id": "recpro-sba-fit",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Repair in adults",
    "stem": "A 58-year-old woman has a full-thickness rectal prolapse that comes out on most days. She has leaked stool for a year. She runs a shop, walks for an hour daily and has no other illness. Colonoscopy is normal. Pelvic floor exercises and a fibre supplement for 6 months have made her stools softer, but the prolapse is unchanged.",
    "task": "Which treatment is most appropriate?",
    "options": [
@@ -220,7 +222,7 @@
    "id": "recpro-sba-internal",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How do you tell what it is?",
+   "story_step": "Look while they strain",
    "stem": "A 49-year-old woman strains for up to 30 minutes to pass stool and feels blocked. She has had three vaginal births. Nothing comes out of the anus, even when she strains on a commode. She has no bleeding or weight loss, and a recent colonoscopy was normal. Laxatives have helped little.",
    "task": "Which investigation is most likely to show the cause?",
    "options": [

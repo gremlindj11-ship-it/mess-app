@@ -2,25 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 20.**
+- Statements written: 26. Checked by at least one checker: 23. **Agreed by two: 20.**
 - Checklist items: 17. **With an agreed statement: 8.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-candesartan-about | 15 | 10 |
+| nhs-candesartan-about | 11 | 10 |
 | pmc9985459 | 1 | 1 |
 | pmc8321897 | 2 | 2 |
 | gov-hyperkalaemia-spironolactone | 4 | 3 |
 | pmc13764195 | 3 | 0 |
-| pmc10722273 | 3 | 2 |
+| pmc10722273 | 2 | 2 |
 | gov-ace-arb-pregnancy | 1 | 1 |
 | gov-ace-arb-clarification | 1 | 1 |
 | pmc10970506 | 1 | 0 |
-| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and the receptor it blocks | partly | 2, 3, 28, 29, 30, 31, 32, 33 |
+| 1 | Mechanism | Class and the receptor it blocks | partly | 2, 3 |
 | 2 | Indications | High blood pressure and heart failure | agreed | 4 |
 | 3 | Indications | Migraine prevention | partly | 5, 6 |
 | 4 | Side effects | Common side effects | agreed | 7 |

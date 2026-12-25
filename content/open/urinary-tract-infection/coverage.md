@@ -2,16 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 18.**
-- Checklist items: 33. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 10. Nothing found in the sources: 2.
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 18.**
+- Checklist items: 27. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-urinary-tract-infections-utis | 21 | 13 |
-| pmc10145414 | 8 | 4 |
+| pmc10145414 | 5 | 4 |
 | gov-dsu-nitrofurantoin-egfr | 1 | 1 |
-| gov-ipc-infections-a-z | 2 | 0 |
-| pmc6360770 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -42,9 +40,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 25 | Must know | UTI in pregnancy | agreed | 23, 25 |
 | 26 | Must know | Signs of a kidney infection | agreed | 24, 28 |
 | 27 | Must know | Which antibiotic and for how long | agreed | 26 |
-| 28 | Investigations | No dipstick to diagnose over 65 | written, not agreed | 29 |
-| 29 | Investigations | Bacteria without infection | written, not agreed | 30 |
-| 30 | Clinical features | Confusion alone does not prove a UTI | written, not agreed | 31 |
-| 31 | Management | Why bacteria without symptoms are left alone | written, not agreed | 32 |
-| 32 | Clinical features | Signs of pyelonephritis | written, not agreed | 33 |
-| 33 | Management | An infected blocked kidney | written, not agreed | 34 |

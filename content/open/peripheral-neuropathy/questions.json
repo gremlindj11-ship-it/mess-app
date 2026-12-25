@@ -5,64 +5,63 @@
  "questions": [
   {
    "id": "neurop-sba-b12",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you examine and test?",
-   "stem": "A 56-year-old man has had burning and numbness in both feet, creeping up to his ankles over three years. He drinks a bottle of vodka most days. He had shingles on his chest two years ago, and his father has type 2 diabetes. His HbA1c, vitamin B12, thyroid and kidney tests are normal. Ankle reflexes are absent, and his strength is near normal.",
-   "task": "What is the most likely cause of his symptoms?",
+   "story_step": "Finding the cause",
+   "stem": "A 69-year-old man with type 2 diabetes has had four months of numbness and tingling in both feet. He has taken metformin for 12 years. His HbA1c has been stable and close to target. He drinks no alcohol. Vibration sense is reduced at both ankles and both ankle reflexes are absent.",
+   "task": "Which blood test should be requested to look for a treatable cause?",
    "options": [
     {
-     "t": "Long-term alcohol use",
+     "t": "Vitamin B12",
      "role": "key",
      "rows": [
-      8,
-      4
+      18
      ]
     },
     {
-     "t": "Undiagnosed diabetes",
+     "t": "Autoantibodies for vasculitis",
      "role": "elsewhere",
      "rows": [
-      3,
-      8
+      14,
+      18
      ],
-     "why": "This is the most common cause, but his HbA1c is normal."
+     "why": "Vasculitis can cause neuropathy, but nothing here suggests it, and he takes metformin."
     },
     {
-     "t": "Vitamin B12 deficiency",
+     "t": "Lyme disease serology",
      "role": "elsewhere",
      "rows": [
       4,
-      8
+      18
      ],
-     "why": "His vitamin B12 level is normal."
+     "why": "Lyme disease is a cause, but there is no history to suggest it."
     },
     {
-     "t": "Past shingles",
+     "t": "HIV test",
      "role": "elsewhere",
      "rows": [
       4,
-      8
+      18
      ],
-     "why": "His shingles was on his chest, and both of his feet are affected."
+     "why": "HIV is a cause, but his metformin treatment points first to vitamin B12."
     },
     {
-     "t": "Guillain-Barré syndrome",
+     "t": "Coeliac serology",
      "role": "elsewhere",
      "rows": [
-      11,
-      8
+      4,
+      18
      ],
-     "why": "This is usually followed by muscle weakness, and his feet have changed slowly over time."
+     "why": "Coeliac disease is a cause, but the clue here is long-term metformin."
     }
    ],
-   "idea": "Alcohol-related neuropathy comes on slowly, starts distally, affects the legs more than the arms and is mainly sensory."
+   "idea": "In patients taking metformin who present with neuropathy, vitamin B12 levels should be tested."
   },
   {
    "id": "neurop-sba-pain",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Treating the cause and the pain",
    "stem": "A 58-year-old woman with type 2 diabetes has burning pain in both feet that keeps her awake. Paracetamol and ibuprofen have not helped. Light touch is reduced in both feet, the skin is intact and vitamin B12 is normal. She takes no other painkillers.",
    "task": "What is the most appropriate treatment for her pain?",
    "options": [
@@ -116,7 +115,7 @@
    "id": "neurop-sba-gbs",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What does it feel like?",
+   "story_step": "The pattern that cannot wait",
    "stem": "A 34-year-old man has had tingling in his feet and hands for three days. Since yesterday he has struggled to climb stairs and this morning he cannot stand from a chair without help. Both ankle reflexes are absent.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -170,7 +169,7 @@
    "id": "neurop-sba-small",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What do you examine and test?",
+   "story_step": "Finding the cause",
    "stem": "A 52-year-old man with diabetes has burning feet and reduced sweating. Touch, vibration and ankle reflexes are normal. Nerve conduction studies are normal.",
    "task": "What best explains these findings?",
    "options": [
@@ -226,7 +225,7 @@
    "id": "neurop-sba-foot",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What do you protect them from?",
+   "story_step": "Feet and falls",
    "stem": "A 66-year-old man with diabetic neuropathy attends for a blood pressure check. He mentions a sore on his sole that he noticed on his sock two weeks ago. It is painless. It is now larger, with pus and warm, swollen skin around it. His temperature is 37.1°C.",
    "task": "What is the most appropriate response?",
    "options": [

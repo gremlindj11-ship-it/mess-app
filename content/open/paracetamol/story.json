@@ -1,186 +1,114 @@
 {
   "topic": "Paracetamol",
-  "shape": "drug",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how the liver clears paracetamol, its uses, side effects, cautions and interactions, the stages of toxicity and treatment with acetylcysteine.",
   "not_covered": "The gaps list doses, how it relieves pain and the figures on the treatment line.",
-  "idea": "At normal doses the liver clears most paracetamol safely. In overdose a poison, NAPQI, uses up the liver's glutathione, and then it injures the cells.",
+  "idea": "Paracetamol is safe when taken correctly, but in overdose the toxic metabolite NAPQI overwhelms the liver's glutathione.",
   "idea_rows": [
-    22,
-    24
+    4,
+    5,
+    6
   ],
-  "predict": {
-    "q": "Someone took paracetamol tablets over a whole day and isn't sure when. The nomogram needs a time. What do you do?",
-    "opts": [
-      "Give acetylcysteine without delay",
-      "Wait for a level and plot it from the first tablet",
-      "Send them home if they feel well"
-    ],
-    "a": 0,
-    "step": 4,
-    "why": "If the timing is in doubt or the overdose was staggered, acetylcysteine should be given without delay and the nomogram should not be used. Feeling well is no comfort: the early signs are vague, and the liver tests are usually normal.",
-    "rows": [
-      13,
-      18
-    ]
-  },
-  "explain": {
-    "q": "Why can't you use the nomogram for a staggered paracetamol overdose, and what do you do instead?",
-    "check": [
-      "The timing is in doubt",
-      "The nomogram should not be used",
-      "Give acetylcysteine without delay"
-    ],
-    "rows": [
-      18
-    ]
-  },
   "steps": [
     {
-      "h": "Why is it safe, until it isn't?",
-      "section": "Pathophysiology",
+      "h": "How the liver handles it",
+      "bridge": "Most paracetamol is conjugated in the liver and leaves in the urine.",
       "pts": [
         {
-          "row": 22,
-          "short": "At normal doses, most of it is joined to glucuronide or sulphate in the liver."
+          "row": 4,
+          "short": "A smaller amount is oxidised to NAPQI, a highly toxic metabolite, which is then conjugated by glutathione into non-toxic products."
         },
         {
-          "row": 29,
-          "short": "A small share is turned into NAPQI, and that is what damages the liver."
-        },
-        {
-          "row": 24,
-          "short": "When a lot of NAPQI forms, glutathione can run critically low. The excess is not detoxified, and liver cells are injured."
-        }
-      ],
-      "more": [
-        {
-          "row": 23,
-          "short": "A small share is oxidised to NAPQI, the part that causes the liver toxicity."
+          "row": 5,
+          "short": "In overdose, excessive NAPQI surpasses the liver's glutathione detoxification capacity, resulting in hepatocellular necrosis."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "Paracetamol is a painkiller that also helps with a high temperature.",
       "pts": [
         {
           "row": 2,
-          "short": "For pain and a high temperature: headaches, toothache, sore throats, colds and flu."
+          "short": "It can be used to treat headaches, toothache, sore throat, joint swelling and stiffness, and cold or flu symptoms."
         },
         {
           "row": 9,
-          "short": "In pregnancy and breastfeeding, it is usually the best painkiller to use."
+          "short": "It is usually the best painkiller in pregnancy and breastfeeding."
         },
         {
           "row": 10,
-          "short": "So in pregnancy, they should not swap it for ibuprofen. NSAIDs are generally not recommended then."
-        },
-        {
-          "row": 6,
-          "short": "Taken correctly, it very rarely causes side effects."
+          "short": "Pregnant patients should not swap to ibuprofen, because NSAIDs are generally not recommended in pregnancy."
         }
       ]
     },
     {
-      "h": "Who needs care with it?",
-      "section": "Management",
+      "h": "Side effects and cautions",
+      "bridge": "Paracetamol very rarely causes side effects if it is taken correctly.",
       "pts": [
-        {
-          "row": 8,
-          "short": "It may not suit people with a kidney or liver condition, alcohol dependence or binge drinking, or a past allergy to it."
-        },
-        {
-          "row": 12,
-          "short": "Cold and flu remedies can contain it too, so taking both may mean taking too much."
-        },
-        {
-          "row": 11,
-          "short": "It may not mix well with warfarin, metoclopramide, domperidone or flucloxacillin."
-        }
-      ]
-    },
-    {
-      "h": "How does the liver damage show?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 13,
-          "short": "First: malaise, nausea and vomiting, like a virus. ALT and AST are usually normal."
-        },
-        {
-          "row": 14,
-          "short": "Then ALT and AST rise, with jaundice and a tender, enlarged liver."
-        },
-        {
-          "row": 15,
-          "short": "Worst last: jaundice, encephalopathy, clotting failure and lactic acidosis. This is when the risk of death is greatest."
-        }
-      ],
-      "bridge": "The early signs look like nothing much, and the liver fails later."
-    },
-    {
-      "h": "What do you do about an overdose?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 16,
-          "short": "The antidote is acetylcysteine into a vein."
-        },
-        {
-          "row": 17,
-          "short": "With a timed level on or above the treatment line, they should have it, whatever their risk factors."
-        },
-        {
-          "row": 18,
-          "short": "Timing in doubt, or a staggered overdose: give it without delay. Don't use the nomogram."
-        },
-        {
-          "row": 21,
-          "short": "How bad it gets depends on how much they took and how long they waited for acetylcysteine."
-        },
-        {
-          "row": 30,
-          "short": "Acetylcysteine works best when it is given early. Later, its effect falls a lot."
-        }
-      ],
-      "more": [
-        {
-          "row": 19,
-          "short": "Acetylcysteine for paracetamol overdose is virtually fully effective at preventing liver damage if given within 8 hours; after this time its effect falls substantially."
-        },
-        {
-          "row": 20,
-          "short": "It provides cysteine and replenishes glutathione levels in the liver, allowing for the detoxification of NAPQI."
-        }
-      ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 28,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 27,
-          "short": "Possible anaphylaxis: call 999."
-        },
-        {
-          "row": 26,
-          "short": "A serious side effect other than anaphylaxis: call NHS 111."
-        },
-        {
-          "row": 25,
-          "short": "Taken more than the packet or leaflet says: get help from NHS 111. Too much can sometimes damage the liver."
-        }
-      ],
-      "more": [
         {
           "row": 7,
           "short": "Rare serious effects can include anaphylaxis, liver problems and a blood cell problem with symptoms such as bruising easily and nosebleeds."
+        },
+        {
+          "row": 8,
+          "short": "It may not suit people with a past allergic reaction to it, a kidney or liver condition, or alcohol dependence or binge drinking."
+        }
+      ]
+    },
+    {
+      "h": "Interactions and advice",
+      "bridge": "Some medicines may not mix well with paracetamol.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "These include metoclopramide, domperidone, warfarin, flucloxacillin and other medicines containing paracetamol."
+        },
+        {
+          "row": 12,
+          "short": "Cold and flu remedies can contain it, so taking both may mean taking too much."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Early paracetamol toxicity can look like a viral illness.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "First stage: malaise, nausea and vomiting, usually with normal AST and ALT."
+        },
+        {
+          "row": 14,
+          "short": "Second stage: AST and ALT rise, with jaundice and a tender, enlarged liver."
+        },
+        {
+          "row": 15,
+          "short": "Third stage, when the risk of death is greatest: jaundice, encephalopathy, coagulopathy and lactic acidosis."
+        }
+      ]
+    },
+    {
+      "h": "The antidote",
+      "bridge": "Intravenous acetylcysteine is the antidote for paracetamol overdose.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "It provides cysteine and replenishes glutathione levels in the liver, allowing for the detoxification of NAPQI."
+        },
+        {
+          "row": 17,
+          "short": "A timed plasma level on or above the single treatment line means acetylcysteine should be given, regardless of risk factors."
+        },
+        {
+          "row": 18,
+          "short": "If the timing is in doubt or the overdose was staggered, acetylcysteine should be given without delay and the nomogram should not be used."
+        },
+        {
+          "row": 21,
+          "short": "Severity depends on the dose taken and the time from ingestion to acetylcysteine."
         }
       ],
       "read_more": [
@@ -192,25 +120,14 @@
     }
   ],
   "remember": [
-    "When glutathione runs low, NAPQI injures the liver.",
-    "Early on, they may just look like they have a virus.",
-    "Staggered or unsure of the time: acetylcysteine now."
-  ],
-  "remember_rows": [
-    [
-      24
-    ],
-    [
-      13
-    ],
-    [
-      18
-    ]
+    "Paracetamol is usually the best painkiller in pregnancy and breastfeeding.",
+    "AST and ALT are usually normal in the first stage of toxicity.",
+    "For a staggered overdose, acetylcysteine is given without delay and the nomogram is not used."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 2
+      "step": 1
     }
   ],
   "gaps": [
@@ -226,6 +143,5 @@
     {
       "t": "When liver transplant is considered"
     }
-  ],
-  "trim": true
+  ]
 }

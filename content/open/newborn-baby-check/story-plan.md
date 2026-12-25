@@ -1,19 +1,15 @@
 # Newborn baby check: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A newborn has no heart murmur, but you can't feel the femoral pulses. Are you happy with the heart? Asked first (predict), answered in step 1 (16, 17) and asked again a week later (explain: 16, 17, 21, 22). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A screening examination, not a disease.
+2. **The one idea.** Four areas, each with one key finding that needs early action (2).
+3. **Shape.** Mechanism shape used for a process. One step per area, with why it matters before how it is checked.
+4. **Mixed up with.** Benign and significant murmurs, and isolated hip clicks (19, 20, 36).
+5. **Often got wrong.** No murmur does not mean a normal heart, and a normal hip examination does not cancel a risk factor (17, 32).
+6. **Arbitrary lists.** Heart warning signs (21) stay a list.
+7. **Pictures or tables.** None. A drawing of the Barlow and Ortolani manoeuvres would help later.
+8. **Not told by the agreed rows.** Timings, the rest of the examination, blood spot and hearing tests.
+9. **Which teaching moves, and why?** Purpose first in step 1, then why each area matters before the test.
 
-1. **What kind of thing is this?** The check looks at the eyes, heart, hips and testes, for problems where finding them early makes the difference.
-2. **The one idea.** The check looks at the eyes, heart, hips and testes, for problems where finding them early makes the difference. (2, 9)
-3. **Shape.** Mechanism. How do you check the heart?; How do you check the eyes?; How do you check the hips?; How do you check the testes?; What do you tell the parents?.
-4. **Mixed up with.** Innocent murmurs (18, 19).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** Exact timings for the examinations, scans and referrals; The head, mouth, spine and limb examination; The newborn blood spot test; The newborn hearing test; A white pupil as a sign of retinoblastoma, see retinoblastoma; The head, mouth, spine and limbs; The newborn blood spot and hearing tests; How fast each problem must be seen, which is hidden until its numbers are checked.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 3, 4, 5, 10, 12, 14, 15, 18, 20, 21, 25, 27, 31, 32, 33, 34, 35, 38, 39, 40, 41, 42, 43, 44, 47, 49, 50, 51, 52. "trim" drops them until they are agreed.
+**Statements not used:** 3, 4, 7, 13, 14, 23, 25, 31, 32, 35, 37, 40, 44, 47, 48 (disputed, held or detail kept for questions and cards).

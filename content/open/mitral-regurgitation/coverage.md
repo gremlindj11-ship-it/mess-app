@@ -2,19 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 31.**
-- Checklist items: 48. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 10.
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 31.**
+- Checklist items: 46. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 1. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10036770 | 16 | 14 |
-| pmc11396481 | 5 | 4 |
+| pmc11396481 | 4 | 4 |
 | nhs-mitral-valve-problems | 8 | 8 |
 | pmc8878614 | 1 | 1 |
 | pmc13540021 | 3 | 1 |
 | pmc13201851 | 2 | 1 |
 | pmc12693287 | 2 | 2 |
-| pmc11227890 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -64,5 +63,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 44 | Must know | Sudden severe regurgitation: emergency care | agreed | 30, 31, 36, 37 |
 | 45 | Audit | When surgery is needed without symptoms | written, not agreed | 32 |
 | 46 | Audit | When surgery is needed with symptoms | agreed | 33 |
-| 47 | Features | A new murmur in acute mitral regurgitation | written, not agreed | 38 |
-| 48 | Management | Secondary mitral regurgitation starts with medicines | written, not agreed | 39 |

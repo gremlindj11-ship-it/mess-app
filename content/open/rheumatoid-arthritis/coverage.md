@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 20. **Agreed by two: 11.**
-- Checklist items: 36. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 16. Nothing found in the sources: 2.
+- Statements written: 21. Checked by at least one checker: 20. **Agreed by two: 11.**
+- Checklist items: 25. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,16 +11,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-rheumatoid-arthritis-causes | 2 | 2 |
 | nhs-rheumatoid-arthritis-symptoms | 3 | 2 |
 | nhs-rheumatoid-arthritis-diagnosis | 3 | 2 |
-| nhs-rheumatoid-arthritis-treatment | 4 | 3 |
+| nhs-rheumatoid-arthritis-treatment | 3 | 3 |
 | mhra-methotrexate-weekly | 1 | 0 |
-| nhs-methotrexate-questions | 4 | 0 |
+| nhs-methotrexate-questions | 3 | 0 |
 | pmc7797010 | 2 | 0 |
-| pmc11274354 | 2 | 0 |
-| pmc6518419 | 5 | 0 |
-| pmc12828435 | 2 | 0 |
-| pmc12470368 | 1 | 0 |
-| pmc8616326 | 3 | 0 |
-| nhs-ibuprofen-about | 1 | 0 |
+| pmc11274354 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -49,14 +44,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Must know | Taking methotrexate safely, and when to stop it | written, not agreed | 16, 17, 18, 19 |
 | 24 | Must know | One hot joint: ruling out infection | written, not agreed | 20, 21 |
 | 25 | Audit | Antibodies in rheumatoid arthritis | written, not agreed | 22 |
-| 26 | Treatment | How the first methotrexate is started, with a steroid while it works | written, not agreed | 23 |
-| 27 | Must know | Folic acid and methotrexate on different days | written, not agreed | 24 |
-| 28 | Must know | Antibiotics that are dangerous with methotrexate | written, not agreed | 25, 26, 36, 37 |
-| 29 | Must know | Sore throat, fever or bruising on methotrexate | written, not agreed | 27 |
-| 30 | Must know | New breathlessness or cough on methotrexate | written, not agreed | 28 |
-| 31 | Assessment | Which joints are affected | written, not agreed | 29 |
-| 32 | Assessment | What an X-ray can and cannot show early on | written, not agreed | 30 |
-| 33 | Must know | Infection risk with rheumatoid arthritis and its treatment | written, not agreed | 31 |
-| 34 | Must know | Tuberculosis risk with anti-TNF medicines | written, not agreed | 32 |
-| 35 | Treatment | Protecting the stomach from NSAIDs | written, not agreed | 34, 35 |
-| 36 | Treatment | What each class of medicine does | written, not agreed | 33 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 72. Checked by at least one checker: 69. **Agreed by two: 43.**
+- Statements written: 71. Checked by at least one checker: 69. **Agreed by two: 43.**
 - Checklist items: 45. **With an agreed statement: 15.** Partly: 13. Written but not agreed: 9. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
@@ -17,7 +17,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13081045 | 2 | 0 |
 | pmc11433414 | 1 | 0 |
 | nhs-hrt-benefits-risks | 1 | 0 |
-| pmc10917087 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Presentation | Signs: fast heart rate, fast breathing, low oxygen, signs of a leg DVT | partly | 7 |
 | 10 | Presentation | Collapse and low blood pressure in a massive (high-risk) PE | partly | 8, 9, 29, 30, 31 |
 | 11 | Assessment | Clinical probability scoring (Wells score) before testing | partly | 11 |
-| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | partly | 11, 73 |
+| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | partly | 11 |
 | 13 | Assessment | CT pulmonary angiography as the main imaging test | partly | 11, 36 |
 | 14 | Assessment | Ventilation/perfusion (V/Q) scan, for example in pregnancy or kidney impairment | nothing found |  |
 | 15 | Assessment | ECG, chest X-ray and blood gases: what they can show | partly | 35 |

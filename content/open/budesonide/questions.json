@@ -7,8 +7,8 @@
    "id": "bude-sba-ritonavir",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who should you worry about?",
-   "stem": "A 44-year-old man with HIV has asthma and hay fever. Six weeks after starting a budesonide inhaler he has a rounder face and easy bruising. He also takes ritonavir-boosted antiretroviral treatment, cetirizine, montelukast, salbutamol as needed and ramipril.",
+   "story_step": "Cautions and interactions",
+   "stem": "A 44-year-old man with HIV has asthma and hay fever. Six weeks after starting a budesonide inhaler he has a rounder face and easy bruising. He also takes ritonavir-boosted antiretroviral treatment, cetirizine, salbutamol as needed and ramipril.",
    "task": "Which of his medicines is most likely to have interacted with budesonide?",
    "options": [
     {
@@ -45,12 +45,13 @@
      "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
     },
     {
-     "t": "Montelukast",
-     "role": "elsewhere",
+     "t": "None of them",
+     "role": "do not",
      "rows": [
-      21
+      4,
+      16
      ],
-     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+     "why": "Some inhaled steroid does reach the rest of the body, and corticosteroids can have systemic effects."
     }
    ],
    "idea": "Antiviral medicines for HIV, such as ritonavir or cobicistat, may not mix well with budesonide inhalers."
@@ -59,7 +60,7 @@
    "id": "bude-sba-first-pass",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How does it work?",
+   "story_step": "How it works",
    "stem": "A 36-year-old woman needs a high-dose inhaled steroid for asthma and is worried about effects on the rest of her body. Her specialist chooses budesonide over beclometasone, and says less of the swallowed drug will reach her circulation.",
    "task": "What best explains this difference?",
    "options": [
@@ -113,7 +114,7 @@
    "id": "bude-sba-smart",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What is it for?",
+   "story_step": "When it is used",
    "stem": "A 28-year-old man with asthma has had two severe exacerbations this year. He uses salbutamol most days and often forgets his separate steroid inhaler. His technique is good. His doctor wants one inhaler that treats inflammation each time he needs relief.",
    "task": "Which inhaler best fits this aim?",
    "options": [
@@ -167,7 +168,7 @@
    "id": "bude-sba-copd",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can it do?",
+   "story_step": "Side effects and why",
    "stem": "A 74-year-old man with COPD changed eight months ago from two long-acting bronchodilators to an inhaler that also contains budesonide. He now has three days of fever, green sputum and pleuritic pain. There are crackles at the right base, and his chest X-ray shows consolidation.",
    "task": "Which adverse effect of the change is most relevant?",
    "options": [

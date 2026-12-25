@@ -1,21 +1,15 @@
 # GORD: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with typical heartburn has a normal endoscopy. Does that rule out GORD? Asked first (predict), answered in step 4 (24, 22) and asked again a week later (explain: 24). 
+1. **What kind of thing is this?** Stomach acid coming back up because the barrier fails.
+2. **The one idea.** Alarm symptoms change the first step from treatment to endoscopy.
+3. **Shape.** Barrier, symptoms, alarm symptoms, tests, first treatment, next options, complications.
+4. **Mixed up with.** Functional heartburn, achalasia, oesophageal cancer, stomach ulcer and cardiac chest pain.
+5. **Often got wrong.** Treating dysphagia with a PPI, taking a normal endoscopy as proof of no reflux, and leaving PPIs running without review.
+6. **Arbitrary lists.** Less typical symptoms and risk factors for Barrett's oesophagus.
+7. **Pictures or tables.** None yet; a drawing of the sphincter, diaphragm and hiatus hernia would help.
+8. **Not told by the agreed rows.** Cardiac chest pain, doses, bacteria testing, surveillance intervals.
+9. **Which teaching moves, and why?** Follow the acid: barrier, burn, proof, treatment, long-term damage.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Stomach acid belongs in the stomach, and a valve-like barrier keeps it there. In GORD that barrier fails, again and again. (2, 11, 13)
-3. **Shape.** Mechanism. The steps are: 1. The barrier fails; 2. Burning, and symptoms further away; 3. Treat, or look first?; 4. Prove it is reflux; 5. First treatment; 6. When medicines are not enough; 7. What years of acid can do.
-4. **Mixed up with.** Functional heartburn, reflux hypersensitivity (26) and achalasia (25).
-5. **Often got wrong.** Taking a normal endoscopy as proof there is no reflux (22).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How to tell reflux from cardiac chest pain; Medicine doses and course lengths; Testing for stomach bacteria; How often Barrett's oesophagus is checked.
-9. **Which teaching moves, and why?** Mechanism first in step 1.
-
-**Links students may not expect:** Reflux can show up in the teeth and the voice (18, 3).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 9. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 5, 8, 9, 35 (disputed, held or detail kept for questions and cards).

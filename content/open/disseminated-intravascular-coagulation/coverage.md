@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 26.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 27.**
 - Checklist items: 18. **With an agreed statement: 13.** Partly: 4. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11733103 | 18 | 15 |
+| pmc11733103 | 17 | 16 |
 | pmc12143096 | 7 | 7 |
 | pmc6528221 | 2 | 2 |
 | pmc10202753 | 2 | 1 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Scoring systems and repeat testing | agreed | 13, 14 |
 | 9 | Management | Treat the underlying cause | agreed | 15, 16, 17 |
 | 10 | Management | Blood products | agreed | 18 |
-| 11 | Management | Heparin and when to avoid it | partly | 19, 20, 27, 30, 31 |
+| 11 | Management | Heparin and when to avoid it | partly | 19, 20, 27, 30 |
 | 12 | Management | Tranexamic acid | agreed | 21 |
 | 13 | Complications | Multiple organ dysfunction and cerebral bleeding | partly | 9, 22 |
 | 14 | Prognosis | High mortality depends on the cause | agreed | 23 |

@@ -2,22 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 33.**
-- Checklist items: 46. **With an agreed statement: 9.** Partly: 17. Written but not agreed: 8. Nothing found in the sources: 12.
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 35.**
+- Checklist items: 42. **With an agreed statement: 9.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-kidney-disease | 14 | 13 |
 | pmc10478756 | 8 | 7 |
-| pmc11677577 | 3 | 1 |
-| pmc9995188 | 8 | 5 |
+| pmc11677577 | 2 | 1 |
+| pmc9995188 | 8 | 6 |
 | pmc12733500 | 4 | 2 |
-| pmc11200696 | 2 | 1 |
+| pmc11200696 | 2 | 2 |
 | nhs-blood-in-urine | 1 | 1 |
 | nhs-bladder-cancer-symptoms | 1 | 1 |
 | pmc12267776 | 3 | 2 |
-| pmc13207202 | 3 | 0 |
-| pmc11504437 | 1 | 0 |
+| pmc13207202 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -51,7 +50,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 28 | Outcomes | Complications and long-term outcomes | partly | 14, 15, 16, 18, 21, 39 |
 | 29 | Confused with | Chronic kidney disease compared with acute kidney injury | nothing found |  |
 | 30 | Confused with | Chronic kidney disease compared with other causes of swelling or fatigue | nothing found |  |
-| 31 | Confused with | Different underlying causes of chronic kidney disease | written, not agreed | 24 |
+| 31 | Confused with | Different underlying causes of chronic kidney disease | partly | 24 |
 | 32 | Often missed | Kidney disease detected before symptoms | agreed | 3 |
 | 33 | Often missed | Drug-related or avoidable kidney injury | partly | 13, 31, 32 |
 | 34 | Often missed | Cardiovascular and other complications | partly | 14, 34, 35 |
@@ -63,7 +62,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 40 | Must know | Blood in the urine: ruling out other causes | agreed | 40, 41 |
 | 41 | Must know | Slowing progression, medicines to stop, and when dialysis is urgent | agreed | 42, 43, 44 |
 | 42 | Audit | What counts as chronic kidney disease | written, not agreed | 45 |
-| 43 | Risk factors | The main cause | written, not agreed | 46 |
-| 44 | Investigations | How CKD is staged | written, not agreed | 47 |
-| 45 | Investigations | Why the urine albumin matters | written, not agreed | 48 |
-| 46 | Risk factors | CKD of unknown cause | written, not agreed | 49 |

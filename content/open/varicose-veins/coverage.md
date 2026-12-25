@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 25.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 25.**
 - Checklist items: 18. **With an agreed statement: 15.** Partly: 2. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,7 +12,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8348673 | 5 | 3 |
 | nhs-leg-ulcer-causes | 2 | 2 |
 | nhs-varicose-eczema | 1 | 1 |
-| pmc10573394 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Risk factors | Who gets varicose veins | agreed | 5 |
 | 4 | Risk factors | Previous deep vein thrombosis | agreed | 6, 7 |
 | 5 | Presentation | Leg symptoms and what eases them | agreed | 8, 9 |
-| 6 | Presentation | Skin changes of chronic venous insufficiency | agreed | 10, 11, 12, 31 |
+| 6 | Presentation | Skin changes of chronic venous insufficiency | agreed | 10, 11, 12 |
 | 7 | Confused with | Thread veins and other causes of a swollen leg | partly | 13, 14 |
 | 8 | Often missed | Arterial disease before compression | agreed | 16, 30 |
 | 9 | Investigations | Duplex ultrasound | agreed | 15 |

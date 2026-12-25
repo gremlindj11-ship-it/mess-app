@@ -7,49 +7,51 @@
    "id": "amlodipine-sba-swelling",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is it the drug?",
-   "stem": "A 61-year-old woman has had swelling of both ankles for three weeks, worse by evening, and facial flushing. She takes five medicines, all started in the past two months: amlodipine, ramipril, indapamide, bisoprolol and atorvastatin. She is not breathless. Her jugular venous pressure is not raised, and her kidney function, urine dipstick, albumin and BNP are normal.",
-   "task": "Which medicine is the most likely cause?",
+   "story_step": "Side effects and why",
+   "stem": "A 61-year-old woman has had swelling of both ankles for three weeks, worse by evening. She started a new tablet for high blood pressure a month ago and also has facial flushing. She is not breathless. Her calves are soft, her jugular venous pressure is not raised, and her urine dipstick, albumin and BNP are normal.",
+   "task": "What is the most likely cause of the swelling?",
    "options": [
     {
-     "t": "Amlodipine",
+     "t": "A dihydropyridine calcium channel blocker",
      "role": "key",
      "rows": [
-      6,
-      7
+      7,
+      6
      ]
     },
     {
-     "t": "Ramipril",
+     "t": "Heart failure caused by high blood pressure",
      "role": "elsewhere",
      "rows": [
-      7
+      7,
+      10
      ],
-     "why": "Ankle swelling with flushing is the typical pattern of a dihydropyridine calcium channel blocker."
+     "why": "Heart failure matters when choosing amlodipine, but her venous pressure and BNP are normal."
     },
     {
-     "t": "Indapamide",
+     "t": "Anaphylaxis to a new blood pressure medicine",
      "role": "elsewhere",
      "rows": [
+      9,
       7
      ],
-     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+     "why": "Anaphylaxis is sudden and rare; swelling of both ankles over weeks with flushing is a common effect."
     },
     {
-     "t": "Bisoprolol",
+     "t": "Low blood pressure caused by a vasodilator",
      "role": "elsewhere",
      "rows": [
       7
      ],
-     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+     "why": "Hypotension can occur, but it causes dizziness, not ankle swelling."
     },
     {
-     "t": "Atorvastatin",
+     "t": "Stevens-Johnson syndrome in its early phase",
      "role": "elsewhere",
      "rows": [
-      7
+      9
      ],
-     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+     "why": "This is a rare, blistering skin reaction, which she does not have."
     }
    ],
    "idea": "Dihydropyridine calcium channel blockers may cause flushing and peripheral oedema."
@@ -58,7 +60,7 @@
    "id": "amlodipine-sba-verapamil",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What does it do?",
+   "story_step": "How it works",
    "stem": "A 57-year-old man with high blood pressure asks why his amlodipine is not the same as the verapamil his brother takes for a fast heart rhythm. Both are calcium channel blockers. His own pulse is 78 beats per minute and regular.",
    "task": "Which statement best explains the difference?",
    "options": [
@@ -110,57 +112,57 @@
    "id": "amlodipine-sba-counsel",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Before you prescribe",
-   "stem": "A 68-year-old man is about to start amlodipine for high blood pressure. He takes simvastatin, levothyroxine, metformin, lansoprazole and paracetamol. His kidney and liver function are normal.",
-   "task": "Which of his medicines most needs review before he starts amlodipine?",
+   "story_step": "Cautions and interactions",
+   "stem": "A 68-year-old man collects his first supply of amlodipine for high blood pressure. He takes no other medicines. He eats breakfast at irregular times, drinks grapefruit juice every morning and drives short distances. The pharmacist goes through the main points with him.",
+   "task": "Which advice is most appropriate?",
    "options": [
     {
-     "t": "Simvastatin",
+     "t": "Swap his breakfast juice for a different drink",
      "role": "key",
      "rows": [
-      13
+      15
      ]
     },
     {
-     "t": "Levothyroxine",
-     "role": "elsewhere",
+     "t": "Take the tablets on an empty stomach each day",
+     "role": "do not",
      "rows": [
-      13
+      17
      ],
-     "why": "This is not one of the listed interactions; simvastatin is."
+     "why": "It can be taken before or after eating or drinking."
     },
     {
-     "t": "Metformin",
-     "role": "elsewhere",
+     "t": "Take an extra tablet when his blood pressure is high",
+     "role": "do not",
      "rows": [
-      13
+      19
      ],
-     "why": "This is not one of the listed interactions; simvastatin is."
+     "why": "An extra dose can be dangerous."
     },
     {
-     "t": "Lansoprazole",
-     "role": "elsewhere",
+     "t": "Stop the tablets once his blood pressure is normal",
+     "role": "do not",
      "rows": [
-      13
+      20
      ],
-     "why": "This is not one of the listed interactions; simvastatin is."
+     "why": "It should not be stopped unless a doctor advises it."
     },
     {
-     "t": "Paracetamol",
-     "role": "elsewhere",
+     "t": "Drive as usual if the tablets make him sleepy",
+     "role": "do not",
      "rows": [
-      13
+      18
      ],
-     "why": "This is not one of the listed interactions; simvastatin is."
+     "why": "He should not drive until sleepiness or dizziness has gone."
     }
    ],
-   "idea": "Simvastatin may not mix well with amlodipine."
+   "idea": "Grapefruit should be avoided with amlodipine because it can increase the chance of side effects."
   },
   {
    "id": "amlodipine-sba-who",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Before you prescribe",
+   "story_step": "Cautions and interactions",
    "stem": "A 79-year-old woman has high blood pressure and a GP is choosing a first medicine. She has eczema and a dry cough from a past course of ramipril. An echocardiogram last month, done for a murmur, showed a narrowed aortic valve. Her pulse is 74 beats per minute and her blood pressure is 164/88 mmHg.",
    "task": "Which finding is the main reason for caution with amlodipine?",
    "options": [

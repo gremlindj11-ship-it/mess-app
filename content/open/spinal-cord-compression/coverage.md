@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 28.**
+- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 28.**
 - Checklist items: 25. **With an agreed statement: 6.** Partly: 14. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -14,13 +14,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9265325 | 3 | 3 |
 | pmc10159340 | 1 | 1 |
 | nhs-cervical-spondylosis | 1 | 0 |
-| pmc10453099 | 1 | 0 |
-| pmc12563744 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Cord compression from cancer and from wear in the neck | partly | 2, 5 |
-| 2 | Causes | Cancers that spread to the spine | written, not agreed | 3, 4, 43 |
+| 2 | Causes | Cancers that spread to the spine | written, not agreed | 3, 4 |
 | 3 | Causes | Degenerative cervical myelopathy | written, not agreed | 5 |
 | 4 | Pathophysiology | How metastases reach and damage the cord | partly | 6, 7 |
 | 5 | Pathophysiology | Which part of the spine is affected | written, not agreed | 8, 9 |
@@ -32,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Investigations | MRI | partly | 22 |
 | 12 | Investigations | When MRI cannot be done | partly | 23, 24 |
 | 13 | Management | Steroids | partly | 25, 26, 27 |
-| 14 | Management | Radiotherapy | partly | 28, 29, 44 |
+| 14 | Management | Radiotherapy | partly | 28, 29 |
 | 15 | Management | Surgery | partly | 30, 31 |
 | 16 | Management | Choosing between treatments | partly | 32, 33 |
 | 17 | Management | Cervical myelopathy | partly | 39, 40, 41, 42 |

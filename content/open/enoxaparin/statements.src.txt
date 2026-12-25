@@ -2,7 +2,7 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc12133558, pmc12609676, pmc7916628, pmc10196933, nhs-anticoagulants, nhs-dvt-pregnancy.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1 | mechanism | always | core | pmc12133558 | b33.s2-s3+b34 | Low-molecular-weight heparin (LMWH), such as enoxaparin, | enhances | the inhibitory effect of antithrombin III (ATIII) on factor Xa mainly by binding to ATIII, and it weakly inhibits factor IIa.
+1 | mechanism | always | core | pmc12133558 | b33.s2-s3+b34 | Low-molecular-weight heparin (LMWH), such as enoxaparin, | enhances | the inhibitory effect of antithrombin III (ATIII) on factor Xa mainly by binding to ATIII, and it weakly inhibits factor IIa, resulting in stronger antithrombotic and weaker anticoagulant effects and a reduced risk of bleeding.
 3p | indications | always | core | pmc12133558 | b3.s6 | Low-molecular-weight heparin | is used mainly to | prevent and treat deep vein thrombosis and pulmonary embolism.
 13p | management | always | core | pmc12133558 | b47.s1+b47.s3 | Low-molecular-weight heparin | is given by | injection under the skin, not as an intravenous infusion, and has no oral form.
 13p | mechanism | always | extension | pmc12133558 | b3.s4 | Compared with unfractionated heparin, low-molecular-weight heparin | has | better absorption and a more predictable effect.
@@ -25,5 +25,3 @@
 5p | side effects | may | core | nhs-anticoagulants | b33+b34+b35+b36+b37+b38+b39 | The main side effect of anticoagulants | is | bleeding too easily, which can cause problems such as passing blood in the urine, passing blood when pooing or having black poo, severe bruising, prolonged nosebleeds, bleeding gums, and vomiting blood or coughing up blood.
 11 | management | should | core | pmc10196933 | b61 | In intracerebral haemorrhage related to heparin, protamine sulfate | is | the recommended reversal treatment.
 12 | management | may | core | nhs-anticoagulants | b27 | People taking anticoagulants who are going to have surgery or a test such as an endoscopy | should make sure | their doctor or surgeon is aware that they are taking anticoagulants, as they may have to stop taking them for a short time.
-# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
-4p | management | often | core | nhs-dvt-pregnancy | b46 | People who get a DVT in pregnancy | usually need | blood-thinning injections for the rest of the pregnancy and for some weeks after the birth.

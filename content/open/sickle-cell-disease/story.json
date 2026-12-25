@@ -1,223 +1,74 @@
 {
   "topic": "Sickle cell disease",
-  "shape": "presentation",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers inheritance and screening, a sickle cell crisis, acute chest syndrome, preventing crises and infections, cures, and long-term organ damage.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Sickle cell disease is an inherited condition affecting red blood cells that can cause pain, swelling and tiredness. It is usually lifelong, but treatment can help manage it.",
-  "idea_rows": [
-    2
-  ],
-  "predict": {
-    "q": "Someone with sickle cell disease has a new cough but no fever. Is a chest X-ray needed?",
-    "opts": [
-      "Yes, to look for acute chest syndrome",
-      "No, not without a fever",
-      "Only if there is severe bone pain"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "Anyone with sickle cell disease who develops lower respiratory symptoms, with or without fever, should be assessed for acute chest syndrome with an oxygen saturation and a chest X-ray.",
-    "rows": [
-      22
-    ]
-  },
-  "explain": {
-    "q": "Why take a new cough seriously in sickle cell disease?",
-    "check": [
-      "It could be acute chest syndrome, with or without fever",
-      "Check oxygen saturation and a chest X-ray",
-      "Acute chest syndrome is the leading cause of death in adults with sickle cell disease"
-    ],
-    "rows": [
-      22,
-      25
-    ]
-  },
+  "covers": "It covers how sickle cell disease is inherited, carriers, screening, symptoms and crises, when to call 999, treatments including cures, and staying well.",
+  "not_covered": "The gaps list the main symptoms and when they start, and screening in pregnancy (held by the figures check).",
+  "idea": "Sickle cell disease is an inherited condition affecting red blood cells; it is usually lifelong, but treatment can help manage it.",
+  "idea_rows": [2],
   "steps": [
     {
-      "h": "Who gets it, and who only carries it?",
+      "h": "An inherited red blood cell condition",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 2 }, { "row": 16 }, { "row": 17 }]
+    },
+    {
+      "h": "Screening and testing",
+      "bridge": "Sickle cell disease is usually found in pregnancy or shortly after birth through NHS pregnancy and newborn screening.",
+      "section": "Investigations",
+      "pts": [
+        { "row": 7 },
+        { "row": 9, "short": "Most babies are checked for sickle cell disease by the newborn heel prick test, which can confirm the disease or show carrier status." },
+        { "row": 18 }
+      ]
+    },
+    {
+      "h": "Symptoms and crises",
+      "bridge": "In sickle cell disease, symptoms affect everyone differently and for most people come and go.",
       "section": "Presentation",
       "pts": [
-        {
-          "row": 26
-        },
-        {
-          "row": 16
-        },
-        {
-          "row": 17
-        },
-        {
-          "row": 7
-        }
-      ],
-      "table": {
-        "cap": "Carrying the trait or having the disease",
-        "head": [
-          "",
-          "Carries the trait",
-          "Has the disease"
-        ],
-        "rows": [
-          [
-            "The disease itself",
-            "Does not have it, and cannot develop it",
-            "Inherited, and usually lifelong"
-          ],
-          [
-            "What it means",
-            "Could pass it on to their children",
-            "Can cause pain, swelling and tiredness"
-          ]
-        ],
-        "claims": [
-          2,
-          16
-        ],
-        "rule": "A carrier cannot develop the disease, but could pass it on."
-      },
-      "more": [
-        {
-          "row": 9,
-          "short": "Most babies are checked by the newborn heel prick test, which can confirm the disease or show carrier status (more in the full wording)."
-        },
-        {
-          "row": 18
-        }
+        { "row": 4, "short": "Sickle cell symptoms affect everyone differently and for most come and go; other symptoms sometimes include blurred vision, a high temperature or priapism." },
+        { "row": 5, "short": "A sickle cell crisis is sudden severe pain or other symptoms lasting hours, days or weeks, which can be triggered by dehydration, a sudden temperature change or stress." },
+        { "row": 15 }
       ]
     },
     {
-      "h": "Well yesterday, in agony today?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 15
-        },
-        {
-          "row": 5,
-          "short": "A sickle cell crisis is a time of sudden severe pain or other symptoms lasting hours, days or weeks. Dehydration, a sudden change in temperature or stress can trigger it (more in the full wording)."
-        },
-        {
-          "row": 6,
-          "short": "These need a 999 call: a possible crisis with severe pain, breathing difficulty or vomiting, a high temperature with sickle cell disease, or priapism."
-        }
-      ],
-      "more": [
-        {
-          "row": 4
-        },
-        {
-          "row": 19,
-          "short": "The main symptoms include pain in bones, joints, muscles or chest, weakness and tiredness, swollen hands and feet, breathing problems, more frequent infections and stomach pain."
-        }
-      ]
-    },
-    {
-      "h": "Is this cough just a cough?",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 22
-        },
-        {
-          "row": 21,
-          "short": "Acute chest syndrome is new shadowing on a chest X-ray consistent with alveolar consolidation, with symptoms such as chest pain, fever, fast heart rate, cough, wheeze and low oxygen."
-        },
-        {
-          "row": 25
-        },
-        {
-          "row": 20
-        },
-        {
-          "row": 23
-        },
-        {
-          "row": 24,
-          "short": "Acute chest syndrome worsening fast (saturations staying below 90% on oxygen, respiratory distress, spreading shadowing, or haemoglobin falling despite a simple transfusion): call haematology and critical care for exchange transfusion."
-        }
-      ],
-      "more": [
-        {
-          "row": 13
-        }
-      ]
-    },
-    {
-      "h": "How do you stop the next crisis?",
+      "h": "When to call 999",
+      "bridge": "A person should call 999, rather than drive to A&E, if they may be having a sickle cell crisis with severe pain, breathing difficulty or vomiting.",
       "section": "Management",
       "pts": [
-        {
-          "row": 11,
-          "short": "Hydroxycarbamide helps reduce pain crises, transfusions increase healthy blood cells, and red cell exchange replaces damaged cells with healthy donor cells."
-        },
-        {
-          "row": 10,
-          "short": "Treatments include painkillers (an opioid for very severe pain), antibiotics such as penicillin to prevent serious infections, especially in children, and vaccines such as pneumonia and meningitis."
-        },
-        {
-          "row": 12,
-          "short": "Stem cell or bone marrow transplants and gene therapy are sometimes used to cure sickle cell disease, depending on type, benefits and risks, suitability and donor availability."
-        }
+        { "row": 6, "short": "Call 999, not drive to A&E, for a sickle cell crisis with severe pain, breathing difficulty or vomiting, for sickle cell disease with a high temperature, or for priapism." }
       ]
     },
     {
-      "h": "What does it do over the years?",
-      "section": "Complications",
+      "h": "Treatment",
+      "bridge": "Treatments for sickle cell disease are usually given with a specialist team.",
+      "section": "Management",
       "pts": [
-        {
-          "row": 14,
-          "short": "Follow the healthcare plan and attend regular check-ups, because the disease raises the risk of stroke, eye problems and damage to organs such as the lungs, heart and kidneys."
-        }
-      ],
-      "read_more": [
-        {
-          "t": "NHS: Sickle cell disease",
-          "url": "https://www.nhs.uk/conditions/sickle-cell-disease/"
-        }
+        { "row": 10, "short": "Sickle cell treatments include painkillers (an opioid for very severe pain), antibiotics such as penicillin to prevent serious infections, and vaccines." },
+        { "row": 11, "short": "Other sickle cell treatments: hydroxycarbamide to help reduce pain crises, blood transfusions, and red cell exchange to replace damaged blood cells." },
+        { "row": 12, "short": "Stem cell or bone marrow transplants and gene therapy are sometimes used to cure sickle cell disease, depending on its type, benefits and risks, suitability and donor availability." }
       ]
+    },
+    {
+      "h": "Staying well",
+      "bridge": "People with sickle cell disease should follow their healthcare plan and attend regular check-ups.",
+      "pts": [
+        { "row": 13 },
+        { "row": 14, "short": "People with sickle cell disease should attend regular check-ups, because it raises the risk of stroke, eye problems and damage to the lungs, heart and kidneys." }
+      ],
+      "read_more": [{ "t": "NHS: Sickle cell disease", "url": "https://www.nhs.uk/conditions/sickle-cell-disease/" }]
     }
   ],
   "remember": [
-    "Assess any lower respiratory symptoms in sickle cell disease for acute chest syndrome, with or without fever.",
-    "Acute chest syndrome is the leading cause of death in adults with sickle cell disease.",
-    "A person who carries the sickle cell trait cannot develop sickle cell disease, but could pass it on to their children."
+    "Someone who carries the sickle cell trait does not have sickle cell disease, an inherited condition, and cannot develop it, but could pass it on to their children.",
+    "A sickle cell crisis is a time of sudden severe pain or other symptoms, which can be triggered by dehydration, a sudden change in temperature or stress.",
+    "People with sickle cell disease should not drink alcohol or smoke, which can raise the risk of a lung condition called acute chest syndrome."
   ],
-  "remember_rows": [
-    [
-      22
-    ],
-    [
-      25
-    ],
-    [
-      16
-    ]
-  ],
-  "moves": [
-    {
-      "move": "tell apart",
-      "step": 1
-    }
-  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
   "gaps": [
-    {
-      "t": "How red cells sickle and block small vessels"
-    },
-    {
-      "t": "Pain relief doses and timing in hospital"
-    },
-    {
-      "t": "The oxygen target in acute chest syndrome"
-    },
-    {
-      "t": "Splenic problems and aplastic crisis"
-    },
-    {
-      "t": "How sickled cells cause pain"
-    }
-  ],
-  "trim": true
+    { "t": "The main symptoms and when they start" },
+    { "t": "Screening in pregnancy" }
+  ]
 }

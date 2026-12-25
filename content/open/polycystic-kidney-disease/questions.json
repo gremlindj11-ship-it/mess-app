@@ -7,7 +7,7 @@
    "id": "pkd-sba-bp",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you protect the kidneys?",
+   "story_step": "Protecting the kidneys",
    "stem": "A 36-year-old man whose mother had a kidney transplant has blood pressure readings around 154/96 mmHg at home. Ultrasound shows large kidneys with many cysts on both sides. His eGFR is 78 mL/min and his potassium is normal. He takes no medicines.",
    "task": "What is the most appropriate treatment to start?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "pkd-sba-mra",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Who needs a brain scan?",
+   "story_step": "Brain aneurysms",
    "stem": "A 34-year-old woman with autosomal dominant polycystic kidney disease attends a routine kidney clinic. She feels well, has no headaches, and her blood pressure is controlled on ramipril. Her father, who had the same condition, died of a subarachnoid haemorrhage at 45. Her neurological examination is normal.",
    "task": "Which investigation should she be offered?",
    "options": [
@@ -116,7 +116,7 @@
    "id": "pkd-sba-nsaid",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What about pain and infection?",
+   "story_step": "Pain and infection",
    "stem": "A 47-year-old man with autosomal dominant polycystic kidney disease has a dull ache in his right side. He takes ramipril. His eGFR is 42 mL/min and has been stable. He has no fever, his urine is clear of infection, and an ultrasound scan shows no stone. He has no allergies and has not tried a painkiller.",
    "task": "What is the most appropriate first painkiller?",
    "options": [
@@ -130,35 +130,37 @@
     },
     {
      "t": "Ibuprofen",
-     "role": "elsewhere",
+     "role": "do not",
      "rows": [
       20
      ],
-     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+     "why": "NSAIDs could disrupt kidney function, which is already reduced, and interfere with his blood pressure medicine."
     },
     {
      "t": "Diclofenac",
-     "role": "elsewhere",
+     "role": "do not",
      "rows": [
       20
      ],
-     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+     "why": "This is also an NSAID, with the same risks to his kidneys and blood pressure treatment."
     },
     {
      "t": "Naproxen",
-     "role": "elsewhere",
+     "role": "do not",
      "rows": [
       20
      ],
-     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+     "why": "This is also an NSAID, with the same risks to his kidneys and blood pressure treatment."
     },
     {
-     "t": "Codeine",
+     "t": "Tolvaptan",
      "role": "elsewhere",
      "rows": [
+      17,
+      18,
       21
      ],
-     "why": "Paracetamol is the painkiller to try first."
+     "why": "This slows cyst growth in some adults and is not a painkiller."
     }
    ],
    "idea": "In ADPKD, paracetamol is the painkiller to try first, and NSAIDs are usually avoided."
@@ -167,7 +169,7 @@
    "id": "pkd-sba-cyst",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What about pain and infection?",
+   "story_step": "Pain and infection",
    "stem": "A 52-year-old woman with autosomal dominant polycystic kidney disease has fever and pain in her left side. She has had two weeks of intravenous antibiotics, chosen from culture results, but the fever continues. CT shows no stone or blockage, and one inflamed cyst in the left kidney. Her blood pressure is stable.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -179,12 +181,13 @@
      ]
     },
     {
-     "t": "Change to tablets of the same antibiotic",
-     "role": "elsewhere",
+     "t": "Stop antibiotics and give paracetamol alone",
+     "role": "do not",
      "rows": [
+      21,
       23
      ],
-     "why": "The drug is not getting into the cyst, and tablets won't change that."
+     "why": "Paracetamol eases pain, but the infection persists and needs treating."
     },
     {
      "t": "Start tolvaptan to shrink the cyst",
@@ -196,20 +199,22 @@
      "why": "This slows cyst growth and does not treat infection."
     },
     {
-     "t": "Place a stent in the left ureter",
+     "t": "Arrange a brain MRA scan",
      "role": "elsewhere",
      "rows": [
+      26,
       23
      ],
-     "why": "There is no blockage for a stent to relieve."
+     "why": "This looks for brain aneurysms and does not address her infection."
     },
     {
-     "t": "Remove both of her kidneys",
+     "t": "Start long-term dialysis",
      "role": "elsewhere",
      "rows": [
+      25,
       23
      ],
-     "why": "This is far more than one infected cyst needs."
+     "why": "Dialysis is for kidneys that can no longer function properly."
     }
    ],
    "idea": "Infected cysts in ADPKD are harder to cure because antibiotics penetrate them poorly, and may need to be drained if infection persists."
@@ -218,7 +223,7 @@
    "id": "pkd-sba-tolv",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How do you protect the kidneys?",
+   "story_step": "Protecting the kidneys",
    "stem": "A 41-year-old woman with autosomal dominant polycystic kidney disease started a new medicine two weeks ago because her kidney function was falling quickly. She is now very thirsty and passes large volumes of dilute urine day and night. Her blood glucose is normal.",
    "task": "Which action of the new medicine best explains her symptoms?",
    "options": [

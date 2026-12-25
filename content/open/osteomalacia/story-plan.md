@@ -1,19 +1,15 @@
 # Osteomalacia: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** An older person with aching bones has a low bone density on the scan. Does that prove osteoporosis? Asked first (predict), answered in step 2 (19, 18) and asked again a week later (explain: 19, 14, 18). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** New bone is laid down but never hardens, usually because vitamin D or calcium is short. The bones ache, and the wrong treatment can do real harm.
-2. **The one idea.** New bone is laid down but never hardens, usually because vitamin D or calcium is short. The bones ache, and the wrong treatment can do real harm. (2, 10, 18)
-3. **Shape.** Mechanism. What do they notice?; How do you prove it?; How do you treat it?; Why does the bone stay soft?; Who gets it?.
-4. **Mixed up with.** Osteoporosis, polymyalgia rheumatica and inflammatory myopathy (18 to 20).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A treatable cause of bone pain and falls.
+2. **The one idea.** Without vitamin D and calcium, new bone stays soft.
+3. **Shape.** Mechanism: supply, signs, tests, replacement.
+4. **Mixed up with.** Osteoporosis, polymyalgia, spondyloarthritis.
+5. **Often got wrong.** Giving an antiresorptive drug first.
+6. **Arbitrary lists.** Risk groups stay a list.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** Vitamin D doses; Blood level cut-offs; Specialist treatment of low-phosphate forms; When a low calcium is an emergency.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Doses, cut-offs, specialist treatment.
+9. **Which teaching moves, and why?** Unmineralised bone is taught before the blood tests.
 
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 5, 6, 9, 11, 17, 24, 28. "trim" drops them until they are agreed.
+**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 (disputed, held or detail kept for questions and cards).

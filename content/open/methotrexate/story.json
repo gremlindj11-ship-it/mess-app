@@ -5,191 +5,126 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how methotrexate blocks folate, safe dosing, marrow and liver toxicity, the co-trimoxazole interaction, pregnancy, monitoring and folinic acid rescue.",
   "not_covered": "The gaps list doses, how often blood is tested, lung toxicity and high-dose cancer treatment.",
-  "idea": "Methotrexate leaves mainly through the kidneys. Poor kidneys, low folate or another folate-blocking drug can tip a safe dose into a toxic one.",
+  "idea": "Methotrexate blocks folate metabolism; anything that adds to that block or slows its renal excretion can cause toxicity.",
   "idea_rows": [
+    3,
     16,
-    24
+    20
   ],
-  "predict": {
-    "q": "Someone on low-dose methotrexate has mouth ulcers and bruises easily. Their methotrexate level is low. Does that rule out toxicity?",
-    "opts": [
-      "Yes, a low level rules it out",
-      "No, the level can't rule it out",
-      "Yes, if they only take a low dose"
-    ],
-    "a": 1,
-    "step": 3,
-    "why": "A serum level should not be used to rule out toxicity from low-dose methotrexate. Mouth ulcers and low blood counts are what an overdose can cause.",
-    "rows": [
-      26,
-      12
-    ]
-  },
-  "explain": {
-    "q": "How do you recognise methotrexate toxicity, and what treats it?",
-    "check": [
-      "Low blood counts, mouth ulcers and gut bleeding",
-      "Don't use a drug level to rule it out",
-      "Folinic acid for severe toxicity"
-    ],
-    "rows": [
-      12,
-      26,
-      25
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Methotrexate is a DMARD and an immunosuppressant, which works by calming the immune system or changing the way it responds.",
       "pts": [
         {
-          "row": 32,
-          "short": "It blocks dihydrofolate reductase, so cells can't make the active folate they need for DNA and RNA."
+          "row": 3,
+          "short": "It competitively inhibits dihydrofolate reductase, preventing the conversion of dihydrofolate to tetrahydrofolate."
         },
         {
           "row": 4,
-          "short": "How low doses help in rheumatoid arthritis still isn't fully understood."
-        },
-        {
-          "row": 16,
-          "short": "It leaves mainly through the kidneys."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Methotrexate is a type of medicine called a DMARD (disease-modifying anti-rheumatic drug); DMARDs are immunosuppressants, which means they work by calming the body's immune system (the natural defence system) or changing the way it responds."
+          "short": "How low doses work in rheumatoid arthritis remains incompletely understood. One putative mechanism is promotion of adenosine release."
         }
       ]
     },
     {
-      "h": "How is it taken safely?",
-      "section": "Management",
+      "h": "When and how it is taken",
+      "bridge": "Methotrexate is used for autoimmune conditions such as rheumatoid arthritis and psoriasis, and for some cancers.",
       "pts": [
         {
-          "row": 6,
-          "short": "For autoimmune conditions it is taken weekly, not daily."
-        },
-        {
           "row": 7,
-          "short": "Taken weekly. Taking it daily by mistake can be fatal."
+          "short": "Accidental overdose is potentially fatal if methotrexate is taken more frequently than once a week; it should not be taken daily."
         },
         {
           "row": 8,
-          "short": "Agree the day of the week with the patient, and write it in full on the prescription."
+          "short": "Prescribers should agree the day of the week with the patient and write it in full on the prescription."
         },
         {
           "row": 9,
-          "short": "Folic acid may be prescribed to cut side effects. It goes on a different day."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "Methotrexate is used to treat autoimmune conditions such as rheumatoid arthritis, severe psoriasis, psoriatic arthritis and Crohn's disease, and some types of cancer."
+          "short": "Folic acid or folinic acid may be prescribed to reduce side effects, and is taken on a different day from methotrexate."
         }
       ]
     },
     {
-      "h": "What must you check before you prescribe it?",
-      "section": "Management",
+      "h": "Side effects and why",
+      "bridge": "Side effects of methotrexate include nausea or vomiting, tiredness, headache, diarrhoea, loss of appetite and skin that is more sensitive to sunlight.",
       "pts": [
         {
-          "row": 15,
-          "short": "It may not suit people with liver, blood or severe kidney problems, a stomach ulcer or a recent live vaccine."
+          "row": 12,
+          "short": "Overdose can cause low blood counts and gut reactions such as mucositis, mouth ulcers and bleeding."
         },
         {
-          "row": 31,
-          "short": "Co-trimoxazole: together they raise the risk of bone marrow suppression."
+          "row": 13,
+          "short": "A serious blood problem can show as easy bruising or bleeding, a sudden sore throat or a high temperature."
+        },
+        {
+          "row": 14,
+          "short": "Acute rises in liver enzymes are usually transient, but must alert the physician to potential hepatotoxicity."
+        },
+        {
+          "row": 11,
+          "short": "Photosensitivity reactions can occur with low and high doses, so patients should protect themselves from the sun."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Methotrexate may not be suitable for people with liver, blood or severe kidney problems, a stomach ulcer or a recent live vaccine.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Co-trimoxazole is one of the most dangerous interactions: both drugs block folate metabolism, and it reduces renal excretion of methotrexate."
         },
         {
           "row": 21,
-          "short": "NSAIDs, diuretics, some antibiotics and acid-lowering medicines may not mix well with it either."
-        },
-        {
-          "row": 17,
-          "short": "It can affect how a baby develops, so it is used in pregnancy only if a specialist recommends it."
-        },
-        {
-          "row": 18,
-          "short": "Contraception is needed during treatment, and for a time after stopping."
-        },
-        {
-          "row": 19,
-          "short": "It isn't used while breastfeeding."
-        }
-      ],
-      "more": [
-        {
-          "row": 29,
-          "short": "People who could get pregnant should use contraception for at least 6 months after stopping methotrexate."
+          "short": "NSAIDs, diuretics, some antibiotics, diabetes medicines and medicines that reduce stomach acid may not mix well with it."
         },
         {
           "row": 30,
           "short": "In ectopic pregnancy it stops the pregnancy from growing; reliable contraception is needed for at least 3 months after, as it can be harmful for a baby."
+        },
+        {
+          "row": 18,
+          "short": "People who could get pregnant should use contraception during treatment and for a period after stopping."
+        },
+        {
+          "row": 19,
+          "short": "It is not used in people who are breastfeeding."
         }
       ]
     },
     {
-      "h": "How does toxicity show?",
-      "section": "Complications",
+      "h": "Monitoring and advice",
+      "bridge": "People taking methotrexate need regular tests to monitor their blood, kidneys and liver.",
       "pts": [
-        {
-          "row": 24,
-          "short": "It is likelier with low folate, older age, poor kidneys, or another folate blocker."
-        },
-        {
-          "row": 12,
-          "short": "Low blood counts, mouth ulcers and bleeding from the gut."
-        },
-        {
-          "row": 13,
-          "short": "The patient can notice easy bruising, a sudden sore throat or a fever."
-        },
-        {
-          "row": 26,
-          "short": "On low-dose treatment, a drug level should not be used to rule it out."
-        },
-        {
-          "row": 25,
-          "short": "For severe toxicity, folinic acid is the cornerstone. It gets round the block."
-        }
-      ]
-    },
-    {
-      "h": "What do you watch for in everyone else?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 23,
-          "short": "Regular tests of blood, kidneys and liver."
-        },
-        {
-          "row": 14,
-          "short": "A raised liver enzyme usually settles, but think about liver damage."
-        },
-        {
-          "row": 10,
-          "short": "Nausea, tiredness, headache and tummy upset are among the side effects."
-        },
-        {
-          "row": 11,
-          "short": "The skin can react to the sun, at any dose."
-        },
         {
           "row": 22,
-          "short": "Alcohol should not be drunk, because it can add to liver damage."
+          "short": "Alcohol should not be drunk, because it can increase the risk of liver damage."
         },
         {
           "row": 27,
-          "short": "They should have the vaccines they are offered, but say they take methotrexate, as some may not suit them."
-        }
-      ],
-      "more": [
+          "short": "People should have the vaccinations they are offered, but tell the person giving them, as some vaccines may not be suitable."
+        },
         {
           "row": 28,
           "short": "They need plenty of fluids to avoid dehydration."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Folate deficiency, older age, poor kidney function and other folate inhibitors all predispose to methotrexate toxicity.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Methotrexate is excreted mainly by the kidneys, through glomerular filtration and active tubular excretion."
+        },
+        {
+          "row": 26,
+          "short": "A serum methotrexate level should not be used to rule out toxicity from low-dose treatment."
+        },
+        {
+          "row": 25,
+          "short": "Folinic acid is the cornerstone of treatment for severe toxicity, because it bypasses the block of dihydrofolate reductase."
         }
       ],
       "read_more": [
@@ -198,54 +133,12 @@
           "url": "https://www.nhs.uk/medicines/methotrexate/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 38,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 36,
-          "short": "Easy bruising, a sudden sore throat or a high temperature (a possible blood problem), a possible severe skin reaction, or anaphylaxis: call 999."
-        },
-        {
-          "row": 37,
-          "short": "Another serious side effect, not on the 999 list: a doctor as soon as possible, or NHS 111."
-        },
-        {
-          "row": 35,
-          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
-        },
-        {
-          "row": 33,
-          "short": "Missed a dose: take it if it is less than 2 days late. If it is 2 days late or more, speak to their doctor."
-        },
-        {
-          "row": 34,
-          "short": "Not sure what to do about a missed dose: ask their doctor or a pharmacist. Never double up."
-        }
-      ]
     }
   ],
   "remember": [
-    "Don't use a methotrexate level to rule out toxicity from low-dose treatment.",
-    "Methotrexate for autoimmune disease is weekly. Taking it daily by mistake can be fatal.",
-    "Folinic acid is the cornerstone for severe toxicity."
-  ],
-  "remember_rows": [
-    [
-      26
-    ],
-    [
-      7,
-      8
-    ],
-    [
-      25
-    ]
+    "Weekly methotrexate taken every day by mistake can be fatal.",
+    "Co-trimoxazole and methotrexate are a dangerous combination.",
+    "Folinic acid treats severe methotrexate toxicity, and a low drug level does not rule toxicity out."
   ],
   "moves": [
     {
@@ -266,6 +159,5 @@
     {
       "t": "High-dose treatment for cancer"
     }
-  ],
-  "trim": true
+  ]
 }

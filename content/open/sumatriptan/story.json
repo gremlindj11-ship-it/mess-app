@@ -1,122 +1,47 @@
 {
+  "trim": true,
   "topic": "Sumatriptan",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how sumatriptan works, when to take it in an attack, side effects, contraindications, interactions, what to do if it does not work, and medication overuse headache.",
   "not_covered": "The gaps list doses, intervals between doses, preventive medicines and the management of cluster headache.",
-  "idea": "Sumatriptan treats a migraine that has already started. It does not prevent the next one, and taking it too often can make headaches worse.",
+  "idea": "Sumatriptan treats an attack and narrows blood vessels, so arterial disease rules it out, and frequent use can make headaches worse.",
   "idea_rows": [
-    4,
-    5,
+    3,
+    13,
     18
   ],
-  "predict": {
-    "q": "Someone with angina asks for sumatriptan for their migraines. Can they have it?",
-    "opts": [
-      "Yes, if the angina is stable",
-      "Yes, but only as a nasal spray",
-      "No, it is contraindicated"
-    ],
-    "a": 2,
-    "step": 1,
-    "why": "Triptans are contraindicated in ischaemic heart disease because they narrow blood vessels.",
-    "rows": [
-      13
-    ]
-  },
-  "explain": {
-    "q": "Who should not have sumatriptan, and what can they have instead?",
-    "check": [
-      "Ischaemic heart disease, stroke, peripheral vascular disease or uncontrolled hypertension",
-      "Because it narrows blood vessels",
-      "Gepants are an option"
-    ],
-    "rows": [
-      13,
-      15
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Sumatriptan is a triptan.",
       "pts": [
         {
           "row": 2,
-          "short": "It activates two kinds of serotonin receptor."
+          "short": "Triptans activate two types of serotonin receptor."
         },
         {
           "row": 3,
-          "short": "That narrows blood vessels and quietens the pain pathways in the brain stem."
-        }
-      ]
-    },
-    {
-      "h": "Who should not have it?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 13,
-          "short": "Anyone with ischaemic heart disease, stroke, peripheral vascular disease, uncontrolled hypertension or hemiplegic migraine."
+          "short": "They reduce the release of vasoactive peptides, narrow blood vessels and inhibit pain pathways in the brain stem."
         },
-        {
-          "row": 14,
-          "short": "It may not suit someone who has ever had a TIA or a seizure, or has liver or kidney disease."
-        },
-        {
-          "row": 15,
-          "short": "If the heart rules it out, a gepant is an option."
-        },
-        {
-          "row": 24,
-          "short": "It is also contraindicated in migraine with brainstem aura."
-        },
-        {
-          "row": 28,
-          "short": "Two different triptans should not be used close together."
-        },
-        {
-          "row": 17,
-          "short": "SSRIs, SNRIs, lithium and St John's wort may not mix well with it."
-        }
-      ],
-      "more": [
-        {
-          "row": 16,
-          "short": "Ergotamine and other triptans may not mix well with it."
-        }
-      ]
-    },
-    {
-      "h": "How do you use it?",
-      "section": "Management",
-      "pts": [
         {
           "row": 4,
-          "short": "For an attack of migraine or cluster headache, not to prevent one."
+          "short": "It treats migraine and cluster headache."
         },
-        {
-          "row": 6,
-          "short": "Take it as early in the attack as possible."
-        },
-        {
-          "row": 27,
-          "short": "If they are being sick, a nasal spray or injection is better."
-        },
-        {
-          "row": 9,
-          "short": "If the first dose didn't help, they should not take a second for that attack."
-        },
-        {
-          "row": 26,
-          "short": "If it helped but the migraine comes back, a second dose can be taken after the set wait."
-        }
-      ],
-      "more": [
         {
           "row": 5,
           "short": "It does not prevent migraines from starting."
+        }
+      ]
+    },
+    {
+      "h": "Using it in an attack",
+      "bridge": "Timing changes how well it works.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It should be taken as soon as possible after the start of a migraine."
         },
         {
           "row": 7,
@@ -127,12 +52,66 @@
           "short": "If symptoms start to come back, a second dose can be taken: at least 2 hours after tablets or a nasal spray, or 1 hour after an injection."
         },
         {
-          "row": 30,
-          "short": "An attack may do better with an NSAID or paracetamol too, and an antiemetic that speeds up stomach emptying."
+          "row": 9,
+          "short": "If the first dose did not help, a second should not be taken."
+        },
+        {
+          "row": 10,
+          "short": "Non-oral routes (nasal spray, subcutaneous) should be used when possible for patients with nausea or vomiting."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and the heart",
+      "bridge": "The effect on blood vessels explains the main risk.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Common: flushing, tiredness, weakness, nausea, dizziness and muscle pain."
+        },
+        {
+          "row": 12,
+          "short": "Heart attack is a rare but possible serious side effect."
+        },
+        {
+          "row": 13,
+          "short": "Contraindicated in ischaemic heart disease, stroke, peripheral vascular disease and uncontrolled hypertension."
+        },
+        {
+          "row": 24,
+          "short": "For sumatriptan, cardiovascular or cerebrovascular disease, uncontrolled hypertension, hemiplegic migraine and migraine with brainstem aura are contraindications."
+        },
+        {
+          "row": 14,
+          "short": "NHS advice is that it may not be suitable for people who have ever had a TIA or a seizure, or who have a liver or kidney condition."
+        },
+        {
+          "row": 16,
+          "short": "Ergotamine and other triptans may not mix well with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "SSRIs, SNRIs, lithium and St John's wort may not mix well with it."
+        }
+      ]
+    },
+    {
+      "h": "If it does not work",
+      "bridge": "A poor response has several answers.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "An NSAID with a triptan works better than either alone."
         },
         {
           "row": 21,
           "short": "People who do not respond to one oral triptan can be switched to a different one."
+        },
+        {
+          "row": 15,
+          "short": "Gepants are an option for people who cannot use triptans because of cardiovascular disease."
         },
         {
           "row": 23,
@@ -141,38 +120,20 @@
       ]
     },
     {
-      "h": "What goes wrong?",
-      "section": "Complications",
+      "h": "Overuse",
+      "bridge": "More is not better.",
       "pts": [
         {
-          "row": 29,
-          "short": "Severe pain or tightness in the chest: call 999. It can be a heart attack."
-        },
-        {
-          "row": 11,
-          "short": "Flushing, tiredness, nausea, dizziness and aching muscles are common."
-        },
-        {
           "row": 18,
-          "short": "Taking it too often can make headaches worse."
-        },
-        {
-          "row": 20,
-          "short": "Then the treatment is to stop the overused drug, explain why, and start prevention."
-        }
-      ],
-      "more": [
-        {
-          "row": 12,
-          "short": "Heart attack is a rare but possible serious side effect."
-        },
-        {
-          "row": 19,
-          "short": "Overuse of triptans means use on 10 or more days a month."
+          "short": "Taking sumatriptan too often can make headaches worse."
         },
         {
           "row": 25,
           "short": "For triptans, medication overuse is 10 or more days a month, and it can increase the baseline frequency of any headache disorder."
+        },
+        {
+          "row": 20,
+          "short": "Treatment should begin with education, stopping the overused medicine and starting preventive therapy."
         }
       ],
       "read_more": [
@@ -181,45 +142,12 @@
           "url": "https://www.nhs.uk/medicines/sumatriptan/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 35,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 33,
-          "short": "Possible anaphylaxis or a heart attack: call 999."
-        },
-        {
-          "row": 34,
-          "short": "Another serious side effect, not on the 999 list: call NHS 111."
-        },
-        {
-          "row": 32,
-          "short": "Taken more than the packet, leaflet or prescription says: call NHS 111. Extra doses can be dangerous."
-        }
-      ]
     }
   ],
   "remember": [
+    "Sumatriptan treats an attack; it does not prevent migraines from starting.",
     "Triptans are contraindicated in ischaemic heart disease and stroke.",
-    "SSRIs, SNRIs, lithium and St John's wort may not mix well with it.",
-    "Taking it too often can make headaches worse."
-  ],
-  "remember_rows": [
-    [
-      13
-    ],
-    [
-      17
-    ],
-    [
-      18
-    ]
+    "Taking sumatriptan too often can make headaches worse."
   ],
   "moves": [
     {
@@ -239,13 +167,6 @@
     },
     {
       "t": "How real the risk with SSRIs is"
-    },
-    {
-      "t": "When to take it in migraine with aura, which waits for a better source"
-    },
-    {
-      "t": "Whether a past TIA rules it out: the sources disagree"
     }
-  ],
-  "trim": true
+  ]
 }

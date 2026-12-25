@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 7.**
+- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 7.**
 - Checklist items: 16. **With an agreed statement: 5.** Partly: 2. Written but not agreed: 9. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,17 +11,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11070715 | 2 | 1 |
 | pmc10144480 | 2 | 1 |
 | nhs-gabapentin-questions | 1 | 1 |
-| nhs-gabapentin-side-effects | 8 | 0 |
+| nhs-gabapentin-side-effects | 4 | 0 |
 | nhs-gabapentin-who | 1 | 0 |
 | mhra-pregabalin-resp | 2 | 0 |
 | nhs-gabapentin-interactions | 3 | 0 |
-| nhs-gabapentin-how | 6 | 1 |
+| nhs-gabapentin-how | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Class | What kind of medicine it is | written, not agreed | 3 |
 | 2 | Mechanism | Calcium channels in nerves | partly | 3, 4, 23 |
-| 3 | Uses | What it is used for | agreed | 2, 24, 25, 26, 27, 28, 29, 30 |
+| 3 | Uses | What it is used for | agreed | 2 |
 | 4 | Side effects | Common ones | written, not agreed | 6, 7 |
 | 5 | Side effects | Serious ones | written, not agreed | 8, 9 |
 | 6 | Side effects | Slow breathing | agreed | 10 |

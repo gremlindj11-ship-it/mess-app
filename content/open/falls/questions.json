@@ -7,7 +7,7 @@
    "id": "falls-sba-alpha",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Stop the next one",
+   "story_step": "Prevent the next one",
    "stem": "A 78-year-old man has fallen twice in a month, each time after getting out of bed at night. He felt lightheaded first and remembers both falls. He started doxazosin, an alpha-blocker, for blood pressure six weeks ago. Blood pressure is 142/82 lying and 108/68 standing. ECG, gait and vision are normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -29,30 +29,30 @@
      "why": "This is rarely needed; a medicine that may be the cause should be changed or reduced first."
     },
     {
-     "t": "Arrange a day-long heart recording",
+     "t": "Refer him for cataract surgery",
      "role": "elsewhere",
      "rows": [
-      19,
-      39
+      6
      ],
-     "why": "His pressure falls on standing, and a new drug explains it."
+     "why": "Weak vision increases the risk of falls, but his vision is normal."
     },
     {
-     "t": "Prescribe compression stockings alone",
-     "role": "elsewhere",
+     "t": "Advise him to walk less often",
+     "role": "do not",
      "rows": [
-      19,
-      39
+      44,
+      34
      ],
-     "why": "The likely cause is the new drug, so that should change first."
+     "why": "Less movement leads to physical decline; exercise tailored to risk is recommended."
     },
     {
-     "t": "Ask him to drink less in the evening",
-     "role": "elsewhere",
+     "t": "Add a night-time sedative",
+     "role": "do not",
      "rows": [
-      39
+      10,
+      9
      ],
-     "why": "His new alpha-blocker is the likely cause, so that should change first."
+     "why": "Psychotropic medicines are consistently associated with an increased risk of falls."
     }
    ],
    "idea": "Alpha-blockers are strongly associated with orthostatic hypotension, and fall-risk-increasing drugs should be deprescribed where possible."
@@ -61,7 +61,7 @@
    "id": "falls-sba-longlie",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Were they on the floor for long?",
+   "story_step": "After a long lie",
    "stem": "An 85-year-old woman is found on her bathroom floor by a carer. She slipped the evening before and could not get up. She has a red, blistered area over one hip but can move both legs without pain. Temperature is 35.6°C. Her urine is reddish-brown, and a blood test shows a raised creatine kinase.",
    "task": "Which treatment is most important to protect her kidneys?",
    "options": [
@@ -171,7 +171,7 @@
    "id": "falls-sba-subdural",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What injuries can you miss?",
+   "story_step": "Injuries not to miss",
    "stem": "An 82-year-old man who takes warfarin tripped on a kerb and hit his head an hour ago. He did not lose consciousness. He has a small bruise on his forehead, no headache, and a normal neurological examination at his GP surgery. He would like to go home.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -226,7 +226,7 @@
    "id": "falls-sba-baroreflex",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why did they fall?",
+   "story_step": "The drop on standing",
    "stem": "A 76-year-old woman with long-standing hypertension feels faint on rising from a chair and has fallen once. Blood pressure falls from 156/84 lying to 124/70 standing. Pulse barely changes. She is well hydrated and takes only amlodipine. Heart sounds and ECG are normal.",
    "task": "Which mechanism best explains this drop?",
    "options": [
@@ -279,7 +279,7 @@
    "id": "falls-sba-exercise",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Stop the next one",
+   "story_step": "Prevent the next one",
    "stem": "A 74-year-old woman has tripped twice in six months without injury. She is unsteady on turning and needs her arms to rise from a chair. She now avoids going out for fear of falling. She takes no regular medicines. Lying and standing blood pressure, vision, cognition and ECG are normal, and her home has been made safe.",
    "task": "Which intervention is most appropriate now?",
    "options": [

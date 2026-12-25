@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 23.**
+- Statements written: 47. Checked by at least one checker: 46. **Agreed by two: 23.**
 - Checklist items: 28. **With an agreed statement: 5.** Partly: 15. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-menopause | 1 | 1 |
 | pmc13764591 | 15 | 3 |
 | nhs-early-menopause | 5 | 3 |
-| nhs-hrt-benefits-risks | 9 | 5 |
+| nhs-hrt-benefits-risks | 8 | 5 |
 | nhs-hrt-types | 5 | 4 |
 | nhs-menopause-treatment | 2 | 2 |
 
@@ -36,7 +36,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 17 | Management | Non-hormonal options | partly | 40, 41, 42 |
 | 18 | Management | Contraception | partly | 43, 44 |
 | 19 | Risks | Breast cancer | partly | 34, 35, 36 |
-| 20 | Risks | Blood clots and stroke | partly | 31, 32, 33, 49 |
+| 20 | Risks | Blood clots and stroke | partly | 31, 32, 33 |
 | 21 | Complications | Osteoporosis and heart disease | written, not agreed | 6, 21, 37, 38 |
 | 22 | Confused with | Effects of hormonal contraception | agreed | 45 |
 | 23 | Confused with | Other causes of poor sleep | written, not agreed | 46 |

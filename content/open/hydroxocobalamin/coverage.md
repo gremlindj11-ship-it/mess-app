@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 19.**
-- Checklist items: 17. **With an agreed statement: 13.** Partly: 2. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 20.**
+- Checklist items: 17. **With an agreed statement: 14.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hydroxocobalamin-questions | 10 | 7 |
+| nhs-hydroxocobalamin-questions | 8 | 7 |
 | pmc8471716 | 2 | 1 |
-| nhs-b12-folate-treatment | 7 | 4 |
+| nhs-b12-folate-treatment | 7 | 5 |
 | nhs-b12-folate-causes | 2 | 2 |
 | pmc12961199 | 4 | 3 |
 | pmc12767669 | 1 | 1 |
@@ -17,9 +17,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | What vitamin B12 does | agreed | 2, 3, 27, 28 |
+| 1 | How it works | What vitamin B12 does | agreed | 2, 3 |
 | 2 | When it is used | Vitamin B12 deficiency | written, not agreed | 4 |
-| 3 | When it is used | Pernicious anaemia and other failures of absorption | partly | 5, 7 |
+| 3 | When it is used | Pernicious anaemia and other failures of absorption | agreed | 5, 7 |
 | 4 | When it is used | Cyanide poisoning from smoke | written, not agreed | 10 |
 | 5 | How it is given | Injections, first often and then spaced out | partly | 8, 9 |
 | 6 | Side effects | Common side effects | agreed | 13, 14 |

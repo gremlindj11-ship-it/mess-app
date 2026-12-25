@@ -1,19 +1,15 @@
 # Vulval cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone has had an itchy white patch on the vulva that hasn't improved, and now there is a sore. What do you want next? Asked first (predict), answered in step 2 (17, 10) and asked again a week later (explain: 18, 17, 14). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A rare cancer with two routes, often hidden behind itchy skin.
+2. **The one idea.** HPV or lichen sclerosus leads to squamous cell cancer; biopsy makes the diagnosis.
+3. **Shape.** Two routes, symptoms, why missed, biopsy and staging, surgery, other treatment and prevention.
+4. **Mixed up with.** Lichen sclerosus, eczema, thrush and warts.
+5. **Often got wrong.** Treating an ulcer as skin disease again and again.
+6. **Arbitrary lists.** Symptoms, and the two routes.
+7. **Pictures or tables.** A drawing of drainage from the vulva to groin and pelvic nodes would help.
+8. **Not told by the agreed rows.** Margins, sentinel node criteria, follow-up and survival.
+9. **Which teaching moves, and why?** Cause, then clues, then proof, then treatment.
 
-1. **What kind of thing is this?** Some come from HPV and some from lichen sclerosus, and the first sign can be no more than an itch.
-2. **The one idea.** Some come from HPV and some from lichen sclerosus, and the first sign can be no more than an itch. (5, 10)
-3. **Shape.** Mechanism. What do they notice?; How do you prove it?; How do you treat it?; Who gets it?.
-4. **Mixed up with.** Lichen sclerosus and other inflammatory skin conditions (5, 18).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** How wide the margin around the cancer should be; Who can have sentinel node biopsy instead of full node removal; Follow-up after treatment; Survival by stage; How to examine the groin.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 6, 8, 11, 18, 19, 22, 26, 27, 29, 30. "trim" drops them until they are agreed.
+**Statements not used:** 3, 7, 8, 12, 21 (disputed, held or detail kept for questions and cards).

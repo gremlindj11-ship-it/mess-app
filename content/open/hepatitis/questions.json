@@ -7,7 +7,7 @@
    "id": "hep-sba-vaccine",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Reading hepatitis B blood tests",
+   "story_step": "Hepatitis B blood tests",
    "stem": "A 24-year-old student nurse has a routine occupational health check. They feel well. Blood tests show HBsAg negative, anti-HBs positive and anti-HBc negative.",
    "task": "What best explains these results?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "hep-sba-rna",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Testing for C, D and E",
+   "story_step": "Tests for hepatitis C, D and E",
    "stem": "A 46-year-old man asks for a check-up because he shared injecting equipment in his twenties. He feels well and is not immunosuppressed. His hepatitis C antibody test is positive. HBsAg is negative.",
    "task": "What is the most appropriate next test?",
    "options": [
@@ -111,7 +111,7 @@
    "id": "hep-sba-superinfection",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Testing for C, D and E",
+   "story_step": "Tests for hepatitis C, D and E",
    "stem": "A 38-year-old man has had chronic hepatitis B for ten years with stable blood tests. He now has severe acute hepatitis with deep jaundice. HBsAg is positive, IgM anti-HBc is negative, and HDV RNA is detected.",
    "task": "Which diagnosis best fits?",
    "options": [
@@ -164,7 +164,7 @@
    "id": "hep-sba-daa",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Treatment and prevention",
    "stem": "A 52-year-old woman with chronic hepatitis C is about to start direct-acting antiviral tablets. HCV RNA is detected. She has never been tested for other hepatitis viruses.",
    "task": "Which infection must be tested for first, because treatment could make it flare?",
    "options": [
@@ -218,7 +218,7 @@
    "id": "hep-sba-transplant",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When it stays",
+   "story_step": "Chronic infection and complications",
    "stem": "A 57-year-old man had a kidney transplant three years ago and takes tacrolimus. His liver enzymes have been raised for eight months. He often eats undercooked pork in the UK. HBsAg and HCV RNA are negative, and he drinks no alcohol.",
    "task": "Which virus is the most likely cause?",
    "options": [
@@ -267,96 +267,6 @@
     }
    ],
    "idea": "Most hepatitis E infections are acute, but they can become chronic in immunocompromised patients, such as solid organ transplant patients."
-  },
-  {
-   "id": "hepa-data-hbeag",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "Reading hepatitis B blood tests",
-   "stem": "A 38-year-old man has had chronic hepatitis B since childhood and is well. His partner is about to be vaccinated. He asks how easily he could pass the virus on.",
-   "task": "Which of his results points most strongly to high infectivity?",
-   "options": [
-    {
-     "t": "Hepatitis B e antigen",
-     "role": "key",
-     "rows": [
-      24
-     ]
-    },
-    {
-     "t": "Hepatitis B surface antigen",
-     "role": "elsewhere",
-     "rows": [
-      17,
-      24
-     ],
-     "why": "This marks acute or chronic infection. In a carrier, it is the e antigen that points to greater infectivity."
-    },
-    {
-     "t": "Antibody to surface antigen",
-     "role": "elsewhere",
-     "rows": [
-      20
-     ],
-     "why": "This is seen after vaccination, recovery or loss of the surface antigen. His is negative."
-    },
-    {
-     "t": "IgM antibody to core antigen",
-     "role": "elsewhere",
-     "rows": [
-      22,
-      29
-     ],
-     "why": "This falls during recovery from acute infection. His is negative and does not measure infectivity."
-    },
-    {
-     "t": "Antibody to hepatitis delta",
-     "role": "elsewhere",
-     "rows": [
-      28
-     ],
-     "why": "This would show past exposure to hepatitis D. His is negative."
-    }
-   ],
-   "idea": "Hepatitis B e antigen in the serum of someone who carries the surface antigen indicates frequent viral replication and greater infectivity.",
-   "data": [
-    {
-     "test": "Hepatitis B surface antigen (HBsAg)",
-     "value": "Positive",
-     "unit": "",
-     "normal": "",
-     "flag": ""
-    },
-    {
-     "test": "Hepatitis B e antigen (HBeAg)",
-     "value": "Positive",
-     "unit": "",
-     "normal": "",
-     "flag": ""
-    },
-    {
-     "test": "Antibody to surface antigen (anti-HBs)",
-     "value": "Negative",
-     "unit": "",
-     "normal": "",
-     "flag": ""
-    },
-    {
-     "test": "IgM antibody to core antigen (IgM anti-HBc)",
-     "value": "Negative",
-     "unit": "",
-     "normal": "",
-     "flag": ""
-    },
-    {
-     "test": "Antibody to hepatitis delta (anti-HDV)",
-     "value": "Negative",
-     "unit": "",
-     "normal": "",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 38-year-old man has had chronic hepatitis B since childhood and is well. His partner is about to be vaccinated. He asks how easily he could pass the virus on. RESULTS: Hepatitis B surface antigen (HBsAg) Positive; Hepatitis B e antigen (HBeAg) Positive; Antibody to surface antigen (anti-HBs) Negative; IgM antibody to core antigen (IgM anti-HBc) Negative; Antibody to hepatitis delta (anti-HDV) Negative."
   }
  ]
 }

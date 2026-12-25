@@ -1,19 +1,15 @@
 # Urinary incontinence: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone leaks because of sudden urges they can't hold. Which treatment comes first? Asked first (predict), answered in step 4 (19, 17, 22) and asked again a week later (explain: 17, 19, 22, 25). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** Leaking has more than one mechanism: a weak outlet, an overactive bladder, or one that never empties. Work out which, because each has its own treatment.
-2. **The one idea.** Leaking has more than one mechanism: a weak outlet, an overactive bladder, or one that never empties. Work out which, because each has its own treatment. (6, 7, 5)
-3. **Shape.** Mechanism. Which kind is it?; What has gone wrong?; What do you check?; What comes first?; What next for urge?; What next for stress or overflow?.
-4. **Mixed up with.** The types with each other: steps 1 and 2 use the same order.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A symptom with four main types (2, 3, 5, 9).
+2. **The one idea.** The type decides the treatment, conservative first (2, 3, 17).
+3. **Shape.** Causes, telling apart, tests, first treatment, medicines, next steps.
+4. **Mixed up with.** Prolapse (13); infection (14).
+5. **Often got wrong.** Missed overflow (5, 15); antimuscarinics in older people (24).
+6. **Arbitrary lists.** Medicines (11) and risk factors (10) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** New incontinence with leg weakness or numbness; Leaking after prostate surgery; Care of a long-term catheter; Vaginal oestrogen after the menopause.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Neurological red flags, leaking after prostate surgery, catheter care, vaginal oestrogen.
+9. **Which teaching moves, and why?** Mechanism beside type, so the treatment follows (6, 7).
 
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 12, 18, 20, 24, 26, 29, 31. "trim" drops them until they are agreed.
+**Statements not used:** 12, 17, 24 (disputed, held or detail kept for questions and cards).

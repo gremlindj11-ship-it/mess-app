@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 27. **Agreed by two: 14.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 14.**
 - Checklist items: 18. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-obesity | 17 | 8 |
+| nhs-obesity | 15 | 8 |
 | govuk-adult-obesity | 3 | 3 |
-| pmc12372088 | 9 | 2 |
+| pmc12372088 | 8 | 2 |
 | pmc8533625 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -26,9 +26,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Diet and physical activity | agreed | 19, 20 |
 | 11 | Management | Weight management programmes and referral | agreed | 21, 22 |
 | 12 | Management | Weight loss medicines | partly | 23, 24 |
-| 13 | Side effects | Side effects of weight loss medicines | written, not agreed | 25, 26, 31 |
-| 14 | Management | Bariatric surgery | written, not agreed | 27, 28, 32 |
+| 13 | Side effects | Side effects of weight loss medicines | written, not agreed | 25, 26 |
+| 14 | Management | Bariatric surgery | written, not agreed | 27, 28 |
 | 15 | Complications | After surgery | written, not agreed | 29 |
-| 16 | Investigations | Thresholds that differ by ethnic background | written, not agreed | 5, 30 |
+| 16 | Investigations | Thresholds that differ by ethnic background | written, not agreed | 5 |
 | 17 | Why | Why body mass index alone can mislead | partly | 6, 7 |
 | 18 | Elsewhere in the world | Rising rates worldwide | nothing found |  |

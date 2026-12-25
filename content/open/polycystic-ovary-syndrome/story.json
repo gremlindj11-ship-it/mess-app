@@ -3,206 +3,67 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers the new name (PMOS), symptoms, the hormones involved, tests, treatment by problem, fertility and long-term risks.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly called polycystic ovary syndrome (PCOS), is a hormone condition that can affect hair growth, periods, fertility and mood.",
-  "idea_rows": [
-    2
-  ],
-  "predict": {
-    "q": "Irregular periods and thick dark patches on the neck. Which hormones may link them?",
-    "opts": [
-      "Insulin and testosterone",
-      "Thyroid hormone",
-      "Cortisol"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "The cause of PMOS is unknown but may relate to hormones such as insulin and testosterone not working properly. Dark patches (acanthosis nigricans) and irregular periods are both main symptoms.",
-    "rows": [
-      5,
-      6,
-      15
-    ]
-  },
-  "explain": {
-    "q": "How do the skin, the periods and later health connect in this condition?",
-    "check": [
-      "The cause may relate to insulin and testosterone not working properly",
-      "Symptoms include irregular periods, excess hair growth and dark patches of skin",
-      "It can raise the risk of type 2 diabetes and womb cancer"
-    ],
-    "rows": [
-      5,
-      6,
-      15,
-      16
-    ]
-  },
+  "covers": "It covers the new name PMOS, what may cause it, the main symptoms, why fertility can be affected, tests, treatments, lifestyle advice and long-term risks.",
+  "not_covered": "The gaps list when symptoms start and when an ovarian ultrasound is done (held by the figures check).",
+  "idea": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly called polycystic ovary syndrome (PCOS), is a hormone condition that can affect hair growth, periods, fertility and mood; it has no cure, but treatments and lifestyle changes can help.",
+  "idea_rows": [2],
   "steps": [
     {
-      "h": "Could skin be the first clue?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 5,
-          "short": "The main symptoms include irregular periods or long gaps between them, excessive hair growth (hirsutism) or hair loss, weight gain, and difficulty getting pregnant (more in the full wording)."
-        },
-        {
-          "row": 6,
-          "short": "They also include depression or anxiety, oily skin and acne, great tiredness, and thick dark patches of skin on the neck or armpits (acanthosis nigricans)."
-        },
-        {
-          "row": 4
-        }
-      ]
-    },
-    {
-      "h": "What links the skin and the periods?",
+      "h": "A hormone condition with a new name",
       "section": "Pathophysiology",
       "pts": [
-        {
-          "row": 15,
-          "short": "The cause is unknown but may relate to hormones such as insulin and testosterone not working properly. It may be more likely with a close relative who has it or an Asian background."
-        },
-        {
-          "row": 12
-        }
+        { "row": 2, "short": "PMOS, formerly called PCOS, is a hormone condition that can affect hair growth, periods, fertility and mood; it has no cure, but treatments and lifestyle changes can help." },
+        { "row": 15, "short": "The cause of PMOS is unknown but may relate to insulin and testosterone not working properly; it may be more likely with an affected close relative or an Asian background." }
       ]
     },
     {
-      "h": "What else could it be?",
+      "h": "The main symptoms",
+      "bridge": "Symptoms of PMOS can be mild or severe, and some people have none at all.",
+      "section": "Presentation",
+      "pts": [
+        { "row": 4 },
+        { "row": 5, "short": "Main PMOS symptoms: irregular periods or long gaps between them, excess hair growth (hirsutism) or hair loss, weight gain, and difficulty getting pregnant." },
+        { "row": 6, "short": "Main PMOS symptoms also include depression, anxiety or other mental health problems, oily skin and acne, great tiredness, and acanthosis nigricans." },
+        { "row": 12 },
+        { "row": 7 }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "A person a GP thinks has PMOS may have tests arranged with a gynaecologist or endocrinologist.",
       "section": "Investigations",
       "pts": [
-        {
-          "row": 7
-        },
-        {
-          "row": 8,
-          "short": "Tests may include blood tests for hormone levels and insulin resistance, and an ultrasound scan of the ovaries, arranged with a gynaecologist or endocrinologist."
-        },
-        {
-          "row": 22
-        },
-        {
-          "row": 23,
-          "short": "Features used: irregular or absent periods; raised androgens, clinically (hirsutism, acne, male-pattern hair loss) or on bloods; and polycystic or enlarged ovaries, or a raised anti-Müllerian hormone."
-        },
-        {
-          "row": 24
-        }
+        { "row": 8, "short": "PMOS tests, arranged with a gynaecologist or endocrinologist, include blood tests for hormone levels and insulin resistance and an ovarian ultrasound scan." }
       ]
     },
     {
-      "h": "Which problem are you treating?",
+      "h": "Treatment and lifestyle",
+      "bridge": "People with PMOS are advised to eat a healthy, balanced diet, exercise regularly and try to lose weight if overweight.",
       "section": "Management",
       "pts": [
-        {
-          "row": 14,
-          "short": "Advice includes healthy eating, regular exercise and trying to lose weight if overweight (more in the full wording)."
-        },
-        {
-          "row": 21
-        },
-        {
-          "row": 20
-        }
-      ],
-      "table": {
-        "cap": "Treatment by problem",
-        "head": [
-          "Problem",
-          "Sometimes treated with"
-        ],
-        "rows": [
-          [
-            "Irregular periods",
-            "Combined pill, progestogen-only pill or an IUS"
-          ],
-          [
-            "Fertility",
-            "Clomifene"
-          ],
-          [
-            "Facial and body hair",
-            "Spironolactone or eflornithine"
-          ]
-        ],
-        "claims": [
-          10
-        ],
-        "rule": "Choose the treatment by the problem that matters most to the person."
-      },
-      "more": [
-        {
-          "row": 13,
-          "short": "If other treatments or lifestyle changes have not worked, laparoscopic ovarian drilling may help release more eggs, sometimes raising the chance of pregnancy (more in the full wording)."
-        }
+        { "row": 14, "short": "PMOS advice: healthy balanced diet, regular exercise, weight loss if overweight, talking therapy for depression or anxiety, and hair removal including laser treatments." },
+        { "row": 10, "short": "PMOS treatments: combined pill, progestogen-only pill or IUS for irregular periods, clomifene for fertility, and spironolactone or eflornithine for unwanted hair." },
+        { "row": 11, "short": "Other PMOS treatments: weight loss medicines if overweight, metformin for tiredness and weight problems, and skin creams or tablets for acne." },
+        { "row": 13, "short": "If other treatments have not worked, laparoscopic ovarian drilling uses heat or laser to remove ovarian tissue and may help release more eggs." }
       ]
     },
     {
-      "h": "What should you watch for later?",
+      "h": "Long-term risks",
+      "bridge": "PMOS can sometimes raise the risk of type 2 diabetes, high blood pressure, cardiovascular disease, non-alcoholic fatty liver disease and womb cancer.",
       "section": "Complications",
-      "pts": [
-        {
-          "row": 16
-        },
-        {
-          "row": 18,
-          "short": "The hormones raise the risk of endometrial hyperplasia and cancer, particularly without treatment to induce ovulation or a progestogen to counteract oestrogen."
-        },
-        {
-          "row": 19
-        }
-      ],
-      "read_more": [
-        {
-          "t": "NHS: Polycystic ovary syndrome",
-          "url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/"
-        }
-      ],
-      "more": [
-        {
-          "row": 17
-        }
-      ]
+      "pts": [{ "row": 16 }, { "row": 17 }],
+      "read_more": [{ "t": "NHS: Polycystic ovary syndrome", "url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/" }]
     }
   ],
   "remember": [
-    "PMOS (formerly called PCOS) may relate to hormones such as insulin and testosterone not working properly.",
-    "Trouble getting pregnant in PMOS is usually because the ovaries do not release an egg each month.",
-    "PMOS can sometimes raise the risk of type 2 diabetes, cardiovascular disease and womb cancer."
+    "When PMOS causes problems getting pregnant, this is usually because the ovaries do not release an egg each month.",
+    "Symptoms of PMOS can be mild or severe, and some people have none at all.",
+    "PMOS can sometimes raise the risk of type 2 diabetes, high blood pressure, cardiovascular disease, non-alcoholic fatty liver disease and womb cancer."
   ],
-  "remember_rows": [
-    [
-      15
-    ],
-    [
-      12
-    ],
-    [
-      16
-    ]
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 2
-    }
-  ],
+  "remember_rows": [[12], [4], [16]],
+  "moves": [{ "move": "cause first", "step": 1 }],
   "gaps": [
-    {
-      "t": "The criteria used for diagnosis"
-    },
-    {
-      "t": "Protecting the womb lining"
-    },
-    {
-      "t": "Metformin and what it is for"
-    },
-    {
-      "t": "Contraception with spironolactone"
-    }
-  ],
-  "trim": true
+    { "t": "When symptoms start" },
+    { "t": "When an ovarian ultrasound is done" }
+  ]
 }

@@ -1,19 +1,15 @@
 # Thyroid cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** You are investigating a new thyroid nodule. Should you send a thyroglobulin? Asked first (predict), answered in step 2 (17) and asked again a week later (explain: 7, 17). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A rare cancer among many harmless lumps.
+2. **The one idea.** Ultrasound first, needle second; follicular and medullary types break the pattern.
+3. **Shape.** The lump, who to refer, tests, treatment, special types, follow-up.
+4. **Mixed up with.** Benign nodule, multinodular goitre, thyroid cyst, lymphoma.
+5. **Often got wrong.** Asking for thyroglobulin at diagnosis; missing phaeochromocytoma; sending stridor to clinic.
+6. **Arbitrary lists.** The types of thyroid cancer.
+7. **Pictures or tables.** A flow chart from nodule to surgery would help; none yet.
+8. **Not told by the agreed rows.** Size cut-offs, TSH targets, targeted drugs.
+9. **Which teaching moves, and why?** One pathway, then the types that differ.
 
-1. **What kind of thing is this?** A hard, painless lump low in the neck that slowly grows. Most are treated by taking out all or part of the thyroid.
-2. **The one idea.** A hard, painless lump low in the neck that slowly grows. Most are treated by taking out all or part of the thyroid. (7, 20)
-3. **Shape.** Mechanism. What makes a lump worrying?; How do you investigate it?; How do you treat it?; Which type is it?; What do you watch for afterwards?.
-4. **Mixed up with.** Nothing the rows name beyond what the steps say.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** What tumour size needs total thyroidectomy; How far to suppress thyroid-stimulating hormone, and for how long; Which targeted drugs to use in advanced disease.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 21, 23, 25, 26, 27, 28, 29, 30, 31, 32. "trim" drops them until they are agreed.
+**Statements not used:** 2, 4, 14, 20, 29, 30 (disputed, held or detail kept for questions and cards).

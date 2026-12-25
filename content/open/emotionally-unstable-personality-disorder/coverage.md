@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 37. **Agreed by two: 17.**
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 17.**
 - Checklist items: 19. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,24 +10,22 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-bpd-overview | 8 | 5 |
 | nhs-bpd-causes | 1 | 0 |
 | pmc5340835 | 2 | 0 |
-| nhs-bpd-symptoms | 9 | 2 |
+| nhs-bpd-symptoms | 7 | 2 |
 | nhs-bipolar-disorder | 1 | 1 |
 | pmc13267020 | 1 | 0 |
 | nhs-bpd-diagnosis | 3 | 2 |
 | nhs-bpd-treatment | 10 | 5 |
 | pmc7619727 | 2 | 2 |
 | pmc7275094 | 1 | 0 |
-| pmc13051542 | 1 | 0 |
-| nhs-psychosis-overview | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What the condition is and its names | agreed | 2, 3, 4, 39, 40, 41 |
+| 1 | Definition | What the condition is and its names | agreed | 2, 3, 4 |
 | 2 | Causes | Genes and early environment | agreed | 5, 6, 7 |
 | 3 | Pathophysiology | Emotional sensitivity and interpersonal stress | written, not agreed | 8, 9 |
 | 4 | Presentation | Emotional instability | written, not agreed | 10, 11 |
 | 5 | Presentation | Thinking and perception | written, not agreed | 12 |
-| 6 | Presentation | Impulsive behaviour and self-harm | written, not agreed | 13, 38 |
+| 6 | Presentation | Impulsive behaviour and self-harm | written, not agreed | 13 |
 | 7 | Presentation | Unstable relationships | agreed | 14, 15 |
 | 8 | Investigations | GP assessment and immediate risk | agreed | 18 |
 | 9 | Investigations | Referral for specialist assessment | agreed | 19, 20 |

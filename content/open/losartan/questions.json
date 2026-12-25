@@ -7,7 +7,7 @@
    "id": "losartan-sba-cough",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What is it for?",
+   "story_step": "When it is used",
    "stem": "A 58-year-old woman started ramipril for high blood pressure two months ago. She has had a tickly dry cough since then, and it keeps her awake. Her blood pressure is well controlled at 132/78 mmHg. Chest examination and chest X-ray are normal. She does not smoke.",
    "task": "What is the most suitable change to her treatment?",
    "options": [
@@ -58,59 +58,63 @@
   },
   {
    "id": "losartan-sba-triple",
-   "kind": "safety",
+   "kind": "why",
    "answer_first": true,
-   "story_step": "What does it clash with?",
-   "stem": "A 78-year-old man takes losartan for high blood pressure. His creatinine clearance is 34 mL/min and his potassium is 5.0 mmol/L. He needs an antibiotic for an infected leg wound, and the laboratory report lists five that would work. He has no allergies.",
-   "task": "Which antibiotic calls for the most caution with his losartan?",
+   "story_step": "Interactions",
+   "stem": "A 74-year-old man takes losartan and indapamide for high blood pressure. For the past week he has taken ibuprofen three times a day for knee pain. He feels tired. Creatinine has risen from 96 to 214 micromol/L, and potassium is 5.9 mmol/L. He has no urinary symptoms.",
+   "task": "What best explains these results?",
    "options": [
     {
-     "t": "Co-trimoxazole",
+     "t": "Kidney injury from combined medicines",
      "role": "key",
      "rows": [
-      24
+      20
      ]
     },
     {
-     "t": "Flucloxacillin",
+     "t": "Severe allergic reaction to losartan",
      "role": "elsewhere",
      "rows": [
-      24
+      11,
+      20
      ],
-     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+     "why": "Anaphylaxis causes throat swelling, a rash or breathing difficulty."
     },
     {
-     "t": "Doxycycline",
-     "role": "elsewhere",
+     "t": "Potassium loss caused by losartan",
+     "role": "do not",
      "rows": [
-      24
+      8,
+      9
      ],
-     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+     "why": "Losartan can raise potassium by reducing aldosterone."
     },
     {
-     "t": "Cefalexin",
+     "t": "Kidney disease caused by type 2 diabetes",
      "role": "elsewhere",
      "rows": [
-      24
+      4,
+      20
      ],
-     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+     "why": "He is not known to have diabetes, and the change came within a week of a new medicine."
     },
     {
-     "t": "Clindamycin",
+     "t": "Liver damage caused by losartan",
      "role": "elsewhere",
      "rows": [
-      24
+      11,
+      20
      ],
-     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+     "why": "Liver problems are possible, but they do not explain the sudden rise in creatinine."
     }
    ],
-   "idea": "Co-trimoxazole should be used with caution in patients who take an ACE inhibitor or ARB and have reduced creatinine clearance."
+   "idea": "A renin-angiotensin inhibitor, a diuretic and an NSAID together can cause acute kidney injury and then hyperkalaemia."
   },
   {
    "id": "losartan-sba-pregnancy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Pregnant, or planning to be?",
+   "story_step": "Cautions",
    "stem": "A 31-year-old woman takes losartan for high blood pressure. She did not plan to become pregnant, but a test is positive and she is about six weeks pregnant. Her blood pressure is 138/84 mmHg, and she feels well.",
    "task": "What should be done about losartan?",
    "options": [
@@ -163,7 +167,7 @@
    "id": "losartan-sba-monitoring",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you check?",
+   "story_step": "Monitoring and illness",
    "stem": "A 63-year-old man with type 2 diabetes starts losartan for diabetic kidney disease. He takes metformin and no other medicine. He asks which checks he will need because of the losartan.",
    "task": "Which checks are most important?",
    "options": [

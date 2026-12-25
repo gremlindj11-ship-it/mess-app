@@ -1,192 +1,163 @@
 {
   "topic": "Transfusion reactions",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the main acute transfusion reactions, how each harms the patient, the first steps for any reaction, the tests, and how circulatory overload differs from lung injury.",
   "not_covered": "The gaps list UK transfusion thresholds, delayed reactions, when to restart a transfusion and national reporting.",
-  "idea": "Transfusion reactions can look alike at first. The haemolytic kind is usually caused by mixing up the patient or the blood sample, so checking the patient and the label is part of the treatment.",
+  "idea": "Any new symptom soon after a blood transfusion should be treated as a transfusion reaction until proven otherwise, and the first step is to stop the transfusion.",
   "idea_rows": [
-    6,
+    2,
     3
   ],
-  "predict": {
-    "q": "Soon after a transfusion starts, someone has a fever and chills, and nothing else. What do you do first?",
-    "opts": [
-      "Carry on and check again at the end",
-      "Stop only if the blood pressure falls",
-      "Stop the transfusion"
-    ],
-    "a": 2,
-    "step": 0,
-    "why": "Fever and chills may be the only early signs of an acute haemolytic reaction, so it is important to stop the transfusion immediately.",
-    "rows": [
-      7
-    ]
-  },
-  "explain": {
-    "q": "Why do you stop a transfusion for fever and chills alone?",
-    "check": [
-      "They may be the only early signs of an acute haemolytic reaction",
-      "Febrile non-haemolytic reaction is a diagnosis of exclusion",
-      "Stop, keep the line open, and check the patient and the label"
-    ],
-    "rows": [
-      7,
-      12,
-      3
-    ]
-  },
   "steps": [
     {
-      "h": "What do you do first?",
-      "section": "Management",
+      "h": "What goes wrong",
+      "bridge": "Any new symptom or change in vital signs soon after a blood transfusion should be considered a transfusion reaction until proven otherwise.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2,
-          "short": "Any new symptom soon after a transfusion is a reaction until proven otherwise."
+          "row": 4,
+          "short": "Acute haemolytic reactions are most often related to ABO incompatibility, but non-ABO antigens can also cause them."
         },
         {
-          "row": 7,
-          "short": "Stop the transfusion straight away, even for fever and chills alone. The classic triad of acute haemolysis is fever, kidney pain and haemoglobinuria."
+          "row": 6,
+          "short": "Incompatibility is generally caused by misidentifying the patient or the blood sample at collection or transfusion."
         },
         {
-          "row": 3,
-          "short": "Keep the line open, support them, and check the patient's identity and the blood label."
-        },
-        {
-          "row": 28,
-          "short": "If you're in any doubt about a mix-up, stop: it can be fatal."
+          "row": 5,
+          "short": "Red cells carry more ABO antigens than other antigens, so there are more sites for complement activation; this may explain the severity."
         },
         {
           "row": 13,
-          "short": "Allergic reactions run from a rash to airway and circulation trouble. Treat them like other anaphylactic reactions."
+          "short": "Allergic reactions are type 1 hypersensitivity: histamine release causes anything from skin signs to airway and cardiovascular involvement."
         },
         {
-          "row": 29,
-          "short": "Anaphylaxis needs hospital treatment immediately. That can include adrenaline."
+          "row": 16,
+          "short": "TACO: pulmonary oedema secondary to excess volume, believed to be caused by increased hydrostatic pressure leaking fluid into the alveolar space."
         },
         {
-          "row": 26,
-          "short": "Tell the blood bank about any reaction."
+          "row": 15,
+          "short": "TRALI: activated neutrophils damage the pulmonary vasculature, and permeable capillaries cause non-cardiogenic pulmonary oedema."
         }
       ]
     },
     {
-      "h": "Fever: which reaction?",
+      "h": "Fever after a transfusion",
+      "bridge": "Fever and chills may be the only early signs of an acute haemolytic reaction.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 4,
-          "short": "Acute haemolytic: usually ABO incompatibility."
-        },
-        {
-          "row": 9,
-          "short": "Repeat the crossmatch and grouping, with an elution test."
-        },
-        {
-          "row": 30,
-          "short": "An acute haemolytic reaction is an emergency with no specific treatment. Fluid resuscitation is the main thing."
-        },
-        {
-          "row": 12,
-          "short": "Febrile non-haemolytic: a diagnosis of exclusion. Rule out the urgent causes, then give an antipyretic."
-        },
-        {
-          "row": 24,
-          "short": "Suspect infection? Culture the patient and every blood product they were given."
-        },
-        {
-          "row": 25,
-          "short": "Treat it like sepsis, with broad-spectrum antibiotics."
-        }
-      ],
-      "more": [
-        {
-          "row": 8,
-          "short": "Two must be found: low fibrinogen or haptoglobin, raised bilirubin or LDH, haemoglobinuria and haemoglobinaemia, or spherocytes on the smear."
-        },
-        {
-          "row": 11,
-          "short": "Febrile non-haemolytic reaction: fever without haemolysis within 4 h of transfusion, which may come with chills, tachypnoea, anxiety or headache."
+          "row": 7,
+          "short": "Acute haemolytic reaction: the classic triad is fever, kidney pain and haemoglobinuria, but symptoms vary widely."
         },
         {
           "row": 23,
           "short": "Septic reaction: fever, hypotension, chills and other signs of bacterial infection within 4 h of transfusion."
         },
         {
-          "row": 10,
-          "short": "Acute haemolytic reaction: a medical emergency with no specific treatment, managed mainly with fluid resuscitation (target diuresis 0.5–1 mL/kg/h)."
+          "row": 11,
+          "short": "Febrile non-haemolytic reaction: fever without haemolysis within 4 h of transfusion, which may come with chills, tachypnoea, anxiety or headache."
+        },
+        {
+          "row": 12,
+          "short": "Febrile non-haemolytic reaction: antipyretics can be started once the work-up excludes a severe reaction."
         }
       ]
     },
     {
-      "h": "Breathless: overload or lung injury?",
+      "h": "Breathlessness after a transfusion",
+      "bridge": "TACO and TRALI both cause acute hypoxia, breathlessness, crackles and bilateral infiltrates on chest X-ray.",
       "section": "Presentation",
       "pts": [
         {
+          "row": 17,
+          "short": "Risk factors for TACO are a history of heart failure, renal failure and age over 70 years."
+        },
+        {
           "row": 18,
-          "short": "TACO and TRALI look alike: low oxygen, crackles and shadowing on both sides."
+          "short": "Unlike TACO patients, patients with TRALI may have a fever, hypotension and transient leukopenia."
         },
         {
-          "row": 16,
-          "short": "TACO is too much volume, so fluid is pushed into the alveoli."
-        },
-        {
-          "row": 15,
-          "short": "TRALI is leaky lung capillaries, from activated neutrophils."
+          "row": 19,
+          "short": "In TRALI, neck veins are not distended, the echocardiogram is normal and BNP or NT-proBNP is normal."
         },
         {
           "row": 20,
-          "short": "A raised BNP helps point to TACO, alongside the rest of the picture."
-        },
-        {
-          "row": 33,
-          "short": "TACO can also show raised central venous pressure, left heart failure and a positive fluid balance."
-        }
-      ],
-      "more": [
-        {
-          "row": 17,
-          "short": "Risk factors for TACO are a history of heart failure, renal failure and age over 70 years."
+          "short": "A raised BNP or NT-proBNP helps point to TACO when combined with other clinical information."
         }
       ]
     },
     {
-      "h": "How does the treatment differ?",
+      "h": "First steps",
+      "bridge": "The first steps are the same for all types of transfusion reaction.",
       "section": "Management",
       "pts": [
         {
-          "row": 34,
-          "short": "TACO is managed much like acute heart failure: diuresis, oxygen, and ventilation if needed."
+          "row": 3,
+          "short": "For all types: stop the transfusion, keep the intravenous line open, support the patient, and check the patient's identification and the blood product label."
+        },
+        {
+          "row": 26,
+          "short": "Any transfusion reaction should be reported to the transfusion service or blood bank."
+        },
+        {
+          "row": 8,
+          "short": "Two must be found: low fibrinogen or haptoglobin, raised bilirubin or LDH, haemoglobinuria and haemoglobinaemia, or spherocytes on the smear."
+        },
+        {
+          "row": 9,
+          "short": "Suspected haemolytic reaction: repeat the crossmatch and grouping and do an elution test."
+        },
+        {
+          "row": 24,
+          "short": "Suspected bacterial infection: take culture and Gram stain samples from the patient and every transfused blood product."
+        }
+      ]
+    },
+    {
+      "h": "Treating each reaction",
+      "bridge": "Once the transfusion has stopped, treatment depends on the type of reaction.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Acute haemolytic reaction: a medical emergency with no specific treatment, managed mainly with fluid resuscitation (target diuresis 0.5–1 mL/kg/h)."
+        },
+        {
+          "row": 25,
+          "short": "Septic reaction: treat like sepsis, in particular with broad-spectrum antibiotics."
+        },
+        {
+          "row": 14,
+          "short": "For a rash, an antihistamine may be given, and slowing down or stopping the transfusion usually helps."
+        },
+        {
+          "row": 29,
+          "short": "Anaphylaxis needs to be treated in hospital immediately; treatments can include adrenaline."
+        },
+        {
+          "row": 21,
+          "short": "TACO: supplemental oxygen, ventilatory support if needed, and a diuretic once the diagnosis is confirmed."
         },
         {
           "row": 22,
-          "short": "TRALI: oxygen or ventilation. Avoid diuretics, as they may cause low blood pressure."
+          "short": "TRALI: oxygen or even mechanical ventilation; diuretics should be avoided because they may cause low blood pressure."
         }
       ]
     },
     {
-      "h": "Why is ABO the dangerous one?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Red cells carry more ABO antigens than others, which gives complement more places to act."
-        },
-        {
-          "row": 6,
-          "short": "The usual cause is identifying the wrong patient or sample, when it is taken or given."
-        }
-      ]
-    },
-    {
-      "h": "How do you prevent it?",
+      "h": "Preventing a reaction",
+      "bridge": "The best way to prevent transfusion complications is to avoid unnecessary transfusions.",
       "section": "Complications",
       "pts": [
         {
           "row": 27,
-          "short": "The best way is not to give blood that isn't needed: respect the thresholds."
+          "short": "Unnecessary transfusions are avoided by respecting the transfusion thresholds."
+        },
+        {
+          "row": 28,
+          "short": "Mix-ups of patient or blood product can be fatal, so the process must stop immediately when in doubt."
         }
       ],
       "read_more": [
@@ -198,20 +169,9 @@
     }
   ],
   "remember": [
-    "Fever and chills alone are enough reason to stop a transfusion.",
-    "Diuretics may be harmful in TRALI.",
-    "Febrile non-haemolytic reaction is a diagnosis of exclusion."
-  ],
-  "remember_rows": [
-    [
-      7
-    ],
-    [
-      22
-    ],
-    [
-      12
-    ]
+    "For all types of transfusion reaction, stop the transfusion and check the patient's identification and the blood product label.",
+    "TACO is treated with oxygen and a diuretic; in TRALI diuretics should be avoided.",
+    "Fever and chills may be the only early signs of an acute haemolytic reaction."
   ],
   "moves": [
     {
@@ -232,6 +192,5 @@
     {
       "t": "How serious reactions are reported nationally"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -7,7 +7,7 @@
    "id": "macr-sba-thick",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What must you check first?",
+   "story_step": "Cautions and interactions",
    "stem": "An 83-year-old man in a care home has dysphagia after a stroke and drinks fluids thickened with a starch-based powder. He is constipated, and macrogol sachets are prescribed. A carer plans to stir the powder into his thickened juice. His kidney function is normal.",
    "task": "What is the main danger of this plan?",
    "options": [
@@ -59,100 +59,99 @@
    "id": "macr-sba-opioid",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When do you use it?",
-   "stem": "A 52-year-old woman takes lactulose for long-term constipation. Her stools are now soft and regular, but she has troublesome bloating and wind. She drinks well and eats enough fibre. Examination is normal.",
-   "task": "What is the most suitable change to her treatment?",
+   "story_step": "When it is used",
+   "stem": "A 68-year-old woman takes regular morphine for cancer pain. She has not opened her bowels for five days and her stools are hard. Her abdomen is soft, and she is passing wind. Her kidney function and potassium are normal, and she takes no laxatives.",
+   "task": "Which treatment is the best first choice?",
    "options": [
     {
-     "t": "Switch to macrogol",
+     "t": "Macrogol",
      "role": "key",
      "rows": [
-      22
+      7
      ]
     },
     {
-     "t": "Increase the lactulose dose",
-     "role": "elsewhere",
+     "t": "Ispaghula husk",
+     "role": "do not",
      "rows": [
-      22
+      23
      ],
-     "why": "Bloating is reported more often with lactulose, and her stools are already soft."
+     "why": "Fibre-based bulking agents are generally contraindicated in opioid-induced constipation."
     },
     {
-     "t": "Add ispaghula husk",
-     "role": "elsewhere",
+     "t": "Methylcellulose",
+     "role": "do not",
      "rows": [
-      22,
-      9
+      23
      ],
-     "why": "Her stools are already soft; bloating is reported less often with macrogol."
+     "why": "This is a bulking agent, and these may worsen bloating with opioids."
     },
     {
-     "t": "Add loperamide",
-     "role": "elsewhere",
+     "t": "Sterculia",
+     "role": "do not",
      "rows": [
-      22
+      23
      ],
-     "why": "Her problem is bloating, which is reported less often with macrogol."
+     "why": "This is a bulking agent, and these may worsen bloating with opioids."
     },
     {
-     "t": "Switch to senna",
-     "role": "elsewhere",
+     "t": "Loperamide",
+     "role": "do not",
      "rows": [
-      10
+      2
      ],
-     "why": "A stimulant is added if bulk-forming and osmotic laxatives are not effective."
+     "why": "She needs a medicine that softens stool."
     }
    ],
-   "idea": "Bloating, diarrhoea and loose stools are reported less often with macrogol than with lactulose."
+   "idea": "For opioid-induced constipation, osmotic laxatives, in particular macrogol, are preferred first."
   },
   {
    "id": "macr-sba-potassium",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What goes wrong?",
-   "stem": "A 77-year-old man with chronic kidney disease has taken macrogol daily for two weeks. He has new muscle weakness and a heart rate of 42 beats per minute. He has no vomiting. His bowels open once a day, and he drinks well.",
-   "task": "Which blood result would best explain his symptoms?",
+   "story_step": "Side effects",
+   "stem": "A 77-year-old man with chronic kidney disease has taken macrogol daily for two weeks. He has muscle weakness and a heart rate of 42. He has no rash, swelling or vomiting. His bowels open once a day, and he drinks well.",
+   "task": "Which result would best explain his symptoms?",
    "options": [
     {
      "t": "High potassium",
      "role": "key",
      "rows": [
-      13
+      13,
+      14
      ]
     },
     {
-     "t": "Low potassium",
+     "t": "Dehydration",
      "role": "elsewhere",
      "rows": [
-      13,
-      4
+      21
      ],
-     "why": "Weakness with a slow heartbeat fits a high potassium."
+     "why": "This is a risk when too little fluid is taken, but he drinks well."
     },
     {
-     "t": "High calcium",
+     "t": "Anaphylaxis",
      "role": "elsewhere",
      "rows": [
       13
      ],
-     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+     "why": "This causes swelling, a rash and difficulty breathing."
     },
     {
-     "t": "Low sodium",
+     "t": "Faecal impaction",
      "role": "elsewhere",
      "rows": [
-      13
+      5
      ],
-     "why": "High potassium is the listed effect that causes weakness and a slow heartbeat."
+     "why": "His bowels open daily, so this is unlikely."
     },
     {
-     "t": "Low magnesium",
-     "role": "elsewhere",
+     "t": "Low stool water",
+     "role": "do not",
      "rows": [
-      13
+      3
      ],
-     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+     "why": "Macrogol adds water to stool, and this would not slow the heart."
     }
    ],
    "idea": "Macrogol can cause a high potassium, with muscle weakness and a slow heartbeat."
@@ -161,7 +160,7 @@
    "id": "macr-sba-moa",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How does it work?",
+   "story_step": "How it works",
    "stem": "A 29-year-old woman who is 20 weeks pregnant has hard, painful stools despite eating more fibre. Her pharmacist suggests macrogol. She is worried about it reaching her baby. She is otherwise well and takes only folic acid.",
    "task": "Which fact about macrogol best answers her worry?",
    "options": [

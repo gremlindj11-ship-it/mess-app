@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 42. **Agreed by two: 21.**
+- Statements written: 42. Checked by at least one checker: 40. **Agreed by two: 21.**
 - Checklist items: 26. **With an agreed statement: 4.** Partly: 13. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11099229 | 29 | 12 |
+| pmc11099229 | 27 | 12 |
 | nhs-stomach-ulcer | 3 | 2 |
 | nhs-vomiting-blood | 4 | 4 |
 | pmc10253886 | 7 | 2 |
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Where an upper GI bleed starts | agreed | 2 |
-| 2 | Causes | Common causes | partly | 3, 8, 9, 44 |
+| 2 | Causes | Common causes | partly | 3, 8, 9 |
 | 3 | Causes | Medicines, H. pylori and other risk factors | partly | 5, 6 |
 | 4 | Pathophysiology | How NSAIDs damage the stomach lining | written, not agreed | 7 |
 | 5 | Presentation | Haematemesis, coffee ground vomit and melaena | partly | 10, 14 |
@@ -36,7 +36,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Prognosis | Who does worse | written, not agreed | 43 |
 | 20 | Confused with | Lower GI bleeding | partly | 11, 17 |
 | 21 | Confused with | Swallowed blood and dark stools from other causes | partly | 15, 16 |
-| 22 | Often missed | Varices in people with cirrhosis | written, not agreed | 4, 45 |
+| 22 | Often missed | Varices in people with cirrhosis | written, not agreed | 4 |
 | 23 | Often missed | Fresh rectal blood from an upper bleed | agreed | 11 |
 | 24 | Why | Why acid suppression helps a clot | agreed | 34 |
 | 25 | Why | Why urea can rise | partly | 22 |

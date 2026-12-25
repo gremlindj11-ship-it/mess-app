@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 2.** Partly: 13. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10812596 | 17 | 8 |
+| pmc10812596 | 16 | 8 |
 | nhs-toxic-shock-syndrome | 6 | 6 |
 | pmc6141408 | 6 | 4 |
 
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Which organs are failing | written, not agreed | 19 |
 | 9 | Management | Resuscitation | partly | 20, 21 |
 | 10 | Management | Removing the source | partly | 22, 23, 26 |
-| 11 | Management | Antibiotics that kill and that stop toxin | written, not agreed | 24, 25, 30 |
+| 11 | Management | Antibiotics that kill and that stop toxin | written, not agreed | 24, 25 |
 | 12 | Management | Immunoglobulin | agreed | 27 |
 | 13 | Complications | Organ failure and death | partly | 4, 19, 28 |
 | 14 | Confused with | Deep vein thrombosis and gastroenteritis | partly | 10, 14 |

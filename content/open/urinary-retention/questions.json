@@ -5,60 +5,64 @@
  "questions": [
   {
    "id": "reten-sba-alpha",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "When can the catheter come out?",
-   "stem": "A 69-year-old man with mild prostate enlargement cannot pass urine and has a painful, full bladder. For four days he has taken pharmacy medicines for a cold: paracetamol, pseudoephedrine, a throat lozenge, a saline nose spray and vitamin C. His regular medicine is atorvastatin.",
-   "task": "Which medicine is most likely to have caused this?",
+   "story_step": "Removing the catheter",
+   "stem": "A 72-year-old man had sudden, painful inability to pass urine yesterday. A urethral catheter drained 800 mL and he feels well. He has had a weak stream for two years. His prostate is smooth and enlarged. Creatinine, urine dipstick and PSA are normal. A trial without catheter is planned.",
+   "task": "What should be started before the catheter is removed?",
    "options": [
     {
-     "t": "Pseudoephedrine",
+     "t": "Tamsulosin",
      "role": "key",
      "rows": [
-      14,
-      5
+      28,
+      4
      ]
     },
     {
-     "t": "Paracetamol",
-     "role": "elsewhere",
+     "t": "Oxybutynin",
+     "role": "do not",
      "rows": [
-      14
+      12,
+      28
      ],
-     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+     "why": "This anticholinergic impairs bladder contraction and can itself cause retention."
     },
     {
-     "t": "The throat lozenge",
-     "role": "elsewhere",
+     "t": "Codeine",
+     "role": "do not",
      "rows": [
-      14
+      13,
+      28
      ],
-     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+     "why": "Opioids disturb bladder signalling and contribute to retention."
     },
     {
-     "t": "Vitamin C",
-     "role": "elsewhere",
+     "t": "Pseudoephedrine",
+     "role": "do not",
      "rows": [
-      14
+      14,
+      5
      ],
-     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+     "why": "Sympathomimetics contract the internal urethral sphincter and can cause retention."
     },
     {
-     "t": "Atorvastatin",
-     "role": "elsewhere",
+     "t": "Amitriptyline",
+     "role": "do not",
      "rows": [
-      14
+      12,
+      28
      ],
-     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+     "why": "Its anticholinergic effect impairs bladder contraction and can cause retention."
     }
    ],
-   "idea": "Medicines that stimulate alpha-1 receptors may cause retention, because they contract the internal urethral sphincter."
+   "idea": "When benign prostatic hyperplasia is the likely cause, an alpha-blocker before the trial without catheter reduces the risk of recurrence."
   },
   {
    "id": "reten-sba-chronic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Acute or chronic?",
+   "story_step": "Acute and chronic pictures",
    "stem": "A 76-year-old man is referred because he leaks urine day and night. He has no pain, fever or burning. He passes small amounts often and has had a slow stream for years. His lower abdomen is dull to percussion up to the umbilicus and is not tender. Creatinine is 212 µmol/L; it was 88 two years ago.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -115,7 +119,7 @@
    "id": "reten-sba-anticholinergic",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Which medicines do it?",
+   "story_step": "Medicines that cause it",
    "stem": "A 68-year-old woman cannot pass urine and has worsening lower abdominal pain. She started a medicine for an overactive bladder a week ago. She also has a dry mouth and blurred near vision. Her bladder is palpable. She has no back pain, and power, sensation and reflexes in her legs are normal.",
    "task": "Which mechanism best explains her presentation?",
    "options": [
@@ -169,7 +173,7 @@
    "id": "reten-sba-diuresis",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What happens after the bladder drains?",
+   "story_step": "When the kidneys are involved",
    "stem": "An 80-year-old man with chronic urinary retention and a creatinine of 540 µmol/L is catheterised, and 1.6 litres drains. Over the next few hours he passes a very large volume of clear urine. He is now dizzy, with a pulse of 108/min and blood pressure of 98/60 mmHg. The catheter is draining freely.",
    "task": "Which problem most needs to be looked for and corrected?",
    "options": [
@@ -225,7 +229,7 @@
    "id": "reten-sba-backpain",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Acute or chronic?",
+   "story_step": "Acute and chronic pictures",
    "stem": "A 45-year-old woman has had low back pain for a month. Since this morning she has had difficulty passing urine and says that wiping after using the toilet feels numb. She has tingling in both legs. Her bladder is palpable but not very painful. She takes ibuprofen and no other medicines. She has no fever.",
    "task": "What is the most appropriate next step?",
    "options": [

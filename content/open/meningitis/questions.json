@@ -5,60 +5,65 @@
  "questions": [
   {
    "id": "mening-sba-norash",
-   "kind": "tell apart",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you spot it?",
-   "stem": "A 19-year-old university student has a severe headache, fever, vomiting, photophobia and neck stiffness. She is alert, has no rash and has no focal neurological signs. She has had blood cultures and her first dose of antibiotic.",
-   "task": "Which test is most likely to confirm meningitis and identify the cause?",
+   "story_step": "Get help at once",
+   "stem": "A 19-year-old university student has had a severe, worsening headache, fever and vomiting since this morning. She keeps her eyes closed because light hurts and cannot bend her neck forward. Her flatmates think it is a hangover. She has no rash.",
+   "task": "What is the most appropriate action?",
    "options": [
     {
-     "t": "Cerebrospinal fluid Gram stain and culture",
+     "t": "Get emergency medical help now",
      "role": "key",
      "rows": [
-      22
+      36,
+      6,
+      5
      ]
     },
     {
-     "t": "CT scan of the head with contrast",
-     "role": "elsewhere",
+     "t": "Wait to see if a rash appears",
+     "role": "do not",
      "rows": [
-      22
+      5,
+      6
      ],
-     "why": "The gold standard is Gram stain and culture of cerebrospinal fluid."
+     "why": "Not everyone with meningitis gets a rash, so waiting for one delays help."
     },
     {
-     "t": "C-reactive protein and white cell count",
+     "t": "Rest at home with painkillers",
      "role": "elsewhere",
      "rows": [
-      22
+      35,
+      6
      ],
-     "why": "It is culture of cerebrospinal fluid that identifies the bacterium."
+     "why": "This often suits viral meningitis once tests have shown the cause; suspected meningitis needs immediate help first."
     },
     {
-     "t": "Throat swab for bacterial culture",
-     "role": "elsewhere",
+     "t": "Give flu advice and review tomorrow",
+     "role": "do not",
      "rows": [
-      22,
-      9
+      5,
+      6
      ],
-     "why": "Many healthy people carry these bacteria, so a growth does not confirm meningitis."
+     "why": "Early meningitis can look like flu; suspected meningitis needs immediate medical help."
     },
     {
-     "t": "Electroencephalogram",
+     "t": "Book a meningitis vaccine this week",
      "role": "elsewhere",
      "rows": [
-      22
+      11,
+      6
      ],
-     "why": "The test that confirms it and finds the cause is on cerebrospinal fluid."
+     "why": "Vaccines help prevent meningitis; they are not the response to suspected disease."
     }
    ],
-   "idea": "The traditional gold standard for confirming meningitis and identifying the bacterium is Gram staining and culture of cerebrospinal fluid."
+   "idea": "Suspected meningitis needs immediate medical help, whether or not there is a rash."
   },
   {
    "id": "mening-sba-antibiotic",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do first?",
+   "story_step": "Treatment",
    "stem": "A 6-year-old boy in the emergency department has fever, a stiff neck, photophobia and increasing drowsiness. The team strongly suspects bacterial meningitis. He has no allergies.",
    "task": "What is the most appropriate antibiotic plan?",
    "options": [
@@ -113,7 +118,7 @@
    "id": "mening-sba-newborn",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which germ, and in whom?",
+   "story_step": "Which germ",
    "stem": "A 5-day-old baby born at term is floppy, feeding poorly and has a high-pitched cry. Her temperature is low and her fontanelle is bulging. Lumbar puncture findings suggest bacterial meningitis; culture is awaited.",
    "task": "Which organism is the most likely cause?",
    "options": [
@@ -168,7 +173,7 @@
    "id": "mening-sba-falseneg",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How do you prove it?",
+   "story_step": "Lumbar puncture",
    "stem": "A 4-year-old girl with fever and a stiff neck was given ceftriaxone before transfer to hospital. Lumbar puncture several hours later shows raised protein, low glucose and mostly neutrophils, but Gram stain and culture grow nothing.",
    "task": "What best explains the negative culture?",
    "options": [
@@ -223,7 +228,7 @@
    "id": "mening-sba-dex",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do first?",
+   "story_step": "Treatment",
    "stem": "A 2-year-old boy who has had no vaccines has suspected bacterial meningitis. Gram stain strongly suggests Haemophilus influenzae type b. Antibiotics are drawn up and ready to give.",
    "task": "When should dexamethasone be given?",
    "options": [
@@ -275,7 +280,7 @@
    "id": "mening-sba-hearing",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What can it leave behind?",
+   "story_step": "After-effects",
    "stem": "A 3-year-old girl is ready to go home after hospital treatment for pneumococcal meningitis. She is playing, walking and talking as before, and her parents have no worries about her.",
    "task": "Which assessment should she have before discharge or soon after?",
    "options": [

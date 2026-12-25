@@ -5,74 +5,68 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers first aid for burns and scalds, judging depth and size, airway burns, fluids, carbon monoxide poisoning, skin grafts and escharotomy.",
   "not_covered": "The gaps list fluid formulas, UK referral thresholds, burns in children and safeguarding.",
-  "idea": "Skin keeps heat and fluid in and germs out. A big burn takes all of that away, so the whole body suffers.",
+  "idea": "Stop the burning and cool it, look early for an airway burn, give fluids when the burn is extensive, and watch for tight and infected burns.",
   "idea_rows": [
-    3
+    14,
+    15,
+    20,
+    22
   ],
   "steps": [
     {
+      "h": "More than a skin injury",
+      "bridge": "Burns come from dry heat, electricity or chemicals. Scalds come from hot liquids or steam.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Burned skin loses control of temperature, fluid and electrolytes, and its barrier to infection."
+        },
+        {
+          "row": 23,
+          "short": "Burn patients, particularly with burns ≥20% or seawater immersion, are highly susceptible to hypothermia."
+        }
+      ]
+    },
+    {
       "h": "First aid",
+      "bridge": "Stop the burning, then cool and cover.",
       "section": "Management",
       "pts": [
         {
           "row": 14,
-          "short": "Get them away from the heat, chemical or current."
+          "short": "Remove the person from the heat, chemical or current first."
         },
         {
-          "row": 30,
-          "short": "Cool it at once under cool running water."
+          "row": 15,
+          "short": "Hold the burn under cool running water for 20 minutes, as soon as possible, within 3 hours of it happening."
         },
         {
           "row": 16,
-          "short": "Take off clothing and jewellery nearby, unless it is stuck."
+          "short": "Remove nearby clothing and jewellery unless stuck to the skin."
         },
         {
           "row": 17,
-          "short": "Lay cling film over it. Don't wrap it round."
+          "short": "Once cool, lay cling film over the burn, not wrapped round it."
         },
         {
           "row": 18,
-          "short": "Do not put on creams, oils, butter or sticky dressings, and do not burst blisters."
+          "short": "No creams, oils or butter, no sticky dressings, and do not burst blisters."
         },
         {
           "row": 19,
-          "short": "Very large or deep, on the face, genitals or bottom, or from a chemical or electricity: immediate emergency care."
+          "short": "Emergency care: very large or deep burns, burns of the face, genitals or bottom, and chemical or electrical burns."
         }
       ]
     },
     {
-      "h": "Is the airway burnt?",
+      "h": "How deep and how big?",
+      "bridge": "Pain fades as a burn gets deeper.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 8,
-          "short": "Facial burns, a hoarse voice, singed nasal hair or soot in the mouth: be suspicious, even if they look fine at first."
-        },
-        {
-          "row": 10,
-          "short": "There may be almost nothing at first. Then the airway can close very fast."
-        },
-        {
-          "row": 9,
-          "short": "Stridor, wheeze, breathlessness, a swollen face or cyanosis are late signs."
-        },
-        {
-          "row": 20,
-          "short": "If you suspect it, consider intubating early. Swelling can grow quickly, especially while fluids are going in."
-        },
-        {
-          "row": 12,
-          "short": "If stable: laryngoscopy, chest X-ray, blood gas and carbon monoxide level."
-        }
-      ]
-    },
-    {
-      "h": "How deep, how big?",
-      "section": "Investigations",
-      "pts": [
-        {
           "row": 4,
-          "short": "Superficial: only the epidermis. Red, dry and mildly painful."
+          "short": "Superficial: epidermis only. Red, dry and mildly painful."
         },
         {
           "row": 5,
@@ -80,75 +74,84 @@
         },
         {
           "row": 6,
-          "short": "Deep partial thickness: often drier and less painful, as pain receptors are partly destroyed. More likely to scar."
+          "short": "Deep partial thickness: often drier and less painful, and more likely to scar."
         },
         {
           "row": 7,
-          "short": "Full thickness: often doesn't hurt, because the nerve endings are gone. Most need surgery."
+          "short": "Full thickness: often painless, because nerve endings are destroyed. Most need surgery."
         },
         {
           "row": 11,
-          "short": "At first, how much of the body is burnt matters more than how deep. Use the rule of nines, a Lund and Browder chart or the hand rule."
+          "short": "At first, focus principally on surface area: Rule of Nines, Lund and Browder chart or Rule of Hands."
         }
       ]
     },
     {
-      "h": "Why is a big burn so dangerous?",
-      "section": "Pathophysiology",
+      "h": "Protect the airway",
+      "bridge": "Swelling can turn a quiet airway into an obstructed one.",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 3,
-          "short": "The skin no longer controls temperature, fluid and salts, or keeps out infection. The whole body reacts."
+          "row": 8,
+          "short": "Suspicious signs of airway injury include facial burns, hoarse voice, burned vibrissae, sputum and sooty oral cavity."
         },
         {
-          "row": 31,
-          "short": "Without skin they lose heat fast, so hypothermia is a real risk."
-        }
-      ],
-      "more": [
+          "row": 10,
+          "short": "Early signs may be minimal or non-existent, but progression to life-threatening airway obstruction may be very rapid."
+        },
         {
-          "row": 23,
-          "short": "So people with extensive burns, 20% or more, get dangerously cold easily."
+          "row": 9,
+          "short": "Facial oedema, stridor, wheezing, dyspnoea and cyanosis are signs of advanced respiratory injury."
+        },
+        {
+          "row": 20,
+          "short": "Preventive intubation should be considered: oedema can obstruct the airway and may develop rapidly during fluid resuscitation."
+        },
+        {
+          "row": 12,
+          "short": "Ideally, if stable: laryngoscopy, chest radiography, arterial blood gas analysis and blood carbon monoxide."
         }
       ]
     },
     {
-      "h": "In hospital",
+      "h": "Hospital treatment",
+      "bridge": "Fluids, oxygen and surgery come in as needed.",
       "section": "Management",
       "pts": [
         {
-          "row": 32,
-          "short": "Burns over a large area: they should have IV fluids."
+          "row": 22,
+          "short": "Extensive burns need intravenous fluid resuscitation."
         },
         {
           "row": 24,
-          "short": "Carbon monoxide poisoning: pure oxygen through a high-flow non-rebreather mask, or by tube if intubated."
+          "short": "Carbon monoxide poisoning: pure oxygen by a high-flow non-rebreather mask, or by tube if intubated."
         },
         {
           "row": 25,
-          "short": "Deeper burns are often treated with skin grafts."
-        },
-        {
-          "row": 29,
-          "short": "Antibiotics by mouth or vein are for active infection, not just in case."
+          "short": "Skin grafts are often used for deep partial-thickness and full-thickness burns."
         }
       ]
     },
     {
-      "h": "What to watch for",
+      "h": "Dangers to watch for",
+      "bridge": "A tight burn and an infected burn both threaten life or limb.",
       "section": "Complications",
       "pts": [
         {
           "row": 26,
-          "short": "A full-thickness burn right round a limb: if the pulse changes, the oximeter loses its signal or a nerve fails, it needs an escharotomy."
+          "short": "Full-thickness burn round a limb: pulse change, a lost oximetry signal or a nerve deficit is an indication for escharotomy."
         },
         {
           "row": 27,
-          "short": "On the chest or tummy, escharotomy may be needed if breathing is hard, circulation is unstable or urine output falls."
+          "short": "Chest or abdominal burn: escharotomy may be needed if ventilation is difficult."
         },
         {
           "row": 28,
-          "short": "Sepsis with organ failure is the most common cause of death."
+          "short": "Sepsis with multiple organ failure is the most frequent cause of death."
+        },
+        {
+          "row": 29,
+          "short": "Reserve systemic antibiotics for active infections only, or another injury that meets indications for prophylaxis."
         }
       ],
       "read_more": [
@@ -160,14 +163,14 @@
     }
   ],
   "remember": [
-    "Stop the burning, then cool, take off jewellery, and cover with cling film.",
-    "Face, genitals, very large, deep, chemical or electrical: emergency.",
-    "A deep burn all the way round a limb: check the pulse again and again."
+    "A painless burn may be a deep one.",
+    "Airway burns can look mild at first, then obstruct rapidly.",
+    "A tight full-thickness burn round a limb may need escharotomy."
   ],
   "moves": [
     {
-      "move": "mechanism first",
-      "step": 4
+      "move": "cause first",
+      "step": 1
     }
   ],
   "gaps": [
@@ -182,49 +185,6 @@
     },
     {
       "t": "How tetanus risk is managed"
-    },
-    {
-      "t": "How much oxygen, and for how long, in carbon monoxide poisoning"
     }
-  ],
-  "predict": {
-    "q": "A deep burn barely hurts. Is that a good sign?",
-    "opts": [
-      "No, the nerve endings may be destroyed",
-      "Yes, less pain means a shallower burn",
-      "Yes, it means it is healing"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "A superficial burn is mildly painful. A burn through the whole skin often doesn't hurt, because the nerve endings are destroyed.",
-    "rows": [
-      4,
-      7
-    ]
-  },
-  "explain": {
-    "q": "Why can a painless burn be the worst kind?",
-    "check": [
-      "Full-thickness burns destroy nerve endings",
-      "So they often don't hurt",
-      "Most need surgery"
-    ],
-    "rows": [
-      7
-    ]
-  },
-  "remember_rows": [
-    [
-      14,
-      16,
-      17
-    ],
-    [
-      19
-    ],
-    [
-      26
-    ]
-  ],
-  "trim": true
+  ]
 }

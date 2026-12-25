@@ -1,21 +1,15 @@
 # Adrenaline: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with a mild itchy rash and normal breathing is offered IV adrenaline. Safe? Asked first (predict), answered in step 5 (9) and asked again a week later (explain: 8, 9). 
+1. **What kind of thing is this?** An emergency medicine that acts on alpha and beta receptors.
+2. **The one idea.** It goes into the thigh muscle first in anaphylaxis.
+3. **Shape.** Mechanism, anaphylaxis, cardiac arrest, harm, auto-injectors.
+4. **Mixed up with.** Antihistamines and steroids, which do not take its place in anaphylaxis.
+5. **Often got wrong.** Using the intravenous route without expertise; standing up after an auto-injector.
+6. **Arbitrary lists.** The steps of anaphylaxis treatment.
+7. **Pictures or tables.** None needed.
+8. **Not told by the agreed rows.** Doses and concentrations, croup, beta-blockers, observation time.
+9. **Which teaching moves, and why?** Cause first: the receptor effects explain both its benefit and its harm.
 
-1. **What kind of thing is this?** A drug.
-2. **The one idea.** In anaphylaxis it tightens slack vessels, opens the airways and brings down swelling. (2)
-3. **Shape.** Mechanism. The steps are: 1. Anaphylaxis; 2. How does it work?; 3. They have an auto-injector; 4. Cardiac arrest; 5. What can too much do?.
-4. **Mixed up with.** A simple allergic reaction and anaphylaxis (9).
-5. **Often got wrong.** Giving antihistamines first (13).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses for children; Its use in croup; Anaphylaxis in people taking beta-blockers; How long to observe someone after anaphylaxis.
-9. **Which teaching moves, and why?** Sequence in step 3.
-
-**Links students may not expect:** The same drug goes into muscle in anaphylaxis and into a vein in cardiac arrest (7, 14, 18).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 5, 10, 26, 27. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 24 (disputed, held or detail kept for questions and cards).

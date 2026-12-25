@@ -1,21 +1,15 @@
 # Thiamine: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with alcohol dependence is confused, unsteady, and their eyes move oddly. Why not just give thiamine tablets? Asked first (predict), answered in step 4 (11, 8) and asked again a week later (explain: 11, 8). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** Cells need thiamine to get energy from glucose. In suspected Wernicke's it goes in by injection, because the gut may not absorb enough.
-2. **The one idea.** Cells need thiamine to get energy from glucose. In suspected Wernicke's it goes in by injection, because the gut may not absorb enough. (3, 8, 11)
-3. **Shape.** Drug. Why do we need it?; What happens when it runs out?; Who should have it?; By mouth or by injection?; What about anaphylaxis?; What if something goes wrong?.
-4. **Mixed up with.** Nothing the rows name beyond what the steps say.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A medicine: vitamin B1.
+2. **The one idea.** Cells need it to release energy; the brain suffers first when it runs out.
+3. **Shape.** What it does, uses, route, harms, advice.
+4. **Mixed up with.** Hydroxocobalamin; Korsakoff's syndrome.
+5. **Often got wrong.** Giving tablets in suspected Wernicke's; waiting for all the signs.
+6. **Arbitrary lists.** The list of rare childhood uses; kept as a row.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** Doses for prevention and treatment; How long to continue oral thiamine; How to time glucose and thiamine when blood sugar is low; How intravenous and intramuscular routes compare in trials.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Doses, course length, timing with glucose.
+9. **Which teaching moves, and why?** Cause first, because energy supply explains the brain signs and the glucose risk.
 
-**Statements not used:** 21. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28. "trim" drops them until they are agreed.
-
-**Added 24 Dec (student read, READ-25):** rows 29, unchecked, from plain-facts-M-to-Z-11.
+**Statements not used:** 2, 4, 5, 8, 14, 20, 21 (disputed, held or detail kept for questions and cards).

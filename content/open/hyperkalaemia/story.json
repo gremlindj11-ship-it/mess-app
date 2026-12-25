@@ -1,137 +1,174 @@
 {
   "topic": "Hyperkalaemia",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how potassium is balanced, who gets hyperkalaemia, symptoms and ECG changes, falsely raised results, the three treatment steps, and what to watch afterwards.",
   "not_covered": "The gaps list drug doses, which foods matter, treatment in the community and hyperkalaemia in children.",
-  "idea": "High potassium first excites heart muscle, then slows conduction. It is a reversible cause of cardiac arrest.",
+  "idea": "Potassium lives inside cells and leaves through the kidney; in hyperkalaemia, calcium protects the heart, insulin shifts potassium into cells, and only then is potassium removed.",
   "idea_rows": [
-    21,
-    46
+    4,
+    7,
+    34,
+    37,
+    42
   ],
   "steps": [
     {
+      "h": "How potassium is kept in balance",
+      "bridge": "Almost all of the body's potassium is inside cells, so even minor shifts across the cell membrane can change serum potassium substantially.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Long-term balance depends on the kidney, in particular on secretion in the aldosterone-sensitive distal nephron."
+        },
+        {
+          "row": 5,
+          "short": "Insulin and beta-adrenergic stimulation drive potassium into cells."
+        },
+        {
+          "row": 6,
+          "short": "Hypertonicity, and metabolic acidosis caused by mineral rather than organic acids, move potassium out of cells."
+        },
+        {
+          "row": 8,
+          "short": "Reduced kidney function, renin-angiotensin-aldosterone system blockade and mineralocorticoid receptor antagonism all act on the same final pathway."
+        }
+      ]
+    },
+    {
+      "h": "Who gets hyperkalaemia",
+      "bridge": "Hyperkalaemia is common in patients with impaired renal function, with acute kidney injury or advanced chronic kidney disease.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Acute tubular necrosis, tubulointerstitial disease or obstructive uropathy can injure the distal nephron and impair potassium excretion."
+        },
+        {
+          "row": 11,
+          "short": "In impaired renal function, ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists make it worse."
+        },
+        {
+          "row": 12,
+          "short": "Other risk factors include diabetes, heart failure, constipation, and medicines such as NSAIDs, sulfamethoxazole-trimethoprim, beta-blockers, ciclosporin and tacrolimus."
+        },
+        {
+          "row": 13,
+          "short": "In kidney injury, metabolic acidosis, increased catabolism and tissue breakdown promote the shift or release of potassium from cells."
+        },
+        {
+          "row": 14,
+          "short": "Spironolactone with an ACE inhibitor or angiotensin receptor blocker increases the risk of severe hyperkalaemia, particularly in marked renal impairment."
+        }
+      ]
+    },
+    {
       "h": "What it does to the heart",
+      "bridge": "In hyperkalaemia, the higher extracellular potassium reduces the resting membrane potential.",
       "section": "Presentation",
       "pts": [
         {
           "row": 21,
-          "short": "High potassium first makes heart cells more excitable. Then sodium channels shut down and conduction slows."
+          "short": "At first heart muscle cells become more excitable; as depolarisation persists, sodium channels inactivate and conduction slows."
         },
         {
           "row": 22,
-          "short": "The ECG typically goes from peaked T waves to a long PR and flat P waves, then a wide QRS, and finally a sine wave."
+          "short": "ECG changes typically run from peaked T waves, to PR prolongation and P wave flattening, then QRS widening, and finally a sine-wave pattern."
         },
         {
           "row": 23,
-          "short": "Slow rhythms, ventricular fibrillation or asystole may follow."
-        },
-        {
-          "row": 24,
-          "short": "The ECG matches the level poorly. Some people with severe hyperkalaemia look near-normal until they deteriorate abruptly."
-        },
-        {
-          "row": 25,
-          "short": "Conduction problems or a slow rhythm need immediate treatment to steady the heart, and continuous monitoring."
+          "short": "Bradyarrhythmias, ventricular fibrillation or asystole may follow."
         },
         {
           "row": 18,
-          "short": "Symptoms are mostly non-specific, even though muscle paralysis or cardiac arrest might follow."
-        }
-      ],
-      "more": [
-        {
-          "row": 19,
-          "short": "Symptoms may include palpitations, chest pain, weakness, muscle spasm, tingling, trouble breathing and nausea."
+          "short": "In most cases symptoms are non-specific, though severe hyperkalaemia might be associated with cardiac arrest or muscle paralysis."
         },
         {
-          "row": 32,
-          "short": "It can also raise the ST segment and look like a heart attack (\"pseudo-infarction\")."
+          "row": 24,
+          "short": "ECG changes correlate poorly with the measured potassium: some patients with severe hyperkalaemia have a near-normal tracing until they deteriorate abruptly."
         }
       ]
     },
     {
-      "h": "Is the result real?",
+      "h": "Checking the result is real",
+      "bridge": "Serum potassium should be tested for an accurate diagnosis, because the ECG could not be relied on alone.",
       "section": "Investigations",
       "pts": [
         {
           "row": 27,
-          "short": "Haemolysis (burst red cells in the sample) is the commonest cause of a falsely high result in the emergency department."
+          "short": "Haemolysis is the most frequent cause of a falsely raised potassium in the emergency department."
         },
         {
           "row": 28,
-          "short": "Fist clenching during the blood test, or very high platelets or white cells, can also do it."
+          "short": "Marked thrombocytosis or leucocytosis, or fist clenching while blood is taken, can also cause pseudohyperkalaemia."
         },
         {
           "row": 29,
-          "short": "In a stable patient without risk factors, repeating the sample is reasonable. Do not delay treatment if there is kidney failure, a potassium-raising drug or ECG change."
+          "short": "A repeat non-haemolysed sample is reasonable in a stable patient without risk factors, but must not delay treatment with kidney failure, potassium-raising drugs or ECG changes."
         },
         {
           "row": 30,
-          "short": "Check renal function, acid-base status and glucose, and go through the medicines."
+          "short": "Look for the cause: renal function, acid-base status, glucose and a careful medication history."
+        },
+        {
+          "row": 31,
+          "short": "Kidney ultrasound can show hydronephrosis, which points to post-renal acute kidney injury as a reversible cause."
         }
       ]
     },
     {
-      "h": "Protect, shift, remove",
+      "h": "Emergency treatment",
+      "bridge": "Severe hyperkalaemia requires emergency treatment even when the ECG is normal.",
       "section": "Management",
       "pts": [
         {
-          "row": 33,
-          "short": "Severe hyperkalaemia needs emergency treatment even with a normal ECG."
+          "row": 34,
+          "short": "Protect the heart: intravenous calcium antagonises the effect of potassium on the cardiac membrane within minutes, without lowering serum potassium."
         },
         {
           "row": 35,
-          "short": "Give intravenous calcium whenever there are ECG changes."
-        },
-        {
-          "row": 34,
-          "short": "Protect: intravenous calcium quickly steadies the heart, but does not lower the potassium."
+          "short": "Intravenous calcium is indicated whenever ECG changes are present."
         },
         {
           "row": 37,
-          "short": "Shift: intravenous insulin with glucose, with or without nebulised salbutamol, moves potassium into cells."
+          "short": "Shift: intravenous insulin and glucose, alone or with a nebulised beta agonist such as salbutamol, moves potassium into cells."
         },
         {
           "row": 42,
-          "short": "Remove: options include loop diuretics, if they are passing urine, and potassium binders."
+          "short": "Remove: options include loop diuretics in patients with preserved urine output, and potassium binders."
         },
         {
           "row": 43,
-          "short": "If it stays severe, dialysis is needed, particularly in kidney failure or with little urine. Involve nephrology early."
-        }
-      ],
-      "more": [
-        {
-          "row": 36,
-          "short": "Repeat the calcium if ECG changes persist. Calcium chloride should preferably go through a large or central vein."
-        },
-        {
-          "row": 34,
-          "short": "Calcium works within minutes."
+          "short": "Dialysis is for severe hyperkalaemia that persists despite medical therapy, particularly with little or no urine output or kidney failure. Involve nephrology early."
         }
       ]
     },
     {
-      "h": "Then keep watching",
+      "h": "Watching afterwards",
+      "bridge": "Insulin and beta agonists only redistribute potassium, so their effect wanes.",
       "section": "Complications",
       "pts": [
         {
-          "row": 39,
-          "short": "Insulin and salbutamol only move potassium, so the effect wears off."
-        },
-        {
           "row": 40,
-          "short": "Recheck potassium soon, then repeatedly, to catch a rebound."
+          "short": "Serum potassium should be measured again soon and then repeatedly, to detect rebound hyperkalaemia."
         },
         {
           "row": 38,
-          "short": "Hypoglycaemia is the main risk of insulin and glucose, so check glucose regularly."
+          "short": "Hypoglycaemia is the main risk of insulin and glucose, so capillary glucose should be checked regularly."
         },
         {
-          "row": 47,
-          "short": "The effect wears off, so keep checking potassium and glucose afterwards."
+          "row": 46,
+          "short": "Hyperkalaemia is one of the reversible causes to treat during resuscitation from cardiac arrest."
+        },
+        {
+          "row": 44,
+          "short": "The cause must be identified. The aim is to adjust RAAS inhibitors and mineralocorticoid receptor antagonists rather than abandon them."
+        },
+        {
+          "row": 45,
+          "short": "In chronic hyperkalaemia, early use of novel potassium binders can facilitate the continuation and optimisation of RAAS inhibitors."
         }
       ],
       "read_more": [
@@ -139,99 +176,17 @@
           "t": "GOV.UK: spironolactone and the risk of hyperkalaemia",
           "url": "https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia"
         }
-      ],
-      "more": [
-        {
-          "row": 41,
-          "short": "The effect fades after 4 to 6 hours. Check potassium within 1 to 2 hours and through the next 24, and glucose for at least 6."
-        }
-      ]
-    },
-    {
-      "h": "Why it rose",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 7,
-          "short": "In the long run the kidney keeps potassium in balance, by secreting it in the distal nephron under aldosterone."
-        },
-        {
-          "row": 10,
-          "short": "Damage there can stop it leaving: acute tubular necrosis, tubulointerstitial disease or an obstruction."
-        },
-        {
-          "row": 11,
-          "short": "With poor kidneys, ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists make it worse."
-        },
-        {
-          "row": 12,
-          "short": "Other risks include diabetes, heart failure, constipation, NSAIDs, trimethoprim with sulfamethoxazole, beta-blockers, ciclosporin and tacrolimus."
-        },
-        {
-          "row": 13,
-          "short": "In kidney injury, acidosis and tissue breakdown push potassium out of cells."
-        },
-        {
-          "row": 31,
-          "short": "An ultrasound can show hydronephrosis, a clue to a blockage you can relieve."
-        }
-      ],
-      "more": [
-        {
-          "row": 4,
-          "short": "Almost all potassium is inside cells, so a small shift changes the blood level a lot."
-        },
-        {
-          "row": 5,
-          "short": "Insulin and beta-2 stimulation drive potassium into cells."
-        },
-        {
-          "row": 6,
-          "short": "Hypertonicity and mineral-acid acidosis move it out."
-        }
-      ]
-    },
-    {
-      "h": "Stopping it coming back",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 44,
-          "short": "Find the cause, especially drugs that act on aldosterone. Aim to adjust them, not abandon them, because they help in heart failure and chronic kidney disease."
-        },
-        {
-          "row": 14,
-          "short": "Take care with spironolactone plus an ACE inhibitor or angiotensin receptor blocker, particularly with marked renal impairment."
-        },
-        {
-          "row": 16,
-          "short": "Severe renal impairment and existing hyperkalaemia are both reasons not to use spironolactone."
-        },
-        {
-          "row": 17,
-          "short": "On that combination, check potassium and renal function regularly. Interrupt or stop it if hyperkalaemia occurs."
-        },
-        {
-          "row": 45,
-          "short": "Newer potassium binders can let people with chronic hyperkalaemia stay on these drugs."
-        }
-      ],
-      "more": [
-        {
-          "row": 45,
-          "short": "Newer potassium binders can let people with chronic hyperkalaemia stay on these drugs and help prevent levels of 5.6 mmol/L or more."
-        }
       ]
     }
   ],
   "remember": [
     "A normal ECG does not exclude dangerous hyperkalaemia.",
-    "Conduction problems or a slow rhythm need immediate treatment to steady the heart.",
-    "If it stays severe despite medical treatment, dialysis is needed."
+    "Intravenous calcium protects the heart without lowering serum potassium.",
+    "After insulin, watch for hypoglycaemia and rebound hyperkalaemia."
   ],
   "moves": [
     {
-      "move": "sequence",
+      "move": "cause first",
       "step": 1
     }
   ],
@@ -248,44 +203,5 @@
     {
       "t": "Hyperkalaemia in children"
     }
-  ],
-  "predict": {
-    "q": "The potassium is dangerously high but the ECG looks normal. Is the heart safe?",
-    "opts": [
-      "Yes: the ECG would change first",
-      "No: a normal ECG does not rule out danger",
-      "Yes: the result must be false"
-    ],
-    "a": 1,
-    "step": 0,
-    "why": "Some patients with severe hyperkalaemia have a near-normal tracing until they deteriorate abruptly.",
-    "rows": [
-      25,
-      24
-    ]
-  },
-  "explain": {
-    "q": "Severe hyperkalaemia, normal ECG. Why do you still treat it as dangerous?",
-    "check": [
-      "A normal ECG does not exclude dangerous hyperkalaemia",
-      "ECG changes match the potassium level poorly",
-      "Some patients deteriorate abruptly from a near-normal tracing"
-    ],
-    "rows": [
-      24,
-      25
-    ]
-  },
-  "remember_rows": [
-    [
-      25
-    ],
-    [
-      25
-    ],
-    [
-      43
-    ]
-  ],
-  "trim": true
+  ]
 }

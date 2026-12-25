@@ -1,23 +1,15 @@
 # Systemic lupus erythematosus: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 
-**The question that runs through it:** Someone with lupus feels well. Why still test their urine? Asked first (predict), answered in step 3 (15) and asked again a week later (explain: 11, 15). Row 4 rules out contagion. Row 15 gives the reason for the urine test. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** A long-term autoimmune condition with joint and skin symptoms, tiredness and possible damage to other organs (2, 3, 11).
+2. **The one idea.** The immune system attacks healthy parts of the body. Symptoms may fluctuate, and severe lupus can cause serious damage to the heart, lungs, brain or kidneys (3, 9–11).
+3. **Shape.** Presentation. Start with the autoimmune basis, then follow the symptoms, course and organ involvement through assessment, monitoring and care (3, 7–11, 13–17).
+4. **Mixed up with.** Symptoms can resemble those of other conditions. The agreed rows do not give a clinical rule for distinguishing lupus from infection, rheumatoid arthritis or other multisystem illnesses (12).
+5. **Often got wrong.** No agreed row records a misconception. The story includes the documented contrast between flares and remission for many people and constant symptoms for some (9, 10).
+6. **Arbitrary lists.** Additional symptoms are grouped by where or how they show (8). No memory aid is needed.
+7. **Pictures or tables.** One table groups additional symptoms and a second compares joint and skin problems with the wider organ involvement or damage described in moderate and severe disease (8, 11).
+8. **Not told by the agreed rows.** Named lupus subtypes and classification criteria, diagnostic antibody and complement interpretation, assessing and treating kidney involvement in detail, distinguishing infection from a flare, medicine schedules and adverse-effect monitoring, and specific pregnancy complications and screening.
+9. **Which teaching moves, and why?** Cause first in step 1 connects lupus with the immune system attacking healthy body tissues (3). Illness script in step 2 groups symptoms, photosensitive skin features and symptom course (7–10). Tell apart in step 3 compares levels of severity by organs affected and extent of damage (11).
 
-1. **What kind of thing is this?** An immune attack on healthy parts of the body (3).
-2. **The one idea.** The skin and joints speak up, and the kidneys do not, so you go looking (11, 15, 22).
-3. **Shape.** Mechanism. What is attacked, the visible part, the hidden part, treatment, pregnancy.
-4. **Mixed up with.** Other conditions with similar symptoms (12).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** Symptoms (8).
-7. **Pictures or tables.** One table: mild, moderate and severe.
-8. **Not told by the agreed rows.** Silent kidney disease (22), medicines in pregnancy (23, 24), antiphospholipid syndrome (25).
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** sunlight and fluorescent lights making it worse (19), and depression among the symptoms (8).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 4. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What sets the immune system off?; 2. What does the sun do?; 3. Feeling well: why test the urine?; 4. What calms it down?; 5. What if they want a baby?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** None. All 20 agreed rows appear in the story.

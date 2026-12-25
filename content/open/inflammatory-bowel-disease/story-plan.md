@@ -1,23 +1,15 @@
 # Inflammatory bowel disease: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by Claude on 11 Dec 2026, write-first batch 1. Claude wrote the story, so Claude cannot check it: Gemini and Qwen read it before it goes in the app.
 
-**The question that runs through it:** Findings fit acute severe ulcerative colitis, but the stool culture is not back. Do steroids wait? Asked first (predict), answered in step 4 (21) and asked again a week later (explain: 20, 21). Row 21 rules out the first wrong option, and row 22 the second. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** An umbrella name for two long-term inflammatory gut diseases, Crohn's disease and ulcerative colitis (2, 3, 10).
+2. **The one idea.** Two diseases that both flare and settle; Crohn's can be anywhere in the gut, ulcerative colitis stays in the colon and rectum (3, 10).
+3. **Shape.** Comparison. The two diseases side by side, then flares, tests, medicines, surgery and complications.
+4. **Mixed up with.** Irritable bowel syndrome, which overlaps in symptoms but is not IBD (2). The two diseases are mixed up with each other (3, 10).
+5. **Often got wrong.** No misconception column is filled, so no "often thought" line is made; row 2 says IBD is not IBS.
+6. **Arbitrary lists.** Medicine lists (7, 13) stay as lists; no memory aid.
+7. **Pictures or tables.** A table comparing Crohn's and ulcerative colitis by where, stool, pain and surgery, with a closing rule.
+8. **Not told by the agreed rows.** Gut-wall depth (transmural versus mucosal), skip lesions, cobblestoning, primary sclerosing cholangitis, smoking having opposite effects, drug monitoring.
+9. **Which teaching moves, and why?** Tell apart in step 2 because "which one?" is the common exam question (3, 8, 10, 14). Illness script in step 3 for flares and urgent signs (4, 11, 12).
 
-1. **What kind of thing is this?** Two long-term inflammatory conditions of the gut (2).
-2. **The one idea.** Where the inflammation is decides the features and what surgery can do (3, 16, 35).
-3. **Shape.** Comparison, then the severe flare.
-4. **Mixed up with.** Crohn’s disease with ulcerative colitis, and irritable bowel syndrome (2).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** Medicines (7, 13).
-7. **Pictures or tables.** One table: Crohn’s disease beside ulcerative colitis.
-8. **Not told by the agreed rows.** The numbers that define a severe flare (37, 38), low potassium (25), clot prevention (27).
-9. **Which teaching moves, and why?** Tell apart in step 1.
-
-**Links students may not expect:** antidiarrhoeals and opioids causing harm in a severe flare (24), and clots in the veins (40).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 5, 12, 26, 37, 38, 39. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Crohn’s or ulcerative colitis?; 2. Why check the eyes and joints?; 3. How is it proved?; 4. Severe flare: do steroids wait?; 5. What if steroids fail?; 6. What keeps it quiet?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** none.

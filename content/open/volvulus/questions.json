@@ -7,7 +7,7 @@
    "id": "vol-sba-decompress",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you untwist it?",
+   "story_step": "Untwist or resect",
    "stem": "An 83-year-old man from a care home, who takes an antipsychotic, has had a swollen abdomen and has passed no stool or wind for three days. His abdomen is distended and tympanic but not tender. Lactate is 1.1 mmol/L. An abdominal X-ray shows a coffee bean-shaped loop arising from the pelvis. CT shows no ischaemia or perforation.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "vol-sba-peritonitis",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you untwist it?",
+   "story_step": "Untwist or resect",
    "stem": "A 77-year-old woman with Parkinson's disease has had abdominal distension for four days and severe pain since this morning. Temperature is 38.6°C, pulse 124 beats/min and blood pressure 88/52 mmHg. Her abdomen is rigid. CT shows a sigmoid volvulus with free air. Fluids and antibiotics have been started.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "vol-sba-recur",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Will it happen again?",
+   "story_step": "Stopping it coming back",
    "stem": "A 71-year-old man had a sigmoid volvulus decompressed by flexible endoscopy two days ago. The mucosa looked healthy. He is now well, eating and passing stool. He walks 3 km a day and has well-controlled hypertension. This was his second episode in a year.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -170,7 +170,7 @@
    "id": "vol-sba-gastric",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What do you see?",
+   "story_step": "A swollen, empty-sided abdomen",
    "stem": "An 80-year-old woman with a large para-oesophageal hiatus hernia has had sudden severe epigastric pain for two hours. She retches repeatedly but brings up very little. Two attempts to pass a nasogastric tube fail at the same point.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -222,7 +222,7 @@
    "id": "vol-sba-caecal",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you untwist it?",
+   "story_step": "Untwist or resect",
    "stem": "A 54-year-old woman has had colicky abdominal pain, distension and vomiting for 18 hours. She is haemodynamically stable with mild tenderness. CT shows a dilated, twisted caecum lying in the left upper abdomen, with no perforation.",
    "task": "What is the most appropriate definitive treatment?",
    "options": [
@@ -271,89 +271,6 @@
     }
    ],
    "idea": "In caecal volvulus, endoscopy has no role and the treatment is right hemicolectomy."
-  },
-  {
-   "id": "volv-data-normal-lactate",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "How do you prove it, and is the bowel dying?",
-   "stem": "An 81-year-old man from a care home has a sigmoid volvulus on X-ray. Over four hours his pain has become much worse and his pulse has risen from 84 to 116. His abdomen is distended but soft. A colleague says that the lactate is reassuring.",
-   "task": "What is the best response to the colleague?",
-   "options": [
-    {
-     "t": "Ischaemia may still be present",
-     "role": "key",
-     "rows": [
-      16,
-      17
-     ]
-    },
-    {
-     "t": "Ischaemia has been ruled out",
-     "role": "do not",
-     "rows": [
-      16
-     ],
-     "why": "In sigmoid volvulus, bowel ischaemia may be present even when lactate is not raised."
-    },
-    {
-     "t": "Ischaemia would cause peritonitis",
-     "role": "elsewhere",
-     "rows": [
-      17
-     ],
-     "why": "The absence of peritonitis does not mean the absence of bowel ischaemia."
-    },
-    {
-     "t": "The bowel must have untwisted",
-     "role": "do not",
-     "rows": [
-      16,
-      19
-     ],
-     "why": "A normal lactate does not show this. Urgent CT is indicated when ischaemia is suspected."
-    },
-    {
-     "t": "The cause must be a tumour",
-     "role": "elsewhere",
-     "rows": [
-      20
-     ],
-     "why": "Obstruction from a tumour can mimic volvulus, and imaging assesses for it. The lactate does not show it."
-    }
-   ],
-   "idea": "In sigmoid volvulus, bowel ischaemia may be present even when lactate is not raised, and the absence of peritonitis does not rule it out.",
-   "data": [
-    {
-     "test": "pH (venous)",
-     "value": "7.37",
-     "unit": "",
-     "normal": "7.35–7.45",
-     "flag": ""
-    },
-    {
-     "test": "Bicarbonate",
-     "value": "23",
-     "unit": "mmol/L",
-     "normal": "22–26",
-     "flag": ""
-    },
-    {
-     "test": "Lactate",
-     "value": "1.4",
-     "unit": "mmol/L",
-     "normal": "0.6–2.2",
-     "flag": ""
-    },
-    {
-     "test": "White cell count",
-     "value": "10.2",
-     "unit": "×10⁹/L",
-     "normal": "4.0–11.0",
-     "flag": ""
-    }
-   ],
-   "checker_text": "An 81-year-old man from a care home has a sigmoid volvulus on X-ray. Over four hours his pain has become much worse and his pulse has risen from 84 to 116. His abdomen is distended but soft. A colleague says that the lactate is reassuring. RESULTS: pH (venous) 7.37 (normal 7.35–7.45); Bicarbonate 23 mmol/L (normal 22–26); Lactate 1.4 mmol/L (normal 0.6–2.2); White cell count 10.2 ×10⁹/L (normal 4.0–11.0)."
   }
  ]
 }

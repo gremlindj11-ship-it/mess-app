@@ -2,20 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 29. **Agreed by two: 14.**
+- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 14.**
 - Checklist items: 19. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11242537 | 9 | 3 |
-| pmc8447593 | 16 | 6 |
-| nhs-anal-fissure | 8 | 5 |
-| nhs-bowel-cancer-symptoms | 2 | 0 |
+| pmc11242537 | 8 | 3 |
+| pmc8447593 | 14 | 6 |
+| nhs-anal-fissure | 7 | 5 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What an anal fissure is and where it sits | written, not agreed | 2, 3, 31, 34, 35, 36 |
-| 2 | Definition | Acute and chronic fissures | written, not agreed | 7, 32 |
+| 1 | Definition | What an anal fissure is and where it sits | written, not agreed | 2, 3 |
+| 2 | Definition | Acute and chronic fissures | written, not agreed | 7 |
 | 3 | Pathophysiology | Hard stool, spasm and re-tearing | written, not agreed | 4, 5, 6 |
 | 4 | Risk factors | Who is more likely to get one | agreed | 8 |
 | 5 | Presentation | Pain and bleeding | agreed | 9, 10 |
@@ -25,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Management | Ointments that relax the sphincter | agreed | 21, 22, 23, 24 |
 | 10 | Management | Botulinum toxin | agreed | 25, 26 |
 | 11 | Management | Surgery and who it is for | written, not agreed | 27, 28 |
-| 12 | Complications | Harm from sphincter procedures | written, not agreed | 29, 33 |
+| 12 | Complications | Harm from sphincter procedures | written, not agreed | 29 |
 | 13 | Confused with | Haemorrhoids | agreed | 16 |
 | 14 | Confused with | Perianal abscess and fistula | agreed | 12, 30 |
 | 15 | Often missed | A fissure that is off the midline | agreed | 14 |

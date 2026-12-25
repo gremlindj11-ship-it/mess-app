@@ -1,164 +1,121 @@
 {
   "topic": "Spinal cord compression",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers compression from spinal metastases and from wear in the neck, why damage becomes permanent, pain and weakness, urgent MRI, steroids, radiotherapy, surgery and cervical myelopathy.",
   "not_covered": "The gaps list steroid doses, time limits for the scan and treatment, nursing flat, and infection as a cause.",
-  "idea": "Cancer in the spine can press on the cord. The damage may not be reversible, and patients often deteriorate within days, so it is an emergency.",
+  "idea": "Metastatic cord compression is an emergency: pain usually comes first, and lost function may not return if the pressure is not relieved quickly.",
   "idea_rows": [
     2,
-    7,
-    20
+    10,
+    21
   ],
-  "predict": {
-    "q": "Someone with a history of cancer has new back pain and weak legs, but passes urine normally. Can the scan wait?",
-    "opts": [
-      "Yes, cord compression affects the bladder early",
-      "Yes, unless they also lose feeling first",
-      "No, they need urgent evaluation now"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "Back pain and leg weakness must be evaluated urgently, especially with a history of cancer. Urinary retention or incontinence tends to occur in advanced compression.",
-    "rows": [
-      19,
-      17
-    ]
-  },
-  "explain": {
-    "q": "Why don't you wait for bladder problems before scanning someone with cancer, back pain and weak legs?",
-    "check": [
-      "Bladder and bowel problems tend to occur in advanced compression",
-      "Pain and weakness must be evaluated urgently",
-      "The damage may be irreversible"
-    ],
-    "rows": [
-      17,
-      19,
-      2
-    ]
-  },
   "steps": [
     {
-      "h": "What squeezes the cord?",
+      "h": "How the cord gets squeezed",
+      "bridge": "Metastatic epidural spinal cord compression is an oncological emergency.",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 6,
-          "short": "Cancer cells reach the spine through veins and other vessels, and form masses, most commonly in front of the cord."
+          "row": 3,
+          "short": "Spinal cord metastases are more likely with breast, lung, prostate and, less often, kidney cancer."
         },
         {
-          "row": 43,
-          "short": "Think of cancers that often spread to bone, such as lung, breast and prostate."
+          "row": 6,
+          "short": "Cancer cells replace bone marrow, spread to the epidural space and form masses, most commonly along the front of the spinal canal."
         },
         {
           "row": 8,
-          "short": "The thoracic spine is affected more often than the lumbar or cervical spine."
+          "short": "The thoracic spine is affected more than the lumbar or cervical spine."
+        },
+        {
+          "row": 9,
+          "short": "Bone metastases commonly affect multiple segments."
         },
         {
           "row": 7,
-          "short": "The mass blocks blood flow, so the cord swells, and eventually part of it dies."
+          "short": "The mass obstructs blood flow to the cord. Venous congestion and oedema progress to irreversible ischaemia, haemorrhage and necrosis."
         }
       ]
     },
     {
-      "h": "Which back pain worries you?",
+      "h": "Pain comes first",
+      "bridge": "Back pain is the earliest and most common presentation of metastatic epidural cord compression.",
       "section": "Presentation",
       "pts": [
-        {
-          "row": 10,
-          "short": "Back pain is the earliest and most common presentation of metastatic epidural spinal cord compression."
-        },
-        {
-          "row": 12,
-          "short": "Investigate urgently if the pain progresses despite treatment, is worse standing or sitting, or prevents sleep."
-        },
-        {
-          "row": 18,
-          "short": "Pain from a fracture or cord compression can be the first symptom of cancer."
-        },
-        {
-          "row": 13,
-          "short": "It can be at any level of the spine. Wear-and-tear pain is mostly in the lower neck and lower back."
-        }
-      ],
-      "more": [
         {
           "row": 11,
           "short": "Pain can be localised, radicular (nerve root), or mechanical from a pathological fracture."
         },
         {
-          "row": 9,
-          "short": "Bone metastases commonly affect multiple segments."
+          "row": 12,
+          "short": "Pain that progresses despite treatment, worsens on standing or sitting, or prevents sleep should prompt urgent investigation."
+        },
+        {
+          "row": 13,
+          "short": "It can occur at any level, whereas degenerative disease most commonly involves the lower neck and lower back."
+        },
+        {
+          "row": 18,
+          "short": "Pain from a fracture or cord compression can be the first symptom of cancer."
         }
       ]
     },
     {
-      "h": "What comes next?",
+      "h": "Then weakness, and bladder late",
+      "bridge": "Weakness is the second most common symptom of metastatic epidural cord compression.",
       "section": "Presentation",
       "pts": [
         {
           "row": 14,
-          "short": "Weakness is the second most common symptom. It can be upper or lower motor neurone, depending on the level."
+          "short": "It can involve upper or lower motor neurones, depending on the level."
         },
         {
           "row": 15,
           "short": "Patients commonly describe rapid-onset limb weakness that limits standing and walking."
         },
         {
-          "row": 16,
-          "short": "In metastatic epidural spinal cord compression, a sensory deficit rarely occurs before pain or motor deficit."
-        },
-        {
           "row": 17,
-          "short": "Urinary retention or incontinence and constipation tend to come in advanced compression."
+          "short": "Urinary retention or incontinence and constipation tend to come late, and are uncommon without other symptoms and signs."
         },
         {
           "row": 35,
-          "short": "Compression below the end of the cord squeezes the nerve roots instead: cauda equina syndrome."
+          "short": "Cauda equina syndrome is different: the lumbosacral nerve roots below the conus medullaris are compressed."
         }
       ]
     },
     {
-      "h": "How fast, and which scan?",
+      "h": "Scan urgently",
+      "bridge": "Patients with metastatic cord compression often deteriorate within days.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 20,
-          "short": "Patients with metastatic spinal cord compression often deteriorate within days, so it is an emergency."
-        },
-        {
           "row": 19,
-          "short": "Low back pain with leg weakness must be evaluated urgently, especially if they have had cancer."
+          "short": "Low back pain, leg weakness, or bladder or bowel change must be evaluated urgently, especially with a history of cancer."
         },
         {
           "row": 22,
-          "short": "MRI is the scan of choice."
+          "short": "MRI is the scan of choice, with contrast when there is clinical suspicion."
         },
         {
           "row": 23,
-          "short": "CT myelography is used if MRI is contraindicated."
-        }
-      ],
-      "more": [
-        {
-          "row": 24,
-          "short": "In metastatic epidural spinal cord compression, CT is better than MRI at showing the bony cortex."
+          "short": "CT myelography is the examination of choice when MRI is contraindicated."
         }
       ]
     },
     {
-      "h": "What do you give?",
+      "h": "Treating cancer in the spine",
+      "bridge": "If compression is not relieved quickly, there can be progressive, irreversible neurological dysfunction.",
       "section": "Management",
       "pts": [
         {
           "row": 26,
-          "short": "Glucocorticoids reduce cord swelling, ease pain and possibly improve function for a while, until definitive treatment."
+          "short": "Steroids reduce inflammation and cord oedema while definitive treatment is awaited."
         },
         {
           "row": 25,
-          "short": "They have very limited effect on long-term mobility and survival."
+          "short": "They give short-term relief, but have very limited effect on long-term mobility and survival."
         },
         {
           "row": 28,
@@ -166,78 +123,46 @@
         },
         {
           "row": 30,
-          "short": "Surgery with radiotherapy improves walking and bladder control, and reduces the need for opioids."
+          "short": "Decompression surgery combined with radiotherapy improves walking and bladder control, and reduces the need for opioids."
         },
         {
           "row": 32,
-          "short": "The choice depends on the tumour, fitness for surgery, how compressed the cord is and whether the spine is stable."
+          "short": "The choice depends on tumour prognosis and radiosensitivity, fitness for surgery, the degree of compression and spinal instability."
         },
         {
           "row": 34,
-          "short": "Function before treatment, and how long walking has been lost, largely decide whether walking returns."
-        }
-      ],
-      "more": [
-        {
-          "row": 33,
-          "short": "When spinal metastases come from very chemosensitive or radiosensitive cancers, such as lymphoma, myeloma, prostate or breast cancer, the usual proposal is medical or radiation treatment instead of surgery."
-        },
-        {
-          "row": 31,
-          "short": "In metastatic spinal cord compression, laminectomy alone adds no benefit compared with radiotherapy alone."
-        },
-        {
-          "row": 29,
-          "short": "In metastatic spinal cord compression, single-dose and short-course radiotherapy are non-inferior to long-course radiotherapy for symptom control, and the choice of course is driven by prognosis."
-        },
-        {
-          "row": 27,
-          "short": "High-dose corticosteroids for metastatic spinal cord compression can cause hyperglycaemia, osteoporosis, immunosuppression, infection, stomach ulcers and, less often, hypertension."
-        },
-        {
-          "row": 21,
-          "short": "If compression is not relieved quickly in metastatic spinal cord compression there can be progressive, irreversible neurological dysfunction."
+          "short": "Neurological status before treatment, and how long walking has been lost, are major determinants of walking again."
         }
       ]
     },
     {
-      "h": "What about the slow kind, in the neck?",
+      "h": "The slow kind in the neck",
+      "bridge": "Degenerative cervical myelopathy is chronic cord compression from osteoarthritic narrowing of the spinal canal.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 5,
-          "short": "Degenerative cervical myelopathy is chronic compression, from osteoarthritis narrowing the spinal canal."
-        },
-        {
           "row": 36,
-          "short": "It mostly starts with tingling in the limbs, then clumsiness with buttons, changed handwriting or falls."
+          "short": "Most commonly starts with paraesthesia in one or more limbs. Clumsiness with buttons, changed handwriting and frequent falls may follow."
         },
         {
           "row": 37,
-          "short": "Neck pain may be absent. Bladder or bowel symptoms are rare and mean severe cord injury."
+          "short": "Neck pain may or may not be present. Bladder or bowel symptoms are rare and indicate severe cord injury."
         },
         {
           "row": 38,
-          "short": "Look for brisk reflexes, clonus, spasticity, and abnormal Babinski and Hoffmann signs."
+          "short": "Common signs: hyperreflexia, clonus, spasticity, abnormal Babinski and Hoffmann signs, and loss of proprioception."
         },
         {
           "row": 39,
-          "short": "Examine the nervous system thoroughly, then confirm with MRI."
+          "short": "Diagnosis starts with a thorough neurological examination, followed by MRI."
         },
         {
           "row": 41,
-          "short": "Surgery aims to stop it getting worse, because function sometimes can't return to normal."
-        }
-      ],
-      "bridge": "Not all cord compression is cancer.",
-      "more": [
+          "short": "Surgery aims to prevent further deterioration; returning to baseline is sometimes not achievable."
+        },
         {
           "row": 42,
           "short": "New problems walking, loss of bladder or bowel control, or sudden lack of coordination in cervical spondylosis need an emergency call."
-        },
-        {
-          "row": 40,
-          "short": "MRI findings in suspected degenerative cervical myelopathy should be interpreted with the symptoms and signs, because degenerative changes are common in people without symptoms."
         }
       ],
       "read_more": [
@@ -249,20 +174,9 @@
     }
   ],
   "remember": [
-    "Bladder and bowel problems tend to occur in advanced spinal cord compression.",
-    "Back pain and leg weakness must be evaluated urgently, especially with a history of cancer.",
-    "MRI is the scan of choice for metastatic spinal cord compression."
-  ],
-  "remember_rows": [
-    [
-      17
-    ],
-    [
-      19
-    ],
-    [
-      22
-    ]
+    "Back pain is the earliest and most common presentation of metastatic epidural cord compression.",
+    "Bladder and bowel symptoms tend to come late in cord compression.",
+    "MRI is the scan of choice for suspected metastatic cord compression."
   ],
   "moves": [
     {
@@ -283,6 +197,5 @@
     {
       "t": "Infection as a cause of cord compression"
     }
-  ],
-  "trim": true
+  ]
 }

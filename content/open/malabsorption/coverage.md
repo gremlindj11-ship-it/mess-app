@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 19.**
-- Checklist items: 19. **With an agreed statement: 9.** Partly: 6. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 20.**
+- Checklist items: 19. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12188380 | 20 | 12 |
+| pmc12188380 | 20 | 13 |
 | pmc6854889 | 3 | 2 |
 | nhs-coeliac-disease-symptoms | 1 | 1 |
 | nhs-coeliac-disease-diagnosis | 1 | 1 |
@@ -17,7 +17,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What fails to be absorbed | written, not agreed | 2 |
+| 1 | Definition | What fails to be absorbed | agreed | 2 |
 | 2 | Causes | Diseases of the small bowel, pancreas and stomach | written, not agreed | 3, 4 |
 | 3 | Causes | Bile acid malabsorption | partly | 5, 6, 7 |
 | 4 | Risk factors | Older adults, medicines and surgery | partly | 8, 9 |

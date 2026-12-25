@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 53. **Agreed by two: 30.**
+- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 30.**
 - Checklist items: 25. **With an agreed statement: 2.** Partly: 15. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -14,7 +14,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-postpartum-psychosis | 10 | 8 |
 | nhs-mastitis | 5 | 3 |
 | nhs-pre-eclampsia | 1 | 0 |
-| nhs-contraception-after-birth | 3 | 0 |
+| nhs-contraception-after-birth | 2 | 0 |
 | nhs-urgent-mental-health | 1 | 0 |
 | pmc7221175 | 1 | 0 |
 | nhs-lithium-about | 1 | 0 |
@@ -30,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Normal recovery | Bladder, bowel and piles | partly | 15, 16 |
 | 6 | Normal recovery | Stitches | partly | 8, 17 |
 | 7 | Normal recovery | Breasts, periods and fertility | partly | 18 |
-| 8 | Contraception | When it is needed | written, not agreed | 19, 20, 48, 49, 55 |
+| 8 | Contraception | When it is needed | written, not agreed | 19, 20, 48, 49 |
 | 9 | Mental health | Baby blues | written, not agreed | 21, 47 |
 | 10 | Mental health | Postnatal depression | partly | 23, 24, 25, 26, 50 |
 | 11 | Mental health | Postpartum psychosis | partly | 29, 30, 31, 32, 33 |

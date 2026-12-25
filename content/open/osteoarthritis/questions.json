@@ -7,7 +7,7 @@
    "id": "osteoar-sba-topical",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Which painkiller?",
+   "story_step": "Medicines",
    "stem": "A 66-year-old woman has had right knee pain for a year. It is worse on stairs and at the end of the day, and it is stiff for a few minutes each morning. She follows an exercise plan and has lost weight, but wants something for the pain. She has tried no medicines and has no other illnesses.",
    "task": "Which treatment is most appropriate to add first?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "osteoar-sba-notests",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What else could it be?",
+   "story_step": "Diagnosis without tests",
    "stem": "A 61-year-old gardener has had aching in his left knee for nine months. It is worse the more he walks and eases when he sits. It is stiff for about ten minutes on waking. The knee has bony swelling and crepitus but is not warm or red. There has been no injury. He feels well and asks which tests he needs.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "osteoar-sba-septic",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What else could it be?",
+   "story_step": "Diagnosis without tests",
    "stem": "A 72-year-old man with long-standing osteoarthritis of both knees woke with severe pain in his left knee. He cannot put weight on it. The knee is hot, red and very swollen, and he will not let anyone bend it. His temperature is 38.6°C. His right knee feels the same as usual.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -170,7 +170,7 @@
    "id": "osteoar-sba-ra",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What else could it be?",
+   "story_step": "Diagnosis without tests",
    "stem": "A 48-year-old teacher has had painful, swollen knuckles and wrists on both sides for two months. Her hands are stiff for about two hours every morning and loosen up by lunchtime. She feels tired. The joints at the ends of her fingers look normal. She has had no injury.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -225,7 +225,7 @@
    "id": "osteoar-sba-ppi",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Which painkiller?",
+   "story_step": "Medicines",
    "stem": "A 64-year-old man with hip osteoarthritis still has pain after trying a topical NSAID. His GP plans to prescribe naproxen tablets. He has no asthma, ulcer, heart disease or stroke, his kidney function is normal and he takes no other medicines.",
    "task": "What should usually be prescribed with the tablets?",
    "options": [
@@ -237,36 +237,40 @@
      ]
     },
     {
-     "t": "An antacid with each dose",
+     "t": "A short course of codeine",
      "role": "elsewhere",
      "rows": [
+      37,
       36
      ],
-     "why": "It is a proton pump inhibitor that is usually prescribed with an NSAID."
+     "why": "This may help severe pain for a short time, but it does not protect the stomach."
     },
     {
-     "t": "A course of sucralfate",
+     "t": "A course of paracetamol",
      "role": "elsewhere",
      "rows": [
+      34,
       36
      ],
-     "why": "A proton pump inhibitor is the usual choice, as it reduces stomach acid."
+     "why": "This is only normally tried if the person cannot take other medicines."
     },
     {
-     "t": "Misoprostol with meals",
+     "t": "A steroid injection",
      "role": "elsewhere",
      "rows": [
+      38,
       36
      ],
-     "why": "A proton pump inhibitor is the usual choice, as it lowers the risk of damage."
+     "why": "This may be offered when other treatments have not worked."
     },
     {
-     "t": "A daily probiotic capsule",
+     "t": "A second NSAID gel",
      "role": "elsewhere",
      "rows": [
+      33,
       36
      ],
-     "why": "He needs a medicine that reduces stomach acid."
+     "why": "Topical NSAIDs suit knees and hands best, and he has already tried one."
     }
    ],
    "idea": "When a GP prescribes an oral NSAID for osteoarthritis, they usually also prescribe a proton pump inhibitor to protect the stomach lining."
@@ -275,7 +279,7 @@
    "id": "osteoar-sba-hip",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When is it time for a new joint?",
+   "story_step": "Surgery and living with it",
    "stem": "A 71-year-old woman has severe left hip osteoarthritis. For a year she has followed a supervised exercise plan and tried NSAIDs and a steroid injection. The pain wakes her nightly and she can no longer dress or shop without help. X-ray shows almost no joint space left. She is fit for surgery.",
    "task": "What is the most appropriate next step?",
    "options": [

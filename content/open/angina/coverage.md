@@ -2,18 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 48. **Agreed by two: 35.**
-- Checklist items: 44. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 4. Nothing found in the sources: 5.
+- Statements written: 44. Checked by at least one checker: 43. **Agreed by two: 37.**
+- Checklist items: 40. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 0. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-angina | 17 | 13 |
-| pmc7035719 | 15 | 10 |
+| nhs-angina | 17 | 14 |
+| pmc7035719 | 14 | 11 |
 | pmc9409871 | 9 | 9 |
-| pmc8310704 | 2 | 2 |
-| pmc9737178 | 1 | 0 |
+| pmc8310704 | 3 | 2 |
 | pmc11881908 | 1 | 1 |
-| pmc10531720 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -57,7 +55,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Elsewhere in the world | Recognition and access to assessment for angina where resources are limited | nothing found |  |
 | 39 | Must know | Medicines that must not be mixed with nitrates | agreed | 42, 43, 45 |
 | 40 | Must know | When beta blockers are the wrong choice | agreed | 44 |
-| 41 | Management | The statin | written, not agreed | 46 |
-| 42 | Management | Aspirin | written, not agreed | 47 |
-| 43 | Management | No symptoms does not mean no disease | written, not agreed | 48 |
-| 44 | Investigations | What CT coronary angiography shows | written, not agreed | 49 |

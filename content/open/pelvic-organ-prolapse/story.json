@@ -5,183 +5,139 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why the pelvic floor gives way, symptoms, examination, when to watch, pelvic floor training, pessaries and their problems, surgery and the limits on mesh.",
   "not_covered": "The gaps list other causes of a vaginal lump, how often a pessary is changed, and which repair suits which part of the vagina.",
-  "idea": "The pelvic floor and its connective tissue hold up the womb, bladder and bowel. When both weaken, one of them bulges into the vagina.",
+  "idea": "In pelvic organ prolapse the womb, bladder or bowel bulges into the vagina, because the pelvic floor muscles and connective tissue are impaired.",
   "idea_rows": [
     2,
     3
   ],
-  "predict": {
-    "q": "Someone has a mild prolapse, found by chance at cervical screening. It doesn't bother them. What do you do?",
-    "opts": [
-      "Offer surgery before it gets worse",
-      "Fit a pessary to be safe",
-      "Watch, and leave it alone"
-    ],
-    "a": 2,
-    "step": 2,
-    "why": "With few or no symptoms, observation is the recommended approach, because most won't get worse quickly or have complications.",
-    "rows": [
-      15
-    ]
-  },
-  "explain": {
-    "q": "When does a prolapse need treating, and what can you offer?",
-    "check": [
-      "Few or no symptoms: observe",
-      "Supervised pelvic floor training comes first",
-      "A pessary, or surgery if it is severe"
-    ],
-    "rows": [
-      15,
-      16,
-      19,
-      24
-    ]
-  },
   "steps": [
     {
-      "h": "What do they notice?",
+      "h": "When the support gives way",
+      "bridge": "Pelvic organ prolapse is caused by impairment of the pelvic floor muscles combined with impairment of the connective tissue.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Risk factors include higher parity, vaginal or assisted delivery, higher birthweight, raised body mass index and defects of the levator ani muscle."
+        },
+        {
+          "row": 5,
+          "short": "It can also be caused by being overweight, long-term constipation with straining, persistent coughing, and pelvic surgery such as hysterectomy."
+        },
+        {
+          "row": 4,
+          "short": "It is more common with older age, particularly after the menopause."
+        },
+        {
+          "row": 7,
+          "short": "Joint hypermobility, Marfan and Ehlers-Danlos syndromes can make it more likely."
+        }
+      ]
+    },
+    {
+      "h": "What patients notice",
+      "bridge": "Pelvic organ prolapse may cause no symptoms, and is sometimes found only during tests done for another reason.",
       "section": "Presentation",
       "pts": [
         {
           "row": 9,
-          "short": "A bulge or lump in the vagina, or a dragging, heavy feeling low down."
+          "short": "Symptoms can include heaviness, discomfort or pressure in the lower abdomen or vagina, and a bulge felt or seen in the vagina."
         },
         {
           "row": 10,
-          "short": "Trouble emptying the bladder, leaking on coughing, constipation, or painful sex."
-        },
-        {
-          "row": 8,
-          "short": "Sometimes nothing. It turns up during another test."
-        },
-        {
-          "row": 30,
-          "short": "Any bleeding after the menopause is abnormal and needs investigating, prolapse or not."
+          "short": "It can also cause painful or numb sex, constipation, incomplete bladder emptying, urinary frequency, and leaks of urine on coughing or exercise."
         }
       ]
     },
     {
-      "h": "How do you check?",
+      "h": "Examining for it",
+      "bridge": "When symptoms suggest pelvic organ prolapse, the patient is examined.",
       "section": "Investigations",
       "pts": [
         {
           "row": 11,
-          "short": "Examine lying on the side or standing up, and feel for the bulge."
+          "short": "The patient may lie on the side or stand while the doctor feels for lumps in the pelvic area and vagina; a speculum may be used."
         },
         {
           "row": 12,
-          "short": "Bladder problems may need tests in hospital."
-        }
-      ],
-      "more": [
+          "short": "People with bladder problems may be referred to hospital for further tests."
+        },
         {
-          "row": 13,
-          "short": "The severity of pelvic organ prolapse may be graded from 1 to 4, where 4 is severe."
+          "row": 25,
+          "short": "Hydronephrosis from prolapse needs prompt intervention, because if untreated it can lead to permanent kidney failure."
         }
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Watch, train and ease the strain",
+      "bridge": "Treatment depends on the organs involved, severity, age, overall health and any plans for children.",
       "section": "Management",
       "pts": [
         {
           "row": 15,
-          "short": "Few or no symptoms: observe."
+          "short": "With few or no symptoms, observation without intervention should be the recommended approach."
         },
         {
           "row": 16,
-          "short": "Supervised pelvic floor training comes first."
+          "short": "Pelvic floor muscle training is recommended as first-line treatment, and needs thorough instruction and supervision."
         },
         {
           "row": 17,
-          "short": "It lifts and steadies the pelvic floor."
+          "short": "Contracting these muscles narrows the levator hiatus, and lifts and stabilises the pelvic floor."
         },
         {
           "row": 18,
-          "short": "Stopping smoking can help, because a persistent cough pushes down on it."
-        },
-        {
-          "row": 19,
-          "short": "A pessary is the only highly effective long-term treatment without surgery."
-        },
-        {
-          "row": 24,
-          "short": "If it is severe, surgery may be an option."
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "Treatment for pelvic organ prolapse depends on the organs involved, severity, age, overall health and any plans for children."
-        },
-        {
-          "row": 20,
-          "short": "Typical candidates are women who have not completed childbearing and frail patients at high operative risk."
+          "short": "Stopping smoking makes a persistent cough, which puts pressure on the pelvic floor, less likely."
         }
       ]
     },
     {
-      "h": "What can go wrong?",
-      "section": "Complications",
+      "h": "Pessaries",
+      "bridge": "A vaginal pessary reduces the prolapsed uterus or vaginal walls without surgery.",
+      "section": "Management",
       "pts": [
         {
-          "row": 25,
-          "short": "If it blocks the ureters and the kidneys swell, act promptly: kidney failure can be permanent."
+          "row": 20,
+          "short": "Typical candidates are women who have not completed childbearing and frail patients at high operative risk."
         },
         {
           "row": 21,
-          "short": "Pessaries can cause bleeding, discharge and ulcers."
-        },
-        {
-          "row": 23,
-          "short": "Bleeding after the menopause with a pessary in: look with a speculum, and if it goes on, scan for another cause."
+          "short": "Pessaries are, overall, safe; the most common adverse effects are vaginal bleeding, discharge, ulcerations and erosions."
         },
         {
           "row": 22,
-          "short": "A neglected pessary can, rarely, wear a hole into the bladder or rectum."
+          "short": "Most complications, such as rare fistulae into the bladder or rectum, are linked to neglected pessary care."
         },
         {
-          "row": 28,
-          "short": "Vaginal mesh is no longer used on the NHS unless there is no alternative."
+          "row": 23,
+          "short": "If a postmenopausal woman using a pessary bleeds, a speculum examination is recommended to look for erosions or abrasions."
+        },
+        {
+          "row": 30,
+          "short": "Any bleeding after menopause is abnormal and warrants investigation: it is a key sign of endometrial hyperplasia or endometrial cancer."
         }
-      ],
-      "more": [
-        {
-          "row": 26,
-          "short": "Colpocleisis closes the vagina; it is highly effective for selected patients who do not want vaginal intercourse in future."
-        },
+      ]
+    },
+    {
+      "h": "Surgery",
+      "bridge": "In severe pelvic organ prolapse, surgery to lift and support the organs may be an option.",
+      "section": "Management",
+      "pts": [
         {
           "row": 27,
           "short": "Failure to address support of the vaginal apex leads to recurrent prolapse, particularly in the anterior compartment."
         },
         {
+          "row": 26,
+          "short": "Colpocleisis closes the vagina; it is highly effective for selected patients who do not want vaginal intercourse in future."
+        },
+        {
+          "row": 28,
+          "short": "Vaginal mesh surgery is no longer done on the NHS unless there is no alternative."
+        },
+        {
           "row": 29,
           "short": "In the United States, the FDA stopped sales of transvaginal mesh products for prolapse after issuing warnings about them."
-        }
-      ]
-    },
-    {
-      "h": "Why does the support fail?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 6,
-          "short": "Age, more births, assisted births, bigger babies and a higher BMI raise the risk."
-        },
-        {
-          "row": 5,
-          "short": "So do straining with constipation, a long-lasting cough and past pelvic surgery."
-        },
-        {
-          "row": 7,
-          "short": "Ehlers-Danlos and Marfan syndromes make it likelier."
-        }
-      ],
-      "more": [
-        {
-          "row": 4,
-          "short": "It is more common with older age, particularly after the menopause."
         }
       ],
       "read_more": [
@@ -193,20 +149,9 @@
     }
   ],
   "remember": [
-    "Few or no symptoms: observation is the recommended approach.",
-    "Kidney swelling from a prolapse needs prompt intervention.",
-    "Supervised pelvic floor training is the first treatment."
-  ],
-  "remember_rows": [
-    [
-      15
-    ],
-    [
-      25
-    ],
-    [
-      16
-    ]
+    "With few or no symptoms, observation should be the recommended approach.",
+    "Pelvic floor muscle training needs thorough instruction and supervision.",
+    "Vaginal mesh surgery is no longer done on the NHS unless there is no alternative."
   ],
   "moves": [
     {
@@ -223,10 +168,6 @@
     },
     {
       "t": "Which repair suits which part of the vagina"
-    },
-    {
-      "t": "Who needs a kidney scan or blood test"
     }
-  ],
-  "trim": true
+  ]
 }
