@@ -1,15 +1,23 @@
 # Pericarditis: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** Inflammation of the protective sac around the heart. It causes chest pain, and blood or fluid can leak into the sac (2).
-2. **The one idea.** Inflammation of the pericardium can cause characteristic chest pain. Symptoms guide the assessment and imaging can show complications or provide more detail about the disease (2, 6, 10–12).
-3. **Shape.** Presentation. Begin with the inflamed sac, then trace the pain pattern, investigation, treatment and possible recurrence or complications (2, 6, 8, 10–14, 18–20). Urgent advice (15) is held until row 16 (999) clears the numbers check.
-4. **Mixed up with.** Early repolarisation and acute myocardial infarction can have ECG abnormalities that resemble acute pericarditis. Acute pericarditis and myocarditis can coexist because causes overlap. The agreed rows do not provide rules to distinguish them (21, 22).
-5. **Often got wrong.** No agreed row records a misconception. The investigation step includes the documented ECG overlap (22).
-6. **Arbitrary lists.** The changes in pain are grouped by position, movement and radiation, and the different imaging findings stay with their tests (6, 11, 12). No memory aid is needed.
-7. **Pictures or tables.** Tables show possible systemic associations, the roles of echocardiography and cardiac MRI, and two echo features of constriction. A flow shows how additional treatment may depend on the cause and response (3, 11–14, 20).
-8. **Not told by the agreed rows.** Complete diagnostic criteria and detailed ECG, examination or troponin findings, causes after myocardial injury or procedures, recognition and treatment of tamponade, drug doses and duration, activity and return to exercise, referral and procedural thresholds, and tuberculosis-related disease.
-9. **Which teaching moves, and why?** Cause first in step 1 starts with pericardial inflammation and its consequences (2, 5). Illness script in step 2 groups characteristic pain and associated symptoms (6, 8). Tell apart in step 3 separates first-line imaging from the role of cardiac MRI (11, 12). Sequence in step 4 shows why later treatment options depend on response or cause (13, 14).
+**The question that runs through it:** Chest pain with ST elevation. What on the ECG points to pericarditis, not a heart attack? Asked first (predict), answered in step 3 (26, 27) and asked again a week later (explain: 26, 27, 28, 40). Rows 28 and 40 rule out the wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** Row 15 (urgent advice), held until row 16 (999) clears the numbers check. The three held rows were ineligible.
+1. **What kind of thing is this?** Inflammation of the sac around the heart (2).
+2. **The one idea.** The same sac can hurt, fill with fluid or stiffen (2, 34, 36).
+3. **Shape.** Presentation, telling it from infarction, treatment, then fluid and stiffness.
+4. **Mixed up with.** Acute myocardial infarction (26 to 28, 40) and early repolarisation (22).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** The four diagnostic features (23).
+7. **Pictures or tables.** One table: pericarditis beside infarction on the ECG.
+8. **Not told by the agreed rows.** How often the ECG is typical (9, 24, 42), troponin (25, 44), steroid doses (31), pulsus paradoxus (37).
+9. **Which teaching moves, and why?** Tell apart in step 2.
+
+**Links students may not expect:** inflammatory bowel disease as a cause (3), and pain that eases on leaning forward (6).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 7, 9, 13, 14, 15, 16, 17, 18, 19, 24, 42, 44. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why does leaning forward matter?; 2. Pericarditis or a heart attack?; 3. How do you make the diagnosis?; 4. What do you give first?; 5. What if the sac fills up?; 6. What if it stiffens?. Where an answer above names a step by number, this list is the one to follow.

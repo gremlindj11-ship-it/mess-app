@@ -5,147 +5,215 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the obsession and compulsion cycle, common symptoms, OCD after birth, what OCD is confused with, therapy with exposure and response prevention, SSRIs and next steps.",
   "not_covered": "The gaps list the formal time and severity criteria, rating scales, SSRI doses and the choice between SSRIs.",
-  "idea": "In OCD, compulsions relieve the anxiety of an obsession only temporarily, so the obsession returns and the cycle begins again.",
+  "idea": "A thought barges in and frightens the person. A ritual calms them, but only briefly, so the thought comes back. Treatment works by facing the thought without the ritual.",
   "idea_rows": [
+    3,
     5,
-    4
+    19
   ],
+  "predict": {
+    "q": "Someone with OCD has horrifying thoughts of hurting their child. Does that mean they will act on them?",
+    "opts": [
+      "No, a repulsive thought isn't an intention",
+      "Yes, so act to protect the child first",
+      "Only if they also have compulsions"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Violent or sexual thoughts that a person finds repulsive or frightening are just thoughts, and having them does not mean the person will act on them.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "What do you tell someone with OCD who is frightened by their own thoughts?",
+    "check": [
+      "The thoughts are just thoughts, and don't mean they will act",
+      "OCD is often misread and overreacted to, for example by involving child protection",
+      "Therapy means having the thoughts without the compulsion"
+    ],
+    "rows": [
+      10,
+      15,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "The cycle",
-      "bridge": "In OCD, an obsession causes distress, and a compulsion follows.",
-      "section": "Pathophysiology",
+      "h": "What does it look like?",
+      "section": "Presentation",
       "pts": [
         {
           "row": 3,
-          "short": "An obsession is an unwanted and unpleasant thought, image or urge that repeatedly enters the mind and causes anxiety, disgust or unease."
+          "short": "Obsession: an unwanted thought, image or urge that keeps coming back and causes anxiety or disgust."
         },
         {
           "row": 4,
-          "short": "A compulsion is a repetitive behaviour or mental act that the person feels they need to do to relieve those feelings for a while."
+          "short": "Compulsion: something they feel they have to do, or think, to ease it for a while."
         },
-        {
-          "row": 5,
-          "short": "The compulsion relieves anxiety temporarily; the obsession and anxiety soon return, and the cycle begins again."
-        },
-        {
-          "row": 6,
-          "short": "The cause is not clear. Family history, differences in the brain, life events and personality may all play a part."
-        }
-      ]
-    },
-    {
-      "h": "What it looks like",
-      "bridge": "OCD often begins around puberty and early adulthood.",
-      "section": "Presentation",
-      "pts": [
         {
           "row": 9,
-          "short": "Common obsessions: fear of harming oneself or others, on purpose or by mistake, fear of contamination, and a need for symmetry or order."
+          "short": "Common obsessions: harming someone, contamination, and needing symmetry or order."
         },
         {
           "row": 11,
-          "short": "Common compulsions: washing, checking, counting, ordering, hoarding, asking for reassurance, repeating words silently, neutralising thoughts, avoiding triggers."
-        },
-        {
-          "row": 12,
-          "short": "Obsessions or compulsions may be less obvious than the other, and other people may not notice every compulsion."
+          "short": "Common compulsions: washing, checking, counting, ordering and asking for reassurance."
         },
         {
           "row": 13,
-          "short": "Most people with OCD realise the behaviour is irrational but cannot stop acting on it."
+          "short": "Most know it is irrational, but can't stop."
+        },
+        {
+          "row": 12,
+          "short": "The obsession or the compulsion may be harder to see, and some compulsions are hidden from other people."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Obsessive compulsive disorder (OCD) has 3 main elements: obsessions (unwanted, intrusive, often distressing thoughts, images or urges that repeatedly enter the mind), emotions (the intense anxiety or distress the obsession causes), and compulsions (repetitive behaviours or mental acts the person feels driven to perform as a result)."
         }
       ]
     },
     {
-      "h": "What it is confused with",
-      "bridge": "OCD is often overlooked, because guilt and shame frequently accompany the symptoms.",
+      "h": "Why is it missed, or mistaken?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 16,
-          "short": "Its symptoms are often wrongly put down to a mood or anxiety disorder, which is treated differently."
+          "row": 17,
+          "short": "Shame or embarrassment can stop people asking for help."
         },
         {
           "row": 10,
-          "short": "Violent or sexual obsessions repel or frighten the person; having them does not mean they will act on them."
+          "short": "Violent or sexual thoughts that horrify them don't mean they will act on them."
+        },
+        {
+          "row": 15,
+          "short": "After birth it can be confused with postpartum psychosis, in both directions. Postpartum psychosis is the emergency."
         },
         {
           "row": 14,
           "short": "In pregnancy or after birth, obsessions may be about harming the baby, with compulsions such as repeatedly checking the baby is breathing."
         },
         {
-          "row": 15,
-          "short": "These intrusive thoughts may be confused with the delusions of postpartum psychosis, which is a psychiatric emergency."
+          "row": 16,
+          "short": "It is often mistaken for a mood or anxiety disorder, which is treated differently."
+        },
+        {
+          "row": 30,
+          "short": "Look for depression too. With severe depression they may have suicidal feelings."
         }
       ]
     },
     {
-      "h": "First treatment",
-      "bridge": "Treatment depends on how much OCD is affecting the person's life.",
+      "h": "What comes first?",
       "section": "Management",
       "pts": [
         {
           "row": 18,
-          "short": "Therapy is usually cognitive behavioural therapy (CBT) with exposure and response prevention."
+          "short": "Cognitive behavioural therapy with exposure and response prevention."
         },
         {
           "row": 19,
-          "short": "The person faces fears and has obsessive thoughts without neutralising them with compulsions, starting with what causes least anxiety."
+          "short": "They face the fear and let the thought be there, without doing the ritual. Start with the easiest."
         },
+        {
+          "row": 21,
+          "short": "An SSRI if therapy doesn't help, or it is fairly severe."
+        },
+        {
+          "row": 27,
+          "short": "In a child, add an SSRI when therapy isn't enough by itself."
+        },
+        {
+          "row": 32,
+          "short": "In children, antidepressants may raise the risk of suicidality, so discuss it with them and their parents."
+        },
+        {
+          "row": 23,
+          "short": "It can take months to feel a benefit, so tell them."
+        },
+        {
+          "row": 29,
+          "short": "In anyone, an SSRI carries a very small chance of suicidal thoughts. They need to contact a GP or A&E."
+        }
+      ],
+      "more": [
         {
           "row": 20,
           "short": "Relatively mild OCD: usually a short course of therapy. More severe OCD: may need a longer course of therapy and medicine together."
         },
         {
-          "row": 21,
-          "short": "An SSRI may be needed when therapy does not help or the OCD is fairly severe."
-        },
-        {
-          "row": 27,
-          "short": "In a child, an SSRI should be used only when CBT alone does not bring enough progress."
-        },
-        {
-          "row": 32,
-          "short": "Antidepressants may increase the risk of suicidal thoughts in children and adolescents, so risks and benefits are discussed with the child and parents."
+          "row": 22,
+          "short": "An SSRI for OCD may take up to 12 weeks before any benefit is noticed."
         }
       ]
     },
     {
-      "h": "If it does not work",
-      "bridge": "The benefit of treatment can take several months to notice.",
+      "h": "What if that doesn't work?",
       "section": "Management",
       "pts": [
         {
           "row": 24,
-          "short": "Next options may include a different SSRI, an SSRI with CBT, or the antidepressant clomipramine."
+          "short": "Another SSRI, an SSRI with therapy, or clomipramine."
+        },
+        {
+          "row": 33,
+          "short": "Clomipramine comes second: it can cause arrhythmias and seizures, and is toxic in overdose."
+        },
+        {
+          "row": 35,
+          "short": "On clomipramine, an ECG at the start and from time to time is essential."
         },
         {
           "row": 25,
-          "short": "Treatment-resistant OCD can be managed by approaches such as adding an atypical antipsychotic to an SSRI."
+          "short": "If it resists treatment, an atypical antipsychotic can be added to the SSRI."
         },
         {
           "row": 26,
-          "short": "Specialist treatment may be necessary if therapy and medicine have been tried and OCD is still not under control."
+          "short": "Refer to a specialist team if therapy and medicine haven't controlled it."
         },
         {
           "row": 28,
-          "short": "An SSRI should not be stopped suddenly, as this can cause unpleasant side effects; it is stopped gradually."
+          "short": "Stop an SSRI gradually, not suddenly."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "Before a tricyclic such as clomipramine, all patients should be screened for existing cardiac conditions, including a prolonged QTc, heart disease and a family history of arrhythmias."
+        },
+        {
+          "row": 36,
+          "short": "Intentional or accidental overdose of a tricyclic, the group that includes clomipramine, can be fatal."
         }
       ]
     },
     {
-      "h": "What can go with it",
-      "bridge": "OCD is unlikely to get better on its own, but treatment and support can help.",
-      "section": "Complications",
+      "h": "Why does it keep going?",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 30,
-          "short": "Some also have depression, an eating disorder, generalised anxiety or hoarding disorder. With severe depression there may be suicidal feelings."
+          "row": 5,
+          "short": "The ritual brings relief, but only for a while. The thought returns, and round it goes."
         },
         {
-          "row": 29,
-          "short": "SSRIs carry a very small chance of causing suicidal thoughts or a wish to self-harm; this needs contact with a GP or A&E."
+          "row": 7,
+          "short": "It is more likely if a family member has it."
+        },
+        {
+          "row": 6,
+          "short": "Nobody knows exactly why. Genes, brain differences and life events may all play a part."
+        },
+        {
+          "row": 31,
+          "short": "It is unlikely to get better by itself."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "OCD often begins around puberty and early adulthood, though symptoms can start in childhood."
         }
       ],
       "read_more": [
@@ -157,9 +225,20 @@
     }
   ],
   "remember": [
-    "A compulsion relieves the anxiety for a while, but the obsession soon returns.",
-    "Therapy for OCD is usually CBT with exposure and response prevention.",
-    "Having a violent obsession does not mean the person will act on it."
+    "Repulsive thoughts in OCD do not mean the person will act on them.",
+    "Exposure and response prevention, within CBT, is the usual talking treatment.",
+    "Stop an SSRI gradually, not suddenly."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      18
+    ],
+    [
+      28
+    ]
   ],
   "moves": [
     {
@@ -177,5 +256,6 @@
     {
       "t": "Which SSRI to choose, and doses"
     }
-  ]
+  ],
+  "trim": true
 }

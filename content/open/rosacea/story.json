@@ -5,145 +5,187 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why the face flushes, triggers, skin and eye patterns, look-alikes, and treatment matched to papules, redness or thickened skin.",
   "not_covered": "The gaps list the effect of topical steroids, drug doses, treatment in pregnancy and how relapses are prevented.",
-  "idea": "Rosacea is a chronic inflammatory disease of the central face, and treatment depends on whether papules, redness or thickened skin is the main problem.",
+  "idea": "Nerves, blood vessels and the immune system in the face overreact. It can't be cured, but it can be controlled, and it may reach the eyes.",
   "idea_rows": [
-    2,
-    8,
-    20,
-    27
+    4,
+    29,
+    14
   ],
+  "predict": {
+    "q": "Metronidazole gel helps rosacea. Is that because it kills bacteria?",
+    "opts": [
+      "Yes, rosacea is an infection",
+      "Yes, it kills the skin mites",
+      "No, it calms inflammation"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Its benefit in rosacea comes from its anti-inflammatory activity, rather than from killing microbes.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "How do you explain rosacea treatment to someone who asks when they will be cured?",
+    "check": [
+      "It can't be cured, but treatment helps control it, and it can get worse without",
+      "Avoiding triggers comes first",
+      "Anti-inflammatory creams are the mainstay for bumps and pus spots"
+    ],
+    "rows": [
+      29,
+      18,
+      20
+    ]
+  },
   "steps": [
     {
-      "h": "Why the face flushes",
-      "bridge": "Rosacea is a chronic inflammatory disease of the facial skin.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Abnormal innate immunity and neurovascular dysregulation are considered the main contributors."
-        },
-        {
-          "row": 5,
-          "short": "Dilated arterioles lead to flushing and redness; dilated venules result in swelling."
-        },
-        {
-          "row": 6,
-          "short": "The mite Demodex folliculorum is found at a much higher density than in people without rosacea."
-        },
-        {
-          "row": 7,
-          "short": "Common triggers: alcohol, spicy food, hot drinks, sunlight, heat or cold, aerobic exercise and stress."
-        }
-      ]
-    },
-    {
-      "h": "On the skin",
-      "bridge": "It generally affects the central face: cheeks, forehead, chin and nose.",
+      "h": "What do you see?",
       "section": "Presentation",
       "pts": [
+        {
+          "row": 8,
+          "short": "Redness over the middle of the face: cheeks, nose, forehead and chin."
+        },
+        {
+          "row": 9,
+          "short": "It starts as blushing that comes and goes, with burning or stinging."
+        },
+        {
+          "row": 11,
+          "short": "Some get bumps and pus spots, like acne."
+        },
+        {
+          "row": 12,
+          "short": "Some get thick, lumpy skin, usually on the nose."
+        },
+        {
+          "row": 15,
+          "short": "On brown or black skin the redness can be harder to see."
+        },
+        {
+          "row": 16,
+          "short": "It can look like acne, dermatitis or lupus."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Rosacea is a chronic inflammatory disease of the facial skin."
+        },
         {
           "row": 3,
           "short": "More common in women and people with lighter skin, but symptoms can be worse in men."
         },
         {
-          "row": 9,
-          "short": "First signs: redness that comes and goes, and burning or stinging with water or skincare products."
-        },
-        {
           "row": 10,
           "short": "Vascular pattern: frequent flushing and persistent redness, sometimes with small visible vessels."
-        },
-        {
-          "row": 11,
-          "short": "Papulopustular pattern: redness with bumps and pus-filled lesions that resemble acne."
-        },
-        {
-          "row": 12,
-          "short": "Phymatous pattern: thickened, irregular, enlarged skin, most commonly on the nose."
-        },
-        {
-          "row": 15,
-          "short": "Redness may be harder to see on brown or black skin."
         }
       ]
     },
     {
-      "h": "Look-alikes",
-      "bridge": "Several facial rashes can look like rosacea.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 16,
-          "short": "Acne, contact dermatitis, seborrhoeic dermatitis, lupus and keratosis pilaris can look very similar."
-        }
-      ]
-    },
-    {
-      "h": "In the eyes",
-      "bridge": "Rosacea can affect the eyes as well as the skin.",
+      "h": "Have you asked about the eyes?",
       "section": "Complications",
       "pts": [
         {
+          "row": 30,
+          "short": "A painful, red or gritty eye, blurred vision or trouble with light could be keratitis: an urgent GP appointment or 111."
+        },
+        {
           "row": 13,
-          "short": "Symptoms include a foreign body feeling, burning, dryness, itch, light sensitivity and blurred vision."
+          "short": "Eyes can feel gritty, dry, itchy or sore."
         },
         {
           "row": 14,
-          "short": "Sore eyelids or crusts at the lash roots could be blepharitis."
-        },
+          "short": "Crusts round the eyelashes: think of blepharitis."
+        }
+      ],
+      "more": [
         {
           "row": 17,
-          "short": "A painful, red or gritty eye, blurred vision or sensitivity to light could mean keratitis, which can be serious if not treated urgently."
+          "short": "A painful, red or gritty eye, blurred vision or sensitivity to light could be signs of keratitis, which can be serious if not treated urgently."
         }
       ]
     },
     {
-      "h": "Matching treatment to the pattern",
-      "bridge": "Avoiding known triggers is the first step.",
+      "h": "Why does the face flush?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The immune system and the nerves that control blood vessels both misbehave."
+        },
+        {
+          "row": 5,
+          "short": "Small arteries open, so the skin goes red. Leaky veins let it swell."
+        },
+        {
+          "row": 6,
+          "short": "A skin mite, Demodex, is found in much larger numbers."
+        },
+        {
+          "row": 7,
+          "short": "Alcohol, spicy food, hot drinks, sun, exercise and stress can set it off."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
-          "row": 19,
-          "short": "A high-SPF sunscreen is advised."
+          "row": 18,
+          "short": "Avoiding triggers comes first."
+        },
+        {
+          "row": 31,
+          "short": "Wear a high-protection sunscreen every day."
         },
         {
           "row": 20,
-          "short": "Topical anti-inflammatory treatment is the cornerstone, particularly for papules and pustules."
+          "short": "For bumps and pus spots: anti-inflammatory creams, such as metronidazole."
         },
         {
           "row": 21,
-          "short": "Ivermectin cream is an option for mild to moderate inflammatory rosacea. It calms inflammation and reduces Demodex."
+          "short": "Ivermectin cream calms inflammation and kills the mites."
         },
         {
           "row": 23,
-          "short": "Oral tetracyclines such as doxycycline work largely by reducing inflammation, not by killing bacteria."
+          "short": "Doxycycline and its relatives mostly work here by calming inflammation too."
         },
         {
           "row": 25,
-          "short": "Persistent redness: topical brimonidine constricts small skin vessels."
-        },
-        {
-          "row": 27,
-          "short": "Redness and visible vessels: light-based treatment such as intense pulsed light or pulsed dye laser."
+          "short": "Brimonidine narrows the vessels, for redness."
         }
-      ]
-    },
-    {
-      "h": "Long-term course",
-      "bridge": "Rosacea cannot be cured, but treatment can help control it.",
-      "section": "Management",
-      "pts": [
+      ],
+      "more": [
         {
-          "row": 29,
-          "short": "It can get worse without treatment."
+          "row": 19,
+          "short": "Wearing a high SPF sunscreen of at least SPF 30 every day can help."
         },
         {
-          "row": 28,
-          "short": "Advanced thickening of the nose (rhinophyma): surgery such as excision or dermabrasion is an option."
+          "row": 22,
+          "short": "The benefit of topical metronidazole in rosacea comes from its anti-inflammatory rather than its antimicrobial activity."
         },
         {
           "row": 24,
-          "short": "A GP may refer to a dermatologist if creams, gels or a course of antibiotics fail."
+          "short": "A GP may suggest creams and gels or antibiotics for 6 to 16 weeks, and may refer to a dermatologist if treatments are not working."
+        },
+        {
+          "row": 26,
+          "short": "Brimonidine used for rosacea has been reported to cause paradoxical redness and allergic contact dermatitis."
+        },
+        {
+          "row": 27,
+          "short": "Light-based modalities, including IPL, PDL, KTP and Nd:YAG lasers, are effective for erythema, flushing and telangiectasia."
+        },
+        {
+          "row": 28,
+          "short": "Advanced phymatous disease, particularly rhinophyma: surgical options such as excision, dermabrasion, electrosurgery and laser vaporisation."
+        },
+        {
+          "row": 29,
+          "short": "It can get worse without treatment."
         }
       ],
       "read_more": [
@@ -155,9 +197,20 @@
     }
   ],
   "remember": [
-    "Tetracyclines help rosacea largely by reducing inflammation.",
-    "A painful, red eye in rosacea could be keratitis.",
-    "Avoiding known triggers is the first step."
+    "Avoiding known triggers comes first.",
+    "Sore eyelids or crusted lashes could be blepharitis.",
+    "It can't be cured, but it can be controlled."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      14
+    ],
+    [
+      29
+    ]
   ],
   "moves": [
     {
@@ -177,6 +230,25 @@
     },
     {
       "t": "How relapse is prevented"
+    },
+    {
+      "t": "Redness that comes back with brimonidine"
+    },
+    {
+      "t": "Whether the mites cause it"
+    },
+    {
+      "t": "What topical steroids do to rosacea"
+    },
+    {
+      "t": "Which antibiotic is used in pregnancy"
+    },
+    {
+      "t": "Dose and length of each treatment"
+    },
+    {
+      "t": "How relapse is prevented"
     }
-  ]
+  ],
+  "trim": true
 }

@@ -35,3 +35,5 @@ Claude wrote these rows and therefore cannot check them.
 Extra source: pmc8979902 (UK clinical guideline for the prevention and treatment of osteoporosis, 2022). Sentences the save tool set aside were not used.
 
 Left out on purpose: age cut-offs, FRAX threshold figures, doses, HRT, raloxifene and strontium ranelate detail. Rows about women after the menopause leave out men, because the source ties men to an age cut-off. No open row covers osteomalacia or how oestrogen loss speeds up bone loss.
+
+Claude wrote rows 52-56 (24 Dec 2026, student read) and therefore cannot check them.

@@ -1,15 +1,21 @@
 # Helicobacter pylori: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A stomach bacterium that causes gastritis, ulcers and cancer.
-2. **The one idea.** One infection links three conditions, and it can be cleared.
-3. **Shape.** Mechanism: survival, inflammation, disease, test, treatment.
-4. **Mixed up with.** Ulcers caused by NSAIDs.
-5. **Often got wrong.** A false negative test while taking a PPI.
-6. **Arbitrary lists.** Diseases caused and tests.
-7. **Pictures or tables.** A picture of urease around the bacterium would help.
-8. **Not told by the agreed rows.** Regimens, length, penicillin allergy, resistance.
-9. **Which teaching moves, and why?** Urease first: it explains survival and two of the tests.
+**The question that runs through it:** Someone on omeprazole has a negative breath test. Is H. pylori ruled out? Asked first (predict), answered in step 4 (17) and asked again a week later (explain: 17). 
 
-**Statements not used:** 2, 8, 10, 16, 20, 23, 29 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** It makes its own ammonia to survive stomach acid. Then it inflames the stomach it lives in. (5, 9)
+3. **Shape.** Mechanism. The steps are: 1. When do you suspect it?; 2. How does it live in acid?; 3. Which test?; 4. When is a negative wrong?; 5. Clear it; 6. Why bother?.
+4. **Mixed up with.** Ulcers from NSAIDs (12).
+5. **Often got wrong.** Trusting a negative test on omeprazole (17).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Exact UK regimens and how long to take them; What to use in penicillin allergy; Local resistance to clarithromycin; Which symptoms need endoscopy instead of a breath or stool test.
+9. **Which teaching moves, and why?** Mechanism first in step 2.
+
+**Links students may not expect:** An infection in the stomach can cause anaemia (11).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 8, 10, 20, 30, 34. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

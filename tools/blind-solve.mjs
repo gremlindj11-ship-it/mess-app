@@ -36,7 +36,7 @@ const sha = (s) => createHash('sha256').update(s).digest('hex');
 // Options shuffled by a hash of the id, so the key is not always first (the solver never sees roles or rows).
 const order = (q) => { const rest = q.options.map((o, i) => [sha(q.id + '|' + o.t), i]).filter(x => x[1] !== 0).sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1]);
   const at = parseInt(sha(q.id).slice(0, 8), 16) % q.options.length; rest.splice(at, 0, 0); return rest; };
-const stampOf = (q) => sha(JSON.stringify([q.stem, q.task, q.options.map(o => o.t)])).slice(0, 12);
+const stampOf = (q) => sha(JSON.stringify([q.checker_text || q.stem, q.task, q.options.map(o => o.t)])).slice(0, 12);
 
 async function ask(prompt, about) {
   let raw = '', http = 'not reported', j = null, stop = null;
@@ -71,8 +71,8 @@ for (const dir of dirs) {
     if (PROV === 'cloudflare' && neurons > CAP) { console.log(`stopping: about ${Math.round(neurons)} neurons used, cap ${CAP}`); break; }
     const ord = order(item), letters = 'ABCDE', opts = ord.map((i, k) => `${letters[k]}. ${item.options[i].t}`).join('\n'), keyLetter = letters[ord.indexOf(0)];
     try {
-      const a = await ask(`You are a final-year UK medical student sitting a single best answer exam. Answer from your own knowledge.\n\n${item.stem}\n\n${item.task}\n\nNo options are shown yet. Give the single best answer in at most 8 words. Reply only with JSON: {"answer": "..."}`, { topic: basename(dir), id: item.id, stamp: st, step: "options covered" });
-      const b = await ask(`You are a final-year UK medical student sitting a single best answer exam. Answer from your own knowledge.\n\n${item.stem}\n\n${item.task}\n\n${opts}\n\nReply only with JSON: {"pick": "<letter>", "sure": "high|medium|low", "also_defensible": "<letter or empty>", "why": "<one sentence>"}`, { topic: basename(dir), id: item.id, stamp: st, step: "with the options" });
+      const a = await ask(`You are a final-year UK medical student sitting a single best answer exam. Answer from your own knowledge.\n\n${item.checker_text || item.stem}\n\n${item.task}\n\nNo options are shown yet. Give the single best answer in at most 8 words. Reply only with JSON: {"answer": "..."}`, { topic: basename(dir), id: item.id, stamp: st, step: "options covered" });
+      const b = await ask(`You are a final-year UK medical student sitting a single best answer exam. Answer from your own knowledge.\n\n${item.checker_text || item.stem}\n\n${item.task}\n\n${opts}\n\nReply only with JSON: {"pick": "<letter>", "sure": "high|medium|low", "also_defensible": "<letter or empty>", "why": "<one sentence>"}`, { topic: basename(dir), id: item.id, stamp: st, step: "with the options" });
       const pick = String(b.pick || '').trim().toUpperCase().slice(0, 1), also = String(b.also_defensible || '').trim().toUpperCase().slice(0, 1);
       const keyWords = new Set(item.options[0].t.toLowerCase().match(/[a-z]{4,}/g) || []), covered = short(a.answer || ''), hit = (covered.toLowerCase().match(/[a-z]{4,}/g) || []).some(w => keyWords.has(w));
       const flags = [pick !== keyLetter ? `picked ${pick}, a distractor (${item.options[ord['ABCDE'.indexOf(pick)]]?.t || '?'})` : '', also && also !== pick ? `defends ${also} too` : '', !hit ? 'covered answer misses the key' : ''].filter(Boolean);

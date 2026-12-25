@@ -7,7 +7,7 @@
    "id": "append-sba-peritoneum",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Pain that moves",
+   "story_step": "Spotting it",
    "stem": "A 19-year-old man has had cramping pain around his umbilicus since last night. This morning it became sharp and constant in the right iliac fossa, and is worse when he coughs. He feels sick and has a temperature of 37.9°C. He is tender with guarding in the right iliac fossa.",
    "task": "What best explains the change in site and character of his pain?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "append-sba-pregnant-scan",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Blood tests and scans",
+   "story_step": "Tests",
    "stem": "A 27-year-old woman who is 16 weeks pregnant has 18 hours of pain that began centrally and is now in the right lower abdomen. She has vomited twice. Her temperature is 37.8°C, her blood pressure is normal and she is tender in the right iliac fossa. White cells are 15 x 10⁹/L. Urine dipstick is normal.",
    "task": "Which imaging test is most appropriate first?",
    "options": [
@@ -71,7 +71,7 @@
      "role": "key",
      "rows": [
       21,
-      22
+      39
      ]
     },
     {
@@ -79,7 +79,6 @@
      "role": "elsewhere",
      "rows": [
       20,
-      22,
       21
      ],
      "why": "CT is the most accurate test in adults, but uses ionising radiation; ultrasound avoids this in pregnancy."
@@ -88,10 +87,10 @@
      "t": "Low-dose CT scan",
      "role": "elsewhere",
      "rows": [
-      22,
+      39,
       21
      ],
-     "why": "CT often follows an inconclusive ultrasound; it still uses ionising radiation."
+     "why": "This still uses ionising radiation. If ultrasound is inconclusive in pregnancy, MRI is suggested where it is available."
     },
     {
      "t": "Plain abdominal X-ray",
@@ -118,7 +117,7 @@
    "id": "append-sba-rupture",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Rupture and its results",
+   "story_step": "When the pain suddenly eases",
    "stem": "A 34-year-old man has had two days of worsening right iliac fossa pain. An hour ago the pain suddenly eased and he thought he was recovering. It has now returned, is severe and is felt all over his abdomen. He lies completely still. His pulse is 118/min and temperature 38.9°C, and his abdomen is rigid.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -173,7 +172,7 @@
    "id": "append-sba-peritonitis",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Rupture and its results",
+   "story_step": "When the pain suddenly eases",
    "stem": "A 41-year-old woman has a four-day history of right-sided abdominal pain. She now has severe generalised pain with a rigid abdomen. Her pulse is 124/min and blood pressure 98/60 mmHg. CT shows a perforated appendix with free air and widespread fluid. Intravenous fluids and antibiotics have been started.",
    "task": "What is the most appropriate definitive management?",
    "options": [
@@ -228,7 +227,7 @@
    "id": "append-sba-appendicolith",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Surgery or antibiotics",
+   "story_step": "Surgery or antibiotics?",
    "stem": "A 29-year-old man has 20 hours of right iliac fossa pain. He is stable, with a temperature of 37.7°C. CT confirms uncomplicated acute appendicitis. He is anxious about an anaesthetic and asks whether antibiotics alone would work. The surgeon looks again at the scan before replying.",
    "task": "Which finding would most strongly predict failure of antibiotics alone?",
    "options": [

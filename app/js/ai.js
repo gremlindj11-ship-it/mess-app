@@ -105,7 +105,7 @@ const ownKeep = (p) => { ui.ownP = ui.ownP || {}; p = String(p); const have = Ob
 // link: the start of an address that carries the prompt (ChatGPT, Claude, Perplexity); the prompt is added to it as it is copied. said: what to say when it opened.
 function openOwn(name, prompt, link, said) { prompt = aiOut(prompt); const own = OWN_AI.find(a => a[0] === name) || OWN_AI[0]; db.ownAI = own[0]; save(); const copied = copyText(prompt); let w = null; try { w = window.open(own[1], '_blank'); /* always the start page: the prompt is copied, never put in the address */ if (w) w.opener = null; } catch (e) { }
   copied.then(ok => { if (ok) return toast(w ? said || `Your prompt is copied. Paste it into ${own[0]}.` : `Your prompt is copied. Your browser blocked the new tab: open ${own[0]} and paste it in.`); try { if (w) w.close(); } catch (e) { } ownShow(own, prompt); }); }
-function ownShow(own, prompt) { let m = $('#ownshowbox'); if (m) m.remove(); m = document.createElement('div'); m.id = 'ownshowbox'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Copy your prompt'); m.innerHTML = `<div class="mbox"><h2>Copy your prompt</h2><p class="m">Mess couldn't copy it for you. Select it all, copy it, then open ${esc(own[0])} and paste it in.</p><textarea class="f" id="ownshow" rows="8" readonly aria-label="Your prompt">${esc(prompt)}</textarea><div class="row" style="margin-top:10px"><a class="btn pri" href="${esc(own[1])}" target="_blank" rel="noopener">Open ${esc(own[0])} ↗</a><button class="btn" data-a="ownshut">Close</button></div></div>`; document.body.appendChild(m); const t = $('#ownshow'); if (t) { t.focus(); t.select(); } }
+function ownShow(own, prompt) { let m = $('#ownshowbox'); if (m) m.remove(); m = document.createElement('div'); m.id = 'ownshowbox'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Copy your prompt'); m.innerHTML = `<div class="mbox"><h2>Copy your prompt</h2><p class="m">Mess couldn't copy it for you. Select it all, copy it, then open ${esc(own[0])} and paste it in.</p><textarea class="f" id="ownshow" rows="8" readonly aria-label="Your prompt">${esc(prompt)}</textarea><div class="row" style="margin-top:10px"><a class="btn pri" href="${esc(own[1])}" target="_blank" rel="noopener">Open ${esc(own[0])} ↗</a><button class="icob btn" data-a="ownshut" title="Close" aria-label="Close">${CROSS}</button></div></div>`; document.body.appendChild(m); const t = $('#ownshow'); if (t) { t.focus(); t.select(); } }
 // The prompt for a student with no AI set up in Mess: they copy it, or open it in their own AI. With o.page (the ?
 // panel and Explain), on a story built from open sources, it carries the page bundle (the step's points and their
 // sources, story.js) so their AI teaches from Mess's points. Callers that bring their own material (Fix a mistake,
@@ -132,7 +132,7 @@ const buildPrompt = (q, o = {}) => {
 };
 // Cut without splitting a character in two (a lone half breaks a link).
 function charCut(s, n) { let t = String(s).slice(0, n); if (/[\ud800-\udbff]$/.test(t)) t = t.slice(0, -1); return t; }
-const ownBox = (m) => `<textarea class="f ownp" id="${m.pid}" rows="6" aria-label="Your prompt">${esc(typeof guideText === 'function' ? guideText(m.prompt) : m.prompt)}</textarea><div class="row" style="gap:5px;margin-top:6px">${OWN_AI.map(([n]) => `<button class="gobtn" style="margin:0" data-a="ownsend" data-v="${n}|${m.pid}">Copy and open ${n} ↗</button>`).join('')}<button class="gobtn" style="margin:0" data-a="owncopy" data-v="${m.pid}">Copy</button></div>`;
+const ownBox = (m) => `<textarea class="f ownp" id="${m.pid}" rows="6" aria-label="Your prompt">${esc(typeof guideText === 'function' ? guideText(m.prompt) : m.prompt)}</textarea><div class="row" style="gap:5px;margin-top:6px">${OWN_AI.map(([n]) => `<button class="gobtn" style="margin:0" data-a="ownsend" data-v="${n}|${m.pid}">Copy and open ${n} ↗</button>`).join('')}<button class="icob gobtn" style="margin:0" data-a="owncopy" data-v="${m.pid}" title="Copy" aria-label="Copy">${COPY}</button></div>`;
 const ownGo = (p) => { const id = ownKeep(p); return [...OWN_AI.filter(a => a[0] === db.ownAI), ...OWN_AI.filter(a => a[0] !== db.ownAI)].slice(0, 3).map(([n]) => ({ a: 'ownopen', v: n + '|' + id, label: 'Copy and open ' + n })); };
 const ownLinks = (p) => `<div class="row" style="margin-top:10px">${ownGo(p).map(g => `<button class="btn" data-a="ownopen" data-v="${esc(g.v)}">${esc(g.label)} ↗</button>`).join('')}</div>`;
 function aiNow() {
@@ -191,9 +191,6 @@ Object.assign(act, {
   mcopy: () => { if (ui.mp) copyText(ui.mp.prompt).then(ok => toast(ok ? 'Copied. Paste it into your AI.' : "Couldn't copy that here.")); },
   mdone: () => { const t = $('#manualin').value.trim(); if (!t) { toast('Paste the answer first.'); return; } const m = ui.mp; ui.mp = null; $('#manual').remove(); if (m) m.ok(t); },
   mcancel: () => { const m = ui.mp; ui.mp = null; const b = $('#manual'); if (b) b.remove(); if (m) m.no(new Error('cancel')); }
-});
-Object.assign(act, {
-  teachai: (v) => { db.ownAI = v; save(); render(); }
 });
 Object.assign(act, {
   ownsend: (v) => { const [n, id] = v.split('|'), box = $('#' + id); openOwn(n, box ? box.value : ''); },

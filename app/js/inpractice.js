@@ -11,6 +11,9 @@ const pChip = (n, big) => `<button class="tag${big ? ' big' : ''}" data-a="pract
 const pTopicChip = (n) => `<button class="tag big" data-a="topicopen" data-v="${esc(n)}">${esc(n)}</button>`;
 const practiceOpen = () => !(ui.topic && TOPICS.has(ui.topic)) && ui.ptopic && PRACTICE.has(ui.ptopic) ? PRACTICE.get(ui.ptopic) : null;
 
+// The name of the page open now, a condition, a drug or an In practice page. What works on both asks this, not ui.topic (steps.js, story.js, drafts.js).
+const pageAt = () => ui.topic || (practiceOpen() ? ui.ptopic : '') || '';
+
 // The tiny ?: sits beside something confusing and opens the main ? with a question already written.
 // Nothing is sent until the student presses Ask. One per screen, never beside a button.
 const tinyQ = (prompt) => `<button class="tinyq" data-a="tinyq" data-v="${esc(prompt)}" title="Ask about this" aria-label="Ask about this"><span aria-hidden="true">?</span></button>`;
@@ -28,7 +31,7 @@ const BEYOND = 'Beyond conditions';
 // "No source yet"): it opens the official source and the conditions it comes up with. Search still finds them.
 function beyondFold() {
   const all = [...PRACTICE.values()], open = ui.bopen || {};
-  return `<details class="dd ddinline beyond" data-bf=""${open[''] ? ' open' : ''}><summary class="tlink">${esc(BEYOND)} <span class="m">${all.length}</span> ▾</summary><p class="s m" style="margin:6px 0 8px;max-width:640px">What comes up that isn't a diagnosis or a drug: law, certificates, prevention, safe practice, consultation skills, projects. Mess hasn't written these yet. Each one opens its official source and the conditions it comes up with.</p>${PRACTICE_GROUPS.map(g => { const l = all.filter(p => p.area === g).sort((a, b) => a.name.localeCompare(b.name)); return l.length ? `<details class="dd ddinline bgroup" data-bf="${esc(g)}"${open[g] ? ' open' : ''}><summary class="tlink">${esc(g)} <span class="m">${l.length}</span> ▾</summary><div class="tlist">${l.map(p => `<button class="punw" data-a="practiceopen" data-v="${esc(p.name)}">${esc(p.name)}<span class="s m" style="margin-left:auto">${/^https:\/\//.test(p.url) ? 'Source only' : 'No source yet'}</span></button>`).join('')}</div></details>` : ''; }).join('')}</details>`;
+  return `<details class="dd ddinline beyond" data-bf=""${open[''] ? ' open' : ''}><summary class="tlink">${esc(BEYOND)} <span class="m">${all.length}</span> ▾</summary><p class="s m" style="margin:6px 0 8px;max-width:640px">What comes up that isn't a diagnosis or a drug: law, certificates, prevention, safe practice, consultation skills, projects. ${all.some(p => topicReady(p.name)) ? "Some have Mess's own story. The rest open" : "Mess hasn't written these yet. Each one opens"} ${all.some(p => topicReady(p.name)) ? 'their official source and the conditions they come' : 'its official source and the conditions it comes'} up with.</p>${PRACTICE_GROUPS.map(g => { const l = all.filter(p => p.area === g).sort((a, b) => a.name.localeCompare(b.name)); return l.length ? `<details class="dd ddinline bgroup" data-bf="${esc(g)}"${open[g] ? ' open' : ''}><summary class="tlink">${esc(g)} <span class="m">${l.length}</span> ▾</summary><div class="tlist">${l.map(p => `<button class="${topicReady(p.name) ? 'tready' : 'punw'}" data-a="practiceopen" data-v="${esc(p.name)}">${topicReady(p.name) ? RDY_PX : ''}${esc(p.name)}${topicReady(p.name) ? '' : `<span class="s m" style="margin-left:auto">${/^https:\/\//.test(p.url) ? 'Source only' : 'No source yet'}</span>`}</button>`).join('')}</div></details>` : ''; }).join('')}</details>`;
 }
 // The folds stay as the student left them when the page redraws.
 document.addEventListener('toggle', (e) => { const d = e.target; if (d && d.dataset && 'bf' in d.dataset) { ui.bopen = ui.bopen || {}; ui.bopen[d.dataset.bf] = d.open; } }, true);
@@ -40,7 +43,7 @@ function practiceRow(n, isDrug) {
 }
 
 // Search results on the Topics page, shown under the conditions and drugs.
-function practiceHits(q) { const l = practiceFind(q); return l.length ? `<div class="row" style="gap:6px;margin-top:10px"><span class="s m">${esc(BEYOND)}</span>${l.slice(0, 12).map(p => pChip(p.name, true)).join('')}</div>` : ''; }
+function practiceHits(q, hits) { const l = (hits || findAll(q).practice).map(h => h.t); return l.length ? `<div class="row" style="gap:6px;margin-top:10px"><span class="s m">${esc(BEYOND)}</span>${l.slice(0, 12).map(p => pChip(p.name, true)).join('')}</div>` : ''; }
 const practiceNamed = (q) => { q = String(q || '').trim().toLowerCase(); return q ? [...PRACTICE.values()].find(p => p.name.toLowerCase() === q || p.al.some(a => a.toLowerCase() === q)) : null; };
 
 function practicePage(p) {
@@ -50,13 +53,18 @@ function practicePage(p) {
   const where = country && p.where ? `<p class="s m abroad" style="margin:0 0 12px;max-width:640px">This is a UK source. Check what applies in ${esc(country)}.</p>`
     : flag ? `<p class="s m pwhere" style="margin:0 0 12px;max-width:640px">The source below covers ${esc(p.where)}. ${esc(pJoin(others))} ${others.length > 1 ? 'are' : 'is'} covered separately.${tinyQ(askNation)}</p>` : '';
   const source = safe ? `<p class="s m" style="margin:0 0 2px">Official source</p><p style="margin:0"><a class="rlink" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src || p.url)} ↗</a></p>` : `<p class="s m" style="margin:0">No source is pinned for this one yet.</p>`;
-  return `<section class="tpage ppage"><button class="tlink s" data-a="practiceback">← ${esc(BEYOND)}</button><h1 style="margin:8px 0 2px;font-size:clamp(28px,4vw,44px)">${esc(n)}</h1><div class="s m" style="margin-bottom:12px">${esc(BEYOND)} · ${esc(p.area)}${p.al.length ? ' · also ' + esc(p.al.slice(0, 3).join(', ')) : ''}</div>${where}
-  <div class="card" style="max-width:640px"><p style="margin:0 0 6px"><b>Not written yet</b>${flag ? '' : tinyQ(askTeach)}</p><p class="s m" style="margin:0 0 14px">Mess hasn't written this one. ${safe ? 'Until it has, read it at the source.' : 'It is listed so you know it comes up.'}</p>${source}</div>
-  ${p.rel.length ? `<h3 class="pgh">Comes up with ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : ''}</section>`;
+  const row = typeof draftRow === 'function' ? draftRow(n) : '', drafted = !!row; // the same row, tap and warning as on a condition's page (drafts.js)
+  const head = `<section class="tpage ppage"><button class="tlink s" data-a="practiceback">← ${esc(BEYOND)}</button><h1 style="margin:8px 0 2px;font-size:clamp(28px,4vw,44px)">${esc(n)}</h1><div class="s m" style="margin-bottom:12px">${esc(BEYOND)} · ${esc(p.area)}${p.al.length ? ' · also ' + esc(p.al.slice(0, 3).join(', ')) : ''}</div>${where}`;
+  const with_ = p.rel.length ? `<h3 class="pgh">Comes up with ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : '';
+  // Once Mess's story for it is live it reads as a condition's does, steps and questions included; the official source stays, under it.
+  if (topicReady(n) && storyGet(n)) return `${head}<div class="tgrid sgrid">${storySide(n)}<div style="min-width:0">${storyHTML({ name: n, kind: 'p', al: p.al, rel: p.rel })}<aside class="tside tafter"><div>${source}</div><div>${with_}</div></aside></div></div></section>`;
+  return `${head}${row}
+  <div class="card" style="max-width:640px">${drafted ? '' : `<p style="margin:0 0 6px"><b>Not written yet</b>${flag ? '' : tinyQ(askTeach)}</p><p class="s m" style="margin:0 0 14px">Mess hasn't written this one. ${safe ? 'Until it has, read it at the source.' : 'It is listed so you know it comes up.'}</p>`}${source}</div>
+  ${with_}</section>`;
 }
 
 Object.assign(act, {
-  practiceopen: (v) => { if (!PRACTICE.has(v)) return; ui.ptopic = v; ui.topic = null; ui.citem = null; ui.tform = null; ui.tnew = null; ui.tfedit = null; ui.tdel = null; ui.note = ''; ui.askOpen = false; if (typeof hideLinkPop === 'function') hideLinkPop(); if (ui.page === 'Topics') { ui.fresh = true; window.scrollTo(0, 0); render(); } else go('Topics'); },
+  practiceopen: (v) => { if (!PRACTICE.has(v)) return; if (v !== pageAt()) { sqLeave(); ui.side = null; ui.sideOpen = false; ui.noteK = null; } ui.ptopic = v; ui.topic = null; ui.citem = null; ui.tform = null; ui.tnew = null; ui.tfedit = null; ui.tdel = null; ui.note = ''; ui.askOpen = false; if (typeof hideLinkPop === 'function') hideLinkPop(); if (ui.page === 'Topics') { ui.fresh = true; window.scrollTo(0, 0); render(); } else go('Topics'); },
   practiceback: () => { const p = PRACTICE.get(ui.ptopic); ui.ptopic = null; ui.tq = ''; ui.tview = 'b'; ui.bopen = Object.assign(ui.bopen || {}, { '': true }, p ? { [p.area]: true } : {}); window.scrollTo(0, 0); render(); const f = p && [...document.querySelectorAll('.bgroup')].find(x => x.dataset.bf === p.area); if (f) f.scrollIntoView({ block: 'center' }); }, // back to the list it was opened from, with its group open
   // Open the main ? with the question written in. The student reads it, changes it if they like, then sends it.
   tinyq: (v) => { ui.report = false; ui.askOpen = true; render(); const i = $('#askin'); if (i) { i.value = v; i.focus(); try { i.setSelectionRange(0, 0); } catch (e) { } i.scrollLeft = 0; } }

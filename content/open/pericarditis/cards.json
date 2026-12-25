@@ -11,7 +11,7 @@
    "rows": [
     2
    ],
-   "story_step": "What becomes inflamed"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-usual-cause",
@@ -21,7 +21,7 @@
    "rows": [
     4
    ],
-   "story_step": "What becomes inflamed"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-innate-immunity",
@@ -31,17 +31,7 @@
    "rows": [
     5
    ],
-   "story_step": "What becomes inflamed"
-  },
-  {
-   "id": "pericarditis-autoimmune-timing",
-   "kind": "trap",
-   "front": "When can pericardial symptoms appear in relation to other systemic manifestations of autoimmune disease?",
-   "back": "They sometimes appear before the other systemic manifestations are present.",
-   "rows": [
-    3
-   ],
-   "story_step": "What becomes inflamed"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-pain-quality",
@@ -51,7 +41,7 @@
    "rows": [
     6
    ],
-   "story_step": "How chest pain and other symptoms show"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-pain-relieving-position",
@@ -61,7 +51,7 @@
    "rows": [
     6
    ],
-   "story_step": "How chest pain and other symptoms show"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-painful-joints",
@@ -71,7 +61,7 @@
    "rows": [
     8
    ],
-   "story_step": "How chest pain and other symptoms show"
+   "story_step": "Why does leaning forward matter?"
   },
   {
    "id": "pericarditis-first-imaging",
@@ -81,7 +71,7 @@
    "rows": [
     11
    ],
-   "story_step": "How tests help"
+   "story_step": "How do you make the diagnosis?"
   },
   {
    "id": "pericarditis-second-imaging",
@@ -91,17 +81,7 @@
    "rows": [
     12
    ],
-   "story_step": "How tests help"
-  },
-  {
-   "id": "pericarditis-acute-mri",
-   "kind": "recall",
-   "front": "What typically happens to T2-STIR signal and late gadolinium enhancement on cardiac MRI in the acute phase of pericardial disease?",
-   "back": "Both typically increase.",
-   "rows": [
-    12
-   ],
-   "story_step": "How tests help"
+   "story_step": "How do you make the diagnosis?"
   },
   {
    "id": "pericarditis-chronic-mri",
@@ -111,7 +91,7 @@
    "rows": [
     12
    ],
-   "story_step": "How tests help"
+   "story_step": "How do you make the diagnosis?"
   },
   {
    "id": "pericarditis-colchicine",
@@ -121,7 +101,7 @@
    "rows": [
     14
    ],
-   "story_step": "How treatment changes with the cause and response"
+   "story_step": "What do you give first?"
   },
   {
    "id": "pericarditis-steroids",
@@ -131,7 +111,7 @@
    "rows": [
     14
    ],
-   "story_step": "How treatment changes with the cause and response"
+   "story_step": "What do you give first?"
   },
   {
    "id": "pericarditis-antibiotics",
@@ -141,7 +121,7 @@
    "rows": [
     14
    ],
-   "story_step": "How treatment changes with the cause and response"
+   "story_step": "What do you give first?"
   },
   {
    "id": "pericarditis-fluid-leak",
@@ -151,27 +131,7 @@
    "rows": [
     2
    ],
-   "story_step": "What can recur or complicate the illness"
-  },
-  {
-   "id": "pericarditis-vasculitis-recurrence",
-   "kind": "why",
-   "front": "How could long-term immunosuppressive treatment in vasculitis increase the risk of acute or recurrent pericarditis?",
-   "back": "It might increase exposure to viral infections that could then lead to acute or recurrent pericarditis.",
-   "rows": [
-    17
-   ],
-   "story_step": "What can recur or complicate the illness"
-  },
-  {
-   "id": "pericarditis-constriction-pressures",
-   "kind": "recall",
-   "front": "What happens to the relationship between intrathoracic and intracardiac pressures with respiration in constrictive physiology on echocardiography?",
-   "back": "The pressures dissociate with respiration.",
-   "rows": [
-    20
-   ],
-   "story_step": "What can recur or complicate the illness"
+   "story_step": "What if the sac fills up?"
   },
   {
    "id": "pericarditis-myocarditis-coexistence",
@@ -181,7 +141,47 @@
    "rows": [
     21
    ],
-   "story_step": "What can recur or complicate the illness"
+   "story_step": "Pericarditis or a heart attack?"
+  },
+  {
+   "id": "pericarditis-acute-mri",
+   "kind": "recall",
+   "front": "What typically happens to T2-STIR signal and late gadolinium enhancement on cardiac MRI in the acute phase of pericardial disease?",
+   "back": "Both typically increase.",
+   "rows": [
+    12
+   ],
+   "story_step": "How do you make the diagnosis?"
+  },
+  {
+   "id": "pericarditis-vasculitis-recurrence",
+   "kind": "why",
+   "front": "How could long-term immunosuppressive treatment in vasculitis increase the risk of acute or recurrent pericarditis?",
+   "back": "It might increase exposure to viral infections that could then lead to acute or recurrent pericarditis.",
+   "rows": [
+    17
+   ],
+   "story_step": "Why does leaning forward matter?"
+  },
+  {
+   "id": "pericarditis-constriction-pressures",
+   "kind": "recall",
+   "front": "What happens to the relationship between intrathoracic and intracardiac pressures with respiration in constrictive physiology on echocardiography?",
+   "back": "The pressures dissociate with respiration.",
+   "rows": [
+    20
+   ],
+   "story_step": "What if it stiffens?"
+  },
+  {
+   "id": "pericarditis-ecg-mimics",
+   "kind": "trap",
+   "front": "Which two other conditions can have an ECG that looks like acute pericarditis?",
+   "back": "Early repolarisation and acute myocardial infarction.",
+   "rows": [
+    22
+   ],
+   "story_step": "How do you make the diagnosis?"
   }
  ],
  "edited_by": "claude"

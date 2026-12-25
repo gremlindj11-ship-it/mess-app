@@ -3,43 +3,224 @@
   "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers how germs get into a joint, who is at higher risk, symptoms, hospital treatment, finishing antibiotics, recovery and artificial joints.",
-  "not_covered": "The gaps list when to get urgent help and how long the hospital stay is (held by the figures check).",
-  "idea": "Septic arthritis is a serious joint infection that should be treated as soon as possible, and untreated it can become more serious; it happens when germs get into a joint, and people with septic arthritis are usually admitted to hospital for treatment.",
-  "idea_rows": [2, 11, 6],
+  "covers": "It covers how infection reaches a joint, when to suspect it, joint fluid, crystals, washout and antibiotics, and recovery.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Septic arthritis is a serious joint infection that should be treated as soon as possible.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "The fluid from a hot, swollen joint shows crystals. Is it just gout?",
+    "opts": [
+      "Not necessarily, septic arthritis is still possible",
+      "Yes, crystals rule out infection",
+      "Yes, unless there is a fever"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Crystals in the joint fluid do not rule out septic arthritis. If both may be present, treat for septic arthritis to avoid destruction of the joint.",
+    "rows": [
+      21,
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why do crystals in the joint fluid not settle the diagnosis?",
+    "check": [
+      "Crystals do not rule out septic arthritis",
+      "Gout and pseudogout may also raise the joint white cell count",
+      "If both may be present, treat for septic arthritis to avoid destruction of the joint"
+    ],
+    "rows": [
+      21,
+      22
+    ]
+  },
   "steps": [
     {
-      "h": "Germs in a joint",
+      "h": "How do germs get into a joint?",
       "section": "Pathophysiology",
-      "pts": [{ "row": 2 }, { "row": 11 }, { "row": 12, "short": "Higher risk of septic arthritis: rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes, gonorrhoea, or injecting drugs such as heroin." }]
+      "pts": [
+        {
+          "row": 11
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 14
+        },
+        {
+          "row": 12,
+          "short": "Risk is higher with rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes or gonorrhoea, and in people who inject drugs such as heroin."
+        }
+      ],
+      "more": [
+        {
+          "row": 15
+        }
+      ]
     },
     {
-      "h": "A hot, painful joint",
-      "bridge": "Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away.",
+      "h": "Would you suspect it without a fever?",
       "section": "Presentation",
-      "pts": [{ "row": 3, "short": "Septic arthritis: sudden severe joint pain, being unable to move or bear weight on it, hot, swollen or red skin over it, and a high temperature, though not everyone has one." }, { "row": 4 }]
+      "pts": [
+        {
+          "row": 3,
+          "short": "The main symptoms are sudden severe joint pain, being unable to move or bear weight on it, and hot, swollen or red skin (redness may be harder to see on black or brown skin). Not everyone has a high temperature."
+        },
+        {
+          "row": 16,
+          "short": "Suspect it strongly in anyone with a painful or inflamed joint, with or without a fever. No clinical finding can confirm or exclude it."
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 24,
+          "short": "In rheumatoid arthritis or lupus, immunosuppressive treatment such as corticosteroids or biologics can mask the typical signs, and a flare can be hard to tell from infection."
+        }
+      ],
+      "more": [
+        {
+          "row": 4
+        }
+      ]
     },
     {
-      "h": "Treatment in hospital",
-      "bridge": "People with septic arthritis are usually admitted to hospital for treatment.",
+      "h": "Antibiotics or the needle first?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Without signs of sepsis, sample the joint fluid before starting empirical antibiotics, to avoid a false negative culture. Identifying bacteria is the most important test on the fluid."
+        },
+        {
+          "row": 19,
+          "short": "With sepsis or septic shock, empirical antibiotics must be started as soon as possible. Otherwise they are suggested after joint fluid and blood cultures have been taken."
+        },
+        {
+          "row": 20,
+          "short": "Test the fluid for bacteria, then white cell count with the percentage of neutrophils, then crystals. Keep that order if there is too little fluid for all of them."
+        },
+        {
+          "row": 26
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "PCR of the fluid is recommended if the patient is already on antibiotics, a hard-to-culture organism is suspected, or cultures are negative despite high suspicion."
+        },
+        {
+          "row": 23
+        }
+      ]
+    },
+    {
+      "h": "Crystals: is it just gout?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21
+        },
+        {
+          "row": 22
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "In inflammatory arthritis on immunosuppressive treatment, consider septic arthritis in acute arthritis of one or several joints. Joint aspiration with fluid analysis remains the gold standard."
+        }
+      ]
+    },
+    {
+      "h": "Are antibiotics enough?",
       "section": "Management",
-      "pts": [{ "row": 6, "short": "People with septic arthritis are usually admitted to hospital; treatment may include antibiotics into a vein, joint fluid drainage, and antibiotic tablets for several weeks after discharge." }, { "row": 8 }]
+      "pts": [
+        {
+          "row": 6,
+          "short": "Hospital treatment may include antibiotics into a vein, drainage of fluid from the joint, and antibiotic tablets for several weeks after discharge."
+        },
+        {
+          "row": 28,
+          "short": "Arthroscopic washout is recommended, particularly in larger joints. Open surgery could be considered if there are synovial adhesions or cartilage or bone damage."
+        },
+        {
+          "row": 30
+        },
+        {
+          "row": 10
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Further debridement is suggested if the course is unfavourable, such as increasing pain, fever, unexplained raised CRP or continuing discharge (more in the full wording)."
+        }
+      ]
     },
     {
-      "h": "Afterwards",
-      "bridge": "After septic arthritis, a person may be referred to a physiotherapist to get the joint moving again and help prevent long-term stiffness.",
-      "pts": [{ "row": 9 }, { "row": 10 }],
-      "read_more": [{ "t": "NHS: Septic arthritis", "url": "https://www.nhs.uk/conditions/septic-arthritis/" }]
+      "h": "When can they move it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Septic arthritis",
+          "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 8
+        }
+      ]
     }
   ],
   "remember": [
-    "Septic arthritis is a serious joint infection that should be treated as soon as possible.",
-    "Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away.",
-    "Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back."
+    "No clinical finding can confirm or exclude septic arthritis of a native joint, and a normal CRP does not rule it out.",
+    "Without signs of sepsis, sample the joint fluid before starting empirical antibiotics.",
+    "Crystals in the joint fluid do not rule out septic arthritis."
   ],
-  "moves": [{ "move": "cause first", "step": 1 }],
+  "remember_rows": [
+    [
+      16,
+      17
+    ],
+    [
+      18
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
   "gaps": [
-    { "t": "When to get urgent help" },
-    { "t": "How long the hospital stay is" }
-  ]
+    {
+      "t": "The most common organisms"
+    },
+    {
+      "t": "Which antibiotics, and for how long"
+    },
+    {
+      "t": "The cell count that suggests infection"
+    },
+    {
+      "t": "Septic arthritis in children"
+    }
+  ],
+  "trim": true
 }

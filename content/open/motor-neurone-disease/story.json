@@ -5,167 +5,264 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the types of motor neurone disease, mixed upper and lower motor neurone signs, limb and bulbar onset, mimics, nerve tests, breathing problems, riluzole, ventilation, feeding support and team care.",
   "not_covered": "The gaps list breathing-test cut-offs for ventilation, medicines for saliva and spasticity, riluzole monitoring and advance care planning.",
-  "idea": "Motor neurone disease brings upper and lower motor neurone signs together, usually with normal sensation.",
+  "idea": "Motor neurone disease destroys the nerves that move muscle, in both the brain and the spinal cord. The signs depend on which of the two is being lost.",
   "idea_rows": [
-    14,
-    22
+    3,
+    5
   ],
+  "predict": {
+    "q": "Which pattern should make you think of motor neurone disease?",
+    "opts": [
+      "Numbness and tingling with weak legs and brisk reflexes",
+      "Wasting and twitching with brisk reflexes, and normal feeling",
+      "Weakness that comes and goes, with double vision"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "ALS has upper and lower motor neurone signs together: brisk reflexes with wasting and fasciculations. Sensation is usually normal, and the eye muscles are usually spared.",
+    "rows": [
+      14,
+      15,
+      16,
+      22,
+      3
+    ]
+  },
+  "explain": {
+    "q": "Why does motor neurone disease give brisk reflexes and wasting in the same person?",
+    "check": [
+      "Motor neurones are lost in both the brain and the spinal cord",
+      "Brisk reflexes are an upper motor neurone sign",
+      "Wasting and fasciculations are lower motor neurone signs"
+    ],
+    "rows": [
+      3,
+      15,
+      16
+    ]
+  },
   "steps": [
     {
-      "h": "The nerves that move muscles",
-      "bridge": "Motor neurone disease affects the nerves in the brain and spinal cord that tell muscles what to do.",
+      "h": "What is being lost?",
       "section": "Pathophysiology",
       "pts": [
         {
+          "row": 3,
+          "short": "Motor neurones in the brain and spinal cord. The eye muscles and sphincters are usually spared."
+        },
+        {
           "row": 4,
-          "short": "Amyotrophic lateral sclerosis (ALS) is the most common type."
+          "short": "ALS is the most common type."
+        },
+        {
+          "row": 5,
+          "short": "Primary lateral sclerosis is mainly upper motor neurone, and progressive muscular atrophy mainly lower."
+        },
+        {
+          "row": 7,
+          "short": "Why it happens is not clear. Genes and other factors are thought to combine."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Motor neurone disease affects the nerves in the brain and spinal cord that tell muscles what to do, causing muscle weakness that gets worse over months or years."
         },
         {
           "row": 6,
           "short": "Classic ALS affects both the upper and the lower motor neurones."
         },
         {
-          "row": 5,
-          "short": "Primary lateral sclerosis is mainly upper motor neurone; progressive muscular atrophy is mainly lower motor neurone."
+          "row": 8,
+          "short": "The risk of amyotrophic lateral sclerosis (ALS) is higher in men than women, and smoking has been consistently linked to an increased risk."
         },
         {
-          "row": 7,
-          "short": "The cause is not clear; for most people a combination of certain genes and other factors is thought to be involved."
+          "row": 9,
+          "short": "Motor neurone disease usually affects people over the age of 50, although adults of any age can get it."
+        },
+        {
+          "row": 10,
+          "short": "Sporadic ALS is the most common form of ALS, while familial ALS is usually autosomal dominant."
+        },
+        {
+          "row": 11,
+          "short": "In familial ALS, the most frequent disease-causing variants occur in the SOD1, C9ORF72, FUS and TARDBP genes."
         },
         {
           "row": 12,
           "short": "The C9ORF72 repeat expansion is a major genetic factor in both ALS and frontotemporal dementia."
+        },
+        {
+          "row": 13,
+          "short": "In ALS, the protein TDP-43 moves from the nucleus to the cytoplasm, where it forms insoluble inclusions that are a hallmark of the disease."
         }
       ]
     },
     {
-      "h": "Two sets of signs together",
-      "bridge": "The key characteristic of ALS is upper and lower motor neurone signs together.",
+      "h": "What gives it away?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 14,
+          "short": "Upper and lower motor neurone signs together."
+        },
+        {
           "row": 15,
-          "short": "Upper motor neurone: hyperreflexia, poor dexterity, incoordination and spasticity."
+          "short": "Upper: brisk reflexes, spasticity, clumsy and uncoordinated hands."
         },
         {
           "row": 16,
-          "short": "Lower motor neurone: muscle atrophy and fasciculations."
+          "short": "Lower: wasting and fasciculations."
         },
         {
           "row": 22,
-          "short": "Sensory function is usually normal, and there are no sphincter problems."
+          "short": "Feeling is usually normal, and there are no sphincter problems."
         },
         {
-          "row": 3,
-          "short": "The extraocular muscles are usually spared."
+          "row": 19,
+          "short": "The weakness is usually painless."
         }
       ]
     },
     {
-      "h": "How it starts",
-      "bridge": "Most patients with ALS first have asymmetric lower motor neurone symptoms in an arm or leg.",
+      "h": "How does it start?",
       "section": "Presentation",
       "pts": [
         {
           "row": 17,
-          "short": "Common early signs: hand weakness, shoulder girdle weakness and foot drop."
-        },
-        {
-          "row": 19,
-          "short": "The progressive weakness is usually painless."
+          "short": "Most often in one arm or leg: a weak hand, a weak shoulder or a foot drop."
         },
         {
           "row": 20,
-          "short": "Bulbar-onset ALS typically presents with dysarthria and dysphagia."
+          "short": "Bulbar onset typically brings slurred speech and trouble swallowing."
         },
         {
           "row": 21,
-          "short": "Atrophy and fasciculations of the tongue are often seen in bulbar onset."
+          "short": "Look at the tongue: it is often wasted and twitching."
         },
         {
           "row": 23,
-          "short": "Behavioural changes are frequent: apathy is the most common, and others include disinhibition and loss of empathy."
+          "short": "Behaviour changes are frequent. Apathy is the most common."
         },
         {
           "row": 24,
-          "short": "Some patients have pathological crying and laughing, also called emotional lability."
+          "short": "Some patients cry or laugh when they don't mean to."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Symptoms of motor neurone disease at first may include stiff or weak hands with trouble gripping, weak legs with tripping or foot drop, and twitches, spasms or cramps."
+        },
+        {
+          "row": 25,
+          "short": "As motor neurone disease gets worse, a person may have problems breathing, swallowing and speaking, drool, have changes in mood and personality, and be unable to walk or move."
         }
       ]
     },
     {
-      "h": "Rule out the mimics",
-      "bridge": "Motor neurone disease can be difficult to diagnose in the early stages.",
+      "h": "What must you rule out?",
       "section": "Investigations",
       "pts": [
         {
           "row": 28,
-          "short": "Mainly upper motor neurone signs: exclude cervical spondylotic myelopathy or radiculopathy, hereditary spastic paraplegia and multiple sclerosis."
+          "short": "Mainly upper signs: exclude cervical myelopathy, multiple sclerosis and hereditary spastic paraplegia."
         },
         {
           "row": 29,
-          "short": "Only lower motor neurone features: rule out plexopathy, neuropathy such as multifocal motor neuropathy, and myopathies."
+          "short": "Only lower signs: rule out multifocal motor neuropathy, CIDP and inclusion body myositis (more are in the full wording)."
         },
         {
           "row": 30,
-          "short": "Bulbar signs: exclude myasthenia, infiltrating tumours, and infectious and autoimmune causes."
+          "short": "Bulbar signs: exclude myasthenia gravis and tumours."
         },
         {
           "row": 33,
-          "short": "EMG and nerve conduction studies identify mimics and demonstrate the loss of motor units."
+          "short": "EMG and nerve conduction studies pick up mimics and show the loss of motor units."
         },
         {
           "row": 34,
-          "short": "At onset, conduction in sensory and motor fibres is normal, while EMG detects lower motor neurone lesions."
+          "short": "At the start, nerve conduction is normal while EMG finds lower motor neurone damage."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "When a GP thinks someone might have motor neurone disease, they may refer them to a neurologist; tests used to help diagnose it include blood tests, tests of how well the nerves are working, and an MRI scan to help rule out other conditions."
+        },
+        {
+          "row": 32,
+          "short": "Motor neurone disease can be difficult to diagnose in the early stages, but can usually be confirmed as symptoms get worse."
+        },
+        {
+          "row": 35,
+          "short": "Under the El Escorial criteria, a diagnosis of ALS requires progressive weakness spreading within a region or to other regions, with evidence of both lower and upper motor neurone involvement."
         }
       ]
     },
     {
-      "h": "Breathing at night",
-      "bridge": "Respiratory failure is the primary cause of death in motor neurone disease.",
-      "section": "Complications",
+      "h": "Are they breathing well at night?",
+      "section": "Presentation",
       "pts": [
         {
           "row": 26,
-          "short": "Weak respiratory muscles can cause nocturnal hypoventilation, with morning headaches, orthopnoea, poor concentration, unrefreshing sleep and daytime sleepiness."
+          "short": "Ask about morning headaches, poor sleep, sleepiness in the day and breathlessness lying flat."
         },
         {
           "row": 27,
-          "short": "Breathlessness is often not a good indicator, as limb weakness may stop patients exerting themselves enough to feel it."
+          "short": "Breathlessness alone is a poor guide, because weak limbs may stop them exerting themselves."
         },
         {
           "row": 36,
-          "short": "Forced vital capacity may not fully reflect early weakness; sniff nasal and maximum mouth inspiratory pressures may be better indicators."
+          "short": "Forced vital capacity may miss early weakness. Sniff and mouth pressures may be better."
         }
       ]
     },
     {
-      "h": "Slow it and support",
-      "bridge": "There is no cure at present, but treatments can ease symptoms and support quality of life.",
+      "h": "What helps?",
       "section": "Management",
       "pts": [
         {
           "row": 38,
-          "short": "In people with ALS, riluzole can help slow down progression."
-        },
-        {
-          "row": 39,
-          "short": "Riluzole is intended to reduce excitotoxicity from glutamate."
+          "short": "Riluzole can help slow ALS down."
         },
         {
           "row": 40,
-          "short": "Non-invasive ventilation can improve survival and quality of life."
+          "short": "Non-invasive ventilation can improve both survival and quality of life."
         },
         {
           "row": 41,
-          "short": "In ALS, percutaneous gastrostomy also prolongs survival."
-        },
-        {
-          "row": 42,
-          "short": "Medicines may ease stiffness or cramps, drooling and breathlessness."
+          "short": "In ALS, a gastrostomy is recommended too, and both prolong survival."
         },
         {
           "row": 44,
-          "short": "Care from a specialist multidisciplinary team is strongly recommended."
+          "short": "Care from a specialist multidisciplinary team is strongly recommended, and improves survival."
+        },
+        {
+          "row": 42,
+          "short": "Medicines may ease stiffness, cramps, drooling and breathlessness."
+        },
+        {
+          "row": 45,
+          "short": "Respiratory failure is the main cause of death."
+        }
+      ],
+      "more": [
+        {
+          "row": 37,
+          "short": "Motor neurone disease has no cure at present, but treatments can ease symptoms and support quality of life."
+        },
+        {
+          "row": 43,
+          "short": "Support for motor neurone disease may include physiotherapy, dietary advice, mobility and eating aids, home adaptations, help with personal care, speech and language therapy, communication aids and talking therapy."
+        },
+        {
+          "row": 46,
+          "short": "Factors associated with a poor prognosis in motor neurone disease include bulbar onset, frontotemporal dementia, older age at diagnosis, rapid progression, a c9orf72 gene repeat expansion, a delay in diagnosis and a low forced vital capacity at diagnosis."
+        },
+        {
+          "row": 39,
+          "short": "The primary goal of riluzole was to reduce excitotoxicity, particularly from glutamate."
         }
       ],
       "read_more": [
@@ -177,9 +274,21 @@
     }
   ],
   "remember": [
-    "Sensory function is usually normal in ALS, and there are no sphincter problems.",
-    "Breathlessness is often not a good indicator of respiratory muscle weakness in motor neurone disease.",
-    "Riluzole can help slow progression in ALS, and non-invasive ventilation can improve survival and quality of life."
+    "Upper and lower motor neurone signs together, with normal sensation.",
+    "Breathlessness is a poor guide to weak breathing muscles in motor neurone disease.",
+    "Non-invasive ventilation can improve survival and quality of life."
+  ],
+  "remember_rows": [
+    [
+      14,
+      22
+    ],
+    [
+      27
+    ],
+    [
+      40
+    ]
   ],
   "moves": [
     {
@@ -200,5 +309,6 @@
     {
       "t": "Advance care planning and end-of-life care"
     }
-  ]
+  ],
+  "trim": true
 }

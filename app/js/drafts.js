@@ -6,7 +6,7 @@
 //  - nothing here writes to `db`, nothing here is sent to an AI, and a line with a dose is hidden even if one gets in;
 //  - the file is fetched only when a condition or drug without a story is opened (`draftLoad`), never as Mess starts.
 // A draft: { status:'unchecked', written, idea, steps:[{ h, bridge, pts:[{ t, src }] }], remember:[], gaps:[], sources:[] },
-// keyed by the topic's listed name. Every string is plain text and is escaped here. Checked by tests/draft-stories.test.js.
+// keyed by the topic's listed name, or an In practice page's (PRACTICE in assets/topics.js). Every string is plain text and is escaped here. Checked by tests/draft-stories.test.js.
 let DRAFT_LOAD = null, DRAFT_TRIED = 0;
 const draftSet = () => window.MESS_TEST_DRAFTS || (typeof DRAFTS !== 'undefined' ? DRAFTS : null);
 const draftFor = (n) => { const d = (draftSet() || {})[n]; return d && d.status === 'unchecked' && Array.isArray(d.steps) && d.steps.length && !(typeof STORIES !== 'undefined' && STORIES[n]) ? d : null; };
@@ -16,7 +16,7 @@ const draftDose = (t) => /\d\s?(mg|mcg|micrograms?|nanograms?|g|kg|ml|l|litres?|
 const DRAFT_FLAG = '<span class="aiflag sm dflag">Not checked yet</span>';
 // The row on a topic page. The first time it is asked for, it fetches the drafts and redraws if this topic has one.
 function draftRow(n) {
-  if (!draftSet()) { draftLoad().then(() => { if (draftFor(n) && ui.page === 'Topics' && ui.topic === n && !document.getElementById('drow')) render(); }); return ''; }
+  if (!draftSet()) { draftLoad().then(() => { if (draftFor(n) && ui.page === 'Topics' && pageAt() === n && !document.getElementById('drow')) render(); }); return ''; }
   return draftFor(n) ? `<div class="drow" id="drow">${DRAFT_FLAG}<span>Mess has a draft story for this.</span><button class="btn sm" data-a="draftask" aria-haspopup="dialog">Read the draft</button></div>` : ''; }
 function draftPaint() {
   let m = document.getElementById('draftbox'); const s = ui.draft, d = s && draftFor(s.n);
@@ -35,7 +35,7 @@ function draftPaint() {
   const x = m.querySelector('.dbody'); if (x) { x.scrollTop = 0; x.focus(); }
 }
 Object.assign(act, {
-  draftask: () => { const n = ui.topic; if (!draftFor(n)) return; ui.draft = { n, read: false }; draftPaint(); },
+  draftask: () => { const n = pageAt(); if (!draftFor(n)) return; ui.draft = { n, read: false }; draftPaint(); },
   draftread: () => { if (!ui.draft) return; ui.draft.read = true; draftPaint(); },
   draftshut: () => { ui.draft = null; draftPaint(); const b = document.querySelector('[data-a=draftask]'); if (b) b.focus(); }
 });

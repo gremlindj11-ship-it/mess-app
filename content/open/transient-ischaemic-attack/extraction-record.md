@@ -30,3 +30,5 @@ Rows rewritten by Claude (new rows, see below): 44-46
 Claude wrote these rows and therefore cannot check them.
 
 Row 43 leaves out when car drivers must tell DVLA. DVLA guidance (updated November 2025) gives car drivers the same no-notification rule after several TIAs, with time off driving after each one.
+
+Claude wrote rows 47-52 (24 Dec 2026, student read) and therefore cannot check them.

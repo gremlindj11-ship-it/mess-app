@@ -5,103 +5,180 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how morphine works, when it is used, constipation, slow breathing and naloxone, the combination with benzodiazepines, and how to stop.",
   "not_covered": "The gaps list doses, conversion between opioids and naloxone doses.",
-  "idea": "Morphine acts on mu receptors, which explains both its pain relief and its dangers, slow breathing and a slow gut.",
+  "idea": "Morphine acts on opioid receptors in the brain and the gut. So the same drug can make someone sleepy, slow their breathing and slow their bowels.",
   "idea_rows": [
     3,
+    5,
     10
   ],
+  "predict": {
+    "q": "Someone is about to start long-term morphine. Their bowels are fine today. What do you do about constipation?",
+    "opts": [
+      "Wait and see if it happens",
+      "Tell them to take a fibre supplement",
+      "Start a laxative at the same time"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "A laxative is strongly recommended from the start of long-term opioids, to prevent it. Fibre-based bulking agents may worsen bloating and are generally contraindicated once opioids cause constipation.",
+    "rows": [
+      7,
+      9
+    ]
+  },
+  "explain": {
+    "q": "How do you deal with constipation from morphine, and why?",
+    "check": [
+      "Start a laxative with long-term opioids",
+      "An osmotic laxative such as macrogol first",
+      "Mu receptors in the gut slow movement and soak up fluid"
+    ],
+    "rows": [
+      7,
+      8,
+      5
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Morphine is an opioid painkiller.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Opioids bind mu, kappa and delta receptors. Mu receptors are the main mediators of sedation, gut effects and respiratory depression."
+          "short": "It binds opioid receptors. The mu receptor is the main one behind euphoria, sedation, a slow gut and slow breathing."
+        },
+        {
+          "row": 5,
+          "short": "In the gut, that slows movement, soaks up more fluid and tightens the sphincters."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Morphine is used for severe pain.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
           "row": 2,
-          "short": "Examples are pain after an operation or injury, from cancer, or during end of life care."
+          "short": "Severe pain: after an operation or injury, from cancer, or at the end of life."
         },
         {
-          "row": 7,
-          "short": "When an opioid is prescribed for long-term use, starting a laxative at the same time is strongly recommended."
+          "row": 26,
+          "short": "Breakthrough pain is a short, sharp flare on top of pain that is otherwise controlled."
+        },
+        {
+          "row": 27,
+          "short": "In cancer it is usually managed with a rescue dose, generally of a short-acting opioid."
         }
       ]
     },
     {
-      "h": "Side effects",
-      "bridge": "Common side effects of morphine include constipation, nausea, sleepiness and confusion.",
+      "h": "How do you keep the bowels moving?",
+      "section": "Management",
       "pts": [
         {
-          "row": 5,
-          "short": "Opioids activate mu receptors in the gut, which slows movement, absorbs more fluid and tightens sphincters."
+          "row": 7,
+          "short": "For long-term use, start a laxative at the same time."
+        },
+        {
+          "row": 8,
+          "short": "An osmotic laxative, in particular macrogol, is the preferred first choice."
+        },
+        {
+          "row": 9,
+          "short": "Avoid fibre-based bulking agents. They may worsen bloating."
         },
         {
           "row": 6,
           "short": "Unlike sedation or nausea, constipation often persists."
-        },
-        {
-          "row": 8,
-          "short": "Osmotic laxatives, in particular macrogol, are the preferred first-line treatment."
-        },
-        {
-          "row": 10,
-          "short": "Respiratory depression begins with lethargy, depressed consciousness and small pupils."
-        },
-        {
-          "row": 11,
-          "short": "Treatment involves naloxone with airway management and continuous assessment of oxygenation and ventilation."
-        },
-        {
-          "row": 13,
-          "short": "Naloxone has a short half-life, so breathing may slow again and another dose may be needed."
         }
       ]
     },
     {
-      "h": "Cautions and interactions",
-      "bridge": "Morphine may not be suitable for some people.",
+      "h": "Who needs extra care?",
+      "section": "Management",
       "pts": [
         {
           "row": 14,
-          "short": "Examples are people with asthma, a bowel obstruction, a head injury or a past addiction."
+          "short": "It may not suit someone with asthma, a bowel obstruction, a head injury, or liver or heart disease."
         },
         {
           "row": 15,
-          "short": "One review suggests avoiding it in advanced chronic kidney disease."
-        },
-        {
-          "row": 18,
-          "short": "With benzodiazepines, the risks of sedation, respiratory depression, coma and death increase."
+          "short": "In advanced kidney disease, one review suggests avoiding it and lists alternatives such as fentanyl or buprenorphine."
         },
         {
           "row": 19,
-          "short": "Benzodiazepines and opioids should be prescribed together only if there is no alternative."
+          "short": "Only combine it with a benzodiazepine if there is no alternative, at the lowest dose for the shortest time."
+        },
+        {
+          "row": 18,
+          "short": "Together they raise the risk of sedation, slow breathing, coma and death."
+        },
+        {
+          "row": 16,
+          "short": "It isn't usually used while breastfeeding."
+        },
+        {
+          "row": 17,
+          "short": "In pregnancy it crosses the placenta, and the newborn may have withdrawal."
         }
       ]
     },
     {
-      "h": "Monitoring and stopping",
-      "bridge": "Prolonged use of opioids may lead to dependence, even at therapeutic doses.",
+      "h": "Are they breathing too slowly?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "First they are drowsy with small pupils. Then breathing turns slow or shallow, and they can become hypoxic."
+        },
+        {
+          "row": 11,
+          "short": "Give naloxone, manage the airway, and keep checking oxygen and breathing."
+        },
+        {
+          "row": 12,
+          "short": "Naloxone competes for the opioid receptors, so it reverses the effects."
+        },
+        {
+          "row": 13,
+          "short": "It wears off quickly. Breathing can slow again, so they may need another dose."
+        },
+        {
+          "row": 25,
+          "short": "In the emergency department it is titrated, to get them breathing without sudden withdrawal."
+        },
+        {
+          "row": 24,
+          "short": "People used to opioids often respond to low doses."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it?",
+      "section": "Management",
       "pts": [
         {
           "row": 22,
-          "short": "At the end of treatment, the dose should be tapered slowly, which can take weeks or months."
+          "short": "Taper it slowly, to limit withdrawal."
         },
         {
           "row": 21,
-          "short": "Withdrawal brings shivers, diarrhoea, insomnia, sweating and body aches."
+          "short": "Withdrawal brings shivers, sweating, diarrhoea, poor sleep, aches and agitation."
+        },
+        {
+          "row": 20,
+          "short": "Long use may lead to dependence, even at normal doses."
         },
         {
           "row": 23,
-          "short": "If sensitivity to pain increases on long-term treatment, consider hyperalgesia."
+          "short": "Getting more sensitive to pain on long-term opioids? Consider hyperalgesia."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Common side effects of morphine include constipation, nausea or vomiting, sleepiness, dizziness, confusion, headaches and itchy skin or rash."
         }
       ],
       "read_more": [
@@ -110,12 +187,45 @@
           "url": "https://www.nhs.uk/medicines/morphine/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Signs of too much include confusion, slurred speech, blue or purple lips, very small pupils, heavy snoring, trouble breathing, and not responding."
+        },
+        {
+          "row": 33,
+          "short": "If anyone may have taken too much: 999 immediately."
+        },
+        {
+          "row": 31,
+          "short": "Too much, and unconscious, struggling to breathe or not breathing, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 28,
+          "short": "Missed a dose: take it when they remember, or ask a pharmacist or doctor if it is hours late. If the next is nearly due, skip it. Never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Start a laxative when an opioid is prescribed for long-term use.",
-    "Drowsiness, small pupils and slow breathing need naloxone and airway care.",
-    "Taper slowly at the end of treatment."
+    "Drowsy with small pupils: think slow breathing from the opioid.",
+    "Naloxone goes together with airway management.",
+    "Start a laxative when you start a long-term opioid."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      7
+    ]
   ],
   "moves": [
     {
@@ -133,5 +243,6 @@
     {
       "t": "Naloxone doses"
     }
-  ]
+  ],
+  "trim": true
 }

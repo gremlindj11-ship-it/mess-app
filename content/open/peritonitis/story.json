@@ -1,146 +1,210 @@
 {
   "topic": "Peritonitis",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers primary, secondary and tertiary peritonitis, abdominal pain with rigidity and sepsis, CT, intravenous antibiotics with source control, and spontaneous bacterial peritonitis in cirrhosis.",
   "not_covered": "The gaps list antibiotic choice by local guideline, the ascitic neutrophil cut-off and treatment of peritoneal dialysis peritonitis.",
-  "idea": "A rigid, painful abdomen with fever suggests peritonitis; resuscitate, give intravenous antibiotics and control the source.",
+  "idea": "The lining of the abdomen is infected, most often because something inside has leaked. Antibiotics alone will not close the hole, so you also have to find the source and control it.",
   "idea_rows": [
-    14,
-    12,
-    27,
-    28,
-    19
+    2,
+    4,
+    28
   ],
+  "predict": {
+    "q": "Someone with cirrhosis and ascites becomes confused, with no abdominal pain. What do they need?",
+    "opts": [
+      "Nothing for the abdomen, as there is no pain",
+      "A sample of the ascites",
+      "To wait until the pain shows where the problem is"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "People with cirrhosis, ascites and altered mental status should have a diagnostic paracentesis for suspected spontaneous bacterial peritonitis. Some people with it have no abdominal pain.",
+    "rows": [
+      19,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why do you sample the ascites when someone with cirrhosis becomes confused?",
+    "check": [
+      "Altered mental status can be a sign of spontaneous bacterial peritonitis",
+      "Some people with it have no abdominal pain",
+      "Antibiotics must start directly once it is diagnosed"
+    ],
+    "rows": [
+      19,
+      20,
+      30
+    ]
+  },
   "steps": [
     {
-      "h": "Three types of peritonitis",
-      "bridge": "Peritonitis is infection of the lining of the abdomen, and can become life threatening if untreated.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Secondary peritonitis is the most common form. It results from a perforated gastrointestinal tract or infected abdominal organs."
-        },
-        {
-          "row": 3,
-          "short": "Primary peritonitis is rare and has no perforation. It mainly affects infants, young children and people with cirrhosis."
-        },
-        {
-          "row": 5,
-          "short": "Tertiary peritonitis is recurrent infection that follows primary or secondary peritonitis."
-        },
-        {
-          "row": 10,
-          "short": "After a stomach or duodenal perforation, acid and digestive enzymes cause a chemical injury first."
-        }
-      ]
-    },
-    {
-      "h": "A painful, rigid abdomen",
-      "bridge": "Peritonitis causes abdominal pain and signs of infection.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 14,
+          "short": "A rigid abdomen suggests peritonitis."
+        },
+        {
           "row": 12,
-          "short": "Symptoms include abdominal pain, fever or shivering, a rapid heartbeat, and passing little or no urine."
+          "short": "Expect abdominal pain, fever or shivering, a fast heart rate and little or no urine."
         },
         {
           "row": 13,
-          "short": "There might also be loss of appetite, nausea or vomiting, and a swollen abdomen."
-        },
-        {
-          "row": 14,
-          "short": "Abdominal rigidity suggests peritonitis."
+          "short": "There might be vomiting, no appetite and a swollen abdomen too."
         },
         {
           "row": 15,
-          "short": "Low blood pressure, lactic acidosis, low urine output and acute confusion are signs of ongoing sepsis."
+          "short": "Low blood pressure, acidosis, little urine or new confusion mean ongoing sepsis."
         }
       ]
     },
     {
-      "h": "Look for the source",
-      "bridge": "The cause of peritonitis decides which operation or procedure is needed.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 6,
-          "short": "Causes include a burst ulcer or appendix, Crohn's disease, diverticulitis, pancreatitis, surgery, injury, pelvic inflammatory disease and cirrhosis."
-        },
-        {
-          "row": 25,
-          "short": "In stable people with non-biliary infection, contrast-enhanced CT is the gold standard."
-        },
-        {
-          "row": 23,
-          "short": "After bowel surgery, the most common cause is an anastomotic leak."
-        },
-        {
-          "row": 24,
-          "short": "No clinical sign or blood test is absolutely specific for postoperative peritonitis."
-        }
-      ]
-    },
-    {
-      "h": "Resuscitate and control the source",
-      "bridge": "Peritonitis is treated in hospital, usually with intravenous antibiotics.",
+      "h": "What do you do?",
       "section": "Management",
       "pts": [
         {
           "row": 27,
-          "short": "Care rests on timely diagnosis, source control and early antimicrobials, with fluids and vasopressors in critical illness."
+          "short": "Diagnose early, start antibiotics early, control the source, and give fluids. Add vasopressors if critically ill."
         },
         {
           "row": 28,
-          "short": "Intervention aims to find the cause, drain collections and control the origin of the sepsis."
+          "short": "Find the cause, drain any collections and control the source of the sepsis."
+        },
+        {
+          "row": 26,
+          "short": "They need hospital treatment, usually with intravenous antibiotics."
         },
         {
           "row": 29,
-          "short": "Some people might need an operation, such as removal of a burst appendix."
+          "short": "They might need an operation, for example to remove a burst appendix."
         }
       ]
     },
     {
-      "h": "Cirrhosis: tap the ascites",
-      "bridge": "Spontaneous bacterial peritonitis almost always occurs in people with cirrhosis and ascites.",
+      "h": "How do you find the source?",
       "section": "Investigations",
       "pts": [
         {
-          "row": 19,
-          "short": "Abdominal pain or tenderness, fever or altered mental status should prompt a diagnostic paracentesis."
+          "row": 25,
+          "short": "If they are stable and it isn't biliary, contrast CT is the gold standard."
         },
         {
-          "row": 20,
-          "short": "Some people have no abdominal pain."
+          "row": 6,
+          "short": "Think of a burst ulcer or appendix, diverticulitis, Crohn's, pancreatitis, pelvic inflammatory disease or recent surgery."
         },
         {
-          "row": 21,
-          "short": "A prolonged prothrombin time does not rule out paracentesis."
+          "row": 23,
+          "short": "After an operation, the most common cause is a leaking join in the bowel."
         },
         {
-          "row": 22,
-          "short": "Infection increases the number of neutrophils in ascitic fluid."
+          "row": 24,
+          "short": "It is hard to spot then, because no single sign or blood test is specific enough."
+        }
+      ],
+      "more": [
+        {
+          "row": 32,
+          "short": "In low- and middle-income countries, small bowel perforation is usually due to typhoid fever, and causes peritonitis more often than in Western countries."
         }
       ]
     },
     {
-      "h": "Treat spontaneous infection early",
-      "bridge": "In spontaneous bacterial peritonitis there is no perforation to repair.",
+      "h": "Why does it get so bad?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Secondary peritonitis is the most common form: the gut has leaked, or an abdominal organ is infected."
+        },
+        {
+          "row": 10,
+          "short": "When the stomach or duodenum perforates, acid and enzymes cause a chemical injury first."
+        },
+        {
+          "row": 11,
+          "short": "Faecal peritonitis comes from the colon, the end of the ileum, a ruptured appendix or a leaking join."
+        },
+        {
+          "row": 3,
+          "short": "Primary peritonitis is rare, with no leak and no source found."
+        },
+        {
+          "row": 16,
+          "short": "A very small tear can seal quickly, so the peritonitis stays in one place."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Peritonitis is an infection of the inner lining of the abdomen that can become life threatening if left untreated."
+        },
+        {
+          "row": 5,
+          "short": "Tertiary peritonitis is recurrent infection that follows primary or secondary peritonitis."
+        }
+      ]
+    },
+    {
+      "h": "What if they have cirrhosis?",
       "section": "Management",
       "pts": [
         {
+          "row": 17,
+          "short": "Spontaneous bacterial peritonitis almost always occurs in people with cirrhosis and ascites."
+        },
+        {
+          "row": 19,
+          "short": "With pain, fever or confusion, they should have a diagnostic paracentesis."
+        },
+        {
+          "row": 20,
+          "short": "Some have no abdominal pain at all."
+        },
+        {
+          "row": 22,
+          "short": "Infection raises the neutrophils in the fluid."
+        },
+        {
+          "row": 21,
+          "short": "A prolonged prothrombin time is not a reason to avoid the tap."
+        },
+        {
           "row": 30,
-          "short": "Once it is diagnosed, empirical antibiotics must be started directly."
+          "short": "Once it is diagnosed, antibiotics must start directly."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "If an organism is isolated, it is most commonly a Gram-negative enteric organism, such as Escherichia coli or Klebsiella pneumoniae."
         },
         {
           "row": 31,
           "short": "Adding albumin to antibiotics reduces renal impairment and in-hospital mortality."
+        }
+      ]
+    },
+    {
+      "h": "What if they are on peritoneal dialysis?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "The fluid in the bag might look cloudier than usual, or have white flecks."
         },
         {
-          "row": 18,
-          "short": "When an organism is found, it is most commonly Gram-negative, such as Escherichia coli or Klebsiella pneumoniae."
+          "row": 9,
+          "short": "The usual cause is Gram-positive bacteria, often from the skin."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Bacteria in peritoneal dialysis equipment can rarely cause peritonitis."
         }
       ],
       "read_more": [
@@ -152,9 +216,20 @@
     }
   ],
   "remember": [
-    "Abdominal rigidity suggests peritonitis.",
-    "Secondary peritonitis needs antibiotics and control of the source.",
-    "Someone with ascites who becomes confused or feverish needs an ascitic tap."
+    "A rigid abdomen suggests peritonitis.",
+    "Find the source, drain it and control it.",
+    "Cirrhosis and ascites with pain, fever or confusion: take a diagnostic sample."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      28
+    ],
+    [
+      19
+    ]
   ],
   "moves": [
     {
@@ -172,5 +247,6 @@
     {
       "t": "How peritoneal dialysis peritonitis is treated"
     }
-  ]
+  ],
+  "trim": true
 }

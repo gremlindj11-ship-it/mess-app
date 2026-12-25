@@ -10,9 +10,16 @@ import { mkdtempSync, mkdirSync, cpSync, readdirSync, writeFileSync, readFileSyn
 import { tmpdir, cpus } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createServer } from 'node:net';
 
 const here = dirname(fileURLToPath(import.meta.url)), app = join(here, '..', 'app');
-const port = 8800 + Math.floor(Math.random() * 90), url = `http://localhost:${port}`;
+// 24 Dec 2026: the port was picked at random and never checked. One day it landed on a preview server left open on an older
+// copy of the app, so a whole run tested that copy instead. Both ports (this one, and +300 for the test-only copy) must be free.
+const free = (n) => new Promise(ok => { const s = createServer(); s.once('error', () => ok(false)); s.listen(n, () => s.close(() => ok(true))); });
+let port = 0; for (let i = 0, from = Math.floor(Math.random() * 90); i < 90 && !port; i++) { const n = 8800 + (from + i) % 90; if (await free(n) && await free(n + 300)) port = n; }
+if (!port) { console.log('Error: no free port between 8800 and 8889. Close the servers left open there and run again.'); process.exit(1); }
+process.env.MESS_RUN = String(process.pid); // serve.mjs stops by itself when the run that started it has gone
+const url = `http://localhost:${port}`;
 const NOAPP = !existsSync(join(app, 'index.html')); // the public copy has no app, so only the tool tests run there
 const server = NOAPP ? { kill() {} } : spawn('node', [join(here, 'serve.mjs'), app, String(port)], { stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 900));

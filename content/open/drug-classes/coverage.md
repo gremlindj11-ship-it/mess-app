@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 60. Checked by at least one checker: 47. **Agreed by two: 47.**
-- Checklist items: 107. **With an agreed statement: 47.** Partly: 0. Written but not agreed: 13. Nothing found in the sources: 47.
+- Statements written: 60. Checked by at least one checker: 60. **Agreed by two: 60.**
+- Checklist items: 107. **With an agreed statement: 60.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 47.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -54,24 +54,24 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-tramadol-questions | 1 | 1 |
 | nhs-trimethoprim-questions | 1 | 1 |
 | nhs-valsartan-questions | 1 | 1 |
-| mhra-par-gliclazide | 1 | 0 |
-| mhra-par-metformin | 1 | 0 |
-| mhra-par-dapagliflozin | 1 | 0 |
-| mhra-par-empagliflozin | 1 | 0 |
-| mhra-par-pregabalin | 1 | 0 |
-| nhs-alendronic-acid-about | 1 | 0 |
-| nhs-buprenorphine-about | 1 | 0 |
-| nhs-clopidogrel-about | 1 | 0 |
-| nhs-ibuprofen-about | 1 | 0 |
-| nhs-lithium-about | 1 | 0 |
-| nhs-low-dose-aspirin-about | 1 | 0 |
-| nhs-salbutamol-about | 1 | 0 |
-| nhs-thiamine-about | 1 | 0 |
+| mhra-par-gliclazide | 1 | 1 |
+| mhra-par-metformin | 1 | 1 |
+| mhra-par-dapagliflozin | 1 | 1 |
+| mhra-par-empagliflozin | 1 | 1 |
+| mhra-par-pregabalin | 1 | 1 |
+| nhs-alendronic-acid-about | 1 | 1 |
+| nhs-buprenorphine-about | 1 | 1 |
+| nhs-clopidogrel-about | 1 | 1 |
+| nhs-ibuprofen-about | 1 | 1 |
+| nhs-lithium-about | 1 | 1 |
+| nhs-low-dose-aspirin-about | 1 | 1 |
+| nhs-salbutamol-about | 1 | 1 |
+| nhs-thiamine-about | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Drug class | aciclovir: class named by the NHS source | agreed | 2 |
-| 2 | Drug class | alendronic acid: class named by the NHS source | written, not agreed | 54 |
+| 2 | Drug class | alendronic acid: class named by the NHS source | agreed | 54 |
 | 3 | Drug class | allopurinol: class named by the NHS source | nothing found |  |
 | 4 | Drug class | amlodipine: class named by the NHS source | agreed | 3 |
 | 5 | Drug class | amoxicillin: class named by the NHS source | agreed | 4 |
@@ -83,15 +83,15 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Drug class | carbimazole: class named by the NHS source | nothing found |  |
 | 12 | Drug class | cetirizine: class named by the NHS source | agreed | 10 |
 | 13 | Drug class | clarithromycin: class named by the NHS source | agreed | 11 |
-| 14 | Drug class | clopidogrel: class named by the NHS source | written, not agreed | 56 |
+| 14 | Drug class | clopidogrel: class named by the NHS source | agreed | 56 |
 | 15 | Drug class | codeine: class named by the NHS source | agreed | 12 |
 | 16 | Drug class | colchicine: class named by the NHS source | nothing found |  |
-| 17 | Drug class | dapagliflozin: class named by the NHS source | written, not agreed | 51 |
+| 17 | Drug class | dapagliflozin: class named by the NHS source | agreed | 51 |
 | 18 | Drug class | diclofenac: class named by the NHS source | agreed | 13 |
 | 19 | Drug class | digoxin: class named by the NHS source | agreed | 14 |
 | 20 | Drug class | donepezil: class named by the NHS source | nothing found |  |
 | 21 | Drug class | doxycycline: class named by the NHS source | agreed | 15 |
-| 22 | Drug class | empagliflozin: class named by the NHS source | written, not agreed | 52 |
+| 22 | Drug class | empagliflozin: class named by the NHS source | agreed | 52 |
 | 23 | Drug class | enalapril: class named by the NHS source | agreed | 16 |
 | 24 | Drug class | esomeprazole: class named by the NHS source | agreed | 17 |
 | 25 | Drug class | ferrous sulfate: class named by the NHS source | agreed | 18 |
@@ -99,7 +99,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 27 | Drug class | flucloxacillin: class named by the NHS source | agreed | 20 |
 | 28 | Drug class | furosemide: class named by the NHS source | agreed | 21 |
 | 29 | Drug class | gabapentin: class named by the NHS source | nothing found |  |
-| 30 | Drug class | gliclazide: class named by the NHS source | written, not agreed | 49 |
+| 30 | Drug class | gliclazide: class named by the NHS source | agreed | 49 |
 | 31 | Drug class | hydroxocobalamin: class named by the NHS source | agreed | 22 |
 | 32 | Drug class | hydroxychloroquine: class named by the NHS source | agreed | 23 |
 | 33 | Drug class | indapamide: class named by the NHS source | agreed | 24 |
@@ -109,11 +109,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Drug class | lansoprazole: class named by the NHS source | agreed | 26 |
 | 38 | Drug class | levetiracetam: class named by the NHS source | nothing found |  |
 | 39 | Drug class | lisinopril: class named by the NHS source | agreed | 27 |
-| 40 | Drug class | lithium: class named by the NHS source | written, not agreed | 58 |
+| 40 | Drug class | lithium: class named by the NHS source | agreed | 58 |
 | 41 | Drug class | lorazepam: class named by the NHS source | agreed | 28 |
 | 42 | Drug class | losartan: class named by the NHS source | agreed | 29 |
 | 43 | Drug class | mesalazine: class named by the NHS source | nothing found |  |
-| 44 | Drug class | metformin: class named by the NHS source | written, not agreed | 50 |
+| 44 | Drug class | metformin: class named by the NHS source | agreed | 50 |
 | 45 | Drug class | methotrexate: class named by the NHS source | agreed | 30 |
 | 46 | Drug class | metoprolol: class named by the NHS source | agreed | 31 |
 | 47 | Drug class | mirtazapine: class named by the NHS source | agreed | 32 |
@@ -124,7 +124,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 52 | Drug class | perindopril: class named by the NHS source | agreed | 37 |
 | 53 | Drug class | phenoxymethylpenicillin: class named by the NHS source | agreed | 38 |
 | 54 | Drug class | pravastatin: class named by the NHS source | agreed | 39 |
-| 55 | Drug class | pregabalin: class named by the NHS source | written, not agreed | 53 |
+| 55 | Drug class | pregabalin: class named by the NHS source | agreed | 53 |
 | 56 | Drug class | propranolol: class named by the NHS source | agreed | 40 |
 | 57 | Drug class | ramipril: class named by the NHS source | agreed | 41 |
 | 58 | Drug class | rosuvastatin: class named by the NHS source | agreed | 42 |
@@ -139,13 +139,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 67 | Drug class | valsartan: class named by the NHS source | agreed | 48 |
 | 68 | Drug class | warfarin: class from an available NHS source | nothing found |  |
 | 69 | Drug class | enoxaparin: class from an available NHS source | nothing found |  |
-| 70 | Drug class | aspirin: class from an available NHS source | written, not agreed | 59 |
+| 70 | Drug class | aspirin: class from an available NHS source | agreed | 59 |
 | 71 | Drug class | ticagrelor: class from an available NHS source | nothing found |  |
 | 72 | Drug class | alteplase: class from an available NHS source | nothing found |  |
 | 73 | Drug class | amiodarone: class from an available NHS source | nothing found |  |
 | 74 | Drug class | spironolactone: class from an available NHS source | nothing found |  |
 | 75 | Drug class | GTN: class from an available NHS source | nothing found |  |
-| 76 | Drug class | salbutamol: class from an available NHS source | written, not agreed | 60 |
+| 76 | Drug class | salbutamol: class from an available NHS source | agreed | 60 |
 | 77 | Drug class | tiotropium: class from an available NHS source | nothing found |  |
 | 78 | Drug class | prednisolone: class from an available NHS source | nothing found |  |
 | 79 | Drug class | hydrocortisone: class from an available NHS source | nothing found |  |
@@ -162,17 +162,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 90 | Drug class | nimodipine: class from an available NHS source | nothing found |  |
 | 91 | Drug class | chlordiazepoxide: class from an available NHS source | nothing found |  |
 | 92 | Drug class | levodopa: class from an available NHS source | nothing found |  |
-| 93 | Drug class | ibuprofen: class from an available NHS source | written, not agreed | 57 |
+| 93 | Drug class | ibuprofen: class from an available NHS source | agreed | 57 |
 | 94 | Drug class | paracetamol: class from an available NHS source | nothing found |  |
 | 95 | Drug class | adrenaline: class from an available NHS source | nothing found |  |
 | 96 | Drug class | acetylcysteine: class from an available NHS source | nothing found |  |
-| 97 | Drug class | thiamine: class from an available NHS source | written, not agreed | 61 |
+| 97 | Drug class | thiamine: class from an available NHS source | agreed | 61 |
 | 98 | Drug class | clozapine: class from an available NHS source | nothing found |  |
 | 99 | Drug class | magnesium sulfate: class from an available NHS source | nothing found |  |
 | 100 | Drug class | oxytocin: class from an available NHS source | nothing found |  |
 | 101 | Drug class | acetazolamide: class from an available NHS source | nothing found |  |
 | 102 | Drug class | co-codamol: class from an available NHS source | nothing found |  |
-| 103 | Drug class | buprenorphine: class from an available NHS source | written, not agreed | 55 |
+| 103 | Drug class | buprenorphine: class from an available NHS source | agreed | 55 |
 | 104 | Drug class | macrogol: class from an available NHS source | nothing found |  |
 | 105 | Drug class | beclometasone: class from an available NHS source | nothing found |  |
 | 106 | Drug class | budesonide: class from an available NHS source | nothing found |  |

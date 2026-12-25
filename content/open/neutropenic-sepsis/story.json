@@ -1,143 +1,109 @@
 {
   "topic": "Neutropenic sepsis",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers who becomes neutropenic, how bacteria reach the blood, why fever may be the only sign, first tests, the first antibiotic, risk and septic shock.",
+  "covers": "It covers why fever may be the only sign, the first antibiotic, first tests, who can go home, how bacteria reach the blood and septic shock.",
   "not_covered": "The gaps list neutrophil growth factors, when to restart chemotherapy, penicillin allergy and care of children.",
-  "idea": "In a patient with neutropenia, fever may be the only symptom of a bloodstream infection, so empirical antibiotics are given rapidly.",
+  "idea": "In someone with neutropenia, fever may be the only symptom of a bloodstream infection. So they need antibiotics rapidly.",
   "idea_rows": [
     15,
     29
   ],
   "steps": [
     {
-      "h": "Who becomes neutropenic",
-      "bridge": "Febrile neutropenia is a raised temperature in a patient with a low absolute neutrophil count.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 11,
-          "short": "Common causes of a low white cell count include chemotherapy, radiotherapy, antipsychotics, medicine for an overactive thyroid, leukaemia, HIV, hepatitis and autoimmune conditions."
-        },
-        {
-          "row": 12,
-          "short": "The risk of infection increases with the severity and duration of the neutropenia."
-        },
-        {
-          "row": 13,
-          "short": "Patients with haematological tumours have a higher risk of febrile neutropenia during chemotherapy than patients with solid tumours."
-        }
-      ]
-    },
-    {
-      "h": "How bacteria get in",
-      "bridge": "Too few or poorly working neutrophils and damaged mucosal barriers let bacteria move across.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Neutropenic fever involves too few or poorly working neutrophils together with damage to mucosal barriers, which lets bacteria move across them."
-        },
-        {
-          "row": 6,
-          "short": "Bacteria moving from the gut across a damaged mucosal barrier are a major cause of bloodstream infection in haematology patients."
-        },
-        {
-          "row": 8,
-          "short": "The bacteria are more likely to come from the patient's own gut (such as Escherichia coli), respiratory tract or skin."
-        },
-        {
-          "row": 9,
-          "short": "Gram-positive infections have become more common, partly because more patients have indwelling catheters."
-        },
-        {
-          "row": 10,
-          "short": "Invasive Gram-negative bacilli infections are associated with higher mortality in patients with neutropenia."
-        }
-      ]
-    },
-    {
-      "h": "Fever may be all there is",
-      "bridge": "Fever may be the only symptom of a bloodstream infection in patients with neutropenia undergoing chemotherapy.",
+      "h": "Only a fever: is that enough to act?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 15,
+          "short": "In someone with neutropenia on chemotherapy, fever may be the only symptom of a bloodstream infection. That infection can result in severe sepsis, septic shock and death."
+        },
+        {
           "row": 16,
-          "short": "Patients with neutropenic fever may lack the typical inflammatory responses of localised infection."
+          "short": "They may lack the typical inflammatory responses of a localised infection, and often present with fever alone."
+        },
+        {
+          "row": 2,
+          "short": "Febrile neutropenia is a raised temperature in someone with a low absolute neutrophil count."
         },
         {
           "row": 17,
-          "short": "Glucocorticoids can obscure the fever and complicate diagnosis."
+          "short": "Glucocorticoids can obscure the fever and complicate the diagnosis."
         },
         {
           "row": 19,
-          "short": "A high temperature or another sign of infection during chemotherapy needs an urgent call to the care team."
-        },
+          "short": "During chemotherapy, a high temperature or other sign of infection needs an urgent call to the care team (signs listed in the full wording)."
+        }
+      ],
+      "more": [
         {
           "row": 28,
-          "short": "Febrile neutropenia can also result from the underlying cancer or the toxicity of chemotherapy medicines."
+          "short": "Infection is not the only cause: the underlying cancer or the toxicity of chemotherapy can also cause it."
         }
       ]
     },
     {
-      "h": "Tests to send",
-      "bridge": "The infection in neutropenic fever often remains without a microbiological diagnosis.",
+      "h": "What goes in first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Rapid empirical antibiotics are required. Each hour of delay in giving an effective one increases the risk of death."
+        },
+        {
+          "row": 47,
+          "short": "Broad-spectrum antibiotics should be given within 60 minutes of identifying febrile neutropenia, with cultures taken first."
+        },
+        {
+          "row": 32,
+          "short": "Initial therapy is typically one anti-pseudomonal beta-lactam, such as cefepime, piperacillin-tazobactam or a carbapenem."
+        },
+        {
+          "row": 34,
+          "short": "Cover is mostly broad because the typical warning signs of infection may be missing."
+        }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "A single antibiotic is as effective as a combination for empirical treatment."
+        }
+      ]
+    },
+    {
+      "h": "Which tests do you send?",
       "section": "Investigations",
       "pts": [
         {
           "row": 21,
-          "short": "Initial tests should include a full blood count with differential, a metabolic panel, two sets of blood cultures and serum inflammatory markers."
+          "short": "First tests should include a full blood count with differential, a metabolic panel, two sets of blood cultures and inflammatory markers (where to take the cultures is in the full wording)."
         },
         {
-          "row": 22,
-          "short": "Blood cultures should come from each lumen of a central venous catheter and from a peripheral vein."
+          "row": 26,
+          "short": "C-reactive protein and procalcitonin should not be used alone to decide on bacterial infection."
         },
         {
           "row": 23,
-          "short": "With respiratory symptoms, a chest X-ray should come first, then chest CT or other imaging if necessary."
+          "short": "With respiratory symptoms, the first imaging test should be a chest X-ray, then chest CT or other imaging if necessary."
         },
         {
           "row": 24,
           "short": "With diarrhoea, consider Clostridium difficile testing and stool cultures."
         },
         {
-          "row": 26,
-          "short": "C-reactive protein and procalcitonin should not be used alone to decide the diagnosis of bacterial infection."
+          "row": 27,
+          "short": "The infection often remains without a microbiological diagnosis."
         }
       ]
     },
     {
-      "h": "First antibiotic",
-      "bridge": "Each hour of delay in effective antibiotics increases the risk of death.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 29,
-          "short": "Patients with febrile neutropenia require rapid empirical antibiotics."
-        },
-        {
-          "row": 47,
-          "short": "Once febrile neutropenia is identified, take cultures and then give broad-spectrum antibiotics promptly, within a short time limit."
-        },
-        {
-          "row": 32,
-          "short": "Initial treatment typically is one anti-pseudomonal beta-lactam, such as piperacillin-tazobactam, cefepime or a carbapenem."
-        },
-        {
-          "row": 34,
-          "short": "Broad-spectrum antibiotics are used because these patients may not have the typical warning signs of infection."
-        }
-      ]
-    },
-    {
-      "h": "Adding, narrowing and risk",
-      "bridge": "Risk decides where patients with neutropenic fever are treated.",
+      "h": "Home or hospital, and what next?",
       "section": "Management",
       "pts": [
         {
           "row": 39,
-          "short": "The MASCC score separates low-risk patients, who may be candidates for outpatient oral antibiotics, from high-risk patients, who should be in hospital on intravenous antibiotics."
+          "short": "The MASCC score is commonly used. Low-risk patients may be candidates for outpatient oral antibiotics. High-risk patients should be in hospital on intravenous ones."
         },
         {
           "row": 40,
@@ -145,38 +111,69 @@
         },
         {
           "row": 36,
-          "short": "MRSA is usually not covered, but cover is recommended in suspected catheter-related infection, skin or soft tissue infection, pneumonia or septic shock."
+          "short": "The first antibiotics usually don’t cover MRSA. Cover is recommended in suspected catheter-related, skin or soft tissue infection, pneumonia or septic shock."
         },
         {
           "row": 37,
-          "short": "Antifungal cover should be included if the patient remains febrile or unstable after several days with negative blood cultures."
+          "short": "Still febrile or unstable after 4 to 7 days with negative blood cultures? Antifungal cover should be included."
         },
         {
           "row": 41,
-          "short": "De-escalation means narrowing the first antibiotic by isolating one causal organism or excluding others."
+          "short": "De-escalation means narrowing the first antibiotic, by isolating one causal organism or excluding others."
         }
       ]
     },
     {
-      "h": "Septic shock",
-      "bridge": "Neutropenic fever and septic shock are life-threatening complications in patients having chemotherapy for haematologic diseases.",
+      "h": "Why are they so exposed?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 12,
+          "short": "The risk of infection increases with how severe the neutropenia is and how long it lasts."
+        },
+        {
+          "row": 6,
+          "short": "Damage to the gut lining lets bacteria cross into the blood, a major cause of bloodstream infection (more in the full wording)."
+        },
+        {
+          "row": 8,
+          "short": "The bacteria are more likely to come from the patient’s own gut (such as Escherichia coli), respiratory tract or skin."
+        },
+        {
+          "row": 9,
+          "short": "Gram-positive infections have become more common, partly because more patients have indwelling catheters (more in the full wording)."
+        },
+        {
+          "row": 10,
+          "short": "Invasive Gram-negative bacilli infections carry higher mortality."
+        },
+        {
+          "row": 11,
+          "short": "Chemotherapy is only one common cause of a low white cell count. Others include antipsychotics, medicine for an overactive thyroid, leukaemia, HIV and hepatitis (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Febrile neutropenia during chemotherapy is more likely with haematological tumours than with solid ones."
+        }
+      ]
+    },
+    {
+      "h": "What if the blood pressure falls?",
       "section": "Complications",
       "pts": [
         {
-          "row": 7,
-          "short": "In septic shock a dysregulated immune response can lead to widespread vasodilation, capillary leakage and multiorgan dysfunction."
-        },
-        {
           "row": 18,
-          "short": "Signs: confusion, skin that is warm at first and then mottled with cold, pale limbs, severe hypotension, reduced urine output and desaturation."
+          "short": "Septic shock shows as confusion, skin that is warm at first and then mottled with cold, pale limbs, severe hypotension, reduced urine output and desaturation."
         },
         {
           "row": 25,
-          "short": "Arterial blood gas analysis, including lactate, is crucial."
+          "short": "Arterial blood gas analysis, including lactate, is a crucial test in septic shock."
         },
         {
           "row": 38,
-          "short": "Initial management includes fluid infusion, then a vasopressor, typically norepinephrine (noradrenaline), if hypotension persists."
+          "short": "If low blood pressure persists after fluids, a vasopressor is started, typically noradrenaline."
         }
       ],
       "read_more": [
@@ -188,14 +185,14 @@
     }
   ],
   "remember": [
-    "Fever may be the only symptom of a bloodstream infection in patients with neutropenia undergoing chemotherapy.",
-    "Each hour of delay in effective antibiotics increases the risk of death.",
-    "Initial treatment typically is one anti-pseudomonal beta-lactam, such as piperacillin-tazobactam."
+    "In febrile neutropenia, each hour of delay in giving an effective antibiotic increases the risk of death.",
+    "In someone with neutropenia on chemotherapy, fever may be the only symptom of a bloodstream infection.",
+    "C-reactive protein and procalcitonin should not be used alone to decide on bacterial infection."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 5
     }
   ],
   "gaps": [
@@ -211,5 +208,45 @@
     {
       "t": "Care of children with neutropenic fever"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone on chemotherapy has a fever and nothing else. They look well. Is fever alone enough to act on?",
+    "opts": [
+      "Yes, they need antibiotics rapidly",
+      "No, wait until the source of infection shows",
+      "No, a C-reactive protein should decide"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Fever may be the only symptom of a bloodstream infection. Patients with febrile neutropenia require rapid empirical antibiotics, and each hour of delay increases the risk of death.",
+    "rows": [
+      15,
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why does a fever alone matter so much in someone with neutropenia?",
+    "check": [
+      "It may be the only symptom of a bloodstream infection",
+      "They may lack the typical inflammatory responses of a localised infection",
+      "Each hour of delay in effective antibiotics increases the risk of death"
+    ],
+    "rows": [
+      15,
+      16,
+      29
+    ]
+  },
+  "remember_rows": [
+    [
+      29
+    ],
+    [
+      15
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
 }

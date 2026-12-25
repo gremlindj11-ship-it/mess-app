@@ -5,129 +5,213 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers inflammation of the optic nerve, its link with multiple sclerosis, painful loss of vision in one eye, typical and atypical forms, tests, steroids and recovery.",
   "not_covered": "The gaps list steroid doses, how fast to refer in the UK, whether driving is safe, and when to start treatment for multiple sclerosis.",
-  "idea": "Typical optic neuritis is inflammation of the optic nerve that causes painful loss of vision in one eye; steroids speed recovery but do not change the long-term visual outcome.",
+  "idea": "Typical optic neuritis blurs one eye, hurts when it moves and drains the colour from things. The bigger question is what caused it, because that decides what happens next.",
   "idea_rows": [
-    2,
-    3,
-    26
+    11,
+    16,
+    32
   ],
+  "predict": {
+    "q": "A young woman with typical optic neuritis asks for low-dose steroid tablets. What do you say?",
+    "opts": [
+      "They are the first choice",
+      "They have no role here",
+      "They protect her long-term vision"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Low-dose oral prednisone has no role in typical optic neuritis. The standard of care is no treatment in mild cases, or intravenous steroids to speed up recovery.",
+    "rows": [
+      27,
+      25
+    ]
+  },
+  "explain": {
+    "q": "What do steroids do, and not do, in typical optic neuritis?",
+    "check": [
+      "Mild cases can go without treatment",
+      "Intravenous steroids speed up visual recovery",
+      "Low-dose oral prednisone has no role"
+    ],
+    "rows": [
+      25,
+      27
+    ]
+  },
   "steps": [
     {
-      "h": "Inflammation strips the nerve",
-      "bridge": "Optic neuritis is inflammation of the optic nerve that often causes loss of vision in one eye.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 9,
-          "short": "Immune cell activation in the nerve leads to inflammation, then demyelination, reactive gliosis and death of axons."
-        },
-        {
-          "row": 4,
-          "short": "Most typical cases are idiopathic, but it can be associated with demyelinating disease, most commonly multiple sclerosis."
-        },
-        {
-          "row": 5,
-          "short": "It can also occur in neuromyelitis optica spectrum disorder (NMOSD) and MOG antibody disease (MOGAD)."
-        },
-        {
-          "row": 7,
-          "short": "It usually affects young adults, especially women."
-        }
-      ]
-    },
-    {
-      "h": "What the patient notices",
-      "bridge": "The diagnosis is mainly based on reduced acuity, eye pain on movement and reduced colour vision.",
+      "h": "What does the patient notice?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 12,
-          "short": "Not every patient with objectively diagnosed multiple sclerosis has the full triad."
-        },
-        {
-          "row": 13,
-          "short": "Supporting signs and tests include a relative afferent pupillary defect."
-        },
-        {
-          "row": 14,
-          "short": "In cases linked to multiple sclerosis or a clinically isolated syndrome, central scotoma was the most common specific field defect in one centre."
-        },
-        {
-          "row": 15,
-          "short": "In typical optic neuritis, optic disc oedema is infrequent, and mild when found."
-        },
-        {
-          "row": 40,
-          "short": "Common symptoms of multiple sclerosis also include tiredness, numbness or tingling, poor balance, muscle spasms and bladder problems."
-        }
-      ]
-    },
-    {
-      "h": "Typical or atypical",
-      "bridge": "Atypical optic neuritis departs from the usual pattern.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Clues: bilateral onset, painless eye movement, no response to corticosteroids, or haemorrhages at or around the optic nerve head."
+          "row": 11,
+          "short": "Blurred vision, pain on moving the eye, and colours that look washed out."
         },
         {
           "row": 16,
-          "short": "Loss of vision in both eyes is more commonly associated with atypical forms."
+          "short": "One eye with painful movement suggests the typical kind. Both eyes suggests an atypical one."
         },
         {
-          "row": 38,
-          "short": "Giant cell arteritis can also cause visual loss, with severe headaches, scalp tenderness and jaw pain on eating. It needs urgent treatment."
+          "row": 12,
+          "short": "Not everyone with it, even in multiple sclerosis, has all three symptoms."
         },
         {
-          "row": 39,
-          "short": "Glaucoma that develops suddenly can cause intense eye pain and a red eye."
+          "row": 13,
+          "short": "Objective findings include a relative afferent pupillary defect."
         }
       ]
     },
     {
-      "h": "Tests",
-      "bridge": "Optic neuritis is typically diagnosed from the history and clinical signs.",
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 38,
+          "short": "In an older person with headache, scalp or jaw pain, think of giant cell arteritis. It needs urgent treatment."
+        },
+        {
+          "row": 39,
+          "short": "Sudden severe eye pain with a red eye can be acute glaucoma."
+        },
+        {
+          "row": 6,
+          "short": "Drugs can do it as well. Stopping the drug typically settles it."
+        }
+      ]
+    },
+    {
+      "h": "What is behind it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Most typical cases have no known cause. If there is one, multiple sclerosis is the most common."
+        },
+        {
+          "row": 5,
+          "short": "NMOSD and MOG antibody disease can cause it too."
+        },
+        {
+          "row": 41,
+          "short": "Optic neuritis is one of the most frequent forms of multiple sclerosis relapse, and can be its first event."
+        },
+        {
+          "row": 40,
+          "short": "Ask about numbness, tiredness and poor balance, which are common in multiple sclerosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Optic neuritis is inflammation of the optic nerve that often causes loss of vision in one eye."
+        },
+        {
+          "row": 42,
+          "short": "Typical: a young adult, usually only one eye, mild to moderate vision loss, usually no disc swelling, and good recovery."
+        },
+        {
+          "row": 7,
+          "short": "It is manifested usually in young adults, especially women, between 18 and 45 years of age."
+        },
+        {
+          "row": 43,
+          "short": "The most common non-infectious cause worldwide is multiple sclerosis."
+        },
+        {
+          "row": 9,
+          "short": "T cell, B cell and glial cell activation increases pro-inflammatory cytokines; the inflammation leads to demyelination, reactive gliosis and axonal death."
+        },
+        {
+          "row": 10,
+          "short": "In optic neuritis, acute inflammatory lesions of the visual pathway cause retrograde degeneration of retinal ganglion cells."
+        },
+        {
+          "row": 36,
+          "short": "One of the most frequent phenotypes of MS relapse, and the first demyelinating event in about one out of three MS patients."
+        }
+      ]
+    },
+    {
+      "h": "Which tests help?",
       "section": "Investigations",
       "pts": [
+        {
+          "row": 19,
+          "short": "MRI and spinal fluid help you judge the risk of multiple sclerosis."
+        },
+        {
+          "row": 21,
+          "short": "On MRI a short lesion is typical. A long one suggests MOGAD or NMOSD."
+        },
+        {
+          "row": 24,
+          "short": "In atypical cases, test for aquaporin-4 and MOG antibodies."
+        },
+        {
+          "row": 22,
+          "short": "Visual evoked potentials are commonly delayed in most causes."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Features of optic neuritis associated with NMOSD include lesions of the optic chiasm and tracts, onset in both eyes together or in rapid succession, central or paracentral scotoma, bitemporal hemianopia and colour blindness."
+        },
+        {
+          "row": 14,
+          "short": "Central scotoma was the most common specific visual field defect, occurring in 40% of MS patients and 25% of CIS patients."
+        },
+        {
+          "row": 15,
+          "short": "In typical optic neuritis, disc oedema is infrequent (30%), and mild when found."
+        },
+        {
+          "row": 45,
+          "short": "Atypical kinds include neuromyelitis optica spectrum disorder, MOG antibody disease and sarcoidosis."
+        },
         {
           "row": 20,
           "short": "MRI in the acute phase shows a T2-weighted signal change with oedema, and enhancement of the affected nerve."
         },
         {
-          "row": 19,
-          "short": "MRI and cerebrospinal fluid analysis are important for assessing the risk of multiple sclerosis."
-        },
-        {
-          "row": 22,
-          "short": "Visual evoked potentials are a sensitive test of the visual pathway in demyelinating disease. Delayed latency is common in acute optic neuritis."
-        },
-        {
-          "row": 24,
-          "short": "In atypical cases, telling aquaporin from MOG antibodies helps to diagnose NMOSD or MOGAD."
+          "row": 23,
+          "short": "Optical coherence tomography can measure retinal cell loss and axonal damage in acute optic neuritis, using light waves and without being invasive."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "High-dose intravenous corticosteroids speed up visual recovery but do not alter long-term visual outcome.",
+      "h": "Do steroids help?",
       "section": "Management",
       "pts": [
         {
           "row": 25,
-          "short": "Typical optic neuritis: no treatment in mild cases, or intravenous steroids to speed up recovery."
+          "short": "Mild and typical: no treatment is an accepted choice. Otherwise give intravenous steroids to speed recovery."
+        },
+        {
+          "row": 26,
+          "short": "They bring vision back sooner, but don't change how good it ends up."
         },
         {
           "row": 27,
-          "short": "Low-dose oral prednisone has no role in typical optic neuritis."
+          "short": "Low-dose oral prednisone has no role."
         },
         {
           "row": 28,
-          "short": "It was associated with an increased risk of relapse."
+          "short": "It was linked with more relapses."
         },
         {
           "row": 30,
-          "short": "NMOSD: intravenous steroids alone might be suboptimal, and adding plasma exchange may improve outcomes."
+          "short": "In NMOSD, steroids alone may not be enough. Adding plasma exchange may improve outcomes."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "In typical optic neuritis treatment, high-dose oral corticosteroids are reported to be bioequivalent to high-dose intravenous methylprednisolone."
+        },
+        {
+          "row": 31,
+          "short": "After acute treatment of NMOSD-associated optic neuritis, patients are typically given longer courses of oral prednisone, with early immunosuppressive treatment considered to reduce future episodes."
         },
         {
           "row": 32,
@@ -136,21 +220,26 @@
       ]
     },
     {
-      "h": "What happens next",
-      "bridge": "Typical optic neuritis usually follows a course of rapid visual recovery, treated or untreated.",
+      "h": "Will the vision come back?",
       "section": "Complications",
       "pts": [
         {
           "row": 33,
-          "short": "Recovery starts within weeks, followed by slower recovery over months."
+          "short": "Typical cases usually recover quickly at first, then slowly over months, treated or not."
         },
         {
           "row": 35,
-          "short": "Optic neuritis with NMOSD typically has the poorest visual prognosis, and later relapses can worsen it."
+          "short": "NMOSD typically has the worst outlook, and relapses can make it worse."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "Visual recovery in typical optic neuritis begins within 2 weeks of onset, with most recovery often taking place after 4 to 6 weeks."
         },
         {
-          "row": 36,
-          "short": "Optic neuritis is one of the most frequent forms of multiple sclerosis relapse, and in some people is the first demyelinating event."
+          "row": 37,
+          "short": "In one study, people with a first episode of optic neuritis had a 50 percent risk of developing multiple sclerosis over 15 years."
         }
       ],
       "read_more": [
@@ -162,9 +251,20 @@
     }
   ],
   "remember": [
-    "Acute loss of vision in one eye with painful eye movement suggests typical optic neuritis.",
-    "High-dose intravenous corticosteroids speed up recovery but do not alter long-term visual outcome.",
-    "Low-dose oral prednisone has no role in typical optic neuritis."
+    "Low-dose oral prednisone has no role in typical optic neuritis.",
+    "Vision loss in both eyes is more commonly an atypical form.",
+    "A long lesion on MRI suggests MOGAD or NMOSD."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      16
+    ],
+    [
+      21
+    ]
   ],
   "moves": [
     {
@@ -184,6 +284,10 @@
     },
     {
       "t": "When to start treatment for multiple sclerosis"
+    },
+    {
+      "t": "How the prednisone trials apply to prednisolone, the steroid used in the UK"
     }
-  ]
+  ],
+  "trim": true
 }

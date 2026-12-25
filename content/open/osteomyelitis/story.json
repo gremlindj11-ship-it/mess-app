@@ -5,77 +5,114 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how bacteria reach and kill bone, symptoms at different ages, X-ray, MRI and biopsy, antibiotics, surgery and chronic infection.",
   "not_covered": "The gaps list antibiotic doses and length, resistant bacteria, care of the diabetic foot and infected joint replacements.",
-  "idea": "A normal early X-ray does not exclude osteomyelitis, because bone loss takes time to show.",
+  "idea": "Osteomyelitis is easier to miss, and harder to clear, than it looks. Raised blood markers don't prove it, and in long-standing infection biofilm protects the bacteria from treatment.",
   "idea_rows": [
-    18
+    16,
+    27,
+    29
   ],
+  "predict": {
+    "q": "You suspect osteomyelitis. The X-ray has been done. Which scan is best at finding it?",
+    "opts": [
+      "MRI",
+      "Another X-ray",
+      "Ultrasound"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "X-ray is the first imaging test, but MRI is the most sensitive and specific imaging for osteomyelitis.",
+    "rows": [
+      17,
+      19
+    ]
+  },
+  "explain": {
+    "q": "How do blood tests, X-ray and MRI each help when you suspect osteomyelitis?",
+    "check": [
+      "Raised inflammatory markers support it but don't make the diagnosis",
+      "X-ray is the first imaging test",
+      "MRI is the most sensitive and specific"
+    ],
+    "rows": [
+      16,
+      17,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "How bacteria reach bone",
-      "bridge": "Osteomyelitis is a painful bone infection.",
+      "h": "How do bacteria get into bone?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Staphylococcus aureus is the main cause of all types."
+          "short": "Staphylococcus aureus is the main cause in every type."
         },
         {
           "row": 4,
-          "short": "In children it is most often spread through the blood, and usually affects the metaphysis of long bones."
+          "short": "In children it usually arrives through the blood, and settles in the metaphysis of a long bone."
         },
         {
           "row": 5,
-          "short": "In adults it most commonly comes from infection in nearby soft tissue, most often in people with diabetes."
-        },
-        {
-          "row": 6,
-          "short": "Infection disrupts the bone's blood supply. Dead bone (sequestra) forms, which antibiotics cannot reach."
+          "short": "In adults it usually spreads in from nearby soft tissue, most often in people with diabetes."
         },
         {
           "row": 7,
-          "short": "Other risks include a fracture, a wound, surgery, a weakened immune system and previous osteomyelitis."
+          "short": "Other risks are a foot ulcer, a fracture, a wound, recent surgery and a weak immune system."
+        },
+        {
+          "row": 6,
+          "short": "Infection cuts off the bone's blood supply. The dead piece is where biofilm grows, out of reach of antibiotics."
         }
       ]
     },
     {
-      "h": "Pain, and quieter forms",
-      "bridge": "It usually causes severe pain, most often in the legs.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 8,
-          "short": "There may also be swelling, warmth, redness and fever."
+          "short": "Usually severe pain, most often in a leg, with swelling, warmth, redness and fever."
         },
         {
           "row": 9,
-          "short": "Young children may stop using an arm or leg and be irritable. They do not always have a fever."
+          "short": "A young child may just be irritable and not want to use a limb, without a fever."
         },
         {
           "row": 11,
-          "short": "In adults, spread through the blood more often involves the vertebrae, with neck or back pain."
+          "short": "In adults, spread through the blood more often reaches the spine: neck or back pain with fever."
         },
         {
           "row": 12,
-          "short": "Chronic infection rarely causes general illness. A skin sinus or a chronic ulcer is a sign."
-        },
-        {
-          "row": 13,
-          "short": "In children, osteomyelitis and septic arthritis can occur separately or together."
+          "short": "Chronic infection rarely displays systemic symptoms. Skin sinuses, chronic nonhealing ulcers and fracture nonunion are characteristic signs."
         },
         {
           "row": 14,
-          "short": "Soft tissue infection, gout, fracture and joint disease can look similar."
+          "short": "Also think of soft tissue infection, gout, a fracture and joint disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Osteomyelitis is a painful bone infection that can cause serious long-term problems if it is not treated."
+        },
+        {
+          "row": 10,
+          "short": "Osteomyelitis spread through the blood in newborns and young children often starts insidiously."
+        },
+        {
+          "row": 13,
+          "short": "In children, acute haematogenous infection can manifest as osteomyelitis, septic arthritis, or both."
         }
       ]
     },
     {
-      "h": "Prove it",
-      "bridge": "A definite diagnosis depends on a positive culture from a bone biopsy.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
           "row": 15,
-          "short": "First blood tests should include a full blood count, ESR, CRP and blood cultures."
+          "short": "First bloods should include FBC, ESR, CRP and blood cultures."
         },
         {
           "row": 16,
@@ -83,15 +120,25 @@
         },
         {
           "row": 17,
-          "short": "An X-ray is the first imaging test."
+          "short": "X-ray is the first scan."
         },
         {
           "row": 18,
-          "short": "Normal early imaging does not exclude osteomyelitis."
+          "short": "A normal early X-ray does not exclude it, because bone loss takes time to show."
         },
         {
           "row": 19,
-          "short": "MRI is the most sensitive and specific imaging."
+          "short": "MRI is the most sensitive and specific."
+        },
+        {
+          "row": 20,
+          "short": "The definite answer is a positive culture from a bone biopsy."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Bone biopsy for osteomyelitis may be avoided if blood cultures are positive and an X-ray shows changes of osteomyelitis."
         },
         {
           "row": 22,
@@ -100,36 +147,42 @@
       ]
     },
     {
-      "h": "Antibiotics",
-      "bridge": "Osteomyelitis is treated with antibiotics, in hospital or sometimes at home.",
+      "h": "How is it treated?",
       "section": "Management",
       "pts": [
         {
+          "row": 23,
+          "short": "Antibiotics, in hospital or sometimes at home."
+        },
+        {
           "row": 25,
-          "short": "In children, first antibiotics are most often penicillins active against staphylococci, such as flucloxacillin, or cephalosporins."
+          "short": "The usual choices are anti-staphylococcal penicillins, such as flucloxacillin, and cephalosporins."
+        },
+        {
+          "row": 26,
+          "short": "Surgery is usually needed for an abscess, pressure on something such as the spinal cord, or long-standing damage."
+        },
+        {
+          "row": 27,
+          "short": "Chronic osteomyelitis responds poorly without surgery, mainly because biofilm protects the bacteria."
         },
         {
           "row": 24,
-          "short": "If it is treated quickly, it often clears up completely."
+          "short": "If it is treated within 3 to 5 days of starting, it often clears up completely."
         }
       ]
     },
     {
-      "h": "Surgery and chronic infection",
-      "bridge": "Chronic osteomyelitis responds poorly to treatment without surgery, mainly because biofilm protects the bacteria.",
+      "h": "What can it leave behind?",
       "section": "Complications",
       "pts": [
         {
-          "row": 26,
-          "short": "An operation is usually needed for an abscess in the bone, pressure on the spinal cord, or damaged bone."
+          "row": 29,
+          "short": "Many patients are not fully cured: it often becomes chronic or comes back."
         },
         {
           "row": 28,
-          "short": "Severe complications include permanent bone or joint damage, altered bone growth and amputation."
-        },
-        {
-          "row": 29,
-          "short": "Many patients are not fully cured, and it often becomes chronic or comes back."
+          "short": "Severe complications include lasting bone or joint damage, altered growth, chronic ulcers and amputation."
         }
       ],
       "read_more": [
@@ -141,14 +194,25 @@
     }
   ],
   "remember": [
-    "A normal early X-ray does not exclude osteomyelitis.",
-    "MRI is the most sensitive and specific imaging.",
-    "Dead bone cannot be reached by antibiotics."
+    "Raised inflammatory markers support osteomyelitis but do not make the diagnosis.",
+    "MRI is the most sensitive and specific scan.",
+    "Chronic osteomyelitis responds poorly to treatment without surgery."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      19
+    ],
+    [
+      27
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -164,5 +228,6 @@
     {
       "t": "Infected joint replacements"
     }
-  ]
+  ],
+  "trim": true
 }

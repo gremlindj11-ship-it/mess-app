@@ -7,7 +7,7 @@
    "id": "b12-sba-folic",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Missed or late: what goes wrong",
+   "story_step": "If it is missed",
    "stem": "A 69-year-old man has macrocytic anaemia and a low folate level. He drinks heavily and eats few vegetables. His GP plans to prescribe folic acid tablets today. No other blood results are available yet.",
    "task": "What should be done before he starts folic acid?",
    "options": [
@@ -58,7 +58,7 @@
    "id": "b12-sba-scd",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What people notice",
+   "story_step": "Two sets of symptoms",
    "stem": "A 58-year-old woman with vitiligo has had tingling in both hands and feet for six months and now feels unsteady in the dark. Vibration sense is lost at both ankles, Romberg's test is positive, and both plantar responses are extensor. Her haemoglobin is normal.",
    "task": "What is the most likely cause?",
    "options": [
@@ -111,7 +111,7 @@
    "id": "b12-sba-normal",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Proving it",
+   "story_step": "Prove it",
    "stem": "A 72-year-old man taking metformin has numb feet, poor balance and memory problems. His red cells are large. His serum vitamin B12 is just within the normal range. His folate, kidney function and thyroid function are normal.",
    "task": "What is the most appropriate next test?",
    "options": [
@@ -163,7 +163,7 @@
    "id": "b12-sba-lifelong",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating it",
+   "story_step": "Replace it",
    "stem": "A 63-year-old woman has pernicious anaemia with intrinsic factor antibodies. She has finished her first course of injections and her haemoglobin is normal. She has no nerve symptoms and eats meat, fish and eggs.",
    "task": "What is the most appropriate long-term treatment?",
    "options": [
@@ -215,7 +215,7 @@
    "id": "b12-sba-gastrectomy",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How B12 gets in, and what blocks it",
+   "story_step": "Why has it run out?",
    "stem": "A 55-year-old man had his whole stomach removed four years ago. He eats a mixed diet with plenty of meat and dairy, but has stopped attending for injections. He now has a sore tongue and macrocytic anaemia.",
    "task": "What best explains his deficiency?",
    "options": [
@@ -267,7 +267,7 @@
    "id": "b12-sba-neuro",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Missed or late: what goes wrong",
+   "story_step": "If it is missed",
    "stem": "A 47-year-old man who has eaten a strict vegan diet for ten years has three weeks of worsening leg weakness, unsteadiness and confusion. He has macrocytic anaemia, and severe vitamin B12 deficiency is suspected. The laboratory will take four days to report his B12 level.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -315,6 +315,95 @@
     }
    ],
    "idea": "In suspected severe vitamin B12 deficiency, blood is taken first and treatment must not be delayed."
+  },
+  {
+   "id": "b12-data-folate-methotrexate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why are the red cells large?",
+   "stem": "A 56-year-old woman with rheumatoid arthritis has had two months of tiredness and breathlessness on hills. She takes methotrexate, omeprazole and metformin. She eats a varied diet with meat and vegetables, drinks no alcohol and has no bowel symptoms. Her coeliac antibody test is negative.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Folate deficiency due to methotrexate",
+     "role": "key",
+     "rows": [
+      44,
+      2
+     ]
+    },
+    {
+     "t": "Folate deficiency due to coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Coeliac disease can cause folate deficiency through poor absorption. She has no bowel symptoms and a negative antibody test."
+    },
+    {
+     "t": "B12 deficiency due to omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Proton pump inhibitors can lower vitamin B12. Her B12 is normal and her folate is low."
+    },
+    {
+     "t": "B12 deficiency due to metformin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Metformin can lower vitamin B12. Her B12 is normal and her folate is low."
+    },
+    {
+     "t": "B12 deficiency due to pernicious anaemia",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This stops vitamin B12 being absorbed. Her B12 is normal and her folate is low."
+    }
+   ],
+   "idea": "Folate deficiency can be caused by a poor diet, alcohol misuse, poor absorption as in coeliac disease, and medicines including some anticonvulsants, sulfasalazine and methotrexate.",
+   "data": [
+    {
+     "test": "Haemoglobin",
+     "value": "86",
+     "unit": "g/L",
+     "normal": "115–165",
+     "flag": "low"
+    },
+    {
+     "test": "MCV",
+     "value": "114",
+     "unit": "fL",
+     "normal": "80–100",
+     "flag": "high"
+    },
+    {
+     "test": "Serum folate",
+     "value": "below the laboratory range",
+     "unit": "",
+     "normal": "",
+     "flag": "low"
+    },
+    {
+     "test": "Serum vitamin B12",
+     "value": "within the laboratory range",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "203",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 56-year-old woman with rheumatoid arthritis has had two months of tiredness and breathlessness on hills. She takes methotrexate, omeprazole and metformin. She eats a varied diet with meat and vegetables, drinks no alcohol and has no bowel symptoms. Her coeliac antibody test is negative. RESULTS: Haemoglobin 86 g/L (normal 115–165); MCV 114 fL (normal 80–100); Serum folate below the laboratory range; Serum vitamin B12 within the laboratory range; Platelets 203 ×10⁹/L (normal 150–450)."
   }
  ]
 }

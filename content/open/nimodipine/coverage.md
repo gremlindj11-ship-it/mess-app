@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 23. Checked by at least one checker: 22. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10499738 | 10 | 0 |
 | pmc12685190 | 7 | 0 |
 | pmc7650083 | 5 | 0 |
+| nhs-subarachnoid-haemorrhage | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and the channel it blocks | written, not agreed | 2 |
+| 1 | Mechanism | Class and the channel it blocks | written, not agreed | 2, 24 |
 | 2 | Mechanism | How it may protect the brain | written, not agreed | 4 |
 | 3 | Indications | Subarachnoid haemorrhage | written, not agreed | 5, 6 |
 | 4 | Indications | What it is meant to prevent | written, not agreed | 5, 7 |

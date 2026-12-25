@@ -81,7 +81,7 @@ async function builtinChat(text) {
 // Me › AI: one row to turn it off or on.
 function builtinRow() {
   if (aiReady() || (typeof SAMPLE !== 'undefined' && SAMPLE)) return ''; const off = !!(db.builtin && db.builtin.ok === false);
-  return `<div class="ainow builtinrow" style="margin-top:10px"><div><b>${BUILTIN_NAME}</b><span class="s m">${off ? 'Off. Ask writes your question as a prompt for your own AI.' : 'On for Ask: a few answers a day, no key. Questions go to an outside AI service, which may be in the US. Not used for training, not linked to you.'}</span></div><button class="btn sm" data-a="builtinset" aria-pressed="${!off}">${off ? 'Turn on' : 'Turn off'}</button></div>`;
+  return `<div class="ainow builtinrow" style="margin-top:10px"><div><b>${BUILTIN_NAME}</b><span class="s m">${off ? 'Off. Ask writes your question as a prompt for your own AI.' : 'On for Ask: a few answers a day, no key. Questions go to an outside AI service, which may be in the US. Not used for training, not linked to you.'}</span></div><button class="btn sm" data-a="builtinset">${off ? 'Turn on' : 'Turn off'}</button></div>`;
 }
 Object.assign(act, {
   builtinyes: (v, typed) => { const i = +v, m = ui.askLog[i], box = document.getElementById('b18_' + i); if (!m || !m.gate) return; if (typed !== true && (!box || !box.checked)) { toast("Tick the box first: Mess's own AI is for people aged 18 or over."); if (box) box.focus(); return; } db.builtin = { ok: true, at: new Date().toISOString() }; save(); ui.askLog.splice(Math.max(0, i - 1), i > 0 && ui.askLog[i - 1].me ? 2 : 1); builtinResume(m); },

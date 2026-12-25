@@ -5,164 +5,234 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers acute and chronic subdural haematoma, how a chronic one keeps growing, symptoms, when a head injury needs emergency help, CT findings, surgery, recurrence and recovery.",
   "not_covered": "The gaps list reversing and restarting blood-thinning medicines, subdural bleeding in babies, and who needs a scan after a head injury.",
-  "idea": "Blood collects between the dura and the arachnoid: quickly after a serious head injury, or slowly over weeks in older people, sometimes with no injury remembered.",
+  "idea": "A subdural haematoma collects between the dura and the arachnoid. The acute kind follows an injury; in the chronic kind, fragile new vessels keep bleeding into it.",
   "idea_rows": [
-    2,
     4,
-    13,
-    14
+    5,
+    6
   ],
+  "predict": {
+    "q": "An older man on a blood thinner has become confused and unsteady over several weeks. Nobody remembers a fall. Can it be a subdural?",
+    "opts": [
+      "No, there has to be a clear head injury",
+      "Yes, the injury may be weeks old or have gone unnoticed",
+      "No, a subdural shows itself within hours"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Many patients with a chronic subdural do not recall trauma, as it may have happened weeks to months earlier or gone unnoticed. Its course often develops over weeks.",
+    "rows": [
+      14,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why can a subdural haematoma appear in an older person with no head injury that anyone remembers?",
+    "check": [
+      "The injury may have been weeks to months earlier, or gone unnoticed",
+      "It often develops over weeks",
+      "Older age and blood thinners raise the risk"
+    ],
+    "rows": [
+      14,
+      13,
+      7
+    ]
+  },
   "steps": [
     {
-      "h": "Where the blood collects",
-      "bridge": "In a subdural haematoma, blood collects between the dura and the arachnoid mater.",
+      "h": "Where does the blood come from?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "Acute: a traumatic brain injury in which bridging veins crossing the subdural space rupture."
+          "short": "In an acute subdural, injury tears the bridging veins that cross the subdural space."
+        },
+        {
+          "row": 5,
+          "short": "In the chronic kind, inflammation and repeated tiny bleeds from new vessels now seem to matter more than one torn vein."
+        },
+        {
+          "row": 6,
+          "short": "Those new capillaries in the outer membrane are immature and fragile, so they keep bleeding."
         },
         {
           "row": 3,
-          "short": "As it expands, pressure in the skull rises, which can cause ischaemia, irreversible damage and brain herniation."
-        },
-        {
-          "row": 4,
-          "short": "Chronic: a collection of blood, fluid and degradation products, typically with blood of varying ages enclosed within new membranes."
+          "short": "As it grows, pressure in the skull rises, which can lead to ischaemia and herniation."
         }
       ]
     },
     {
-      "h": "Why older people get the slow kind",
-      "bridge": "Chronic subdural haematoma mainly affects elderly people, and its incidence rises sharply with age.",
+      "h": "Who gets the slow kind?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 7,
-          "short": "Risk factors: advanced age, male sex, alcoholism, and anticoagulant or antiplatelet medicines."
+          "short": "Older people, men, people who drink heavily and those on anticoagulants or antiplatelets."
         },
         {
           "row": 8,
-          "short": "Cerebral atrophy in elderly patients, anticoagulation, intracranial hypotension and prior surgery may also predispose."
-        },
-        {
-          "row": 5,
-          "short": "Inflammation, new vessel growth and repeated tiny bleeds are now thought to play a central role, not just torn bridging veins."
-        },
-        {
-          "row": 6,
-          "short": "The outer membrane is the main source of repeated bleeding: its new capillaries are immature and fragile."
+          "short": "Brain shrinkage in older people also predisposes to it."
         }
       ]
     },
     {
-      "h": "What it looks like",
-      "bridge": "Symptoms may start straight away or come on gradually over a few weeks.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 13,
+          "short": "A chronic subdural can show as headache, confusion, unsteady walking or drowsiness, often building over weeks."
+        },
+        {
+          "row": 14,
+          "short": "Many patients don't recall an injury: it may be long past, or have gone unnoticed."
+        },
+        {
           "row": 11,
-          "short": "Bad headache not helped by painkillers, nausea and vomiting, confusion, memory problems, personality change, drowsiness, slurred speech, swallowing problems or disturbed vision."
+          "short": "Look for a headache painkillers don't help, vomiting, memory problems, a change in personality or slurred speech."
         },
         {
           "row": 12,
           "short": "Also loss of balance, falls, one-sided paralysis, seizures and loss of consciousness."
         },
         {
-          "row": 13,
-          "short": "Chronic: often insidious, with headache, confusion, gait disturbance or reduced consciousness."
-        },
-        {
-          "row": 14,
-          "short": "Many patients with a chronic haematoma do not recall recent trauma."
+          "row": 16,
+          "short": "After a head injury, not waking, a seizure, weakness, or trouble speaking, seeing or walking is an emergency."
         }
-      ]
-    },
-    {
-      "h": "Head injury: getting help",
-      "bridge": "A head injury is the usual cause of a subdural haematoma.",
-      "section": "Presentation",
-      "pts": [
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Symptoms of a subdural haematoma may start straight away or come on gradually over a few weeks."
+        },
         {
           "row": 15,
           "short": "A&E: knocked out but now awake, vomiting, headache not helped by painkillers, memory problems, alcohol or drugs just before, a clotting disorder, blood thinners, or past brain surgery."
-        },
-        {
-          "row": 16,
-          "short": "Emergency ambulance: not woken up, struggling to stay awake, a seizure, problems with vision or hearing, numbness or weakness, or problems with walking, balance, understanding, speaking or writing."
         }
       ]
     },
     {
-      "h": "Reading the scan",
-      "bridge": "Non-contrast CT is the first-choice scan for a suspected acute subdural haematoma.",
+      "h": "Subdural or extradural?",
       "section": "Investigations",
       "pts": [
         {
+          "row": 17,
+          "short": "Non-contrast CT is the first-choice imaging for suspected acute subdural haematoma."
+        },
+        {
           "row": 18,
-          "short": "Acute subdural: crescent-shaped and not confined by the skull sutures."
-        },
-        {
-          "row": 19,
-          "short": "It is hyperdense at first, and commonly becomes less dense as time passes."
-        },
-        {
-          "row": 20,
-          "short": "Chronic subdural: typically a crescent-shaped, hypodense collection that crosses suture lines."
-        },
-        {
-          "row": 22,
-          "short": "MRI shows the membranes, and detects chronic haematomas that are isodense on CT."
+          "short": "An acute subdural is crescent-shaped, and is not confined by the skull sutures."
         },
         {
           "row": 26,
-          "short": "Extradural: lens-shaped, because the dural attachments at the sutures confine the blood."
+          "short": "An extradural is lens-shaped, because the dura is attached at the sutures."
+        },
+        {
+          "row": 24,
+          "short": "An extradural commonly comes from a torn middle meningeal artery or vein, with a temporal bone fracture."
         },
         {
           "row": 25,
-          "short": "A lucid interval suggests an extradural haematoma: brief loss of consciousness, recovery, then slowly worsening symptoms."
+          "short": "It is known for a lucid interval: knocked out, recovers, then slowly worsens."
         }
       ]
     },
     {
-      "h": "Watch or operate",
-      "bridge": "Most people with a haematoma will need surgery to remove it.",
+      "h": "How old is the blood?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Fresh blood looks bright on CT, and gets darker with time."
+        },
+        {
+          "row": 20,
+          "short": "A chronic subdural is typically a dark crescent that crosses suture lines."
+        },
+        {
+          "row": 21,
+          "short": "Mixed bright and dark may mean it has bled again."
+        },
+        {
+          "row": 22,
+          "short": "MRI shows the membranes, and finds blood that looks the same as brain on CT."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Chronic subdural haematoma, a hypodense or isodense subdural collection, can be difficult to distinguish from a subdural hygroma."
+        }
+      ]
+    },
+    {
+      "h": "Watch it or drain it?",
       "section": "Management",
       "pts": [
         {
-          "row": 27,
-          "short": "A small haematoma causing only mild symptoms may be monitored, or treated with medicines to reduce brain swelling."
+          "row": 28,
+          "short": "If a chronic subdural causes few or no symptoms, it may be watched closely."
         },
         {
           "row": 29,
-          "short": "Chronic, with significant deficits, marked mass effect, substantial midline shift or acute deterioration: urgent surgical evacuation."
+          "short": "Significant neurological deficit, marked mass effect or sudden worsening needs urgent surgery."
+        },
+        {
+          "row": 34,
+          "short": "For a symptomatic chronic subdural, burr holes with a drain come first. The drain lowers recurrence and deaths."
+        },
+        {
+          "row": 30,
+          "short": "In an acute subdural, a falling Glasgow Coma Scale with an abnormal pupil should prompt surgical review, whatever the scan shows."
         },
         {
           "row": 32,
           "short": "Acute: the two main operations to relieve mass effect are craniectomy and craniotomy."
         },
         {
-          "row": 34,
-          "short": "Chronic, with symptoms and mass effect: burr-hole evacuation with a closed subdural drain is first-line."
+          "row": 36,
+          "short": "Routine steroids are no longer recommended for a chronic subdural: function was worse and side effects more serious."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Acute subdural haematoma more than 10 mm thick or with midline shift of more than 5 mm should be evaluated for surgery."
         },
         {
-          "row": 36,
-          "short": "Routine corticosteroids are no longer recommended for chronic subdural haematoma: functional outcomes were worse."
+          "row": 27,
+          "short": "A small haematoma causing only mild symptoms may be monitored, or treated with medicines to reduce brain swelling."
+        },
+        {
+          "row": 35,
+          "short": "Craniotomy with removal of the membrane is reserved for organised or loculated chronic subdural haematomas, or repeated recurrence after less invasive approaches."
+        },
+        {
+          "row": 33,
+          "short": "In operations for acute subdural haematoma, a craniotomy replaces the bone flap, whereas a craniectomy may need further surgery to replace it."
+        },
+        {
+          "row": 37,
+          "short": "In chronic subdural haematoma, middle meningeal artery embolisation may reduce recurrence and the need for reoperation, particularly when added to surgery, but trial results remain mixed."
         }
       ]
     },
     {
-      "h": "Coming back and recovering",
-      "bridge": "Subdural haematomas can be very serious injuries with a high risk of death, even with the best care.",
+      "h": "Will it come back?",
       "section": "Complications",
       "pts": [
+        {
+          "row": 39,
+          "short": "It can. The cause is thought to be inflammation, new vessels and tiny bleeds in the membranes, not leftover blood."
+        },
         {
           "row": 38,
           "short": "Proposed risk factors for recurrence of a chronic haematoma: advanced age, male sex, anticoagulant or antiplatelet therapy, diabetes, alcohol use, clotting problems and unfavourable haematoma features."
         },
         {
-          "row": 39,
-          "short": "Recurrence is thought to come from persistent activity in the membranes, not from inadequate evacuation."
+          "row": 40,
+          "short": "The risk of death is high even with the best care, and survivors can have lasting problems with walking, talking and thinking."
         },
         {
           "row": 41,
@@ -178,9 +248,21 @@
     }
   ],
   "remember": [
-    "Many patients with chronic subdural haematoma do not recall recent trauma.",
-    "An acute subdural haematoma is crescent-shaped and not confined by the skull sutures.",
+    "Many patients with a chronic subdural haematoma do not recall recent trauma.",
+    "A subdural is a crescent that is not confined by the sutures; an extradural is lens-shaped.",
     "Routine corticosteroids are no longer recommended for chronic subdural haematoma."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      18,
+      26
+    ],
+    [
+      36
+    ]
   ],
   "moves": [
     {
@@ -198,5 +280,6 @@
     {
       "t": "Exactly who needs a CT scan after a head injury"
     }
-  ]
+  ],
+  "trim": true
 }

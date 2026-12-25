@@ -5,113 +5,154 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how trichomoniasis spreads, symptoms, telling it from bacterial vaginosis and thrush, testing, metronidazole, partners and complications.",
   "not_covered": "The gaps list drug doses, resistant infection and UK advice on treatment in pregnancy.",
-  "idea": "Trichomoniasis is a common, curable sexually transmitted infection, often silent, that is usually treated with metronidazole for the patient and partners.",
+  "idea": "A parasite passed on by sex, and often silent. So people can carry it without knowing.",
   "idea_rows": [
-    2,
-    17,
-    19
+    3,
+    9
   ],
+  "predict": {
+    "q": "Someone is treated for trichomoniasis, gets better, then gets it again. What do you check?",
+    "opts": [
+      "Whether they finished an antifungal",
+      "Whether their partner was treated",
+      "Nothing, it always comes back"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Current and recent sexual partners need treatment too. Many people with it have no symptoms at all.",
+    "rows": [
+      19,
+      9
+    ]
+  },
+  "explain": {
+    "q": "How do you test for trichomoniasis, and who needs treating?",
+    "check": [
+      "A swab, with NAAT the preferred test",
+      "Metronidazole",
+      "Current and recent partners as well"
+    ],
+    "rows": [
+      13,
+      14,
+      17,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "A sexually transmitted parasite",
-      "bridge": "Trichomonas vaginalis is a protozoan parasite.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "It is passed on by vaginal sex without a condom, skin contact between genital areas, and sharing sex toys."
-        },
-        {
-          "row": 4,
-          "short": "Symptoms come from the inflammatory response set off when the parasite settles."
-        }
-      ]
-    },
-    {
-      "h": "Symptoms and signs",
-      "bridge": "Many people have no symptoms at all.",
+      "h": "What do they notice?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 9,
+          "short": "Many have no symptoms at all."
+        },
+        {
+          "row": 30,
+          "short": "That is true of most men with it."
+        },
+        {
           "row": 6,
-          "short": "Women can have yellow-green discharge that may be frothy or smell of fish, itching or soreness, and pain on passing urine or during sex."
+          "short": "In women: yellow-green discharge that may be frothy or smell of fish, with itching, soreness, and pain on passing urine or during sex."
         },
         {
           "row": 7,
-          "short": "Men can have discharge from the penis, pain on passing urine and needing to urinate often."
-        },
-        {
-          "row": 8,
-          "short": "Most men have no symptoms, although urethritis, epididymitis or prostatitis may occur."
-        },
-        {
-          "row": 11,
-          "short": "Punctate lesions on the vagina or cervix are a characteristic sign, sometimes seen at colposcopy."
-        }
-      ]
-    },
-    {
-      "h": "Is it trichomoniasis?",
-      "bridge": "Bacterial vaginosis and thrush also cause discharge.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Vaginal pH is raised in both trichomoniasis and bacterial vaginosis, so it cannot tell them apart."
+          "short": "In men: discharge, pain on passing urine, and needing to go often."
         },
         {
           "row": 27,
-          "short": "Vulval irritation is more prominent than in bacterial vaginosis in some studies."
+          "short": "The vulva is often more irritated than in bacterial vaginosis."
         },
         {
-          "row": 28,
-          "short": "A fishy odour with potassium hydroxide is common in trichomoniasis and bacterial vaginosis, but not in vaginal candidiasis."
-        },
+          "row": 10,
+          "short": "The classic frothy discharge is unusual."
+        }
+      ]
+    },
+    {
+      "h": "How do you test?",
+      "section": "Investigations",
+      "pts": [
         {
           "row": 13,
-          "short": "A swab from the vagina or penis may be taken, and a urine sample may be requested."
+          "short": "Take a swab from the vagina or penis. You may need urine as well."
         },
         {
           "row": 14,
-          "short": "A nucleic acid test (NAAT) has become the preferred way to make the diagnosis."
+          "short": "NAAT is the preferred test."
         },
         {
           "row": 15,
-          "short": "Wet mount microscopy looks for moving parasites; it is quick but misses many infections."
+          "short": "Looking for moving parasites under the microscope is quick, but misses many."
+        },
+        {
+          "row": 16,
+          "short": "They may be offered tests for other sexually transmitted infections at the same visit."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Vaginal pH increases above 4.7 in trichomoniasis or bacterial vaginosis."
+        },
+        {
+          "row": 11,
+          "short": "Punctate lesions on the vagina or exocervix are the pathognomonic sign, and can be observed by colposcopy in 45% of patients."
+        },
+        {
+          "row": 28,
+          "short": "A fishy odour with KOH is observed in 75% of women with trichomoniasis and/or bacterial vaginosis, but not in vaginal candidiasis."
         }
       ]
     },
     {
-      "h": "Treating the patient and partners",
-      "bridge": "Trichomoniasis is usually treated with metronidazole.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
-          "row": 18,
-          "short": "In women, a course cleared infection more effectively than a single dose in trials."
+          "row": 17,
+          "short": "Metronidazole, usually."
+        },
+        {
+          "row": 32,
+          "short": "No sex until both have finished treatment and the waiting time is over."
         },
         {
           "row": 19,
-          "short": "Current and recent sexual partners also need treatment."
+          "short": "Treat current and recent partners too."
         },
         {
           "row": 21,
-          "short": "If symptoms do not go away, the patient may be given another course of antibiotics."
+          "short": "If symptoms carry on, they may need another course."
         },
         {
           "row": 22,
-          "short": "Drug resistance should be distinguished from reinfection by an untreated partner."
+          "short": "If it comes back, work out whether it is resistance or an untreated partner."
+        },
+        {
+          "row": 31,
+          "short": "In women, a longer course worked better than taking it all at once."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "In trials in women, the 7-day metronidazole dose was more effective than single-dose therapy."
+        },
+        {
+          "row": 20,
+          "short": "People treated for trichomoniasis should not have sex until at least 1 week after they and their partners finish treatment."
         }
       ]
     },
     {
-      "h": "Why it matters",
-      "bridge": "Untreated infection can cause serious problems.",
+      "h": "What happens if it isn't treated?",
       "section": "Complications",
       "pts": [
         {
           "row": 24,
-          "short": "It raises the chance of getting or passing on HIV, and of getting bacterial vaginosis."
+          "short": "It is easier to catch or pass on HIV, and to get bacterial vaginosis."
         },
         {
           "row": 25,
@@ -119,18 +160,43 @@
         },
         {
           "row": 26,
-          "short": "In pregnancy, it can cause preterm birth or low birthweight."
+          "short": "In pregnancy it can cause an early birth or a small baby."
         }
       ]
     },
     {
-      "h": "Prevention",
-      "bridge": "Someone who has been treated can catch it again.",
-      "section": "Management",
+      "h": "How does it spread?",
+      "section": "Pathophysiology",
       "pts": [
         {
+          "row": 3,
+          "short": "Vaginal sex without a condom, genital contact, or shared sex toys."
+        },
+        {
+          "row": 4,
+          "short": "The symptoms come from inflammation once the parasite settles."
+        },
+        {
+          "row": 23,
+          "short": "People without symptoms still pass it on, and you can catch it again."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Trichomonas vaginalis is the protozoan parasite behind a common, curable sexually transmitted infection, trichomoniasis."
+        },
+        {
+          "row": 8,
+          "short": "Nearly 80% of men are asymptomatic; however, nongonococcal urethritis, epididymitis or prostatitis may occur."
+        },
+        {
+          "row": 12,
+          "short": "A sexual health check for trichomoniasis is advised after symptoms in the patient or a partner, recent sex without a condom with a new partner, or possible infection in pregnancy."
+        },
+        {
           "row": 29,
-          "short": "Condoms lower the risk, as does not sharing sex toys, or washing and covering them between uses."
+          "short": "Not sharing sex toys, or washing them between uses and covering them with a new condom each time, can lower the risk."
         }
       ],
       "read_more": [
@@ -142,9 +208,20 @@
     }
   ],
   "remember": [
-    "Treating the patient alone risks reinfection from an untreated partner.",
-    "A raised vaginal pH does not separate trichomoniasis from bacterial vaginosis.",
-    "No symptoms does not mean no infection, especially in men."
+    "Treat current and recent sexual partners as well.",
+    "NAAT is the preferred test.",
+    "Many people with it have no symptoms."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      14
+    ],
+    [
+      9
+    ]
   ],
   "moves": [
     {
@@ -161,6 +238,13 @@
     },
     {
       "t": "UK advice on treatment in pregnancy"
+    },
+    {
+      "t": "Safeguarding: infection in a child, or sex that was not wanted"
+    },
+    {
+      "t": "Alcohol with metronidazole"
     }
-  ]
+  ],
+  "trim": true
 }

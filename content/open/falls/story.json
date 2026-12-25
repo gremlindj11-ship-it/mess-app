@@ -1,174 +1,203 @@
 {
+  "trim": true,
   "topic": "Falls",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers why older people fall, postural hypotension, telling a fall from syncope, injuries not to miss, the long lie, finding the causes, and preventing the next fall.",
+  "covers": "It covers why older people fall, postural hypotension, telling a fall from syncope, injuries not to miss, the long lie, finding the causes, stopping medicines safely, and preventing the next fall.",
   "not_covered": "The gaps list balance test cut-offs, head scan rules, falls in hospital and falls in younger people.",
-  "idea": "A fall is a symptom with causes to find: identifying the cause is the most important step in management.",
+  "idea": "A fall is a symptom. Finding out why it happened matters more than anything else you do.",
   "idea_rows": [
-    33,
-    3
+    33
   ],
   "steps": [
     {
-      "h": "Why people fall",
-      "bridge": "A fall is coming to rest unintentionally on the ground or another lower level.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Causes include weaker muscles with age, arthritis, stroke, Parkinson's disease, low blood pressure, medicine side effects, eyesight or hearing problems, and dementia."
-        },
-        {
-          "row": 4,
-          "short": "Sarcopenia reduces muscle strength and mass, and so stability."
-        },
-        {
-          "row": 5,
-          "short": "A previous fall is the most common risk factor."
-        },
-        {
-          "row": 10,
-          "short": "Psychotropic medicines have been consistently associated with an increased risk of falls."
-        },
-        {
-          "row": 9,
-          "short": "Other fall-risk-increasing drugs: antiepileptics, anticholinergics and some cardiovascular medicines."
-        }
-      ]
-    },
-    {
-      "h": "The drop on standing",
-      "bridge": "On standing, blood pools in the abdomen, pelvis and legs, reducing venous return to the heart.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 15,
-          "short": "In orthostatic hypotension the baroreflex falls short, so blood pressure stays down."
-        },
-        {
-          "row": 16,
-          "short": "The baroreflex becomes less sensitive with age, and is also disrupted by hypertension and arterial stiffness."
-        },
-        {
-          "row": 19,
-          "short": "Alpha-blockers and beta-blockers are more strongly associated with it than other antihypertensive classes."
-        },
-        {
-          "row": 20,
-          "short": "Diuretics, especially loop diuretics, can cause volume depletion and contribute."
-        }
-      ]
-    },
-    {
       "h": "Was it really a fall?",
-      "bridge": "If syncope is unwitnessed and the person has amnesia, it may be interpreted as a fall.",
       "section": "Presentation",
       "pts": [
         {
+          "row": 21,
+          "short": "If nobody saw it and they can't remember, it may have been a faint."
+        },
+        {
           "row": 22,
-          "short": "Orthostatic hypotension and arrhythmias may cause falls through syncope, or by briefly disrupting gait and balance without it."
+          "short": "A sudden drop in blood pressure or an arrhythmia can cause a faint, or just a moment of unsteadiness."
         },
         {
           "row": 13,
-          "short": "Associated heart and vessel disorders include stroke, coronary and valve disease, arrhythmia and carotid sinus hypersensitivity."
+          "short": "Heart and vessel disease is linked with falls: stroke, valve disease, arrhythmia and coronary disease."
         },
         {
           "row": 23,
-          "short": "After a faint, an ambulance is needed for incomplete recovery, trouble with speech or movement, chest pain, palpitations, serious injury, a seizure, or fainting while exercising or lying down."
+          "short": "After a faint, call an ambulance if they haven't fully recovered, can't speak or move properly, are badly hurt, have chest pain, palpitations or a seizure, or were lying down or exercising."
         }
       ]
     },
     {
-      "h": "Injuries not to miss",
-      "bridge": "A person who has fallen needs an ambulance if they may have injured the head, back, neck or hip, or cannot get up.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 25,
-          "short": "Broken hip: pain in the hip, upper leg and groin, inability to stand, and a leg that is at an odd angle or looks shorter."
-        },
-        {
-          "row": 26,
-          "short": "It needs hospital treatment straight away, usually with painkillers and an X-ray."
-        },
-        {
-          "row": 27,
-          "short": "Subdural haematoma symptoms may start straight away or gradually over weeks: a bad headache painkillers do not relieve, confusion, memory problems, personality changes, drowsiness."
-        },
-        {
-          "row": 28,
-          "short": "A person with a head injury who has a clotting disorder or takes blood thinners should go to A&E."
-        }
-      ]
-    },
-    {
-      "h": "After a long lie",
-      "bridge": "A prolonged long lie after a fall is associated with several problems at once.",
+      "h": "What injuries can you miss?",
       "section": "Complications",
       "pts": [
         {
-          "row": 40,
-          "short": "These are hypothermia, skin damage, rhabdomyolysis, dehydration and acute renal failure."
+          "row": 24,
+          "short": "Can't get up, or may have hurt the head, neck, back or hip: call an ambulance."
         },
         {
-          "row": 41,
-          "short": "Temperature must be measured, and the skin examined for damage and pressure ulcers."
+          "row": 25,
+          "short": "A hip fracture: groin pain, can't stand on it, and a leg that looks shorter or sits at an odd angle."
         },
         {
-          "row": 42,
-          "short": "Reddish-brown urine is indicative of myoglobinuria; infusion therapy is recommended to prevent acute renal failure."
+          "row": 26,
+          "short": "Suspect one? Hospital straight away, for pain relief and an X-ray."
+        },
+        {
+          "row": 28,
+          "short": "A head injury on a blood thinner or with a clotting disorder: A&E."
+        },
+        {
+          "row": 27,
+          "short": "A subdural can creep up over weeks: headache, confusion, a change in personality, drowsiness."
         }
       ]
     },
     {
-      "h": "Find the causes",
-      "bridge": "Identifying the cause of falls is the most important step in their management.",
+      "h": "Why did they fall?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The most common risk factor is having fallen before."
+        },
+        {
+          "row": 3,
+          "short": "Weak muscles, arthritis, stroke, Parkinson's disease, poor sight or hearing, low blood pressure, medicines, dementia."
+        },
+        {
+          "row": 9,
+          "short": "Drugs to look for: anything acting on the mind, antiepileptics, anticholinergics and some heart drugs."
+        },
+        {
+          "row": 16,
+          "short": "On standing, the reflex that holds blood pressure up gets weaker with age, high blood pressure and stiff arteries."
+        },
+        {
+          "row": 19,
+          "short": "Alpha-blockers and beta-blockers are the blood pressure drugs most linked with that drop."
+        },
+        {
+          "row": 20,
+          "short": "Diuretics can add to it by drying people out."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Muscle is lost with age, and stability goes with it."
+        },
+        {
+          "row": 10,
+          "short": "Drugs acting on the mind are the most consistent link."
+        }
+      ]
+    },
+    {
+      "h": "Were they on the floor for long?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 49,
+          "short": "First, assume it could be life-threatening."
+        },
+        {
+          "row": 50,
+          "short": "Always take their temperature."
+        },
+        {
+          "row": 51,
+          "short": "Check the skin for damage and pressure ulcers."
+        },
+        {
+          "row": 40,
+          "short": "A long lie can mean hypothermia, skin damage, muscle breakdown, dehydration and kidney failure."
+        },
+        {
+          "row": 42,
+          "short": "Red-brown urine points to muscle breakdown. Fluids help protect the kidneys."
+        }
+      ]
+    },
+    {
+      "h": "How do you find the cause?",
       "section": "Investigations",
       "pts": [
         {
           "row": 29,
-          "short": "Evaluation should cover postural hypotension, vision, cognition, neurological deficits, gait, transfers, assistive devices and medicines."
+          "short": "Check standing blood pressure, sight, thinking, nerves, walking, and their medicines."
         },
         {
-          "row": 30,
-          "short": "Community tests include Timed Up and Go, backward walking, Chair Stand and multi-stage balance tests."
+          "row": 52,
+          "short": "Postural hypotension: blood pressure falls soon after standing up."
+        },
+        {
+          "row": 31,
+          "short": "Watch them get up and move around."
         },
         {
           "row": 14,
-          "short": "A large review suggests a need to include cardiovascular assessment."
+          "short": "Assess the heart too."
+        },
+        {
+          "row": 17,
+          "short": "Dizzy, blurred vision or faint on standing? It may be postural hypotension."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Timed tests such as Timed Up and Go help judge the risk."
         }
       ]
     },
     {
-      "h": "Prevent the next one",
-      "bridge": "Preventing falls means working on several causes at once.",
+      "h": "Stop the next one",
       "section": "Management",
       "pts": [
         {
-          "row": 34,
-          "short": "Recommendations emphasise exercise for balance, strength and mobility, tailored to individual risk."
+          "row": 35,
+          "short": "Review the medicines, and take away what raises the risk where you can."
         },
         {
-          "row": 35,
-          "short": "Medicines should be reviewed, and fall-risk-increasing drugs deprescribed where possible."
+          "row": 46,
+          "short": "Benzodiazepines should not be stopped abruptly. Withdrawal can cause seizures that kill."
+        },
+        {
+          "row": 34,
+          "short": "Exercise for balance, strength and mobility."
         },
         {
           "row": 36,
-          "short": "Home safety: remove tripping hazards, improve lighting and install grab bars."
+          "short": "At home: clear trip hazards, light it well, fit grab bars."
         },
         {
           "row": 37,
-          "short": "Bone health should be promoted by screening for and treating osteoporosis."
-        },
-        {
-          "row": 38,
-          "short": "Older patients with hypertension and orthostatic hypotension should learn to stand up slowly, cross the legs and tighten the gluteal muscles, with volume repletion."
+          "short": "Check for osteoporosis and treat it."
         },
         {
           "row": 44,
-          "short": "Fear of falling often leads to less movement and physical decline, and can bring slower, less steady walking that raises the risk."
+          "short": "Fear of falling makes people move less, which makes falling more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 38,
+          "short": "With postural hypotension: stand up slowly, cross the legs and tighten the buttocks, and keep up fluids."
+        },
+        {
+          "row": 47,
+          "short": "Stopping epilepsy medicine suddenly can cause seizures."
+        },
+        {
+          "row": 48,
+          "short": "Do not stop bisoprolol without a doctor. It comes down gradually."
         }
       ],
       "read_more": [
@@ -180,13 +209,13 @@
     }
   ],
   "remember": [
-    "Alpha-blockers and beta-blockers are more strongly associated with orthostatic hypotension than other antihypertensive classes.",
-    "Unwitnessed syncope with amnesia may be interpreted as a fall.",
-    "A long lie is associated with hypothermia, skin damage, rhabdomyolysis, dehydration and acute renal failure."
+    "An unseen faint can look like a fall.",
+    "Check standing blood pressure and the drug chart.",
+    "Head injury on a blood thinner: A&E."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "illness script",
       "step": 1
     }
   ],
@@ -202,6 +231,48 @@
     },
     {
       "t": "Falls in younger people"
+    },
+    {
+      "t": "Which heart tests to do after a fall"
     }
+  ],
+  "predict": {
+    "q": "An older person on several blood pressure tablets says they just tripped. Nobody saw it. Can you leave it there?",
+    "opts": [
+      "Yes, trips are part of getting older",
+      "Yes, unless something is broken",
+      "No, look for a cause, including a faint"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "A faint that nobody saw can look like a fall if the person doesn't remember it. After any fall, check standing blood pressure and medicines.",
+    "rows": [
+      21,
+      29
+    ]
+  },
+  "explain": {
+    "q": "Someone falls and nobody saw it. What do you check, and why?",
+    "check": [
+      "A faint can be taken for a fall if they don't remember",
+      "Lying and standing blood pressure",
+      "Medicines, vision, gait and thinking"
+    ],
+    "rows": [
+      21,
+      29
+    ]
+  },
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      29,
+      35
+    ],
+    [
+      28
+    ]
   ]
 }

@@ -23,3 +23,5 @@ Claude wrote these rows and therefore cannot check them.
 New source: pmc11843904 (CC BY 4.0).
 
 Left out on purpose: the review's rule on antibiotic prophylaxis by ascitic protein (it reads the wrong way round), its rule on when to add furosemide, its bacteria percentages for spontaneous bacterial peritonitis (they do not agree with each other), its subtypes of hepatorenal syndrome, US rules on transplant waiting lists, and doses.
+
+Claude wrote rows 34-41 (24 Dec 2026, student read) and therefore cannot check them.

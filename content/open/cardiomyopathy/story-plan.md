@@ -1,15 +1,21 @@
 # Cardiomyopathy: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** Disease of heart muscle, sorted by the shape and stiffness of the wall (2, 4, 7, 13, 14).
-2. **The one idea.** The pattern of the wall explains symptoms and treatment (9, 6, 19, 24).
-3. **Shape.** Four patterns, obstruction, picture, tests, treatment.
-4. **Mixed up with.** Ischaemic disease (27); heart attack and takotsubo (29); normal pregnancy (28).
-5. **Often got wrong.** Diuretics given freely in obstruction (21); scoring stroke risk before anticoagulating hypertrophic disease with atrial fibrillation (25).
-6. **Arbitrary lists.** Contributors to dilated disease (5) stay a list.
+**The question that runs through it:** Someone with obstructive hypertrophic cardiomyopathy gets breathless on exertion. Give a good dose of furosemide? Asked first (predict), answered in step 3 (19, 21) and asked again a week later (explain: 19, 21). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** The heart muscle itself is the problem. It can be stretched, thick, stiff or scarred, and each behaves differently. (2, 4, 7, 13, 14)
+3. **Shape.** Mechanism. The steps are: 1. Which kind?; 2. How does it show?; 3. When the way out is blocked; 4. Which tests?; 5. Treat the kind they have; 6. Stop a sudden death.
+4. **Mixed up with.** Coronary disease (27), aortic stenosis (7) and a heart attack (29).
+5. **Often got wrong.** Treating every breathless heart with diuretics and nitrates (21, 30).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Cut-offs, murmurs, mavacamten, amyloid.
-9. **Which teaching moves, and why?** Preload in step 2 explains caution with diuretics (9, 21, 22).
+8. **Not told by the agreed rows.** Wall-thickness, gradient and ejection-fraction cut-offs; Murmurs and other bedside signs; Mavacamten; Treatment of cardiac amyloidosis.
+9. **Which teaching moves, and why?** Cause first in step 1.
 
-**Statements not used:** 2, 5 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** Giving standard heart failure drugs can harm a thick, blocked heart (31).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** none. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

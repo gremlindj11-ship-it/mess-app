@@ -39,6 +39,7 @@ var FEATURES=[
  {"group":"Plan","name":"Reminders","line":"Quiet nudges from your pet, off until you pick one.","px":"bell","in":["app/js/petremind.js","prIcs"], "test":"pet-reminders"},
  {"group":"Plan","name":"Focus candle","line":"15 to 60 minutes, and your pet studies too.","px":"flame","in":["app/js/petfocus.js","pfOpen"], "test":"pet-focus"},
  {"group":"Placement","name":"Quick logging","line":"Type it or say it. It offers the next words and sorts itself into sections.","px":"pen","live":"2026-12-23","in":["app/js/logs.js","What did you do?"], "test":"smart-log"},
+ {"group":"Placement","name":"Practical skills","line":"The GMC’s 23, ticked off as you log them, with a card to show staff what you need.","px":"pen","live":"2026-12-24","in":["app/js/skills.js","Practical skills"], "test":"skills-list"},
  {"group":"Placement","name":"Case write-ups","line":"Your own headings, in folders for each block.","px":"folder","in":["app/js/profile.js","Case write-ups"], "test":"features-walk"},
  {"group":"Placement","name":"Name spotter","line":"Flags anything that looks like a name or NHS number.","px":"shield","in":["app/js/placement.js","looks like an NHS number"], "test":"features-walk"},
  {"group":"Placement","name":"Cases into cards","line":"Select a few words, tap once, that’s a flashcard.","px":"cards","in":["app/js/placement.js","Make a flashcard"], "test":"features-walk"},

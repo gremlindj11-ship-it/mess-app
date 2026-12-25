@@ -116,7 +116,14 @@
       "credit": "Credit each article: authors, title, journal, year, DOI and its licence, and say that Mess has reworded it.",
       "checked": "2026-11-21",
       "checked_how": "Each article's own licence is read from its full text when it is saved (tools/fetch-open.mjs) and must be one of open_licences. CC BY-NC, CC BY-ND and anything else are refused.",
-      "notes": "CC BY covers the authors' own text. Where an article reports another body's guidance (NICE, SIGN, BTS, GOLD, BNF), those sentences are set aside when it is saved and never reach a model. Cureus is ruled out (it bans AI use). Reviews and society statements under 5 years old only."
+      "notes": "CC BY covers the authors' own text. Where an article reports another body's guidance (NICE, SIGN, BTS, GOLD, BNF), those sentences are set aside when it is saved and never reach a model. Cureus is ruled out (it bans AI use): the saver refuses it by name and by DOI. Papers saved before 24 Dec 2026 stay until each fact resting on them has another source and both checks (Sofia, 24 Dec 2026: \"Phase it out\"); cite none of them in anything new. Reviews and society statements under 5 years old only.",
+      "refused_journals": [
+        {
+          "name": "Cureus",
+          "doi": "10.7759",
+          "why": "its terms bar AI use"
+        }
+      ]
     },
     {
       "id": "hse",

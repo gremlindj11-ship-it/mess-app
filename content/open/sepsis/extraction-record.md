@@ -21,3 +21,5 @@ Rows rewritten by Claude (new rows, see below): 22-52
 Claude wrote these, so Claude cannot check them. Rows 22 to 52 come from pmc10179263 only. Left out on purpose: drug doses, fluid volumes, and the source's septic shock lactate cut-off, which it gives as 2 mmol/L or more where Sepsis-3 has above 2.
 
 Rows added by Claude, 23 Dec 2026: 53-55. Claude wrote these rows and therefore cannot check them. They state the main symptoms without figures.
+
+Row 2 reworded and row 19 quote widened by Claude, 23 Dec 2026, after checker notes. Claude therefore cannot check them.

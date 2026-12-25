@@ -1,30 +1,69 @@
 {
   "topic": "Mastoiditis",
-  "shape": "mechanism",
+  "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers spread from the middle ear, the swelling behind the ear, the look of the eardrum, hospital treatment with intravenous antibiotics, drainage and complications inside the skull.",
   "not_covered": "The gaps list the length of treatment, which children need a scan and follow-up of hearing.",
-  "idea": "Mastoiditis is a complication of acute otitis media that pushes the ear forward and needs hospital treatment with intravenous antibiotics.",
+  "idea": "An ear infection spreads into the bone behind the ear. From there it can reach the brain, so it is treated in hospital with antibiotics into a vein.",
   "idea_rows": [
     3,
-    10,
-    15,
-    20
+    20,
+    25
   ],
+  "predict": {
+    "q": "A child has an ear infection that isn't settling. Which sign tells you it has reached the bone?",
+    "opts": [
+      "Swelling behind an ear that sticks out",
+      "A red eardrum",
+      "Pain when you press the tragus"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Swelling, redness and tenderness behind the ear, with the ear pushed forward, are signs of mastoiditis.",
+    "rows": [
+      31,
+      32
+    ]
+  },
+  "explain": {
+    "q": "What tells you an ear infection has spread to the mastoid?",
+    "check": [
+      "Swelling and redness behind the ear",
+      "Tenderness there",
+      "An ear pushed forward"
+    ],
+    "rows": [
+      31,
+      32
+    ]
+  },
   "steps": [
     {
-      "h": "From the middle ear to the mastoid",
-      "bridge": "Mastoiditis is a rare but serious infection of the mastoid bone behind the ear.",
+      "h": "How does it get there?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "It mostly affects young children and often follows acute otitis media."
+          "short": "It is an infection of the mastoid air cells, mostly in young children, often after acute otitis media."
         },
         {
           "row": 5,
-          "short": "The mastoid air cells are continuous with the middle ear cleft."
+          "short": "The air cells open into the middle ear. If pus there can't drain, it can't drain from the bone either."
+        },
+        {
+          "row": 4,
+          "short": "A severe ear infection, or a lot of them, makes it more likely."
+        },
+        {
+          "row": 30,
+          "short": "Streptococcus pneumoniae and Streptococcus pyogenes are the most common causes."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Mastoiditis is a rare but serious infection of the mastoid bone behind the ear."
         },
         {
           "row": 6,
@@ -33,13 +72,12 @@
       ]
     },
     {
-      "h": "Behind the ear",
-      "bridge": "There is usually pain or tenderness, redness and swelling behind the ear.",
+      "h": "What do you see?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 10,
-          "short": "The ear is pushed forward; the diagnosis rests on these clinical signs."
+          "row": 32,
+          "short": "The groove behind the ear disappears."
         },
         {
           "row": 8,
@@ -47,76 +85,125 @@
         },
         {
           "row": 9,
-          "short": "Other symptoms: ear discharge, fever, tiredness, irritability, headache and hearing loss."
+          "short": "There is often discharge, a fever, headache, irritability and hearing loss in that ear."
         },
         {
           "row": 11,
-          "short": "A fluctuant swelling over the mastoid might indicate a subperiosteal abscess."
+          "short": "A swelling that feels like fluid might be an abscess."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "It usually causes pain, soreness or tenderness, redness and swelling behind the ear, which can make the ear stick out."
+        },
+        {
+          "row": 31,
+          "short": "Typical acute mastoiditis follows recent acute otitis media, often with fever, and with tenderness, redness and swelling over the mastoid."
         }
       ]
     },
     {
-      "h": "Look at the eardrum",
-      "bridge": "The GP looks for infection inside the ear with an otoscope.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
-          "row": 13,
-          "short": "Signs of acute otitis media support mastoiditis; a normal eardrum favours cellulitis from otitis externa. Diagnosis is mainly clinical, with no agreed criteria."
-        },
-        {
           "row": 29,
-          "short": "Clues to otitis externa are severe pain over the tragus and pinna, a swollen canal and canal discharge."
+          "short": "The mimic: a swollen, discharging ear canal that is very sore to touch is otitis externa."
         },
         {
-          "row": 19,
-          "short": "Samples should come from the mastoid or middle ear, because Pseudomonas colonises the outer ear."
+          "row": 16,
+          "short": "White cells and CRP are typically raised."
         },
         {
           "row": 17,
-          "short": "Imaging should be used to look for possible complications, not to confirm the diagnosis."
+          "short": "A scan looks for complications. It isn't needed to confirm the diagnosis."
+        },
+        {
+          "row": 19,
+          "short": "Send samples from the middle ear or mastoid. An outer ear swab can grow Pseudomonas that isn't the cause."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "When someone has symptoms of mastoiditis, the GP looks for infection inside the ear with an otoscope."
+        },
+        {
+          "row": 18,
+          "short": "In one series of children with acute mastoiditis, CT was kept for suspected intracranial complications, recurrence, doubtful diagnosis or no response to initial treatment."
         }
       ]
     },
     {
-      "h": "Hospital treatment",
-      "bridge": "Mastoiditis is treated by an ear specialist in hospital.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
-          "row": 14,
-          "short": "Mastoiditis is a serious infection that needs quick diagnosis and treatment: the GP refers to an ENT specialist at a hospital."
+          "row": 36,
+          "short": "Symptoms of it, or an ear infection not getting better with treatment: an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 15,
+          "short": "In hospital, by an ear specialist."
         },
         {
           "row": 20,
-          "short": "The main treatment is intravenous antibiotics."
+          "short": "Antibiotics into a vein are the main treatment."
+        },
+        {
+          "row": 37,
+          "short": "If it is uncomplicated, that may be a third-generation cephalosporin."
+        },
+        {
+          "row": 22,
+          "short": "A small cut in the eardrum, with or without a tube, lets the pus out and finds the bacteria."
         },
         {
           "row": 23,
-          "short": "If antibiotics do not work, drainage of pus or mastoidectomy may be needed."
+          "short": "If that fails or it gets worse: drain it, or remove part of the bone."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "For uncomplicated acute mastoiditis in hospital, the empirical antibiotic most widely used is an intravenous third-generation cephalosporin such as ceftriaxone."
+        },
+        {
+          "row": 34,
+          "short": "Treatment of mastoiditis usually combines antibiotics by drip or injection with surgery, done with neurosurgeons in selected cases that have spread inside the skull."
+        },
+        {
+          "row": 33,
+          "short": "For example, a third-generation cephalosporin if it is uncomplicated."
         }
       ]
     },
     {
-      "h": "When it spreads",
-      "bridge": "Mastoiditis that is not treated quickly can lead to permanent hearing loss or meningitis.",
+      "h": "What if it spreads?",
       "section": "Complications",
       "pts": [
         {
-          "row": 25,
-          "short": "It can also cause epidural or subdural abscess, brain abscess and lateral sinus thrombophlebitis."
+          "row": 35,
+          "short": "It can cause meningitis, a brain abscess, or pus around the brain."
         },
         {
           "row": 27,
-          "short": "Cerebral venous sinus thrombosis is rare but serious, and often diagnosed late because symptoms are nonspecific."
+          "short": "A clot in the brain's veins is rare. It is often picked up late, because the symptoms are vague."
         },
         {
-          "row": 24,
-          "short": "Intracranial complications are an indication for immediate surgery."
+          "row": 26,
+          "short": "Left too long, it can cause permanent hearing loss."
         },
         {
           "row": 28,
-          "short": "With early recognition and effective treatment, the outlook is good."
+          "short": "Caught early and treated well, the outlook is good."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "It can also cause epidural or subdural abscess, brain abscess and lateral sinus thrombophlebitis."
         }
       ],
       "read_more": [
@@ -128,9 +215,20 @@
     }
   ],
   "remember": [
-    "There is usually pain or tenderness, redness and swelling behind the ear.",
-    "The main treatment is intravenous antibiotics.",
-    "Mastoiditis that is not treated quickly can lead to permanent hearing loss or meningitis."
+    "Ear pushed forward, swelling behind: mastoiditis.",
+    "Hospital, and antibiotics into a vein.",
+    "It can lead to meningitis or a brain abscess."
+  ],
+  "remember_rows": [
+    [
+      32
+    ],
+    [
+      20
+    ],
+    [
+      25
+    ]
   ],
   "moves": [
     {
@@ -150,6 +248,10 @@
     },
     {
       "t": "How hearing should be followed up"
+    },
+    {
+      "t": "How fast to send someone to hospital: no source we can use says it yet"
     }
-  ]
+  ],
+  "trim": true
 }

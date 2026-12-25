@@ -107,8 +107,10 @@ const statsPage = gaps;
 { const m = games; games = function () { if (!isPhone()) return m(); PH_ON = 2; return phGames(); }; }
 { const m = gaps; gaps = function () { if (!isPhone()) return m(); PH_ON = 2; return phStats(); }; }
 { const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Topics')) return h; PH_ON = 2; return phTopics(h); }; }
-// Placement: the strip goes, and the buddy sits at the top instead of over the list. An open case keeps it in the corner.
-{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; const open = db.cases.some(c => c.id === ui.curId); PH_ON = open ? 1 : 2; return phOff() + (open ? '' : `<div class="phplace">${phBuddy()}</div>`) + h; }; }
+// Placement: the strip goes, and the buddy sits at the top instead of over the list or an open case.
+{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; PH_ON = db.cases.some(c => c.id === ui.curId) ? 1 : 2; return phOff() + `<div class="phplace">${phBuddy()}</div>` + h; }; }
+// The Toolbox is the same list as More's Calculators, so on a phone it is that sheet and not a second, floating one.
+{ const m = act.tools; act.tools = function (v) { if (!isPhone() || ui.toolsOpen) return m(v); ui.bmore = false; go('More'); phOpen('More', 'calc'); render(); }; }
 
 // ---------- the sheet. It is drawn with the page (flow.js, shell), so every control in it works and redraws as it does on a computer.
 // ui.phs: { p: the page it belongs to, k: which one }.

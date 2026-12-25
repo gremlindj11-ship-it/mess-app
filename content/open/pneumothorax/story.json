@@ -5,62 +5,94 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how air reaches the pleural space, who is at risk, how a tension pneumothorax presents, imaging, drainage and conservative management, and recurrence.",
   "not_covered": "The gaps list size cut-offs, where to put the needle and drain, and advice on flying and diving.",
-  "idea": "A pneumothorax is air in the pleural cavity; if a valve mechanism traps the air, it can become a life-threatening tension pneumothorax.",
+  "idea": "A pneumothorax is air in the pleural cavity, with some collapse of the lung. If a valve forms that lets air in but not out, pressure builds and the circulation fails: a tension pneumothorax.",
   "idea_rows": [
     2,
     16,
-    35
+    17
   ],
+  "predict": {
+    "q": "A patient has absent breath sounds on one side and is collapsing. Do you get a chest X-ray first?",
+    "opts": [
+      "Yes, confirm it before putting a needle in",
+      "No, but wait for the blood pressure to fall before acting",
+      "No, treat it as a tension pneumothorax now"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Expert opinion is to make the diagnosis on the clinical signs and start treatment, because further tests would be an avoidable delay. Low blood pressure progressing to cardiac arrest is a late sign in awake patients.",
+    "rows": [
+      33,
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why don't you wait for an X-ray, or for low blood pressure, in a suspected tension pneumothorax?",
+    "check": [
+      "The diagnosis rests on the clinical signs",
+      "Further tests would be an avoidable delay",
+      "Low blood pressure is a late sign in awake patients"
+    ],
+    "rows": [
+      33,
+      22
+    ]
+  },
   "steps": [
     {
-      "h": "Air in the pleural space",
-      "bridge": "A pneumothorax is an accumulation of air in the pleural cavity, which leads to a degree of lung collapse.",
+      "h": "How does air get in?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "Causes: trauma, medical intervention, primary spontaneous (no history of lung disease) and secondary spontaneous (history of lung disease)."
-        },
-        {
           "row": 12,
           "short": "Spontaneous: subpleural blebs or bullae rupture, air collects, and the negative pressure needed for lung inflation is disrupted."
+        },
+        {
+          "row": 3,
+          "short": "It can be primary (no known lung disease), secondary (underlying lung disease), or follow trauma or a medical procedure."
+        },
+        {
+          "row": 5,
+          "short": "COPD is the leading cause of secondary spontaneous pneumothorax."
+        },
+        {
+          "row": 51,
+          "short": "Primary spontaneous: no known lung disease, often a tall, thin, young man."
+        },
+        {
+          "row": 7,
+          "short": "Smoking is the most significant risk factor you can change: it causes inflammation and helps blebs form."
+        },
+        {
+          "row": 11,
+          "short": "Catamenial pneumothorax, from thoracic endometriosis, is the most frequent cause of repeated episodes in women of reproductive age."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Secondary: lung diseases such as COPD, interstitial lung disease, cavitary lung disease or cystic fibrosis weaken lung parenchyma, predisposing to air leaks."
+        },
+        {
+          "row": 10,
+          "short": "In Marfan's syndrome, spontaneous pneumothorax is caused by rupture of apical bullae from an inherent collagen defect."
         },
         {
           "row": 13,
           "short": "In the primary type, coughing, sneezing or physical strain changes the pressure in the chest and can lead to bleb rupture."
         },
         {
-          "row": 14,
-          "short": "Pleural air is gradually reabsorbed as nitrogen diffuses into the pleural capillaries."
-        }
-      ]
-    },
-    {
-      "h": "Who gets it",
-      "bridge": "The leading cause of secondary spontaneous pneumothorax is COPD.",
-      "section": "Pathophysiology",
-      "pts": [
+          "row": 9,
+          "short": "Genetic syndromes such as Birt-Hogg-Dubé syndrome increase susceptibility to recurrent spontaneous pneumothorax, because of structural lung abnormalities."
+        },
         {
           "row": 4,
-          "short": "Primary spontaneous pneumothorax often occurs in tall, thin, young males with no known lung disease."
-        },
-        {
-          "row": 6,
-          "short": "Secondary: COPD, interstitial lung disease, cavitary lung disease or cystic fibrosis weakens the lung tissue, which predisposes to air leaks."
-        },
-        {
-          "row": 7,
-          "short": "Smoking is the most significant modifiable factor in recurrence and severity: it causes inflammation and promotes bleb formation."
-        },
-        {
-          "row": 11,
-          "short": "Catamenial pneumothorax, from thoracic endometriosis, is rare overall but the most frequent cause of recurrent spontaneous pneumothorax in women of reproductive age."
+          "short": "Primary spontaneous pneumothorax often affects tall, thin, young men."
         }
       ]
     },
     {
-      "h": "Symptoms and signs",
-      "bridge": "Pneumothorax ranges from an incidental finding to life-threatening circulatory collapse.",
+      "h": "What do you find?",
       "section": "Presentation",
       "pts": [
         {
@@ -68,64 +100,93 @@
           "short": "Suspected spontaneous pneumothorax: sudden chest pain, shortness of breath and reduced breath sounds on the affected side."
         },
         {
-          "row": 30,
-          "short": "On chest X-ray, apical bullae are often mistaken for a loculated pneumothorax. A convex inner margin and faint lung markings or septations inside favour a bulla."
-        }
-      ]
-    },
-    {
-      "h": "When it becomes a tension pneumothorax",
-      "bridge": "A simple pneumothorax can become a tension pneumothorax if a valve mechanism lets air in but not out.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 17,
-          "short": "Rising pressure pushes the mediastinum to the opposite side, which reduces venous return to the heart and causes haemodynamic instability."
-        },
-        {
-          "row": 20,
-          "short": "Awake, breathing unaided: respiratory distress and tachycardia are the usual main features."
-        },
-        {
-          "row": 21,
-          "short": "In spontaneously breathing patients, tracheal deviation, hypotension and distended neck veins are less common than chest pain, fast breathing and decreased breath sounds."
-        },
-        {
-          "row": 22,
-          "short": "In awake patients, hypotension progressing to cardiac arrest is a late sign."
-        },
-        {
-          "row": 33,
-          "short": "Absent breath sounds on one side with life-threatening breathing or circulatory problems: diagnose and treat. Further tests would cause avoidable delay."
-        }
-      ]
-    },
-    {
-      "h": "Imaging",
-      "bridge": "The primary imaging test to establish spontaneous pneumothorax is a chest X-ray.",
-      "section": "Investigations",
-      "pts": [
-        {
           "row": 25,
-          "short": "Key sign: a visible visceral pleural line separated from the chest wall by a lucent space without lung markings."
+          "short": "On a chest X-ray, look for a visible pleural line with no lung markings beyond it."
+        },
+        {
+          "row": 27,
+          "short": "On bedside ultrasound, the normal shimmering slide of the lung is missing."
         },
         {
           "row": 26,
           "short": "On a supine chest X-ray, a deep sulcus sign may be the only indicator."
         },
         {
-          "row": 27,
-          "short": "On bedside ultrasound, the primary finding is absent lung sliding."
+          "row": 30,
+          "short": "Apical bullae are often mistaken for a pneumothorax. A convex inner edge and faint lung markings favour a bulla."
         },
         {
           "row": 29,
-          "short": "CT is not routine in conservative management. It is invaluable when a complex case is uncertain, and can show small pneumothoraces, blebs, bullae and underlying lung disease."
+          "short": "CT is not routine, but is invaluable when the diagnosis is uncertain."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "On ultrasound, the lung point, a transition zone where lung sliding disappears, is the most specific sign for pneumothorax."
+        },
+        {
+          "row": 31,
+          "short": "On chest X-ray, skin folds can mimic the pleural line of a pneumothorax, but often extend beyond the thoracic cavity and have lung markings visible peripheral to them."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "In tension pneumothorax, immediate needle decompression comes first, followed by a chest drain as the definitive treatment.",
+      "h": "When does it become an emergency?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A simple pneumothorax can become a tension pneumothorax if a valve lets air in but not out."
+        },
+        {
+          "row": 17,
+          "short": "Rising pressure pushes the mediastinum to the other side, so less blood returns to the heart."
+        },
+        {
+          "row": 20,
+          "short": "In awake patients, respiratory distress and a fast heart rate are usually the main signs."
+        },
+        {
+          "row": 22,
+          "short": "Low blood pressure progressing to cardiac arrest is a late sign in awake patients."
+        },
+        {
+          "row": 23,
+          "short": "In ventilated patients, blood pressure falls much earlier."
+        },
+        {
+          "row": 52,
+          "short": "Tracheal deviation is less common than chest pain, fast breathing and reduced breath sounds."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Tracheal deviation is less common than chest pain, fast breathing and reduced breath sounds."
+        }
+      ]
+    },
+    {
+      "h": "What do you do about tension?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Absent breath sounds on one side with life-threatening breathing or circulation should be treated at once, without further tests."
+        },
+        {
+          "row": 34,
+          "short": "Immediate needle decompression comes first, then a chest drain as the definitive treatment."
+        },
+        {
+          "row": 35,
+          "short": "Tension pneumothorax is an acute life-threatening condition that usually leads to death if left untreated."
+        }
+      ]
+    },
+    {
+      "h": "And if they're stable?",
       "section": "Management",
       "pts": [
         {
@@ -138,7 +199,7 @@
         },
         {
           "row": 15,
-          "short": "High-flow oxygen speeds reabsorption in spontaneous pneumothorax: it lowers the partial pressure of nitrogen, which increases the diffusion gradient."
+          "short": "High-flow oxygen speeds up reabsorption, by lowering the partial pressure of nitrogen."
         },
         {
           "row": 40,
@@ -150,15 +211,41 @@
         },
         {
           "row": 42,
-          "short": "Secondary: conservative management is rarely recommended, because prolonged air leaks and respiratory compromise are more likely."
+          "short": "In secondary spontaneous pneumothorax, conservative management is rarely recommended. A chest drain or surgery is preferred."
+        }
+      ],
+      "bridge": "With no tension, there is time to choose the least invasive option.",
+      "more": [
+        {
+          "row": 14,
+          "short": "Pleural air is gradually reabsorbed as nitrogen diffuses into the pleural capillaries."
+        },
+        {
+          "row": 39,
+          "short": "Observation of a pneumothorax is typically accompanied by teaching the patient the symptoms of progression, such as increasing breathlessness or chest pain, which may mean intervention is needed."
+        },
+        {
+          "row": 47,
+          "short": "In spontaneous pneumothorax, chest tube insertion or surgery carries risks such as infection, prolonged air leak, bleeding and pain, which conservative management avoids."
+        },
+        {
+          "row": 49,
+          "short": "In clinically stable pregnant patients with pneumothorax, conservative management is preferred to avoid invasive procedures and radiation, and ultrasound is a safer tool for diagnosis and monitoring."
         }
       ]
     },
     {
-      "h": "Why it can come back",
-      "bridge": "After conservative management, underlying blebs or bullae are not addressed and may rupture again.",
+      "h": "Will it come back?",
       "section": "Complications",
       "pts": [
+        {
+          "row": 46,
+          "short": "It can: blebs or bullae left behind may rupture again."
+        },
+        {
+          "row": 45,
+          "short": "Stopping smoking is strongly recommended, because smoking significantly raises the risk of another."
+        },
         {
           "row": 43,
           "short": "Surgery is indicated for persistent air leaks, recurrent pneumothorax or failure of conservative measures."
@@ -168,10 +255,6 @@
           "short": "Pleurodesis makes the pleural layers adhere, which reduces the risk of further pneumothoraces."
         },
         {
-          "row": 45,
-          "short": "Stopping smoking is strongly recommended, because smoking significantly increases the risk of recurrence."
-        },
-        {
           "row": 48,
           "short": "Mortality is extremely low in primary spontaneous pneumothorax, but a greater concern in secondary because of underlying lung disease."
         }
@@ -179,9 +262,20 @@
     }
   ],
   "remember": [
-    "Tension pneumothorax with absent breath sounds on one side and life-threatening compromise is treated without waiting for further tests.",
-    "In awake patients, hypotension progressing to cardiac arrest is a late sign of tension pneumothorax.",
-    "Conservative management is a safe and effective alternative in stable primary spontaneous pneumothorax, but is rarely recommended in secondary."
+    "In suspected tension pneumothorax, treat on the clinical signs: further tests are an avoidable delay.",
+    "Needle decompression comes first, then a chest drain.",
+    "In awake patients with a tension pneumothorax, low blood pressure is a late sign."
+  ],
+  "remember_rows": [
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      22
+    ]
   ],
   "moves": [
     {
@@ -201,6 +295,10 @@
     },
     {
       "t": "How long to follow patients up"
+    },
+    {
+      "t": "Oxygen targets when the patient also has COPD"
     }
-  ]
+  ],
+  "trim": true
 }

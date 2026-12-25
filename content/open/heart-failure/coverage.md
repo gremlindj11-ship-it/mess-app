@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 28. **Agreed by two: 25.**
-- Checklist items: 41. **With an agreed statement: 10.** Partly: 24. Written but not agreed: 4. Nothing found in the sources: 3.
+- Statements written: 42. Checked by at least one checker: 34. **Agreed by two: 25.**
+- Checklist items: 49. **With an agreed statement: 10.** Partly: 24. Written but not agreed: 12. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,8 +14,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8878614 | 1 | 0 |
 | pmc7218776 | 1 | 1 |
 | pmc8510921 | 1 | 0 |
-| pmc10604083 | 5 | 0 |
-| pmc10933980 | 1 | 0 |
+| pmc10604083 | 6 | 0 |
+| pmc10933980 | 2 | 0 |
+| pmc10969833 | 3 | 0 |
+| pmc13094103 | 2 | 0 |
+| pmc10167155 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -60,3 +63,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 39 | Elsewhere in the world | Peripartum cardiomyopathy where it is common or resources are limited | written, not agreed | 29 |
 | 40 | Must know | Acute pulmonary oedema: spotting it and treating it | written, not agreed | 30, 31, 32, 33, 34 |
 | 41 | Audit | Ruling heart failure out | written, not agreed | 35 |
+| 42 | Management | The four drug groups | written, not agreed | 36 |
+| 43 | Management | Which drugs prolong life and which only relieve | written, not agreed | 37 |
+| 44 | Management | Beta blockers lower mortality | written, not agreed | 38 |
+| 45 | Cautions | When to start a beta blocker | written, not agreed | 39 |
+| 46 | Monitoring | Blood tests on treatment | written, not agreed | 40 |
+| 47 | Clinical features | Signs to look for | written, not agreed | 41 |
+| 48 | Clinical features | No crackles does not rule it out | written, not agreed | 42 |
+| 49 | Investigations | BNP is lower in obesity | written, not agreed | 43 |

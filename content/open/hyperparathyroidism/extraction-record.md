@@ -9,3 +9,5 @@ Left out on purpose: the international number-based criteria for surgery (calciu
 ## Uncovered items
 
 - Later diagnosis with severe bone disease in other regions
+
+Claude wrote rows 45-47 (24 Dec 2026, student read) and therefore cannot check them.

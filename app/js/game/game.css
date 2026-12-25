@@ -115,12 +115,12 @@ body.govopen .twin{z-index:960!important}
 .cstamp{position:absolute;right:14px;top:44%;padding:6px 14px;border:3px solid #1E7F5C;outline:1px solid #1E7F5C;outline-offset:-5px;color:#1E7F5C;font-size:20px;font-weight:800;text-transform:uppercase;letter-spacing:.02em;background:rgba(255,253,246,.85);transform:rotate(-8deg);opacity:0;pointer-events:none}
 .cstamp.no{border-color:#B3261E;outline-color:#B3261E;color:#B3261E}.cstamp.on{opacity:1;animation:cstamp .16s ease-in both}@keyframes cstamp{from{transform:rotate(-28deg) scale(2.6);opacity:0}to{transform:rotate(-8deg) scale(1);opacity:1}}
 .ctag{position:absolute;right:12px;bottom:10px;padding:5px 12px;background:#E0A100;color:#0E1B33;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;transform:rotate(-3deg) scale(0);transition:transform .2s cubic-bezier(.3,1.6,.5,1);pointer-events:none}.ctag.on{transform:rotate(-3deg) scale(1)}
-.cwhy{margin:0;padding:10px 12px;border-left:4px solid #E0A100;background:var(--surface);border-radius:3px;font-weight:600}.cwhy[hidden]{display:none}
-.cbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cbtns[hidden]{display:none}.gcheck.cback{background:var(--surface);color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad)}.gcheck.cback.ready{background:#B3261E;color:#FFF!important;box-shadow:none}.gcheck.cback:disabled,.gcheck.csign:disabled{opacity:.35}.gcheck.csign{background:#1E7F5C}.gcheck.gshake{animation:gnudge .25s}
+.cwhy{margin:0;padding:10px 12px;border-left:4px solid #E0A100;background:var(--surface);border-radius:3px;font-weight:600}.cwhy[hidden]{display:none}.cwhy{scroll-margin:20px 0 84px}
+.cbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cbtns[hidden]{display:none}.gcheck.cback{background:var(--surface);color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad)}.gcheck.cback.ready{background:#B3261E;color:#FFF!important;box-shadow:none}.gcheck.cback:disabled,.gcheck.csign:disabled{opacity:.35}.gcheck.csign{background:#1E7F5C;color:#FFF!important}.gcheck.gshake{animation:gnudge .25s}
 .crulesh{margin:0;font-weight:600}.crules{margin:0;padding-left:18px;display:grid;gap:6px}.crules li.new{font-weight:600}.crules small{color:#8A5A00;font-weight:600;margin-left:4px}
 .chov.rm .cpaper,.chov.rm .cstamp,.chov.rm .ctag{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.cpaper,.cstamp.on{animation:none!important}.ctag{transition:none}}
-@media(min-width:620px){.chov .gwrap{max-width:780px}.cline{grid-template-columns:1.1fr .6fr 1.1fr 1.2fr 1.5fr .8fr 1.1fr}.cline .cbox{grid-area:auto!important;font-size:13.5px;min-height:36px;padding:3px 6px}.cline .cdrug{order:1}.cline .cdose{order:2}.cline .cunit{order:3}.cline .croute{order:4}.cline .cfreq{order:5}.cline .cdate{order:6}.cline .csig{order:7}.cn{padding-top:11px}}
+@media(min-width:620px){.chov .gwrap{max-width:900px}.cline{grid-template-columns:1.1fr .6fr 1.1fr 1.2fr 1.5fr .8fr 1.1fr}.cline .cbox{grid-area:auto!important;font-size:13.5px;min-height:36px;padding:3px 6px}.cline .cdrug{order:1}.cline .cdose{order:2}.cline .cunit{order:3}.cline .croute{order:4}.cline .cfreq{order:5}.cline .cdate{order:6}.cline .csig{order:7}.cn{padding-top:11px}}
 @media(max-width:619px){.chov .cbtns,.chov #gnext{position:sticky;bottom:8px;z-index:2}}
 /* Bedside (bedside.js): one box per thing, theme colours, every tap spot also a button */
 .bside{max-width:1040px;--bsn:color-mix(in srgb,var(--text) 7%,var(--surface))}
@@ -171,7 +171,7 @@ body.govopen .twin{z-index:960!important}
 .bsquit{margin:10px 0 0}
 .bsbars{margin:12px 0}.bsbar{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:center;padding:4px 0;font-size:14px}
 .bsbar .t{height:8px;border-radius:999px;background:var(--bsn);overflow:hidden}.bsbar .t i{display:block;height:100%;width:var(--w);background:var(--acc);border-radius:inherit}
-.bsmiss{color:#c0405a}.bsmissed{padding-left:18px}.bsquote{font-size:12.5px;color:var(--muted);margin-top:6px}
+.bsmiss{color:#c0405a}.bsmissed{list-style:none;padding:0}.bsquote{font-size:12.5px;color:var(--muted);margin-top:6px}
 .bssrc{font-size:12.5px;color:var(--muted)}
 /* Golden Hour (golden.js): the painted pharmacy, the sun clock, the water cave */
 .ghpic{position:relative}.ghpic canvas{border-radius:12px}
@@ -228,3 +228,4 @@ body.govopen .twin{z-index:960!important}
 #crulesb svg,#shrulesb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 
 @media(max-width:899px){.bssay{bottom:calc(68px + env(safe-area-inset-bottom,0px));padding-right:52px}}
+.bsbar.bstest{grid-template-columns:1fr auto}

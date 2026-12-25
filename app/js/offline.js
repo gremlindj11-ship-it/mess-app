@@ -10,7 +10,8 @@ const OFFLINE_NEEDS = [
   'Answers from an online AI: in the ?, Teach me, the OSCE patient, the consultant and explanations (an AI running on your own computer still works)',
   'Links to other sites',
   'Connecting your apps (calendar, email, files)',
-  'Downloading packs'
+  'Downloading packs',
+  'The first time you bring in a PDF, PowerPoint, Word or Anki file (after that it works offline)'
 ];
 function offlineListHTML(notYet) {
   const li = (a) => a.map(t => '<li>' + t + '</li>').join('');

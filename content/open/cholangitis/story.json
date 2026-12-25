@@ -5,7 +5,7 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers acute (ascending) cholangitis: how a blocked bile duct becomes infected, the triad and its limits, blood tests and imaging, first treatment, drainage and complications.",
   "not_covered": "The gaps list antibiotic doses and course length, exact drainage deadlines, how to prevent stents blocking, and the chronic diseases primary sclerosing and primary biliary cholangitis.",
-  "idea": "Acute cholangitis requires both biliary obstruction and bacteria proliferating in the bile, and severe disease needs drainage together with antibiotics.",
+  "idea": "Acute cholangitis needs a blocked bile duct and bacteria growing in the bile. When it is severe, treatment needs both antibiotics and drainage.",
   "idea_rows": [
     3,
     29
@@ -13,47 +13,51 @@
   "steps": [
     {
       "h": "A blocked duct that gets infected",
-      "bridge": "Acute cholangitis is an acute infection and inflammation of the common bile duct.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Acute cholangitis requires both biliary obstruction and bacteria proliferating in the bile."
+          "short": "It takes both: a blockage and bacteria multiplying in the bile."
         },
         {
           "row": 4,
-          "short": "Most common cause: incomplete obstruction, usually by stones in the bile duct, accompanied by ascending infection."
+          "short": "The usual cause is a stone partly blocking the duct, with infection climbing up from below."
         },
         {
           "row": 5,
-          "short": "Besides gallstones: a tumour blocking the common bile duct, a blocked biliary stent, amyloid deposition, roundworm and tapeworm infection, and ERCP."
+          "short": "Tumours, blocked stents, worms and ERCP itself can also set it off."
         },
         {
           "row": 7,
-          "short": "Most commonly implicated bacteria: Escherichia coli, Klebsiella, Pseudomonas, Proteus and enterococci."
+          "short": "The commonest bacteria are E. coli, Klebsiella, Pseudomonas, Proteus and enterococci."
         },
         {
           "row": 8,
-          "short": "It is the most serious and lethal complication of gallstones: pus under pressure in the bile ducts leads to septicaemia."
+          "short": "Pus under pressure in the ducts leads to septicaemia."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Causes on the rise include primary sclerosing cholangitis, blocked stents, strictures and liver transplant complications."
+        },
+        {
+          "row": 44,
+          "short": "Infected bile ducts are a common cause of bacteraemia and sepsis."
         }
       ]
     },
     {
-      "h": "The triad, and when it is missing",
-      "bridge": "Charcot's triad is seen in only some patients with acute cholangitis.",
+      "h": "Spotting it, even without the triad",
       "section": "Presentation",
       "pts": [
         {
-          "row": 10,
-          "short": "Typically: high fever, right upper quadrant pain and jaundice (Charcot's triad). More severe cases also include hypotension and confusion (Reynolds' pentad)."
+          "row": 45,
+          "short": "The most severe cases show Reynolds' pentad: jaundice, fever and right upper tummy pain, plus shock and confusion."
         },
         {
-          "row": 11,
-          "short": "Charcot's triad is seen in only some patients: high specificity but low sensitivity."
-        },
-        {
-          "row": 12,
-          "short": "High-grade fever is the most common clinical feature, followed by right upper quadrant tenderness and then jaundice."
+          "row": 43,
+          "short": "Many patients do not have the full triad."
         },
         {
           "row": 13,
@@ -61,126 +65,159 @@
         },
         {
           "row": 15,
-          "short": "Should be considered in any septic patient with abdominal pain and rapid deterioration when there is no obvious source of infection."
+          "short": "Consider it in any septic patient with abdominal pain and rapid deterioration when there is no obvious source."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "High fever is the commonest feature (95%), then right upper quadrant tenderness (90%) and jaundice (80%)."
+        },
+        {
+          "row": 14,
+          "short": "Very few elderly patients have the classic triad."
+        },
+        {
+          "row": 11,
+          "short": "Only 20 to 50% of patients have the full triad, so its absence does not rule it out."
         }
       ]
     },
     {
-      "h": "Bloods and the diagnosis",
-      "bridge": "Diagnosis of acute cholangitis combines signs of inflammation, cholestasis and imaging.",
+      "h": "Blood tests",
       "section": "Investigations",
       "pts": [
         {
-          "row": 16,
-          "short": "Most common supporting results: raised bilirubin, raised ALP or GGT, and a raised white cell count with neutrophilia."
-        },
-        {
           "row": 17,
-          "short": "A full blood count, CRP, bilirubin, urea, creatinine and prothrombin time help with diagnosis and with assessing severity."
+          "short": "Send a full blood count, CRP, bilirubin, urea, creatinine and prothrombin time. They also show how severe it is."
         },
         {
-          "row": 20,
-          "short": "The Tokyo criteria combine signs of systemic inflammation, cholestasis and imaging criteria."
+          "row": 16,
+          "short": "Bilirubin, ALP or GGT and white cells are usually raised, mostly neutrophils."
         },
         {
           "row": 19,
-          "short": "Mild jaundice may be seen in acute cholecystitis; higher bilirubin levels should prompt thought of bile duct stones, cholangitis or Mirizzi syndrome."
+          "short": "Jaundice may be mild in cholecystitis. Higher bilirubin should make you think of duct stones, cholangitis or Mirizzi syndrome."
         },
         {
           "row": 18,
           "short": "A raised lipase at the same time suggests pancreatitis."
+        },
+        {
+          "row": 20,
+          "short": "The diagnosis combines inflammation, cholestasis and imaging."
         }
       ]
     },
     {
       "h": "Finding the blockage",
-      "bridge": "Abdominal ultrasound is the imaging study of choice in acute cholangitis.",
       "section": "Investigations",
       "pts": [
         {
           "row": 21,
-          "short": "Abdominal ultrasound is the imaging study of choice: duct wall thickening, duct dilation, gallstones and pyogenic material support the diagnosis."
+          "short": "Ultrasound is the first choice. Look for wide ducts, a thick duct wall, stones or pus."
         },
         {
           "row": 22,
-          "short": "Ultrasound is highly specific for dilated ducts or gallstones but has low sensitivity; CT is more effective for defining the cause and level of obstruction."
+          "short": "Ultrasound can miss it (low sensitivity). CT is better at showing the cause and the level."
         },
         {
           "row": 23,
-          "short": "After ultrasound, MRCP is the technique of choice for studying jaundice and selecting patients who need therapeutic ERCP."
+          "short": "MRCP comes next, to study the jaundice and choose who needs ERCP."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Injecting contrast under pressure into a blocked duct can itself cause cholangitis and bacteraemia."
         }
       ]
     },
     {
-      "h": "Treat the infection first",
-      "bridge": "First treatment of acute cholangitis corrects fluids and gives empirical antibiotics after blood cultures.",
+      "h": "Treat the infection",
       "section": "Management",
       "pts": [
         {
           "row": 25,
-          "short": "First: correct fluid and electrolyte disturbances, control pain, take blood cultures as soon as possible, then give empirical antibiotics, and monitor for organ dysfunction."
+          "short": "Correct fluids and electrolytes, control pain, take blood cultures, then start antibiotics as soon as possible. Watch for organ dysfunction."
         },
         {
-          "row": 26,
-          "short": "Mild cases: medical treatment may be sufficient, and usually begins with cefotaxime or ceftriaxone, or piperacillin/tazobactam."
+          "row": 49,
+          "short": "Not severe, and caught at home: one review bases treatment on a third-generation cephalosporin. Cover anaerobes too if the bile duct has been joined to the bowel."
+        },
+        {
+          "row": 28,
+          "short": "Consider covering Enterococcus and Pseudomonas if it is severe, hospital-acquired or the patient is immunosuppressed."
         },
         {
           "row": 27,
-          "short": "Effective treatment requires awareness of local resistance patterns and of the patient's risk of resistant pathogens."
+          "short": "Choose by local resistance and the patient's own risk of resistant bacteria."
         }
       ]
     },
     {
       "h": "Drain the duct",
-      "bridge": "Treatment of severe acute cholangitis is based on bile duct drainage together with antibiotics.",
       "section": "Management",
       "pts": [
         {
-          "row": 30,
-          "short": "Endoscopic drainage is the procedure of choice, because surgical or percutaneous decompression has higher morbidity and mortality."
+          "row": 29,
+          "short": "Severe disease needs drainage together with antibiotics."
         },
         {
           "row": 31,
-          "short": "Patients who are deteriorating, or have severe disease at presentation, should have immediate decompression, with ERCP the method of choice."
+          "short": "If severe or deteriorating, drain immediately. ERCP is the method of choice."
         },
         {
-          "row": 35,
-          "short": "If ERCP fails or is not feasible, drainage guided by endoscopic ultrasound can be tried; percutaneous or surgical drainage is indicated if endoscopy is not feasible."
-        },
-        {
-          "row": 36,
-          "short": "In critically ill patients it may be advisable to place a nasobiliary drain or biliary stent first, until the patient is stabilised."
+          "row": 30,
+          "short": "Endoscopic drainage is preferred because surgery or a drain through the skin carries more illness and deaths."
         },
         {
           "row": 37,
-          "short": "For definitive treatment of the obstruction, early ERCP with sphincterotomy and stone removal should be chosen."
+          "short": "To clear the blockage for good: early ERCP with sphincterotomy and stone removal."
+        },
+        {
+          "row": 36,
+          "short": "If critically ill, it may be better to place just a stent or nasobiliary drain until stable."
+        },
+        {
+          "row": 35,
+          "short": "If ERCP fails, options are drainage guided by endoscopic ultrasound, through the skin or by surgery."
+        }
+      ],
+      "more": [
+        {
+          "row": 51,
+          "short": "Septic shock or unstable circulation: the bile duct should be drained within six hours."
+        },
+        {
+          "row": 33,
+          "short": "Moderate disease that does not respond to medical treatment needs early drainage."
         },
         {
           "row": 38,
-          "short": "Cholecystectomy is done after biliary drainage in mild or moderate cases; in severe cases it should wait until the general condition improves or an interval of weeks has passed."
+          "short": "The gallbladder is removed after drainage. In severe cases, wait until they improve, or four to six weeks."
         }
       ]
     },
     {
       "h": "What can go wrong",
-      "bridge": "Untreated acute cholangitis can lead to severe complications, including death.",
       "section": "Complications",
       "pts": [
         {
           "row": 34,
-          "short": "Severe disease shows signs of end-organ failure and disseminated intravascular coagulation."
-        },
-        {
-          "row": 39,
-          "short": "Commonly described complications: liver abscess, liver failure, acute cholecystitis, portal vein thrombosis and acute pancreatitis."
+          "short": "Organ failure and disseminated intravascular coagulation mark severe disease."
         },
         {
           "row": 40,
-          "short": "The most common causes of death are irreversible shock and multi-organ failure due to sepsis."
+          "short": "Most deaths are from irreversible shock and multi-organ failure due to sepsis."
         },
         {
-          "row": 41,
-          "short": "Poor prognosis is associated with old age, high fever, raised white cells, raised bilirubin, low albumin, and malignancy, liver disease or clotting disorders."
+          "row": 39,
+          "short": "Other complications include liver abscess, portal vein thrombosis, pancreatitis and liver failure."
+        },
+        {
+          "row": 54,
+          "short": "It counts as moderate if they have, for example, a very high or very low white cell count with a high fever, older age, very high bilirubin or low albumin."
         }
       ],
       "read_more": [
@@ -192,9 +229,9 @@
     }
   ],
   "remember": [
-    "Charcot's triad has high specificity but low sensitivity.",
     "Older patients usually present with lethargy, confusion or delirium.",
-    "Patients who are deteriorating should have immediate decompression, with ERCP the method of choice."
+    "If they are deteriorating, drain the duct immediately, by ERCP if possible.",
+    "A raised lipase as well suggests pancreatitis."
   ],
   "moves": [
     {
@@ -215,5 +252,45 @@
     {
       "t": "Primary sclerosing cholangitis and primary biliary cholangitis, which are different diseases"
     }
-  ]
+  ],
+  "predict": {
+    "q": "An older patient is confused and septic, with abdominal pain and no obvious source. Could it be the bile duct?",
+    "opts": [
+      "No: confusion points to the brain",
+      "Yes: consider acute cholangitis",
+      "Only if they are clearly jaundiced"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Older patients usually present with lethargy, confusion or delirium. Consider it in any septic patient with abdominal pain, rapid deterioration and no obvious source.",
+    "rows": [
+      13,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why might you miss cholangitis in an older patient, and when should you consider it?",
+    "check": [
+      "They usually present with lethargy, confusion or delirium",
+      "Consider it in sepsis with abdominal pain, rapid deterioration and no obvious source",
+      "Ultrasound is the first imaging choice"
+    ],
+    "rows": [
+      13,
+      15,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      31
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
 }

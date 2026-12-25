@@ -7,7 +7,7 @@
    "id": "cirr-sba-tap",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Infection and kidney failure",
+   "story_step": "When the fluid gets infected",
    "stem": "A 59-year-old man with alcohol-related cirrhosis and ascites has become drowsy over two days. His temperature is 38.4 C and his abdomen is mildly tender. He is not vomiting blood and his stools are brown.",
    "task": "Which investigation is most important now?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "cirr-sba-diuretic",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating the cause and the ascites",
+   "story_step": "Fluid in the abdomen",
    "stem": "A 63-year-old woman with cirrhosis from fatty liver disease has a swollen abdomen with shifting dullness. She has no pain, fever or confusion. A diagnostic tap shows a high serum-ascites albumin gradient and no infection. Her potassium and kidney function are normal.",
    "task": "Which medicine is the most appropriate first choice?",
    "options": [
@@ -113,7 +113,7 @@
    "id": "cirr-sba-ammonia",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Hepatic encephalopathy",
+   "story_step": "Confusion: the liver and the brain",
    "stem": "A 55-year-old man with advanced cirrhosis has slept through the last three days and paced the house at night. He is now muddled and has a flapping tremor. He has no fever, and his ascitic fluid shows no infection.",
    "task": "Which process best explains his confusion?",
    "options": [
@@ -165,7 +165,7 @@
    "id": "cirr-sba-lactulose",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Hepatic encephalopathy",
+   "story_step": "Confusion: the liver and the brain",
    "stem": "A 60-year-old woman with cirrhosis is recovering from an episode of hepatic encephalopathy. She is given lactulose to take at home and asks how a laxative can help her thinking.",
    "task": "What is the main way this medicine helps?",
    "options": [
@@ -215,7 +215,7 @@
    "id": "cirr-sba-albumin",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Treating the cause and the ascites",
+   "story_step": "Fluid in the abdomen",
    "stem": "A 57-year-old man with cirrhosis and tense ascites has nine litres of fluid drained in one session. Nothing else is given. Two days later his creatinine has doubled. His blood pressure is low, his urine is clear of blood and protein, and there is no sign of infection or bleeding.",
    "task": "What would most likely have prevented this?",
    "options": [
@@ -266,7 +266,7 @@
    "id": "cirr-sba-sbp",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Infection and kidney failure",
+   "story_step": "When the fluid gets infected",
    "stem": "A 52-year-old woman with cirrhosis has fever and abdominal pain. Her ascitic fluid shows a high neutrophil count, and spontaneous bacterial peritonitis is diagnosed. The culture result is expected in two days. She has no drug allergies.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -311,6 +311,73 @@
     }
    ],
    "idea": "Once spontaneous bacterial peritonitis is diagnosed, empirical antibiotics must be started directly."
+  },
+  {
+   "id": "cirr-data-saag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Fluid in the abdomen",
+   "stem": "A 57-year-old man has had a swelling abdomen for six weeks. He has not seen a doctor for years. He has shifting dullness and no fever or tenderness. Blood and ascitic fluid are taken on the same morning.",
+   "task": "What does the serum-ascites albumin gradient show?",
+   "options": [
+    {
+     "t": "A high gradient, so portal hypertension is likely",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "A high gradient, so portal hypertension is unlikely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The gradient is high, but above 1.1 g/dL (11 g/L) it points towards portal hypertension, not away from it."
+    },
+    {
+     "t": "A low gradient, so portal hypertension is likely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "28 minus 9 is 19 g/L (1.9 g/dL), which is above 1.1 g/dL, so the gradient is high."
+    },
+    {
+     "t": "A low gradient, so portal hypertension is unlikely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This would be right below 1.1 g/dL (11 g/L). His gradient is 19 g/L (1.9 g/dL)."
+    },
+    {
+     "t": "Nothing, because the total protein is missing",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The gradient needs only the two albumin results: serum minus ascites."
+    }
+   ],
+   "idea": "The serum-ascites albumin gradient helps to show whether ascites is related to portal hypertension (above 1.1 g/dL) or not (below 1.1 g/dL). Here it is 28 minus 9, which is 19 g/L or 1.9 g/dL.",
+   "data": [
+    {
+     "test": "Serum albumin",
+     "value": "28",
+     "unit": "g/L",
+     "normal": "35–50",
+     "flag": "low"
+    },
+    {
+     "test": "Ascitic fluid albumin",
+     "value": "9 g/L",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 57-year-old man has had a swelling abdomen for six weeks. He has not seen a doctor for years. He has shifting dullness and no fever or tenderness. Blood and ascitic fluid are taken on the same morning. RESULTS: Serum albumin 28 g/L (normal 35–50); Ascitic fluid albumin 9 g/L."
   }
  ]
 }

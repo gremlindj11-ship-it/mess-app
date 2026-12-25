@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 32. Checked by at least one checker: 27. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -14,16 +14,16 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-hydrocortisone-questions | 3 | 0 |
 | nhs-hydrocortisone-skin | 3 | 0 |
 | nhs-hydrocortisone-injections | 1 | 0 |
-| nhs-hydrocortisone-side-effects | 3 | 0 |
+| nhs-hydrocortisone-side-effects | 6 | 0 |
 | nhs-hydrocortisone-who | 1 | 0 |
 | nhs-hydrocortisone-pregnancy | 2 | 0 |
-| nhs-hydrocortisone-how | 2 | 0 |
+| nhs-hydrocortisone-how | 4 | 0 |
 | pmc10217071 | 2 | 0 |
 | gov-hydrocortisone-buccal | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Replaces cortisol | written, not agreed | 2, 4 |
+| 1 | Mechanism | Replaces cortisol | written, not agreed | 2, 4, 29, 30, 31, 32, 33 |
 | 2 | Uses | Adrenal insufficiency and hypopituitarism | written, not agreed | 3 |
 | 3 | Uses | Skin conditions and joint injections | written, not agreed | 8, 9 |
 | 4 | Side effects | Common effects of tablets | written, not agreed | 10 |

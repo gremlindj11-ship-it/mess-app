@@ -7,7 +7,7 @@
    "id": "scarlet-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "From sore throat to rash",
+   "story_step": "What does it look like?",
    "stem": "A 5-year-old girl with brown skin has had a sore throat, fever and vomiting for 2 days. Her mother noticed that her skin feels rough. There are fine raised bumps over her chest and abdomen. Her tongue has a white coating with red bumps showing through. Her eyes and lips look normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -64,7 +64,7 @@
    "id": "scarlet-sba-notify",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Stop the spread",
+   "story_step": "What do you do?",
    "stem": "A GP sees a 6-year-old boy with a sore throat, fever, strawberry tongue and a sandpaper-like rash. She takes a throat swab and prescribes antibiotics. She thinks scarlet fever is likely.",
    "task": "What should she do about public health notification?",
    "options": [
@@ -118,7 +118,7 @@
    "id": "scarlet-sba-course",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Treat and complete the course",
+   "story_step": "What do you do?",
    "stem": "A 4-year-old boy was diagnosed with scarlet fever and started antibiotics 3 days ago. His fever has gone, his rash is fading and he is eating normally. His father telephones to ask whether the medicine is still needed.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -171,7 +171,7 @@
    "id": "scarlet-sba-later",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Later problems",
+   "story_step": "What can go wrong?",
    "stem": "A 9-year-old girl had scarlet fever and her symptoms cleared. Three weeks later she has a new fever and painful, swollen knees and is breathless on the stairs. She has no rash and her throat is no longer sore.",
    "task": "Which complication of scarlet fever best explains her illness?",
    "options": [
@@ -226,7 +226,7 @@
    "id": "scarlet-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "A throat germ with a toxin",
+   "story_step": "What causes the rash?",
    "stem": "A 7-year-old boy with a group A streptococcal sore throat has a fine, rough red rash on his trunk. A student asks how a throat infection can cause changes in the skin.",
    "task": "What best explains the rash?",
    "options": [
@@ -234,18 +234,16 @@
      "t": "Delayed hypersensitivity to streptococcal antigens",
      "role": "key",
      "rows": [
-      4,
-      3
+      4
      ]
     },
     {
      "t": "Direct invasion of skin by streptococci",
      "role": "elsewhere",
      "rows": [
-      3,
       4
      ],
-     "why": "Toxins and the response to streptococcal antigens cause the rash, not bacteria growing in the skin."
+     "why": "The rash is a delayed reaction to streptococcal antigens, not bacteria growing in the skin."
     },
     {
      "t": "Swelling and inflammation of the blood vessels",

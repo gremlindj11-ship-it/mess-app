@@ -7,7 +7,7 @@
    "id": "ovca-sba-ascites",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Why it is missed",
+   "story_step": "Why is it caught late?",
    "stem": "A 67-year-old woman sees her GP with six weeks of increasing abdominal girth and early fullness at meals. Her abdomen is distended with shifting dullness, and a firm, irregular mass arises from the pelvis. She is comfortable at rest. Her observations are normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "ovca-sba-ca125",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "First tests",
+   "story_step": "Bloods, scan or straight to a specialist?",
    "stem": "A 58-year-old woman has had bloating and urinary frequency on most days for two months. Examination finds no mass or ascites, and her urine dipstick is negative. Her GP has requested a blood test, which shows a raised CA125.",
    "task": "What is the most appropriate next investigation?",
    "options": [
@@ -115,53 +115,51 @@
    "id": "ovca-sba-normal",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When a result misleads",
+   "story_step": "When can the tests mislead?",
    "stem": "A 62-year-old woman had a raised CA125 after several weeks of bloating. Her pelvic and abdominal ultrasound is normal. Her GP has examined her again and looked for other causes, and none is apparent. She still has the bloating, which is about the same.",
-   "task": "What is the most appropriate advice?",
+   "task": "What is the most appropriate plan?",
    "options": [
     {
-     "t": "Return if symptoms persist or become more frequent",
+     "t": "Return if symptoms persist or increase",
      "role": "key",
      "rows": [
-      24,
-      25
+      24
      ]
     },
     {
-     "t": "Ovarian cancer is excluded, so no review is needed",
-     "role": "do not",
-     "rows": [
-      25,
-      24
-     ],
-     "why": "The ovaries are sometimes too small to show on ultrasound, so a normal scan does not close the question."
-    },
-    {
-     "t": "Start platinum-based chemotherapy",
+     "t": "Refer to gynaecological oncology now",
      "role": "elsewhere",
      "rows": [
-      32,
+      23,
       24
      ],
-     "why": "This treats confirmed ovarian cancer."
+     "why": "Referral follows when the blood test and scan both suggest ovarian cancer."
     },
     {
-     "t": "Have yearly screening scans with no other follow-up",
-     "role": "do not",
-     "rows": [
-      44,
-      24
-     ],
-     "why": "Screening is not justified in the population, and she has symptoms that need safety-netting."
-    },
-    {
-     "t": "Have both ovaries removed as a precaution",
+     "t": "Arrange a CT scan of the abdomen",
      "role": "elsewhere",
      "rows": [
-      42,
+      29,
       24
      ],
-     "why": "Risk-reducing surgery is for women at high risk of ovarian cancer."
+     "why": "This is a specialist test used to confirm cancer after an abnormal scan."
+    },
+    {
+     "t": "Have a screening blood test every year",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Screening found more early cancers but did not reduce deaths."
+    },
+    {
+     "t": "Refer for a diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "A specialist may use this to confirm cancer after an abnormal scan."
     }
    ],
    "idea": "After a normal scan with no other cause found, women should be told to come back if symptoms continue or become more frequent."
@@ -170,7 +168,7 @@
    "id": "ovca-sba-raised",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When a result misleads",
+   "story_step": "When can the tests mislead?",
    "stem": "A 29-year-old woman has painful periods and deep pain during sex. Laparoscopy two years ago showed deposits of womb-lining tissue in the pelvis. She has no bloating, weight loss or change in appetite. A CA125 taken privately is raised. Examination finds no mass or ascites, and a pregnancy test is negative.",
    "task": "Which is the most likely cause of the raised CA125?",
    "options": [
@@ -223,7 +221,7 @@
    "id": "ovca-sba-relapse",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When it comes back",
+   "story_step": "What if it comes back?",
    "stem": "A 64-year-old woman finished treatment for advanced ovarian cancer a year ago. She feels well and walks daily. A routine CA125 has risen, and examination is normal. She asks whether having chemotherapy now, before any symptoms appear, would help her live longer.",
    "task": "What does trial evidence suggest about treating now?",
    "options": [
@@ -274,7 +272,7 @@
    "id": "ovca-sba-parp",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Surgery and chemotherapy",
+   "story_step": "How is it treated?",
    "stem": "A 55-year-old woman with high-grade serous ovarian cancer has responded to surgery and chemotherapy. Her tumour carries a BRCA mutation. Her oncologist offers a PARP inhibitor and explains why cancer cells like hers are especially vulnerable to it.",
    "task": "Which mechanism explains this vulnerability?",
    "options": [

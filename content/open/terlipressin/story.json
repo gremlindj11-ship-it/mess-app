@@ -1,104 +1,159 @@
 {
   "topic": "Terlipressin",
-  "shape": "mechanism",
+  "shape": "drug",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how terlipressin narrows gut blood vessels, its two uses, the risks of ischaemia, breathing failure and low sodium, and what to monitor.",
   "not_covered": "The gaps list doses, exact thresholds and the rest of the treatment of variceal bleeding.",
-  "idea": "Terlipressin narrows the blood vessels of the gut, which helps the varices and the kidney but can starve other tissues of blood.",
+  "idea": "Terlipressin tightens the blood vessels of the gut. That slows a variceal bleed and sends blood back to the kidneys, but it can starve other tissues.",
   "idea_rows": [
-    3,
+    23,
+    4,
     9
   ],
+  "predict": {
+    "q": "A patient on terlipressin for a variceal bleed gets chest pain. What might the drug have done?",
+    "opts": [
+      "Caused a clot to break off a varix",
+      "Raised their potassium",
+      "Narrowed the arteries to the heart"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Terlipressin may cause myocardial ischaemia, especially in people who already have heart or lung disease.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why can terlipressin cause chest pain or cold, painful fingers?",
+    "check": [
+      "It narrows blood vessels",
+      "It can rarely cause serious ischaemia of the heart, skin, limbs or gut",
+      "Heart or lung disease makes it more likely"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Terlipressin is a synthetic hormone that acts like vasopressin.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "It acts on vasopressin receptors to narrow the blood vessels of the gut, which reduces portal blood flow and variceal bleeding."
+          "row": 23,
+          "short": "It narrows the gut's vessels, so less blood reaches the portal vein and the pressure in the varices falls."
         },
         {
           "row": 4,
-          "short": "Narrowing these vessels also increases blood flow to the kidneys."
+          "short": "The same squeeze sends more blood to the kidneys, which helps in hepatorenal syndrome."
+        },
+        {
+          "row": 5,
+          "short": "It is a prodrug, turned into lysine vasopressin in the body."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Terlipressin is a synthetic pituitary hormone that acts as a vasopressin analogue."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Terlipressin has two authorised uses in the UK.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
           "row": 6,
-          "short": "These are bleeding oesophageal varices and emergency treatment of type 1 hepatorenal syndrome."
+          "short": "For bleeding oesophageal varices, and as an emergency treatment for hepatorenal syndrome."
         },
         {
           "row": 7,
-          "short": "Type 1 hepatorenal syndrome is rapidly progressive kidney failure in patients with cirrhosis and ascites."
+          "short": "Hepatorenal syndrome is kidney failure in someone with cirrhosis and ascites. This kind gets worse fast."
         },
         {
-          "row": 20,
-          "short": "For hepatorenal syndrome it is used with albumin infusion."
+          "row": 24,
+          "short": "There, it goes with albumin."
         }
       ]
     },
     {
-      "h": "Side effects",
-      "bridge": "Patients may have abdominal pain, diarrhoea, foot pain or a slow heart rate.",
+      "h": "What goes wrong?",
+      "section": "Complications",
       "pts": [
         {
           "row": 9,
-          "short": "Rarely, terlipressin causes serious ischaemia of the heart, skin, limbs or gut."
+          "short": "Rarely, serious ischaemia of the heart, skin, limbs or gut."
         },
         {
-          "row": 11,
-          "short": "In a trial in type 1 hepatorenal syndrome, it was linked with more deaths, serious respiratory events and sepsis than placebo."
-        },
-        {
-          "row": 12,
-          "short": "The most common respiratory side effects were respiratory failure, breathlessness and pulmonary oedema."
+          "row": 10,
+          "short": "It may starve the heart muscle of blood or congest the lungs, especially with heart or lung disease already."
         },
         {
           "row": 13,
-          "short": "It also makes the body retain water, which leads to low sodium."
+          "short": "It also makes the body hold water, so sodium falls."
+        },
+        {
+          "row": 8,
+          "short": "Tummy pain, diarrhoea, foot pain or a slow heart can happen."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "If terlipressin causes severe lactic acidosis from widespread vasospasm, a rare complication, treatment involves stopping it at once, supporting the circulation and considering another drug, such as octreotide, for varices."
         }
       ]
     },
     {
-      "h": "Cautions",
-      "bridge": "In type 1 hepatorenal syndrome, some patients are at higher risk.",
+      "h": "Who needs extra care?",
+      "section": "Management",
       "pts": [
         {
-          "row": 14,
-          "short": "Terlipressin should be avoided in advanced kidney dysfunction or severe liver disease, unless the benefit outweighs the risks."
-        },
-        {
-          "row": 15,
-          "short": "Breathing problems should be stabilised before it is given."
+          "row": 11,
+          "short": "In a hepatorenal trial it reversed the syndrome, but came with more deaths, breathing problems and sepsis than placebo."
         },
         {
           "row": 21,
-          "short": "This MHRA advice does not apply to bleeding oesophageal varices."
+          "short": "That warning on breathing and sepsis is about hepatorenal syndrome, not variceal bleeding."
+        },
+        {
+          "row": 14,
+          "short": "In hepatorenal syndrome, avoid it in advanced kidney dysfunction or severe liver disease, unless the benefit outweighs the risk."
+        },
+        {
+          "row": 15,
+          "short": "Settle any breathing problem before you start."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "The most common respiratory side effects were respiratory failure, breathlessness and pulmonary oedema."
         }
       ]
     },
     {
-      "h": "Giving and monitoring",
-      "bridge": "Terlipressin needs close monitoring.",
+      "h": "What do you watch?",
+      "section": "Investigations",
       "pts": [
         {
           "row": 17,
-          "short": "Monitoring should include blood pressure, heart rate, oxygen saturation, sodium, potassium and fluid balance."
+          "short": "Blood pressure, heart rate, oxygen, sodium, potassium and fluid balance."
         },
         {
           "row": 18,
-          "short": "Patients with type 1 hepatorenal syndrome should be monitored daily for infection."
+          "short": "In hepatorenal syndrome, look for infection every day."
         },
         {
           "row": 16,
-          "short": "In fluid overload, consider less albumin, and stop terlipressin if symptoms are severe or do not resolve."
-        },
+          "short": "Breathing failure or fluid overload: consider less albumin, and stop it if severe or not settling."
+        }
+      ],
+      "more": [
         {
           "row": 19,
           "short": "A continuous infusion may cause fewer severe adverse events than bolus injection."
@@ -113,9 +168,22 @@
     }
   ],
   "remember": [
-    "Watch for breathlessness and fluid overload.",
-    "Watch the sodium.",
-    "Cold, painful feet may mean ischaemia."
+    "It narrows gut vessels: for varices and hepatorenal syndrome.",
+    "It can starve the heart, skin, limbs or gut.",
+    "Watch the breathing and the sodium."
+  ],
+  "remember_rows": [
+    [
+      6,
+      23
+    ],
+    [
+      9
+    ],
+    [
+      13,
+      17
+    ]
   ],
   "moves": [
     {
@@ -132,6 +200,10 @@
     },
     {
       "t": "Other treatment of variceal bleeding"
+    },
+    {
+      "t": "What to do about chest pain on it"
     }
-  ]
+  ],
+  "trim": true
 }

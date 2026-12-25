@@ -5,178 +5,262 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how the middle ear fills, common bacteria, symptoms and eardrum signs, otitis externa and glue ear, watchful waiting, antibiotics and mastoiditis.",
   "not_covered": "The gaps list how long to wait before antibiotics, course length, and chronic ear disease and cholesteatoma.",
-  "idea": "In acute otitis media an inflamed eustachian tube traps fluid in the middle ear; most cases resolve without antibiotics.",
+  "idea": "A cold inflames the tube that drains the middle ear. Fluid gets trapped behind the eardrum, and it can turn to pus.",
   "idea_rows": [
     16,
-    27
+    18,
+    19
   ],
+  "predict": {
+    "q": "A child being treated for a middle ear infection now has a tender swelling behind the ear. What do you suspect?",
+    "opts": [
+      "Otitis externa",
+      "Mastoiditis",
+      "Glue ear"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Mastoiditis can present with swelling and tenderness behind the ear. Otitis externa hurts more when you move the pinna or tragus.",
+    "rows": [
+      36,
+      24
+    ]
+  },
+  "explain": {
+    "q": "How does mastoiditis show itself, and what do you do?",
+    "check": [
+      "Swelling and tenderness behind the ear, or headache, drowsiness or a stiff neck",
+      "Intravenous antibiotics first, and sometimes surgery",
+      "Earlier antibiotics can mask it"
+    ],
+    "rows": [
+      36,
+      37,
+      38
+    ]
+  },
   "steps": [
     {
-      "h": "Why the middle ear fills",
-      "bridge": "Acute otitis media is the rapid onset of signs and symptoms of inflammation in the middle ear.",
+      "h": "Why does the middle ear fill up?",
       "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 16,
+          "short": "The eustachian tube swells, so fluid can't drain. The trapped fluid eventually turns to pus."
+        },
+        {
+          "row": 17,
+          "short": "Children's tubes are shorter than adults', which is part of why they get it."
+        },
+        {
+          "row": 19,
+          "short": "It is usually a bacterial complication of a viral cold, though viruses alone can cause it."
+        },
+        {
+          "row": 20,
+          "short": "Streptococcus pneumoniae is the most common bacterial cause at every age."
+        },
+        {
+          "row": 22,
+          "short": "It keeps coming back more in boys, and with nursery, dummies, passive smoking and no breastfeeding."
+        }
+      ],
+      "more": [
         {
           "row": 3,
           "short": "It usually affects children and affects the eustachian tube, which connects the middle ear behind the eardrum to the back of the nose."
         },
         {
           "row": 18,
-          "short": "Viral upper respiratory infections cause inflammation of the eustachian tube, negative ear pressure and movement of nasopharyngeal secretions into the middle ear."
+          "short": "Viral upper respiratory infections cause eustachian tube inflammation, negative ear pressure and displacement of nasopharyngeal secretions into the middle ear."
         },
         {
-          "row": 16,
-          "short": "Inflammation of the tube prevents fluid draining from the middle ear, and the retained fluid eventually becomes a purulent effusion."
+          "row": 51,
+          "short": "Clavulanic acid deals with Haemophilus influenzae and Moraxella catarrhalis that make beta-lactamase."
         },
         {
-          "row": 17,
-          "short": "The tube is shorter in infants and children than in adults, and dysfunction of the tube may cause acute otitis media."
+          "row": 15,
+          "short": "Acute otitis media is defined as the rapid onset of signs and symptoms of inflammation in the middle ear."
         }
       ]
     },
     {
-      "h": "Germs and risk factors",
-      "bridge": "Acute otitis media is usually considered a bacterial complication of a viral upper respiratory infection.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 19,
-          "short": "It can be caused by bacteria, viruses or both."
-        },
-        {
-          "row": 20,
-          "short": "The most common bacterial cause in all age groups is Streptococcus pneumoniae."
-        },
-        {
-          "row": 21,
-          "short": "Other bacterial causes include non-typable Haemophilus influenzae and Moraxella catarrhalis."
-        },
-        {
-          "row": 22,
-          "short": "Factors associated with recurrence include male sex, genetic susceptibility, daycare attendance, dummy use, lack of breastfeeding and passive smoking."
-        }
-      ]
-    },
-    {
-      "h": "Symptoms and the eardrum",
-      "bridge": "Symptoms of an ear infection usually start quickly.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 4,
-          "short": "Earache, a high temperature, difficulty hearing, discharge from the ear, pressure or fullness inside the ear, and itching, irritation or scaly skin in and around the ear."
+          "row": 23,
+          "short": "The child is usually irritable, sleeps badly, eats poorly and often tugs the ear."
         },
         {
-          "row": 23,
-          "short": "Infants and children with acute otitis media are usually irritable and sleepless, eat poorly and often tug their ears because of pain."
+          "row": 26,
+          "short": "A hazy, bulging eardrum with fluid behind it and a typical history is diagnostic."
+        },
+        {
+          "row": 4,
+          "short": "Expect a fast start: earache, fever, muffled hearing, and sometimes discharge."
+        },
+        {
+          "row": 24,
+          "short": "If moving the pinna or tragus makes it worse, think otitis externa."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Ear infections are very common, particularly in children, and often get better on their own within 3 days."
+        },
+        {
+          "row": 5,
+          "short": "Young children and babies with an ear infection may also rub or pull their ear, not react to some sounds, be irritable or restless, be off their food, or keep losing their balance."
+        },
+        {
+          "row": 6,
+          "short": "Most ear infections clear up within 3 days, though symptoms sometimes last up to a week."
+        },
+        {
+          "row": 12,
+          "short": "A GP or pharmacist checking for an ear infection may use an otoscope (a small light and magnifying glass) to look in the ear; some blow a small puff of air to check for blockages that could mean infection."
         },
         {
           "row": 25,
           "short": "Most European guidelines diagnose it from acute symptoms such as ear pain and fever, evidence of effusion such as a bulging eardrum or ear discharge, and inflammation of the eardrum."
-        },
-        {
-          "row": 26,
-          "short": "A hazy, bulging eardrum with signs of effusion on pneumatic otoscopy and a typical history is pathognomonic."
         }
       ]
     },
     {
-      "h": "What it is confused with",
-      "bridge": "Otitis externa and glue ear can be confused with acute otitis media.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 24,
-          "short": "Moving the pinna or tragus makes the pain worse in acute otitis externa."
-        },
-        {
-          "row": 39,
-          "short": "Glue ear is fluid filling the middle ear; its most common symptom is temporary hearing loss."
-        },
-        {
-          "row": 40,
-          "short": "Glue ear is not always treated, because there is no effective medicine for it and it often clears up on its own."
-        },
-        {
-          "row": 41,
-          "short": "Glue ear that lasts a long time can affect a child's speech development and progress at school."
-        },
-        {
-          "row": 42,
-          "short": "The main hospital treatments for glue ear are temporary hearing aids or grommets, small tubes that drain fluid and keep the eardrum open."
-        }
-      ]
-    },
-    {
-      "h": "Pain relief and waiting",
-      "bridge": "Most cases of acute otitis media resolve without antibiotics.",
+      "h": "Antibiotics now, or wait?",
       "section": "Management",
       "pts": [
         {
           "row": 27,
-          "short": "Antibiotics can cause side effects including vomiting, diarrhoea and rash."
-        },
-        {
-          "row": 28,
-          "short": "Watchful waiting in a child means observing the illness, treating only the symptoms with pain relief, and then reassessing."
+          "short": "Most cases resolve without antibiotics, which can cause vomiting, diarrhoea and a rash."
         },
         {
           "row": 29,
-          "short": "Most European guidelines recommend watchful waiting, with antibiotics prescribed if symptoms persist or there is any clinical deterioration."
+          "short": "Most European guidelines watch and wait, and prescribe if symptoms persist or the child gets worse."
+        },
+        {
+          "row": 43,
+          "short": "Watchful waiting means observing, giving pain relief, and then reassessing."
+        },
+        {
+          "row": 44,
+          "short": "Reasons for antibiotics straight away in European guidelines: a perforated drum or discharge, and severe symptoms."
+        },
+        {
+          "row": 47,
+          "short": "Antibiotics help most in very young children with both ears infected, and in children with ear discharge."
         },
         {
           "row": 7,
-          "short": "People with an ear infection should not put anything in the ear to remove earwax, let water or shampoo in, go swimming, or use decongestants or antihistamines, which have no evidence of helping."
+          "short": "They should not use decongestants or antihistamines: there is no evidence they help."
         }
-      ]
-    },
-    {
-      "h": "When antibiotics are used",
-      "bridge": "Some people with acute otitis media are given antibiotics straight away.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 30,
-          "short": "In European guidelines, the most common reasons for immediate antibiotics are a perforated eardrum or ear discharge, and severe symptoms."
-        },
+      ],
+      "more": [
         {
           "row": 32,
-          "short": "Oral amoxicillin is a first-line option in most European guidelines."
+          "short": "Oral amoxicillin was recommended as an option for first-line treatment in 14 of 17 European guidelines."
         },
         {
           "row": 33,
-          "short": "With penicillin allergy, the antibiotic most often advised in European guidelines is oral clarithromycin."
+          "short": "In penicillin allergy, European guidelines advised either oral clarithromycin or oral trimethoprim–sulfamethoxazole."
+        },
+        {
+          "row": 13,
+          "short": "Treatment for an ear infection depends on the cause and the part of the ear infected, and may include antibiotic tablets or eardrops, antifungal or steroid eardrops, or painkilling eardrops, which may not work if used wrongly."
+        },
+        {
+          "row": 8,
+          "short": "A child aged 1 to 17 with a suspected ear infection can see a pharmacist, who can give the same treatments as a GP, or advice, or direct them to other help."
+        },
+        {
+          "row": 9,
+          "short": "Someone should see a GP (non-urgent) if their child under 12 months may have an ear infection, or if they or their child have earache that does not improve after 3 days or keep getting ear infections."
+        },
+        {
+          "row": 14,
+          "short": "Ear infections, especially those from colds and flu, cannot always be prevented, but it can help to make sure a child has all their childhood vaccinations, keep them away from smoky places, and try not to give a dummy after 6 months of age."
+        },
+        {
+          "row": 28,
+          "short": "Watchful waiting means observing a child for the first 48–72 h, treating only the symptoms with pain relief, and then reassessing."
+        },
+        {
+          "row": 30,
+          "short": "In European guidelines, the most common indications for immediate antibiotics were a perforated eardrum or ear discharge, and severity of symptoms."
+        },
+        {
+          "row": 31,
+          "short": "In a review of trials in acute otitis media, antibiotics were most beneficial in children under two years old with infection in both ears, and children with ear discharge."
         }
       ]
     },
     {
-      "h": "When it spreads",
-      "bridge": "Severe complications of acute otitis media are rare.",
+      "h": "When has it spread?",
       "section": "Complications",
       "pts": [
         {
-          "row": 34,
-          "short": "Common complications include recurrence of the infection and perforation of the eardrum."
-        },
-        {
-          "row": 35,
-          "short": "Mastoiditis, meningitis, intracranial abscess, sinus thrombosis and facial nerve palsy are rare and generally need hospital care."
-        },
-        {
           "row": 36,
-          "short": "Mastoiditis can present with swelling and tenderness behind the ear, or with headache, lethargy, neck stiffness and cranial nerve dysfunction."
-        },
-        {
-          "row": 38,
-          "short": "Earlier antibiotic use can mask typical symptoms of mastoiditis, delaying diagnosis."
+          "short": "Swelling and tenderness behind the ear: think mastoiditis. Headache, drowsiness or a stiff neck can be signs too."
         },
         {
           "row": 37,
-          "short": "Management of acute mastoiditis begins with intravenous antibiotics, and surgery such as mastoidectomy may also be needed."
+          "short": "Mastoiditis starts with intravenous antibiotics, and may need surgery."
         },
+        {
+          "row": 38,
+          "short": "Earlier antibiotics can mask it and delay the diagnosis."
+        },
+        {
+          "row": 35,
+          "short": "Meningitis, brain abscess, sinus thrombosis and facial palsy are rare, and generally need hospital care."
+        }
+      ],
+      "more": [
         {
           "row": 10,
           "short": "With ear infection symptoms, swelling around the ear, fluid from the ear, a change in hearing, vomiting, dizziness or feeling generally unwell needs an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 11,
+          "short": "Urgent GP or NHS 111 help for ear infection symptoms is also needed for a child under 12 months with earache in both ears, and for adults or children with diabetes, a heart, lung, kidney or neurological condition, or a weakened immune system (for example from chemotherapy)."
+        },
+        {
+          "row": 34,
+          "short": "Common complications include recurrence of the infection and rupture of the eardrum, which occurs in about 2% of cases."
+        }
+      ]
+    },
+    {
+      "h": "What if they can't hear afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 39,
+          "short": "Glue ear is fluid left in the middle ear. Temporary hearing loss is its most common symptom."
+        },
+        {
+          "row": 41,
+          "short": "If it lasts, it can affect speech and progress at school."
+        },
+        {
+          "row": 45,
+          "short": "Glue ear is usually watched first. It often gets better by itself, and no medicine works well."
+        },
+        {
+          "row": 46,
+          "short": "If it needs treating: temporary hearing aids, or grommets to drain it."
+        }
+      ],
+      "more": [
+        {
+          "row": 40,
+          "short": "Glue ear is not always treated, because there is no effective medicine for it and it often clears up on its own within 3 months."
+        },
+        {
+          "row": 42,
+          "short": "The 2 main hospital treatments for glue ear are temporary hearing aids or grommets, small tubes that drain fluid away and keep the eardrum open."
         }
       ],
       "read_more": [
@@ -188,9 +272,20 @@
     }
   ],
   "remember": [
-    "Most cases of acute otitis media resolve without antibiotics.",
-    "Ear discharge, a perforated eardrum and severe symptoms are common reasons for immediate antibiotics.",
-    "Mastoiditis can present with swelling and tenderness behind the ear, and earlier antibiotics can mask it."
+    "A hazy, bulging eardrum with effusion and a typical history is acute otitis media.",
+    "Swelling and tenderness behind the ear could be mastoiditis.",
+    "Earlier antibiotics can mask the signs of mastoiditis."
+  ],
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      36
+    ],
+    [
+      38
+    ]
   ],
   "moves": [
     {
@@ -211,5 +306,6 @@
     {
       "t": "Hearing tests for glue ear"
     }
-  ]
+  ],
+  "trim": true
 }

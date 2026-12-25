@@ -3,11 +3,12 @@
 // (from git history, so fixed ones still teach), groups them by the check that failed, and writes content/open/dispute-lessons.md:
 // the rules learned by hand at the top, then each failing check with its count and recent examples of the checker's own note.
 //   node tools/dispute-lessons.mjs            write content/open/dispute-lessons.md (needs the repo's git history)
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 export const COLS = {
   factcheck: ['row', 'verdict', 'population', 'trigger', 'action', 'strength', 'numbers', 'alternatives', 'exceptions', 'safety', 'notes', 'stamp'],
   storycheck: ['row', 'verdict', 'strength', 'numbers', 'nothing_added', 'not_misleading', 'notes', 'text'],
@@ -65,7 +66,7 @@ export function render(ds) {
   }
   return L.join('\n');
 }
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const ds = mine(), f = join(ROOT, 'content', 'open', 'dispute-lessons.md'); writeFileSync(f, render(ds));
   console.log(`✓ ${f}: ${ds.length} disputes (${Object.keys(COLS).map(k => k + ' ' + ds.filter(d => d.kind === k).length).join(', ')})`);
 }

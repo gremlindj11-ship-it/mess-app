@@ -7,62 +7,57 @@
    "id": "doxy-sba-iih",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects and why",
-   "stem": "A 22-year-old woman has had a worsening headache for 2 weeks, worse on lying down, with brief blurring of vision when she stands. She has taken doxycycline for acne for 3 months and recently started oral isotretinoin from an online pharmacy. Both optic discs are swollen. Brain imaging, including venography, is normal.",
+   "story_step": "What can go wrong?",
+   "stem": "A 22-year-old woman has had a worsening headache for 2 weeks, worse on lying down, with brief blurring of vision when she stands. She has taken doxycycline for acne for 3 months. Both optic discs are swollen. Her blood pressure is 118/74 mmHg. Brain imaging, including venography, is normal.",
    "task": "What is the most likely explanation?",
    "options": [
     {
      "t": "Drug-related intracranial hypertension",
      "role": "key",
      "rows": [
-      10,
-      11
+      10
      ]
     },
     {
-     "t": "Ordinary doxycycline headache",
+     "t": "Cerebral venous sinus thrombosis",
      "role": "elsewhere",
      "rows": [
-      7,
       10
      ],
-     "why": "Headache is a common side effect, but swollen optic discs point to raised pressure."
+     "why": "Her venography is normal."
     },
     {
-     "t": "Doxycycline phototoxicity",
+     "t": "Malignant hypertension",
      "role": "elsewhere",
      "rows": [
-      9,
       10
      ],
-     "why": "This looks like severe sunburn on exposed skin; it does not swell the optic discs."
+     "why": "Her blood pressure is normal."
     },
     {
-     "t": "Doxycycline blood cell changes",
+     "t": "Migraine with aura",
      "role": "elsewhere",
      "rows": [
-      8,
       10
      ],
-     "why": "These cause tiredness, bruising or infections."
+     "why": "Swollen discs point to raised pressure, a known danger of this type of drug."
     },
     {
-     "t": "Doxycycline anaphylaxis",
+     "t": "Bilateral optic neuritis",
      "role": "elsewhere",
      "rows": [
-      8,
       10
      ],
-     "why": "This is an acute reaction with swelling, rash and breathing difficulty."
+     "why": "Raised pressure in the head is a known danger of this type of drug."
     }
    ],
-   "idea": "Taking tetracyclines with retinoids is associated with idiopathic intracranial hypertension."
+   "idea": "Raised intracranial pressure is one of the most dangerous side effects of tetracyclines."
   },
   {
    "id": "doxy-sba-iron",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Interactions",
+   "story_step": "What are they taking with it?",
    "stem": "A 61-year-old woman has a chest infection that has not improved after 4 days of doxycycline. She swallows it each morning with her ferrous sulfate tablet and an antacid. Sputum culture grows bacteria that are sensitive to doxycycline.",
    "task": "What best explains the poor response?",
    "options": [
@@ -117,12 +112,12 @@
    "id": "doxy-sba-preg",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Teeth, pregnancy and other cautions",
-   "stem": "A 29-year-old woman who is 26 weeks pregnant has a chest infection. She has a true penicillin allergy. A locum doctor considers doxycycline, which worked well for her two years ago. Her kidney and liver function are normal.",
-   "task": "What is the main reason to look for another drug?",
+   "story_step": "Who should avoid it?",
+   "stem": "A 29-year-old woman who is 26 weeks pregnant has a chest infection and a true penicillin allergy. A doctor considers doxycycline, which worked well for her two years ago. Her kidney and liver function are normal.",
+   "task": "Which effect on the baby is the main reason to choose another drug?",
    "options": [
     {
-     "t": "It can affect how the baby's teeth develop",
+     "t": "Permanent tooth staining",
      "role": "key",
      "rows": [
       17,
@@ -130,40 +125,36 @@
      ]
     },
     {
-     "t": "It is ineffective against chest infections",
-     "role": "do not",
+     "t": "Damage to hearing",
+     "role": "elsewhere",
      "rows": [
-      5,
       17
      ],
-     "why": "Doxycycline is used to treat some chest infections."
+     "why": "The known concern with doxycycline is how the baby's teeth develop."
     },
     {
-     "t": "It is a penicillin and may trigger her allergy",
-     "role": "do not",
+     "t": "Neural tube defects",
+     "role": "elsewhere",
      "rows": [
-      3,
       17
      ],
-     "why": "Doxycycline is a tetracycline, not a penicillin."
+     "why": "The known effect on the baby is on the teeth."
     },
     {
-     "t": "It is cleared by the kidneys and will build up",
-     "role": "do not",
+     "t": "Grey baby syndrome",
+     "role": "elsewhere",
      "rows": [
-      3,
       17
      ],
-     "why": "It is mainly excreted through the gut, and her kidney function is normal."
+     "why": "It is the baby's teeth that doxycycline can affect."
     },
     {
-     "t": "It lowers the baby's cerebrospinal fluid pressure",
-     "role": "do not",
+     "t": "Damage to joint cartilage",
+     "role": "elsewhere",
      "rows": [
-      10,
-      12
+      17
      ],
-     "why": "Tetracyclines are linked to raised, not lowered, intracranial pressure in the person taking them."
+     "why": "Drugs like this settle in growing bone and teeth, and it is the teeth that stain."
     }
    ],
    "idea": "Doxycycline is not usually used in pregnancy, because it can affect how the baby's teeth develop."
@@ -172,7 +163,7 @@
    "id": "doxy-sba-oesoph",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects and why",
+   "story_step": "What can go wrong?",
    "stem": "A 20-year-old man taking doxycycline to prevent malaria has had severe pain behind his breastbone on swallowing for 2 days. He takes the capsule in bed with a sip of water, then goes to sleep. He has no rash, fever or diarrhoea. His ECG is normal.",
    "task": "What is the most likely cause of his pain?",
    "options": [

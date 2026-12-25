@@ -11,7 +11,7 @@ const kindOf = (c) => Object.prototype.hasOwnProperty.call(KINDS, c.kind) ? c.ki
 const KIND_WORDS = [
   ['assess', /\b(cbds?|mini[- ]?cex|dops|osler|supervisor meeting|sign(ed)?[- ]?off)\b/i],
   ['reflect', /\b(reflect(ion|ing|ed)?|i felt|next time i|i learn(ed|t))\b/i],
-  ['skill', /\b(cannulas?|cannulat\w*|venepunctures?|phlebotomy|bloods|blood (gas|cultures?|glucose|sugar)|abgs?|catheters?|catheteri\w*|ecgs?|injections?|sutur\w*|swabs?|urine dip|dipstick|peak flow|ng tubes?|obs|news2?|scrub(bed|bing)|cpr|airways?|fluids|speculum|spirometry)\b/i],
+  ['skill', /\b(cannulas?|cannulat\w*|venepunctures?|phlebotomy|bloods|blood (gas|cultures?|glucose|sugar)|abgs?|catheters?|catheteri\w*|ecgs?|injections?|sutur\w*|swabs?|urine dip|dipstick|peak flow|ng tubes?|obs|news2?|scrub(bed|bing)|cpr|airways?|fluids|speculum|spirometry|ophthalmoscop\w*|fundoscop\w*|otoscop\w*|manual handling|moving and handling|inhaler teaching|dressings?|stitch(es|ed|ing)|local an(ae|e)sthetic)\b/i],
   ['case', /\b(\d{1,3} ?(m|f|yo|y\/o|year[- ]old)|[mf] ?\d{2}|patient|pt|clerk(ed|ing)?|presented|hpc|pmh)\b/i],
   ['went', /\b(clinics?|theatres?|ward rounds?|on[- ]?calls?|teaching|shift|mdt|home visits?|surgery list|lecture|seminar|tutorial)\b/i]];
 const kindGuess = (t) => (KIND_WORDS.find(([, re]) => re.test(t)) || ['note'])[0];

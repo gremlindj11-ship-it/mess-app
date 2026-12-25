@@ -1,140 +1,191 @@
 {
   "topic": "Slipped upper femoral epiphysis",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the weak growth plate, risk factors, hip, thigh and knee pain, loss of internal rotation, X-ray views, urgent fixation and complications.",
   "not_covered": "The gaps list weight-bearing advice before surgery, slip angles, when to pin the other hip, and follow-up.",
-  "idea": "In slipped upper femoral epiphysis the femoral head slips across a weakened growth plate, and prompt stabilisation is essential to avoid further displacement and ischaemic injury.",
+  "idea": "The growth plate gives way and the femoral head slips backwards and down. The slip is easy to miss, because the pain may be in the knee or thigh, and it gets harder to fix the further it goes.",
   "idea_rows": [
     3,
-    4,
+    15,
     22
   ],
+  "predict": {
+    "q": "A teenager limps with knee pain, and the knee looks normal. What do you X-ray to rule out a slipped epiphysis?",
+    "opts": [
+      "The knee only",
+      "The hip from the front only",
+      "The hip, from the front and in frog-leg view"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "The standard work-up is anteroposterior and frog-leg X-rays, and the frog-leg view is the most sensitive. The slip often presents atypically, with knee or thigh pain.",
+    "rows": [
+      16,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why is a slipped upper femoral epiphysis missed, and how do you avoid it?",
+    "check": [
+      "It can come on slowly, or show only as knee or thigh pain",
+      "X-ray the hip from the front and in frog-leg view",
+      "The frog-leg view is the most sensitive"
+    ],
+    "rows": [
+      15,
+      16
+    ]
+  },
   "steps": [
     {
-      "h": "Why the head slips",
-      "bridge": "The femoral head moves backwards and downwards relative to the neck, across the growth plate.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "It results from a weakened proximal femoral growth plate."
-        },
-        {
-          "row": 5,
-          "short": "It happens during puberty, and may be caused by mechanical forces while hormones change and growth peaks."
-        },
-        {
-          "row": 6,
-          "short": "Obesity is closely linked because it raises shear stress across the growth plate."
-        },
-        {
-          "row": 7,
-          "short": "It still occurs in young people who are not overweight."
-        },
-        {
-          "row": 8,
-          "short": "Other risk factors include hypothyroidism, growth hormone deficiency and renal osteodystrophy."
-        }
-      ]
-    },
-    {
-      "h": "How it shows",
-      "bridge": "The diagnosis is often difficult because the presentation can be chronic or atypical.",
+      "h": "Who is limping?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 9,
-          "short": "The most frequent presentation is pain around the hip, groin or thigh."
-        },
-        {
           "row": 10,
-          "short": "Many patients report referred pain from the knee."
+          "short": "Many patients feel the pain in the knee, so think of the hip."
         },
         {
-          "row": 11,
-          "short": "Examination may show a leg length difference and a poor gait."
+          "row": 9,
+          "short": "Otherwise it is in the hip, groin or thigh."
         },
         {
           "row": 12,
-          "short": "Internal rotation is reduced compared with the other hip, and external rotation may be increased."
+          "short": "The hip loses internal rotation compared with the other side."
         },
         {
           "row": 26,
-          "short": "Drehmann's sign is abduction and external rotation of the hip in response to passive flexion."
+          "short": "Bend the hip and it swings outwards: Drehmann's sign."
+        },
+        {
+          "row": 6,
+          "short": "Obesity is closely linked, because it puts more shear stress on the growth plate."
+        },
+        {
+          "row": 7,
+          "short": "But it still happens in young people who are not overweight."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Examination may reveal leg length disparity and poor gait."
+        },
+        {
+          "row": 5,
+          "short": "It only happens during puberty, when hormones change and growth peaks, and may be caused by a combination of mechanical forces."
+        },
+        {
+          "row": 2,
+          "short": "Slipped upper femoral epiphysis (SUFE), also called slipped capital femoral epiphysis, is one of the most common hip problems in adolescents and pre-adolescents."
         }
       ]
     },
     {
-      "h": "Stable, unstable or something else",
-      "bridge": "Whether the patient can walk decides how the slip is classed.",
+      "h": "Can they walk on it?",
       "section": "Presentation",
       "pts": [
         {
           "row": 13,
-          "short": "A slip is stable if the patient can walk, even with crutches, and unstable if walking is not possible."
+          "short": "If they can walk, even on crutches, it is stable. If they can't, it is unstable."
+        },
+        {
+          "row": 14,
+          "short": "Unstable or severe slips are the hardest to manage and carry a high risk of osteonecrosis."
         },
         {
           "row": 20,
-          "short": "A limping child with sudden hip, thigh or knee pain, who cannot bear weight, or who has a fever and is unwell, needs emergency care."
+          "short": "A child who can't bear weight, or limps and has a fever, needs emergency assessment."
         },
         {
           "row": 21,
-          "short": "Groin, thigh or knee pain with a stiff hip may also suggest Perthes disease."
+          "short": "A stiff hip with groin, thigh or knee pain may be Perthes disease instead."
         }
       ]
     },
     {
-      "h": "X-rays",
-      "bridge": "The standard work-up is two X-ray views.",
+      "h": "Which X-rays?",
       "section": "Investigations",
       "pts": [
         {
           "row": 16,
-          "short": "Anteroposterior and lateral X-rays are taken."
+          "short": "Front view and frog-leg view of the hips. The frog-leg view is the most sensitive."
+        },
+        {
+          "row": 17,
+          "short": "Leaving out the frog-leg view is a reason the diagnosis gets delayed."
         },
         {
           "row": 18,
-          "short": "Trethowan's sign is positive when Klein's line, along the upper femoral neck, does not cross the growth plate region."
+          "short": "Draw Klein's line along the top of the femoral neck. If it misses the epiphysis, that is Trethowan's sign."
+        },
+        {
+          "row": 19,
+          "short": "MRI can show changes in the growth plate before it slips."
+        },
+        {
+          "row": 15,
+          "short": "The diagnosis is often difficult: it can be slow to show, or feel like knee or thigh pain."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Prompt diagnosis and stabilisation are essential to avoid further displacement and ischaemic injury.",
+      "h": "How is it fixed?",
       "section": "Management",
       "pts": [
         {
+          "row": 22,
+          "short": "Diagnose and stabilise it promptly, to avoid more slipping and ischaemic injury."
+        },
+        {
           "row": 23,
-          "short": "Fixing the slip in place with a single screw is the gold standard for stable slips."
+          "short": "A stable slip: one screw, in the position it is in. That is the gold standard."
         },
         {
           "row": 24,
-          "short": "Treatment aims to stabilise the growth plate, prevent progression and reduce complications."
+          "short": "The aims are to stabilise the plate, stop it progressing and cut complications."
         },
         {
           "row": 25,
-          "short": "Preventive pinning of the other hip is controversial."
+          "short": "Pinning the other hip to protect it is controversial."
         }
       ]
     },
     {
-      "h": "What can go wrong",
-      "bridge": "The outcome depends on how severe the slip is and how early it is treated.",
+      "h": "Why did it slip?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The femoral head moves backwards and down on the neck, across the growth plate."
+        },
+        {
+          "row": 4,
+          "short": "The growth plate was already weak."
+        },
+        {
+          "row": 8,
+          "short": "Look for a reason: hypothyroidism, growth hormone deficiency and renal bone disease raise the risk."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
       "section": "Complications",
       "pts": [
         {
-          "row": 14,
-          "short": "Unstable or severe slips are the hardest to manage and have a high risk of osteonecrosis."
-        },
-        {
           "row": 27,
-          "short": "Avascular necrosis is caused by kinked vessels or a haematoma that compromises the blood supply to the femoral head."
+          "short": "Kinked vessels or a haematoma can cut off the blood supply, which causes avascular necrosis."
         },
         {
           "row": 28,
-          "short": "Early, mild slips normally do well, but late, severe slips are likely to cause chronic pain and early degenerative changes."
+          "short": "Early, mild slips normally do well. Late, severe ones are likely to bring long-term pain and early degeneration."
+        },
+        {
+          "row": 29,
+          "short": "Even after good fixation, the hip may still impinge and need more surgery."
         }
       ],
       "read_more": [
@@ -146,9 +197,20 @@
     }
   ],
   "remember": [
-    "Knee pain in an adolescent can be referred from a slipped upper femoral epiphysis.",
-    "Internal rotation of the affected hip is reduced.",
-    "The frog-leg lateral X-ray is the most sensitive view."
+    "Slipped epiphysis may show only as knee or thigh pain.",
+    "The frog-leg view is the most sensitive X-ray.",
+    "Stable means they can walk, even with crutches; unstable means they cannot."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      13
+    ]
   ],
   "moves": [
     {
@@ -168,6 +230,10 @@
     },
     {
       "t": "Follow-up after fixation"
+    },
+    {
+      "t": "How an unstable slip is fixed"
     }
-  ]
+  ],
+  "trim": true
 }

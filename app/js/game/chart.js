@@ -20,7 +20,9 @@ const CHART = (() => {
   const rng = (seed) => { let a = seed >>> 0 || 1; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
   const SUR = ['Okafor', 'Whitfield', 'Begum', 'Kowalski', 'Mensah', 'Hartley', 'Castellano', 'Lindqvist', 'Abernathy', 'Thackeray', 'Olawale', 'Fairweather'];
   const DRUG = ['Drug X', 'Drug Y', 'Drug Q', 'Drug Z', 'Drug W', 'Drug J', 'Drug V', 'Drug F'];
-  const DOSE = ['5', '10', '20', '25', '40', '50', '75', '100', '250', '500'], UNIT = ['mg', 'micrograms', 'mL', 'g'];
+  // Made-up drugs, but an amount and unit that could sit on that route, so nothing right looks wrong (24 Dec: "75 g inhaled").
+  const MG = [['5', 'mg'], ['10', 'mg'], ['20', 'mg'], ['25', 'mg'], ['40', 'mg'], ['50', 'mg'], ['100', 'mg'], ['250', 'mg'], ['500', 'mg'], ['1', 'g'], ['25', 'micrograms'], ['50', 'micrograms'], ['100', 'micrograms']];
+  const AMOUNT = { 'by mouth': [...MG, ['5', 'mL'], ['10', 'mL']], 'into a vein': MG, 'under the skin': MG.filter(x => x[1] === 'mg' && +x[0] <= 100), inhaled: [['50', 'micrograms'], ['100', 'micrograms'], ['200', 'micrograms'], ['250', 'micrograms']], 'on the skin': [['1', 'g'], ['2', 'g'], ['5', 'g']] };
   const ROUTE = ['by mouth', 'into a vein', 'under the skin', 'inhaled', 'on the skin'], FREQ = ['once a day', 'twice a day', 'three times a day', 'every 8 hours', 'at night', 'every morning'];
   const SIGN = ['J. Marsh', 'P. Adeyemi', 'R. Solberg', 'T. Whelan', 'M. Castro'], ALLERGY = ['None known', 'None known', 'Drug K', 'Drug B'], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   // One letter of a surname changed, so the two names look alike at a glance.
@@ -37,7 +39,7 @@ const CHART = (() => {
   function make(kind, d, rnd, today) {
     const pick = (a) => a[Math.floor(rnd() * a.length)], n = Math.min(5, 2 + d) - (rnd() < .4 ? 1 : 0), t0 = today || new Date();
     const drugs = DRUG.slice().sort(() => rnd() - .5).slice(0, n), sur = pick(SUR), ini = 'ABDEGHJKLMNPRST'[Math.floor(rnd() * 15)];
-    const lines = drugs.map((drug) => { const dt = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() - Math.floor(rnd() * 4)); return { drug, dose: pick(DOSE), unit: pick(UNIT), route: pick(ROUTE), freq: pick(FREQ), date: dt.getDate() + ' ' + MON[dt.getMonth()], sign: pick(SIGN) }; });
+    const lines = drugs.map((drug) => { const dt = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() - Math.floor(rnd() * 4)); const route = pick(ROUTE), [dose, unit] = pick(AMOUNT[route]); return { drug, dose, unit, route, freq: pick(FREQ), date: dt.getDate() + ' ' + MON[dt.getMonth()], sign: pick(SIGN) }; });
     const c = { kind, name: ini + '. ' + sur, band: ini + '. ' + sur, allergy: pick(ALLERGY), lines, at: null, also: null, ms: 0, tries: 0, result: null };
     const li = Math.floor(rnd() * lines.length);
     if (['date', 'sign', 'unit', 'route', 'freq'].includes(kind)) { lines[li][kind] = ''; c.at = li; }
@@ -104,7 +106,7 @@ function chartCard() {
   return `<section class="phlevel" id="chlevel"><h2>Chart scan</h2><p class="m">Eight drug charts. Tap the slip and send the chart back, or sign it if there is none. Every drug on them is made up.</p>
 <div class="row phgo"><button class="btn pri" data-a="chartplay" data-v="calm"><span>Calm</span><small>No clock</small></button><button class="btn" data-a="chartplay" data-v="busy"><span>Busy</span><small>3 minutes</small></button></div>
 <p class="s phnext" id="chday"><b>${all ? 'All eight checks are in.' : `Day ${d} of ${CHART.DAYS.length}.`}</b> ${all ? '' : `${c.shifts ? 'New today' : 'Today'}: ${esc(names(CHART.DAYS[d - 1]))}.`}${weak.length ? ` More ${esc(names(weak))} this round.` : ''}</p>
-${c.shifts ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="Last round: ${last.filter(r => r === 'first').length} first go, ${last.filter(r => r === 'second').length} on the way back, ${last.filter(r => r === 'shown').length} shown">${last.map(r => `<span class="gst ${r}"></span>`).join('')}</span><span>${c.shifts} round${c.shifts === 1 ? '' : 's'} done</span></p>` : ''}</section>`;
+${c.shifts ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="Last round: ${last.filter(r => r === 'first').length} first go, ${last.filter(r => r === 'second').length} second go, ${last.filter(r => r === 'shown').length} shown">${last.map(r => `<span class="gst ${r}"></span>`).join('')}</span><span>${c.shifts} round${c.shifts === 1 ? '' : 's'} done</span></p>` : ''}</section>`;
 }
 function chartPlay(mode) {
   if (CHG) chartClose(true); if (typeof PHG !== 'undefined' && PHG) pharmClose(); if (SCN) sceneEnd();
@@ -138,7 +140,7 @@ function chartPlay(mode) {
   const show = () => {
     const r = G.round, scan = r.phase === 'scan';
     $g('#gprog').textContent = r.phase === 'over' ? '' : Math.min(r.all.length, r.done.length + 1) + ' of ' + r.all.length;
-    box.querySelectorAll('.cbox').forEach(b => { const on = b.dataset.k === 'box:' + r.pick; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.disabled = !scan; });
+    box.querySelectorAll('.cbox').forEach(b => { const on = b.dataset.k === 'box:' + r.pick && (scan || !r.cur || r.cur.kind !== 'none'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.disabled = !scan; });
     $g('#csend').disabled = !scan; $g('#csign').disabled = !scan; $g('#csend').classList.toggle('ready', scan && !!r.pick);
     const ck = $g('#gclock'); ck.hidden = !r.clock; if (r.clock) { const left = Math.max(0, r.clock - r.t), part = left / r.clock, sec = Math.ceil(left / 1000), tm = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0'), steam = String(part > .66 ? 3 : part > .33 ? 2 : part > .08 ? 1 : 0); ck.style.setProperty('--left', part); if ($g('#gtime').textContent !== tm) { $g('#gtime').textContent = tm; ck.setAttribute('aria-label', Math.floor(sec / 60) + ' minutes ' + sec % 60 + ' seconds left'); } if (ck.dataset.steam !== steam) { ck.dataset.steam = steam; $g('#gtea').textContent = GH_LIGHT[+steam]; } ck.classList.toggle('late', sec <= 30); }
   };
@@ -152,7 +154,7 @@ function chartPlay(mode) {
     if (e === 'ask') { G.sfx.play('slide'); draw(c); $g('#cwhy').hidden = true; $g('#gnext').hidden = true; $g('#cbtns').hidden = false; say(`Chart for ${c.name}. ${c.lines.length} lines.${c.tries ? ' Back again.' : ''}`); }
     if (e === 'right') { const st = $g('#cstamp'); st.textContent = c.signed ? 'Signed' : 'Sent back'; st.classList.add('on', c.signed ? 'ok' : 'no'); CHART.spot(c).forEach(id => { const b = box.querySelector(`[data-k="box:${id}"]`); if (b) b.classList.add('found'); }); G.sfx.play('stamp'); cheer(); say(c.signed ? 'Signed. Nothing was wrong.' : 'Sent back. ' + CHART.why(c)); G.busy = true; later(c.signed ? 700 : 1100, () => leave(go)); }
     if (e === 'back') { $g('#ctag').classList.add('on'); G.sfx.play('later'); say('Not that. This chart comes back at the end.'); G.busy = true; later(800, () => leave(go)); }
-    if (e === 'shown') { CHART.spot(c).forEach(id => { const b = box.querySelector(`[data-k="box:${id}"]`); if (b) b.classList.add('told'); }); const w = $g('#cwhy'); w.textContent = CHART.why(c); w.hidden = false; say(CHART.why(c)); $g('#cbtns').hidden = true; $g('#gnext').hidden = false; $g('#gnext').focus(); }
+    if (e === 'shown') { CHART.spot(c).forEach(id => { const b = box.querySelector(`[data-k="box:${id}"]`); if (b) b.classList.add('told'); }); const w = $g('#cwhy'); w.textContent = CHART.why(c); w.hidden = false; say(CHART.why(c)); $g('#cbtns').hidden = true; $g('#gnext').hidden = false; $g('#gnext').focus({ preventScroll: true }); w.scrollIntoView({ block: 'nearest' }); }
     if (e === 'over') result();
     show();
   };
@@ -166,8 +168,8 @@ function chartPlay(mode) {
     const slow = seen.slice().sort((a, b) => b.ms - a.ms)[0], dn = CHART.day(cd.shifts), more = finished && dn > dayWas ? CHART.DAYS[dn - 1] : null;
     const smart = seen.length ? `<p class="gsmart"><b>Longest look:</b> ${esc(slow.label)}, ${secs(slow.ms)}.${past.length ? ` <b>Got past you first time:</b> ${esc(past.map(x => CHART.LABEL[x]).join(', '))}.` : ''}</p>` : '';
     res.innerHTML = `<h2 tabindex="-1" id="gresh">${s.quit ? 'Left early' : s.timeUp ? 'Hatch shut' : 'Round done'}</h2>
-<div class="gstamps" role="img" aria-label="${s.first} first go, ${s.second} on the way back, ${s.shown} shown${s.left ? ', ' + s.left + ' for next time' : ''}">${s.rows.map((r, i) => `<span class="gst ${r.result}" style="--i:${i}"></span>`).join('')}</div>
-<p class="gkeyline">${seen.length ? `<b>${s.first}</b> first go · <b>${s.second}</b> on the way back · <b>${s.shown}</b> shown${s.left ? ` · <b>${s.left}</b> for next time` : ''}` : `<b>${s.left}</b> for next time`}</p>
+<div class="gstamps" role="img" aria-label="${s.first} first go, ${s.second} second go, ${s.shown} shown${s.left ? ', ' + s.left + ' for next time' : ''}">${s.rows.map((r, i) => `<span class="gst ${r.result}" style="--i:${i}"></span>`).join('')}</div>
+<p class="gkeyline">${seen.length ? `<b>${s.first}</b> first go · <b>${s.second}</b> second go · <b>${s.shown}</b> shown${s.left ? ` · <b>${s.left}</b> for next time` : ''}` : `<b>${s.left}</b> for next time`}</p>
 ${seen.length ? `<h3>Time on each chart</h3><div class="gbars">${seen.map((r, i) => `<div class="gbar"><span>${esc(r.label)}</span><span class="gbt"><i class="${r.result}" style="--w:${Math.max(.04, r.ms / max).toFixed(3)};--i:${i}"></i></span><span class="gbv">${secs(r.ms)}</span></div>`).join('')}</div>${smart}` : ''}
 ${more ? `<p class="gsmart" id="cmore"><b>Day ${dn} adds:</b> ${esc(more.map(x => CHART.LABEL[x].toLowerCase()).join(' and '))}.</p>` : ''}
 ${finished && g.pharm.shifts > 1 && g.pharm.shifts <= restoreState('pharm', 99).total ? `<p class="gfixed"><span class="gpips" aria-hidden="true"><i class="on"></i></span><span><b>Fixed while you worked:</b> ${esc(restoreState('pharm', g.pharm.shifts).last.name)}.</span></p>` : ''}

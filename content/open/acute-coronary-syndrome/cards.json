@@ -86,8 +86,8 @@
   {
    "id": "acute-coronary-syndrome-09",
    "kind": "recall",
-   "front": "Which digestive symptoms involving nausea may accompany a heart attack?",
-   "back": "Nausea or vomiting.",
+   "front": "Besides chest pain, which gut symptoms can a heart attack cause?",
+   "back": "Nausea, vomiting or indigestion.",
    "rows": [
     3
    ],
@@ -96,8 +96,8 @@
   {
    "id": "acute-coronary-syndrome-10",
    "kind": "trap",
-   "front": "How can myocardial infarction present with regard to symptoms beyond a typical pattern?",
-   "back": "It may have atypical symptoms or no symptoms at all.",
+   "front": "Why doesn’t the absence of typical symptoms rule out a heart attack?",
+   "back": "It can cause atypical symptoms, or none at all.",
    "rows": [
     10
    ],
@@ -112,26 +112,6 @@
     21
    ],
    "story_step": "What does it look like?"
-  },
-  {
-   "id": "acute-coronary-syndrome-12",
-   "kind": "recall",
-   "front": "Which emergency number should someone call for possible heart attack symptoms such as tight chest pain?",
-   "back": "999.",
-   "rows": [
-    16
-   ],
-   "story_step": "Do you wait and see?"
-  },
-  {
-   "id": "acute-coronary-syndrome-13",
-   "kind": "trap",
-   "front": "What is the advice about driving yourself to A&E during a possible heart attack?",
-   "back": "Do not drive yourself to A&E. Call 999.",
-   "rows": [
-    16
-   ],
-   "story_step": "Do you wait and see?"
   },
   {
    "id": "acute-coronary-syndrome-14",
@@ -176,8 +156,8 @@
   {
    "id": "acute-coronary-syndrome-19",
    "kind": "trap",
-   "front": "How reliably do dynamic ST-segment changes distinguish type 1 from type 2 infarction?",
-   "back": "They cannot reliably distinguish the two types.",
+   "front": "Which two types of myocardial infarction can changing ST segments not reliably tell apart?",
+   "back": "Type 1 and type 2.",
    "rows": [
     12
    ],
@@ -232,6 +212,26 @@
     20
    ],
    "story_step": "What stops the next one?"
+  },
+  {
+   "id": "acs-spectrum",
+   "kind": "recall",
+   "front": "Which three conditions make up acute coronary syndrome?",
+   "back": "Unstable angina, NSTEMI and STEMI.",
+   "rows": [
+    44
+   ],
+   "story_step": "Is it always a clot?"
+  },
+  {
+   "id": "acs-cardiac-arrest",
+   "kind": "trap",
+   "front": "How is cardiac arrest different from a heart attack?",
+   "back": "In cardiac arrest the heart stops suddenly and the person loses consciousness.",
+   "rows": [
+    33
+   ],
+   "story_step": "What does it look like?"
   }
  ],
  "edited_by": "claude"

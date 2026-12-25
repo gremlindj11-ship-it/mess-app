@@ -18,7 +18,8 @@ function itemsOf(n) {
     const opts = q.options.filter(o => o && itStr(o.t, 300)).slice(0, 5); if (opts.length < 2 || opts.length !== q.options.length) return null;
     const a = opts.findIndex(o => o.role === 'key'); if (a < 0 || opts.filter(o => o.role === 'key').length !== 1) return null;
     const rows = [...new Set((q.options[q.options.findIndex(o => o && o.role === 'key')] || {}).rows || [])].filter(Number.isInteger);
-    return { type: 'q', n, id: q.id, rows, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, idea: itStr(q.idea) };
+    const data = qxData(q.data), image = qxImage(q.image); if (data === false || image === false) return null; // what it asks you to read can't be drawn
+    return { type: 'q', n, id: q.id, rows, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, idea: itStr(q.idea), ...(data ? { data } : {}), ...(image ? { image } : {}) };
   }).filter(Boolean);
 // A card's record is kept under "card:<id>", so a card and a question that share an id (each file numbers its own) never share a history.
   const cards = (Array.isArray(raw.cards) ? raw.cards : []).map(c => c && itId(c.id) && itStr(c.front) && itStr(c.back) ? { type: 'c', n, id: 'card:' + c.id, step: itStr(c.story_step, 200), front: itStr(c.front), back: itStr(c.back) } : null).filter(Boolean);
@@ -48,10 +49,12 @@ const sqSet = (n, k, v) => { ui.sqs = ui.sqs || {}; ui.sqs[n + '|' + k] = v; };
 const sqLeave = () => { const m = ui.sqs || {}; Object.keys(m).forEach(key => { m[key] = m[key] && m[key].open !== undefined ? { open: m[key].open } : null; if (!m[key]) delete m[key]; }); };
 { const g = act.topicopen; act.topicopen = (v) => { if (v !== ui.topic) sqLeave(); return g(v); }; }
 { const g = act.go; act.go = (v) => { if (v !== ui.page) sqLeave(); return g(v); }; }
+// The question itself: the scenario, any results or ECG (qdata.js), then what is asked.
+const stAsk = (x, ans) => qxHas(x) ? `<p class="stfront">${esc(x.stem)}</p>${qxHTML(x, ans)}${x.task ? `<p class="stfront"><b>${esc(x.task)}</b></p>` : ''}` : `<p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>`;
 function stepQuickHTML(n, k) {
   const x = stepQuick(n, k); if (!x) return '';
   const t0 = sqAt(n, k), t = t0 && t0.id === x.id ? t0 : null, ans = !!t && t.pick !== null && t.pick !== undefined, hide = x.first && !(t && t.shown) && !ans;
-  const body = `<p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><button class="btn sm" data-a="sqshow" data-v="${k}">Show the options</button>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sqpick" data-v="${k}:${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card sqres" role="status"><b>${t.pick === x.a ? 'Right.' : 'Not quite: it’s ' + 'ABCDE'[x.a] + '.'}</b> ${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}`;
+  const body = `${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><button class="btn sm" data-a="sqshow" data-v="${k}">Show the options</button>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sqpick" data-v="${k}:${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card sqres" role="status">${qxWords(x)}<b>${t.pick === x.a ? 'Right.' : 'Not quite: it’s ' + 'ABCDE'[x.a] + '.'}</b> ${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}`;
   return `<details class="dd ddinline squick" id="squick${k}" data-k="${k}"${t0 && t0.open !== false ? ' open' : ''}><summary class="tlink s">Check yourself: one question ▾</summary><div class="squickin">${body}${typeof sugBtn === 'function' ? sugBtn(n, 'q.' + x.id, 'question') : ''}</div></details>`;
 }
 
@@ -82,7 +85,7 @@ function endItems(n) { if (!(typeof STORY === 'object' && STORY[n])) return []; 
 function storyEndHTML(n) {
   const qs = endItems(n); if (!qs.length) return '';
   const t = ui.sit && ui.sit.n === n && ui.sit.k === 'end' ? ui.sit : null, got = qs.filter(x => { const l = itemLast(n, x.id); return l && l.ok; }).length;
-  return `<div class="sitems send" id="sitemsend">${t ? stepTestHTML(t) : `<h3>Check yourself</h3><div class="row sitemrow"><span class="s m">${plural(qs.length, 'question', 'questions')} on the whole story${got ? ' · ' + (got === qs.length ? 'all' : got) + ' right last time' : ''}</span><button class="btn sm" data-a="sittest" data-v="end" aria-label="Start checking yourself">Start</button></div>`}</div>`;
+  return `<div class="sitems send" id="sitemsend">${t ? stepTestHTML(t) : `<h3>Check yourself</h3><div class="row sitemrow"><span class="s m">${plural(qs.length, 'question', 'questions')} on the whole story${got ? ' · ' + (got === qs.length ? 'all' : got) + ' right last time' : ''}</span><button class="icob btn sm" data-a="sittest" data-v="end" aria-label="Start checking yourself" title="Start checking yourself">${PLAY}</button></div>`}</div>`;
 }
 const STEP_CHECKED = 'Written from statements that two AI models checked against their sources. Not checked by a doctor.';
 // The last item has been answered (every answer is saved as it is given, so there is nothing left to do).
@@ -97,21 +100,21 @@ function stepTestHTML(t) {
   const next = stOver(t) ? stEndHTML(t) : `<button class="btn sm pri" data-a="sitnext">Next</button>`;
   if (x.type === 'c') return `<div class="stest">${head}<p class="stfront">${esc(x.front)}</p>${t.flip ? `<div class="card stback">${esc(x.back)}</div>${t.marked === null ? `<div class="row"><button class="btn sm" data-a="sitmark" data-v="0">I didn't know it</button><button class="btn sm" data-a="sitmark" data-v="1">I knew it</button></div>` : `<div class="row">${next}</div>`}<p class="s m stchk">${STEP_CHECKED}</p>` : `<div class="row"><button class="btn sm pri" data-a="sitflip">Show answer</button></div>`}</div>`;
   const ans = t.pick !== null, hide = x.first && !t.shown && !ans;
-  return `<div class="stest">${head}<p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="sitshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sitpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card" style="margin-top:8px">${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p><div class="row">${next}</div>` : ''}</div>`;
+  return `<div class="stest">${head}${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="sitshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sitpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card" style="margin-top:8px">${qxWords(x)}${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p><div class="row">${next}</div>` : ''}</div>`;
 }
 const stFocus = () => { const h = document.getElementById('sttop') || (ui.sit && document.querySelector(`#sitems${ui.sit.k} [data-a="sittest"]`)); if (h) try { h.focus({ preventScroll: true }); } catch (e) { } };
 const stStep = (t) => Object.assign(t, { pick: null, shown: false, flip: false, marked: null });
 // Opening or closing the fold is remembered for that step too, so a redraw (answering another step) leaves it as it was.
-document.addEventListener('toggle', (e) => { const d = e.target; if (!d || !d.classList || !d.classList.contains('squick')) return; const n = ui.topic, k = +d.dataset.k, t = sqAt(n, k), x = stepQuick(n, k); if (!x) return;
+document.addEventListener('toggle', (e) => { const d = e.target; if (!d || !d.classList || !d.classList.contains('squick')) return; const n = pageAt(), k = +d.dataset.k, t = sqAt(n, k), x = stepQuick(n, k); if (!x) return;
   if (d.open) sqSet(n, k, { ...(t || { id: x.id, shown: false, pick: null }), open: true }); else if (t) sqSet(n, k, { ...t, open: false }); }, true);
 const sqFocus = (k) => { const b = document.querySelector(`#squick${k} .sqres, #squick${k} .opt`); if (b) { b.tabIndex = -1; try { b.focus({ preventScroll: true }); } catch (e) { } } };
 Object.assign(act, {
-  sqshow: (v) => { const n = ui.topic, k = +v, x = stepQuick(n, k); if (!x) return; sqSet(n, k, { id: x.id, shown: true, pick: null }); render(); sqFocus(k); },
-  sqpick: (v) => { const [k, i] = String(v).split(':').map(Number), n = ui.topic, x = stepQuick(n, k); if (!x || !(i >= 0 && i < x.opts.length)) return; const t = sqAt(n, k); if (t && t.id === x.id && t.pick !== null && t.pick !== undefined) return;
+  sqshow: (v) => { const n = pageAt(), k = +v, x = stepQuick(n, k); if (!x) return; sqSet(n, k, { id: x.id, shown: true, pick: null }); render(); sqFocus(k); },
+  sqpick: (v) => { const [k, i] = String(v).split(':').map(Number), n = pageAt(), x = stepQuick(n, k); if (!x || !(i >= 0 && i < x.opts.length)) return; const t = sqAt(n, k); if (t && t.id === x.id && t.pick !== null && t.pick !== undefined) return;
     sqSet(n, k, { id: x.id, shown: true, pick: i }); itemLogged(n, x.id, i === x.a); render(); sqFocus(k); }
 });
 Object.assign(act, {
-  sittest: (v) => { const n = ui.topic, end = v === 'end', k = end ? 'end' : +v, { qs, cards } = end ? { qs: endItems(n), cards: [] } : stepItems(n, k); if (!qs.length && !cards.length) return; ui.sit = stStep({ n, k, list: [...cards, ...qs], i: 0, ok: 0, done: false }); render(); stFocus(); },
+  sittest: (v) => { const n = pageAt(), end = v === 'end', k = end ? 'end' : +v, { qs, cards } = end ? { qs: endItems(n), cards: [] } : stepItems(n, k); if (!qs.length && !cards.length) return; ui.sit = stStep({ n, k, list: [...cards, ...qs], i: 0, ok: 0, done: false }); render(); stFocus(); },
   sitclose: () => { const k = ui.sit && ui.sit.k; ui.sit = null; render(); const b = document.querySelector(`#sitems${k} [data-a="sittest"]`); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
   sitshow: () => { if (!ui.sit) return; ui.sit.shown = true; render(); stFocus(); },
   sitflip: () => { if (!ui.sit) return; ui.sit.flip = true; render(); stFocus(); },
@@ -122,7 +125,7 @@ Object.assign(act, {
 
 // ---------- in Practice: the same questions, and "Open in topic" over the question
 function itemQs() {
-  return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, item: { n, id: x.id, step: x.step } })));
+  return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, ...qxMore(x), item: { n, id: x.id, step: x.step } })));
 }
 // Which topic a question is on can be the answer, so it shows once you've answered, or if every question in the set is on that one
 // topic, because then you picked it (23 Dec 2026).
@@ -211,14 +214,14 @@ function sideFollow() {
 { let f = 0; document.addEventListener('scroll', () => { if (!f) f = requestAnimationFrame(() => { f = 0; sideFollow(); }); }, { passive: true, capture: true }); }
 document.addEventListener('focusout', (e) => { if (e.target.classList && e.target.classList.contains('snote')) setTimeout(sideFollow, 0); });
 { let t; document.addEventListener('input', (e) => {
-  const a = e.target; if (!a.classList || !a.classList.contains('snote') || !ui.topic) return; const st = sideSteps(ui.topic)[+a.dataset.k]; if (!st) return;
-  stepNoteSet(ui.topic, st.h, a.value); const ft = a.nextElementSibling; if (ft) ft.hidden = !a.value.trim();
+  const a = e.target; if (!a.classList || !a.classList.contains('snote') || !pageAt()) return; const st = sideSteps(pageAt())[+a.dataset.k]; if (!st) return;
+  stepNoteSet(pageAt(), st.h, a.value); const ft = a.nextElementSibling; if (ft) ft.hidden = !a.value.trim();
   document.querySelectorAll('.snote').forEach(o => { if (o !== a && o.dataset.k === a.dataset.k) { o.value = a.value; if (o.nextElementSibling) o.nextElementSibling.hidden = !a.value.trim(); } });
   clearTimeout(t); t = setTimeout(save, 300);
 }); }
 { const g = act.topicopen; act.topicopen = (v) => { if (v !== ui.topic) { ui.side = null; ui.sideOpen = false; ui.noteK = null; } return g(v); }; }
 Object.assign(act, {
   sideopen: () => { ui.sideOpen = !ui.sideOpen; const v = document.querySelector('.sside nav'); if (v) { v.classList.toggle('open', ui.sideOpen); v.querySelector('.ssopen').setAttribute('aria-expanded', String(ui.sideOpen)); } },
-  snoteopen: (v) => { ui.noteK = ui.topic + '|' + v; const b = document.querySelector(`#sstep${+v} .stepnb`); if (b) { b.innerHTML = noteBox(ui.topic, +v, 'p'); const a = b.querySelector('textarea'); if (a) a.focus({ preventScroll: true }); } },
-  snotecard: (v) => { const n = ui.topic, st = sideSteps(n)[+v], t = st && stepNotes(n)[st.h]; if (!t) return; toast(addCard(`${n}: ${st.h}`, t, n, n) ? 'Added to your flashcards.' : 'There is already a card for this step.'); }
+  snoteopen: (v) => { ui.noteK = pageAt() + '|' + v; const b = document.querySelector(`#sstep${+v} .stepnb`); if (b) { b.innerHTML = noteBox(pageAt(), +v, 'p'); const a = b.querySelector('textarea'); if (a) a.focus({ preventScroll: true }); } },
+  snotecard: (v) => { const n = pageAt(), st = sideSteps(n)[+v], t = st && stepNotes(n)[st.h]; if (!t) return; toast(addCard(`${n}: ${st.h}`, t, n, n) ? 'Added to your flashcards.' : 'There is already a card for this step.'); }
 });

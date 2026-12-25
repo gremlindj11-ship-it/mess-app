@@ -3,70 +3,215 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers why blood glucose rises, who gets type 2 diabetes, symptoms, diagnosis and prediabetes, lifestyle changes and the main medicines, including insulin and hypos.",
-  "not_covered": "The gaps list who is at higher risk, the diabetes course, check-ups and eye screening (held by the figures check).",
-  "idea": "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it, and lifestyle changes can lower blood glucose.",
-  "idea_rows": [2, 14],
+  "covers": "It covers the two faults behind type 2 diabetes, silent disease, prediabetes, metformin with an SGLT2 inhibitor, other medicines and hypoglycaemia.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Someone is told they have type 2 diabetes, but they feel completely well. Can that be right?",
+    "opts": [
+      "Yes, some people have no symptoms",
+      "No, thirst always comes first",
+      "No, symptoms always start suddenly"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "People with type 2 diabetes may develop symptoms gradually, and some do not develop symptoms.",
+    "rows": [
+      7
+    ]
+  },
+  "explain": {
+    "q": "Why might someone with type 2 diabetes not know they have it?",
+    "check": [
+      "Symptoms may develop gradually",
+      "Some people do not develop symptoms"
+    ],
+    "rows": [
+      7
+    ]
+  },
   "steps": [
     {
-      "h": "Insulin that does not work well",
+      "h": "What are the two faults?",
       "section": "Pathophysiology",
       "pts": [
-        { "row": 2 },
-        { "row": 4, "short": "Type 2 diabetes results from both impaired insulin secretion by pancreatic beta cells and an inadequate response to insulin by insulin-sensitive tissues." },
-        { "row": 5 }
+        {
+          "row": 4,
+          "short": "It results from both impaired insulin secretion by pancreatic beta cells and an inadequate response to insulin by insulin-sensitive tissues."
+        }
+      ],
+      "more": [
+        {
+          "row": 5
+        }
       ]
     },
     {
-      "h": "Who gets it",
-      "bridge": "Type 2 diabetes occurs in adults and sometimes in children.",
-      "pts": [{ "row": 3 }, { "row": 10 }]
-    },
-    {
-      "h": "Symptoms, or none",
-      "bridge": "People with type 2 diabetes may develop symptoms gradually, and some do not develop symptoms.",
+      "h": "Thrush again: could it be glucose?",
       "section": "Presentation",
       "pts": [
-        { "row": 7 },
-        { "row": 6, "short": "Type 2 diabetes most commonly causes marked tiredness, increased urination, persistent thirst and weight loss; also blurred vision, slow-healing wounds, genital itching or thrush." }
+        {
+          "row": 6,
+          "short": "The most common symptoms are marked tiredness, passing more urine, persistent thirst and unintentional weight loss. Others can include blurred vision, slow-healing cuts and recurring thrush."
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 38
+        }
+      ],
+      "more": [
+        {
+          "row": 3
+        },
+        {
+          "row": 10
+        }
       ]
     },
     {
-      "h": "Diagnosis and prediabetes",
-      "bridge": "A blood test measuring glucose is used to diagnose type 2 diabetes.",
+      "h": "Can you catch it before it starts?",
       "section": "Investigations",
-      "pts": [{ "row": 11 }, { "row": 12 }, { "row": 13 }]
+      "pts": [
+        {
+          "row": 12
+        },
+        {
+          "row": 14
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 40
+        }
+      ],
+      "more": [
+        {
+          "row": 11
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 13
+        }
+      ]
     },
     {
-      "h": "Lifestyle changes",
-      "bridge": "Lifestyle changes in type 2 diabetes or prediabetes can lower blood glucose.",
-      "section": "Management",
-      "pts": [{ "row": 14 }, { "row": 16 }]
-    },
-    {
-      "h": "Medicines",
-      "bridge": "People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor.",
+      "h": "Metformin plus what, and why?",
       "section": "Management",
       "pts": [
-        { "row": 18, "short": "With no other serious health conditions, usual medicines: metformin plus an SGLT2 inhibitor; metformin improves how the body handles insulin, and SGLT2 inhibitors let excess glucose pass into urine." },
-        { "row": 19 },
-        { "row": 20 },
-        { "row": 21 },
-        { "row": 22 }
+        {
+          "row": 18,
+          "short": "People needing medicine who have no other serious conditions are usually offered metformin, which improves how the body handles insulin, with an SGLT2 inhibitor, which lets excess glucose pass into urine."
+        },
+        {
+          "row": 19
+        },
+        {
+          "row": 20
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 41
+        }
       ],
-      "read_more": [{ "t": "NHS: Type 2 diabetes", "url": "https://www.nhs.uk/conditions/type-2-diabetes/" }]
+      "more": [
+        {
+          "row": 42
+        }
+      ]
+    },
+    {
+      "h": "What if treatment goes too far?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31
+        },
+        {
+          "row": 28,
+          "short": "A hypo, usually a glucose below 4 mmol/L, can cause hunger, sweating, shaking, palpitations, blurred vision and confusion (more in the full wording). It needs treating quickly, usually by the person themselves."
+        },
+        {
+          "row": 29,
+          "short": "Hypo symptoms or under 4 mmol/L: take fast sugar, such as a small glass of juice, 5 glucose tablets, 4 large jelly babies or 2 tubes of glucose gel. Check again after 10 to 15 minutes."
+        },
+        {
+          "row": 30,
+          "short": "Unconscious from a severe hypo: recovery position, no food or drink because they cannot swallow safely, and a glucagon injection straight away if there is one and the helper knows how."
+        },
+        {
+          "row": 22
+        }
+      ]
+    },
+    {
+      "h": "What do high sugars damage?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Persistent hyperglycaemia can damage small vessels (retinopathy, nephropathy, neuropathy) and large ones (atherosclerosis of the heart, brain and peripheral vessels)."
+        },
+        {
+          "row": 32,
+          "short": "HHS: severe hyperglycaemia, hyperosmolality and dehydration without significant ketosis or acidosis. DKA: hyperglycaemia, raised ketones and metabolic acidosis. HHS is life-threatening and can occur in type 1 or 2."
+        },
+        {
+          "row": 34
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Type 2 diabetes",
+          "url": "https://www.nhs.uk/conditions/type-2-diabetes/"
+        }
+      ]
     }
   ],
   "remember": [
-    "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it.",
-    "Prediabetes describes blood glucose above normal but below the level needed for a diabetes diagnosis, and indicates a greater future risk of diabetes.",
-    "Too much insulin can cause hypoglycaemia, also called a hypo, in which blood glucose falls too low."
+    "Metformin improves how the body handles insulin, and SGLT2 inhibitors let excess glucose pass into urine.",
+    "People with type 2 diabetes may develop symptoms gradually, and some have none.",
+    "Too much insulin can cause hypoglycaemia."
   ],
-  "moves": [{ "move": "cause first", "step": 1 }],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      7
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
   "gaps": [
-    { "t": "Who is at higher risk" },
-    { "t": "The diabetes course" },
-    { "t": "Check-ups" },
-    { "t": "Eye screening" }
-  ]
+    {
+      "t": "The blood levels used for diagnosis"
+    },
+    {
+      "t": "Treating a hypo"
+    },
+    {
+      "t": "Ketoacidosis and the hyperosmolar state"
+    },
+    {
+      "t": "Eye, foot and kidney checks"
+    }
+  ],
+  "trim": true
 }

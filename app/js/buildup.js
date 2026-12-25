@@ -66,7 +66,7 @@ const buReady = (t) => { const q = t.lad.flatMap(st => st.items).filter(i => i.k
 function buQ(n, i) {
   const x = i.x, area = typeof areaOf === 'function' ? areaOf(n) : '';
   if (i.kind === 'c') return { id: 'bc-' + n + '-' + x.id, kind: 'CARD', topic: area, tp: n, stem: x.front, front: x.front, back: x.back, opts: [], a: -1, item: { n, id: x.id, step: x.step } };
-  return { id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: area, tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, item: { n, id: x.id, step: x.step } };
+  return { id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: area, tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, ...qxMore(x), item: { n, id: x.id, step: x.step } };
 }
 // Pick the item to ask on a step: a question not yet met (five options before three), then one missed, then a card, then anything.
 function buPick(n, st, not) {
@@ -236,10 +236,10 @@ function buFocus(ts) {
 const buLastOn = (t) => t.lad.flatMap(st => st.items).reduce((m, i) => { const r = buRec(t.n, i.x.id); return r.length && r[r.length - 1].d > m ? r[r.length - 1].d : m; }, '');
 function buLadderHTML(t) {
   if (!t) return ''; const done = t.lad.filter(st => st.done).length, next = t.lad.find(st => !st.done);
-  const row = (st, i) => { const c = { u: 0, l: 0, m: 0 }; st.items.forEach(x => c[x.learn]++); const n = st.items.length || 1, nq = !st.items.some(x => x.kind === 'q');
-    return `<li class="${st.done ? 'bok' : ''}${st === next ? ' bnow' : ''}${nq ? ' bnq' : ''}"><span class="bun">${i + 1}</span><span class="buh">${st === next ? `<b>${esc(st.h)}</b> · next` : esc(st.h)}</span><span class="buulm" aria-hidden="true">${['u', 'l', 'm'].map(k => c[k] ? `<b class="k-${k}" style="width:${Math.round(c[k] / n * 100)}%"></b>` : '').join('')}</span></li>`; };
+  const row = (st, i) => { const c = { u: 0, l: 0, m: 0 }; st.items.forEach(x => c[x.learn]++); const nq = !st.items.some(x => x.kind === 'q');
+    return `<li class="${st.done ? 'bok' : ''}${st === next ? ' bnow' : ''}${nq ? ' bnq' : ''}"><span class="bun">${i + 1}</span><span class="buh">${st === next ? `<b>${esc(st.h)}</b> · next` : esc(st.h)}</span><span class="s m bukind">${{ u: 'work it out', l: 'hook it on', m: 'just remember' }[['u', 'l', 'm'].reduce((a, k) => c[k] > c[a] ? k : a)]}</span></li>`; };
   const rows = t.lad.map(row), cut = 8;
-  return `<section class="busec"><div class="row bush"><h3>${esc(buName(t.n))}, step by step</h3><span class="s m">${done} of ${t.lad.length} built</span></div><p class="s m bunote">Each bar: <b class="k-u">work it out</b>, <b class="k-l">hook it on</b>, <b class="k-m">just remember</b>. A dashed number has no question yet, so the step's card is used.</p><ol class="buladder">${rows.slice(0, cut).join('')}</ol>${rows.length > cut ? `<details class="dd ddinline"><summary class="tlink s">${rows.length - cut} more step${rows.length - cut === 1 ? '' : 's'} ▾</summary><ol class="buladder" start="${cut + 1}">${rows.slice(cut).join('')}</ol></details>` : ''}</section>`;
+  return `<section class="busec"><div class="row bush"><h3>${esc(buName(t.n))}, step by step</h3><span class="s m">${done} of ${t.lad.length} built</span></div><p class="s m bunote">The words on the right say how each step is best learned. A dashed number has no question yet, so the step's card is used.</p><ol class="buladder">${rows.slice(0, cut).join('')}</ol>${rows.length > cut ? `<details class="dd ddinline"><summary class="tlink s">${rows.length - cut} more step${rows.length - cut === 1 ? '' : 's'} ▾</summary><ol class="buladder" start="${cut + 1}">${rows.slice(cut).join('')}</ol></details>` : ''}</section>`;
 }
 function buAreasHTML(ts) {
   const known = ts.filter(t => t.started), fresh = ts.filter(t => !t.started && !t.short), np = buNewPick(fresh, known, typeof nextRel === 'function' ? nextRel : () => false, buMla2);

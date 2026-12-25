@@ -86,7 +86,7 @@ function shelfCard() {
 <div class="row phgo"><button class="btn pri" data-a="shelfplay" data-v="calm"><span>Calm</span><small>No clock</small></button><button class="btn" data-a="shelfplay" data-v="busy"><span>Busy</span><small>Stopwatch</small></button></div>
 <p class="s phnext" id="shday"><b>${all ? 'Every heading is on the shelf.' : `Day ${d} of ${SHELF.DAYS.length}.`}</b> ${all ? '' : `${c.shifts ? 'New today' : 'Today'}: ${esc(names(SHELF.DAYS[d - 1]))}.`}</p>
 ${best.length ? `<p class="s m shbest" id="shbest"><b>Quickest finds:</b> ${best.slice(0, 3).map(([k, v]) => `${esc(SHELF.KIND[k][2])} ${shSecs(v)}`).join(' · ')}</p>` : ''}
-${c.shifts ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="Last round: ${last.filter(r => r === 'first').length} first go, ${last.filter(r => r === 'second').length} on the way back, ${last.filter(r => r === 'shown').length} shown, ${last.filter(r => r === 'none').length} not on the page">${last.map(r => `<span class="gst ${r}"></span>`).join('')}</span><span>${c.shifts} round${c.shifts === 1 ? '' : 's'} done</span></p>` : ''}</section>`;
+${c.shifts ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="Last round: ${last.filter(r => r === 'first').length} first go, ${last.filter(r => r === 'second').length} second go, ${last.filter(r => r === 'shown').length} shown, ${last.filter(r => r === 'none').length} not on the page">${last.map(r => `<span class="gst ${r}"></span>`).join('')}</span><span>${c.shifts} round${c.shifts === 1 ? '' : 's'} done</span></p>` : ''}</section>`;
 }
 function shelfPlay(mode) {
   if (!shelfOn()) return;
@@ -143,8 +143,8 @@ function shelfPlay(mode) {
     const slow = seen.slice().sort((a, b) => b.ms - a.ms)[0], dn = SHELF.day(sd.shifts), more = finished && dn > dayWas ? SHELF.DAYS[dn - 1] : null;
     const smart = seen.length && (timed || past.length) ? `<p class="gsmart">${timed ? `<b>Longest look:</b> ${esc(slow.label)}, ${shSecs(slow.ms)}.` : ''}${past.length ? ` <b>Looked somewhere else first:</b> ${esc(past.map(x => SHELF.KIND[x][0]).join(', '))}.` : ''}</p>` : '';
     res.innerHTML = `<h2 tabindex="-1" id="gresh">${s.quit ? 'Left early' : 'Round done'}</h2>
-<div class="gstamps" role="img" aria-label="${s.first} first go, ${s.second} on the way back, ${s.shown} shown, ${s.none} not on the page${s.left ? ', ' + s.left + ' for next time' : ''}">${s.rows.map((r, i) => `<span class="gst ${r.result}" style="--i:${i}"></span>`).join('')}</div>
-<p class="gkeyline">${seen.length ? `<b>${s.first}</b> first go · <b>${s.second}</b> on the way back · <b>${s.shown}</b> shown${s.none ? ` · <b>${s.none}</b> not on the page` : ''}${s.left ? ` · <b>${s.left}</b> for next time` : ''}` : `<b>${s.left}</b> for next time`}</p>
+<div class="gstamps" role="img" aria-label="${s.first} first go, ${s.second} second go, ${s.shown} shown, ${s.none} not on the page${s.left ? ', ' + s.left + ' for next time' : ''}">${s.rows.map((r, i) => `<span class="gst ${r.result}" style="--i:${i}"></span>`).join('')}</div>
+<p class="gkeyline">${seen.length ? `<b>${s.first}</b> first go · <b>${s.second}</b> second go · <b>${s.shown}</b> shown${s.none ? ` · <b>${s.none}</b> not on the page` : ''}${s.left ? ` · <b>${s.left}</b> for next time` : ''}` : `<b>${s.left}</b> for next time`}</p>
 ${seen.length && timed ? `<h3>Time on each look-up</h3><div class="gbars">${seen.map((r, i) => `<div class="gbar"><span>${esc(r.label)}</span><span class="gbt"><i class="${r.result}" style="--w:${Math.max(.04, r.ms / max).toFixed(3)};--i:${i}"></i></span><span class="gbv">${shSecs(r.ms)}</span></div>`).join('')}</div>` : ''}${smart}
 <p class="gsmart shtrust">Mess marked the heading only. What the page said is between you and the BNF.</p>
 ${more ? `<p class="gsmart" id="shmore"><b>Day ${dn} adds:</b> ${esc(more.map(x => SHELF.KIND[x][0]).join(', '))}.</p>` : ''}

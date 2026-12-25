@@ -45,7 +45,7 @@ function phFind() {
 function phCarry() {
   if (!carryShown()) return '';
   const x = carryList()[0];
-  if (!x) return `<section class="phmain mcard" aria-label="Start"><div><span><b>Your first topic</b><small>A story to read, then cards and questions on it</small></span></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></section>`;
+  if (!x) return `<section class="phmain mcard" aria-label="Start"><div><span><b>${(db.history || []).length || (db.cards || []).length || Object.keys(db.storyAt || {}).length ? 'A new topic' : 'Your first topic'}</b><small>A story to read, then cards and questions on it</small></span></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></section>`;
   return `<section class="phmain phgo1 mcard" aria-label="Carry on"><div>${carryRing(x.frac, x.t + '|' + x.sub)}<span><b>${esc(x.t)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ''}</span></div>${phPlay(x.a, x.v, 'Carry on: ' + x.t + (x.sub ? ', ' + x.sub : ''))}</section>`;
 }
 // low: the weakest area; edays: days to the exam; side: the boxes switched on in Customise Home; games: the starred games.
@@ -56,7 +56,7 @@ function phoneHome({ low, edays, side, games }) {
   const lists = on.day || on.plan || rows.length, more = rows.length - 3;
   const list = lists ? `<section class="phtoday" aria-label="Today"><div class="phh"><h2>Today</h2></div><div class="phtype"><label class="phsr" for="phin">Add to today: a time makes it an event, anything else is a task</label><input id="phin" type="text" autocomplete="off" enterkeyhint="done" placeholder="3pm teaching, or a task" data-enter="phtype"><button class="phi" data-a="phtype" aria-label="Add">${phIc('plus')}</button></div><p class="phsr" id="phsaid" role="status">${esc(ui.phSaid || '')}</p>${rows.length ? `<ul class="phl">${(all ? rows : rows.slice(0, 3)).join('')}</ul>` : ''}${more > 0 ? `<button class="phmore" data-a="phmore" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${more} more ▾`}</button>` : ''}${T.done && (all || more < 1) ? '<button class="phmore" data-a="taskclear">Clear done tasks</button>' : ''}<button class="phmore" data-a="phadd" data-v="fix">Got something wrong?</button></section>` : '';
   const start = first ? startHere(true) : startHere();
-  return `<div class="phtop"><p>${now.toLocaleDateString('en-GB', { weekday: 'short' })} ${now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}${edays > 0 ? ` · ${edays} ${edays === 1 ? 'day' : 'days'} to exams` : ''} <span class="wiptag wipoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}>Offline</span></p><button class="phi" data-a="todayedit" aria-label="Customise Home">${phIc('tune')}</button></div>
+  return `<div class="phtop"><p>${now.toLocaleDateString('en-GB', { weekday: 'short' })} ${now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}${edays > 0 ? ` · ${edays} ${edays === 1 ? 'day' : 'days'} to exams` : examToday() ? ' · Exam day' : ''} <span class="wiptag wipoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}>Offline</span></p><button class="phi" data-a="todayedit" aria-label="Customise Home">${phIc('tune')}</button></div>
 <div class="phhi">${pet ? `<button data-a="ask" aria-label="${petAskLabel(asleep)}">${petImg(db.pet.kind, asleep ? 'sleep' : 'hello', 1)}</button>` : ''}<div><h1><span class="hl" id="hhead">${hi}</span></h1>${say || first ? '' : `<p>${phLine(T.left)}</p>`}</div>${pet ? `<button class="phi phwax" data-a="petfocus" aria-label="Light a candle: the focus timer" title="Focus timer">${phIc('wax')}</button>` : ''}</div>
 ${say}${first ? `${phFind()}${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phFind()}${phCarry()}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
 }
@@ -102,7 +102,7 @@ Object.assign(act, {
 { const open = act.dayopen; act.dayopen = (v) => { if (phHome()) PH_FROM = ['dayopen', String(v)]; return open(v); }; }
 { const base = act.fixgo; act.fixgo = () => { const typed = ['fixin', 'fixright'].some(id => { const n = document.getElementById(id); return n && n.value.trim(); }); base(); /* val() empties a box, so only look */ if (PH_SHEET === 'fix' && typed) phShut(false); }; }
 // After every draw (boot.js): whether this is a phone's Home, and the sheet if one is open.
-function phAfter() { document.body.classList.toggle('phome', phHome() && !ui.tour); document.body.classList.toggle('phpg', PH_ON === 2 && !ui.tour); phPaint(); }
+function phAfter() { document.body.classList.toggle('phome', phHome() && !ui.tour); document.body.classList.toggle('phpg', PH_ON === 2 && !ui.tour); document.body.classList.toggle('phdock', !!document.querySelector('#app .phask')); phPaint(); }
 let PH_LOAD = null;
 function phLoad() {
   if (PH_LOAD || !isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/phonerest.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);

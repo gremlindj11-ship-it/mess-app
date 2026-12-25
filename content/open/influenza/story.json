@@ -5,140 +5,147 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how influenza spreads and changes, who becomes severely ill, symptoms, when to test, antiviral treatment, pregnancy, bacterial pneumonia and yearly vaccination.",
   "not_covered": "The gaps list the exact time limit for antivirals, doses, antivirals after contact, and which antibiotic to use for bacterial pneumonia after influenza.",
-  "idea": "Influenza usually needs no antiviral in healthy people, but suspected severe influenza should be treated promptly with oseltamivir, without waiting for test results.",
+  "idea": "Most people get over flu with no treatment. The skill is spotting who won't, and not waiting for the swab.",
   "idea_rows": [
-    16,
     15,
-    20
+    16
   ],
   "steps": [
     {
-      "h": "The virus and how it changes",
-      "bridge": "Influenza is a respiratory illness caused by influenza A and B viruses, spread mainly through respiratory droplets.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Haemagglutinin is needed for the virus to enter cells; neuraminidase is needed for its release."
-        },
-        {
-          "row": 5,
-          "short": "Antigenic drift: point mutations build up gradually and lead to recurring seasonal outbreaks."
-        },
-        {
-          "row": 6,
-          "short": "Antigenic shift: major reassortment between animal and human strains produces new subtypes that can trigger pandemics."
-        },
-        {
-          "row": 29,
-          "short": "Yearly vaccination is the cornerstone of prevention; the vaccine is updated because the virus often changes its antigens."
-        }
-      ]
-    },
-    {
-      "h": "Symptoms",
-      "bridge": "Influenza typically presents with sudden fever, muscle pain, headache and malaise.",
+      "h": "Is it flu?",
       "section": "Presentation",
       "pts": [
         {
           "row": 8,
-          "short": "A sore throat, runny nose and dry cough usually come with these symptoms."
+          "short": "Sudden fever, aching muscles, headache and feeling awful, with a sore throat, runny nose and dry cough."
         },
         {
           "row": 10,
-          "short": "Influenza tends to be more severe than a cold, although the symptoms are similar."
-        },
-        {
-          "row": 9,
-          "short": "Children have vomiting and diarrhoea more often than adults. Otitis media is typical, and febrile seizures may occur in younger children."
+          "short": "A cold feels similar, but flu tends to be worse."
         },
         {
           "row": 12,
-          "short": "Having had the vaccine does not exclude influenza."
+          "short": "Having had the vaccine does not rule it out."
         },
         {
           "row": 11,
-          "short": "Think of influenza in pneumonia, worsening chronic lung disease, sepsis, myocardial infarction, encephalitis and myocarditis."
-        }
-      ]
-    },
-    {
-      "h": "Who gets severe disease",
-      "bridge": "Severe influenza means complications caused directly by the virus, such as pneumonia, sepsis or encephalopathy, that need hospital care.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 7,
-          "short": "Higher risk: chronic organ disease, diabetes, immunosuppression, morbid obesity, older people, young infants, and pregnancy or recent pregnancy."
+          "short": "It can hide behind pneumonia, a COPD or asthma flare, sepsis, a heart attack or encephalitis."
         },
         {
-          "row": 27,
-          "short": "Primary viral pneumonia typically develops soon after a classic influenza illness, with high fever, breathlessness, cyanosis and haemoptysis."
+          "row": 32,
+          "short": "Sudden chest pain, severe trouble breathing or coughing up blood: ambulance or A&E."
+        },
+        {
+          "row": 33,
+          "short": "Pregnant, long-term illness, weak immunity, very unwell or short of breath: urgent GP appointment."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Children vomit and have diarrhoea more than adults. Ear infection is typical, and young ones may have a febrile seizure."
         }
       ]
     },
     {
-      "h": "When to test",
-      "bridge": "Influenza is usually diagnosed clinically.",
+      "h": "Why does it come back every year?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Haemagglutinin gets the virus into a cell. Neuraminidase lets the new viruses out."
+        },
+        {
+          "row": 5,
+          "short": "Drift: small mutations build up in both, so outbreaks return each season."
+        },
+        {
+          "row": 6,
+          "short": "Shift: animal and human strains swap genes. That can start a pandemic."
+        },
+        {
+          "row": 29,
+          "short": "So the vaccine is updated each year. It is the cornerstone of prevention."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a test?",
       "section": "Investigations",
       "pts": [
         {
           "row": 13,
-          "short": "Testing is warranted for atypical illness, people in hospital or high-risk comorbidities."
+          "short": "Usually not. Test if it is atypical, they are in hospital, or they have high-risk conditions."
         },
         {
           "row": 14,
-          "short": "PCR is the standard test in hospital laboratories, because it is more sensitive and can identify types and subtypes."
+          "short": "PCR is the hospital test. It is more sensitive, and it names the type."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Previously healthy people with non-severe influenza usually need no antiviral treatment; pregnant women are an exception.",
+      "h": "Who gets an antiviral?",
       "section": "Management",
       "pts": [
         {
-          "row": 18,
-          "short": "For people at risk of severe disease, oseltamivir is first line, even when the illness is not severe."
-        },
-        {
           "row": 15,
-          "short": "When severe influenza is suspected, antivirals should start promptly, without waiting for test results."
+          "short": "Suspected severe flu: start promptly, without waiting for the test."
         },
         {
-          "row": 4,
-          "short": "Oseltamivir and zanamivir block neuraminidase, which stops the virus being released."
+          "row": 31,
+          "short": "At risk: long-term organ disease, diabetes, weak immunity, severe obesity, older people, young babies, pregnancy."
+        },
+        {
+          "row": 16,
+          "short": "Healthy, not pregnant and not severely ill: usually none."
+        },
+        {
+          "row": 18,
+          "short": "At risk of severe disease: oseltamivir first."
         },
         {
           "row": 22,
-          "short": "In pregnancy, antivirals are recommended because outcomes can be poor; oseltamivir is first line."
+          "short": "Pregnant: oseltamivir, because flu can go badly in pregnancy."
+        },
+        {
+          "row": 30,
+          "short": "Aspirin should not be given to children."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "It blocks neuraminidase, so the virus can't get out and spread."
         },
         {
           "row": 23,
-          "short": "Flu does not respond to antibiotics, because it is a viral infection."
+          "short": "Flu itself does not respond to antibiotics."
         },
         {
-          "row": 17,
-          "short": "Aspirin should not be given to children with flu."
+          "row": 34,
+          "short": "Antivirals work best when started early."
         }
       ]
     },
     {
-      "h": "Better, then worse",
-      "bridge": "Secondary bacterial pneumonia typically follows a first improvement, then a relapse with new fever, productive cough and breathlessness.",
+      "h": "If pneumonia follows",
       "section": "Complications",
       "pts": [
         {
-          "row": 26,
-          "short": "The most frequent causes are Streptococcus pneumoniae and Staphylococcus aureus."
+          "row": 43,
+          "short": "A bacterial infection can come with flu or follow it. The usual germs are Staphylococcus aureus and Streptococcus pneumoniae."
         },
         {
-          "row": 28,
-          "short": "Rare complications include myocarditis, pericarditis, encephalitis, encephalopathy, seizures and Guillain-Barre syndrome."
+          "row": 27,
+          "short": "Pneumonia from the virus itself comes early: high fever, breathlessness, blue lips and coughing blood."
         },
         {
           "row": 24,
-          "short": "Corticosteroids are not routinely recommended for complications, but may be justified for refractory septic shock or asthma exacerbations."
+          "short": "Steroids are not routinely recommended. They may increase deaths or slow clearing the virus."
+        },
+        {
+          "row": 28,
+          "short": "Rarely, it reaches the heart, the brain or the nerves (Guillain-Barré syndrome)."
         }
       ],
       "read_more": [
@@ -150,13 +157,13 @@
     }
   ],
   "remember": [
-    "In suspected severe influenza, antivirals should start without waiting for test results.",
-    "Improvement followed by relapse suggests secondary bacterial pneumonia.",
-    "Antivirals are recommended for influenza in pregnancy."
+    "Suspected severe flu: treat before the result.",
+    "Previously healthy, mild and not pregnant: usually no antiviral.",
+    "Being vaccinated does not rule flu out."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "illness script",
       "step": 1
     }
   ],
@@ -173,5 +180,44 @@
     {
       "t": "Which antibiotic to use for bacterial pneumonia after influenza"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone in hospital looks like they have severe flu. The swab isn't back. Wait before oseltamivir?",
+    "opts": [
+      "Yes, treat only a positive swab",
+      "Yes, and give antibiotics first",
+      "No, start it now"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "When severe influenza is suspected, antivirals should start promptly, without waiting for test results.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Who needs an antiviral for flu, and when?",
+    "check": [
+      "Suspected severe flu: start promptly, without waiting for the test",
+      "Healthy people with mild flu usually need none, unless pregnant",
+      "Oseltamivir blocks neuraminidase"
+    ],
+    "rows": [
+      4,
+      15,
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      12
+    ]
+  ],
+  "trim": true
 }

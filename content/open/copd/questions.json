@@ -7,7 +7,7 @@
    "id": "copd-bronchitis-emphysema",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How the airways and lungs change",
+   "story_step": "Why is breathing in so hard?",
    "stem": "In one person with COPD, mucus production narrows the airways. In another, the walls of the tiny air sacs are destroyed.",
    "task": "Which pair of changes does this describe?",
    "options": [
@@ -47,7 +47,7 @@
    "id": "copd-hyperinflation-diaphragm",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why breathing takes more effort",
+   "story_step": "Why is breathing in so hard?",
    "stem": "A patient with COPD has dynamic hyperinflation and increasing difficulty breathing in.",
    "task": "Which effect of hyperinflation on the diaphragm can contribute?",
    "options": [
@@ -82,7 +82,7 @@
    "id": "copd-biomass-exposure",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How COPD is assessed",
+   "story_step": "Never smoked: can it be COPD?",
    "stem": "A clinician sees a person with COPD in a developing country. The person has no smoking history but has been exposed to biomass.",
    "task": "How should that exposure be interpreted?",
    "options": [
@@ -117,7 +117,7 @@
    "id": "copd-symptom-course",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How symptoms and flare-ups show",
+   "story_step": "Never smoked: can it be COPD?",
    "stem": "A person with persistent phlegmy cough and breathlessness on hills is being assessed for COPD.",
    "task": "Which usual course would fit this condition?",
    "options": [
@@ -152,7 +152,7 @@
    "id": "copd-infection-flare",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How symptoms and flare-ups show",
+   "story_step": "A bad flare: mask or ventilator?",
    "stem": "A man with COPD develops a chest infection. During the infection his breathing symptoms become worse than usual.",
    "task": "How does this change fit COPD?",
    "options": [
@@ -188,7 +188,7 @@
    "id": "copd-spirometry-purpose",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How COPD is assessed",
+   "story_step": "How do you check?",
    "stem": "A GP suspects COPD and wants to check how much air a person breathes out.",
    "task": "Which test can measure this?",
    "options": [
@@ -222,7 +222,7 @@
    "id": "copd-exposure-history",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How COPD is assessed",
+   "story_step": "Never smoked: can it be COPD?",
    "stem": "A GP suspects COPD in a person with increasing breathlessness and a persistent cough.",
    "task": "Which background exposures should the GP ask about?",
    "options": [
@@ -261,7 +261,7 @@
    "id": "copd-bronchodilator-purpose",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A patient with COPD is offered an inhaler that contains a bronchodilator.",
    "task": "What is the intended effect of this medicine?",
    "options": [
@@ -297,7 +297,7 @@
    "id": "copd-rescue-pack",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A person with COPD may be given a medicine pack to keep at home for use if they develop a chest infection.",
    "task": "Which combination is used in this rescue pack?",
    "options": [
@@ -333,7 +333,7 @@
    "id": "copd-more-breathless-help",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A woman with COPD becomes more short of breath than usual and asks what to do.",
    "task": "Which action is advised?",
    "options": [
@@ -368,7 +368,7 @@
    "id": "copd-sba-oxygen",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "A bad flare: mask or ventilator?",
    "stem": "A 69-year-old woman with COPD is brought in by ambulance with a flare-up. She has been given high-flow oxygen through a reservoir mask and her oxygen saturation is 99%. She has become drowsy, with a headache. Blood gas shows a raised PaCO2 and respiratory acidosis.",
    "task": "What is the most appropriate change to her oxygen?",
    "options": [
@@ -419,7 +419,7 @@
    "id": "copd-sba-niv",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "A bad flare: mask or ventilator?",
    "stem": "A 72-year-old man with COPD is admitted with worsening breathlessness and green sputum. He has had nebulised bronchodilators, prednisolone, antibiotics and controlled oxygen. One hour later he is tired but alert. Blood gas: pH 7.26, PaCO2 9.4 kPa (raised), oxygen saturation 90%.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -443,9 +443,10 @@
      "t": "Raise the oxygen saturation target",
      "role": "do not",
      "rows": [
-      33
+      30,
+      31
      ],
-     "why": "He is retaining carbon dioxide, so his target should stay lower than for other patients."
+     "why": "He has raised carbon dioxide with acidosis. Non-invasive ventilation is the first-line treatment for this, and more oxygen would not correct it."
     },
     {
      "t": "Give a benzodiazepine for distress",
@@ -460,10 +461,10 @@
      "t": "Refer for pulmonary rehabilitation",
      "role": "elsewhere",
      "rows": [
-      35,
-      22
+      22,
+      31
      ],
-     "why": "This helps breathlessness and fatigue in stable disease; it does not treat acute respiratory acidosis."
+     "why": "Pulmonary rehabilitation is recommended for stable patients. He has acute respiratory acidosis."
     }
    ],
    "idea": "In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is the first-line intervention."
@@ -472,7 +473,7 @@
    "id": "copd-sba-laba",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A 66-year-old man has severe COPD and uses a long-acting muscarinic antagonist inhaler with good technique. He is still breathless on walking to the shops. He has had no flare-ups in the past two years, no asthma or allergies, and his blood eosinophil count is low.",
    "task": "What is the most appropriate addition to his treatment?",
    "options": [
@@ -487,10 +488,9 @@
      "t": "An inhaled corticosteroid",
      "role": "elsewhere",
      "rows": [
-      26,
-      23
+      26
      ],
-     "why": "This should be limited to eosinophilic COPD or coexisting asthma, and mainly helps people with frequent or severe flare-ups."
+     "why": "This should be limited to eosinophilic COPD or coexisting asthma. He has neither."
     },
     {
      "t": "Oral theophylline",
@@ -512,9 +512,9 @@
      "t": "A course of oral prednisolone",
      "role": "elsewhere",
      "rows": [
-      28
+      22
      ],
-     "why": "Systemic corticosteroids are for acute exacerbations; he has stable symptoms and adverse effects include hyperglycaemia."
+     "why": "His COPD is stable. The recommended treatment is both long-acting inhalers with pulmonary rehabilitation."
     }
    ],
    "idea": "In stable severe COPD, a long-acting beta-agonist with a long-acting muscarinic antagonist is recommended."
@@ -523,7 +523,7 @@
    "id": "copd-sba-pneumonia",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A 71-year-old woman with COPD has been admitted with her third pneumonia in 18 months. She also has oral thrush. She uses an inhaler combining three drugs, and also takes amlodipine. She has never had asthma and her blood eosinophil count has stayed low.",
    "task": "Which part of her treatment is most likely to be adding to her risk of pneumonia?",
    "options": [
@@ -577,7 +577,7 @@
    "id": "copd-sba-antitrypsin",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How COPD is assessed",
+   "story_step": "Never smoked: can it be COPD?",
    "stem": "A 38-year-old man who has never smoked has had two years of worsening breathlessness. Spirometry shows airflow obstruction that does not reverse, and CT shows emphysema. He has worked in an office all his life. His father died of emphysema at 49.",
    "task": "Which blood test is most likely to reveal an underlying cause?",
    "options": [
@@ -632,7 +632,7 @@
    "id": "copd-sba-homeoxygen",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What treatment and urgent help can involve",
+   "story_step": "Which inhaler, and who gets a steroid?",
    "stem": "A 74-year-old woman with severe but stable COPD stopped smoking five years ago. She takes a combined long-acting beta-agonist and muscarinic antagonist inhaler with good technique. Breathlessness and tiredness limit her walking, and she asks for oxygen at home. Resting blood gases on air show only mild hypoxaemia.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -640,7 +640,6 @@
      "t": "Refer for pulmonary rehabilitation",
      "role": "key",
      "rows": [
-      35,
       22
      ]
     },
@@ -665,9 +664,9 @@
      "t": "Prescribe long-term prednisolone",
      "role": "elsewhere",
      "rows": [
-      28
+      22
      ],
-     "why": "Systemic corticosteroids are for acute exacerbations; her disease is stable."
+     "why": "Her disease is stable. The recommended treatment is both long-acting inhalers with pulmonary rehabilitation."
     },
     {
      "t": "Arrange overnight ventilation",
@@ -679,7 +678,167 @@
      "why": "Non-invasive ventilation treats acute hypercapnic failure in an exacerbation; she is stable without hypercapnia."
     }
    ],
-   "idea": "Pulmonary rehabilitation helps breathlessness and fatigue in severe COPD; long-term oxygen is only for chronic severe hypoxaemia."
+   "idea": "For stable severe COPD, pulmonary rehabilitation is recommended; long-term oxygen is only for chronic severe hypoxaemia."
+  },
+  {
+   "id": "copd-sba-hyperinflation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why is breathing in so hard?",
+   "stem": "A 70-year-old man with emphysema feels that he 'cannot get air in' when he walks fast. Lung function tests show airflow limitation, with a residual volume that rises further on exercise. A chest X-ray shows large, over-inflated lungs.",
+   "task": "What best explains why breathing in is so hard for him?",
+   "options": [
+    {
+     "t": "Trapped air leaves his diaphragm at a disadvantage",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Stronger elastic recoil pulls his lungs inwards",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Destroyed alveolar walls cause a loss of elastic recoil, not an increase."
+    },
+    {
+     "t": "Residual volume falls too low after each breath",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Residual volume rises with hyperinflation, and this is what makes breathing in more difficult."
+    },
+    {
+     "t": "Smaller air spaces hold less of each breath in",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "In emphysema the air spaces are permanently enlarged."
+    },
+    {
+     "t": "Faster emptying leaves his airways without air",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Emphysema limits the flow of air out, so air stays in the lungs."
+    }
+   ],
+   "idea": "In COPD, dynamic hyperinflation raises the residual volume, which makes breathing in harder and puts the diaphragm at a mechanical disadvantage."
+  },
+  {
+   "id": "copd-sba-overlap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which inhaler, and who gets a steroid?",
+   "stem": "A 59-year-old woman has breathlessness that varies from day to day, and wheeze at night. She smoked for 30 years and has had hay fever and asthma since childhood. Spirometry and specialist review confirm that she has both asthma and COPD. She uses only a long-acting muscarinic antagonist inhaler, with good technique.",
+   "task": "Which treatment must be part of her regular medicines?",
+   "options": [
+    {
+     "t": "Inhaled corticosteroid",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Oral theophylline",
+     "role": "do not",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "Oral theophylline is not recommended in severe COPD, and her asthma calls for an inhaled corticosteroid."
+    },
+    {
+     "t": "Nebulised opioid",
+     "role": "do not",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "Nebulised opioids are not recommended in severe COPD, and would not treat her asthma."
+    },
+    {
+     "t": "Long-term oxygen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is only for chronic severe hypoxaemia, which nothing here suggests."
+    },
+    {
+     "t": "Long-acting beta-agonist alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "With a muscarinic antagonist this suits stable severe COPD. Her asthma means that a corticosteroid is needed too."
+    }
+   ],
+   "idea": "When COPD and asthma are confirmed to coexist, treatment should mainly follow asthma guidelines, so an inhaled corticosteroid should be prescribed."
+  },
+  {
+   "id": "copd-sba-ltot",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs oxygen at home?",
+   "stem": "A 73-year-old man has severe COPD and has been stable for four months. He gave up smoking six years ago, uses a combined long-acting beta-agonist and muscarinic antagonist inhaler well, and has finished pulmonary rehabilitation. On air, two blood gases taken weeks apart both show a PaO2 of 6.4 kPa, with normal pH and PaCO2.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "Long-term home oxygen",
+     "role": "key",
+     "rows": [
+      29,
+      17
+     ]
+    },
+    {
+     "t": "Home non-invasive ventilation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "Non-invasive ventilation is first-line in an exacerbation with hypercapnia and acidosis. He is stable with a normal PaCO2 and pH."
+    },
+    {
+     "t": "Regular low-dose diazepam",
+     "role": "do not",
+     "rows": [
+      37,
+      29
+     ],
+     "why": "Benzodiazepines do not improve breathlessness in advanced COPD and cause drowsiness."
+    },
+    {
+     "t": "Regular oral theophylline",
+     "role": "do not",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Oral theophylline is not recommended in severe COPD."
+    },
+    {
+     "t": "Regular nebulised morphine",
+     "role": "do not",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Nebulised opioids are not recommended in severe COPD."
+    }
+   ],
+   "idea": "In severe COPD, long-term oxygen therapy is only recommended for people with chronic severe hypoxaemia."
   }
  ]
 }

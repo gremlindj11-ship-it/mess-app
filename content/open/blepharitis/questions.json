@@ -7,7 +7,7 @@
    "id": "bleph-sba-first",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "How do you treat it?",
    "stem": "A 46-year-old teacher has had itchy, gritty eyes for 4 months, worst on waking. Vision is normal and there is no eye pain. Both lid margins are mildly red with flakes at the lash roots, and the conjunctivae are white. No treatment has been tried.",
    "task": "What is the most appropriate first-line treatment?",
    "options": [
@@ -61,8 +61,8 @@
    "id": "bleph-sba-second",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
-   "stem": "A 52-year-old man has anterior blepharitis. He has used warm compresses, massage and lid cleaning every day for 3 months, with good technique, but the lids are still sore and crusted. Vision is normal, there is no eye pain and there are no lid lumps.",
+   "story_step": "How do you treat it?",
+   "stem": "A 52-year-old man has anterior blepharitis. He has used warm compresses, massage and lid cleaning every day for 3 months, with good technique, but the lids are still sore and crusted. Vision is normal. There is no eye pain, and there are no blisters or lid lumps. He has no allergies.",
    "task": "What is the most appropriate treatment to add?",
    "options": [
     {
@@ -82,28 +82,29 @@
      "why": "These may be used when blepharitis has caused other problems, such as a cyst; he has no lump."
     },
     {
-     "t": "Isotretinoin capsules taken by mouth",
-     "role": "do not",
+     "t": "Aciclovir ointment to the eye",
+     "role": "elsewhere",
      "rows": [
-      9
+      22
      ],
-     "why": "Isotretinoin increases Staphylococcus aureus colonisation and can lead to anterior blepharitis."
+     "why": "He has no blisters or eye pain; an antibiotic is the usual next step when cleaning fails."
     },
     {
-     "t": "Eyeliner to cover the inflamed lid edge",
-     "role": "do not",
+     "t": "Cromoglicate drops to the eye",
+     "role": "elsewhere",
      "rows": [
-      20
+      22
      ],
-     "why": "Eye makeup, especially eyeliner and mascara, should not be worn while there are symptoms."
+     "why": "When lid cleaning has not worked, an antibiotic cream or ointment may be suggested."
     },
     {
-     "t": "Contact lenses to protect the cornea",
-     "role": "do not",
+     "t": "Incision and drainage of the lid",
+     "role": "elsewhere",
      "rows": [
-      20
+      29,
+      22
      ],
-     "why": "Contact lenses should not be worn while there are symptoms."
+     "why": "He has no lid lump, such as a chalazion."
     }
    ],
    "idea": "If blepharitis does not clear up after regular eyelid cleaning, a GP might suggest an antibiotic cream or ointment on the eyelid."
@@ -112,7 +113,7 @@
    "id": "bleph-sba-redflag",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Symptoms",
+   "story_step": "What do they feel?",
    "stem": "A 60-year-old woman with long-standing blepharitis cleans her lids daily. Since yesterday her right eye has been painful and very red, and the vision in that eye is blurred. The left eye is unchanged.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -125,13 +126,13 @@
      ]
     },
     {
-     "t": "Continue lid cleaning and review in a month",
+     "t": "Arrange a routine optician review",
      "role": "elsewhere",
      "rows": [
-      18,
-      16
+      16,
+      28
      ],
-     "why": "Daily cleaning suits uncomplicated blepharitis; pain, redness and blurring can mean a more serious problem."
+     "why": "Pain, redness and blurred vision need urgent assessment."
     },
     {
      "t": "Start antibiotic ointment to the lid margins",
@@ -143,22 +144,22 @@
      "why": "This suits blepharitis that has not cleared with cleaning; it does not explain a painful eye with blurred vision."
     },
     {
-     "t": "Reassure that this is a normal flare",
-     "role": "do not",
-     "rows": [
-      11,
-      16
-     ],
-     "why": "Blepharitis does flare, but eye pain and a change in vision can be signs of a more serious eye problem."
-    },
-    {
-     "t": "Express the oil glands with firm massage",
+     "t": "Start steroid drops from the GP",
      "role": "elsewhere",
      "rows": [
-      21,
-      16
+      16,
+      28
      ],
-     "why": "Warming and gentle massage help blocked glands; a painful eye with blurred vision needs assessment first."
+     "why": "Eye pain and blurred vision can mean a more serious problem, which needs assessing first."
+    },
+    {
+     "t": "Start lubricating drops for dry eye",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "Eye pain, blurred vision and a very red eye can mean a more serious problem."
     }
    ],
    "idea": "In someone with blepharitis, eye pain, changes to vision or very red eyes can be signs of a more serious eye problem."
@@ -167,7 +168,7 @@
    "id": "bleph-sba-posterior",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Signs that show the type",
+   "story_step": "Front or back of the lid?",
    "stem": "A 58-year-old woman has burning, gritty eyes that are worse in the morning. At the slit lamp the lash roots are clean. The openings along the posterior lid margin are capped with oil, and pressing on the lid produces thick, white, paste-like material.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -202,9 +203,9 @@
      "t": "Demodex blepharitis",
      "role": "elsewhere",
      "rows": [
-      14
+      30
      ],
-     "why": "Its hallmark is collarettes at the lashes; her lash roots are clean."
+     "why": "The mites lead to collarettes at the lashes; her lash roots are clean."
     },
     {
      "t": "Chalazion",
@@ -221,7 +222,7 @@
    "id": "bleph-sba-tetra",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why the lid margin inflames",
+   "story_step": "Why does it happen?",
    "stem": "A 55-year-old man with no skin disease has posterior blepharitis that has not settled with lid hygiene. An ophthalmologist starts oral doxycycline. He asks how an antibiotic can help when his main problem is blocked oil glands.",
    "task": "Which action best explains the benefit of doxycycline at these glands?",
    "options": [

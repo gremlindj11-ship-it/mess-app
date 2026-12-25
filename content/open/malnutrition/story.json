@@ -5,147 +5,183 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what malnutrition is, who is at risk, how it shows, how it is recognised, what it does to the body, and how to feed people safely.",
   "not_covered": "The gaps list the screening tool used in UK hospitals, feeding targets, consent and tube safety checks.",
-  "idea": "Malnutrition comes from low intake, higher needs or poor absorption; feeding has to be restarted carefully in severe cases.",
+  "idea": "Too little food costs people muscle, immunity and healing. Putting it right too fast has its own danger.",
   "idea_rows": [
-    3,
-    27
+    17,
+    18,
+    19,
+    25
   ],
+  "predict": {
+    "q": "Someone who has hardly eaten for a long time is started on full feeds. What could happen to their blood tests?",
+    "opts": [
+      "Phosphate, potassium and magnesium rise",
+      "Phosphate, potassium and magnesium fall",
+      "Only the glucose changes"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "When feeding restarts, severely malnourished patients can develop refeeding syndrome, with low phosphate, potassium and magnesium, fluid imbalance and arrhythmias.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "How do you build someone's food back up, and what do you watch for?",
+    "check": [
+      "Fortified food, snacks and high-calorie drinks first",
+      "Then supplements, and a tube if they can't eat enough",
+      "Refeeding syndrome: phosphate, potassium and magnesium fall"
+    ],
+    "rows": [
+      21,
+      22,
+      23,
+      25
+    ]
+  },
   "steps": [
     {
-      "h": "Three routes in",
-      "bridge": "Malnutrition (undernutrition) is caused by a lack of nutrients.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Three main conditions lead to it: low intake, increased requirements and impaired nutrient bioavailability."
-        },
-        {
-          "row": 4,
-          "short": "Illnesses that can lead to it include cancer, liver disease, COPD, depression, inflammatory bowel disease, dementia and eating disorders."
-        },
-        {
-          "row": 5,
-          "short": "Healing after surgery or a burn, or involuntary movements such as a tremor, can raise energy needs."
-        },
-        {
-          "row": 6,
-          "short": "Poor teeth, disability, isolation, limited cooking knowledge, alcohol or drug dependency and low income can contribute."
-        }
-      ]
-    },
-    {
-      "h": "Spotting it",
-      "bridge": "The main symptom of malnutrition is unintentional weight loss.",
+      "h": "How do you spot it?",
       "section": "Presentation",
       "pts": [
         {
           "row": 9,
-          "short": "Others include reduced appetite, tiredness, weakness, frequent illness, slow wound healing, poor concentration, feeling cold and low mood."
+          "short": "Weight loss they didn't plan, a poor appetite, tiredness, and wounds that heal slowly."
         },
         {
           "row": 11,
-          "short": "Clothes, belts and jewellery that become looser over time may be a clue."
+          "short": "Loose clothes, belts or rings are a clue."
         },
         {
           "row": 10,
-          "short": "A person who is a healthy weight or overweight can still be malnourished."
+          "short": "A healthy or high weight doesn't rule it out."
         },
         {
           "row": 12,
-          "short": "In a child, it can cause faltering growth, changes in behaviour and low energy."
-        }
-      ]
-    },
-    {
-      "h": "Confirming it",
-      "bridge": "Checking starts with weight, height and recent changes in appetite.",
-      "section": "Investigations",
-      "pts": [
+          "short": "In a child: poor growth, irritability or low energy."
+        },
         {
           "row": 14,
-          "short": "A GP can measure weight and height, and ask about medical problems and recent changes in weight or appetite."
+          "short": "Weigh and measure them, and ask about appetite and illness."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "A person could be malnourished if they have an unintentional loss of 5 to 10% of body weight within 3 to 6 months, or a BMI under 18.5."
         },
         {
           "row": 15,
-          "short": "The GLIM criteria need a physical sign (weight loss, low BMI or low muscle mass) plus a cause (reduced intake or absorption, or inflammation)."
-        },
-        {
-          "row": 16,
-          "short": "Cachexia is wasting driven by inflammation, with striking muscle loss, in diseases such as cancer, chronic kidney disease and COPD."
+          "short": "GLIM needs one phenotypic criterion (weight loss, low BMI or reduced muscle mass) and one etiologic criterion (reduced intake or absorption, or inflammation)."
         }
       ]
     },
     {
-      "h": "What it does",
-      "bridge": "Malnutrition is associated with increased mortality in both acute and chronic disease.",
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Too little goes in, too much is needed, or it isn't absorbed."
+        },
+        {
+          "row": 4,
+          "short": "Illnesses that take away appetite, cause sickness or change the bowels."
+        },
+        {
+          "row": 5,
+          "short": "Healing from surgery or a burn needs extra."
+        },
+        {
+          "row": 6,
+          "short": "Teeth or dentures that make eating hard, trouble shopping or cooking, and living alone."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Malnutrition happens when the diet does not contain the right amount of nutrients, and the word can mean undernutrition or overnutrition."
+        },
+        {
+          "row": 7,
+          "short": "In developed countries, disease is the most cited cause of malnutrition, so older adults have the highest risk of becoming malnourished."
+        },
+        {
+          "row": 8,
+          "short": "People who are 65 years and over are particularly at risk of malnutrition, and weight loss is not an inevitable result of old age."
+        }
+      ]
+    },
+    {
+      "h": "What does it do?",
       "section": "Complications",
       "pts": [
         {
           "row": 17,
-          "short": "Loss of skeletal muscle increases the risk of sarcopenia: loss of muscle mass, strength and function."
+          "short": "Muscle goes, and strength with it."
         },
         {
           "row": 18,
-          "short": "Malnutrition impairs immune function; in older adults this increases the risk of infection and delays recovery."
+          "short": "The immune system weakens, so infections come easily and last longer."
         },
         {
           "row": 19,
-          "short": "It impairs wound healing, partly because of micronutrient deficiency."
+          "short": "Wounds heal slowly."
+        },
+        {
+          "row": 16,
+          "short": "In cachexia, inflammation from illness such as cancer or COPD wastes the muscle."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Malnutrition is associated with increased mortality in both acute and chronic disease."
         }
       ]
     },
     {
-      "h": "Feeding, step by step",
-      "bridge": "Treatment moves from food to supplements, then tubes, then a vein.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 21,
-          "short": "The first advice is usually to eat fortified foods high in calories and protein, snack between meals and have high-calorie drinks."
+          "short": "Food first: fortified, high in calories and protein, with snacks and high-calorie drinks."
         },
         {
           "row": 22,
-          "short": "If these changes are not enough, nutritional drinks or supplements may be suggested."
+          "short": "If that isn't enough, nutritional drinks or supplements."
         },
         {
           "row": 23,
-          "short": "If a person cannot eat enough, for example with dysphagia, options include a nasogastric tube, a PEG tube or parenteral nutrition."
+          "short": "Can't eat enough, or can't swallow? A nasogastric tube, a PEG, or feeding into a vein."
         },
         {
           "row": 24,
-          "short": "Parenteral nutrition is indicated when oral or enteral nutrition is insufficient, or when the gut fails."
-        },
-        {
-          "row": 28,
-          "short": "Home care, occupational therapy, meals at home and speech and language therapy may also help."
-        }
-      ]
-    },
-    {
-      "h": "Restarting food safely",
-      "bridge": "Severely malnourished patients can develop refeeding syndrome.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 26,
-          "short": "Refeeding with carbohydrate increases insulin, which shifts electrolytes into cells and can sharply lower their serum levels."
+          "short": "Feeding into a vein is for when the gut fails, or isn't enough."
         },
         {
           "row": 25,
-          "short": "Refeeding syndrome brings low phosphate, potassium and magnesium, thiamine depletion, fluid imbalance and cardiac arrhythmias."
-        },
-        {
-          "row": 27,
-          "short": "Phosphate, magnesium, calcium and potassium are monitored regularly, corrected carefully and replaced quickly when needed."
-        },
-        {
-          "row": 30,
-          "short": "Thiamine and a multivitamin are given immediately before and during refeeding, to help prevent neurological complications."
+          "short": "In severe malnutrition, watch for refeeding syndrome."
         },
         {
           "row": 29,
-          "short": "Severely malnourished children cannot be given a normal diet immediately and usually need special care in hospital."
+          "short": "Severely malnourished children can't have a normal diet straight away. Most need hospital care."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Phosphate, magnesium, calcium and potassium should be monitored regularly, corrected carefully and replaced quickly when required."
+        },
+        {
+          "row": 28,
+          "short": "Extra care for malnourished people may include home care visitors, occupational therapy, meals at home and speech and language therapy."
+        },
+        {
+          "row": 30,
+          "short": "A multivitamin and thiamine should be given immediately before and during the first 10 days of refeeding, to help prevent neurological complications."
         }
       ],
       "read_more": [
@@ -157,9 +193,23 @@
     }
   ],
   "remember": [
-    "A person who is a healthy weight or overweight can still be malnourished.",
-    "Parenteral nutrition is indicated when oral or enteral nutrition is insufficient, or when the gut fails.",
-    "Thiamine is given immediately before and during refeeding, with electrolytes monitored and corrected."
+    "Feeding someone who is severely malnourished can cause refeeding syndrome.",
+    "Food first, then supplements, then a tube.",
+    "Malnutrition weakens the immune system and slows healing."
+  ],
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      21,
+      22,
+      23
+    ],
+    [
+      18,
+      19
+    ]
   ],
   "moves": [
     {
@@ -179,6 +229,16 @@
     },
     {
       "t": "How to check a nasogastric tube is in the right place"
+    },
+    {
+      "t": "Thiamine before feeding, and starting energy low, see refeeding syndrome"
+    },
+    {
+      "t": "The screening tool used in UK hospitals"
+    },
+    {
+      "t": "How to check that a nasogastric tube is in the right place"
     }
-  ]
+  ],
+  "trim": true
 }

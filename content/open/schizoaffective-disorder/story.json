@@ -1,136 +1,210 @@
 {
   "topic": "Schizoaffective disorder",
-  "shape": "mechanism",
+  "shape": "comparison",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what schizoaffective disorder is, how the timeline of symptoms separates it from bipolar disorder and schizophrenia, and how it is treated.",
   "not_covered": "The gaps list UK drug choice, ICD criteria and physical health checks.",
-  "idea": "Psychosis and mood episodes in one illness, with a period of psychosis alone. Draw the timeline before choosing a label.",
+  "idea": "Psychosis and mood episodes in one illness. A mood episode is there for most of it, so draw the timeline before you choose a label.",
   "idea_rows": [
     2,
-    14,
-    15
+    11
   ],
+  "predict": {
+    "q": "Someone has had mania with voices. The mania has gone, but the voices have carried on for a long time since. Which diagnosis does that point to?",
+    "opts": [
+      "Schizoaffective disorder",
+      "Bipolar disorder with psychosis",
+      "Depression with psychosis"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "In schizoaffective disorder, unlike a mood disorder with psychosis, there must be a period of hallucinations or delusions without a major mood episode.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "How does the timeline separate schizoaffective disorder from bipolar disorder with psychosis?",
+    "check": [
+      "Both can have psychosis during a mood episode",
+      "Schizoaffective disorder must also have psychosis without a mood episode",
+      "So you need the timeline, not one snapshot"
+    ],
+    "rows": [
+      14,
+      12
+    ]
+  },
   "steps": [
     {
-      "h": "Two illnesses in one",
-      "bridge": "Schizoaffective disorder combines symptoms of schizophrenia and of a mood disorder.",
+      "h": "Where does it sit?",
       "section": "Pathophysiology",
       "pts": [
         {
+          "row": 2,
+          "short": "It combines the symptoms of schizophrenia with those of a mood disorder."
+        },
+        {
           "row": 16,
-          "short": "It is described as intermediate between schizophrenia and bipolar disorder, but seems closer to schizophrenia."
+          "short": "It is often described as halfway between schizophrenia and bipolar disorder. Tests of thinking and brain scans suggest it is nearer to schizophrenia."
+        },
+        {
+          "row": 6,
+          "short": "There is no single cause: many genes, and the person's environment."
+        },
+        {
+          "row": 7,
+          "short": "A family history of mood disorders is a strong link."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Schizoaffective disorder is a debated diagnosis, and this lack of agreement delays diagnosis and leaves no specific treatment guidelines."
         },
         {
           "row": 8,
           "short": "Dopamine dysfunction plays a large role, but it is not the only cause."
-        },
-        {
-          "row": 6,
-          "short": "No single cause is responsible; many genes interact with a person's environment, psychology and social surroundings."
-        },
-        {
-          "row": 7,
-          "short": "It is strongly linked with a family history of mood disorders."
         }
       ]
     },
     {
       "h": "What does it look like?",
-      "bridge": "It usually presents in early adulthood.",
       "section": "Presentation",
       "pts": [
         {
           "row": 9,
-          "short": "Hallucinations and delusions are prominent, along with disorganised thinking and behaviour."
+          "short": "Hallucinations and delusions stand out, with disorganised thinking and behaviour."
         },
         {
           "row": 10,
-          "short": "Negative symptoms include reduced emotional expression, low motivation and social withdrawal."
+          "short": "Negative symptoms include flat expression, low motivation, little speech and pulling away from people."
         },
         {
           "row": 4,
-          "short": "In the bipolar type, there may be periods of both depression and mania."
+          "short": "The bipolar type may have both depression and mania."
+        },
+        {
+          "row": 5,
+          "short": "It usually starts in early adulthood."
         }
       ]
     },
     {
-      "h": "The timeline decides",
-      "bridge": "The key question is when psychosis and mood symptoms overlap, and when they do not.",
+      "h": "What does the timeline show?",
       "section": "Investigations",
       "pts": [
         {
           "row": 12,
-          "short": "Psychotic symptoms occur at the same time as a major mood episode."
+          "short": "They overlap: psychosis at the same time as a major mood episode."
         },
         {
           "row": 14,
-          "short": "A period of hallucinations or delusions must also occur without a major mood episode."
+          "short": "Then psychosis alone, with no major mood episode."
+        },
+        {
+          "row": 31,
+          "short": "That spell has to last, with no mood symptoms at all."
         },
         {
           "row": 11,
-          "short": "Diagnosis needs a major mood episode for most of the total duration of the illness."
+          "short": "Mood episodes are there for most of the illness."
+        },
+        {
+          "row": 17,
+          "short": "Rule out drugs and other conditions first."
+        }
+      ],
+      "bridge": "Draw it: one line for mood, one for psychosis. Then look at where they overlap.",
+      "more": [
+        {
+          "row": 13,
+          "short": "In DSM-5, schizoaffective disorder also needs at least 2 weeks of delusions or hallucinations without any mood symptoms."
         }
       ]
     },
     {
       "h": "What else could it be?",
-      "bridge": "It is one of the most often misdiagnosed psychiatric disorders.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 15,
-          "short": "In bipolar disorder with psychotic features, psychotic symptoms are present only during the mood episode."
-        },
-        {
-          "row": 17,
-          "short": "It is diagnosed only when the symptoms are not caused by another condition or by substance use."
-        },
-        {
           "row": 19,
-          "short": "A detailed history and examination help to tell these disorders apart."
+          "short": "A detailed history and examination is what tells them apart."
+        },
+        {
+          "row": 18,
+          "short": "It is one of the most often misdiagnosed psychiatric disorders, because its criteria overlap with others."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "The pattern over time, mood swings and family history help to tell schizophrenia, bipolar disorder and schizoaffective disorder apart."
         }
       ]
     },
     {
-      "h": "Starting treatment",
-      "bridge": "People with suspected psychosis should be referred urgently to a mental health specialist.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
+          "row": 32,
+          "short": "Symptoms of psychosis: see a GP immediately. Early treatment can work better."
+        },
+        {
+          "row": 20,
+          "short": "Suspected psychosis is likely to mean an urgent referral to a specialist."
+        },
+        {
           "row": 21,
-          "short": "Antipsychotics are usually recommended first for psychosis."
+          "short": "An antipsychotic is usually first."
         },
         {
           "row": 23,
-          "short": "For the depressive type, an antipsychotic with an antidepressant is an acceptable first treatment."
+          "short": "Depressive type: an antipsychotic with an antidepressant is an acceptable first treatment."
         },
         {
           "row": 24,
-          "short": "For the bipolar type, a mood stabiliser may be used with an antipsychotic instead of an antidepressant."
+          "short": "Bipolar type: a mood stabiliser may be used instead of the antidepressant."
+        },
+        {
+          "row": 25,
+          "short": "Add talking therapies and social support. Family intervention is effective."
         },
         {
           "row": 22,
-          "short": "Most of the treatment evidence comes indirectly, from studies of people with schizophrenia."
+          "short": "Most of this evidence is borrowed from schizophrenia."
         }
       ]
     },
     {
-      "h": "Staying well",
-      "bridge": "Treatment combines antipsychotics, talking therapies and social support.",
+      "h": "How do they stay well?",
       "section": "Management",
       "pts": [
         {
-          "row": 26,
-          "short": "Long-acting injections can help people who find daily tablets difficult to keep taking."
+          "row": 33,
+          "short": "Severe symptoms that may put them at risk: take them to A&E if they agree, call their GP, or call 999."
+        },
+        {
+          "row": 34,
+          "short": "Feeling suicidal: they can go to the nearest A&E and tell the staff, or contact NHS 111."
         },
         {
           "row": 27,
-          "short": "Antipsychotics should not be stopped suddenly, because symptoms could return."
+          "short": "They should never stop the medicine unless their specialist advises it, because suddenly stopping could bring a relapse."
+        },
+        {
+          "row": 26,
+          "short": "A long-acting injection can help if daily tablets are hard to keep up."
+        },
+        {
+          "row": 28,
+          "short": "Watch for restlessness, muscle contractions, a dry mouth, blurred vision, constipation, dizziness and weight gain."
         },
         {
           "row": 29,
-          "short": "The prognosis is considerably better than in schizophrenia."
+          "short": "The outlook is considerably better than in schizophrenia."
         }
       ],
       "read_more": [
@@ -142,9 +216,21 @@
     }
   ],
   "remember": [
-    "Psychosis with mood episodes, plus a period of psychosis alone: schizoaffective disorder.",
-    "Psychosis only during mood episodes suggests bipolar disorder or depression with psychosis.",
-    "Treatment combines an antipsychotic with a medicine that fits the mood type."
+    "Draw the timeline before you choose the label.",
+    "Psychosis with no mood episode: not just a mood disorder.",
+    "An antipsychotic is usually first."
+  ],
+  "remember_rows": [
+    [
+      11,
+      14
+    ],
+    [
+      14
+    ],
+    [
+      21
+    ]
   ],
   "moves": [
     {
@@ -161,6 +247,10 @@
     },
     {
       "t": "Physical health checks on antipsychotics"
+    },
+    {
+      "t": "How psychosis in bipolar disorder differs: our source was too narrow, so this waits for a better one"
     }
-  ]
+  ],
+  "trim": true
 }

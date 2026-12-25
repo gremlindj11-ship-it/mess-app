@@ -4,16 +4,6 @@
  "written": "2026-12-07",
  "cards": [
   {
-   "id": "pad-affected-blood-supply",
-   "kind": "recall",
-   "front": "Which part of the body has its blood supply affected by peripheral arterial disease?",
-   "back": "The legs.",
-   "rows": [
-    2
-   ],
-   "story_step": "Why blood flow falls"
-  },
-  {
    "id": "pad-fatty-deposits",
    "kind": "why",
    "front": "How does atherosclerosis restrict blood flow to the legs in peripheral arterial disease?",
@@ -21,7 +11,7 @@
    "rows": [
     3
    ],
-   "story_step": "Why blood flow falls"
+   "story_step": "Is it only the legs?"
   },
   {
    "id": "pad-exertional-mechanism",
@@ -31,17 +21,17 @@
    "rows": [
     4
    ],
-   "story_step": "Why blood flow falls"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-no-symptoms",
    "kind": "trap",
-   "front": "What symptom pattern can peripheral arterial disease have in a person without claudication or any other leg symptoms?",
-   "back": "It can be asymptomatic.",
+   "front": "How else can peripheral arterial disease present, besides intermittent claudication?",
+   "back": "With no symptoms at all.",
    "rows": [
     4
    ],
-   "story_step": "How leg symptoms differ"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-claudication-name",
@@ -51,7 +41,7 @@
    "rows": [
     5
    ],
-   "story_step": "How leg symptoms differ"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-claudication-time",
@@ -61,7 +51,7 @@
    "rows": [
     5
    ],
-   "story_step": "How leg symptoms differ"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-progressive-pain",
@@ -71,7 +61,7 @@
    "rows": [
     6
    ],
-   "story_step": "How leg symptoms differ"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-wound-healing",
@@ -81,7 +71,7 @@
    "rows": [
     7
    ],
-   "story_step": "How leg symptoms differ"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-current-term",
@@ -91,17 +81,7 @@
    "rows": [
     10
    ],
-   "story_step": "How leg symptoms differ"
-  },
-  {
-   "id": "pad-leg-examination",
-   "kind": "recall",
-   "front": "What part of the body will a GP examine if they suspect peripheral arterial disease?",
-   "back": "The legs.",
-   "rows": [
-    8
-   ],
-   "story_step": "How PAD is assessed"
+   "story_step": "How bad is it?"
   },
   {
    "id": "pad-history",
@@ -111,7 +91,7 @@
    "rows": [
     8
    ],
-   "story_step": "How PAD is assessed"
+   "story_step": "Can you trust the ankle pressure?"
   },
   {
    "id": "pad-ankle-brachial-test",
@@ -121,7 +101,7 @@
    "rows": [
     8
    ],
-   "story_step": "How PAD is assessed"
+   "story_step": "Can you trust the ankle pressure?"
   },
   {
    "id": "pad-smoking",
@@ -131,7 +111,7 @@
    "rows": [
     11
    ],
-   "story_step": "What treatment can involve"
+   "story_step": "What does everyone need?"
   },
   {
    "id": "pad-exercise-support",
@@ -141,7 +121,7 @@
    "rows": [
     12
    ],
-   "story_step": "What treatment can involve"
+   "story_step": "What does everyone need?"
   },
   {
    "id": "pad-surgery-purpose",
@@ -151,7 +131,7 @@
    "rows": [
     13
    ],
-   "story_step": "What treatment can involve"
+   "story_step": "When do you open the artery?"
   },
   {
    "id": "pad-severe-pain-amputation",
@@ -161,7 +141,7 @@
    "rows": [
     14
    ],
-   "story_step": "What treatment can involve"
+   "story_step": "When do you open the artery?"
   },
   {
    "id": "pad-dementia-risk",
@@ -171,7 +151,7 @@
    "rows": [
     16
    ],
-   "story_step": "Why risks extend beyond leg pain"
+   "story_step": "Is it only the legs?"
   },
   {
    "id": "pad-silent-local-risk",
@@ -181,7 +161,7 @@
    "rows": [
     17
    ],
-   "story_step": "Why risks extend beyond leg pain"
+   "story_step": "Is it only the legs?"
   },
   {
    "id": "pad-diabetes-amputation-risk",
@@ -191,7 +171,27 @@
    "rows": [
     18
    ],
-   "story_step": "Why risks extend beyond leg pain"
+   "story_step": "When do you open the artery?"
+  },
+  {
+   "id": "pad-risk-factors",
+   "kind": "recall",
+   "front": "What are the major risk factors for peripheral arterial disease?",
+   "back": "Smoking, diabetes, hypertension and hypercholesterolaemia.",
+   "rows": [
+    9
+   ],
+   "story_step": "Is it only the legs?"
+  },
+  {
+   "id": "pad-complications",
+   "kind": "recall",
+   "front": "Which leg complications of peripheral arterial disease may mean amputation is needed?",
+   "back": "Ulceration and gangrene.",
+   "rows": [
+    15
+   ],
+   "story_step": "Is it only the legs?"
   }
  ],
  "edited_by": "claude"

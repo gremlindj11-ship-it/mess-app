@@ -26,3 +26,5 @@ Rows rewritten by Claude (new rows, see below): 50-51
 Claude wrote these rows and therefore cannot check them.
 
 Row 22 gives the triad with hyperglycaemia; rows 50 and 51 add the UK point that glucose can be normal. The source (2017) also gives cut-offs, left out here.
+
+Claude wrote rows 52-59 (24 Dec 2026, student read) and therefore cannot check them. Row 55 leaves out the four-hourly interval, the potassium amounts (row 56 too) and the 5.0 mmol/L starting level, because the source is an international report and UK charts may differ; row 57 leaves out the dextrose strength for the same reason. No bicarbonate cut-off was added.

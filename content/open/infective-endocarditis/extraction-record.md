@@ -27,3 +27,5 @@ See `coverage.md` and the `p` markers in `statements.src.txt`. The sources left 
 2026-11-30 — Reworded rows 2, 17, 18 and 19 from the saved sources after reading both checkers: added the adjacent naming sentence for infective endocarditis (retaining its naming history), restored the unclear neuroimaging-recommendation context and possible silent CNS complications, reinstated the piercing/tattoo prohibition, and included the endocarditis medicine heading to anchor the treatment population; no independent checker was rerun.
 
 - 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.
+
+Claude wrote rows 33-49 (finals facts, brought over 24 Dec 2026) and therefore cannot check them.

@@ -5,6 +5,10 @@
 //   PMC12353784                                an open-access article, full text from Europe PMC
 //   https://mhraproducts4853.blob.core.windows.net/docs/<id> --id mhra-par-<drug>
 //                                              an MHRA Public Assessment Report (a PDF, read with pdftotext): its lay summary only
+//   https://www.legislation.gov.uk/ukpga/2005/9/section/1
+//                                              an Act or regulations, or one section of them, from the site's own XML
+//   https://assets.publishing.service.gov.uk/media/<id>/<file>.pdf --id govuk-<name>
+//                                              a PDF attached to a GOV.UK page, read with pdftotext
 //   https://en.wikipedia.org/wiki/Pericarditis a Wikipedia article: one fixed version, through the site's API. A second source only
 //                                              (the register marks it "second"): tools/check-numbers.mjs may find a figure in it, no statement may quote it
 // Writes content/open-sources/<id>.json: address, title, date fetched, date the source was last updated, licence,
@@ -21,19 +25,21 @@
 //   product information, leaflet and label (the company's wording) are never saved. A PDF with no lay summary is refused.
 // - Wikipedia: the saved copy names the exact version (it never changes), its history page (the authors) and the licence the
 //   site's API states that day; anything but CC BY-SA 4.0 is refused. A sentence its editors marked as needing a source is set aside.
-// legislation.gov.uk is not handled yet.
+// - A law: only a law in force or made is saved, never a draft. A provision that has not come into force yet says so in its heading,
+//   and the number of changes the site says are not yet written into its text is kept (outstanding_changes): read those before using it.
+// - A GOV.UK PDF: refused if its own words name another licence or another copyright owner; passages credited to someone else are set aside.
 import { writeFileSync, mkdirSync, readFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { allowFetch, OPEN, ROOT } from './rights.mjs';
+import { allowFetch, journalRefused, OPEN, ROOT } from './rights.mjs';
 
 const UA = 'mess-fetch-open (https://messmed.co.uk; hello@messmed.co.uk)';
 export const SET_ASIDE = '[set aside: names guidance a model may not read]', SET_ASIDE_ART = '[set aside: a table or figure credited to someone else]', SET_ASIDE_UNSOURCED = '[set aside: marked on Wikipedia as needing a source]';
 const FLAG = '\u27e6needs-source\u27e7';
 // Bodies marked frozen or link-only in the register whose guidance must not reach a model through someone else's summary.
-export const RESTRICTED = /\bNICE\b|National Institute for Health and Care Excellence|\b(?:NG|CG|TA|QS)\s?\d{1,4}\b|\bSIGN\b(?!\s+(?:of|in|for|that|up)\b)|Scottish Intercollegiate|\bBTS\b|British Thoracic Society|\bGOLD\s+(?:20\d\d|report|guideline|strategy|group|stage|criteria)|Global Initiative for Chronic Obstructive|\bBNFC?\b|British National Formulary|\bCKS\b|Clinical Knowledge Summar/;
+export const RESTRICTED = /\bNICE\b|National Institute for Health and Care Excellence|\b(?:NG|CG|TA|QS)\s?\d{1,4}\b|\bSIGN\b(?!\s+(?:of|in|for|that|up)\b)|Scottish Intercollegiate|\bBTS\b|British Thoracic Society|\bGOLD\s+(?:20\d\d|report|guideline|strategy|group|stage|criteria|recommend|suggest|advise|state)|\b20\d\d\s+GOLD\b|Global Initiative for Chronic Obstructive|\bBNFC?\b|British National Formulary|\bCKS\b|Clinical Knowledge Summar|sign\.ac\.uk|nice\.org\.uk|brit-thoracic\.org|goldcopd\.org/;
 const CREDITED = /reproduced|reprinted|adapted from|adapted with|with permission|by permission|courtesy of|copyright|©/i;
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ge: '≥', le: '≤', ndash: '–', mdash: '—', times: '×', deg: '°', plusmn: '±', micro: 'µ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', hellip: '…', pound: '£' };
 export const plain = (h) => String(h).replace(/<[^>]+>/g, ' ').replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m).replace(/[   ]/g, ' ').replace(/\s+/g, ' ').replace(/\s+([,.;:)\]])/g, '$1').replace(/([(\[])\s+/g, '$1').replace(/\[\s*(?:[,–-]\s*)*\]/g, '').replace(/\s+/g, ' ').trim();
@@ -53,7 +59,7 @@ export function sentences(t) {
 export const UNDER = '[heading set aside: names guidance a model may not read]';
 export function number(blocks) {
   let aside = 0, kept = 0;
-  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: RESTRICTED.test(b.path || '') ? UNDER : b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s) || RESTRICTED.test(b.path || '')) { aside++; return SET_ASIDE; } kept++; return s; }) }));
+  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: RESTRICTED.test(b.path || '') ? UNDER : b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'cut' ? [SET_ASIDE_CUT] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART || s === SET_ASIDE_CUT) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s) || RESTRICTED.test(b.path || '')) { aside++; return SET_ASIDE; } kept++; return s; }) }));
   return { blocks: out, set_aside: aside, kept };
 }
 
@@ -129,7 +135,7 @@ function pdfText(buf) {
 const BACK = /^(acknowledge?ments?|author contributions?|funding|data availability( statement)?|ethic(al|s) approval|competing interests?|conflicts? of interest|footnotes?|references|associated data|supplementary (information|material)|publisher.s note|abbreviations|consent.*)$/i;
 export function jatsBlocks(xml) {
   const part = (re) => (xml.match(re) || [''])[0];
-  let x = part(/<abstract[\s>][\s\S]*?<\/abstract>/) + part(/<body>[\s\S]*<\/body>/);
+  let x = part(/<abstract[\s>][\s\S]*?<\/abstract>/) + part(/<body\b[^>]*>[\s\S]*<\/body>/);
   x = x.replace(/<xref[^>]*ref-type="bibr"[^>]*>[\s\S]*?<\/xref>/g, '').replace(/<(ref-list|fn-group|inline-formula|disp-formula|graphic|media|object-id)\b[\s\S]*?<\/\1>/g, ' ').replace(/<graphic[^>]*\/>/g, ' ');
   const art = (m, whole) => { const cap = plain((whole.match(/<label>[\s\S]*?<\/label>/) || [''])[0] + ' ' + (whole.match(/<caption>[\s\S]*?<\/caption>/) || [''])[0]), foot = plain((whole.match(/<table-wrap-foot>[\s\S]*?<\/table-wrap-foot>/) || [''])[0]);
     if (CREDITED.test(cap + ' ' + foot)) return `<p data-k="aside">${SET_ASIDE_ART}</p>`;
@@ -146,6 +152,101 @@ export function jatsBlocks(xml) {
   }
   return blocks;
 }
+// A law in legislation.gov.uk's XML. One block is one subsection (or a section with none), so "(a)", "(b)" stay with the words they
+// belong to. The path is the part, the heading over the section, and the section's number. Notes, contents and signatures go.
+const LAW_SKIP = new Set(['Metadata', 'Contents', 'Commentaries', 'Versions', 'Resources', 'ExplanatoryNotes', 'EarlierOrders', 'PrimaryPrelims', 'SecondaryPrelims', 'EUPrelims', 'SignedSection', 'MarginNotes', 'Footnotes', 'CommentaryRef', 'FootnoteRef', 'Reference']);
+const LAW_HEAD = new Set(['Part', 'Chapter', 'Pblock', 'PsubBlock', 'Schedule', 'P1group', 'P2group']), LAW_NUMBERED = /^P[1-7]$/, NOT_YET = 'Not in force yet';
+const SUPER = Object.fromEntries([...'0123456789-'].map((c, i) => [c, [...'⁰¹²³⁴⁵⁶⁷⁸⁹⁻'][i]]));
+export function lawBlocks(xml, unit = 'Section') {
+  const blocks = [], stack = [], text = (n) => n.text; let cur = null;
+  const top = (name) => { for (let i = stack.length - 1; i >= 0; i--) if (name(stack[i])) return stack[i]; return null; };
+  const inserted = () => stack.some(n => n.name === 'BlockAmendment'), skipping = () => stack.some(n => n.skip);
+  const flush = () => { if (cur) { const t = plain(cur.t.replace(/&(?!#?\w+;)/g, '&amp;')).replace(/(?:\.\s*){3,}/g, ' ').replace(/\s+/g, ' ').trim(); if (/[a-z]{2}/i.test(t.replace(/\([\dA-Za-z]+\)/g, ''))) blocks.push({ path: [cur.later && (cur.now ? NOT_YET + ', in part' : NOT_YET), cur.path].filter(Boolean).join(' > '), kind: 'law', text: t }); } cur = null; };
+  const path = () => { const p = stack.filter(n => (LAW_HEAD.has(n.name) && n.head) || (n.name === 'P1' && n.num)).map(n => n.name === 'P1' ? (stack.some(x => x.name === 'Schedule') ? 'Paragraph ' : unit + ' ') + n.num : n.head); return p.map(x => x.replace(/ > /g, ' ')).join(' > '); };
+  // words not in force yet and words in force can share a subsection: then its heading says "in part"
+  const add = (t) => { if (!cur) cur = { path: path(), t: '' }; cur.t += t; if (/[a-z]{2}/i.test(t)) cur[stack.some(n => n.status === 'Prospective') ? 'later' : 'now'] = true; };
+  for (const m of xml.replace(/<!--[\s\S]*?-->|<\?[\s\S]*?\?>/g, '').matchAll(/<(\/?)([\w:.-]+)((?:\s+[\w:.-]+\s*=\s*(?:"[^"]*"|'[^']*'))*)\s*(\/?)>|([^<]+)/g)) {
+    if (m[5] !== undefined) { const n = stack[stack.length - 1]; if (!n || skipping()) continue;
+      const inHead = !top(x => x.name === 'Tabular') && top(x => x.name === 'Title' || x.name === 'Number' || x.name === 'Pnumber'); if (inHead) { inHead.text += m[5]; continue; }
+      if (top(x => x.name === 'Text' || (x.name === 'Title' && top(y => y.name === 'Tabular')) || x.name === 'Para' || /^t[dh]$/.test(x.name))) add(n.name === 'Superscript' ? [...m[5]].map(c => SUPER[c] || c).join('') : m[5]); continue; }
+    const name = m[2].replace(/^.*:/, ''), attrs = m[3] || '';
+    if (!m[1]) { const n = { name, text: '', status: (attrs.match(/\bStatus="([^"]+)"/) || [])[1] || '' }; n.skip = LAW_SKIP.has(name) || /^(Repealed|Dead)$/.test(n.status);
+      if (name === 'Formula' && !skipping()) { add(' [a formula, left out] '); n.skip = true; }
+      if (/^t[dh]$/.test(name) && !skipping() && cur) add(' | ');
+      if (m[4]) continue;
+      if (!skipping() && !n.skip) { if (!inserted() && (name === 'P1' || name === 'P2' || LAW_HEAD.has(name))) flush(); if (name === 'BlockAmendment') add(' “'); else if (name === 'Text' || /^t[dh]$/.test(name)) { if (cur) add(' '); } }
+      stack.push(n); continue; }
+    let i = stack.length - 1; while (i >= 0 && stack[i].name !== name) i--; if (i < 0) continue;
+    const n = stack[i], hidden = skipping(); stack.length = i; if (hidden) continue;
+    const up = stack[stack.length - 1], word = plain(text(n));
+    if (name === 'Pnumber' && up && LAW_NUMBERED.test(up.name)) { if (up.name === 'P1' && !inserted()) up.num = word; else if (word) add(` (${word.replace(/^\(|[).]+$/g, '')}) `); }
+    else if (name === 'Number' && up && LAW_HEAD.has(up.name) && !inserted()) up.head = word;
+    else if ((name === 'Title') && !inserted() && !top(x => x.name === 'Tabular')) { const h = top(x => LAW_HEAD.has(x.name)); if (h && word) h.head = h.head ? h.head + ': ' + word : word; }
+    else if (word && inserted()) add(' ' + word + ' ');
+    else if (name === 'BlockAmendment') add('” ');
+    else if (!inserted() && (name === 'P1' || name === 'P2')) flush();
+  }
+  flush();
+  return blocks;
+}
+export function lawDoc(xml, { register, id, url, api }) {
+  if (!/<Legislation[\s>]/.test(xml)) throw new Error('not saved: legislation.gov.uk did not send the law itself');
+  const meta = (re) => plain((xml.match(re) || ['', ''])[1]), title = meta(/<dc:title>([\s\S]*?)<\/dc:title>/), valid = meta(/<dct:valid>([\s\S]*?)<\/dct:valid>/) || meta(/<dc:modified>([\s\S]*?)<\/dc:modified>/);
+  if (!title) throw new Error('not saved: legislation.gov.uk sent no title');
+  const parts = new URL(url).pathname.replace(/^\/|\/$/g, '').split('/'), extent = [...new Set([...xml.matchAll(/RestrictExtent="([^"]+)"/g)].map(m => m[1]))];
+  return { id: id || 'law-' + parts.join('-').toLowerCase().replace(/[^a-z0-9]+/g, '-'), register: register.id, kind: 'law', url, fetched_from: api, title: title + (parts[3] ? ', ' + parts.slice(3).join(' ').replace(/-/g, ' ') : ''), updated: valid.slice(0, 10), licence: register.licence, licence_evidence: `${register.licence_url} (${register.checked_how})`, credit: register.credit,
+    extent, outstanding_changes: (xml.match(/<ukm:UnappliedEffect[\s>]/g) || []).length, ...number(lawBlocks(xml, /^(uksi|wsi|ssi|nisr)$/.test(parts[0]) ? 'Regulation' : 'Section')) };
+}
+// A PDF attached to a GOV.UK page. Its own words come first: another licence, or a copyright line that is not the Crown's alone, and it
+// is refused. Then only text that is sure to be whole is kept, because a PDF has no marks for what is a heading or a page header:
+// - page headers, footers and page numbers go, but only from the top and bottom of a page, never from the middle;
+// - where a page break cuts a sentence, both pieces of it are set aside, and so is a paragraph left hanging, so no quote can be stitched wrongly;
+// - under a heading that names restricted guidance everything is set aside until the next chapter or numbered heading;
+// - a passage, table or figure credited to someone else is set aside with everything under the same heading before it.
+export const SET_ASIDE_CUT = '[set aside: cut by a page break or not a whole sentence]';
+const BORROWED = /\b(?:reproduced|reprinted|adapted|taken)\b.{0,40}\b(?:from|with|by|courtesy)\b|courtesy of/i;
+export function govPdfDoc(text, { greenBook } = {}) {
+  const raw = String(text).replace(/\u00ad\s*/g, '').replace(/[\ufb00-\ufb04]/g, (c) => c.normalize('NFKC')), flat = raw.replace(/\s+/g, ' ');
+  if (/non-?commercial (?:government )?licen[sc]e|creative commons|all rights reserved/i.test(flat)) throw new Error('not saved: this file names another licence or reserves all rights. Read it and decide by hand.');
+  const both = flat.match(/crown copyright\s*(?:\d{4}(?:\s?[-–/]\s?\d{2,4})?)?[\s,]*(?:and|&)\s+(?:the\s+)?([A-Z][^.]{0,50})/) || flat.match(/Crown [Cc]opyright\s*(?:\d{4}(?:\s?[-–/]\s?\d{2,4})?)?[\s,]*(?:and|&)\s+(?:the\s+)?([A-Z][^.]{0,50})/);
+  if (both) throw new Error(`not saved: this file's copyright is shared with "${both[1]}"`);
+  // every "©", "(c)" and "Copyright" with a name after it: the name must be the Crown, alone
+  for (const m of flat.matchAll(/(?:©|\([cC]\)(?= *(?:copyright|crown|\d{4}))|\bCopyright\b|\bCOPYRIGHT\b)/g)) {
+    if (/crown\s*$/i.test(flat.slice(Math.max(0, m.index - 12), m.index))) continue;
+    const t = flat.slice(m.index + m[0].length, m.index + 110).replace(/^(?:\s|©|,|copyright\b|\([cC]\)|\d{4}(?:\s?[-–/]\s?\d{2,4})?)+/i, '');
+    if (/^crown\b/i.test(t) || !/^(?:the\s+)?[A-Z]/.test(t) || (m[0] !== '©' && /^(?:Designs|Unit|Act|Licensing|Officer|Policy|Team)\b/.test(t))) continue;
+    throw new Error(`not saved: this file has a copyright line that is not the Crown's: "${t.slice(0, 60)}"`); }
+  const ogl = flat.match(/[^.]*Open Government Licen[cs]e[^.]*\./i), crown = flat.match(/©?\s*Crown copyright.{0,300}/i);
+  // Older Crown copyright files may ask to be applied to first: that is not the open licence, whatever GOV.UK says of the rest.
+  if (!ogl && /applications? (?:for reproduction|to reproduce|for (?:a |any )?licen[sc]e|in respect of)|(?:apply|write) (?:in writing )?to (?:the )?(?:HMSO|OPSI|Office of Public Sector|The National Archives|Copyright Unit)/i.test(flat)) throw new Error('not saved: this file says to apply before reproducing it, so it is not under the open licence by its own words.');
+  if (!ogl && !crown && !greenBook) throw new Error('not saved: this file does not say it is Crown copyright or under the Open Government Licence. Check who owns it by hand.');
+  const pages = raw.split('\f').map(p => p.split('\n').map(l => l.replace(/\s+/g, ' ').trim())), shape = (l) => l.replace(/\d+/g, '#'), edge = new Map(), full = (ls) => ls.map((l, i) => l ? i : -1).filter(i => i >= 0);
+  for (const ls of pages) { const f = full(ls); for (const l of new Set([...f.slice(0, 3), ...f.slice(-3)].map(i => shape(ls[i])))) edge.set(l, (edge.get(l) || 0) + 1); }
+  const junk = (l) => /^(?:page )?\d+(?: of \d+)?$/i.test(l) || edge.get(shape(l)) >= Math.max(3, pages.length / 10);
+  const BUL = /^(?:[•·●▪■–]|o(?= [a-z]))\s*/, ENDS = /[.:;!?]["”’')]*\d{0,3}$/, NUMBERED = /^(?:chapter|annex|appendix|part|section)\s+\w+\b|^\d+(?:\.\d+)*\.?\s+[A-Z]/i, blocks = [];
+  let head = '', under = '', cur = '', kind = 'p', n = 0, broken = false;
+  const cut = (b) => { if (b && b.kind !== 'aside') { b.kind = 'cut'; } };
+  const flush = (last) => { if (!cur) { const p = blocks[blocks.length - 1]; if (last && p && !p.head && !ENDS.test(p.text)) { cut(p); broken = true; } return; } const t = cur, k = kind, lines = n; cur = ''; kind = 'p'; n = 0;
+    const prev = blocks[blocks.length - 1], small = k === 'p' && (/^[a-z]/.test(t) || broken); broken = !!last && !ENDS.test(t);
+    // a paragraph that starts in the middle of a sentence: neither it nor what came before it can be trusted, and that was no heading
+    if (small) { if (prev && !ENDS.test(prev.text)) cut(prev); if (prev && prev.head) head = prev.before; const [first, ...more] = sentences(t); blocks.push({ path: under || head, kind: 'cut', text: first }); if (!more.length) return; cur = more.join(' '); kind = 'q'; broken = false; return flush(last); }
+    if (k === 'p' && lines === 1 && t.length < 90 && /^(?:\d+(?:\.\d+)*\.?\s+)?[A-Z]/.test(t) && !/[.,;:]$/.test(t)) { const before = head; head = t; if (NUMBERED.test(t)) under = ''; if (RESTRICTED.test(t)) under = t; blocks.push({ head: true, before, path: '', kind: 'cut', text: t }); return; }
+    // a paragraph cut by the page break, or one that stops without a full stop: its whole sentences stay, the last piece does not
+    if (!ENDS.test(t) && (last || (k !== 'li' && sentences(t).length > 1))) { const all = sentences(t), piece = all.pop(); if (all.length && !CREDITED.test(t)) blocks.push({ path: under || head, kind: k === 'q' ? 'p' : k, text: all.join(' ') }); blocks.push({ path: under || head, kind: 'cut', text: piece }); return; }
+    const own = CREDITED.test(t) || CREDITED.test(head), b = { path: under || head, kind: own ? 'aside' : (k !== 'li' && !ENDS.test(t)) ? 'cut' : k === 'q' ? 'p' : k, text: t };
+    if (BORROWED.test(t)) for (let i = blocks.length - 1; i >= 0 && !blocks[i].head && !/^\d+\.\d+\s/.test(blocks[i].text); i--) blocks[i].kind = 'aside';
+    blocks.push(b); };
+  for (const ls of pages) { const f = full(ls); let a = 0, z = f.length; while (a < z && a < 3 && junk(ls[f[a]])) a++; while (z > a && f.length - z < 3 && junk(ls[f[z - 1]])) z--;
+    for (const l of ls.slice(z > a ? f[a] : 0, z > a ? f[z - 1] + 1 : 0)) {
+      if (!l) { if (cur && !/^\d+(?:\.\d+)+$/.test(cur)) flush(); continue; }
+      if (BUL.test(l)) { flush(); kind = 'li'; cur = l.replace(BUL, ''); n = 1; continue; }
+      // a numbered paragraph of a code of practice ("2.4 ...") starts a new block even without a blank line before it
+      if (cur && /^\d+\.\d+\s+[A-Z]/.test(l) && ENDS.test(cur)) flush();
+      cur = cur ? cur + ' ' + l : l; n++; }
+    flush(true); }
+  const out = blocks.filter(b => !b.head).map(({ path, kind: k, text: t }) => ({ path, kind: k, text: t }));
+  return { evidence: ogl || crown ? (ogl || crown)[0].trim().slice(0, 420) + ' (the file\'s own words)' : 'The Green Book, which the rights register names; the file itself states no owner', title: (flat.trim().match(/^.{0,90}(?=\s)/) || [''])[0], blocks: out };
+}
 // The licence an article states for itself, as an SPDX name, with the words that prove it.
 export function jatsLicence(xml) {
   const lic = (xml.match(/<license\b[\s\S]*?<\/license>/) || [''])[0], text = plain(lic), href = (lic.match(/creativecommons\.org\/(licenses|publicdomain)\/([a-z-]+)\/(\d\.\d)/i) || []), words = text.match(/Creative Commons (Attribution[\w\s-]*?)(\d\.\d)? (?:International )?Licen[sc]e/i);
@@ -159,8 +260,19 @@ export function jatsLicence(xml) {
   return { id, evidence: text.slice(0, 420) };
 }
 
+// A page that sends the reader to another site belongs to that site, whatever address was asked for. On 22 Dec 2026 the NHS
+// first aid pages were saved as NHS text (OGL) while serving St John Ambulance's own article. Two guards: where the request
+// ended up, and a page that speaks as someone else ("At St John Ambulance, we ...") or asks for donations.
+export function sameOwner(asked, landed) {
+  const host = (u) => new URL(u).hostname.replace(/^www\./, ''); if (!landed || host(asked) === host(landed)) return;
+  throw new Error(`not saved: ${asked} now leads to ${host(landed)}, which is a different owner. Check that site in the rights register.`);
+}
+export function otherOwner(texts) {
+  const t = texts.find(x => /\bAt St John Ambulance, we\b|\ba donation of any size\b/i.test(x)); return t ? t.slice(0, 120) : '';
+}
 async function get(url, accept) {
   const s = allowFetch(url), r = await fetch(url, { headers: { 'user-agent': UA, accept } });
+  sameOwner(url, r.url);
   if (!r.ok) throw new Error(`${new URL(url).hostname} said ${r.status} for ${url}`);
   if (/^\s*1\b/.test(r.headers.get('tdm-reservation') || '')) throw new Error(`not saved: ${new URL(url).hostname} reserves text and data mining rights (tdm-reservation: 1). Read its policy and update the rights register.`);
   return { s, text: await r.text() };
@@ -180,6 +292,7 @@ export async function fetchOpen(target, { id, from } = {}) {
     const pmc = target.toUpperCase(), api = `https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML`, { s, text: xml } = from ? { s: allowFetch(api), text: readFileSync(from, 'utf8') } : await get(api, 'application/xml'); if (!/<article[\s>]/.test(xml)) throw new Error(`${from || api} is not the article (Europe PMC sent an error page). Download it again.`);
     const lic = jatsLicence(xml); if (!OPEN.has(lic.id)) throw new Error(`not saved: ${pmc} states its licence as "${lic.id || 'none found'}", which is not an open licence (${[...OPEN].join(', ')})`);
     const meta = (re) => plain((xml.match(re) || ['', ''])[1]), title = meta(/<article-title[^>]*>([\s\S]*?)<\/article-title>/), journal = meta(/<journal-title[^>]*>([\s\S]*?)<\/journal-title>/), doi = meta(/<article-id pub-id-type="doi">([^<]+)</), pub = xml.match(/<pub-date[^>]*>(?:(?!<\/pub-date>)[\s\S])*?<year>(\d{4})<\/year>/), year = pub ? pub[1] : '';
+    const no = journalRefused({ journal, doi }); if (no) throw new Error(`not saved: ${pmc} is in a journal the register refuses (${no}). Find the same fact somewhere else.`);
     const date = (xml.match(/<pub-date[^>]*pub-type="epub"[^>]*>([\s\S]*?)<\/pub-date>/) || xml.match(/<pub-date[^>]*>([\s\S]*?)<\/pub-date>/) || ['', ''])[1], ymd = ['year', 'month', 'day'].map(k => (date.match(new RegExp(`<${k}>(\\d+)</${k}>`)) || [])[1]).filter(Boolean).map((v, i) => i ? v.padStart(2, '0') : v).join('-');
     const authors = jatsAuthors(xml), who = authors.length > 3 ? authors.slice(0, 3).join(', ') + ' et al' : authors.join(', ');
     doc = { id: id || pmc.toLowerCase(), register: s.id, kind: 'article', url: `https://europepmc.org/article/PMC/${pmc}`, fetched_from: api, doi, title, authors: who, journal, year, updated: ymd, licence: lic.id, licence_evidence: lic.evidence,
@@ -198,6 +311,20 @@ export async function fetchOpen(target, { id, from } = {}) {
     const { s, text } = await get(api, 'application/json'), j = JSON.parse(text); if (j.error || !j.parse) throw new Error(`not saved: Wikipedia said "${(j.error && j.error.info) || 'no article'}" for ${target}`);
     const q = JSON.parse((await get(base + 'action=query&meta=siteinfo&siprop=rightsinfo&prop=revisions&rvprop=ids%7Ctimestamp&revids=' + j.parse.revid, 'application/json')).text);
     doc = wikiDoc({ parse: j.parse, query: q.query, register: s, id, api });
+  } else if (/^https:\/\/www\.legislation\.gov\.uk\//.test(target)) {
+    const u = new URL(target), path = u.pathname.replace(/\/$/, ''); if (/^\/(ukdsi|ukdpb|sdsi|nidsr|wdsi)\//.test(path)) throw new Error(`not saved: ${target} is a draft, not the law. Give the address of the regulations as made.`);
+    if (!/^\/[a-z]+\/\d{4}\/\d+(\/[\w./-]+)?$/i.test(path) || /\/data\.\w+$/.test(path)) throw new Error(`not saved: ${target} is not the address of an Act or regulations, or of a part of one (https://www.legislation.gov.uk/ukpga/2005/9/section/1)`);
+    if (/\/(enacted|made|created|adopted|prospective|\d{4}-\d\d-\d\d)(\/|$)/.test(path)) throw new Error(`not saved: ${target} is an old version of the law. Give the address without that last part, for the law as it stands.`);
+    const url = 'https://www.legislation.gov.uk' + path, api = url + '/data.xml', { s, text } = from ? { s: allowFetch(api), text: readFileSync(from, 'utf8') } : await get(api, 'application/xml');
+    doc = lawDoc(text, { register: s, id, url, api });
+    if (!doc.kept) throw new Error(`not saved: no text in force or awaiting its start was found at ${target}`);
+  } else if (/^https:\/\/assets\.publishing\.service\.gov\.uk\/.+\.pdf$/i.test(target)) {
+    if (!/^govuk-[a-z0-9-]+$/.test(id || '')) throw new Error('not saved: give a GOV.UK PDF a name, --id govuk-<name>');
+    const s = allowFetch(target), r = from ? null : await fetch(target, { headers: { 'user-agent': UA, accept: 'application/pdf' } }); if (r && !r.ok) throw new Error(`${new URL(target).hostname} said ${r.status} for ${target}`);
+    if (r && /^\s*1\b/.test(r.headers.get('tdm-reservation') || '')) throw new Error(`not saved: ${new URL(target).hostname} reserves text and data mining rights (tdm-reservation: 1).`);
+    const pdf = govPdfDoc(pdfText(from ? readFileSync(from) : Buffer.from(await r.arrayBuffer())), { greenBook: /green_?book/i.test(target) });
+    doc = { id, register: s.id, kind: 'govuk', url: target, fetched_from: target, title: pdf.title, updated: '', licence: s.licence, licence_evidence: `${pdf.evidence}; ${s.licence_url} (${s.checked_how})`, credit: s.credit, ...number(pdf.blocks) };
+    if (!doc.kept) throw new Error('not saved: no text found in this PDF (it may be a scan)');
   } else if (/^https:\/\/www\.gov\.uk\//.test(target)) {
     const u = new URL(target), api = 'https://www.gov.uk/api/content' + u.pathname, { s, text } = await get(api, 'application/json'), j = JSON.parse(text), d = j.details || {};
     const html = typeof d.body === 'string' ? d.body : Array.isArray(d.parts) ? d.parts.map(p => `<h2>${p.title}</h2>${p.body}`).join('') : Array.isArray(d.body) ? d.body.map(b => b.content || '').join('') : '';
@@ -206,10 +333,11 @@ export async function fetchOpen(target, { id, from } = {}) {
   } else if (/^https:\/\/www\.nhs\.uk\//.test(target)) {
     const { s, text } = await get(target, 'text/html'), main = (text.match(/<main\b[\s\S]*?<\/main>/i) || [text])[0], title = plain((main.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || ['', ''])[1]);
     if (/no longer available|page not found/i.test(title)) throw new Error(`not saved: ${target} says "${title}"`);
+    const other = otherOwner([plain(main)]); if (other) throw new Error(`not saved: ${target} carries another organisation's text, which the NHS licence does not cover`);
     const rev = plain(main).match(/Page last reviewed:\s*(\d{1,2} \w+ \d{4})/), upd = rev ? new Date(rev[1] + ' UTC').toISOString().slice(0, 10) : '';
     const blocks = htmlBlocks(main).filter(b => !/^(Page last reviewed|Next review due|Help us improve|Support links|More in )/i.test(b.text) && !/^(Help us improve|Support links)/i.test(b.path.split(' > ').pop() || ''));
     doc = { id: id || 'nhs-' + new URL(target).pathname.split('/').filter(Boolean).slice(1).join('-'), register: s.id, kind: 'nhs', url: target, fetched_from: target, title, updated: upd, licence: s.licence, licence_evidence: `${s.licence_url} (${s.checked_how})`, credit: s.credit, ...number(blocks) };
-  } else throw new Error(`don't know how to save ${target} yet (NHS website pages, GOV.UK pages, PMC articles, MHRA Public Assessment Reports and Wikipedia articles only)`);
+  } else throw new Error(`don't know how to save ${target} yet (NHS website pages, GOV.UK pages and PDFs, laws, PMC articles, MHRA Public Assessment Reports and Wikipedia articles only)`);
   doc.fetched = today; doc.sha256 = createHash('sha256').update(doc.blocks.map(b => b.s.join('\n')).join('\n\n')).digest('hex');
   const { blocks, set_aside, kept, ...head } = doc;
   return { ...head, sentences: kept, set_aside, blocks };

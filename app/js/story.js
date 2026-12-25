@@ -16,7 +16,8 @@ const storyHas = (n) => !!storyGet(n);
 // A name stops counting the moment Mess has a story for it again, so this list can be trimmed whenever.
 const REWRITING = ['Pleural effusion', 'Atrial fibrillation', 'Asthma', 'Respiratory failure', 'COPD'];
 const rewriting = (n) => REWRITING.includes(n) && !storyHas(n); // a story back from Mess, or one from a pack the student added, ends it
-const storyOn = (n) => storyHas(n) && (db.topicView !== 'ref' || !!(ui.fixAt && ui.fixAt.n === n));
+// The headings view only wins while it has something in it (secHas, topics.js): it used to open to "No checked notes yet".
+const storyOn = (n) => storyHas(n) && (db.topicView !== 'ref' || !(typeof secOpen === 'function' && secOpen(n)) || !!(ui.fixAt && ui.fixAt.n === n));
 // Topic and drug names in a story become links, the first time each one appears. A name inside a
 // different term isn't linked: "pulmonary hypertension" is not Hypertension.
 let STORY_RE = null;
@@ -166,19 +167,19 @@ function storyFoot(n, s) {
   return `<div class="sfoot"><p class="sfootrow">${parts.map(([v, t]) => `<button class="tlink s" data-a="sfoot" data-v="${v}" aria-expanded="${on === v}" aria-controls="sfp-${v}">${esc(t)} ▾</button>`).join('<span class="sfootdot" aria-hidden="true">·</span>')}</p>${parts.map(([v, t, c, h]) => `<div class="sfootp ${c}" id="sfp-${v}" role="region" aria-label="${esc(t)}"${on === v ? '' : ' hidden'}>${h}</div>`).join('')}</div>`;
 }
 act.sfoot = (v) => {
-  const n = ui.topic, open = !(ui.sfoot && ui.sfoot.n === n && ui.sfoot.v === v); ui.sfoot = open ? { n, v } : null;
+  const n = pageAt(), open = !(ui.sfoot && ui.sfoot.n === n && ui.sfoot.v === v); ui.sfoot = open ? { n, v } : null;
   document.querySelectorAll('.sfootrow [data-a="sfoot"]').forEach(b => b.setAttribute('aria-expanded', String(open && b.dataset.v === v)));
   document.querySelectorAll('.sfootp').forEach(p => { p.hidden = !(open && p.id === 'sfp-' + v); });
 };
 function storyHTML(t) {
   const n = t.name, s = storyGet(n), seen = new Set(), steps = (s.steps || []).filter(x => x && x.h && Array.isArray(x.pts)).map(x => ({ ...x, pts: x.pts.filter(ptT), more: (x.more || []).filter(ptT) }));
-  const testAt = (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
+  const testAt = t.kind === 'p' ? -1 : (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
   return `<div class="story" data-n="${esc(n)}">
     ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}</div>` : ''}${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
     ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}${typeof stepNoteHTML === 'function' ? stepNoteHTML(n, k) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}${typeof storyEndHTML === 'function' ? storyEndHTML(n) : ''}
-    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>${storyMust(n, s)}
-    ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${topicChat(n)}
+    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}${typeof secHas === 'function' && secHas(n) ? '<button class="btn" data-a="tview">Notes by heading</button>' : ''}</div>${storyMust(n, s)}
+    ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${t.kind === 'p' ? '' : topicChat(n)}
   </div>`;
 }
 // A step's optional "Read more" (1 to 3 links, each already checked against content/rights.json by the builder). The link text
@@ -200,8 +201,8 @@ act.storyjump = (v) => { ui.noPlace = null; const el = document.getElementById('
   if (!storyOn(t.name)) return html.slice(0, a) + '<p class="s" style="margin:-4px 0 12px"><button class="tlink" data-a="tview">✦ Read it as a story</button></p>' + html.slice(a);
   // Beside the story: where you are in it and your note on that step (storyside in steps.js). What was there (related topics, your
   // cases, cards) comes after the story instead, where it is what to do next.
-  const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + '</div>\n  ' + html.slice(b);
-  return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
+  const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + webRow(t) + '</div>\n  ' + html.slice(b);
+  return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + webRow(t) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
 }; }
 Object.assign(act, {
   whytoggle: () => { db.whyOn = !whyOn(); save(); render(); },
@@ -251,8 +252,8 @@ function bundleNotes(n) {
 // o.k: a step to use instead of the one on screen. o.sel: selected text (highlight to ask fills this in later).
 function pageBundle(o = {}) {
   try {
-    if (ui.page !== 'Topics' || !ui.topic || !storyOn(ui.topic) || !bundleOpen(ui.topic)) return null;
-    const n = ui.topic, root = storyDom(n); if (!root) return null;
+    if (ui.page !== 'Topics' || !pageAt() || !storyOn(pageAt()) || !bundleOpen(pageAt())) return null;
+    const n = pageAt(), root = storyDom(n); if (!root) return null;
     const s = STORY[n], steps = storySteps(s), k = Math.max(0, Math.min(Number.isInteger(o.k) ? o.k : storyStepAt(root), steps.length - 1)), st = steps[k];
     const pts = []; let len = 0, cut = false;
     for (const [p, deeper] of [...st.pts.map(p => [p, false]), ...(Array.isArray(st.more) ? st.more : []).map(p => [p, true])]) { const raw = ptT(p), t = noSrc(raw); if (!t) continue; if (len + t.length > BUNDLE_MAX) { cut = true; continue; } pts.push({ t, src: srcOf(raw), deeper }); len += t.length; }
@@ -398,7 +399,7 @@ const fixDropCard = (e) => { if (e.card) { db.cards = (db.cards || []).filter(c 
 // again keeps its one card. Undo is right there.
 function autoFix(Q) {
   if (!Q || !Array.isArray(Q.opts)) return null;
-  const right = String(Q.opts[Q.a] || ''), text = String(Q.stem || '');
+  const right = String(Q.opts[Q.a] || ''), text = qxText(Q) || '';
   const old = missLog().find(x => x.auto && x.text === text); if (old) { if (!old.card || !(db.cards || []).some(c => c.id === old.card)) { old.card = ''; if (db.autoCard) fixCard(old); } return old; }
   // A question written for a step knows its step. Any other question is matched to a step the way "Got something wrong" does.
   let n = null, k = -1, alts = [];
@@ -492,7 +493,7 @@ function predExplainCard(n, s) {
   if (addCard(e.q, e.check.map(c => '• ' + c).join('\n'), 'Explain', n)) { const c = db.cards[db.cards.length - 1]; c.kind = 'explain'; c.check = e.check.slice(0, 4); c.due = Date.now() + 7 * 864e5; }
 }
 Object.assign(act, {
-  predpick: (v) => { const n = ui.topic, s = storyGet(n); if (!predOk(s)) return; predState()[n] = { pick: +v, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
-  predskip: () => { const n = ui.topic, s = storyGet(n); if (!predOk(s)) return; predState()[n] = { skip: true, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
+  predpick: (v) => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { pick: +v, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
+  predskip: () => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { skip: true, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
   predjump: (v) => { const el = document.getElementById('sstep' + v); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
 });

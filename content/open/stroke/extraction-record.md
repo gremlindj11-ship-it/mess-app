@@ -50,3 +50,5 @@ Items left uncovered:
 - 38. Elsewhere in the world: Stroke burden and presentation in different world regions.
 
 - 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.
+
+Claude wrote rows 40-64 (finals facts, brought over 24 Dec 2026) and therefore cannot check them.

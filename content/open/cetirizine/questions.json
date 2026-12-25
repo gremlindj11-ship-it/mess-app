@@ -7,7 +7,7 @@
    "id": "ceti-sba-itch",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Taking it and stopping it",
+   "story_step": "What do you tell them?",
    "stem": "A 45-year-old woman has taken cetirizine every day for six years for hay fever. She stopped it suddenly three days ago and now has severe itching all over. She has no rash, no jaundice and no new soaps, foods or medicines. She had no skin trouble before the hay fever began.",
    "task": "What is the most likely cause?",
    "options": [
@@ -60,8 +60,8 @@
    "id": "ceti-sba-epilepsy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
-   "stem": "A 24-year-old man asks for an antihistamine for hives. He has epilepsy, controlled on lamotrigine, mild asthma and flat feet. He had glandular fever as a teenager. He drives to work and does not drink alcohol.",
+   "story_step": "Who should you worry about?",
+   "stem": "A 24-year-old man asks for an antihistamine for hives. He has epilepsy, controlled on lamotrigine, mild asthma, eczema and migraine. He had glandular fever as a teenager. He works from home, does not drive and does not drink alcohol.",
    "task": "Which part of his history calls for the most caution with cetirizine?",
    "options": [
     {
@@ -91,22 +91,22 @@
      "why": "A past infection is not among the conditions listed for caution."
     },
     {
-     "t": "His drive to work",
-     "role": "elsewhere",
-     "rows": [
-      24,
-      21
-     ],
-     "why": "It can cause some sleepiness, but less than older drugs; his epilepsy matters more."
-    },
-    {
-     "t": "His flat feet",
+     "t": "His eczema",
      "role": "elsewhere",
      "rows": [
       9,
       10
      ],
-     "why": "This has no bearing on the choice of antihistamine."
+     "why": "Eczema is not among the conditions listed for caution."
+    },
+    {
+     "t": "His migraine",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Migraine is not among the conditions listed for caution."
     }
    ],
    "idea": "Cetirizine may not be suitable for people with a condition that can cause seizures, such as epilepsy."
@@ -115,7 +115,7 @@
    "id": "ceti-sba-sleepy",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "What can it do?",
    "stem": "A 31-year-old crane operator takes cetirizine for hay fever. His sneezing and itchy eyes have settled, but he feels slightly drowsy each morning at work. He takes nothing else and does not drink alcohol.",
    "task": "Which is the best change to his treatment?",
    "options": [
@@ -145,20 +145,22 @@
      "why": "Two antihistamines should not be taken together unless a doctor recommends it."
     },
     {
-     "t": "Continue, as it cannot cause drowsiness",
-     "role": "do not",
+     "t": "Change cetirizine to hydroxyzine",
+     "role": "elsewhere",
      "rows": [
-      21
+      23,
+      22
      ],
-     "why": "It can still make a person feel sleepy, although it is classed as non-drowsy."
+     "why": "Loratadine is the change known to be less likely to cause sleepiness than cetirizine."
     },
     {
-     "t": "Add betahistine to clear his head",
-     "role": "do not",
+     "t": "Change cetirizine to promethazine",
+     "role": "elsewhere",
      "rows": [
-      13
+      23,
+      22
      ],
-     "why": "Betahistine may not mix well with cetirizine."
+     "why": "He needs a drug less likely to cause sleepiness, such as loratadine."
     }
    ],
    "idea": "Cetirizine seems more likely to cause sleepiness than loratadine, which seems to work just as well."
@@ -167,7 +169,7 @@
    "id": "ceti-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it works",
+   "story_step": "How does it work?",
    "stem": "A 52-year-old woman remembers feeling sleepy all day on an antihistamine she took in the 1980s. She now takes cetirizine for hives and feels alert. She asks why the newer tablet affects her so much less.",
    "task": "Which explanation is best?",
    "options": [

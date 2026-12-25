@@ -37,10 +37,6 @@ Object.assign(act, {
   winopen: (v) => openWin(v),
   winclose: (v) => { db.wins = db.wins.filter(w => w.id !== v); save(); render(); },
   winfull: (v) => { const w = db.wins.find(x => x.id === v); w.full = !w.full; save(); render(); },
-  tooltab: (v) => { ui.toolTab = v; render(); },
-  calcopen: (v) => { ui.calcId = v; render(); },
-  calclib: () => { ui.calcLib = !ui.calcLib; ui.calcQ = ''; render(); },
-  calcpick: (v) => { const l = (db.calcs || CALC_DEFAULT).slice(), i = l.indexOf(v); if (i >= 0) l.splice(i, 1); else { l.push(v); ui.calcId = v; } db.calcs = l; save(); render(); },
   calcitem: (v) => { const st = ui.cv[ui.calcId]; st['i' + v] = !st['i' + v]; render(); },
   calcsex: (v) => { ui.cv[ui.calcId].sex = v; render(); }
 });
@@ -54,14 +50,14 @@ function waxPile(days) { const mx = Math.max(60, ...days.map(d => d[1][0])), blo
 function moreFocus() {
   if (!(typeof petOn === 'function' && petOn())) return ''; const s = pfSet(), days = waxWeek(), tot = days.reduce((a, d) => a + d[1][0], 0), n = days.reduce((a, d) => a + d[1][1], 0), lg = Math.max(0, ...days.map(d => d[1][2])), nm = petName();
   const pill = (l, t) => `<button class="pill${s.len === l ? ' on' : ''}" data-a="morelen" data-v="${l}" aria-pressed="${s.len === l}">${t}</button>`;
-  return `<section class="mcard"><h2>Focus <small>${esc(nm)} studies with you</small></h2><div class="mfocus"><canvas class="mcandle" id="pfmore" aria-hidden="true"></canvas><div><b>Light a candle</b><div class="pills">${PF_LENS.map(l => pill(l, l ? l + ' min' : 'Open')).join('')}</div><button class="btn pri" data-a="morelight">${typeof PF !== 'undefined' && PF ? 'See the candle' : 'Light it'}</button></div></div>${n ? `<details class="waxd"><summary>Your wax this week</summary><div class="waxrow">${waxPile(days)}<ul class="waxst"><li><b>${waxFmt(tot)}</b><span>lit this week</span></li><li><b>${n}</b><span>candle${n === 1 ? '' : 's'}</span></li><li><b>${lg} min</b><span>longest</span></li></ul></div><p class="s m" style="margin:6px 0 0">Each candle adds its wax to the pile. ${days.filter(d => d[1][0]).map(d => d[0] + ' ' + d[1][0]).join(' · ')}</p></details>` : ''}</section>`;
+  return `<section class="mcard"><h2>Focus <small>${esc(nm)} studies with you</small></h2><div class="mfocus"><canvas class="mcandle" id="pfmore" aria-hidden="true"></canvas><div><b>Light a candle</b><div class="pills">${PF_LENS.map(l => pill(l, l ? l + ' min' : 'Open')).join('')}</div>${typeof PF !== 'undefined' && PF ? '<button class="btn pri" data-a="morelight">See the candle</button>' : `<button class="icob btn pri" data-a="morelight" title="Light the candle" aria-label="Light the candle">${WAX}</button>`}</div></div>${n ? `<details class="waxd"><summary>Your wax this week</summary><div class="waxrow">${waxPile(days)}<ul class="waxst"><li><b>${waxFmt(tot)}</b><span>lit this week</span></li><li><b>${n}</b><span>candle${n === 1 ? '' : 's'}</span></li><li><b>${lg} min</b><span>longest</span></li></ul></div><p class="s m" style="margin:6px 0 0">Each candle adds its wax to the pile. ${days.filter(d => d[1][0]).map(d => d[0] + ' ' + d[1][0]).join(' · ')}</p></details>` : ''}</section>`;
 }
 // The hospital corridor (rooms-and-story.md): one door for each game room that works, and how far each is restored.
 // Only working doors are shown. The counts are finished rounds (db.game), capped at what the room has to fix
 // (the same lists as js/game/restore.js: tests/corridor.test.js checks the totals match).
 const HOSP_ROOMS = [
   { id: 'ward', sign: 'WARD', to: 'Practice/On call', name: 'On call', total: 6, on: () => typeof ocOn === 'function' && ocOn() && db.sections['On call'] !== false },
-  { id: 'pharm', sign: 'GOLDEN HOUR', to: 'Practice/Pharmacy', name: 'Sums rush', total: 6, on: () => db.sections.Pharmacy !== false },
+  { id: 'pharm', sign: 'GOLDEN HOUR', to: 'Practice/Pharmacy', name: 'Golden Hour', total: 6, on: () => db.sections.Pharmacy !== false },
   { id: 'bside', sign: 'BEDSIDE', to: 'Practice/Bedside', name: 'Bedside', total: 0, on: () => typeof bsOn === 'function' && bsOn() && db.sections.Bedside !== false },
   { id: 'skills', sign: 'SKILLS', to: 'Practice/OSCE', name: 'OSCE', total: 0, on: () => db.sections.OSCE !== false }];
 const hospDone = (r) => { const g = db.game && typeof db.game === 'object' ? db.game[r.id] : null; return Math.max(0, Math.min(r.total, Math.floor(Number(g && g.shifts)) || 0)); };
@@ -77,7 +73,7 @@ function hospCorr(only) {
 // about games (Sofia, same evening: "not at all in ur face if u dont want to use them"); Games is a tile on More.
 // Favourites are picked on the Games page or in Customise Home. Anything in db.favGames that is not a working game is ignored.
 const BEAT_IC = '<path d="M2 12h4l2-5 3 10 3-8 2 3h6"/>';
-const gameList = () => [...HOSP_ROOMS.filter(r => r.on()).map(r => [r.id, r.id === 'pharm' ? 'Golden Hour' : r.name]), ...(typeof petOn === 'function' && petOn() ? [['beat', 'Beat runner']] : [])];
+const gameList = () => [...HOSP_ROOMS.filter(r => r.on()).map(r => [r.id, r.name]), ...(typeof petOn === 'function' && petOn() ? [['beat', 'Beat runner']] : [])];
 const gameFavs = () => { const ok = gameList().map(g => g[0]); return (Array.isArray(db.favGames) ? db.favGames : []).filter((k, i, a) => typeof k === 'string' && ok.includes(k) && a.indexOf(k) === i); };
 const beatTile = () => `<button class="mtile" data-a="petgame" data-v="more"><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true">${BEAT_IC}</svg></span><span class="hl2">Beat runner</span></button>`;
 function gameFavPick(label) {
@@ -106,6 +102,8 @@ const PLACES = () => { const has = (id) => gameList().some(g => g[0] === id), se
   ['Questions', 'Practice: exam-style', 'Practice/Questions', 'questions sba quiz', sec('Questions')],
   ['Exam', 'Practice: timed, answers at the end', 'Practice/Exam', 'exam mock paper timed', sec('Exam')],
   ['Flashcards', 'Practice: review and Anki', 'Practice/Flashcards', 'flashcards anki', sec('Flashcards')],
+  ['ECGs', 'Links: the best places to read them', 'Links/Imaging and ECGs', 'ecg ecgs ekg electrocardiogram heart tracing', db.pages.Links !== false],
+  ['X-rays and scans', 'Links: cases and tutorials', 'Links/Imaging and ECGs', 'chest x-ray chest xray chest x ray cxr xrays xray x-ray x-rays x ray radiology imaging ct scan mri scans abdominal xray', db.pages.Links !== false],
   ['Calculators', 'Every calculator in Mess', 'Tools', 'calculators scores', db.pages.Tools !== false]
 ].filter(p => p[4]); };
 // Found when what was typed starts a word (or run of words) in its list: "psa", "game", "golden h".

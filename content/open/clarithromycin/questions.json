@@ -7,7 +7,7 @@
    "id": "clari-sba-simva",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Interactions",
+   "story_step": "What does it clash with?",
    "stem": "A 67-year-old man with a penicillin allergy is prescribed 5 days of clarithromycin for a chest infection. He takes simvastatin, ramipril, paracetamol and a thiazide-like diuretic. His ECG and potassium are normal.",
    "task": "What should be done about his regular medicines?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "clari-sba-qt",
    "kind": "why",
    "answer_first": true,
-   "story_step": "The heart",
+   "story_step": "Why ask about the heart?",
    "stem": "A 78-year-old woman with heart failure starts clarithromycin for pneumonia. Two days later she collapses. Her monitor shows a polymorphic broad-complex tachycardia that stops by itself. Her ECG shows a QT interval that is much longer than on admission. Her potassium is 3.0 mmol/L.",
    "task": "Which action of clarithromycin best explains this?",
    "options": [
@@ -115,109 +115,100 @@
   },
   {
    "id": "clari-sba-azithro",
-   "kind": "tell apart",
+   "kind": "why",
    "answer_first": true,
-   "story_step": "Interactions",
-   "stem": "A 59-year-old man takes atorvastatin after a stroke. He needs a macrolide for a chest infection. His ECG is normal. A pharmacist says that one macrolide is less likely than clarithromycin to raise the level of his statin.",
-   "task": "Which property of azithromycin explains this?",
+   "story_step": "What does it clash with?",
+   "stem": "A 72-year-old man takes rivaroxaban for atrial fibrillation. He is given clarithromycin for a chest infection. Five days later he has nosebleeds and dark stools. His kidney function has not changed.",
+   "task": "Which effect of clarithromycin best explains the bleeding?",
    "options": [
     {
-     "t": "It does not inhibit CYP3A4",
+     "t": "It inhibits CYP3A4 and P-glycoprotein",
      "role": "key",
      "rows": [
-      18,
-      19
+      21
      ]
     },
     {
-     "t": "It does not act on the ribosome",
-     "role": "do not",
+     "t": "It induces CYP3A4 in the liver",
+     "role": "elsewhere",
      "rows": [
-      26,
-      3
+      21
      ],
-     "why": "Azithromycin works in the same way as clarithromycin."
+     "why": "Clarithromycin inhibits this enzyme; it does not induce it."
     },
     {
-     "t": "It does not affect the QT interval",
-     "role": "do not",
+     "t": "It blocks vitamin K recycling",
+     "role": "elsewhere",
      "rows": [
-      13,
-      18
+      21
      ],
-     "why": "Azithromycin should also be avoided in people with a prolonged QT interval."
+     "why": "The interaction is a raised blood level of rivaroxaban."
     },
     {
-     "t": "It does not belong to the macrolides",
-     "role": "do not",
+     "t": "It blocks platelet ADP receptors",
+     "role": "elsewhere",
      "rows": [
-      26,
-      2
+      21
      ],
-     "why": "Azithromycin is a macrolide, like clarithromycin and erythromycin."
+     "why": "Clarithromycin acts on the enzyme and transporter that handle rivaroxaban."
     },
     {
-     "t": "It does not treat chest infections",
-     "role": "do not",
+     "t": "It suppresses platelet production",
+     "role": "elsewhere",
      "rows": [
-      26,
-      18
+      21
      ],
-     "why": "It works in the same way as clarithromycin and has wider uses, including sexually transmitted infections."
+     "why": "The interaction is a raised level of rivaroxaban."
     }
    ],
-   "idea": "Clarithromycin inhibits CYP3A4, whereas azithromycin does not."
+   "idea": "Erythromycin and clarithromycin inhibit CYP3A4 and P-glycoprotein, which can raise the peak blood concentration of rivaroxaban."
   },
   {
    "id": "clari-sba-mg",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and advice",
-   "stem": "A 44-year-old woman with cellulitis has a penicillin allergy, and clarithromycin is being considered. She has hay fever, migraine, ocular and limb weakness that worsens through the day and is treated with pyridostigmine, and a family history of coeliac disease.",
-   "task": "Which condition is the main concern with clarithromycin?",
+   "story_step": "What do you tell them?",
+   "stem": "A 44-year-old woman with myasthenia gravis, stable for two years on pyridostigmine, is given clarithromycin for cellulitis of the leg. Three days later the leg is much better, but she has drooping eyelids, double vision and arm weakness that worsens through the day. She has no sweating, diarrhoea or drooling, and has not changed her pyridostigmine dose.",
+   "task": "What is the most likely cause of her new symptoms?",
    "options": [
     {
-     "t": "Myasthenia gravis",
+     "t": "Worsening of myasthenia by clarithromycin",
      "role": "key",
      "rows": [
       14
      ]
     },
     {
-     "t": "Penicillin allergy",
+     "t": "Cholinergic crisis from pyridostigmine",
      "role": "elsewhere",
      "rows": [
-      6,
       14
      ],
-     "why": "This is a reason to use clarithromycin, which is sometimes used in penicillin allergy."
+     "why": "She has not changed the dose and has no sweating, diarrhoea or drooling."
     },
     {
-     "t": "Cellulitis",
+     "t": "Spread of infection to the brain",
      "role": "elsewhere",
      "rows": [
-      5,
       14
      ],
-     "why": "Clarithromycin is used to treat skin problems such as cellulitis."
+     "why": "Her infection is improving, and clarithromycin can worsen the myasthenia she already has."
     },
     {
-     "t": "Family history of coeliac disease",
+     "t": "Botulism from a wound infection",
      "role": "elsewhere",
      "rows": [
-      15,
       14
      ],
-     "why": "Past diarrhoea on antibiotics would matter; a family history of coeliac disease is not a listed concern."
+     "why": "Her wound is improving, and she has known myasthenia that clarithromycin can worsen."
     },
     {
-     "t": "Migraine",
+     "t": "Stroke affecting the brainstem",
      "role": "elsewhere",
      "rows": [
-      12,
       14
      ],
-     "why": "Heart rhythm problems are a concern with clarithromycin; migraine is not one of the listed conditions."
+     "why": "Clarithromycin can worsen the myasthenia she already has, and this fits the timing."
     }
    ],
    "idea": "Clarithromycin can make the symptoms of myasthenia gravis worse."

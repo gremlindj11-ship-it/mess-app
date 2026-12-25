@@ -31,7 +31,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { objs, REGISTER } from './rights.mjs';
+import { objs, REGISTER, journalRefused } from './rights.mjs';
 import { figures, kindOf, tokens, inSentence, nearIn, clean } from './check-numbers.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), OPEN = join(ROOT, 'content', 'open'), SRC = join(ROOT, 'content', 'open-sources');
@@ -65,7 +65,8 @@ export function variants(raw) {
 // The phrases that name what the statement is about: its subject when short, and the topic's name; British and American spellings
 export function subjectPhrases(subject, topic) {
   const tidy = (s) => String(s || '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' -]+/g, ' ').replace(/^(the|a|an|most|some|many|people with|untreated|severe|acute|chronic)\s+/, '').replace(/\s+/g, ' ').trim();
-  const base = [tidy(subject), tidy(topic)].filter((p, i, a) => p && p.split(' ').length <= 4 && a.indexOf(p) === i), out = new Set(base);
+  const base = [tidy(subject), tidy(topic)].filter((p, i, a) => p && p.split(' ').length <= 4 && a.indexOf(p) === i); if (!base.length && tidy(topic)) base.push(tidy(topic)); // a long name is still better than none
+  const out = new Set(base);
   for (const p of base) for (const [uk, us] of SYN) { if (p.includes(uk)) out.add(p.replaceAll(uk, us)); }
   return [...out];
 }
@@ -141,7 +142,7 @@ async function get(u, as = 'json', what = 'other', headers = {}) {
 }
 async function epmcSearch(query, n = 8) {
   const d = await once('s' + n + query, () => get(`${EPMC}/search?` + new URLSearchParams({ query, format: 'json', pageSize: String(n), resultType: 'lite' }), 'json', 'search'));
-  return ((d && d.resultList && d.resultList.result) || []).filter(x => x.pmcid).map(x => ({ id: String(x.pmcid).toUpperCase(), title: x.title || '', licence: x.license || 'cc by or cc0 (search filter)', authors: x.authorString || '' }));
+  return ((d && d.resultList && d.resultList.result) || []).filter(x => x.pmcid && !journalRefused({ journal: x.journalTitle, doi: x.doi })).map(x => ({ id: String(x.pmcid).toUpperCase(), title: x.title || '', licence: x.license || 'cc by or cc0 (search filter)', authors: x.authorString || '' }));
 }
 const epmcXml = (pmcid) => once('t' + pmcid, async () => { const x = await get(`${EPMC}/${pmcid}/fullTextXML`, 'text', 'fulltext'); return x ? { xml: x, text: plain(x) } : { xml: '', text: '' }; });
 const ownMeta = (own) => once('m' + own, async () => {

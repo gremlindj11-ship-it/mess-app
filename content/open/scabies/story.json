@@ -5,110 +5,160 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the mite, why itching starts late, where to look for burrows, how scabies differs in older people, crusted scabies, treatment of the patient and contacts, and itch afterwards.",
   "not_covered": "The gaps list ivermectin dosing, treatment in pregnancy and outbreak control.",
-  "idea": "Scabies is a mite infestation spread by close skin contact; the itch is a hypersensitivity reaction, and everyone in the home is treated at the same time.",
+  "idea": "A mite burrows into the skin, but most of the misery is the immune system reacting to what it leaves behind. That is why it itches so much.",
   "idea_rows": [
-    2,
-    4,
+    3,
     7,
-    24
+    9
   ],
+  "predict": {
+    "q": "Scabies gets mistaken for eczema and treated with a steroid. What can happen?",
+    "opts": [
+      "The itch goes and the mites die",
+      "It can turn into crusted scabies",
+      "Nothing, steroids make no difference"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Misdiagnosing classic scabies and treating it with steroids may worsen symptoms and cause progression to crusted scabies.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "Why is it risky to treat scabies with a steroid by mistake?",
+    "check": [
+      "It may make the symptoms worse",
+      "It can progress to crusted scabies",
+      "Crusted scabies holds many mites and is harder to treat"
+    ],
+    "rows": [
+      19,
+      15
+    ]
+  },
   "steps": [
     {
-      "h": "A mite in the skin",
-      "bridge": "Scabies is an infestation with the mite Sarcoptes scabiei.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Female mites burrow into the skin and lay eggs that hatch into larvae."
-        },
-        {
-          "row": 4,
-          "short": "It is usually spread through close skin-to-skin contact."
-        },
-        {
-          "row": 5,
-          "short": "People who live or work closely together, as in nurseries, university halls and nursing homes, are more at risk; sexual contact also spreads it."
-        },
-        {
-          "row": 6,
-          "short": "It has nothing to do with poor hygiene."
-        }
-      ]
-    },
-    {
-      "h": "Why the itch comes late",
-      "bridge": "Typical lesions stem from a hypersensitivity response to mite products.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 8,
-          "short": "A first infestation is usually silent at first, until sensitisation to mite antigens causes itching; later infestations itch much sooner."
-        }
-      ]
-    },
-    {
-      "h": "The rash and the burrow",
-      "bridge": "The itching is intense, especially at night.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 9,
-          "short": "There is also a raised rash or spots."
+          "short": "Intense itching, worst at night, with a raised rash or spots."
         },
         {
           "row": 10,
-          "short": "It often affects the finger webs, wrists, underarms, waist, groin and bottom, and usually spares the head and neck."
+          "short": "Check between the fingers, wrists, armpits, waist, groin and bottom. It usually spares the head and neck."
+        },
+        {
+          "row": 12,
+          "short": "Look for burrows, especially on the finger webs, breasts and genitals."
+        },
+        {
+          "row": 35,
+          "short": "Burrows, thin brown-grey lines in the skin, are the giveaway sign."
+        },
+        {
+          "row": 13,
+          "short": "In older people and young children it can reach the head, neck, palms and soles."
+        },
+        {
+          "row": 34,
+          "short": "The first time, there are no symptoms for weeks. If they catch it again, it itches much sooner."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "A primary infestation is usually asymptomatic for the incubation period of 4–6 weeks; with subsequent infestations symptoms develop much more rapidly."
         },
         {
           "row": 11,
           "short": "Burrows, thin brown-grey lines, are the pathognomonic sign of ordinary scabies."
-        },
-        {
-          "row": 12,
-          "short": "Burrows are commonly seen on the hands, particularly the finger webs, and on the breasts and genitals."
-        },
-        {
-          "row": 13,
-          "short": "Older people and young children may have a rash on the head, neck, palms and soles."
         }
       ]
     },
     {
-      "h": "Easy to miss",
-      "bridge": "Scabies is usually diagnosed clinically.",
-      "section": "Investigations",
+      "h": "When is it easy to miss?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 18,
-          "short": "Skin scraping and microscopy can confirm it, but a negative result should not be taken to exclude it."
-        },
-        {
-          "row": 14,
-          "short": "Some older adults in long-term care, especially with cognitive impairment, may have no symptoms."
+          "row": 19,
+          "short": "Treating it with steroids by mistake may turn it into crusted scabies."
         },
         {
           "row": 15,
-          "short": "Crusted scabies: scaly rash and thick crusts full of mites, with heavy shedding; itching may be absent."
+          "short": "Crusted scabies: thick, scaly crusts full of mites. It may not itch, and it is harder to treat."
         },
         {
           "row": 16,
-          "short": "Crusted scabies often follows a weak immune response, genetic predisposition or treatment such as corticosteroids."
+          "short": "It often follows a weak immune system or steroid treatment."
+        },
+        {
+          "row": 14,
+          "short": "Some older people in care homes, especially with cognitive impairment, have no symptoms at all."
+        },
+        {
+          "row": 20,
+          "short": "It can make eczema or psoriasis worse."
         }
       ]
     },
     {
-      "h": "Treat everyone together",
-      "bridge": "Diagnosed scabies should be treated promptly.",
+      "h": "Do you need a test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Usually not. It is a clinical diagnosis."
+        },
+        {
+          "row": 18,
+          "short": "A skin scraping can confirm it, but a negative one doesn't rule it out."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
+          "row": 30,
+          "short": "Permethrin cream or malathion liquid, both sold in pharmacies. Ivermectin tablets need a prescription."
+        },
+        {
+          "row": 31,
+          "short": "Cover the whole body, including the scalp and face but not around the eyes, then repeat it."
+        },
+        {
+          "row": 32,
+          "short": "Treat everyone in the home at the same time, even without symptoms."
+        },
+        {
+          "row": 33,
+          "short": "Recent sexual contacts should be treated too."
+        },
+        {
+          "row": 26,
+          "short": "No sex or close contact until treatment is finished, and no sharing bedding, clothes or towels."
+        },
+        {
+          "row": 28,
+          "short": "Crusted scabies may need permethrin and oral ivermectin, with specialist advice."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Scabies treatment needs repeating 7 days after the first application."
+        },
+        {
           "row": 21,
-          "short": "Options are permethrin cream, malathion aqueous liquid and oral ivermectin."
+          "short": "Treatments are permethrin 5% cream, malathion aqueous 0.5% liquid and ivermectin 3 mg oral tablets."
         },
         {
           "row": 22,
-          "short": "The cream or lotion covers the whole body, including scalp and face but not around the eyes, and is repeated."
+          "short": "The cream or lotion is applied over the whole body, including scalp and face but not around the eyes, and repeated 7 days later."
         },
         {
           "row": 24,
@@ -116,34 +166,53 @@
         },
         {
           "row": 25,
-          "short": "Recent sexual contacts should also be treated."
-        },
-        {
-          "row": 26,
-          "short": "No sex or close contact until the full course is complete, and no sharing of bedding, clothing or towels."
-        },
-        {
-          "row": 28,
-          "short": "Crusted scabies may need both permethrin and oral ivermectin, with specialist advice."
+          "short": "Anyone they have had sexual contact with in the past 8 weeks should also be treated."
         }
       ]
     },
     {
-      "h": "Afterwards",
-      "bridge": "Itching can carry on after treatment has worked.",
+      "h": "Why does it itch?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Female mites burrow into the skin and lay eggs."
+        },
+        {
+          "row": 7,
+          "short": "The lesions come mostly from a hypersensitivity reaction to what the mites produce."
+        },
+        {
+          "row": 4,
+          "short": "It usually spreads by close skin contact."
+        },
+        {
+          "row": 5,
+          "short": "Nurseries, university halls and nursing homes are common places to catch it."
+        },
+        {
+          "row": 6,
+          "short": "It has nothing to do with poor hygiene."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Scabies is an infestation with the mite Sarcoptes scabiei, whose female mites burrow."
+        }
+      ]
+    },
+    {
+      "h": "Why is it still itching afterwards?",
       "section": "Complications",
       "pts": [
         {
           "row": 27,
-          "short": "Itch may persist for weeks; emollients help, and oral antihistamines or mild topical corticosteroids may be used in some cases."
+          "short": "Itching after treatment is common and may go on for some time. Use emollients."
         },
         {
           "row": 29,
-          "short": "Scratching can break the skin and lead to secondary bacterial infection."
-        },
-        {
-          "row": 19,
-          "short": "Treating unrecognised scabies with steroids may worsen it and cause crusted scabies."
+          "short": "Broken skin can get infected with group A strep or Staphylococcus aureus."
         }
       ],
       "read_more": [
@@ -155,9 +224,21 @@
     }
   ],
   "remember": [
-    "Intense itching at night with burrows in the finger webs points to scabies.",
-    "Everyone in the home needs treatment at the same time, even without symptoms.",
-    "A negative skin scraping should not be taken to exclude scabies."
+    "Steroids given by mistake can turn scabies into crusted scabies.",
+    "The rash usually spares the head and neck, except in older people and young children.",
+    "Scabies has nothing to do with poor hygiene."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      6
+    ]
   ],
   "moves": [
     {
@@ -178,5 +259,6 @@
     {
       "t": "What to do when treatment fails"
     }
-  ]
+  ],
+  "trim": true
 }

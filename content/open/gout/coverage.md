@@ -2,13 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 19. Checked by at least one checker: 14. **Agreed by two: 12.**
-- Checklist items: 29. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 4.
+- Statements written: 40. Checked by at least one checker: 19. **Agreed by two: 12.**
+- Checklist items: 45. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 20. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gout | 14 | 12 |
-| pmc12226355 | 5 | 0 |
+| pmc12226355 | 19 | 0 |
+| pmc13480399 | 4 | 0 |
+| nhs-allopurinol-questions | 1 | 0 |
+| pmc3906026 | 1 | 0 |
+| pmc8174391 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -41,3 +45,19 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 27 | Must know | Ruling out an infected joint | written, not agreed | 16 |
 | 28 | Must know | Who should not have an NSAID, and the alternatives | written, not agreed | 17, 18, 19 |
 | 29 | Audit | Crystals under the microscope | written, not agreed | 20 |
+| 30 | Must know | A normal urate level during a flare | written, not agreed | 21, 22 |
+| 31 | Must know | What not to stop during a flare | written, not agreed | 23 |
+| 32 | Treatment | The first-choice urate-lowering medicine | written, not agreed | 24 |
+| 33 | Treatment | Starting allopurinol low and going up slowly | written, not agreed | 25, 26 |
+| 34 | Treatment | Preventing flares when urate lowering starts | written, not agreed | 27, 28, 29 |
+| 35 | Treatment | The urate target | written, not agreed | 30 |
+| 36 | Must know | Allopurinol with azathioprine | written, not agreed | 31 |
+| 37 | Must know | The rare severe reaction to allopurinol | written, not agreed | 32 |
+| 38 | Treatment | High urate with no symptoms | written, not agreed | 33 |
+| 39 | Confused with | How pseudogout differs | written, not agreed | 34, 35 |
+| 40 | Often missed | How often gout is undertreated | written, not agreed | 36 |
+| 41 | Must know | Steroids and an infected joint | written, not agreed | 37 |
+| 42 | Must know | Not combining oral steroids with an NSAID | written, not agreed | 38 |
+| 43 | Often missed | Medicines that raise urate | written, not agreed | 39 |
+| 44 | Treatment | Choosing between the flare medicines | written, not agreed | 40 |
+| 45 | Confused with | Bleeding into a joint | written, not agreed | 41 |

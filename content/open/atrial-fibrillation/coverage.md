@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 23. **Agreed by two: 20.**
-- Checklist items: 43. **With an agreed statement: 5.** Partly: 20. Written but not agreed: 9. Nothing found in the sources: 9.
+- Statements written: 39. Checked by at least one checker: 38. **Agreed by two: 22.**
+- Checklist items: 46. **With an agreed statement: 7.** Partly: 20. Written but not agreed: 10. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,8 +13,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8878614 | 1 | 1 |
 | pmc7218776 | 1 | 1 |
 | pmc9225082 | 2 | 0 |
-| pmc8348761 | 2 | 0 |
-| pmc12633848 | 2 | 0 |
+| pmc8348761 | 4 | 1 |
+| pmc12633848 | 4 | 1 |
+| pmc10188272 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -57,7 +58,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Elsewhere in the world | Atrial fibrillation in rheumatic heart disease in endemic settings | partly | 23 |
 | 38 | Elsewhere in the world | Atrial fibrillation in Chagas heart disease in endemic settings | partly | 24 |
 | 39 | Must know | Anticoagulation before cardioversion | written, not agreed | 27, 28 |
-| 40 | Must know | What to do when someone is unstable | written, not agreed | 29 |
+| 40 | Must know | What to do when someone is unstable | agreed | 29, 36 |
 | 41 | Must know | Who is offered an anticoagulant | written, not agreed | 30, 31, 32 |
-| 42 | Audit | What the ECG shows | written, not agreed | 33 |
+| 42 | Audit | What the ECG shows | agreed | 33, 37 |
 | 43 | Audit | Rate control | written, not agreed | 34, 35 |
+| 44 | Definition | The patterns are about rhythm and not symptoms | written, not agreed | 38 |
+| 45 | Investigations | Thyroid tests in lone AF | written, not agreed | 39 |
+| 46 | Management | Waiting in recent-onset AF | written, not agreed | 40 |

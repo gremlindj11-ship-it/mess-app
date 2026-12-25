@@ -7,12 +7,13 @@
 // the GMC MLA content map (app/assets/curricula.js). A name only counts as a whole word; a topic's own names don't count.
 // The kind is set by rule from the row's step and wording, never by a model: looks like, leads to, comes from,
 // treated together, or mentions (when no rule fits; read the row). Nobody adds a link by hand.
+import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
 
-const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open'), OUT = process.argv[2] || OPEN;
+const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open'), OUT = process.argv[2] || OPEN;
 const load = (f, name) => { const c = {}; vm.runInNewContext(readFileSync(join(ROOT, f), 'utf8') + `;this.out=${name}`, c); return c.out; };
 const csv = (text) => { const rows = []; let row = [], f = '', q = false; text = text.replace(/^﻿/, '');
   for (let i = 0; i < text.length; i++) { const c = text[i];

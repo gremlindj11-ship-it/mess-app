@@ -4,45 +4,10 @@
  "written": "2026-12-12",
  "questions": [
   {
-   "id": "chl-no-symptoms",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "A silent STI",
-   "stem": "A 22-year-old man had sex without a condom with a new partner last month. He feels completely well and asks if he needs a chlamydia test.",
-   "task": "Which answer is most accurate?",
-   "options": [
-    {
-     "t": "Yes: most people with chlamydia have no symptoms",
-     "role": "key",
-     "rows": [
-      5,
-      10
-     ]
-    },
-    {
-     "t": "No: chlamydia causes obvious discharge",
-     "role": "elsewhere",
-     "rows": [
-      5
-     ],
-     "why": "Most people with chlamydia have no symptoms, so feeling well does not rule it out."
-    },
-    {
-     "t": "No: only people with symptoms can be tested",
-     "role": "elsewhere",
-     "rows": [
-      10
-     ],
-     "why": "People without symptoms can still be tested, including with a home self-test kit."
-    }
-   ],
-   "idea": "Most people with chlamydia have no symptoms, and people without symptoms can still be tested."
-  },
-  {
    "id": "chl-partners",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Test, treat, test again",
+   "story_step": "Why is the test positive again?",
    "stem": "A woman has just tested positive for chlamydia and started antibiotics. She has a regular partner.",
    "task": "What is the best advice about sex?",
    "options": [
@@ -73,45 +38,10 @@
    "idea": "People with chlamydia should avoid sex until they and any partner have finished treatment and tests show the infection has gone."
   },
   {
-   "id": "chl-untreated",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "If it is not treated",
-   "stem": "A student asks why it matters to treat chlamydia in someone with a womb, even when there are no symptoms.",
-   "task": "Which answer is most accurate?",
-   "options": [
-    {
-     "t": "It can lead to pelvic inflammatory disease and infertility",
-     "role": "key",
-     "rows": [
-      15
-     ]
-    },
-    {
-     "t": "It clears up on its own within weeks",
-     "role": "elsewhere",
-     "rows": [
-      2,
-      15
-     ],
-     "why": "Untreated chlamydia can cause serious health problems, including pelvic inflammatory disease."
-    },
-    {
-     "t": "It mainly causes long-term high blood pressure",
-     "role": "elsewhere",
-     "rows": [
-      15
-     ],
-     "why": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
-    }
-   ],
-   "idea": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
-  },
-  {
    "id": "chl-sba-liver",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "If it is not treated",
+   "story_step": "Where can it spread?",
    "stem": "A 21-year-old woman has had lower abdominal pain and vaginal discharge for two weeks. For two days she has also had sharp pain under her right ribs that is worse when she breathes in. She has a low fever and tenderness when her cervix is moved. Liver blood tests, chest X-ray and gallbladder ultrasound are normal. A pregnancy test is negative. Her chlamydia test is positive.",
    "task": "What best explains the pain under her ribs?",
    "options": [
@@ -163,7 +93,7 @@
    "id": "chl-sba-lgv",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Symptoms when there are any",
+   "story_step": "How would anyone know?",
    "stem": "A 36-year-old man has had rectal pain, bloody discharge and a constant urge to pass stool for three weeks. He has receptive anal sex with men. He has tender, swollen lymph nodes in his left groin. A small painless sore on his skin near the anus healed last month. His rectal swab is positive for chlamydia. Tests for gonorrhoea, syphilis, herpes and mpox are negative.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -214,7 +144,7 @@
    "id": "chl-sba-infant",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "If it is not treated",
+   "story_step": "How would anyone know?",
    "stem": "A 7-week-old girl has had bouts of short, sharp coughs for ten days. She is feeding fairly well and has no fever. She had sticky, red eyes when she was a week old. She was born vaginally at term, and her mother had no STI tests in pregnancy. Her breathing is fast. A chest X-ray shows overinflated lungs with patchy shadowing on both sides. Tests for whooping cough and respiratory viruses are negative.",
    "task": "What is the most likely cause?",
    "options": [
@@ -267,7 +197,7 @@
    "id": "chl-sba-pregnancy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Test, treat, test again",
+   "story_step": "Which sample, which antibiotic?",
    "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
    "task": "What is the most appropriate treatment for her?",
    "options": [
@@ -320,7 +250,7 @@
    "id": "chl-sba-early-test",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Test, treat, test again",
+   "story_step": "Why is the test positive again?",
    "stem": "A 20-year-old woman finished a full course of doxycycline for genital chlamydia five days ago and missed no doses. She has no symptoms. Her only partner was treated at the same time, and they have not had sex since. She used a home kit yesterday because she was worried, and the nucleic acid amplification test (NAAT) is positive.",
    "task": "What is the most likely explanation for the positive result?",
    "options": [
@@ -374,7 +304,7 @@
    "id": "chl-sba-joints",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "If it is not treated",
+   "story_step": "Where can it spread?",
    "stem": "A 27-year-old man has a swollen left knee and right ankle, a swollen second toe and pain in his right heel. These began a week ago. Three weeks ago he had burning on passing urine, which settled, and he had a new sexual partner before that. He has no fever, rash or bowel symptoms. Fluid from his knee contains white cells but no crystals, and culture shows no growth.",
    "task": "Which test is most likely to identify the underlying cause?",
    "options": [

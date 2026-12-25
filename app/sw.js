@@ -60,6 +60,7 @@ const F=[
 'js/game/pharmacy.js',
 'js/game/chart.js',
 'js/game/shelf.js',
+'js/game/wardpaint.js',
 'js/game/ward.js',
 'js/exam.js',
 'js/candle.js',
@@ -67,16 +68,21 @@ const F=[
 'js/game/bay.js',
 'js/game/bedside.js',
 'js/game/game.css',
+'js/qdata.js',
+'js/qdata.css',
+'js/ecgview.js',
 'js/steps.js',
 'js/buildup.js',
 'js/curricula.js',
 'js/inpractice.js',
+'js/find.js',
 'js/symptoms.js',
 'js/route.js',
 'js/diagrams.js',
 'js/placement.js',
 'js/logs.js',
 'js/logsmart.js',
+'js/skills.js',
 'js/logs.css',
 'js/profile.js',
 'js/import.js',
@@ -110,12 +116,6 @@ const F=[
 'assets/curricula.js',
 'assets/evidence.js',
 'assets/ts-fsrs.js',
-'assets/pdf.min.js',
-'assets/pdf.worker.min.js',
-'assets/jszip.min.js',
-'assets/mermaid.min.js',
-'assets/sql-asm.js',
-'assets/fzstd.js',
 'fonts/fonts.css',
 'fonts/architects-daughter-latin-400-normal.woff2',
 'fonts/architects-daughter-latin-ext-400-normal.woff2',
@@ -126,8 +126,11 @@ const F=[
 'fonts/geist-mono-latin-wght-normal.woff2',
 'fonts/geist-mono-latin-ext-wght-normal.woff2',
 ];
+// The file readers (PDF, PowerPoint and Word, Anki decks, diagrams): 6 MB most students never open. They are kept from the first time
+// one is used, in a cache of their own that a new version of Mess doesn't empty.
+const T='mess-tools',TOOL=/\/assets\/(pdf(\.worker)?\.min|jszip\.min|mermaid\.min|sql-asm|fzstd)\.js$/;
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F))));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!==T).map(x=>caches.delete(x))))));
 // Network first, so an online student always gets the newest Mess. Two ways back to the saved copy: no signal at all, and
 // (21 Dec 2026) a signal so weak that the page itself hasn't answered in SLOW ms, which used to leave a blank screen.
 // Once the page has come from the saved copy its files do too, for the next 30 seconds, so old and new files never mix.
@@ -135,7 +138,7 @@ const SLOW=4000;let slowTill=0;
 const kept=(q)=>caches.match(q).then(m=>m||(q.mode==='navigate'?caches.match('index.html'):undefined));
 self.addEventListener('fetch',e=>{
   const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||/\/assets\/voice\/[^/]+\.mp3$/.test(u.pathname))return;
-  let gaveUp=false;const net=()=>fetch(q).then(r=>{if(r.ok&&r.type==='basic'&&!gaveUp){const c=r.clone();caches.open(C).then(x=>x.put(q,c))}return r});
+  let gaveUp=false;const net=()=>fetch(q).then(r=>{if(r.ok&&r.type==='basic'&&!gaveUp){const c=r.clone();caches.open(TOOL.test(u.pathname)?T:C).then(x=>x.put(q,c))}return r});
   if(q.mode==='navigate'){const n=net();e.respondWith(Promise.race([n,new Promise(ok=>setTimeout(ok,SLOW)).then(()=>kept(q)).then(m=>{if(!m)return n;gaveUp=true;slowTill=Date.now()+30000;return m})]).catch(()=>kept(q)));n.catch(()=>{});return}
   if(Date.now()<slowTill){e.respondWith(kept(q).then(m=>m||net()));return}
   e.respondWith(net().catch(()=>kept(q)));

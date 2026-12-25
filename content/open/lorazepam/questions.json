@@ -7,7 +7,7 @@
    "id": "lor-sba-liver",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "What is it for?",
    "stem": "A 58-year-old man with jaundice, ascites and mild hepatic encephalopathy from alcohol-related cirrhosis develops tremor, sweating and agitation a day after admission. The team wants a benzodiazepine for alcohol withdrawal that is least likely to build up.",
    "task": "Which medicine is most suitable?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "lor-sba-withdrawal",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Dependence and stopping",
+   "story_step": "How do they stop?",
    "stem": "A 44-year-old woman took lorazepam every day for five months for severe anxiety. She stopped all her tablets three days ago. She now has tremor, palpitations, insomnia and confusion, and has just had her first seizure. Glucose and sodium are normal.",
    "task": "What is the most likely cause?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "lor-sba-opioid",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "What makes it dangerous?",
    "stem": "A 71-year-old woman takes modified-release morphine for cancer pain. She is very anxious and asks for lorazepam. The palliative care team has tried other measures without success and decides to prescribe it.",
    "task": "Which plan is safest?",
    "options": [
@@ -145,22 +145,22 @@
      "why": "Their effects on the central nervous system are additive."
     },
     {
-     "t": "Stopping morphine suddenly before the first dose",
-     "role": "do not",
+     "t": "Usual doses, with her morphine halved on the first day",
+     "role": "elsewhere",
      "rows": [
       16,
       15
      ],
-     "why": "If both are needed, they are given at the lowest doses with monitoring; her pain still needs treatment."
+     "why": "It is the benzodiazepine that should be at the lowest dose for the shortest time."
     },
     {
-     "t": "Regular flumazenil alongside both medicines",
-     "role": "do not",
+     "t": "Night-time doses only, with no extra checks",
+     "role": "elsewhere",
      "rows": [
-      19,
-      20
+      16,
+      15
      ],
-     "why": "Flumazenil is the antagonist to benzodiazepines, so it would cancel the effect she needs."
+     "why": "Her breathing needs careful monitoring whenever the two are used together."
     }
    ],
    "idea": "If a benzodiazepine and an opioid must be combined, use the lowest doses for the shortest time and monitor for respiratory depression."
@@ -169,7 +169,7 @@
    "id": "lor-sba-status",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "What is it for?",
    "stem": "A 30-year-old woman has been having a generalised tonic-clonic seizure for eight minutes in the emergency department. She has a working cannula. Oxygen is running and her glucose is 5.4 mmol/L. She has had no medicine yet.",
    "task": "Which treatment should be given first?",
    "options": [

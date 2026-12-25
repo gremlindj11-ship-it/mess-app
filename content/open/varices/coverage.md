@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 0.**
 - Checklist items: 26. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 26. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11843904 | 10 | 0 |
-| pmc10047815 | 31 | 0 |
+| pmc10047815 | 32 | 0 |
 | nhs-cirrhosis | 1 | 0 |
 | pmc11099229 | 2 | 0 |
 
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Management | Preventing the first bleed | written, not agreed | 20, 21, 22, 23 |
 | 13 | Management | Resuscitation and blood products | written, not agreed | 29, 30, 31, 32 |
 | 14 | Management | Vasoactive medicine and antibiotics | written, not agreed | 25, 26, 27 |
-| 15 | Management | Endoscopic treatment | written, not agreed | 33, 34, 35, 36 |
+| 15 | Management | Endoscopic treatment | written, not agreed | 33, 34, 35, 36, 46 |
 | 16 | Management | When bleeding cannot be controlled | written, not agreed | 38, 39 |
 | 17 | Management | Preventing another bleed | written, not agreed | 40, 41 |
 | 18 | Complications | Harms of band ligation | written, not agreed | 42 |

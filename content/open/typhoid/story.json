@@ -1,141 +1,199 @@
 {
   "topic": "Typhoid",
-  "shape": "mechanism",
+  "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how typhoid spreads, the slow fever, blood cultures, antibiotics and resistance, perforation, carriers and vaccination.",
   "not_covered": "The gaps list the first-choice antibiotic for the UK, stool clearance schedules and treatment of long-term carriers.",
-  "idea": "Typhoid is a systemic infection, usually caught abroad, that causes a rising fever; it is diagnosed on blood culture and treated with antibiotics.",
+  "idea": "Typhoid is swallowed in contaminated food or water, but the gut symptoms often come late. First comes a fever that climbs over days.",
   "idea_rows": [
-    2,
-    5,
-    12,
-    16
+    3,
+    6,
+    8
   ],
+  "predict": {
+    "q": "Someone back from Pakistan has had a fever climbing for a week, a headache and a cough. Which test do you want most?",
+    "opts": [
+      "A Widal test",
+      "Blood cultures, before antibiotics",
+      "A stool culture alone"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Blood cultures are the investigation of choice, ideally taken before antibiotics. The Widal test can be falsely positive.",
+    "rows": [
+      12,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why do you want blood cultures before antibiotics in suspected typhoid?",
+    "check": [
+      "Blood cultures are the investigation of choice",
+      "They are best taken before antibiotics",
+      "The Widal test can be falsely positive"
+    ],
+    "rows": [
+      12,
+      15
+    ]
+  },
   "steps": [
     {
-      "h": "From gut to blood",
-      "bridge": "Typhoid fever is a systemic infection with Salmonella Typhi.",
+      "h": "How does it get in?",
       "section": "Pathophysiology",
       "pts": [
         {
+          "row": 30,
+          "short": "It is caused by Salmonella enterica serovar Typhi."
+        },
+        {
           "row": 3,
-          "short": "It mainly spreads by food or water contaminated with faeces from someone who is ill or is a chronic carrier."
+          "short": "It is swallowed, in food or water contaminated by someone who is ill or a chronic carrier."
         },
         {
           "row": 4,
-          "short": "The bacteria invade the small intestine, survive inside macrophages, and spread through the blood to the liver, spleen, bone marrow and gallbladder."
+          "short": "It crosses the gut wall, survives inside macrophages, and spreads in the blood to the liver, spleen, bone marrow and gallbladder."
         }
       ]
     },
     {
-      "h": "A fever after travel",
-      "bridge": "In the UK, most patients have recently travelled to India, Pakistan or Bangladesh.",
+      "h": "How does it show itself?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 5,
+          "short": "Ask about travel. In the UK, most people with typhoid have recently been to India, Pakistan or Bangladesh."
+        },
+        {
           "row": 6,
-          "short": "The temperature may slowly worsen over days, with headache, cough, chills, aches, tiredness and poor appetite."
+          "short": "A high temperature that may climb slowly over days, with headache, cough, aches and poor appetite."
         },
         {
           "row": 7,
-          "short": "Constipation can occur."
+          "short": "It can cause constipation."
         },
         {
           "row": 8,
-          "short": "Abdominal pain and diarrhoea are common, but usually come after the other symptoms."
+          "short": "Tummy pain and diarrhoea are common, but usually come after the other symptoms."
         },
         {
           "row": 9,
-          "short": "Some people have light-pink spots, usually on the upper body, which can be hard to see on black or brown skin."
+          "short": "Some have light-pink spots on the upper body. They can be hard to see on black or brown skin."
+        },
+        {
+          "row": 11,
+          "short": "Rose spots, a slow pulse and constipation were uncommon in a UK study, so don't wait for them."
         },
         {
           "row": 28,
-          "short": "Malaria, dengue, influenza and tuberculosis can look similar."
+          "short": "The symptoms aren't specific: malaria, dengue, flu and TB can look the same."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Typhoid is described as causing enlargement of the spleen and relative bradycardia, meaning a pulse slower than expected for the fever."
         }
       ]
     },
     {
-      "h": "Culture the blood",
-      "bridge": "Blood cultures are the test of choice.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
           "row": 12,
-          "short": "They are best taken before antibiotics."
+          "short": "Blood cultures, ideally before any antibiotics."
         },
         {
           "row": 14,
-          "short": "They can miss cases, especially after earlier antibiotics."
+          "short": "They can still miss it, and antibiotics already taken make that more likely."
         },
         {
           "row": 13,
-          "short": "Stool and urine are tested as well."
+          "short": "Blood, stool and urine are all tested."
         },
         {
           "row": 15,
-          "short": "The Widal test can give false positives, because other bacteria carry the same antigens."
+          "short": "Be wary of the Widal test. Other bacteria can turn it positive."
         }
       ]
     },
     {
-      "h": "Antibiotics and public health",
-      "bridge": "Typhoid is treated with antibiotics.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
-          "row": 19,
-          "short": "Anyone unwell after travel to an area with typhoid needs urgent medical advice, even if vaccinated."
+          "row": 16,
+          "short": "With antibiotics."
         },
         {
           "row": 17,
-          "short": "Resistance is increasingly common, so sensitivity must be confirmed and treatment should be discussed with a specialist."
+          "short": "Get advice from microbiology or infectious diseases. Resistance is increasingly common, so confirm the sensitivities."
         },
         {
           "row": 21,
-          "short": "Typhoid is notifiable: doctors and laboratories must report it."
+          "short": "It is notifiable: doctors and laboratories must report it."
         },
         {
           "row": 22,
-          "short": "People who work with food, in healthcare or with young children may have to stay off work until stool tests are clear."
+          "short": "People who work with food, in healthcare or with young children may have to stay off until stool tests are clear."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "In one hospital study of typhoid, ceftriaxone was the antibiotic most often used, followed by azithromycin."
         }
       ]
     },
     {
-      "h": "When it goes wrong",
-      "bridge": "Untreated typhoid can cause internal bleeding or peritonitis.",
+      "h": "What goes wrong?",
       "section": "Complications",
       "pts": [
         {
-          "row": 20,
-          "short": "Sudden worsening abdominal pain, black or dark red stool, or vomiting blood needs 999 or A&E."
+          "row": 31,
+          "short": "Ulcers in Peyer's patches may bleed or perforate, especially without treatment."
         },
         {
-          "row": 24,
-          "short": "It may progress to intestinal perforation, hepatitis and septicaemia."
+          "row": 20,
+          "short": "Sudden worsening tummy pain, black or dark red stool, or vomiting blood: 999 or A&E."
         },
         {
           "row": 25,
-          "short": "Symptoms sometimes return after treatment, and then need further treatment."
+          "short": "Symptoms sometimes come back after treatment, and need treating again."
+        },
+        {
+          "row": 32,
+          "short": "Treated, but getting worse, not getting better, or it has come back: NHS 111."
         },
         {
           "row": 26,
-          "short": "A small number of people recover but go on spreading typhoid for months or years."
+          "short": "A few people recover but go on spreading it long afterwards."
         },
         {
           "row": 27,
-          "short": "In chronic carriers, the bacteria persist mainly in the gallbladder and are shed in stool from time to time."
+          "short": "In carriers it lives mainly in the gallbladder."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Untreated typhoid can cause internal bleeding or peritonitis."
         }
       ]
     },
     {
-      "h": "Before travel",
-      "bridge": "Clean water, careful food choices and hand washing help to prevent typhoid.",
+      "h": "What do you tell a traveller?",
       "section": "Management",
       "pts": [
         {
           "row": 29,
-          "short": "Vaccine is usually recommended before travel to a high-risk area, but typhoid can still occur after it."
+          "short": "Have the vaccine before a high-risk trip. It doesn't always protect, so food and hand hygiene still matter."
+        },
+        {
+          "row": 19,
+          "short": "Unwell after travelling to an area with typhoid: get urgent help from NHS 111, even if vaccinated."
         }
       ],
       "read_more": [
@@ -147,9 +205,21 @@
     }
   ],
   "remember": [
-    "A fever after travel needs urgent assessment, and malaria must be considered too.",
-    "A negative blood culture does not exclude typhoid, especially after antibiotics.",
-    "Sudden abdominal pain in typhoid suggests perforation."
+    "Fever after travel: ask where they went.",
+    "Blood cultures before antibiotics.",
+    "Sudden worse tummy pain or blood: 999 or A&E."
+  ],
+  "remember_rows": [
+    [
+      5,
+      6
+    ],
+    [
+      12
+    ],
+    [
+      20
+    ]
   ],
   "moves": [
     {
@@ -167,5 +237,6 @@
     {
       "t": "Treating long-term carriers"
     }
-  ]
+  ],
+  "trim": true
 }

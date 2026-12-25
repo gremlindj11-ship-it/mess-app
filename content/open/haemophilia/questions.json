@@ -7,7 +7,7 @@
    "id": "hae-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Confirming the diagnosis",
+   "story_step": "Which blood test?",
    "stem": "An 11-month-old boy who has just begun to cruise has a hot, swollen knee after a minor bump. He bruises easily. His mother's brother bled for days after a tooth extraction. Platelets and prothrombin time are normal, and the APTT is markedly prolonged.",
    "task": "Which test is most likely to confirm the diagnosis?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "hae-sba-head",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Bleeding emergencies",
+   "story_step": "Hospital now",
    "stem": "A 9-year-old boy with severe haemophilia A falls off his bicycle and hits his head. He is alert, with a small graze and no vomiting. His mother has his usual factor VIII at home and telephones for advice.",
    "task": "What should she be told to do first?",
    "options": [
@@ -82,13 +82,13 @@
      "why": "A head injury in haemophilia needs emergency hospital care."
     },
     {
-     "t": "Give ibuprofen for pain and book a clinic review",
-     "role": "do not",
+     "t": "Give his factor VIII, then watch him closely at home",
+     "role": "elsewhere",
      "rows": [
-      22,
-      20
+      20,
+      21
      ],
-     "why": "NSAIDs should not be taken, and a head injury needs emergency care."
+     "why": "A head injury also needs emergency hospital care."
     },
     {
      "t": "Wait for a brain scan before giving any treatment",
@@ -99,13 +99,12 @@
      "why": "Bleeding should, if possible, be treated straight away before going to hospital."
     },
     {
-     "t": "See the GP tomorrow for a factor level measurement",
-     "role": "do not",
+     "t": "Bring him in without treatment, as he looks well",
+     "role": "elsewhere",
      "rows": [
-      20,
-      11
+      21
      ],
-     "why": "The factor level is for diagnosis; a head injury needs emergency care now."
+     "why": "Treatment should be given straight away, before he travels."
     }
    ],
    "idea": "After a head injury in haemophilia, treat with the usual medicine if possible and then go straight to the emergency department."
@@ -114,9 +113,9 @@
    "id": "hae-sba-pain",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Living with haemophilia",
-   "stem": "A 27-year-old man with moderate haemophilia B has knee pain from long-standing joint damage. There is no new swelling and he has been taking something he bought from a supermarket.",
-   "task": "Which medicine should he be advised to stop?",
+   "story_step": "Living with it",
+   "stem": "A 27-year-old man with moderate haemophilia B has knee pain from long-standing joint damage. There is no new swelling. From a supermarket he has bought ibuprofen, paracetamol, cetirizine, senna and vitamin D tablets, and he takes them all.",
+   "task": "Which should he be advised to stop?",
    "options": [
     {
      "t": "Ibuprofen",
@@ -131,33 +130,31 @@
      "rows": [
       22
      ],
-     "why": "The advice is to avoid aspirin, ibuprofen and other NSAIDs; paracetamol is not one."
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
     },
     {
-     "t": "Tranexamic acid",
+     "t": "Cetirizine",
      "role": "elsewhere",
      "rows": [
-      17
+      22
      ],
-     "why": "This is one of the medicines used to treat haemophilia."
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
     },
     {
-     "t": "Factor IX concentrate",
+     "t": "Senna",
      "role": "elsewhere",
      "rows": [
-      3,
-      14
+      22
      ],
-     "why": "This replaces the clotting factor that he lacks."
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
     },
     {
-     "t": "Desmopressin",
+     "t": "Vitamin D",
      "role": "elsewhere",
      "rows": [
-      17,
-      18
+      22
      ],
-     "why": "This is one of the medicines used to treat haemophilia."
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
     }
    ],
    "idea": "People with haemophilia should not take aspirin, ibuprofen or other NSAIDs."
@@ -166,7 +163,7 @@
    "id": "hae-sba-pro",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Replacing the factor",
+   "story_step": "Put the factor back",
    "stem": "A 2-year-old boy has severe haemophilia A. He has had two bleeds into his right ankle this year. Both settled after prompt factor VIII. There are no inhibitors. His parents ask how to protect the joint.",
    "task": "What is the most appropriate long-term plan?",
    "options": [
@@ -218,7 +215,7 @@
    "id": "hae-sba-inh",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Living with haemophilia",
+   "story_step": "Living with it",
    "stem": "A 6-year-old boy with severe haemophilia A has done well on factor VIII injections since infancy. Over two months his bleeds have become more frequent and the usual dose no longer works, although his parents have given every injection.",
    "task": "What is the most likely explanation?",
    "options": [

@@ -1,82 +1,84 @@
 {
+  "trim": true,
   "topic": "Indapamide",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how thiazide and thiazide-like diuretics act, what indapamide treats, low potassium and sodium, glucose, calcium and urate changes, interactions and blood tests.",
-  "not_covered": "The gaps list how often sodium and potassium are checked, the kidney function at which it stops working, and how low sodium is corrected.",
-  "idea": "Indapamide is a diuretic for high blood pressure; low potassium is its main serious risk, and thiazide-type diuretics are a leading cause of low sodium.",
+  "not_covered": "The gaps list how often sodium, potassium and kidney function are checked, the kidney function at which it stops working, and how low sodium is corrected.",
+  "idea": "It makes the kidneys let go of more salt and water. Blood pressure falls, but the blood's chemistry can shift.",
   "idea_rows": [
+    2,
+    3,
     4,
-    5,
-    9
+    7
   ],
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Indapamide is a diuretic, so it makes people pass more urine.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Thiazide and thiazide-like diuretics block the sodium-chloride transporter in the distal convoluted tubule, so more salt is excreted."
+          "short": "It blocks a salt pump in the distal tubule, so more sodium leaves in the urine."
         },
         {
           "row": 13,
-          "short": "Passing urine more often at first should settle."
+          "short": "They may pass urine more often at first. That should settle."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Indapamide is used to manage high blood pressure.",
+      "h": "What is it for?",
+      "section": "Management",
       "pts": [
         {
           "row": 4,
-          "short": "Lowering blood pressure helps reduce the risk of heart attacks and stroke."
+          "short": "High blood pressure. It helps lower the risk of a heart attack or stroke."
         },
         {
           "row": 21,
-          "short": "It is taken in the morning."
+          "short": "It goes in the morning."
         }
       ]
     },
     {
-      "h": "Side effects and why",
-      "bridge": "Low potassium is a possible serious side effect of indapamide.",
+      "h": "What can go wrong in the blood?",
+      "section": "Complications",
       "pts": [
         {
+          "row": 9,
+          "short": "Sodium down: thiazides are the biggest drug cause. Even a modest amount of water can lower it."
+        },
+        {
+          "row": 10,
+          "short": "Older woman, just started it, now confused, falling or vomiting? Low sodium is a leading possibility."
+        },
+        {
           "row": 5,
-          "short": "It can cause tiredness, constipation, muscle pain or cramps and arrhythmia."
+          "short": "Potassium down: tired, constipated, cramps, arrhythmia."
         },
         {
           "row": 6,
-          "short": "Thiazides cause it by sending more sodium to the distal nephron, with aldosterone-mediated potassium secretion."
-        },
-        {
-          "row": 9,
-          "short": "Thiazides also impair urinary dilution, so even a modest water intake can lower serum sodium."
+          "short": "That is because aldosterone makes the end of the tubule lose potassium."
         },
         {
           "row": 7,
-          "short": "The class can raise glucose, calcium, lipids and urate."
-        },
-        {
-          "row": 8,
-          "short": "Low potassium keeps pancreatic beta cells hyperpolarised, so less insulin is released and glucose rises."
+          "short": "Up: sugar, calcium, lipids and uric acid."
         },
         {
           "row": 12,
-          "short": "Rash, headaches, nausea and dizziness on standing are common."
+          "short": "Common too: a rash, headaches, sickness, and dizziness on standing."
         }
       ]
     },
     {
-      "h": "Cautions and interactions",
-      "bridge": "Indapamide is not suitable for some people.",
+      "h": "Who should you worry about?",
+      "section": "Complications",
       "pts": [
         {
           "row": 15,
-          "short": "It may not suit people with diabetes, kidney or liver disease, gout, a heart rhythm problem, Addison's disease, low potassium or salt levels, or high calcium."
+          "short": "Gout, diabetes, kidney or liver disease, an arrhythmia, Addison's, or salts already off: it may not suit them."
         },
         {
           "row": 17,
@@ -84,25 +86,35 @@
         },
         {
           "row": 18,
-          "short": "Nor may tricyclic antidepressants, allopurinol or some heart rhythm medicines."
+          "short": "Nor may amitriptyline, allopurinol or some heart rhythm drugs."
         },
         {
           "row": 16,
-          "short": "It is not usually recommended in pregnancy."
+          "short": "It is not usually recommended in pregnancy, or used when breastfeeding."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Lithium can build up."
         }
       ]
     },
     {
-      "h": "Monitoring and warning signs",
-      "bridge": "Blood tests may be needed to check potassium.",
+      "h": "What do you keep an eye on?",
+      "section": "Management",
       "pts": [
         {
-          "row": 10,
-          "short": "In an older woman with confusion, a fall or vomiting soon after starting a thiazide, low sodium should be considered a leading possibility."
+          "row": 19,
+          "short": "They may need regular blood tests for potassium."
+        },
+        {
+          "row": 26,
+          "short": "In older people, sodium and potassium should be checked after starting or changing the dose."
         },
         {
           "row": 20,
-          "short": "Vomiting, diarrhoea or fever brings a risk of dehydration, and advice is needed."
+          "short": "Vomiting, diarrhoea or a fever: they could get dehydrated, so they should ask a pharmacist or doctor."
         }
       ],
       "read_more": [
@@ -111,28 +123,84 @@
           "url": "https://www.nhs.uk/medicines/indapamide/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 29,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 28,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 27,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Thiazide and thiazide-like diuretics act in the distal convoluted tubule.",
-    "The class can lower potassium and raise glucose, calcium, lipids and urate.",
-    "Low sodium caused by a diuretic is more likely with a thiazide-type diuretic than with a loop diuretic."
+    "New confusion or a fall: check sodium.",
+    "Low potassium can upset the heart rhythm.",
+    "Vomiting or diarrhoea? They should ask for advice."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "How often sodium and potassium are checked"
+      "t": "How soon after starting to check the blood"
     },
     {
-      "t": "The kidney function at which it stops working well"
-    },
-    {
-      "t": "How low sodium is corrected"
+      "t": "How to correct a low sodium"
     }
+  ],
+  "predict": {
+    "q": "An older woman has just started indapamide. Now she is confused and has had a fall. What should be high on your list?",
+    "opts": [
+      "An overactive thyroid",
+      "It is just her age",
+      "Low sodium"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Thiazide-type drugs are a leading cause of low sodium. With confusion, a fall or vomiting soon after starting one, think of it early, and look for other causes too.",
+    "rows": [
+      10,
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why think of sodium when an older woman on indapamide gets confused?",
+    "check": [
+      "Thiazides are the biggest drug cause of low sodium",
+      "They make it harder to dilute the urine"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      5
+    ],
+    [
+      20
+    ]
   ]
 }

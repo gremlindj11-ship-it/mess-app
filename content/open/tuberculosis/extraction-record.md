@@ -37,3 +37,5 @@ Rows rewritten by Claude (new rows, see below): 42-43
 Claude wrote these rows and therefore cannot check them.
 
 Row 4 names the common symptoms but is held for its figure; row 43 names them without it.
+
+Claude wrote rows 44-53 (24 Dec 2026, student read) and therefore cannot check them. Row 53 comes from a case report from Nepal; only its general statement about hospital practice is used.

@@ -7,7 +7,7 @@
    "id": "urti-sba-cold",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating the symptoms",
+   "story_step": "How do you treat it?",
    "stem": "A 31-year-old teacher has had a runny nose, sneezing and a mild cough for 4 days. Her nasal discharge has turned green. Temperature is 37.4 °C, her chest is clear and her sinuses are not tender. She asks for something to clear it before the weekend.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "urti-sba-airway",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Danger signs and complications",
+   "story_step": "Is the airway in danger?",
    "stem": "A 44-year-old man has had a severe sore throat for a day and can no longer swallow. He is sitting forward and drooling, with a muffled voice and a harsh noise on breathing in. Temperature is 39.2 °C. His tonsils look almost normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -73,13 +73,13 @@
      ]
     },
     {
-     "t": "Throat swab with review later this week",
-     "role": "do not",
+     "t": "Look at his throat with a tongue depressor",
+     "role": "elsewhere",
      "rows": [
       16,
       15
      ],
-     "why": "Drooling and stridor are an emergency; waiting for a swab is unsafe."
+     "why": "Drooling and trouble swallowing need emergency care first."
     },
     {
      "t": "Oral antibiotics with a review tomorrow",
@@ -91,22 +91,22 @@
      "why": "He cannot swallow tablets, and his airway may be at risk."
     },
     {
-     "t": "Ibuprofen and salt water gargles at home",
-     "role": "elsewhere",
-     "rows": [
-      22,
-      16
-     ],
-     "why": "Simple measures suit a cold or mild sore throat, not signs of a threatened airway."
-    },
-    {
-     "t": "Blood test for glandular fever and rest",
+     "t": "X-ray of the neck before moving him",
      "role": "elsewhere",
      "rows": [
       16,
       15
      ],
-     "why": "This would not address his stridor, which needs emergency care."
+     "why": "He needs emergency care now, not a scan first."
+    },
+    {
+     "t": "Intravenous antibiotics in a side room",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "His drooling needs emergency airway assessment first."
     }
    ],
    "idea": "Difficulty breathing, inability to swallow, drooling or stridor with a sore throat needs emergency care."
@@ -115,7 +115,7 @@
    "id": "urti-sba-double",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What else could it be?",
+   "story_step": "Is the airway in danger?",
    "stem": "A 38-year-old woman had a cold with a blocked nose and sneezing. She was improving by day 5. On day 8 she has severe pain over her left cheek, a high fever and thick yellow discharge from the left nostril.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -169,7 +169,7 @@
    "id": "urti-sba-spray",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating the symptoms",
+   "story_step": "How do you treat it?",
    "stem": "A 32-year-old man had a cold 5 weeks ago. The sneezing, cough and sore throat went, but his nose is still blocked on both sides. He has used xylometazoline spray from a supermarket several times a day since the cold began. He has no fever, facial pain or discharge.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -220,58 +220,54 @@
   },
   {
    "id": "urti-sba-why",
-   "kind": "why",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Treating the symptoms",
-   "stem": "A 26-year-old man with a common cold for 3 days asks for amoxicillin because a previous cold got better while he was taking it. He has a runny nose, sneezing and a sore throat. Examination of his ears, throat and chest is normal.",
-   "task": "What best explains why the drug would be ineffective?",
+   "story_step": "How do you treat it?",
+   "stem": "A 26-year-old man has a CT scan of his head after falling off his bike. There is no fracture or bleeding, but the lining of his sinuses is thick and the sinuses look opaque. He has had a runny nose, sneezing and a sore throat for three days. He has no fever or facial pain.",
+   "task": "What is the best interpretation of the sinus finding?",
    "options": [
     {
-     "t": "His illness is caused by a virus",
+     "t": "Expected with a common cold",
      "role": "key",
      "rows": [
-      5,
-      26
+      19
      ]
     },
     {
-     "t": "His bacteria are likely to be resistant",
+     "t": "Acute bacterial sinusitis",
      "role": "elsewhere",
      "rows": [
-      5,
-      26
+      12,
+      19
      ],
-     "why": "Colds are caused by viruses, so resistance is not the reason."
+     "why": "Most people with a cold have opaque sinuses, and he has no fever or facial pain."
     },
     {
-     "t": "Tablets do not reach the nasal lining",
+     "t": "Blood from a skull fracture",
      "role": "elsewhere",
      "rows": [
-      26,
-      5
+      19
      ],
-     "why": "The problem is the cause of the illness, not where the drug goes."
+     "why": "The scan shows no fracture."
     },
     {
-     "t": "Amoxicillin needs to be started on day one",
+     "t": "Fungal sinus infection",
      "role": "elsewhere",
      "rows": [
-      26,
-      5
+      19
      ],
-     "why": "Starting earlier would not help, because the infection is not bacterial."
+     "why": "Opaque sinuses are found in most people with a cold."
     },
     {
-     "t": "His immune system blocks the antibiotic",
+     "t": "A tumour of the sinuses",
      "role": "elsewhere",
      "rows": [
-      26,
-      5
+      19
      ],
-     "why": "Antibiotics fail in a cold because it is viral."
+     "why": "Opaque sinuses are found in most people with a cold."
     }
    ],
-   "idea": "Colds are caused by viruses, and antibiotics do not relieve symptoms or speed recovery."
+   "idea": "Most people with a common cold have opaque sinuses, so imaging is not part of diagnosing uncomplicated sinusitis."
   }
  ]
 }

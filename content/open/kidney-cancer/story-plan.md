@@ -1,15 +1,21 @@
 # Kidney cancer: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A cancer of the kidney tubules (2).
-2. **The one idea.** Often silent, and curable by surgery while confined to the kidney (8, 18).
-3. **Shape.** Origin, picture, tests, local treatment, treatment after spread.
-4. **Mixed up with.** Kidney infection (15); bladder cancer as another cause of haematuria (16).
-5. **Often got wrong.** Raised calcium as a first sign (12); assuming the whole kidney always goes (19).
-6. **Arbitrary lists.** Symptoms (9, 10) and risk factors (5, 6) stay lists.
+**The question that runs through it:** Which patient with kidney cancer is typical: the one with blood, pain and a lump, or the one who feels fine? Asked first (predict), answered in step 1 (8, 11) and asked again a week later (explain: 8, 11). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Smoking, extra weight and high blood pressure raise the risk of kidney cancer. Once it has spread, treatment works on the immune system and the tumour's blood supply. (5, 24, 25)
+3. **Shape.** Mechanism. The steps are: 1. Often nothing; 2. Where it starts; 3. Find it and stage it; 4. Still in the kidney; 5. When it has spread.
+4. **Mixed up with.** Kidney infection (15) and polycystic kidney disease (29).
+5. **Often got wrong.** Waiting for the classic triad (8).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Referral ages, varicocele, risk groups, follow-up scans.
-9. **Which teaching moves, and why?** Cause first, so that blocking new vessels makes sense (4, 25).
+8. **Not told by the agreed rows.** Which ages and symptoms meet the urgent referral limits; Varicocele as a sign; How risk groups guide the choice of drugs; How often to scan after surgery.
+9. **Which teaching moves, and why?** Mechanism first in step 2.
 
-**Statements not used:** 2, 8, 13, 18, 22, 23, 28, 29 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** One gene explains both the cause and the treatment: VHL makes the tumour grow vessels, and VEGF drugs block them (4, 25).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 13, 23, 28. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

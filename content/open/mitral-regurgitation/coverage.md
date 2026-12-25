@@ -2,18 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 25. **Agreed by two: 25.**
-- Checklist items: 46. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 5. Nothing found in the sources: 10.
+- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 31.**
+- Checklist items: 48. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10036770 | 15 | 14 |
-| pmc11396481 | 4 | 4 |
-| nhs-mitral-valve-problems | 8 | 6 |
+| pmc10036770 | 16 | 14 |
+| pmc11396481 | 5 | 4 |
+| nhs-mitral-valve-problems | 8 | 8 |
 | pmc8878614 | 1 | 1 |
-| pmc13540021 | 2 | 0 |
-| pmc13201851 | 2 | 0 |
-| pmc12693287 | 2 | 0 |
+| pmc13540021 | 3 | 1 |
+| pmc13201851 | 2 | 1 |
+| pmc12693287 | 2 | 2 |
+| pmc11227890 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Pathophysiology | Left atrial and ventricular volume overload | agreed | 11 |
 | 9 | Pathophysiology | How acute regurgitation affects left atrial pressure and the lungs | partly | 12 |
 | 10 | Presentation | Symptoms of chronic mitral regurgitation | partly | 5, 13, 27, 28 |
-| 11 | Presentation | Timing and radiation of the murmur | written, not agreed | 29 |
+| 11 | Presentation | Timing and radiation of the murmur | partly | 29 |
 | 12 | Presentation | Other findings on examination | nothing found |  |
 | 13 | Presentation | How acute severe regurgitation presents | partly | 5 |
 | 14 | Presentation | Chronic disease without symptoms | partly | 23, 27, 29 |
@@ -41,8 +42,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Drug treatment | What medicines can achieve in mitral regurgitation | partly | 19 |
 | 23 | Drug treatment | Heart failure treatment in secondary mitral regurgitation | nothing found |  |
 | 24 | Valve repair or replacement | When valve intervention is considered | partly | 20 |
-| 25 | Valve repair or replacement | Surgical repair and replacement | partly | 20, 34 |
-| 26 | Valve repair or replacement | Catheter-based edge-to-edge repair | written, not agreed | 35 |
+| 25 | Valve repair or replacement | Surgical repair and replacement | agreed | 20, 34 |
+| 26 | Valve repair or replacement | Catheter-based edge-to-edge repair | agreed | 35 |
 | 27 | Emergencies and referral | When acute mitral regurgitation needs urgent assessment | partly | 21 |
 | 28 | Emergencies and referral | When to refer for specialist valve assessment | partly | 22 |
 | 29 | Special groups | Assessing severe primary regurgitation without symptoms | partly | 23 |
@@ -60,6 +61,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | Why ejection fraction can look preserved despite reduced forward flow | agreed | 2 |
 | 42 | Elsewhere in the world | Mitral regurgitation in populations where rheumatic heart disease is common | agreed | 7 |
 | 43 | Elsewhere in the world | Access to diagnosis and valve care in rheumatic-endemic settings | partly | 26 |
-| 44 | Must know | Sudden severe regurgitation: emergency care | written, not agreed | 30, 31 |
+| 44 | Must know | Sudden severe regurgitation: emergency care | agreed | 30, 31, 36, 37 |
 | 45 | Audit | When surgery is needed without symptoms | written, not agreed | 32 |
-| 46 | Audit | When surgery is needed with symptoms | written, not agreed | 33 |
+| 46 | Audit | When surgery is needed with symptoms | agreed | 33 |
+| 47 | Features | A new murmur in acute mitral regurgitation | written, not agreed | 38 |
+| 48 | Management | Secondary mitral regurgitation starts with medicines | written, not agreed | 39 |

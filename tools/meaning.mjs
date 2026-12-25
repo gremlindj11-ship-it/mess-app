@@ -7,6 +7,7 @@
 // Run:  node tools/meaning.mjs "original sentence" "rewritten sentence"
 //   or: node tools/meaning.mjs pairs.json      (a list of [original, rewrite] pairs)
 // Exit code 1 if any pair changed meaning, so agents and scripts can stop on it.
+import { pathToFileURL } from 'node:url';
 import { readFileSync, existsSync } from 'node:fs';
 
 // Every topic and drug name Mess knows, so "COPD" turning into "asthma" is caught.
@@ -47,7 +48,7 @@ export function meaningCheck(before, after) {
   return out;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [x, y] = process.argv.slice(2);
   const pairs = y !== undefined ? [[x, y]] : existsSync(x || '') ? JSON.parse(readFileSync(x, 'utf8')) : null;
   if (!pairs) { console.log('Usage: node tools/meaning.mjs "original" "rewrite"   or   node tools/meaning.mjs pairs.json'); process.exit(2); }

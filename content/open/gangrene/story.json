@@ -1,152 +1,156 @@
 {
+  "trim": true,
   "topic": "Gangrene",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the two main causes of gangrene, how it looks, gas gangrene, Fournier's gangrene, tests and treatment.",
   "not_covered": "The gaps list dry and wet gangrene, UK antibiotic choice and foot care after treatment.",
-  "idea": "Gangrene is the death of a body part, from a blocked blood supply or from infection, and it needs emergency hospital care.",
+  "idea": "Part of the body is dying, because blood can't reach it or an infection is destroying it.",
   "idea_rows": [
     2,
-    3,
-    9
+    3
   ],
   "steps": [
     {
-      "h": "Two ways tissue dies",
-      "bridge": "Tissue is lost when its blood supply fails or infection destroys it.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 2,
-          "short": "Gangrene is a serious condition in which a toe, finger or other body part begins to die."
-        },
-        {
-          "row": 3,
-          "short": "It is mainly caused by a blocked blood supply, or by infection, usually after a serious injury or wound."
-        },
-        {
-          "row": 10,
-          "short": "In chronic limb-threatening ischaemia, very low blood flow leads to gangrene, mainly in the toes and forefoot."
-        },
-        {
-          "row": 4,
-          "short": "High blood sugar, conditions that affect blood supply and a weakened immune system make it more likely."
-        },
-        {
-          "row": 5,
-          "short": "So do smoking, drinking lots of alcohol and injecting drugs, which can damage blood vessels."
-        }
-      ]
-    },
-    {
-      "h": "What to look for",
-      "bridge": "The skin, the feeling in it and the pain all change.",
+      "h": "What do you see?",
       "section": "Presentation",
       "pts": [
         {
           "row": 6,
-          "short": "The affected part turns dark red, purple or black, with numb or cold skin and swelling around it."
+          "short": "Dark red, purple or black. Numb, cold, and swollen around it."
         },
         {
           "row": 7,
-          "short": "The colour change can be harder to see on brown or black skin."
+          "short": "The colour can be harder to see on brown or black skin."
         },
         {
           "row": 8,
-          "short": "Pain gradually gets worse or is sudden and severe, and blisters and sores leak unpleasant-smelling pus or blood."
+          "short": "Pain that builds or comes suddenly. Sores that leak smelly pus or blood."
         },
         {
           "row": 9,
-          "short": "A person who thinks they have gangrene needs emergency care immediately."
+          "short": "Think it is this? They need to call 999 or go to A&E immediately."
+        },
+        {
+          "row": 35,
+          "short": "They should not drive themselves to A&E."
         }
       ]
     },
     {
-      "h": "Gas gangrene",
-      "bridge": "This is a fast infection of muscle by anaerobic bacteria.",
-      "section": "Presentation",
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
       "pts": [
         {
+          "row": 3,
+          "short": "The blood supply is blocked, or there is an infection, usually after a serious injury."
+        },
+        {
+          "row": 4,
+          "short": "High blood sugar, bad arteries or a weak immune system."
+        },
+        {
+          "row": 5,
+          "short": "Smoking, heavy drinking and injecting drugs damage blood vessels."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "When leg arteries are very narrow, toes and forefoot go first."
+        }
+      ]
+    },
+    {
+      "h": "What if the pain is worse than it looks?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Gas gangrene: pain at an injury that gets worse and worse is the first reliable sign."
+        },
+        {
+          "row": 32,
+          "short": "Skin goes pale, then bronze, then purple-red."
+        },
+        {
+          "row": 34,
+          "short": "Fast heart, fever and sweating follow quickly, then shock."
+        },
+        {
+          "row": 30,
+          "short": "Gas you can feel or see usually comes late. Don't wait for it."
+        },
+        {
+          "row": 33,
+          "short": "Strongly suspect it? Scans must not delay surgery."
+        },
+        {
+          "row": 26,
+          "short": "For clostridial gas gangrene, penicillin with clindamycin is recommended. Clindamycin works against the toxin."
+        }
+      ],
+      "more": [
+        {
           "row": 12,
-          "short": "It is commonly caused by Clostridium perfringens, whose toxins lead to tissue death."
-        },
-        {
-          "row": 14,
-          "short": "Pain is severe and out of proportion to the findings, and at first there is little inflammation on the surface."
-        },
-        {
-          "row": 15,
-          "short": "The skin changes from pale to bronze and then to purple or red."
-        },
-        {
-          "row": 13,
-          "short": "Gas forms at the wound and causes the classic crackling on touch."
+          "short": "Clostridium perfringens makes toxins that destroy tissue."
         },
         {
           "row": 21,
-          "short": "Cellulitis does not typically involve muscle pain."
-        },
-        {
-          "row": 29,
-          "short": "Untreated, it may lead to septic shock and organ failure."
+          "short": "Cellulitis doesn't typically hurt in the muscle."
         }
       ]
     },
     {
-      "h": "Fournier's gangrene",
-      "bridge": "This is necrotising fasciitis of the genitals or perineum.",
-      "section": "Presentation",
+      "h": "What if it is around the genitals?",
+      "section": "Complications",
       "pts": [
         {
           "row": 16,
-          "short": "It is rare but potentially life-threatening, and cases have been linked to SGLT2 inhibitors."
+          "short": "Fournier's gangrene. It is rare, can kill, and has been linked to SGLT2 inhibitors."
         },
         {
           "row": 17,
-          "short": "If it is suspected, the SGLT2 inhibitor must be stopped and treatment started urgently."
+          "short": "Stop the SGLT2 inhibitor. Antibiotics and surgery must start urgently."
         }
       ]
     },
     {
-      "h": "Tests",
-      "bridge": "Tests look for infection, for its spread and for a blocked vessel.",
+      "h": "How do you find the cause?",
       "section": "Investigations",
       "pts": [
         {
           "row": 18,
-          "short": "They include blood tests, a biopsy to look for infection, and scans."
+          "short": "Blood tests, a biopsy for infection, and scans."
         },
         {
           "row": 19,
-          "short": "Angiography is used to look at blood vessels."
-        },
-        {
-          "row": 20,
-          "short": "In gas gangrene, extensive tests should not delay antibiotics and surgery."
+          "short": "Angiography shows the blood vessels."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Dead tissue is removed, and the cause is treated.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 23,
-          "short": "Surgery can remove dead tissue or restore the blood supply."
-        },
-        {
-          "row": 24,
-          "short": "In chronic limb-threatening ischaemia, everyone should be considered for treatment to restore blood flow."
+          "short": "Cut away dead tissue, or restore the blood supply."
         },
         {
           "row": 25,
-          "short": "Treatment can include antibiotics for any infection, painkillers, and medicines to improve the blood supply."
+          "short": "Antibiotics for infection, painkillers, and medicines for blood flow."
         },
         {
           "row": 28,
-          "short": "Amputation may be necessary if other treatments have not helped or are unlikely to help."
+          "short": "Nothing else works? Amputation may be needed."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Pain at rest from bad arteries: they should be considered for surgery or a stent."
         }
       ],
       "read_more": [
@@ -158,14 +162,14 @@
     }
   ],
   "remember": [
-    "Gangrene is an emergency, whatever its cause.",
-    "Pain out of proportion to the skin may be gas gangrene.",
-    "Treatment removes dead tissue and deals with the blocked vessel or the infection."
+    "Clostridial gas gangrene: penicillin with clindamycin.",
+    "Fournier's: stop the SGLT2 inhibitor.",
+    "Sometimes amputation is the only way."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -181,5 +185,42 @@
     {
       "t": "How fast gas gangrene spreads"
     }
+  ],
+  "predict": {
+    "q": "A toe has turned dark and numb. How fast do they need help?",
+    "opts": [
+      "See the GP this week",
+      "Watch it for a few days",
+      "Ambulance or A&E, immediately"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Gangrene means part of the body is dying. Someone who thinks they have it needs to call an ambulance or go to A&E immediately.",
+    "rows": [
+      9,
+      2
+    ]
+  },
+  "explain": {
+    "q": "What should someone do if they think they have gangrene?",
+    "check": [
+      "Call an ambulance or go to A&E",
+      "Immediately, because part of the body is dying"
+    ],
+    "rows": [
+      9,
+      2
+    ]
+  },
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      17
+    ],
+    [
+      28
+    ]
   ]
 }

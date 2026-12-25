@@ -5,126 +5,53 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how atorvastatin lowers cholesterol, what it is used for, muscle damage, liver and glucose effects, pregnancy, interactions and what to do about muscle pain.",
   "not_covered": "The gaps list the blood tests at follow-up, the creatine kinase result that means stopping, and the cholesterol target.",
-  "idea": "Atorvastatin blocks cholesterol synthesis in the liver; rhabdomyolysis is rare, and interacting medicines make it more likely.",
+  "idea": "A statin is usually taken for years. The thing to catch is muscle damage, which runs from mild aches to a rare breakdown that can kill.",
   "idea_rows": [
-    2,
     6,
-    16
+    23
   ],
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Atorvastatin is a statin.",
+      "h": "What is it for?",
+      "section": "Management",
       "pts": [
         {
-          "row": 2,
-          "short": "It inhibits HMG-CoA reductase, so the liver makes less cholesterol and has more LDL receptors."
-        }
-      ]
-    },
-    {
-      "h": "When it is used",
-      "bridge": "The aim is to prevent heart attacks and strokes as well as lower cholesterol.",
-      "pts": [
+          "row": 26,
+          "short": "It blocks HMG-CoA reductase. The liver makes less cholesterol and puts out more LDL receptors."
+        },
         {
           "row": 3,
-          "short": "It is used to treat high cholesterol and prevent heart attacks and strokes."
+          "short": "High cholesterol, and preventing heart attacks and strokes."
         },
         {
           "row": 4,
-          "short": "It may also be prescribed for people with diabetes, kidney disease or familial hypercholesterolaemia."
+          "short": "It may also be given for diabetes, kidney disease or familial high cholesterol."
         },
         {
           "row": 23,
-          "short": "Treatment is usually long term, and cholesterol may rise again if it is stopped."
-        }
-      ]
-    },
-    {
-      "h": "Side effects and why",
-      "bridge": "Muscle symptoms are the side effect to know best.",
-      "pts": [
-        {
-          "row": 6,
-          "short": "They range from mild myalgia to rare but life-threatening rhabdomyolysis."
-        },
-        {
-          "row": 7,
-          "short": "Muscle damage can cause cramps, severe pain and weakness, and there may be red or brown urine."
-        },
-        {
-          "row": 8,
-          "short": "The risk rises with dose, and with medicines that raise the statin level or damage muscle themselves."
-        },
-        {
-          "row": 9,
-          "short": "Hepatitis and pancreatitis are possible serious side effects."
-        },
-        {
-          "row": 10,
-          "short": "There is a small increase in new diabetes, but the cardiovascular benefit generally remains larger."
-        },
-        {
-          "row": 25,
-          "short": "New or worsening myasthenia gravis has been reported very infrequently with statins."
-        }
-      ]
-    },
-    {
-      "h": "Cautions",
-      "bridge": "Atorvastatin is not suitable for everyone.",
-      "pts": [
-        {
-          "row": 11,
-          "short": "It may not suit people with liver or kidney problems, hypothyroidism, a history of muscle disease or heavy alcohol use."
-        },
-        {
-          "row": 12,
-          "short": "It is not recommended in pregnancy, because it can affect how the baby develops."
-        },
-        {
-          "row": 13,
-          "short": "Women planning a pregnancy should stop it before they start trying to conceive."
-        }
-      ]
-    },
-    {
-      "h": "Interactions",
-      "bridge": "Some medicines make muscle damage more likely.",
-      "pts": [
-        {
-          "row": 16,
-          "short": "Strong CYP3A4 inhibitors, ciclosporin and some antivirals can increase the risk of myopathy."
-        },
-        {
-          "row": 17,
-          "short": "Clarithromycin, erythromycin, itraconazole, diltiazem and verapamil may not mix well with it."
-        },
-        {
-          "row": 18,
-          "short": "Systemic fusidic acid should not be given with statins, because of a risk of potentially fatal rhabdomyolysis."
-        },
-        {
-          "row": 19,
-          "short": "Patients on warfarin should have their INR checked before starting a statin and regularly during treatment."
-        },
-        {
-          "row": 20,
-          "short": "Too much grapefruit juice should be avoided."
+          "short": "Usually for years, sometimes for life. Cholesterol may rise again if it stops."
         }
       ]
     },
     {
       "h": "When muscles hurt",
-      "bridge": "Muscle problems need prompt medical attention.",
+      "section": "Presentation",
       "pts": [
         {
+          "row": 6,
+          "short": "It runs from mild aches to rhabdomyolysis, which is rare but can kill."
+        },
+        {
+          "row": 7,
+          "short": "Severe pain, weakness, cramps, or red or brown urine, sometimes with a fever: think muscle damage."
+        },
+        {
           "row": 22,
-          "short": "Statin treatment should be reviewed if they occur."
+          "short": "They should get seen promptly. Then review the statin."
         },
         {
           "row": 21,
-          "short": "The assessment should consider dose, interacting medicines, untreated hypothyroidism, exercise, frailty and renal impairment."
+          "short": "Before you blame it, check the dose, other medicines, thyroid, kidneys, frailty and hard exercise."
         }
       ],
       "read_more": [
@@ -133,17 +60,105 @@
           "url": "https://www.nhs.uk/medicines/atorvastatin/"
         }
       ]
+    },
+    {
+      "h": "Why would it build up?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A liver enzyme (CYP3A4) breaks it down. Block that enzyme and muscle damage is more likely."
+        },
+        {
+          "row": 17,
+          "short": "May not mix well with it: clarithromycin, erythromycin, itraconazole, fluconazole, diltiazem and verapamil."
+        },
+        {
+          "row": 20,
+          "short": "Too much grapefruit juice should be avoided too."
+        },
+        {
+          "row": 18,
+          "short": "Systemic fusidic acid should not be given with a statin. If it is essential, stop the statin for the whole course."
+        },
+        {
+          "row": 8,
+          "short": "The higher the dose, the higher the risk."
+        }
+      ]
+    },
+    {
+      "h": "Before you prescribe",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Ask about liver, kidney or thyroid problems, muscle disease in the family, a brain bleed or heavy drinking."
+        },
+        {
+          "row": 12,
+          "short": "It is not recommended in pregnancy, because it can affect how the baby develops."
+        },
+        {
+          "row": 29,
+          "short": "Planning a pregnancy: they should stop it well before trying."
+        },
+        {
+          "row": 19,
+          "short": "On warfarin? Check the INR before you start, and regularly after."
+        }
+      ]
+    },
+    {
+      "h": "Other harms",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Rarely, hepatitis (jaundice) or pancreatitis (severe tummy pain)."
+        },
+        {
+          "row": 10,
+          "short": "It slightly raises new diabetes, mostly in people already close to it. The heart benefit is usually bigger."
+        },
+        {
+          "row": 25,
+          "short": "Very infrequently, statins have been linked with myasthenia gravis, new or worse."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 31,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 28,
+          "short": "Taken too much? A pharmacist as soon as possible, or NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Missed a dose: skip it, take the next at the usual time, and never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Clarithromycin and erythromycin may not mix well with atorvastatin.",
-    "Systemic fusidic acid should not be given with a statin.",
-    "Atorvastatin is not recommended in pregnancy."
+    "Statins and systemic fusidic acid should not be given together.",
+    "Muscle pain: look at the dose, other medicines, thyroid and kidneys.",
+    "Pregnancy: not recommended."
   ],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
+      "move": "illness script",
+      "step": 2
     }
   ],
   "gaps": [
@@ -155,6 +170,46 @@
     },
     {
       "t": "The cholesterol target on treatment"
+    },
+    {
+      "t": "Whether to pause the statin during a course of clarithromycin"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone on atorvastatin needs fusidic acid tablets for a bone infection. Can they take both?",
+    "opts": [
+      "Yes, only fusidic cream is a problem",
+      "Yes, if they drink plenty",
+      "No, stop the statin for the whole course"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Fusidic acid through the whole body must not be given with a statin. It can cause a fatal muscle breakdown.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why must a statin and systemic fusidic acid not be combined?",
+    "check": [
+      "Risk of rhabdomyolysis",
+      "It can be fatal",
+      "If fusidic acid is essential, stop the statin for the whole course"
+    ],
+    "rows": [
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      21
+    ],
+    [
+      12
+    ]
+  ],
+  "trim": true
 }

@@ -25,7 +25,7 @@ const asAt = (d) => { const [y, m, dd] = String(d || '').split('-'); return dd ?
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const readable = (d) => { const [y, m, dd] = String(d || '').split('-'); return dd ? `${Number(dd)} ${MONTHS[Number(m) - 1]} ${y}` : ''; };
 // The credit keeps the terms' exact "as at DDMMYY"; the readable date comes after it, outside the credit's wording.
-const label = (d) => d.kind === 'nhs' ? `Information from the NHS website, as at ${asAt(d.fetched)} (${readable(d.fetched)}): ${d.title}. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.` : d.kind === 'govuk' ? 'GOV.UK: ' + d.title : `Article: ${d.authors}. ${d.title}. ${d.journal} ${d.year}`;
+const label = (d) => d.kind === 'nhs' ? `Information from the NHS website, as at ${asAt(d.fetched)} (${readable(d.fetched)}): ${d.title}. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.` : d.kind === 'govuk' ? 'GOV.UK: ' + d.title : d.kind === 'law' ? 'legislation.gov.uk: ' + d.title : `Article: ${d.authors}. ${d.title}. ${d.journal} ${d.year}`;
 const srcFile = join(dir, 'statements.src.txt'), csvFile = join(dir, 'statements.csv');
 // Jurisdiction. A statement is the UK's unless it covers an "Elsewhere in the world" checklist item: then it takes the
 // geography of what its source says there, never "UK" by default. That is the line's own 10th part ("| @LMIC"), read

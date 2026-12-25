@@ -21,8 +21,6 @@ const OC_SAY = {
   mito: { start: 'Short shift. Pace yourself. I never do.', bell: (n) => `Bed ${n}. Bell. Quick feet.`, done: 'Shift done. Good session. Stretch.' },
   pip: { start: 'I do rounds for a living. After you.', bell: (n) => `Bed ${n} again. Round we go.`, done: 'Round complete. Same again tomorrow.' }
 };
-const OC_BED = ['...........................', '.KK........................', '.KWK.HHH...................', '.KWWKHHHBBBBBBBBBBBBBBB....', '.KWWWHHHBBBBBBBBBBBBBBBBKK.', '.KWWBBBBBBBBBBBBBBBBBBBBBK.', '.KKKKKKKKKKKKKKKKKKKKKKKKK.', '.K.......................K.', '.K.......................K.'];
-const OC_TONES = ['#F6D3B3', '#D9A47A', '#A9714B', '#7A4B2E', '#EBC29A'];
 
 // Made-up plain names, so a bed is a person and not a number. The title follows the question's own wording
 // (whichever of man/woman words comes first; none if it names neither; a first name for a child). A name adds no clinical fact.
@@ -57,8 +55,12 @@ function ocRank(n, id) {
   const raw = itemLog()[itemKey(n, id)], l = Array.isArray(raw) ? raw.filter(x => x && typeof x === 'object' && typeof x.ok === 'boolean') : []; if (!l.length) return 1; // a damaged entry in a restored backup (no true or false in it) counts as not seen
   const last = l[l.length - 1], prev = l[l.length - 2]; if (!last.ok) return 0; return prev && prev.ok ? 3 : 2;
 }
+// Exam papers give five options, so within each step of that order (wrong, new, seen, rested) the five-option questions come
+// first and the shorter ones after them (24 Dec 2026: 69% of patients had three options).
+const ocShort = (q) => (q.opts || []).length < 5 ? 1 : 0;
+const ocNeed = (a, b) => a.r - b.r || ocShort(a.q) - ocShort(b.q) || a.x - b.x;
 function ocDeal(topics, beds) {
-  const qs = topics.flatMap(n => itemsOf(n).qs).map(q => ({ q, r: ocRank(q.n, q.id), x: ocRand() })).sort((a, b) => a.r - b.r || a.x - b.x).slice(0, beds).map(o => o.q);
+  const qs = topics.flatMap(n => itemsOf(n).qs).map(q => ({ q, r: ocRank(q.n, q.id), x: ocRand() })).sort(ocNeed).slice(0, beds).map(o => o.q);
   return qs.map(q => ({ q, x: ocRand() })).sort((a, b) => a.x - b.x).map(o => ({ q: o.q, state: 'new', again: false, readyAt: 0, log: [] })); // dealt by need, laid out in any order
 }
 // What else can happen on a shift (brief, Round 4 "Events"). One thing at a time, only between patients, each can be switched off.
@@ -67,7 +69,7 @@ function ocDeal(topics, beds) {
 const OC_EVENTS = [['admit', 'New admission', 'One more patient, if a bed is free'], ['call', 'Another ward calling', 'A question from a topic you did not pick']];
 const ocPts = (O) => O.beds.filter(b => !b.call);
 const ocOther = (topics) => ocTopics().filter(n => !topics.includes(n));
-function ocNext(topics, O) { const on = new Set(O.beds.map(b => itemKey(b.q.n, b.q.id))); return topics.flatMap(n => itemsOf(n).qs).filter(q => !on.has(itemKey(q.n, q.id))).map(q => ({ q, r: ocRank(q.n, q.id), x: ocRand() })).sort((a, b) => a.r - b.r || a.x - b.x).map(o => o.q)[0] || null; }
+function ocNext(topics, O) { const on = new Set(O.beds.map(b => itemKey(b.q.n, b.q.id))); return topics.flatMap(n => itemsOf(n).qs).filter(q => !on.has(itemKey(q.n, q.id))).map(q => ({ q, r: ocRank(q.n, q.id), x: ocRand() })).sort(ocNeed).map(o => o.q)[0] || null; }
 function ocEvents() {
   const O = ui.oc; if (!O || O.stage !== 'ward' || O.rang >= 0 || O.ring) return;
   const canAdmit = O.admit && !O.admitted && !O.beds.some(b => b.call) && O.beds.length < 4;
@@ -103,7 +105,7 @@ ${OC_PIC}${ocFixes()}
 const ocTitle = (b, i) => b.call ? 'Phone · Ward 7' : `Bed ${i + 1}${b.name ? ' · ' + esc(b.name) : ''}`;
 function ocWard() {
   const O = ui.oc, pts = ocPts(O), left = pts.filter(b => b.state !== 'done').length, name = OC_SIZES.find(s => s[0] === O.size)[1];
-  const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="27" height="9" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}${b.log.length ? `<span class="tag">${esc(b.q.n)}</span>` : ''}<span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
+  const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="40" height="24" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}${b.log.length ? `<span class="tag">${esc(b.q.n)}</span>` : ''}<span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
   return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
 ${ocPet(O.rang >= 0 ? 'ask' : 'idle', O.rang >= 0 ? ocLine('bell', O.rang + 1) : ocLine('start'))}
 ${O.ring ? `<div class="card ocring" id="ocring" role="status"><p style="margin:0 0 8px"><b>The phone.</b> Ward 7 would like a second opinion.</p><div class="row" style="gap:8px"><button class="btn sm pri" data-a="ocanswer">Answer it</button><button class="btn sm" data-a="ocletring">Let it ring</button></div></div>` : ''}
@@ -115,8 +117,8 @@ function ocBedHTML() {
   const O = ui.oc, b = O.beds[O.cur], x = b.q, ans = O.pick !== null, hide = x.first && !O.shown && !ans, k = stepOf(x.n, x.step);
   const more = ans && k >= 0 ? `<details class="dd ddinline ocmore"><summary class="tlink">Learn more about this</summary><p class="s m" style="margin:8px 0">${esc(x.n)} › ${esc(x.step)}</p>${stepBodyHTML(x.n, k)}</details>` : '';
   return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
-<div class="occard" id="occard"><p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
-${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
+<div class="occard" id="occard">${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
+${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${qxWords(x)}${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
 ${more}${ans ? `<div class="row" style="margin-top:12px"><button class="btn pri" data-a="ocback">Back to the ward</button></div>` : `<div class="row" style="margin-top:12px"><button class="btn sm" data-a="ocback">Back to the ward</button></div>`}</div>`;
 }
 function ocHandover() {
@@ -137,15 +139,9 @@ function oncall() {
   const O = ui.oc; setTimeout(ocDraw, 0);
   return !O || O.stage === 'start' ? ocStart() : O.stage === 'ward' ? ocWard() : O.stage === 'bed' ? ocBedHTML() : ocHandover();
 }
-// The bed pictures (27×9, copied up three times by CSS). Nothing moves.
+// The pictures: the ward, and a corner of it on each bed's button (both drawn by game/ward.js). Nothing moves by itself.
 function ocDraw() {
   if (document.getElementById('wardcv') || document.querySelector('.ochand')) { if (typeof wardShow === 'function') wardShow(); else if (typeof gameLoad === 'function') gameLoad().then(() => { if (typeof wardShow === 'function') wardShow(); if (document.querySelector('.ochand, .ocstart') && !document.getElementById('gfixes')) render(); }, () => { const p = document.querySelector('.wardpic'); if (p) p.hidden = true; }); }
-  const O = ui.oc; if (!O) return; const night = O.size === 'night';
-  document.querySelectorAll('canvas[data-ocbed]').forEach(c => {
-    const i = +c.dataset.ocbed, b = O.beds[i]; if (!b) return; const empty = b.state === 'done', x = c.getContext('2d'); if (!x) return;
-    const col = { K: night ? '#C9CEEA' : '#0E1B33', W: '#FFFFFF', B: empty ? (night ? '#3A4275' : '#E6ECF5') : b.state === 'away' ? '#B9E3D6' : '#8EC5FF', H: empty ? null : OC_TONES[i % OC_TONES.length] };
-    x.clearRect(0, 0, 27, 9); OC_BED.forEach((r, j) => [...r].forEach((ch, k) => { if (col[ch]) { x.fillStyle = col[ch]; x.fillRect(k, j, 1, 1); } }));
-  });
 }
 const ocFocus = (sel) => { const h = document.querySelector(sel || '#octop'); if (h) try { h.focus({ preventScroll: true }); } catch (e) { } };
 const ocShow = (sel) => { render(); window.scrollTo(0, 0); ocFocus(sel); };

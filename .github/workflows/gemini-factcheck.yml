@@ -78,7 +78,10 @@ jobs:
           RECORD_KEY="$CHECK_RECORDS_TOKEN"; unset CHECK_RECORDS_TOKEN
           CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs test
           ALL="$CONDITION"; KINDS="${WHAT:-claims}"; failed=""; n=0; links_done=""
+          ROWS_ALL="$ROWS"
           for CONDITION in $ALL; do
+           # folder:rows names the rows for that folder only (content/open/asthma:12,30-34)
+           ROWS="$ROWS_ALL"; case "$CONDITION" in *:*) ROWS="${CONDITION#*:}"; CONDITION="${CONDITION%%:*}";; esac
            for WHAT in $KINDS; do
             if [ "$WHAT" = "links" ]; then if [ -n "$links_done" ]; then continue; fi; links_done=1; fi
             n=$((n+1)); if [ $n -gt 1 ]; then sleep 30; fi

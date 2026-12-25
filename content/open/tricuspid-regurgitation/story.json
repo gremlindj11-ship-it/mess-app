@@ -5,18 +5,103 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why the valve leaks, the signs of right-sided heart failure, echocardiography, and medical, surgical and transcatheter treatment.",
   "not_covered": "The gaps list the site of the murmur, the neck vein wave, severity grades and which devices are used in the UK.",
-  "idea": "Tricuspid regurgitation usually comes from disease elsewhere in the heart that stretches the valve ring, and it shows itself as right-sided heart failure.",
+  "idea": "The valve itself is usually not the problem. Something else has stretched the right heart, so the valve can't close.",
   "idea_rows": [
-    2,
     3,
-    11
+    7
   ],
+  "predict": {
+    "q": "An echo finds tricuspid regurgitation in someone with swollen legs and full neck veins. The valve leaflets look normal. Where do you look for the cause?",
+    "opts": [
+      "The kidneys",
+      "The left heart and the lungs",
+      "The aortic arch"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Secondary regurgitation is more common than primary. It occurs with left-sided heart disease, pulmonary hypertension and shunts within the heart.",
+    "rows": [
+      3,
+      6
+    ]
+  },
+  "explain": {
+    "q": "What usually causes tricuspid regurgitation, and why shouldn't you wait too long to refer?",
+    "check": [
+      "Disease elsewhere widens the valve ring",
+      "Left heart disease, pulmonary hypertension or atrial fibrillation",
+      "Referral before the right ventricle or other organs fail may improve the outcome"
+    ],
+    "rows": [
+      7,
+      6,
+      4,
+      28
+    ]
+  },
   "steps": [
     {
-      "h": "A valve that leaks backwards",
-      "bridge": "The tricuspid valve lies between the right atrium and the right ventricle.",
+      "h": "What do you notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Struggling to breathe, or sudden chest pain that spreads or lasts? Call 999 or go to A&E."
+        },
+        {
+          "row": 11,
+          "short": "Anything from nothing to right heart failure: breathlessness, full neck veins, swollen legs and ascites."
+        },
+        {
+          "row": 12,
+          "short": "The liver can be congested too."
+        },
+        {
+          "row": 13,
+          "short": "In pulmonary hypertension, a systolic murmur can be the clue."
+        },
+        {
+          "row": 14,
+          "short": "Sometimes a murmur is found by chance."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Regular shortness of breath, tiredness or dizziness with normal activities, or swollen ankles, which can be symptoms of heart valve disease, should be checked by a GP."
+        },
+        {
+          "row": 15,
+          "short": "Struggling to breathe, or sudden chest pain that spreads to the arms, back, neck or jaw, needs a 999 call or A&E."
+        }
+      ]
+    },
+    {
+      "h": "What is behind it?",
       "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 6,
+          "short": "Left heart disease, pulmonary hypertension, or a shunt inside the heart."
+        },
+        {
+          "row": 4,
+          "short": "Atrial fibrillation, with a big right atrium."
+        },
+        {
+          "row": 10,
+          "short": "A pacemaker or defibrillator lead can interfere with the leaflets."
+        },
+        {
+          "row": 8,
+          "short": "Less often the valve itself: rheumatic fever, Ebstein anomaly, endocarditis or radiotherapy."
+        },
+        {
+          "row": 9,
+          "short": "Injects drugs, with clots in the lungs on CT? Think of endocarditis on this valve."
+        }
+      ],
+      "more": [
         {
           "row": 2,
           "short": "Blood flows back from the right ventricle to the right atrium because the valve does not close properly."
@@ -26,112 +111,80 @@
           "short": "Secondary regurgitation is more common than primary, and is due to changes in the right ventricle or right atrium that widen the valve ring."
         },
         {
-          "row": 4,
-          "short": "The atrial type is often associated with atrial fibrillation."
+          "row": 5,
+          "short": "Ventricular secondary tricuspid regurgitation is associated with right ventricular enlargement and pulmonary hypertension."
         },
         {
-          "row": 6,
-          "short": "The ventricular type occurs with left-sided heart disease, pulmonary hypertension and shunts."
-        },
-        {
-          "row": 8,
-          "short": "Primary disease can result from rheumatic fever, Ebstein anomaly, infective endocarditis or valve prolapse."
-        },
-        {
-          "row": 10,
-          "short": "Pacemaker and defibrillator leads can interact with the leaflets and cause a leak."
+          "row": 7,
+          "short": "In secondary tricuspid regurgitation, disease elsewhere in the heart causes widening of the valve ring and tethering of the leaflets."
         }
       ]
     },
     {
-      "h": "Signs of a failing right heart",
-      "bridge": "Pressure backs up into the veins.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 11,
-          "short": "It can range from no symptoms to breathlessness, distended neck veins, swollen legs and ascites."
-        },
-        {
-          "row": 12,
-          "short": "Leg swelling and congestion of the liver may signify right-sided heart failure."
-        },
-        {
-          "row": 13,
-          "short": "In pulmonary hypertension, a systolic murmur can be a sign of tricuspid regurgitation."
-        },
-        {
-          "row": 14,
-          "short": "Heart valve disease is sometimes found when a doctor hears a murmur."
-        },
-        {
-          "row": 15,
-          "short": "Struggling to breathe or sudden spreading chest pain needs an emergency call."
-        }
-      ]
-    },
-    {
-      "h": "Seeing the leak",
-      "bridge": "A leak on a scan is not always a disease.",
+      "h": "How do you confirm it?",
       "section": "Investigations",
       "pts": [
         {
           "row": 17,
-          "short": "Echocardiography is the diagnostic standard."
-        },
-        {
-          "row": 20,
-          "short": "A small, physiological leak is found in most people without symptoms, so its presence alone does not mean disease."
+          "short": "Echocardiography is the standard test."
         },
         {
           "row": 18,
-          "short": "No single measurement is best for severity, so several are combined."
+          "short": "No single measurement gives the severity, so several are combined."
+        },
+        {
+          "row": 30,
+          "short": "A small leak is found in most people without symptoms, so it doesn't mean disease by itself."
         },
         {
           "row": 19,
-          "short": "Cardiac MRI is useful when the echocardiogram does not match the clinical picture."
+          "short": "Cardiac MRI helps when the echo doesn't fit the patient."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Physiologic regurgitation is found in 80% to 90% of asymptomatic individuals, so its presence in itself is not representative of pathology."
         }
       ]
     },
     {
-      "h": "Medicines first",
-      "bridge": "Medical treatment eases congestion and deals with the cause.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 21,
-          "short": "In right-sided heart failure from severe regurgitation, diuretics may be useful."
-        },
-        {
-          "row": 22,
-          "short": "In secondary disease the underlying condition needs to be treated, for example atrial fibrillation or heart failure."
-        }
-      ]
-    },
-    {
-      "h": "Repairing the valve",
-      "bridge": "Timing matters, because the right ventricle can be damaged for good.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 23,
-          "short": "European guidelines recommend surgery for people with symptoms from severe primary regurgitation."
-        },
-        {
-          "row": 24,
-          "short": "In secondary disease, they support repair during surgery on the left side of the heart."
-        },
-        {
-          "row": 25,
-          "short": "Transcatheter therapy is an option for some people with severe secondary disease, or who are not eligible for surgery."
-        },
-        {
-          "row": 26,
-          "short": "Moderate or severe regurgitation left untreated can lead to irreversible damage to the heart muscle."
+          "short": "Diuretics may ease the swelling, but treat what is behind it."
         },
         {
           "row": 28,
-          "short": "Earlier referral, before right ventricular dysfunction or organ damage, may improve outcomes."
+          "short": "Refer early, before the right ventricle or other organs are damaged."
+        },
+        {
+          "row": 27,
+          "short": "Tablets alone have not stopped the right heart failing."
+        },
+        {
+          "row": 24,
+          "short": "If they are having left heart surgery anyway, the valve can be repaired at the same time."
+        },
+        {
+          "row": 25,
+          "short": "If surgery isn't possible, a repair through a vein may be an option."
+        },
+        {
+          "row": 26,
+          "short": "Left alone, moderate or severe leaks can damage the heart for good."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "If regurgitation is confirmed to be secondary, the underlying conditions will need to be treated, including rhythm control for atrial fibrillation."
+        },
+        {
+          "row": 23,
+          "short": "European guidelines recommend surgery in symptomatic patients with severe primary regurgitation."
         }
       ],
       "read_more": [
@@ -143,9 +196,20 @@
     }
   ],
   "remember": [
-    "Most tricuspid regurgitation is secondary to disease elsewhere in the heart.",
-    "A small leak on an echocardiogram is common and may be normal.",
-    "Look for distended neck veins, leg swelling and ascites."
+    "Tricuspid regurgitation is usually secondary to disease elsewhere in the heart.",
+    "Echocardiography is the standard test.",
+    "Earlier referral may improve the outcome."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      17
+    ],
+    [
+      28
+    ]
   ],
   "moves": [
     {
@@ -165,6 +229,16 @@
     },
     {
       "t": "Which transcatheter devices are used in the UK"
+    },
+    {
+      "t": "Where the murmur is heard, and how it changes with breathing"
+    },
+    {
+      "t": "What to do about suspected endocarditis, see infective endocarditis"
+    },
+    {
+      "t": "Which transcatheter repairs are used in the UK"
     }
-  ]
+  ],
+  "trim": true
 }

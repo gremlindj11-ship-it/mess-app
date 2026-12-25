@@ -5,30 +5,55 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how aura and pain arise, the features of an attack, how migraine differs from TIA and other headaches, diagnosis from the history, acute and preventive treatment, and medication overuse.",
   "not_covered": "The gaps list the exact limits for medication overuse, contraception choices with aura, treatment in children and medicine doses.",
-  "idea": "Migraine is diagnosed from the history. Attacks are treated early, prevention is added when they still impair life, and too much acute medicine can cause headache itself.",
+  "idea": "Migraine is a disorder of the brain's nerves and blood vessels that comes in attacks. It is diagnosed from the story the patient tells, so knowing its pattern matters more than any test.",
   "idea_rows": [
-    24,
-    33,
-    38,
-    46
+    12,
+    26
   ],
+  "predict": {
+    "q": "A woman has migraine with aura and asks for the combined pill. Is it safe?",
+    "opts": [
+      "Yes, as long as her aura is only visual",
+      "No, it is contraindicated because it raises her risk of stroke",
+      "Yes, if she takes something to prevent migraine"
+    ],
+    "a": 1,
+    "step": 5,
+    "why": "Combined hormonal contraceptives are contraindicated in women with migraine with aura, because of an associated increase in the risk of stroke.",
+    "rows": [
+      45
+    ]
+  },
+  "explain": {
+    "q": "Why does aura change which contraceptive a woman with migraine can have?",
+    "check": [
+      "Combined hormonal contraceptives are contraindicated in migraine with aura",
+      "They are associated with a higher risk of stroke"
+    ],
+    "rows": [
+      45
+    ]
+  },
   "steps": [
     {
-      "h": "What happens in the brain",
-      "bridge": "Migraine occurs with changes in brain nerves and blood vessels, though its cause is unknown.",
+      "h": "What is going on in the brain?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 23,
-          "short": "It has a strong genetic component, and a family history is often positive."
+          "row": 21,
+          "short": "The throbbing is thought to come mainly from activation of the trigeminovascular pathway."
+        },
+        {
+          "row": 22,
+          "short": "CGRP in the meninges may activate pain receptors, and it widens arteries. It is a target for newer drugs."
         },
         {
           "row": 20,
-          "short": "In aura, some patients may have an event like cortical spreading depression: a gradually spreading wave of electrical change in glial and nerve cells."
+          "short": "Aura may come from a slow wave of electrical change spreading across the brain (cortical spreading depression)."
         },
         {
-          "row": 21,
-          "short": "Activation of the trigeminovascular pathway is assumed to be the main cause of the throbbing pain."
+          "row": 23,
+          "short": "It has a strong genetic component, and a family history is often positive."
         },
         {
           "row": 13,
@@ -37,132 +62,151 @@
       ]
     },
     {
-      "h": "An attack",
-      "bridge": "Migraine has three main types: without aura, with aura, and chronic.",
+      "h": "What does an attack look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 15,
-          "short": "Typical attack: one-sided, pulsating, moderate or severe pain aggravated by routine activity, most commonly with light and sound sensitivity, nausea and vomiting."
+          "short": "Typically one-sided, pulsating, moderate or severe, and worse with activity, with nausea and dislike of light and sound."
         },
         {
           "row": 16,
           "short": "Bilateral pain is not uncommon."
         },
         {
-          "row": 18,
-          "short": "Aura: transient focal neurological symptoms that usually come before the headache. It is visual in most affected people."
+          "row": 3,
+          "short": "Early signs can include tiredness, yawning, cravings, mood changes and a stiff neck."
         },
         {
-          "row": 3,
-          "short": "Early symptoms can include tiredness and yawning, cravings or thirst, mood changes, a stiff neck and increased urination."
+          "row": 18,
+          "short": "Aura usually comes before the headache, and is visual in most people who get it, classically zigzag lines."
         },
         {
           "row": 5,
           "short": "Menstrual migraines, just before or during a period, are often more severe and longer."
         }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Attacks of migraine without aura last 4-72 hours."
+        },
+        {
+          "row": 4,
+          "short": "Some people with migraine experience warning signs called aura, including zigzags or flashes, numbness or pins and needles, dizziness or speech difficulty. Aura should last no more than one hour. Attacks usually last four hours to three days; early symptoms such as marked fatigue may begin hours to two days before pain and end after it stops."
+        },
+        {
+          "row": 14,
+          "short": "Migraine is classified into three main types: migraine without aura, migraine with aura, and chronic migraine."
+        },
+        {
+          "row": 48,
+          "short": "Chronic migraine is defined as 15 or more headache days a month for more than 3 months, with migraine criteria met on 8 or more days a month."
+        }
       ]
     },
     {
-      "h": "What it is mistaken for",
-      "bridge": "Some other headache disorders resemble migraine.",
+      "h": "Is it really migraine?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 19,
-          "short": "Aura often spreads gradually, with symptoms in succession; TIA symptoms have a sudden, simultaneous onset."
+          "row": 24,
+          "short": "The history makes the diagnosis. Examination mostly confirms it."
         },
         {
           "row": 29,
-          "short": "Tension-type headache is usually bilateral, mild to moderate, pressing or tightening, and not aggravated by routine activity."
+          "short": "Tension-type headache is usually on both sides, pressing, mild to moderate, and not worse with activity."
         },
         {
           "row": 30,
-          "short": "Cluster headache causes severe one-sided pain with a runny nose or watering eye on the same side."
+          "short": "Cluster headache is severe and one-sided, with a runny nose or watering eye on the same side."
+        },
+        {
+          "row": 19,
+          "short": "Aura often spreads gradually, one symptom after another. A TIA starts suddenly, all at once."
         },
         {
           "row": 26,
-          "short": "Red flags: thunderclap headache, atypical aura, head trauma, unexplained fever, impaired memory and focal neurological symptoms."
-        },
-        {
-          "row": 27,
-          "short": "Migraine often remits with older age, whereas many secondary headaches become more common."
-        }
-      ]
-    },
-    {
-      "h": "Making the diagnosis",
-      "bridge": "The medical history is the mainstay of migraine diagnosis.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 24,
-          "short": "Examination is most often confirmatory; further tests are occasionally needed when a secondary cause is suspected."
+          "short": "Red flags need investigation: thunderclap headache, atypical aura, head trauma, unexplained fever, poor memory or focal signs."
         },
         {
           "row": 25,
-          "short": "Neuroimaging is rarely necessary; its only role is to confirm or exclude secondary causes suspected from red flags."
-        },
-        {
-          "row": 6,
-          "short": "A GP review is needed for severe, worsening or unusually long attacks, frequent attacks, poor control, or regular attacks around periods."
-        }
-      ]
-    },
-    {
-      "h": "Treating an attack",
-      "bridge": "Acute treatment includes painkillers, triptans or gepants, and anti-sickness medicines.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 49,
-          "short": "NSAIDs have proven efficacy in an attack; the strongest evidence supports aspirin, ibuprofen and diclofenac potassium as first-line."
-        },
-        {
-          "row": 32,
-          "short": "If these do not give enough relief, a triptan should be offered."
-        },
-        {
-          "row": 33,
-          "short": "Triptans are most effective taken early, while the headache is still mild; no evidence supports using them during aura."
-        },
-        {
-          "row": 36,
-          "short": "Oral ergot alkaloids, opioids and barbiturates should be avoided."
-        },
-        {
-          "row": 44,
-          "short": "In pregnancy, paracetamol should be used first for an acute attack."
-        },
-        {
-          "row": 50,
-          "short": "NSAIDs should be avoided from the middle of pregnancy unless clinically required, and are contraindicated in the last trimester."
+          "short": "Brain scans are rarely needed, unless a red flag suggests a secondary cause."
         }
       ],
       "more": [
         {
-          "row": 35,
-          "short": "Domperidone or metoclopramide are useful additions for nausea or vomiting."
+          "row": 27,
+          "short": "Migraine often remits with older age, whereas many secondary headaches become more common."
+        },
+        {
+          "row": 28,
+          "short": "Onset of apparent migraine after the age of 50 years should arouse suspicion of an underlying cause."
         }
       ]
     },
     {
-      "h": "Preventing attacks",
-      "bridge": "Prevention should be considered when migraine still impairs quality of life despite optimised acute treatment.",
+      "h": "How do you treat an attack?",
       "section": "Management",
       "pts": [
         {
+          "row": 49,
+          "short": "NSAIDs work: the best evidence is for aspirin, ibuprofen and diclofenac potassium."
+        },
+        {
+          "row": 32,
+          "short": "If those aren't enough, a triptan should be offered."
+        },
+        {
+          "row": 33,
+          "short": "Triptans work best early, while the headache is mild. No evidence supports taking them during the aura."
+        },
+        {
+          "row": 35,
+          "short": "Domperidone or metoclopramide are useful additions for nausea or vomiting."
+        },
+        {
+          "row": 36,
+          "short": "Opioids, barbiturates and oral ergot alkaloids should be avoided."
+        },
+        {
+          "row": 37,
+          "short": "In older people, triptans are often advised against, because heart disease is more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "Over-the-counter analgesics are used worldwide for acute migraine treatment; if one triptan is ineffective, others might still provide relief; when all other triptans have failed, or in patients who rapidly reach peak headache intensity or cannot take oral triptans because of vomiting, sumatriptan by subcutaneous injection can be useful."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent attacks?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Consider prevention when attacks still impair quality of life despite good acute treatment, or acute medicine is overused."
+        },
+        {
           "row": 39,
-          "short": "First-line: beta blockers such as propranolol, topiramate, or candesartan."
+          "short": "First-line options are beta blockers (such as propranolol), topiramate and candesartan."
+        },
+        {
+          "row": 42,
+          "short": "Topiramate, a medicine used to prevent migraine, can increase the baby's risk of congenital malformation, low birth weight, intellectual disability, autism spectrum disorder and ADHD if taken in pregnancy."
         },
         {
           "row": 40,
-          "short": "Preventive medicines rarely work immediately: judge them only after several weeks or months."
+          "short": "It rarely works at once, so encourage people not to stop early."
         },
         {
-          "row": 41,
-          "short": "Topiramate should not be used to prevent migraine in pregnancy, or in women of childbearing potential unless the Pregnancy Prevention Programme conditions are met."
-        },
+          "row": 43,
+          "short": "CGRP monoclonal antibodies such as erenumab are used to prevent migraine when other preventive medicines have failed or are contraindicated."
+        }
+      ],
+      "more": [
         {
           "row": 10,
           "short": "Other options can include antidepressants or epilepsy medicines, acupuncture, relaxation and cognitive behavioural therapy."
@@ -170,21 +214,44 @@
       ]
     },
     {
-      "h": "When treatment causes trouble",
-      "bridge": "Regular overuse of acute headache medicine can cause medication-overuse headache.",
+      "h": "What if she is pregnant, or could be?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 44,
+          "short": "For an attack in pregnancy, paracetamol should be used first."
+        },
+        {
+          "row": 51,
+          "short": "Avoid NSAIDs from the middle of pregnancy unless clinically required. In the last trimester they are contraindicated."
+        },
+        {
+          "row": 41,
+          "short": "Topiramate should not be used in pregnancy, or if pregnancy is possible unless Pregnancy Prevention Programme conditions are met."
+        },
+        {
+          "row": 45,
+          "short": "With aura, combined hormonal contraceptives are contraindicated, because of a higher risk of stroke."
+        }
+      ],
+      "more": [
+        {
+          "row": 50,
+          "short": "Systemic NSAIDs should be avoided from week 20 of pregnancy unless clinically required, and are contraindicated in the last trimester (after 28 weeks)."
+        }
+      ]
+    },
+    {
+      "h": "What can treatment do to them?",
       "section": "Complications",
       "pts": [
         {
           "row": 46,
-          "short": "It is an important differential diagnosis for chronic migraine."
+          "short": "Taking acute medicines too often can itself cause headache: medication-overuse headache."
         },
         {
           "row": 47,
-          "short": "It needs withdrawal of the overused medicine, preferably abruptly except for opioids. Headache usually worsens before recovery."
-        },
-        {
-          "row": 45,
-          "short": "Combined hormonal contraceptives are contraindicated in women with migraine with aura, because of an increased risk of stroke."
+          "short": "The overused medicine has to be withdrawn. It usually gets worse before it gets better."
         }
       ],
       "read_more": [
@@ -196,9 +263,20 @@
     }
   ],
   "remember": [
-    "The medical history is the mainstay of migraine diagnosis.",
-    "Triptans are most effective taken early, while the headache is still mild.",
-    "Combined hormonal contraceptives are contraindicated in women with migraine with aura."
+    "Combined hormonal contraceptives are contraindicated in migraine with aura.",
+    "Triptans are most effective early in an attack, while the headache is still mild.",
+    "Topiramate for migraine should not be used in pregnancy."
+  ],
+  "remember_rows": [
+    [
+      45
+    ],
+    [
+      33
+    ],
+    [
+      41
+    ]
   ],
   "moves": [
     {
@@ -219,5 +297,6 @@
     {
       "t": "Doses of each medicine"
     }
-  ]
+  ],
+  "trim": true
 }

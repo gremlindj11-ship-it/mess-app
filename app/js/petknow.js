@@ -113,7 +113,7 @@ function petHome() {
   if (typeof petFindCheck === 'function' && ui.page === 'Today') petFindCheck();
   if (ui.todayEdit || (typeof dayOne === 'function' && dayOne())) return '';
   ui.petDone = ui.petDone || {};
-  if (ui.petScene === 'exam' && !petExamDay()) { ui.petScene = ''; ui.petPlanOpen = false; ui.petTook = {}; } // the exam was forgotten or removed with half the plan still showing
+  if (ui.petScene === 'exam' && !(petExamDay() > Date.now())) { ui.petScene = ''; ui.petPlanOpen = false; ui.petTook = {}; } // the exam was forgotten, removed or is over with half the plan still showing
   const ph = phHome(); // a phone's Home says the exam plan in the line under its greeting (phLine), so there is no card for it
   const showing = ui.petScene && !ui.petDone[ui.petScene] && !(ph && ui.petScene === 'exam') ? ui.petScene : '';
   // A reminder the student set comes first, even over a card already showing, and is said even on Quiet (they asked for it);

@@ -5,44 +5,75 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what osteoporosis is, who is at risk, silent vertebral fractures, FRAX and DXA, first-line and next-line drugs, drug safety and preventing falls.",
   "not_covered": "The gaps list how the menopause speeds up bone loss, osteomalacia, treatment thresholds and doses.",
-  "idea": "Osteoporosis makes bone fragile, usually with no obvious symptoms until a bone breaks, so fracture risk is assessed and most people at risk are first offered an anti-resorptive drug.",
+  "idea": "In osteoporosis, bone loses mass and structure until a minor fall can break it. It is usually silent until then, so the first fracture is the chance to prevent the next.",
   "idea_rows": [
     13,
+    12,
     21,
-    34
+    19
   ],
+  "predict": {
+    "q": "Someone who has already had a fragility fracture is starting oral steroids. Do you wait for a bone density scan before protecting their bones?",
+    "opts": [
+      "Yes, treatment depends on the scan",
+      "No, but only treat if they break another bone",
+      "No, start bone protection together with the steroid"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Bone loss and increased fracture risk occur early, so bone-protective treatment should be started at the same time as the steroid, without waiting for a scan.",
+    "rows": [
+      43
+    ]
+  },
+  "explain": {
+    "q": "Why shouldn't bone protection wait for a scan when someone with a fragility fracture starts oral steroids?",
+    "check": [
+      "Bone loss and increased fracture risk occur early",
+      "Treatment should start at the same time as the steroid",
+      "A past fragility fracture is an important risk factor for another"
+    ],
+    "rows": [
+      43,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "Why the bone breaks",
-      "bridge": "Osteoporosis is a skeletal disease of low bone mass and deteriorating bone structure.",
+      "h": "Why does the bone break?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 13,
-          "short": "Low bone mass and microarchitectural deterioration make bone more fragile and more susceptible to fracture."
+          "short": "Bone mass is low and its fine structure deteriorates, so it is more fragile."
         },
         {
           "row": 14,
-          "short": "Fracture risk rises progressively as bone mineral density falls."
-        },
-        {
-          "row": 15,
-          "short": "What matters clinically is the fracture. A fragility fracture is a low trauma fracture from a fall from standing height or less."
+          "short": "The risk of fracture rises steadily as bone density falls."
         },
         {
           "row": 16,
           "short": "Common sites: vertebral bodies, hip, distal radius, proximal humerus and pelvis."
+        },
+        {
+          "row": 57,
+          "short": "It matters because of the breaks. A fragility fracture is one from a fall from standing height or less."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "What matters clinically is the fracture. A fragility fracture is a low trauma fracture from a fall from standing height or less."
         }
       ]
     },
     {
-      "h": "Who is at risk",
-      "bridge": "Osteoporosis is most common in older adults and in women after the menopause.",
+      "h": "Whose bones are at risk?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 17,
-          "short": "Other risks: a parent with it, white ethnic background, low calcium or vitamin D, being underweight, smoking, too much alcohol, little exercise, diabetes, rheumatoid arthritis and steroid tablets."
+          "short": "Age, the menopause, a parent with osteoporosis, low weight, smoking, too much alcohol, little exercise and steroids all raise the risk."
         },
         {
           "row": 18,
@@ -50,35 +81,36 @@
         },
         {
           "row": 19,
-          "short": "A prior fracture is an important risk factor for another, particularly a low trauma fracture at a typical site."
+          "short": "A past fracture after low trauma is an important risk factor for another."
         },
         {
           "row": 20,
-          "short": "Thyroid hormone excess, aromatase inhibitors for breast cancer and androgen deprivation for prostate cancer also raise hip fracture risk."
+          "short": "So are thyroid hormone excess, aromatase inhibitors and androgen deprivation."
         }
       ]
     },
     {
-      "h": "Silent until a fracture",
-      "bridge": "Osteoporosis develops slowly, usually with no obvious symptoms.",
+      "h": "How would you know?",
       "section": "Presentation",
       "pts": [
         {
           "row": 21,
-          "short": "A person may not realise they have it unless they break a bone."
-        },
-        {
-          "row": 6,
-          "short": "Small breaks in the spine can cause back pain, a curved spine or hunched posture, and getting shorter."
+          "short": "It is usually silent until a bone breaks."
         },
         {
           "row": 22,
-          "short": "The majority of vertebral fractures do not currently come to medical attention and stay undiagnosed."
+          "short": "Most vertebral fractures do not come to medical attention."
+        },
+        {
+          "row": 6,
+          "short": "Clues are back pain, a hunched posture and getting shorter, due to small breaks in the spine."
         },
         {
           "row": 23,
-          "short": "Acute back pain in a postmenopausal woman or older man: always keep vertebral fracture in mind, especially with thoracic pain and risk factors for osteoporosis."
-        },
+          "short": "Think of a vertebral fracture in an older person with sudden back pain, especially in the thoracic spine."
+        }
+      ],
+      "more": [
         {
           "row": 24,
           "short": "Vertebral fractures can cause acute and chronic pain, height loss, spinal deformity, loss of function and poorer quality of life."
@@ -86,48 +118,68 @@
       ]
     },
     {
-      "h": "Risk score, then scan",
-      "bridge": "In a postmenopausal woman with a clinical risk factor for fragility fracture, a FRAX assessment should be performed.",
+      "h": "Who needs a scan?",
       "section": "Investigations",
       "pts": [
         {
-          "row": 26,
-          "short": "FRAX computes the probability of hip fracture, of major osteoporotic fracture (clinical spine, hip, forearm or humerus), or of both."
+          "row": 25,
+          "short": "A clinical risk factor in a postmenopausal woman or older man should prompt a FRAX assessment."
         },
         {
           "row": 27,
-          "short": "Intermediate risk: refer for bone mineral density measurement if practical, then reassess with FRAX."
+          "short": "If FRAX puts them at intermediate risk, they should be referred for a bone density scan, then reassessed."
         },
         {
           "row": 28,
-          "short": "DXA of the femoral neck is the recommended reference technology, because it better predicts fracture."
+          "short": "The reference test is a DXA scan of the femoral neck, because it better predicts fracture."
+        },
+        {
+          "row": 31,
+          "short": "In older people the spine can mislead: degenerative changes falsely raise the reading."
+        },
+        {
+          "row": 32,
+          "short": "Patients with osteoporosis should be investigated for underlying causes, including routine blood tests, and mimics should be excluded."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "FRAX computes the 10-year probability of hip fracture, of major osteoporotic fracture (clinical spine, hip, forearm or humerus), or of both."
         },
         {
           "row": 29,
           "short": "Osteoporosis can be diagnosed from the T-score at the total hip, femoral neck or lumbar spine."
         },
         {
-          "row": 31,
-          "short": "In older people the spine is not always reliable: degenerative changes are common and falsely raise the reading."
+          "row": 30,
+          "short": "The operational description of osteoporosis was based on a bone mineral density T-score of −2.5 or lower."
         },
         {
-          "row": 32,
-          "short": "Patients with osteoporosis should be investigated for underlying causes, including routine blood tests, and mimics should be excluded."
+          "row": 52,
+          "short": "Above the upper assessment threshold on FRAX: consider for treatment."
+        },
+        {
+          "row": 53,
+          "short": "Low risk without a prior fragility fracture: reassure that the risk is low and offer lifestyle advice as appropriate."
         }
       ]
     },
     {
-      "h": "First-line drugs",
-      "bridge": "Anti-resorptive therapy is the first-line option in most people at risk of fragility fracture.",
+      "h": "Which drug?",
       "section": "Management",
       "pts": [
         {
+          "row": 43,
+          "short": "After a past fragility fracture, bone protection should start together with oral steroids, without waiting for a scan."
+        },
+        {
           "row": 33,
-          "short": "Anti-resorptive drugs primarily inhibit bone resorption by osteoclasts. Anabolic drugs primarily stimulate bone formation by osteoblasts."
+          "short": "Anti-resorptive drugs slow the osteoclasts. Anabolic drugs stimulate the osteoblasts."
         },
         {
           "row": 34,
-          "short": "Most cost-effective choices: oral alendronate or risedronate, or intravenous zoledronate."
+          "short": "Anti-resorptives come first in most people: oral alendronate or risedronate, or intravenous zoledronate."
         },
         {
           "row": 35,
@@ -135,69 +187,91 @@
         },
         {
           "row": 36,
-          "short": "Consider teriparatide or romosozumab first in postmenopausal women at very high fracture risk, particularly with vertebral fractures."
+          "short": "At very high risk, particularly after vertebral fractures, consider teriparatide or romosozumab first in postmenopausal women."
+        },
+        {
+          "row": 54,
+          "short": "Romosozumab is contraindicated after a heart attack or stroke, and in hypocalcaemia."
         }
       ]
     },
     {
-      "h": "Drug safety",
-      "bridge": "Bisphosphonates carry rare but serious risks to the femur and the jaw.",
-      "section": "Complications",
+      "h": "What do you warn them about?",
+      "section": "Management",
       "pts": [
         {
-          "row": 37,
-          "short": "Alendronate: after an overnight fast, before other food, drink or oral medicine; swallow whole with plain water while upright, and do not lie down soon afterwards."
+          "row": 58,
+          "short": "Alendronate should be swallowed whole on an empty stomach with plain water, sitting or standing upright, without lying down straight afterwards."
         },
         {
           "row": 38,
-          "short": "Bisphosphonates are contraindicated in hypocalcaemia, hypersensitivity, pregnancy and lactation; oral ones also if oesophageal emptying is delayed or the person cannot stay upright."
+          "short": "Bisphosphonates are contraindicated in hypocalcaemia and pregnancy. Oral ones also if the oesophagus empties slowly, or they cannot sit or stand upright (full list in the full wording)."
         },
         {
           "row": 39,
           "short": "Rare but serious: atypical femoral fractures and osteonecrosis of the jaw."
         },
         {
+          "row": 41,
+          "short": "They should report unexplained thigh, groin or hip pain, and the femur should be imaged."
+        },
+        {
+          "row": 42,
+          "short": "Denosumab must not just be stopped: vertebral fracture risk can rise, so an alternative must be considered."
+        },
+        {
+          "row": 55,
+          "short": "In severe renal impairment, zoledronate and risedronate are contraindicated."
+        }
+      ],
+      "more": [
+        {
           "row": 40,
           "short": "On a bisphosphonate or denosumab: good oral hygiene, routine dental check-ups, and report oral symptoms such as loose teeth, pain or swelling."
         },
         {
-          "row": 41,
-          "short": "Unexplained thigh, groin or hip pain should be reported, and the femur imaged."
+          "row": 56,
+          "short": "Before zoledronate, calculate eGFR; caution is advised if at risk of kidney failure, with monitoring for rising creatinine or falling eGFR."
         },
         {
-          "row": 42,
-          "short": "Denosumab must not be stopped without considering an alternative: unplanned cessation can increase vertebral fracture risk."
+          "row": 51,
+          "short": "Oral bisphosphonates (alendronate, ibandronate and risedronate) should be planned for at least 5 years, after which fracture risk is reassessed."
+        },
+        {
+          "row": 37,
+          "short": "Alendronate should be taken on an empty stomach with plain water, sitting or standing upright."
         }
       ]
     },
     {
-      "h": "Protecting bone and stopping falls",
-      "bridge": "A fall comes before most non-vertebral fractures.",
+      "h": "What else prevents the next fracture?",
       "section": "Management",
       "pts": [
         {
-          "row": 43,
-          "short": "Prior fragility fracture and starting oral glucocorticoids: start bone protection at the same time, without waiting for a bone density scan."
+          "row": 47,
+          "short": "Their falls risk should be assessed, and exercise to improve balance offered if they are at risk."
         },
         {
           "row": 45,
-          "short": "Postmenopausal women with osteoporosis: regular weight-bearing and muscle-strengthening exercise, tailored to the person."
+          "short": "Postmenopausal women and older men with osteoporosis: regular weight-bearing and muscle-strengthening exercise, tailored to the person."
         },
         {
           "row": 44,
-          "short": "Calcium preferably comes from diet, otherwise supplements. Housebound or care home residents are more likely to need calcium and vitamin D."
+          "short": "Enough calcium is best from diet, or otherwise from supplements."
         },
         {
-          "row": 47,
-          "short": "All patients with osteoporosis and fragility fractures should have a falls assessment."
+          "row": 59,
+          "short": "If they break a bone on treatment, check they are taking it properly and look for secondary causes."
         },
         {
           "row": 49,
-          "short": "Fracture liaison services identify people with fragility fractures and enable timely assessment and treatment."
-        },
+          "short": "A fracture liaison service finds people with fragility fractures and arranges their assessment."
+        }
+      ],
+      "more": [
         {
           "row": 50,
-          "short": "Fragility fracture while on drug treatment: review adherence and look for secondary causes."
+          "short": "If they break a bone on treatment, check they are taking it properly and look for secondary causes."
         }
       ],
       "read_more": [
@@ -209,9 +283,20 @@
     }
   ],
   "remember": [
-    "The majority of vertebral fractures stay undiagnosed.",
-    "Degenerative changes in an older spine can falsely raise the bone density reading.",
-    "Denosumab must not be stopped without considering an alternative therapy."
+    "After a past fragility fracture, bone protection should start at the same time as oral steroids, without waiting for a scan.",
+    "Most vertebral fractures do not come to medical attention.",
+    "Denosumab must not be stopped without considering an alternative, because vertebral fracture risk can increase."
+  ],
+  "remember_rows": [
+    [
+      43
+    ],
+    [
+      22
+    ],
+    [
+      42
+    ]
   ],
   "moves": [
     {
@@ -232,5 +317,6 @@
     {
       "t": "How long each drug is continued"
     }
-  ]
+  ],
+  "trim": true
 }

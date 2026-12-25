@@ -5,48 +5,156 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how pancreatic cancer starts, risk factors, how symptoms differ by site, tests, surgery and chemotherapy, relief of blockages, and complications such as malabsorption and clots.",
   "not_covered": "The gaps list biliary drainage before surgery, blood clot prevention, how long people live and how relatives are checked.",
-  "idea": "Most pancreatic cancer comes from the ducts and is usually symptomless or non-specific early on, so most patients are diagnosed with locally advanced or metastatic disease.",
+  "idea": "Pancreatic cancer hides early, which is why so many people are diagnosed late. Where the tumour sits decides what they notice first.",
   "idea_rows": [
-    2,
-    11,
-    46
+    10,
+    14,
+    16,
+    17
   ],
+  "predict": {
+    "q": "Someone has painless jaundice, and a pancreatic tumour is found. Which part of the pancreas is it most likely to be in?",
+    "opts": [
+      "The body",
+      "The tail",
+      "The head"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Obstructive jaundice is typical of cancer in the head, where the tumour squeezes the bile duct. Body tumours are more likely to cause back pain, and tail tumours often show through metastases.",
+    "rows": [
+      14,
+      16,
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why does cancer in the head of the pancreas cause jaundice, and how do the body and tail differ?",
+    "check": [
+      "A tumour in the head blocks the bile duct",
+      "Body: invades nearby vessels, and is more likely to cause back pain",
+      "Tail: often advanced, with symptoms from metastases"
+    ],
+    "rows": [
+      14,
+      16,
+      17
+    ]
+  },
   "steps": [
     {
-      "h": "How it starts",
-      "bridge": "Tumours of the exocrine pancreas are most often adenocarcinoma, from the epithelium of the pancreatic ducts.",
-      "section": "Pathophysiology",
+      "h": "What are the quiet clues?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 3,
-          "short": "Like most tumours, it arises through a multi-stage process in which the effects of individual gene changes add up."
+          "row": 11,
+          "short": "Early on there may be nothing, or vague pain, nausea, tiredness and bloating that get blamed on something else."
         },
         {
-          "row": 5,
-          "short": "Precursor lesions such as pancreatic intraepithelial neoplasia and mucinous cystic neoplasms may be present for years before they progress."
+          "row": 18,
+          "short": "New diabetes can be an early sign, and is often overlooked."
         },
         {
-          "row": 6,
-          "short": "Intraductal papillary mucinous neoplasms can progress to cancer, and are increasingly found by chance on imaging."
+          "row": 19,
+          "short": "Be more suspicious in an older, thin or heavy-smoking person who loses weight as diabetes starts."
+        },
+        {
+          "row": 13,
+          "short": "Pain in the upper abdomen and back may ease on leaning forward."
+        },
+        {
+          "row": 12,
+          "short": "Look for itching, dark urine, pale stools, poor appetite and weight loss."
+        },
+        {
+          "row": 50,
+          "short": "Unexplained acute pancreatitis may be the first sign, so follow it up with imaging."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Early pancreatic cancer may not cause any symptoms, or they might be hard to spot."
+        },
+        {
+          "row": 20,
+          "short": "After a new diagnosis of diabetes, routine imaging to look for pancreatic ductal adenocarcinoma is not cost-efficient, because in the vast majority of cases there is no pancreatic cancer."
         }
       ]
     },
     {
-      "h": "Who gets it",
-      "bridge": "Some people are more likely to get pancreatic cancer than others.",
+      "h": "Where is the tumour?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Jaundice from a blocked bile duct is typical of cancer in the head."
+        },
+        {
+          "row": 15,
+          "short": "Head: painless jaundice, because the tumour squeezes the bile duct."
+        },
+        {
+          "row": 16,
+          "short": "Body: tends to invade nearby vessels, and is more likely to cause back pain."
+        },
+        {
+          "row": 17,
+          "short": "Tail: often advanced by diagnosis, with symptoms from metastases."
+        },
+        {
+          "row": 21,
+          "short": "If the main duct is blocked, expect pain after meals, wind and fatty stools."
+        },
+        {
+          "row": 49,
+          "short": "Chronic pancreatitis can look the same: back pain, jaundice, weight loss and worse sugars."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "If the skin or the white part of the eyes look yellow, ask for an urgent GP appointment or get help from NHS 111."
+        }
+      ]
+    },
+    {
+      "h": "Where does it come from?",
       "section": "Pathophysiology",
       "pts": [
         {
+          "row": 2,
+          "short": "Most are adenocarcinomas that start in the lining of the ducts."
+        },
+        {
+          "row": 5,
+          "short": "Precursor lesions may be there for years first."
+        },
+        {
           "row": 7,
-          "short": "More likely in people who are older, smoke, are overweight or obese, have conditions such as chronic pancreatitis, or have a family history."
+          "short": "Risks are age, smoking, obesity, chronic pancreatitis and family history."
+        },
+        {
+          "row": 9,
+          "short": "Inherited syndromes raise the risk, including hereditary breast and ovarian cancer and Lynch syndrome."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Like most tumours, it arises through a multi-stage process with a cumulative effect of individual gene mutations and other genetic changes."
+        },
+        {
+          "row": 4,
+          "short": "The most frequent mutations in pancreatic adenocarcinoma occur in proto-oncogenes such as KRAS and tumour suppressor genes such as p16, p53 and SMAD4."
+        },
+        {
+          "row": 6,
+          "short": "Intraductal papillary mucinous neoplasms can progress to cancer, and are increasingly found by chance on imaging."
         },
         {
           "row": 8,
           "short": "Recurrent inflammation in chronic pancreatitis is a well-established contributor; smoking and some inherited mutations add to the risk."
-        },
-        {
-          "row": 9,
-          "short": "Inherited syndromes that raise the risk include hereditary breast and ovarian cancer, Lynch, familial atypical multiple mole melanoma, Peutz-Jeghers and Li-Fraumeni."
         },
         {
           "row": 48,
@@ -55,156 +163,132 @@
       ]
     },
     {
-      "h": "Early signs are easy to miss",
-      "bridge": "Early pancreatic cancer may not cause any symptoms, or they might be hard to spot.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 11,
-          "short": "Early disease is usually symptomless or non-specific: epigastric or back pain, nausea, fatigue, bloating. These are often put down to more common causes."
-        },
-        {
-          "row": 18,
-          "short": "New-onset diabetes can be an early symptom that clinicians often overlook."
-        },
-        {
-          "row": 19,
-          "short": "Features of type 2 diabetes in an older person that may suggest cancer: weight loss at onset, low body mass index, heavy smoking or past chronic pancreatitis."
-        },
-        {
-          "row": 50,
-          "short": "Acute pancreatitis with no known cause, particularly in an older patient, may be the first sign, so surveillance imaging is warranted afterwards."
-        }
-      ]
-    },
-    {
-      "h": "Site shapes the symptoms",
-      "bridge": "The symptoms of pancreatic cancer depend on where the tumour is in the pancreas.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 15,
-          "short": "Head: painless jaundice is one of the most common presentations, because the tumour compresses the bile ducts from outside or grows inside them."
-        },
-        {
-          "row": 12,
-          "short": "Jaundice can come with itchy skin, darker urine and paler stools than usual; appetite loss, weight loss and tiredness can also occur."
-        },
-        {
-          "row": 16,
-          "short": "Body: tends to invade local blood vessels and is more likely to cause back pain."
-        },
-        {
-          "row": 17,
-          "short": "Tail: often advanced at diagnosis, and symptoms often result from metastases."
-        },
-        {
-          "row": 13,
-          "short": "Pain in the upper abdomen and back may feel worse when eating or lying down and better when leaning forward."
-        },
-        {
-          "row": 22,
-          "short": "Yellowing of the skin or the whites of the eyes needs urgent medical advice."
-        }
-      ]
-    },
-    {
-      "h": "Tests",
-      "bridge": "Ultrasound, CT, MRI and endoscopic ultrasound play a key role in finding and staging pancreatic cancer.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
-          "row": 23,
-          "short": "Tests can include blood tests, scans (ultrasound, CT, PET or MRI), a biopsy and a laparoscopy."
+          "row": 24,
+          "short": "Ultrasound, CT, MRI and endoscopic ultrasound all play a part in finding and staging it."
         },
         {
           "row": 25,
-          "short": "Endoscopic ultrasound is more sensitive than CT for small tumours."
-        },
-        {
-          "row": 49,
-          "short": "Pancreatic cancer and chronic pancreatitis share symptoms such as back pain, jaundice, weight loss and worsening glucose control."
+          "short": "For small tumours, endoscopic ultrasound is more sensitive than CT."
         },
         {
           "row": 26,
-          "short": "To tell cancer from an inflammatory mass, endoscopic ultrasound-guided fine-needle biopsy is preferred; without a biopsy, it may not separate benign from malignant."
+          "short": "To tell cancer from an inflammatory mass, a needle biopsy under endoscopic ultrasound is preferred."
+        },
+        {
+          "row": 28,
+          "short": "CA19-9 may help with diagnosis, but it is not useful for screening."
         },
         {
           "row": 29,
           "short": "Screening the general population is not recommended."
         }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Tests can include blood tests, scans (ultrasound, CT, PET or MRI), a biopsy and a laparoscopy."
+        },
+        {
+          "row": 27,
+          "short": "CA19-9 is an approved biomarker for diagnosing pancreatic cancer and assessing response, but its use is limited by low sensitivity and specificity."
+        }
       ]
     },
     {
-      "h": "Treating the cancer",
-      "bridge": "Surgery is the only potentially curative treatment, and only if the tumour is found at a resectable stage.",
+      "h": "Can it be cured?",
       "section": "Management",
       "pts": [
+        {
+          "row": 30,
+          "short": "Surgery is the only potential cure, and only if the tumour can still be removed."
+        },
+        {
+          "row": 46,
+          "short": "Most patients already have locally advanced or metastatic disease."
+        },
+        {
+          "row": 33,
+          "short": "If it can't be removed, palliative chemotherapy improves overall survival."
+        }
+      ],
+      "more": [
         {
           "row": 31,
           "short": "If found early with no spread, surgery may be possible to remove part or sometimes all of the pancreas, and all or parts of nearby organs."
         },
         {
           "row": 32,
-          "short": "Chemotherapy may be used before surgery to shrink the cancer, after surgery to help stop it coming back, or to control symptoms when surgery is not possible."
+          "short": "Chemotherapy may be given before surgery to shrink the cancer, after surgery to help stop it coming back, or to control symptoms if surgery is not possible."
         },
         {
-          "row": 33,
-          "short": "In unresectable and metastatic disease, palliative chemotherapy is used to improve overall survival."
+          "row": 34,
+          "short": "In pancreatic cancer, radiotherapy is an uncommon treatment that may be given with chemotherapy when surgery is not possible in early disease or to shrink the cancer before surgery, or to ease the symptoms of advanced cancer."
         },
         {
-          "row": 42,
-          "short": "Mild pain is treated by the analgesic ladder, but severe pain sometimes needs a direct step to opioids."
+          "row": 47,
+          "short": "The poor overall prognosis of pancreatic cancer is related to late clinical detection."
         }
       ]
     },
     {
-      "h": "Relieving what it blocks",
-      "bridge": "Pancreatic cancer can block the bile duct, the stomach outlet or the main pancreatic duct.",
+      "h": "What makes them feel better?",
       "section": "Management",
       "pts": [
+        {
+          "row": 36,
+          "short": "Blocked bile duct: drain it, by ERCP with a stent or through the liver."
+        },
+        {
+          "row": 39,
+          "short": "Fatty stools and weight loss: start pancreatic enzymes without testing first."
+        },
+        {
+          "row": 42,
+          "short": "Severe pain sometimes needs opioids straight away, not a slow climb up the ladder."
+        },
+        {
+          "row": 43,
+          "short": "A coeliac plexus block is another option for pain."
+        },
+        {
+          "row": 41,
+          "short": "Keep the diet as normal as possible, without cutting fat."
+        },
+        {
+          "row": 45,
+          "short": "Constant nausea and upper abdominal pressure can mean the stomach outlet is blocked."
+        }
+      ],
+      "more": [
         {
           "row": 35,
           "short": "Bile duct: the gold standard for drainage in cancer of the pancreatic head is ERCP with a self-expandable metallic stent."
         },
         {
-          "row": 45,
-          "short": "Stomach outlet: persistent nausea and epigastric pressure or pain. The main aim is to relieve symptoms and, if possible, restore eating."
-        },
-        {
-          "row": 21,
-          "short": "Pancreatic duct: may cause enzyme insufficiency or fat malabsorption, with pain after meals, flatulence, steatorrhoea and fat-soluble vitamin deficiency."
+          "row": 37,
+          "short": "When ERCP fails in pancreatic ductal adenocarcinoma with malignant biliary obstruction, the next option to consider is endoscopic ultrasound-guided biliary drainage."
         },
         {
           "row": 38,
           "short": "Oral pancreatic enzyme replacement is the standard treatment for exocrine insufficiency."
         },
         {
-          "row": 39,
-          "short": "When typical symptoms and signs suggest insufficiency, starting enzyme replacement without testing first is justified."
-        },
-        {
-          "row": 41,
-          "short": "The diet should be as normal as possible; fat restriction and high-fibre diets should be avoided."
+          "row": 40,
+          "short": "After total pancreatectomy, all patients have exocrine insufficiency and need enzyme replacement."
         }
       ]
     },
     {
-      "h": "Other complications",
-      "bridge": "The poor overall prognosis of pancreatic cancer is related to late clinical detection.",
+      "h": "What else can go wrong?",
       "section": "Complications",
       "pts": [
         {
-          "row": 46,
-          "short": "Most patients are diagnosed with locally advanced or metastatic disease."
-        },
-        {
           "row": 44,
-          "short": "It carries the highest risk of venous thromboembolism of all cancers."
-        },
-        {
-          "row": 40,
-          "short": "After total pancreatectomy, all patients have exocrine insufficiency and need enzyme replacement."
+          "short": "It carries the highest risk of venous thromboembolism of any cancer."
         }
       ],
       "read_more": [
@@ -216,9 +300,20 @@
     }
   ],
   "remember": [
-    "In cancer of the pancreatic head, painless jaundice is one of the most common presentations.",
-    "New-onset diabetes can be an early symptom of pancreatic cancer that clinicians often overlook.",
-    "When typical symptoms and signs suggest exocrine insufficiency, starting enzyme replacement without testing first is justified."
+    "New diabetes can be an early, overlooked sign of pancreatic cancer.",
+    "Obstructive jaundice is typical of cancer in the head of the pancreas.",
+    "Surgery is the only potential cure, and only if it is found early enough to remove."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      14
+    ],
+    [
+      30
+    ]
   ],
   "moves": [
     {
@@ -239,5 +334,6 @@
     {
       "t": "What each operation involves"
     }
-  ]
+  ],
+  "trim": true
 }

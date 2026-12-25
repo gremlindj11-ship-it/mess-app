@@ -12,3 +12,5 @@ Left out on purpose:
 - Giving thiamine before glucose: one review says recent studies question it.
 - Haloperidol and barbiturate advice in the delirium tremens review, which follows US practice.
 - The start time of withdrawal symptoms differs between sources: the NHS page says 6 to 12 hours, the UK guideline 6 to 24 hours. The NHS figure is used in its own row.
+
+Claude wrote rows 50-52 (24 Dec 2026, student read) and therefore cannot check them.

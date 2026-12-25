@@ -33,6 +33,13 @@ export function permissionGap(s) {
 // is a written-permission entry with a complete permission record.
 export const licenceOk = (s, licence) => OPEN.has(licence) || (licence === 'written-permission' && !!s && s.licence === 'written-permission' && !permissionGap(s));
 
+// A journal the register refuses by name (refused_journals), whatever licence its articles state. Returns why, or ''.
+export function journalRefused({ journal = '', doi = '' } = {}) {
+  const j = String(journal).trim().toLowerCase(), d = String(doi).trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '');
+  const r = REGISTER.sources.flatMap(s => s.refused_journals || []).find(x => new RegExp(`^${x.name.toLowerCase()}\\b`).test(j) || (x.doi && d.startsWith(x.doi + '/')));
+  return r ? `${r.name}: ${r.why}` : '';
+}
+
 // Call before any script fetches a page whose text will be saved or shown to a model. Throws with the reason.
 export function allowFetch(url) {
   const h = host(url), s = sourceFor({ url });

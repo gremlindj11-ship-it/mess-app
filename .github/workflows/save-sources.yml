@@ -1,7 +1,7 @@
 name: Save open sources
 # Cloud sessions can't reach Europe PMC (the proxy refuses it, 6 Dec 2026), so articles are saved here instead.
 # Runs in the public mess-app copy (free minutes), on a push to a sources/* branch that changes
-# content/open-sources/wanted.txt: one "<PMCID or address> [--id name]" per line (NHS, GOV.UK, Wikipedia, or an MHRA report PDF with --id mhra-par-<drug>), # for notes.
+# content/open-sources/wanted.txt: one "<PMCID or address> [--id name]" per line (NHS, GOV.UK, legislation.gov.uk, Wikipedia, a GOV.UK PDF with --id govuk-<name>, or an MHRA report PDF with --id mhra-par-<drug>), # for notes.
 # fetch-open.mjs asks the rights register first and refuses anything without an open licence, as it does anywhere.
 # The saved JSON is committed back to the same branch; copy it into the work repo from there.
 on:
@@ -13,13 +13,13 @@ permissions:
 jobs:
   save:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: pdftotext, for MHRA reports
+      - name: pdftotext, for MHRA reports and GOV.UK PDFs
         run: command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
       - name: Save each wanted source
         run: |

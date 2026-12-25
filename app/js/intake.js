@@ -78,6 +78,7 @@ async function intakeZip(buf) {
 }
 // 3. PDFs: never let a PDF run code. pdf.js 3.x can be made to run JavaScript through a crafted font
 // (CVE-2024-4367); switching off eval and font loading closes that, and Mess only needs the text.
+const INTAKE_NOLOAD = 'Mess needs a signal the first time it reads this kind of file. Try again when you have one.'; // the reader itself couldn't be fetched (sw.js keeps it after its first use)
 const INTAKE_PDF = Object.freeze({ isEvalSupported: false, disableFontFace: true, enableXfa: false, stopAtErrors: false });
 async function intakePDF(buf) {
   await loadScript('assets/pdf.min.js', () => window.pdfjsLib); pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/pdf.worker.min.js';

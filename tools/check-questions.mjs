@@ -33,7 +33,10 @@ const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const isCalc = (q) => q.kind === 'calculation';
 // The wording a checker's verdict belongs to. Change any of it and the verdict no longer counts.
-const stamp = (q) => sha(JSON.stringify([q.stem, q.task, isCalc(q) ? [q.given, q.expr, q.answer, q.unit] : q.options.map(o => [o.t, o.role, o.rows, o.why || '']), q.idea, q.nugget ? [q.nugget.t, q.nugget.rows] : ''])).slice(0, 12);
+// A question can carry results to read: "data" (test, value, unit, normal, flag) or "image" (an ECG). A checker reads words only, so
+// "checker_text" is the scenario with those results written out. The stamp covers all three, so a changed number needs both checkers again.
+const shown = (q) => q.checker_text || q.stem, extra = (q) => (q.data || q.image || q.checker_text ? [q.data || '', q.image || '', q.checker_text || ''] : []);
+const stamp = (q) => sha(JSON.stringify([q.stem, q.task, isCalc(q) ? [q.given, q.expr, q.answer, q.unit] : q.options.map(o => [o.t, o.role, o.rows, o.why || '']), q.idea, q.nugget ? [q.nugget.t, q.nugget.rows] : '', ...extra(q)])).slice(0, 12);
 // The order students see: fixed by the question's own text, so no model chooses where the right answer sits.
 // The key's place is spread two ways. Within a topic, questions with the same number of options are ranked by a hash of
 // their id and take the places in turn, so a topic's keys don't bunch on one letter. Each topic starts from its own place
@@ -56,6 +59,11 @@ for (const q of QS) {
   if (!/^[a-z0-9-]{3,60}$/.test(q.id || '') || seen.has(q.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(q.id);
   if (!KINDS.includes(q.kind)) F(`kind must be one of: ${KINDS.join(', ')}`);
   if (!q.stem || !q.task || !q.idea) { F('needs a stem, a task and the idea'); continue; }
+  if ((q.data || q.image) && !q.checker_text) F('has results or a picture but no "checker_text", so a checker could not see them');
+  if (q.checker_text && !(q.data || []).length && !q.image) F('has "checker_text" but no results or picture: the checkers would judge something students never see');
+  if (q.checker_text && !q.checker_text.startsWith(q.stem)) F('"checker_text" must start with the scenario as the student sees it');
+  for (const d of q.data || []) if (!String(q.checker_text || '').slice(q.stem.length).split(/[^\d.a-z+-]+/i).map(w => w.replace(/\.$/, '')).join(' ').concat(' ').includes(String(d.value).split(/[^\d.a-z+-]+/i).join(' ') + ' ')) F(`the result ${d.test} ${d.value} is not in "checker_text"`);
+  if (q.image && !String(q.checker_text || '').includes(q.image.words)) F('the picture\'s "words" are not in "checker_text"');
   if (!/\?$/.test(q.task.trim())) F('the task must be one question ending in "?"');
   if (/\b(not|except|least|false|incorrect|never)\b/i.test(q.task)) F('negative lead-in ("not", "except", "least"): ask for the best answer');
   if (/\b(an?|the)\s*[:?]?$/i.test(q.task.trim().replace(/\?$/, ''))) F('the task ends in "a", "an" or "the", which gives the grammar of the answer away');
@@ -130,8 +138,8 @@ For every item, in this order:
 7. feedback_right: "feedback" is what the student reads after answering: the idea, a line on each wrong option, and sometimes a nugget. "no" if any of it says more than, less than or something different from the quotes given (a changed strength, number, population or condition), or would mislead a student. (Judge it as written, even on an item whose key you think is wrong.)
 Verdict "agreed" only if all seven are "yes" or "n.a."; otherwise "failed". Some items have been made wrong on purpose and are not marked.`;
 const item = (q, keyAt = 0) => isCalc(q)
-  ? { id: sha(stamp(q) + keyAt).slice(0, 12), kind: q.kind, stem: q.stem, task: q.task, stated_answer: `${keyAt ? Math.round(q.answer * 3 + 7) : q.answer} ${q.unit}`, quotes: (q.rows || []).map(n => claim(n).source_quote), feedback: { idea: q.idea } }
-  : { id: sha(stamp(q) + keyAt).slice(0, 12), kind: q.kind, stem: q.stem, task: q.task, options: order(q).map(i => ({ text: q.options[i].t, marked_as_key: i === keyAt, quotes: q.options[i].rows.map(n => `${claim(n).source}: ${claim(n).source_quote}`), ...(q.options[i].why ? { feedback_if_chosen: q.options[i].why } : {}) })), feedback: { idea: q.idea, ...(q.nugget ? { nugget: q.nugget.t, nugget_quotes: q.nugget.rows.map(n => `${claim(n).source}: ${claim(n).source_quote}`) } : {}) } };
+  ? { id: sha(stamp(q) + keyAt).slice(0, 12), kind: q.kind, stem: shown(q), task: q.task, stated_answer: `${keyAt ? Math.round(q.answer * 3 + 7) : q.answer} ${q.unit}`, quotes: (q.rows || []).map(n => claim(n).source_quote), feedback: { idea: q.idea } }
+  : { id: sha(stamp(q) + keyAt).slice(0, 12), kind: q.kind, stem: shown(q), task: q.task, options: order(q).map(i => ({ text: q.options[i].t, marked_as_key: i === keyAt, quotes: q.options[i].rows.map(n => `${claim(n).source}: ${claim(n).source_quote}`), ...(q.options[i].why ? { feedback_if_chosen: q.options[i].why } : {}) })), feedback: { idea: q.idea, ...(q.nugget ? { nugget: q.nugget.t, nugget_quotes: q.nugget.rows.map(n => `${claim(n).source}: ${claim(n).source_quote}`) } : {}) } };
 // A planted wrong question is a real one with another option marked as the key (or, for a calculation, a changed answer).
 const packet = () => { const TODO = QS.filter(q => !done(q)), n = Math.max(2, Math.ceil(QS.length / 4)) /* as many plants as a full run, however few items are sent */, pick = [...QS].sort((a, b) => sha('p' + a.id) < sha('p' + b.id) ? -1 : 1).slice(0, n);
   const plants = pick.map(q => item(q, isCalc(q) ? 1 : 1 + parseInt(sha('k' + q.id).slice(0, 6), 16) % (q.options.length - 1)));

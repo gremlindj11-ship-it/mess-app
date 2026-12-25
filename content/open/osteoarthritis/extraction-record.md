@@ -33,3 +33,5 @@ Claude wrote these rows and therefore cannot check them.
 Extra sources: nhs-rheumatoid-arthritis-symptoms, nhs-septic-arthritis, pmc13322087 (Chinese review, 2026), pmc7464436 (Croatian review, 2020).
 
 Left out on purpose: hyaluronic acid, platelet-rich plasma, stem cells, supplements, arthroscopy and trial drugs, which are not standard UK care or are contested; the review's line that X-ray is the gold standard for diagnosis, because the UK diagnosis is clinical and the NHS page says tests are not usually necessary; the review's word "progressive" for the whole illness, because the NHS page says it does not necessarily get worse; how long artificial joints last.
+
+Claude wrote rows 44-46 (24 Dec 2026, student read) and therefore cannot check them.

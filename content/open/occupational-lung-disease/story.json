@@ -5,20 +5,71 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers occupational asthma, asbestosis and silicosis: which jobs cause them, how the work history gives them away, tests, removal from exposure and later risks.",
   "not_covered": "The gaps list coal workers' pneumoconiosis, pleural plaques, hypersensitivity pneumonitis and treatment of mesothelioma.",
-  "idea": "Ask about work: occupational asthma improves away from the job and needs removal from the cause, whereas asbestos and silica scar the lungs years later and cannot be cured.",
+  "idea": "The job is the history. Some work brings on asthma, and some dust scars the lungs.",
   "idea_rows": [
-    7,
-    14,
-    19,
-    21,
-    29
+    4,
+    21
   ],
+  "predict": {
+    "q": "A baker's asthma is worse during the week and better on holiday. Would a stronger inhaler and staying in the job do?",
+    "opts": [
+      "No, they need to get away from the cause",
+      "Yes, if the inhaler controls it",
+      "Yes, if they wear a mask"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "People with sensitiser-induced occupational asthma should be strongly advised to stop exposure at once, ideally by moving to different work. Avoiding it completely works better than cutting down.",
+    "rows": [
+      14,
+      16
+    ]
+  },
+  "explain": {
+    "q": "How do you prove asthma is caused by work, and what do you do about it?",
+    "check": [
+      "Worse at work, better at weekends or on holiday",
+      "Peak flow at work and off work, while they are still in the job",
+      "Stop the exposure at once"
+    ],
+    "rows": [
+      7,
+      11,
+      12,
+      14
+    ]
+  },
   "steps": [
     {
-      "h": "What was breathed in at work",
-      "bridge": "Workplace agents can cause asthma or scar the lungs.",
-      "section": "Pathophysiology",
+      "h": "Is it the job?",
+      "section": "Presentation",
       "pts": [
+        {
+          "row": 7,
+          "short": "Asthma that is worse at work, and better at weekends or on holiday."
+        },
+        {
+          "row": 8,
+          "short": "If the exposure goes on, that evening and weekend relief tends to fade."
+        },
+        {
+          "row": 4,
+          "short": "Flour, animals, latex and enzymes are common causes."
+        },
+        {
+          "row": 5,
+          "short": "So are isocyanates, metals, wood dust and some medicines."
+        },
+        {
+          "row": 6,
+          "short": "Think of spray painters, and people who make or fit polyurethane foam."
+        },
+        {
+          "row": 9,
+          "short": "A runny nose and itchy eyes at work often go with it."
+        }
+      ],
+      "more": [
         {
           "row": 2,
           "short": "Occupational asthma is new asthma caused by sensitisation to a workplace substance, or by high concentrations of an irritant."
@@ -26,129 +77,128 @@
         {
           "row": 3,
           "short": "Sensitiser-induced asthma follows a latency period. Irritant-induced asthma can occur without one."
-        },
-        {
-          "row": 21,
-          "short": "Silica dust, usually inhaled over many years, causes inflammation and gradual fibrosis."
-        },
-        {
-          "row": 32,
-          "short": "Asbestos exposure is the usual cause of mesothelioma, a rare cancer of the lining of the body's organs."
         }
       ]
     },
     {
-      "h": "Which jobs",
-      "bridge": "The job often gives the clue to occupational lung disease.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Asthma: cereals and flours, animals, latex and enzymes."
-        },
-        {
-          "row": 6,
-          "short": "Asthma from diisocyanates: makers and installers of polyurethane foam, and urethane spray painters."
-        },
-        {
-          "row": 17,
-          "short": "Asbestosis: past building work, and work in old buildings today, such as demolition, plumbing and electrical work."
-        },
-        {
-          "row": 20,
-          "short": "Silicosis: stone cutting, construction, worktop manufacturing, pottery, mining, quarrying and sand blasting."
-        }
-      ]
-    },
-    {
-      "h": "Better on holiday, or breathless years later",
-      "bridge": "Timing separates occupational asthma from the dust diseases.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 7,
-          "short": "Occupational asthma: symptoms are worse at work and better at weekends or on holiday."
-        },
-        {
-          "row": 8,
-          "short": "This relief tends to disappear if exposure continues."
-        },
-        {
-          "row": 18,
-          "short": "Asbestosis: breathlessness, persistent cough, wheeze, fatigue, chest or shoulder pain and, in more advanced cases, finger clubbing."
-        },
-        {
-          "row": 19,
-          "short": "Asbestosis may take decades to cause symptoms."
-        },
-        {
-          "row": 23,
-          "short": "Silicosis: cough, breathlessness and tiredness can worsen even after exposure stops."
-        }
-      ]
-    },
-    {
-      "h": "Prove the link",
-      "bridge": "Occupational asthma is best diagnosed from a detailed history and objective tests.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
+          "row": 10,
+          "short": "A detailed history, plus objective tests."
+        },
+        {
           "row": 11,
-          "short": "Investigate occupational asthma while the person is still in the job."
+          "short": "Test while they are still in the job, so you can compare."
         },
         {
           "row": 12,
-          "short": "Monitoring peak flow at work and off work makes a correct diagnosis more likely."
+          "short": "Peak flow at work and off work makes the diagnosis likelier to be right."
         },
         {
-          "row": 27,
-          "short": "For pneumoconiosis, match high-resolution CT features with the exposure history."
-        },
-        {
-          "row": 28,
-          "short": "Asbestosis is slow to progress or stable over time, unlike idiopathic pulmonary fibrosis."
+          "row": 13,
+          "short": "A specific inhalation challenge is the gold standard, in a specialist hospital centre."
         }
       ]
     },
     {
-      "h": "Remove the cause",
-      "bridge": "Drug treatment does not replace removal of the workplace cause.",
+      "h": "What do you do about it?",
       "section": "Management",
       "pts": [
         {
           "row": 14,
-          "short": "In sensitiser-induced asthma, strongly advise stopping exposure at once, ideally by relocation to different work."
+          "short": "Strongly advise stopping the exposure at once, ideally by moving to different work."
         },
         {
           "row": 16,
-          "short": "Early removal is linked with a better outcome, and complete avoidance works better than partial reduction."
+          "short": "Early and complete avoidance gives the best outcome."
         },
         {
-          "row": 29,
-          "short": "Asbestosis cannot be cured. Pulmonary rehabilitation, oxygen if levels are low, and an inhaler for mild symptoms can help."
-        },
-        {
-          "row": 30,
-          "short": "People with asbestosis are advised to stop smoking and to have flu and pneumococcal vaccination."
-        },
-        {
-          "row": 31,
-          "short": "People with asbestosis may be able to claim compensation."
+          "row": 15,
+          "short": "Drugs, however strong, don't replace removing the cause."
         }
       ]
     },
     {
-      "h": "Later risks",
-      "bridge": "Dust disease raises the risk of other illnesses.",
-      "section": "Complications",
+      "h": "What if it is dust from years ago?",
+      "section": "Presentation",
       "pts": [
+        {
+          "row": 33,
+          "short": "Asbestosis can take decades to show, and sometimes there are no symptoms."
+        },
+        {
+          "row": 18,
+          "short": "Asbestosis: breathlessness, a cough that won't go, tiredness, and clubbing when advanced."
+        },
+        {
+          "row": 21,
+          "short": "Silica dust, breathed in over years, slowly scars the lungs."
+        },
+        {
+          "row": 27,
+          "short": "High-resolution CT that matches the exposure history is the key step."
+        },
+        {
+          "row": 28,
+          "short": "Asbestosis moves slowly or stays still. Idiopathic pulmonary fibrosis doesn't."
+        },
+        {
+          "row": 32,
+          "short": "Mesothelioma is usually caused by asbestos."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Asbestosis: building or construction work, particularly from the 1950s to the 1990s, and certain roles in old buildings today, such as demolition or plumbing."
+        },
+        {
+          "row": 19,
+          "short": "Asbestosis can take 20 to 30 years after exposure to cause symptoms."
+        },
+        {
+          "row": 20,
+          "short": "Silicosis: stone cutting, construction, demolition, worktop manufacturing, pottery, mining, quarrying and sand blasting."
+        },
+        {
+          "row": 22,
+          "short": "In silica-related lung fibrosis, silica dust activates macrophages, which interact with alveolar epithelial cells, causing cell dysfunction or death and starting the inflammatory response."
+        },
+        {
+          "row": 23,
+          "short": "Silicosis: persistent cough, breathlessness, weakness and tiredness can continue to get worse even after exposure stops."
+        },
         {
           "row": 24,
           "short": "Silicosis can increase the risk of tuberculosis, pulmonary hypertension, heart failure, COPD, lung cancer, arthritis and kidney disease."
+        }
+      ]
+    },
+    {
+      "h": "What can you offer when the scarring is there?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "There is no cure for asbestosis. Pulmonary rehabilitation, oxygen and inhalers can help."
+        },
+        {
+          "row": 30,
+          "short": "Stop smoking, which makes lung cancer likelier, and have flu and pneumococcal vaccines."
         },
         {
           "row": 25,
-          "short": "A test for tuberculosis may be recommended in silicosis."
+          "short": "In silicosis, a TB test may be recommended."
+        },
+        {
+          "row": 26,
+          "short": "Suspected silicosis may need referral to a specialist, with an X-ray, CT and lung function."
+        },
+        {
+          "row": 31,
+          "short": "They may be able to claim compensation."
         }
       ],
       "read_more": [
@@ -160,9 +210,21 @@
     }
   ],
   "remember": [
-    "Asthma that is worse at work and better on holiday suggests occupational asthma.",
-    "Investigate while the person is still in the job, then stop the exposure.",
-    "Asbestosis and silicosis can appear years after exposure and cannot be cured."
+    "Asthma that is better on holiday may be caused by work.",
+    "Compare peak flow at work and off work while they are still in the job.",
+    "In sensitiser-induced asthma, stop the exposure at once."
+  ],
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      14
+    ]
   ],
   "moves": [
     {
@@ -182,6 +244,22 @@
     },
     {
       "t": "Which cases must be reported"
+    },
+    {
+      "t": "How to fit the tests in quickly before someone leaves the job"
+    },
+    {
+      "t": "Coal workers' pneumoconiosis and pleural plaques"
+    },
+    {
+      "t": "Hypersensitivity pneumonitis"
+    },
+    {
+      "t": "How mesothelioma is diagnosed and treated"
+    },
+    {
+      "t": "Which cases must be reported"
     }
-  ]
+  ],
+  "trim": true
 }

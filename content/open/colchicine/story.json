@@ -5,91 +5,113 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how colchicine calms inflammation, its use in gout and pericarditis, how toxicity shows itself, and the drugs that raise its level.",
   "not_covered": "The gaps list doses, course lengths, dose changes in kidney disease, and the details of poisoning care, which belongs to specialists.",
-  "idea": "Colchicine stops cells building microtubules: this calms inflammation, but with a small excess it harms the gut, marrow and other organs.",
+  "idea": "It calms inflammation by stopping cells building their scaffolding. The gap between enough and too much is tiny.",
   "idea_rows": [
     2,
-    3,
-    11,
-    14
+    11
   ],
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Colchicine reduces inflammation by stopping microtubules forming inside cells.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 28,
+          "short": "It stops cells building microtubules, their scaffolding. White cells can't move or send their signals."
+        },
         {
           "row": 3,
-          "short": "The same action impairs cell division and neutrophils, which adds to its toxicity."
-        }
-      ]
-    },
-    {
-      "h": "When it is used",
-      "bridge": "Colchicine is used for a short time to treat the pain and inflammation of a gout attack.",
-      "pts": [
-        {
-          "row": 5,
-          "short": "It can also prevent attacks when a person first starts other gout medicines."
-        },
-        {
-          "row": 24,
-          "short": "Allopurinol is different: it prevents attacks by lowering uric acid."
-        },
-        {
-          "row": 26,
-          "short": "An attack may also be treated with an NSAID such as ibuprofen, or with steroids."
-        },
-        {
-          "row": 6,
-          "short": "With an NSAID, it is the first-line treatment for acute pericarditis."
-        },
-        {
-          "row": 8,
-          "short": "It is also used to prevent symptoms of familial Mediterranean fever."
-        }
-      ]
-    },
-    {
-      "h": "Toxicity",
-      "bridge": "Colchicine has a very narrow safety margin, so even a slight overdose can be severe.",
-      "pts": [
-        {
-          "row": 10,
-          "short": "Stomach pain, vomiting and diarrhoea may be the first signs of toxicity."
-        },
-        {
-          "row": 12,
-          "short": "Multiorgan dysfunction and bone marrow suppression can follow."
-        },
-        {
-          "row": 14,
-          "short": "Tissues whose cells divide quickly, such as gut lining and marrow, are hit hardest."
-        },
-        {
-          "row": 13,
-          "short": "It can get worse over days, even when early symptoms seem mild."
-        },
-        {
-          "row": 16,
-          "short": "There is no established antidote, so care is mainly supportive."
-        }
-      ]
-    },
-    {
-      "h": "Cautions and interactions",
-      "bridge": "Colchicine may not be suitable for people with kidney, liver or heart problems.",
-      "pts": [
-        {
-          "row": 19,
-          "short": "Clarithromycin, verapamil, ciclosporin and some protease inhibitors can raise its level enough to cause fatal toxicity."
+          "short": "Cells can't divide properly either, which is where the harm comes from."
         },
         {
           "row": 20,
-          "short": "This is because it is cleared by a liver enzyme and carried by a transporter that these drugs block."
+          "short": "A liver enzyme (CYP3A4) clears most of it."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "A gout attack, for a short time."
+        },
+        {
+          "row": 26,
+          "short": "An NSAID is the usual choice in gout. Steroids can follow if it doesn't settle."
+        },
+        {
+          "row": 5,
+          "short": "It also prevents attacks when someone starts a medicine such as allopurinol."
+        },
+        {
+          "row": 6,
+          "short": "Acute pericarditis: with an NSAID, first line."
+        },
+        {
+          "row": 8,
+          "short": "Familial Mediterranean fever."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Allopurinol lowers uric acid."
+        }
+      ]
+    },
+    {
+      "h": "What if it is too much?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "First the gut: pain, vomiting, diarrhoea."
+        },
+        {
+          "row": 38,
+          "short": "Later: confusion, abnormal heart rhythms, trouble breathing, and harm to the kidneys, liver and bone marrow."
+        },
+        {
+          "row": 14,
+          "short": "Cells that divide fast are hit hardest: gut, marrow, hair."
+        },
+        {
+          "row": 39,
+          "short": "Anyone who has taken too much needs medical assessment immediately, even with no early symptoms."
+        },
+        {
+          "row": 16,
+          "short": "There is no specific antidote."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Serious side effects: marrow, nerve, muscle and kidney problems, and anaphylaxis."
+        }
+      ]
+    },
+    {
+      "h": "What does it clash with?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Clarithromycin, verapamil and ciclosporin can push the level up. People have died, even at normal doses."
+        },
+        {
+          "row": 27,
+          "short": "The dose may need to be cut."
         },
         {
           "row": 21,
           "short": "Statins may not mix well with it."
+        },
+        {
+          "row": 17,
+          "short": "It may not suit people with kidney, liver, heart or blood problems."
         },
         {
           "row": 18,
@@ -98,12 +120,16 @@
       ]
     },
     {
-      "h": "What to tell a patient",
-      "bridge": "Colchicine doses should not be taken closer together than prescribed.",
+      "h": "What do you tell them?",
+      "section": "Management",
       "pts": [
         {
           "row": 22,
-          "short": "Grapefruit juice should not be drunk with it, because it can raise the amount of the drug in the blood."
+          "short": "They should not drink grapefruit juice."
+        },
+        {
+          "row": 23,
+          "short": "They should not take doses closer together, or double up after a missed one."
         }
       ],
       "read_more": [
@@ -112,12 +138,42 @@
           "url": "https://www.nhs.uk/medicines/colchicine/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 35,
+          "short": "Taken too much and passed out, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 31,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 32,
+          "short": "That includes muscle pain or weakness, and dark red or brown pee: muscle or kidney problems."
+        },
+        {
+          "row": 34,
+          "short": "It also includes a high temperature, bruises, or bleeding that goes on: bone marrow problems."
+        },
+        {
+          "row": 29,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        }
+      ]
     }
   ],
   "remember": [
-    "Vomiting and diarrhoea on colchicine may be early toxicity.",
-    "Clarithromycin can raise colchicine to a fatal level.",
-    "Colchicine treats the attack; allopurinol prevents attacks."
+    "Vomiting or diarrhoea can mean toxicity.",
+    "There is no specific antidote.",
+    "They should not double up after a missed dose."
   ],
   "moves": [
     {
@@ -137,6 +193,46 @@
     },
     {
       "t": "Specialist steps in poisoning"
+    },
+    {
+      "t": "What bone marrow failure looks like"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone on colchicine gets vomiting and diarrhoea. Just a tummy bug?",
+    "opts": [
+      "Yes, it will pass",
+      "It could be the drug building up",
+      "No, it is an allergy"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Tummy pain, sickness and diarrhoea may be symptoms of toxicity, as the drug builds up in the body.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why take diarrhoea seriously in someone on colchicine?",
+    "check": [
+      "It may be toxicity, as the drug builds up",
+      "Even a slight overdose can be severe"
+    ],
+    "rows": [
+      10,
+      11
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      16
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
 }

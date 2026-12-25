@@ -1,15 +1,19 @@
 # Nephrotic syndrome: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** One leak explains every feature.
-2. **The one idea.** Protein lost in the urine causes the swelling, the clots and the infections.
-3. **Shape.** The leak, its causes, the picture, the tests, treatment, lost proteins, then relapse.
-4. **Mixed up with.** A clot or infection caused by the lost proteins.
-5. **Often got wrong.** Nephrotic is mixed up with nephritic, and diuretics are pushed too hard.
-6. **Arbitrary lists.** Causes in children against adults, and nephrotic against nephritic.
-7. **Pictures or tables.** None needed.
-8. **Not told by the agreed rows.** Steroid doses, choice of immune treatment, congenital disease and pregnancy.
-9. **Which teaching moves, and why?** The filter first, because every later step follows from it.
+**The question that runs through it:** Someone with nephrotic syndrome gets a swollen, painful calf. Why are they at higher risk of a clot? Asked first (predict), answered in step 6 (36) and asked again a week later (explain: 36, 39). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 4, 20, 37, 38, 44, 45 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** In nephrotic syndrome the kidney's filter becomes leaky and protein pours into the urine. Low albumin and swelling follow, and what else goes wrong depends on which proteins are lost.
+2. **The one idea.** In nephrotic syndrome the kidney's filter becomes leaky and protein pours into the urine. Low albumin and swelling follow, and what else goes wrong depends on which proteins are lost. (5, 2)
+3. **Shape.** Mechanism. What is leaking, and why?; What damages the filter?; Nephrotic or nephritic?; How do you confirm it?; How do you treat it?; What else leaves with the protein?; What happens to the child in the long run?.
+4. **Mixed up with.** Nephritic syndrome (17, 18).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Steroid doses and how to reduce them; How to choose between the other immune treatments; Congenital nephrotic syndrome; Nephrotic syndrome in pregnancy.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 4, 9, 12, 20, 26, 32, 37, 38, 40, 44, 46. "trim" drops them until they are agreed.

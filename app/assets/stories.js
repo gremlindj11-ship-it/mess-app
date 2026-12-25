@@ -1955,10 +1955,11 @@ const STORIES = {
         more: [
         { t: 'Large vessel disease can cause limb claudication or absent pulses, and chest or back pain if the aorta is involved. [Bilton 2023]', full: 'Large vessel giant cell arteritis can cause intermittent limb claudication or absent pulses, depending on the vessels affected, and chest or back pain if the aorta is involved' },
         { t: 'Visual symptoms include amaurosis fugax, double vision and devastating visual loss (eye findings listed in the full wording). [Bilton 2023]', full: 'Visual symptoms of giant cell arteritis include amaurosis fugax, double vision and devastating visual loss; the most common eye findings include anterior and posterior ischaemic optic neuropathy, large cotton wool spots around the disc, central or cilioretinal artery occlusion and oculomotor nerve palsy' }] },
-      { h: 'Why can\'t it wait?', section: 'Complications', rows: [6, 9, 31], bridge: 'Loss of vision is one of those symptoms, and a person being assessed who has vision problems should have a same-day hospital eye appointment.', pts: [
+      { h: 'Why can\'t it wait?', section: 'Complications', rows: [6, 9, 31, 32], bridge: 'Loss of vision is one of those symptoms, and a person being assessed who has vision problems should have a same-day hospital eye appointment.', pts: [
         'Anyone who thinks they might have temporal arteritis should ask for an urgent GP appointment or get help from NHS 111, because without quick treatment it can lead to stroke and blindness [NHS]',
         'Visual loss from giant cell arteritis has a poor outcome, with little chance of recovery [Bilton 2023]',
-        'A person being assessed for temporal arteritis who has vision problems should have a same-day appointment with an ophthalmologist in a hospital eye department [NHS]'] },
+        'A person being assessed for temporal arteritis who has vision problems should have a same-day appointment with an ophthalmologist in a hospital eye department [NHS]',
+        'Flares of giant cell arteritis may cause permanent vision loss, cerebral ischaemia or aortic aneurysm if not treated promptly with corticosteroids [Szekeres 2022]'] },
       { h: 'Treat before you\'re sure', section: 'Management', rows: [6, 7, 9, 10, 27], bridge: 'Lost vision has little chance of recovery, so treatment does not wait for proof.', pts: [
         'Temporal arteritis is treated with steroid medicine, usually prednisolone, started before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly [NHS]',
         'High-dose glucocorticoids should be started once giant cell arteritis (GCA) is suspected [Bilton 2023]'],
@@ -2538,10 +2539,12 @@ const STORIES = {
           ['High-risk acute PE', 'Organ support and prompt reperfusion with thrombolysis or percutaneous or surgical thrombectomy'],
           ['Intermediate-risk PE', 'Mainly systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy. Routine systemic thrombolysis is not recommended.'],
           ['Low-risk PE', 'In selected patients, outpatient treatment appears safe when PESI, sPESI or Hestia criteria identify low risk and there is no right ventricular dysfunction']], src: 'Leidi 2022; Machanahalli 2022', rule: 'High-risk acute PE calls for prompt reperfusion. Intermediate-risk PE is managed mainly with systemic anticoagulation. Outpatient care appears safe in selected PE identified as low risk by PESI, sPESI or Hestia if there is no right ventricular dysfunction.' } },
-      { h: 'Recovery and prevention', section: 'Complications', rows: [46, 60, 62], bridge: 'Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.', pts: [
+      { h: 'Recovery and prevention', section: 'Complications', rows: [46, 59, 60, 62], bridge: 'Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.', pts: [
         'Someone with a pulmonary embolism should make a full recovery if it is spotted and treated early [NHS]',
         { t: 'PE risk can be lowered. If someone is in hospital being treated for another condition, their team should help lower their risk of DVT. [NHS]', full: 'The risk of a pulmonary embolism can be lowered, and if someone is staying in hospital being treated for another condition, their medical team should help reduce the risk of them getting deep vein thrombosis (DVT)' },
-        'To reduce the risk of deep vein thrombosis (DVT) when travelling, people should not sit for long periods without moving or drink lots of alcohol [NHS]'] }
+        'To reduce the risk of deep vein thrombosis (DVT) when travelling, people should not sit for long periods without moving or drink lots of alcohol [NHS]'],
+        more: [
+        'Pulmonary embolism (PE) is the third most frequent cardiovascular disease and is associated with a high mortality burden, accounting for approximately 300,000 deaths in Europe every year [Leidi 2022]'] }
     ],
     remember: [
       'A pulmonary embolism obstructs a pulmonary artery and mostly comes from clot material dislodged from the lower limbs.',

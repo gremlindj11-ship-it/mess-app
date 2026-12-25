@@ -2,18 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 24. **Agreed by two: 23.**
-- Checklist items: 45. **With an agreed statement: 17.** Partly: 11. Written but not agreed: 11. Nothing found in the sources: 6.
+- Statements written: 54. Checked by at least one checker: 52. **Agreed by two: 39.**
+- Checklist items: 52. **With an agreed statement: 23.** Partly: 13. Written but not agreed: 10. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7253669 | 4 | 4 |
 | nhs-asthma | 20 | 18 |
 | pmc6591438 | 1 | 1 |
-| pmc10649630 | 4 | 0 |
-| pmc10856115 | 11 | 0 |
-| pmc6780340 | 4 | 0 |
-| pmc6787133 | 2 | 0 |
+| pmc10649630 | 4 | 4 |
+| pmc10856115 | 11 | 9 |
+| pmc6780340 | 5 | 2 |
+| pmc6787133 | 2 | 1 |
+| pmc8504309 | 4 | 0 |
+| pmc10453715 | 1 | 0 |
+| pmc10770773 | 1 | 0 |
+| pmc11376567 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -29,9 +33,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Presentation | Variation over time and at night | agreed | 8, 14 |
 | 11 | Presentation | Exercise-related symptoms | agreed | 9 |
 | 12 | Assessment | History and examination | agreed | 12 |
-| 13 | Assessment | FeNO | written, not agreed | 26, 27 |
-| 14 | Assessment | Blood eosinophils | written, not agreed | 29 |
-| 15 | Assessment | Bronchial challenge | written, not agreed | 28 |
+| 13 | Assessment | FeNO | agreed | 26, 27 |
+| 14 | Assessment | Blood eosinophils | partly | 29 |
+| 15 | Assessment | Bronchial challenge | partly | 28 |
 | 16 | Assessment | Assessing level of control | partly | 15 |
 | 17 | Lifestyle | Trigger avoidance | partly | 16 |
 | 18 | Lifestyle | Personal action plan | agreed | 16 |
@@ -39,7 +43,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Drug treatment | Reliever and preventer inhalers | agreed | 17 |
 | 21 | Drug treatment | Stepping up treatment | partly | 18 |
 | 22 | Drug treatment | Review of technique and adherence | partly | 15 |
-| 23 | Drug treatment | Oral corticosteroids | partly | 22, 32, 35, 36 |
+| 23 | Drug treatment | Oral corticosteroids | agreed | 22, 32, 35, 36 |
 | 24 | Emergencies and referral | Recognising a severe attack | agreed | 19, 31 |
 | 25 | Emergencies and referral | Immediate action in an attack | written, not agreed | 20 |
 | 26 | Emergencies and referral | When to call an ambulance | agreed | 21 |
@@ -51,14 +55,21 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 32 | Outcomes | Effects on daily life | nothing found |  |
 | 33 | Confused with | COPD | partly | 4, 39 |
 | 34 | Confused with | Inducible laryngeal obstruction | nothing found |  |
-| 35 | Often missed | Normal tests between episodes | written, not agreed | 26 |
-| 36 | Often missed | Asthma without typical wheeze | written, not agreed | 28 |
+| 35 | Often missed | Normal tests between episodes | partly | 26 |
+| 36 | Often missed | Asthma without typical wheeze | agreed | 28 |
 | 37 | Why | Why obstruction varies | agreed | 3, 30 |
 | 38 | Why | Why inflammation makes airways responsive | nothing found |  |
 | 39 | Elsewhere in the world | Variation in prevalence across countries | agreed | 25 |
 | 40 | Elsewhere in the world | Burden in low-income and middle-income countries | agreed | 25 |
-| 41 | Emergencies and referral | Ipratropium, magnesium and ventilation in a severe attack | written, not agreed | 32, 33, 34, 38, 39 |
-| 42 | Drug treatment | Side effects of beta-2 agonists | written, not agreed | 37 |
+| 41 | Emergencies and referral | Ipratropium, magnesium and ventilation in a severe attack | agreed | 32, 33, 34, 38, 39 |
+| 42 | Drug treatment | Side effects of beta-2 agonists | agreed | 37 |
 | 43 | Causes and risk factors | Medicines that can trigger asthma | written, not agreed | 41 |
-| 44 | Must know | Grading an attack, including the life-threatening signs | written, not agreed | 42, 43, 44, 45, 47 |
+| 44 | Must know | Grading an attack, including the life-threatening signs | agreed | 42, 43, 44, 45, 47, 48 |
 | 45 | Must know | Treating an acute attack in hospital | written, not agreed | 46 |
+| 46 | Management | What an inhaled steroid is for | written, not agreed | 49 |
+| 47 | Cautions | Never a blue inhaler alone | written, not agreed | 50 |
+| 48 | Management | As-needed combination inhaler first | written, not agreed | 51 |
+| 49 | Side effects | Montelukast and mood | written, not agreed | 52 |
+| 50 | Management | Oral steroids in pregnancy | written, not agreed | 53 |
+| 51 | Management | Inhaled steroids in pregnancy | written, not agreed | 54 |
+| 52 | Investigations | Reversibility on spirometry | written, not agreed | 55 |

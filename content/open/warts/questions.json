@@ -7,7 +7,7 @@
    "id": "wart-sba-wait",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat or wait?",
+   "story_step": "Do you treat it?",
    "stem": "A 9-year-old boy has two small, rough papules on the back of his hand. They have been there for three months and do not hurt or bleed. They do not bother him. His father asks whether they need treatment. He is otherwise healthy.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "wart-sba-salicylic",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat or wait?",
+   "story_step": "Do you treat it?",
    "stem": "A 24-year-old woman has a common wart on her index finger that catches on her clothes. It has been there for a year and she would like it treated. She has had no treatment so far. It has not bled or changed. She has no other skin problems.",
    "task": "Which treatment has the best evidence as a first step?",
    "options": [
@@ -164,7 +164,7 @@
    "id": "wart-sba-change",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Genital warts and warning signs",
+   "story_step": "What about genital warts?",
    "stem": "A 67-year-old man has treated a wart on the back of his hand with a pharmacy product for four months. It has doubled in size, changed colour and now bleeds. He works outdoors. He asks whether he should buy a stronger product.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -218,7 +218,7 @@
    "id": "wart-sba-pregnancy",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Genital warts and warning signs",
+   "story_step": "What about genital warts?",
    "stem": "A 28-year-old woman who is 20 weeks pregnant has several small genital warts. They have been confirmed at a sexual health clinic. They are sore, and she would like them treated. She has no other infections and the pregnancy is going well.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -230,37 +230,36 @@
      ]
     },
     {
-     "t": "Pharmacy salicylic acid",
+     "t": "Podophyllotoxin cream",
      "role": "elsewhere",
      "rows": [
-      25,
-      16
+      27
      ],
-     "why": "Salicylic acid is used for skin warts elsewhere; genital warts are treated at a clinic."
+     "why": "Cryotherapy is the treatment of choice in pregnancy because it acts only locally."
     },
     {
-     "t": "The HPV vaccine",
-     "role": "do not",
-     "rows": [
-      29
-     ],
-     "why": "The vaccine lowers the chance of infection; it is not the treatment for warts already present."
-    },
-    {
-     "t": "Biopsy of each lesion",
+     "t": "Imiquimod cream",
      "role": "elsewhere",
      "rows": [
-      26
+      27
      ],
-     "why": "Genital warts are frequently diagnosed by appearance, without biopsy."
+     "why": "Cryotherapy is the treatment of choice in pregnancy because it acts only locally."
     },
     {
-     "t": "Referral to podiatry",
+     "t": "Fluorouracil cream",
      "role": "elsewhere",
      "rows": [
-      24
+      27
      ],
-     "why": "A podiatrist treats warts on the feet."
+     "why": "Cryotherapy is preferred in pregnancy, because its effects are only local."
+    },
+    {
+     "t": "Interferon injections",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "The treatment of choice in pregnancy is cryotherapy."
     }
    ],
    "idea": "In pregnancy with several genital warts, cryotherapy is the treatment of choice because it acts locally."

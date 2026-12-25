@@ -5,145 +5,198 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers lactational and non-lactational mastitis, how it presents, home treatment, antibiotics, breast abscess and when to think of something else.",
   "not_covered": "The gaps list the length of antibiotic courses, penicillin allergy and prevention.",
-  "idea": "Most mastitis settles with continued milk removal and pain relief; antibiotics are for symptoms that are not improving, and an abscess needs drainage.",
+  "idea": "Milk sits in one part of the breast, and that part becomes hot, hard and sore. The one not to miss is the abscess, where antibiotics aren't enough.",
   "idea_rows": [
-    13,
-    16,
-    23,
-    12
+    4,
+    20,
+    21,
+    23
   ],
+  "predict": {
+    "q": "Someone breastfeeding has mastitis and is given antibiotics. Do they have to stop feeding?",
+    "opts": [
+      "Yes, until the course is finished",
+      "Yes, but only from the sore side",
+      "No, very little reaches the milk"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Only very small amounts pass into milk, with no risk to the baby. The baby may be irritable and restless.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "What do you tell someone with mastitis about feeding, and when do you worry?",
+    "check": [
+      "They can feed while taking the antibiotics",
+      "See them urgently if they feel very unwell or it is getting worse quickly",
+      "A lump, or swelling with fever, may be an abscess"
+    ],
+    "rows": [
+      18,
+      19,
+      21
+    ]
+  },
   "steps": [
     {
-      "h": "Milk that does not move",
-      "bridge": "Mastitis is inflammation of breast tissue, with or without breastfeeding.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Bacteria are thought to enter through nipple cracks and multiply in ducts where milk flow has slowed or is blocked."
-        },
-        {
-          "row": 4,
-          "short": "Staphylococcus aureus is the organism found most often in lactational mastitis."
-        },
-        {
-          "row": 6,
-          "short": "Without breastfeeding, causes include smoking, nipple damage, a breast implant and a weakened immune system."
-        }
-      ]
-    },
-    {
-      "h": "One hot, sore breast",
-      "bridge": "Mastitis often comes on quickly.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 7,
-          "short": "It usually affects one breast: a swollen, hot, painful area, a wedge-shaped lump or hard area, or a burning pain."
-        },
-        {
-          "row": 8,
-          "short": "It may also cause aches, a high temperature and tiredness."
+          "short": "Usually one breast, coming on quickly: a hot, painful swelling, often wedge-shaped."
         },
         {
           "row": 9,
           "short": "Redness can be harder to see on black or brown skin."
         },
         {
-          "row": 10,
-          "short": "The diagnosis is generally clinical. In some cases a culture guides antibiotics."
-        }
-      ]
-    },
-    {
-      "h": "Keep the milk moving",
-      "bridge": "Mastitis can usually be treated at home, but sometimes needs medical help.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 13,
-          "short": "Breastfeeding women should keep feeding on demand, or hand express if feeding is too painful, with good attachment."
-        },
-        {
-          "row": 15,
-          "short": "They should not press firmly, express more than the baby needs or stop breastfeeding suddenly."
-        },
-        {
-          "row": 14,
-          "short": "A cold compress, paracetamol or ibuprofen, and rest may ease symptoms."
-        }
-      ]
-    },
-    {
-      "h": "When antibiotics are needed",
-      "bridge": "Some women with mastitis need more than home treatment.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 16,
-          "short": "Antibiotics are usually prescribed when symptoms are not getting better."
-        },
-        {
-          "row": 18,
-          "short": "Very small amounts of the antibiotic may pass into breast milk, which might make the baby irritable and restless."
-        },
-        {
-          "row": 19,
-          "short": "Feeling very unwell, or getting worse quickly, needs an urgent GP appointment."
-        },
-        {
-          "row": 29,
-          "short": "Signs of sepsis need emergency care: very fast breathing, confusion, slurred speech, or blue, pale or blotchy skin."
-        }
-      ]
-    },
-    {
-      "h": "If it becomes an abscess",
-      "bridge": "Mastitis that is not treated quickly can lead to a breast abscess.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 21,
-          "short": "An abscess may cause a lump or swelling with pain, warmth, a high temperature and feeling unwell."
-        },
-        {
-          "row": 22,
-          "short": "A suspected abscess needs hospital referral for an ultrasound scan."
-        },
-        {
-          "row": 23,
-          "short": "The pus is drained in hospital with a needle or a small cut."
-        },
-        {
-          "row": 25,
-          "short": "Flucloxacillin is an antibiotic of choice in lactational abscess, unless tests or MRSA point elsewhere. Penicillin allergy needs another drug, such as clindamycin if severe."
-        },
-        {
-          "row": 24,
-          "short": "Women should keep feeding from both breasts if they can."
-        }
-      ]
-    },
-    {
-      "h": "If it does not settle",
-      "bridge": "Not every inflamed breast is simple mastitis.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 11,
-          "short": "Ultrasound is the main imaging test for breast inflammation."
+          "row": 8,
+          "short": "They may feel as if they have flu, with a fever, aches and tiredness."
         },
         {
           "row": 26,
-          "short": "A galactocele may look like an abscess. Aspirating milky fluid usually confirms it."
+          "short": "A galactocele can look like an abscess, but it follows the ducts. Drawing off milky fluid usually confirms it."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Breathing very fast, confusion, or blue, pale or blotchy skin? Think sepsis: urgent treatment in hospital."
         },
         {
-          "row": 27,
-          "short": "Chronic inflammatory conditions can mimic breast cancer clinically and on imaging."
+          "row": 13,
+          "short": "Keep feeding, for as long as the baby wants. If it hurts too much, hand express."
+        },
+        {
+          "row": 15,
+          "short": "Don't express more than the baby needs, press hard or stop suddenly."
+        },
+        {
+          "row": 16,
+          "short": "Antibiotics are usually for symptoms that aren't getting better."
+        },
+        {
+          "row": 18,
+          "short": "Very little reaches the milk, so feeding can go on."
+        },
+        {
+          "row": 19,
+          "short": "See them urgently if they feel very unwell or it is getting worse quickly."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Mastitis can usually be treated at home, but sometimes needs medical help."
+        },
+        {
+          "row": 14,
+          "short": "A cold compress may soothe breast pain; paracetamol or ibuprofen is advised to reduce any pain or high temperature."
+        },
+        {
+          "row": 17,
+          "short": "People with mastitis should see a GP if symptoms do not start to improve 12 to 24 hours after home treatment, or 48 hours after starting antibiotics."
+        }
+      ]
+    },
+    {
+      "h": "Is it an abscess?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Mastitis that isn't treated quickly can become one."
+        },
+        {
+          "row": 21,
+          "short": "A lump or swelling, with pain, warmth, fever and feeling ill."
+        },
+        {
+          "row": 22,
+          "short": "Refer to hospital for an ultrasound."
+        },
+        {
+          "row": 23,
+          "short": "The pus is drained, with a needle or a small cut."
+        },
+        {
+          "row": 24,
+          "short": "They should keep feeding from both breasts if they can."
+        },
+        {
+          "row": 30,
+          "short": "In penicillin allergy cefalexin may be prescribed, but clindamycin is suggested if the allergy is severe."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Flucloxacillin is an antibiotic of choice in lactational abscess. In penicillin allergy cefalexin may be prescribed; clindamycin is suggested if severe."
+        },
+        {
+          "row": 29,
+          "short": "Sepsis needs urgent treatment in hospital. Signs include very fast breathing, confusion, slurred speech, or blue, pale or blotchy skin."
+        }
+      ]
+    },
+    {
+      "h": "What if it doesn't settle?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 32,
+          "short": "No better soon after home treatment, or after starting antibiotics? See a GP."
         },
         {
           "row": 28,
-          "short": "If mastitis recurs or does not respond when not breastfeeding, a biopsy is needed."
+          "short": "In someone who isn't breastfeeding, mastitis that comes back or doesn't respond needs a biopsy."
+        },
+        {
+          "row": 27,
+          "short": "Long-lasting inflammation, such as granulomatous mastitis, can look like breast cancer."
+        },
+        {
+          "row": 11,
+          "short": "Ultrasound is the first scan."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Probably bacteria get in through cracks in the nipple and multiply where milk isn't moving."
+        },
+        {
+          "row": 4,
+          "short": "Staphylococcus aureus is the one found most often in breastfeeding."
+        },
+        {
+          "row": 6,
+          "short": "Without breastfeeding: smoking, a nipple piercing or eczema, an implant or a weak immune system."
+        }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "It is common in breastfeeding, but other women and men can get it too."
+        },
+        {
+          "row": 5,
+          "short": "Mastitis usually occurs in the first 6 weeks of breastfeeding, but can happen at any time during lactation."
+        },
+        {
+          "row": 10,
+          "short": "The diagnosis is generally made clinically. In some cases, a culture is collected to aid antibiotic therapy."
         }
       ],
       "read_more": [
@@ -155,9 +208,20 @@
     }
   ],
   "remember": [
-    "Breastfeeding should continue during mastitis.",
-    "Antibiotics are usually for mastitis that is not getting better.",
-    "A suspected breast abscess needs an ultrasound scan and drainage in hospital."
+    "Feeding can carry on while taking antibiotics for mastitis.",
+    "A suspected breast abscess needs hospital referral for an ultrasound.",
+    "An abscess needs draining."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ]
   ],
   "moves": [
     {
@@ -175,5 +239,6 @@
     {
       "t": "How to prevent mastitis from coming back"
     }
-  ]
+  ],
+  "trim": true
 }

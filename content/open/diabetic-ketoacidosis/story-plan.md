@@ -1,15 +1,21 @@
 # Diabetic ketoacidosis: story plan
 
-Written by Claude on 14 Dec 2026, overnight batch. Claude wrote the story, so Claude cannot check it: Gemini and a second reader (Qwen, or Llama standing in) read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A life-threatening complication of diabetes from insulin deficiency (2).
-2. **The one idea.** Without insulin, ketones build up; it needs urgent hospital treatment (2).
-3. **Shape.** Mechanism. Cause, who and triggers, checking, hospital, going home.
-4. **Mixed up with.** Hyperosmolar hyperglycaemic state (19, held).
-5. **Often got wrong.** DKA can happen with normal glucose (euglycaemic) when people keep taking insulin without eating (21); it can be the first sign of type 1 diabetes (4).
-6. **Arbitrary lists.** Triggers (13) stay as a list.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Symptoms (3), ketone bands (6), 999 and team advice (8, 10), HHS (19): held by the figures check.
-9. **Which teaching moves, and why?** Cause first in step 1: insulin deficiency explains ketones, dehydration and why IV insulin and fluids treat it (16, 17, 11).
+**The question that runs through it:** In DKA the potassium comes back normal. Can you stop thinking about it? Asked first (predict), answered in step 6 (48, 47) and asked again a week later (explain: 46, 47, 48). 
 
-**22 Dec 2026:** rebuilt on rows 22 to 49 from the review paper: symptoms, ketone tests, differentials and the potassium step added. **Statements not used:** 14, 15, 25 (not agreed); 3, 6, 8, 10, 19, 44 (held by the figures check).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Without enough insulin, harmful ketones build up in the blood. It can be life-threatening, and needs urgent fluids and insulin in hospital. (2, 11)
+3. **Shape.** Mechanism. The steps are: 1. No insulin, so fat becomes ketones; 2. Who gets it, and what sets it off; 3. How it looks; 4. Proving it; 5. First treatment; 6. Watch the potassium; 7. Going home, and preventing the next one.
+4. **Mixed up with.** No agreed row names one.
+5. **Often got wrong.** Rows 34 and 48: a negative urine dipstick and a normal potassium both reassure falsely.
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** One table in step 4 (34, 35, 36)
+8. **Not told by the agreed rows.** Fluid, insulin and potassium doses; How children are treated differently; How cerebral oedema is recognised and treated; Hyperosmolar hyperglycaemic state.
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** a diabetes tablet can cause DKA with a normal glucose (51, 59); a heart attack can be the trigger (26).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 6, 7, 8, 9, 10, 15, 19, 21, 37, 40, 50. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

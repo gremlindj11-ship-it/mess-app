@@ -5,144 +5,186 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how pressure and shear damage tissue, who is at risk, finding early damage on all skin tones, judging depth, pressure relief, and infection.",
   "not_covered": "The gaps list UK risk tools, turning intervals, antibiotic choice and reporting rules.",
-  "idea": "A pressure ulcer is tissue death from pressure and shear: find it early, take the pressure off first, and look for deep infection.",
+  "idea": "Someone who can't move, or can't feel that they need to, stays on one spot too long. Nothing heals until the pressure comes off.",
   "idea_rows": [
-    3,
-    23,
-    28
+    7,
+    8,
+    23
   ],
+  "predict": {
+    "q": "A patient has a small sore over the sacrum. Is the damage only as deep as it looks?",
+    "opts": [
+      "Yes, the skin shows all of it",
+      "No, it is likely to go deeper",
+      "Yes, unless it is infected"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Under pressure, damage is greatest where bone meets muscle, so an ulcer at the surface is likely to have deep injury already.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why might a small pressure ulcer be worse than it looks, and what has to happen before it can heal?",
+    "check": [
+      "The damage is greatest where bone meets muscle",
+      "Take the pressure off",
+      "Find and correct the cause"
+    ],
+    "rows": [
+      6,
+      23
+    ]
+  },
   "steps": [
     {
-      "h": "Pressure starves the tissue",
-      "bridge": "Skin is trapped between bone and a hard surface.",
-      "section": "Pathophysiology",
+      "h": "What do you do first?",
+      "section": "Management",
       "pts": [
         {
-          "row": 3,
-          "short": "Capillary flow stops, so the tissue becomes hypoxic, then ischaemic and necrotic."
+          "row": 23,
+          "short": "Take the pressure off, then find the cause and correct it."
         },
         {
-          "row": 5,
-          "short": "Shear can tear vessels and injure deep tissue. Reclining and dragging up the bed raise the risk."
+          "row": 20,
+          "short": "Help them change position and move regularly."
         },
         {
-          "row": 6,
-          "short": "Damage is greatest where bone meets muscle, so a surface ulcer is likely to have deep injury already."
+          "row": 31,
+          "short": "It also needs good nutrition, a good blood supply, and any infection treated."
+        },
+        {
+          "row": 24,
+          "short": "The wound has to be clean, without dead tissue, for new skin to grow."
+        },
+        {
+          "row": 25,
+          "short": "Antibiotics are for an infected ulcer."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "In bed: prefer the 30 degree to the 90 degree side-lying position, avoid excessive shear strain and force, and keep the head of bed as flat as possible."
+        },
+        {
+          "row": 22,
+          "short": "Alternating pressure air surfaces can reduce the incidence of pressure ulcers compared with foam surfaces."
+        },
+        {
+          "row": 26,
+          "short": "The NPIAP/EPUAP/PPPIA guidelines recommend the use of negative pressure wound therapy (NPWT) for the treatment of deep, stage 3 and stage 4 pressure injuries (pressure ulcers)."
         }
       ]
     },
     {
-      "h": "Who is at risk?",
-      "bridge": "Think of anyone who cannot move or cannot feel.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Without sensation and mobility, pressure does not trigger a change of position."
-        },
-        {
-          "row": 7,
-          "short": "Other risks: previous ulcer, intensive care, surgery, low weight, damp or fragile skin and poor circulation."
-        },
-        {
-          "row": 9,
-          "short": "Poor nutrition is a well-established risk that can be modified."
-        },
-        {
-          "row": 19,
-          "short": "The Braden scale scores sensation, moisture, activity, mobility, nutrition, and friction and shear."
-        }
-      ]
-    },
-    {
-      "h": "Find it early",
-      "bridge": "Look over the heels, elbows, hips and tailbone.",
+      "h": "When is it urgent?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 10,
-          "short": "A discoloured patch that does not change colour when pressed. It may be warm, spongy, hard, painful or itchy."
+          "row": 29,
+          "short": "Hot, swollen skin, pus, fever or worse pain needs assessing urgently."
+        },
+        {
+          "row": 32,
+          "short": "Spreading cellulitis, or an ulcer that may be causing sepsis, needs a surgical opinion."
+        },
+        {
+          "row": 28,
+          "short": "Osteomyelitis can hide underneath. Bone biopsy is the reference test."
+        }
+      ]
+    },
+    {
+      "h": "How do you spot one early?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Red skin that doesn't blanch is the earliest sign."
         },
         {
           "row": 11,
-          "short": "Usually red on white skin, and purple or blue on black or brown skin."
+          "short": "On black or brown skin it is usually purple or blue, so it is easier to miss."
+        },
+        {
+          "row": 10,
+          "short": "Feel for a patch that is warm, spongy or hard. It may hurt or itch."
+        },
+        {
+          "row": 12,
+          "short": "Look at the heels, elbows, hips and tailbone."
         },
         {
           "row": 18,
-          "short": "Persistent maroon or purple skin that does not blanch may be deep tissue injury, and can evolve rapidly."
+          "short": "Deep red, maroon or purple skin that doesn't blanch may be deep injury, and can get worse fast."
         }
       ]
     },
     {
       "h": "How deep is it?",
-      "bridge": "Name the deepest tissue that can be seen.",
-      "section": "Presentation",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 14,
-          "short": "Intact skin with redness that does not blanch: the earliest stage."
+          "row": 6,
+          "short": "The damage is greatest where bone meets muscle, so expect it to be deeper than it looks."
         },
         {
           "row": 15,
-          "short": "Dermis exposed: partial thickness, like an abrasion, blister or shallow crater."
+          "short": "Partial thickness: like a graze, a blister or a shallow crater."
         },
         {
           "row": 16,
-          "short": "Fat visible, but not muscle, tendon or bone: full thickness."
+          "short": "Full thickness: you can see fat, but not muscle, tendon or bone."
         },
         {
           "row": 17,
-          "short": "Depth hidden by slough or eschar: unstageable."
+          "short": "If slough or a scab hides the base, it can't be staged."
         }
       ]
     },
     {
-      "h": "Take the pressure off",
-      "bridge": "Nothing heals until the pressure is relieved.",
-      "section": "Management",
+      "h": "Who gets them, and why?",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 20,
-          "short": "Regular changes of position relieve pressure and help to stop new ulcers."
+          "row": 3,
+          "short": "Tissue is squashed between bone and bed, its small vessels close, and it dies."
         },
         {
-          "row": 21,
-          "short": "In bed: use a tilted side-lying position, avoid shear and keep the head of the bed as flat as possible, if this is not contraindicated."
+          "row": 5,
+          "short": "Shear tears vessels as well, such as when someone slides down the bed."
         },
         {
-          "row": 30,
-          "short": "Raising the head of the bed helps to prevent aspiration, so lying flat does not suit everyone."
+          "row": 7,
+          "short": "Think of anyone who can't move, can't feel, is underweight, has damp skin or poor circulation, or is in intensive care."
         },
         {
-          "row": 22,
-          "short": "Alternating pressure air surfaces can reduce ulcers compared with foam, on low-certainty evidence."
+          "row": 8,
+          "short": "Sedatives and painkillers dull the pain that would make them move."
         },
         {
-          "row": 31,
-          "short": "Healing needs pressure relief, a good blood supply, nutrition and control of infection."
+          "row": 9,
+          "short": "Poor nutrition is a risk you can change."
+        },
+        {
+          "row": 19,
+          "short": "The Braden scale scores who is at risk."
         }
-      ]
-    },
-    {
-      "h": "When it goes wrong",
-      "bridge": "Infection can spread to bone and blood.",
-      "section": "Complications",
-      "pts": [
+      ],
+      "more": [
         {
-          "row": 29,
-          "short": "Hot, swollen skin, pus, fever or worsening pain needs urgent assessment."
+          "row": 2,
+          "short": "Pressure ulcers are areas of damage to the skin and the tissue underneath, more likely in people who have difficulty moving."
         },
         {
-          "row": 25,
-          "short": "Antibiotics are for infected ulcers."
+          "row": 4,
+          "short": "With sensation and mobility intact, pressure prompts a change of position; in individuals lacking them, skin breakdown occurs."
         },
         {
-          "row": 28,
-          "short": "Osteomyelitis must be eradicated. The reference test is bone biopsy with microbiology."
-        },
-        {
-          "row": 27,
-          "short": "Advancing cellulitis, suspected sepsis, tunnelling or extensive necrosis needs a surgical opinion."
+          "row": 13,
+          "short": "Pressure ulcers usually develop gradually but can appear quickly, and may blister, open and reach muscle or bone if untreated."
         }
       ],
       "read_more": [
@@ -154,9 +196,20 @@
     }
   ],
   "remember": [
-    "Early damage does not change colour when pressed, and may look purple or blue on darker skin.",
-    "Pressure relief comes before any dressing.",
-    "Advancing cellulitis or suspected sepsis needs a surgical opinion."
+    "Pressure relief comes first.",
+    "A surface ulcer is likely to have deep injury already.",
+    "On black or brown skin, look for purple or blue patches."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      6
+    ],
+    [
+      11
+    ]
   ],
   "moves": [
     {
@@ -176,6 +229,10 @@
     },
     {
       "t": "How pressure ulcers are reported as a safety incident"
+    },
+    {
+      "t": "Pain relief for pressure ulcers"
     }
-  ]
+  ],
+  "trim": true
 }

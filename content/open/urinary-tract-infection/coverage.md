@@ -2,14 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 19. **Agreed by two: 14.**
-- Checklist items: 27. **With an agreed statement: 7.** Partly: 10. Written but not agreed: 8. Nothing found in the sources: 2.
+- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 18.**
+- Checklist items: 33. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 10. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-urinary-tract-infections-utis | 20 | 12 |
-| pmc10145414 | 5 | 2 |
-| gov-dsu-nitrofurantoin-egfr | 1 | 0 |
+| nhs-urinary-tract-infections-utis | 21 | 13 |
+| pmc10145414 | 8 | 4 |
+| gov-dsu-nitrofurantoin-egfr | 1 | 1 |
+| gov-ipc-infections-a-z | 2 | 0 |
+| pmc6360770 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -29,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Prevention | Reducing risk and recurrence | partly | 17 |
 | 15 | Management | Pregnancy or catheter issues | partly | 6, 7, 16 |
 | 16 | Follow-up | Failure to improve | written, not agreed | 7, 12 |
-| 17 | Confused with | Asymptomatic bacteriuria | written, not agreed | 19, 27 |
+| 17 | Confused with | Asymptomatic bacteriuria | agreed | 19, 27 |
 | 18 | Confused with | Urethritis or vaginal causes | partly | 2 |
 | 19 | Often missed | Atypical symptoms in vulnerable patients | agreed | 5, 6 |
 | 20 | Often missed | Sepsis or developing upper infection | partly | 8, 9 |
@@ -37,6 +39,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Why | Why some people are more susceptible | agreed | 15 |
 | 23 | Elsewhere in the world | Regional burden | nothing found |  |
 | 24 | Elsewhere in the world | Access and antimicrobial resistance | nothing found |  |
-| 25 | Must know | UTI in pregnancy | written, not agreed | 23, 25 |
-| 26 | Must know | Signs of a kidney infection | written, not agreed | 24 |
-| 27 | Must know | Which antibiotic and for how long | written, not agreed | 26 |
+| 25 | Must know | UTI in pregnancy | agreed | 23, 25 |
+| 26 | Must know | Signs of a kidney infection | agreed | 24, 28 |
+| 27 | Must know | Which antibiotic and for how long | agreed | 26 |
+| 28 | Investigations | No dipstick to diagnose over 65 | written, not agreed | 29 |
+| 29 | Investigations | Bacteria without infection | written, not agreed | 30 |
+| 30 | Clinical features | Confusion alone does not prove a UTI | written, not agreed | 31 |
+| 31 | Management | Why bacteria without symptoms are left alone | written, not agreed | 32 |
+| 32 | Clinical features | Signs of pyelonephritis | written, not agreed | 33 |
+| 33 | Management | An infected blocked kidney | written, not agreed | 34 |

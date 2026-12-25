@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 26. **Agreed by two: 17.**
-- Checklist items: 31. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 15. Nothing found in the sources: 0.
+- Statements written: 45. Checked by at least one checker: 41. **Agreed by two: 17.**
+- Checklist items: 35. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 19. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -21,6 +21,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7947876 | 2 | 0 |
 | pmc13356581 | 1 | 0 |
 | pmc13045289 | 1 | 0 |
+| pmc7349723 | 1 | 0 |
+| pmc11508869 | 1 | 0 |
+| nhs-gestational-diabetes | 1 | 0 |
+| pmc10742594 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -55,3 +59,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 29 | Must know | Ketoacidosis with SGLT2 inhibitors | written, not agreed | 35, 36 |
 | 30 | Must know | Telling it from new type 1 diabetes | written, not agreed | 37, 38 |
 | 31 | Audit | Metformin and the kidneys | written, not agreed | 41 |
+| 32 | Management | Who gains most from an SGLT2 inhibitor | written, not agreed | 43 |
+| 33 | Management | GLP-1 receptor agonists beyond obesity | written, not agreed | 44 |
+| 34 | Risk factors | Previous gestational diabetes | written, not agreed | 45 |
+| 35 | Management | Where sulfonylureas fit | written, not agreed | 46 |

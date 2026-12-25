@@ -1,199 +1,229 @@
 {
+  "trim": true,
   "topic": "Alcohol misuse",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers signs of alcohol-use disorder, why withdrawal happens, how it is treated, withdrawal seizures, delirium tremens, Wernicke's encephalopathy, Korsakoff's syndrome and medicines that help prevent relapse.",
   "not_covered": "The gaps list alcohol poisoning, medicine doses, talking therapies in detail and alcohol-related liver disease.",
-  "idea": "Alcohol withdrawal leaves nerve cells overexcited: benzodiazepines are the standard treatment, and thiamine helps prevent Wernicke's encephalopathy.",
+  "idea": "There are two things to prevent: delirium tremens, and brain damage from too little thiamine.",
   "idea_rows": [
-    7,
-    15,
+    22,
+    32,
     39
   ],
   "steps": [
     {
-      "h": "When drinking becomes harmful",
-      "bridge": "Alcohol-use disorder is drinking alcohol in a way that is harmful.",
+      "h": "What do you notice?",
       "section": "Presentation",
       "pts": [
         {
           "row": 4,
-          "short": "Signs: drinking more than intended, difficulty cutting down, continuing despite problems, craving, needing more for the same effect, and withdrawal symptoms on stopping."
+          "short": "Drinking more than they meant to, craving it, and carrying on though it harms health, work or relationships."
         },
         {
           "row": 3,
-          "short": "Getting withdrawal symptoms on stopping or cutting down is a sign that the body is dependent on alcohol."
+          "short": "Symptoms when they cut down mean the body depends on alcohol."
+        },
+        {
+          "row": 8,
+          "short": "Withdrawal: sweating, shaking, palpitations, headache, sickness, anxiety and bad sleep."
+        },
+        {
+          "row": 53,
+          "short": "It begins within hours of the last drink."
         },
         {
           "row": 12,
-          "short": "A validated tool such as AUDIT, which measures how often and how much a person drinks, should be used to identify the level of risk and possible dependence."
+          "short": "A questionnaire such as AUDIT shows how risky the drinking is."
+        },
+        {
+          "row": 55,
+          "short": "Worried about their drinking, or want help to stop? They should see a GP or an alcohol support service."
         }
       ]
     },
     {
-      "h": "Why stopping causes symptoms",
-      "bridge": "In excessive drinking, alcohol activates inhibitory GABA receptors, and more glutamate is produced to compensate.",
+      "h": "Why is stopping dangerous?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 7,
-          "short": "In withdrawal, GABA inhibition stops while excess glutamate overexcites nerve cells, causing palpitations, anxiety, tremor, headache, restlessness and seizures."
-        },
-        {
-          "row": 8,
-          "short": "Symptoms include sweating, shaking, palpitations, headache, nausea or vomiting, anxiety or agitation, and disturbed sleep."
+          "short": "The calming signal (GABA) stops. Glutamate, the exciting one, is left overloading the nerve cells."
         },
         {
           "row": 10,
-          "short": "Stopping suddenly can be very dangerous for someone dependent on alcohol, so medical help should come first."
+          "short": "So stopping suddenly can be very dangerous. They should get medical help first."
+        },
+        {
+          "row": 19,
+          "short": "There may be several seizures. Status epilepticus is rare."
         },
         {
           "row": 11,
-          "short": "Severe withdrawal (visible shaking, unusual restlessness, confusion, hallucinations or a seizure) needs emergency help."
-        },
-        {
-          "row": 13,
-          "short": "The CIWA-Ar scale can be used to measure how severe withdrawal is and to monitor and medicate people through it."
-        }
-      ]
-    },
-    {
-      "h": "Treating withdrawal",
-      "bridge": "Benzodiazepine reducing regimens are the standard medicine treatment of choice for alcohol withdrawal.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 16,
-          "short": "Chlordiazepoxide and diazepam are the ones most commonly used in the UK, but skilled care and monitoring matter more than which is chosen."
-        },
-        {
-          "row": 17,
-          "short": "A shorter-acting one, such as oxazepam, can be chosen in extensive liver disease or older age, to avoid gradual over-sedation."
-        },
-        {
-          "row": 14,
-          "short": "Inpatient withdrawal should be considered with past seizures or delirium tremens, high Wernicke's risk, severe illness that makes other settings unsafe, or pregnancy."
-        },
-        {
-          "row": 39,
-          "short": "Thiamine should be given as part of any assisted withdrawal, to prevent Wernicke's encephalopathy."
-        },
-        {
-          "row": 42,
-          "short": "In alcohol dependence, especially with malnutrition, oral thiamine absorption can be negligible, so tablets will not be enough for a significant proportion."
-        }
-      ]
-    },
-    {
-      "h": "Seizures and delirium tremens",
-      "bridge": "Alcohol withdrawal seizures are grand mal seizures after stopping or significantly reducing alcohol.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 19,
-          "short": "Several withdrawal seizures may occur, but status epilepticus is rare."
-        },
-        {
-          "row": 21,
-          "short": "Withdrawal seizures should be managed with adequate doses of benzodiazepines, which are generally favoured over anti-epileptic drugs."
-        },
-        {
-          "row": 23,
-          "short": "Delirium tremens: disorientation, agitation, tachycardia, hypertension, fever, hallucinations, marked tremor, sleeplessness and paranoid ideas, not always all together."
+          "short": "Visible shaking, confusion, hallucinations or a seizure: call an ambulance or go to A&E."
         },
         {
           "row": 25,
-          "short": "Risk factors can include previous seizures or delirium, many co-occurring physical health problems, low potassium, thiamine deficiency and systemic disease."
-        },
+          "short": "Delirium tremens is more likely with past seizures or delirium, low potassium, low thiamine or other illness."
+        }
+      ],
+      "more": [
         {
-          "row": 30,
-          "short": "Other causes to look for: subdural haematoma, Wernicke's or hepatic encephalopathy, hypoxia, sepsis, metabolic disturbance, and drug intoxication or withdrawal."
-        },
-        {
-          "row": 31,
-          "short": "Hepatic encephalopathy may mimic it: look for flapping tremor, slow slurred speech, jaundice and ascites."
+          "row": 20,
+          "short": "Seizures usually come 12 to 48 hours after stopping."
         }
       ]
     },
     {
-      "h": "Treating delirium tremens",
-      "bridge": "Delirium tremens should be treated as a medical emergency.",
+      "h": "Get them through it",
       "section": "Management",
       "pts": [
         {
-          "row": 26,
-          "short": "If it develops during assisted withdrawal in the community, the person must be transferred to an acute hospital."
+          "row": 15,
+          "short": "Benzodiazepines, reduced step by step."
         },
         {
-          "row": 27,
-          "short": "Benzodiazepines should be the first-line treatment, in adequate doses, before antipsychotic medication is considered."
+          "row": 16,
+          "short": "In the UK that is mostly chlordiazepoxide or diazepam."
         },
         {
-          "row": 28,
-          "short": "Haloperidol should only be added when adequate benzodiazepine doses have failed to manage behaviour, not used first or alone; it can lower the seizure threshold."
+          "row": 17,
+          "short": "Older, or with bad liver disease? A shorter-acting one, such as oxazepam, so sedation doesn't build up."
         },
         {
-          "row": 29,
-          "short": "High-dose benzodiazepines carry a risk of respiratory depression, so frequent checks of oxygen saturations and respiratory rate are essential."
+          "row": 39,
+          "short": "Thiamine should be part of every assisted withdrawal."
+        },
+        {
+          "row": 42,
+          "short": "Tablets may not be enough: alcohol dependence, above all with malnutrition, can cut absorption to almost nothing."
+        },
+        {
+          "row": 14,
+          "short": "Past seizures or delirium tremens, or a high risk of Wernicke's: consider doing it in hospital."
         }
-      ]
-    },
-    {
-      "h": "Wernicke's encephalopathy",
-      "bridge": "Wernicke's encephalopathy is a serious complication of thiamine deficiency, most commonly caused by alcohol dependence, that can result in lasting brain injury.",
-      "section": "Complications",
-      "pts": [
+      ],
+      "more": [
         {
-          "row": 33,
-          "short": "Thiamine is needed for energy metabolism in all cells, so deficiency limits the ATP available."
-        },
-        {
-          "row": 35,
-          "short": "Unusual eye movements, confusion and ataxia are not always all present: with a history of alcohol-use disorder, even one could mean Wernicke's."
-        },
-        {
-          "row": 36,
-          "short": "It should be treated as an emergency in an acute medical setting, with immediate intravenous thiamine."
-        },
-        {
-          "row": 37,
-          "short": "Treatment should start whenever thiamine deficiency is suspected, even before a firm diagnosis."
-        },
-        {
-          "row": 38,
-          "short": "Checking magnesium should be considered, and a low level corrected, because deficiency can stop thiamine working properly."
+          "row": 13,
+          "short": "The CIWA-Ar score measures how bad withdrawal is."
         },
         {
           "row": 40,
-          "short": "People at high risk should be offered preventive injected thiamine followed by oral thiamine, even with no plans for withdrawal."
+          "short": "High risk of Wernicke's: thiamine by injection, then tablets."
         }
       ]
     },
     {
-      "h": "After withdrawal",
-      "bridge": "Acamprosate and naltrexone are the first-line medicines to help prevent relapse after withdrawal in moderate to severe alcohol dependence.",
-      "section": "Management",
+      "h": "What if they become delirious?",
+      "section": "Complications",
       "pts": [
         {
-          "row": 47,
-          "short": "Naltrexone reduces the rewarding effect of alcohol, but should not be prescribed for people who take opioids or are likely to need them."
+          "row": 26,
+          "short": "Delirium tremens is an emergency. At home? They must go to hospital."
         },
         {
-          "row": 48,
-          "short": "Disulfiram, usually second line, blocks aldehyde dehydrogenase, so drinking causes nausea, flushing and palpitations."
+          "row": 54,
+          "short": "They are confused, agitated, feverish and shaking, with a fast heart and high blood pressure, seeing things. Not always all of it."
+        },
+        {
+          "row": 27,
+          "short": "Benzodiazepines first, and enough of them."
+        },
+        {
+          "row": 28,
+          "short": "Haloperidol should only be added if that fails. It can make seizures more likely."
+        },
+        {
+          "row": 29,
+          "short": "Watch breathing and oxygen: high doses can slow breathing."
+        },
+        {
+          "row": 30,
+          "short": "Look for other causes too: a subdural bleed, Wernicke's, liver failure, low oxygen or sepsis."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Confused, agitated, feverish, fast heart, high blood pressure, seeing things and shaking."
+        },
+        {
+          "row": 31,
+          "short": "A flapping tremor and slow, slurred speech point to hepatic encephalopathy."
+        }
+      ]
+    },
+    {
+      "h": "Could it be Wernicke's?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Odd eye movements, confusion, unsteady walking. They aren't always all there, so one is enough to suspect it."
+        },
+        {
+          "row": 33,
+          "short": "Cells need thiamine to make energy."
+        },
+        {
+          "row": 37,
+          "short": "It moves fast. Start thiamine on suspicion."
+        },
+        {
+          "row": 36,
+          "short": "Treat it as an emergency, with thiamine into a vein straight away."
+        },
+        {
+          "row": 38,
+          "short": "Not improving? Low magnesium can stop thiamine working."
+        },
+        {
+          "row": 34,
+          "short": "It isn't only alcohol: weight-loss surgery and cancer can cause it too."
+        }
+      ],
+      "more": [
+        {
+          "row": 52,
+          "short": "Giving glucose for a low sugar? Give thiamine at the same time."
+        }
+      ]
+    },
+    {
+      "h": "What comes after?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 44,
+          "short": "Untreated Wernicke's often kills. It may also leave lasting memory loss."
         },
         {
           "row": 43,
-          "short": "Korsakoff's syndrome is a chronic amnesic disorder with severe short-term memory impairment and possible confabulation (false memories)."
+          "short": "Korsakoff's syndrome: they can't hold new memories, and sometimes fill the gaps with false ones."
         },
         {
-          "row": 44,
-          "short": "Wernicke's encephalopathy has a high mortality rate and may lead to Wernicke-Korsakoff syndrome without intravenous thiamine."
+          "row": 45,
+          "short": "Alcohol-related brain damage doesn't have to get worse. Found early, and staying off alcohol, the outlook can be good."
         },
+        {
+          "row": 46,
+          "short": "To stay off it: acamprosate or naltrexone first."
+        },
+        {
+          "row": 47,
+          "short": "Naltrexone should not be given to anyone who takes opioids. It blocks them."
+        },
+        {
+          "row": 48,
+          "short": "Disulfiram makes a drink feel awful: sickness, flushing and palpitations."
+        }
+      ],
+      "more": [
         {
           "row": 49,
-          "short": "Longer-term harms include liver damage, many cancers, high blood pressure, stroke, heart failure, pancreatitis, anxiety, depression and brain damage."
+          "short": "In the long run: liver disease, cancers, high blood pressure, stroke, heart failure, pancreatitis and depression."
         }
       ],
       "read_more": [
@@ -205,14 +235,14 @@
     }
   ],
   "remember": [
-    "Benzodiazepines should be first line in delirium tremens; haloperidol should not be used first or alone.",
-    "Eye signs, confusion and ataxia are not always all present in Wernicke's encephalopathy.",
-    "Suspected Wernicke's encephalopathy needs immediate intravenous thiamine, even before a firm diagnosis."
+    "Any one sign of Wernicke's is enough to suspect it.",
+    "Give thiamine before you are sure.",
+    "Delirium tremens: benzodiazepines come first."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -227,6 +257,46 @@
     },
     {
       "t": "Alcohol-related liver disease"
+    },
+    {
+      "t": "Whether thiamine must go in before or with glucose"
     }
+  ],
+  "predict": {
+    "q": "Someone who depends on alcohol decides to stop suddenly, on their own. Good idea?",
+    "opts": [
+      "Yes, the sooner the better",
+      "Yes, if a friend stays with them",
+      "No, they should get medical help first"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Stopping suddenly can be very dangerous for someone who depends on alcohol. Anyone who gets withdrawal symptoms should get medical help before trying to stop.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why should someone who depends on alcohol not just stop?",
+    "check": [
+      "Stopping suddenly can be very dangerous",
+      "Nerve cells become overexcited",
+      "They should get medical help before trying"
+    ],
+    "rows": [
+      10,
+      7
+    ]
+  },
+  "remember_rows": [
+    [
+      35
+    ],
+    [
+      37
+    ],
+    [
+      27
+    ]
   ]
 }

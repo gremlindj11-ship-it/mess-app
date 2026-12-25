@@ -2,19 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 69. Checked by at least one checker: 64. **Agreed by two: 42.**
-- Checklist items: 43. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 7. Nothing found in the sources: 8.
+- Statements written: 72. Checked by at least one checker: 69. **Agreed by two: 43.**
+- Checklist items: 45. **With an agreed statement: 15.** Partly: 13. Written but not agreed: 9. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pulmonary-embolism | 12 | 10 |
-| pmc9104204 | 13 | 9 |
+| pmc9104204 | 13 | 10 |
 | pmc9504600 | 17 | 14 |
 | pmc9964264 | 12 | 6 |
 | pmc6375098 | 10 | 3 |
 | pmc13190918 | 2 | 0 |
 | pmc12841358 | 1 | 0 |
 | pmc13081045 | 2 | 0 |
+| pmc11433414 | 1 | 0 |
+| nhs-hrt-benefits-risks | 1 | 0 |
+| pmc10917087 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -29,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Presentation | Signs: fast heart rate, fast breathing, low oxygen, signs of a leg DVT | partly | 7 |
 | 10 | Presentation | Collapse and low blood pressure in a massive (high-risk) PE | partly | 8, 9, 29, 30, 31 |
 | 11 | Assessment | Clinical probability scoring (Wells score) before testing | partly | 11 |
-| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | partly | 11 |
+| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | partly | 11, 73 |
 | 13 | Assessment | CT pulmonary angiography as the main imaging test | partly | 11, 36 |
 | 14 | Assessment | Ventilation/perfusion (V/Q) scan, for example in pregnancy or kidney impairment | nothing found |  |
 | 15 | Assessment | ECG, chest X-ray and blood gases: what they can show | partly | 35 |
@@ -45,7 +48,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 25 | Prevention | Preventing clots in hospital and after surgery | partly | 60, 62 |
 | 26 | Special groups | Pregnancy and after birth | written, not agreed | 17 |
 | 27 | Special groups | Cancer-associated clots | partly | 16, 21, 22, 23 |
-| 28 | Outlook and complications | Death and how common PE is | partly | 28, 31, 32, 33, 46, 58, 59 |
+| 28 | Outlook and complications | Death and how common PE is | agreed | 28, 31, 32, 33, 46, 58, 59 |
 | 29 | Outlook and complications | Recurrence | nothing found |  |
 | 30 | Outlook and complications | Chronic thromboembolic pulmonary hypertension and long-term breathlessness | agreed | 56, 57 |
 | 31 | Confused with | Heart attack and other causes of chest pain: what tells them apart | nothing found |  |
@@ -61,3 +64,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Audit | What a normal D-dimer means | written, not agreed | 68 |
 | 42 | Audit | Signs on examination | written, not agreed | 69 |
 | 43 | Audit | Anticoagulants | written, not agreed | 70 |
+| 44 | Investigations | A normal chest X-ray does not exclude PE | written, not agreed | 71 |
+| 45 | Risk factors | HRT by patch or gel | written, not agreed | 72 |

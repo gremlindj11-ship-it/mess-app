@@ -7,60 +7,58 @@
    "id": "chl-sba-dt",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Severe withdrawal",
-   "stem": "A 49-year-old man is on a medical ward three days after his last drink. He is confused, sweating and shaking, and sees insects on the walls. Temperature is 37.9 °C and pulse 124 beats per minute. Glucose is normal. He has had thiamine but no sedative.",
-   "task": "Which medicine should be given first?",
+   "story_step": "What if it gets severe?",
+   "stem": "A 48-year-old man with delirium tremens has needed repeated high doses of chlordiazepoxide overnight. He is now calm but drowsy. His observations were last recorded three hours ago.",
+   "task": "Which observations are most important to repeat often?",
    "options": [
     {
-     "t": "Chlordiazepoxide",
+     "t": "Respiratory rate and oxygen saturation",
      "role": "key",
      "rows": [
-      10,
-      5
+      13
      ]
     },
     {
-     "t": "Haloperidol",
-     "role": "do not",
-     "rows": [
-      11
-     ],
-     "why": "It should not be first-line or given alone, and it can lower the seizure threshold."
-    },
-    {
-     "t": "Lorazepam and morphine together",
-     "role": "do not",
-     "rows": [
-      21
-     ],
-     "why": "An opioid adds to respiratory depression and does not treat withdrawal."
-    },
-    {
-     "t": "A further dose of thiamine alone",
+     "t": "Capillary glucose and blood ketones",
      "role": "elsewhere",
      "rows": [
-      22,
-      10
+      13
      ],
-     "why": "Thiamine prevents Wernicke's encephalopathy; it does not control delirium tremens."
+     "why": "These do not detect the main risk of high-dose benzodiazepines, respiratory depression."
     },
     {
-     "t": "Flumazenil",
-     "role": "do not",
+     "t": "Urine output and serum creatinine",
+     "role": "elsewhere",
      "rows": [
-      2,
-      10
+      13
      ],
-     "why": "This blocks the benzodiazepine site, which is the opposite of what he needs."
+     "why": "These do not detect respiratory depression."
+    },
+    {
+     "t": "Temperature and white cell count",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The risk of high-dose benzodiazepines is respiratory depression."
+    },
+    {
+     "t": "QT interval on repeated ECGs",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "The main risk of high-dose benzodiazepines is respiratory depression."
     }
    ],
-   "idea": "In delirium tremens, a benzodiazepine should be the first-line treatment."
+   "idea": "High-dose benzodiazepines for delirium tremens carry a risk of respiratory depression, so respiratory rate and oxygen saturation need frequent checks."
   },
   {
    "id": "chl-sba-liver",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "Who should you worry about?",
    "stem": "A 61-year-old woman with cirrhosis is on chlordiazepoxide for alcohol withdrawal. On day three she is drowsy, disorientated and has a flapping tremor. Oxygen saturation is 96% on air and respiratory rate is 12. The team judges that her hepatic encephalopathy has worsened.",
    "task": "What should happen to her chlordiazepoxide?",
    "options": [
@@ -114,7 +112,7 @@
    "id": "chl-sba-relapse",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Monitoring and stopping",
+   "story_step": "When does it stop?",
    "stem": "A 38-year-old man has finished a reducing course of chlordiazepoxide for alcohol withdrawal. He feels well, has no tremor and wants to stay abstinent. He asks whether he can stay on a small dose to stop him drinking again.",
    "task": "What is the best response?",
    "options": [
@@ -165,7 +163,7 @@
    "id": "chl-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it works",
+   "story_step": "How does it work?",
    "stem": "A 55-year-old man who drinks heavily every day stops suddenly when he is admitted with a broken wrist. The next day he is anxious, sweating and tremulous. Chlordiazepoxide is started and his symptoms settle.",
    "task": "Which change in the brain best explains his symptoms before treatment?",
    "options": [

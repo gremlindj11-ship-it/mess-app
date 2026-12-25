@@ -5,112 +5,128 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how intravenous calcium protects the heart in hyperkalaemia, what must follow it, its use in low calcium and magnesium toxicity, and how to give it safely.",
   "not_covered": "The gaps list its use in calcium channel blocker overdose, long-term calcium replacement and how to treat a leak into the skin.",
-  "idea": "In hyperkalaemia, calcium protects the heart but does not lower potassium, so other treatment must follow.",
+  "idea": "Too much potassium can upset the heart's electrics. Calcium steadies the heart while other treatment brings the potassium down.",
   "idea_rows": [
-    2,
-    7,
-    8
+    4
   ],
   "steps": [
     {
-      "h": "How it protects the heart",
-      "bridge": "Intravenous calcium antagonises the effect of potassium on the cardiac membrane.",
+      "h": "What does it do to the heart?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "In hyperkalaemia it works within minutes, without lowering serum potassium."
+          "short": "It counters what potassium does to the heart's membrane, fast. It doesn't lower the potassium."
         }
       ]
     },
     {
-      "h": "High potassium",
-      "bridge": "In hyperkalaemia, intravenous calcium is indicated whenever ECG changes are present.",
+      "h": "Can you trust the ECG?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Not if it is normal. A normal ECG never rules out dangerous hyperkalaemia."
+        }
+      ]
+    },
+    {
+      "h": "High potassium: who needs it?",
+      "section": "Management",
       "pts": [
         {
           "row": 4,
-          "short": "Conduction abnormalities or bradyarrhythmias on the ECG identify patients who need immediate membrane stabilisation and continuous monitoring."
+          "short": "A slow heart or a conduction problem on the ECG: they need it immediately, on a monitor."
         },
         {
-          "row": 5,
-          "short": "A normal ECG does not exclude dangerous hyperkalaemia."
+          "row": 3,
+          "short": "It is used whenever the ECG has changed."
         },
         {
           "row": 6,
-          "short": "Calcium is repeated if the ECG changes persist."
-        },
+          "short": "ECG still changed? It should be repeated."
+        }
+      ]
+    },
+    {
+      "h": "Then what?",
+      "section": "Management",
+      "pts": [
         {
           "row": 7,
-          "short": "Next, potassium is shifted into cells, mainly with intravenous insulin and glucose, alone or with nebulised salbutamol."
+          "short": "Next, push potassium into cells: insulin with glucose, with or without salbutamol."
         },
         {
           "row": 8,
-          "short": "Last, potassium is removed with loop diuretics, potassium binders, or dialysis if severe hyperkalaemia persists."
+          "short": "Then get it out of the body: a loop diuretic if they pass urine, a potassium binder, or dialysis."
         }
       ]
     },
     {
-      "h": "Low calcium",
-      "bridge": "Symptomatic or severe hypocalcaemia is treated with intravenous calcium gluconate.",
+      "h": "What about low calcium?",
+      "section": "Presentation",
       "pts": [
         {
           "row": 10,
-          "short": "Low calcium causes tingling around the mouth and in the hands and feet, then carpopedal spasm, tetany, laryngospasm and seizures."
+          "short": "Tingling round the mouth and in the fingers. If severe: spasms, a tight voice box and seizures."
         },
         {
           "row": 11,
-          "short": "On the ECG, it prolongs the ST segment and the QT interval."
-        },
-        {
-          "row": 9,
-          "short": "The ECG is monitored during treatment; an infusion follows if symptoms recur or calcium stays low."
+          "short": "The ECG shows a long QT. The heart can weaken and the blood pressure drop."
         },
         {
           "row": 13,
-          "short": "Low magnesium must be corrected at the same time, because low calcium does not respond to calcium alone."
-        }
-      ]
-    },
-    {
-      "h": "Other uses",
-      "bridge": "Calcium gluconate can also be an antidote.",
-      "pts": [
-        {
-          "row": 14,
-          "short": "It can be given for magnesium toxicity during magnesium sulfate treatment."
-        },
-        {
-          "row": 21,
-          "short": "Calcium is no longer recommended during cardiopulmonary resuscitation, outside special circumstances such as hypocalcaemia and hyperkalaemia."
-        }
-      ]
-    },
-    {
-      "h": "Giving it safely",
-      "bridge": "Intravenous calcium needs care.",
-      "pts": [
-        {
-          "row": 15,
-          "short": "Calcium gluconate is preferred to calcium chloride for peripheral use, because calcium chloride causes tissue injury if it leaks out."
-        },
-        {
-          "row": 16,
-          "short": "In hyperkalaemia, calcium chloride should preferably be given through a large or central vein."
+          "short": "Low magnesium too? It must be corrected as well, or calcium alone won't work."
         },
         {
           "row": 17,
-          "short": "Caution is needed in patients taking digoxin."
+          "short": "On digoxin? Give calcium with caution."
         },
         {
           "row": 18,
-          "short": "Caution is also needed in kidney failure with high phosphate, because of the risk of calcium-phosphate precipitation."
+          "short": "The same in kidney failure with high phosphate: the two can clump together."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "In very ill people: sepsis, pancreatitis, a massive transfusion, low magnesium or neck surgery."
         },
         {
-          "row": 19,
-          "short": "Ceftriaxone is absolutely contraindicated in newborns having calcium-containing intravenous solutions; the combination has been linked with fatal events."
+          "row": 9,
+          "short": "If it is severe or causing symptoms: calcium into a vein, with ECG monitoring."
         },
         {
           "row": 20,
-          "short": "Calcium, preferably ionised, should be rechecked regularly when treating low calcium."
+          "short": "Then calcium should be rechecked regularly."
+        }
+      ]
+    },
+    {
+      "h": "How do you give it safely?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Into an arm vein, calcium gluconate is preferred. Calcium chloride damages tissue if it leaks."
+        },
+        {
+          "row": 16,
+          "short": "Calcium chloride should preferably go through a large or central vein."
+        },
+        {
+          "row": 14,
+          "short": "It is also the antidote to too much magnesium sulfate."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "In newborns, it must not be mixed with ceftriaxone: deaths have been reported."
+        },
+        {
+          "row": 21,
+          "short": "It is no longer part of routine CPR, unless potassium is high or calcium is low."
         }
       ],
       "read_more": [
@@ -122,28 +138,61 @@
     }
   ],
   "remember": [
-    "Intravenous calcium protects the heart in hyperkalaemia but does not lower potassium.",
-    "Low magnesium must be corrected at the same time as low calcium.",
-    "Calcium gluconate is preferred to calcium chloride for peripheral use."
+    "A slow heart or a conduction problem on the ECG: they need it immediately.",
+    "Into an arm vein, the gluconate is preferred to the chloride.",
+    "A normal ECG never rules out danger."
   ],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
+      "move": "mechanism first",
+      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "Its use in calcium channel blocker overdose"
+      "t": "Doses"
     },
     {
-      "t": "How to treat a leak into the skin"
+      "t": "How soon to repeat it"
     },
     {
-      "t": "Long-term calcium replacement"
-    },
-    {
-      "t": "Why digoxin calls for caution"
+      "t": "Its use in calcium channel blocker poisoning"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone's potassium is very high, but the ECG looks normal. Are they safe?",
+    "opts": [
+      "No, a normal ECG does not rule out danger",
+      "Yes, the heart is fine",
+      "Yes, if they feel well"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A normal ECG never excludes dangerous hyperkalaemia.",
+    "rows": [
+      5
+    ]
+  },
+  "explain": {
+    "q": "What does a normal ECG tell you in severe hyperkalaemia?",
+    "check": [
+      "It does not rule out danger",
+      "Hyperkalaemia can be dangerous with a normal ECG"
+    ],
+    "rows": [
+      5
+    ]
+  },
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      15
+    ],
+    [
+      5
+    ]
+  ],
+  "trim": true
 }

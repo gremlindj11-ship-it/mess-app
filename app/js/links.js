@@ -16,7 +16,7 @@ function fileTopic(t) { const l = t.toLowerCase(); const hit = ALIASES.find(([re
 const qTags = (Q) => [...new Set([...(Q.tp ? [Q.tp] : []), ...topicsIn(Q.stem + ' ' + Q.opts[Q.a] + ' ' + (Q.why || ''))])];
 // ---------- gaps
 const histTopics = (x) => x.ts || [];
-const areaOf = (n) => { const t = TOPICS.get(n); if (!t) return ''; return t.kind === 'c' ? t.area : ((TOPICS.get(t.rel[0]) || {}).area || 'Drugs'); };
+const areaOf = (n) => { const t = TOPICS.get(n); if (!t) return (PRACTICE.get(n) || {}).area || ''; return t.kind === 'c' ? t.area : ((TOPICS.get(t.rel[0]) || {}).area || 'Drugs'); };
 // Words that hold a topic's name but mean something else, so "ST depression" isn't tagged as Depression.
 const NOT_TOPIC = /\b(st|st[- ]segment|respiratory|cns|(bone )?marrow|sternal|skull|convex)[- ]depression\b|\b(dc|electric|synchronised) shocks?\b|\bfalls asleep\b/gi;
 const caseTopics = (c) => topicsIn(caseText(c).replace(NOT_TOPIC, ' '));
