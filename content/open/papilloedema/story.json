@@ -1,0 +1,185 @@
+{
+  "topic": "Papilloedema",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what papilloedema means, its symptoms, causes, tests, treatment and one-sided swelling.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Papilloedema is swelling of both optic discs from raised intracranial pressure. The swelling is the clue, and the cause still has to be found.",
+  "idea_rows": [
+    2,
+    10
+  ],
+  "predict": {
+    "q": "Papilloedema is swelling of both optic discs. If only one disc is swollen, what should you think of?",
+    "opts": [
+      "Papilloedema on one side",
+      "A cause such as optic neuritis",
+      "Raised pressure in one eye socket"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Papilloedema means both discs. One swollen disc may be due to optic neuritis, among other causes.",
+    "rows": [
+      2,
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why is papilloedema treated as an emergency?",
+    "check": [
+      "It comes with raised intracranial pressure",
+      "Sight can be lost for good without immediate treatment"
+    ],
+    "rows": [
+      2,
+      14
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it mean?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Papilloedema is swelling of both optic discs that comes with raised intracranial pressure."
+        },
+        {
+          "row": 3,
+          "short": "Causes: a tumour or haematoma, diffuse brain swelling, too much or poorly drained cerebrospinal fluid, malignant hypertension, drugs or idiopathic intracranial hypertension."
+        },
+        {
+          "row": 4,
+          "short": "Idiopathic intracranial hypertension, the commonest cause, is usually seen in white women with obesity who are of childbearing age."
+        },
+        {
+          "row": 5,
+          "short": "Medicines linked to it include retinoids, tetracycline antibiotics and vitamin A derivatives."
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "Raised pressure affects the vision and gives a headache.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Blurred or double vision, brief dimming, headache (worse in the morning and lying down), nausea, vomiting and pulsatile tinnitus."
+        },
+        {
+          "row": 7,
+          "short": "Vision can dim in brief episodes, rather than only a steady loss of sight."
+        },
+        {
+          "row": 14,
+          "short": "It is an emergency because sight can be lost for good without immediate treatment."
+        }
+      ]
+    },
+    {
+      "h": "Find the cause",
+      "section": "Investigations",
+      "bridge": "A tumour, a clot and idiopathic intracranial hypertension can all be behind it, so imaging comes in.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "MRI of the brain and its veins is often used to look for a mass, a clot in the venous sinuses or signs of raised pressure."
+        },
+        {
+          "row": 9,
+          "short": "Papilloedema needs an urgent MRI brain, or an urgent CT brain if MRI is not available in time, then MRI if no lesion is found (time limit in the full wording)."
+        },
+        {
+          "row": 11,
+          "short": "A lumbar puncture to check the opening pressure and contents should follow normal imaging, in all patients."
+        },
+        {
+          "row": 12,
+          "short": "Visual field testing can pick up subtle field loss, and the size of the blind spot is an indirect measure of disc swelling."
+        },
+        {
+          "row": 19,
+          "short": "Blood pressure must be measured, to exclude malignant hypertension."
+        }
+      ]
+    },
+    {
+      "h": "Is it really papilloedema?",
+      "section": "Investigations",
+      "bridge": "Assessing it also means ruling out look-alikes.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Assessment means finding the cause and ruling out pseudopapilloedema."
+        },
+        {
+          "row": 17,
+          "short": "One swollen disc may be due to optic neuritis, ischaemic optic neuropathy, compression of the nerve, retinal vein occlusion or diabetic papillopathy."
+        }
+      ]
+    },
+    {
+      "h": "Save the sight",
+      "section": "Management",
+      "bridge": "Permanent loss is the danger, whatever the cause.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "It should be treated promptly whatever the cause, to avoid permanent damage."
+        },
+        {
+          "row": 15,
+          "short": "In idiopathic intracranial hypertension, options include weight loss, diet and exercise together with acetazolamide."
+        },
+        {
+          "row": 18,
+          "short": "The outcome depends on how fast symptoms came on, the grade of swelling and vision loss at presentation, and how far symptoms progress."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Surgical options there include optic nerve sheath fenestration, venous sinus stenting and diverting cerebrospinal fluid."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Papilloedema means both optic discs, from raised intracranial pressure.",
+    "Sight can be lost for good without immediate treatment.",
+    "Papilloedema needs urgent brain imaging, before a lumbar puncture."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      14
+    ],
+    [
+      9,
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "illness script",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The disc signs in the order they appear"
+    },
+    {
+      "t": "How to tell pseudopapilloedema apart"
+    }
+  ]
+}

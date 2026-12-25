@@ -1,0 +1,241 @@
+{
+  "topic": "Acute respiratory distress syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers triggers, the leaking alveolar barrier, shunt, criteria, telling it from cardiac oedema, lung-protective ventilation, prone positioning, fluids, ECMO, drugs and lasting effects.",
+  "not_covered": "The gaps list severity cut-offs, ventilator targets, steroid doses and neuromuscular blockade.",
+  "idea": "Injured lungs lose surfactant, and blood flows past air sacs that aren't filling. Ventilate gently while you treat the cause.",
+  "idea_rows": [
+    7,
+    8,
+    17
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Can't get words out, choking or gasping: call 999 or go to A&E."
+        },
+        {
+          "row": 31,
+          "short": "It threatens life, and usually follows another serious illness."
+        },
+        {
+          "row": 10,
+          "short": "Short of breath, with short, fast breaths."
+        },
+        {
+          "row": 11,
+          "short": "Low oxygen, and stiff lungs."
+        }
+      ]
+    },
+    {
+      "h": "What set it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Infection, most often. It can be in the lungs or anywhere else."
+        },
+        {
+          "row": 5,
+          "short": "Direct: pneumonia or something inhaled. Indirect: sepsis, pancreatitis, trauma or a transfusion."
+        },
+        {
+          "row": 3,
+          "short": "Drowning, smoke and breathing in vomit can do it too."
+        }
+      ]
+    },
+    {
+      "h": "Why does oxygen fall?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Inflammation makes the barrier leak, so fluid gets into the air sacs."
+        },
+        {
+          "row": 7,
+          "short": "The cells that make surfactant are damaged."
+        },
+        {
+          "row": 8,
+          "short": "Blood flows past air sacs with little or no air in them. That is a shunt."
+        },
+        {
+          "row": 9,
+          "short": "In some people it goes on to scar."
+        }
+      ]
+    },
+    {
+      "h": "Is it the heart?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "No single test proves ARDS."
+        },
+        {
+          "row": 13,
+          "short": "Both lungs look white on the X-ray or CT, and fluid around the lung, collapse or nodules don't explain it."
+        },
+        {
+          "row": 14,
+          "short": "Heart failure or too much fluid shouldn't explain it all. No obvious trigger? Do an echo."
+        },
+        {
+          "row": 15,
+          "short": "Newer criteria accept a lung ultrasound."
+        }
+      ]
+    },
+    {
+      "h": "Support the lungs",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Usually in intensive care."
+        },
+        {
+          "row": 22,
+          "short": "Some start on support without a tube."
+        },
+        {
+          "row": 18,
+          "short": "On a ventilator: small breaths, low pressure."
+        },
+        {
+          "row": 19,
+          "short": "Big breaths can overstretch the lung."
+        },
+        {
+          "row": 20,
+          "short": "Some pressure stays on between breaths, so air sacs don't keep collapsing."
+        },
+        {
+          "row": 21,
+          "short": "The price may be a high carbon dioxide."
+        }
+      ]
+    },
+    {
+      "h": "Oxygen still low?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Turn them onto their front. Air spreads more evenly, and oxygen improves."
+        },
+        {
+          "row": 26,
+          "short": "ECMO is for severe ARDS, only after ventilation and turning have failed."
+        },
+        {
+          "row": 25,
+          "short": "Go easy on fluids, and watch the kidneys."
+        },
+        {
+          "row": 27,
+          "short": "Steroids may help some people. It varies a lot."
+        },
+        {
+          "row": 28,
+          "short": "Salbutamol did not help in a trial."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Turning is recommended when ARDS is moderate to severe."
+        }
+      ]
+    },
+    {
+      "h": "What comes after?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Some are left short of breath, weak and in pain."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acute respiratory distress syndrome",
+          "url": "https://www.nhs.uk/conditions/acute-respiratory-distress-syndrome/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Infection anywhere is the most common cause.",
+    "A ventilator can injure the lungs too.",
+    "Kidneys need watching when fluids are kept low."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Severity cut-offs and the time limit for diagnosis"
+    },
+    {
+      "t": "Tidal volume, pressure and oxygen targets"
+    },
+    {
+      "t": "Corticosteroid choice and dose"
+    },
+    {
+      "t": "Neuromuscular blockade, where guidelines disagree"
+    }
+  ],
+  "predict": {
+    "q": "Someone has sepsis from an infection outside the lungs. Can it still damage the lungs?",
+    "opts": [
+      "No, only pneumonia can",
+      "Yes, sepsis can injure them from a distance",
+      "Only if they already had lung disease"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Infection is the most common cause of ARDS, and it doesn't have to be in the lungs. Sepsis counts as an indirect injury.",
+    "rows": [
+      4,
+      5
+    ]
+  },
+  "explain": {
+    "q": "How can an infection outside the lungs cause ARDS?",
+    "check": [
+      "Infection anywhere is the most common cause",
+      "Sepsis is an indirect lung injury"
+    ],
+    "rows": [
+      4,
+      5
+    ]
+  },
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      17
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

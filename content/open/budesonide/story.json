@@ -1,0 +1,214 @@
+{
+  "topic": "Budesonide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how budesonide switches off airway inflammation, its use alone and with formoterol, local and systemic side effects, interactions, and why it is not stopped suddenly.",
+  "not_covered": "The gaps list doses, its use in bowel and liver disease, when to start a combination inhaler and stepping treatment down.",
+  "idea": "It helps prevent asthma attacks. The liver breaks down more of what is swallowed than with beclometasone.",
+  "idea_rows": [
+    4,
+    6
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It gets into cells and switches off the genes that drive inflammation."
+        },
+        {
+          "row": 4,
+          "short": "The liver breaks down more of it than beclometasone, so at high doses it is less likely to affect the body."
+        },
+        {
+          "row": 5,
+          "short": "Smoking, severe asthma or COPD: steroids work less well, because an enzyme they need is less active."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Asthma. It is a preventer."
+        },
+        {
+          "row": 7,
+          "short": "By itself, it isn't for an attack. They need a different one: the reliever."
+        },
+        {
+          "row": 8,
+          "short": "Some combination inhalers are both preventer and reliever."
+        },
+        {
+          "row": 9,
+          "short": "With formoterol, used as the reliever, it controls asthma better than a short-acting beta agonist, with far fewer bad attacks."
+        },
+        {
+          "row": 10,
+          "short": "As a tablet, nasal spray or enema, it treats other conditions."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Oral thrush, a hoarse voice, a sore throat, headache."
+        },
+        {
+          "row": 13,
+          "short": "The hoarseness may be the voice box muscles. It goes when treatment stops."
+        },
+        {
+          "row": 15,
+          "short": "Vomiting, weight loss, faint or very tired: think adrenal insufficiency."
+        },
+        {
+          "row": 16,
+          "short": "Steroids can cut ACTH, so the adrenals make less cortisol."
+        },
+        {
+          "row": 11,
+          "short": "In COPD, inhaled steroids make pneumonia more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Rare: anaphylaxis, sudden tight airways, glaucoma or cataracts."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Liver disease or tuberculosis? It may not suit them."
+        },
+        {
+          "row": 21,
+          "short": "Steroid tablets, some antifungal tablets and ritonavir may not mix well with it."
+        },
+        {
+          "row": 19,
+          "short": "Pregnant: they can usually use it. Keeping asthma under control matters for both."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "They should not stop it suddenly, even if they feel well."
+        },
+        {
+          "row": 23,
+          "short": "They should rinse their mouth and spit after each use."
+        },
+        {
+          "row": 17,
+          "short": "Children have their height checked regularly."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Budesonide inhalers",
+          "url": "https://www.nhs.uk/medicines/budesonide-inhalers/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Possible anaphylaxis, or severe trouble breathing that the reliever has not helped: call 999."
+        },
+        {
+          "row": 27,
+          "short": "Suddenly tight and wheezy after a puff: they should use their reliever."
+        },
+        {
+          "row": 26,
+          "short": "Used too much, with a sore throat or thrush: a pharmacist."
+        },
+        {
+          "row": 24,
+          "short": "Missed it, and the next is nearly due? Skip it. They should never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "By itself, it isn't the inhaler for an attack.",
+    "Rinse, then spit.",
+    "In COPD, inhaled steroids make pneumonia more likely."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which dose counts as high"
+    },
+    {
+      "t": "When a steroid card is needed"
+    },
+    {
+      "t": "What to do when the reliever doesn't work"
+    }
+  ],
+  "predict": {
+    "q": "Someone's asthma feels fine, so they want to stop their budesonide inhaler today. Good idea?",
+    "opts": [
+      "No, asthma could get worse",
+      "Yes, they don't need it any more",
+      "Yes, if they keep the reliever"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "They should not stop it suddenly or without talking to a doctor, even if they feel well. Asthma could get worse.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why carry on with a preventer inhaler when you feel well?",
+    "check": [
+      "Stopping suddenly could make asthma worse",
+      "It is there to prevent attacks"
+    ],
+    "rows": [
+      22,
+      6
+    ]
+  },
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      23
+    ],
+    [
+      11
+    ]
+  ],
+  "trim": true
+}

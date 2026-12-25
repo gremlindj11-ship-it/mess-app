@@ -1,0 +1,223 @@
+{
+  "topic": "Ferrous sulfate",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how oral iron is absorbed, why gut side effects matter, food and drug interactions, follow-up, and the signs and antidote of iron poisoning.",
+  "not_covered": "The gaps list doses, how long treatment continues, finding the cause of iron deficiency and iron level cut-offs in poisoning.",
+  "idea": "It refills the iron that red cells need. But it has to get through the gut wall first.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "h": "How does it get in?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Mostly through the duodenum and upper jejunum."
+        },
+        {
+          "row": 4,
+          "short": "Ferrous iron gets in more easily than ferric iron."
+        },
+        {
+          "row": 5,
+          "short": "Hepcidin, a liver hormone, shuts the gate when there is enough."
+        },
+        {
+          "row": 6,
+          "short": "Inflammation raises it too. In bowel or kidney disease, tablets may not work well."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Treating and preventing iron deficiency anaemia."
+        },
+        {
+          "row": 8,
+          "short": "Also with heavy periods, dialysis or after stomach surgery."
+        },
+        {
+          "row": 23,
+          "short": "Ferrous fumarate and gluconate work about as well."
+        },
+        {
+          "row": 24,
+          "short": "Tablets do not help, or iron is very low? It can be given by injection."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Constipation or diarrhoea, tummy pain, sickness and dark stools."
+        },
+        {
+          "row": 10,
+          "short": "That is the main reason people stop. It depends on the dose."
+        }
+      ]
+    },
+    {
+      "h": "How should they take it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "On an empty stomach is best. If it upsets them, with food."
+        },
+        {
+          "row": 18,
+          "short": "They should not take it with tea, coffee, milk or eggs."
+        },
+        {
+          "row": 13,
+          "short": "Side effects? Taking it on alternate days is an option."
+        },
+        {
+          "row": 20,
+          "short": "It cuts levels of tetracyclines, ciprofloxacin and levodopa taken at the same time."
+        },
+        {
+          "row": 15,
+          "short": "Too much iron already, as in haemochromatosis? It may not suit them."
+        },
+        {
+          "row": 17,
+          "short": "Pregnant: they may take it, but need advice first."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Antacids get in the way too."
+        },
+        {
+          "row": 22,
+          "short": "A blood test in the first weeks shows if it works."
+        }
+      ]
+    },
+    {
+      "h": "What if they take too much?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "It can be dangerous."
+        },
+        {
+          "row": 27,
+          "short": "Vomiting, diarrhoea, drowsy, shocked, with an acidosis."
+        },
+        {
+          "row": 26,
+          "short": "Iron poisons cells' energy supply, and the liver is easily hit."
+        },
+        {
+          "row": 28,
+          "short": "Desferrioxamine binds it. The kidneys clear it, and urine turns pink."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ferrous sulfate",
+          "url": "https://www.nhs.uk/medicines/ferrous-sulfate/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 30,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 29,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Not with tea, coffee, milk or eggs.",
+    "Dark stools can be a side effect.",
+    "Too much can be dangerous."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses for treatment and prevention"
+    },
+    {
+      "t": "How long to continue once the blood count recovers"
+    },
+    {
+      "t": "How to find the cause of iron deficiency"
+    },
+    {
+      "t": "Iron level cut-offs in poisoning"
+    },
+    {
+      "t": "Telling dark stools from iron apart from bleeding"
+    }
+  ],
+  "predict": {
+    "q": "Someone takes their iron tablet with a cup of tea. Is that a problem?",
+    "opts": [
+      "No, tea protects the stomach",
+      "Only if they add milk",
+      "Yes, the iron may not work properly"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Tea, coffee, eggs, milk and other dairy can stop it working properly, so they should not be taken at the same time.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "What should people not have at the same time as iron tablets?",
+    "check": [
+      "Tea or coffee",
+      "Eggs, milk or other dairy"
+    ],
+    "rows": [
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      9
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

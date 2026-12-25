@@ -1,0 +1,214 @@
+{
+  "topic": "Head and neck cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers smoking, alcohol, HPV and Epstein-Barr virus, symptoms by site, how to investigate a neck lump, staging, treatment of early and advanced disease, and support.",
+  "not_covered": "The gaps list referral thresholds in weeks, drug treatment of recurrence and follow-up.",
+  "idea": "A hoarse voice that won't go away often has another cause. It should still be checked.",
+  "idea_rows": [
+    12,
+    29
+  ],
+  "steps": [
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "In the UK, mostly from smoking and alcohol."
+        },
+        {
+          "row": 5,
+          "short": "HPV is a growing cause in the mouth and throat."
+        },
+        {
+          "row": 7,
+          "short": "At the back of the nose: Epstein-Barr virus and salted fish have been linked."
+        },
+        {
+          "row": 8,
+          "short": "White or red patches in the mouth can come first, but most people never had them."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Severe trouble breathing: they need to call an ambulance or go to A&E."
+        },
+        {
+          "row": 10,
+          "short": "Mouth: an ulcer that won't heal, a red or white patch, a lump or pain."
+        },
+        {
+          "row": 12,
+          "short": "Voice box: hoarse, a neck lump, trouble swallowing, breathless."
+        },
+        {
+          "row": 14,
+          "short": "Back of the nose: blocked nose, nosebleeds, poor hearing, nerve palsies, neck lumps."
+        },
+        {
+          "row": 15,
+          "short": "The hearing goes because the tumour blocks the Eustachian tube, and fluid builds up."
+        },
+        {
+          "row": 11,
+          "short": "Think it's mouth cancer? A GP may refer urgently. A dentist can help too."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Hoarseness often has another cause, but should still be checked."
+        },
+        {
+          "row": 13,
+          "short": "Voice box, less often: earache, bad breath, weight loss."
+        }
+      ]
+    },
+    {
+      "h": "What about a lump in the neck?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A lump that is a cyst can be a spread from an HPV cancer in the throat."
+        },
+        {
+          "row": 18,
+          "short": "It should be sampled with a needle, guided by ultrasound."
+        },
+        {
+          "row": 20,
+          "short": "Cancer in the node, but no source? They should have a PET-CT, a look at the throat with biopsies, and the tonsils out."
+        }
+      ]
+    },
+    {
+      "h": "How do you find how far it has gone?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "CT or MRI of the first site, and CT of the chest."
+        },
+        {
+          "row": 21,
+          "short": "Smoking causes lung cancer too, so they may have both."
+        }
+      ]
+    },
+    {
+      "h": "How is it treated?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Advanced: surgery then radiotherapy, or chemotherapy with radiotherapy."
+        },
+        {
+          "row": 23,
+          "short": "Voice box or tongue base: radiotherapy can save speech and swallowing."
+        },
+        {
+          "row": 6,
+          "short": "HPV throat cancer seems to do very well with chemotherapy and radiotherapy together."
+        }
+      ]
+    },
+    {
+      "h": "How do you help them through it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Can't eat enough? Tube feeding must be considered early."
+        },
+        {
+          "row": 27,
+          "short": "Smoking during radiotherapy makes jaw bone damage more likely, and hospital stays too."
+        },
+        {
+          "row": 28,
+          "short": "Newer, shaped radiotherapy (IMRT) causes less dry mouth."
+        },
+        {
+          "row": 25,
+          "short": "Supportive care must involve the whole team."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Mouth cancer",
+          "url": "https://www.nhs.uk/conditions/mouth-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Hoarse and it won't go away: get it checked.",
+    "Severe trouble breathing: ambulance or A&E.",
+    "Still smoking during radiotherapy: more likely to lose jaw bone."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long hoarseness or an ulcer can last before referral"
+    },
+    {
+      "t": "How it is staged"
+    },
+    {
+      "t": "Which cancers suit surgery and which radiotherapy"
+    }
+  ],
+  "predict": {
+    "q": "An adult has fluid behind the eardrum and can't hear well. Which cancer can do that?",
+    "opts": [
+      "Nasopharyngeal, by blocking the Eustachian tube",
+      "Laryngeal, by pressing on the ear",
+      "None, it is always an infection"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A tumour at the back of the nose can block the opening of the Eustachian tube. Fluid builds up, and hearing drops.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "How can nasopharyngeal cancer cause hearing loss?",
+    "check": [
+      "It blocks the opening of the Eustachian tube",
+      "Fluid builds up in the middle ear"
+    ],
+    "rows": [
+      15
+    ]
+  },
+  "remember_rows": [
+    [
+      29,
+      12
+    ],
+    [
+      17
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}

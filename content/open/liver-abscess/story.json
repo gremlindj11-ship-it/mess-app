@@ -1,0 +1,212 @@
+{
+  "topic": "Liver abscess",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how organisms reach the liver, the usual bacteria, fever with right upper abdominal pain, imaging and aspiration, antibiotics with drainage, and amoebic abscess.",
+  "not_covered": "The gaps list antibiotic course length, size limits for drainage and the UK choice of luminal drug for amoebic abscess.",
+  "idea": "Most start with trouble somewhere else: the bile ducts, the appendix, or infection in the belly.",
+  "idea_rows": [
+    5
+  ],
+  "steps": [
+    {
+      "h": "How does it get there?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Mostly from bile duct disease, appendicitis or infection in the belly, with several germs at once."
+        },
+        {
+          "row": 7,
+          "short": "In London: mostly E. coli, Klebsiella and Streptococcus milleri."
+        },
+        {
+          "row": 9,
+          "short": "Fierce strains of Klebsiella travel from the gut in the portal vein."
+        },
+        {
+          "row": 8,
+          "short": "They can strike healthy people with nothing wrong in the bile ducts."
+        },
+        {
+          "row": 6,
+          "short": "Diabetes is a major risk, and goes with worse disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Amoebae come from the gut the same way."
+        },
+        {
+          "row": 3,
+          "short": "In Europe, amoebic abscess is rare, and usually brought back from abroad."
+        }
+      ]
+    },
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Fever, pain under the right ribs and a big liver, whichever kind it is."
+        },
+        {
+          "row": 12,
+          "short": "With amoebae, maybe also sickness, weakness, weight loss and pain in the shoulder."
+        },
+        {
+          "row": 13,
+          "short": "Liver enzymes are often up."
+        }
+      ]
+    },
+    {
+      "h": "Which kind is it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "You can't tell from symptoms or scans. Amoebic is more common in young men who have travelled."
+        },
+        {
+          "row": 16,
+          "short": "Ultrasound first is common. If it is clear but you still suspect it, CT should follow."
+        },
+        {
+          "row": 18,
+          "short": "The best way to find the germ is to culture the pus."
+        },
+        {
+          "row": 20,
+          "short": "Suspect amoebae? Send blood for amoebic serology."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Pus gives an answer more often than blood cultures."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat a bacterial one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Broad antibiotics into a vein."
+        },
+        {
+          "row": 22,
+          "short": "Consider draining it as well from the start, guided by a scan."
+        },
+        {
+          "row": 24,
+          "short": "That can be a needle, a drain or open surgery."
+        },
+        {
+          "row": 23,
+          "short": "Resistance to co-amoxiclav and others is a problem, so find the germ early."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat an amoebic one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "A shorter course of medicine. It does not usually need draining."
+        },
+        {
+          "row": 26,
+          "short": "In Sri Lanka: a drug such as metronidazole for the tissue, then a second one to clear the bowel."
+        }
+      ]
+    },
+    {
+      "h": "What can't you miss?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Fierce Klebsiella can spread to the eyes, brain and lungs. It can blind them."
+        },
+        {
+          "row": 29,
+          "short": "Late diagnosis or late draining: more complications."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Abscess",
+          "url": "https://www.nhs.uk/conditions/abscess/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Bacterial: antibiotics, and consider draining it.",
+    "Amoebic: medicine, and usually no drain.",
+    "Culture the pus."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic, and for how long"
+    },
+    {
+      "t": "When to look for bowel cancer behind it"
+    },
+    {
+      "t": "How big an abscess must be to need a drain"
+    }
+  ],
+  "predict": {
+    "q": "Fever, liver pain, an abscess on the scan, and a recent trip abroad. Can the scan show if it is an amoeba?",
+    "opts": [
+      "No, the two look the same",
+      "Yes, amoebic ones look different",
+      "Yes, if there is only one"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Symptoms and scans can't tell an amoebic abscess from a bacterial one. A young man who has travelled makes it more likely.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "How do you tell an amoebic liver abscess from a bacterial one?",
+    "check": [
+      "Not from symptoms or scans",
+      "Travel makes it more likely",
+      "Amoebic blood tests"
+    ],
+    "rows": [
+      14,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      25
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}

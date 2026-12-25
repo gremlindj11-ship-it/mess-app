@@ -1,0 +1,264 @@
+{
+  "topic": "Placental abruption",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the placenta separates, who is at risk, typical and concealed presentations, why the diagnosis is clinical, first steps, when the baby is born and clotting failure.",
+  "not_covered": "The gaps list blood product targets, steroid timing, anti-D dosing and care in the next pregnancy.",
+  "idea": "In placental abruption the placenta comes away from the womb too early, and blood collects behind it. Both mother and baby are at risk.",
+  "idea_rows": [
+    2,
+    29,
+    28
+  ],
+  "predict": {
+    "q": "A pregnant woman has sudden abdominal pain and a rigid uterus, but hardly any bleeding, and the ultrasound is normal. Can you rule out an abruption?",
+    "opts": [
+      "Yes, a normal ultrasound rules it out",
+      "Yes, a real abruption would bleed more",
+      "No, the bleeding may be hidden and ultrasound can miss it"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Blood loss can be minimal and may be concealed behind the placenta. Ultrasound is highly specific but not sensitive, so the diagnosis is clinical.",
+    "rows": [
+      12,
+      18,
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why can't little bleeding and a normal ultrasound rule out an abruption?",
+    "check": [
+      "The blood may be concealed behind the placenta",
+      "Ultrasound is highly specific but not sensitive",
+      "The diagnosis is made clinically"
+    ],
+    "rows": [
+      12,
+      18,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does the placenta come away?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It is thought that maternal vessels feeding the placenta rupture early, so blood pools in the decidua basalis and separates the placenta from it."
+        },
+        {
+          "row": 3,
+          "short": "The most important risk factor is an abruption in a previous pregnancy."
+        },
+        {
+          "row": 5,
+          "short": "Others include injury to the abdomen, smoking, cocaine use and high blood pressure."
+        },
+        {
+          "row": 6,
+          "short": "Consider domestic violence too, because abuse is known to escalate in pregnancy."
+        },
+        {
+          "row": 8,
+          "short": "The separated part can't pass nutrients to the baby or take waste away, which can be fatal."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The exact cause of placental abruption is not entirely clear, but risk factors include advanced maternal age, a previous abruption, stimulant use, raised arterial pressure including pre-eclampsia, fetal growth restriction, infection, polyhydramnios, preterm or prolonged rupture of membranes, previous caesarean section, multiple pregnancy and thrombophilia."
+        }
+      ]
+    },
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It can cause vaginal bleeding, abdominal or back pain, a tender or rigid uterus and very frequent contractions."
+        },
+        {
+          "row": 9,
+          "short": "The uterus contracts because bleeding releases thrombin."
+        },
+        {
+          "row": 11,
+          "short": "The pain often begins suddenly."
+        },
+        {
+          "row": 12,
+          "short": "Blood loss can be minimal to life-threatening, and may be concealed behind the placenta."
+        },
+        {
+          "row": 13,
+          "short": "Abdominal pain, hypotension and an abnormal fetal heart rate together suggest significant detachment."
+        },
+        {
+          "row": 14,
+          "short": "Some cases are chronic, and may present with light, intermittent bleeding, slow fetal growth or low amniotic fluid."
+        }
+      ]
+    },
+    {
+      "h": "Or is it placenta praevia?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Placenta praevia shows itself as painless bleeding."
+        },
+        {
+          "row": 34,
+          "short": "With placenta praevia, digital vaginal examination is typically avoided."
+        },
+        {
+          "row": 35,
+          "short": "Placenta praevia is mainly diagnosed by ultrasound."
+        },
+        {
+          "row": 16,
+          "short": "Bleeding can also be a show, when the mucus plug comes away, which can mean labour is starting."
+        }
+      ]
+    },
+    {
+      "h": "How do you confirm it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "The diagnosis of placental abruption is made clinically, because imaging and laboratory studies are not reliable."
+        },
+        {
+          "row": 18,
+          "short": "If ultrasound shows an abruption, believe it. If it doesn't, you can't rule one out: it is highly specific but not sensitive."
+        },
+        {
+          "row": 30,
+          "short": "Suspected abruption calls for early clotting tests, even when little bleeding is visible."
+        }
+      ],
+      "bridge": "Ultrasound settles placenta praevia, but not this.",
+      "more": [
+        {
+          "row": 20,
+          "short": "The fibrinogen level correlates with the extent of bleeding."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Stabilise the mother first, with large-bore intravenous lines, before assessing the baby."
+        },
+        {
+          "row": 31,
+          "short": "In obstetric haemorrhage, call the multidisciplinary team, with rapid access to blood products."
+        },
+        {
+          "row": 32,
+          "short": "In acute obstetric haemorrhage, consider transfusion earlier with ongoing bleeding, tachycardia, hypotension, symptomatic anaemia, impaired tissue perfusion or limited physiological reserve."
+        },
+        {
+          "row": 25,
+          "short": "A prolonged deceleration or bradycardia on the fetal heart trace should speed up delivery."
+        },
+        {
+          "row": 26,
+          "short": "Near the due date the baby needs to be born straight away, and a caesarean section may be recommended."
+        },
+        {
+          "row": 27,
+          "short": "If the baby is very premature and the abruption is minor, the mother may be kept in hospital and watched closely."
+        },
+        {
+          "row": 22,
+          "short": "After trauma, position her on her left side. Lying flat, the uterus can press on the inferior vena cava and drop her blood pressure."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "In trauma in pregnancy, including placental abruption due to trauma, collaboration with an obstetrician and fetal cardiotocographic monitoring are recommended immediately after the initial trauma examination."
+        },
+        {
+          "row": 23,
+          "short": "After trauma, the mother's Rh status should be checked, with anti-D immunoglobulin given when indicated."
+        },
+        {
+          "row": 33,
+          "short": "Outside routine provision, RhD negative pregnant women can receive anti-D when a potential sensitising event occurs (maternal-fetal blood exchange that leads to anti-D antibodies)."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "For the mother: severe haemorrhage, coagulopathy, repeated transfusions, hysterectomy and death."
+        },
+        {
+          "row": 29,
+          "short": "For the baby, it raises the risk of premature birth, growth problems and stillbirth."
+        },
+        {
+          "row": 19,
+          "short": "Disseminated intravascular coagulation can follow, with a falling fibrinogen."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Placenta complications",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/placenta-complications/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In placental abruption, blood loss may be concealed behind the placenta.",
+    "Ultrasound is highly specific but not sensitive for placental abruption, so the diagnosis is clinical.",
+    "If you suspect an abruption, stabilise the mother before assessing the baby."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      18,
+      17
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Targets for blood products"
+    },
+    {
+      "t": "Steroids and magnesium before an early birth"
+    },
+    {
+      "t": "Anti-D dosing"
+    },
+    {
+      "t": "Care in the next pregnancy"
+    }
+  ],
+  "trim": true
+}
