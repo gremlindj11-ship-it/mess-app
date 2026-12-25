@@ -1,0 +1,231 @@
+{
+  "topic": "Deep vein thrombosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "the agreed open-source statements",
+  "covers": "It covers why clots form, how DVT shows, D-dimer and ultrasound, treating proximal and distal DVT, pregnancy, and what can follow.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Deep vein thrombosis (DVT) means a blood clot in a vein, usually in the leg. It can be very serious because blood clots can travel to the lungs, which is called a pulmonary embolism.",
+  "idea_rows": [
+    2,
+    13
+  ],
+  "predict": {
+    "q": "An older person with cancer has a raised D-dimer. Does that prove a DVT?",
+    "opts": [
+      "No, false-positive results are common in this group",
+      "Yes, a raised D-dimer confirms a clot",
+      "Yes, as long as the leg is also painful"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "D-dimer testing for venous thromboembolism often gives false-positive results in people with advanced age, cancer or inflammation, because its specificity is poor.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "What can a D-dimer tell you about a DVT, and what can it not?",
+    "check": [
+      "A negative result effectively excludes DVT when the pretest probability is low or moderate",
+      "False positives are common with advanced age, cancer or inflammation",
+      "Compression ultrasound is the imaging test used most often"
+    ],
+    "rows": [
+      24,
+      25,
+      26
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does a clot form?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 12,
+          "short": "DVT is more likely with a previous DVT, cancer or heart failure, or when taking HRT, the combined contraceptive pill or using contraception that contains oestrogen such as the patch or vaginal ring."
+        }
+      ]
+    },
+    {
+      "h": "Which leg would worry you?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 17
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Lower abdominal pain can sometimes be the only symptom of pelvic vein thrombosis, which is rare."
+        }
+      ]
+    },
+    {
+      "h": "Can a blood test settle it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 23
+        },
+        {
+          "row": 25
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 26
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Complete duplex ultrasound, the preferred protocol, compresses deep veins from the inguinal ligament to the ankle and assesses Doppler waveforms. Pooled sensitivity is 94% and specificity 97.3%."
+        },
+        {
+          "row": 38
+        }
+      ]
+    },
+    {
+      "h": "Does it matter where the clot is?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31
+        }
+      ],
+      "table": {
+        "cap": "Proximal and distal DVT",
+        "head": [
+          "",
+          "Proximal",
+          "Isolated distal"
+        ],
+        "rows": [
+          [
+            "Where",
+            "Popliteal, femoral or iliac veins",
+            "Calf veins below the knee, without a proximal component"
+          ],
+          [
+            "Risk of embolism",
+            "Far more likely to embolise",
+            "Less likely"
+          ],
+          [
+            "Anticoagulation",
+            "All patients unless there is a contraindication",
+            "Recommended over observation for higher-risk people, such as those with active cancer, extensive thrombus or previous venous thromboembolism, and hospital inpatients"
+          ]
+        ],
+        "claims": [
+          3,
+          29,
+          30
+        ],
+        "rule": "A proximal DVT is far more likely to embolise than an isolated distal DVT."
+      },
+      "more": [
+        {
+          "row": 35,
+          "short": "In cancer-associated clots, low-molecular-weight heparin is favoured for people at risk of poor absorption of oral drugs, at high risk of bleeding, or at risk of significant drug interactions (examples in the full wording)."
+        },
+        {
+          "row": 36,
+          "short": "Catheter-directed thrombolysis is recommended for extensive iliofemoral DVT, particularly with phlegmasia cerulea dolens. Some, such as ASH guidance, recommend it for younger patients with a low bleeding risk."
+        }
+      ]
+    },
+    {
+      "h": "What changes in pregnancy?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34
+        },
+        {
+          "row": 41,
+          "short": "Low-molecular-weight heparin is the anticoagulant of choice, except with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta."
+        },
+        {
+          "row": 33,
+          "short": "Vitamin K antagonists and direct oral anticoagulants are avoided when treating venous thromboembolism in pregnancy because they cross the placenta and may harm the developing fetus."
+        }
+      ]
+    },
+    {
+      "h": "What can follow a DVT?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 40
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A negative D-dimer effectively excludes DVT when the pretest probability is low or moderate.",
+    "Proximal DVT is treated with anticoagulation in all patients unless there is a contraindication.",
+    "In pregnancy, vitamin K antagonists and direct oral anticoagulants are avoided because they cross the placenta and may harm the developing fetus."
+  ],
+  "remember_rows": [
+    [
+      24
+    ],
+    [
+      30
+    ],
+    [
+      33
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to give anticoagulation"
+    },
+    {
+      "t": "How to work out the pretest probability, such as with the Wells score"
+    },
+    {
+      "t": "Clots after surgery, bed rest or a long journey, and how to prevent them"
+    },
+    {
+      "t": "What to do after a first negative scan of the proximal veins"
+    },
+    {
+      "t": "Clots in pregnancy: how much the risk rises"
+    }
+  ]
+}

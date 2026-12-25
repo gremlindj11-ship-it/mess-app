@@ -1,0 +1,328 @@
+{
+ "id": "pmc12388402",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC12388402",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12388402/fullTextXML",
+ "doi": "10.3390/medicina61081365",
+ "title": "Surveillance of Digoxin Concentrations in Critically Ill Individuals with Heart Failure",
+ "authors": "Grochla M, Basiak M, Sztohryn E et al",
+ "journal": "Medicina",
+ "year": "2025",
+ "updated": "2025-07-28",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Published by MDPI on behalf of the Lithuanian University of Health Sciences. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+ "credit": "Grochla M, Basiak M, Sztohryn E et al. Surveillance of Digoxin Concentrations in Critically Ill Individuals with Heart Failure. Medicina. 2025. https://doi.org/10.3390/medicina61081365. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "516bdb449763cbc1a54ca64caf54cf2c83d750b54fe3bcc90a3c4a8d607d8d77",
+ "sentences": 145,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Background and Objectives: Digoxin is a pharmacological agent of natural origin that is still occasionally administered in the intensive care unit (ICU).",
+    "The objective of this study was to assess the efficacy of routine therapeutic drug monitoring (TDM) of digoxin in ICU patients with heart failure.",
+    "Materials and Methods: This retrospective, single-center study was conducted using data from the ICU database of the Silesian Center for Heart Diseases in Zabrze, Poland.",
+    "A total of 980 ICU admissions between January 2018 and July 2023 were screened, and 103 patients met the inclusion criteria.",
+    "Patients were excluded if they had not received digoxin during hospitalization, had only one digoxin level measurement, or did not meet the established criteria for heart failure.",
+    "Results: Women required significantly lower doses of digoxin compared to men (0.171 ± 0.053 mg vs. 0.224 ± 0.080 mg; p < 0.001).",
+    "Patients who died had significantly higher serum digoxin concentrations than survivors (1.33 ± 0.59 ng/mL vs. 1.03 ± 0.43 ng/mL; p = 0.003).",
+    "Similarly, patients with liver failure had higher digoxin levels compared to those without liver dysfunction (1.31 ± 0.58 ng/mL vs. 1.06 ± 0.46 ng/mL; p = 0.016).",
+    "A weak negative correlation was found between age and the administered dose (r = −0.20; p = 0.048), and a weak positive correlation was observed between serum digoxin concentration and NT-proBNP levels (r = 0.23; p = 0.048).",
+    "Conclusions: Among ICU patients with multi-organ failure, those with concomitant liver dysfunction tended to reach higher serum digoxin concentrations.",
+    "Routine therapeutic drug monitoring of digoxin in ICU patients appears beneficial and may help to optimize dosing and reduce adverse effects."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Cardiac glycosides are naturally occurring compounds synthesized by certain plants belonging to the families Apocynaceae, Liliaceae, Ranunculaceae, and Scrophulariaceae.",
+    "Their name reflects their primary pharmacological effect on cardiac muscle.",
+    "These compounds are classified into two main groups: cardenolide glycosides—produced by plants such as Digitalis—and bufadienolide glycosides, which are now considered to have limited clinical relevance.",
+    "The most well-known compound in this group is digoxin, which is derived from Digitalis lanata .",
+    "The primary mechanism of action of cardiac glycosides involves the inhibition of Na + /K + -ATPase, an enzyme that regulates the intracellular sodium and potassium balance.",
+    "Inhibition of this enzyme leads to an increase in intracellular sodium, which in turn promotes the influx of calcium ions via the sodium–calcium exchanger, resulting in enhanced myocardial contractility .",
+    "Cardiac glycosides exhibit a narrow therapeutic index.",
+    "The human myocardium is particularly sensitive to these agents, with a lethal dose as low as 12 µg/kg, in contrast to 200 µg/kg in mice .",
+    "Contemporary guidelines place decreasing emphasis on the use of digoxin, primarily due to the evolving pharmacological landscape and the drug’s known toxicity profile.",
+    "Digoxin exerts a positive inotropic and negative chronotropic effect, which underlies its therapeutic utility .",
+    "However, because of its narrow therapeutic index, therapeutic drug monitoring (TDM) may be warranted to optimize the dosing and minimize complications, particularly in elderly patients, who now constitute the majority of those receiving cardiac glycosides .",
+    "According to current heart failure (HF) guidelines, digoxin may be considered in selected patients with heart failure with reduced ejection fraction (HFrEF).",
+    "While some studies have questioned the safety of digoxin in patients with atrial fibrillation (AF), especially regarding long-term outcomes, the guidelines still permit its use in patients with rapid ventricular response and coexisting chronic HF.",
+    "This approach also applies to cases of acute HF with AF, when the ventricular rate exceeds 110 bpm .",
+    "A 2024 meta-analysis did not include digoxin among the recommended treatments, instead highlighting the increasing use of agents such as ARNIs, SGLT2 inhibitors (flozins), omecamtiv mecarbil, and vericiguat.",
+    "ARNI and flozins have shown benefit in reducing both the primary endpoints and overall morbidity in HF patients.",
+    "The updated ESC guidelines introduced redefinitions of HF with mildly reduced ejection fraction (HFmrEF) and HF with preserved ejection fraction (HFpEF).",
+    "In HFmrEF, diuretics and SGLT2 inhibitors are class I recommendations, whereas ACE inhibitors/ARNI/ARB, mineralocorticoid receptor antagonists (MRAs), and β-blockers have class IIb status.",
+    "In HFpEF, only diuretics and SGLT2 inhibitors have class I indication.",
+    "A notable addition to the pharmacological armamentarium is finerenone, which has received a class I recommendation for reducing HF-related outcomes in patients with both diabetes mellitus and chronic kidney disease.",
+    "Regarding digoxin specifically in HFrEF, the guidelines suggest it may be considered (class IIb) in patients in sinus rhythm who remain symptomatic despite optimized therapy with an ACE inhibitor or ARNI, β-blocker, and MRA.",
+    "The recommended serum digoxin concentration should remain below 1.2 ng/mL.",
+    "The DIG trial demonstrated a reduction in HF hospitalizations in HFmrEF patients treated with digoxin, although it did not show a mortality benefit.",
+    "Conversely, in HFpEF, the DIG-PEF subanalysis did not reveal significant improvements in either mortality or hospitalization rates ."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The molecular mechanisms involving Na + /K + -ATPase and the Na + /Ca 2+ exchanger (NCX) are complex but play a fundamental role in cardiomyocyte function.",
+    "The sarcoplasmic reticulum (SR) acts as a calcium reservoir, releasing Ca 2+ during systole and reabsorbing it during diastole.",
+    "Readers interested in a detailed biochemical explanation may consult the specialized literature .",
+    "The sodium–potassium pump (Na + /K + -ATPase) is essential for maintaining electrophysiological homeostasis in the heart.",
+    "It transports sodium (Na +) and potassium (K +) ions across the cell membrane against their concentration gradients, using ATP as an energy source.",
+    "In each cycle, the pump extrudes three Na + ions and imports two K + ions, thereby helping to sustain the resting membrane potential, cell excitability, and secondary active transport of other ions and molecules.",
+    "When the membrane potential of cardiomyocytes rises above −40 mV, L-type calcium channels (LTCCs)—members of the dihydropyridine receptor (DHP) family—open, allowing an influx of extracellular calcium ions (Ca 2+).",
+    "These incoming Ca 2+ ions trigger the opening of ryanodine receptors (RyR2) on the membrane of the sarcoplasmic reticulum, in a process known as calcium-induced calcium release (CICR).",
+    "This leads to a further increase in the intracellular calcium concentration, which is critical for myofilament activation and myocardial contraction.",
+    "RyR2 channels are activated by cytosolic calcium and ATP but inhibited by calmodulin.",
+    "The reduction in intracellular calcium following contraction is achieved through the concerted action of several calcium transport systems, including Na + /K + -ATPase (indirectly supporting Ca 2+ removal), Na + /Ca 2+ exchanger (NCX), and sarcoplasmic/endoplasmic reticulum Ca 2+ -ATPase (SERCA).",
+    "Cardiac relaxation and cell repolarization depend on the active removal of calcium by SERCA and NCX.",
+    "Calcium homeostasis in cardiomyocytes is additionally modulated by various systemic and intracellular factors, including the adrenergic nervous system, thyroid hormones, and neurotransmitters .",
+    "It has been demonstrated that mice and rats exhibit greater susceptibility to cardiac glycosides.",
+    "This increased sensitivity is attributed to mutations in the α-subunit of Na + /K + -ATPase.",
+    "A comparative analysis between ouabain-resistant rats and ouabain-sensitive sheep identified three key amino acid residues in the α-subunit—Gln-111, Asp-121, and Asn-122.",
+    "Substituting these residues in sheep resulted in a 1000-fold reduction in Na + /K + -ATPase affinity for cardiac glycosides such as ouabain ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Despite evolving treatment strategies, digoxin retains clinical relevance, particularly in the management of supraventricular tachyarrhythmias.",
+    "It is especially effective in slowing the ventricular rate in patients with atrial fibrillation (AF).",
+    "Digoxin can be used in combination with β-blockers or non-dihydropyridine calcium channel blockers (e.g., verapamil or diltiazem).",
+    "In cases of intolerance or contraindication to these agents, digoxin may serve as a therapeutic alternative.",
+    "It is important to note that co-administration of amiodarone or dronedarone significantly increases serum digoxin concentrations, thereby elevating the risk of toxicity ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The aim of this study is to evaluate the clinical utility of routine digoxin therapeutic drug monitoring (TDM) in ICU patients with heart failure, with the goal of optimizing treatment efficacy and minimizing adverse effects."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "This was a retrospective-, single-center study conducted at the Intensive Care Unit (ICU) of the Silesian Center for Heart Diseases in Zabrze, Poland.",
+    "The Center is an academic hospital affiliated with the Medical University of Silesia.",
+    "The ICU consists of 29 beds: 18 beds are dedicated to post-cardiac surgery patients, 9 are for general ICU admissions, and 2 are located within the cardiology ward."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The present analysis included patients admitted to the general ICU (9 beds) between January 2018 and July 2023 with a diagnosis of heart failure.",
+    "Out of 980 ICU admissions screened during this period, 103 patients met the inclusion criteria.",
+    "The remaining 877 admissions were excluded, primarily due to the absence of digoxin treatment, availability of only a single serum digoxin measurement, or failure to meet the predefined diagnostic criteria for heart failure.",
+    "An explanation of materials and methods is provided in Figure 1."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "All data regarding digoxin dosing were extracted from the electronic medical records, and the average daily dosages were calculated accordingly.",
+    "Serum digoxin concentrations were obtained from the hospital’s therapeutic drug monitoring laboratory, which specializes primarily in immunosuppressive and cardiovascular pharmacotherapy.",
+    "Quantitative measurements of digoxin levels were performed using the ARCHITECT iDigoxin assay on the ARCHITECT analyzer platform (Abbott Diagnostics, Orlando, FL, USA), a chemiluminescent microparticle immunoassay (CMIA)."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Patients were categorized into four groups based on serum digoxin concentrations: below therapeutic: <0.8 ng/mL; therapeutic: 0.8–2.0 ng/mL; above therapeutic: >2.0 ng/mL.",
+    "Mixed concentrations were values that included both therapeutic and above-therapeutic levels during the ICU stay."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Heart failure was defined as either a previous diagnosis of heart failure, NT-proBNP level > 1000 pg/mL, need for vasopressors or mechanical circulatory support, or reduced left ventricular ejection fraction (LVEF < 45%)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Renal failure was defined as a previously diagnosed chronic kidney disease, the need for renal replacement therapy (RRT), or intravenous diuretic therapy."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Liver failure was defined as a known diagnosis or the presence of clinical/laboratory features, such as an international normalized ratio (INR) >1.5 and total bilirubin levels elevated ≥2-fold above the upper limit of normal."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Pulmonary failure was defined as the need for mechanical ventilation lasting >24 h."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Statistical analyses were performed using Dell Statistica v13 (Round Rock, TX, USA).",
+    "Descriptive statistics were used to summarize the demographic data.",
+    "The Kolmogorov–Smirnov test was used to assess the normality of distribution for quantitative variables.",
+    "Depending on the distribution, comparisons were made using either the two-tailed Student’s t -test or the Mann–Whitney U test.",
+    "Categorical variables were compared using the chi-square test with Yates’ correction.",
+    "A p -value < 0.05 was considered statistically significant."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "A total of 103 patients (10.5%) of all ICU admissions during the study period met the inclusion criteria and were included in the analysis.",
+    "In as many as 73 patients, serum digoxin concentrations varied substantially during hospitalization, placing them in the “mixed-level” group, defined by the presence of both subtherapeutic and supratherapeutic values outside the 0.8–2.0 ng/mL therapeutic range.",
+    "The distribution of patients by serum digoxin level categories is presented in Table 1."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "Female patients required significantly lower doses of digoxin compared to males (0.171 ± 0.053 mg vs. 0.224 ± 0.080 mg, p < 0.001)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "Patients who died during hospitalization had significantly higher mean digoxin concentrations compared to survivors (1.33 ± 0.59 ng/mL vs. 1.03 ± 0.43 ng/mL, p = 0.003).",
+    "The overall mortality rate in the study population was 42.7%.",
+    "Additionally, patients with liver failure had significantly higher digoxin concentrations than those without (1.31 ± 0.58 ng/mL vs. 1.06 ± 0.46 ng/mL, p = 0.016).",
+    "Further comparisons are presented in Table 2."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "Among the patients who died, liver failure was significantly more common (56.1% vs. 43.9%, p = 0.042).",
+    "These patients also more frequently required epinephrine (52.3% vs. 47.7%, p = 0.018) and vasopressin (65% vs. 35%, p = 0.046).",
+    "The relationship between digoxin concentration and mortality is illustrated in Figure 2."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "A weak, statistically significant negative correlation was observed between age and the administered digoxin dose (r = −0.20, p = 0.048), while a weak positive correlation was found between the digoxin concentration and NT-proBNP levels (r = 0.23, p = 0.048).",
+    "These results are detailed in Table 3, and the correlation between the digoxin level and NT-proBNP is visualized in Figure 3."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "In the multivariate analysis, liver failure remained a statistically significant predictor of elevated digoxin concentrations in both the full model (p = 0.016) and the reduced model (p = 0.002).",
+    "The full multivariate results are shown in Table 4."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "Digoxin is one of the oldest pharmacological agents still in clinical use, with a history spanning over 200 years .",
+    "However, with the advent of novel therapies and technologies for the treatment of heart failure, its clinical relevance has significantly diminished.",
+    "According to the 2021 heart failure guidelines, digoxin carries a Class IIb recommendation (may be considered) in symptomatic patients despite optimal treatment with the so-called “big four” drug classes: ACE inhibitors (ACEIs) or angiotensin II receptor blockers (ARBs), SGLT2 inhibitors (flozins), mineralocorticoid receptor antagonists (MRAs), and β-blockers .",
+    "In the 2023 update to these guidelines, no new evidence or recommendations regarding digoxin were introduced.",
+    "Importantly, digoxin has a relatively long half-life of approximately 36 h, which contributes to its increased risk of drug accumulation and interactions, especially in elderly patients and those with impaired renal function .",
+    "The primary organ responsible for digoxin elimination is the kidney, while only approximately 30% of the drug is metabolized by the liver .",
+    "In patients with heart failure, renal function is frequently impaired due to low cardiac output, leading to secondary renal dysfunction.",
+    "In the present study, over 95% of patients met the criteria for renal failure, which may explain the lack of statistically significant differences in digoxin serum concentrations between patients with and without renal impairment.",
+    "A similar trend was observed in patients receiving renal replacement therapy (RRT), where no significant association with digoxin levels was found.",
+    "This finding may be attributed to two possible factors: insufficient statistical power due to small sample sizes in subgroup analyses, or heterogeneity resulting from the combined classification of different RRT modalities (e.g., intermittent hemodialysis, continuous veno-venous hemofiltration).",
+    "Currently, digoxin is not a major focus of clinical research, and as such, a literature search in the PubMed database revealed no recent publications specifically evaluating the effect of RRT on serum digoxin concentrations.",
+    "However, data from older and secondary sources suggest that RRT is not effective in removing digoxin from circulation, largely due to its large volume of distribution and high tissue binding affinity .",
+    "A related agent currently under clinical investigation is digitoxin, another cardiac glycoside derived from the Digitalis plant group.",
+    "Unlike digoxin, digitoxin is primarily metabolized in the liver, with minimal renal excretion.",
+    "This pharmacokinetic profile is potentially advantageous, as secondary hepatic dysfunction in the setting of heart failure (HF) is less common than renal impairment .",
+    "The ongoing Digit-HF trial, conducted in Germany, aims to evaluate whether digitoxin can improve clinical outcomes in patients with heart failure.",
+    "In 2023, preliminary findings from the study were published, focusing primarily on dosing recommendations .",
+    "The final results are still pending, and further data from the German research group are anticipated to clarify the therapeutic role and safety profile of digitoxin in modern heart failure management.",
+    "There is evidence in the literature suggesting that higher serum digoxin concentrations are associated with increased mortality .",
+    "This observation was also confirmed in the present study.",
+    "Although patients who died had digoxin levels within the therapeutic range, a positive correlation between higher digoxin concentrations and mortality was observed.",
+    "These findings support the recommendation that in critically ill ICU patients, digoxin levels should be maintained at the lower end of the therapeutic range while still ensuring clinical efficacy.",
+    "Nonetheless, the role of digoxin in overall mortality remains controversial.",
+    "While some studies have shown that digoxin therapy is associated with increased all-cause or cardiovascular mortality , other reports have presented conflicting results or failed to confirm this association.",
+    "Additionally, certain studies have suggested that digoxin may reduce hospital readmission rates, particularly in patients with chronic heart failure , although this benefit is not consistently reported across all investigations.",
+    "On the other hand, concerns have been raised regarding the pro-arrhythmic potential of digoxin.",
+    "Several publications have indicated an increased risk of ventricular tachycardia or ventricular fibrillation (VT/VF) associated with its use, especially in patients with structural heart disease or electrolyte disturbances .",
+    "As previously noted, approximately 30% of digoxin is metabolized by the liver, while the majority is excreted unchanged by the kidneys .",
+    "In the presence of renal failure, hepatic metabolism may play a compensatory role in digoxin clearance.",
+    "However, a significant clinical challenge arises when heart and kidney failure are accompanied by hepatic dysfunction, as this combination may severely impair drug elimination.",
+    "In this study, over 95% of patients exhibited signs of renal failure, while approximately 40% had laboratory or clinical signs of liver failure.",
+    "Among patients receiving comparable doses of digoxin, those with liver failure demonstrated significantly higher serum concentrations than patients without hepatic involvement.",
+    "These findings suggest a possible increased digoxin retention in patients with multi-organ failure (MOF).",
+    "However, further research is needed to confirm whether MOF contributes to clinically significant digoxin accumulation and toxicity.",
+    "In addition to organ dysfunction, drug–drug interactions also play a key role in modulating digoxin levels.",
+    "These interactions can be either pharmacodynamic or pharmacokinetic.",
+    "A classic pharmacodynamic interaction involves loop or thiazide diuretics, which lower serum potassium levels and thereby enhance digoxin’s myocardial effects and toxicity risk.",
+    "Pharmacokinetic interactions include inhibition of P-glycoprotein (P-gp) and cytochrome P450 3A4 (CYP3A4), both of which are involved in digoxin transport and metabolism.",
+    "For example, amiodarone is a potent P-gp inhibitor, leading to reduced digoxin clearance and elevated plasma levels.",
+    "Calcium channel blockers (such as verapamil or diltiazem) inhibit both P-gp and CYP3A4, thereby also increasing digoxin exposure .",
+    "These factors highlight the need for individualized therapeutic drug monitoring (TDM) in ICU patients, especially in those with organ dysfunction or on polypharmacotherapy.",
+    "The observed mortality rate in this study was 42.7%, which is comparable to rates reported in other Polish ICU cohorts of patients with advanced heart failure ."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "This study has several limitations.",
+    "First, it was conducted as a retrospective, single-center analysis, which inherently limits both the generalizability and the granularity of the findings.",
+    "The retrospective design also precluded randomized patient selection and prospective follow-up, which may introduce selection bias and limit the ability to establish causality.",
+    "Another limitation is the relatively small sample size, which may have reduced statistical power, especially in subgroup analyses (e.g., RRT modalities or hepatic dysfunction).",
+    "Additionally, digoxin was administered infrequently and sometimes only for short-term rate control in atrial fibrillation, which hindered accurate assessment of daily maintenance dosing in certain cases.",
+    "On the other hand, a strength of this study is its setting in a highly specialized academic center, which provides care primarily for patients with advanced cardiovascular diseases, particularly heart failure—a condition often referred to as the “epidemic of the 21st century.” This ensures that the study cohort is clinically relevant and well-characterized."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "5. Conclusions",
+   "kind": "p",
+   "s": [
+    "In critically ill patients with multi-organ failure (MOF) admitted to the ICU, serum digoxin concentrations are significantly higher in those with concomitant liver dysfunction.",
+    "These findings support the value of routine therapeutic drug monitoring (TDM) of digoxin in ICU patients, as it may aid in optimizing therapy and reducing the risk of toxicity."
+   ]
+  }
+ ]
+}

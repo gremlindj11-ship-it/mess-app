@@ -1,0 +1,300 @@
+{
+  "topic": "Hyperlipidaemia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and two open-access reviews",
+  "covers": "It covers how LDL makes a plaque, causes and clues, deciding on treatment, how statins work, who should not take them, interactions, and other medicines.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "High cholesterol means having too much cholesterol, a fatty substance, in the blood. It does not usually cause symptoms, so only a blood test can find it.",
+  "idea_rows": [
+    2,
+    27
+  ],
+  "predict": {
+    "q": "Someone on a statin is prescribed clarithromycin for a chest infection. Is that a problem?",
+    "opts": [
+      "Yes, the combination can cause problems",
+      "No, antibiotics do not affect statins",
+      "No, only grapefruit juice matters"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Statins can cause problems if taken with certain antibiotics such as clarithromycin and erythromycin. Statins can have significant adverse effects, including myopathy and rhabdomyolysis.",
+    "rows": [
+      60,
+      64
+    ]
+  },
+  "explain": {
+    "q": "Which medicines should make you stop and think in someone on a statin?",
+    "check": [
+      "Clarithromycin and erythromycin",
+      "Antifungals such as fluconazole",
+      "Verapamil or diltiazem"
+    ],
+    "rows": [
+      64
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does LDL become a plaque?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8
+        },
+        {
+          "row": 9,
+          "short": "When LDL invades the artery lining, monocytes infiltrate. Macrophages take up the modified LDL and become foam cells, named for their high cholesterol load."
+        },
+        {
+          "row": 10
+        },
+        {
+          "row": 11
+        },
+        {
+          "row": 15
+        }
+      ],
+      "more": [
+        {
+          "row": 6
+        },
+        {
+          "row": 52
+        },
+        {
+          "row": 81
+        }
+      ]
+    },
+    {
+      "h": "What could be raising it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Primary (familial) dyslipidaemias are genetic. Secondary ones come with conditions such as diabetes, thyroid disease, obesity or an unhealthy lifestyle, and are more common."
+        },
+        {
+          "row": 29
+        }
+      ],
+      "more": [
+        {
+          "row": 20
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 30,
+          "short": "In primary dyslipidaemias, family history matters greatly, together with an examination, which can often reveal xanthomas (deposits of lipid in the skin and sometimes under it)."
+        },
+        {
+          "row": 21,
+          "short": "Systemic diseases linked with dyslipidaemia include psoriasis, inflammatory bowel disease, COPD, depression, chronic pain and chronic kidney disease (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Treat the number or the person?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Cholesterol levels are used with other factors, such as age, blood pressure and health conditions, to estimate the risk of cardiovascular disease."
+        },
+        {
+          "row": 47
+        },
+        {
+          "row": 34
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "A test can measure total cholesterol, HDL, and non-HDL cholesterol, which is the difference between total cholesterol and HDL (more in the full wording)."
+        },
+        {
+          "row": 40
+        },
+        {
+          "row": 43
+        }
+      ]
+    },
+    {
+      "h": "Who should not take a statin?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 50,
+          "short": "Statins block HMG-CoA reductase. This stops the body’s own cholesterol synthesis pathway and lowers serum LDL cholesterol (more in the full wording)."
+        },
+        {
+          "row": 55,
+          "short": "Statins may be offered to people at higher cardiovascular risk when lifestyle changes have not helped or are unlikely to be enough, or to anyone who already has cardiovascular disease."
+        },
+        {
+          "row": 57,
+          "short": "Most people can take statins. They should not be taken in severe liver disease, in pregnancy or when trying for it, or if of childbearing age and not using contraception."
+        },
+        {
+          "row": 61,
+          "short": "Long-term statins can lead to new type 2 diabetes, particularly with metabolic syndrome, but recent studies suggest the benefits by far exceed this risk."
+        }
+      ],
+      "more": [
+        {
+          "row": 53
+        }
+      ]
+    },
+    {
+      "h": "A statin and what else?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 64,
+          "short": "Statins can cause problems with heart or blood pressure medicines such as verapamil or diltiazem, antifungals such as fluconazole, or antibiotics such as clarithromycin and erythromycin."
+        },
+        {
+          "row": 93,
+          "short": "Clarithromycin and erythromycin (potent CYP3A4 inhibitors) are contraindicated with simvastatin. With atorvastatin, avoid them if possible, or pause it if the course is short."
+        },
+        {
+          "row": 60
+        },
+        {
+          "row": 94
+        },
+        {
+          "row": 95
+        },
+        {
+          "row": 65
+        }
+      ],
+      "more": [
+        {
+          "row": 58,
+          "short": "Common side effects include headaches, dizziness, feeling sick, tiredness, flatulence, constipation or diarrhoea, muscle pain and sleep problems."
+        },
+        {
+          "row": 92
+        }
+      ]
+    },
+    {
+      "h": "Aching on a statin: what next?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 62,
+          "short": "True statin intolerance is rare in placebo-controlled trials. Another statin or a lower dose can be used in most people at high risk of major cardiovascular events."
+        },
+        {
+          "row": 76,
+          "short": "Ezetimibe with a statin is second line. PCSK9 inhibitors come next when that is not enough or the risk of major cardiovascular events is high."
+        }
+      ],
+      "table": {
+        "cap": "Where each medicine works",
+        "head": [
+          "Medicine",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Statin",
+            "Blocks HMG-CoA reductase, so the body makes less cholesterol"
+          ],
+          [
+            "Ezetimibe",
+            "Blocks cholesterol absorption in the small intestine"
+          ],
+          [
+            "Bempedoic acid",
+            "Blocks an enzyme upstream of HMG-CoA reductase"
+          ],
+          [
+            "Alirocumab and evolocumab",
+            "Block PCSK9, so more LDL receptors are recycled"
+          ],
+          [
+            "Inclisiran",
+            "Cuts PCSK9 messenger RNA, so less PCSK9 is made"
+          ]
+        ],
+        "claims": [
+          48,
+          50,
+          67,
+          70,
+          71,
+          74
+        ],
+        "rule": "Ezetimibe works in the gut, and the PCSK9 medicines work through LDL receptors."
+      },
+      "more": [
+        {
+          "row": 73
+        },
+        {
+          "row": 77
+        },
+        {
+          "row": 96
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Statins can cause problems with clarithromycin, erythromycin, fluconazole, verapamil or diltiazem.",
+    "Statins should not be taken in severe liver disease, or in pregnancy or when trying to get pregnant.",
+    "True statin intolerance is rare in placebo-controlled trials. Another statin or a lower dose can be used in most people at high risk of major cardiovascular events."
+  ],
+  "remember_rows": [
+    [
+      64
+    ],
+    [
+      57
+    ],
+    [
+      62
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 6
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Target cholesterol levels and risk scores"
+    },
+    {
+      "t": "What to check when muscles ache on a statin"
+    },
+    {
+      "t": "Which statins clash most with other medicines"
+    },
+    {
+      "t": "Very high triglycerides"
+    }
+  ],
+  "trim": true
+}

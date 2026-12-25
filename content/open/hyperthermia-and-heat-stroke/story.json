@@ -1,0 +1,243 @@
+{
+  "topic": "Hyperthermia and heat stroke",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers spotting heat stroke, its two types, cooling, organ damage and malignant hyperthermia under anaesthetic.",
+  "not_covered": "The gaps list what no open source covered.",
+  "idea": "Heat stroke is overheating that has reached the brain and other organs. Malignant hyperthermia, set off by some anaesthetics, has its own antidote.",
+  "idea_rows": [
+    20,
+    19
+  ],
+  "predict": {
+    "q": "A runner collapses at a race, very hot and confused. What matters most now?",
+    "opts": [
+      "Giving aspirin to bring the temperature down",
+      "Getting them to hospital before any cooling",
+      "Cooling them"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Rapid cooling is the most important step. It takes priority over the journey if the two conflict, and aspirin is not recommended.",
+    "rows": [
+      23,
+      24,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why does cooling come first in heat stroke, and what should you avoid?",
+    "check": [
+      "Slow cooling raises the risk of death and lasting brain damage",
+      "If cooling and moving conflict, cool on the spot",
+      "Not aspirin, which can add to liver harm"
+    ],
+    "rows": [
+      22,
+      24,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is it heat stroke?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "A very high core temperature with abnormal brain function, such as confusion, seizures or coma, and damage to several organs."
+        },
+        {
+          "row": 8,
+          "short": "Heat exhaustion is different: too little circulating volume from losing fluid in the heat."
+        },
+        {
+          "row": 27,
+          "short": "If the story fits, a temperature below the usual cut-off does not rule it out."
+        },
+        {
+          "row": 9,
+          "short": "In hospital, don't trust ear, mouth, armpit or forehead readings. They can mislead."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Heat stroke: a high core temperature (cut-off in the full wording) with abnormal brain function, such as seizures or coma, and life-threatening damage to several organs."
+        },
+        {
+          "row": 10,
+          "short": "A Chinese expert consensus recommends rectal temperature to follow core temperature."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Don't wait for the diagnosis to be certain before you treat."
+        },
+        {
+          "row": 25,
+          "short": "Move them somewhere cool and ventilated, and take their clothes off."
+        },
+        {
+          "row": 23,
+          "short": "Cool them fast and don't stop. This matters most, followed by fluids and controlling agitation and seizures."
+        },
+        {
+          "row": 24,
+          "short": "If cooling and moving to hospital conflict, cool on the spot."
+        },
+        {
+          "row": 28,
+          "short": "Don't give water to someone who is unconscious."
+        },
+        {
+          "row": 22,
+          "short": "In exertional heat stroke, late or poor cooling raises the risk of death and lasting brain damage."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "In exertional heat stroke, slow or poor cooling raises the risk of death and lasting brain damage (target in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What else helps, and what harms?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "In exertional heat stroke, cold-water immersion cools fastest, but many emergency departments don't have it."
+        },
+        {
+          "row": 29,
+          "short": "For the drip, choose a fluid with sodium, such as normal saline. It replaces salt as well as water."
+        },
+        {
+          "row": 13,
+          "short": "Don't use aspirin or indometacin to cool them. They can add to liver harm."
+        },
+        {
+          "row": 14,
+          "short": "Watch for severe rhabdomyolysis, early kidney and liver injury, and DIC."
+        }
+      ]
+    },
+    {
+      "h": "Which type is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Exertional: usually a healthy young person in hard exercise, suddenly ill with exhaustion, headache, odd behaviour or fainting."
+        },
+        {
+          "row": 6,
+          "short": "It is likelier in hot, humid weather, but can sometimes happen without it."
+        },
+        {
+          "row": 21,
+          "short": "Classic: comes on gradually, with early signs that are easy to miss, then confusion and coma."
+        },
+        {
+          "row": 4,
+          "short": "Classic is likelier in infants, older people, long-term illness, long bed rest and obesity."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Heat stroke is divided into classic and exertional types, by cause and by who gets it."
+        },
+        {
+          "row": 5,
+          "short": "Exertional: mainly from intense activity, and common in healthy young people such as soldiers, athletes, firefighters and construction workers."
+        },
+        {
+          "row": 7,
+          "short": "It comes on gradually, with early symptoms that are easy to miss, then confusion, delirium and coma after 1 to 2 days."
+        }
+      ]
+    },
+    {
+      "h": "What if it happens under anaesthetic?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Malignant hyperthermia is a genetic muscle disorder. Some anaesthetic gases or suxamethonium let calcium rise unchecked in muscle."
+        },
+        {
+          "row": 18,
+          "short": "An early clue: end-tidal carbon dioxide keeps rising although ventilation has been turned up."
+        },
+        {
+          "row": 17,
+          "short": "Then a high temperature, fast heart rate, stiff muscles, acidosis, high potassium and rhabdomyolysis."
+        },
+        {
+          "row": 31,
+          "short": "Stop the trigger, hyperventilate, give dantrolene and cool."
+        },
+        {
+          "row": 19,
+          "short": "Dantrolene should be available wherever general anaesthetics are given."
+        },
+        {
+          "row": 32,
+          "short": "Next time: no volatile anaesthetics or suxamethonium. Regional or local anaesthesia can be used."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In humans it is autosomal dominant, and in most cases the ryanodine receptor is faulty."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Hot and confused: cool first, on the spot.",
+    "No aspirin for heat stroke.",
+    "Rising carbon dioxide under anaesthetic: think malignant hyperthermia, give dantrolene."
+  ],
+  "remember_rows": [
+    [
+      20,
+      23,
+      24
+    ],
+    [
+      13
+    ],
+    [
+      18,
+      31
+    ]
+  ],
+  "moves": [
+    {
+      "move": "actions first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK first aid for heat exhaustion and heat stroke"
+    },
+    {
+      "t": "Serotonin syndrome and neuroleptic malignant syndrome, which can look similar"
+    },
+    {
+      "t": "When to call 999, from an NHS page on heatstroke"
+    }
+  ],
+  "trim": true
+}
