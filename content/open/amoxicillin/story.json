@@ -1,0 +1,205 @@
+{
+  "topic": "Amoxicillin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how amoxicillin works, when it is used, common and serious side effects, who needs care, interactions, and what to tell a patient.",
+  "not_covered": "The gaps list doses, penicillin allergy testing, cephalosporin use in penicillin allergy and dose changes in kidney disease.",
+  "idea": "It breaks the bacterial wall, which human cells don't have. So it is very safe, and allergy is the main danger.",
+  "idea_rows": [
+    4
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It blocks the last step in building the bacterial wall. Human cells do not have one, so it is very safe."
+        },
+        {
+          "row": 5,
+          "short": "Some bacteria make an enzyme that destroys it. Clavulanic acid blocks that enzyme."
+        }
+      ]
+    },
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Some infections of the chest, ear, throat, sinuses, gut and urine."
+        },
+        {
+          "row": 7,
+          "short": "Also with stomach ulcers and Lyme disease, or to prevent some infections."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Anaphylaxis: they need an ambulance."
+        },
+        {
+          "row": 8,
+          "short": "Diarrhoea, sickness and a rash are common."
+        },
+        {
+          "row": 15,
+          "short": "The rash is particularly frequent with glandular fever."
+        },
+        {
+          "row": 16,
+          "short": "There, the illness and an allergy can look the same."
+        },
+        {
+          "row": 12,
+          "short": "Severe diarrhoea with blood or mucus, cramps and a fever: colitis."
+        },
+        {
+          "row": 11,
+          "short": "Dark urine, pale stools, itch or yellow skin: the liver."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Serious side effects are mostly rare."
+        }
+      ]
+    },
+    {
+      "h": "Who needs care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "It may not suit anyone who has reacted to a penicillin or another antibiotic."
+        },
+        {
+          "row": 14,
+          "short": "Also ask about kidney or liver problems and glandular fever."
+        },
+        {
+          "row": 23,
+          "short": "Allergic? Clarithromycin is sometimes used instead."
+        },
+        {
+          "row": 19,
+          "short": "Look out for warfarin and methotrexate."
+        },
+        {
+          "row": 17,
+          "short": "It can be used in pregnancy, if a doctor recommends it."
+        }
+      ]
+    },
+    {
+      "h": "How do they take it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "They should finish the course, even if they feel better."
+        },
+        {
+          "row": 26,
+          "short": "It doesn't stop contraception working, but with vomiting or severe diarrhoea the pill may not protect."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "It doesn't affect contraception, unless they vomit or have bad diarrhoea."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Amoxicillin",
+          "url": "https://www.nhs.uk/medicines/amoxicillin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 21,
+          "short": "After a missed dose, they should not double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Anaphylaxis: call an ambulance.",
+    "Past reaction to a penicillin: it may not be suitable.",
+    "Bloody diarrhoea on amoxicillin: think colitis."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses for each infection"
+    },
+    {
+      "t": "How a penicillin allergy label is tested"
+    },
+    {
+      "t": "Whether a cephalosporin is safe in penicillin allergy"
+    },
+    {
+      "t": "Dose changes in kidney disease"
+    }
+  ],
+  "predict": {
+    "q": "Someone with glandular fever takes amoxicillin and gets a rash. Allergic to penicillin?",
+    "opts": [
+      "Yes, label them allergic for life",
+      "You can't tell from the rash alone",
+      "No, a rash with glandular fever is never an allergy"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "In glandular fever, a rash from the illness itself can be hard to tell apart from a drug allergy.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Why is a rash on amoxicillin hard to read in glandular fever?",
+    "check": [
+      "The illness itself can cause a rash",
+      "It may be hard to tell from a drug allergy"
+    ],
+    "rows": [
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      13
+    ],
+    [
+      12
+    ]
+  ],
+  "trim": true
+}

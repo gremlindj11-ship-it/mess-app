@@ -1,0 +1,30 @@
+# Is the live site up? Once an hour, on the public copy only (its Actions minutes are free). GitHub emails the owner when it fails.
+# A failure is tried again after a minute, so one dropped connection doesn't send an email. No secrets, nothing about students.
+# To stop it: Actions, Live site, the three dots, Disable workflow.
+name: Live site
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: live-site
+jobs:
+  smoke:
+    if: github.repository == 'gremlindj11-ship-it/mess-app'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/live/smoke.mjs || (sleep 60 && node tests/live/smoke.mjs)

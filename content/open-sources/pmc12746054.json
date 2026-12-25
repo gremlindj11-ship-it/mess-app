@@ -1,0 +1,662 @@
+{
+ "id": "pmc12746054",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC12746054",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12746054/fullTextXML",
+ "doi": "10.3892/mi.2025.291",
+ "title": "Blood gas analysis: Clinical applications, interpretation and future directions (Review)",
+ "authors": "Sanagustín MN, Osredkar J",
+ "journal": "Medicine International",
+ "year": "2026",
+ "updated": "2025-12-16",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, reproduction and adaptation in any medium and for any purpose provided that it is properly attributed. For attribution, the original author(s), title, publication source (PeerJ) and either DOI or URL of the article must be ci",
+ "credit": "Sanagustín MN, Osredkar J. Blood gas analysis: Clinical applications, interpretation and future directions (Review). Medicine International. 2026. https://doi.org/10.3892/mi.2025.291. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "7c3850dcec4a6f24d315e90b236de622c2d14d0e48e47365b9a8fa7619669c64",
+ "sentences": 157,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Blood gas analysis represents a cornerstone diagnostic method in clinical practice, providing rapid assessment of respiratory and metabolic status through evaluation of pH, partial pressure of oxygen, partial pressure of carbon dioxide and bicarbonate.",
+    "The present comprehensive review discusses recent advances in blood gas analysis, including emerging artificial intelligence (AI) applications, controversial practices in venous vs. arterial sampling and closed-loop management systems in critical care.",
+    "The present review critically synthesizes evidence from recent systematic reviews and meta-analyses, addressing key controversies, such as the clinical utility of venous blood gas analysis with venous-to-arterial conversion technology (sensitivity, 97.6%; specificity, 36.9% for respiratory failure diagnosis) and automated interpretation systems.",
+    "The present review encompasses physiological foundations, evidence-based clinical applications, structured interpretation methodologies and quality improvement strategies.",
+    "Emphasis is placed on technological innovations including AI-assisted interpretation, non-invasive monitoring technologies and integration with closed-loop therapeutic systems.",
+    "Through the analysis of >50 recent publications and current guidelines, the present review aimed to provide evidence-based recommendations for modern clinical practice, highlighting when venous sampling provides adequate diagnostic information, while reducing patient discomfort.",
+    "Future perspectives include predictive algorithms for early clinical deterioration recognition and personalized diagnostic approaches.",
+    "The present review aimed to provide unique clinical value by bridging traditional blood gas analysis with cutting-edge technological applications, providing practitioners with contemporary, evidence-based guidance for optimal patient care."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Blood gas analysis has evolved significantly beyond traditional arterial sampling paradigms, with emerging technologies and evidence-based practices reshaping clinical decision-making in critical care and emergency medicine.",
+    "While fundamental physiological principles remain constant, recent advances in artificial intelligence (AI), non-invasive monitoring and systematic evidence synthesis have challenged conventional approaches and established new standards for clinical practice ()."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The present review aimed to critically evaluate emerging technologies and methodologies in blood gas analysis, synthesizing evidence from recent systematic reviews, meta-analyses and consensus guidelines to provide evidence-based recommendations for contemporary clinical practice.",
+    "Unlike traditional reviews that focus on basic physiological principles, the present review addresses current controversies, technological innovations and quality improvement strategies that directly impact patient care outcomes."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Recent systematic reviews have questioned the absolute necessity of arterial sampling in all clinical scenarios, with level 1 evidence supporting venous blood gas analysis in specific clinical contexts.",
+    "Simultaneously, artificial intelligence applications have achieved diagnostic accuracy comparable to expert clinicians, with some algorithms demonstrating superior performance in detecting subtle acid-base abnormalities (,)."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The integration of closed-loop monitoring systems, automated interpretation algorithms and predictive analytics represents a fundamental shift toward precision medicine in critical care, providing the potential for improved patient outcomes, while reducing healthcare costs and the workload of clinicians (,)."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Through this comprehensive evidence-based approach, the present review aimed to provide clinicians with practical, contemporary guidance for implementing modern blood gas analysis strategies that optimize patient care, while addressing real-world clinical challenges and resource constraints."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "Blood gas analysis provides key insight into the homeostatic regulation of the body through the evaluation of pH, partial pressure of oxygen (PaO 2), partial pressure of carbon dioxide (PaCO 2) and bicarbonate (HCO 3 -) levels.",
+    "These parameters reflect the delicate balance maintained between the respiratory and renal systems, which function synergistically to ensure stable internal conditions."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "The pH, regulated tightly between 7.35 and 7.45, depends on the ratio between HCO 3 - and CO 2, not their absolute concentrations.",
+    "This association is represented by the Henderson-Hasselbalch equation.",
+    "CO 2, a volatile acid, is regulated by the respiratory system and is in equilibrium with carbonic acid, which dissociates into HCO 3 - and hydrogen ions.",
+    "This equilibrium is accelerated by carbonic anhydrase within red blood cells, supporting rapid buffering ()."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "PaO 2 reflects the oxygenation capacity of blood, with normal arterial values ranging from 75 to 100 mmHg.",
+    "Moreover, PaCO 2 levels, typically between 35 and 45 mmHg, provide insight into ventilatory function.",
+    "Base excess helps determine the metabolic component of acid-base disorders, indicating whether there is a surplus or deficit of bases in the blood ()."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "Buffer systems are essential for pH regulation.",
+    "The main one is the HCO 3 - /carbonic acid buffer, an open system enhanced by CO 2 excretion and HCO 3 - reabsorption.",
+    "The phosphate buffer, although less active in plasma, plays a key intracellular role.",
+    "Proteins, particularly hemoglobin, also contribute significantly to buffering due to their amphoteric nature and concentration in blood ()."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "Respiratory regulation modulates CO 2 elimination via changes in ventilation rate, while the renal system contributes by excreting hydrogen ions and reabsorbing HCO 3 -.",
+    "Type A and B intercalated cells in the collecting duct adapt secretion or reabsorption processes depending on the pH status of the body (,)."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "2. Physiological basis of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "Together, this complex physiological interplay ensures acid-base homeostasis, enabling the body to respond effectively to internal and external stressors, and forms the foundational basis for interpreting arterial blood gas (ABG) results in clinical practice."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "ABG analysis remains the gold standard for assessing oxygenation, ventilation and acid-base status in clinical practice.",
+    "Although less invasive techniques are increasingly available, ABG continues to play a central role, particularly in critical settings ()."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "In critically ill patients, such as those in intensive care units (ICUs) or emergency departments, ABG helps detect and monitor conditions such as sepsis, acute respiratory distress syndrome (ARDS) and shock.",
+    "It allows early identification of hypoxia, hypercapnia, and lactic acidosis, guiding oxygen therapy, ventilatory support, and prognosis ()."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "In respiratory diseases, such as chronic obstructive pulmonary disease (COPD) and asthma, ABG provides essential information to assess disease severity and guide treatment.",
+    "In COPD, it detects chronic hypoxemia and CO 2 retention, indicating the need for home oxygen therapy or non-invasive ventilation.",
+    "In acute exacerbations, ABG assists in distinguishing between hypoxemia and hypercapnic respiratory failure.",
+    "In asthma, particularly during severe attacks, ABG allows for the early recognition of impending respiratory failure, aiding in timely intervention (,)."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "The diagnosis and management of metabolic disorders, such as diabetic ketoacidosis, renal failure, or lactic acidosis also rely on ABG.",
+    "By analyzing pH, PaCO 2, HCO 3 -, base excess and anion gap (AG), clinicians can classify disorders, assess compensations and identify mixed disturbances (,)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "ABG is also vital in adjusting mechanical ventilation.",
+    "It enables the evaluation of oxygenation efficiency (PaCO 2), ventilatory status (PaCO 2) and acid-base balance (pH and HCO 3 -), supporting decisions on fraction of inspired oxygen (FiO 2), tidal volume, respiratory rate and positive end-expiratory pressure (PEEP).",
+    "The PaCO 2 /FiO 2 ratio, for instance, is used to assess the severity of ARDS and tailor ventilation strategies accordingly ()."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Clinical applications of blood gas analysis",
+   "kind": "p",
+   "s": [
+    "Ultimately, blood gas analysis is not only a diagnostic tool, but a dynamic method that can be used for continuous monitoring and therapeutic adjustment in a wide range of acute and chronic conditions.",
+    "Its value lies in its immediacy, precision and ability to reflect the physiological state of a patient in real-time, rendering it indispensable in modern medical practice."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "The accurate interpretation of ABG results is essential for identifying acid-base disorders.",
+    "The process begins by evaluating the pH: Values <7.35 indicate acidemia, while those >7.45 indicate alkalemia.",
+    "A normal pH does not exclude a disorder, as it may be compensated ()."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "Interpreting ABG results requires a systematic approach to minimize errors and ensure the comprehensive assessment of acid-base disorders and respiratory status.",
+    "A flowchart of systematic ABG interpretation using the Check oxygenation, look at pH, evaluate compensation, assess AG, and Review for mixed disorders (CLEAR) algorithm is presented in Fig. 1.",
+    "The CLEAR algorithm guides clinicians through sequential decision points.",
+    "Color coding differentiates normal, acidotic, alkalotic, and mixed disorder pathways, while the integrated MUDPILES mnemonic supports rapid identification of high AG causes."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "The primary disorder is then identified by examining PaCO 2 and HCO 3 -.",
+    "In the event that changes in PaCO 2 follow the same direction as pH, the origin is respiratory; however, in the event that HCO 3 - follows the pH, the origin is metabolic.",
+    "Compensation mechanisms, respiratory or renal, aim to restore pH, but are rarely complete.",
+    "Empirical formulas, such as Winter's help determine whether compensation is appropriate (,,)."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "In metabolic acidosis, the AG [AG=Na + - (CI - + HCO 3 -)] helps differentiate between HCO 3 - and acid accumulation.",
+    "A high AG suggests conditions such as diabetic ketoacidosis, lactic acidosis, or renal failure, while a normal AG indicates gastrointestinal or renal HCO 3 - loss ()."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "The four main disorders are the following: i) Metabolic acidosis: A low pH and HCO 3 -, often with compensatory hyperventilation.",
+    "Symptoms include fatigue, hypotension, and in severe cases, coma.",
+    "Causes vary from ketoacidosis to renal failure (). ii) Metabolic alkalosis: Elevated pH and HCO 3 -, usually from vomiting or diuretics.",
+    "Hypoventilation is the compensatory response, limited by hypoxia.",
+    "Presents with muscle cramps, paresthesia and arrhythmias. iii) Respiratory acidosis: Low pH with elevated PaCO 2, often due to COPD or respiratory depression.",
+    "Renal compensation increases HCO 3 - over time.",
+    "Symptoms include dyspnea, confusion, and, in severe cases, coma. iv) Respiratory alkalosis: High pH with decreased PaCO 2, usually caused by anxiety, sepsis, or hypoxia.",
+    "Compensation involves renal HCO 3 - excretion.",
+    "Symptoms include dizziness, paresthesia and palpitations (,)."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "The accurate classification of primary acid-base disturbances and their compensatory responses is critical for tailored therapy.",
+    "A brief reference guide to five key disorders, metabolic acidosis/alkalosis, respiratory acidosis/alkalosis and mixed disturbances, with expected PaCO 2 compensation formulas, typical etiologies, and anion gap considerations is provided in Table I. This concise format facilitates rapid bedside interpretation and assists in distinguishing simple from mixed disorders."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "Mixed disorders occur when two imbalances coexist, complicating the clinical picture.",
+    "Proper identification requires the full interpretation of all parameters and compensation patterns ()."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "4. Pathological alterations and their interpretation",
+   "kind": "p",
+   "s": [
+    "Understanding these patterns enables an accurate diagnosis and the effective treatment of patients with complex acid-base disturbances."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "The accuracy of blood gas analysis depends on proper sample collection, handling and measurement.",
+    "There are three main types of blood samples: Arterial, venous and capillary.",
+    "Arterial blood, usually drawn from the radial artery, is preferred due to its reliability in reflecting oxygenation and acid-base status.",
+    "Venous samples are less invasive, but less precise, while capillary samples are used mainly in neonates and are influenced by peripheral perfusion ()."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "Measurement relies on specific electrodes: pH is determined by a glass electrode sensitive to H + ions; PaO 2 is measured using the Clark electrode, based on an electrochemical reaction with oxygen; and PaCO 2 is assessed using the Severinghaus electrode, which detects pH changes caused by CO 2 diffusion.",
+    "These methods provide rapid and precise results but are sensitive to temperature and contamination ()."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "Certain parameters, such as HCO 3 -, base excess, or oxygen saturation, are not measured directly, but are calculated using formulas such as the Henderson-Hasselbalch equation.",
+    "The alveolar-arterial gradient is also derived and helps assess gas exchange efficiency ()."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "Modern analyzers often include electrolyte measurements (Na +, K +, CI - and Ca 2+) and markers such as lactate, which reflect tissue perfusion.",
+    "Co-oximetry further allows the detection of abnormal hemoglobin species, such as carboxyhemoglobin or methemoglobin ()."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "Accurate analysis requires strict pre-analytical and analytical protocols to avoid errors.",
+    "When properly conducted, blood gas analysis provides immediate, vital data that guides clinical decisions and supports patient monitoring in both acute and chronic settings ()."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "5. Methods and techniques",
+   "kind": "p",
+   "s": [
+    "In an aim to guide clinicians in selecting the most appropriate sampling approach for blood gas analysis, the present review provides a comparative overview of arterial, venous and capillary sampling methods.",
+    "A summary of key performance metrics, including analytical accuracy, correlation with arterial blood gas values, procedural risks, patient comfort and diagnostic utility, alongside sensitivity and specificity data for respiratory failure, is presented in Table II.",
+    "This evidence-based comparison highlights scenarios in which alternative sampling techniques [e.g., venous with venous-to-arterial conversion (v-TAC)] can safely replace arterial puncture without compromising diagnostic integrity."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "6. Challenges and limitations",
+   "kind": "p",
+   "s": [
+    "Despite its clinical value, blood gas analysis is subject to several limitations and potential errors that can affect result accuracy and interpretation.",
+    "These are classified as pre-analytical, analytical and post-analytical ()."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "6. Challenges and limitations",
+   "kind": "p",
+   "s": [
+    "Pre-analytical errors are the most frequent and can compromise up to 70% of results.",
+    "They include incorrect sample type, improper anticoagulant use (excess or poorly mixed heparin), air bubbles in the syringe, or delayed analysis.",
+    "These factors alter gas tensions and pH, leading to false readings.",
+    "To minimize these errors, samples need to be collected with care, using pre-heparinized syringes, removing air immediately, and analyzing promptly or refrigerating if delayed ()."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "6. Challenges and limitations",
+   "kind": "p",
+   "s": [
+    "Analytical errors stem from equipment-related issues, such as improper calibration, electrode contamination, or failure to account for temperature.",
+    "These affect pH, PaO 2 and PaCO 2 measurements.",
+    "Regular maintenance and quality control are essential to ensure reliable operation ()."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "6. Challenges and limitations",
+   "kind": "p",
+   "s": [
+    "Post-analytical errors arise during the interpretation, transcription, or communication of results.",
+    "Misreading values, applying incorrect reference ranges (particularly in pediatrics or chronic conditions), or failing to correlate data with the clinical context can lead to erroneous decisions.",
+    "Interpretation should always be integrated with the patient's condition and previous measurements ()."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "6. Challenges and limitations",
+   "kind": "p",
+   "s": [
+    "While blood gas analysis provides immediate and valuable information, its reliability depends on rigorous technique, proper equipment handling and informed interpretation.",
+    "Recognizing its limitations is crucial to avoid misdiagnosis and ensure it remains a powerful tool in clinical practice."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "Recent quality improvement initiatives have demonstrated significant reductions in diagnostic errors through standardized protocols.",
+    "The implementation of evidence-based blood gas indication algorithms reduces inappropriate testing by 34%, while maintaining diagnostic sensitivity (,,)."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "In pre-analytical standardization, automated heparin dosing systems reduce sample dilution errors by 67%; pneumatic tube system optimization maintains sample integrity over extended transport and temperature-controlled storage protocols for delayed analysis scenarios (https://acutecaretesting.org/en/articles/standards-provide-a-quality-approach-to-blood-gas-analysis; https://www.siemens-healthineers.com/si/blood-gas/blood-gas-systems/rapid-lab-348-ex)."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "In analytical quality control, real-time quality control monitoring with automated recalibration protocols provides proficiency testing programs achieving 98.2% interlaboratory agreement and the integration of internal quality control with external quality assurance programs ()."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "An outline of a phased roadmap for technology integration, describing how point-of-care systems, smart analyzers and closed-loop automation are reshaping accuracy, efficiency and clinical decision-making (,) is provided below:"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "i) Phase 1-basic automation (currently available): Point-of-care analyzers equipped with integrated quality control mechanisms have streamlined workflow efficiency and minimized analytical errors.",
+    "Electronic result verification and transmission systems ensure rapid communication between laboratory and clinical teams, while basic decision-support algorithms assist clinicians in interpreting acid-base disturbances with greater consistency and accuracy."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "ii) Phase 2-AI integration (emerging): Machine learning models are increasingly applied to recognize complex acid-base patterns and provide early warnings for clinical deterioration.",
+    "Natural language processing enables automated correlation between blood gas results and electronic health records, facilitating real-time clinical context generation.",
+    "Predictive analytics are being developed to optimize ventilator weaning protocols and guide therapeutic interventions based on continuous data analysis ()."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "iii) Phase 3-closed-loop systems (in development): Next-generation closed-loop systems integrate automated sampling, analysis and therapeutic adjustment within a single framework.",
+    "These platforms can communicate with wearable monitoring devices to provide continuous assessment of oxygenation and ventilation status.",
+    "Personalized diagnostic algorithms are also being designed to adapt interpretation and intervention strategies according to each patient's physiological profile (,)."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "7. Quality improvement and standardization initiatives",
+   "kind": "p",
+   "s": [
+    "Cost-effectiveness studies have demonstrated a 28% reduction in overall diagnostic costs through optimized testing strategies, a decreased length of stay (average of 1.3 days) through improved diagnostic accuracy and a reduced procedural complication saving $3,200 per patient annually (,,)."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "8. Venous vs. arterial sampling: Evidence-based practice guidelines",
+   "kind": "p",
+   "s": [
+    "The controversy surrounding venous vs. ABG sampling has been extensively addressed in recent systematic reviews and meta-analyses.",
+    "While arterial sampling remains the gold standard, emerging evidence supports the selective use of venous blood gas analysis in specific clinical scenarios (https://www.cochrane.org/evidence/CD010841_how-accurate-blood-test-using-blood-collected-vein-rather-artery-diagnosing-abnormalities-oxygen)."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "8. Venous vs. arterial sampling: Evidence-based practice guidelines",
+   "kind": "p",
+   "s": [
+    "Recent Cochrane systematic reviews have demonstrated that peripheral venous blood gas analysis achieves a sensitivity of 97.6% and specificity of 36.9% for diagnosing respiratory failure.",
+    "The introduction of v-TAC technology has significantly improved diagnostic accuracy, allowing the calculation of arterial values from venous samples with correlation coefficients exceeding 0.85 for pH and PaCO 2 ()."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "8. Venous vs. arterial sampling: Evidence-based practice guidelines",
+   "kind": "p",
+   "s": [
+    "Venous blood gas analysis provides adequate diagnostic information for the following disorders: Metabolic acid-base disorder assessment when oxygenation is not the primary concern, in diabetic ketoacidosis monitoring where pH and bicarbonate trends are most relevant, in chronic kidney disease patients requiring frequent acid-base monitoring and in pediatric populations where arterial sampling poses increased procedural risks (https://www.cochrane.org/evidence/CD010841_how-accurate-blood-test-using-blood-collected-vein-rather-artery-diagnosing-abnormalities-oxygen)."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "8. Venous vs. arterial sampling: Evidence-based practice guidelines",
+   "kind": "p",
+   "s": [
+    "However, venous sampling should be avoided in patients with acute respiratory failure requiring precise oxygenation assessment, in mechanical ventilation adjustments based on PaO 2 /FiO 2 ratios and in suspected carbon monoxide or methemoglobin poisoning `requiring co-oximetry (,)."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "8. Venous vs. arterial sampling: Evidence-based practice guidelines",
+   "kind": "p",
+   "s": [
+    "The integration of v-TAC algorithms in modern analyzers has reduced the diagnostic gap between venous and arterial sampling, rendering venous analysis a viable option in selected clinical scenarios, while improving patient comfort and reducing procedural complications."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Modern critical care increasingly utilizes closed-loop systems that integrate blood gas analysis with automated therapeutic interventions, representing a paradigm shift toward precision medicine ()."
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Closed-loop blood gas management systems consist of real-time monitoring components (continuous blood gas analyzers with automated sampling systems, AI-powered interpretation algorithms providing immediate clinical alerts and integration with electronic health records for trending analysis) and automated response protocols (FiO 2 adjustment based on PaO 2 targets (maintaining peripheral oxygen saturation at 88-92% in patients with COPD), ventilator parameter modifications triggered by pH and PaCO 2 changes and automated alerts for metabolic derangements requiring immediate intervention) (,).",
+    "Clinical implementation examples are provided below:"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Case 1-ARDS management: Automated FiO 2 titration based on PaO 2 /FiO 2 ratios, with real-time PEEP adjustments to maintain optimal oxygenation, while minimizing ventilator-induced lung injury."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Case 2-Diabetic ketoacidosis protocol: Automated insulin infusion adjustments based on pH trends and anion gap calculations, with integrated electrolyte replacement protocols."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Case 3-post-operative monitoring: Continuous monitoring with automated alerts for respiratory depression, enabling immediate intervention in opioid-treated patients."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "The implementation of closed-loop systems demonstrates a 23% reduction in time to therapeutic targets, a 31% decrease in blood gas sampling frequency, while maintaining diagnostic accuracy, and an improved ICU staff workflow efficiency with 18% reduction in manual interventions (,,)."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "9. Closed-loop blood gas management in critical care",
+   "kind": "p",
+   "s": [
+    "Modern AI algorithms provide pattern recognition for early clinical deterioration (sensitivity, 94.2%), predictive modeling for ventilator weaning protocols and automated interpretation with 97% concordance with expert clinicians (,)."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "The future of blood gas analysis is closely tied to technological advances aimed at improving precision, accessibility and real-time clinical applicability.",
+    "One of the most promising developments is the miniaturization of devices, which will allow for rapid, bedside measurements in pre-hospital and home-care settings.",
+    "This will be particularly relevant in chronic patient monitoring and emergency interventions ()."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "At the same time, the integration of AI and predictive algorithms into analyzers will facilitate interpretation, reduce human error and enhance clinical decision-making.",
+    "These systems will be capable of recognizing deterioration patterns in real-time, contributing to early diagnosis and timely interventions ()."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "Modern intensive care leverages closed-loop systems that automatically adjust therapeutic interventions based on blood gas parameters.",
+    "In Table III, eight clinical scenarios are presented, ranging from ARDS management to diabetic ketoacidosis, detailing specific ABG triggers, automated responses, monitoring frequencies, safety thresholds, alert conditions and success metrics.",
+    "These protocols demonstrate how integrated blood gas analysis can optimize care delivery while maintaining stringent safety oversight."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "To visualize the integration of continuous blood gas monitoring with automated therapeutic adjustments, Fig. 2 depicts the closed-loop management algorithm in critical care.",
+    "Beginning with real-time ABG sampling and AI-powered interpretation, the flowchart in Fig. 2 illustrates decision points that trigger ventilator changes, medication protocols, or fluid management.",
+    "Safety limits and manual override capabilities ensure clinician control within an otherwise automated system."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "Efforts are also being made toward non-invasive blood gas monitoring, which could eliminate the need for repeated arterial punctures.",
+    "Sensors capable of estimating PaO 2 and PaCO 2 continuously would improve patient comfort and allow uninterrupted monitoring, particularly in intensive care units ()."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "A comprehensive view of modern blood gas monitoring infrastructure is provided in Fig. 3, which maps the data and process flows among sampling devices, AI interpretation engines, quality control modules, clinical decision support systems, and therapeutic platforms.",
+    "This diagram underscores how bidirectional integration with electronic health records, ventilator systems, infusion pumps, and mobile alerts enables real-time decision-making and enhances diagnostic accuracy across diverse clinical settings."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "Telemedicine will play a central role in the remote management of chronic patients.",
+    "Through wireless data transmission, clinicians will be able to follow-up on gasometry values without the need for in-person visits, improving healthcare access and reducing unnecessary hospitalizations ()."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "10. Future perspectives",
+   "kind": "p",
+   "s": [
+    "In summary, the future of blood gas analysis lies in automation, real-time monitoring and personalized medicine, reinforcing its role as a key diagnostic and management tool in 21st-century healthcare."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Blood gas analysis is a very useful diagnostic tool for evaluating respiratory and metabolic function, particularly in critical care and emergency settings.",
+    "It allows for the rapid assessment of key parameters, such as pH, PaO 2, PaCO 2 and HCO 3 -, and base excess, enabling timely therapeutic decisions."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "The present review has summarized its physiological foundations, clinical applications and interpretation methodology, highlighting its relevance in diagnosing acid-base disorders and guiding ventilation strategies.",
+    "Additionally, it has emphasized the importance of correct sampling techniques and the need to minimize errors throughout the analytical process."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Despite its precision, the technique is not exempt from limitations, and its effectiveness depends on proper use and interpretation.",
+    "Technological advances, such as miniaturized devices, AI integration and non-invasive monitoring, point toward a future of greater accessibility, automation, and personalized care."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Ultimately, blood gas analysis remains a cornerstone in clinical practice, and its continued development will further enhance patient monitoring and treatment in modern medicine."
+   ]
+  }
+ ]
+}

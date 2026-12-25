@@ -1,0 +1,267 @@
+{
+  "topic": "Pneumonia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what pneumonia is, its causes in adults and children, symptoms, how it is confirmed, severity scores, treatment, and complications such as sepsis, empyema and heart problems.",
+  "not_covered": "The gaps list hospital-acquired pneumonia, which antibiotic to choose, how long recovery takes and pneumococcal vaccination.",
+  "idea": "Pneumonia is inflammation of the lungs, usually due to a bacterium or virus. It is the most persistent cause of deaths from infection worldwide.",
+  "idea_rows": [
+    2,
+    3,
+    25
+  ],
+  "predict": {
+    "q": "An adult has pneumonia and a PCR swab finds a virus. Can you stop the antibiotics?",
+    "opts": [
+      "No, not on that result alone",
+      "Yes, a virus means there are no bacteria",
+      "Yes, if the CRP is low"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "Viral and bacterial coinfection is relatively common, so finding a virus by PCR does not by itself mean antibiotics can be stopped. CRP cannot reliably separate the two.",
+    "rows": [
+      33,
+      46
+    ]
+  },
+  "explain": {
+    "q": "Why doesn't a positive viral PCR settle whether someone with pneumonia needs antibiotics?",
+    "check": [
+      "Viral and bacterial coinfection is relatively common",
+      "CRP cannot reliably separate viral from bacterial causes"
+    ],
+    "rows": [
+      33,
+      46
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is happening in the lungs?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Community-acquired pneumonia develops outside hospital in a patient who has not recently been in hospital."
+        },
+        {
+          "row": 50,
+          "short": "In community-acquired pneumonia, ventilation-perfusion mismatch and intrapulmonary shunt cause hypoxaemia."
+        },
+        {
+          "row": 5,
+          "short": "Aspiration pneumonia may result from something such as food or water entering the lungs."
+        }
+      ]
+    },
+    {
+      "h": "Which germ is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Overall, Streptococcus pneumoniae remains the most common cause of community-acquired pneumonia."
+        },
+        {
+          "row": 32,
+          "short": "Haemophilus influenzae comes second, followed by Staphylococcus aureus and Gram-negative bacilli."
+        },
+        {
+          "row": 22,
+          "short": "In children with community-acquired pneumonia, viruses are by far the most frequently detected pathogens."
+        },
+        {
+          "row": 35,
+          "short": "The lack of a cell wall makes Mycoplasma pneumoniae naturally resistant to first-line empirical beta-lactam antibiotics."
+        },
+        {
+          "row": 4,
+          "short": "Fungal infection can cause pneumonia, although this is rare in healthy people in the UK."
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It can cause cough, breathlessness, fever, chest pain, marked tiredness, wheezing and confusion, which is common in older people."
+        },
+        {
+          "row": 31,
+          "short": "In older patients, community-acquired pneumonia may present with less obvious symptoms."
+        },
+        {
+          "row": 37,
+          "short": "In children, signs of respiratory distress besides a fast breathing rate can include chest indrawing, nasal flaring and grunting."
+        },
+        {
+          "row": 10,
+          "short": "Struggling to breathe, pale, blue or blotchy skin, coughing up blood, sudden confusion, or a baby who is floppy or cannot be woken is an emergency."
+        }
+      ]
+    },
+    {
+      "h": "How do you confirm it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 52,
+          "short": "Pneumonia is a newly recognised shadow on chest X-ray or CT together with findings such as new or worsening cough or breathlessness, pleuritic chest pain, fever, low oxygen, confusion or an abnormal white cell count."
+        },
+        {
+          "row": 46,
+          "short": "CRP cannot reliably separate viral from bacterial causes."
+        },
+        {
+          "row": 24,
+          "short": "In children, clinical, laboratory and X-ray criteria cannot reliably distinguish bacterial from viral causes."
+        },
+        {
+          "row": 34,
+          "short": "A bacterial cause can be missed if the sputum sample is inadequate, or was taken after antibiotics were given."
+        }
+      ],
+      "more": [
+        {
+          "row": 47,
+          "short": "Procalcitonin may not be raised when community-acquired pneumonia is caused by Legionella pneumophila or Mycoplasma pneumoniae."
+        },
+        {
+          "row": 30,
+          "short": "A newly recognised infiltrate on chest X-ray or CT together with ≥ 2 findings, such as cough, pleuritic chest pain, fever or hypothermia, or confusion."
+        }
+      ]
+    },
+    {
+      "h": "How sick are they?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 38,
+          "short": "CURB-65 gives one point each for confusion, urea above 7 mmol/L, respiratory rate of 30/min or more, low blood pressure and age 65 or over."
+        },
+        {
+          "row": 40,
+          "short": "CURB-65 and the pneumonia severity index are widely used in predicting 30-day mortality and the need for intensive care support."
+        },
+        {
+          "row": 41,
+          "short": "In the community, a version without blood urea might be used."
+        },
+        {
+          "row": 42,
+          "short": "Shadowing in both lungs or several lobes is linked with higher risks of sepsis, respiratory failure and death."
+        }
+      ]
+    },
+    {
+      "h": "What do you give?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "People with bacterial pneumonia usually receive antibiotics."
+        },
+        {
+          "row": 44,
+          "short": "In severe community-acquired pneumonia, biomarkers such as CRP should never replace the need for prompt empiric treatment."
+        },
+        {
+          "row": 33,
+          "short": "Finding a virus by PCR does not by itself mean antibiotics can be stopped, because viral and bacterial coinfection is relatively common."
+        },
+        {
+          "row": 13,
+          "short": "In hospital, people may also be given oxygen, and sometimes steroids."
+        },
+        {
+          "row": 36,
+          "short": "A macrolide is the recommended first-line treatment for Mycoplasma pneumoniae, although it is unclear how well macrolides work for pneumonia it causes."
+        },
+        {
+          "row": 16,
+          "short": "People prescribed antibiotics at home should finish the entire course, even if they start to feel better."
+        }
+      ]
+    },
+    {
+      "h": "What if they don't get better?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 45,
+          "short": "Procalcitonin or CRP that stays high after several days often indicates ongoing infection or treatment failure: check the antibiotics and look for complications such as empyema."
+        },
+        {
+          "row": 43,
+          "short": "Severe community-acquired pneumonia is often complicated by acute respiratory failure, circulatory shock and multiple organ dysfunction."
+        },
+        {
+          "row": 48,
+          "short": "Community-acquired pneumonia is the leading cause of sepsis."
+        },
+        {
+          "row": 49,
+          "short": "Heart complications include acute myocardial infarction, arrhythmias and heart failure, and may appear from admission until long after discharge."
+        },
+        {
+          "row": 20,
+          "short": "Stopping smoking reduces the chance of getting pneumonia."
+        }
+      ],
+      "more": [
+        {
+          "row": 51,
+          "short": "Heart failure as a consequence is more common in older people and those with existing coronary artery disease."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Finding a virus by PCR does not by itself mean antibiotics can be stopped in community-acquired pneumonia.",
+    "CRP cannot reliably separate viral from bacterial causes of community-acquired pneumonia.",
+    "In older patients, community-acquired pneumonia may present with less obvious symptoms."
+  ],
+  "remember_rows": [
+    [
+      33
+    ],
+    [
+      46
+    ],
+    [
+      31
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Hospital-acquired pneumonia"
+    },
+    {
+      "t": "Which antibiotic to choose, and for how long"
+    },
+    {
+      "t": "How long recovery takes"
+    },
+    {
+      "t": "Who should have the pneumococcal vaccine"
+    }
+  ],
+  "trim": true
+}

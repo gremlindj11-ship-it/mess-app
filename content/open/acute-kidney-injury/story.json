@@ -1,0 +1,268 @@
+{
+  "topic": "Acute kidney injury",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers where the problem is, spotting it, stopping harm, fluids and diuretics, high potassium, dialysis, and what follows.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Acute kidney injury (AKI) is a sudden decline in how well the kidneys work. Many people have no symptoms, particularly when it is mild.",
+  "idea_rows": [
+    2,
+    5
+  ],
+  "predict": {
+    "q": "Someone with acute kidney injury has passed very little urine but is not fluid overloaded. Give a diuretic?",
+    "opts": [
+      "No, keep diuretics for volume overload",
+      "Yes, it restarts the kidneys",
+      "Yes, if the creatinine is still rising"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "In acute kidney injury, diuretics should be kept for volume overload and not used to treat low urine output without overload.",
+    "rows": [
+      24
+    ]
+  },
+  "explain": {
+    "q": "When is a diuretic right in acute kidney injury, and when is it wrong?",
+    "check": [
+      "Right for volume overload",
+      "Wrong for low urine output without overload",
+      "Diuretics are themselves associated with acute kidney injury"
+    ],
+    "rows": [
+      21,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Before, inside or after the kidney?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 26
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 28,
+          "short": "Acute interstitial nephritis is most often caused by medicines, most commonly proton pump inhibitors, NSAIDs, penicillins and cephalosporins."
+        }
+      ],
+      "table": {
+        "cap": "Where the problem is",
+        "head": [
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Blood supply (prerenal)",
+            "Volume depletion, poor heart or lung function, or disease of the renal arteries"
+          ],
+          [
+            "Inside the kidney",
+            "Acute tubular necrosis, the most common in hospital patients, mainly from poor blood supply, sepsis and toxins"
+          ],
+          [
+            "Outflow",
+            "Obstruction at any level. Benign prostatic hyperplasia is the most common cause in older men"
+          ]
+        ],
+        "claims": [
+          20,
+          25,
+          31
+        ],
+        "rule": "Prerenal injury starts with poor blood flow, and obstruction is a problem with outflow."
+      },
+      "more": [
+        {
+          "row": 27,
+          "short": "In rhabdomyolysis, myoglobin and other substances from muscle can cause AKI by blocking and damaging tubules, inflammation and narrowing of renal blood vessels."
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 32,
+          "short": "Obstruction only causes AKI if it blocks both ureters, the ureter of a single working kidney, or below the bladder. If one side is blocked, creatinine usually stays normal."
+        }
+      ]
+    },
+    {
+      "h": "How would you know?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 8,
+          "short": "AKI is diagnosed on a blood test: a creatinine above the person's usual value indicates worse kidney function."
+        },
+        {
+          "row": 6,
+          "short": "Symptoms may include much less urine, marked thirst, nausea or vomiting, swollen feet or legs, tiredness, dizziness, confusion or sleepiness, and breathlessness."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 34
+        },
+        {
+          "row": 46
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 10
+        },
+        {
+          "row": 33
+        }
+      ]
+    },
+    {
+      "h": "Hardly any urine: give a diuretic?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24
+        },
+        {
+          "row": 12,
+          "short": "Treatment depends on severity and cause. It may include treating infection, raising blood pressure, stopping a harmful medicine, intravenous fluids, a catheter, or surgery for an obstruction."
+        },
+        {
+          "row": 47
+        },
+        {
+          "row": 48,
+          "short": "Excessive fluid resuscitation leads to worse outcomes, including worsening kidney function (possible reasons in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "The ECG is normal: is potassium safe?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38,
+          "short": "A normal ECG does not exclude dangerous hyperkalaemia. Conduction abnormalities or slow heart rhythms identify patients who need immediate membrane stabilisation and continuous monitoring."
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 40,
+          "short": "The first step, membrane stabilisation with intravenous calcium, is indicated whenever ECG changes are present. It works within minutes without lowering serum potassium."
+        },
+        {
+          "row": 41,
+          "short": "The second step shifts potassium into cells, mainly with intravenous insulin and glucose, alone or with a nebulised beta-2 agonist. Hypoglycaemia is the main risk (doses in the full wording)."
+        },
+        {
+          "row": 49,
+          "short": "The third step removes potassium, with loop diuretics when urine output is preserved, potassium binders, or dialysis when severe hyperkalaemia persists. Involve nephrology early."
+        }
+      ]
+    },
+    {
+      "h": "When is dialysis needed?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 43,
+          "short": "Emergency dialysis is needed when severe hyperkalaemia occurs with all of these: very little or no urine, potassium still entering the blood, and overload that loop diuretics are unlikely to fix."
+        },
+        {
+          "row": 36
+        },
+        {
+          "row": 35
+        },
+        {
+          "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 11
+        }
+      ]
+    },
+    {
+      "h": "Is it over when creatinine falls?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 37
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "People with previous AKI can reduce risk by drinking enough, especially in hot weather or with vomiting or diarrhoea, and consulting a doctor before new medicines (more in the full wording)."
+        },
+        {
+          "row": 14,
+          "short": "AKI can be life-threatening without treatment, but many people recover fully within weeks. More serious cases can take months, and check-ups after recovery assess kidney function."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acute kidney injury",
+          "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In AKI, keep diuretics for volume overload and do not use them to treat low urine output without overload.",
+    "A normal ECG does not exclude dangerous hyperkalaemia.",
+    "Imaging of the urinary collecting system is essential to detect obstruction as a cause of AKI."
+  ],
+  "remember_rows": [
+    [
+      24
+    ],
+    [
+      38
+    ],
+    [
+      34
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The creatinine and urine output numbers that define and stage AKI"
+    },
+    {
+      "t": "The steps and doses for treating high potassium"
+    },
+    {
+      "t": "How much fluid to give"
+    },
+    {
+      "t": "Which medicines to pause when unwell"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,217 @@
+{
+  "topic": "Acute bronchitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what acute bronchitis is, its symptoms and red flags, what it can be mistaken for, and why antibiotics are not routine.",
+  "not_covered": "The gaps list which antibiotic is used when one is needed, C-reactive protein testing and inhalers.",
+  "idea": "It feels like a cold that has gone to the chest. The skill is making sure it isn't something else.",
+  "idea_rows": [
+    6,
+    12
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A cough, maybe with mucus. A sore throat, runny nose, high temperature, and a chest that hurts on coughing."
+        },
+        {
+          "row": 27,
+          "short": "The cough can hang on after the infection."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Most people are better in about 3 weeks, without treatment."
+        }
+      ]
+    },
+    {
+      "h": "Is it something worse?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Struggling to breathe, very pale, blue or grey, or suddenly confused: call 999."
+        },
+        {
+          "row": 14,
+          "short": "Breathless with yellow or green mucus, or chest pain that comes and goes? It could be pneumonia."
+        },
+        {
+          "row": 10,
+          "short": "Blood in the mucus, breathless or a weak immune system: urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Too unwell to do their usual day? An urgent GP appointment, or NHS 111."
+        },
+        {
+          "row": 11,
+          "short": "The same if they are pregnant, or have diabetes or a heart, lung or kidney condition."
+        },
+        {
+          "row": 12,
+          "short": "You diagnose it from the story, so it is easy to be wrong."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "A cough for more than 3 weeks that isn't getting better: urgent GP appointment."
+        },
+        {
+          "row": 18,
+          "short": "In adults, whooping cough can be just a long, dry cough."
+        },
+        {
+          "row": 13,
+          "short": "A chest X-ray can help rule out pneumonia."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Mostly viruses. Sometimes bacteria are there too."
+        },
+        {
+          "row": 5,
+          "short": "Conditions such as diabetes can make people more vulnerable."
+        },
+        {
+          "row": 19,
+          "short": "Chronic bronchitis is long-term, and comes under COPD."
+        }
+      ]
+    },
+    {
+      "h": "Do antibiotics help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "They are not effective, and guidelines have long said not to use them in simple cases."
+        },
+        {
+          "row": 24,
+          "short": "Sickness, rash and diarrhoea are more common with them."
+        },
+        {
+          "row": 23,
+          "short": "They also add to antibiotic resistance."
+        },
+        {
+          "row": 26,
+          "short": "A delayed prescription can help: use it only if things aren't improving. People take fewer, and are just as happy."
+        },
+        {
+          "row": 25,
+          "short": "They may be offered if there is a more serious infection."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bronchitis",
+          "url": "https://www.nhs.uk/conditions/bronchitis/"
+        }
+      ]
+    },
+    {
+      "h": "What does help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Rest, fluids, and paracetamol or ibuprofen."
+        },
+        {
+          "row": 21,
+          "short": "Cough medicines have not been shown to help consistently."
+        },
+        {
+          "row": 31,
+          "short": "Usually it gets better on its own. If it doesn't, they may need medical advice."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Rest, fluids, and paracetamol or ibuprofen."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Usually a virus: antibiotics are not effective.",
+    "Almost any chest illness can cause a cough.",
+    "Cough medicines have no clear benefit."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic is used when one is needed"
+    },
+    {
+      "t": "How C-reactive protein testing guides treatment"
+    },
+    {
+      "t": "Whether inhalers help"
+    },
+    {
+      "t": "When a chest X-ray is needed after a long cough"
+    }
+  ],
+  "predict": {
+    "q": "Someone has acute bronchitis and asks for antibiotics. Will they help?",
+    "opts": [
+      "Yes, they always speed it up",
+      "Yes, if the cough sounds bad",
+      "No, and they can cause side effects"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Antibiotics are not effective for acute bronchitis, which is usually viral. Sickness, rash and diarrhoea are more common with them.",
+    "rows": [
+      22,
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why not give antibiotics for acute bronchitis?",
+    "check": [
+      "It is usually a virus",
+      "They are not effective",
+      "They bring more sickness, rash and diarrhoea"
+    ],
+    "rows": [
+      22,
+      24
+    ]
+  },
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      12
+    ],
+    [
+      21
+    ]
+  ],
+  "trim": true
+}
