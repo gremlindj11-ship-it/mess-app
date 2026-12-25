@@ -1,0 +1,228 @@
+{
+ "topic": "Co-amoxiclav",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "coamox-sba-jaundice",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Liver injury",
+   "stem": "A 71-year-old man has had yellow eyes, itching, dark urine and pale stools for a week. He finished a course of co-amoxiclav for a chest infection 10 days ago. He has no pain or weight loss. ALP and conjugated bilirubin are raised. Ultrasound shows no gallstones, normal bile ducts and a normal pancreas. Tests for viral hepatitis are negative.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Co-amoxiclav liver injury",
+     "role": "key",
+     "rows": [
+      14,
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Bile duct obstruction",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "This is what the jaundice can mimic, but his bile ducts are normal and there are no stones."
+    },
+    {
+     "t": "Pancreatic tumour",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Drug jaundice can be mistaken for a tumour, but his pancreas and ducts look normal."
+    },
+    {
+     "t": "Co-amoxiclav pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "This causes severe stomach or back pain, which he does not have."
+    },
+    {
+     "t": "Co-amoxiclav anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This is an acute allergic reaction; it does not explain cholestatic jaundice."
+    }
+   ],
+   "idea": "Cholestatic jaundice from co-amoxiclav can appear even after the antibiotic has been stopped."
+  },
+  {
+   "id": "coamox-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Liver injury",
+   "stem": "A 66-year-old man on day 9 of co-amoxiclav for a skin infection develops jaundice and itching. He is alert, with no bruising. His INR is normal, and his ALP and bilirubin are raised. Imaging shows no obstruction. The skin infection has resolved.",
+   "task": "What is the best management?",
+   "options": [
+    {
+     "t": "Stop the antibiotic and give supportive care",
+     "role": "key",
+     "rows": [
+      16,
+      12
+     ]
+    },
+    {
+     "t": "Finish the course, taking each dose with food",
+     "role": "do not",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "Food helps nausea; it does not treat liver injury, and the drug needs to stop."
+    },
+    {
+     "t": "Start corticosteroids and finish the course",
+     "role": "do not",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "No supporting data suggest that steroids reduce morbidity, and the drug needs to stop."
+    },
+    {
+     "t": "Pause it, then restart once the jaundice clears",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Further exposure to the drug should be avoided in the future."
+    },
+    {
+     "t": "Continue it at the same dose and monitor closely",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Most people recover after stopping; continuing risks further injury."
+    }
+   ],
+   "idea": "Treatment of co-amoxiclav liver injury is stopping the drug and supportive care."
+  },
+  {
+   "id": "coamox-sba-history",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 60-year-old man needs an antibiotic for an infected dog bite on his forearm, and co-amoxiclav is being considered. He gets indigestion, has had thrush after antibiotics, was jaundiced for several weeks after an antibiotic course two years ago, and drinks two pints of beer a week. He has no known allergies.",
+   "task": "Which part of his history argues most strongly against co-amoxiclav?",
+   "options": [
+    {
+     "t": "Jaundice after an antibiotic",
+     "role": "key",
+     "rows": [
+      20,
+      17
+     ]
+    },
+    {
+     "t": "Thrush after an antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Thrush is a common side effect and is far less serious than liver injury."
+    },
+    {
+     "t": "Alcohol intake",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "Alcohol is a risk factor for liver injury, but past jaundice on antibiotics is the stronger warning."
+    },
+    {
+     "t": "Age and sex",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "Older age and male sex raise the risk of liver injury but do not outweigh past jaundice."
+    },
+    {
+     "t": "Indigestion",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "Stomach upset can be reduced by taking the drug with a meal."
+    }
+   ],
+   "idea": "Co-amoxiclav may not be suitable for people who have ever had liver problems or jaundice when taking antibiotics."
+  },
+  {
+   "id": "coamox-sba-pancreas",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Common and serious side effects",
+   "stem": "A 45-year-old woman is on day 5 of co-amoxiclav for sinusitis. For 12 hours she has had severe, constant upper abdominal pain that goes through to her back, with vomiting. She does not drink alcohol. Her amylase is very high. Bilirubin and ALP are normal, and ultrasound shows no gallstones.",
+   "task": "Which adverse effect of co-amoxiclav fits best?",
+   "options": [
+    {
+     "t": "Acute pancreatitis",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Cholestatic liver injury",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "This causes jaundice, pale stools and dark urine, and her liver tests are normal."
+    },
+    {
+     "t": "Antibiotic-associated diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "This is the most common adverse effect, but she has severe pain and no diarrhoea."
+    },
+    {
+     "t": "Ordinary nausea and vomiting",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "These are common side effects, but they do not explain the severe pain or high amylase."
+    },
+    {
+     "t": "Anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This would cause swelling, an itchy rash or breathing difficulty."
+    }
+   ],
+   "idea": "Acute pancreatitis is a rare, serious side effect of co-amoxiclav that causes severe stomach or back pain."
+  }
+ ]
+}

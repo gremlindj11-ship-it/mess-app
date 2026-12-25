@@ -1,0 +1,219 @@
+{
+  "topic": "Hypothermia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the body cools, who is at risk, signs and their traps, measuring core temperature, safe handling, rewarming, and cardiac arrest.",
+  "not_covered": "The gaps list temperature cut-offs, drug timing in cardiac arrest, and frostbite.",
+  "idea": "The body loses heat faster than it can make it, and everything slows down until the heart stops.",
+  "idea_rows": [
+    4,
+    5
+  ],
+  "steps": [
+    {
+      "h": "How do you spot it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Shivering, pale, cold, dry skin, slurred speech, slow breathing, tiredness or confusion."
+        },
+        {
+          "row": 11,
+          "short": "Not shivering doesn't rule it out."
+        },
+        {
+          "row": 10,
+          "short": "A baby may be floppy, quiet and sleepy, and refuse to feed."
+        },
+        {
+          "row": 13,
+          "short": "Suspect it if the trunk feels cold, or there was any exposure or a condition that makes it likely."
+        },
+        {
+          "row": 14,
+          "short": "Alcohol, drugs or an injury can add to the drowsiness."
+        },
+        {
+          "row": 29,
+          "short": "Suspect it? A&E or an ambulance."
+        }
+      ]
+    },
+    {
+      "h": "Why did they get so cold?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "They lost heat faster than they made it."
+        },
+        {
+          "row": 3,
+          "short": "Cold surroundings alone, or illness, intoxication or injury."
+        },
+        {
+          "row": 8,
+          "short": "Drugs, alcohol, cancer and sepsis stop the body making enough heat."
+        },
+        {
+          "row": 7,
+          "short": "Children and small adults lose heat fast for their size."
+        },
+        {
+          "row": 12,
+          "short": "It happens indoors too, in older people living alone."
+        }
+      ]
+    },
+    {
+      "h": "Measure it properly",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "You need a core temperature."
+        },
+        {
+          "row": 17,
+          "short": "Skin, mouth, armpit and infrared ear readings are not accurate."
+        },
+        {
+          "row": 18,
+          "short": "On the ECG: a slow rate, a long QT, J (Osborn) waves and ventricular fibrillation."
+        }
+      ]
+    },
+    {
+      "h": "Stop the loss, then warm them",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Get them out of the cold, stop more heat loss, and get them to hospital fast."
+        },
+        {
+          "row": 20,
+          "short": "If they can't walk: flat on a stretcher, wrapped in layers. Cut off wet clothes once sheltered."
+        },
+        {
+          "row": 25,
+          "short": "While waiting for help: do not use a hot bath, hot water bottle or heat lamp, rub their limbs or give alcohol."
+        },
+        {
+          "row": 21,
+          "short": "The team warms them. Mild: from outside, with warm drinks."
+        },
+        {
+          "row": 22,
+          "short": "Moderate or severe: active warming from outside by the team. If that fails, from inside."
+        },
+        {
+          "row": 23,
+          "short": "A slow pulse and low blood pressure do not need their own treatment, only warming."
+        }
+      ]
+    },
+    {
+      "h": "When the heart is at risk",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Moving them suddenly is what most often triggers a collapse."
+        },
+        {
+          "row": 15,
+          "short": "Stiffness is not a reliable sign of death."
+        },
+        {
+          "row": 30,
+          "short": "In cardiac arrest: CPR without a break."
+        },
+        {
+          "row": 24,
+          "short": "In cardiac arrest: warm from inside and support the circulation, best with a bypass machine (ECLS)."
+        },
+        {
+          "row": 27,
+          "short": "Their circulating volume is low, and cold makes them pass more urine."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "Below 30°C, the heart barely responds to shocks, pacing or drugs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hypothermia",
+          "url": "https://www.nhs.uk/conditions/hypothermia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Move them gently. Sudden movement can bring on a collapse.",
+    "Measure the core, not the skin or ear.",
+    "Waiting for help: do not use a hot bath, rub the limbs or give alcohol."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Temperature cut-offs for each stage"
+    },
+    {
+      "t": "When to give adrenaline or repeat shocks in cardiac arrest"
+    },
+    {
+      "t": "Exact transfer criteria for extracorporeal life support"
+    },
+    {
+      "t": "Frostbite care"
+    }
+  ],
+  "predict": {
+    "q": "Someone is found outside in winter, stiff, cold and not responding. Are they dead?",
+    "opts": [
+      "Yes, stiffness means rigor mortis",
+      "Yes, if they aren't shivering",
+      "You can't tell from the stiffness"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "In hypothermia, stiffness that looks like rigor mortis is not a reliable sign of death.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why can't you declare death from stiffness in someone found in the cold?",
+    "check": [
+      "Rigidity in hypothermia can look like rigor mortis",
+      "It is not a reliable sign of death"
+    ],
+    "rows": [
+      15
+    ]
+  },
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}
