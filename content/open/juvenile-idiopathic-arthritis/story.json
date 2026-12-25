@@ -1,0 +1,242 @@
+{
+  "topic": "Juvenile idiopathic arthritis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the definition, joint damage, stiffness, the main types, exclusion of infection and cancer, blood tests, drug treatment, joint injection, uveitis, macrophage activation syndrome and growth.",
+  "not_covered": "The gaps list psoriatic arthritis, drug monitoring and moving to adult care.",
+  "idea": "No test proves it. You get there by ruling out everything else, above all infection and cancer.",
+  "idea_rows": [
+    11,
+    15
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Arthritis that starts in childhood, lasts for weeks and has no known cause."
+        },
+        {
+          "row": 5,
+          "short": "Stiff joints early in the day or after rest, and a joint they avoid using. It isn't always painful."
+        },
+        {
+          "row": 6,
+          "short": "Few joints: usually big ones, such as the knee or ankle."
+        },
+        {
+          "row": 7,
+          "short": "Many joints: often small ones in the hands and feet too."
+        },
+        {
+          "row": 9,
+          "short": "Systemic: fever, a rash, and a big liver, spleen or glands."
+        },
+        {
+          "row": 10,
+          "short": "Some have sore spots where tendons join bone, and a sore lower back."
+        }
+      ]
+    },
+    {
+      "h": "What must you rule out?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Always think of infection and cancer."
+        },
+        {
+          "row": 31,
+          "short": "Septic arthritis can look the same. Fever and malaise that get worse, or a germ from the joint, point to infection."
+        },
+        {
+          "row": 30,
+          "short": "Leukaemia can cause pain in bones or joints, and look like something else."
+        },
+        {
+          "row": 11,
+          "short": "There is no test that proves it. You exclude the rest."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Septic arthritis can look the same. Culture the joint fluid."
+        }
+      ]
+    },
+    {
+      "h": "What do blood tests tell you?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Antinuclear antibody, rheumatoid factor and inflammatory markers don't settle it, whether normal or not."
+        },
+        {
+          "row": 13,
+          "short": "Once you know, some of them show which type it is and how much the joints are at risk."
+        },
+        {
+          "row": 8,
+          "short": "Few children have rheumatoid factor."
+        }
+      ]
+    },
+    {
+      "h": "What is happening in the joint?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Immune cells in the lining release signals that break down cartilage and bone."
+        },
+        {
+          "row": 29,
+          "short": "Inflamed bones grow faster, then stop early. So the limb can end up shorter."
+        }
+      ]
+    },
+    {
+      "h": "Step up",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Start an anti-inflammatory at diagnosis."
+        },
+        {
+          "row": 17,
+          "short": "A steroid injection into the joint works well, and may be first when few joints are affected."
+        },
+        {
+          "row": 18,
+          "short": "Not enough? Methotrexate."
+        },
+        {
+          "row": 19,
+          "short": "Still not controlled: usually a TNF blocker."
+        },
+        {
+          "row": 21,
+          "short": "Systemic type: TNF blockers work less well, so block interleukins instead."
+        },
+        {
+          "row": 20,
+          "short": "Long-term steroids stunt growth and thin bones, and don't change the outcome."
+        }
+      ]
+    },
+    {
+      "h": "What can you miss?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Uveitis can cause no symptoms at all."
+        },
+        {
+          "row": 24,
+          "short": "It can take their sight for good, so screen often and treat early."
+        },
+        {
+          "row": 23,
+          "short": "It is most frequent with antinuclear antibodies."
+        },
+        {
+          "row": 26,
+          "short": "Treat it with steroid eye drops first."
+        },
+        {
+          "row": 27,
+          "short": "Systemic type and suddenly much sicker: macrophage activation syndrome can kill."
+        },
+        {
+          "row": 32,
+          "short": "The clues: a fever that won't go, low counts of all blood cells, high ferritin, low fibrinogen and bleeding."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "So eye checks carry on regularly, even when they feel fine."
+        },
+        {
+          "row": 28,
+          "short": "Clues: falling blood counts, a very high ferritin and low fibrinogen."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Arthritis",
+          "url": "https://www.nhs.uk/conditions/arthritis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Stiff in the morning, with or without pain.",
+    "Rule out infection and cancer.",
+    "Check the eyes, even if they feel fine."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Psoriatic arthritis in children"
+    },
+    {
+      "t": "Monitoring of methotrexate and biological drugs"
+    },
+    {
+      "t": "Moving from child to adult services"
+    }
+  ],
+  "predict": {
+    "q": "A child with juvenile arthritis has no eye symptoms. Do their eyes need checking?",
+    "opts": [
+      "No, wait until an eye is red",
+      "No, only the joints matter",
+      "Yes, eye disease can be silent and blinding"
+    ],
+    "a": 2,
+    "step": 5,
+    "why": "Uveitis linked to juvenile arthritis can cause permanent loss of sight. That is why frequent screening is needed.",
+    "rows": [
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why screen the eyes in juvenile arthritis?",
+    "check": [
+      "Uveitis can lead to permanent loss of vision",
+      "It can cause no symptoms",
+      "Children with antinuclear antibodies get it most"
+    ],
+    "rows": [
+      22,
+      23,
+      24
+    ]
+  },
+  "remember_rows": [
+    [
+      5
+    ],
+    [
+      15
+    ],
+    [
+      24
+    ]
+  ],
+  "trim": true
+}
