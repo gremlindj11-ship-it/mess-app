@@ -1,0 +1,212 @@
+{
+  "topic": "Alteplase",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how alteplase dissolves clots, its use in ischaemic stroke and pulmonary embolism, the checks before treatment, and the risk of bleeding.",
+  "not_covered": "The gaps list doses, the full list of contraindications, angioedema and how alteplase bleeding is treated.",
+  "idea": "It sets off the body's own clot-dissolver, so blood can get back to the brain. The price is bleeding.",
+  "idea_rows": [
+    2,
+    3,
+    16
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It turns plasminogen into plasmin, which breaks down the fibrin in a clot."
+        },
+        {
+          "row": 3,
+          "short": "In a stroke, that can open the vessel and get blood back to the brain."
+        },
+        {
+          "row": 22,
+          "short": "Tenecteplase is a modified form. It lasts longer and grips fibrin better, so it goes in as one bolus."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Alteplase itself is a bolus and then an infusion."
+        }
+      ]
+    },
+    {
+      "h": "What must happen before it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Everyone with a suspected stroke must have a brain scan without delay, before any specific treatment."
+        },
+        {
+          "row": 10,
+          "short": "In everyone, blood glucose is the only result you must have first."
+        },
+        {
+          "row": 23,
+          "short": "If it isn't really a stroke, the drug adds a risk for nothing."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Blood pressure should be brought below the limit first."
+        },
+        {
+          "row": 24,
+          "short": "The limit is below 185/110 mmHg."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it for a stroke?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "A minor stroke: only if the symptoms are disabling."
+        },
+        {
+          "row": 6,
+          "short": "The benefit falls steeply as time passes."
+        },
+        {
+          "row": 14,
+          "short": "Thrombectomy planned? If they are eligible, they should still have thrombolysis, without waiting to see if it works."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "It is for selected people within 4.5 hours of the start, or of when they were last well."
+        },
+        {
+          "row": 8,
+          "short": "Woke up with it? Special scans can show who may still benefit."
+        }
+      ]
+    },
+    {
+      "h": "What about a clot in the lung?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Massive, with a collapsed circulation: thrombolysis, unless their bleeding risk is high. Then a catheter takes the clot out."
+        },
+        {
+          "row": 17,
+          "short": "It can dissolve the clot and improve the circulation."
+        },
+        {
+          "row": 19,
+          "short": "Intermediate risk: mainly anticoagulation. Thrombolysis is not routine, because it hasn't lowered deaths."
+        },
+        {
+          "row": 20,
+          "short": "If they get worse on that, rescue treatment is recommended. It may be thrombolysis, a catheter or surgery."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Bleeding, including into the brain. In lung clots, that risk rises with age."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "In the first positive stroke trial, bleeding into the brain was far more common with it."
+        },
+        {
+          "row": 12,
+          "short": "Blood pressure should be kept down for the first day."
+        },
+        {
+          "row": 13,
+          "short": "Aspirin is generally held back until the day after."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stroke treatment",
+          "url": "https://www.nhs.uk/conditions/stroke/treatment/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Scan the brain first, without delay.",
+    "Having thrombectomy? Eligible people still get thrombolysis.",
+    "In lung clots, it is mainly for people whose circulation has collapsed."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The full list of who must not have it"
+    },
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "What to do if they bleed"
+    },
+    {
+      "t": "Who needs clotting results first, such as someone on an anticoagulant"
+    },
+    {
+      "t": "What to do if a stroke is suspected at home: see Stroke"
+    }
+  ],
+  "predict": {
+    "q": "Someone is about to have alteplase for a stroke. Which test result must you always have first?",
+    "opts": [
+      "An ECG",
+      "Cholesterol",
+      "Blood glucose"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Blood glucose is the only result that must be known before alteplase is started in every patient.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "Which test result must be known before alteplase in every patient with a stroke?",
+    "check": [
+      "Blood glucose",
+      "It is the only one that is needed in everyone"
+    ],
+    "rows": [
+      10
+    ]
+  },
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      14
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}

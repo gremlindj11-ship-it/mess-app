@@ -1,0 +1,201 @@
+{
+  "topic": "Hypertensive retinopathy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how high blood pressure damages the retina, how the signs are graded, malignant hypertension, and how fast to lower blood pressure.",
+  "not_covered": "The gaps list blood pressure limits, when an eye specialist follows up, and routine eye checks in hypertension.",
+  "idea": "When very high blood pressure swells the discs, the eye is only part of the story. Unless organs are failing, tablets are far safer than a drip.",
+  "idea_rows": [
+    23,
+    24
+  ],
+  "steps": [
+    {
+      "h": "What does the pressure do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "High blood pressure, sudden or long-lasting, damages the retina."
+        },
+        {
+          "row": 5,
+          "short": "Vessels leak. You see bleeds, fluid at the macula, and cotton wool spots."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "A kidney or adrenal cause, drugs, or stopping a medicine can bring on a crisis."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Early on, nothing."
+        },
+        {
+          "row": 8,
+          "short": "Later, disturbed sight. Less often, lost sight."
+        },
+        {
+          "row": 15,
+          "short": "Suddenly can't see from one or both eyes? They must call an ambulance or go to A&E."
+        }
+      ]
+    },
+    {
+      "h": "What do you see in the eye?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Mild: narrow arteries that nip the veins and look like silver wire."
+        },
+        {
+          "row": 11,
+          "short": "Moderate: bleeds, tiny aneurysms, cotton wool spots and exudates."
+        },
+        {
+          "row": 12,
+          "short": "Malignant: all that, with a swollen optic disc."
+        },
+        {
+          "row": 22,
+          "short": "Swollen discs? You must measure the blood pressure."
+        },
+        {
+          "row": 16,
+          "short": "Blood pressure severely raised? The back of the eye should always be examined."
+        },
+        {
+          "row": 23,
+          "short": "In some people, the brain should be scanned to rule out other causes of swollen discs."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Diabetes also gives bleeds, exudates and cotton wool spots."
+        }
+      ]
+    },
+    {
+      "h": "Where else do you look?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Untreated, it can damage the brain, kidneys and blood."
+        },
+        {
+          "row": 19,
+          "short": "Dip the urine: kidney disease can be the cause, or the result."
+        },
+        {
+          "row": 17,
+          "short": "In A&E this often gets missed: no drops, no dark room, no equipment."
+        },
+        {
+          "row": 30,
+          "short": "Normal-looking eyes don't rule out an emergency."
+        }
+      ]
+    },
+    {
+      "h": "How fast do you bring it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "No organ failing? Gradually, not at once."
+        },
+        {
+          "row": 27,
+          "short": "Dropping it fast can do more harm than leaving it."
+        },
+        {
+          "row": 24,
+          "short": "Nothing else going on? Tablets are far safer than a drip."
+        },
+        {
+          "row": 26,
+          "short": "Short-acting nifedipine must not be used."
+        },
+        {
+          "row": 28,
+          "short": "The eyes usually recover with treatment. It can come back if treatment stops."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: High blood pressure",
+          "url": "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Dip the urine for blood and protein.",
+    "No organ failing? Bring it down gradually.",
+    "Swollen discs: brain imaging should be considered too."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which tablet to start with"
+    },
+    {
+      "t": "The blood pressure that counts as malignant hypertension"
+    },
+    {
+      "t": "How fast to go when an organ is failing"
+    }
+  ],
+  "predict": {
+    "q": "Blood pressure is dangerously high, and you have looked in the eyes. Which simple bedside test should come next?",
+    "opts": [
+      "A peak flow",
+      "A hearing test",
+      "A urine dipstick, for blood and protein"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "In a hypertensive crisis, blood and protein in the urine matter: the kidneys may be the cause, or be suffering from it.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "Why dip the urine in a hypertensive crisis?",
+    "check": [
+      "To look for blood and protein",
+      "Kidney disease may be the cause or the result"
+    ],
+    "rows": [
+      19
+    ]
+  },
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      25
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
+}

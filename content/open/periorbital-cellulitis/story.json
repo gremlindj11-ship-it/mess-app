@@ -1,0 +1,247 @@
+{
+  "topic": "Periorbital cellulitis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers preseptal and orbital cellulitis, their link with sinusitis, warning signs behind the septum, scanning, admission, antibiotics, drainage and complications.",
+  "not_covered": "The gaps list antibiotic choice in the UK and which children can go home.",
+  "idea": "A thin sheet, the orbital septum, separates the eyelid from the eye socket: in front of it this is a skin infection, but behind it the optic nerve is at risk.",
+  "idea_rows": [
+    2,
+    13,
+    25
+  ],
+  "predict": {
+    "q": "A child has a red, swollen eyelid. Which finding worries you most?",
+    "opts": [
+      "The lid is hot and tender",
+      "The eye doesn't move fully",
+      "They have had a blocked nose this week"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Ophthalmoplegia raises suspicion of orbital cellulitis or an abscess. Preseptal cellulitis causes no loss of vision or restriction of eye movement.",
+    "rows": [
+      11,
+      31
+    ]
+  },
+  "explain": {
+    "q": "How do you tell infection in front of the septum from infection behind it?",
+    "check": [
+      "Preseptal cellulitis does not affect vision or eye movement",
+      "Proptosis, chemosis, ophthalmoplegia or poor vision suggest orbital cellulitis",
+      "If you can't tell, scan and treat aggressively"
+    ],
+    "rows": [
+      31,
+      11,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is the eye itself affected?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Preseptal cellulitis does not affect vision or eye movements."
+        },
+        {
+          "row": 11,
+          "short": "A bulging eye, swollen conjunctiva, limited movement or poor vision suggests orbital cellulitis or an abscess."
+        },
+        {
+          "row": 13,
+          "short": "Proptosis implies infection behind the septum, which can squeeze the optic nerve."
+        },
+        {
+          "row": 15,
+          "short": "Examine the fundi, eye movements, pupils and visual acuity."
+        },
+        {
+          "row": 14,
+          "short": "Very high fever, fast heart rate, fast breathing or confusion needs emergency care."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "A swollen eyelid that is red, hot, painful, tender or blistered needs an urgent appointment."
+        },
+        {
+          "row": 12,
+          "short": "Pain in eye movement is a key feature distinguishing orbital infection from preseptal infections."
+        },
+        {
+          "row": 28,
+          "short": "In orbital abscess, periorbital swelling and erythema are commonly mistaken for preseptal cellulitis, leading to delays in diagnosis."
+        },
+        {
+          "row": 29,
+          "short": "Uveitis can cause eye pain, red or watery eyes and sensitivity to light; conjunctivitis, keratitis and scleritis can cause similar symptoms."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Orbital cellulitis requires admission and intravenous antibiotics. An abscess may need draining."
+        },
+        {
+          "row": 18,
+          "short": "Preseptal cellulitis can be treated outside hospital with antibiotics by mouth and on the skin."
+        },
+        {
+          "row": 27,
+          "short": "If you can't tell which it is, scan them and treat aggressively."
+        },
+        {
+          "row": 24,
+          "short": "Keep examining the eye, to catch it getting worse."
+        },
+        {
+          "row": 23,
+          "short": "In a child with sinusitis and a swollen eye, early intravenous antibiotics are important, to stop it spreading and avoid surgery."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "For an abscess, antibiotics should cover Gram-positive, Gram-negative and anaerobic organisms."
+        },
+        {
+          "row": 32,
+          "short": "Severe cellulitis may need treatment in hospital."
+        }
+      ]
+    },
+    {
+      "h": "Which scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "CT with contrast is preferred: it shows an abscess and which side of the septum is infected."
+        },
+        {
+          "row": 17,
+          "short": "MRI helps if you suspect spread to the brain, or CT is unclear."
+        }
+      ]
+    },
+    {
+      "h": "How does infection get there?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The usual route is from infected sinuses, often after a cold."
+        },
+        {
+          "row": 5,
+          "short": "The ethmoid sinuses are next to the orbit, which matters most in younger children."
+        },
+        {
+          "row": 8,
+          "short": "In young children the bone between them is thin."
+        },
+        {
+          "row": 6,
+          "short": "Or through broken skin, such as a cut or an insect bite."
+        },
+        {
+          "row": 7,
+          "short": "From the sinuses, expect Staphylococcus aureus, streptococci and anaerobes."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Preseptal cellulitis is an infection of the eyelid and surrounding skin in front of the septum."
+        },
+        {
+          "row": 3,
+          "short": "Orbital cellulitis involves infection of the orbital contents posterior to the orbital septum."
+        },
+        {
+          "row": 10,
+          "short": "Preseptal cellulitis is the most common orbital complication of rhinosinusitis in children."
+        },
+        {
+          "row": 30,
+          "short": "In a study of children in Taiwan who had surgery for periorbital infection, one-third of cultures grew methicillin-resistant Staphylococcus aureus."
+        }
+      ]
+    },
+    {
+      "h": "What are you trying to prevent?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Permanent loss of sight, from pressure or infection of the optic nerve or clotted veins."
+        },
+        {
+          "row": 26,
+          "short": "Rarely: meningitis, a brain abscess or cavernous sinus thrombosis."
+        },
+        {
+          "row": 21,
+          "short": "An orbital abscess needs several teams, to protect sight and the brain."
+        },
+        {
+          "row": 22,
+          "short": "Surgery is indicated if they get worse, the abscess is large, or it spreads into the skull."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Eyelid problems",
+          "url": "https://www.nhs.uk/conditions/eyelid-problems/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Preseptal cellulitis does not affect vision or eye movements.",
+    "Orbital cellulitis requires admission and intravenous antibiotics.",
+    "If you cannot tell them apart, scan and treat aggressively."
+  ],
+  "remember_rows": [
+    [
+      31
+    ],
+    [
+      19
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic is first choice in the UK"
+    },
+    {
+      "t": "Which children with preseptal cellulitis can go home"
+    },
+    {
+      "t": "How long antibiotics are given"
+    },
+    {
+      "t": "How penicillin allergy changes treatment"
+    }
+  ],
+  "trim": true
+}
