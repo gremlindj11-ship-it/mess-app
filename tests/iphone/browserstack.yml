@@ -1,0 +1,15 @@
+# The user name and key come from BROWSERSTACK_USERNAME and BROWSERSTACK_ACCESS_KEY. Never write them here.
+# BrowserStack keeps a video and the page's text, so these journeys never type anything about a student or a patient.
+platforms:
+  - deviceName: iPhone 15
+    osVersion: 17
+    browserName: safari
+parallelsPerPlatform: 1
+projectName: Mess
+buildName: bsk-mess-iphone-local
+browserstackLocal: false
+debug: true
+networkLogs: false
+consoleLogs: errors
+framework: playwright
+testObservability: false

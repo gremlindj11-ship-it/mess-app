@@ -1,0 +1,198 @@
+{
+  "topic": "Antibiotic stewardship",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "NHS website and GOV.UK",
+  "covers": "It covers starting antibiotics well in hospital, the review, stopping and switching, surgical prophylaxis and penicillin allergy labels.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Every antibiotic puts pressure on microbes to become resistant. So start one only for a reason, and look again when the results are expected.",
+  "idea_rows": [
+    2,
+    11,
+    23
+  ],
+  "predict": {
+    "q": "A patient on antibiotics is better, and there turns out to be no evidence of infection. Should they finish the course?",
+    "opts": [
+      "Yes, always finish the course",
+      "No, stop",
+      "Yes, but switch to tablets"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "With no evidence of infection at review, clinicians should cease the prescription.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why is an antibiotic started in hospital looked at again?",
+    "check": [
+      "Results of investigations are expected by then",
+      "If there is no evidence of infection it should stop",
+      "Unnecessary use drives resistance"
+    ],
+    "rows": [
+      12,
+      14,
+      23
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why hold back?",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Widespread and often unnecessary use of antimicrobials drives resistance, by putting strong selective pressure on microbes."
+        },
+        {
+          "row": 7,
+          "short": "Indiscriminate broad-spectrum use makes these drugs less effective, damages the patient's own microbes and risks infections such as C. difficile."
+        },
+        {
+          "row": 21,
+          "short": "Colds, flu and other viral infections, and most coughs, are not helped by antibiotics."
+        }
+      ]
+    },
+    {
+      "h": "Start smart",
+      "bridge": "Holding back does not mean waiting when someone is very ill.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In severe sepsis or a life-threatening infection, start treatment promptly, based on local guidelines."
+        },
+        {
+          "row": 3,
+          "short": "Take cultures before starting where possible, but do not delay treatment in severe sepsis."
+        },
+        {
+          "row": 2,
+          "short": "Make sure that the patient clinically needs antimicrobials before starting them."
+        },
+        {
+          "row": 6,
+          "short": "Follow local guidance, which is based on local resistance patterns, or national guidance."
+        },
+        {
+          "row": 10,
+          "short": "Document the evidence of infection, working diagnosis, drug, dose and route, with the duration or a review date."
+        },
+        {
+          "row": 22,
+          "short": "Source control, such as draining pus or removing an infected catheter, should be prompt where appropriate."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "In adults with a suspected bloodstream infection in hospital, it is recommended that at least two sets of blood cultures are taken."
+        }
+      ]
+    },
+    {
+      "h": "Then focus",
+      "bridge": "You often start before you know. The review is where you find out.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "In hospital, review the diagnosis and the need for antimicrobials at 48 to 72 hours, and document a clear plan."
+        },
+        {
+          "row": 13,
+          "short": "At review, CARES gives five outcomes: cease, amend, refer, extend or switch."
+        },
+        {
+          "row": 14,
+          "short": "If there is no evidence of infection at review, cease the prescription."
+        },
+        {
+          "row": 15,
+          "short": "If you amend it, ideally change to a narrower spectrum agent, or a broader one if required."
+        },
+        {
+          "row": 16,
+          "short": "Switch from intravenous to oral as soon as clinically appropriate, where possible."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Antimicrobials in hospital are typically reviewed at 48 to 72 hours because results of investigations are expected within 72 hours."
+        },
+        {
+          "row": 17,
+          "short": "An early switch from intravenous to oral antimicrobials reduces catheter-related infections, length of hospital stay and cost."
+        }
+      ]
+    },
+    {
+      "h": "How long?",
+      "bridge": "If the answer at review is to carry on, it still needs an end.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Use antimicrobials for the shortest duration possible that gives a successful clinical outcome."
+        },
+        {
+          "row": 19,
+          "short": "In hospital, it is not always necessary to \"complete the course\" of antimicrobials."
+        },
+        {
+          "row": 20,
+          "short": "For surgical prophylaxis, where shown to be effective, a single dose must be given within 60 minutes before the incision or tourniquet inflation."
+        }
+      ]
+    },
+    {
+      "h": "Is it really an allergy?",
+      "bridge": "Choosing the right drug can fail because of an old label.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "More than 90% of patients labelled penicillin allergic are not allergic. The label often leads to second-line drugs with worse outcomes."
+        },
+        {
+          "row": 9,
+          "short": "Before prescribing, take a detailed drug allergy history, document it, and consider removing an allergy label where appropriate."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Cultures first, unless it delays treatment in severe sepsis.",
+    "Review it: cease, amend, refer, extend or switch.",
+    "Shortest course that works."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      13
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic for which infection (see your local guide)"
+    },
+    {
+      "t": "How to test and remove a penicillin allergy label"
+    },
+    {
+      "t": "Resistance around the world"
+    }
+  ]
+}

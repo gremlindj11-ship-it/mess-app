@@ -1,0 +1,224 @@
+{
+  "topic": "Lyme disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers tick bites, erythema migrans, early nerve symptoms, when no blood test is needed, false negative tests, antibiotics and late disease.",
+  "not_covered": "The gaps list antibiotic choice, dose and length by age, pregnancy, Lyme disease of the heart and lasting symptoms after treatment.",
+  "idea": "A tick has to feed for a while to pass it on. The longer it stays attached, the higher the risk.",
+  "idea_rows": [
+    3
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Been bitten, or where infected ticks could be, with a round rash or flu-like symptoms: an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 6,
+          "short": "A red, often round rash, usually where the tick bit. It can look like a bull's-eye."
+        },
+        {
+          "row": 7,
+          "short": "It may spread slowly, and usually isn't hot or itchy."
+        },
+        {
+          "row": 8,
+          "short": "On brown or black skin it can look like a bruise."
+        },
+        {
+          "row": 15,
+          "short": "A small red patch that fades is just a reaction to the bite."
+        },
+        {
+          "row": 9,
+          "short": "It can feel like flu, with or without the rash."
+        }
+      ]
+    },
+    {
+      "h": "What if there is no rash?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "One side of the face droops, or there is shooting nerve pain."
+        },
+        {
+          "row": 16,
+          "short": "It can look just like Bell's palsy. An earlier rash or nerve pain is the clue."
+        },
+        {
+          "row": 12,
+          "short": "Children in Europe can get lymphocytic meningitis."
+        },
+        {
+          "row": 13,
+          "short": "Left untreated: swollen joints or nerve trouble, sometimes much later."
+        },
+        {
+          "row": 14,
+          "short": "Rarely, the heart."
+        }
+      ]
+    },
+    {
+      "h": "Where does it come from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Ticks all over the UK, above all in grassy and wooded parts of southern England and the Scottish Highlands."
+        },
+        {
+          "row": 3,
+          "short": "The longer the tick stays on, the higher the risk."
+        },
+        {
+          "row": 26,
+          "short": "Pull it out as soon as possible. Fine tweezers, close to the skin, slowly and firmly upwards."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Cover up, use repellent and stay on clear paths."
+        }
+      ]
+    },
+    {
+      "h": "When do you test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "When you suspect it but there is no typical rash."
+        },
+        {
+          "row": 19,
+          "short": "It goes in steps: a screening test, then an immunoblot to confirm."
+        },
+        {
+          "row": 21,
+          "short": "Do not use it to follow treatment. Antibodies can stay high even when it has worked."
+        },
+        {
+          "row": 32,
+          "short": "Early on, blood tests aren't always right. Symptoms carry on after a negative one? It may need repeating."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Early tests can be negative. Still suspicious? Test again 4 to 6 weeks later."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Erythema migrans: treat straight away."
+        },
+        {
+          "row": 23,
+          "short": "Mostly doxycycline first. Children and pregnancy are not covered here: the choice can differ."
+        },
+        {
+          "row": 22,
+          "short": "The earlier the antibiotics, the better they work."
+        },
+        {
+          "row": 25,
+          "short": "Facial palsy from Lyme: steroids should not be given with the antibiotics."
+        },
+        {
+          "row": 28,
+          "short": "Severe: hospital, for antibiotics into a vein."
+        },
+        {
+          "row": 27,
+          "short": "In Europe, doxycycline is not recommended just because of a bite."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "A few people feel tired and sore for years after. No treatment is agreed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lyme disease",
+          "url": "https://www.nhs.uk/conditions/lyme-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Spreading rash: treat, don't test.",
+    "Get the tick out as soon as possible.",
+    "Lyme facial palsy: do not add steroids."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic dose and length by age and in pregnancy"
+    },
+    {
+      "t": "Treatment of Lyme disease of the heart"
+    },
+    {
+      "t": "Care of lasting symptoms after treatment"
+    }
+  ],
+  "predict": {
+    "q": "A round red rash is spreading from a tick bite. Send a blood test before you treat?",
+    "opts": [
+      "Yes, always confirm it first",
+      "No, treat now",
+      "Yes, and give steroids meanwhile"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "The spreading rash, erythema migrans, is diagnostic. It should be treated straight away, and needs no blood test.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Erythema migrans after a tick bite. Why not test first?",
+    "check": [
+      "The rash is diagnostic by itself",
+      "Treat straight away",
+      "Antibiotics work better when started early"
+    ],
+    "rows": [
+      17,
+      22
+    ]
+  },
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      26
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}
