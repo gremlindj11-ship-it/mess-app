@@ -1,0 +1,219 @@
+{
+  "topic": "Klinefelter syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the extra X chromosome, testicular failure, signs by age, hormone tests and karyotype, testosterone, fertility treatment and long-term risks.",
+  "not_covered": "The gaps list how common it is, testosterone doses and monitoring, and other causes of low testosterone.",
+  "idea": "An extra X chromosome makes the testicles fail. The hormones that should drive them, FSH and LH, run high.",
+  "idea_rows": [
+    2,
+    7
+  ],
+  "steps": [
+    {
+      "h": "What goes wrong?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Mostly XXY. A few have more X chromosomes, or a mix of cells."
+        },
+        {
+          "row": 5,
+          "short": "It happens by chance. It is not inherited."
+        },
+        {
+          "row": 4,
+          "short": "The chromosomes fail to separate when cells divide."
+        },
+        {
+          "row": 7,
+          "short": "The testicles can't respond to FSH and LH, so both run high."
+        },
+        {
+          "row": 9,
+          "short": "They scar, so they are small and hard, with no sperm in the semen."
+        }
+      ]
+    },
+    {
+      "h": "When does it come to light?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Childhood: slow speech, learning or social difficulties, or clumsiness."
+        },
+        {
+          "row": 12,
+          "short": "Puberty may stay incomplete: small testicles, little hair, some breast tissue. Some are tall, with long limbs."
+        },
+        {
+          "row": 13,
+          "short": "Teenagers can look right for their stage. Small testicles are the clue."
+        },
+        {
+          "row": 14,
+          "short": "In adults, it is often found when they can't have children."
+        },
+        {
+          "row": 16,
+          "short": "Tall and thin is not the rule. There is no single look."
+        },
+        {
+          "row": 31,
+          "short": "Think they or their child has it? They should see a GP."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Some men have only mild changes, so it is often missed until then."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "A specialist does blood tests for the extra X chromosome and the hormones."
+        },
+        {
+          "row": 18,
+          "short": "In adults, typically: LH and FSH high, testosterone low normal."
+        },
+        {
+          "row": 19,
+          "short": "Most have no sperm in the semen, but a few do."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Testosterone, as a gel or injections, sometimes for life."
+        },
+        {
+          "row": 21,
+          "short": "It may be used to bring on puberty."
+        },
+        {
+          "row": 22,
+          "short": "It does not help sperm or fertility."
+        },
+        {
+          "row": 23,
+          "short": "Want a child? Sperm can be taken from the testicle and injected into an egg (ICSI)."
+        },
+        {
+          "row": 25,
+          "short": "Children may need help at school, and speech therapy."
+        },
+        {
+          "row": 24,
+          "short": "Breast tissue: hormone medicines, losing weight, or surgery."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "In adults, testosterone lowers sperm production."
+        }
+      ]
+    },
+    {
+      "h": "What else do you watch for?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Weak bones, obesity, metabolic syndrome and type 2 diabetes."
+        },
+        {
+          "row": 27,
+          "short": "More deaths from heart and vessel disease, such as valve problems and clots."
+        },
+        {
+          "row": 28,
+          "short": "Breast cancer and some germ cell tumours are more common, but routine screening without symptoms is not recommended."
+        },
+        {
+          "row": 29,
+          "short": "The tumours mostly grow in the middle of the chest. Older boys may have chest pain or trouble breathing."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Klinefelter syndrome",
+          "url": "https://www.nhs.uk/conditions/klinefelter-syndrome/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "No single look. Don't wait for tall and thin.",
+    "Testosterone does not help fertility.",
+    "An older boy with chest pain or trouble breathing: think of a tumour."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When to start testosterone"
+    },
+    {
+      "t": "When to store sperm"
+    },
+    {
+      "t": "How often to check bones and blood sugar"
+    }
+  ],
+  "predict": {
+    "q": "Someone isn't tall or thin. Does that rule out Klinefelter syndrome?",
+    "opts": [
+      "Yes, they are always tall",
+      "No, there is no single typical look",
+      "Yes, unless they have breast tissue"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "The picture of a tall, thin man is wrong. There is no single look, and many people aren't diagnosed until adulthood.",
+    "rows": [
+      16,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why is Klinefelter syndrome often missed?",
+    "check": [
+      "There is no single typical look",
+      "Some people have only mild changes"
+    ],
+    "rows": [
+      16,
+      15
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      22
+    ],
+    [
+      29
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,218 @@
+{
+  "topic": "Hyposplenism",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what the spleen does, the causes of hyposplenism, overwhelming infection and its emergency treatment, the blood film clue, vaccines, antibiotics and everyday precautions.",
+  "not_covered": "The gaps list exact vaccine timing, booster intervals, the choice of emergency antibiotic and how long children need prophylaxis.",
+  "idea": "The spleen fights germs in the blood and clears out old red cells. Lose it, and infection is more likely.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "h": "What does the spleen do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It fights germs in the blood, and filters out old or damaged red cells."
+        },
+        {
+          "row": 30,
+          "short": "Without it, bacteria with a capsule are the danger, such as pneumococcus and meningococcus."
+        },
+        {
+          "row": 31,
+          "short": "Defences are weaker, and red cells aren't filtered properly."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Clots and blood cancers are more likely too."
+        }
+      ]
+    },
+    {
+      "h": "Who has no working spleen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 34,
+          "short": "It may be taken out after an injury, or for a blood disease such as haemolysis, low platelets, leukaemia or lymphoma."
+        },
+        {
+          "row": 9,
+          "short": "Or it is there but doesn't work, as in sickle cell disease and some people with coeliac disease."
+        }
+      ]
+    },
+    {
+      "h": "What does the blood film show?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A working spleen picks bits out of red cells, such as Howell-Jolly bodies."
+        },
+        {
+          "row": 10,
+          "short": "You can see those bits on the film in some adults with coeliac disease."
+        }
+      ]
+    },
+    {
+      "h": "What is the danger?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Overwhelming infection. It can start like flu, then suddenly turn into septic shock and death."
+        },
+        {
+          "row": 36,
+          "short": "Look for high fever, chills, muscle pain, headache, vomiting and tummy pain."
+        },
+        {
+          "row": 32,
+          "short": "Mostly pneumococcus."
+        },
+        {
+          "row": 38,
+          "short": "The risk is greatest early on. It falls, but never to nothing."
+        },
+        {
+          "row": 39,
+          "short": "More likely in young children, after an injury, and with sickle cell disease, thalassaemia or some cancers."
+        }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "Haemophilus influenzae type b and meningococcus cause fewer."
+        }
+      ]
+    },
+    {
+      "h": "They have a fever. What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "This needs treating straight away, with antibiotics and fluids."
+        },
+        {
+          "row": 14,
+          "short": "Fever, chills, diarrhoea or vomiting should make you think of it."
+        },
+        {
+          "row": 37,
+          "short": "A child should start antibiotics quickly, and go to hospital."
+        },
+        {
+          "row": 40,
+          "short": "It often kills, even when it is treated properly."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it happening?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Vaccines should come before the operation, if there is time."
+        },
+        {
+          "row": 20,
+          "short": "Pneumococcus, meningococcus and flu, on top of the routine ones."
+        },
+        {
+          "row": 24,
+          "short": "They can keep a course of antibiotics ready."
+        },
+        {
+          "row": 25,
+          "short": "Bitten by an animal, above all a dog? They should start it, and get medical advice urgently."
+        },
+        {
+          "row": 26,
+          "short": "Malaria is worse without a spleen. They should avoid those areas, or get advice first."
+        },
+        {
+          "row": 27,
+          "short": "They should tell everyone who treats them, dentists too. Medical ID helps."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Spleen problems and spleen removal",
+          "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A bite from a dog: antibiotics, and advice urgently.",
+    "They can keep antibiotics ready at home.",
+    "Avoid malaria areas, or get advice before going."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to take daily antibiotics"
+    },
+    {
+      "t": "How long before surgery to give the vaccines"
+    },
+    {
+      "t": "Which antibiotic to give first for overwhelming infection"
+    },
+    {
+      "t": "What an adult should do with a fever: where to go, and when to start their antibiotics"
+    }
+  ],
+  "predict": {
+    "q": "Someone with no spleen gets a dog bite, and it looks clean. Is reassurance enough?",
+    "opts": [
+      "Yes, if it is a small bite",
+      "No, they should start their antibiotics and get advice urgently",
+      "Yes, if they have had their vaccines"
+    ],
+    "a": 1,
+    "step": 5,
+    "why": "After an animal bite, above all from a dog, they should start the antibiotics they keep ready, and get medical advice urgently.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "What should someone with no working spleen do after a dog bite?",
+    "check": [
+      "Start their antibiotics, if they have them",
+      "Get medical advice urgently"
+    ],
+    "rows": [
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      24
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
+}

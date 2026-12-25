@@ -1,0 +1,333 @@
+{
+  "topic": "Psoriasis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why plaques form, what triggers psoriasis, how each type looks, the emergencies, how it is told apart from eczema and other rashes, treatment from creams to biologics, and the link with joints and general health.",
+  "not_covered": "The gaps list severity cut-offs for each treatment, the timing of steroid and vitamin D creams, monitoring blood tests and pregnancy planning.",
+  "idea": "In psoriasis, an immune system that won't switch off makes the skin grow too fast. The scaly plaques are only the part you can see: joints, mood and heart can be affected too.",
+  "idea_rows": [
+    6,
+    7,
+    48,
+    49
+  ],
+  "predict": {
+    "q": "Someone with psoriasis has suddenly gone red and scaly all over, and is shivering. What do they need?",
+    "opts": [
+      "A stronger steroid cream to use at home",
+      "A routine dermatology appointment",
+      "Emergency admission"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Erythrodermic psoriasis is a rare medical emergency that can cause fever, chills, a fast heart rate and fluid and electrolyte imbalance. Treatment typically involves hospital admission.",
+    "rows": [
+      23,
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why is psoriasis that covers the whole body an emergency?",
+    "check": [
+      "Widespread red, inflamed skin sheds in sheets",
+      "It can cause fever, a fast heart rate and fluid and electrolyte imbalance",
+      "Treatment typically involves admission, systemic medicines and supportive care"
+    ],
+    "rows": [
+      23,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do plaques form?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Lasting inflammation makes keratinocytes multiply out of control and mature badly."
+        },
+        {
+          "row": 7,
+          "short": "IL-23, IL-17 and TNF-alpha start it and keep it going, which is why biologics target them."
+        },
+        {
+          "row": 11,
+          "short": "Injured skin can turn into psoriasis at that spot: the Koebner phenomenon."
+        },
+        {
+          "row": 9,
+          "short": "Triggers can include stress, alcohol, smoking, strep A infection, HIV and pregnancy."
+        },
+        {
+          "row": 10,
+          "short": "Lithium, antimalarials and beta-blockers have been linked with triggering or worsening it."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "More likely in people with a family member who has it."
+        },
+        {
+          "row": 8,
+          "short": "T helper cells produce cytokines including IL-17A, which acts on keratinocytes to promote epidermal hyperplasia and amplify inflammation."
+        }
+      ]
+    },
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Red, scaly plaques with clear edges, usually under silvery white scale."
+        },
+        {
+          "row": 13,
+          "short": "Plaque psoriasis is the most common type: elbows, knees, lower back and scalp."
+        },
+        {
+          "row": 14,
+          "short": "On brown or black skin the patches look grey, and can leave dark marks."
+        },
+        {
+          "row": 15,
+          "short": "Gently lift the scale and pinpoint bleeding appears: the Auspitz sign."
+        },
+        {
+          "row": 16,
+          "short": "Check the nails for pits, lifting, orange oil-drop marks or crumbling."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Psoriasis is a common skin condition that causes itchy and painful patches of dry, flaky skin; it cannot be cured, but treatments can help manage symptoms."
+        },
+        {
+          "row": 3,
+          "short": "There are usually flare-ups and times when symptoms are better."
+        },
+        {
+          "row": 5,
+          "short": "Psoriasis is caused by the skin making more skin cells than usual, thought to be due to a problem with the immune system."
+        }
+      ]
+    },
+    {
+      "h": "Which other patterns are there?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Guttate: many small drop-like spots, usually after a strep infection, more often in children and teenagers."
+        },
+        {
+          "row": 19,
+          "short": "Flexural: smooth, moist, dark red patches without scale, in skin folds."
+        },
+        {
+          "row": 21,
+          "short": "Generalised pustular: widespread sterile pustules, often with high fever and severe pain."
+        },
+        {
+          "row": 22,
+          "short": "Stopping systemic steroids may set off a pustular flare."
+        },
+        {
+          "row": 23,
+          "short": "Erythrodermic: red skin shedding in sheets, a medical emergency."
+        },
+        {
+          "row": 24,
+          "short": "It typically needs admission, systemic medicines and supportive care."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "In psoriasis, skin that quickly turns red with white pus-filled bumps that join together, or pus-filled patches on the feet or bumps on the tips of fingers and toes, can be signs of a more serious condition or an infection, and needs 999 or A&E."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 26,
+          "short": "The diagnosis is mainly clinical. A biopsy is rarely needed."
+        },
+        {
+          "row": 29,
+          "short": "Eczema typically sits in the flexures, and its edges are blurred."
+        },
+        {
+          "row": 20,
+          "short": "Flexural psoriasis is often confused with a fungal or bacterial infection."
+        },
+        {
+          "row": 30,
+          "short": "On the scalp, tell it apart from seborrhoeic dermatitis and tinea capitis."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Pityriasis rosea has fine scaling and a herald patch that appears 1–2 weeks before the generalised eruption, unlike guttate psoriasis."
+        },
+        {
+          "row": 27,
+          "short": "The psoriasis area severity index (PASI) combines the redness, thickness and scaling of lesions with the percentage of area affected."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Topical steroids are first line."
+        },
+        {
+          "row": 32,
+          "short": "Vitamin D creams, emollients and coal tar are the other main topical treatments."
+        },
+        {
+          "row": 35,
+          "short": "Large amounts of topical steroid carry a risk of more severe disease, such as pustular psoriasis."
+        },
+        {
+          "row": 36,
+          "short": "If creams fail in moderate to severe disease, phototherapy is a first-line option."
+        },
+        {
+          "row": 38,
+          "short": "Methotrexate is recommended for moderate to severe psoriasis and for psoriatic arthritis."
+        },
+        {
+          "row": 43,
+          "short": "Biologics could be considered too. They target TNF-alpha, IL-17, IL-23 or IL-12."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "When choosing systemic therapy for psoriasis important considerations include severity, site (particularly sensitive areas such as the face, scalp, palms, soles, nails and genitals), comorbidities such as psoriatic arthritis, impact on quality of life and patient preference."
+        },
+        {
+          "row": 34,
+          "short": "Calcipotriol, a vitamin D analogue, binds vitamin D receptors on keratinocytes to modulate their proliferation and differentiation."
+        },
+        {
+          "row": 37,
+          "short": "In psoriasis, ultraviolet B triggers apoptosis of activated and proliferating T cells by causing pyrimidine dimers to form in their DNA."
+        },
+        {
+          "row": 44,
+          "short": "Among biologics for psoriasis, ustekinumab targets IL-12 and IL-23, tildrakizumab targets IL-23, and secukinumab and ixekizumab target IL-17A."
+        }
+      ]
+    },
+    {
+      "h": "Which drug warnings matter?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "Methotrexate is a weekly medicine. It must never be taken daily: an overdose can be fatal."
+        },
+        {
+          "row": 39,
+          "short": "It can also damage the liver and suppress the immune system."
+        },
+        {
+          "row": 42,
+          "short": "Acitretin is teratogenic, so it is contraindicated in women who could become pregnant."
+        },
+        {
+          "row": 41,
+          "short": "Ciclosporin's major harms are kidney damage, immunosuppression and possibly cancer."
+        }
+      ]
+    },
+    {
+      "h": "What else should you ask about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 45,
+          "short": "Painful, stiff or swollen joints, or a swollen finger or toe: think psoriatic arthritis."
+        },
+        {
+          "row": 17,
+          "short": "Nail changes are an important predictor of it."
+        },
+        {
+          "row": 46,
+          "short": "Rheumatoid factor is often negative."
+        },
+        {
+          "row": 48,
+          "short": "Psoriasis is also linked with metabolic syndrome, heart disease, DVT and Crohn's disease."
+        },
+        {
+          "row": 49,
+          "short": "Ask about mood: it can lead to depression and anxiety."
+        }
+      ],
+      "more": [
+        {
+          "row": 47,
+          "short": "In psoriasis, joint pain, stiffness and swelling that keeps coming back needs a GP appointment."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Psoriasis",
+          "url": "https://www.nhs.uk/conditions/psoriasis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Erythrodermic psoriasis is a medical emergency.",
+    "Methotrexate must never be taken daily: that can cause a fatal overdose.",
+    "Nail psoriasis is an important predictor of psoriatic arthritis."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      40
+    ],
+    [
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Severity cut-offs for each treatment"
+    },
+    {
+      "t": "How steroid and vitamin D creams are timed"
+    },
+    {
+      "t": "Which blood tests are needed on systemic treatment"
+    },
+    {
+      "t": "How to plan treatment around pregnancy"
+    }
+  ],
+  "trim": true
+}
