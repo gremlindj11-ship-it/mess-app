@@ -1,0 +1,223 @@
+{
+  "topic": "Lamotrigine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how lamotrigine calms nerve cells, its uses, rash and Stevens-Johnson syndrome, the opposite effects of valproate and combined contraception, pregnancy and stopping.",
+  "not_covered": "The gaps list what to do after several missed doses, the target blood level and how often a serious rash happens.",
+  "idea": "It calms nerve cells by blocking sodium channels. Its level can fall in pregnancy and jump after birth.",
+  "idea_rows": [
+    2,
+    21
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It blocks sodium channels, so less glutamate is released."
+        },
+        {
+          "row": 3,
+          "short": "It mostly catches cells that are firing too much, and spares normal ones."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Epilepsy, and low mood in bipolar disorder."
+        },
+        {
+          "row": 5,
+          "short": "Good for tonic-clonic seizures. For absences, valproate or ethosuximide are better."
+        }
+      ]
+    },
+    {
+      "h": "Why go slowly?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "To lower the chance of a rash."
+        },
+        {
+          "row": 8,
+          "short": "Rare but serious: blisters or peeling skin, or an allergic reaction with a swollen throat."
+        },
+        {
+          "row": 9,
+          "short": "Stevens-Johnson syndrome can kill, and can damage the eyes."
+        },
+        {
+          "row": 11,
+          "short": "Had a bad reaction to it before, or have Brugada syndrome? It may not be suitable."
+        },
+        {
+          "row": 6,
+          "short": "More common: headache, sickness, dizziness, drowsiness and bad sleep."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Rarely it harms the liver or blood cells."
+        }
+      ]
+    },
+    {
+      "h": "What changes its level?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "The liver clears it."
+        },
+        {
+          "row": 26,
+          "short": "Pills with oestrogen speed that up, so the level falls."
+        },
+        {
+          "row": 27,
+          "short": "That can bring seizures back."
+        },
+        {
+          "row": 13,
+          "short": "Valproate slows it down, so the level rises. Together they can cause Stevens-Johnson syndrome."
+        },
+        {
+          "row": 28,
+          "short": "Patches and vaginal rings may interact too. Tell people who want one."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Progestogen-only long-acting methods keep the level steadier."
+        }
+      ]
+    },
+    {
+      "h": "Pregnant, or stopping?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "At usual doses, the data don't suggest more major birth defects."
+        },
+        {
+          "row": 21,
+          "short": "The level can fall in pregnancy, so seizures can return. After birth it can shoot up."
+        },
+        {
+          "row": 22,
+          "short": "So levels should be checked before, during and after."
+        },
+        {
+          "row": 23,
+          "short": "Coming off it? Usually bit by bit."
+        },
+        {
+          "row": 24,
+          "short": "Stopping suddenly can bring on seizures."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lamotrigine",
+          "url": "https://www.nhs.uk/medicines/lamotrigine/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "A spreading rash, skin that hurts, blisters or peels, or a swollen or sore mouth, face, throat or eyes: 999 or A&E."
+        },
+        {
+          "row": 30,
+          "short": "Thoughts of harming themselves, or another serious side effect: call NHS 111."
+        },
+        {
+          "row": 32,
+          "short": "Taken more than prescribed: get help from NHS 111. Too much can sometimes be dangerous."
+        },
+        {
+          "row": 31,
+          "short": "Missed a dose: skip it, take the next at the usual time, and never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Go up slowly.",
+    "Sudden withdrawal can bring on seizures.",
+    "Check levels before, during and after pregnancy."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The target blood level"
+    },
+    {
+      "t": "How often a serious rash happens"
+    },
+    {
+      "t": "How to change the dose when valproate is added"
+    },
+    {
+      "t": "How the level jumps in the pill-free week"
+    }
+  ],
+  "predict": {
+    "q": "Why does the dose of lamotrigine go up slowly?",
+    "opts": [
+      "To protect the kidneys",
+      "To lower the chance of a rash",
+      "To avoid weight gain"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "A rash is its most commonly reported side effect, and going up slowly makes it less likely.",
+    "rows": [
+      7
+    ]
+  },
+  "explain": {
+    "q": "Why is lamotrigine started slowly?",
+    "check": [
+      "To lower the chance of a rash",
+      "Rarely, that rash can be life-threatening"
+    ],
+    "rows": [
+      7,
+      9
+    ]
+  },
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      24
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

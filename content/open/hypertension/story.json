@@ -1,0 +1,380 @@
+{
+  "topic": "Hypertension",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and six open-access papers (five British and Irish Hypertension Society position statements and a Clinical Medicine review)",
+  "covers": "It covers why blood pressure matters, proving it is raised, secondary causes, organ damage, treatment, resistant hypertension, severe hypertension and pregnancy.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "High blood pressure puts extra strain on the blood vessels, heart and other organs. It does not usually cause any symptoms, and many people have it without realising.",
+  "idea_rows": [
+    94,
+    44
+  ],
+  "predict": {
+    "q": "Blood pressure is severely raised, but no organ is in life-threatening trouble. Do you bring it down within hours?",
+    "opts": [
+      "No, bring it down over days to weeks with oral treatment",
+      "Yes, the faster the better",
+      "Yes, with an intravenous drug"
+    ],
+    "a": 0,
+    "step": 6,
+    "why": "In chronic hypertension, organs cannot compensate for a sudden fall in pressure, so lowering it to low values can compromise blood flow to vital organs.",
+    "rows": [
+      84,
+      88
+    ]
+  },
+  "explain": {
+    "q": "Why can dropping a very high blood pressure too fast cause harm?",
+    "check": [
+      "In chronic hypertension, cerebral autoregulation shifts to higher pressures",
+      "Organs cannot compensate for a sudden fall below the new lower limit",
+      "Without life-threatening organ damage, pressure is reduced over days to weeks with oral therapy"
+    ],
+    "rows": [
+      84,
+      88
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is it doing while you feel fine?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 44
+        },
+        {
+          "row": 94,
+          "short": "Pressure that is too high strains the blood vessels, heart, brain, kidneys and eyes. If not treated, it can raise the risk of heart disease, heart attacks, strokes, heart failure, kidney disease and vascular dementia."
+        },
+        {
+          "row": 19,
+          "short": "Primary hypertension is the most common form. It has no specific cause that can be treated, and is thought to come from genetic predisposition, environmental influences and age-related stiffening of the blood vessels.",
+          "learn": "memorise"
+        },
+        {
+          "row": 21,
+          "short": "The chance is raised by older age, close relatives with it, a Black African, Black Caribbean or South Asian ethnic background, a poor diet (especially high in salt), being overweight, smoking, too much alcohol and long-term stress."
+        }
+      ],
+      "more": [
+        {
+          "row": 45
+        },
+        {
+          "row": 95,
+          "learn": "memorise"
+        },
+        {
+          "row": 42,
+          "short": "Isolated systolic hypertension is the most common form in young adults. Its key feature is a raised cardiac output driven by an increased stroke volume (other patterns are in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Is it really high?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A diagnosis, and the management decisions that follow, should not be made on a single occasion, because blood pressure varies markedly within an individual. A hypertensive crisis is the exception."
+        },
+        {
+          "row": 10
+        },
+        {
+          "row": 9,
+          "short": "Semi-automatic devices are unreliable with abnormal heart rhythms, including bradycardia, frequent extrasystoles and atrial fibrillation. Measure manually by auscultation instead."
+        },
+        {
+          "row": 8
+        }
+      ],
+      "table": {
+        "cap": "When clinic and home disagree",
+        "head": [
+          "",
+          "Clinic reading",
+          "Home or ambulatory reading",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "White coat hypertension",
+            "High",
+            "Normal",
+            "Always use out-of-office measurements to evaluate treatment"
+          ],
+          [
+            "Masked hypertension",
+            "Normal",
+            "Raised",
+            "Base treatment decisions on out-of-office targets"
+          ]
+        ],
+        "claims": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "rule": "White coat is high in clinic and normal at home, and masked is normal in clinic and raised at home."
+      },
+      "more": [
+        {
+          "row": 5
+        },
+        {
+          "row": 7,
+          "short": "A cuff placed over clothing may overestimate blood pressure, leading to a false diagnosis of resistant hypertension."
+        },
+        {
+          "row": 13,
+          "learn": "memorise"
+        },
+        {
+          "row": 14,
+          "learn": "memorise"
+        }
+      ]
+    },
+    {
+      "h": "Is something causing it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Secondary hypertension has an identifiable cause or trigger and accounts for 5 to 10% of cases. Abnormal findings when assessing organ damage, or specific clinical features, may suggest it."
+        },
+        {
+          "row": 37,
+          "short": "Substances that may affect blood pressure include cocaine, decongestants, NSAIDs, the combined contraceptive pill, corticosteroids, liquorice and calcineurin inhibitors (listed in the full wording)."
+        },
+        {
+          "row": 39,
+          "short": "Combined oral contraceptives have a well-recognised association with hypertension, with a dose-dependent relationship with oestrogen strength. The risk is not seen with progesterone-only pills."
+        }
+      ],
+      "table": {
+        "cap": "Clues to a secondary cause",
+        "head": [
+          "Clue",
+          "Suspect"
+        ],
+        "rows": [
+          [
+            "Headaches, palpitations and hyperhidrosis with paroxysmal or sustained hypertension",
+            "Phaeochromocytoma or paraganglioma"
+          ],
+          [
+            "Interrupted breathing at night",
+            "Obstructive sleep apnoea, a leading yet underdiagnosed cause"
+          ],
+          [
+            "Radio-femoral delay and lower blood pressure in the lower limbs",
+            "Aortic coarctation, although it is usually asymptomatic"
+          ]
+        ],
+        "claims": [
+          30,
+          33,
+          34
+        ],
+        "rule": "Each of these is a cause of secondary hypertension."
+      }
+    },
+    {
+      "h": "What has it already damaged?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 46,
+          "short": "Without a urinary tract infection, albumin or blood in the urine may indicate renal parenchymal disease or organ damage from hypertension. An albumin:creatinine ratio is a more robust measure of albuminuria than a dipstick."
+        },
+        {
+          "row": 49,
+          "short": "Retinal changes are key to diagnosing malignant hypertension, so perform fundoscopy in all patients with severely raised blood pressure, with a slit lamp and pupil dilation if necessary."
+        },
+        {
+          "row": 82,
+          "short": "Organ damage from hypertension is not fully reversible, so identifying and managing young-onset hypertension promptly is important to reduce the increased lifetime risk of cardiovascular disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 47,
+          "short": "For all adults with young-onset hypertension, consider clinic and out-of-office readings, an ECG, an echocardiogram, blood tests, fundoscopy and a urine dipstick (listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "How do you bring it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 64
+        },
+        {
+          "row": 54
+        },
+        {
+          "row": 56
+        },
+        {
+          "row": 62,
+          "short": "The medicine recommended depends on factors such as how high the blood pressure is, age and ethnicity."
+        }
+      ],
+      "more": [
+        {
+          "row": 70,
+          "short": "Low-dose thiazides have no placebo-controlled randomised trial evidence of mortality or morbidity benefit. Hydrochlorothiazide should not be used in people with a history of skin cancer (warnings in the full wording)."
+        },
+        {
+          "row": 69
+        }
+      ]
+    },
+    {
+      "h": "Still high on treatment: why?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 76,
+          "short": "Pseudo-resistant hypertension commonly results from inaccurate measurement, such as an inaccurate device, wrong-sized cuff or white-coat phenomenon. Not taking the medicines is also a frequent cause."
+        },
+        {
+          "row": 38
+        },
+        {
+          "row": 66,
+          "short": "If it stays raised despite optimal triple therapy, a fourth-line drug should be added. In the PATHWAY-2 trial of three classes, spironolactone was the most effective at lowering blood pressure."
+        },
+        {
+          "row": 77,
+          "short": "If it stays above target after confirming resistant hypertension, excluding pseudo-resistant hypertension and using drug and non-drug interventions, consider referral to a hypertension specialist."
+        },
+        {
+          "row": 102
+        },
+        {
+          "row": 103
+        }
+      ],
+      "more": [
+        {
+          "row": 48,
+          "short": "Screening for a secondary cause in resistant hypertension covers history and examination, bloods, a urine dipstick, an ECG, renal imaging and excluding sleep apnoea (listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Very high: how fast should it fall?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 84,
+          "short": "In severe hypertension without life-threatening end-organ damage, reduce blood pressure over days to weeks rather than hours, with oral rather than intravenous therapy."
+        },
+        {
+          "row": 88,
+          "short": "In chronic hypertension, cerebral autoregulation shifts up to higher pressures. Organs cannot compensate for a sudden fall below the new lower limit, so low values can compromise blood flow to vital organs."
+        },
+        {
+          "row": 85,
+          "short": "A hypertensive emergency may lead to progressive life-threatening organ damage over the next few hours. It mainly includes conditions such as acute pulmonary oedema, encephalopathy and aortic dissection (listed in the full wording)."
+        },
+        {
+          "row": 86,
+          "short": "Malignant hypertension involves vascular damage from failed autoregulation, typically with a diastolic of 120 mmHg or higher. Diagnosis requires bilateral grade 3 or 4 hypertensive retinopathy."
+        },
+        {
+          "row": 89,
+          "short": "In hypertensive emergencies, management mostly begins in parallel with assessment. Drug choice mainly includes labetalol, commonly used first line, along with vasodilators."
+        },
+        {
+          "row": 101
+        }
+      ],
+      "more": [
+        {
+          "row": 90
+        },
+        {
+          "row": 79
+        },
+        {
+          "row": 104
+        }
+      ]
+    },
+    {
+      "h": "Could pregnancy change the plan?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 93,
+          "short": "With young-onset hypertension, discuss plans for pregnancy and contraception with women of childbearing potential, and the potential harm of ACE inhibitors and angiotensin II receptor antagonists in pregnancy."
+        },
+        {
+          "row": 97,
+          "short": "Women planning pregnancy who take an ACE inhibitor or ARB should be switched to a medicine with an established safety record in pregnancy, unless continued treatment is considered essential."
+        },
+        {
+          "row": 98
+        },
+        {
+          "row": 40
+        }
+      ],
+      "more": [
+        {
+          "row": 99
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A diagnosis of hypertension should not be made on a single occasion, except in a hypertensive crisis.",
+    "In severe hypertension without life-threatening end-organ damage, reduce blood pressure over days to weeks with oral therapy.",
+    "If blood pressure stays raised on treatment, inaccurate measurement and not taking the medicines are common reasons."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      84
+    ],
+    [
+      76
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    },
+    {
+      "move": "cause first",
+      "step": 7
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The readings used to diagnose hypertension and the treatment targets"
+    },
+    {
+      "t": "Which drug comes first by age and ethnicity, and the step-up order"
+    },
+    {
+      "t": "How to screen for primary aldosteronism"
+    },
+    {
+      "t": "High blood pressure that starts during pregnancy"
+    }
+  ],
+  "trim": true
+}

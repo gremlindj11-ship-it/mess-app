@@ -1,0 +1,241 @@
+{
+  "topic": "Myocarditis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers triggers, the infarct-like picture, excluding coronary disease, ECG, troponin, imaging, biopsy, rest, heart failure care, drugs to avoid, and later cardiomyopathy.",
+  "not_covered": "The gaps list how long to stop sport, the size of vaccine risk, and antiviral treatment.",
+  "idea": "Inflamed heart muscle can look exactly like a heart attack on the ECG and in the blood. Most people get better with support and rest, but the dangerous mistake is to guess which one it is.",
+  "idea_rows": [
+    12,
+    13,
+    19
+  ],
+  "predict": {
+    "q": "A young person has chest pain and a raised troponin a week after a cold. Myocarditis is likely. What still has to be ruled out promptly?",
+    "opts": [
+      "Nothing, the cold explains it",
+      "Acute coronary syndrome",
+      "Nothing, if the echo is normal"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "When suspected myocarditis presents with acute chest pain, acute coronary syndrome should be promptly excluded by coronary angiography. A normal echo does not exclude myocarditis either.",
+    "rows": [
+      10,
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why can't you call it myocarditis from the ECG and troponin, and what do you tell the patient about exercise?",
+    "check": [
+      "ECG changes may look like acute coronary syndrome, and troponin can't separate the two",
+      "Exclude acute coronary syndrome with angiography",
+      "Limit activity until symptoms have gone and remission is reached"
+    ],
+    "rows": [
+      12,
+      13,
+      10,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Chest pain, often after a cold or a stomach bug."
+        },
+        {
+          "row": 8,
+          "short": "Or breathlessness and signs of heart failure that came on fast."
+        },
+        {
+          "row": 9,
+          "short": "Fulminant means cardiogenic shock that needs drugs or a machine to support the heart."
+        },
+        {
+          "row": 29,
+          "short": "A genetic cardiomyopathy can look the same."
+        }
+      ]
+    },
+    {
+      "h": "How do you tell it from a heart attack?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "With chest pain that started suddenly, exclude acute coronary syndrome promptly, by invasive or CT angiography."
+        },
+        {
+          "row": 12,
+          "short": "ST and T wave changes may look the same, but often don't follow one artery."
+        },
+        {
+          "row": 13,
+          "short": "A raised troponin supports it, but can't tell ischaemia from inflammation."
+        },
+        {
+          "row": 11,
+          "short": "Do an ECG first, although the findings vary and aren't specific."
+        },
+        {
+          "row": 14,
+          "short": "Echo is usually the first scan. A normal one doesn't rule it out."
+        }
+      ]
+    },
+    {
+      "h": "When do you need a biopsy?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Cardiac MRI is the main non-invasive test, but biopsy is still the gold standard for what the inflammation is."
+        },
+        {
+          "row": 16,
+          "short": "In high-risk disease, or medium-risk disease that doesn't respond to treatment."
+        },
+        {
+          "row": 27,
+          "short": "In fulminant disease, a biopsy showing giant cells, eosinophils or sarcoidosis means immunosuppression."
+        },
+        {
+          "row": 17,
+          "short": "Routine viral blood tests aren't recommended. HIV, hepatitis C and Lyme disease are exceptions."
+        },
+        {
+          "row": 18,
+          "short": "Think of Lyme disease after a tick bite, or with an unexplained heart block."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Unstable? Intensive care, and think early about transfer to a specialist centre."
+        },
+        {
+          "row": 24,
+          "short": "Don't start a beta-blocker while they are decompensated or in shock."
+        },
+        {
+          "row": 19,
+          "short": "Most people get better by themselves, so treatment is mainly supportive."
+        },
+        {
+          "row": 20,
+          "short": "Limit physical activity until symptoms have gone and remission is reached, with normal inflammatory markers."
+        },
+        {
+          "row": 22,
+          "short": "If the left ventricle is weak and they are stable, use heart failure drugs."
+        },
+        {
+          "row": 25,
+          "short": "Avoid NSAIDs when the muscle is badly involved or the ventricle is weak. They still have a role when the pain is mainly pericarditis."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Activity is restricted in all forms of myocarditis because, in experimental models, exercise during active inflammation amplifies viral replication, myocardial injury and arrhythmic risk."
+        },
+        {
+          "row": 26,
+          "short": "Routine antiviral or immunosuppressive treatment is not supported in most presumed viral disease."
+        }
+      ]
+    },
+    {
+      "h": "What inflames the heart?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Mostly common viruses."
+        },
+        {
+          "row": 5,
+          "short": "Other infections, immune checkpoint inhibitors and autoimmune disease can do it too."
+        },
+        {
+          "row": 30,
+          "short": "After a COVID-19 vaccine it is rare. The infection itself carries more risk."
+        },
+        {
+          "row": 28,
+          "short": "If inflammation lingers, the heart may dilate and weaken."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Myocarditis is characterised by inflammation of the heart muscle with damage to cardiac myocytes."
+        },
+        {
+          "row": 4,
+          "short": "Triggers include infections (predominantly viral), autoimmune disorders, immune checkpoint inhibitors and mRNA vaccines."
+        },
+        {
+          "row": 6,
+          "short": "Recovery may be complete, but persistent or dysregulated immune activation results in replacement fibrosis and adverse ventricular remodelling."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Cardiomyopathy",
+          "url": "https://www.nhs.uk/conditions/cardiomyopathy/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Before you call it myocarditis, exclude acute coronary syndrome promptly, by angiography.",
+    "A normal echo doesn't rule out myocarditis.",
+    "Limit physical activity until symptoms have fully resolved."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      14
+    ],
+    [
+      20
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to stop competitive sport"
+    },
+    {
+      "t": "The size of the vaccine risk"
+    },
+    {
+      "t": "Antiviral treatment for specific viruses"
+    },
+    {
+      "t": "Children and babies"
+    },
+    {
+      "t": "Rhythm problems, blackouts and heart block, and heart monitoring in hospital"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,278 @@
+{
+  "topic": "Aortic stenosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the valve calcifies, what pressure does to the ventricle, hidden symptoms, echocardiography, why medicines do not slow it, and valve replacement.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "In aortic stenosis, calcification restricts leaflet movement, makes the valve area smaller and obstructs flow.",
+  "idea_rows": [
+    17
+  ],
+  "predict": {
+    "q": "Severe aortic stenosis, and they say they have no symptoms. What should you wonder?",
+    "opts": [
+      "Have they cut down what they do?",
+      "Is the echocardiogram wrong?",
+      "Has the valve got better?"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "People with severe aortic stenosis often limit their daily activities to avoid symptoms, so they can be mistakenly classed as having no symptoms. Exercise stress echocardiography is recommended in them.",
+    "rows": [
+      27,
+      45
+    ]
+  },
+  "explain": {
+    "q": "Why check carefully when someone with severe aortic stenosis reports no symptoms?",
+    "check": [
+      "Limiting activities to avoid symptoms can hide them",
+      "Exercise stress echocardiography can unmask symptoms or abnormal blood pressure responses",
+      "Timing of valve replacement depends on symptoms"
+    ],
+    "rows": [
+      45,
+      61
+    ]
+  },
+  "steps": [
+    {
+      "h": "What stiffens the valve?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Calcification is an active process. Damage to the valve lining, lipid build-up and inflammation activate bone-forming cells, leading to fibrosis, thickening and severe calcification (more in the full wording)."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
+        {
+          "row": 11
+        },
+        {
+          "row": 15
+        },
+        {
+          "row": 13
+        }
+      ]
+    },
+    {
+      "h": "Why is thick muscle a bad bargain?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Pressure overload thickens the heart muscle, which helps early on but raises oxygen demand without enough extra capillaries. Muscle cells die, fibrosis follows and contraction declines (more in the full wording)."
+        },
+        {
+          "row": 22
+        }
+      ],
+      "more": [
+        {
+          "row": 19
+        },
+        {
+          "row": 76
+        }
+      ]
+    },
+    {
+      "h": "No symptoms, or no stairs?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 45,
+          "short": "Because people can be mistakenly classed as having no symptoms, exercise stress echocardiography is recommended to unmask symptoms or abnormal blood pressure responses."
+        },
+        {
+          "row": 73,
+          "short": "It can lead to bleeding from the gut, skin and mucosa, partly due to acquired von Willebrand syndrome (Heyde’s syndrome). This is often relieved once the valve is replaced."
+        }
+      ],
+      "more": [
+        {
+          "row": 26
+        }
+      ]
+    },
+    {
+      "h": "How tight is it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 28
+        },
+        {
+          "row": 31
+        }
+      ],
+      "more": [
+        {
+          "row": 32
+        },
+        {
+          "row": 35,
+          "short": "The mean gradient should always be measured. It averages the whole of systole and correlates better with the peak-to-peak gradient at catheterisation."
+        },
+        {
+          "row": 46
+        },
+        {
+          "row": 36,
+          "short": "Valve area should always be calculated, particularly with very low or very high flow. Velocity and gradients vary with cardiac output, but area is more stable."
+        },
+        {
+          "row": 48
+        }
+      ]
+    },
+    {
+      "h": "Will a statin slow it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 52
+        },
+        {
+          "row": 54
+        }
+      ],
+      "more": [
+        {
+          "row": 51
+        }
+      ]
+    },
+    {
+      "h": "Open surgery or a catheter?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 61,
+          "short": "In symptomatic severe aortic stenosis, valve replacement is advocated. Once the valve is classified as severe, the timing depends on the development of symptoms."
+        },
+        {
+          "row": 53
+        },
+        {
+          "row": 63
+        },
+        {
+          "row": 66,
+          "short": "Balloon valvuloplasty does not give long-term improvement, as the valve can narrow again. It is a bridge to replacement for high-risk patients needing urgent intervention."
+        }
+      ],
+      "table": {
+        "cap": "Two ways to replace the valve",
+        "head": [
+          "",
+          "Surgical (SAVR)",
+          "Transcatheter (TAVR)"
+        ],
+        "rows": [
+          [
+            "How",
+            "Open-heart surgery that removes the calcified leaflets",
+            "A stented valve delivered through a catheter and expanded inside the native valve"
+          ],
+          [
+            "Who",
+            "The most common treatment for severe calcific disease",
+            "First for inoperable or high-risk patients, now common in lower-risk patients too"
+          ],
+          [
+            "Watch for",
+            "Thrombosis with mechanical valves, and calcification of bioprosthetic valves",
+            "Paravalvular leak and conduction abnormalities"
+          ]
+        ],
+        "claims": [
+          55,
+          56,
+          57,
+          58,
+          70
+        ],
+        "rule": "SAVR removes the calcified leaflets, and TAVR expands a new valve inside them."
+      },
+      "more": [
+        {
+          "row": 70,
+          "short": "Frequent complications of TAVR include malpositioning, coronary obstruction, paravalvular leak, thrombosis and conduction abnormalities (more in the full wording)."
+        },
+        {
+          "row": 78
+        },
+        {
+          "row": 67
+        },
+        {
+          "row": 69
+        },
+        {
+          "row": 77
+        },
+        {
+          "row": 71,
+          "short": "Conduction abnormalities after TAVR can be caused by tissue damage as the valve is deployed. Balloon-expandable valves generally need pacemakers less often than self-expanding ones."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "People with severe aortic stenosis can be mistakenly classed as having no symptoms, because they limit activities.",
+    "Medicines have not been shown to slow the progression of calcific aortic stenosis.",
+    "In symptomatic severe aortic stenosis, valve replacement is advocated."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      51
+    ],
+    [
+      61
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 6
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The echo numbers for mild, moderate and severe"
+    },
+    {
+      "t": "Low-flow, low-gradient disease"
+    },
+    {
+      "t": "The murmur and pulse"
+    },
+    {
+      "t": "How long each type of valve lasts"
+    }
+  ],
+  "trim": true
+}

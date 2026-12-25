@@ -1,0 +1,246 @@
+{
+  "topic": "Typhoid",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how typhoid spreads, the slow fever, blood cultures, antibiotics and resistance, perforation, carriers and vaccination.",
+  "not_covered": "The gaps list the first-choice antibiotic for the UK, stool clearance schedules and treatment of long-term carriers.",
+  "idea": "Typhoid is swallowed in contaminated food or water, but the gut symptoms often come late. First comes a fever that climbs over days.",
+  "idea_rows": [
+    3,
+    6,
+    8
+  ],
+  "predict": {
+    "q": "Someone back from Pakistan has had a fever climbing for a week, a headache and a cough. Which test do you want most?",
+    "opts": [
+      "A Widal test",
+      "Blood cultures, before antibiotics",
+      "A stool culture alone"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Blood cultures are the investigation of choice, ideally taken before antibiotics. The Widal test can be falsely positive.",
+    "rows": [
+      12,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why do you want blood cultures before antibiotics in suspected typhoid?",
+    "check": [
+      "Blood cultures are the investigation of choice",
+      "They are best taken before antibiotics",
+      "The Widal test can be falsely positive"
+    ],
+    "rows": [
+      12,
+      15
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it get in?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 30,
+          "short": "It is caused by Salmonella enterica serovar Typhi."
+        },
+        {
+          "row": 3,
+          "short": "It is swallowed, in food or water contaminated by someone who is ill or a chronic carrier."
+        },
+        {
+          "row": 4,
+          "short": "It crosses the gut wall, survives inside macrophages, and spreads in the blood to the liver, spleen, bone marrow and gallbladder."
+        }
+      ]
+    },
+    {
+      "h": "How does it show itself?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Ask about travel. In the UK, most people with typhoid have recently been to India, Pakistan or Bangladesh."
+        },
+        {
+          "row": 6,
+          "short": "A high temperature that may climb slowly over days, with headache, cough, aches and poor appetite."
+        },
+        {
+          "row": 7,
+          "short": "It can cause constipation."
+        },
+        {
+          "row": 8,
+          "short": "Tummy pain and diarrhoea are common, but usually come after the other symptoms."
+        },
+        {
+          "row": 9,
+          "short": "Some have light-pink spots on the upper body. They can be hard to see on black or brown skin."
+        },
+        {
+          "row": 11,
+          "short": "Rose spots, a slow pulse and constipation were uncommon in a UK study, so don't wait for them."
+        },
+        {
+          "row": 28,
+          "short": "The symptoms aren't specific: malaria, dengue, flu and TB can look the same."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Typhoid is described as causing enlargement of the spleen and relative bradycardia, meaning a pulse slower than expected for the fever."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Blood cultures, ideally before any antibiotics."
+        },
+        {
+          "row": 14,
+          "short": "They can still miss it, and antibiotics already taken make that more likely."
+        },
+        {
+          "row": 13,
+          "short": "Blood, stool and urine are all tested."
+        },
+        {
+          "row": 15,
+          "short": "Be wary of the Widal test. Other bacteria can turn it positive."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "With antibiotics."
+        },
+        {
+          "row": 17,
+          "short": "Get advice from microbiology or infectious diseases. Resistance is increasingly common, so confirm the sensitivities."
+        },
+        {
+          "row": 21,
+          "short": "It is notifiable: doctors and laboratories must report it."
+        },
+        {
+          "row": 22,
+          "short": "People who work with food, in healthcare or with young children may have to stay off until stool tests are clear."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "In one hospital study of typhoid, ceftriaxone was the antibiotic most often used, followed by azithromycin."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Ulcers in Peyer's patches may bleed or perforate, especially without treatment."
+        },
+        {
+          "row": 20,
+          "short": "Sudden worsening tummy pain, black or dark red stool, or vomiting blood: 999 or A&E."
+        },
+        {
+          "row": 25,
+          "short": "Symptoms sometimes come back after treatment, and need treating again."
+        },
+        {
+          "row": 32,
+          "short": "Treated, but getting worse, not getting better, or it has come back: NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "A few people recover but go on spreading it long afterwards."
+        },
+        {
+          "row": 27,
+          "short": "In carriers it lives mainly in the gallbladder."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Untreated typhoid can cause internal bleeding or peritonitis."
+        },
+        {
+          "row": 24,
+          "short": "It may progress to intestinal perforation, hepatitis and septicaemia."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell a traveller?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Have the vaccine before a high-risk trip. It doesn't always protect, so food and hand hygiene still matter."
+        },
+        {
+          "row": 19,
+          "short": "Unwell after travelling to an area with typhoid: get urgent help from NHS 111, even if vaccinated."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Typhoid fever",
+          "url": "https://www.nhs.uk/conditions/typhoid-fever/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever after travel: ask where they went.",
+    "Blood cultures before antibiotics.",
+    "Sudden worse tummy pain or blood: 999 or A&E."
+  ],
+  "remember_rows": [
+    [
+      5,
+      6
+    ],
+    [
+      12
+    ],
+    [
+      20
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "First-choice antibiotic for the UK"
+    },
+    {
+      "t": "Stool clearance schedules"
+    },
+    {
+      "t": "Treating long-term carriers"
+    }
+  ],
+  "trim": true
+}
