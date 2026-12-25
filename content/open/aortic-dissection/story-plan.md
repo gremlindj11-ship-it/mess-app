@@ -8,7 +8,7 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 2. **The one idea.** Where the split is decides the treatment (4, 22).
 3. **Shape.** Mechanism, then recognising it, the heart attack trap, treating it, who is at risk.
 4. **Mixed up with.** Acute coronary syndrome (17, 45, 46).
-5. **Often got wrong.** Labelling it acute coronary syndrome: a mistake clinicians make (46, 53), not a student study.
+5. **Often got wrong.** Labelling it acute coronary syndrome: a mistake clinicians make (46), not a student study.
 6. **Arbitrary lists.** None.
 7. **Pictures or tables.** One table: type A beside type B (4, 10, 22).
 8. **Not told by the agreed rows.** How often each sign appears (11, 12, 18), test accuracy (14, 16), target heart rate (20) and time to surgery (23). CT (15) is disputed.
