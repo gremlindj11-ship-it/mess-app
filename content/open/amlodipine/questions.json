@@ -1,0 +1,213 @@
+{
+ "topic": "Amlodipine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amlodipine-sba-swelling",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is it the drug?",
+   "stem": "A 61-year-old woman has had swelling of both ankles for three weeks, worse by evening, and facial flushing. She takes five medicines, all started in the past two months: amlodipine, ramipril, indapamide, bisoprolol and atorvastatin. She is not breathless. Her jugular venous pressure is not raised, and her kidney function, urine dipstick, albumin and BNP are normal.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Amlodipine",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Ankle swelling with flushing is the typical pattern of a dihydropyridine calcium channel blocker."
+    },
+    {
+     "t": "Indapamide",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    }
+   ],
+   "idea": "Dihydropyridine calcium channel blockers may cause flushing and peripheral oedema."
+  },
+  {
+   "id": "amlodipine-sba-verapamil",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What does it do?",
+   "stem": "A 57-year-old man with high blood pressure asks why his amlodipine is not the same as the verapamil his brother takes for a fast heart rhythm. Both are calcium channel blockers. His own pulse is 78 beats per minute and regular.",
+   "task": "Which statement best explains the difference?",
+   "options": [
+    {
+     "t": "Amlodipine mainly relaxes vessels; verapamil slows cardiac conduction",
+     "role": "key",
+     "rows": [
+      4,
+      3
+     ]
+    },
+    {
+     "t": "Amlodipine mainly slows cardiac conduction; verapamil relaxes vessels",
+     "role": "do not",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "This is the wrong way round."
+    },
+    {
+     "t": "Amlodipine and verapamil differ in strength but not in their action",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "They act on the same channel but with different main effects."
+    },
+    {
+     "t": "Amlodipine blocks calcium entry; verapamil blocks beta receptors",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Both block L-type calcium channels."
+    },
+    {
+     "t": "Amlodipine is a non-dihydropyridine; verapamil is a dihydropyridine",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Amlodipine is the dihydropyridine; verapamil is not."
+    }
+   ],
+   "idea": "Dihydropyridines such as amlodipine mainly relax vessels, whereas non-dihydropyridines slow cardiac conduction and contraction."
+  },
+  {
+   "id": "amlodipine-sba-counsel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Before you prescribe",
+   "stem": "A 68-year-old man is about to start amlodipine for high blood pressure. He takes simvastatin, levothyroxine, metformin, lansoprazole and paracetamol. His kidney and liver function are normal.",
+   "task": "Which of his medicines most needs review before he starts amlodipine?",
+   "options": [
+    {
+     "t": "Simvastatin",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Metformin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Lansoprazole",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    }
+   ],
+   "idea": "Simvastatin may not mix well with amlodipine."
+  },
+  {
+   "id": "amlodipine-sba-who",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Before you prescribe",
+   "stem": "A 79-year-old woman has high blood pressure and a GP is choosing a first medicine. She has eczema and a dry cough from a past course of ramipril. An echocardiogram last month, done for a murmur, showed a narrowed aortic valve. Her pulse is 74 beats per minute and her blood pressure is 164/88 mmHg.",
+   "task": "Which finding is the main reason for caution with amlodipine?",
+   "options": [
+    {
+     "t": "Heart valve disease",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Cough with ramipril",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Ramipril is a different class; the caution is for reactions to amlodipine or a similar medicine."
+    },
+    {
+     "t": "Her history of eczema",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "Severe skin reactions are rare, and eczema is not on the list of reasons for caution."
+    },
+    {
+     "t": "Normal pulse rate",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "Amlodipine mainly relaxes vessels, and a normal pulse is not a reason for caution."
+    },
+    {
+     "t": "Raised systolic pressure",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "High blood pressure is the reason to use amlodipine; low blood pressure is the caution."
+    }
+   ],
+   "idea": "Amlodipine may not be suitable for people with heart valve disease such as narrowed valves."
+  }
+ ]
+}

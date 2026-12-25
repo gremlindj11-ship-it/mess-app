@@ -1,0 +1,328 @@
+{
+ "topic": "Pre-eclampsia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "preecl-sba-asthma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you bring the blood pressure down?",
+   "stem": "A 33-year-old woman at 35 weeks of pregnancy has pain under her right ribs and feels sick. Her blood pressure is 158/104 mmHg, with protein in her urine. Her platelets are 68 x 10⁹/L, her ALT is five times normal and her blood film shows broken red cells. Her glucose and clotting tests are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "HELLP syndrome",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Acute fatty liver of pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Broken red cells, a raised ALT and low platelets with high blood pressure fit HELLP."
+    },
+    {
+     "t": "Obstetric cholestasis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "High blood pressure with protein in the urine points to a form of pre-eclampsia."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Her liver test and red cells are abnormal too."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This would not explain her blood pressure, urine protein and broken red cells."
+    }
+   ],
+   "idea": "HELLP syndrome (haemolysis, elevated liver enzymes and low platelets) is a variant of severe pre-eclampsia."
+  },
+  {
+   "id": "preecl-sba-magtox",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you prevent a seizure?",
+   "stem": "A 29-year-old woman has had a severe headache since yesterday, with flashing lights. She gave birth six days ago without an epidural. Her blood pressure was normal in pregnancy and is now 164/108 mmHg, with protein in her urine. The headache does not change with posture, and she has no weakness.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pre-eclampsia",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Migraine with aura",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "New high blood pressure with protein in the urine points to pre-eclampsia."
+    },
+    {
+     "t": "Post-dural puncture headache",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "She had no epidural, and the headache does not change with posture."
+    },
+    {
+     "t": "Tension-type headache",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Severe headache with flashing lights can be a symptom of pre-eclampsia."
+    },
+    {
+     "t": "Subarachnoid haemorrhage",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "High blood pressure and protein in the urine soon after birth fit pre-eclampsia."
+    }
+   ],
+   "idea": "Pre-eclampsia sometimes develops in the days or weeks after birth."
+  },
+  {
+   "id": "preecl-sba-gesthtn",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you make the diagnosis?",
+   "stem": "A 26-year-old woman in her first pregnancy attends a routine appointment at 31 weeks. Her blood pressure is 146/94 mmHg, and similar when repeated later that day. It was 112/70 mmHg at booking. She feels well and has mild ankle swelling. Urine shows no protein. Platelets, kidney and liver tests are normal, and fetal growth is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Gestational hypertension",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16,
+      17
+     ],
+     "why": "This needs proteinuria, organ dysfunction or uteroplacental dysfunction as well; swelling is not essential to it and is often normal."
+    },
+    {
+     "t": "Eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a seizure in a woman with pre-eclampsia, and she has had none."
+    },
+    {
+     "t": "HELLP syndrome",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This means haemolysis, elevated liver enzymes and low platelets; her blood tests are normal."
+    },
+    {
+     "t": "Normal pregnancy change",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "The swelling may be normal, but newly raised blood pressure is not explained by normal pregnancy."
+    }
+   ],
+   "idea": "New high blood pressure alone, in a pregnant woman whose pressure was normal before, is gestational hypertension."
+  },
+  {
+   "id": "preecl-sba-eclampsia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you prevent a seizure?",
+   "stem": "A 35-year-old woman has a generalised seizure at home five days after giving birth. She had complained of a headache and flashing lights that morning. In hospital her blood pressure is 172/110 mmHg and her urine contains protein. She has no history of epilepsy. Brain imaging and blood glucose are normal.",
+   "task": "Which medicine is most appropriate to prevent another seizure?",
+   "options": [
+    {
+     "t": "Magnesium sulfate",
+     "role": "key",
+     "rows": [
+      35,
+      25,
+      6
+     ]
+    },
+    {
+     "t": "Diazepam",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Magnesium sulfate has proved more effective in eclampsia, with fewer side effects."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Magnesium sulfate has proved more effective in eclampsia, with fewer side effects."
+    },
+    {
+     "t": "Nifedipine",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      35
+     ],
+     "why": "This treats high blood pressure; it is not the medicine used to prevent eclamptic seizures."
+    },
+    {
+     "t": "Calcium gluconate",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This is the antidote if magnesium causes toxicity; it does not prevent seizures."
+    }
+   ],
+   "idea": "Magnesium sulfate prevents recurrent seizures in eclampsia and is more effective than phenytoin and diazepam."
+  },
+  {
+   "id": "preecl-sba-growth",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What goes wrong in the placenta?",
+   "stem": "A 33-year-old woman at 30 weeks has new high blood pressure and proteinuria. Ultrasound shows a baby that is small for its age, with evidence of poor blood flow through the placenta.",
+   "task": "Which change best explains the baby's poor growth?",
+   "options": [
+    {
+     "t": "Failed remodelling of the spiral arteries",
+     "role": "key",
+     "rows": [
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Excessive widening of the spiral arteries",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The spiral arteries stay narrow and high resistance; widening is what should happen in normal placental development."
+    },
+    {
+     "t": "Deep trophoblast invasion of the arteries",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Trophoblast invasion is too shallow in pre-eclampsia, not too deep."
+    },
+    {
+     "t": "Raised free placental growth factor",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "sFlt-1 binds placental growth factor, so less of it reaches its receptors."
+    },
+    {
+     "t": "Overactive vasodilatory pathways",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Vasodilatory pathways are inhibited in pre-eclampsia."
+    }
+   ],
+   "idea": "In pre-eclampsia, the spiral arteries fail to remodel, and the poor uteroplacental circulation can result in fetal growth restriction."
+  },
+  {
+   "id": "preecl-sba-aspirin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who is at risk?",
+   "stem": "A 34-year-old woman is seen at 9 weeks of pregnancy. She has type 1 diabetes, and her last pregnancy ended with birth at 32 weeks because of severe pre-eclampsia. Her blood pressure today is 118/72 mmHg and her urine is clear.",
+   "task": "What is the most appropriate treatment to lower her risk in this pregnancy?",
+   "options": [
+    {
+     "t": "Daily low-dose aspirin",
+     "role": "key",
+     "rows": [
+      28,
+      13,
+      29
+     ]
+    },
+    {
+     "t": "Daily oral labetalol",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This treats hypertension in pregnancy; her blood pressure is normal."
+    },
+    {
+     "t": "Daily oral methyldopa",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This treats hypertension in pregnancy; her blood pressure is normal."
+    },
+    {
+     "t": "Magnesium sulfate infusion",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      28
+     ],
+     "why": "This prevents seizures once pre-eclampsia is present; it is not used to prevent the disease."
+    },
+    {
+     "t": "An ACE inhibitor",
+     "role": "do not",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "This is contraindicated in pregnancy because it may be toxic to the fetus."
+    }
+   ],
+   "idea": "In women seen as at high risk of pre-eclampsia, daily low-dose aspirin from early pregnancy is the most effective way to prevent it."
+  }
+ ]
+}
