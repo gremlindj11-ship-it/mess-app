@@ -1,0 +1,170 @@
+{
+  "topic": "Gout",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers how uric acid causes gout, triggers, infection as the dangerous look-alike, treating a flare, and preventing the next one.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Gout is a form of arthritis that causes abrupt and severe pain in a joint.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Gout has been quiet for months on uric acid tablets. Can they stop?",
+    "opts": [
+      "No, keep taking them even without symptoms",
+      "Yes, tablets are only for flares",
+      "Yes, once the pain has gone"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Uric acid-lowering medication should be taken regularly even when symptoms resolve. Gout can recur more often without treatment.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why keep taking uric acid-lowering medicine when gout is quiet?",
+    "check": [
+      "Excess uric acid causes gout and may form crystals around the joints",
+      "Gout can recur within months or after years",
+      "Repeated untreated attacks may damage joints"
+    ],
+    "rows": [
+      9,
+      11,
+      15
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does a joint suddenly explode?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11
+        },
+        {
+          "row": 13,
+          "short": "A flare may be triggered by a febrile illness, excessive alcohol or a very large meal, dehydration, a joint injury or certain medicines (more in the full wording)."
+        },
+        {
+          "row": 12,
+          "short": "Gout sometimes runs in families and is more common in men, particularly with age. Risk may be higher with alcohol, diuretics, ACE inhibitors, kidney problems and more (listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Big toe only?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The main features are sudden severe joint pain, usually in the big toe but also possible in other joints, and hot, swollen, red skin over it (redness may be harder to notice on brown or black skin)."
+        }
+      ]
+    },
+    {
+      "h": "Could it be infected instead?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Seek urgent help if pain is worsening, there is a very high temperature or shivering, or the person feels sick or cannot eat. These can indicate a joint infection."
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 20
+        }
+      ]
+    },
+    {
+      "h": "What stops the pain now?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "What stops the next one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Gout can recur within months or after years. Frequent attacks or high uric acid may require uric acid-lowering medication, taken regularly even when symptoms resolve."
+        },
+        {
+          "row": 15,
+          "short": "Repeated untreated attacks over a long period may cause joint damage, hard lumps called tophi, kidney stones and, rarely, chronic arthritis (more in the full wording)."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gout",
+          "url": "https://www.nhs.uk/conditions/gout/"
+        }
+      ],
+      "more": [
+        {
+          "row": 14
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Uric acid-lowering medication for gout should be taken regularly even when symptoms resolve.",
+    "Sudden joint pain with a very high temperature can indicate a joint infection needing urgent care.",
+    "Gout is usually in the big toe, but is possible in many other joints."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      5
+    ],
+    [
+      3
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which flare medicine to choose in kidney or heart disease"
+    },
+    {
+      "t": "Which medicine lowers uric acid, and when to start it"
+    },
+    {
+      "t": "What joint fluid shows under the microscope"
+    },
+    {
+      "t": "How long an untreated attack lasts"
+    },
+    {
+      "t": "Whether uric acid can be normal during a flare"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,210 @@
+{
+  "topic": "Faltering growth",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what faltering growth means, its causes, the growth pattern, history and examination, choosing tests, feeding support and safeguarding.",
+  "not_covered": "The gaps list the centile thresholds, how often to reweigh and the choice of feeds.",
+  "idea": "The child isn't growing as expected. Weight suffers first, and it can be the first sign of a disease.",
+  "idea_rows": [
+    11,
+    12
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Weight drops first, then length, then head size. Learning and immunity can suffer."
+        },
+        {
+          "row": 12,
+          "short": "It may be the first sign of a disease, so take it seriously."
+        },
+        {
+          "row": 20,
+          "short": "Child looks well? It may be normal: small parents, or a late growth spurt."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Crossing centile lines is a reason to talk to a health visitor."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Most commonly it is too little food for what they need, usually from a feeding problem or a short illness."
+        },
+        {
+          "row": 31,
+          "short": "Disease is rare in a child who is otherwise well."
+        },
+        {
+          "row": 8,
+          "short": "Less often, a disease can cut how much they eat: trouble swallowing, heart or lung disease, cancer, cerebral palsy."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Mostly it isn't a disease. It is too little food for what they need."
+        },
+        {
+          "row": 9,
+          "short": "Or they lose it: vomiting, coeliac disease, cystic fibrosis."
+        },
+        {
+          "row": 10,
+          "short": "Or they burn more: infection and inflammation."
+        }
+      ]
+    },
+    {
+      "h": "How do you look into it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Weight for their age and sex is used most, but length or height is crucial too."
+        },
+        {
+          "row": 16,
+          "short": "The story and an examination usually sort it: family, illness, diet, money."
+        },
+        {
+          "row": 17,
+          "short": "Look for signs of disease, neglect and missing vitamins."
+        },
+        {
+          "row": 18,
+          "short": "Otherwise well? Check for a urine infection and coeliac disease."
+        },
+        {
+          "row": 19,
+          "short": "Vomiting, a cough or diarrhoea that won't stop: more tests."
+        }
+      ]
+    },
+    {
+      "h": "How do you help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Breastfeeding should be supported: check the technique and the supply."
+        },
+        {
+          "row": 24,
+          "short": "Formula: check it is made up properly."
+        },
+        {
+          "row": 25,
+          "short": "Trouble at home behind it? Regular meals, no grazing, few distractions."
+        }
+      ]
+    },
+    {
+      "h": "What can't you miss?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Neglect should always be considered, above all if plans aren't followed or things get worse."
+        },
+        {
+          "row": 26,
+          "short": "Alarm signs? They should be in hospital."
+        },
+        {
+          "row": 28,
+          "short": "Feeding a malnourished child again can cause refeeding syndrome, by any route."
+        },
+        {
+          "row": 29,
+          "short": "Later: short stature, and trouble at school."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Your baby's weight and height",
+          "url": "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Always consider neglect.",
+    "Is the formula made up properly?",
+    "Small parents can mean a small, healthy child."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The number of centile lines crossed that should start an assessment"
+    },
+    {
+      "t": "How often to reweigh a child whose growth is faltering"
+    },
+    {
+      "t": "Which high-energy feeds are used and when tube feeding starts"
+    },
+    {
+      "t": "Which alarm signs mean hospital"
+    },
+    {
+      "t": "Who to tell, and how, when you suspect neglect: see Non-accidental injury"
+    }
+  ],
+  "predict": {
+    "q": "A baby isn't gaining enough weight, but is otherwise well. How many tests do they need?",
+    "opts": [
+      "Few: check for a urine infection and coeliac disease",
+      "Lots, to find the disease",
+      "None at all"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A child who is otherwise well needs few tests beyond checking for a urine infection and coeliac disease. More are for those with other symptoms.",
+    "rows": [
+      18,
+      19
+    ]
+  },
+  "explain": {
+    "q": "Which tests for faltering growth in a child who is otherwise well?",
+    "check": [
+      "Urine infection",
+      "Coeliac disease",
+      "More only if there are other symptoms"
+    ],
+    "rows": [
+      18,
+      19
+    ]
+  },
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      24
+    ],
+    [
+      20
+    ]
+  ],
+  "trim": true
+}

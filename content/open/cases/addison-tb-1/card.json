@@ -1,0 +1,274 @@
+{
+ "id": "addison-tb-1",
+ "writer": "claude",
+ "title": "Shock that would not lift",
+ "missedInRealLife": true,
+ "source": {
+  "cite": "Mohamed H, Attia AM, John HT et al. Think Addison's Disease: Disseminated Tuberculosis Presenting With Adrenal Crisis in a Young Male Patient. Cureus. 2025. doi:10.7759/cureus.94091.",
+  "licence": "CC BY 4.0",
+  "via": "GTAgentClinic (CC BY 4.0)",
+  "url": "https://doi.org/10.7759/cureus.94091"
+ },
+ "patient": {
+  "name": "Vikram Rao",
+  "initials": "VR",
+  "age": 42,
+  "sex": "M",
+  "intro": "Brought in after collapsing suddenly at his GP's clinic.",
+  "rows": [
+   2
+  ],
+  "clock": "10:20"
+ },
+ "obs": {
+  "hr": "110",
+  "bp": "70/40",
+  "gcs": "13",
+  "high": [
+   "hr",
+   "bp",
+   "gcs"
+  ],
+  "text": "Heart rate 110, blood pressure 70/40, Glasgow Coma Scale 13.",
+  "rows": [
+   3
+  ]
+ },
+ "ask": [
+  {
+   "id": "today",
+   "group": "complaint",
+   "label": "What happened today?",
+   "say": "I collapsed at my GP's.",
+   "note": "Collapsed suddenly at his GP's clinic.",
+   "key": false,
+   "rows": [
+    2
+   ]
+  },
+  {
+   "id": "faint",
+   "group": "complaint",
+   "label": "Any blackouts before this?",
+   "say": "Yesterday I blacked out twice at home, both times when I was standing.",
+   "note": "Two brief blackouts at home the day before, while standing.",
+   "key": true,
+   "rows": [
+    11
+   ]
+  },
+  {
+   "id": "lately",
+   "group": "complaint",
+   "label": "How have you been lately?",
+   "say": "For over two years I've had night sweats, low-grade fevers on and off, and I'm always tired. I've lost over 20 kilos in the last three months.",
+   "note": "Over two years of intermittent night sweats, low-grade fevers and fatigue. Lost over 20 kg in three months.",
+   "key": true,
+   "rows": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "more",
+   "group": "complaint",
+   "label": "Anything else?",
+   "say": "I've gone off my food, I get dizzy, I've got a cough that's dry, then productive, and the night sweats soak me.",
+   "note": "Anorexia, episodic dizziness, alternating dry and productive cough, drenching night sweats.",
+   "key": true,
+   "rows": [
+    10
+   ]
+  },
+  {
+   "id": "admits",
+   "group": "history",
+   "label": "Been in hospital before?",
+   "say": "In March 2024 I was in hospital with pneumonia.",
+   "note": "Admitted March 2024 with community-acquired pneumonia; IV antibiotics, no adrenal testing.",
+   "key": false,
+   "rows": [
+    9
+   ]
+  },
+  {
+   "id": "pmh",
+   "group": "history",
+   "label": "Any health problems?",
+   "say": "Low iron, and low B12 that needed injections. I stick strictly to a vegan diet with no lactose.",
+   "note": "Iron-deficiency anaemia, B12 deficiency (injections), strict vegan, lactose-free diet.",
+   "key": false,
+   "rows": [
+    12
+   ]
+  },
+  {
+   "id": "steroids",
+   "group": "meds",
+   "label": "Any steroid medicines?",
+   "say": "No, I don't take steroids.",
+   "note": "Denies corticosteroid use.",
+   "key": true,
+   "rows": [
+    13
+   ]
+  },
+  {
+   "id": "immune",
+   "group": "history",
+   "label": "Anything wrong with your immune system?",
+   "say": "Not that I know of. No HIV.",
+   "note": "No known HIV or other immunosuppressive condition.",
+   "key": false,
+   "rows": [
+    14
+   ]
+  },
+  {
+   "id": "family",
+   "group": "family",
+   "label": "Any illness in the family?",
+   "say": "My dad died young. They said it was bronchopneumonia.",
+   "note": "Father died young of \"bronchopneumonia\" (possible undiagnosed TB).",
+   "key": true,
+   "rows": [
+    15
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "skin",
+   "region": "skin",
+   "label": "Skin and mouth",
+   "res": "Thin and wasted, with bronzed pigmentation on sun-exposed skin, palm creases, knuckles and inside the cheeks.",
+   "key": true,
+   "rows": [
+    4
+   ]
+  },
+  {
+   "id": "perf",
+   "region": "hands",
+   "label": "Hands and capillary refill",
+   "res": "Cool hands and feet, slow capillary refill. He is in shock.",
+   "key": true,
+   "rows": [
+    5
+   ]
+  },
+  {
+   "id": "chest",
+   "region": "chest",
+   "label": "Heart, neck veins and belly",
+   "res": "No focal sign of infection. Heart sounds fast but normal, JVP low, abdomen soft with no organomegaly.",
+   "key": true,
+   "rows": [
+    6
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "bloods",
+   "group": "bloods",
+   "label": "Sodium, potassium, glucose, blood count",
+   "wait": 30,
+   "res": "Sodium 106 mmol/L, potassium 5.6 mmol/L, glucose 3.1 mmol/L, haemoglobin 82 g/L.",
+   "flag": "Abnormal",
+   "key": true,
+   "rows": [
+    16
+   ]
+  },
+  {
+   "id": "cortisol",
+   "group": "bloods",
+   "label": "Random cortisol",
+   "wait": 120,
+   "res": "102 nmol/L, supporting primary adrenal insufficiency.",
+   "flag": "Low",
+   "key": true,
+   "rows": [
+    17
+   ]
+  },
+  {
+   "id": "ct",
+   "group": "imaging",
+   "label": "CT head, chest, abdomen and pelvis",
+   "wait": 90,
+   "res": "A cavitating opacity in the right upper lobe, and both adrenal glands abnormal, consistent with subacute adrenalitis.",
+   "key": false,
+   "rows": [
+    18
+   ]
+  },
+  {
+   "id": "sputum",
+   "group": "other",
+   "label": "Sputum smear and culture",
+   "wait": 600,
+   "res": "Smear negative for acid-fast bacilli; culture grew M. tuberculosis after a week.",
+   "key": false,
+   "rows": [
+    19
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "id": "icu",
+   "label": "Intensive care registrar",
+   "say": "Tell me what you've found and what you think is going on."
+  }
+ ],
+ "dx": {
+  "options": [
+   "Septic shock from pneumonia",
+   "Adrenal crisis (Addison's disease)",
+   "Cardiogenic shock",
+   "Pulmonary embolism",
+   "Dehydration"
+  ],
+  "right": 1,
+  "text": "Low sodium, high potassium, low glucose and low blood pressure together raised suspicion of adrenal insufficiency, the low cortisol supported primary adrenal insufficiency, and the cause was disseminated TB with tuberculous adrenalitis.",
+  "rows": [
+   21,
+   17,
+   23
+  ]
+ },
+ "dispo": {
+  "options": [
+   {
+    "id": "hydro",
+    "label": "IV hydrocortisone now"
+   },
+   {
+    "id": "abx",
+    "label": "More fluids and antibiotics"
+   }
+  ],
+  "right": "hydro",
+  "text": "His blood pressure had not responded to antibiotics, fluids and vasopressors, and an urgent dose of IV hydrocortisone led to marked haemodynamic improvement.",
+  "rows": [
+   20,
+   22
+  ]
+ },
+ "real": {
+  "text": "The first team suspected septic shock and gave antibiotics and fluids, but his blood pressure did not respond and he needed vasopressors. The low sodium, high potassium, low glucose and low blood pressure then raised suspicion of adrenal insufficiency, and IV hydrocortisone brought a marked improvement. The cause was disseminated TB.",
+  "rows": [
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "learn": [
+  {
+   "topic": "Addison's disease"
+  }
+ ]
+}
