@@ -1,0 +1,254 @@
+{
+  "topic": "Atrial flutter",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "an open-access review paper",
+  "covers": "It covers the flutter circuit, reading the ECG, emergency cardioversion, class IC drugs, ablation, rate control and stroke prevention.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Atrial flutter is caused by an electrical circuit in the atria that keeps re-exciting itself. In typical flutter, the circuit originates from the cavotricuspid isthmus.",
+  "idea_rows": [
+    6,
+    14
+  ],
+  "predict": {
+    "q": "The pulse is irregular. Can it still be atrial flutter?",
+    "opts": [
+      "Yes, because the degree of atrioventricular block can vary",
+      "No, flutter always gives a regular pulse",
+      "No, an irregular pulse always means atrial fibrillation"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Different degrees of atrioventricular block can produce irregular ventricular rates, so the ECG diagnosis should be based on atrial rather than ventricular activity.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why can the pulse be irregular in atrial flutter?",
+    "check": [
+      "Different degrees of atrioventricular block can produce irregular ventricular rates",
+      "So the ECG diagnosis is based on atrial rather than ventricular activity"
+    ],
+    "rows": [
+      22
+    ]
+  },
+  "steps": [
+    {
+      "h": "What goes round in a circle?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 13,
+          "short": "The cavotricuspid isthmus has a crucial role as the circuit’s slow-conduction zone, making it highly vulnerable to conduction block (more in the full wording)."
+        }
+      ],
+      "table": {
+        "cap": "Two types of flutter",
+        "head": [
+          "",
+          "Typical",
+          "Atypical"
+        ],
+        "rows": [
+          [
+            "Circuit",
+            "Originates from the cavotricuspid isthmus",
+            "Does not depend on the cavotricuspid isthmus, and can be in either atrium"
+          ],
+          [
+            "Who gets it",
+            "The most prevalent macroreentrant arrhythmia",
+            "Usually people with previous cardiac surgery or ablation, congenital heart disease, atrial fibrosis or cardiomyopathy"
+          ]
+        ],
+        "claims": [
+          6,
+          8,
+          9
+        ],
+        "rule": "Typical flutter depends on the cavotricuspid isthmus, and atypical flutter does not."
+      },
+      "more": [
+        {
+          "row": 12,
+          "short": "The circuit has two barriers that help it start and keep going: behind, the crista terminalis continuing into the Eustachian valve; in front, the tricuspid annulus."
+        },
+        {
+          "row": 7,
+          "short": "Typical flutter is counterclockwise when the wavefront crosses the cavotricuspid isthmus, goes up the septum and down the anterolateral right atrial wall. Clockwise (reverse) is less common."
+        },
+        {
+          "row": 15,
+          "short": "Some authors think a line of block between the two vena cava is fundamental to starting and maintaining flutter, and that episodes of atrial fibrillation can trigger it."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it, and how does it feel?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Mainly palpitations, breathlessness and weakness, and less often chest pain, syncope and hypotension. These typically result from the increased ventricular response."
+        },
+        {
+          "row": 17,
+          "short": "Known risk factors include advanced age, alcohol, hypertension, diabetes, chronic obstructive pulmonary disease and high-intensity sports."
+        }
+      ],
+      "more": [
+        {
+          "row": 24
+        },
+        {
+          "row": 16,
+          "short": "Findings thought to come from atrial remodelling are often seen: a more dilated right atrium, a long P wave, sinus-node dysfunction, and lower voltage and conduction speed."
+        },
+        {
+          "row": 33,
+          "short": "Less common risk factors include obesity, thyrotoxicosis, sleep apnoea, acute pericarditis, pulmonary disease, pulmonary thromboembolism and a recent myocardial infarction."
+        }
+      ]
+    },
+    {
+      "h": "The pulse is irregular: can it be flutter?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 22
+        },
+        {
+          "row": 27,
+          "short": "When flutter is hard to recognise, especially with one-to-one conduction, intravenous adenosine can help. It increases atrioventricular block, so the flutter waves are easier to see."
+        }
+      ],
+      "more": [
+        {
+          "row": 10
+        },
+        {
+          "row": 21,
+          "short": "Atypical flutter shows absent P waves and uniform flutter waves. Unlike typical flutter, an isoelectric line may appear if conduction is significantly delayed (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Unstable: what works?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "With haemodynamic instability due to a rapid ventricular response, the preferred technique is synchronised cardioversion, a highly effective and safe method of rhythm control."
+        },
+        {
+          "row": 25,
+          "short": "If flutter has lasted 48 hours or more, before cardioversion it is essential either to anticoagulate for at least 3 weeks or to rule out left atrial thrombus with transoesophageal echo."
+        },
+        {
+          "row": 41,
+          "short": "If acute rate control is needed and electrical cardioversion isn't an option, verapamil, diltiazem, digoxin, IV beta-blockers or amiodarone may be used. High doses or combinations are usually needed."
+        },
+        {
+          "row": 34,
+          "short": "Avoid verapamil and diltiazem in severe heart failure (class III or IV). Use caution in sinus node disease, second or third-degree atrioventricular block, pre-excitation, hypotension and more (full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Why can flecainide speed the pulse up?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Class IC flutter can conduct one-to-one and greatly increase the ventricular response, so an atrioventricular nodal blocking drug is usually recommended alongside a class IC drug."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Flecainide and propafenone can promote typical flutter. They slow atrial conduction more than they prolong refractoriness, which helps atrial fibrillation activity become organised."
+        }
+      ]
+    },
+    {
+      "h": "Can you cure it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38
+        },
+        {
+          "row": 31,
+          "short": "Radiofrequency ablation is the treatment of choice for rhythm control. Consider it after the first symptomatic episode, because flutter often recurs and ablation has high success with few complications."
+        },
+        {
+          "row": 32,
+          "short": "Flutter triggered by a reversible condition, such as pneumonia or hyperthyroidism, is an exception to considering ablation after the first symptomatic episode."
+        },
+        {
+          "row": 40
+        },
+        {
+          "row": 37
+        }
+      ],
+      "more": [
+        {
+          "row": 36,
+          "short": "Atrioventricular node ablation with a pacemaker is reserved for people whose medical treatment has failed or is not tolerated and who are not candidates for isthmus ablation."
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 23
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Class IC atrial flutter can conduct one-to-one, so an atrioventricular nodal blocking drug is usually prescribed alongside the class IC drug.",
+    "In atrial flutter with haemodynamic instability due to a rapid ventricular response, the preferred technique is synchronised cardioversion.",
+    "Measures to prevent thromboembolism in atrial flutter are the same as for atrial fibrillation."
+  ],
+  "remember_rows": [
+    [
+      30
+    ],
+    [
+      26
+    ],
+    [
+      38
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The atrial and ventricular rates seen on the ECG"
+    },
+    {
+      "t": "Anticoagulation before cardioversion"
+    },
+    {
+      "t": "Which drug to use for rate control"
+    },
+    {
+      "t": "How the CHA2DS2-VASc score is used"
+    },
+    {
+      "t": "What flutter waves look like on the ECG"
+    }
+  ],
+  "trim": true
+}

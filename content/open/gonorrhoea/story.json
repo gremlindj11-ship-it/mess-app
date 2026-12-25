@@ -1,0 +1,236 @@
+{
+  "topic": "Gonorrhoea",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers symptoms by site, silent infection, spread to the blood, eyes and pelvis, choosing tests, why ceftriaxone is the last first-line single drug, and follow-up.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Gonorrhoea is a sexually transmitted infection passed on through sex without a condom. It is treated with antibiotics and can cause serious health problems if untreated.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "You suspect gonorrhoea and don’t yet know the sensitivities. Can one drug still be used first line?",
+    "opts": [
+      "Yes, but only ceftriaxone",
+      "Yes, any class used before",
+      "No, no single drug is left"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Neisseria gonorrhoeae has developed resistance to all current and previously used classes of antibiotics for it. Ceftriaxone is the only remaining option for treating it first line with a single drug before sensitivities are known.",
+    "rows": [
+      35
+    ]
+  },
+  "explain": {
+    "q": "Why is ceftriaxone the only single drug left first line for gonorrhoea?",
+    "check": [
+      "Resistance has developed to all classes of antibiotics used against it",
+      "So ceftriaxone is the only single-drug option before sensitivities are known"
+    ],
+    "rows": [
+      35
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where can it hide?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3
+        },
+        {
+          "row": 20
+        }
+      ],
+      "table": {
+        "cap": "What each site may show",
+        "head": [
+          "Site",
+          "What it may cause"
+        ],
+        "rows": [
+          [
+            "Vagina",
+            "Yellow or greenish discharge, burning on passing urine, lower abdominal pain and, rarely, bleeding between periods"
+          ],
+          [
+            "Penis",
+            "Burning on passing urine, discharge and sore testicles"
+          ],
+          [
+            "Anus",
+            "Pain, itching and discharge"
+          ],
+          [
+            "Throat",
+            "A sore throat"
+          ],
+          [
+            "Eyes",
+            "Red, painful eyes with discharge"
+          ]
+        ],
+        "claims": [
+          4,
+          5,
+          6
+        ],
+        "rule": "No symptoms at a site does not mean no infection there."
+      }
+    },
+    {
+      "h": "What if it gets into the blood?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16
+        },
+        {
+          "row": 7,
+          "short": "Red, itchy or painful eyes, a fever, joint pain or swelling, or a bumpy, spotty or blotchy rash can signal a more serious infection, which needs an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 17
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Untreated, it can cause conjunctivitis, pelvic inflammatory disease (which can lead to infertility if not treated), and infection in the testicles or prostate."
+        },
+        {
+          "row": 22
+        }
+      ]
+    },
+    {
+      "h": "Which test can you trust?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 25
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 26,
+          "short": "Microscopy is useful in men with symptoms, but is less sensitive for the cervix or outside the genital area, and needs confirmation by culture or molecular testing."
+        }
+      ]
+    },
+    {
+      "h": "Why is there only one drug left?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Neisseria gonorrhoeae has developed resistance to all antibiotic classes used against it. Ceftriaxone is the only first-line option as a single drug before sensitivities are known."
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 27,
+          "short": "Culture and susceptibility testing should be requested for suspected or documented treatment failure, disseminated infection and surveillance, although NAAT is commonly used for detection."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Several harmless throat Neisseria species hold resistance genes. These can easily pass to gonococci during a throat infection without symptoms, or even a temporary colonisation after oral sex."
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 10
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it coming back?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 23
+        }
+      ],
+      "more": [
+        {
+          "row": 32
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gonorrhoea",
+          "url": "https://www.nhs.uk/conditions/gonorrhoea/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Not everyone with gonorrhoea gets symptoms, and infections outside the genital area are often without them.",
+    "Ceftriaxone is the only remaining option for treating gonorrhoea first line with a single drug before sensitivities are known.",
+    "Current and recent sexual partners of someone with gonorrhoea need testing."
+  ],
+  "remember_rows": [
+    [
+      3,
+      20
+    ],
+    [
+      35
+    ],
+    [
+      12
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The dose of ceftriaxone"
+    },
+    {
+      "t": "What disseminated infection looks like"
+    },
+    {
+      "t": "When culture must be sent"
+    },
+    {
+      "t": "When to repeat the test after treatment"
+    }
+  ],
+  "trim": true
+}

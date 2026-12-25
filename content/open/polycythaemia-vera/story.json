@@ -1,0 +1,241 @@
+{
+  "topic": "Polycythaemia vera",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the JAK2 change, symptoms, thrombosis, secondary and apparent erythrocytosis, blood tests, erythropoietin, venesection, aspirin, cytoreductive treatment, pregnancy, myelofibrosis and leukaemia.",
+  "not_covered": "The gaps list diagnostic cut-offs, the haematocrit target, survival figures and newer interferons.",
+  "idea": "Too many red cells make the blood thick, so it moves slowly and clots. The first question is whether the marrow is at fault, or something else is telling it to work harder.",
+  "idea_rows": [
+    6,
+    3,
+    10,
+    13
+  ],
+  "predict": {
+    "q": "Someone on a diuretic has a high haematocrit but a normal number of red cells. What is going on?",
+    "opts": [
+      "Polycythaemia vera",
+      "Too little plasma",
+      "Too much erythropoietin"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Apparent erythrocytosis is a normal red cell count with too little plasma, often caused by being overweight, smoking, alcohol or medicines such as diuretics.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "What are the three reasons for a raised haematocrit?",
+    "check": [
+      "Too little plasma, with a normal red cell count",
+      "A condition that raises erythropoietin",
+      "A marrow that makes too many red cells, usually from a JAK2 change"
+    ],
+    "rows": [
+      12,
+      13,
+      3
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does thick blood do?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Headache, blurred vision, red skin, tiredness, gout, and itching, especially after a bath."
+        },
+        {
+          "row": 10,
+          "short": "It can cause a deep vein thrombosis or a pulmonary embolism."
+        },
+        {
+          "row": 11,
+          "short": "It raises the risk of heart attack and stroke."
+        },
+        {
+          "row": 8,
+          "short": "In polycythaemia vera, feel for a big spleen."
+        },
+        {
+          "row": 9,
+          "short": "Sometimes a routine blood test is the only clue."
+        }
+      ]
+    },
+    {
+      "h": "Is it the marrow, or something else?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A blood test for the red cell count and haematocrit."
+        },
+        {
+          "row": 12,
+          "short": "A normal red cell count with too little plasma: think of weight, smoking, alcohol or diuretics."
+        },
+        {
+          "row": 14,
+          "short": "Raised by something else: lung disease with low oxygen, or a kidney problem such as kidney cancer."
+        },
+        {
+          "row": 16,
+          "short": "A haematologist can test for the JAK2 change and scan the abdomen."
+        },
+        {
+          "row": 30,
+          "short": "In polycythaemia vera, erythropoietin is usually low."
+        },
+        {
+          "row": 4,
+          "short": "Platelets and white cells may be high as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Secondary: an underlying condition increases erythropoietin, the kidney hormone that stimulates red cell production."
+        },
+        {
+          "row": 18,
+          "short": "In the diagnosis of polycythaemia vera (PV), bone marrow morphologic assessment is encouraged, in order to distinguish PV from JAK2-mutated essential thrombocythaemia (ET) and obtain cytogenetic information, which has recently been shown to be prognostically relevant."
+        },
+        {
+          "row": 17,
+          "short": "Serum erythropoietin is expected to be subnormal in more than 85% of patients with polycythaemia vera."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Venesection is the simplest and quickest way to bring the red cells down."
+        },
+        {
+          "row": 31,
+          "short": "Everyone with polycythaemia vera needs it, with daily low-dose aspirin unless contraindicated."
+        },
+        {
+          "row": 23,
+          "short": "High risk means a past clot or advanced age."
+        },
+        {
+          "row": 24,
+          "short": "High risk, or symptoms: add a medicine to slow the marrow, usually hydroxycarbamide."
+        },
+        {
+          "row": 25,
+          "short": "Hydroxycarbamide should not be taken by anyone who is pregnant or trying to be."
+        },
+        {
+          "row": 26,
+          "short": "Interferon can be used in pregnancy, though its side effects may be unpleasant."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Daily low-dose aspirin may be prescribed to help prevent blood clots."
+        },
+        {
+          "row": 27,
+          "short": "A JAK2 inhibitor may be considered for prolonged itching or marked splenomegaly after other drugs fail."
+        },
+        {
+          "row": 21,
+          "short": "Venesection in polycythaemia vera must keep the haematocrit below 45%."
+        },
+        {
+          "row": 19,
+          "short": "All patients with polycythaemia vera (PV) require phlebotomy to keep haematocrit below 45% and once-daily low-dose aspirin, in the absence of contraindications."
+        }
+      ]
+    },
+    {
+      "h": "Why does the marrow do this?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "A change in the JAK2 gene, usually, makes it produce too many red cells."
+        },
+        {
+          "row": 5,
+          "short": "It isn't usually inherited, and mostly comes later in life."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Polycythaemia vera is a rare, slow-growing type of blood cancer."
+        }
+      ]
+    },
+    {
+      "h": "What can it turn into?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Sometimes the marrow scars (myelofibrosis). Rarely, it becomes acute myeloid leukaemia."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Life expectancy can be slightly lower than normal."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Erythrocytosis",
+          "url": "https://www.nhs.uk/conditions/polycythaemia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A normal red cell count with a high haematocrit can mean too little plasma.",
+    "Polycythaemia vera is usually caused by a change in the JAK2 gene.",
+    "Hydroxycarbamide should not be taken in pregnancy."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      3
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Haemoglobin and haematocrit cut-offs for diagnosis"
+    },
+    {
+      "t": "The haematocrit target and how often to venesect"
+    },
+    {
+      "t": "The age that marks high risk"
+    },
+    {
+      "t": "Newer interferons"
+    }
+  ],
+  "trim": true
+}
