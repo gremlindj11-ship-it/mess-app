@@ -2538,12 +2538,10 @@ const STORIES = {
           ['High-risk acute PE', 'Organ support and prompt reperfusion with thrombolysis or percutaneous or surgical thrombectomy'],
           ['Intermediate-risk PE', 'Mainly systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy. Routine systemic thrombolysis is not recommended.'],
           ['Low-risk PE', 'In selected patients, outpatient treatment appears safe when PESI, sPESI or Hestia criteria identify low risk and there is no right ventricular dysfunction']], src: 'Leidi 2022; Machanahalli 2022', rule: 'High-risk acute PE calls for prompt reperfusion. Intermediate-risk PE is managed mainly with systemic anticoagulation. Outpatient care appears safe in selected PE identified as low risk by PESI, sPESI or Hestia if there is no right ventricular dysfunction.' } },
-      { h: 'Recovery and prevention', section: 'Complications', rows: [46, 59, 60, 62], bridge: 'Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.', pts: [
+      { h: 'Recovery and prevention', section: 'Complications', rows: [46, 60, 62], bridge: 'Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.', pts: [
         'Someone with a pulmonary embolism should make a full recovery if it is spotted and treated early [NHS]',
         { t: 'PE risk can be lowered. If someone is in hospital being treated for another condition, their team should help lower their risk of DVT. [NHS]', full: 'The risk of a pulmonary embolism can be lowered, and if someone is staying in hospital being treated for another condition, their medical team should help reduce the risk of them getting deep vein thrombosis (DVT)' },
-        'To reduce the risk of deep vein thrombosis (DVT) when travelling, people should not sit for long periods without moving or drink lots of alcohol [NHS]'],
-        more: [
-        'Pulmonary embolism (PE) is the third most frequent cardiovascular disease and is associated with a high mortality burden, accounting for approximately 300,000 deaths in Europe every year [Leidi 2022]'] }
+        'To reduce the risk of deep vein thrombosis (DVT) when travelling, people should not sit for long periods without moving or drink lots of alcohol [NHS]'] }
     ],
     remember: [
       'A pulmonary embolism obstructs a pulmonary artery and mostly comes from clot material dislodged from the lower limbs.',

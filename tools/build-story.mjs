@@ -90,14 +90,7 @@ function build(dir) {
   // Rows held by the numbers check (a dose, threshold or time window with no second source; consensus.csv says "held") come
   // out of the story by themselves: their points go, and so does any table, flow, guess-first or explain item resting on one,
   // and any step left with no points. The big idea and the closing lines cannot lose a row quietly: they must be rewritten.
-  // "trim": true in story.json (24 Dec 2026): a story written before its facts were checked goes ahead on the agreed ones. A row two
-  // checkers have not agreed is left out the same way as a held one, and comes back by itself once it is agreed (then the story is read again).
-  // "wait_rows": [n] in story.json: an agreed row whose story line two checkers have not read yet. It stays out of a live story until they have; then take it off the list.
-  const isHeld = (r) => cons.get(r) === 'held' || (st.wait_rows || []).includes(r) || (st.trim === true && cons.has(r) && cons.get(r) !== 'agreed'), heldUsed = [];
-  if (st.trim === true) { // a closing line that names no row but mostly repeats a left-out one goes with it
-    const words = (t) => new Set((String(t || '').toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.replace(/(ies|es|s|ed|ing)$/, ''))), out = claims.filter((c, i) => isHeld(i + 2)).map(c => words([c.subject, c.relation, c.object].join(' ')));
-    const gone = (st.remember || []).map((t, i) => ((st.remember_rows || [])[i] || []).some(isHeld) || (w => w.length > 2 && out.some(b => w.filter(x => b.has(x)).length >= w.length * 0.75))([...words(t)]));
-    if (gone.some(Boolean)) { st.remember = st.remember.filter((t, i) => !gone[i]); if (st.remember_rows) st.remember_rows = st.remember_rows.filter((t, i) => !gone[i]); } }
+  const isHeld = (r) => cons.get(r) === 'held', heldUsed = [];
   // "Show me where" (Sofia, 15 Dec): a reason or hook names the topic and row it points to, and every point in a learn story
   // carries its row, so the app jumps by row rather than by matching text. A memorise point shows its trick only once the trick
   // has passed two checker families (trickcheck.<name>.csv, read against the trick as it stands) and none of them disputes it.
