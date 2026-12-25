@@ -7,7 +7,7 @@
    "id": "dka-sba-dipstick",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Proving it",
+   "story_step": "Checking glucose and ketones",
    "stem": "A 24-year-old woman with type 1 diabetes has had two days of vomiting and abdominal pain and has missed several insulin doses. Her breathing is deep and fast. Capillary glucose is 26 mmol/L. A urine dipstick is negative for ketones.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "dka-sba-slow-ketones",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Proving it",
+   "story_step": "Checking glucose and ketones",
    "stem": "A 31-year-old man is being treated for diabetic ketoacidosis. After several hours he feels much better, and his venous pH and blood beta-hydroxybutyrate are both improving. His urine dipstick still shows strongly positive ketones.",
    "task": "What best explains the urine result?",
    "options": [
@@ -116,7 +116,7 @@
    "id": "dka-sba-potassium",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Watch the potassium",
+   "story_step": "Watch the potassium and the glucose",
    "stem": "A 19-year-old man with diabetic ketoacidosis has a serum potassium of 4.6 mmol/L before treatment. Intravenous fluids are running and an insulin infusion is about to start.",
    "task": "What should the team expect to happen to his potassium?",
    "options": [
@@ -224,7 +224,7 @@
    "id": "dka-sba-venous",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Proving it",
+   "story_step": "Checking glucose and ketones",
    "stem": "A 28-year-old man with type 1 diabetes has suspected diabetic ketoacidosis. Capillary glucose is 24 mmol/L and blood ketones are high. He is alert, his oxygen saturation is 99% on air and he has no lung disease.",
    "task": "What is the most practical way to assess his acidosis?",
    "options": [
@@ -279,7 +279,7 @@
    "id": "dka-sba-first-treatment",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "First treatment",
+   "story_step": "Treatment in hospital",
    "stem": "A 35-year-old woman with type 1 diabetes has confirmed diabetic ketoacidosis. She has dry mucous membranes and a postural drop in blood pressure. Her serum potassium result is not back yet.",
    "task": "What is the most appropriate first treatment?",
    "options": [
@@ -336,7 +336,7 @@
    "id": "dka-sba-euglycaemic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Proving it",
+   "story_step": "Checking glucose and ketones",
    "stem": "A 29-year-old woman with type 1 diabetes is 26 weeks pregnant. She has vomited for three days and eaten almost nothing, but has kept taking some insulin. Capillary glucose is 8.9 mmol/L. Blood ketones are high and venous pH is 7.18. Lactate, urea and lipase are normal. She does not drink alcohol.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -391,7 +391,7 @@
    "id": "dka-sba-abdomen",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "First treatment",
+   "story_step": "Treatment in hospital",
    "stem": "A 44-year-old man is treated for diabetic ketoacidosis. On arrival he had generalised abdominal tenderness. Twelve hours later his ketones and pH are normal, but his abdomen is still tender, now mainly in the right lower quadrant.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -441,101 +441,6 @@
     }
    ],
    "idea": "Abdominal tenderness that persists after DKA is treated may be the acute abdominal process that precipitated it."
-  },
-  {
-   "id": "dka-data-high-potassium",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "Watch the potassium",
-   "stem": "A 19-year-old man with type 1 diabetes has been vomiting for a day. He ran out of insulin three days ago. He is drowsy and breathing deeply. His creatinine is normal. These are his results on arrival, before any treatment.",
-   "task": "What best explains his potassium result?",
-   "options": [
-    {
-     "t": "Acidosis and lack of insulin",
-     "role": "key",
-     "rows": [
-      46
-     ]
-    },
-    {
-     "t": "Loss of fluid in the urine",
-     "role": "elsewhere",
-     "rows": [
-      17
-     ],
-     "why": "Osmotic diuresis causes a loss of electrolytes, which does not explain a high potassium."
-    },
-    {
-     "t": "Ketones changing into acetoacetate",
-     "role": "elsewhere",
-     "rows": [
-      35
-     ],
-     "why": "This happens as ketoacidosis resolves, and affects the urine ketone test. He has not been treated yet."
-    },
-    {
-     "t": "Insulin given too quickly",
-     "role": "elsewhere",
-     "rows": [
-      47
-     ],
-     "why": "Insulin lowers the serum potassium. He has not had any yet."
-    },
-    {
-     "t": "Fatty acids reaching the liver",
-     "role": "elsewhere",
-     "rows": [
-      27
-     ],
-     "why": "This is how the ketones are made. It is not why the potassium is high."
-    }
-   ],
-   "idea": "People with diabetic ketoacidosis who have acidosis and lack insulin have mild to moderate hyperkalaemia. Insulin treatment then lowers the potassium.",
-   "data": [
-    {
-     "test": "pH (venous)",
-     "value": "7.08",
-     "unit": "",
-     "normal": "7.35–7.45",
-     "flag": "low"
-    },
-    {
-     "test": "Bicarbonate",
-     "value": "7",
-     "unit": "mmol/L",
-     "normal": "22–26",
-     "flag": "low"
-    },
-    {
-     "test": "Glucose",
-     "value": "29",
-     "unit": "mmol/L",
-     "normal": "4.0–7.0",
-     "flag": "high"
-    },
-    {
-     "test": "Blood ketones",
-     "value": "6.4",
-     "unit": "mmol/L",
-     "normal": "under 0.6",
-     "flag": "high"
-    },
-    {
-     "test": "Potassium",
-     "value": "5.9",
-     "unit": "mmol/L",
-     "normal": "3.5–5.3",
-     "flag": "high"
-    },
-    {
-     "test": "Sodium",
-     "value": "134",
-     "unit": "mmol/L",
-     "normal": "133–146",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 19-year-old man with type 1 diabetes has been vomiting for a day. He ran out of insulin three days ago. He is drowsy and breathing deeply. His creatinine is normal. These are his results on arrival, before any treatment. RESULTS: pH (venous) 7.08 (normal 7.35–7.45); Bicarbonate 7 mmol/L (normal 22–26); Glucose 29 mmol/L (normal 4.0–7.0); Blood ketones 6.4 mmol/L (normal under 0.6); Potassium 5.9 mmol/L (normal 3.5–5.3); Sodium 134 mmol/L (normal 133–146)."
   }
  ]
 }

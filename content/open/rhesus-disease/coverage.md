@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 6.**
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 6.**
 - Checklist items: 18. **With an agreed statement: 4.** Partly: 0. Written but not agreed: 13. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8418802 | 2 | 0 |
 | nhs-miscarriage | 1 | 0 |
 | nhs-ectopic-pregnancy-treatment | 1 | 1 |
-| pmc7006196 | 3 | 0 |
+| pmc7006196 | 2 | 0 |
 | pmc10583489 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Blood group and antibody screening | written, not agreed | 13 |
 | 9 | Investigations | Fetal RhD testing from the mother's blood | agreed | 14, 15 |
 | 10 | Management | Anti-D prophylaxis and sensitising events | agreed | 17, 18, 19, 20 |
-| 11 | Management | Timing and limits of anti-D | written, not agreed | 21, 22, 23, 30 |
+| 11 | Management | Timing and limits of anti-D | written, not agreed | 21, 22, 23 |
 | 12 | Investigations | Monitoring a sensitised pregnancy | written, not agreed | 24 |
 | 13 | Confused with | ABO incompatibility | written, not agreed | 16, 29 |
 | 14 | Management | Intrauterine transfusion and early birth | agreed | 25, 26 |

@@ -39,7 +39,6 @@
 // "writer" is the model that wrote story.json. It never checks its own story (tools/ai-factcheck.mjs --story).
 //
 // "tag" and "tags" are only for sources without NICE-style numbers: the source tag shown is "<tag> <tags[row]>".
-import { fileURLToPath } from 'node:url';
 import { unread as notRead } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -51,7 +50,7 @@ import { takeawayState } from './takeaway.mjs';
 import { repeats } from './repeats.mjs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-const TOOLS = fileURLToPath(new URL('.', import.meta.url));
+const TOOLS = new URL('.', import.meta.url).pathname;
 
 const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); };
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };

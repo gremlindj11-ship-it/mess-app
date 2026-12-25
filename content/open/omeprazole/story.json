@@ -1,200 +1,111 @@
 {
   "topic": "Omeprazole",
-  "shape": "drug",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how omeprazole lowers acid, its uses, the side effects of long-term use, its interaction with clopidogrel, magnesium checks, and how to think about stopping.",
   "not_covered": "The gaps list doses, which other PPI to choose, and how to lower the dose step by step.",
-  "idea": "Omeprazole blocks the very last step in making stomach acid. That is why it works so well, and why long use can cost you B12, iron and magnesium.",
+  "idea": "Omeprazole blocks the last step in making stomach acid, and most of its long-term problems need review rather than alarm.",
   "idea_rows": [
     3,
-    12,
-    10
+    23
   ],
-  "predict": {
-    "q": "A patient has taken omeprazole for years and now has cramps and palpitations. Which blood test might explain it?",
-    "opts": [
-      "Magnesium",
-      "Calcitonin",
-      "Troponin"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "Long-term PPIs can lower magnesium, and low magnesium can cause tetany, seizures and ventricular arrhythmia. It may creep up and be missed.",
-    "rows": [
-      8
-    ]
-  },
-  "explain": {
-    "q": "Why might someone on long-term omeprazole need their magnesium checked?",
-    "check": [
-      "PPIs reduce how much magnesium the gut absorbs",
-      "Low magnesium can cause tetany, seizures and arrhythmia",
-      "It may start quietly and be missed"
-    ],
-    "rows": [
-      8,
-      10
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Omeprazole is a proton pump inhibitor (PPI) that lowers stomach acid.",
       "pts": [
         {
           "row": 3,
-          "short": "It blocks the hydrogen-potassium pump, the final step in acid secretion. It is stronger and lasts longer than an H2 blocker."
+          "short": "PPIs block the hydrogen-potassium ATPase, the final step in acid secretion, more strongly and for longer than histamine-receptor antagonists."
         },
         {
           "row": 4,
-          "short": "It is a prodrug: it needs acid to switch it on, inside the parietal cells."
+          "short": "They are prodrugs that need acid to activate them in the parietal cells."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "Omeprazole treats or prevents acid-related conditions.",
       "pts": [
         {
           "row": 2,
-          "short": "Ulcers, heartburn and reflux, and with antibiotics to clear Helicobacter pylori."
+          "short": "Uses include stomach ulcers, heartburn, gastro-oesophageal reflux disease and, with antibiotics, Helicobacter pylori infection."
         },
         {
           "row": 5,
-          "short": "To prevent and treat ulcers from NSAIDs, and for Zollinger-Ellison syndrome."
-        },
-        {
-          "row": 25,
-          "short": "Consider one for someone on warfarin or a DOAC who is at high risk of a gut bleed, above all if they have bled before."
+          "short": "PPIs also prevent and treat ulcers linked with non-steroidal anti-inflammatory drugs."
         },
         {
           "row": 21,
-          "short": "It can hide the symptoms of something serious, such as stomach cancer."
+          "short": "Omeprazole can hide the symptoms of serious conditions such as stomach cancer."
         }
-      ],
-      "bridge": "Less acid means less damage, so think of anything acid makes worse."
+      ]
     },
     {
-      "h": "What goes wrong with long use?",
-      "section": "Complications",
+      "h": "Side effects",
+      "bridge": "Common side effects of omeprazole include headache, stomach pain and a change in bowel habit.",
       "pts": [
         {
           "row": 8,
-          "short": "Low magnesium: tiredness, tetany, delirium, seizures or a ventricular arrhythmia. It may creep up and be missed."
+          "short": "Rarely, PPIs cause low magnesium, with fatigue, tetany, delirium, seizures or ventricular arrhythmia."
         },
         {
           "row": 12,
-          "short": "Low B12 and low iron, because acid is needed to free one and convert the other."
-        },
-        {
-          "row": 15,
-          "short": "More gut infections, particularly C. difficile."
+          "short": "With less acid, long-term use may lead to vitamin B12 and iron deficiency."
         },
         {
           "row": 13,
-          "short": "A modestly higher risk of hip, wrist or spine fracture, mainly in older people on high doses for a long time."
+          "short": "The risk of hip, wrist or spine fracture may rise modestly, mainly in older people taking high doses for a long time."
+        },
+        {
+          "row": 15,
+          "short": "PPIs are strongly associated with gut infections, particularly Clostridioides difficile."
         },
         {
           "row": 16,
-          "short": "Acute interstitial nephritis: PPIs are among the most common drug causes."
+          "short": "They are a common cause of acute interstitial nephritis."
         },
         {
           "row": 17,
-          "short": "A rash on sun-exposed skin with joint pain: consider lupus, and consider stopping the PPI unless it is essential."
-        },
-        {
-          "row": 31,
-          "short": "Symptoms getting worse, or not getting better: see a GP."
-        }
-      ],
-      "bridge": "Acid does useful jobs too. Take it away for long enough and they stop getting done.",
-      "more": [
-        {
-          "row": 6,
-          "short": "In the short term: headache, stomach pain, nausea, wind, and constipation or diarrhoea."
-        },
-        {
-          "row": 14,
-          "short": "People taking PPIs who are at risk of osteoporosis should have an adequate intake of vitamin D and calcium and be treated as guidelines advise."
+          "short": "If skin lesions appear on sun-exposed skin with joint pain, consider subacute cutaneous lupus erythematosus."
         }
       ]
     },
     {
-      "h": "What should you not mix it with?",
-      "section": "Management",
+      "h": "Interactions",
+      "bridge": "Some medicines may not mix well with omeprazole.",
       "pts": [
         {
           "row": 19,
-          "short": "Clopidogrel: omeprazole may weaken its antiplatelet effect."
+          "short": "PPIs, especially omeprazole, may weaken the antiplatelet effect of clopidogrel."
         },
         {
           "row": 10,
-          "short": "Diuretics: they lower magnesium too, through the kidney."
-        },
-        {
-          "row": 11,
-          "short": "Expecting long use, especially with digoxin or a diuretic? Consider magnesium before starting and from time to time."
+          "short": "Diuretics also lower magnesium, so the two together can add up."
         },
         {
           "row": 20,
-          "short": "Check for warfarin, digoxin, phenytoin, diazepam, St John's wort and some HIV medicines as well."
-        }
-      ],
-      "more": [
-        {
-          "row": 18,
-          "short": "Omeprazole may not be suitable for people with a past serious reaction to a PPI, a kidney or liver condition, or osteoporosis."
+          "short": "Others include digoxin, warfarin, diazepam, phenytoin and St John's Wort."
         }
       ]
     },
     {
-      "h": "When do you stop it?",
-      "section": "Management",
+      "h": "Monitoring and stopping",
+      "bridge": "Once the first course of a PPI is complete, consider lowering or stopping it.",
       "pts": [
         {
-          "row": 23,
-          "short": "Once the first course is done, consider a lower dose, using it on demand, or stopping."
+          "row": 11,
+          "short": "For long-term use, especially with digoxin or a diuretic, consider measuring magnesium before starting and from time to time."
         },
         {
           "row": 22,
-          "short": "Stopping after long use can bring acid back with a rebound."
+          "short": "Stopping after long-term use can cause rebound acid hypersecretion."
         },
         {
           "row": 24,
-          "short": "Reasons to keep it: Barrett's oesophagus, severe oesophagitis, recurrent ulcers or bleeding, or Zollinger-Ellison syndrome."
-        }
-      ],
-      "more": [
-        {
-          "row": 9,
-          "short": "In most reported cases, low magnesium from a PPI improved after replacing magnesium and stopping the PPI."
-        }
-      ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 30,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 29,
-          "short": "Possible anaphylaxis: call 999."
-        },
-        {
-          "row": 28,
-          "short": "A serious side effect other than anaphylaxis: call NHS 111."
-        },
-        {
-          "row": 27,
-          "short": "Taken more than it says on the packet, leaflet or prescription: get help from NHS 111."
-        },
-        {
-          "row": 26,
-          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+          "short": "Key reasons to continue include Barrett's oesophagus, severe oesophagitis and recurrent ulcers or bleeding."
         }
       ],
       "read_more": [
@@ -206,23 +117,9 @@
     }
   ],
   "remember": [
-    "It blocks the last step in making acid.",
-    "Long use: think magnesium, B12, iron, bones and C. difficile.",
-    "Omeprazole may weaken clopidogrel."
-  ],
-  "remember_rows": [
-    [
-      3
-    ],
-    [
-      8,
-      12,
-      13,
-      15
-    ],
-    [
-      19
-    ]
+    "Consider checking magnesium in long-term use, especially with digoxin or a diuretic.",
+    "Omeprazole may weaken the effect of clopidogrel.",
+    "Stopping after long-term use can cause rebound acid."
   ],
   "moves": [
     {
@@ -240,6 +137,5 @@
     {
       "t": "How to lower the dose step by step"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -5,175 +5,146 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers ulcer, bowel and oesophageal perforation: sudden pain, free gas on imaging, resuscitation with antibiotics, and surgery.",
   "not_covered": "The gaps list resuscitation targets, choice of antibiotic and details of oesophageal repair.",
-  "idea": "A hole lets the gut leak. In the belly that can cause peritonitis. Around the oesophagus, it inflames and infects the chest.",
+  "idea": "Sudden severe pain with peritonitis suggests perforation; resuscitate, give antibiotics, scan and call the surgeons at once.",
   "idea_rows": [
-    8,
-    10
+    11,
+    20,
+    26,
+    27,
+    28
   ],
   "steps": [
     {
-      "h": "What do you see?",
+      "h": "What makes a hole",
+      "bridge": "A perforation lets gut contents leak, which can cause peritonitis or mediastinitis.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In the stomach and duodenum, the main factors include non-steroidal anti-inflammatory drugs, steroids, smoking and Helicobacter pylori."
+        },
+        {
+          "row": 3,
+          "short": "In Western countries, most small bowel perforations are due to unrecognised ischaemia or inflammatory bowel disease such as Crohn's."
+        },
+        {
+          "row": 6,
+          "short": "In the oesophagus, the cause is most often iatrogenic."
+        },
+        {
+          "row": 9,
+          "short": "In Boerhaave syndrome, a sudden rise in pressure, most often from vomiting, ruptures the oesophagus."
+        }
+      ]
+    },
+    {
+      "h": "Sudden pain",
+      "bridge": "Gastroduodenal perforation usually starts with sudden abdominal pain.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 39,
-          "short": "A stomach ulcer, and now severe tummy pain or a tummy that hurts to touch: 999 or A&E."
-        },
-        {
-          "row": 11,
-          "short": "Sudden tummy pain."
-        },
-        {
           "row": 12,
-          "short": "The tummy may be soft if the leak has sealed."
+          "short": "Peritonitis may be minimal or absent, particularly when the leak is contained or sealed."
         },
         {
           "row": 13,
-          "short": "In someone sedated or unconscious, there may be nothing to see."
+          "short": "In someone unconscious or sedated, lack of signs may obscure a perforated stress ulcer."
         },
         {
           "row": 14,
-          "short": "Bloods don't prove it. White cells, acid and amylase are usually up."
-        },
-        {
-          "row": 38,
-          "short": "Peritonitis: tummy pain, a very high temperature, a fast heart and passing much less urine."
+          "short": "A raised white cell count, metabolic acidosis and raised amylase are usually associated with perforation, but are not specific."
         }
       ]
     },
     {
       "h": "Vomiting, then chest pain",
+      "bridge": "Boerhaave syndrome can be mistaken for a heart attack or a dissection.",
       "section": "Presentation",
       "pts": [
         {
           "row": 15,
-          "short": "Vomiting, chest pain and air under the skin of the neck: the oesophagus has torn (Boerhaave syndrome)."
-        },
-        {
-          "row": 19,
-          "short": "Mallory-Weiss: more blood, less pain."
-        },
-        {
-          "row": 41,
-          "short": "That tear doesn't go through the whole wall. It is mostly harmless and heals by itself."
+          "short": "The specific picture is vomiting, chest pain and subcutaneous emphysema in the neck."
         },
         {
           "row": 18,
-          "short": "It can look like a heart attack, pulmonary embolism, pneumothorax, pancreatitis or aortic dissection."
-        }
-      ],
-      "more": [
+          "short": "The differential includes myocardial infarction, pulmonary embolism, dissection, pneumothorax, pancreatitis and perforated ulcer."
+        },
         {
-          "row": 16,
-          "short": "All three signs appear in only 20 to 50% of cases."
+          "row": 19,
+          "short": "Mallory-Weiss syndrome: mild pain and massive haematemesis. Boerhaave syndrome: severe pain and mild haematemesis."
         }
       ]
     },
     {
-      "h": "What makes a hole?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 2,
-          "short": "Stomach or duodenum: NSAIDs, steroids, smoking, H. pylori and a salty diet."
-        },
-        {
-          "row": 3,
-          "short": "Small bowel: poor blood supply or Crohn's disease, in Western countries."
-        },
-        {
-          "row": 5,
-          "short": "Bowel cancer can do it, and by then it is advanced."
-        },
-        {
-          "row": 6,
-          "short": "Oesophagus: most often a medical procedure."
-        },
-        {
-          "row": 9,
-          "short": "Or the pressure of vomiting."
-        },
-        {
-          "row": 40,
-          "short": "Peritonitis mostly follows a burst ulcer or appendix, Crohn's, diverticulitis or pancreatitis."
-        }
-      ]
-    },
-    {
-      "h": "Find it",
+      "h": "Find the leak",
+      "bridge": "CT is recommended for an acute abdomen from suspected perforated peptic ulcer.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 20,
-          "short": "They should have a CT scan."
-        },
-        {
           "row": 21,
-          "short": "Can't get one fast? A chest or abdominal X-ray first."
+          "short": "If CT is not promptly available, a chest or abdominal X-ray is recommended first."
         },
         {
           "row": 22,
-          "short": "No free air on it does not rule it out."
+          "short": "A negative X-ray does not rule out perforation."
         },
         {
           "row": 23,
-          "short": "Oesophagus torn from vomiting: CT with contrast by mouth is the gold standard."
+          "short": "For spontaneous oesophageal rupture, CT with oral contrast is considered the gold standard."
         },
         {
           "row": 24,
-          "short": "Oesophagus: a swallow test should use a water-soluble dye, because leaked barium does harm."
+          "short": "A contrast swallow should use a water-soluble agent, not barium first."
         },
         {
           "row": 25,
-          "short": "An endoscopy can make a tear in the oesophagus worse."
+          "short": "Endoscopy can worsen an oesophageal perforation."
         }
       ]
     },
     {
-      "h": "Act now",
+      "h": "Resuscitate and operate",
+      "bridge": "In unstable, septic people, resuscitation must happen alongside surgical consultation, cultures and antibiotics.",
       "section": "Management",
       "pts": [
         {
-          "row": 26,
-          "short": "Unstable and septic: resuscitate, call the surgeons, take cultures and give antibiotics, all at the same time."
-        },
-        {
           "row": 27,
-          "short": "Peritonitis or a big leak: operate."
+          "short": "Operative treatment is recommended for perforated peptic ulcer with significant pneumoperitoneum, contrast extravasation or signs of peritonitis."
         },
         {
           "row": 28,
-          "short": "Every hour of delay to surgery means more deaths."
-        },
-        {
-          "row": 32,
-          "short": "Peritonitis after a colonoscopy: surgery immediately."
-        },
-        {
-          "row": 31,
-          "short": "Small bowel: surgery."
+          "short": "Mortality increases with every hour of delay to surgery, so non-operative management must be carefully selected."
         },
         {
           "row": 29,
-          "short": "Watching and waiting is only for very selected people whose hole is proven to have sealed."
+          "short": "Non-operative care could be considered in extremely selected cases where the perforation has sealed."
+        },
+        {
+          "row": 31,
+          "short": "Surgery is the treatment of choice for small bowel perforation."
+        },
+        {
+          "row": 32,
+          "short": "Diffuse peritonitis after a colonoscopic perforation needs immediate surgery."
         }
       ]
     },
     {
-      "h": "If it is the oesophagus",
+      "h": "Treat an oesophageal leak",
+      "bridge": "Oesophageal perforation can lead to mediastinitis.",
       "section": "Management",
       "pts": [
         {
           "row": 10,
-          "short": "Stomach acid and bacteria leak into the chest."
+          "short": "Leaking gastric contents and bacteria cause chemical mediastinitis and polymicrobial contamination."
         },
         {
           "row": 33,
-          "short": "Drain it, give antibiotics, keep them fed and restore the passage."
+          "short": "Treatment aims to clear infection, limit contamination with drainage and antibiotics, restore the gut and support nutrition."
         },
         {
           "row": 34,
-          "short": "Some are managed without an operation. But they can go downhill fast, so get the surgeons early."
+          "short": "Surgical consultation must be prompt, because rapid deterioration is possible."
         }
       ],
       "read_more": [
@@ -185,13 +156,13 @@
     }
   ],
   "remember": [
-    "A clear X-ray does not rule it out.",
-    "Vomiting, then chest pain and crackly skin: the oesophagus.",
-    "Oesophagus leaking? An endoscopy can make it worse."
+    "Sudden severe abdominal pain with peritonitis suggests perforation.",
+    "A normal X-ray does not rule out perforation.",
+    "Vomiting followed by severe chest pain should raise Boerhaave syndrome."
   ],
   "moves": [
     {
-      "move": "illness script",
+      "move": "cause first",
       "step": 1
     }
   ],
@@ -205,46 +176,5 @@
     {
       "t": "When an oesophageal perforation is stented, repaired or left to heal"
     }
-  ],
-  "predict": {
-    "q": "You suspect a perforated ulcer, but the X-ray shows no free air. Is it ruled out?",
-    "opts": [
-      "No, a clear X-ray can miss it",
-      "Yes, free air always shows",
-      "Yes, if the tummy is soft"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "An X-ray without free air does not rule it out. They should have a CT scan. Peritonitis can be minimal or absent too.",
-    "rows": [
-      22,
-      20,
-      12
-    ]
-  },
-  "explain": {
-    "q": "Suspected perforated ulcer with a clear X-ray. Why keep going?",
-    "check": [
-      "The X-ray can miss free air",
-      "They should have a CT scan",
-      "Peritonitis may be minimal or absent"
-    ],
-    "rows": [
-      22,
-      20,
-      12
-    ]
-  },
-  "remember_rows": [
-    [
-      22
-    ],
-    [
-      15
-    ],
-    [
-      25
-    ]
-  ],
-  "trim": true
+  ]
 }

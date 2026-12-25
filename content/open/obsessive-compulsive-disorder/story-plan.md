@@ -1,19 +1,15 @@
 # Obsessive-compulsive disorder: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with OCD has horrifying thoughts of hurting their child. Does that mean they will act on them? Asked first (predict), answered in step 2 (10) and asked again a week later (explain: 10, 15, 19). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** A thought barges in and frightens the person. A ritual calms them, but only briefly, so the thought comes back. Treatment works by facing the thought without the ritual.
-2. **The one idea.** A thought barges in and frightens the person. A ritual calms them, but only briefly, so the thought comes back. Treatment works by facing the thought without the ritual. (3, 5, 19)
-3. **Shape.** Mechanism. What does it look like?; Why is it missed, or mistaken?; What comes first?; What if that doesn't work?; Why does it keep going?.
-4. **Mixed up with.** Postpartum psychosis, and mood and anxiety disorders (15, 16).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A common, long-lasting mental health condition with a self-repeating cycle (2, 5).
+2. **The one idea.** The compulsion relieves anxiety only for a while, so the cycle restarts (5).
+3. **Shape.** Mechanism: the cycle, what it looks like, what it is confused with, first treatment, next steps, related problems.
+4. **Mixed up with.** Postpartum psychosis (15); mood and anxiety disorders (16).
+5. **Often got wrong.** Reading a violent obsession as intent (10); missing hidden compulsions (12).
+6. **Arbitrary lists.** Common obsessions (9) and compulsions (11) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** The formal time and severity criteria for diagnosis; Rating scales for severity; Which SSRI to choose, and doses.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Formal criteria, rating scales, choice and dose of SSRI.
+9. **Which teaching moves, and why?** Cause first in step 1: the cycle explains why therapy blocks the compulsion (5, 19).
 
-**Statements not used:** 37, 38. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 6, 8, 11, 14, 22, 30, 32, 33, 34, 35, 36. "trim" drops them until they are agreed.
+**Statements not used:** 2, 7, 8, 17, 22, 23, 31 (disputed, held or detail kept for questions and cards).

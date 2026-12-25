@@ -1,93 +1,46 @@
 {
   "topic": "Overdose",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers first steps in any poisoning, clues to the substance, paracetamol liver injury and acetylcysteine, opioids and naloxone, salicylates, and assessment before discharge.",
   "not_covered": "The gaps list tricyclic treatment outside cardiac arrest, benzodiazepines on their own, carbon monoxide, and choosing between acetylcysteine schedules.",
-  "idea": "Most deaths from poisoning come from a lack of timely supportive care, not from a missing antidote. So keep the patient alive first, then work out what they took.",
+  "idea": "Most deaths from poisoning come from a lack of timely supportive care, so airway, breathing and circulation come first and the right antidote follows.",
   "idea_rows": [
     11,
-    6
+    9
   ],
-  "predict": {
-    "q": "Someone who had a reaction to intravenous acetylcysteine last year has taken another paracetamol overdose that needs treating. Do they get it again?",
-    "opts": [
-      "No, they are allergic to it",
-      "Yes, the benefits outweigh the risks",
-      "No, because it would certainly happen again"
-    ],
-    "a": 1,
-    "step": 3,
-    "why": "A patient who has reacted before should still receive it. The reactions are likely to be anaphylactoid rather than immune-mediated, so they may not happen again.",
-    "rows": [
-      34,
-      35
-    ]
-  },
-  "explain": {
-    "q": "Why can someone who reacted to acetylcysteine have it again?",
-    "check": [
-      "The benefits outweigh the risks",
-      "The reactions are likely to be anaphylactoid, not immune-mediated",
-      "They may not happen again"
-    ],
-    "rows": [
-      34,
-      35
-    ]
-  },
   "steps": [
     {
-      "h": "What comes first?",
+      "h": "Support first, substance second",
+      "bridge": "A patient with poisoning must first have their airway, breathing and circulation stabilised.",
       "section": "Management",
       "pts": [
         {
-          "row": 9,
-          "short": "Airway, breathing and circulation must be stabilised first."
-        },
-        {
           "row": 11,
-          "short": "Most deaths come from a lack of timely supportive care rather than not giving an antidote."
+          "short": "Most deaths from poisoning are due to a lack of timely supportive care rather than not giving an antidote."
         },
         {
           "row": 10,
-          "short": "In a critical patient, don't hold back treatment while waiting for a drug level."
+          "short": "In critical patients, therapy should not be withheld while waiting for the drug level to be confirmed."
         },
         {
           "row": 12,
-          "short": "Activated charcoal binds many substances in the gut, so less is absorbed."
+          "short": "Activated charcoal binds many substances in the gut, so that less is absorbed."
         },
         {
           "row": 14,
-          "short": "It is not given to patients with a compromised airway or reduced consciousness until they are intubated."
+          "short": "It is not given to patients with a compromised airway or reduced conscious level until they are intubated."
         },
         {
           "row": 17,
-          "short": "Seizures after an unknown overdose are treated with benzodiazepines."
-        }
-      ],
-      "more": [
-        {
-          "row": 13,
-          "short": "In poisoning, activated charcoal works best within one hour of the poison being swallowed."
-        },
-        {
-          "row": 15,
-          "short": "Activated charcoal is not advised after swallowing acids, alkalis, heavy metals or alcohol."
-        },
-        {
-          "row": 18,
-          "short": "In a mixed overdose that includes an antipsychotic, flumazenil may provoke seizures without waking the patient from coma."
-        },
-        {
-          "row": 19,
-          "short": "In cardiac arrest, sodium bicarbonate is advised against in routine care, except in hyperkalaemia or tricyclic antidepressant overdose."
+          "short": "Seizures after an overdose of an unknown substance are treated with benzodiazepines."
         }
       ]
     },
     {
-      "h": "What did they take?",
+      "h": "Clues to the cause",
+      "bridge": "Symptoms of poisoning depend on the cause and may take time to start.",
       "section": "Presentation",
       "pts": [
         {
@@ -95,91 +48,74 @@
           "short": "The history aims to identify the substance; if the patient cannot give a full one, friends or family should be asked."
         },
         {
+          "row": 7,
+          "short": "Before diagnosing poisoning, other conditions such as diabetes, syncope, stroke, head injury, epilepsy, meningitis and encephalopathy must be ruled out."
+        },
+        {
           "row": 8,
-          "short": "Pupils help: pinpoint can suggest opiates, organophosphates or chloral hydrate, and dilated can suggest cocaine, amphetamines or antidepressants."
+          "short": "Dilated pupils can indicate cocaine, amphetamines, cannabis and antidepressants; pinpoint pupils can suggest drugs such as opiates and organophosphate."
         },
         {
           "row": 16,
-          "short": "Continuous ECG monitoring is essential in significant poisoning, and can show signs such as arrhythmia or a long PR interval."
+          "short": "In significant poisoning, continuous ECG can reveal a widened QRS complex in antidepressant overdose or a prolonged PR interval in digoxin overdose."
         },
         {
-          "row": 7,
-          "short": "Before calling it poisoning, rule out other causes of reduced consciousness, such as diabetes, stroke, head injury and meningitis."
+          "row": 51,
+          "short": "After any reported suicide attempt, paracetamol and salicylate levels should be measured, because the painkiller taken is occasionally misreported."
         }
       ]
     },
     {
-      "h": "Why does paracetamol damage the liver?",
+      "h": "How paracetamol injures the liver",
+      "bridge": "Paracetamol overdose can cause liver damage, which may be fatal.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 21,
-          "short": "Some paracetamol is turned into NAPQI, a highly toxic metabolite."
+          "short": "In the liver, about 10% of paracetamol is oxidised to NAPQI, a highly toxic metabolite."
         },
         {
           "row": 22,
-          "short": "Normally glutathione makes NAPQI safe. In an overdose there is too much of it, and liver cells die."
+          "short": "In overdose, NAPQI surpasses the liver's glutathione detoxification capacity, causing oxidative stress, mitochondrial injury and hepatocellular necrosis."
         },
         {
           "row": 24,
-          "short": "At first the symptoms are vague, such as nausea and malaise, and liver enzymes are usually normal."
+          "short": "In the first 24 hours, symptoms are non-specific (malaise, nausea, vomiting), with AST and ALT usually at normal levels."
         },
         {
           "row": 25,
-          "short": "Then the enzymes rise, with jaundice and a tender, enlarged liver."
+          "short": "Within 1-3 days come raised AST and ALT, jaundice and tender hepatomegaly."
         },
         {
-          "row": 58,
-          "short": "Acute liver failure can also bring lactic acidosis, kidney injury, low blood glucose and low phosphate."
+          "row": 26,
+          "short": "Liver injury then peaks, with jaundice, encephalopathy, coagulopathy and lactic acidosis, and the risk of death is highest."
         }
       ]
     },
     {
-      "h": "How do you treat paracetamol?",
+      "h": "Treating paracetamol overdose",
+      "bridge": "The antidote for paracetamol overdose is intravenous acetylcysteine.",
       "section": "Management",
       "pts": [
         {
-          "row": 28,
-          "short": "The antidote for paracetamol overdose is intravenous acetylcysteine."
-        },
-        {
-          "row": 57,
-          "short": "It works because it can restore glutathione."
-        },
-        {
-          "row": 31,
-          "short": "Everyone with a timed level on or above the treatment line should receive it, regardless of risk factors."
-        },
-        {
-          "row": 33,
-          "short": "If the timing is in doubt or the overdose was staggered, give it without delay and don't use the nomogram."
+          "row": 23,
+          "short": "It replenishes glutathione in the liver, so that NAPQI can be detoxified."
         },
         {
           "row": 29,
-          "short": "It works best early, and its effect falls substantially after that."
+          "short": "It prevents liver damage best when given early, and its effect then falls substantially."
+        },
+        {
+          "row": 31,
+          "short": "All patients with a timed plasma paracetamol level on or above the single treatment line should receive it, regardless of risk factors."
+        },
+        {
+          "row": 33,
+          "short": "When the timing is in doubt or the overdose was staggered, it should be given without delay, and the nomogram should not be used."
         },
         {
           "row": 34,
-          "short": "Someone who has reacted to it before should still receive it, because the benefits outweigh the risks."
-        }
-      ],
-      "bridge": "The liver has run out of glutathione, so that is what you replace.",
-      "more": [
-        {
-          "row": 35,
-          "short": "Reactions to acetylcysteine during treatment of paracetamol overdose are likely to be anaphylactoid rather than immune-mediated, so they may not happen again on repeat exposure."
-        },
-        {
-          "row": 30,
-          "short": "In paracetamol overdose, acetylcysteine is virtually fully effective at preventing liver damage when given within 8 hours of the overdose, and falls off substantially after that."
-        },
-        {
-          "row": 32,
-          "short": "The treatment line for paracetamol overdose joins 100 mg/L at 4 hours and 15 mg/L at 15 hours after ingestion."
-        },
-        {
-          "row": 36,
-          "short": "In paracetamol overdose, giving the first acetylcysteine dose as a slower infusion is done to reduce the risk of common dose-related reactions."
+          "short": "A patient who has reacted to it before should still receive it, because the benefits outweigh the risks."
         },
         {
           "row": 27,
@@ -188,107 +124,68 @@
       ]
     },
     {
-      "h": "What if it's opioids?",
+      "h": "Opioids",
+      "bridge": "Death from opioid overdose is mainly due to cardiac arrest that follows respiratory arrest and lack of oxygen.",
       "section": "Management",
       "pts": [
         {
-          "row": 67,
-          "short": "If anyone may have taken too much of an opioid medicine: 999 immediately."
-        },
-        {
           "row": 38,
-          "short": "Look for lethargy or reduced consciousness, small pupils, and shallow or slow breathing."
-        },
-        {
-          "row": 37,
-          "short": "Death mainly follows respiratory arrest and lack of oxygen."
+          "short": "Initial lethargy, depressed consciousness and miosis are followed by unconsciousness, seizures and respiratory distress leading to hypoxia."
         },
         {
           "row": 39,
-          "short": "Give naloxone together with airway management, and keep assessing oxygenation and ventilation."
+          "short": "Treatment is naloxone together with airway management and continuous assessment of oxygenation and ventilation."
         },
         {
           "row": 41,
-          "short": "Intravenous naloxone is titrated, to reverse the overdose with as little withdrawal as possible."
+          "short": "In the emergency department, intravenous naloxone is titrated to reverse the overdose while keeping acute withdrawal symptoms to a minimum."
         },
         {
           "row": 54,
-          "short": "They may wake and then slip back, because naloxone has a short half-life."
-        }
-      ],
-      "more": [
-        {
-          "row": 40,
-          "short": "Naloxone reverses opioid effects such as respiratory depression, sedation and low blood pressure by competing for opioid receptors as an antagonist."
-        },
-        {
-          "row": 42,
-          "short": "Opioid-related deaths may also occur with prescribed opioids, particularly at high doses or with benzodiazepines, gabapentinoids or alcohol."
-        },
-        {
-          "row": 66,
-          "short": "Signs of too much include confusion, slurred speech, blue or purple lips, very small pupils, heavy snoring, trouble breathing, and not responding."
-        },
-        {
-          "row": 69,
-          "short": "If more naloxone is needed, it should still be given in standard doses one at a time, waiting for an effect before the next."
+          "short": "The patient may wake and then fall back into respiratory depression, because naloxone has a short half-life."
         }
       ]
     },
     {
-      "h": "What if it's aspirin?",
+      "h": "Salicylates",
+      "bridge": "Salicylate toxicity classically produces a mixed anion gap metabolic acidosis with respiratory alkalosis.",
       "section": "Management",
       "pts": [
         {
-          "row": 61,
-          "short": "Clues include tinnitus, vomiting, a high temperature and fluid on the lungs."
-        },
-        {
-          "row": 44,
-          "short": "The classic picture is a mixed anion gap metabolic acidosis with respiratory alkalosis."
+          "row": 43,
+          "short": "Symptoms include nausea, vomiting, diarrhoea, tinnitus, altered mental status, agitation, seizures, pulmonary oedema and coma."
         },
         {
           "row": 45,
-          "short": "The alkalosis comes early, because salicylates directly stimulate breathing."
+          "short": "The early respiratory alkalosis comes from salicylates directly stimulating the brainstem and arterial chemoreceptors."
         },
-        {
-          "row": 47,
-          "short": "Sodium bicarbonate corrects the acidosis, moves salicylate out of cells and increases its loss in urine."
-        },
-        {
-          "row": 50,
-          "short": "Avoid intubation if possible: slowing the breathing lowers the pH and worsens the toxicity."
-        },
-        {
-          "row": 49,
-          "short": "Coma or seizures should prompt haemodialysis whatever the level, unless other substances or low glucose in the brain are contributing."
-        }
-      ],
-      "more": [
         {
           "row": 46,
           "short": "Serial blood levels are needed, because a single level is often not enough and there is no reliable nomogram."
         },
         {
-          "row": 48,
-          "short": "In salicylate toxicity, a normal potassium should be maintained because urine cannot be alkalinised when potassium is low."
+          "row": 47,
+          "short": "Sodium bicarbonate infusion corrects the metabolic acidosis, increases salicylate loss in urine and shifts it out of cells."
+        },
+        {
+          "row": 50,
+          "short": "Intubation and sedation should be avoided if possible, because reduced breathing lowers the pH and shifts salicylate into tissues."
+        },
+        {
+          "row": 49,
+          "short": "Coma or seizures should prompt haemodialysis whatever the serum level, unless other substances or low glucose in the brain are contributing."
         }
       ]
     },
     {
-      "h": "What do you do after any suicide attempt?",
+      "h": "Before going home",
+      "bridge": "Patients who have intentionally poisoned themselves must have a psychosocial assessment before they are discharged.",
       "section": "Management",
       "pts": [
         {
-          "row": 51,
-          "short": "Measure paracetamol and salicylate levels, because the painkiller taken is occasionally misreported."
+          "row": 42,
+          "short": "Opioid-related deaths may also occur with prescribed opioids, particularly at high doses or with benzodiazepines, gabapentinoids or alcohol."
         },
-        {
-          "row": 52,
-          "short": "Patients who have intentionally poisoned themselves must have a psychosocial assessment before they are discharged."
-        }
-      ],
-      "more": [
         {
           "row": 53,
           "short": "To prevent poisoning at home, medicines and chemicals should be stored out of reach of children, ideally in a locked cupboard."
@@ -303,25 +200,14 @@
     }
   ],
   "remember": [
-    "Most deaths from poisoning are due to a lack of timely supportive care rather than not giving an antidote.",
-    "After any suicide attempt, paracetamol and salicylate levels should be measured.",
-    "A past reaction to acetylcysteine is not a reason to withhold it in paracetamol overdose."
-  ],
-  "remember_rows": [
-    [
-      11
-    ],
-    [
-      51
-    ],
-    [
-      34
-    ]
+    "When the timing of a paracetamol overdose is in doubt, acetylcysteine should be given without delay.",
+    "After naloxone, a patient may wake and then fall back into respiratory depression.",
+    "Salicylate toxicity classically produces a mixed anion gap metabolic acidosis with respiratory alkalosis."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 3
+      "step": 1
     }
   ],
   "gaps": [
@@ -337,6 +223,5 @@
     {
       "t": "How to choose between acetylcysteine schedules"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -7,7 +7,7 @@
    "id": "hypo-sba-brady",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Stop the loss, then warm them",
+   "story_step": "Stop the loss, then rewarm",
    "stem": "A 79-year-old man is found on his kitchen floor in January after a fall the night before. He is drowsy and not shivering. Oesophageal temperature is 29.6°C, heart rate 38 beats/min and regular, and blood pressure 94/58 mmHg. The ECG shows sinus bradycardia with J waves. Glucose is 6.1 mmol/L. He has been moved gently onto a warm trolley and is on a cardiac monitor.",
    "task": "What is the most appropriate management of his slow heart rate?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "hypo-sba-core",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Measure it properly",
+   "story_step": "Measure the core",
    "stem": "A 72-year-old woman who lives alone is brought in from an unheated flat. She is confused, with slurred speech. Her abdomen feels cold. A tympanic infrared thermometer reads 35.4°C, and an axillary reading is 34.1°C. Glucose is 5.8 mmol/L, and she has no facial or limb weakness.",
    "task": "Which measurement should be done next?",
    "options": [
@@ -192,7 +192,7 @@
       15,
       24
      ],
-     "why": "Rigidity is not a reliable sign of death in hypothermia. He needs circulatory support and active internal rewarming."
+     "why": "Rigidity is not a reliable sign of death in hypothermia, and he can still be rewarmed."
     },
     {
      "t": "Warm him with heated blankets alone",
@@ -201,7 +201,7 @@
       22,
       24
      ],
-     "why": "External rewarming is usually effective in moderate or severe hypothermia, but in cardiac arrest he also needs circulatory support."
+     "why": "External rewarming suits patients with a stable circulation; he also needs circulatory support."
     },
     {
      "t": "Start emergency transvenous cardiac pacing",
@@ -213,13 +213,12 @@
      "why": "The hypothermic heart is relatively unresponsive to pacing."
     },
     {
-     "t": "Repeat adrenaline until he is warm",
+     "t": "Give warm fluids by mouth",
      "role": "elsewhere",
      "rows": [
-      28,
-      24
+      21
      ],
-     "why": "The very cold heart responds poorly to drugs."
+     "why": "This is part of rewarming in mild hypothermia, not in cardiac arrest."
     }
    ],
    "idea": "Hypothermic cardiac arrest needs circulatory support with active internal rewarming, best achieved with extracorporeal life support."
@@ -228,7 +227,7 @@
    "id": "hypo-sba-ecg",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Measure it properly",
+   "story_step": "Measure the core",
    "stem": "A 45-year-old man who sleeps outdoors is found unresponsive on a frosty morning. His trunk is cold. Heart rate is 42 beats/min. The ECG shows a long QT interval and an extra positive deflection where each QRS complex meets the ST segment. Potassium is 4.3 mmol/L and troponin is normal.",
    "task": "What is the most likely cause of the ECG changes?",
    "options": [

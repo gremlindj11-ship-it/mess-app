@@ -7,59 +7,61 @@
    "id": "od-sba-stagger",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat paracetamol?",
-   "stem": "A 23-year-old woman took a large number of aspirin tablets nine hours ago. She is being given intravenous sodium bicarbonate, and her potassium is normal. She becomes drowsy and has a seizure, which stops with lorazepam. Her glucose is normal, and she took nothing else.",
-   "task": "What is the most appropriate treatment to arrange now?",
+   "story_step": "Treating paracetamol overdose",
+   "stem": "A 44-year-old woman has had severe toothache for three days. She has been taking two different products that both contain paracetamol, well above the recommended daily amount, and cannot say when she took each one. She feels sick but is alert. Blood tests, including a paracetamol level, have been sent.",
+   "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Urgent haemodialysis",
+     "t": "Start intravenous acetylcysteine now",
      "role": "key",
      "rows": [
-      49
+      33,
+      28
      ]
     },
     {
-     "t": "Repeat salicylate level in four hours",
-     "role": "elsewhere",
+     "t": "Plot her paracetamol level on the nomogram",
+     "role": "do not",
      "rows": [
-      49,
-      46
+      33
      ],
-     "why": "Serial levels are needed, but a seizure calls for dialysis whatever the level."
+     "why": "The nomogram should not be used when timing is in doubt or the overdose was staggered."
     },
     {
-     "t": "Intravenous acetylcysteine",
-     "role": "elsewhere",
+     "t": "Start acetylcysteine if transaminases rise",
+     "role": "do not",
      "rows": [
-      49
+      24,
+      29
      ],
-     "why": "A seizure in salicylate poisoning calls for haemodialysis."
+     "why": "Transaminases are usually normal at first, and waiting would lose the best window for treatment."
     },
     {
-     "t": "Regular phenytoin",
+     "t": "Give oral activated charcoal and observe",
      "role": "elsewhere",
      "rows": [
-      49
+      12,
+      33
      ],
-     "why": "A seizure here calls for haemodialysis, whatever the blood level."
+     "why": "Charcoal limits absorption from the gut; it does not treat paracetamol taken over several days."
     },
     {
-     "t": "Intravenous naloxone",
-     "role": "elsewhere",
+     "t": "Arrange dental review and send her home",
+     "role": "do not",
      "rows": [
-      40,
-      49
+      20,
+      33
      ],
-     "why": "This reverses opioids."
+     "why": "Paracetamol overdose can cause fatal liver damage, so she needs treatment first."
     }
    ],
-   "idea": "In acute salicylate toxicity, coma or seizures should prompt haemodialysis whatever the serum level."
+   "idea": "When a paracetamol overdose was staggered, acetylcysteine should be given without delay, and the nomogram should not be used."
   },
   {
    "id": "od-sba-naloxone",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What if it's opioids?",
+   "story_step": "Opioids",
    "stem": "A 73-year-old man takes modified-release morphine for cancer pain and started pregabalin last week. He is brought in very drowsy with small pupils. Respiratory rate is 6/min and oxygen saturation is 84% on air. Glucose is normal. His airway is open and he is being ventilated with a bag and mask.",
    "task": "What is the most appropriate medicine to give next?",
    "options": [
@@ -112,7 +114,7 @@
    "id": "od-sba-resedate",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What if it's opioids?",
+   "story_step": "Opioids",
    "stem": "A 35-year-old man was found unconscious after using heroin. He woke within minutes of naloxone and was talking normally. An hour and a half later, with no further drug use, he is hard to rouse, his pupils are pinpoint and his respiratory rate is 7/min. Glucose is normal.",
    "task": "What best explains the change?",
    "options": [
@@ -167,7 +169,7 @@
    "id": "od-sba-salicylate",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What if it's aspirin?",
+   "story_step": "Salicylates",
    "stem": "A 29-year-old woman attends after an overdose but does not want to say what she took. She is vomiting, sweating and restless, and reports ringing in her ears. Respiratory rate is 32/min and her pupils are normal. A blood gas shows a raised anion gap metabolic acidosis with a low carbon dioxide and a pH of 7.44.",
    "task": "Which substance is the most likely cause?",
    "options": [
@@ -220,7 +222,7 @@
    "id": "od-sba-reaction",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you treat paracetamol?",
+   "story_step": "Treating paracetamol overdose",
    "stem": "A 24-year-old man presents six hours after a paracetamol overdose. His timed plasma level is above the treatment line. His notes say that he had flushing and wheeze during an acetylcysteine infusion two years ago, which settled when the infusion was paused. He is well and has no asthma.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -275,7 +277,7 @@
    "id": "od-sba-ecg",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What did they take?",
+   "story_step": "Clues to the cause",
    "stem": "A 52-year-old woman is found drowsy at home beside several empty medicine packets that cannot be read. In the emergency department she has a short seizure. Her pupils are widely dilated and pulse is 128/min. The ECG monitor shows a widened QRS complex with a normal PR interval.",
    "task": "Which type of medicine is most likely to be responsible?",
    "options": [

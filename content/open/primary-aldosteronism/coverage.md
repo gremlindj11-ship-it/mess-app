@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 15.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 15.**
 - Checklist items: 18. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10815558 | 30 | 15 |
+| pmc10815558 | 29 | 15 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Bilateral hyperplasia and adrenal adenoma | agreed | 4, 5 |
 | 3 | Pathophysiology | How aldosterone changes sodium, potassium and acid | agreed | 6, 7 |
 | 4 | Presentation | Hypertension and symptoms of low potassium | agreed | 8, 9 |
-| 5 | Investigations | Who to test | written, not agreed | 12, 13, 31 |
+| 5 | Investigations | Who to test | written, not agreed | 12, 13 |
 | 6 | Investigations | Aldosterone-to-renin ratio | written, not agreed | 14, 15 |
 | 7 | Investigations | Medicines and preparation for the ratio | agreed | 16, 17, 18, 30 |
 | 8 | Investigations | Confirmatory tests | agreed | 19, 20 |

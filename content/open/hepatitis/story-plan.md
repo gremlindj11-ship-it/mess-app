@@ -1,21 +1,15 @@
 # Hepatitis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A blood test shows hepatitis B surface antibody (anti-HBs) but no surface antigen (HBsAg). Are they infected now? Asked first (predict), answered in step 3 (20, 17) and asked again a week later (explain: 17, 20, 23). 
+1. **What kind of thing is this?** Five viruses that share one illness but differ in route, tests and outlook.
+2. **The one idea.** A and E usually pass; B and C can stay and scar the liver; D needs B.
+3. **Shape.** Shared illness first, then routes, blood tests, treatment and long-term harm.
+4. **Mixed up with.** Alcohol, medicines, fatty liver disease and autoimmune hepatitis.
+5. **Often got wrong.** Reading a positive hepatitis C antibody as current infection; mixing up vaccinated and recovered hepatitis B.
+6. **Arbitrary lists.** The five routes and the hepatitis B markers.
+7. **Pictures or tables.** A table of A to E, and one of hepatitis B results, would help.
+8. **Not told by the agreed rows.** How hepatitis A is confirmed, liver blood test patterns, needle injury and monitoring; the time that defines chronic infection is held.
+9. **Which teaching moves, and why?** Side-by-side comparison, because telling the five apart is the task. Five questions, because a sixth was too weak.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Hepatitis is inflammation of the liver, most often from a virus. What matters is which virus, because some clear up and others can stay and scar the liver. (2, 3, 32, 42, 43)
-3. **Shape.** Mechanism. The steps are: 1. How did they catch it?; 2. What do you notice?; 3. Reading hepatitis B blood tests; 4. Testing for C, D and E; 5. What do you do?; 6. Can it be prevented?; 7. When it stays.
-4. **Mixed up with.** No agreed row names one.
-5. **Often got wrong.** Reading any hepatitis B antibody as active infection (20).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How hepatitis A is confirmed by blood test; How liver blood tests change in each type; Treatment after a needle injury; How chronic hepatitis B is monitored.
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** Hepatitis C can inflame blood vessels (44), and hepatitis E has been reported with Guillain-Barré syndrome (45).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 16, 19. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 7, 19, 36, 40, 45, 47 (disputed, held or detail kept for questions and cards).

@@ -7,7 +7,7 @@
    "id": "penv-sba-spleen",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When do you use it?",
+   "story_step": "When it is used",
    "stem": "A 28-year-old man had his spleen removed after a car crash 6 months ago. He takes phenoxymethylpenicillin every day and feels well. He has had no side effects and has no allergies. He asks when he can stop it.",
    "task": "What is the best explanation to give him?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "penv-sba-ecoli",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How does it work?",
+   "story_step": "How it works",
    "stem": "A 30-year-old woman has a urinary tract infection. A urine culture grows Escherichia coli, a Gram-negative bacterium. She has some phenoxymethylpenicillin left from a sore throat last year and asks if she could take that.",
    "task": "What best explains why it is a poor choice?",
    "options": [
@@ -116,9 +116,9 @@
    "id": "penv-sba-vomit",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What do you check and tell them?",
-   "stem": "A 41-year-old woman with a streptococcal throat infection is being considered for phenoxymethylpenicillin tablets. She has diabetes with gastroparesis and vomits most days. She is breastfeeding and has mild asthma. She had shingles last year, and her sister is allergic to penicillin.",
-   "task": "Which part of her history argues most strongly against these tablets?",
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman with a streptococcal throat infection is being considered for phenoxymethylpenicillin tablets. She has diabetes with gastroparesis and vomits most days. She is breastfeeding, had a mild fungal nail infection last year, and drinks one glass of wine a week.",
+   "task": "Which feature argues most strongly against this drug?",
    "options": [
     {
      "t": "Vomiting most days",
@@ -134,32 +134,34 @@
       18,
       16
      ],
-     "why": "It can usually be taken while breastfeeding."
+     "why": "It can usually be taken while breastfeeding, after checking with a professional."
     },
     {
-     "t": "Mild asthma",
+     "t": "Weekly glass of wine",
      "role": "elsewhere",
      "rows": [
+      21,
       16
      ],
-     "why": "It is kidney problems and regular vomiting that may make it unsuitable."
+     "why": "People are advised to limit alcohol while taking it; this small amount is a lesser concern."
     },
     {
-     "t": "Past shingles",
+     "t": "Streptococcal infection",
      "role": "elsewhere",
      "rows": [
-      16
+      5,
+      6
      ],
-     "why": "It is kidney problems and regular vomiting that may make it unsuitable."
+     "why": "Narrow-spectrum antibiotics suit this infection, and group A streptococci have no known penicillin resistance."
     },
     {
-     "t": "Her sister's allergy",
+     "t": "Past fungal infection",
      "role": "elsewhere",
      "rows": [
-      24,
+      15,
       16
      ],
-     "why": "It is people who are allergic themselves who need another antibiotic."
+     "why": "A past nail infection is not an allergic reaction to a drug."
     }
    ],
    "idea": "Phenoxymethylpenicillin may not be suitable for people with a stomach condition that regularly makes them vomit."
@@ -168,7 +170,7 @@
    "id": "penv-sba-angio",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What is an emergency?",
+   "story_step": "Side effects and emergencies",
    "stem": "A 24-year-old Black man took his second dose of phenoxymethylpenicillin an hour ago for tonsillitis. His lips and tongue are now swelling, and his speech is muffled. His blood pressure is normal. He has no wheeze, skin blisters, mouth sores or diarrhoea.",
    "task": "Which adverse effect fits best?",
    "options": [

@@ -1,222 +1,148 @@
 {
   "topic": "Peripheral nerve injury",
-  "shape": "comparison",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the three grades of nerve injury, the signs of each main limb nerve, dangers that must not be missed, nerve tests, urgent referral and splints.",
   "not_covered": "The gaps list recovery times, claw hand and the timing of surgery.",
-  "idea": "The pattern tells you which nerve. The cause and the depth of damage tell you whether to wait or to operate.",
+  "idea": "A peripheral nerve injury is graded by how much of the nerve is damaged, and the pattern of weakness and numbness shows which nerve it is.",
   "idea_rows": [
+    2,
     10,
-    13,
-    4
+    13
   ],
-  "predict": {
-    "q": "Someone wakes with a wrist they can't lift, after sleeping with an arm over a chair. Which nerve?",
-    "opts": [
-      "Median",
-      "Ulnar",
-      "Radial"
-    ],
-    "a": 2,
-    "step": 1,
-    "why": "Radial nerve injury at the humerus can cause wrist drop with weak finger extension and altered feeling on the back of the hand.",
-    "rows": [
-      10
-    ]
-  },
-  "explain": {
-    "q": "Which nerve causes wrist drop, and where is it at risk?",
-    "check": [
-      "The radial nerve",
-      "It lies close to the shaft of the humerus",
-      "Feeling changes over the back of the hand, on the thumb side"
-    ],
-    "rows": [
-      10,
-      8
-    ]
-  },
   "steps": [
     {
-      "h": "How badly is it hurt?",
+      "h": "Bruised, broken inside or cut",
+      "bridge": "The grade depends on which part of the nerve is damaged.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "Neurapraxia, the mildest: usually squashed, with a temporary loss of movement and feeling."
+          "short": "Neurapraxia: the mildest grade, usually from compression, with temporary loss of movement and feeling."
         },
         {
           "row": 3,
-          "short": "Axonotmesis: the axon and its myelin are damaged, and movement and feeling go below the injury."
+          "short": "Axonotmesis: the axon and its myelin sheath are damaged, with loss below the injury."
         },
         {
           "row": 4,
-          "short": "Neurotmesis, the worst: usually a cut or severe stretch, through the nerve and its covering."
+          "short": "Neurotmesis: the nerve and its covering are both injured, usually by a cut or severe stretch, with the worst prognosis."
         },
         {
           "row": 6,
-          "short": "Regrowth is slow, and muscle wastes while it waits."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "Traction injury of a nerve can happen in trauma, such as brachial plexus injury, or during surgery, such as sciatic nerve injury in hip replacement."
-        },
-        {
-          "row": 7,
-          "short": "After nerve injury, axons that stray from their guiding channels stop growing, which leads to a painful neuroma."
+          "short": "Slow regrowth leads to poor recovery, because muscle wastes and scars."
         }
       ]
     },
     {
-      "h": "Which arm nerve is it?",
+      "h": "Arm nerves",
+      "bridge": "Test movement and feeling for each nerve.",
       "section": "Presentation",
       "pts": [
         {
           "row": 10,
-          "short": "Radial: wrist drop and weak finger extension, with altered feeling on the back of the hand, thumb side."
+          "short": "Radial: wrist drop, weak finger extension and altered feeling over the back of the hand."
         },
-        {
-          "row": 8,
-          "short": "It lies close to the humerus, so a fracture of the shaft puts it at high risk."
-        },
-        {
-          "row": 12,
-          "short": "Median: numb thumb, index and middle fingers and half the ring finger. Any weakness is mostly in the thumb."
-        },
-        {
-          "row": 11,
-          "short": "Ulnar: tingling in the ring and little fingers, with a weak grip and trouble spreading the fingers."
-        },
-        {
-          "row": 16,
-          "short": "Axillary: weak shoulder abduction and altered feeling on the outer upper arm, after a shoulder dislocation."
-        }
-      ],
-      "more": [
         {
           "row": 9,
           "short": "Saturday night palsy: neurapraxia of the radial nerve after long compression against the humerus."
         },
         {
-          "row": 30,
-          "short": "Typical signs of radial nerve palsy are wrist drop, weak finger extension at the knuckles and loss of skin sensation."
+          "row": 11,
+          "short": "Ulnar: numb or tingling ring and small fingers; there may be weakness, often most evident with finger abduction/adduction."
+        },
+        {
+          "row": 12,
+          "short": "Median: numb thumb, index and middle fingers; any weakness mostly affects the thumb."
+        },
+        {
+          "row": 16,
+          "short": "Axillary: weak shoulder abduction and altered feeling over the outer upper arm, typically after shoulder dislocation."
         }
       ]
     },
     {
-      "h": "Which leg nerve is it?",
+      "h": "Leg nerves",
+      "bridge": "Foot drop has more than one cause.",
       "section": "Presentation",
       "pts": [
         {
           "row": 13,
-          "short": "Common peroneal: foot drop, with weak eversion and numbness on the top of the foot and outer shin."
+          "short": "Common peroneal: foot drop, with loss of feeling over the top of the foot and outer shin."
         },
         {
           "row": 14,
-          "short": "It sits just under the skin at the head of the fibula, so it is easily hurt."
+          "short": "This nerve is easily injured at the head of the fibula, where it lies close to the surface."
         },
         {
           "row": 17,
-          "short": "Foot drop, but they can still turn the foot in? That supports the common peroneal, not a nerve root or sciatic injury."
+          "short": "Preserved ankle inversion supports common peroneal nerve injury; L5 nerve root disease is a main alternative."
         },
         {
           "row": 15,
-          "short": "Femoral: a numb front of thigh and weak quadriceps, often with a reduced or absent knee reflex."
-        }
-      ],
-      "more": [
-        {
-          "row": 31,
-          "short": "The common peroneal nerve can run just under the skin at the neck of the fibula, which explains why traction injuries there are so common."
+          "short": "Femoral: weak quadriceps and numbness over the front of the thigh."
         }
       ]
     },
     {
-      "h": "What must you not miss?",
+      "h": "Do not miss",
+      "bridge": "Some causes threaten the limb or the brain.",
       "section": "Presentation",
       "pts": [
         {
           "row": 19,
-          "short": "After surgery, severe pain out of proportion, or tense swelling that hurts on stretch: compartment syndrome. Escalate straight away."
-        },
-        {
-          "row": 36,
-          "short": "Back pain with a numb saddle area, or new bladder or bowel trouble: call 999 or go to A&E."
-        },
-        {
-          "row": 18,
-          "short": "After surgery, a drooping face, slurred speech or brisk upper motor neurone signs: think stroke."
-        },
-        {
-          "row": 35,
-          "short": "Think someone is having a stroke, or has had one: call 999."
+          "short": "Severe pain out of proportion, or pain on passive stretch with tense swelling, should prompt immediate escalation."
         },
         {
           "row": 20,
-          "short": "Check the circulation every time. A pulse can be there even with an injured artery."
+          "short": "Significant vascular injury may be present despite preserved distal pulses, because of collateral circulation."
         },
         {
-          "row": 21,
-          "short": "After putting a shoulder back, examine the nerves and pulses again, and compare."
+          "row": 18,
+          "short": "A sudden deficit with facial droop or speech disturbance should raise concern for stroke."
         }
       ]
     },
     {
-      "h": "When do you test the nerve?",
+      "h": "Test at the right time",
+      "bridge": "Examination comes first, and nerve tests follow.",
       "section": "Investigations",
       "pts": [
         {
+          "row": 21,
+          "short": "After a shoulder is reduced, the neurovascular examination must be repeated and compared with the findings before."
+        },
+        {
           "row": 22,
-          "short": "Nerve conduction studies and EMG show where the injury is and whether axons are lost."
+          "short": "Nerve conduction studies and electromyography help to confirm the site and separate neurapraxia from axon loss."
         },
         {
           "row": 23,
-          "short": "Too early, and they may look normal, because the nerve takes time to degenerate."
-        }
-      ],
-      "more": [
-        {
-          "row": 24,
-          "short": "High-resolution ultrasound is increasingly used to assess traumatic nerve injury, but it is less accurate for deep nerves."
-        },
-        {
-          "row": 32,
-          "short": "Nerve conduction studies and needle electromyography are the standard way to assess peripheral nerve injury, and help with prognosis by showing how much nerve supply is lost or regained."
-        },
-        {
-          "row": 33,
-          "short": "In the first 2 weeks after a nerve injury, electromyography cannot reliably show how severe it is, because the nerve ends must degenerate first."
+          "short": "Tests done too early may look normal, because axon loss takes time to show."
         }
       ]
     },
     {
-      "h": "Repair, wait or splint?",
+      "h": "Repair, wait or splint",
+      "bridge": "Treatment depends on whether the nerve is cut.",
       "section": "Management",
       "pts": [
         {
           "row": 27,
-          "short": "An open injury with a cut nerve needs surgery as quickly as possible."
+          "short": "Open injuries with complete or partial sections of the nerves must be treated surgically as quickly as possible."
         },
-        {
-          "row": 34,
-          "short": "A sharp injury with tendon or vessel damage should be explored, because the nerve is very likely cut too."
-        },
-        {
-          "row": 25,
-          "short": "A dislocated shoulder with a nerve deficit: put it back promptly, before it stretches the nerve further."
-        },
-        {
-          "row": 29,
-          "short": "Foot drop: an ankle splint, fall prevention, and care of skin that can't feel."
-        }
-      ],
-      "more": [
         {
           "row": 28,
           "short": "In closed nerve injuries, it is recommended to wait three months before surgery, as axons may regenerate in this time."
+        },
+        {
+          "row": 25,
+          "short": "A dislocated shoulder with a nerve deficit needs prompt reduction."
+        },
+        {
+          "row": 29,
+          "short": "Rehabilitation for foot drop includes prompt use of an ankle-foot orthosis and reducing the risk of falls."
         }
       ],
       "read_more": [
@@ -228,21 +154,9 @@
     }
   ],
   "remember": [
-    "Wrist drop: radial. Foot drop: common peroneal.",
-    "Pain out of proportion: compartment syndrome.",
-    "Check nerves again after you move a joint."
-  ],
-  "remember_rows": [
-    [
-      10,
-      13
-    ],
-    [
-      19
-    ],
-    [
-      21
-    ]
+    "Neurotmesis has the worst prognosis of the three grades.",
+    "Nerve conduction studies done too early may look normal.",
+    "Normal distal pulses do not rule out a blood vessel injury."
   ],
   "moves": [
     {
@@ -263,6 +177,5 @@
     {
       "t": "Brachial plexus injury at birth"
     }
-  ],
-  "trim": true
+  ]
 }

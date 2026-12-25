@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 21.**
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 21.**
 - Checklist items: 20. **With an agreed statement: 13.** Partly: 2. Written but not agreed: 3. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -15,11 +15,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-psychosis-diagnosis | 1 | 1 |
 | nhs-psychosis-treatment | 1 | 1 |
 | pmc13200140 | 1 | 0 |
-| nhs-psychosis-overview | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What delusional disorder is | agreed | 2, 3, 31, 32, 33, 34, 35 |
+| 1 | Definition | What delusional disorder is | agreed | 2, 3, 31, 32 |
 | 2 | Definition | How long it must last | written, not agreed | 4, 32 |
 | 3 | Risk factors | Age and background | partly | 5, 6 |
 | 4 | Pathophysiology | Why the belief does not shift | agreed | 7 |

@@ -7,7 +7,7 @@
    "id": "gang-sba-gas",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What if the pain is worse than it looks?",
+   "story_step": "Gas gangrene",
    "stem": "A 31-year-old farm worker cut his calf on machinery two days ago. He now has severe pain in the whole calf, although the wound edge looks only slightly red. The skin around it is turning bronze and crackles when pressed. Temperature is 38.4 °C, pulse 128 and blood pressure 96/54.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "gang-sba-next",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you find the cause?",
+   "story_step": "Tests",
    "stem": "A 52-year-old woman has a contaminated thigh wound with severe muscle pain, purple skin and crepitus. Blood cultures have been taken and fluids started. The surgeon suspects gas gangrene. An MRI scan could be done in four hours.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -114,48 +114,49 @@
    "id": "gang-sba-four",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What if it is around the genitals?",
-   "stem": "A 61-year-old man with type 2 diabetes takes metformin, empagliflozin, gliclazide, amlodipine and atorvastatin. He has had severe pain and swelling of the scrotum and perineum for a day, with fever. The skin is dusky and very tender. Antibiotics are given and surgeons are called.",
+   "story_step": "Fournier's gangrene",
+   "stem": "A 61-year-old man with type 2 diabetes takes metformin, empagliflozin, amlodipine and atorvastatin. He has had severe pain and swelling of the scrotum and perineum for a day, with fever. The skin is dusky and very tender. Antibiotics are given and surgeons are called.",
    "task": "Which of his medicines has been linked to this condition and must be stopped now?",
    "options": [
     {
-     "t": "Empagliflozin",
+     "t": "The SGLT2 inhibitor",
      "role": "key",
      "rows": [
-      17
+      17,
+      16
      ]
     },
     {
-     "t": "Metformin",
+     "t": "The biguanide",
      "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+     "why": "Metformin may need review in any severe illness, but the link with Fournier's gangrene is with SGLT2 inhibitors."
     },
     {
-     "t": "Gliclazide",
+     "t": "The calcium channel blocker",
      "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+     "why": "Amlodipine lowers blood pressure and has no such link here."
     },
     {
-     "t": "Amlodipine",
+     "t": "The statin",
      "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+     "why": "Atorvastatin lowers cholesterol and has no such link here."
     },
     {
-     "t": "Atorvastatin",
-     "role": "elsewhere",
+     "t": "None of them",
+     "role": "do not",
      "rows": [
       17
      ],
-     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+     "why": "The SGLT2 inhibitor must be stopped when Fournier's gangrene is suspected."
     }
    ],
    "idea": "When Fournier's gangrene is suspected, the SGLT2 inhibitor is stopped and urgent treatment is started."
@@ -164,7 +165,7 @@
    "id": "gang-sba-toe",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Treatment",
    "stem": "A 73-year-old man who smokes has had pain in his left foot at night for a month. His little toe is now black, dry and numb. The foot is cold with no palpable pulses. He is well, with no fever, and has reached the emergency department.",
    "task": "Alongside pain relief, what should he be considered for to save the foot?",
    "options": [
@@ -217,7 +218,7 @@
    "id": "gang-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why does it happen?",
+   "story_step": "Two ways tissue dies",
    "stem": "A 67-year-old woman with long-standing diabetes and peripheral arterial disease develops a black toe. There has been no injury and there is no sign of infection. Her daughter asks why the toe has died.",
    "task": "What is the most likely reason?",
    "options": [

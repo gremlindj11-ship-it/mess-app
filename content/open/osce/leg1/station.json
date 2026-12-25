@@ -145,8 +145,8 @@
      "immob",
      "Surgery, bed rest, long journeys?",
      "No operations and no bed rest. I went to Cornwall by coach ten days ago, about seven hours each way.",
-     "Sitting still for a long time on a journey can raise the risk of a DVT.",
-     "pulmonary-embolism 62"
+     "Long journeys and time in bed raise the risk of a clot.",
+     "pulmonary-embolism 61; deep-vein-thrombosis 11"
     ],
     [
      "ca",
@@ -169,8 +169,8 @@
      "bleed",
      "Ulcers or bleeding problems?",
      "No stomach ulcers, no bleeding and I've never had a stroke.",
-     "He may need an anticoagulant. Bleeding is the main side effect of warfarin, for example, so ask about it first.",
-     "pulmonary-embolism 44; warfarin 7"
+     "He may need an anticoagulant, so ask about bleeding first.",
+     "apixaban 9; pulmonary-embolism 44"
     ]
    ]
   ],
@@ -201,8 +201,8 @@
      "fh",
      "Clots or heart disease in the family?",
      "My mum had a clot in her lung at 58, after a hip operation. My dad had a heart attack at 70.",
-     "Some conditions that make blood clot too easily can be inherited. Ask what came before the clot, because some operations raise the risk by themselves.",
-     "pulmonary-embolism 20; pulmonary-embolism 16"
+     "Some conditions that make blood clot too easily can be inherited.",
+     "pulmonary-embolism 20; pulmonary-embolism 15"
     ]
    ]
   ],
@@ -264,16 +264,16 @@
    "cellulitis 4; cellulitis 14; deep-vein-thrombosis 9"
   ],
   [
-   "Chest infection",
-   "Breathlessness and chest pain",
-   "No cough or fever, and it would not explain his calf",
-   "pneumonia 7"
+   "Calf muscle tear",
+   "A pulled muscle can make the leg painful and swollen",
+   "No injury, and it would not explain his chest",
+   "soft-tissue-injury 7; soft-tissue-injury 2"
   ],
   [
-   "Heart attack",
-   "Chest pain and breathlessness, high blood pressure, and his father had a heart attack",
-   "The pain is sharp and worse on breathing in, not squeezing. He still needs an ECG and blood tests to check",
-   "acute-coronary-syndrome 3; acute-coronary-syndrome 21; acute-coronary-syndrome 14"
+   "Chest infection",
+   "Breathlessness and pain on breathing in",
+   "No cough or fever, and it would not explain his calf",
+   "pneumonia 7; pneumonia 9"
   ]
  ],
  "qs": [
@@ -281,12 +281,12 @@
    "What would you do now?",
    [
     [
-     "Do a full set of observations now, with his oxygen level, breathing rate, pulse and blood pressure. A patient with a PE whose circulation is unstable is high-risk.",
-     "pulmonary-embolism 63; pulmonary-embolism 6"
-    ],
-    [
      "Send him to A&E now, or call 999. DVT symptoms with breathlessness or chest pain are an emergency.",
      "deep-vein-thrombosis 17"
+    ],
+    [
+     "Check his blood pressure and pulse now. A patient with a PE whose circulation is unstable is high-risk.",
+     "pulmonary-embolism 63"
     ],
     [
      "Tell him in plain words that you are worried about a clot in his lung, and that he cannot work tonight.",
@@ -302,12 +302,8 @@
      "pulmonary-embolism 11"
     ],
     [
-     "He is likely to have one, so he needs a scan of the lung arteries, such as a CT pulmonary angiogram (CTPA). A normal D-dimer rules out a clot only when the chance of one is low or moderate.",
-     "pulmonary-embolism 11; pulmonary-embolism 37; deep-vein-thrombosis 24"
-    ],
-    [
-     "Ask about his kidneys and send a kidney blood test. The contrast used for some CT scans can cause acute kidney injury. This is an emergency, so do not let it delay the scan.",
-     "acute-kidney-injury 3; acute-kidney-injury 8; pulmonary-embolism 8"
+     "He is likely to have one, so he needs chest imaging. A normal D-dimer rules out a clot only when the chance of one is low or moderate.",
+     "pulmonary-embolism 11; deep-vein-thrombosis 24"
     ]
    ]
   ],

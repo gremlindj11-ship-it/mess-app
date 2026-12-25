@@ -7,7 +7,7 @@
    "id": "rh-sba-fluid",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Treatment",
    "stem": "A 78-year-old woman is found on her kitchen floor after lying there for about 18 hours. Her right thigh is swollen and tender, but her foot is warm with strong pulses and normal feeling. Her creatine kinase is 42,000 IU/L, potassium 5.4 mmol/L and creatinine 168 µmol/L. Her blood pressure is 104/62 mmHg and she has passed a little dark urine.",
    "task": "What is the most appropriate first treatment?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "rh-sba-dip",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How do you prove it?",
+   "story_step": "Tests",
    "stem": "A 26-year-old man has painful, swollen thighs and cola-coloured urine two days after his first spinning class. Urine dipstick is strongly positive for blood, but microscopy shows no red blood cells and no casts. His blood pressure is 122/76 mmHg.",
    "task": "What best explains the dipstick result?",
    "options": [
@@ -112,60 +112,62 @@
   },
   {
    "id": "rh-sba-drug",
-   "kind": "tell apart",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "What set it off?",
-   "stem": "A 32-year-old man is found on the floor after lying on his right arm for ten hours. His creatine kinase is 64,000 U/L. Two hours into treatment with fluids his right forearm is swollen and tense, and gently straightening his fingers causes severe pain. His radial pulse is easy to feel, and his hand is warm.",
-   "task": "What is the most likely complication?",
+   "story_step": "Medicines to check",
+   "stem": "A 71-year-old man takes atorvastatin after a heart attack. He has osteomyelitis, and the specialist team decides that he must have a long course of oral fusidic acid. He feels well otherwise, with normal kidney function and creatine kinase.",
+   "task": "What should happen to his atorvastatin?",
    "options": [
     {
-     "t": "Compartment syndrome",
+     "t": "Stop it for the whole course",
      "role": "key",
      "rows": [
-      30
+      14,
+      5
      ]
     },
     {
-     "t": "Acute arterial occlusion",
-     "role": "elsewhere",
+     "t": "Continue it and check creatine kinase weekly",
+     "role": "do not",
      "rows": [
-      30
+      5,
+      13
      ],
-     "why": "His pulse is easy to feel and his hand is warm."
+     "why": "The two should not be given together; monitoring does not remove the risk."
     },
     {
-     "t": "Deep vein thrombosis",
-     "role": "elsewhere",
+     "t": "Continue it at half the usual dose",
+     "role": "do not",
      "rows": [
-      30
+      5
      ],
-     "why": "Tense muscle with pain on passive stretching is typical of compartment syndrome."
+     "why": "The advice is not to give them together, whatever the dose."
     },
     {
-     "t": "Cramp from low calcium",
-     "role": "elsewhere",
+     "t": "Change it to simvastatin at night",
+     "role": "do not",
      "rows": [
-      31,
-      30
+      5
      ],
-     "why": "A tense forearm with pain on stretching fits compartment syndrome."
+     "why": "Simvastatin is also a statin, so the risk remains."
     },
     {
-     "t": "Cellulitis of the forearm",
-     "role": "elsewhere",
+     "t": "Continue it and drink more fluid each day",
+     "role": "do not",
      "rows": [
-      30
+      5,
+      24
      ],
-     "why": "Swelling and a tense muscle are the first signs of compartment syndrome."
+     "why": "Fluids treat rhabdomyolysis; they do not make the combination safe."
     }
    ],
-   "idea": "In compartment syndrome, swelling and a tense muscle are the first signs, with pain on passive stretching; lost pulses are rare or late."
+   "idea": "Systemic fusidic acid should not be given with statins, because of a risk of potentially fatal rhabdomyolysis."
   },
   {
    "id": "rh-sba-monitor",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Why do the kidneys fail?",
+   "story_step": "Why the kidneys and heart suffer",
    "stem": "A 34-year-old man has severe rhabdomyolysis after a prolonged seizure. He is receiving intravenous fluid. Six hours later he feels better and his limbs are soft with normal pulses. His last blood test showed potassium 5.9 mmol/L and it is rising.",
    "task": "Which complication is the most urgent threat to him now?",
    "options": [
@@ -219,7 +221,7 @@
    "id": "rh-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why do the kidneys fail?",
+   "story_step": "Why the kidneys and heart suffer",
    "stem": "A 45-year-old man is trapped under a collapsed wall for four hours. The next day his creatine kinase is 65,000 IU/L, his urine is dark brown, and his creatinine has risen from 80 to 310 µmol/L. An ultrasound scan of his kidneys and bladder shows no blockage.",
    "task": "Which process has most likely contributed to his kidney injury?",
    "options": [

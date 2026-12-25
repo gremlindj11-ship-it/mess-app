@@ -1,19 +1,15 @@
 # Polymyalgia rheumatica: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with polymyalgia rheumatica gets a new headache and their jaw aches when they chew. Do you wait for a biopsy before giving steroids? Asked first (predict), answered in step 4 (39, 37) and asked again a week later (explain: 37, 39). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** An inflammatory illness of older people.
+2. **The one idea.** Stiff, painful shoulders and hips on both sides that respond quickly to prednisolone, with giant cell arteritis as the danger.
+3. **Shape.** Mechanism: inflammation, symptoms, tests and mimics, prednisolone, steroid safety, giant cell arteritis.
+4. **Mixed up with.** Late-onset rheumatoid arthritis, thyroid disease, infection and cancer.
+5. **Often got wrong.** Ruling it out on a normal ESR; stopping steroids suddenly; waiting for a biopsy when vision is at risk.
+6. **Arbitrary lists.** Mimics and steroid side effects are lists.
+7. **Pictures or tables.** A table of polymyalgia rheumatica against giant cell arteritis would help.
+8. **Not told by the agreed rows.** Steroid doses, bone protection, telling stiffness from weakness.
+9. **Which teaching moves, and why?** Cause first, because inflamed bursae and joint lining explain where it hurts.
 
-1. **What kind of thing is this?** Polymyalgia rheumatica inflames the tissues around the shoulders and hips, so people wake up stiff on both sides. What makes it dangerous is its link with giant cell arteritis, which can blind.
-2. **The one idea.** Polymyalgia rheumatica inflames the tissues around the shoulders and hips, so people wake up stiff on both sides. What makes it dangerous is its link with giant cell arteritis, which can blind. (13, 16, 18, 42)
-3. **Shape.** Mechanism. What is inflamed?; What does it feel like?; What helps you be sure?; Is this giant cell arteritis?; How do you treat polymyalgia?; How do you keep them safe on steroids?.
-4. **Mixed up with.** Late-onset rheumatoid arthritis and the other mimics (24, 26); giant cell arteritis (37).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** Steroid doses and how fast to reduce them; How to tell stiffness from true muscle weakness; How often people relapse.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** 2, 5, 10, 11, 12, 51. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 3, 7, 9, 15, 17, 19, 25, 26, 29, 30, 31, 34, 41, 44, 45, 46, 47, 48, 49, 50. "trim" drops them until they are agreed.
+**Statements not used:** 3, 5, 7, 9, 10, 11 (disputed, held or detail kept for questions and cards).

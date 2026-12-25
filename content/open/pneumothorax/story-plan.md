@@ -1,19 +1,15 @@
 # Pneumothorax: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A patient has absent breath sounds on one side and is collapsing. Do you get a chest X-ray first? Asked first (predict), answered in step 4 (33, 22) and asked again a week later (explain: 33, 22). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** A pneumothorax is air in the pleural cavity, with some collapse of the lung. If a valve forms that lets air in but not out, pressure builds and the circulation fails: a tension pneumothorax.
-2. **The one idea.** A pneumothorax is air in the pleural cavity, with some collapse of the lung. If a valve forms that lets air in but not out, pressure builds and the circulation fails: a tension pneumothorax. (2, 16, 17)
-3. **Shape.** Mechanism. How does air get in?; What do you find?; When does it become an emergency?; What do you do about tension?; And if they're stable?; Will it come back?.
-4. **Mixed up with.** Apical bullae and skin folds on X-ray (30, 31); tension haemothorax (32).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A collection of air in the wrong place, which ranges from harmless to rapidly fatal (2, 19).
+2. **The one idea.** Trapped air is the danger: a valve mechanism turns a simple pneumothorax into a tension pneumothorax (16, 17).
+3. **Shape.** Mechanism. Air enters, then who is at risk, signs, tension, imaging, treatment and recurrence.
+4. **Mixed up with.** A bulla on chest X-ray (30) and tension haemothorax (32).
+5. **Often got wrong.** No misconception column is filled; late signs of tension are flagged (21, 22).
+6. **Arbitrary lists.** Causes of secondary pneumothorax (6) stay a list.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** The size cut-offs for a small or large pneumothorax; Where to insert the needle or chest drain; When it is safe to fly or dive afterwards; How long to follow patients up; Oxygen targets when the patient also has COPD.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Size cut-offs, needle and drain sites, flying and diving, follow-up times.
+9. **Which teaching moves, and why?** Cause first in step 1: the air explains the signs, the X-ray and the treatment.
 
-**Statements not used:** 8, 19, 24, 32, 36, 50. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52. "trim" drops them until they are agreed.
+**Statements not used:** 8, 9, 10, 23, 28, 31, 32, 36, 39, 47, 49, 50 (disputed, held or detail kept for questions and cards).

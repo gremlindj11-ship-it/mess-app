@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 14.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 14.**
 - Checklist items: 21. **With an agreed statement: 11.** Partly: 2. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13290370 | 15 | 6 |
 | gov-dsu-fusidic-statins | 2 | 1 |
-| pmc12025397 | 12 | 6 |
+| pmc12025397 | 11 | 6 |
 | pmc13764195 | 1 | 0 |
 | pmc9340208 | 1 | 1 |
 
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Creatine kinase | agreed | 13 |
 | 9 | Investigations | Urine dipstick and microscopy | agreed | 16 |
 | 10 | Investigations | Electrolytes | written, not agreed | 17, 18 |
-| 11 | Management | Remove the cause | written, not agreed | 23, 28, 32 |
+| 11 | Management | Remove the cause | written, not agreed | 23, 28 |
 | 12 | Management | Fluids | agreed | 24, 25, 26 |
 | 13 | Management | Hyperkalaemia | partly | 27, 31 |
 | 14 | Management | Kidney replacement therapy | written, not agreed | 29 |

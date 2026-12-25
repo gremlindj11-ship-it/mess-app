@@ -12,7 +12,6 @@
 // as labels: they are not facts a reader checked, and the report counts them so a fact can't hide there unnoticed.
 //   node tools/trace.mjs            check and write content/open/trace.csv (exit 1 if any line is untraced)
 //   node tools/trace.mjs --check    also fail when trace.csv is out of date
-import { fileURLToPath, pathToFileURL } from 'node:url';
 import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -21,7 +20,7 @@ import vm from 'node:vm';
 import { objs } from './rights.mjs';
 import { seat, blocked } from './checkers.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open');
+const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open');
 const load = (f, name) => { const c = {}; vm.runInNewContext(readFileSync(join(ROOT, f), 'utf8').replace(new RegExp(`^(const|let|var)\\s+${name}\\b`, 'm'), `this.${name}`) + `;this.${name}=${name}`, c); return c[name]; };
 const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim().replace(/[.;]\s*$/, '').trim();
 const untag = (s) => String(s).replace(/\s*\[[^\]]+\]\s*$/, '');
@@ -81,7 +80,7 @@ export function trace({ stories = load('app/assets/stories.js', 'STORIES'), evid
 const C = ['id', 'topic', 'folder', 'path', 'kind', 'evidence', 'row', 'source', 'readers', 'text'], cq = (s) => /[",\n]/.test(String(s ?? '')) ? '"' + String(s ?? '').replace(/"/g, '""') + '"' : String(s ?? '');
 export const render = (lines) => C.join(',') + '\n' + lines.map(l => C.map(c => cq(l[c])).join(',')).join('\n') + '\n';
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const { lines, bad, labels } = trace(), out = join(OPEN, 'trace.csv'), csv = render(lines);
   const k = (x) => lines.filter(l => l.kind.startsWith(x)).length;
   if (process.argv.includes('--check') && (!existsSync(out) || readFileSync(out, 'utf8') !== csv)) bad.push('content/open/trace.csv is out of date: run node tools/trace.mjs');

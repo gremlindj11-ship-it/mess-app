@@ -1,201 +1,137 @@
 {
   "topic": "Refeeding syndrome",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers starvation, the insulin surge, why phosphate, potassium and magnesium fall, thiamine, who is at risk, how it presents, monitoring, slow feeding, supplements and fluid care.",
   "not_covered": "The gaps list calorie targets, electrolyte cut-offs, thiamine dose and the plan for anorexia nervosa.",
-  "idea": "A starved body switches back to being fed, and the danger comes with the food, not the hunger. It can happen with any kind of feeding, so spot who is at risk before you start.",
+  "idea": "In refeeding syndrome, food after starvation brings an insulin surge that drives phosphate, potassium and magnesium into cells; start energy low and give thiamine before feeding.",
   "idea_rows": [
     2,
-    10,
-    8
+    4,
+    18,
+    19
   ],
-  "predict": {
-    "q": "A severely malnourished patient is about to be fed. Their potassium stays low despite supplements. What else needs replacing?",
-    "opts": [
-      "Magnesium",
-      "Calcium",
-      "Sodium"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "Potassium that stays low during refeeding despite supplements can be corrected only with magnesium replacement at the same time.",
-    "rows": [
-      21
-    ]
-  },
-  "explain": {
-    "q": "What do you watch and replace while refeeding someone at very high risk?",
-    "check": [
-      "Phosphate, as prevention, even if the level is normal",
-      "Magnesium, if potassium stays low",
-      "Fluid balance, checked daily"
-    ],
-    "rows": [
-      20,
-      21,
-      22
-    ]
-  },
   "steps": [
     {
-      "h": "Who is at risk?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 8,
-          "short": "Severe weight loss or underweight, long fasting, or low electrolytes before you start."
-        },
-        {
-          "row": 9,
-          "short": "Cancer, older age, short bowel, bariatric surgery and eating disorders raise the risk."
-        },
-        {
-          "row": 10,
-          "short": "Any feeding can do it: by mouth, by tube or into a vein."
-        },
-        {
-          "row": 11,
-          "short": "The risk may be higher with tube or intravenous feeding."
-        }
-      ]
-    },
-    {
-      "h": "What do you do before and during feeding?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 19,
-          "short": "Give thiamine before feeding restarts, even if the blood level is normal. Carbohydrate metabolism depends on it."
-        },
-        {
-          "row": 28,
-          "short": "Start energy low, and build it up in steps as the blood results allow."
-        },
-        {
-          "row": 16,
-          "short": "Watch phosphate, potassium and magnesium closely, and replace them."
-        },
-        {
-          "row": 20,
-          "short": "At very high risk, give phosphate as prevention even when the level is normal."
-        },
-        {
-          "row": 21,
-          "short": "If potassium won't come up, replace magnesium at the same time."
-        },
-        {
-          "row": 22,
-          "short": "Correct fluids cautiously and check the balance daily."
-        },
-        {
-          "row": 32,
-          "short": "At very high risk, or with severe electrolyte problems before feeding, monitor the ECG at the start."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "Body stores of phosphate decrease in starvation; glucose metabolism then uses large amounts of phosphate once carbohydrate intake resumes."
-        },
-        {
-          "row": 23,
-          "short": "Sodium restriction should be considered early on at very high risk."
-        },
-        {
-          "row": 24,
-          "short": "A daily gain in body weight during feeding in patients at risk of refeeding syndrome may be an early sign of fluid retention, so weight and hydration are checked daily."
-        },
-        {
-          "row": 18,
-          "short": "Based on a patient's individual risk for refeeding syndrome (RFS), energy supply should be initiated at lower levels, starting with an initial amount of 5–15 kcal/kg/day, and increased stepwise depending on the laboratory parameters and clinical situation of the patient."
-        },
-        {
-          "row": 17,
-          "short": "ECG monitoring is recommended only during the first three days, for patients at very high risk or with severe electrolyte imbalances before refeeding."
-        }
-      ]
-    },
-    {
-      "h": "How does it show?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 12,
-          "short": "Most often: peripheral oedema, fast breathing and a fast heart rate."
-        },
-        {
-          "row": 29,
-          "short": "It generally starts soon after feeding begins, and can move very fast."
-        },
-        {
-          "row": 30,
-          "short": "A very low phosphate is the typical hallmark."
-        },
-        {
-          "row": 13,
-          "short": "Mild changes often cause no symptoms, but can become lethal."
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "Refeeding syndrome (RFS) generally occurs within the first 72 h after initiation of nutritional therapy and may progress very rapidly."
-        },
-        {
-          "row": 15,
-          "short": "Severe hypophosphataemia (<0.32 mmol/L) is considered a typical hallmark of refeeding syndrome (RFS) and in several studies is a central defining criterion."
-        }
-      ]
-    },
-    {
-      "h": "Why does food do this?",
+      "h": "Starved cells, empty stores",
+      "bridge": "Refeeding syndrome is the metabolic response to the switch from starvation to a fed state.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "In starvation insulin falls, and stores of vitamins and electrolytes are used up."
+          "short": "In a catabolic state insulin production is decreased, and vitamin and electrolyte stores are depleted."
         },
         {
-          "row": 4,
-          "short": "Carbohydrate brings a surge of insulin, which drives phosphate, potassium and magnesium into cells."
-        },
-        {
-          "row": 7,
-          "short": "Insulin also makes the kidneys hold on to sodium, and water follows."
-        },
-        {
-          "row": 31,
-          "short": "Without thiamine, glucose turns to lactate, and Wernicke's encephalopathy or wet beriberi can follow."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Refeeding syndrome is the metabolic response to the switch from starvation to a fed state early in nutritional therapy, in patients who are severely malnourished or metabolically stressed by severe illness."
-        },
-        {
-          "row": 6,
-          "short": "When thiamine is lacking, glucose is converted to lactate; deficiency may also lead to Wernicke's encephalopathy or wet beriberi."
+          "row": 5,
+          "short": "Body stores of phosphate decrease in starvation; glucose metabolism then uses large amounts of phosphate once carbohydrate intake resumes."
         }
       ]
     },
     {
-      "h": "What can go wrong?",
+      "h": "Carbohydrate brings an insulin surge",
+      "bridge": "Rapid refeeding, above all with carbohydrate, increases insulin secretion.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Insulin promotes cellular uptake of phosphate, potassium and magnesium, and stimulates processes that require thiamine."
+        },
+        {
+          "row": 6,
+          "short": "When thiamine is lacking, glucose is converted to lactate; deficiency may also lead to Wernicke's encephalopathy or wet beriberi."
+        },
+        {
+          "row": 7,
+          "short": "Insulin also leads to sodium retention in the kidneys, then water retention, which may cause peripheral oedema and heart failure."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it, and how it looks",
+      "bridge": "Refeeding syndrome generally occurs within the first few days of feeding and may progress very rapidly.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Risk is particularly high with severe underweight or weight loss, prolonged fasting or low electrolytes."
+        },
+        {
+          "row": 9,
+          "short": "Oncological and geriatric patients are very likely to develop it; bariatric surgery, eating disorders and chronic vomiting or diarrhoea may add risk."
+        },
+        {
+          "row": 10,
+          "short": "It can occur with oral, enteral or parenteral feeding."
+        },
+        {
+          "row": 12,
+          "short": "The most common features are peripheral oedema, tachypnoea and tachycardia."
+        },
+        {
+          "row": 13,
+          "short": "Mild imbalances are often asymptomatic but may cause organ dysfunctions and become potentially lethal."
+        }
+      ]
+    },
+    {
+      "h": "Watch the blood and the heart",
+      "bridge": "Severe hypophosphataemia is a typical hallmark of refeeding syndrome.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Electrolytes, especially phosphate, potassium and magnesium, must be closely monitored and supplemented throughout the refeeding period."
+        },
+        {
+          "row": 17,
+          "short": "ECG monitoring is recommended only during the first three days, for patients at very high risk or with severe electrolyte imbalances before refeeding."
+        },
+        {
+          "row": 27,
+          "short": "Acute respiratory alkalosis is another common cause of a low phosphate in hospital."
+        }
+      ]
+    },
+    {
+      "h": "Start low, thiamine first",
+      "bridge": "In patients at risk of refeeding syndrome, energy should be started low and increased stepwise.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Thiamine should be supplemented before restarting feeding, even in the case of normal blood levels."
+        },
+        {
+          "row": 20,
+          "short": "At very high risk, phosphate should be supplemented even when the serum level is normal."
+        },
+        {
+          "row": 21,
+          "short": "If potassium stays low despite supplements, it can be corrected only with magnesium replacement as well."
+        },
+        {
+          "row": 22,
+          "short": "Fluid balance should be corrected cautiously and checked daily."
+        },
+        {
+          "row": 23,
+          "short": "Sodium restriction should be considered early on at very high risk."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong",
+      "bridge": "The electrolyte falls in refeeding syndrome can be lethal.",
       "section": "Complications",
       "pts": [
         {
           "row": 25,
-          "short": "Very low potassium or magnesium: arrhythmia, weakness, confusion and respiratory failure."
+          "short": "Severe hypokalaemia or hypomagnesaemia may trigger lethal arrhythmia, paresis and confusion."
         },
         {
           "row": 26,
-          "short": "Low phosphate: rhabdomyolysis, haemolysis and respiratory failure."
-        },
-        {
-          "row": 27,
-          "short": "In hospital, acute respiratory alkalosis is the most common situation in which to expect a low phosphate."
+          "short": "Hypophosphataemia may cause rhabdomyolysis, haemolysis and respiratory failure."
         }
       ],
       "read_more": [
@@ -207,20 +143,9 @@
     }
   ],
   "remember": [
-    "Low potassium that will not correct needs magnesium too.",
-    "At very high risk, give phosphate even when the level is normal.",
-    "Refeeding syndrome can follow feeding by mouth, tube or vein."
-  ],
-  "remember_rows": [
-    [
-      21
-    ],
-    [
-      20
-    ],
-    [
-      10
-    ]
+    "Refeeding drives phosphate, potassium and magnesium into cells.",
+    "A normal phosphate before feeding does not mean that phosphate stores are full.",
+    "In patients at risk of refeeding syndrome, give thiamine before feeding and start energy low."
   ],
   "moves": [
     {
@@ -241,6 +166,5 @@
     {
       "t": "The refeeding plan in anorexia nervosa"
     }
-  ],
-  "trim": true
+  ]
 }

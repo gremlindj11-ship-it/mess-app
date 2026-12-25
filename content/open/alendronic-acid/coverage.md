@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 32. **Agreed by two: 13.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 13.**
 - Checklist items: 18. **With an agreed statement: 1.** Partly: 9. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-alendronic-acid-about | 4 | 2 |
 | pmc10916794 | 1 | 1 |
 | pmc8979902 | 5 | 2 |
-| nhs-alendronic-acid-how | 8 | 2 |
+| nhs-alendronic-acid-how | 5 | 2 |
 | nhs-alendronic-acid-interactions | 3 | 2 |
 | gov-bisphosphonates-safety | 2 | 1 |
-| nhs-alendronic-acid-side-effects | 4 | 0 |
+| nhs-alendronic-acid-side-effects | 2 | 0 |
 | gov-bisphosphonates-ear | 1 | 0 |
 | gov-bisphosphonates-femur | 3 | 1 |
 | nhs-alendronic-acid-who | 1 | 0 |
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | How it slows bone breakdown | partly | 2, 3, 31, 32, 33, 34, 35 |
+| 1 | Mechanism | How it slows bone breakdown | partly | 2, 3 |
 | 2 | Uses | Osteoporosis and steroid treatment | partly | 4, 5 |
 | 3 | Side effects | Common effects | agreed | 14 |
 | 4 | Side effects | Damage to the food pipe | written, not agreed | 15, 16 |

@@ -1,210 +1,138 @@
 {
+  "trim": true,
   "topic": "Paraphimosis",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers a retracted foreskin that will not go back, emergency reduction, what to do if that fails, and how phimosis differs.",
   "not_covered": "The gaps list ways to reduce swelling first, pain relief, time limits for reduction, and steroid courses for phimosis.",
-  "idea": "A tight ring sits behind the glans. The more it swells, the tighter it gets, so every delay makes it harder to undo.",
+  "idea": "A retracted foreskin that will not go back is an emergency: diagnose it by looking, and reduce it by hand without delay.",
   "idea_rows": [
-    5,
-    6
+    2,
+    23,
+    20,
+    25
   ],
-  "predict": {
-    "q": "A confused man on the ward had a catheter put in this morning. Now the end of his penis is swollen. What was probably forgotten?",
-    "opts": [
-      "Putting the foreskin back",
-      "Taking a urine sample",
-      "Inflating the balloon"
-    ],
-    "a": 0,
-    "step": 0,
-    "why": "Paraphimosis is often found when the foreskin was pulled back to place a catheter and not replaced afterwards.",
-    "rows": [
-      7
-    ]
-  },
-  "explain": {
-    "q": "Why is paraphimosis an emergency, and what do you do?",
-    "check": [
-      "The tight ring blocks the vessels, and tissue can die",
-      "Diagnose it by looking, with no scan",
-      "Reduce it by hand, and if that fails, a dorsal slit"
-    ],
-    "rows": [
-      5,
-      20,
-      21,
-      25,
-      26
-    ]
-  },
   "steps": [
     {
-      "h": "What do you see?",
-      "section": "Presentation",
+      "h": "Stuck back or stuck forward",
+      "bridge": "Paraphimosis and phimosis sound alike, but only one is an emergency.",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "The foreskin is stuck behind the glans and won't go back."
+          "short": "In paraphimosis, a pulled-back foreskin cannot be returned to its normal position."
         },
         {
-          "row": 10,
-          "short": "The end of the penis can be very swollen and painful."
+          "row": 3,
+          "short": "In phimosis, the foreskin cannot be fully pulled back."
         },
         {
-          "row": 7,
-          "short": "Check anyone who has just had a catheter put in."
+          "row": 4,
+          "short": "Phimosis is not an emergency."
         },
         {
-          "row": 13,
-          "short": "Someone very ill, or who can't communicate well, may not be able to tell you."
-        },
-        {
-          "row": 20,
-          "short": "You diagnose it by examining."
-        },
-        {
-          "row": 21,
-          "short": "It doesn't need a scan."
+          "row": 8,
+          "short": "A very tight foreskin can get stuck when pulled back, causing paraphimosis."
         }
       ]
     },
     {
-      "h": "What do you do?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 23,
-          "short": "It needs treating immediately."
-        },
-        {
-          "row": 24,
-          "short": "Outside hospital, that means 999 or A&E."
-        },
-        {
-          "row": 25,
-          "short": "First, try to reduce the foreskin by hand."
-        },
-        {
-          "row": 26,
-          "short": "If that doesn't work, a dorsal slit, usually followed by circumcision."
-        }
-      ]
-    },
-    {
-      "h": "Why can't it wait?",
+      "h": "A tightening ring",
+      "bridge": "In paraphimosis, the trapped foreskin acts as a tight ring.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 5,
-          "short": "The ring blocks the vessels. Tissue can die, and part of the penis can be lost."
+          "short": "The ring blocks blood vessels, and can cause tissue death if not treated quickly."
         },
         {
           "row": 6,
-          "short": "Less blood, more swelling, and it gets harder to reduce."
-        },
-        {
-          "row": 12,
-          "short": "It gets missed when people don't know it is an emergency, or call it phimosis."
-        }
-      ],
-      "more": [
-        {
-          "row": 31,
-          "short": "Untreated, it may eventually result in necrosis of the foreskin or erectile tissues."
-        },
-        {
-          "row": 33,
-          "short": "In one reported case, mpox lesions narrowed the foreskin and caused sudden penile swelling and paraphimosis, which resolved after a dorsal slit."
+          "short": "Oedema grows as blood supply falls, making the foreskin harder to reduce."
         }
       ]
     },
     {
-      "h": "How is phimosis different?",
+      "h": "Spot it after a catheter",
+      "bridge": "A person with paraphimosis can have a very swollen, painful glans.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 3,
-          "short": "Phimosis: the foreskin can't be pulled back to show the glans."
+          "row": 7,
+          "short": "In healthcare settings, the foreskin was often pulled back for a catheter and not replaced."
         },
         {
-          "row": 4,
-          "short": "It isn't an emergency."
-        },
-        {
-          "row": 8,
-          "short": "But a tight foreskin can get stuck behind the glans, and then it is paraphimosis."
-        },
-        {
-          "row": 14,
-          "short": "In babies and young boys it is normal and usually loosens."
-        },
-        {
-          "row": 16,
-          "short": "It is a problem when the opening is tight and scarred."
-        },
-        {
-          "row": 29,
-          "short": "Never force a child's foreskin back."
-        }
-      ],
-      "more": [
-        {
-          "row": 15,
-          "short": "A foreskin that does not retract because it is stuck to the glans, as in most newborns, is not phimosis."
-        },
-        {
-          "row": 28,
-          "short": "When stretching a foreskin with phimosis, gentle stretching is important because force can hurt the child and damage the foreskin."
-        }
-      ]
-    },
-    {
-      "h": "How do you treat phimosis?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 39,
-          "short": "A tight foreskin that causes problems may be softened with a steroid cream or gel."
-        },
-        {
-          "row": 30,
-          "short": "Circumcision is usually for when that hasn't worked."
-        },
-        {
-          "row": 19,
-          "short": "If it doesn't respond in a child, or keeps coming back, think of lichen sclerosus."
-        },
-        {
-          "row": 34,
-          "short": "Lichen sclerosus of the foreskin is treated with circumcision, then long-term steroid on the skin."
-        },
-        {
-          "row": 9,
-          "short": "In adults it can follow repeated balanitis. Diabetes could be behind it."
-        }
-      ],
-      "more": [
-        {
-          "row": 11,
-          "short": "A tight foreskin (phimosis) may cause swelling and tenderness, pain or weak flow when passing urine, blood in urine, frequent urinary infections, bleeding, thick discharge or smell under the foreskin, or painful erections."
+          "row": 13,
+          "short": "People who are critically ill may not be able to report penile pain."
         },
         {
           "row": 17,
           "short": "Balanitis also makes the head of the penis swollen and sore, and usually itchy."
+        }
+      ]
+    },
+    {
+      "h": "Look, do not scan",
+      "bridge": "Paraphimosis should be readily diagnosed by physical examination.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Diagnostic imaging is not done to diagnose it."
         },
         {
-          "row": 18,
-          "short": "Swelling, tenderness, bleeding or discharge under a tight foreskin (phimosis) can also be signs of balanitis."
+          "row": 12,
+          "short": "Confusing it with phimosis may delay care."
+        }
+      ]
+    },
+    {
+      "h": "Reduce it now",
+      "bridge": "Paraphimosis needs immediate treatment to avoid restricted blood flow to the penis.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "First-line conservative treatment is an attempt to reduce the foreskin by hand."
         },
         {
-          "row": 22,
-          "short": "Phimosis is mainly diagnosed clinically, usually without imaging or laboratory tests."
+          "row": 26,
+          "short": "If manipulation does not work, a dorsal slit should be done, usually followed by circumcision."
         },
         {
-          "row": 32,
-          "short": "Phimosis is strongly associated with invasive penile cancer, because of chronic infections."
+          "row": 31,
+          "short": "Untreated, it may eventually result in necrosis of the foreskin or erectile tissues."
+        }
+      ]
+    },
+    {
+      "h": "Phimosis takes longer",
+      "bridge": "Phimosis is normal in young boys, but scarring or symptoms may need treatment.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "A tight foreskin in babies and young boys usually loosens with age, so often needs no treatment."
+        },
+        {
+          "row": 29,
+          "short": "A child's foreskin should never be forced back."
+        },
+        {
+          "row": 27,
+          "short": "Most cases of pathological phimosis can be treated with physical therapy alone or with the addition of steroid ointment."
+        },
+        {
+          "row": 19,
+          "short": "Phimosis that does not respond or comes back in a child usually suggests lichen sclerosus."
+        },
+        {
+          "row": 34,
+          "short": "Lichen sclerosus of the foreskin is treated with circumcision, then long-term topical steroid."
+        },
+        {
+          "row": 30,
+          "short": "Circumcision is usually only offered when other treatments have not worked or it is the only option."
         }
       ],
       "read_more": [
@@ -216,21 +144,9 @@
     }
   ],
   "remember": [
-    "Paraphimosis is an emergency. Phimosis is not.",
-    "After a catheter goes in, the foreskin has to go back.",
-    "First try to reduce it by hand."
-  ],
-  "remember_rows": [
-    [
-      23,
-      4
-    ],
-    [
-      7
-    ],
-    [
-      25
-    ]
+    "A foreskin stuck behind the glans is an emergency.",
+    "Return the foreskin to its normal position after a urinary catheter.",
+    "Never force back a child's foreskin."
   ],
   "moves": [
     {
@@ -250,10 +166,6 @@
     },
     {
       "t": "Steroid strength and length of course for phimosis in the UK"
-    },
-    {
-      "t": "When to call urology"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -62,7 +62,7 @@
    "id": "bowel-sba-strangulated",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Is the bowel dying?",
+   "story_step": "When to operate",
    "stem": "A 66-year-old man is on the ward with adhesive small bowel obstruction, treated with fluids and nasogastric suction since yesterday. His pain has become constant and severe despite morphine. Pulse is 122/min, blood pressure 96/58 mmHg and temperature 38.3°C. His abdomen is rigid. Lactate has risen from 1.2 to 5.1 mmol/L.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -119,7 +119,7 @@
    "id": "bowel-sba-volvulus",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Large bowel: treat the cause",
+   "story_step": "Large bowel causes and look-alikes",
    "stem": "An 81-year-old man with Parkinson's disease has sudden, marked abdominal distension and absolute constipation since this morning. He has mild discomfort. His abdomen is tympanic without guarding. Pulse is 84/min, blood pressure 136/78 mmHg and lactate normal. CT shows a twisted sigmoid colon with a well-perfused wall and no free gas.",
    "task": "What is the most appropriate initial treatment?",
    "options": [
@@ -173,7 +173,7 @@
    "id": "bowel-sba-hernia",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Spotting it",
+   "story_step": "Symptoms and examination",
    "stem": "A 79-year-old woman has had colicky abdominal pain and vomiting for a day. She has never had an operation, and her weight and bowel habit had been steady. Her abdomen is distended with tinkling bowel sounds. Abdominal X-ray shows dilated small bowel loops. The admitting doctor has examined only the abdomen.",
    "task": "Which further examination is most likely to reveal the cause?",
    "options": [
@@ -285,7 +285,7 @@
    "id": "bowel-sba-contrast",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is the bowel dying?",
+   "story_step": "When to operate",
    "stem": "A 49-year-old man with adhesive small bowel obstruction has been managed without surgery. He was given water-soluble contrast through his nasogastric tube yesterday. Today's abdominal X-ray shows that the contrast is still in dilated small bowel, with none in the colon. He is stable with a soft abdomen.",
    "task": "What does this result most strongly suggest?",
    "options": [
@@ -334,105 +334,6 @@
     }
    ],
    "idea": "In adhesive small bowel obstruction, contrast that has not reached the colon strongly suggests that non-operative management has failed."
-  },
-  {
-   "id": "bobs-data-ischaemia",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "Is the bowel dying?",
-   "stem": "A 76-year-old woman has been in hospital for two days with adhesive small bowel obstruction, treated with a nasogastric tube and fluids. Her colicky pain has become constant and severe, and morphine does not relieve it. Her pulse is 118. These are her new venous results.",
-   "task": "What do these results most strongly suggest?",
-   "options": [
-    {
-     "t": "Intestinal ischaemia",
-     "role": "key",
-     "rows": [
-      24,
-      14
-     ]
-    },
-    {
-     "t": "Paralytic ileus",
-     "role": "elsewhere",
-     "rows": [
-      3
-     ],
-     "why": "This is impaired nerve and muscle function, often after surgery. It does not explain this acidosis and pain."
-    },
-    {
-     "t": "Simple dehydration",
-     "role": "elsewhere",
-     "rows": [
-      25,
-      24
-     ],
-     "why": "In volvulus, dehydration may give a low potassium, low chloride and alkalosis. She has an acidosis with a high lactate."
-    },
-    {
-     "t": "Acute appendicitis",
-     "role": "elsewhere",
-     "rows": [
-      44,
-      24
-     ],
-     "why": "This can look like obstruction in older people. The low bicarbonate and high lactate point to ischaemia."
-    },
-    {
-     "t": "Resolving obstruction",
-     "role": "do not",
-     "rows": [
-      36,
-      24
-     ],
-     "why": "These results may point to ischaemia. Signs of strangulation mean that surgery becomes imperative."
-    }
-   ],
-   "idea": "In bowel obstruction, a low bicarbonate, low arterial pH, high lactate, marked leucocytosis and raised amylase may help to diagnose intestinal ischaemia.",
-   "data": [
-    {
-     "test": "pH",
-     "value": "7.21",
-     "unit": "",
-     "normal": "7.35–7.45",
-     "flag": "low"
-    },
-    {
-     "test": "Bicarbonate",
-     "value": "13",
-     "unit": "mmol/L",
-     "normal": "22–26",
-     "flag": "low"
-    },
-    {
-     "test": "Lactate",
-     "value": "6.9",
-     "unit": "mmol/L",
-     "normal": "0.6–2.2",
-     "flag": "high"
-    },
-    {
-     "test": "White cell count",
-     "value": "22.4",
-     "unit": "×10⁹/L",
-     "normal": "4.0–11.0",
-     "flag": "high"
-    },
-    {
-     "test": "Amylase",
-     "value": "318",
-     "unit": "U/L",
-     "normal": "30–110",
-     "flag": "high"
-    },
-    {
-     "test": "Potassium",
-     "value": "4.6",
-     "unit": "mmol/L",
-     "normal": "3.5–5.3",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 76-year-old woman has been in hospital for two days with adhesive small bowel obstruction, treated with a nasogastric tube and fluids. Her colicky pain has become constant and severe, and morphine does not relieve it. Her pulse is 118. These are her new venous results. RESULTS: pH 7.21 (normal 7.35–7.45); Bicarbonate 13 mmol/L (normal 22–26); Lactate 6.9 mmol/L (normal 0.6–2.2); White cell count 22.4 ×10⁹/L (normal 4.0–11.0); Amylase 318 U/L (normal 30–110); Potassium 4.6 mmol/L (normal 3.5–5.3)."
   }
  ]
 }

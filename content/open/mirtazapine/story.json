@@ -5,115 +5,65 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how mirtazapine works, its place in treating depression, sleepiness, weight gain, less common harms, interactions, pregnancy and stopping.",
   "not_covered": "The gaps list doses, blood tests, switching and use in other conditions.",
-  "idea": "Mirtazapine blocks histamine and some serotonin receptors, so it makes people sleepy and hungry. Sometimes that is the trouble, and it is one reason it is a second-line choice.",
+  "idea": "Mirtazapine blocks several receptors, and the ones that explain its side effects are the histamine and serotonin receptors.",
   "idea_rows": [
+    2,
     4,
-    6
+    10
   ],
-  "predict": {
-    "q": "Someone on mirtazapine has a fever, a sore throat and mouth ulcers. What might the drug have done?",
-    "opts": [
-      "Harmed the blood cells",
-      "Caused a food allergy",
-      "Raised the serotonin"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "A high temperature, sore throat and mouth ulcers in someone taking mirtazapine could be due to a problem with the blood cells.",
-    "rows": [
-      13
-    ]
-  },
-  "explain": {
-    "q": "What do you warn someone about when they start mirtazapine?",
-    "check": [
-      "It makes them sleepy, so it is taken at bedtime",
-      "A fever, sore throat and mouth ulcers could be a blood problem",
-      "It should not be stopped suddenly"
-    ],
-    "rows": [
-      7,
-      13,
-      23
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Mirtazapine does not work by blocking reuptake.",
       "pts": [
         {
-          "row": 4,
-          "short": "It blocks histamine H1 receptors, which makes people sleepy."
-        },
-        {
           "row": 2,
-          "short": "It also raises the release of serotonin and noradrenaline, by blocking alpha receptors in the brain."
+          "short": "It blocks alpha receptors in the brain, which increases the release of serotonin and noradrenaline."
         },
         {
           "row": 3,
-          "short": "It also blocks two kinds of serotonin receptor, so serotonin acts mainly through a third."
+          "short": "It also blocks some types of serotonin receptor."
+        },
+        {
+          "row": 4,
+          "short": "Blocking histamine receptors makes it sedating."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "It is an antidepressant.",
       "pts": [
         {
           "row": 5,
-          "short": "For depression."
+          "short": "Used to treat depression."
         },
         {
           "row": 6,
-          "short": "It is second-line, mainly because of the sleepiness and weight gain."
+          "short": "A second-line medicine, mainly because of side effects such as sedation and weight gain."
         },
         {
-          "row": 7,
-          "short": "Take it before bedtime."
+          "row": 8,
+          "short": "It usually starts working after 1 or 2 weeks; tell your doctor if you're not starting to feel better after 2 to 4 weeks."
         },
         {
-          "row": 26,
-          "short": "It takes weeks, not days, to help."
-        },
-        {
-          "row": 22,
-          "short": "It can be used in pregnancy if needed, after weighing it up."
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "Low sodium is considered rare with mirtazapine; its incidence with SSRIs is much higher (1-32%)."
-        },
-        {
-          "row": 28,
-          "short": "If an SSRI causes low sodium, consider switching to a lower-risk drug such as mirtazapine."
+          "row": 16,
+          "short": "Discuss the risk of suicidal thoughts and behaviours, and advise urgent medical attention for new or worsening feelings of suicidal intent."
         }
       ]
     },
     {
-      "h": "What goes wrong?",
-      "section": "Complications",
+      "h": "Sleep, appetite and weight",
+      "bridge": "Its most common effects follow from the receptors it blocks.",
       "pts": [
         {
-          "row": 27,
-          "short": "A fever, sore throat and mouth ulcers could be a blood problem: call NHS 111."
-        },
-        {
-          "row": 16,
-          "short": "Warn about suicidal thoughts at the start and at each dose change, and to get urgent help if they are new or worse."
-        },
-        {
-          "row": 17,
-          "short": "Rarely, mania."
-        },
-        {
           "row": 9,
-          "short": "Often: sleepiness, a dry mouth, a big appetite, weight gain and dizziness."
-        }
-      ],
-      "more": [
+          "short": "Common: feeling drowsy or sleepy, a dry mouth, wanting to eat more and putting on weight, and feeling dizzy or shaky."
+        },
+        {
+          "row": 7,
+          "short": "It is usually taken before bedtime."
+        },
         {
           "row": 10,
           "short": "Blockade of histamine and some serotonin receptors can increase food intake."
@@ -123,60 +73,58 @@
           "short": "Tricyclics, monoamine oxidase inhibitors and mirtazapine are associated with the most substantial weight increases."
         },
         {
-          "row": 12,
-          "short": "Mirtazapine has almost no anticholinergic side effects."
-        },
-        {
-          "row": 13,
-          "short": "Fever, sore throat and mouth ulcers could be due to a problem with the blood cells."
+          "row": 19,
+          "short": "Some opioids and medicines that relax your muscles, such as benzodiazepines, may not mix well with it. It is best not to drink alcohol."
         }
       ]
     },
     {
-      "h": "What must you check before you add it?",
-      "section": "Management",
+      "h": "Less common harms",
+      "bridge": "Some harms are rare but matter.",
       "pts": [
         {
-          "row": 19,
-          "short": "Opioids and benzodiazepines may not mix well with it, and it is best to avoid alcohol."
+          "row": 13,
+          "short": "Fever, sore throat and mouth ulcers could be due to a problem with the blood cells."
         },
         {
-          "row": 25,
-          "short": "Coming off an MAOI? Leave the full gap before starting it."
+          "row": 14,
+          "short": "Low sodium is considered rare with mirtazapine; its incidence with SSRIs is much higher (1-32%)."
         },
         {
-          "row": 20,
-          "short": "SSRIs and MAOIs may not mix well with it either."
+          "row": 15,
+          "short": "It should be considered as an alternative in patients requiring antidepressants who have risk factors for low sodium."
         },
         {
-          "row": 21,
-          "short": "St John's wort should not be used with it."
+          "row": 17,
+          "short": "Mania is a possible serious side effect; most serious side effects are rare."
         },
         {
           "row": 18,
-          "short": "It may not suit people with liver, kidney or heart disease, epilepsy, diabetes or schizophrenia."
-        }
-      ],
-      "more": [
+          "short": "It may not be suitable if you have liver, kidney or heart disease, epilepsy, diabetes or schizophrenia."
+        },
         {
           "row": 24,
           "short": "After an MAOI, patients should wait for at least 14 days before starting another antidepressant, to prevent interactions."
         }
-      ]
-    },
-    {
-      "h": "How do you stop it?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 23,
-          "short": "Bring the dose down gradually. It should not be stopped suddenly."
-        }
       ],
       "more": [
         {
-          "row": 8,
-          "short": "It usually starts working after 1 or 2 weeks; tell your doctor if you're not starting to feel better after 2 to 4 weeks."
+          "row": 20,
+          "short": "SSRIs may not mix well with it."
+        }
+      ]
+    },
+    {
+      "h": "Pregnancy and stopping",
+      "bridge": "Decisions about continuing should be planned.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "It can be used during pregnancy if needed, and sometimes while breastfeeding."
+        },
+        {
+          "row": 23,
+          "short": "It should not be stopped suddenly, because this can cause withdrawal symptoms; the dose is reduced gradually."
         }
       ],
       "read_more": [
@@ -185,50 +133,12 @@
           "url": "https://www.nhs.uk/medicines/mirtazapine/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 33,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 31,
-          "short": "Possible anaphylaxis: call 999."
-        },
-        {
-          "row": 32,
-          "short": "Thoughts of harming themselves, or a serious side effect other than anaphylaxis: call NHS 111."
-        },
-        {
-          "row": 30,
-          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
-        },
-        {
-          "row": 29,
-          "short": "Missed a once-a-day dose: skip it, take the next at the usual time, and never double up."
-        }
-      ]
     }
   ],
   "remember": [
-    "A fever, sore throat and mouth ulcers on mirtazapine could be a blood problem.",
-    "Mirtazapine should not be stopped suddenly.",
-    "It is sedating, so it is taken before bedtime."
-  ],
-  "remember_rows": [
-    [
-      13
-    ],
-    [
-      23
-    ],
-    [
-      4,
-      7
-    ]
+    "Sleepiness and weight gain are common.",
+    "Fever and sore throat could mean a problem with the blood cells.",
+    "Mirtazapine should not be stopped suddenly."
   ],
   "moves": [
     {
@@ -248,13 +158,6 @@
     },
     {
       "t": "Use for poor appetite without depression"
-    },
-    {
-      "t": "The blood count for a fever and sore throat on it"
-    },
-    {
-      "t": "Low sodium: the sources disagree on how likely it is"
     }
-  ],
-  "trim": true
+  ]
 }

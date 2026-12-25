@@ -7,7 +7,7 @@
    "id": "dic-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which blood pattern?",
+   "story_step": "The blood test pattern",
    "stem": "A 58-year-old man is in intensive care with septic shock from pyelonephritis. Blood is oozing around his cannulas and he has new bruising. Platelets have fallen to 42 × 10⁹/L, the prothrombin time is prolonged and D-dimer is markedly raised.",
    "task": "What is the most likely cause of the bleeding?",
    "options": [
@@ -63,7 +63,7 @@
    "id": "dic-sba-mx",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Treat the cause first",
    "stem": "A 66-year-old woman has disseminated intravascular coagulation caused by sepsis from an infected gallbladder. Platelets are 64 × 10⁹/L and the prothrombin time is slightly prolonged. She has no bleeding.",
    "task": "Which part of her management matters most?",
    "options": [
@@ -117,7 +117,7 @@
    "id": "dic-sba-plt",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Treat the cause first",
    "stem": "A 30-year-old woman develops disseminated intravascular coagulation after placental abruption. The baby has been delivered and the uterus is well contracted. She has heavy vaginal bleeding and oozing from her wound. Platelets are 28 × 10⁹/L.",
    "task": "Alongside treating the cause and replacing blood, what should be given?",
    "options": [
@@ -170,7 +170,7 @@
    "id": "dic-sba-hep",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Treat the cause first",
    "stem": "A 72-year-old man with metastatic pancreatic cancer has disseminated intravascular coagulation. He is receiving prophylactic low molecular weight heparin. Overnight he passes a large amount of melaena, and his platelets are 17 × 10⁹/L.",
    "task": "What should happen to his heparin?",
    "options": [
@@ -223,7 +223,7 @@
    "id": "dic-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What sets it off?",
+   "story_step": "Clotting spreads out of control",
    "stem": "A 24-year-old man with severe burns develops disseminated intravascular coagulation. He has dusky, necrotic toes and is also bleeding from his cannula sites.",
    "task": "What best explains why he is bleeding as well as clotting?",
    "options": [
@@ -273,97 +273,6 @@
     }
    ],
    "idea": "Platelet dysfunction and the consumption of platelets and clotting factors contribute to bleeding in DIC."
-  },
-  {
-   "id": "dic-data-ttp",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "What else could it be?",
-   "stem": "A 36-year-old woman has had two days of fever, confusion and small purple spots on her legs. Sepsis with disseminated intravascular coagulation was suspected on arrival, and antibiotics were started. Her blood film shows broken red cells. These results have just come back.",
-   "task": "Which treatment is most important now?",
-   "options": [
-    {
-     "t": "Plasma exchange",
-     "role": "key",
-     "rows": [
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "t": "Platelet transfusion",
-     "role": "do not",
-     "rows": [
-      18
-     ],
-     "why": "This is advised for DIC with major bleeding, but it is contraindicated in thrombotic microangiopathy such as TTP."
-    },
-    {
-     "t": "Therapeutic heparin",
-     "role": "elsewhere",
-     "rows": [
-      27
-     ],
-     "why": "This is for DIC in which thrombosis is the main feature. A very low ADAMTS13 points to TTP, not DIC."
-    },
-    {
-     "t": "Tranexamic acid",
-     "role": "elsewhere",
-     "rows": [
-      21
-     ],
-     "why": "This may be used early in DIC after trauma or childbirth. A very low ADAMTS13 points to TTP, not DIC."
-    },
-    {
-     "t": "Antibiotics alone",
-     "role": "elsewhere",
-     "rows": [
-      16,
-      24
-     ],
-     "why": "Treating the infection is the focus in DIC due to sepsis. TTP needs plasma exchange early."
-    }
-   ],
-   "idea": "TTP is often first diagnosed as DIC in patients with sepsis. A markedly decreased ADAMTS13 separates them, and early plasma exchange is extremely important in TTP.",
-   "data": [
-    {
-     "test": "Haemoglobin",
-     "value": "78",
-     "unit": "g/L",
-     "normal": "115–165",
-     "flag": "low"
-    },
-    {
-     "test": "Platelets",
-     "value": "14",
-     "unit": "×10⁹/L",
-     "normal": "150–450",
-     "flag": "low"
-    },
-    {
-     "test": "Prothrombin time",
-     "value": "12",
-     "unit": "seconds",
-     "normal": "9–14",
-     "flag": ""
-    },
-    {
-     "test": "Fibrinogen",
-     "value": "3.2",
-     "unit": "g/L",
-     "normal": "1.7–4.2",
-     "flag": ""
-    },
-    {
-     "test": "ADAMTS13 activity",
-     "value": "markedly decreased",
-     "unit": "",
-     "normal": "",
-     "flag": "very low"
-    }
-   ],
-   "checker_text": "A 36-year-old woman has had two days of fever, confusion and small purple spots on her legs. Sepsis with disseminated intravascular coagulation was suspected on arrival, and antibiotics were started. Her blood film shows broken red cells. These results have just come back. RESULTS: Haemoglobin 78 g/L (normal 115–165); Platelets 14 ×10⁹/L (normal 150–450); Prothrombin time 12 seconds (normal 9–14); Fibrinogen 3.2 g/L (normal 1.7–4.2); ADAMTS13 activity markedly decreased (very low)."
   }
  ]
 }

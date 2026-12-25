@@ -7,7 +7,7 @@
    "id": "hpy-sba-ppi",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When is a negative wrong?",
+   "story_step": "Do not trust every negative",
    "stem": "A 36-year-old woman has had burning upper abdominal pain for two months. She has no weight loss, vomiting or dysphagia. She has taken omeprazole daily for five weeks, bought from a pharmacy, with some relief. Her GP plans a urea breath test.",
    "task": "What should be done before the test?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "hpy-sba-treat",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Clear it",
+   "story_step": "Clear it with a combination",
    "stem": "A 44-year-old man has a duodenal ulcer seen at gastroscopy. It is not bleeding. The rapid urease test on his biopsy is positive. He takes no regular medicines, does not use NSAIDs and has no allergies. He has not been treated for this before.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -89,13 +89,12 @@
      "why": "Resistance develops rapidly when a single antibiotic is used."
     },
     {
-     "t": "Omeprazole and metronidazole",
+     "t": "Omeprazole and a probiotic drink",
      "role": "elsewhere",
      "rows": [
-      21,
       22
      ],
-     "why": "Resistance to a single antibiotic develops rapidly, so two are used."
+     "why": "Standard treatment is a PPI with two antibiotics."
     },
     {
      "t": "Treatment guided by culture results",
@@ -112,7 +111,7 @@
    "id": "hpy-sba-antibody",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which test?",
+   "story_step": "Test for active infection",
    "stem": "A 58-year-old woman had eradication treatment for H. pylori three months ago. She took every dose. Her symptoms have gone and she takes no medicines. A blood test sent last week shows H. pylori IgG antibodies, and she worries that treatment has failed.",
    "task": "Which test would show whether treatment worked?",
    "options": [
@@ -164,7 +163,7 @@
    "id": "hpy-sba-failed",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Why bother?",
+   "story_step": "Why clearing it matters",
    "stem": "A 63-year-old man had a bleeding duodenal ulcer treated at endoscopy. H. pylori was found, and he completed triple therapy. Two months later he has no pain. A urea breath test, done after stopping his PPI, is positive.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -217,7 +216,7 @@
    "id": "hpy-sba-urease",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How does it live in acid?",
+   "story_step": "Living in acid",
    "stem": "A 41-year-old man has a biopsy taken during gastroscopy for upper abdominal pain. The sample is placed in a gel that contains urea and a pH indicator. Within minutes, the gel changes colour, and he is told that he has a stomach infection.",
    "task": "How does the reaction seen in the gel help the organism in the stomach?",
    "options": [

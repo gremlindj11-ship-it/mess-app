@@ -63,7 +63,7 @@
    "id": "delir-sba-collateral",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is this a change?",
+   "story_step": "Recognise it",
    "stem": "An 81-year-old man is brought to the emergency department after a neighbour found him muddled at home. He is alert, cannot say where he is and loses his thread during questions. Observations, oxygen saturation and glucose are normal. No one on the team has met him before.",
    "task": "Which piece of information would best separate delirium from dementia?",
    "options": [
@@ -118,7 +118,7 @@
    "id": "delir-sba-agitated",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treat the cause, settle the patient",
+   "story_step": "Find and treat the cause",
    "stem": "A 79-year-old man with mild dementia is being treated for pneumonia. This evening he is restless and trying to get out of bed, but he settles when his daughter talks to him. He is not a danger to himself or others. Oxygen saturation has fallen to 86% on air and glucose is 6.1 mmol/L.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -174,57 +174,59 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "Medicines are a last resort",
-   "stem": "An 84-year-old woman with a chest infection becomes confused and restless in hospital. She is given lorazepam each night to help her sleep. By day four her infection has settled, but she is more confused and drowsy by day. Her oxygen saturation, glucose, sodium and bladder scan are normal. She does not drink alcohol and took no sedatives at home.",
-   "task": "What is the most appropriate next step?",
+   "stem": "A 58-year-old man becomes agitated, sweaty and tremulous two days after admission with a broken ankle. He is seeing insects on the walls and does not know where he is. His wife says he drinks a bottle of vodka every day. Glucose, oxygen saturation and a CT head are normal.",
+   "task": "Which class of medicine fits the cause of his delirium?",
    "options": [
     {
-     "t": "Stop the lorazepam",
+     "t": "A benzodiazepine",
      "role": "key",
      "rows": [
-      19
+      40
      ]
     },
     {
-     "t": "Add regular haloperidol",
+     "t": "An antipsychotic",
      "role": "elsewhere",
      "rows": [
-      19
+      37,
+      38
      ],
-     "why": "The likely cause of the longer delirium should be removed first."
+     "why": "This may be used as a last resort for severe agitation with immediate risk, but does not shorten delirium."
     },
     {
-     "t": "Switch to diazepam",
-     "role": "elsewhere",
+     "t": "An anticholinergic",
+     "role": "do not",
      "rows": [
-      19
+      20,
+      18
      ],
-     "why": "This is also a benzodiazepine and can prolong delirium."
+     "why": "Anticholinergic medicines are consistently associated with causing delirium."
     },
     {
-     "t": "Restart antibiotics",
-     "role": "elsewhere",
+     "t": "An opioid",
+     "role": "do not",
      "rows": [
-      19,
-      16
+      18
      ],
-     "why": "Her infection has settled; the lorazepam is the likely cause."
+     "why": "Opioids can alter mental status and increase the risk of delirium."
     },
     {
-     "t": "Give lorazepam by day",
+     "t": "An antibiotic",
      "role": "elsewhere",
      "rows": [
-      19
+      16,
+      17
      ],
-     "why": "More benzodiazepine can worsen confusion."
+     "why": "Infection is a common trigger, but treating without a true infection may mean unnecessary antibiotics."
     }
    ],
-   "idea": "Benzodiazepines can worsen confusion and precipitate or prolong delirium, especially in older adults."
+   "idea": "Benzodiazepines are problematic in delirium unless it is driven by alcohol or benzodiazepine withdrawal."
   },
   {
    "id": "delir-sba-oxybutynin",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why this patient?",
+   "story_step": "A vulnerable brain meets a stressor",
    "stem": "A 77-year-old woman with urinary urgency started a new tablet last week. For two days she has been muddled, with good and bad spells, and she has seen children in her kitchen. She has no fever or pain. Examination, urine culture, blood tests and a CT head are normal. The new tablet is oxybutynin, an anticholinergic.",
    "task": "Which mechanism best explains how this medicine led to her delirium?",
    "options": [
@@ -278,7 +280,7 @@
    "id": "delir-sba-bacteriuria",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What set it off?",
+   "story_step": "What sets it off",
    "stem": "An 86-year-old woman in a care home has been more confused for a day. She has no fever, urinary symptoms or abdominal pain. A urine sample sent routinely last week grew bacteria. She has not opened her bowels or drunk much for two days, and her mouth is dry. Observations and glucose are normal.",
    "task": "What is the most appropriate response to the urine result?",
    "options": [

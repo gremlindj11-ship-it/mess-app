@@ -1,21 +1,15 @@
 # Hydronephrosis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A blocked kidney is infected, but the urine culture is clear. How can that be? Asked first (predict), answered in step 4 (29) and asked again a week later (explain: 29). 
+1. **What kind of thing is this?** A swollen kidney, usually from a blockage.
+2. **The one idea.** Drain first, then treat the cause; infection makes it an emergency.
+3. **Shape.** Blockage, symptoms, imaging, drainage, complications, before birth.
+4. **Mixed up with.** Pyelonephritis; physiological dilatation in pregnancy.
+5. **Often got wrong.** Treating an infected obstructed kidney with antibiotics alone; trusting a scan without dilatation.
+6. **Arbitrary lists.** The list of causes, kept to the NHS list.
+7. **Pictures or tables.** None planned.
+8. **Not told by the agreed rows.** Grading, stent or nephrostomy in sepsis, children's follow-up.
+9. **Which teaching moves, and why?** Flow of urine first, because the site of the blockage decides how it is drained.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Urine can't get out, so the kidney swells. Treat it promptly and it usually does no lasting harm. Leave it, and the kidney can fail. (24, 25)
-3. **Shape.** Mechanism. The steps are: 1. Why does a kidney swell?; 2. What do they notice?; 3. How do you find it?; 4. What if it is infected?; 5. Who needs draining now?; 6. What happens afterwards?; 7. What if it is seen before birth?.
-4. **Mixed up with.** Pyelonephritis, which has no real blockage and no pus under pressure (28).
-5. **Often got wrong.** Trusting a clear urine culture (29), or a scan with no swelling (17).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** What to give first for an infected, blocked kidney; Which babies need scans after birth; How long a stent stays in.
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** A baby's swollen kidney on a scan often gets better by itself (7).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 3, 4, 14, 20, 30, 31. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 4, 8, 12, 13, 24 (disputed, held or detail kept for questions and cards).

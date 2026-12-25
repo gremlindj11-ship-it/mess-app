@@ -7,7 +7,7 @@
    "id": "deep-vein-thrombosis-01",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why does a clot form?",
+   "story_step": "How a clot can form",
    "stem": "A clinician considers how slowed venous flow can contribute to a clot.",
    "task": "Which part of Virchow’s triad does this illustrate?",
    "options": [
@@ -41,7 +41,7 @@
    "id": "deep-vein-thrombosis-02",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Why does a clot form?",
+   "story_step": "How a clot can form",
    "stem": "A patient who has previously had DVT asks which contraceptive pill is among the listed risk factors.",
    "task": "Which exposure is identified?",
    "options": [
@@ -75,7 +75,7 @@
    "id": "deep-vein-thrombosis-03",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which leg would worry you?",
+   "story_step": "How it can show",
    "stem": "A clinician asks a patient with suspected leg DVT about throbbing pain.",
    "task": "Which distribution is typical?",
    "options": [
@@ -109,7 +109,7 @@
    "id": "deep-vein-thrombosis-04",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which leg would worry you?",
+   "story_step": "How it can show",
    "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
    "task": "Which additional finding can be harder to see?",
    "options": [
@@ -144,7 +144,7 @@
    "id": "deep-vein-thrombosis-05",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which leg would worry you?",
+   "story_step": "How it can show",
    "stem": "A patient with a confirmed DVT has erythema over the affected area.",
    "task": "Which condition can DVT occasionally resemble because of the erythema?",
    "options": [
@@ -178,7 +178,7 @@
    "id": "deep-vein-thrombosis-06",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Which leg would worry you?",
+   "story_step": "When to get help",
    "stem": "A person with a painful swollen calf suspects DVT. They have neither chest pain nor shortness of breath.",
    "task": "What help does the advice recommend?",
    "options": [
@@ -212,7 +212,7 @@
    "id": "deep-vein-thrombosis-08",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Can a blood test settle it?",
+   "story_step": "How ultrasound looks for a clot",
    "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
    "task": "Which length of vein is compressed in this protocol?",
    "options": [
@@ -246,7 +246,7 @@
    "id": "deep-vein-thrombosis-09",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Does it matter where the clot is?",
+   "story_step": "What can follow a DVT",
    "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
    "task": "Which isolated site is associated with greater risk?",
    "options": [
@@ -280,7 +280,7 @@
    "id": "deep-vein-thrombosis-10",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can follow a DVT?",
+   "story_step": "What can follow a DVT",
    "stem": "A patient continues to have leg swelling and pain despite anticoagulation for DVT.",
    "task": "Which later problem are they at risk of?",
    "options": [
@@ -314,7 +314,7 @@
    "id": "dvt-sba-dimer",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Can a blood test settle it?",
+   "story_step": "How ultrasound looks for a clot",
    "stem": "A 34-year-old woman has had a sore right calf for three days since starting a new exercise class. She takes no medicines and has never had a clot. There is one tender point in the calf, with no swelling or colour change. Her clinical probability of deep vein thrombosis is assessed as low. Her D-dimer is negative.",
    "task": "What is the most appropriate plan?",
    "options": [
@@ -369,15 +369,16 @@
    "id": "dvt-sba-repeat",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Does it matter where the clot is?",
+   "story_step": "How ultrasound looks for a clot",
    "stem": "A 57-year-old man has had a swollen, painful left calf for four days after a long drive. He is otherwise well, with no cancer and no previous clot. His clinical probability of deep vein thrombosis is high and his D-dimer is raised. On ultrasound his popliteal and femoral veins compress fully.",
    "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Repeat the proximal scan after an interval",
+     "t": "Repeat the proximal scan in a week",
      "role": "key",
      "rows": [
-      27
+      27,
+      28
      ]
     },
     {
@@ -386,15 +387,16 @@
      "rows": [
       27
      ],
-     "why": "The scan rules out an important proximal DVT, but not an isolated distal one."
+     "why": "The scan rules out proximal DVT but not isolated distal DVT, which can extend."
     },
     {
      "t": "Start long-term anticoagulation",
      "role": "elsewhere",
      "rows": [
-      27
+      30,
+      28
      ],
-     "why": "His proximal veins are clear and no clot has been shown. The scan may need to be repeated."
+     "why": "Anticoagulation is for confirmed proximal DVT. At standard risk it can be deferred until the repeat scan."
     },
     {
      "t": "Arrange catheter-directed thrombolysis",
@@ -412,16 +414,16 @@
       25,
       27
      ],
-     "why": "D-dimer has poor specificity and was already raised. The scan is what may need repeating."
+     "why": "D-dimer has poor specificity and was already raised. Imaging is needed to look for extension."
     }
    ],
-   "idea": "A negative ultrasound of the proximal leg veins does not exclude an isolated distal DVT, so the scan may need to be repeated."
+   "idea": "A negative proximal ultrasound does not exclude distal DVT, so the scan may need repeating and anticoagulation can wait for it."
   },
   {
    "id": "dvt-sba-pregnancy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Does it matter where the clot is?",
+   "story_step": "What can follow a DVT",
    "stem": "A 29-year-old woman is 24 weeks pregnant. She has had swelling and pain in her whole left leg for two days. She has no chest pain or breathlessness. Ultrasound confirms a clot in the left femoral vein. Her platelet count and kidney function are normal, and she has no bleeding.",
    "task": "Which treatment is most appropriate?",
    "options": [
@@ -453,10 +455,10 @@
      "t": "Observation with repeat scanning",
      "role": "elsewhere",
      "rows": [
-      27,
-      32
+      28,
+      30
      ],
-     "why": "Repeat scanning is for a negative proximal scan. She has a proven clot, which needs low-molecular-weight heparin."
+     "why": "Waiting for a repeat scan is for people whose first scan is negative. She has a proximal DVT, which needs anticoagulation."
     },
     {
      "t": "Catheter-directed thrombolysis",
@@ -474,7 +476,7 @@
    "id": "dvt-sba-bluelimb",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Does it matter where the clot is?",
+   "story_step": "What can follow a DVT",
    "stem": "A 38-year-old woman develops severe pain in her left leg over 12 hours. The whole leg is tense, very swollen and blue. Her foot is cool with faint pulses. Ultrasound shows clot filling the left iliac and femoral veins. She has no bleeding risk, no recent surgery and is not pregnant. Heparin has been started.",
    "task": "Which additional treatment is most appropriate?",
    "options": [
@@ -486,21 +488,22 @@
      ]
     },
     {
-     "t": "Heparin alone with leg elevation",
+     "t": "Compression and walking",
      "role": "elsewhere",
      "rows": [
-      36
+      36,
+      30
      ],
-     "why": "Heparin leaves the clot that threatens her limb. Catheter-directed thrombolysis is recommended for a clot this extensive."
+     "why": "Her limb is tense, blue and poorly perfused, so she needs the clot removed quickly."
     },
     {
      "t": "Repeat ultrasound in a week",
      "role": "elsewhere",
      "rows": [
-      27,
+      28,
       36
      ],
-     "why": "Repeat scanning is for a negative proximal scan. Hers shows extensive clot."
+     "why": "This is for a first proximal scan that is negative. Her scan shows extensive clot."
     },
     {
      "t": "Intravenous antibiotics for cellulitis",
@@ -527,7 +530,7 @@
    "id": "dvt-sba-postthrombotic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Can a blood test settle it?",
+   "story_step": "What can follow a DVT",
    "stem": "A 61-year-old man had a left popliteal deep vein thrombosis two years ago. Since then the leg has ached and swollen by the evening, easing overnight. It is no worse this month. The lower leg is mildly swollen with brown skin staining. Ultrasound shows the same small area of clot as his scan at the end of treatment.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -582,7 +585,7 @@
    "id": "dvt-sba-distal",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Does it matter where the clot is?",
+   "story_step": "What can follow a DVT",
    "stem": "A 66-year-old man in hospital for chemotherapy for colon cancer has had right calf pain for a day. He is eating normally. His platelet count and kidney function are normal and he has no bleeding. Whole-leg ultrasound shows clot in two calf veins. The popliteal and femoral veins are clear.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -597,17 +600,19 @@
      "t": "Repeat the scan before treating",
      "role": "elsewhere",
      "rows": [
+      28,
       29
      ],
-     "why": "Anticoagulation is recommended over observation in people with active cancer and in hospital inpatients. He is both."
+     "why": "Observation suits lower-risk people. Active cancer and being an inpatient put him at higher risk."
     },
     {
      "t": "Reassure that calf clots are harmless",
      "role": "do not",
      "rows": [
+      3,
       29
      ],
-     "why": "Anticoagulation is recommended for people with active cancer and for hospital inpatients, so his clot should not be left."
+     "why": "Distal clots embolise less often than proximal ones, but his risk is high enough to treat."
     },
     {
      "t": "Insert a catheter for thrombolysis",

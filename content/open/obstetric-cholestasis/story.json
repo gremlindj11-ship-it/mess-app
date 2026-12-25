@@ -5,68 +5,30 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why bile acids rise in pregnancy, the typical itch, blood tests, risks to the baby, what ursodeoxycholic acid does and does not do, planning the birth and recovery.",
   "not_covered": "The gaps list bile acid cut-offs, the week of birth for each level, vitamin K treatment and contraception afterwards.",
-  "idea": "The mother itches, but the danger is to the baby. Bile isn't moved out of her liver cells properly, so bile acids build up in her blood.",
+  "idea": "Intrahepatic cholestasis of pregnancy, also called obstetric cholestasis, raises bile acids: the mother itches, and the baby is at higher risk of stillbirth.",
   "idea_rows": [
+    2,
     3,
-    7,
-    25
+    26
   ],
-  "predict": {
-    "q": "A woman with obstetric cholestasis has a normal cardiotocograph and a baby that is moving well. Does that rule out danger to the baby?",
-    "opts": [
-      "Yes, a normal tracing means the baby is safe",
-      "No, a baby can die after both are normal",
-      "Yes, as long as movements are normal"
-    ],
-    "a": 1,
-    "step": 3,
-    "why": "Death of the baby may follow a normal cardiotocograph, normal fetal movements or both.",
-    "rows": [
-      25
-    ]
-  },
-  "explain": {
-    "q": "Why can't you be reassured by a normal tracing in obstetric cholestasis, and what guides the timing of birth?",
-    "check": [
-      "Death may follow a normal cardiotocograph, normal movements or both",
-      "The bile acid level matters most in deciding when to induce"
-    ],
-    "rows": [
-      25,
-      24
-    ]
-  },
   "steps": [
     {
-      "h": "What makes you suspect it?",
-      "section": "Presentation",
+      "h": "Why bile acids build up",
+      "bridge": "Intrahepatic cholestasis of pregnancy, also called obstetric cholestasis, is a liver disorder unique to pregnancy, characterised by reversible cholestasis.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 8,
-          "short": "Itching late in pregnancy, most typically on the palms and soles."
+          "row": 6,
+          "short": "It is thought to involve the cholestatic effects of reproductive hormones in genetically predisposed women."
         },
         {
-          "row": 13,
-          "short": "Very itchy skin, itchy palms or soles, or itching that is worse at night needs urgent care from the maternity unit."
-        },
-        {
-          "row": 9,
-          "short": "It tends to be worse at night, and can wreck sleep and mood."
-        },
-        {
-          "row": 10,
-          "short": "There is typically no rash, only scratch marks."
-        },
-        {
-          "row": 12,
-          "short": "Itching is common in pregnancy, so the job is to spot the kind that needs a blood test."
+          "row": 7,
+          "short": "Disturbed transport of bile components across the hepatocyte raises the bile acid concentration in the peripheral blood."
         },
         {
           "row": 4,
-          "short": "Twins, being underweight or obese, and gaining too little weight raise the risk."
-        }
-      ],
-      "more": [
+          "short": "Risk factors include being underweight or obese before pregnancy, too little weight gain in pregnancy and multiple pregnancy."
+        },
         {
           "row": 5,
           "short": "Familial clustering supports a genetic basis: first-degree female relatives of affected women are at higher risk."
@@ -74,117 +36,114 @@
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "The itch",
+      "bridge": "Itching is the primary symptom, typically in the third trimester.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "It usually occurs in the late second or third trimester, most typically on the palms and soles, but may emerge on all body parts."
+        },
+        {
+          "row": 9,
+          "short": "It tends to get worse at night, and may lead to insomnia, mood disorders and depression."
+        },
+        {
+          "row": 10,
+          "short": "Rash is not typically associated with it, but women may develop dermatitis artefacta secondary to scratching."
+        },
+        {
+          "row": 12,
+          "short": "Itching in pregnancy is common, and can be caused by changes to hormone levels and the skin stretching as the baby grows."
+        },
+        {
+          "row": 13,
+          "short": "Very itchy skin, itchy palms or soles, or itching that is worse at night could be signs of it, and it needs urgent treatment: call the maternity unit."
+        }
+      ]
+    },
+    {
+      "h": "Blood tests",
+      "bridge": "The diagnosis rests on typical symptoms, laboratory abnormalities and exclusion of other causes of itching and liver dysfunction.",
       "section": "Investigations",
       "pts": [
         {
           "row": 15,
-          "short": "Raised bile acids, with abnormal liver tests."
-        },
-        {
-          "row": 14,
-          "short": "Exclude other causes of itching and liver trouble."
-        },
-        {
-          "row": 19,
-          "short": "If the first tests are normal, repeat them every week: itching can come before the results change."
-        }
-      ],
-      "more": [
-        {
-          "row": 11,
-          "short": "Jaundice as the only symptom prompts a search for other causes."
+          "short": "Laboratory abnormalities are primarily an elevated total serum bile acid concentration."
         },
         {
           "row": 16,
           "short": "Aminotransferase activity may also be increased, particularly alanine aminotransferase (ALT)."
         },
         {
+          "row": 17,
+          "short": "Aminotransferase concentration does not correlate with severity, so it has no predictive value for complications."
+        },
+        {
+          "row": 19,
+          "short": "If the first blood tests are normal, it is important to repeat them every week, as itching may precede a rise in bile acids by several weeks."
+        },
+        {
           "row": 18,
           "short": "On imaging, the bile ducts are not dilated and the liver tissue appears normal."
         },
         {
-          "row": 17,
-          "short": "Aminotransferase concentration does not correlate with severity, so it has no predictive value for complications."
+          "row": 11,
+          "short": "Jaundice as the only symptom prompts a search for other causes."
         }
       ]
     },
     {
-      "h": "How do you look after them?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 24,
-          "short": "The bile acid level matters most in deciding when to induce."
-        },
-        {
-          "row": 23,
-          "short": "Early labour may be suggested, to lower the risk of stillbirth when it is severe."
-        },
-        {
-          "row": 20,
-          "short": "Ursodeoxycholic acid is widely used, but the evidence is weak and inconsistent."
-        },
-        {
-          "row": 21,
-          "short": "In a UK trial it eased the itch a little, but didn't improve outcomes for the baby."
-        },
-        {
-          "row": 22,
-          "short": "Antihistamines are used for the itch."
-        }
-      ]
-    },
-    {
-      "h": "Why is the baby at risk?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 25,
-          "short": "A baby can die after a normal cardiotocograph, normal movements or both."
-        },
-        {
-          "row": 7,
-          "short": "Bile isn't moved out of liver cells properly, so bile acids rise in the blood."
-        },
-        {
-          "row": 27,
-          "short": "Raised bile acids may narrow placental vessels or upset the baby's heart rhythm. This isn't confirmed."
-        },
-        {
-          "row": 6,
-          "short": "It is thought to be pregnancy hormones acting on someone who is genetically prone."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Intrahepatic cholestasis of pregnancy, also called obstetric cholestasis, is a liver disorder unique to pregnancy, characterised by reversible cholestasis."
-        },
-        {
-          "row": 3,
-          "short": "Intrahepatic cholestasis of pregnancy typically presents in the third trimester and is characterised by itching, raised serum bile acids and abnormal liver function tests."
-        }
-      ]
-    },
-    {
-      "h": "What else can happen?",
+      "h": "Why the baby matters most",
+      "bridge": "Complications of intrahepatic cholestasis of pregnancy include a higher risk of stillbirth.",
       "section": "Complications",
       "pts": [
         {
           "row": 26,
-          "short": "It is usually mild for the mother, but can be fatal for the baby."
+          "short": "For the baby, complications include respiratory distress syndrome, meconium-stained amniotic fluid, preterm birth and an increased risk of stillbirth."
+        },
+        {
+          "row": 27,
+          "short": "Death of the baby may be caused by constriction of vessels on the placental surface or arrhythmias induced by raised bile acids, although this has not been confirmed."
+        },
+        {
+          "row": 25,
+          "short": "Death of the baby may follow a normal cardiotocograph, normal fetal movements or both."
         },
         {
           "row": 28,
-          "short": "Poor bile flow can leave her short of vitamin K, which could raise the risk of bleeding after birth."
+          "short": "For the mother, poor bile flow may cause vitamin K deficiency, which could raise the risk of postpartum haemorrhage."
+        }
+      ]
+    },
+    {
+      "h": "Treatment and planning the birth",
+      "bridge": "The bile acid level is considered the most important factor in deciding when to induce labour.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "The midwife and doctor may suggest starting labour early to reduce the risk of stillbirth, which is small and present if the condition is severe."
         },
         {
-          "row": 30,
-          "short": "It usually settles in the weeks after birth, but often comes back in later pregnancies."
+          "row": 20,
+          "short": "Ursodeoxycholic acid is widely used, although evidence of its effectiveness is insufficient and inconsistent."
+        },
+        {
+          "row": 21,
+          "short": "In a UK multicentre trial it did not improve the main outcomes for the baby compared with placebo, although it lowered the mother's itch score."
+        },
+        {
+          "row": 22,
+          "short": "Antihistamines are used to ease the itching."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "After the birth",
+      "bridge": "After birth, intrahepatic cholestasis of pregnancy usually resolves.",
+      "section": "Management",
+      "pts": [
         {
           "row": 29,
           "short": "The abnormalities usually resolve within two to four weeks postpartum, but it has a high recurrence rate in subsequent pregnancies."
@@ -199,20 +158,9 @@
     }
   ],
   "remember": [
-    "A normal cardiotocograph does not rule out danger to the baby.",
-    "The bile acid level matters most in deciding when to induce.",
-    "Evidence that ursodeoxycholic acid works is insufficient and inconsistent."
-  ],
-  "remember_rows": [
-    [
-      25
-    ],
-    [
-      24
-    ],
-    [
-      20
-    ]
+    "The itch most typically affects the palms and soles, and a rash is not typical.",
+    "Repeat normal blood tests if the itch continues, because it may come weeks before bile acids rise.",
+    "Death of the baby may follow a normal cardiotocograph, normal fetal movements or both."
   ],
   "moves": [
     {
@@ -233,6 +181,5 @@
     {
       "t": "Contraception afterwards"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -7,7 +7,7 @@
    "id": "newborn-check-sba-redreflex",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you check the eyes?",
+   "story_step": "Eyes",
    "stem": "A 1-day-old girl has her newborn examination. She was born at term and is feeding well. With an ophthalmoscope, the right pupil glows red. The left pupil shows a dull, partly white reflection. The rest of the examination is normal.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -61,61 +61,65 @@
   },
   {
    "id": "newborn-check-sba-pulses",
-   "kind": "why",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you check the heart?",
-   "stem": "A baby girl is examined at 20 hours old. She is feeding and looks pink. Her arm pulses are strong, but both femoral pulses are hard to feel. No murmur is heard, and her chest is clear.",
-   "task": "Which condition is most likely to explain this finding?",
+   "story_step": "Heart",
+   "stem": "A 2-day-old boy has his newborn examination before going home. He is breathing quickly at rest. His heart sounds are normal with no murmur. The brachial pulses are strong, but the femoral pulses cannot be felt on either side.",
+   "task": "What is the most appropriate action?",
    "options": [
     {
-     "t": "Coarctation of the aorta",
+     "t": "Escalate urgently to a paediatric consultant",
      "role": "key",
      "rows": [
+      22,
       16,
-      17
+      21
      ]
     },
     {
-     "t": "Ventricular septal defect",
-     "role": "elsewhere",
+     "t": "Discharge him because he has no murmur",
+     "role": "do not",
      "rows": [
+      17,
       16
      ],
-     "why": "No murmur is heard, and weak femoral pulses may suggest coarctation."
+     "why": "Critical congenital heart disease does not always present with a murmur."
     },
     {
-     "t": "Patent ductus arteriosus",
-     "role": "elsewhere",
+     "t": "Arrange a pulse check with the GP",
+     "role": "do not",
      "rows": [
+      22,
+      5
+     ],
+     "why": "A suspected major heart condition needs urgent escalation, not a later repeat examination."
+    },
+    {
+     "t": "Refer him to a routine cardiology clinic",
+     "role": "do not",
+     "rows": [
+      22,
       16
      ],
-     "why": "Weak or absent femoral pulses may suggest coarctation of the aorta."
+     "why": "Absent femoral pulses may suggest coarctation of the aorta, which needs urgent escalation."
     },
     {
-     "t": "Tetralogy of Fallot",
-     "role": "elsewhere",
+     "t": "Discharge him if pulse oximetry is normal",
+     "role": "do not",
      "rows": [
-      16
+      24,
+      22
      ],
-     "why": "She is pink, and weak femoral pulses may suggest coarctation."
-    },
-    {
-     "t": "Innocent flow murmur",
-     "role": "elsewhere",
-     "rows": [
-      16,
-      17
-     ],
-     "why": "She has no murmur, and weak femoral pulses are not normal."
+     "why": "Oximetry is one part of a full diagnostic assessment and does not replace escalation."
     }
    ],
-   "idea": "Absent or weak femoral pulses may suggest congenital heart disease, including coarctation of the aorta, and there may be no murmur."
+   "idea": "A suspected major or critical heart condition found on the NIPE newborn examination should be urgently escalated to a paediatric or neonatal consultant."
   },
   {
    "id": "newborn-check-sba-breech",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How do you check the hips?",
+   "story_step": "Hips: the examination",
    "stem": "A 1-day-old girl was in the breech position until 38 weeks, when she was successfully turned. She was then born head first. Her leg lengths are equal, hip abduction is full, and the Barlow and Ortolani manoeuvres are normal.",
    "task": "What should be arranged for her hips?",
    "options": [
@@ -171,7 +175,7 @@
    "id": "newborn-check-sba-testes",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you check the testes?",
+   "story_step": "Testes",
    "stem": "A term newborn has male-appearing genitalia. On the newborn examination no testis can be felt in the scrotum or groin on either side. The baby is feeding and has normal observations. The parents have been told they have a boy.",
    "task": "What is the most appropriate plan?",
    "options": [
@@ -225,7 +229,7 @@
    "id": "newborn-check-sba-click",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How do you check the hips?",
+   "story_step": "Hips: the examination",
    "stem": "A 2-day-old boy has a soft click felt in the left hip during his newborn examination. There is no clunk. Hip abduction is full, leg lengths are equal and his knees are level. He was head down throughout pregnancy, and no relatives have had hip problems. His thigh creases look uneven.",
    "task": "What is the most appropriate management of his hips?",
    "options": [
@@ -281,7 +285,7 @@
    "id": "newborn-check-sba-murmur",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How do you check the heart?",
+   "story_step": "Murmurs",
    "stem": "A 2-day-old girl is found to have a heart murmur at her newborn examination. She is pink and feeding well. The examiner listens carefully to decide whether the murmur is likely to be significant.",
    "task": "Which feature most suggests a significant murmur?",
    "options": [

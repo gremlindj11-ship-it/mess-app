@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 23.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 25.**
 - Checklist items: 22. **With an agreed statement: 18.** Partly: 2. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,8 +10,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-urinary-incontinence-symptoms | 4 | 4 |
 | nhs-urinary-incontinence | 4 | 4 |
 | nhs-urinary-incontinence-causes | 2 | 2 |
-| nhs-urinary-incontinence-diagnosis | 6 | 4 |
-| nhs-urinary-incontinence-treatment | 8 | 6 |
+| nhs-urinary-incontinence-diagnosis | 5 | 5 |
+| nhs-urinary-incontinence-treatment | 8 | 7 |
 | pmc8486454 | 3 | 2 |
 | pmc13226424 | 1 | 0 |
 | nhs-urinary-incontinence-surgery | 2 | 1 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Risk factors | Who is more likely to get it | agreed | 10 |
 | 6 | Risk factors | Medicines that worsen it | agreed | 11 |
 | 7 | Presentation | Telling stress from urge | agreed | 2, 3 |
-| 8 | Investigations | Bladder diary and examination | agreed | 12, 13, 31 |
+| 8 | Investigations | Bladder diary and examination | agreed | 12, 13 |
 | 9 | Investigations | Urine test and residual volume | agreed | 14, 15 |
 | 10 | Investigations | Urodynamics and cystoscopy | agreed | 16 |
 | 11 | Management | Conservative treatment | agreed | 17, 18, 19 |

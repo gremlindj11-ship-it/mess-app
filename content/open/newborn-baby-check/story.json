@@ -5,71 +5,95 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the NIPE programme in England: the red reflex, femoral pulses and murmurs, hip risk factors and manoeuvres, and undescended testes.",
   "not_covered": "The gaps list exact timings, the rest of the head-to-toe examination, the blood spot test and the hearing test.",
-  "idea": "The check looks at the eyes, heart, hips and testes, for problems where finding them early makes the difference.",
+  "idea": "The newborn check screens the eyes, heart, hips and testes for conditions where early detection matters.",
   "idea_rows": [
     2,
-    9
+    9,
+    38
   ],
-  "predict": {
-    "q": "A newborn has no heart murmur, but you can't feel the femoral pulses. Are you happy with the heart?",
-    "opts": [
-      "Yes, no murmur means a normal heart",
-      "No, this may be coarctation of the aorta",
-      "Yes, weak pulses are normal at this age"
-    ],
-    "a": 1,
-    "step": 0,
-    "why": "Absent or weak femoral pulses may suggest congenital heart disease, including coarctation. Critical heart disease does not always come with a murmur.",
-    "rows": [
-      16,
-      17
-    ]
-  },
-  "explain": {
-    "q": "How do you check a newborn's heart, and what do you do if you are worried?",
-    "check": [
-      "Feel the femoral pulses, and don't rely on a murmur",
-      "Fast breathing or central cyanosis are warning signs",
-      "Get a paediatric or neonatal consultant urgently"
-    ],
-    "rows": [
-      16,
-      17,
-      21,
-      22
-    ]
-  },
   "steps": [
     {
-      "h": "How do you check the heart?",
+      "h": "What the check is for",
+      "bridge": "The newborn and infant physical examination (NIPE) screens for conditions of the eyes, heart, hips and, if applicable, testes.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 2,
+          "short": "The programme offers screening to all babies born in England."
+        },
+        {
+          "row": 6,
+          "short": "Consent should be obtained and recorded before the examination."
+        },
+        {
+          "row": 5,
+          "short": "The GP offers the examination again when the baby is older, because some of the things it looks for can take longer to develop."
+        }
+      ]
+    },
+    {
+      "h": "Eyes",
+      "bridge": "The primary purpose of the NIPE eye examination is to identify congenital cataract.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 8,
+          "short": "A severe congenital cataract, an opacity in the lens, blocks light and images from the retina and prevents visual pathway development at a critical stage."
+        },
+        {
+          "row": 9,
+          "short": "Congenital cataract needs early detection, rapid referral and management to prevent lifelong visual impairment."
+        },
+        {
+          "row": 10,
+          "short": "The red reflex is the normal reflection of white light from the back of the eye, seen as a red glow in the pupil on ophthalmoscopy."
+        },
+        {
+          "row": 11,
+          "short": "The normal reflex varies with ethnicity, and can look less bright and magnolia in colour in Black, Asian or minority ethnic babies."
+        },
+        {
+          "row": 12,
+          "short": "It is abnormal if completely or partially obscured, abnormal in shape, white, or asymmetrical in colour or brightness to the other eye."
+        },
+        {
+          "row": 15,
+          "short": "An abnormal red reflex on the newborn examination: refer urgently; the baby should be seen by an ophthalmologist within 2 weeks of the examination."
+        }
+      ]
+    },
+    {
+      "h": "Heart",
+      "bridge": "Feeling the femoral pulses is an essential part of the NIPE examination.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 21,
-          "short": "Look for fast breathing, recession, nasal flaring and central cyanosis."
-        },
-        {
           "row": 16,
-          "short": "Feel the femoral pulses. Weak or absent may mean coarctation."
+          "short": "Absent or weak femoral pulses may suggest certain types of congenital heart disease, including coarctation of the aorta."
         },
         {
-          "row": 17,
-          "short": "No murmur doesn't rule out critical heart disease."
+          "row": 21,
+          "short": "May suggest major or critical disease: tachypnoea at rest, recession, nasal flaring, central cyanosis, heaves, absent or weak femoral pulses, or murmurs."
         },
         {
           "row": 22,
-          "short": "If you suspect a major problem, get a paediatric or neonatal consultant urgently."
+          "short": "A suspected major or critical heart condition should be urgently escalated to a paediatric or neonatal consultant."
         },
         {
           "row": 24,
-          "short": "Any concern needs a full assessment, with pulse oximetry."
-        },
-        {
-          "row": 52,
-          "short": "Down's syndrome? Every baby needs a consultant heart review."
+          "short": "Any concern after observation, palpation or auscultation should lead to a full diagnostic assessment that includes pulse oximetry."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "Murmurs",
+      "bridge": "Critical congenital heart disease does not always present with a murmur.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Listening alone cannot decide whether congenital heart disease is present."
+        },
         {
           "row": 18,
           "short": "Murmurs soon after birth are common in babies without a heart defect, because of physiological changes at birth."
@@ -81,91 +105,14 @@
         {
           "row": 20,
           "short": "Benign murmurs are typically short, soft, systolic and localised to the left sternal border, with no added sounds or other clinical abnormalities."
-        },
-        {
-          "row": 23,
-          "short": "Universal pulse oximetry as part of newborn heart screening is not currently advocated by the UK National Screening Committee."
-        },
-        {
-          "row": 25,
-          "short": "All babies with trisomy 21 count as screen positive for the heart and need review by a paediatric or neonatal consultant within 24 hours."
         }
       ]
     },
     {
-      "h": "How do you check the eyes?",
-      "section": "Presentation",
+      "h": "Hips: who is at risk",
+      "bridge": "In developmental dysplasia of the hip, the leg bone does not fit properly into the space in the hip bone.",
+      "section": "Pathophysiology",
       "pts": [
-        {
-          "row": 7,
-          "short": "You are mainly looking for a congenital cataract."
-        },
-        {
-          "row": 10,
-          "short": "Shine an ophthalmoscope: a red glow in each pupil is normal."
-        },
-        {
-          "row": 12,
-          "short": "White, blocked, an odd shape, or different from the other eye: abnormal."
-        },
-        {
-          "row": 11,
-          "short": "In Black, Asian or minority ethnic babies it can look less bright, more of a magnolia colour."
-        },
-        {
-          "row": 9,
-          "short": "A cataract needs rapid referral, to save sight for life."
-        }
-      ],
-      "more": [
-        {
-          "row": 8,
-          "short": "A severe congenital cataract, an opacity in the lens, blocks light and images from the retina and prevents visual pathway development at a critical stage."
-        },
-        {
-          "row": 13,
-          "short": "A congenital cataract may cause a central shadow, completely obscure the red reflex or make one eye's reflex look duller, and a severe one can make the pupil look white to the naked eye."
-        },
-        {
-          "row": 14,
-          "short": "A baby with an abnormal eye result on the NIPE newborn examination should be urgently referred and seen by an ophthalmologist within 2 weeks of the examination."
-        },
-        {
-          "row": 15,
-          "short": "An abnormal red reflex on the newborn examination: refer urgently; the baby should be seen by an ophthalmologist within 2 weeks of the examination."
-        }
-      ]
-    },
-    {
-      "h": "How do you check the hips?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 29,
-          "short": "Barlow: does it push out of the joint?"
-        },
-        {
-          "row": 30,
-          "short": "Ortolani: a dislocated hip clunks back in."
-        },
-        {
-          "row": 49,
-          "short": "An abnormal test, or a risk factor, means a hip ultrasound."
-        },
-        {
-          "row": 50,
-          "short": "The risk factors: a parent or sibling with early hip problems, or breech late in pregnancy."
-        },
-        {
-          "row": 38,
-          "short": "A missed unstable hip can mean complex surgery, pain and early arthritis."
-        },
-        {
-          "row": 36,
-          "short": "A click by itself is not a positive screen and does not need an ultrasound."
-        }
-      ],
-      "more": [
         {
           "row": 26,
           "short": "The joint becomes looser and does not move properly."
@@ -179,12 +126,23 @@
           "short": "It is more likely in girls."
         },
         {
-          "row": 31,
-          "short": "The Barlow and Ortolani manoeuvres are no longer accurate if the infant is older than 3 months of age."
+          "row": 38,
+          "short": "Undetected unstable hips with delayed treatment may result in complex surgery and/or long-term impaired mobility, pain and osteoarthritis."
+        }
+      ]
+    },
+    {
+      "h": "Hips: the examination",
+      "bridge": "A screen positive hip result means an abnormal hip examination, NIPE hip risk factors, or both.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 29,
+          "short": "The Barlow manoeuvre screens for a dislocatable hip, which it pushes out of the joint."
         },
         {
-          "row": 32,
-          "short": "A screen positive hip result on the NIPE examination is an abnormal clinical hip examination (with or without risk factors) and/or presence of NIPE hip risk factors."
+          "row": 30,
+          "short": "The Ortolani manoeuvre screens for a dislocated hip, which is felt clunking into place."
         },
         {
           "row": 33,
@@ -195,92 +153,39 @@
           "short": "Babies with screen positive hip results require a hip ultrasound within the target timescale."
         },
         {
-          "row": 35,
-          "short": "After a screen positive newborn hip result, hip ultrasound is recommended at 4 to 6 weeks."
+          "row": 36,
+          "short": "Isolated hip clicks with no other relevant findings are not screen positive and do not need referral for ultrasound."
         },
         {
-          "row": 37,
-          "short": "Checking skin creases for symmetry is not part of the NIPE hip screen and is no longer regarded as a screen positive finding."
+          "row": 39,
+          "short": "The most common treatment for hip dysplasia in babies is a soft fabric (Pavlik) harness that helps guide the hip joint into the right position."
         }
       ]
     },
     {
-      "h": "How do you check the testes?",
-      "section": "Presentation",
+      "h": "Testes",
+      "bridge": "In undescended testis, one or both testes fail to descend from the abdomen into the scrotum.",
+      "section": "Management",
       "pts": [
-        {
-          "row": 43,
-          "short": "Can't feel either? It could be a female baby with congenital adrenal hyperplasia, which needs immediate investigation and treatment."
-        },
-        {
-          "row": 51,
-          "short": "Can't feel one or both, or there is hypospadias with one outside the scrotum: urgent review by a consultant paediatrician."
-        },
-        {
-          "row": 45,
-          "short": "One you can feel outside the scrotum, with no hypospadias, is looked at again at the infant check."
-        },
-        {
-          "row": 46,
-          "short": "Many come down by themselves. Some need surgery."
-        }
-      ],
-      "more": [
-        {
-          "row": 40,
-          "short": "Undescended testis is a condition in which one or both testes fail to descend from the abdomen into the scrotum."
-        },
         {
           "row": 41,
           "short": "Premature birth, a low birth weight or relatives who had undescended testicles may mean a higher risk."
         },
         {
+          "row": 43,
+          "short": "Bilateral impalpable testes: the differential includes congenital adrenal hyperplasia in a female infant, which needs immediate investigation and treatment."
+        },
+        {
+          "row": 45,
+          "short": "Testes that are palpable but not in the scrotum, with no hypospadias, need a non-urgent review at the infant examination."
+        },
+        {
+          "row": 46,
+          "short": "Undescended testicles often move to the usual place on their own, but sometimes surgery (orchidopexy) is needed."
+        },
+        {
           "row": 42,
           "short": "Undescended testes are associated with an increased risk of testicular cancer, reduced fertility and other urogenital problems such as hypospadias."
-        },
-        {
-          "row": 44,
-          "short": "A newborn with both testes impalpable, one testis impalpable (with or without hypospadias), one palpable testis not in the scrotum with hypospadias, or a disorder of sexual development needs review by a consultant paediatrician or associate specialist within 24 hours of the newborn examination."
-        },
-        {
-          "row": 47,
-          "short": "Babies with a testis that is palpable but not in the scrotum should have a GP review between 4 and 5 months of age, and see a surgeon no later than 6 months of age if it is still undescended or impalpable."
-        },
-        {
-          "row": 48,
-          "short": "Undescended testicles may need surgery to move them to the correct place (orchidopexy)."
-        }
-      ]
-    },
-    {
-      "h": "What do you tell the parents?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 2,
-          "short": "It is offered to all babies: eyes, heart, hips and testes."
-        },
-        {
-          "row": 6,
-          "short": "Ask for consent first, and write it down."
-        },
-        {
-          "row": 5,
-          "short": "It is done again when the baby is older, because some things take time to show."
-        },
-        {
-          "row": 39,
-          "short": "A loose hip is most often treated with a soft harness."
-        }
-      ],
-      "more": [
-        {
-          "row": 3,
-          "short": "The NIPE newborn screening examination should be completed before, or at, 72 hours of age."
-        },
-        {
-          "row": 4,
-          "short": "The NIPE infant screening examination is offered at 6 to 8 weeks of age, usually in primary care."
         }
       ],
       "read_more": [
@@ -292,20 +197,9 @@
     }
   ],
   "remember": [
-    "No murmur does not rule out critical heart disease.",
-    "Weak or absent femoral pulses may mean coarctation.",
-    "A congenital cataract needs rapid referral to save sight."
-  ],
-  "remember_rows": [
-    [
-      17
-    ],
-    [
-      16
-    ],
-    [
-      9
-    ]
+    "Critical congenital heart disease does not always present with a murmur.",
+    "A screen positive hip result can come from risk factors alone.",
+    "An abnormal red reflex on the newborn examination: refer urgently; the baby should be seen by an ophthalmologist within 2 weeks of the examination."
   ],
   "moves": [
     {
@@ -325,19 +219,6 @@
     },
     {
       "t": "The newborn hearing test"
-    },
-    {
-      "t": "A white pupil as a sign of retinoblastoma, see retinoblastoma"
-    },
-    {
-      "t": "The head, mouth, spine and limbs"
-    },
-    {
-      "t": "The newborn blood spot and hearing tests"
-    },
-    {
-      "t": "How fast each problem must be seen, which is hidden until its numbers are checked"
     }
-  ],
-  "trim": true
+  ]
 }

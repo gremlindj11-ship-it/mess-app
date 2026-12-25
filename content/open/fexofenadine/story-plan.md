@@ -1,21 +1,15 @@
 # Fexofenadine: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone takes fexofenadine with orange juice and it hardly works. Could the juice be to blame? Asked first (predict), answered in step 3 (16) and asked again a week later (explain: 16). 
-
-1. **What kind of thing is this?** A drug.
-2. **The one idea.** It blocks histamine, which causes the itch, the runny nose and the streaming eyes. It is less likely to make people sleepy than older antihistamines. (2, 6)
-3. **Shape.** Mechanism. The steps are: 1. How does it work?; 2. What is it for?; 3. What weakens it?; 4. Who should you worry about?; 5. What if something goes wrong?.
-4. **Mixed up with.** Cetirizine, which seems more likely to make people sleepy (22).
-5. **Often got wrong.** Washing it down with fruit juice (16).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A medicine: one non-drowsy antihistamine.
+2. **The one idea.** It holds the H1 receptor in its inactive form and stays out of the brain.
+3. **Shape.** Mechanism, uses, harms, cautions, advice.
+4. **Mixed up with.** Cetirizine; chlorphenamine.
+5. **Often got wrong.** Taking it with fruit juice; giving it for anaphylaxis.
+6. **Arbitrary lists.** The caution list; kept to one line.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses; Use in children.
-9. **Which teaching moves, and why?** Mechanism first in step 1.
+8. **Not told by the agreed rows.** Doses, the mechanism of the juice effect.
+9. **Which teaching moves, and why?** Cause first, because the target explains the lack of sedation.
 
-**Links students may not expect:** Fruit juice can weaken an allergy tablet (16).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** none. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 7, 8, 10, 11, 13, 15 (disputed, held or detail kept for questions and cards).

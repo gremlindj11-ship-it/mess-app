@@ -3,13 +3,12 @@
 // re-read. Lists, per topic: statement rows that consensus.csv leaves unresolved, and story lines, questions and cards that a
 // reader currently disputes. Writes content/open/fix-queue.md.
 //   node tools/fix-queue.mjs
-import { fileURLToPath, pathToFileURL } from 'node:url';
 import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { objs } from './rights.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open');
+const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open');
 const one = (s, n = 220) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, n);
 export function queue(open = OPEN) {
   const out = [];
@@ -39,7 +38,7 @@ export function render(q) {
   for (const t of q) { L.push(`## ${t.topic} (${t.items.length})`, ''); for (const i of t.items) L.push(`- **${i.kind}, ${i.where}**: ${i.text}`, ...i.notes.map(x => `  - ${x}`)); L.push(''); }
   return L.join('\n');
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const q = queue(), f = join(OPEN, 'fix-queue.md'); writeFileSync(f, render(q));
   console.log(`✓ ${f}: ${q.reduce((a, t) => a + t.items.length, 0)} items in ${q.length} topics`);
 }

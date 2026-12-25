@@ -5,13 +5,12 @@
 // A checker that misses planted faults is already refused run by run (nothing it read is saved); the scorecard shows the trend,
 // so a model that is getting worse, or a new model version, is seen before it costs a day of reads.
 //   node tools/scorecard.mjs [--pages 5] [--refresh]     needs the gh command line (the logs are fetched with gh api); adds new runs only
-import { fileURLToPath, pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { objs } from './rights.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), CSV = join(ROOT, 'content', 'open', 'checker-scorecard.csv'), MD = join(ROOT, 'content', 'open', 'checker-scorecard.md');
+const ROOT = new URL('..', import.meta.url).pathname, CSV = join(ROOT, 'content', 'open', 'checker-scorecard.csv'), MD = join(ROOT, 'content', 'open', 'checker-scorecard.md');
 const REPO = 'gremlindj11-ship-it/mess-app';
 export const C = ['run', 'date', 'topic', 'task', 'provider', 'model', 'plants', 'missed', 'result', 'items', 'requests', 'tokens_in', 'tokens_out', 'thinking'];
 const cq = (s) => /[",\n]/.test(String(s ?? '')) ? '"' + String(s ?? '').replace(/"/g, '""') + '"' : String(s ?? '');
@@ -55,7 +54,7 @@ export function render(lines) {
     `Runs with no answer (quota or spend limits): ${lines.filter(l => /quota/.test(l.result)).length}. Runs that failed for another reason: ${lines.filter(l => /other/.test(l.result)).length}.`, ''].join('\n');
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2), pages = Number(args.includes('--pages') ? args[args.indexOf('--pages') + 1] : 5);
   // --refresh reads again the runs (still within the 90 days GitHub keeps logs) whose lines were saved before tokens were logged
   const refresh = args.includes('--refresh'), all = existsSync(CSV) ? objs(readFileSync(CSV, 'utf8')) : [];

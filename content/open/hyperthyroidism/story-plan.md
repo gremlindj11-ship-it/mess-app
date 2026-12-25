@@ -1,21 +1,15 @@
 # Hyperthyroidism: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone on carbimazole has a fever and a sore throat. What do you do? Asked first (predict), answered in step 4 (14, 10, 37) and asked again a week later (explain: 10, 14, 37). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** An overactive thyroid is most often Graves' disease, where antibodies drive the gland to make too much hormone. Antithyroid drugs are the first treatment. (3, 43)
-3. **Shape.** Mechanism. The steps are: 1. Why there is too much hormone; 2. What it does; 3. Finding the cause; 4. Drugs first, and their danger sign; 5. When drugs are not enough; 6. The heart, and thyroid storm.
-4. **Mixed up with.** No agreed row names one.
-5. **Often got wrong.** Row 14: a sore throat on carbimazole is not just a cold.
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A gland making too much hormone, most often because antibodies drive it (3, 15).
+2. **The one idea.** A low TSH with raised thyroid hormone shows it, and antithyroid drugs come first in Graves disease (7, 43).
+3. **Shape.** Mechanism, then decision. The cause comes first because it explains the eye signs, the antibody test and why relapse is common.
+4. **Mixed up with.** Thyrotoxicosis without an overactive gland, as in thyroiditis (22, 23).
+5. **Often got wrong.** That a sore throat on carbimazole can wait (14), and that radioiodine suits everyone (11).
+6. **Arbitrary lists.** The symptom and sign lists (6, 19) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How thyroid storm is treated: our open sources describe it but not its treatment.; Doses of carbimazole, propylthiouracil and beta blockers, and how long treatment lasts.; When subclinical disease should be treated.; Which antithyroid drug is preferred at each stage of pregnancy..
-9. **Which teaching moves, and why?** Cause first in step 1.
+8. **Not told by the agreed rows.** Treatment of thyroid storm, doses, when to treat subclinical disease, drug choice in pregnancy.
+9. **Which teaching moves, and why?** Cause first in step 1; leaving the gland in place in step 5 explains relapse.
 
-**Links students may not expect:** atrial fibrillation or heart failure can be the only clue (27, 29).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 9, 18, 42. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 4, 9, 18, 33, 37, 39, 41, 42 (disputed, held or detail kept for questions and cards).

@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 21.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 21.**
 - Checklist items: 19. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7138103 | 2 | 1 |
 | pmc13468895 | 1 | 1 |
-| nhs-bronchiectasis | 5 | 1 |
+| nhs-bronchiectasis | 3 | 1 |
 | pmc13586304 | 22 | 18 |
 
 | # | Area | Item | State | Statement rows |
@@ -30,6 +30,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Drug safety | Before and during a macrolide | agreed | 26, 27 |
 | 15 | Confused with | Asthma and COPD | agreed | 8, 9, 12 |
 | 16 | Often missed | Steroids without asthma or COPD | agreed | 17, 21 |
-| 17 | Emergency | Coughing up blood | agreed | 28, 29, 30, 31 |
+| 17 | Emergency | Coughing up blood | agreed | 28, 29 |
 | 18 | Complications | Poor outcome | agreed | 22, 23 |
 | 19 | Why | Why sputum clearance matters | agreed | 3, 4 |

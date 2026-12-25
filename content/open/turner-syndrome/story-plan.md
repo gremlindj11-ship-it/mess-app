@@ -1,19 +1,15 @@
 # Turner syndrome: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A scan and a blood test in pregnancy both suggest Turner syndrome. Can you tell the parents it is certain? Asked first (predict), answered in step 2 (14) and asked again a week later (explain: 28, 29). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A chromosomal condition that affects girls and women.
+2. **The one idea.** Loss of all or part of one X chromosome leads to short stature, ovarian failure and heart problems.
+3. **Shape.** Mechanism, then signs by age, test, treatment and complications.
+4. **Mixed up with.** Constitutional short stature, other causes of ovarian failure, Noonan syndrome (not in these rows).
+5. **Often got wrong.** Missing mosaic forms; oestrogen before growth hormone; forgetting the heart before pregnancy.
+6. **Arbitrary lists.** The list of linked organ problems.
+7. **Pictures or tables.** A body map of linked problems would help.
+8. **Not told by the agreed rows.** How common it is, doses, aortic surgery and look-alike conditions.
+9. **Which teaching moves, and why?** Cause first, because the missing X explains both main features.
 
-1. **What kind of thing is this?** One X chromosome is missing, all or in part. That affects growth, the ovaries and more besides, so regular checks matter.
-2. **The one idea.** One X chromosome is missing, all or in part. That affects growth, the ovaries and more besides, so regular checks matter. (2, 7, 26)
-3. **Shape.** Mechanism. When do you suspect it?; How do you prove it?; What do you look for?; How do you treat it?; What about pregnancy?; Why does it happen?.
-4. **Mixed up with.** Nothing the rows name beyond what the steps say.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** How common Turner syndrome is in the UK; Doses of growth hormone and oestrogen; When the aorta needs surgery; Other causes of short stature and late puberty; How aortic dissection shows, see aortic dissection; How often to scan the aorta and test hearing.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 3, 8, 10, 13, 15, 16, 18, 20, 22, 23, 24, 25, 29, 30, 31. "trim" drops them until they are agreed.
+**Statements not used:** 15, 21, 25 (disputed, held or detail kept for questions and cards).

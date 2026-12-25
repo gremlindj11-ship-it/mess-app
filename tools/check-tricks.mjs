@@ -12,7 +12,6 @@
 // trick or the fact is in its rows; a qualifier in the rows ("usually", "at least", "may") is kept in the fact; the map has
 // an entry per element and covers every row; no "because"/"so"/"due to" (a trick that hints at a cause makes a claim);
 // one trick per row; puns are not reused anywhere in Mess.
-import { pathToFileURL } from 'node:url';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -57,7 +56,7 @@ export function checkFolder(dir) {
 }
 
 const find = (d) => existsSync(join(d, 'tricks.json')) ? [d] : readdirSync(d).filter(x => statSync(join(d, x)).isDirectory() && x !== 'sources').flatMap(x => find(join(d, x)));
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const root = process.argv[2]; if (!root || !existsSync(root)) { console.log('✗ give a folder'); process.exit(1); }
   let bad = 0; const ledger = new Map();
   for (const d of find(root)) { const r = checkFolder(d);

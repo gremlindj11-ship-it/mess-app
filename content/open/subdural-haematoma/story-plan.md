@@ -1,19 +1,15 @@
 # Subdural haematoma: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** An older man on a blood thinner has become confused and unsteady over several weeks. Nobody remembers a fall. Can it be a subdural? Asked first (predict), answered in step 3 (14, 13) and asked again a week later (explain: 14, 13, 7). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** One space, two very different patients: sudden after trauma, or slow in old age.
+2. **The one idea.** The space between dura and arachnoid fills with blood, quickly or over weeks.
+3. **Shape.** Anatomy first, then who, signs, emergency help, scan, treatment, recurrence.
+4. **Mixed up with.** Extradural haematoma, subdural hygroma and a slow decline put down to age.
+5. **Often got wrong.** Ruling it out because no fall is remembered; expecting a bright scan in a chronic one; giving steroids.
+6. **Arbitrary lists.** Emergency signs after a head injury.
+7. **Pictures or tables.** None needed.
+8. **Not told by the agreed rows.** Reversing blood thinners, babies, who needs a scan.
+9. **Which teaching moves, and why?** Contrast between acute and chronic, because the scan and treatment differ.
 
-1. **What kind of thing is this?** A subdural haematoma collects between the dura and the arachnoid. The acute kind follows an injury; in the chronic kind, fragile new vessels keep bleeding into it.
-2. **The one idea.** A subdural haematoma collects between the dura and the arachnoid. The acute kind follows an injury; in the chronic kind, fragile new vessels keep bleeding into it. (4, 5, 6)
-3. **Shape.** Mechanism. Where does the blood come from?; Who gets the slow kind?; What does it look like?; Subdural or extradural?; How old is the blood?; Watch it or drain it?; Will it come back?.
-4. **Mixed up with.** Extradural haematoma (24 to 26) and subdural hygroma (23).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** When to stop, reverse or restart blood-thinning medicines; Subdural bleeding in babies and children; Exactly who needs a CT scan after a head injury.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** 9, 42. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 30, 31, 33, 34, 35, 39. "trim" drops them until they are agreed.
+**Statements not used:** 9, 10, 17, 21, 23, 24, 28, 30, 31, 33, 35, 37, 40, 42 (disputed, held or detail kept for questions and cards).

@@ -1,20 +1,15 @@
 # Sinusitis: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** You suspect uncomplicated acute sinusitis. Which test do you ask for? Asked first (predict), answered in step 1 (11) and asked again a week later (explain: 11, 17). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** The lining of the nose and sinuses becomes inflamed. Most of the skill is spotting the few where something else is going on, such as a bad tooth.
-2. **The one idea.** The lining of the nose and sinuses becomes inflamed. Most of the skill is spotting the few where something else is going on, such as a bad tooth. (3, 17)
-3. **Shape.** Mechanism. What does it feel like?; Has it spread?; What do you do for most people?; What if it doesn't go away?.
-4. **Mixed up with.** Dental infection (17), and a tumour behind a one-sided polyp (16).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** Inflamed sinuses, usually after a viral cold (2, 5).
+2. **The one idea.** Self-care first, nasal steroids for longer disease, hospital for spread (18, 22, 27).
+3. **Shape.** Mechanism, acute picture, chronic disease, first treatment, longer treatment, spread.
+4. **Mixed up with.** A prolonged cold (9, 10); a nasal tumour (16).
+5. **Often got wrong.** Early antibiotics (9, 19); missed orbital spread (26); missed dental cause (17).
+6. **Arbitrary lists.** Symptoms (6) and orbital signs (26) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** Which antibiotic to choose, and its dose; When steroid tablets help; Use of decongestants; Invasive fungal sinusitis.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Antibiotic choice, steroid tablets, decongestants, fungal disease.
+9. **Which teaching moves, and why?** Drainage first in step 1, then early against later worsening in step 2 (4, 9, 10).
 
-**Statements not used:** 2, 4. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 5, 6, 8, 9, 10, 12, 13, 15, 16, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33. "trim" drops them until they are agreed.
-**25 Dec:** lines moved off never-agreed Cureus rows onto their replacement rows, both unchecked (tools/swap_mz.py).
+**Statements not used:** 2, 3, 7, 8, 13, 21, 25 (disputed, held or detail kept for questions and cards).

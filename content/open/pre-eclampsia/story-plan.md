@@ -1,20 +1,15 @@
 # Pre-eclampsia: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A pregnant woman with pre-eclampsia has a seizure. Which drug works best to stop another? Asked first (predict), answered in step 6 (35) and asked again a week later (explain: 35, 37). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A multisystem disease of pregnancy that starts in the placenta.
+2. **The one idea.** Poor placentation comes first, then widespread endothelial dysfunction; only delivery or ending the pregnancy definitely solves it (rows 20 and 38).
+3. **Shape.** Cause, risk, diagnosis, warning symptoms, blood pressure, seizures and birth, complications.
+4. **Mixed up with.** Gestational hypertension (row 16), and normal swelling of pregnancy (row 17).
+5. **Often got wrong.** That oedema is needed for the diagnosis, and that the danger ends at birth (rows 17 and 6).
+6. **Arbitrary lists.** Risk factors and warning symptoms are kept as two plain lists.
+7. **Pictures or tables.** None. The two-stage model is told in words.
+8. **Not told by the agreed rows.** Aspirin dose, drug doses, other causes of headache, and how often to test.
+9. **Which teaching moves, and why?** Cause first, because placental failure explains the blood pressure, the small baby and why birth is the solution.
 
-1. **What kind of thing is this?** Pre-eclampsia is thought to begin in the placenta. Shallow placentation and poor blood flow come first, then damage to blood vessels throughout the body, which is why it can affect so many organs.
-2. **The one idea.** Pre-eclampsia is thought to begin in the placenta. Shallow placentation and poor blood flow come first, then damage to blood vessels throughout the body, which is why it can affect so many organs. (20)
-3. **Shape.** Mechanism. What goes wrong in the placenta?; Who is at risk?; How do you make the diagnosis?; Which symptoms worry you?; How do you bring the blood pressure down?; How do you prevent a seizure?; When does the baby need to be born?.
-4. **Mixed up with.** Gestational hypertension (16); swelling in a normal pregnancy (17).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** The dose of aspirin and who counts as high risk; Doses of blood pressure medicines and magnesium sulfate; Other causes of headache in pregnancy; How often to test the mother and monitor the baby.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** 2, 3, 7, 9, 10, 11. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 14, 15, 16, 21, 30, 31, 32, 33, 34, 36, 38, 39, 40, 41, 42, 43, 44. "trim" drops them until they are agreed.
-**25 Dec:** one line reworded to match its row after the disputes fix (disputes/README.md).
+**Statements not used:** 2, 10, 11, 15, 34 (disputed, held or detail kept for questions and cards).

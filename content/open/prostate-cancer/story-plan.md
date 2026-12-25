@@ -1,19 +1,15 @@
 # Prostate cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A man has a raised PSA. Does that mean he has prostate cancer? Asked first (predict), answered in step 3 (18, 24) and asked again a week later (explain: 18, 24). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A common, often slow cancer that needs tissue to confirm it and depends on androgens.
+2. **The one idea.** Androgens drive it, the outer zone hides it, and biopsy proves it.
+3. **Shape.** Cause first: where it grows, risk, symptoms, PSA, biopsy, treatment, spread.
+4. **Mixed up with.** Benign prostate enlargement and prostatitis, which share the symptoms and also raise the PSA.
+5. **Often got wrong.** Treating PSA as a yes or no test, going to biopsy before MRI, and stopping hormone therapy once the cancer is resistant.
+6. **Arbitrary lists.** Things that raise PSA. Kept to one line beside the reason PSA leaks.
+7. **Pictures or tables.** A zone diagram of the prostate would help later.
+8. **Not told by the agreed rows.** PSA cut-offs for referral, tumour flare, emergency treatment of cord compression, radiotherapy side effects.
+9. **Which teaching moves, and why?** Cause first, because the outer zone explains the silence and the androgen link explains the treatment and its harms.
 
-1. **What kind of thing is this?** Most prostate cancer starts in the outer part of the gland, away from the urethra, so it is often silent early on. Androgens drive it, which is why lowering testosterone treats it.
-2. **The one idea.** Most prostate cancer starts in the outer part of the gland, away from the urethra, so it is often silent early on. Androgens drive it, which is why lowering testosterone treats it. (4, 8, 37)
-3. **Shape.** Mechanism. Why is it silent early on?; What might he notice?; What does the PSA tell you?; How do you prove it?; Does it need treating?; What if it spreads or comes back?.
-4. **Mixed up with.** Benign prostatic hyperplasia, prostatitis and urinary infection (11, 18).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** Which PSA level should prompt referral at each age; The testosterone flare when a GnRH agonist is started; Emergency treatment of spinal cord compression; Side effects of pelvic radiotherapy.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 5, 13, 15, 22, 27, 33, 39, 40, 41, 43, 44, 45. "trim" drops them until they are agreed.
+**Statements not used:** 21, 23, 25, 29, 32, 34, 37, 45 (disputed, held or detail kept for questions and cards).

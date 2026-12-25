@@ -1,23 +1,15 @@
 # Sarcoidosis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 
-**The question that runs through it:** Sarcoidosis turns up on a chest X-ray in someone who feels fine. Do they need steroids? Asked first (predict), answered in step 4 (24, 26) and asked again a week later (explain: 26, 28). Row 24 rules out the first wrong option, and row 7 the second. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** A rare condition in which granulomas develop in organs. Its effects can resolve or persist and cause organ damage (2, 16–19).
+2. **The one idea.** Sarcoidosis causes small patches of swollen tissue called granulomas in organs. How the condition shows and what happens over time depend on which organs are affected and how the disease progresses (2, 11, 13–19).
+3. **Shape.** Presentation. Start with granulomas and organ involvement, then follow what brings someone to attention through investigations, outlook and treatment (2, 10–17, 20–22, 24, 27).
+4. **Mixed up with.** The agreed rows give no way to distinguish sarcoidosis from tuberculosis or lymphoma. They describe two courses, acute and chronic, which are compared side by side (16, 17).
+5. **Often got wrong.** No agreed row has a recorded misconception. The agreed rows show that sarcoidosis can be discovered without symptoms and that many people need monitoring without treatment (10, 24, 26).
+6. **Arbitrary lists.** Features are grouped by organ involvement and treatment risks by circumstance (11–15, 28–31). No memory aid is needed.
+7. **Pictures or tables.** A side-by-side table shows symptom onset and progression in acute and chronic sarcoidosis (16, 17).
+8. **Not told by the agreed rows.** Granuloma histology, specific named organ manifestations, characteristic imaging findings and staging, interpretation of lung function, calcium and serum ACE, differential diagnosis and exclusion of infections, indications for starting treatment, treatment schedules and long-term complication surveillance.
+9. **Which teaching moves, and why?** Illness script in step 2 links symptoms to common sites and shows typical pulmonary symptoms alongside other organ findings (11–15). Tell apart in step 4 compares how symptoms begin and progress in acute and chronic disease (16, 17). Mechanism first in step 5 ties steroid effects on inflammation and scarring to symptom relief and organ protection (27).
 
-1. **What kind of thing is this?** Granulomas in the organs (2).
-2. **The one idea.** It can turn up anywhere and often leaves by itself, so the skill is knowing when to leave it alone (11, 15, 24).
-3. **Shape.** Presentation. The accident on an X-ray, where else it goes, proving it, whether to treat, steroid harm.
-4. **Mixed up with.** Tuberculosis and other granulomatous disease (34, 39), and other causes of a high calcium (40).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** Other organs (15).
-7. **Pictures or tables.** One table: acute beside chronic.
-8. **Not told by the agreed rows.** High calcium and why (35, 40), Löfgren’s syndrome (41), what makes the diagnosis (39).
-9. **Which teaching moves, and why?** Tell apart in step 1.
-
-**Links students may not expect:** kidney stones, a blocked nose and sore eyes from one disease (15).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 4, 5, 6, 8, 9, 12, 33, 36, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why is it often found by accident?; 2. Where else could it be?; 3. How do you prove it?; 4. Treat it, or leave it alone?; 5. What do the steroids cost?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** None. All 31 agreed rows appear in the story.

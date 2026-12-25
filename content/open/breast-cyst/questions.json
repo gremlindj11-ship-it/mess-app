@@ -92,20 +92,22 @@
      "why": "Simple cysts may change with the cycle, but a mass with a solid part needs a biopsy."
     },
     {
-     "t": "Aspiration of the fluid alone",
+     "t": "Wait for it to go after the menopause",
      "role": "elsewhere",
      "rows": [
+      5,
       16
      ],
-     "why": "A mass with solid parts usually needs a biopsy to rule out cancer."
+     "why": "Cysts usually disappear after the menopause, but cancer has not been ruled out here."
     },
     {
-     "t": "Repeat scan in six months",
-     "role": "elsewhere",
+     "t": "Treat as a breast abscess",
+     "role": "do not",
      "rows": [
+      24,
       16
      ],
-     "why": "Complex cystic masses usually need a biopsy to rule out cancer."
+     "why": "An abscess can cause a lump, but this mass has a solid part that needs a biopsy."
     }
    ],
    "idea": "Complex cystic and solid breast masses usually need a biopsy to rule out cancer."
@@ -115,7 +117,7 @@
    "kind": "tell apart",
    "answer_first": true,
    "story_step": "Do not guess",
-   "stem": "A 39-year-old woman has a tender lump in the left breast. She first felt it two months ago. It grows and hurts in the days before each period, then becomes smaller. It is smooth and mobile. She has no fever, the skin is normal, and she is not breastfeeding.",
+   "stem": "A 39-year-old woman has a tender lump in the left breast. She first felt it two months ago. It grows and hurts in the days before each period, then becomes smaller. It is smooth, rubbery and mobile. She has no fever, the skin is normal, and she is not breastfeeding.",
    "task": "Which diagnosis is most likely?",
    "options": [
     {
@@ -123,6 +125,7 @@
      "role": "key",
      "rows": [
       8,
+      7,
       23
      ]
     },
@@ -147,13 +150,13 @@
      "role": "elsewhere",
      "rows": [
       24,
-      8
+      7
      ],
      "why": "Sometimes a lump is cancer, so tests are needed, but this pattern fits a cyst best."
     },
     {
      "t": "Fat necrosis",
-     "role": "elsewhere",
+     "role": "do not",
      "rows": [
       8
      ],

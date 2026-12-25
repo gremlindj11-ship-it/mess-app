@@ -21,7 +21,6 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Abscess | not in Mess | Appendicitis, Cholecystitis, Diverticulitis, Sepsis, Tonsillitis | appendicitis 12 (leads to); cholecystitis 9 (leads to); diverticulitis 11 (leads to); diverticulitis 12 (treated together); diverticulitis 22 (mentions); sepsis 20 (treated together); tonsillitis 15 (leads to); tonsillitis 26 (comes from); tonsillitis 27 (mentions); tonsillitis 28 (treated together); tonsillitis 29 (comes from) |
 | Shock | listed, no agreed statements | Acute coronary syndrome, Angina, Kidney stones, Pericarditis, Pulmonary embolism | acute-coronary-syndrome 47 (leads to); acute-coronary-syndrome 76 (treated together); angina 45 (leads to); kidney-stones 25 (comes from); pericarditis 36 (mentions); pericarditis 38 (mentions); pulmonary-embolism 48 (leads to) |
 | Irritable bowel syndrome | listed, no agreed statements | Appendicitis, Coeliac disease, Diverticulitis, Endometriosis, Inflammatory bowel disease | appendicitis 6 (looks like); coeliac-disease 6 (mentions); diverticulitis 6 (looks like); endometriosis 10 (looks like); inflammatory-bowel-disease 2 (mentions) |
-| Acid-base abnormality | listed, no agreed statements | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | asthma 38 (treated together); diabetic-ketoacidosis 22 (mentions); diabetic-ketoacidosis 28 (mentions); diabetic-ketoacidosis 29 (mentions); diabetic-ketoacidosis 40 (looks like); respiratory-failure 37 (leads to); sepsis 50 (leads to) |
 | Hyperkalaemia | listed, no agreed statements | Acute kidney injury, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy | acute-kidney-injury 38 (mentions); acute-kidney-injury 43 (treated together); chronic-kidney-disease 33 (treated together); diabetic-ketoacidosis 46 (leads to); diabetic-nephropathy 24 (leads to) |
 | Vasculitis | listed, no agreed statements | Acute kidney injury, Giant cell arteritis, Pericarditis, Pulmonary embolism | acute-kidney-injury 3 (comes from); giant-cell-arteritis 22 (looks like); pericarditis 3 (comes from); pericarditis 17 (comes from); pulmonary-embolism 16 (comes from) |
 | Myocarditis | listed, no agreed statements | Acute coronary syndrome, Pericarditis, Schizophrenia | acute-coronary-syndrome 47 (leads to); pericarditis 21 (looks like); schizophrenia 20 (leads to); schizophrenia 41 (mentions) |
@@ -31,7 +30,6 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Candidiasis | listed, no agreed statements | Diabetes type 1, Diabetes type 2, Gestational diabetes | diabetes-type-1 4 (looks like); diabetes-type-2 6 (mentions); gestational-diabetes 8 (mentions) |
 | Congenital heart disease | listed, no agreed statements | Atrial flutter, Hypertension, Infective endocarditis | atrial-flutter 9 (comes from); hypertension 47 (mentions); infective-endocarditis 4 (comes from) |
 | Malnutrition | listed, no agreed statements | Cirrhosis, Hypoglycaemia, Parkinson's disease | cirrhosis 6 (leads to); hypoglycaemia 19 (leads to); parkinsons-disease 6 (leads to) |
-| Metastatic cancer | listed, no agreed statements | Brain tumours, Pleural effusion, Pulmonary embolism | brain-tumours 22 (looks like); pleural-effusion 15 (mentions); pulmonary-embolism 16 (comes from) |
 | Overdose | listed, no agreed statements | Bipolar disorder, Diabetic ketoacidosis, Iron deficiency anaemia | bipolar-disorder 25 (comes from); diabetic-ketoacidosis 41 (looks like); iron-deficiency-anaemia 10 (mentions) |
 | Postural hypotension | listed, no agreed statements | Addison's disease, Diabetic ketoacidosis, Parkinson's disease | addisons-disease 24 (mentions); diabetic-ketoacidosis 33 (mentions); parkinsons-disease 32 (looks like) |
 | Gastric cancer | listed, no agreed statements | Helicobacter pylori, Iron deficiency anaemia | helicobacter-pylori 7 (mentions); helicobacter-pylori 8 (leads to); helicobacter-pylori 9 (mentions); helicobacter-pylori 28 (leads to); helicobacter-pylori 29 (leads to); iron-deficiency-anaemia 14 (comes from) |
@@ -47,18 +45,15 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Prolactinoma | listed, no agreed statements | Hyperthyroidism, Schizophrenia | hyperthyroidism 5 (mentions); schizophrenia 25 (leads to); schizophrenia 27 (leads to) |
 | Rhabdomyolysis | listed, no agreed statements | Acute kidney injury, Hyperlipidaemia | acute-kidney-injury 27 (comes from); acute-kidney-injury 43 (treated together); hyperlipidaemia 60 (mentions) |
 | Acute angle-closure glaucoma | listed, no agreed statements | Cataracts, Retinal detachment | cataracts 27 (leads to); retinal-detachment 29 (treated together) |
-| Airway compromise and management | listed, no agreed statements | Asthma, Tonsillitis | asthma 4 (mentions); tonsillitis 29 (leads to) |
 | Cardiac arrest | listed, no agreed statements | Acute coronary syndrome, Addison's disease | acute-coronary-syndrome 33 (comes from); addisons-disease 16 (leads to) |
 | Conjunctivitis | listed, no agreed statements | Gonorrhoea, Tonsillitis | gonorrhoea 14 (leads to); tonsillitis 20 (mentions) |
 | Hepatitis | listed, no agreed statements | Cirrhosis, HIV | cirrhosis 8 (leads to); hiv 19 (mentions) |
 | Ovarian cyst | listed, no agreed statements | Appendicitis, Endometriosis | appendicitis 6 (looks like); endometriosis 35 (mentions) |
-| Papilloedema | listed, no agreed statements | Brain tumours, Hypertension | brain-tumours 15 (leads to); hypertension 86 (mentions) |
 | Peripheral neuropathy | listed, no agreed statements | Giant cell arteritis, Multiple sclerosis | giant-cell-arteritis 20 (mentions); multiple-sclerosis 10 (mentions) |
 | Pneumothorax | listed, no agreed statements | Asthma, Pericarditis | asthma 47 (looks like); pericarditis 38 (mentions) |
 | Sjögren's syndrome | listed, no agreed statements | Pericarditis, Pulmonary embolism | pericarditis 3 (comes from); pulmonary-embolism 16 (comes from) |
 | Systemic sclerosis | listed, no agreed statements | Pericarditis, Pulmonary embolism | pericarditis 3 (comes from); pulmonary-embolism 16 (comes from) |
 | Sinusitis | listed, no agreed statements | Upper respiratory tract infection | upper-respiratory-tract-infection 2 (mentions); upper-respiratory-tract-infection 12 (mentions); upper-respiratory-tract-infection 19 (mentions); upper-respiratory-tract-infection 27 (comes from) |
-| Acute limb ischaemia | listed, no agreed statements | Peripheral arterial disease | peripheral-arterial-disease 32 (mentions); peripheral-arterial-disease 34 (looks like); peripheral-arterial-disease 35 (comes from) |
 | Empyema | listed, no agreed statements | Pleural effusion | pleural-effusion 23 (mentions); pleural-effusion 47 (comes from); pleural-effusion 58 (treated together) |
 | Glandular fever | listed, no agreed statements | Tonsillitis | tonsillitis 12 (mentions); tonsillitis 30 (leads to); tonsillitis 32 (leads to) |
 | Phaeochromocytoma | listed, no agreed statements | Hypertension | hypertension 30 (mentions); hypertension 36 (treated together); hypertension 85 (leads to) |
@@ -75,7 +70,6 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Testicular torsion | listed, no agreed statements | Chlamydia | chlamydia 37 (looks like); chlamydia 38 (treated together) |
 | Acne | listed, no agreed statements | Polycystic ovary syndrome | polycystic-ovary-syndrome 6 (mentions) |
 | ADHD | listed, no agreed statements | Hypertension | hypertension 37 (comes from) |
-| Autonomic neuropathy | listed, no agreed statements | Bronchiolitis | bronchiolitis 19 (leads to) |
 | B12 deficiency | listed, no agreed statements | Drug classes | drug-classes 22 (mentions) |
 | Bladder cancer | listed, no agreed statements | Chronic kidney disease | chronic-kidney-disease 41 (looks like) |
 | Blood transfusion | not in Mess | Pulmonary embolism | pulmonary-embolism 16 (comes from) |
@@ -93,12 +87,11 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Faltering growth | listed, no agreed statements | Coeliac disease | coeliac-disease 6 (mentions) |
 | Fatty liver disease | listed, no agreed statements | Polycystic ovary syndrome | polycystic-ovary-syndrome 16 (leads to) |
 | Food allergy | listed, no agreed statements | Asthma | asthma 10 (comes from) |
-| Fractures | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 53 (leads to) |
 | Genital herpes | listed, no agreed statements | Chlamydia | chlamydia 25 (comes from) |
 | Haemochromatosis | listed, no agreed statements | Heart failure | heart-failure 5 (comes from) |
 | Hydronephrosis | listed, no agreed statements | Endometriosis | endometriosis 36 (leads to) |
 | Hypertensive retinopathy | listed, no agreed statements | Hypertension | hypertension 86 (mentions) |
-| Incidental finding | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 9 (mentions) |
+| Incidental finding | not in Mess | Pulmonary embolism | pulmonary-embolism 9 (mentions) |
 | Labyrinthitis | listed, no agreed statements | Vertigo | vertigo 11 (leads to) |
 | Liver cancer | listed, no agreed statements | Cirrhosis | cirrhosis 6 (leads to) |
 | Liver failure | listed, no agreed statements | Cirrhosis | cirrhosis 6 (leads to) |
@@ -118,14 +111,12 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Postnatal depression | listed, no agreed statements | Depression | depression 10 (comes from) |
 | Primary aldosteronism | listed, no agreed statements | Hypertension | hypertension 36 (treated together) |
 | Psoriasis | listed, no agreed statements | Hyperlipidaemia | hyperlipidaemia 21 (comes from) |
-| Raised intracranial pressure | listed, no agreed statements | Brain tumours | brain-tumours 12 (leads to) |
 | Raynaud's phenomenon | listed, no agreed statements | Systemic lupus erythematosus | systemic-lupus-erythematosus 8 (mentions) |
 | Rectal prolapse | listed, no agreed statements | Haemorrhoids | haemorrhoids 28 (looks like) |
 | SIADH | listed, no agreed statements | Depression | depression 20 (mentions) |
 | Syphilis | listed, no agreed statements | HIV | hiv 19 (mentions) |
 | Thyroid cancer | listed, no agreed statements | Hyperthyroidism | hyperthyroidism 5 (mentions) |
 | Toxic megacolon | listed, no agreed statements | Inflammatory bowel disease | inflammatory-bowel-disease 36 (treated together) |
-| Transplantation | listed, no agreed statements | Chronic kidney disease | chronic-kidney-disease 17 (treated together) |
 | Tricuspid regurgitation | listed, no agreed statements | Mitral regurgitation | mitral-regurgitation 25 (leads to) |
 | Urinary incontinence | listed, no agreed statements | Urinary tract infection | urinary-tract-infection 6 (mentions) |
 | Urinary retention | listed, no agreed statements | Haemorrhoids | haemorrhoids 21 (leads to) |

@@ -5,66 +5,58 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers gland damage, autoantibodies, dryness, fatigue, systemic disease, antibody tests, ultrasound, lip biopsy, eye drops, pilocarpine, hydroxychloroquine, dental care, pregnancy and lymphoma.",
   "not_covered": "The gaps list lymphoma risk figures, test cut-offs and treatment of fetal heart block.",
-  "idea": "Dry eyes and a dry mouth sound harmless. But the disease can reach well beyond the glands, and it makes lymphoma more likely.",
+  "idea": "In Sjögren's syndrome the immune system attacks tear and saliva glands; test for anti-Ro, replace moisture, and investigate any new salivary gland swelling early for lymphoma.",
   "idea_rows": [
-    6,
-    7,
-    23
+    2,
+    3,
+    13,
+    17,
+    25
   ],
-  "predict": {
-    "q": "Someone with Sjögren's syndrome is planning a pregnancy. Which antibody matters to the baby's heart?",
-    "opts": [
-      "Rheumatoid factor",
-      "Anti-Ro",
-      "Antinuclear antibody"
-    ],
-    "a": 1,
-    "step": 4,
-    "why": "Anti-Ro or anti-La antibodies in the mother are linked with congenital heart block in the baby, and with a neonatal lupus rash.",
-    "rows": [
-      28
-    ]
-  },
-  "explain": {
-    "q": "Beyond dryness, what do you watch for in Sjögren's syndrome?",
-    "check": [
-      "Lymphoma: low C4 is the strongest predictor, along with swollen salivary glands",
-      "In pregnancy, heart block in the baby with anti-Ro or anti-La",
-      "Tooth decay and gum disease"
-    ],
-    "rows": [
-      24,
-      28,
-      27
-    ]
-  },
   "steps": [
     {
-      "h": "What do they notice?",
+      "h": "Glands under attack",
+      "bridge": "Sjögren's syndrome happens when the immune system attacks the glands that produce fluid.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Glands that make tears and saliva stop working properly."
+        },
+        {
+          "row": 4,
+          "short": "Hyperactive B cells produce many circulating autoantibodies; traditional biomarkers include anti-Ro and anti-La."
+        },
+        {
+          "row": 5,
+          "short": "More women get it than men. The cause is not clear, but may be linked to certain genes, hormones, or a viral or bacterial infection."
+        }
+      ]
+    },
+    {
+      "h": "Dry eyes, dry mouth, tired and aching",
+      "bridge": "In Sjögren's syndrome, almost all patients have dry eyes and a dry mouth.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 6,
-          "short": "Dry eyes and a dry mouth, in almost everyone."
-        },
-        {
           "row": 7,
-          "short": "Aching joints and muscles, and extreme tiredness."
-        },
-        {
-          "row": 27,
-          "short": "A very dry mouth can mean trouble swallowing, tooth decay and gum disease."
-        },
-        {
-          "row": 29,
-          "short": "Beyond the glands: arthritis, skin, nerves and scarred lungs."
+          "short": "Aching muscles and joints, and extreme tiredness, are common."
         },
         {
           "row": 8,
-          "short": "Dry skin, a cough, a hoarse voice, swollen salivary glands and vaginal dryness too."
+          "short": "Other symptoms can include swollen salivary glands, a cough that does not go away, dry skin and vaginal dryness."
+        },
+        {
+          "row": 27,
+          "short": "A very dry mouth may lead to difficulty swallowing, tooth decay and gum disease."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "Beyond the glands",
+      "bridge": "Sjögren's syndrome can affect organs beyond the glands.",
+      "section": "Presentation",
+      "pts": [
         {
           "row": 9,
           "short": "Systemic features affect at least 70% and include inflammatory arthritis, skin involvement, neuropathies and interstitial lung disease."
@@ -76,122 +68,79 @@
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "Antibodies, then a lip biopsy if unsure",
+      "bridge": "Anti-Ro antibodies play a key role in diagnosis of Sjögren's syndrome.",
       "section": "Investigations",
       "pts": [
         {
           "row": 11,
-          "short": "Start with ANA."
+          "short": "Use ANA as a screening antibody where there is clinical suspicion."
         },
         {
           "row": 12,
-          "short": "If you still suspect it and ANA is negative, measure ENA anyway."
+          "short": "If there is a high index of suspicion, measure ENA even if the ANA is negative."
         },
-        {
-          "row": 30,
-          "short": "Anti-Ro is found in most patients, and is fairly specific."
-        },
-        {
-          "row": 15,
-          "short": "If it still isn't clear, consider a lip gland biopsy."
-        },
-        {
-          "row": 16,
-          "short": "Ultrasound may not tell it from sarcoidosis or another connective tissue disease."
-        }
-      ],
-      "more": [
         {
           "row": 14,
           "short": "Salivary gland ultrasound can add information for or against the diagnosis."
+        },
+        {
+          "row": 16,
+          "short": "Ultrasound may not tell it from sarcoidosis."
+        },
+        {
+          "row": 15,
+          "short": "A lip gland biopsy should be considered when clinical and blood findings are not enough."
         }
       ]
     },
     {
-      "h": "Which lump worries you?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 25,
-          "short": "New salivary gland swelling: investigate early for lymphoma."
-        },
-        {
-          "row": 24,
-          "short": "Low C4 is the strongest predictor. Others are swollen salivary glands or nodes, and a monoclonal protein."
-        },
-        {
-          "row": 23,
-          "short": "Lymphoma is likelier than usual."
-        }
-      ]
-    },
-    {
-      "h": "How do you treat it?",
+      "h": "Replace, stimulate, protect",
+      "bridge": "In Sjögren's syndrome, treatment replaces and stimulates secretions and prevents damage.",
       "section": "Management",
       "pts": [
         {
           "row": 17,
-          "short": "Dry eyes: regular preservative-free drops."
+          "short": "Regular preservative-free lubricating eye drops should be advised."
         },
         {
           "row": 18,
-          "short": "Dry mouth: saliva substitutes."
-        },
-        {
-          "row": 26,
-          "short": "Fluoride toothpaste and regular dental care, because decay comes easily."
+          "short": "Saliva substitutes are suggested for a dry mouth."
         },
         {
           "row": 19,
-          "short": "If the glands still work a little, consider pilocarpine."
+          "short": "Pilocarpine should be considered if some gland function remains."
         },
         {
           "row": 20,
-          "short": "For marked tiredness and symptoms elsewhere, consider hydroxychloroquine."
+          "short": "A trial of hydroxychloroquine should be considered for significant fatigue and systemic symptoms."
         },
         {
           "row": 21,
-          "short": "Steroids should not be offered routinely."
-        }
-      ],
-      "more": [
+          "short": "Systemic steroids should not be offered routinely."
+        },
         {
-          "row": 22,
-          "short": "In Sjögren's disease, conventional immunosuppressive drugs are not routinely recommended except to treat specific systemic complications."
+          "row": 26,
+          "short": "Fluoride toothpaste and proactive dental care are recommended to prevent decay."
         }
       ]
     },
     {
-      "h": "What about pregnancy?",
+      "h": "Lymphoma and pregnancy",
+      "bridge": "Sjögren's syndrome makes non-Hodgkin lymphoma more likely, although it is rare.",
       "section": "Complications",
       "pts": [
         {
+          "row": 24,
+          "short": "Predictors include low complement, salivary gland enlargement and lymphadenopathy."
+        },
+        {
+          "row": 25,
+          "short": "New salivary gland swelling should be investigated early."
+        },
+        {
           "row": 28,
-          "short": "Anti-Ro or anti-La in the mother is linked with heart block in the baby, and a lupus rash."
-        }
-      ]
-    },
-    {
-      "h": "Why does it happen?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "The glands that make tears and saliva stop working properly."
-        },
-        {
-          "row": 5,
-          "short": "More women get it. Genes, hormones or an infection may play a part."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Sjögren's syndrome happens when the immune system attacks the glands that produce fluid."
-        },
-        {
-          "row": 4,
-          "short": "Hyperactive B cells produce many circulating autoantibodies; traditional biomarkers include anti-Ro and anti-La."
+          "short": "Maternal anti-Ro or anti-La antibodies are associated with congenital heart block in the fetus."
         }
       ],
       "read_more": [
@@ -203,20 +152,9 @@
     }
   ],
   "remember": [
-    "Anti-Ro or anti-La in the mother is linked with heart block in the baby.",
-    "Low C4 is the strongest predictor of lymphoma.",
-    "New salivary gland swelling needs early investigation for lymphoma."
-  ],
-  "remember_rows": [
-    [
-      28
-    ],
-    [
-      24
-    ],
-    [
-      25
-    ]
+    "New salivary gland swelling in Sjögren's syndrome needs early investigation for lymphoma.",
+    "A negative antinuclear antibody does not exclude Sjögren's syndrome.",
+    "Anti-Ro antibodies in the mother are associated with congenital heart block."
   ],
   "moves": [
     {
@@ -233,10 +171,6 @@
     },
     {
       "t": "Treatment of fetal heart block"
-    },
-    {
-      "t": "How to watch the baby's heart in pregnancy, and treat heart block"
     }
-  ],
-  "trim": true
+  ]
 }

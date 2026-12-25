@@ -25,15 +25,13 @@ export function csv(t) { const R = []; let r = [], c = '', q = false; for (let i
 const load = (p) => has(p) ? csv(read(p)) : [];
 
 // Names that hold a digit but no figure: vitamins, types, proteins, genes, scores and vaccines.
-const NAMES = /\b(?:B12|B6|B9|[Tt]ypes? [12]|T[1234]|[FTf]T[34]|C[345]|CA ?-?\d+(?:-\d)?|CD\d+|HER2|BRCA ?[12]?|p53|E[267]F?|E2F|HbA1c|HbS|IL-\d+|PD-?L?1|SGLT-?2|GLP-1|DPP-4|P2Y12|5-?HT\d?|5-ASA|H1|H2|M2|6-in-1|4 Ts|ROS1|CTLA-4|PKD[12]|MEN ?(?:type )?[12][AB]?|4AT|Ki-?67|G6PD|[Aa]quaporin-4|HLA-B27|PLA2R|[Aa]lpha-1|PCSK9|NF[12]|MSH6|PMS2|ABL1|AT1|PCV20|DSM-5|IGF-1|EBNA-1|VMAT2|PDE-?5|ACE2|[Tt]risomy (?:13|18|21)|MLH1|MSH2|CU?RB-65|BCL-?\d|JAK2|V617F|Q10|CYP\w+|COVID-19|SARS-CoV-2|HPV ?(?:16|18)|HSV-?[12]|HHV-?\d|HTLV-1|NS1|S100|TP53|KIT|999|111|D[23]|beta-[12]|[Pp]hosphodiesterase-\d|COX-[12]|factor [IVX]+a?|Xa|FEV1|CK-MB|ST2|K1|\w*\d\w*-HT)\b/g;
+const NAMES = /\b(?:B12|B6|B9|[Tt]ypes? [12]|T[1234]|[FTf]T[34]|C[345]|CA ?-?\d+(?:-\d)?|CD\d+|HER2|BRCA ?[12]?|p53|E[267]F?|E2F|HbA1c|HbS|IL-\d+|PD-?L?1|SGLT2|GLP-1|DPP-4|P2Y12|5-?HT\d?|5-ASA|H1|H2|M2|6-in-1|4 Ts|ROS1|BCL-?\d|JAK2|V617F|Q10|CYP\w+|COVID-19|SARS-CoV-2|HPV ?(?:16|18)|HSV-?[12]|HHV-?\d|HTLV-1|NS1|S100|TP53|KIT|999|111|D[23]|beta-[12]|[Pp]hosphodiesterase-\d|COX-[12]|factor [IVX]+a?|Xa|FEV1|CK-MB|ST2|K1|\w*\d\w*-HT)\b/g;
 // Figures spelled out in words are figures too: "within two hours", "one in ten", "about half", "doubled", "once weekly".
 const NUM = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|eighteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)', TIME = '(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?|decades?)', TIMES = '(?:seconds|minutes|hours|days|weeks|months|years|decades)';
 const WORDS = new RegExp(['per cent|percent|milligrams?|micrograms?|millilitres?|units? per', `${NUM}(?:[- ](?:to|or)[- ]${NUM})?[- ](?:more )?${TIME}`, `within (?:an? |half an? )?(?:minutes?|hour|day|week|month|year)`, `(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth) (?:decade|week|month)`,
   `${NUM} (?:in|out of) (?:every )?(?:${NUM}|a hundred|a thousand)`, `(?:about|around|nearly|almost|over|more than|less than|up to) (?:a |one )?(?:half|third|quarter)`, `(?:two|three)[- ](?:thirds|quarters|fifths)`, `a (?:third|quarter|fifth|tenth) of`, 'doubled|doubles the|tripled?s? the|\\w+fold|hundreds|thousands', `(?:once|twice|three times|four times)[- ](?:nightly|daily|weekly|monthly|yearly|(?:a|an|each|every|per|in) (?:hour|day|night|week|month|year))`, '(?:every other|alternate|every second) (?:day|week|month)s?',
   // a limit or a time window in words: "five or more", "at least two", "days or even weeks", "a few hours" (24 Dec 2026)
   `(?!one\\b)${NUM} or (?:more|fewer|less)`, `(?:at least|at most|fewer than|less than|up to|more than(?! one\\b)|over(?! one\\b)|under(?! one\\b)) ${NUM}`, `${TIMES},?(?: \\w+ \\w+,?)? (?:or|to|and)(?: even)? ${TIMES}`, '(?:a few|several) (?:minutes|hours)',
-  // how many times the risk, and a length of time that ends in one: "twice the risk", "two to four times", "minutes to an hour" (24 Dec 2026)
-  `${NUM} (?:to|or) ${NUM} times`, `${NUM} times (?:the|as|more|less|higher|lower|greater|larger|that)`, `(?:twice|double) (?:the|as|that)`, `(?:${NUM}|a single) (?:\\w+ ){0,2}(?:doses?|injections?)(?! at (?:the same time|once))`, `within (?:about|around) an? (?:minute|hour|day|week|month|year)`, `(?:up to|about|around) an? (?:minute|hour|day|week|month|year)`, `(?:minutes?|hours?|days?|weeks?|months?) (?:to|or) (?:an?|one) (?:hour|day|week|month|year)`,
   // an amount to take: "two tablets", "five times a day", "half the dose"
   `${NUM} (?:\\w+ )?(?:tablets?|capsules?|puffs?|grams?|drops?|sprays?|sachets?|spoonfuls?|times (?:a|an|each|every|per) \\w+|(?:working|calendar) days?)`, 'thrice', 'half (?:the|a|an|of the) (?:usual |normal )?(?:dose|tablet|hour)', `one[- ](?:half|third|quarter|fifth|tenth)`].map(x => `\\b(?:${x})\\b`).join('|') + '|[½¼¾⅓⅔]', 'i');
 export const hasFigure = (t) => /\d|%/.test(String(t || '').replace(NAMES, '')) || WORDS.test(t || '');
@@ -42,8 +40,8 @@ export const HOLDS = new Set(load('content/open/draft-holds.csv').map(r => `${r.
 
 const ctx = {}; vm.runInNewContext(read('app/assets/stories.js') + ';this.S=STORIES', ctx);
 const LIVE = new Set(Object.keys(ctx.S));
-// A condition, a drug and an "In practice" topic each have a page that can show a draft; anything else waits until it is listed.
-const PAGES = new Set(); { const t = read('app/assets/topics.js'); for (const k of ['TOPIC_RAW', 'DRUG_RAW', 'PRACTICE_RAW']) for (const l of t.split(`const ${k} = \``)[1].split('`')[0].split('\n')) PAGES.add(l.split('|')[0].trim()); }
+// Only a condition or a drug has a page that can show a draft. "In practice" topics (PRACTICE_RAW) wait until their page can (24 Dec 2026).
+const PAGES = new Set(); { const t = read('app/assets/topics.js'); for (const k of ['TOPIC_RAW', 'DRUG_RAW']) for (const l of t.split(`const ${k} = \``)[1].split('`')[0].split('\n')) PAGES.add(l.split('|')[0].trim()); }
 
 export function draftOf(dir, live = LIVE) {
   const base = `content/open/${dir}/`; if (!has(base + 'story.json') || !has(base + 'statements.csv')) return null;

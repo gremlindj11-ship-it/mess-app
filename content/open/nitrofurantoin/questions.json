@@ -7,7 +7,7 @@
    "id": "nitro-sba-lung",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What can it do to the lungs and liver?",
+   "story_step": "Monitoring and stopping",
    "stem": "A 72-year-old woman has taken nitrofurantoin every night for 8 months to prevent cystitis. She has had a dry cough and worsening breathlessness for 6 weeks. She has no fever and has never smoked. There are fine crackles at both lung bases, and her oxygen saturation is 93%.",
    "task": "As well as arranging investigations, what is the most appropriate action?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "nitro-sba-pyelo",
    "kind": "why",
    "answer_first": true,
-   "story_step": "When do you use it?",
+   "story_step": "When it is used",
    "stem": "A 29-year-old woman has 2 days of dysuria, and now has a fever of 38.9°C, rigors and left loin tenderness. She has nitrofurantoin at home from an earlier infection and asks if she can take it. She is not pregnant, and her kidney function is normal.",
    "task": "Why is nitrofurantoin unsuitable for this infection?",
    "options": [
@@ -117,8 +117,8 @@
    "id": "nitro-sba-renal",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who needs extra care?",
-   "stem": "An 81-year-old man has dysuria and frequency. He has no fever or loin pain. He has atrial fibrillation, a past stomach ulcer and gout, and his eGFR is 24 ml/min/1.73 m2. Penicillin gave him a rash as a child. Nitrofurantoin is being considered.",
+   "story_step": "Cautions and interactions",
+   "stem": "An 81-year-old man has dysuria and frequency. He has no fever or loin pain. He has osteoarthritis, high blood pressure, constipation and an eGFR of 24 ml/min/1.73 m2. He had nausea with codeine last year. Nitrofurantoin is being considered.",
    "task": "Which part of his history makes nitrofurantoin a poor choice?",
    "options": [
     {
@@ -131,36 +131,40 @@
      ]
     },
     {
-     "t": "Penicillin allergy",
-     "role": "elsewhere",
+     "t": "Osteoarthritis",
+     "role": "do not",
      "rows": [
+      23,
       24
      ],
-     "why": "This is not a listed caution; severe kidney problems are."
+     "why": "Joint disease is not one of the conditions that make nitrofurantoin unsuitable."
     },
     {
-     "t": "Atrial fibrillation",
-     "role": "elsewhere",
+     "t": "High blood pressure",
+     "role": "do not",
      "rows": [
+      23,
       24
      ],
-     "why": "Atrial fibrillation is not a listed caution; severe kidney problems are."
+     "why": "Lung, liver and severe kidney disease matter here; blood pressure does not."
     },
     {
-     "t": "Past stomach ulcer",
-     "role": "elsewhere",
+     "t": "Constipation",
+     "role": "do not",
      "rows": [
+      9,
       24
      ],
-     "why": "A past ulcer is not a listed caution; severe kidney problems are."
+     "why": "Nitrofurantoin can cause diarrhoea; constipation does not rule it out."
     },
     {
-     "t": "Previous gout",
-     "role": "elsewhere",
+     "t": "Nausea with codeine",
+     "role": "do not",
      "rows": [
+      9,
       24
      ],
-     "why": "Gout is not a listed caution; severe kidney problems are."
+     "why": "Nausea is a side effect of nitrofurantoin too, but a reaction to codeine does not rule it out."
     }
    ],
    "idea": "In renal impairment, less nitrofurantoin is secreted into the urine, which may cause treatment failure and more side effects."
@@ -169,7 +173,7 @@
    "id": "nitro-sba-liver",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can it do to the lungs and liver?",
+   "story_step": "Lung and liver reactions",
    "stem": "A 66-year-old woman has taken nitrofurantoin for 14 months to prevent recurrent cystitis. She has been tired and itchy for a month, and her eyes are now yellow. Her ALT and alkaline phosphatase are raised. An ultrasound scan shows a normal gallbladder and bile ducts, and tests for viral hepatitis are negative.",
    "task": "What is the most likely explanation?",
    "options": [

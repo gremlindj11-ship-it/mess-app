@@ -1,21 +1,15 @@
 # Head and neck cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** An adult has fluid behind the eardrum and can't hear well. Which cancer can do that? Asked first (predict), answered in step 2 (15) and asked again a week later (explain: 15). 
+1. **What kind of thing is this?** One main cancer in many sites.
+2. **The one idea.** Persistent symptom, neck lump, needle, scan, team.
+3. **Shape.** Causes, sites, neck lump, staging, treatment, living with it.
+4. **Mixed up with.** Benign ulcers, laryngitis, reflux, glue ear, branchial cyst, lymphoma.
+5. **Often got wrong.** Excising a neck node first; calling glue ear in an adult benign; assuming a non-smoker is safe.
+6. **Arbitrary lists.** The list of symptoms for each site.
+7. **Pictures or tables.** A map of the sites would help; none yet.
+8. **Not told by the agreed rows.** Referral times, drugs for recurrence, follow-up.
+9. **Which teaching moves, and why?** Organise by site, then one pathway for the neck lump.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** A hoarse voice that won't go away often has another cause. It should still be checked. (12, 29)
-3. **Shape.** Mechanism. The steps are: 1. Who gets it?; 2. What do they notice?; 3. What about a lump in the neck?; 4. How do you find how far it has gone?; 5. How is it treated?; 6. How do you help them through it?.
-4. **Mixed up with.** Other causes of hoarseness (29).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How long hoarseness or an ulcer can last before referral; How it is staged; Which cancers suit surgery and which radiotherapy.
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** Fluid behind one eardrum can be a cancer at the back of the nose (15).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 4, 9, 22. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 4, 9, 13, 19, 22, 25, 29 (disputed, held or detail kept for questions and cards).

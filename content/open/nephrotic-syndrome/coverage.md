@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 34.**
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 34.**
 - Checklist items: 27. **With an agreed statement: 11.** Partly: 15. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11504437 | 4 | 3 |
 | pmc12991771 | 13 | 9 |
 | nhs-nephrotic-syndrome | 13 | 11 |
-| pmc13548861 | 8 | 5 |
+| pmc13548861 | 7 | 5 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Urine protein and blood albumin | partly | 19, 20 |
 | 11 | Investigations | Kidney biopsy and antibodies | partly | 21, 22, 23 |
 | 12 | Management | Steroids and other immune treatment | partly | 25, 26, 27 |
-| 13 | Management | Salt, diuretics and albumin | partly | 32, 33, 34, 46 |
+| 13 | Management | Salt, diuretics and albumin | partly | 32, 33, 34 |
 | 14 | Management | Lowering proteinuria | agreed | 31 |
 | 15 | Management | Vaccines and infection prevention | partly | 41 |
 | 16 | Complications | Blood clots | partly | 35, 36, 37, 38 |

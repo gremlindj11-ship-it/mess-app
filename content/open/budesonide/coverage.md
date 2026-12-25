@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 19.**
+- Statements written: 23. Checked by at least one checker: 23. **Agreed by two: 19.**
 - Checklist items: 16. **With an agreed statement: 9.** Partly: 7. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-budesonide-about | 20 | 15 |
+| nhs-budesonide-about | 16 | 15 |
 | pmc4033967 | 6 | 3 |
 | pmc10366209 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | Steroid that switches off airway inflammation | partly | 2, 3, 25, 26, 27, 28 |
+| 1 | How it works | Steroid that switches off airway inflammation | partly | 2, 3 |
 | 2 | How it works | Why little swallowed drug reaches the body | partly | 4 |
 | 3 | When it is used | Preventer inhaler in asthma | agreed | 6, 7 |
 | 4 | When it is used | Combination with formoterol | partly | 8, 9 |

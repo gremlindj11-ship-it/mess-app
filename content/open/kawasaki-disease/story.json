@@ -5,190 +5,158 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the vasculitis, how coronary arteries are damaged, the main features, conditions that look like it, the echocardiogram, first treatment and follow-up.",
   "not_covered": "The gaps list the exact length of fever and number of features, the timing of immunoglobulin, vaccines after treatment and the risks of aspirin in children.",
-  "idea": "The body attacks its own blood vessels, and the ones that matter most are the coronary arteries. The fever goes, but the damage to the heart can stay.",
+  "idea": "Kawasaki disease is a childhood vasculitis that can damage the coronary arteries; treatment aims to reduce inflammation as early as possible.",
   "idea_rows": [
-    2,
-    9,
+    12,
     26
   ],
   "steps": [
     {
-      "h": "A fever with a pattern",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 39,
-          "short": "The main symptom is a high temperature that lasts for days."
-        },
-        {
-          "row": 4,
-          "short": "A rash, red eyes, dry cracked lips, a strawberry tongue, red palms and soles, neck glands and a very irritable child."
-        },
-        {
-          "row": 19,
-          "short": "The hands and feet are red and swollen first. Later the skin peels around the nails."
-        },
-        {
-          "row": 21,
-          "short": "Young infants often have fewer signs. That can delay treatment, so their arteries are at more risk."
-        },
-        {
-          "row": 5,
-          "short": "It is rare and looks like many common childhood illnesses."
-        },
-        {
-          "row": 40,
-          "short": "Suspect it? Urgent GP appointment."
-        }
-      ],
-      "more": [
-        {
-          "row": 17,
-          "short": "Classic disease is that fever plus at least four of five: mouth, eyes, rash, hands and feet, neck glands."
-        }
-      ]
-    },
-    {
-      "h": "What else could it be?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 34,
-          "short": "Adenovirus, measles and Epstein-Barr virus also cause fever, rash and red eyes and mouth."
-        },
-        {
-          "row": 35,
-          "short": "Finding an infection does not necessarily rule Kawasaki disease out. They can occur together."
-        },
-        {
-          "row": 37,
-          "short": "PIMS-TS, after SARS-CoV-2, is usually in older children, with more gut and breathing symptoms and fewer skin signs."
-        }
-      ],
-      "more": [
-        {
-          "row": 36,
-          "short": "In babies, and in children over 4 or 5, it may look like an infected neck gland."
-        }
-      ]
-    },
-    {
-      "h": "Why the heart?",
+      "h": "An inflammation of vessels",
+      "bridge": "Kawasaki disease is an acute childhood vasculitis of small and medium-sized vessels.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 14,
-          "short": "The cause isn't fully understood. Something seems to set off the immune system in children who are prone to it."
-        },
-        {
-          "row": 15,
-          "short": "Inflammation destroys the inner layers of the coronary artery wall, so the artery widens."
-        },
-        {
-          "row": 13,
-          "short": "It is the most common cause of acquired heart disease in childhood."
+          "short": "The mechanism is not completely understood. Observations suggest that in genetically predisposed children an environmental agent overactivates the immune system, damaging endothelial cells and causing vasculitis."
         },
         {
           "row": 11,
-          "short": "It is more common in people of Japanese or Korean background. You can't catch it."
-        }
-      ],
-      "more": [
-        {
-          "row": 16,
-          "short": "The bulges can rupture, clot or narrow, and rarely cause a heart attack."
+          "short": "It has no known cause. It may run in families, is more common in people of Japanese or Korean background, and cannot be caught from other people."
         },
         {
           "row": 12,
-          "short": "It mainly affects children under 5."
+          "short": "It carries a risk of severe involvement of the coronary arteries."
         }
       ]
     },
     {
-      "h": "Check the heart",
+      "h": "How the heart is harmed",
+      "bridge": "Kawasaki disease is the most common cause of acquired heart disease in childhood.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Coronary arteritis is followed by dilatation of the vessel, because inflammation has destroyed its internal membranes."
+        },
+        {
+          "row": 16,
+          "short": "Coronary artery aneurysms have a risk of rupture or thrombosis, and may lead to stenotic lesions, which may cause ischaemic heart disease."
+        }
+      ]
+    },
+    {
+      "h": "Fever and other features",
+      "bridge": "Classic Kawasaki disease is persistent high fever with most of the other main features.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "At least four of: oral mucositis, non-exudative conjunctivitis in both eyes, polymorphous rash, extremity and perineum changes, and enlarged cervical nodes."
+        },
+        {
+          "row": 4,
+          "short": "Symptoms may include bright red palms and soles (harder to see on brown or black skin), dry cracked lips, a red mouth, \"strawberry tongue\" and marked irritability."
+        },
+        {
+          "row": 19,
+          "short": "Hands and feet: redness of the palms and soles, acute-phase oedema, and peeling of the skin around the nails after the acute phase."
+        },
+        {
+          "row": 21,
+          "short": "Young infants are more likely to have incomplete Kawasaki disease, which can delay immunoglobulin treatment and increase the risk of coronary artery involvement."
+        }
+      ]
+    },
+    {
+      "h": "What it is confused with",
+      "bridge": "Kawasaki disease is rare, and its symptoms resemble many more common childhood illnesses.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Adenovirus, measles and Epstein-Barr virus infections can resemble it, with fever, rash and inflamed mucous membranes of the eyes and mouth."
+        },
+        {
+          "row": 35,
+          "short": "Confirming a bacterial or viral infection does not necessarily rule out Kawasaki disease, because the two can occur together."
+        },
+        {
+          "row": 36,
+          "short": "It may manifest as cervical lymphadenitis that mimics bacterial adenitis; consider it with extended fever, especially if response to antibiotics is poor."
+        },
+        {
+          "row": 37,
+          "short": "Children with PIMS-TS (an inflammatory syndrome after SARS-CoV-2) are usually older, with fewer classic skin and mucosal signs and more gastrointestinal and respiratory symptoms."
+        }
+      ]
+    },
+    {
+      "h": "Making the diagnosis",
+      "bridge": "Kawasaki disease has no single diagnostic test.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 6,
-          "short": "No single test proves it."
+          "row": 22,
+          "short": "Blood tests generally show no specific changes, but often show raised white cells and neutrophils, raised ESR and CRP, low sodium and low albumin."
         },
         {
           "row": 23,
-          "short": "Do an echocardiogram in everyone with suspected or confirmed disease, to help diagnose it and give a baseline."
+          "short": "Echocardiography should be done for everyone with suspected or confirmed Kawasaki disease, to help diagnosis and give a baseline."
         },
         {
           "row": 24,
-          "short": "An early normal scan does not rule it out. The arteries generally widen later."
+          "short": "A normal echocardiogram early in the illness does not rule it out, because coronary dilatation is generally not detected until later."
         },
         {
-          "row": 20,
-          "short": "With too few signs for the classic form, abnormal coronary arteries on the scan can still make the diagnosis."
-        },
-        {
-          "row": 22,
-          "short": "Bloods often show raised white cells, ESR and CRP, with low sodium and albumin."
+          "row": 38,
+          "short": "In incomplete disease, immunoglobulin is recommended with fever of 5 days or more, some symptoms, raised CRP or ESR, and abnormal tests or echocardiogram."
         }
       ]
     },
     {
-      "h": "Treat early",
+      "h": "Treatment",
+      "bridge": "The main goal of treating Kawasaki disease is to reduce inflammation as early as possible to prevent coronary artery damage.",
       "section": "Management",
       "pts": [
         {
-          "row": 26,
-          "short": "The aim is to calm the inflammation as early as possible, to protect the coronary arteries."
-        },
-        {
           "row": 25,
-          "short": "Give intravenous immunoglobulin and aspirin."
+          "short": "The gold standard recommendation for acute disease is intravenous immunoglobulin and aspirin."
         },
         {
           "row": 28,
-          "short": "Aspirin does two jobs: higher doses fight inflammation, low doses stop platelets clumping."
+          "short": "Aspirin's action depends on dose: medium to high doses are usually given for an anti-inflammatory effect, and low doses inhibit platelet aggregation."
         },
         {
           "row": 30,
-          "short": "If the fever stays or returns, the immunoglobulin hasn't worked."
+          "short": "Some patients are resistant to first-line immunoglobulin: fever does not resolve or returns, or inflammatory markers fall little or not at all."
         },
         {
           "row": 31,
-          "short": "Then options include a second dose, steroids or infliximab."
-        },
-        {
-          "row": 41,
-          "short": "A child should only have aspirin when a health professional prescribes it."
-        }
-      ],
-      "more": [
-        {
-          "row": 27,
-          "short": "A single dose of 2 g/kg before day 10 reduces coronary damage."
-        },
-        {
-          "row": 8,
-          "short": "Steroids may be added for severe inflammation or a fever that won't settle."
+          "short": "If at increased risk of coronary artery lesions and unresponsive: a second immunoglobulin dose, steroids, infliximab or other immunosuppressants may be used."
         }
       ]
     },
     {
-      "h": "Afterwards",
+      "h": "After treatment",
+      "bridge": "Most people with Kawasaki disease recover fully if it is diagnosed and treated early.",
       "section": "Complications",
       "pts": [
         {
           "row": 33,
-          "short": "Properly treated, the risk of lasting coronary damage falls a lot."
+          "short": "In properly treated patients, the risk of permanent changes in the coronary arteries falls significantly."
         },
         {
           "row": 29,
-          "short": "Low-dose aspirin continues until the arteries are shown to be clear. If they are damaged, it may be for good."
+          "short": "Low-dose aspirin is continued until there is no evidence of coronary artery lesions, and may be continued indefinitely in children who develop them."
         },
         {
           "row": 10,
-          "short": "After complications, heart check-ups may be lifelong."
+          "short": "People with complications may be more likely to get other heart problems later in life and may need regular heart check-ups for life."
         },
         {
           "row": 32,
-          "short": "Rarely, it brings shock with a failing heart. Immunoglobulin is then less likely to work."
+          "short": "Kawasaki disease shock syndrome is uncommon but severe, with low blood pressure, impaired left ventricular systolic function and a higher risk of coronary artery lesions."
         }
       ],
       "read_more": [
@@ -200,13 +168,13 @@
     }
   ],
   "remember": [
-    "Long fever, red eyes, red mouth, rash, swollen hands and neck glands.",
-    "Everyone gets an echocardiogram.",
-    "Treat early to protect the coronary arteries."
+    "A normal echocardiogram early in the illness does not rule out Kawasaki disease.",
+    "Confirming an infection does not necessarily rule out Kawasaki disease.",
+    "The standard treatment is intravenous immunoglobulin and aspirin."
   ],
   "moves": [
     {
-      "move": "illness script",
+      "move": "cause first",
       "step": 1
     }
   ],
@@ -223,45 +191,5 @@
     {
       "t": "Reye's syndrome and aspirin in children"
     }
-  ],
-  "predict": {
-    "q": "A child has a long fever, a rash and red eyes. A swab finds adenovirus. Is Kawasaki disease ruled out?",
-    "opts": [
-      "No, the two can occur together",
-      "Yes, the virus explains everything",
-      "Yes, if the heart scan is normal"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "Finding an infection doesn't necessarily rule out Kawasaki disease, because they can occur together.",
-    "rows": [
-      35,
-      34
-    ]
-  },
-  "explain": {
-    "q": "Why shouldn't a positive virus test stop you thinking of Kawasaki disease?",
-    "check": [
-      "Adenovirus, measles and Epstein-Barr virus look similar",
-      "Infection and Kawasaki disease can occur together",
-      "Missing it risks the coronary arteries"
-    ],
-    "rows": [
-      34,
-      35,
-      26
-    ]
-  },
-  "remember_rows": [
-    [
-      4
-    ],
-    [
-      23
-    ],
-    [
-      26
-    ]
-  ],
-  "trim": true
+  ]
 }

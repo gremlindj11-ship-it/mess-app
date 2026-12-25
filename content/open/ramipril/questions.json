@@ -7,7 +7,7 @@
    "id": "ramipril-sba-cough",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What goes wrong?",
+   "story_step": "Side effects and why",
    "stem": "A 58-year-old man has had a tickly, dry cough since shortly after starting ramipril for high blood pressure. It wakes him at night and he wants to stop the tablets. He has never smoked. His chest is clear, his chest X-ray is normal and his blood pressure is now well controlled.",
    "task": "What is the most appropriate change to his treatment?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "ramipril-sba-sickday",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When do you stop it?",
+   "story_step": "Monitoring and stopping",
    "stem": "A 71-year-old woman with type 2 diabetes and chronic kidney disease takes ramipril. For two days she has had vomiting and severe watery diarrhoea and has kept little down. Her blood pressure is 98/60 mmHg. Potassium is 5.9 mmol/L (normal 3.5 to 5.3) and creatinine is well above her usual level.",
    "task": "What is the most appropriate plan for her ramipril?",
    "options": [
@@ -101,13 +101,13 @@
      "why": "Bedtime dosing is for first-dose dizziness; she needs the medicine paused."
     },
     {
-     "t": "Halve the dose until the vomiting stops",
-     "role": "elsewhere",
+     "t": "Continue it and add a potassium-based salt substitute",
+     "role": "do not",
      "rows": [
-      20,
-      10
+      18,
+      20
      ],
-     "why": "With vomiting or severe diarrhoea, the advice may be to stop it until the person feels better."
+     "why": "Salt substitutes are high in potassium and could raise her level further."
     }
    ],
    "idea": "A person on ramipril with vomiting or severe diarrhoea may be advised to stop it until eating and drinking normally."
@@ -116,7 +116,7 @@
    "id": "ramipril-sba-pregnancy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What should you not mix it with?",
+   "story_step": "Cautions and interactions",
    "stem": "A 33-year-old woman has taken ramipril for high blood pressure for three years. She did not plan to conceive, but a home test this morning is positive and her last period was seven weeks ago. She feels well and her blood pressure is 134/82 mmHg.",
    "task": "What is the most appropriate advice about her blood pressure treatment?",
    "options": [
@@ -169,7 +169,7 @@
    "id": "ramipril-sba-potassium",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What should you not mix it with?",
+   "story_step": "Cautions and interactions",
    "stem": "A 76-year-old man with heart failure and chronic kidney disease takes ramipril. A week after a new medicine was added he feels weak. His potassium is 6.6 mmol/L (normal 3.5 to 5.3); it was 4.9 mmol/L before the change.",
    "task": "Which added medicine is most likely to have contributed to this result?",
    "options": [

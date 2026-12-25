@@ -1,273 +1,107 @@
 {
-  "topic": "Angina",
-  "shape": "mechanism",
-  "writer": "claude",
-  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers why angina hurts, exertional beside vasospastic angina, angina with unobstructed arteries, medicines and their traps, and when to call 999.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Angina happens when the heart does not receive enough blood. Usually coronary heart disease narrows or blocks its vessels, but vessels tightening inappropriately can also cause it.",
-  "idea_rows": [
-    12
-  ],
-  "predict": {
-    "q": "Angina comes at night, not on exertion, and turns out to be vasospastic. Is a beta-blocker a good choice?",
-    "opts": [
-      "No, beta-blockers are relatively contraindicated",
-      "Yes, it is the usual first choice",
-      "Yes, combined with sildenafil"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "In vasospastic angina, nitrates are a cornerstone of therapy and beta-blockers are relatively contraindicated. Calcium channel blockers remain the drugs of choice.",
-    "rows": [
-      30,
-      32
-    ]
+ "topic": "Angina",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers symptoms and triggers, reduced oxygen supply, urgent help, assessment and treatment aims.",
+ "not_covered": "The gaps list formal diagnostic criteria, tests and treatment decisions outside the agreed statements.",
+ "idea": "Angina typically involves a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress. Coronary heart disease is the usual cause, and inappropriate tightening of heart vessels can also cause angina.",
+ "idea_rows": [12, 20],
+ "steps": [
+  {
+   "h": "How angina feels",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2 },
+    { "row": 3 },
+    { "row": 4 },
+    { "row": 5 }
+   ]
   },
-  "explain": {
-    "q": "How does treatment change when angina is caused by spasm?",
-    "check": [
-      "Beta-blockers are relatively contraindicated",
-      "Calcium channel blockers are the drugs of choice",
-      "Nitrates are the preferred add-on"
-    ],
-    "rows": [
-      30,
-      32
-    ]
+  {
+   "h": "Why blood supply falls short",
+   "section": "Pathophysiology",
+   "bridge": "Angina typically reflects a relative shortage of oxygen supply to the heart muscle.",
+   "pts": [
+    { "row": 20 },
+    { "row": 12, "short": "Angina is low heart blood flow, usually from fatty narrowing/blockage in CHD. Inappropriate coronary tightening can cause vasospastic or microvascular angina." },
+    { "row": 21 },
+    { "row": 22 },
+    { "row": 24 }
+   ]
   },
-  "steps": [
-    {
-      "h": "Why does the heart hurt?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 20
-        },
-        {
-          "row": 3
-        },
-        {
-          "row": 4
-        },
-        {
-          "row": 5
-        }
-      ]
-    },
-    {
-      "h": "What if it comes at night?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 21
-        }
-      ],
-      "table": {
-        "cap": "Two patterns of angina",
-        "head": [
-          "",
-          "Usual angina",
-          "Vasospastic angina"
-        ],
-        "rows": [
-          [
-            "When it comes",
-            "Typically follows activity or physiological stress",
-            "Non-exertional, tending to occur at night or early in the morning"
-          ],
-          [
-            "What the vessel does",
-            "Usually narrowed or blocked by fatty deposits",
-            "Tightens transiently and reversibly"
-          ]
-        ],
-        "claims": [
-          12,
-          20,
-          21,
-          24
-        ],
-        "rule": "Usual angina follows exertion, and vasospastic angina tends to come at rest at night."
-      },
-      "more": [
-        {
-          "row": 22
-        },
-        {
-          "row": 33
-        },
-        {
-          "row": 23,
-          "short": "Vasospastic angina involves impaired movement of the coronary artery walls. A localised problem may cause focal spasm, while a more diffuse one may cause multivessel spasm (more in the full wording)."
-        },
-        {
-          "row": 34,
-          "short": "Kounis syndrome (allergic angina) is an uncommon, atypical form of vasospastic angina, with coronary spasm and a hypersensitivity reaction occurring at the same time."
-        }
-      ]
-    },
-    {
-      "h": "The arteries look clear: is it still angina?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 11
-        },
-        {
-          "row": 36
-        },
-        {
-          "row": 35
-        },
-        {
-          "row": 37,
-          "short": "Microvascular angina may be diagnosed with angina, no obstructive disease, reversible ischaemia on functional testing and objective evidence of coronary microvascular dysfunction."
-        },
-        {
-          "row": 38,
-          "short": "With symptoms or signs of ischaemia but no obstructive disease, always consider reduced oxygen supply from problems such as anaemia or hypoxaemia."
-        },
-        {
-          "row": 39,
-          "short": "Aortic stenosis is an important consideration in angina without obstructive disease. Symptoms and coronary flow reserve improve immediately after valve replacement."
-        }
-      ],
-      "more": [
-        {
-          "row": 10
-        },
-        {
-          "row": 19,
-          "short": "Around half of people with angina having elective coronary angiography have no obstructive epicardial disease. The two most common causes underneath are microvascular and vasospastic angina."
-        }
-      ]
-    },
-    {
-      "h": "Which medicine, and when not?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 14,
-          "short": "Medicines treat an attack (glyceryl trinitrate), reduce the chance of one (such as beta blockers), or reduce stroke or heart-attack risk (such as low-dose aspirin or statins)."
-        },
-        {
-          "row": 26
-        },
-        {
-          "row": 42
-        },
-        {
-          "row": 28
-        },
-        {
-          "row": 30
-        },
-        {
-          "row": 32,
-          "short": "In vasospastic angina, calcium channel blockers remain the drugs of choice. Nitrates are the preferred add-on for partial or no response, and can also be used alone."
-        }
-      ],
-      "more": [
-        {
-          "row": 29,
-          "short": "Nitrates, ivabradine, nicorandil and ranolazine are third-line. They can be combined with a beta-blocker, a calcium channel blocker or both (what decides is in the full wording)."
-        },
-        {
-          "row": 31
-        },
-        {
-          "row": 43
-        },
-        {
-          "row": 44
-        }
-      ]
-    },
-    {
-      "h": "What protects the heart?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 16
-        },
-        {
-          "row": 15
-        },
-        {
-          "row": 27
-        }
-      ],
-      "more": [
-        {
-          "row": 40,
-          "short": "For indeterminate lesions (about 40 to 70% stenosis), ischaemic potential is best assessed with pressure-derived indices, such as fractional flow reserve, to guide revascularisation."
-        },
-        {
-          "row": 41
-        },
-        {
-          "row": 18
-        },
-        {
-          "row": 17
-        }
-      ]
-    },
-    {
-      "h": "When is it a heart attack?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 8,
-          "short": "Call 999 if chest pain in diagnosed angina does not stop after a few minutes of rest or medicine. Do the same for sudden persistent chest pain, or pain that spreads or comes with sweating (more in the full wording)."
-        },
-        {
-          "row": 9,
-          "short": "Get help from NHS 111 for symptoms that come and go, or diagnosed angina that is worse, more frequent, longer-lasting or occurs at rest."
-        }
-      ]
-    }
-  ],
-  "remember": [
-    "In vasospastic angina, beta-blockers are relatively contraindicated.",
-    "Nitrates are contraindicated in people taking a phosphodiesterase-5 inhibitor, such as sildenafil or tadalafil.",
-    "Glyceryl trinitrate under the tongue should be used to relieve angina at once, and before activities known to bring it on."
-  ],
-  "remember_rows": [
-    [
-      30
-    ],
-    [
-      42
-    ],
-    [
-      26
+  {
+   "h": "When chest symptoms need help",
+   "section": "Management",
+   "bridge": "Diagnosed angina that worsens, comes more often, lasts longer or occurs at rest warrants help.",
+   "pts": [
+    { "row": 9, "short": "Use NHS 111 (call/online) if chest pain or other angina symptoms come and go, or diagnosed angina worsens, is more frequent, lasts longer or happens at rest." }, { "row": 8, "short": "In diagnosed angina, if chest pain does not stop after a few minutes of rest or angina medicine, call 999 immediately. Do not drive yourself to A&E." }
+   ],
+   "flow": {
+    "cap": "Emergency advice for chest symptoms",
+    "claims": [8],
+    "steps": [
+     { "ask": "Do any of these emergency patterns apply?", "paths": [
+      { "if": "Diagnosed angina with chest pain that does not stop after a few minutes of rest or angina medicine", "then": "Call 999 immediately" },
+      { "if": "Sudden, persistent chest pain or discomfort like squeezing, pressure, burning or indigestion", "then": "Call 999 immediately" },
+      { "if": "Pain spreading to either arm, neck, jaw, shoulder, stomach or back", "then": "Call 999 immediately" },
+      { "if": "Chest pain with sweating, sickness, lightheadedness or breathlessness", "then": "Call 999 immediately" }
+     ] },
+     { "t": "These symptoms could be a heart attack needing immediate hospital treatment. Do not drive yourself to A&E. The 999 call-handler will advise what to do." }
     ]
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 1
-    },
-    {
-      "move": "tell apart",
-      "step": 2
-    }
-  ],
-  "gaps": [
-    {
-      "t": "How long an attack lasts and when to repeat glyceryl trinitrate"
-    },
-    {
-      "t": "The usual first choice of preventer medicine"
-    },
-    {
-      "t": "When to offer a stent or bypass"
-    },
-    {
-      "t": "Risk factors in full"
-    }
-  ],
-  "trim": true
+   }
+  },
+  {
+   "h": "How suspected angina is assessed",
+   "section": "Investigations",
+   "bridge": "When a GP suspects angina, they refer the person to a heart specialist.",
+   "pts": [
+    { "row": 10 },
+    { "row": 11 }
+   ]
+  },
+  {
+   "h": "What treatment aims to do",
+   "section": "Management",
+   "bridge": "Treatment can address an attack, reduce the chance of attacks or help reduce heart attack or stroke risk.",
+   "pts": [
+    { "row": 14, "short": "Angina drugs may include glyceryl trinitrate for attacks, e.g. beta blockers to cut attack risk or e.g. low-dose aspirin or statins to cut MI or stroke risk." },
+    { "row": 15 },
+    { "row": 16 },
+    { "row": 17 },
+    { "row": 18 }
+   ]
+  }
+ ],
+ "remember": [
+  "Angina typically reflects a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress.",
+  "In diagnosed angina, if chest pain does not stop after a few minutes of rest or angina medicine, call 999 immediately. Do not drive yourself to A&E.",
+  "Angina means a higher risk of heart attack or stroke, so treatment and healthy lifestyle changes matter to reduce that risk."
+ ],
+ "remember_rows": [[20], [8], [16]],
+ "predict": {
+  "q": "Which vessel change characterises coronary vasospastic angina?",
+  "opts": ["Transient, reversible coronary tightening", "Coronary narrowing or blockage by fatty deposits"],
+  "a": 0,
+  "step": 1,
+  "why": "Transient, reversible coronary vasoconstriction leads to myocardial ischaemia in vasospastic angina.",
+  "rows": [12, 21]
+ },
+ "explain": {
+  "q": "What different purposes can medicines serve in angina?",
+  "check": ["Treat an attack with glyceryl trinitrate", "Reduce the chance of attacks, for example with beta blockers", "Reduce heart attack or stroke risk, for example with low-dose aspirin or statins"],
+  "rows": [14]
+ },
+ "gaps": [
+  { "t": "Formal definitions and grading of stable and unstable angina and reliable distinctions from acute coronary syndromes or non-cardiac chest pain" },
+  { "t": "How to choose and interpret coronary imaging and functional tests, including when obstructive disease is absent" },
+  { "t": "Resting ECG interpretation and its limitations" },
+  { "t": "Long-term prescribing, escalation and revascularisation criteria" },
+  { "t": "Regional disease burden and options where access to assessment is limited" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "mechanism first", "step": 2 },
+  { "move": "sequence", "step": 3 }
+ ]
 }

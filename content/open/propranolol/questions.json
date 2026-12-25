@@ -7,7 +7,7 @@
    "id": "propranolol-sba-asthma",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who shouldn't have it, and who needs care?",
+   "story_step": "Cautions",
    "stem": "A 24-year-old woman has frequent migraine and asks for a tablet to prevent it. She uses a steroid inhaler every day for asthma and has needed oral prednisolone twice this year. Blood pressure is 118/74 mmHg and pulse is 72 beats/min. A trainee suggests propranolol.",
    "task": "What is the main reason to choose a different medicine?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "propranolol-sba-insulin",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who shouldn't have it, and who needs care?",
+   "story_step": "Interactions",
    "stem": "A 45-year-old man with type 1 diabetes takes insulin. He started propranolol for tremor and palpitations while waiting for thyroid treatment. His partner has found him confused twice this month. Each time his glucose was below 3 mmol/L, but he had felt no palpitations or shaking.",
    "task": "What best explains the missing warning symptoms?",
    "options": [
@@ -109,60 +109,61 @@
   },
   {
    "id": "propranolol-sba-stopping",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you stop it?",
-   "stem": "A 61-year-old man took propranolol for angina and high blood pressure for eight years. He stopped it three days ago because of cold hands. He now has chest tightness on slight effort, sweating and a tremor. His pulse is 118 beats per minute and irregular. His troponin, thyroid tests and haemoglobin are normal.",
-   "task": "What is the most likely cause of his symptoms?",
+   "story_step": "Monitoring, stopping and overdose",
+   "stem": "A 61-year-old man has taken propranolol for angina and high blood pressure for eight years. He is tired of cold hands and plans to stop the tablets tomorrow. He has no chest pain at present. Pulse is 58 beats/min and blood pressure is 128/76 mmHg.",
+   "task": "What is the best advice?",
    "options": [
     {
-     "t": "Sudden withdrawal of propranolol",
+     "t": "Reduce the dose gradually with his doctor",
      "role": "key",
      "rows": [
+      22,
       21
      ]
     },
     {
-     "t": "Delayed propranolol toxicity",
-     "role": "elsewhere",
+     "t": "Stop tomorrow, as his pulse is slow",
+     "role": "do not",
      "rows": [
-      24,
       21
      ],
-     "why": "This slows the heart and lowers blood pressure."
+     "why": "A pulse of 58 is not a reason for sudden stopping, which may worsen his angina."
     },
     {
-     "t": "New overactive thyroid",
-     "role": "elsewhere",
+     "t": "Stop tomorrow and restart if chest pain returns",
+     "role": "do not",
      "rows": [
       21
      ],
-     "why": "His thyroid tests are normal."
+     "why": "Sudden stopping may make his heart problem worse."
     },
     {
-     "t": "Panic disorder",
-     "role": "elsewhere",
+     "t": "Keep taking it and use ibuprofen for his hands",
+     "role": "do not",
      "rows": [
-      21
+      19
      ],
-     "why": "New angina within days of stopping the drug points to withdrawal."
+     "why": "Ibuprofen may increase his blood pressure and does not treat cold hands."
     },
     {
-     "t": "Hidden blood loss",
-     "role": "elsewhere",
+     "t": "Take it only on days when his hands are warm",
+     "role": "do not",
      "rows": [
-      21
+      21,
+      22
      ],
-     "why": "His haemoglobin is normal."
+     "why": "Stopping and starting repeatedly is not a gradual reduction."
     }
    ],
-   "idea": "Stopping propranolol suddenly may make the original problem worse, and after long use may cause an irregular heart rate, sweating and shaking."
+   "idea": "Sudden stopping may worsen angina, so the dose is usually reduced gradually."
   },
   {
    "id": "propranolol-sba-overdose",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How do you stop it?",
+   "story_step": "Monitoring, stopping and overdose",
    "stem": "A 19-year-old man is brought in after swallowing an unknown number of his mother's tablets. She takes propranolol, atorvastatin and amoxicillin. He is drowsy and has had a seizure. Pulse is 38 beats/min, blood pressure is 74/40 mmHg and temperature is 36.5°C.",
    "task": "Which finding points most strongly to propranolol as the cause?",
    "options": [

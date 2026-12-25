@@ -10,13 +10,12 @@
 //   content/open/checker-study.md             the readable summary
 // Only open-source topics (content/open) are read. Claude writes the content, so it is never in this study as a checker.
 //   node tools/case-study.mjs [content/open]
-import { fileURLToPath, pathToFileURL } from 'node:url';
 import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { objs } from './rights.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const ROOT = new URL('..', import.meta.url).pathname;
 const cq = (s) => /[",\n]/.test(String(s ?? '')) ? '"' + String(s ?? '').replace(/"/g, '""') + '"' : String(s ?? '');
 const csvOut = (cols, rows) => cols.join(',') + '\n' + rows.map(r => cols.map(c => cq(r[c])).join(',')).join('\n') + (rows.length ? '\n' : '');
 const YES = /^(confirmed|agreed|accepted)$/i;
@@ -76,7 +75,7 @@ export function render({ famRows, pairRows, disputes }, runs) {
     `## Disputes`, '', `${disputes.length} disputes, each with the checker's own reason, are in checker-study-disputes.csv.`, ''].join('\n');
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const base = process.argv[2] || join(ROOT, 'content', 'open'), sc = join(base, 'checker-scorecard.csv');
   const lines = existsSync(sc) ? objs(readFileSync(sc, 'utf8')) : [], s = study(collect(base), lines);
   writeFileSync(join(base, 'checker-study.csv'), csvOut(['kind', 'family', 'planted', 'caught', 'caught_rate', 'runs', 'read', 'agreed', 'disputed', 'agreed_rate', 'tokens_per_item'], s.famRows));

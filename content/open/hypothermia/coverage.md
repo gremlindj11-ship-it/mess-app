@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 24.**
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 24.**
 - Checklist items: 17. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hypothermia | 6 | 3 |
-| pmc8744717 | 19 | 17 |
+| nhs-hypothermia | 5 | 3 |
+| pmc8744717 | 18 | 17 |
 | pmc8904885 | 3 | 3 |
 | pmc7175497 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What hypothermia is | agreed | 2, 3, 29, 30 |
+| 1 | Definition | What hypothermia is | agreed | 2, 3 |
 | 2 | Pathophysiology | Heat loss, heat production and organ slowing | agreed | 4, 5 |
-| 3 | Causes | Cold exposure and secondary causes | agreed | 3, 6, 30 |
+| 3 | Causes | Cold exposure and secondary causes | agreed | 3, 6 |
 | 4 | Risk factors | Who cools easily | agreed | 7, 8 |
 | 5 | Presentation | Symptoms and signs by severity | agreed | 9, 11 |
 | 6 | Presentation | Babies | agreed | 10 |

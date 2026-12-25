@@ -1,21 +1,15 @@
 # Keratitis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone who wears contact lenses has what looks like conjunctivitis. Drops and wait? Asked first (predict), answered in step 1 (15, 5) and asked again a week later (explain: 15, 5). 
+1. **What kind of thing is this?** An infection of the cornea that threatens sight.
+2. **The one idea.** A painful corneal defect with an infiltrate is an emergency: scrape, then treat broadly.
+3. **Shape.** Germs, why lenses matter, signs, samples, treatment, steroids and harm.
+4. **Mixed up with.** Corneal abrasion, conjunctivitis, herpetic disease.
+5. **Often got wrong.** Giving steroid drops before the cause is known; treating a red eye in a lens wearer as simple conjunctivitis.
+6. **Arbitrary lists.** The list of risk factors.
+7. **Pictures or tables.** Photographs of an infiltrate and a dendrite would help; none yet.
+8. **Not told by the agreed rows.** Length of treatment, antifungal and antiviral choice.
+9. **Which teaching moves, and why?** Cause first, then contrast of three stained corneas: round defect with infiltrate, branching defect, simple abrasion.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Germs get into the cornea, the clear front of the eye. Bacteria are the most common cause, but water on lenses can bring in something rarer. (2, 3, 7)
-3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. Why contact lenses?; 3. Which germ?; 4. How do you find it?; 5. How do you treat it?; 6. What about steroids?.
-4. **Mixed up with.** Conjunctivitis (15) and a corneal abrasion (14).
-5. **Often got wrong.** Treating a lens wearer's red eye as simple conjunctivitis (15).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How long antibiotic drops continue; Which antifungal or antiviral to use; When contact lenses can be worn again.
-9. **Which teaching moves, and why?** Illness script in step 1.
-
-**Links students may not expect:** The lens case can hold the answer (19).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 12, 17, 33. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 6, 16, 17, 18, 21, 29 (disputed, held or detail kept for questions and cards).

@@ -7,7 +7,7 @@
    "id": "pa-sba-test",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you prove it?",
+   "story_step": "Test the ratio, then confirm",
    "stem": "A 45-year-old woman has blood pressure of 168/102 mmHg despite taking three antihypertensives as prescribed. Sodium is 143 mmol/L and potassium 3.2 mmol/L. She has no weight gain, sweating or palpitations. Renal ultrasound is normal.",
    "task": "Which test should be done first to look for the likely cause?",
    "options": [
@@ -116,7 +116,7 @@
    "id": "pa-sba-bilat",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Operate or block",
    "stem": "A 58-year-old woman has primary aldosteronism. Adrenal vein sampling shows equal excess aldosterone from both glands. Blood pressure is 156/94 mmHg, potassium 3.3 mmol/L and kidney function normal.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -171,7 +171,7 @@
    "id": "pa-sba-falseneg",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How do you prove it?",
+   "story_step": "Test the ratio, then confirm",
    "stem": "A 49-year-old man has resistant hypertension and a potassium of 3.4 mmol/L. His aldosterone-to-renin ratio is normal. He takes ramipril, amlodipine and indapamide.",
    "task": "Which factor is most likely to have made the ratio misleading?",
    "options": [
@@ -223,7 +223,7 @@
    "id": "pa-sba-post",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Why it is worth finding",
    "stem": "A 50-year-old man had a left laparoscopic adrenalectomy for an aldosterone-producing adenoma. He is going home the next day. Before surgery he took spironolactone and potassium chloride. Potassium is 4.6 mmol/L.",
    "task": "What is the most appropriate plan for these two medicines?",
    "options": [
@@ -268,96 +268,6 @@
     }
    ],
    "idea": "After adrenalectomy, the other gland is suppressed and hyperkalaemia may occur, so mineralocorticoid antagonists and potassium supplements are stopped."
-  },
-  {
-   "id": "prim-data-alkalosis",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "What does too much aldosterone do?",
-   "stem": "A 41-year-old man has had high blood pressure for two years despite taking amlodipine. He has muscle cramps and no vomiting. He takes no diuretics. His blood pressure is 176/104. His aldosterone is high and his renin is suppressed.",
-   "task": "What best explains his bicarbonate result?",
-   "options": [
-    {
-     "t": "Hydrogen ions lost in the urine",
-     "role": "key",
-     "rows": [
-      7
-     ]
-    },
-    {
-     "t": "Sodium and water kept by the kidney",
-     "role": "elsewhere",
-     "rows": [
-      29
-     ],
-     "why": "This helps to raise his blood pressure. It is not why the bicarbonate is high."
-    },
-    {
-     "t": "Renin kept low by the aldosterone",
-     "role": "elsewhere",
-     "rows": [
-      3,
-      29
-     ],
-     "why": "Suppressed renin is a hallmark of the condition. It is not why the bicarbonate is high."
-    },
-    {
-     "t": "Renin raised by his amlodipine",
-     "role": "elsewhere",
-     "rows": [
-      16
-     ],
-     "why": "This medicine may cause a false negative ratio by raising renin. It is not why the bicarbonate is high."
-    },
-    {
-     "t": "A lump that makes no hormone",
-     "role": "elsewhere",
-     "rows": [
-      23,
-      3
-     ],
-     "why": "CT cannot always tell such a lump from a hormone-producing one. His high aldosterone shows that the hormone is in excess."
-    }
-   ],
-   "idea": "Aldosterone increases loss of potassium, and of hydrogen ions in the urine, which causes metabolic alkalosis.",
-   "data": [
-    {
-     "test": "pH (venous)",
-     "value": "7.49",
-     "unit": "",
-     "normal": "7.35–7.45",
-     "flag": "high"
-    },
-    {
-     "test": "Bicarbonate",
-     "value": "35",
-     "unit": "mmol/L",
-     "normal": "22–26",
-     "flag": "high"
-    },
-    {
-     "test": "Potassium",
-     "value": "2.7",
-     "unit": "mmol/L",
-     "normal": "3.5–5.3",
-     "flag": "low"
-    },
-    {
-     "test": "Sodium",
-     "value": "145",
-     "unit": "mmol/L",
-     "normal": "133–146",
-     "flag": ""
-    },
-    {
-     "test": "Creatinine",
-     "value": "82",
-     "unit": "µmol/L",
-     "normal": "62–106",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 41-year-old man has had high blood pressure for two years despite taking amlodipine. He has muscle cramps and no vomiting. He takes no diuretics. His blood pressure is 176/104. His aldosterone is high and his renin is suppressed. RESULTS: pH (venous) 7.49 (normal 7.35–7.45); Bicarbonate 35 mmol/L (normal 22–26); Potassium 2.7 mmol/L (normal 3.5–5.3); Sodium 145 mmol/L (normal 133–146); Creatinine 82 µmol/L (normal 62–106)."
   }
  ]
 }

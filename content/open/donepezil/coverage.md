@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 18.**
+- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 18.**
 - Checklist items: 16. **With an agreed statement: 13.** Partly: 2. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,12 +10,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13361284 | 4 | 2 |
 | nhs-dementia-treatment | 4 | 4 |
 | nhs-dementia-with-lewy-bodies-treatment | 1 | 1 |
-| nhs-donepezil-about | 16 | 10 |
+| nhs-donepezil-about | 12 | 10 |
 | pmc5937610 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Blocks acetylcholinesterase | partly | 2, 3, 24, 25, 26, 27 |
+| 1 | Mechanism | Blocks acetylcholinesterase | partly | 2, 3 |
 | 2 | Uses | Alzheimer's disease | agreed | 4 |
 | 3 | Uses | Lewy body, Parkinson's and mixed dementia | agreed | 5, 6 |
 | 4 | Benefit | Helps symptoms, does not cure | agreed | 7, 8 |

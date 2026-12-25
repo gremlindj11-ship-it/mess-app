@@ -1,21 +1,15 @@
 # Gastroenteritis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A child has bloody diarrhoea from Shiga toxin-producing E. coli (STEC). Do antibiotics help? Asked first (predict), answered in step 6 (36) and asked again a week later (explain: 36). 
+1. **What kind of thing is this?** A common, usually short illness with a few dangerous exceptions.
+2. **The one idea.** Fluids matter most, and the germ decides whether antibiotics help or harm.
+3. **Shape.** Germs, mechanism, symptoms by germ, danger signs, tests, treatment, complications.
+4. **Mixed up with.** Appendicitis, inflammatory bowel disease, coeliac disease and medicine side effects.
+5. **Often got wrong.** Giving antibiotics for STEC; giving loperamide in shigellosis; waiting for a stool result before notifying haemolytic uraemic syndrome.
+6. **Arbitrary lists.** The germs and their sources, and the haemolytic uraemic syndrome triad.
+7. **Pictures or tables.** A table of germ, source, stool and antibiotic choice would help.
+8. **Not told by the agreed rows.** How much rehydration fluid to give, grading dehydration, parasites and Clostridioides difficile; time limits are held.
+9. **Which teaching moves, and why?** Contrast between germs, because the same symptom needs different decisions.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Most gastroenteritis is a virus and gets better by itself. What makes people ill is losing fluid, so the main job is replacing it. (2, 28, 29)
-3. **Shape.** Mechanism. The steps are: 1. Which germ, from where?; 2. What the stool tells you; 3. How dry are they?; 4. Send a stool?; 5. Fluids first; 6. When antibiotics and loperamide can harm; 7. What can follow.
-4. **Mixed up with.** Appendicitis, which Campylobacter may mimic (16).
-5. **Often got wrong.** Giving antibiotics because the cause is bacterial (34, 36).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How much oral rehydration fluid to give; How to grade dehydration; Parasites and travel infections; Clostridioides difficile infection.
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** A bout of food poisoning can be followed by weak legs (Guillain-Barré syndrome, 43) or kidney failure (38).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 6, 13, 15, 23, 37, 46. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 4, 6, 13, 30, 31, 33, 37, 41, 46, 47 (disputed, held or detail kept for questions and cards).

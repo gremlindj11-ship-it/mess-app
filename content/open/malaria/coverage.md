@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 30. **Agreed by two: 25.**
+- Statements written: 32. Checked by at least one checker: 28. **Agreed by two: 25.**
 - Checklist items: 17. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8064578 | 2 | 2 |
 | nhs-malaria | 2 | 1 |
 | pmc9536054 | 6 | 5 |
-| gov-malaria-diagnosis | 9 | 6 |
+| gov-malaria-diagnosis | 8 | 6 |
 | pmc11597227 | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Presentation | Signs of severe malaria in adults and children | partly | 13, 14 |
 | 7 | Confused with | Meningitis and encephalitis | partly | 15, 16 |
 | 8 | Investigations | Blood films | partly | 17, 18, 19 |
-| 9 | Investigations | Rapid tests and negative films | partly | 20, 21, 22, 32, 33, 34 |
+| 9 | Investigations | Rapid tests and negative films | partly | 20, 21, 22, 32, 33 |
 | 10 | Management | Emergency care and severe malaria | partly | 23, 24, 25, 26, 30 |
 | 11 | Management | Uncomplicated malaria | agreed | 27 |
 | 12 | Management | Preventing relapse | partly | 5, 28, 29 |

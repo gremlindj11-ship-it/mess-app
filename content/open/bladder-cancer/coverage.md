@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 45. **Agreed by two: 14.**
+- Statements written: 45. Checked by at least one checker: 43. **Agreed by two: 14.**
 - Checklist items: 24. **With an agreed statement: 2.** Partly: 10. Written but not agreed: 12. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8003397 | 21 | 6 |
-| pmc10855537 | 13 | 1 |
+| pmc8003397 | 19 | 6 |
+| pmc10855537 | 12 | 1 |
 | nhs-bladder-cancer-causes | 4 | 3 |
 | nhs-bladder-cancer-symptoms | 4 | 2 |
 | nhs-blood-in-urine | 2 | 1 |
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Definition | Main types | written, not agreed | 2 |
 | 2 | Definition | Non-muscle-invasive and muscle-invasive disease | written, not agreed | 3 |
 | 3 | Pathophysiology | Carcinoma in situ and spread | written, not agreed | 4, 5, 6 |
-| 4 | Risk factors | Smoking and work exposures | partly | 7, 8, 9, 48 |
+| 4 | Risk factors | Smoking and work exposures | partly | 7, 8, 9 |
 | 5 | Risk factors | Age, sex, catheters, radiotherapy and other risks | partly | 10, 11, 12, 46 |
 | 6 | Risk factors | Schistosomiasis and squamous cell carcinoma | partly | 44, 45 |
 | 7 | Presentation | Blood in the urine | partly | 13 |
@@ -34,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Investigations | Resection and the need for muscle in the sample | partly | 25, 26 |
 | 16 | Investigations | Staging | partly | 27, 28 |
 | 17 | Management | Non-muscle-invasive disease | partly | 30, 31, 32 |
-| 18 | Management | BCG treatment | written, not agreed | 33, 34, 35, 47, 49 |
+| 18 | Management | BCG treatment | written, not agreed | 33, 34, 35 |
 | 19 | Management | Muscle-invasive disease | written, not agreed | 36, 37, 42 |
 | 20 | Management | Bladder-sparing treatment | written, not agreed | 38, 39 |
 | 21 | Complications | Effects of removing the bladder | written, not agreed | 40 |

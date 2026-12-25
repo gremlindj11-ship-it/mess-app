@@ -7,7 +7,7 @@
    "id": "hypospl-sba-fever",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "They have a fever. What do you do?",
+   "story_step": "Emergency treatment",
    "stem": "A 42-year-old man comes to the emergency department with six hours of fever, rigors, headache and vomiting. His spleen was removed after a road accident nine years ago and he stopped his penicillin two years ago. His temperature is 39.4°C, pulse 128/min and blood pressure 86/48 mmHg. Two sets of blood cultures have been taken and fluids are running.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -63,7 +63,7 @@
    "id": "hypospl-sba-elective",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How do you stop it happening?",
+   "story_step": "Prevention for life",
    "stem": "A 28-year-old woman with hereditary spherocytosis is listed for an elective splenectomy in two months. She is well and has had all her routine childhood vaccines. She asks how her risk of serious infection will be lowered.",
    "task": "When should her additional vaccines be given?",
    "options": [
@@ -116,59 +116,65 @@
   },
   {
    "id": "hypospl-sba-film",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "What does the blood film show?",
-   "stem": "A 35-year-old man had his spleen removed after a car crash four years ago. He takes daily antibiotics and his vaccines are up to date. He plans a three-week trip to rural Ghana.",
-   "task": "Which infection is most likely to be more severe because he has no spleen?",
+   "story_step": "The clue on the blood film",
+   "stem": "A 51-year-old woman with long-standing coeliac disease has a routine blood test. She feels well. Her haemoglobin is normal and the blood film reports Howell-Jolly bodies. She has no fever, and on examination her spleen cannot be felt.",
+   "task": "What is the most appropriate action?",
    "options": [
     {
-     "t": "Malaria",
+     "t": "Arrange pneumococcal and meningococcal vaccines",
      "role": "key",
      "rows": [
-      26
+      9,
+      10,
+      20
      ]
     },
     {
-     "t": "Dengue",
+     "t": "Arrange urgent intravenous antibiotics",
      "role": "elsewhere",
      "rows": [
-      26
+      18,
+      10
      ],
-     "why": "It is malaria that is known to be more severe without a working spleen."
+     "why": "This is for suspected overwhelming infection; she is well with no fever."
     },
     {
-     "t": "Hepatitis A",
-     "role": "elsewhere",
+     "t": "Refer for an elective splenectomy",
+     "role": "do not",
      "rows": [
-      26
+      8,
+      10
      ],
-     "why": "It is malaria that is known to be more severe without a working spleen."
+     "why": "The film suggests the spleen is already not working; splenectomy is for trauma or some blood disorders."
     },
     {
-     "t": "Schistosomiasis",
+     "t": "Arrange blood cultures",
      "role": "elsewhere",
      "rows": [
-      26
+      17,
+      10
      ],
-     "why": "It is malaria that is known to be more severe without a working spleen."
+     "why": "Cultures are for suspected serious infection, and she has no symptoms."
     },
     {
-     "t": "Yellow fever",
+     "t": "Arrange antimalarial tablets",
      "role": "elsewhere",
      "rows": [
-      26
+      26,
+      10
      ],
-     "why": "It is malaria that is known to be more severe without a working spleen."
+     "why": "Antimalarial advice matters if she plans to travel to a malarial area."
     }
    ],
-   "idea": "People without a working spleen have a higher risk of severe malaria, so they need advice on antimalarial medicine before travel."
+   "idea": "Coeliac disease with splenic dysfunction needs the same additional vaccines as asplenia."
   },
   {
    "id": "hypospl-sba-bite",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you stop it happening?",
+   "story_step": "Prevention for life",
    "stem": "A 35-year-old man who had a splenectomy for trauma is bitten on the hand by a dog while on holiday. The wound is small and he feels well. He has a course of antibiotics that his GP gave him to carry. He phones for advice.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -223,7 +229,7 @@
    "id": "hypospl-sba-organism",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What does the spleen do?",
+   "story_step": "What the spleen does",
    "stem": "A 63-year-old woman with sickle cell disease and a non-functioning spleen is admitted with septic shock and disseminated intravascular coagulation. She has not travelled or been bitten by an animal. She has not had any vaccines for many years.",
    "task": "Which organism is the most likely cause?",
    "options": [

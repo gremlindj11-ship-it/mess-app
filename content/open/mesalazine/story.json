@@ -5,114 +5,59 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how mesalazine calms bowel inflammation, its forms, its side effects on the kidney, blood and pancreas, what to avoid, and the tests it needs.",
   "not_covered": "The gaps list doses and how often kidney tests are repeated.",
-  "idea": "Each brand works on its own part of the gut, so people usually stay on the one that suits them. The tests start before the first tablet and carry on.",
+  "idea": "Mesalazine calms inflammation in the gut lining, and its rare harm to the kidney is found by testing, not by symptoms.",
   "idea_rows": [
-    7,
-    20
+    5,
+    11
   ],
-  "predict": {
-    "q": "Someone has taken mesalazine for a long time and feels well. Why do they still need blood tests?",
-    "opts": [
-      "Kidney damage can be silent",
-      "The drug level must be measured",
-      "The gut stops absorbing it"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Mesalazine can inflame the kidney. The symptoms are vague, so it is often a routine kidney test that finds it.",
-    "rows": [
-      11
-    ]
-  },
-  "explain": {
-    "q": "What do you tell someone starting mesalazine about tests, side effects and stopping?",
-    "check": [
-      "Blood, liver and kidney tests before starting, then regularly",
-      "A severe rash with blisters or ulcers: stop straight away",
-      "Don't stop without talking to the doctor, because symptoms may come back"
-    ],
-    "rows": [
-      20,
-      15,
-      22
-    ]
-  },
   "steps": [
     {
-      "h": "When do you use it?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 2,
-          "short": "First-line in mild and moderate inflammatory bowel disease."
-        },
-        {
-          "row": 4,
-          "short": "In ulcerative colitis it can bring on remission and keep it."
-        },
-        {
-          "row": 6,
-          "short": "Foams, suppositories and enemas treat the lower gut."
-        },
-        {
-          "row": 7,
-          "short": "Brands release in different places, so people usually stay on the one that works."
-        }
-      ],
-      "more": [
-        {
-          "row": 3,
-          "short": "Conditions treated with mesalazine include ulcerative colitis, Crohn's disease and other types of inflammatory bowel disease."
-        },
-        {
-          "row": 24,
-          "short": "This is recommended for both adults and children."
-        }
-      ]
-    },
-    {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Mesalazine is an aminosalicylate.",
       "pts": [
         {
           "row": 5,
-          "short": "It is not fully understood. It seems to block signals that cause inflammation, such as prostaglandins."
+          "short": "It is thought to act in ways that include blocking production of pro-inflammatory prostaglandins and leukotrienes and promoting intestinal wound healing."
         }
       ]
     },
     {
-      "h": "What goes wrong?",
-      "section": "Complications",
+      "h": "When it is used",
+      "bridge": "Mesalazine is standard treatment for mild to moderate ulcerative colitis.",
       "pts": [
         {
-          "row": 25,
-          "short": "Chest pain: call 999."
+          "row": 24,
+          "short": "This is recommended for both adults and children."
         },
         {
-          "row": 13,
-          "short": "Unexplained bleeding, bruising, sore throat or fever, or feeling unwell: contact their doctor or call 111 straight away."
+          "row": 4,
+          "short": "In most cases of mild or moderate ulcerative colitis, it can induce and maintain remission."
         },
         {
-          "row": 26,
-          "short": "A severe rash with blisters or ulcers: go to A&E now and stop it straight away."
+          "row": 6,
+          "short": "Rectal foam, suppositories or enemas are prescribed for the lower part of the gut."
         },
         {
-          "row": 27,
-          "short": "Yellow eyes or skin with dark urine, or bad back or stomach pain with fever or vomiting: their doctor or 111 straight away."
-        },
+          "row": 7,
+          "short": "Brands and forms work on different parts of the gut, so people usually stay on the one that works."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Common side effects of mesalazine include indigestion, stomach pain, nausea and diarrhoea.",
+      "pts": [
         {
           "row": 9,
-          "short": "Rarely, it inflames the kidney."
+          "short": "Acute interstitial nephritis is rare but serious."
         },
         {
           "row": 10,
-          "short": "It typically shows up long after starting, and rarely just after."
-        }
-      ],
-      "more": [
+          "short": "It typically starts months or years after treatment begins."
+        },
         {
-          "row": 8,
-          "short": "Common side effects of mesalazine, which happen in more than 1 in 100 people, are indigestion or wind, stomach pain, feeling or being sick (nausea or vomiting), diarrhoea and headaches."
+          "row": 13,
+          "short": "Unexplained bleeding, sore throat or high temperature, bruising, or red or purple skin marks can be signs of problems with the blood."
         },
         {
           "row": 14,
@@ -121,39 +66,27 @@
         {
           "row": 15,
           "short": "Severe skin reactions are rare. It should be stopped straight away if a severe blistering rash develops."
-        },
-        {
-          "row": 16,
-          "short": "Mesalazine may not be suitable for people with a past allergy to it or to aspirin, a past severe rash with it, kidney or liver problems, or who are pregnant or breastfeeding."
-        },
-        {
-          "row": 23,
-          "short": "In a patient taking mesalazine, kidney disease can also be caused by inflammatory bowel disease itself, such as kidney stones or glomerulonephritis, although interstitial nephritis is rarely linked with ulcerative colitis."
         }
       ]
     },
     {
-      "h": "How do you keep it safe?",
-      "section": "Management",
+      "h": "Cautions and interactions",
+      "bridge": "Mesalazine may not be suitable for people with kidney or liver problems, or a past aspirin allergy.",
       "pts": [
         {
-          "row": 20,
-          "short": "Blood, liver and kidney tests before starting, then regularly."
-        },
-        {
           "row": 17,
-          "short": "Avoid NSAIDs. They can harm the kidneys and irritate the gut. Paracetamol is fine."
+          "short": "NSAIDs should be avoided: like mesalazine, they can cause problems with the way the kidneys work."
         },
         {
-          "row": 21,
-          "short": "Drinking plenty may help protect the kidneys."
-        },
-        {
-          "row": 22,
-          "short": "Otherwise they should talk to the doctor before stopping, as symptoms may come back."
+          "row": 19,
+          "short": "Leave a 2-hour gap before and after mesalazine, as indigestion treatments can affect how well it works."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Patients usually need blood, liver and kidney tests before mesalazine, and then regular monitoring.",
+      "pts": [
         {
           "row": 11,
           "short": "Kidney inflammation has nonspecific symptoms, so recognition often depends on routine kidney tests."
@@ -163,12 +96,8 @@
           "short": "Mesalazine should be stopped if acute kidney injury develops."
         },
         {
-          "row": 18,
-          "short": "Medicines that may interact with mesalazine include lactulose, azathioprine, mercaptopurine, NSAIDs and warfarin."
-        },
-        {
-          "row": 19,
-          "short": "Leave a 2-hour gap before and after mesalazine, as indigestion treatments can affect how well it works."
+          "row": 22,
+          "short": "If it is stopped, bowel symptoms may come back."
         }
       ],
       "read_more": [
@@ -177,53 +106,12 @@
           "url": "https://www.nhs.uk/medicines/mesalazine/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 25,
-          "short": "Chest pain: call 999."
-        },
-        {
-          "row": 26,
-          "short": "A severe rash with blisters or ulcers: go to A&E now and stop it straight away."
-        },
-        {
-          "row": 31,
-          "short": "Swollen lips, mouth, throat or tongue, struggling to breathe or swallow, turning blue, grey or pale, suddenly very confused, drowsy or dizzy, or passed out: call 999. It can be anaphylaxis."
-        },
-        {
-          "row": 30,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 29,
-          "short": "Took an extra dose and feels unwell, or took more than that even if they feel fine: NHS 111 now."
-        },
-        {
-          "row": 28,
-          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
-        }
-      ]
     }
   ],
   "remember": [
-    "Check the kidneys before starting, then regularly.",
-    "A blistering rash means stop straight away.",
-    "If they stop it, symptoms may come back."
-  ],
-  "remember_rows": [
-    [
-      20
-    ],
-    [
-      15
-    ],
-    [
-      22
-    ]
+    "Test kidney function before and during treatment.",
+    "A sore throat or bruising needs a blood test.",
+    "Avoid NSAIDs."
   ],
   "moves": [
     {
@@ -240,22 +128,6 @@
     },
     {
       "t": "How to treat kidney inflammation"
-    },
-    {
-      "t": "Doses"
-    },
-    {
-      "t": "People who take low-dose aspirin for their heart"
-    },
-    {
-      "t": "What to do in acute kidney injury, which waits for a better source"
-    },
-    {
-      "t": "How often to repeat kidney tests"
-    },
-    {
-      "t": "How to treat kidney inflammation"
     }
-  ],
-  "trim": true
+  ]
 }

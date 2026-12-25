@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 16.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 16.**
 - Checklist items: 21. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9356840 | 4 | 2 |
-| nhs-cerebral-palsy-causes | 5 | 3 |
+| nhs-cerebral-palsy-causes | 4 | 3 |
 | nhs-cerebral-palsy-symptoms | 7 | 2 |
 | nhs-cerebral-palsy | 3 | 2 |
 | pmc10526900 | 4 | 1 |
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Definition | What cerebral palsy is | written, not agreed | 2 |
 | 2 | Pathophysiology | When and how the brain is affected | agreed | 3, 4, 5 |
 | 3 | Pathophysiology | Which brain area gives which type | written, not agreed | 13, 14 |
-| 4 | Risk factors | Prematurity and other risks | written, not agreed | 6, 31 |
+| 4 | Risk factors | Prematurity and other risks | written, not agreed | 6 |
 | 5 | Presentation | Early signs | agreed | 7, 8, 9 |
 | 6 | Presentation | Types of movement problem | written, not agreed | 10, 11, 12 |
 | 7 | Presentation | Body parts affected | written, not agreed | 15, 16 |

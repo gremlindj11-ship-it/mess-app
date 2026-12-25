@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 15.**
+- Statements written: 27. Checked by at least one checker: 26. **Agreed by two: 15.**
 - Checklist items: 21. **With an agreed statement: 12.** Partly: 2. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11086050 | 4 | 4 |
-| pmc10186802 | 23 | 9 |
+| pmc10186802 | 21 | 9 |
 | nhs-stomach-ache | 1 | 1 |
 | pmc6489175 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What volvulus is and which parts twist | agreed | 2, 3, 29 |
+| 1 | Definition | What volvulus is and which parts twist | agreed | 2, 3 |
 | 2 | Pathophysiology | Twist, distension and ischaemia | agreed | 4 |
 | 3 | Risk factors | Long sigmoid colon and chronic constipation | agreed | 5, 6 |
 | 4 | Risk factors | Who gets sigmoid and caecal volvulus | written, not agreed | 7, 8 |
@@ -26,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Plain film and the coffee bean sign | written, not agreed | 18 |
 | 11 | Investigations | When CT is needed | agreed | 19 |
 | 12 | Management | Endoscopic decompression of the sigmoid | written, not agreed | 21, 22 |
-| 13 | Management | When to operate at once | partly | 23, 24, 30 |
+| 13 | Management | When to operate at once | partly | 23, 24 |
 | 14 | Management | Preventing another twist | written, not agreed | 26, 27 |
 | 15 | Management | Caecal volvulus | agreed | 28 |
 | 16 | Complications | Recurrence | agreed | 25 |

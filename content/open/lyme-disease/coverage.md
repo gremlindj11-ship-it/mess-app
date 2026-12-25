@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 19.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 19.**
 - Checklist items: 19. **With an agreed statement: 6.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-lyme-signs | 11 | 5 |
 | pmc7390863 | 2 | 1 |
-| nhs-lyme-disease | 9 | 6 |
+| nhs-lyme-disease | 7 | 6 |
 | pmc12584707 | 8 | 6 |
 | pmc8399315 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What Lyme disease is and how it spreads | agreed | 2, 3, 31, 32 |
+| 1 | Definition | What Lyme disease is and how it spreads | agreed | 2, 3 |
 | 2 | Pathophysiology | Spread from skin to other tissues | written, not agreed | 4 |
 | 3 | Risk factors | Where and how people are bitten | agreed | 5 |
 | 4 | Presentation | Erythema migrans | partly | 6, 7, 8 |

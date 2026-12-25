@@ -5,175 +5,126 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers beta-1 and beta-2 block, the heart and non-heart uses, asthma, low blood sugar, heart block, pregnancy, overdose and stopping.",
   "not_covered": "The gaps list how an overdose is treated, the heart rate at which a dose is withheld, and which medicine comes first for migraine.",
-  "idea": "Propranolol slows the heart, and it helps with anxiety, migraine and an overactive thyroid too. It catches people out when it is stopped suddenly, or when it hides a hypo.",
+  "idea": "Propranolol blocks beta receptors in the heart and elsewhere, so it helps the heart, anxiety and migraine but can narrow the airways in asthma.",
   "idea_rows": [
-    3,
+    2,
     5,
-    6,
-    17,
-    21
+    11
   ],
-  "predict": {
-    "q": "Someone with a phaeochromocytoma has a fast heart rate. Can you start with propranolol?",
-    "opts": [
-      "Yes, it slows the heart",
-      "Yes, it blocks the adrenaline by itself",
-      "No, an alpha blocker must come first"
-    ],
-    "a": 2,
-    "step": 2,
-    "why": "A beta blocker alone may cause a hypertensive crisis, because the alpha receptors are left unopposed. It should only be given after an alpha blocker.",
-    "rows": [
-      14
-    ]
-  },
-  "explain": {
-    "q": "Why does the order matter when you treat a phaeochromocytoma with an alpha and a beta blocker?",
-    "check": [
-      "The alpha blocker comes first",
-      "A beta blocker alone leaves alpha stimulation unopposed",
-      "That may cause a hypertensive crisis"
-    ],
-    "rows": [
-      14
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Propranolol is a non-selective beta blocker.",
       "pts": [
         {
           "row": 2,
-          "short": "It blocks both beta-1 and beta-2 receptors, so it isn't selective."
-        },
-        {
-          "row": 3,
-          "short": "The heart beats more slowly and pumps more easily."
-        },
-        {
-          "row": 12,
-          "short": "It reaches beyond the heart, to the lungs for example."
+          "short": "It binds to both main types of beta receptor."
         },
         {
           "row": 25,
-          "short": "Cardioselective beta blockers favour beta-1, but only up to a point: it depends on the dose."
+          "short": "Cardioselective beta blockers favour one type, but this depends on the dose."
+        },
+        {
+          "row": 3,
+          "short": "It slows the heart rate and makes it easier for the heart to pump blood."
+        },
+        {
+          "row": 12,
+          "short": "It does not just affect the heart; it can also affect other parts of the body, such as the lungs."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "Propranolol has uses in and beyond the heart.",
       "pts": [
         {
           "row": 4,
-          "short": "High blood pressure, atrial fibrillation, and to prevent angina, heart attacks and strokes."
+          "short": "It treats high blood pressure and arrhythmias, and helps prevent angina, heart attacks and strokes."
         },
         {
           "row": 5,
-          "short": "Some symptoms of anxiety, and to prevent migraine."
+          "short": "It also helps some symptoms of anxiety and prevents migraine."
         },
-        {
-          "row": 6,
-          "short": "The symptoms of thyrotoxicosis, usually with a drug that treats the thyroid itself."
-        },
-        {
-          "row": 7,
-          "short": "In cirrhosis, it lowers the pressure in the portal vein."
-        }
-      ],
-      "more": [
         {
           "row": 8,
           "short": "It helps block the effects of chemical messengers that make the heart beat faster and make people sweat or shake."
+        },
+        {
+          "row": 6,
+          "short": "In thyrotoxicosis it can reduce symptoms, usually together with thyroid treatment."
+        },
+        {
+          "row": 7,
+          "short": "In cirrhosis, non-selective beta blockers reduce portal hypertension."
         }
       ]
     },
     {
-      "h": "Who shouldn't have it, and who needs care?",
-      "section": "Management",
+      "h": "Side effects",
+      "bridge": "Most common side effects are mild.",
       "pts": [
-        {
-          "row": 11,
-          "short": "Asthma: it should be avoided, because bronchospasm can be fatal. The same worry applies in COPD."
-        },
-        {
-          "row": 10,
-          "short": "Heart block: it slows conduction through the AV node, above all with digoxin or a calcium channel blocker."
-        },
-        {
-          "row": 14,
-          "short": "Phaeochromocytoma, unless an alpha blocker has been given first."
-        },
-        {
-          "row": 17,
-          "short": "On insulin or other diabetes drugs, they may not notice the warning signs of a hypo."
-        },
-        {
-          "row": 13,
-          "short": "Take care with low blood pressure, a slow heart, worsening heart failure, or poor circulation in the limbs."
-        },
-        {
-          "row": 18,
-          "short": "Take care with other blood pressure drugs, and with amiodarone, digoxin and flecainide."
-        }
-      ],
-      "more": [
-        {
-          "row": 15,
-          "short": "It can be taken in pregnancy, with extra growth scans."
-        },
-        {
-          "row": 16,
-          "short": "Propranolol can be taken during breastfeeding if the baby is healthy, after checking with a pharmacist or doctor."
-        },
-        {
-          "row": 19,
-          "short": "NSAIDs such as ibuprofen may increase blood pressure, so they are best kept to a minimum by people taking propranolol."
-        }
-      ]
-    },
-    {
-      "h": "How do you stop it?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 21,
-          "short": "Not suddenly. The original problem may get worse, and the heart rhythm may be upset."
-        },
-        {
-          "row": 20,
-          "short": "On long treatment for migraine or anxiety, blood pressure needs regular checks."
-        }
-      ],
-      "more": [
-        {
-          "row": 22,
-          "short": "When a person's propranolol dose is reduced, their doctor will usually reduce it gradually over 1 to 2 weeks."
-        },
-        {
-          "row": 23,
-          "short": "Gradual reduction of propranolol usually takes 1 to 2 weeks."
-        }
-      ]
-    },
-    {
-      "h": "What if they take too much?",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 26,
-          "short": "A slow heart, breathing problems, dizziness, a seizure or chest pain after too much: 999 or A&E."
-        },
-        {
-          "row": 24,
-          "short": "An overdose can be very serious: a slow heart, low blood pressure, seizures and trouble breathing."
-        }
-      ],
-      "more": [
         {
           "row": 9,
           "short": "Common side effects include feeling tired or dizzy, cold fingers or toes, feeling sick and nightmares."
+        },
+        {
+          "row": 10,
+          "short": "Beta blockers depress conduction through the AV node and can lead to serious bradyarrhythmia in people with an underlying AV conduction defect."
+        }
+      ]
+    },
+    {
+      "h": "Cautions",
+      "bridge": "Asthma is a key reason to avoid propranolol.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Beta blockers can potentially lead to fatal bronchospasm in obstructive lung disease; people with asthma should avoid non-cardioselective ones."
+        },
+        {
+          "row": 13,
+          "short": "Before starting, a doctor needs to know about low blood pressure, a slow heart rate, worsening heart failure, diabetes or severe circulation problems."
+        },
+        {
+          "row": 14,
+          "short": "In phaeochromocytoma, a beta blocker should be given only after an alpha blocker."
+        },
+        {
+          "row": 15,
+          "short": "It can be taken in pregnancy, with extra growth scans."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Diabetes medicines and heart medicines need care.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "It may hide the warning signs of low blood sugar in people taking insulin."
+        },
+        {
+          "row": 18,
+          "short": "Caution is needed with other blood pressure medicines, amiodarone, digoxin and flecainide."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring, stopping and overdose",
+      "bridge": "Stopping needs a plan.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Regular blood pressure checks are needed during long-term use for migraine or anxiety."
+        },
+        {
+          "row": 21,
+          "short": "Sudden stopping may worsen the original problem and cause an irregular heart rate, sweating and shaking."
+        },
+        {
+          "row": 24,
+          "short": "An overdose can slow the heart, lower blood pressure and cause seizures."
         }
       ],
       "read_more": [
@@ -182,53 +133,12 @@
           "url": "https://www.nhs.uk/medicines/propranolol/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 26,
-          "short": "A slow heart, breathing problems, dizziness, a seizure or chest pain after too much: 999 or A&E."
-        },
-        {
-          "row": 35,
-          "short": "Swollen lips, mouth, throat or tongue, struggling to breathe or swallow, turning blue, grey or pale, suddenly very confused, drowsy or dizzy, or passed out: call 999. It can be anaphylaxis."
-        },
-        {
-          "row": 33,
-          "short": "Chest pain that carries on, or angina that is new or worse: call 999. It can be a heart attack."
-        },
-        {
-          "row": 34,
-          "short": "A cough and breathlessness worse with exercise, swollen ankles, an irregular heartbeat or easy bruising: a doctor or NHS 111 straight away."
-        },
-        {
-          "row": 32,
-          "short": "Taken more than prescribed: contact NHS 111 now."
-        },
-        {
-          "row": 31,
-          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
-        }
-      ]
     }
   ],
   "remember": [
-    "In phaeochromocytoma, a beta blocker comes only after an alpha blocker.",
-    "Propranolol may hide the warning signs of a hypo.",
-    "Stopping propranolol suddenly may make the original problem worse."
-  ],
-  "remember_rows": [
-    [
-      14
-    ],
-    [
-      17
-    ],
-    [
-      21
-    ]
+    "Propranolol is non-selective, so patients with asthma should avoid it.",
+    "It may hide the warning signs of low blood sugar.",
+    "It is reduced gradually, not stopped suddenly."
   ],
   "moves": [
     {
@@ -246,6 +156,5 @@
     {
       "t": "Which medicine comes first for migraine"
     }
-  ],
-  "trim": true
+  ]
 }

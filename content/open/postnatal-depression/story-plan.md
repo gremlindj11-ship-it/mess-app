@@ -1,19 +1,15 @@
 # Postnatal depression: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Soon after giving birth, a woman is suddenly very confused and seeing things that aren't there. What do you suspect? Asked first (predict), answered in step 2 (25, 27) and asked again a week later (explain: 25, 27, 30). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** Postnatal depression is common, and it affects the whole family, not only the mother. Beside it sits an emergency that can worsen rapidly, so learn to tell them apart.
-2. **The one idea.** Postnatal depression is common, and it affects the whole family, not only the mother. Beside it sits an emergency that can worsen rapidly, so learn to tell them apart. (2, 31, 27)
-3. **Shape.** Mechanism. Is it the baby blues, or more?; Is it an emergency?; How do you ask?; How do you treat it?; Why does it happen?; Why does treating it matter?.
-4. **Mixed up with.** Nothing the rows name beyond what the steps say.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A common depressive illness around birth, with one emergency look-alike (2, 27).
+2. **The one idea.** It usually gets better with treatment, and psychosis needs emergency care (32, 27).
+3. **Shape.** Mechanism then pathway: causes, symptoms, blues or worse, asking, treatment, emergency.
+4. **Mixed up with.** Baby blues (9); postpartum psychosis (25, 26).
+5. **Often got wrong.** Stopping breastfeeding or withholding treatment without need (20, 21); missing psychosis (25).
+6. **Arbitrary lists.** Symptoms (6) and risk factors (5) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** Which cut-off to use on the Edinburgh scale; Medicine doses and how long to continue; Preventing illness in a later pregnancy.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Scale cut-offs, doses, later pregnancies.
+9. **Which teaching moves, and why?** Cause first in step 1, then contrast in step 3 (9, 25).
 
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 3, 4, 5, 6, 9, 10, 12, 13, 15, 16, 17, 19, 20, 22, 24, 26, 28, 32, 34, 35, 36. "trim" drops them until they are agreed.
+**Statements not used:** 2, 8, 10, 13, 15, 18, 20, 23, 32 (disputed, held or detail kept for questions and cards).

@@ -7,7 +7,7 @@
    "id": "coco-sba-cold",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who should you worry about?",
+   "story_step": "Cautions and interactions",
    "stem": "A 41-year-old woman takes co-codamol regularly for back pain. She has caught a cold and asks a pharmacist which remedies are safe. She has no asthma or stomach ulcers, does not drink alcohol, and her last blood tests were normal.",
    "task": "Which ingredient in a cold remedy matters most for her?",
    "options": [
@@ -36,83 +36,81 @@
      "why": "This can safely be taken with co-codamol."
     },
     {
-     "t": "Pseudoephedrine",
-     "role": "elsewhere",
+     "t": "Vitamin C",
+     "role": "do not",
      "rows": [
-      13,
-      14
+      13
      ],
-     "why": "The risk is taking paracetamol twice, and this does not contain it."
+     "why": "The duplicated ingredient is the danger, and co-codamol does not contain vitamin C."
     },
     {
-     "t": "Guaifenesin",
-     "role": "elsewhere",
+     "t": "Menthol",
+     "role": "do not",
      "rows": [
-      13,
-      14
+      13
      ],
-     "why": "The risk is taking paracetamol twice, and this does not contain it."
+     "why": "The duplicated ingredient is the danger, and co-codamol does not contain menthol."
     }
    ],
    "idea": "Co-codamol already contains paracetamol, so another source risks a paracetamol overdose."
   },
   {
    "id": "coco-sba-well",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "What can it do?",
-   "stem": "A 33-year-old woman takes co-codamol after a wisdom tooth is removed. She says that it works no better than the paracetamol she took before, and it has not made her sleepy or constipated. She has never taken opioids before and takes no other medicines.",
-   "task": "What is the most likely explanation?",
+   "story_step": "Side effects",
+   "stem": "A 37-year-old man with severe toothache tells his GP receptionist that he took more co-codamol than recommended yesterday, by mistake. He feels well, with no nausea or drowsiness, and he asks to wait for his dental appointment next week.",
+   "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Poor CYP2D6 metabolism",
+     "t": "Urgent assessment today",
      "role": "key",
      "rows": [
-      4,
-      5
+      19,
+      18
      ]
     },
     {
-     "t": "Ultra-rapid CYP2D6 metabolism",
-     "role": "elsewhere",
+     "t": "Review if he becomes unwell",
+     "role": "do not",
      "rows": [
-      4,
-      5
+      19,
+      21
      ],
-     "why": "This would make more morphine, not less."
+     "why": "Feeling well does not rule out harm, and the first stage of liver toxicity is nonspecific."
     },
     {
-     "t": "Opioid tolerance",
+     "t": "Lower dose until his appointment",
      "role": "elsewhere",
      "rows": [
-      5
+      10
      ],
-     "why": "She has never taken opioids before."
+     "why": "This is for people with liver problems. He first needs assessment for too much paracetamol."
     },
     {
-     "t": "Opioid-induced hyperalgesia",
+     "t": "More fibre and fluids",
      "role": "elsewhere",
      "rows": [
-      5
+      8
      ],
-     "why": "She has never taken opioids before."
+     "why": "This helps constipation, not liver damage."
     },
     {
-     "t": "Glutathione depletion",
-     "role": "elsewhere",
+     "t": "A diazepam prescription",
+     "role": "do not",
      "rows": [
-      5
+      17
      ],
-     "why": "Little or no pain relief fits poor conversion of codeine to morphine."
+     "why": "This adds to the risk of respiratory depression."
     }
    ],
-   "idea": "Codeine is converted to morphine by CYP2D6, so poor metabolisers have little or no pain relief from it."
+   "idea": "Anyone who takes more than the recommended dose of co-codamol needs urgent advice, even if they feel well."
   },
   {
    "id": "coco-sba-hyper",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What about long-term use?",
+   "story_step": "Monitoring and stopping",
    "stem": "A 56-year-old woman has taken co-codamol daily for two years for knee pain. Her pain has spread and light touch now hurts, although her knee has not changed. Raising the dose last month made the pain worse. She has no withdrawal symptoms between doses.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -162,7 +160,7 @@
    "id": "coco-sba-liver",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What can it do?",
+   "story_step": "Side effects",
    "stem": "A 48-year-old man with a bad back has been taking co-codamol together with a paracetamol-containing flu remedy for a week. He now has malaise and nausea. His ALT is very high. He drinks no alcohol, and his hepatitis tests are negative.",
    "task": "Which process best explains his liver injury?",
    "options": [

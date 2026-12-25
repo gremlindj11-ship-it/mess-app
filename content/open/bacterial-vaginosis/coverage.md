@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 16.**
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 16.**
 - Checklist items: 18. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-bacterial-vaginosis | 14 | 9 |
+| nhs-bacterial-vaginosis | 13 | 9 |
 | pmc10264601 | 11 | 4 |
 | nhs-thrush | 1 | 1 |
 | nhs-trichomoniasis | 2 | 2 |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Management | Recurrence | partly | 19, 20 |
 | 12 | Management | Washing and other self-care | agreed | 23, 24 |
 | 13 | Management | Partners | agreed | 25 |
-| 14 | Complications | Pregnancy | agreed | 26, 27, 29 |
+| 14 | Complications | Pregnancy | agreed | 26, 27 |
 | 15 | Complications | Other infections | written, not agreed | 28 |
 | 16 | Why | Why it raises the vaginal pH | written, not agreed | 4 |
 | 17 | Why | Why it comes back after antibiotics | agreed | 21, 22 |
