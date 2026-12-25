@@ -1,0 +1,217 @@
+{
+  "topic": "Travel health",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles and NHS website and GOV.UK",
+  "covers": "It covers advice before travel, malaria tablets, bites and vaccines, and fever after a trip.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Most of travel health happens before the trip. After it, one question matters most: could this fever be malaria?",
+  "idea_rows": [
+    2,
+    9,
+    10
+  ],
+  "predict": {
+    "q": "Someone grew up in a country with malaria and now lives in the UK. They fly back to see family. Are they still immune to malaria?",
+    "opts": [
+      "Yes, for life",
+      "No, they are at risk",
+      "Yes, if the visit is short"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "People who live in the UK but used to live in a high-risk country are still at risk of malaria, and are no longer immune to it.",
+    "rows": [
+      4
+    ]
+  },
+  "explain": {
+    "q": "Why are people visiting family abroad at particularly high risk of malaria?",
+    "check": [
+      "They are no longer immune",
+      "They often do not see themselves as at risk, so they may not seek advice"
+    ],
+    "rows": [
+      4,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Who is at risk?",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Travellers visiting friends and relatives in their country of origin are at particularly high risk of malaria, and may not seek advice."
+        },
+        {
+          "row": 4,
+          "short": "People who live in the UK but were born or used to live in a high-risk country are still at risk of malaria, and are no longer immune to it."
+        },
+        {
+          "row": 3,
+          "short": "Serious illness from malaria is more likely in pregnant women, young children, people over 65, and people with a weak immune system or no spleen."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Malaria is found in tropical regions, including large areas of Africa and Asia, and Central and South America (listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Before the trip: malaria",
+      "bridge": "Because immunity fades and people may not ask, the advice has to be offered.",
+      "pts": [
+        {
+          "row": 29,
+          "short": "The ABCD of malaria prevention: awareness of risk, bite prevention, chemoprophylaxis (tablets), and diagnosing and treating without delay."
+        },
+        {
+          "row": 2,
+          "short": "Going to an area with malaria? You should get advice from a GP, nurse, pharmacist or travel clinic, ideally at least 4 to 6 weeks before travel."
+        },
+        {
+          "row": 17,
+          "short": "Prevent bites: cover the skin, sleep under an insecticide-treated bed net, and use a repellent that contains DEET."
+        },
+        {
+          "row": 13,
+          "short": "Malaria tablets should suit the destination and the individual, after a full clinical history (listed in the full wording)."
+        },
+        {
+          "row": 16,
+          "short": "Mefloquine for preventing malaria is contraindicated in people with a current or previous history of depression or any other psychiatric disorder, or epilepsy."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Travellers to an area with malaria may be prescribed antimalarial tablets to reduce the risk of getting malaria."
+        },
+        {
+          "row": 25,
+          "short": "Doxycycline, taken to prevent malaria, may cause photosensitivity, which is mostly mild and transient."
+        }
+      ]
+    },
+    {
+      "h": "Why keep taking the tablets at home?",
+      "bridge": "The parasite can still be in the body when the traveller lands.",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Tablets that act on the liver stage (causal prophylaxis) should be continued for 7 days after leaving a malarious area."
+        },
+        {
+          "row": 27,
+          "short": "Tablets that act on the red blood cell stage (suppressive prophylaxis) should be continued for 4 weeks after leaving."
+        },
+        {
+          "row": 28,
+          "short": "P. vivax and P. ovale have a dormant liver stage, the hypnozoite, so malaria attacks can occur long after the tablets have ended."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Atovaquone with proguanil, for preventing malaria, is taken daily, starting 1 to 2 days before entering a malarious area, throughout the time there, and for 7 days after leaving."
+        },
+        {
+          "row": 15,
+          "short": "Doxycycline, for preventing malaria, is taken daily, starting 1 to 2 days before entering a malarious area, throughout the time there, and for 4 weeks after leaving."
+        }
+      ]
+    },
+    {
+      "h": "Before the trip: vaccines",
+      "bridge": "Malaria is prevented with tablets and nets. Other infections have a vaccine.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "A person travelling to an area with a risk of typhoid fever should have a typhoid vaccination."
+        },
+        {
+          "row": 20,
+          "short": "A person can still get typhoid after vaccination, so good hygiene when travelling is important."
+        },
+        {
+          "row": 21,
+          "short": "Hepatitis A vaccine is only for people at high risk, for example those travelling to a country where hepatitis A is common."
+        },
+        {
+          "row": 22,
+          "short": "Travelling to a high-risk country is one reason an adult may need the hepatitis B vaccine."
+        },
+        {
+          "row": 23,
+          "short": "Some vaccines, such as yellow fever, may be mandatory. Others are advised according to personal risk."
+        }
+      ]
+    },
+    {
+      "h": "Fever after the trip",
+      "bridge": "Prevention can fail, and the illness can start long after the suitcase is unpacked.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Fever in someone back from the tropics should be considered to be malaria until proven otherwise (details in the full wording)."
+        },
+        {
+          "row": 10,
+          "short": "Suspected malaria is a medical emergency, and a blood film should be obtained as a matter of urgency."
+        },
+        {
+          "row": 11,
+          "short": "One negative film or rapid test does not exclude malaria. Where it is suspected, blood films should be examined daily for 3 days."
+        },
+        {
+          "row": 5,
+          "short": "Malaria symptoms usually appear 7 to 18 days after the bite, but sometimes not for months after travel, and rarely years."
+        },
+        {
+          "row": 6,
+          "short": "NHS advice: malaria symptoms within 12 months of being in a country with malaria need an urgent GP appointment or NHS 111."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Malaria is an emergency and needs quick treatment."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever after the tropics is malaria until proven otherwise.",
+    "One negative film does not exclude it.",
+    "Living here ends the immunity."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      11
+    ],
+    [
+      4
+    ]
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which malaria tablets for which country"
+    },
+    {
+      "t": "Travellers' diarrhoea, altitude and blood clots on long flights"
+    }
+  ]
+}
