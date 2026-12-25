@@ -1,0 +1,198 @@
+{
+  "topic": "Cervical ectropion",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what an ectropion is, why it comes and goes, what it causes and what is wrongly blamed on it, how bleeding after sex is investigated, when to leave it alone, and when to refer.",
+  "not_covered": "The gaps list how the treatments compare, recurrence, and what to do about contraception.",
+  "idea": "Soft, mucus-making cells from inside the cervix show on the outside. It is normal, but it isn't the only cause of bleeding.",
+  "idea_rows": [
+    4,
+    10,
+    13
+  ],
+  "steps": [
+    {
+      "h": "Is it normal?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Yes. It is a normal change."
+        },
+        {
+          "row": 5,
+          "short": "It goes with oestrogen: common in the reproductive years, rare after the menopause."
+        },
+        {
+          "row": 6,
+          "short": "More common in pregnancy and on a pill with oestrogen."
+        }
+      ]
+    },
+    {
+      "h": "What happens to it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The exposed cells turn into tougher ones. That area is the transformation zone."
+        },
+        {
+          "row": 9,
+          "short": "That is normal repair, not dysplasia."
+        }
+      ]
+    },
+    {
+      "h": "What might they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Bleeding between periods or after sex: they should see a GP or go to a sexual health clinic."
+        },
+        {
+          "row": 10,
+          "short": "More mucus, which can be uncomfortable."
+        },
+        {
+          "row": 11,
+          "short": "Bleeding after sex."
+        },
+        {
+          "row": 19,
+          "short": "Bleeding when a smear is taken."
+        },
+        {
+          "row": 12,
+          "short": "It gets blamed for more than it causes."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Missed a period, unusual bleeding and tummy pain: an urgent GP appointment or NHS 111. It could be an ectopic pregnancy."
+        },
+        {
+          "row": 32,
+          "short": "The cervix looks like cancer? They must be referred urgently, and no sample taken."
+        },
+        {
+          "row": 13,
+          "short": "Bleeding after sex can also be polyps, dryness or an infection such as chlamydia."
+        },
+        {
+          "row": 14,
+          "short": "Sometimes it is cancer."
+        },
+        {
+          "row": 18,
+          "short": "Abnormal bleeding or a discharge that won't stop? They should be referred without waiting for a smear."
+        },
+        {
+          "row": 15,
+          "short": "Tests may include pregnancy, infection and blood tests, and an examination."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bleeding between periods or after sex",
+          "url": "https://www.nhs.uk/symptoms/vaginal-bleeding-between-periods-or-after-sex/"
+        }
+      ]
+    },
+    {
+      "h": "Do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Only if it causes symptoms."
+        },
+        {
+          "row": 22,
+          "short": "If it does, they should go to colposcopy."
+        },
+        {
+          "row": 24,
+          "short": "Cancer should be ruled out first. Some treatments can hide it or make it worse."
+        },
+        {
+          "row": 23,
+          "short": "Freezing or cautery cuts the bleeding after sex."
+        },
+        {
+          "row": 25,
+          "short": "Afterwards: heavy discharge until it heals. It can narrow the cervix, which can affect a later pregnancy."
+        },
+        {
+          "row": 29,
+          "short": "Treating it isn't shown to prevent cervical cancer."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "No symptoms? No treatment.",
+    "Make sure it isn't cancer before treating.",
+    "A smear can make it bleed."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How cryotherapy and electrocautery compare"
+    },
+    {
+      "t": "Whether to change an oestrogen-based contraceptive"
+    },
+    {
+      "t": "How often an ectropion comes back after treatment"
+    }
+  ],
+  "predict": {
+    "q": "Someone keeps bleeding after sex. Their last smear was normal. Is that enough?",
+    "opts": [
+      "Yes, a normal smear rules out cancer",
+      "No, they should be referred",
+      "Yes, wait for the next smear"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "A smear is a screening test. It can't diagnose anything, and a normal one could falsely reassure. They should be referred without waiting for one.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why isn't a normal smear enough when someone keeps bleeding?",
+    "check": [
+      "A smear is screening, not diagnosis",
+      "A normal result could falsely reassure"
+    ],
+    "rows": [
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      24
+    ],
+    [
+      19
+    ]
+  ],
+  "trim": true
+}

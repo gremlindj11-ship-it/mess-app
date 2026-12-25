@@ -1,0 +1,231 @@
+{
+  "topic": "Bacterial vaginosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the loss of lactobacilli, risk factors, typical discharge, how it differs from thrush and trichomoniasis, tests, antibiotics, recurrence and complications.",
+  "not_covered": "The gaps list antibiotic doses, treatment of male partners, and who should be screened in pregnancy.",
+  "idea": "It is an imbalance, not just an infection to kill. Antibiotics may clear it without bringing the healthy bacteria back.",
+  "idea_rows": [
+    21
+  ],
+  "steps": [
+    {
+      "h": "Which discharge is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "A strong fishy smell, mostly after sex. The discharge may turn grey-white and thin."
+        },
+        {
+          "row": 9,
+          "short": "It doesn't usually itch or feel sore."
+        },
+        {
+          "row": 11,
+          "short": "Thrush itches. The discharge is white, often like cottage cheese, and doesn't usually smell."
+        },
+        {
+          "row": 12,
+          "short": "Trichomoniasis can smell fishy too, but it itches and may be yellow-green and frothy."
+        },
+        {
+          "row": 10,
+          "short": "Many women with it have no symptoms."
+        }
+      ]
+    },
+    {
+      "h": "Why does the balance tip?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Lactobacilli make lactic acid, which keeps the vagina acidic. Lose them, and other bacteria take over."
+        },
+        {
+          "row": 5,
+          "short": "More likely with sex, a new partner, an IUD or perfumed products. You can get it without having sex."
+        },
+        {
+          "row": 6,
+          "short": "Smoking raises the risk, and it can be changed."
+        },
+        {
+          "row": 2,
+          "short": "It isn't classed as an STI, though sex can trigger it."
+        }
+      ]
+    },
+    {
+      "h": "Prove it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A swab can test for it and for other infections."
+        },
+        {
+          "row": 14,
+          "short": "Rule out an STI too."
+        },
+        {
+          "row": 16,
+          "short": "Look for thin white discharge, clue cells, a raised pH, and a fishy smell with potassium hydroxide."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Amsel criteria: at least three of the four, one of them a pH above 4.5."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Metronidazole, by mouth or in the vagina, or clindamycin in the vagina."
+        },
+        {
+          "row": 23,
+          "short": "They should not use douches, vaginal washes, perfumed products or antiseptic in the bath."
+        },
+        {
+          "row": 24,
+          "short": "There is too little evidence to recommend shop-bought probiotics."
+        },
+        {
+          "row": 25,
+          "short": "A partner with a vagina may need treatment too."
+        },
+        {
+          "row": 13,
+          "short": "If it is trichomoniasis, all current and recent partners need treatment."
+        }
+      ]
+    },
+    {
+      "h": "Why does it come back?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 19,
+          "short": "It commonly returns within months, and usually needs more antibiotics."
+        },
+        {
+          "row": 21,
+          "short": "Antibiotics may not bring the lactobacilli back."
+        },
+        {
+          "row": 22,
+          "short": "The bacteria can also hide in a sticky film (biofilm) that survives treatment."
+        },
+        {
+          "row": 20,
+          "short": "If it keeps returning, an antibiotic gel may be used for longer."
+        }
+      ]
+    },
+    {
+      "h": "Does it matter?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Pregnant and think you have it? Seek treatment."
+        },
+        {
+          "row": 26,
+          "short": "In pregnancy there is a small chance of premature birth or miscarriage. Most have no problems."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "It is also linked with a higher risk of STIs, HIV and pelvic inflammatory disease."
+        },
+        {
+          "row": 27,
+          "short": "Pregnant and think you have it? Seek treatment."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bacterial vaginosis",
+          "url": "https://www.nhs.uk/conditions/bacterial-vaginosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fishy with no itch: think bacterial vaginosis.",
+    "Itchy and thick: think thrush.",
+    "No douches, vaginal washes or perfumed products."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic doses"
+    },
+    {
+      "t": "Treatment of male partners"
+    },
+    {
+      "t": "Screening in pregnancy"
+    },
+    {
+      "t": "What clue cells are"
+    },
+    {
+      "t": "Alcohol with metronidazole"
+    }
+  ],
+  "predict": {
+    "q": "Someone has a fishy discharge but no itch. They've been washing with antiseptic to fix it. Good idea?",
+    "opts": [
+      "Yes, it kills the bacteria",
+      "Yes, but only after sex",
+      "No, stop, and avoid perfumed products too"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "To ease it and stop it coming back, patients should not use douches, vaginal washes, perfumed bath products or antiseptic liquids in the bath.",
+    "rows": [
+      8,
+      23
+    ]
+  },
+  "explain": {
+    "q": "Why does bacterial vaginosis often come back after antibiotics?",
+    "check": [
+      "The healthy lactobacilli don't return",
+      "A biofilm can survive treatment"
+    ],
+    "rows": [
+      21,
+      22
+    ]
+  },
+  "remember_rows": [
+    [
+      8,
+      9
+    ],
+    [
+      11
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,253 @@
+{
+  "topic": "Uterine fibroids",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what fibroids are, what makes them grow, how position decides symptoms, scans, look-alikes, medicines, surgery, embolisation and complications.",
+  "not_covered": "The gaps list fibroid sizes that change treatment, the choice between medicines in order, and care during pregnancy.",
+  "idea": "Fibroids are benign lumps that grow on oestrogen and progesterone. What they do to someone depends a lot on where they sit.",
+  "idea_rows": [
+    2,
+    3,
+    8
+  ],
+  "predict": {
+    "q": "Someone has been through the menopause, takes no HRT, and their fibroid is growing. What must you consider?",
+    "opts": [
+      "Cancer",
+      "Normal growth for a fibroid at this age",
+      "Nothing, because fibroids are benign"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Malignancy may be suspected from abnormal bleeding or tumour growth after the menopause without hormone replacement therapy. Fibroids grow when hormone levels favour it.",
+    "rows": [
+      19,
+      3
+    ]
+  },
+  "explain": {
+    "q": "Why is a fibroid that grows after the menopause worrying?",
+    "check": [
+      "Fibroids are driven by oestrogen and progesterone",
+      "Growth after the menopause without HRT may suggest malignancy",
+      "So may abnormal bleeding"
+    ],
+    "rows": [
+      3,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do they do to someone?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Often nothing: many people never know they have them."
+        },
+        {
+          "row": 7,
+          "short": "Heavy or painful periods, pressure on the bladder or bowel, pain during sex, trouble conceiving."
+        },
+        {
+          "row": 8,
+          "short": "Submucosal fibroids are more likely to cause bleeding and reproductive problems."
+        },
+        {
+          "row": 9,
+          "short": "Subserosal ones are quieter, but may cause pelvic pain or press on the bladder."
+        },
+        {
+          "row": 10,
+          "short": "Sudden pain can mean a fibroid on a stalk has twisted, or one has died off."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "They can sometimes cause iron deficiency anaemia from heavy bleeding, and UTIs, problems peeing or incontinence when large fibroids press on the bladder."
+        }
+      ]
+    },
+    {
+      "h": "How do you find them?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Ultrasound is first line."
+        },
+        {
+          "row": 15,
+          "short": "Look for round, solid lumps with clear edges and fan-shaped shadows."
+        },
+        {
+          "row": 16,
+          "short": "Hysteroscopy is the gold standard for the cavity, and can treat submucosal fibroids too."
+        },
+        {
+          "row": 17,
+          "short": "MRI is only for complex or doubtful cases."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "When fibroid symptoms are present, the examination may include checking the abdomen and pelvis and an internal vaginal examination."
+        }
+      ]
+    },
+    {
+      "h": "Could it be something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Growth or bleeding after the menopause, without HRT, may mean cancer."
+        },
+        {
+          "row": 31,
+          "short": "Any postmenopausal bleeding is a red flag for endometrial cancer, and needs an urgent referral."
+        },
+        {
+          "row": 18,
+          "short": "On imaging, also consider adenomyosis and leiomyosarcoma."
+        }
+      ]
+    },
+    {
+      "h": "Which medicine helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "No symptoms: they do not always need treatment."
+        },
+        {
+          "row": 21,
+          "short": "For heavy bleeding: tranexamic acid or a hormone such as the combined pill. For pain: ibuprofen or naproxen."
+        },
+        {
+          "row": 22,
+          "short": "A hormonal coil cuts the bleeding, but doesn't shrink the fibroids and may fall out."
+        },
+        {
+          "row": 23,
+          "short": "GnRH analogues shrink them by causing a temporary menopause."
+        },
+        {
+          "row": 25,
+          "short": "Expect hot flushes, dryness, low libido and bone loss."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Used before fibroid surgery they reduce surgical blood loss, but fibroids can grow back in only 12 weeks after the therapy stops."
+        }
+      ]
+    },
+    {
+      "h": "When is it time to remove them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Surgery may be needed if medicines fail, they are too large, or symptoms get worse."
+        },
+        {
+          "row": 27,
+          "short": "Myomectomy takes the fibroids, hysterectomy takes the womb, and embolisation blocks the blood supply."
+        },
+        {
+          "row": 28,
+          "short": "If she wants to conceive, myomectomy is preferred over embolisation."
+        }
+      ]
+    },
+    {
+      "h": "What about pregnancy?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "They can lower fertility by distorting the cavity and its blood supply."
+        },
+        {
+          "row": 30,
+          "short": "In pregnancy they are linked with miscarriage, placenta praevia, preterm birth and haemorrhage after birth."
+        }
+      ]
+    },
+    {
+      "h": "Why do they grow?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "They often carry many oestrogen and progesterone receptors."
+        },
+        {
+          "row": 4,
+          "short": "More likely before the menopause, with obesity, high blood pressure, a family history, or a Black or Asian background."
+        },
+        {
+          "row": 5,
+          "short": "Having had several children and the combined pill are protective."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Fibroids (leiomyomas or myomas) are benign growths in or around the womb, and they are common."
+        },
+        {
+          "row": 11,
+          "short": "Necrosis is usually the consequence of rapid growth, with insufficient blood supply in the centre, typically in large fibroids during pregnancy."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Fibroids",
+          "url": "https://www.nhs.uk/conditions/fibroids/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Growth after the menopause without HRT may mean cancer.",
+    "Ultrasound is the first test for fibroids.",
+    "For women who want to conceive, myomectomy is preferred over embolisation."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      14
+    ],
+    [
+      28
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Fibroid sizes that change treatment"
+    },
+    {
+      "t": "The order in which medicines are tried"
+    },
+    {
+      "t": "Care of fibroids during pregnancy"
+    }
+  ],
+  "trim": true
+}

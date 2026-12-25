@@ -1,0 +1,138 @@
+{
+  "topic": "Bronchopulmonary dysplasia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers who gets bronchopulmonary dysplasia, what raises the risk, prevention and checking for pulmonary hypertension.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Bronchopulmonary dysplasia is a chronic lung disease mainly of preterm babies who have had a ventilator or extra oxygen. Being born early and low birth weight are the strongest risk factors.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Early dexamethasone lowers the risk of bronchopulmonary dysplasia. Why is it not recommended to prevent it?",
+    "opts": [
+      "It has no effect on the lungs",
+      "It raises the risk of cerebral palsy and gut perforation",
+      "It only works in babies born at term"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "It lowers the risk, but raises the risk of gut perforation, hypertrophic cardiomyopathy, cerebral palsy and major neurosensory disability.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why is early dexamethasone not recommended to prevent bronchopulmonary dysplasia?",
+    "check": [
+      "It does lower the risk",
+      "It raises the risk of gut perforation and hypertrophic cardiomyopathy",
+      "It raises the risk of cerebral palsy and major neurosensory disability"
+    ],
+    "rows": [
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a chronic lung disease mainly of preterm babies who have had a ventilator or extra oxygen."
+        },
+        {
+          "row": 3,
+          "short": "The strongest risk factors are being born early and low birth weight."
+        },
+        {
+          "row": 5,
+          "short": "Other factors around birth: male sex, restricted growth in the womb, chorioamnionitis, smoking, and race or ethnicity."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "It is diagnosed in nearly 80% of babies born at 22 to 24 weeks but only 20% of those born at 28 weeks."
+        },
+        {
+          "row": 10,
+          "short": "Reported rates range from 11% to 50%, because studies use different gestational age or birth weight limits."
+        }
+      ]
+    },
+    {
+      "h": "What adds to the risk after birth?",
+      "section": "Pathophysiology",
+      "bridge": "A ventilator and extra oxygen are part of the definition, and both raise the risk.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Respiratory distress syndrome, invasive ventilation, extra oxygen, infection and poor nutrition all raise it (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Can it be prevented?",
+      "section": "Management",
+      "bridge": "Few treatments after birth lower the rate, and early dexamethasone has harms of its own.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In one review, the only treatments after birth shown to lower the rate are vitamin A, caffeine and corticosteroids."
+        },
+        {
+          "row": 8,
+          "short": "Early dexamethasone is not recommended: it lowers the risk, but raises the risk of gut perforation, hypertrophic cardiomyopathy, cerebral palsy and major neurosensory disability."
+        }
+      ]
+    },
+    {
+      "h": "What do you check for?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "In a US review, babies with moderate or severe disease should have an echocardiogram at 36 weeks' postmenstrual age to look for pulmonary hypertension."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Being born early and low birth weight are the strongest risk factors.",
+    "Invasive ventilation and extra oxygen raise the risk.",
+    "Early dexamethasone is not recommended to prevent it, because of its harms."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      6
+    ],
+    [
+      8
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Oxygen at home in the UK"
+    },
+    {
+      "t": "Protection against RSV in the UK"
+    },
+    {
+      "t": "Breathing later in life"
+    }
+  ]
+}
