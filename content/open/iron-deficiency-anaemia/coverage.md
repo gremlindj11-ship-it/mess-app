@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 19. Checked by at least one checker: 19. **Agreed by two: 15.**
-- Checklist items: 24. **With an agreed statement: 11.** Partly: 7. Written but not agreed: 3. Nothing found in the sources: 3.
+- Statements written: 26. Checked by at least one checker: 19. **Agreed by two: 15.**
+- Checklist items: 31. **With an agreed statement: 11.** Partly: 7. Written but not agreed: 10. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,6 +11,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9029079 | 2 | 1 |
 | pmc9827648 | 2 | 2 |
 | pmc9831712 | 1 | 0 |
+| pmc8537360 | 1 | 0 |
+| pmc11547346 | 2 | 0 |
+| pmc13208006 | 4 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -38,3 +41,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Why | Why iron absorption can be reduced | written, not agreed | 12 |
 | 23 | Elsewhere in the world | Burden in developing countries | written, not agreed | 18 |
 | 24 | Elsewhere in the world | Risk factors and prevention in adolescents | written, not agreed | 19 |
+| 25 | Causes | Coeliac disease | written, not agreed | 21 |
+| 26 | Investigations | The blood picture | written, not agreed | 22 |
+| 27 | Look-alikes | Thalassaemia | written, not agreed | 23 |
+| 28 | Investigations | Low ferritin | written, not agreed | 24 |
+| 29 | Causes | Why pregnancy causes it | written, not agreed | 25 |
+| 30 | Management | Checking the response | written, not agreed | 26 |
+| 31 | Management | How long to carry on | written, not agreed | 27 |

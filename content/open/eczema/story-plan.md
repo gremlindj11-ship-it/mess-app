@@ -1,15 +1,21 @@
 # Eczema: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A long-term inflammatory skin condition that starts with a weakened barrier (2, 8).
-2. **The one idea.** A leaky barrier lets irritants, allergens and bacteria in, so treatment repairs the barrier and calms inflammation (8, 27).
-3. **Shape.** Mechanism. The barrier comes first because it explains the itch, the infections and the treatment.
-4. **Mixed up with.** Contact dermatitis, varicose eczema, psoriasis, scabies and seborrhoeic dermatitis (22, 23, 24); eczema herpeticum with impetigo and chickenpox (48).
-5. **Often got wrong.** Using aqueous cream (28), expecting a blood test to confirm it (17, 21), and missing eczema herpeticum (44).
-6. **Arbitrary lists.** Triggers (6) and steroid potency examples (32) stay lists.
+**The question that runs through it:** A child's eczema suddenly has clusters of painful blisters with dips in the middle, and they have a fever. More steroid cream? Asked first (predict), answered in step 7 (44, 46) and asked again a week later (explain: 44, 46). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** In eczema the skin barrier leaks. Things get in that shouldn't, the immune system reacts, and scratching damages the skin more. (9, 11)
+3. **Shape.** Mechanism. The steps are: 1. A leaky barrier; 2. Who gets it?; 3. What does it look like?; 4. Is it eczema?; 5. First treatment; 6. When that isn't enough; 7. When it gets infected.
+4. **Mixed up with.** Scabies, psoriasis, contact dermatitis and seborrhoeic dermatitis (22).
+5. **Often got wrong.** Treating eczema herpeticum as a flare (44).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Antibiotic choice for infected eczema, amounts of steroid, patch testing, and treatment of other types of eczema.
-9. **Which teaching moves, and why?** Cause first in step 1: the barrier explains the rest. The emergency comes last so it stands out.
+8. **Not told by the agreed rows.** Which antibiotic suits infected eczema; How much topical steroid to supply and for how long; When patch testing is needed; How the other types of eczema are treated.
+9. **Which teaching moves, and why?** Mechanism first in step 1.
 
-**Statements not used:** 2, 4, 21, 32, 37, 41, 48, 49 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A cream can be a fire risk (29), and a cold sore virus can be an emergency on eczema (43).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 4, 14, 17, 21, 27, 32, 37, 41, 45, 48, 49. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

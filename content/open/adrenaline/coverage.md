@@ -2,28 +2,30 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 23. **Agreed by two: 16.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 16.**
 - Checklist items: 16. **With an agreed statement: 5.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13155647 | 3 | 2 |
-| pmc11264139 | 7 | 6 |
-| pmc8139870 | 11 | 5 |
+| pmc11264139 | 8 | 6 |
+| pmc8139870 | 12 | 5 |
 | mhra-adrenaline-auto-injectors | 4 | 3 |
 | pmc11439239 | 1 | 0 |
+| pmc12328063 | 1 | 0 |
+| pmc3226361 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Mechanism | Alpha and beta receptor effects | partly | 3, 4 |
-| 2 | Mechanism | How it reverses anaphylaxis | agreed | 2 |
+| 2 | Mechanism | How it reverses anaphylaxis | agreed | 2, 29 |
 | 3 | Mechanism | How it helps in cardiac arrest | agreed | 15 |
-| 4 | Uses | Anaphylaxis: route and site | partly | 5, 6 |
-| 5 | Uses | Repeat doses and refractory anaphylaxis | partly | 10, 11, 12, 24, 25, 26 |
-| 6 | Uses | Cardiac arrest | partly | 14, 16, 17, 27 |
+| 4 | Uses | Anaphylaxis: route and site | partly | 5, 6, 28 |
+| 5 | Uses | Repeat doses and refractory anaphylaxis | partly | 10, 11, 12, 24, 25, 26, 30 |
+| 6 | Uses | Cardiac arrest | partly | 14, 16, 17, 27, 31 |
 | 7 | Side effects | Harm from excess adrenaline | agreed | 8, 19 |
 | 8 | Cautions | Intravenous use | partly | 7, 9 |
-| 9 | Monitoring | Response after each dose | partly | 10, 11, 26 |
+| 9 | Monitoring | Response after each dose | partly | 10, 11, 26, 30 |
 | 10 | Patient advice | Using an auto-injector | agreed | 20 |
 | 11 | Patient advice | Position and calling 999 | partly | 21, 22 |
 | 12 | Patient advice | Carrying two auto-injectors | written, not agreed | 23 |

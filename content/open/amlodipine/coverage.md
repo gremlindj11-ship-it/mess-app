@@ -2,18 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 20. Checked by at least one checker: 20. **Agreed by two: 16.**
+- Statements written: 24. Checked by at least one checker: 24. **Agreed by two: 16.**
 - Checklist items: 16. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-amlodipine-about | 16 | 14 |
+| nhs-amlodipine-about | 18 | 14 |
 | pmc10722273 | 3 | 1 |
 | pmc11665365 | 1 | 1 |
+| nhs-amlodipine-questions | 1 | 0 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and how it works | partly | 2, 4 |
+| 1 | Mechanism | Class and how it works | partly | 2, 4, 22, 23, 24, 25 |
 | 2 | Mechanism | Two groups of calcium channel blocker | written, not agreed | 3, 4 |
 | 3 | Indications | What it is used for | agreed | 5 |
 | 4 | Side effects | Ankle swelling, flushing and palpitations | agreed | 6, 7 |

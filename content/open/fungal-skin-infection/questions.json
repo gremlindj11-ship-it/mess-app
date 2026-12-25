@@ -7,7 +7,7 @@
    "id": "fungskin-sba-scalp",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Cream or tablets",
+   "story_step": "Cream or tablets?",
    "stem": "A 6-year-old boy has had an itchy, scaly patch on his scalp for five weeks. Hairs over the patch are broken off and there is a round area of hair loss. He is otherwise well. Fungal culture of the scale grows a Trichophyton species.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -15,42 +15,43 @@
      "t": "Oral terbinafine",
      "role": "key",
      "rows": [
-      21,
-      22
+      22,
+      20
      ]
     },
     {
-     "t": "Oral griseofulvin",
+     "t": "Terbinafine cream",
      "role": "elsewhere",
      "rows": [
-      22
+      20,
+      19
      ],
-     "why": "A review favoured griseofulvin for Microsporum; terbinafine was preferable for Trichophyton."
+     "why": "Creams are for mild, localised infections; hair-bearing skin may need oral treatment."
     },
     {
      "t": "Clotrimazole cream",
-     "role": "do not",
+     "role": "elsewhere",
      "rows": [
-      21,
+      20,
       19
      ],
-     "why": "Topical antifungals suit localised skin disease; they penetrate hair and scalp poorly."
+     "why": "Creams are for mild, localised infections; hair-bearing skin may need oral treatment."
     },
     {
      "t": "Antifungal shampoo alone",
-     "role": "do not",
+     "role": "elsewhere",
      "rows": [
       23
      ],
-     "why": "Shampoo is not recommended as the only treatment for confirmed scalp ringworm."
+     "why": "This is not recommended as the only treatment for confirmed scalp ringworm."
     },
     {
      "t": "Hydrocortisone cream",
-     "role": "do not",
+     "role": "elsewhere",
      "rows": [
       14
      ],
-     "why": "A steroid can suppress the inflammation that limits the fungus and may help it spread."
+     "why": "A steroid can help the infection grow and spread while hiding the signs."
     }
    ],
    "idea": "Scalp ringworm needs oral antifungal treatment, and a review preferred terbinafine for Trichophyton."
@@ -59,7 +60,7 @@
    "id": "fungskin-sba-incognito",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When steroids hide it",
+   "story_step": "What do steroids do to it?",
    "stem": "A 34-year-old woman has had a rash on her thigh for two months. It began as a small itchy ring. Betamethasone cream, given for presumed eczema, eased the itch, but the rash is now much larger. It is faintly pink with a blurred, slightly pustular edge and little scale.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -112,7 +113,7 @@
    "id": "fungskin-sba-steroidwhy",
    "kind": "why",
    "answer_first": true,
-   "story_step": "When steroids hide it",
+   "story_step": "What do steroids do to it?",
    "stem": "A 41-year-old man used a potent steroid cream for three weeks on a small, ring-shaped, scaly rash on his forearm. The itching settled, but the rash has tripled in size. Skin scrapings now show hyphal filaments.",
    "task": "Which effect of the cream best explains this course?",
    "options": [
@@ -164,7 +165,7 @@
    "id": "fungskin-sba-local",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Cream or tablets",
+   "story_step": "Cream or tablets?",
    "stem": "A 27-year-old man who wrestles at a local club has a single itchy, ring-shaped patch on his upper arm. It is 3 cm across with a raised, scaly red edge. He is well, takes no medicines, and has no scalp or nail changes.",
    "task": "What is the most appropriate first treatment?",
    "options": [
@@ -215,7 +216,7 @@
    "id": "fungskin-sba-nail",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cream or tablets",
+   "story_step": "Cream or tablets?",
    "stem": "A 58-year-old man has had two thick, yellow, brittle toenails for a year. He has used an antifungal nail lacquer from the pharmacy for ten months without improvement. He has no other illness and asks for tablets.",
    "task": "What is the most appropriate step before starting an oral antifungal?",
    "options": [

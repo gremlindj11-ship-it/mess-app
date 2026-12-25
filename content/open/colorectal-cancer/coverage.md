@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 27.**
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 27.**
 - Checklist items: 23. **With an agreed statement: 3.** Partly: 17. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10140862 | 10 | 6 |
 | pmc8700531 | 11 | 9 |
-| nhs-bowel-cancer-screening | 6 | 3 |
+| nhs-bowel-cancer-screening | 7 | 3 |
 | nhs-bowel-cancer-causes | 2 | 1 |
 | nhs-bowel-cancer-symptoms | 7 | 4 |
 | nhs-bowel-cancer-tests-and-next-steps | 2 | 0 |
@@ -38,5 +38,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Management | Palliative care | agreed | 34 |
 | 20 | Complications | Where it spreads and why | partly | 19, 35, 36 |
 | 21 | Prognosis | What the outlook depends on | partly | 37, 38 |
-| 22 | Screening | NHS bowel cancer screening | partly | 39, 40, 41, 42, 43 |
+| 22 | Screening | NHS bowel cancer screening | partly | 39, 40, 41, 42, 43, 45 |
 | 23 | Prevention | Lowering the risk | written, not agreed | 44 |

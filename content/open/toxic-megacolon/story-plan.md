@@ -1,15 +1,19 @@
 # Toxic megacolon: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A dilated colon with systemic toxicity, from inflammation or infection (def, char).
-2. **The one idea.** Severe colitis, an X-ray, hard medical treatment and early surgery (xr, med, must).
-3. **Shape.** Cause and triggers first, because stopping triggers is part of treatment.
-4. **Mixed up with.** Large bowel obstruction, by the part of the colon at risk (trans).
-5. **Often got wrong.** Giving loperamide or opioids, and missing a perforation hidden by steroids (drug, mask).
-6. **Arbitrary lists.** Causes stay short.
-7. **Pictures or tables.** None yet; an X-ray of a dilated transverse colon would help.
-8. **Not told by the agreed rows.** Signs of toxicity, antibiotic choice and doses.
-9. **Which teaching moves, and why?** Triggers in step 2, X-ray in step 3, surgery in step 5.
+**The question that runs through it:** Someone is admitted with acute severe ulcerative colitis and is bleeding from the bowel. Which of these should stop? Asked first (predict), answered in step 1 (10, 24, 34) and asked again a week later (explain: 10, 11, 24, 34). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 2, 3, 4, 6, 9, 12, 15, 16, 18, 20, 23, 26, 28, 29, 30, 33 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** An inflamed colon swells and starts to poison the whole body. It is rare, and it can be fatal, so physicians and surgeons look after it together from the start.
+2. **The one idea.** An inflamed colon swells and starts to poison the whole body. It is rare, and it can be fatal, so physicians and surgeons look after it together from the start. (2, 3, 26)
+3. **Shape.** Emergency. What do you do first?; Do you wait for the stool result?; How do you see it?; When must they have surgery?; What causes it?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Which signs define systemic toxicity; Which antibiotics to give when the cause is not known; Steroid and rescue drug doses in severe ulcerative colitis.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 4, 5, 12, 13, 15, 20, 21, 23, 25, 29, 33, 36, 37, 38, 39, 40. "trim" drops them until they are agreed.

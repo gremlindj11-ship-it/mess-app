@@ -1,15 +1,23 @@
 # Mitral regurgitation: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A mitral valve leak. Some of the stroke volume goes backwards through the valve, and chronic primary regurgitation can progressively dilate the left ventricle (2, 11).
-2. **The one idea.** In isolated mitral regurgitation, the total left ventricular stroke volume includes forward and backward flow. Reduced afterload keeps ejection fraction normal or above normal until advanced disease, so it can overestimate left ventricular contractility (2).
-3. **Shape.** Mechanism. Begin with the two directions of flow, then look at why leaflets fail to meet, what happens as the condition worsens, and how imaging helps assess it (2–5, 8, 9, 11, 14).
-4. **Mixed up with.** The agreed rows show how valve anatomy and the condition of the left heart chambers help distinguish primary from secondary regurgitation. They do not give a way to distinguish murmurs of regurgitation from other valve murmurs (3, 4).
-5. **Often got wrong.** No agreed row records a misconception. The story includes the documented pitfall that a normal ejection fraction can overestimate left ventricular contractility (2).
-6. **Arbitrary lists.** The examples of primary valve findings and the imaging options stay with their mechanisms or purpose (3, 14, 16, 17). No memory aid is needed.
-7. **Pictures or tables.** One table compares primary with secondary causes. Another compares imaging roles. A flow shows the emergency action for severe breathing difficulty in the valve disease advice (3, 4, 14, 16, 17, 21).
-8. **Not told by the agreed rows.** Characteristic murmur and examination findings, ECG and chest X-ray findings, numerical severity and intervention thresholds, medical treatment pathways for secondary regurgitation, catheter-based intervention criteria, and management pathways for acute disease or for patients at higher surgical risk.
-9. **Which teaching moves, and why?** Cause first in step 1 connects the backward flow to the meaning of the ejection fraction (2). Tell apart in step 2 separates leaflet disease from functional changes in the chambers (3, 4). Sequence in step 6 takes the reader from recognising a severe breathing problem to seeking immediate help and bringing their medicines (21).
+**The question that runs through it:** Severe mitral regurgitation, but the ejection fraction is normal. Is the ventricle still healthy? Asked first (predict), answered in step 2 (2) and asked again a week later (explain: 2). Row 2 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** Row 10 gives additional atrial contraction and annular-motion mechanisms. Row 12 gives detailed regurgitant-jet Doppler findings. Row 13 adds the full intake examination and how some patients limit activity. Row 15 sets out the performance and components of three grading methods. Row 25 adds a registry-specific postsurgical prognosis finding. Rows 12 and 13 appear only in questions or cards. All 25 rows were agreed.
+1. **What kind of thing is this?** Blood flowing back through the mitral valve (2).
+2. **The one idea.** Leaking backwards is easy work, so the ventricle looks strong while it slowly stretches (2, 11).
+3. **Shape.** Mechanism. The leaflets or the chamber, the flattering number, finding it, how bad, the sudden leak, repair.
+4. **Mixed up with.** Aortic stenosis has its own story.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Echo grading (15).
+7. **Pictures or tables.** One table: primary beside secondary.
+8. **Not told by the agreed rows.** Papillary muscle rupture (37) and the surgery thresholds (32).
+9. **Which teaching moves, and why?** Cause first in step 2. Tell apart in step 1.
+
+**Links students may not expect:** losing the atrial kick in atrial fibrillation as a cause of a leaking valve (10).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 17, 18, 20, 21, 22, 23, 26, 30, 31, 32, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Bad leaflets or a stretched heart?; 2. Why does the ejection fraction look good?; 3. Would they tell you they are breathless?; 4. What does the echo decide?; 5. Suddenly breathless after a heart attack?; 6. Repair, replace or clip?. Where an answer above names a step by number, this list is the one to follow.

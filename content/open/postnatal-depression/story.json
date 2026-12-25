@@ -5,110 +5,165 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers risk factors, symptoms, the baby blues, asking and questionnaires, talking therapy, antidepressants in breastfeeding, postpartum psychosis and effects on the family.",
   "not_covered": "The gaps list scale cut-offs, medicine doses, preventing relapse in a later pregnancy and care for partners.",
-  "idea": "Postnatal depression is common and usually gets better with treatment; postpartum psychosis is a separate medical emergency.",
+  "idea": "Postnatal depression is common, and it affects the whole family, not only the mother. Beside it sits an emergency that can worsen rapidly, so learn to tell them apart.",
   "idea_rows": [
     2,
-    32,
+    31,
     27
   ],
+  "predict": {
+    "q": "Soon after giving birth, a woman is suddenly very confused and seeing things that aren't there. What do you suspect?",
+    "opts": [
+      "The baby blues",
+      "Postnatal depression",
+      "Postpartum psychosis"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Postpartum psychosis can cause hallucinations, delusions, mania, rapidly changing mood and marked confusion. It should be treated as a medical emergency.",
+    "rows": [
+      25,
+      27
+    ]
+  },
+  "explain": {
+    "q": "What makes you suspect postpartum psychosis, and why does it matter?",
+    "check": [
+      "Hallucinations, delusions, mania, changing mood or marked confusion",
+      "It can worsen rapidly and put mother and baby at risk",
+      "She may not realise she is ill, so family may have to act"
+    ],
+    "rows": [
+      25,
+      27,
+      30
+    ]
+  },
   "steps": [
     {
-      "h": "Why it happens",
-      "bridge": "Postnatal depression is a common condition that can follow having a baby.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "The exact cause is not known; the stress of a new baby, lack of sleep and hormonal changes in pregnancy may all be involved."
-        },
-        {
-          "row": 4,
-          "short": "In women who are predisposed, changes in sex hormones, stress hormones and cytokines after birth are thought to play a part."
-        },
-        {
-          "row": 5,
-          "short": "Risk can rise with a mental health condition before or during pregnancy, difficult life events, an unwell baby, twins, little support or domestic abuse."
-        }
-      ]
-    },
-    {
-      "h": "What it looks like",
-      "bridge": "Symptoms can begin in pregnancy, soon after birth or many months later.",
+      "h": "Is it the baby blues, or more?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 34,
+          "short": "Baby blues: feeling down, anxious or irritable for a few days is very common, and usually passes."
+        },
+        {
           "row": 6,
-          "short": "Symptoms include low mood, finding it hard to enjoy anything, hopelessness, guilt, constant worry, difficulty sleeping and difficulty bonding with the baby."
+          "short": "Depression: low mood, no enjoyment, guilt, feeling hopeless or unable to cope."
         },
         {
           "row": 7,
-          "short": "There can be thoughts of suicide, or of harming oneself or the baby."
+          "short": "There can be thoughts of suicide, or of harming herself or the baby. Ask."
+        },
+        {
+          "row": 8,
+          "short": "It can start in pregnancy, soon after birth, or up to a year later."
         },
         {
           "row": 11,
-          "short": "Fathers and partners can also have depression after a baby is born."
-        },
-        {
-          "row": 31,
-          "short": "It has serious consequences for the mother, partner and baby, and may affect the child's behaviour, learning and attachment."
+          "short": "Fathers and partners can have it too."
         }
-      ]
-    },
-    {
-      "h": "Baby blues or something more",
-      "bridge": "The baby blues are very common in the days after birth.",
-      "section": "Presentation",
-      "pts": [
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "The baby blues usually go away within 2 weeks of the birth."
+        },
         {
           "row": 9,
           "short": "The baby blues usually go away within 2 weeks of the birth; if they continue or get worse, it is important to get help."
-        },
+        }
+      ]
+    },
+    {
+      "h": "Is it an emergency?",
+      "section": "Presentation",
+      "pts": [
         {
           "row": 25,
-          "short": "Postpartum psychosis is different: hallucinations, delusions, mania, rapidly changing mood and marked confusion."
+          "short": "Hallucinations, delusions, mania, fast-changing mood or marked confusion: suspect postpartum psychosis."
         },
         {
           "row": 26,
-          "short": "It usually starts suddenly within the first 2 weeks after giving birth; more rarely, it can develop several weeks after."
+          "short": "It usually starts suddenly, soon after the birth."
+        },
+        {
+          "row": 27,
+          "short": "Treat it as a medical emergency. It can worsen rapidly and put mother and baby at risk."
+        },
+        {
+          "row": 30,
+          "short": "She may not realise she is ill, so listen to partners, family and friends."
+        },
+        {
+          "row": 28,
+          "short": "Treatment is usually in hospital, ideally with the baby in a mother and baby unit."
+        },
+        {
+          "row": 33,
+          "short": "If anyone is in immediate danger, call 999 or go to A&E."
         }
       ]
     },
     {
-      "h": "Asking about it",
-      "bridge": "The GP, midwife or health visitor asks how the person has been feeling.",
+      "h": "How do you ask?",
       "section": "Investigations",
       "pts": [
         {
+          "row": 13,
+          "short": "Ask how she has been feeling. A questionnaire can help."
+        },
+        {
           "row": 14,
-          "short": "The Edinburgh Postnatal Depression Scale is a widely used self-report questionnaire for depressive symptoms after birth."
+          "short": "The Edinburgh scale is widely used to assess symptoms after birth."
         },
         {
           "row": 16,
-          "short": "In the history, special attention should be paid to personal or family depression, postpartum psychosis or bipolar disorder."
+          "short": "Ask about her own or a family history of depression, postpartum psychosis or bipolar disorder."
         },
         {
           "row": 12,
-          "short": "People may be scared that their baby will be taken away if they ask for help, but this is very rare."
+          "short": "She may be scared the baby will be taken away. Tell her that is very rare."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "On the Edinburgh Postnatal Depression Scale, a score of 11 or more gave the best balance of sensitivity and specificity for depression after birth."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Treatment may come from the GP, talking therapies or a specialist perinatal team.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
-          "row": 17,
-          "short": "Mild to moderate: psychological therapy is recommended, with cognitive behavioural therapy as the first-line option."
+          "row": 35,
+          "short": "Mild to moderate: psychological therapy, with cognitive behavioural therapy first."
         },
         {
-          "row": 19,
-          "short": "Moderate to severe: SSRIs are the first-line pharmacological option, recommended by 58% of guidelines."
+          "row": 36,
+          "short": "Moderate to severe: an SSRI is the first-line medicine in most guidelines."
+        },
+        {
+          "row": 18,
+          "short": "It may come from the GP, talking therapies or a specialist perinatal mental health team."
+        },
+        {
+          "row": 23,
+          "short": "Before an SSRI, weigh the risks and benefits for breastfeeding and the baby."
         },
         {
           "row": 21,
-          "short": "Paroxetine and sertraline are the safest SSRIs during breastfeeding."
+          "short": "Paroxetine and sertraline are the safest SSRIs in breastfeeding."
         },
+        {
+          "row": 20,
+          "short": "Many antidepressants are safe while breastfeeding, so ask how she is feeding."
+        }
+      ],
+      "more": [
         {
           "row": 22,
           "short": "Some guidelines do not recommend fluoxetine, due to the potential risk of accumulation in breast milk."
@@ -118,31 +173,48 @@
           "short": "Hospitalisation may be necessary if it is severe, does not respond to antidepressants, or in psychosis with suicidal ideation."
         },
         {
-          "row": 33,
-          "short": "Possible danger of imminent harm needs an emergency call or A&E."
-        }
-      ]
-    },
-    {
-      "h": "The emergency",
-      "bridge": "Postpartum psychosis must be treated as a medical emergency.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 27,
-          "short": "It can worsen rapidly and put the mother and baby at risk."
-        },
-        {
-          "row": 28,
-          "short": "Treatment is usually in hospital, ideally with the baby in a mother and baby unit."
-        },
-        {
           "row": 29,
           "short": "Risk is higher with bipolar disorder or schizophrenia, a family history of mental illness, or a previous episode."
         },
         {
-          "row": 30,
-          "short": "The person may not realise they are ill, so family or friends may have to act."
+          "row": 17,
+          "short": "Mild to moderate: psychological therapy is recommended, with cognitive behavioural therapy as the first-line option."
+        },
+        {
+          "row": 19,
+          "short": "Moderate to severe: SSRIs are the first-line pharmacological option, recommended by 58% of guidelines."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Nobody knows exactly. Lack of sleep, the stress of a new baby and hormone changes may all play a part."
+        },
+        {
+          "row": 5,
+          "short": "Past mental illness, hard life events and a premature or unwell baby raise the risk."
+        },
+        {
+          "row": 4,
+          "short": "In some women, hormone and cytokine changes after birth may set it off."
+        }
+      ]
+    },
+    {
+      "h": "Why does treating it matter?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "It can harm the relationship with the partner, and the child's behaviour, learning and attachment."
+        },
+        {
+          "row": 32,
+          "short": "It usually gets better with treatment, though it can last a long time."
         }
       ],
       "read_more": [
@@ -154,9 +226,20 @@
     }
   ],
   "remember": [
-    "The baby blues usually go away; low mood that continues or worsens needs help.",
     "Postpartum psychosis is a medical emergency.",
-    "Many antidepressants are safe to use while breastfeeding."
+    "Paroxetine and sertraline are the safest SSRIs in breastfeeding.",
+    "Symptoms can begin in pregnancy, not only after the birth."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      21
+    ],
+    [
+      8
+    ]
   ],
   "moves": [
     {
@@ -174,5 +257,6 @@
     {
       "t": "Preventing illness in a later pregnancy"
     }
-  ]
+  ],
+  "trim": true
 }

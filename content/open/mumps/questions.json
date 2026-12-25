@@ -7,7 +7,7 @@
    "id": "mumps-sba-orchitis",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When the testis is involved",
+   "story_step": "Is it more than swollen cheeks?",
    "stem": "A 21-year-old student has a painful, swollen right testis, which has come on gradually over two days. A week ago he had fever and swelling in front of both ears, and a saliva test confirmed mumps. The testis is tender and lies normally, and colour Doppler ultrasound shows increased blood flow. Urinalysis is normal.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -60,62 +60,58 @@
    "id": "mumps-sba-mening",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Looking after the patient",
-   "stem": "A 17-year-old girl was told four days ago that she had mumps. She now has a very bad headache, has vomited three times and wants the curtains closed. Her temperature is 38.7°C and she cannot touch her chin to her chest. Both cheeks are still swollen. She telephones her GP surgery for advice.",
-   "task": "What is the most appropriate advice?",
+   "story_step": "Is it more than swollen cheeks?",
+   "stem": "A 20-year-old student has had a fever and painful swelling of both cheeks for two days. She has not had the MMR vaccine, and two of her housemates have the same illness. Her GP makes a clinical diagnosis of mumps and sends an oral fluid sample. She is drinking well.",
+   "task": "What else should the GP do now?",
    "options": [
     {
-     "t": "Go to A&E immediately",
+     "t": "Report the case to health protection",
      "role": "key",
      "rows": [
-      21,
-      26
+      23
      ]
     },
     {
-     "t": "Attend an urgent GP appointment today",
+     "t": "Start oral aciclovir",
      "role": "elsewhere",
      "rows": [
-      20,
-      21
+      17
      ],
-     "why": "This suits mumps with abdominal, back or testicular pain; signs of meningitis need A&E."
+     "why": "Mumps has no specific antiviral treatment."
     },
     {
-     "t": "Rest at home with fluids and paracetamol",
+     "t": "Start co-amoxiclav",
      "role": "elsewhere",
      "rows": [
-      16,
-      21
+      17
      ],
-     "why": "This is enough for uncomplicated mumps only."
+     "why": "Mumps is viral and mostly settles by itself."
     },
     {
-     "t": "Send a saliva sample and wait for the result",
-     "role": "elsewhere",
-     "rows": [
-      15,
-      21
-     ],
-     "why": "This confirms mumps but would delay emergency care."
-    },
-    {
-     "t": "Come in for an MMR vaccine this week",
+     "t": "Give the MMR vaccine to treat her",
      "role": "elsewhere",
      "rows": [
       29,
-      21
+      17
      ],
-     "why": "The vaccine prevents mumps and has no part in treating this illness."
+     "why": "The vaccine helps to prevent mumps; it does not treat it."
+    },
+    {
+     "t": "Wait for the result before reporting",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Doctors must report suspected mumps; it is a notifiable disease."
     }
    ],
-   "idea": "Mumps with a very bad headache, vomiting, stiff neck or dislike of bright light needs A&E or 999."
+   "idea": "Mumps is a notifiable disease, so doctors must report it to the UK Health Security Agency."
   },
   {
    "id": "mumps-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "The swollen face",
+   "story_step": "What does it look like?",
    "stem": "A 19-year-old woman has had headache, fever and tiredness for three days. Today she woke with painful swelling in front of and below her left ear, and it hurts to chew. She had no childhood vaccinations. Two people in her hall of residence have had swollen faces. Her throat, teeth and ear canal look normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -171,7 +167,7 @@
    "id": "mumps-sba-test",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Confirming it",
+   "story_step": "How do you confirm it?",
    "stem": "A 24-year-old man has had painful swelling over both parotid glands for two days, with fever. He came to the UK last year and does not know which vaccines he has had. He is drinking well, and has no headache, abdominal pain or testicular pain. The GP suspects mumps.",
    "task": "Which test is most appropriate to confirm the diagnosis?",
    "options": [
@@ -224,7 +220,7 @@
    "id": "mumps-sba-epid",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When the testis is involved",
+   "story_step": "Is it more than swollen cheeks?",
    "stem": "A 23-year-old man has a swollen, tender left testis and epididymis. He had painful cheek swelling eight days ago and has never been vaccinated. A sexual health screen is negative and urine microscopy shows no white cells or bacteria.",
    "task": "Which finding on ultrasound would best fit mumps as the cause?",
    "options": [

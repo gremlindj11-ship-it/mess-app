@@ -2,16 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 16. **Agreed by two: 13.**
+- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 13.**
 - Checklist items: 16. **With an agreed statement: 10.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-tamsulosin-questions | 13 | 10 |
+| nhs-tamsulosin-questions | 15 | 10 |
 | mhra-alpha-blocker-ifis | 3 | 1 |
 | nhs-enlarged-prostate | 3 | 0 |
 | pmc11327489 | 1 | 0 |
 | pmc13467174 | 2 | 2 |
+| nhs-chronic-myeloid-leukaemia-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,4 +32,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Confused with | Oxybutynin and tolterodine | written, not agreed | 23 |
 | 14 | Often missed | Floppy iris syndrome in cataract surgery | agreed | 13, 14 |
 | 15 | Often missed | Angle-closure glaucoma | agreed | 15, 16 |
-| 16 | Why | Why it eases peeing | agreed | 2 |
+| 16 | Why | Why it eases peeing | agreed | 2, 24, 25, 26, 27 |

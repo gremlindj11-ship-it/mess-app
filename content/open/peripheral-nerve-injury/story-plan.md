@@ -1,15 +1,22 @@
 # Peripheral nerve injury: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** Damage to one nerve, graded by how much of it is broken.
-2. **The one idea.** If the outer sheath survives, axons can regrow; if the nerve is cut, it needs repair.
-3. **Shape.** Grades, arm nerves, leg nerves, dangers, tests and treatment.
-4. **Mixed up with.** L5 nerve root disease, stroke and compartment syndrome.
-5. **Often got wrong.** Trusting normal pulses or an early normal nerve test.
-6. **Arbitrary lists.** The main limb nerves by movement lost and area numb.
-7. **Pictures or tables.** A table of nerve, weakness and numb area would help.
-8. **Not told by the agreed rows.** Recovery times, timing of surgery, claw hand and birth injury.
-9. **Which teaching moves, and why?** Grades first, because the grade decides whether to wait or operate.
+**The question that runs through it:** Someone wakes with a wrist they can't lift, after sleeping with an arm over a chair. Which nerve? Asked first (predict), answered in step 2 (10) and asked again a week later (explain: 10, 8). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 5, 7, 8, 24, 26 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** The pattern tells you which nerve. The cause and the depth of damage tell you whether to wait or to operate.
+2. **The one idea.** The pattern tells you which nerve. The cause and the depth of damage tell you whether to wait or to operate. (10, 13, 4)
+3. **Shape.** Comparison. How badly is it hurt?; Which arm nerve is it?; Which leg nerve is it?; What must you not miss?; When do you test the nerve?; Repair, wait or splint?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** How long recovery takes; How long to wait before surgery on a closed injury; Claw hand and named hand tests; Brachial plexus injury at birth.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 3, 9, 11, 16, 20, 23, 26, 27, 28, 29, 30, 31, 32, 33, 34. "trim" drops them until they are agreed.
+
+**Added 24 and 25 Dec (student read, READ-25):** row 35 from plain-facts-M-to-Z-11 and row 36 from plain-facts-M-to-Z-12 (NHS back pain page, in place of a Cureus paper), both unchecked.
+**25 Dec:** lines moved off never-agreed Cureus rows onto their replacement rows, both unchecked (tools/swap_mz.py).

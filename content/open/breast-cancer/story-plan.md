@@ -1,15 +1,21 @@
 # Breast cancer: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A common cancer whose treatment depends on tissue type and receptors.
-2. **The one idea.** Confirm by triple assessment, then let the receptors guide the drugs used alongside surgery.
-3. **Shape.** Cause first: how it starts, risk, symptoms, tests, receptors, treatment, spread.
-4. **Mixed up with.** Fibroadenoma, cyst and abscess; eczema of the nipple; breast pain on its own.
-5. **Often got wrong.** Being reassured by no pain or no lump, trusting a benign biopsy that does not fit, and giving an aromatase inhibitor before the menopause.
-6. **Arbitrary lists.** Risk factors and secondary sites. Kept short, with the mechanism beside the hormonal ones.
-7. **Pictures or tables.** A small table of subtype, receptors and drug could help later.
-8. **Not told by the agreed rows.** Screening ages, breast cancer in men, reconstruction choice, emergencies in secondary disease.
-9. **Which teaching moves, and why?** Cause first, because receptors only make sense once the oestrogen link is clear; then a contrast between tamoxifen and aromatase inhibitors.
+**The question that runs through it:** A new breast lump does not hurt. Is that reassuring? Asked first (predict), answered in step 3 (19, 26) and asked again a week later (explain: 19, 21, 26). 
 
-**Statements not used:** 5, 6, 9, 12, 13, 28, 34, 38, 40, 41, 47, 50, 51 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** A suspicious breast change gets three checks: examination, imaging and biopsy. Surgery is usually the main treatment, and the receptors shape the medicines. (26, 30, 35)
+3. **Shape.** Mechanism. The steps are: 1. From the duct to the rest of the body; 2. What raises the risk; 3. Changes to notice; 4. Triple assessment; 5. What is driving this cancer?; 6. Treatment; 7. Side effects, spread and outlook.
+4. **Mixed up with.** No agreed row names one.
+5. **Often got wrong.** Row 19: a painless lump is not reassuring.
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Which ages are invited for NHS breast screening, and how often; Breast cancer in men; How to choose between types of breast reconstruction; Emergencies in secondary breast cancer, such as spinal cord compression; The exact ages and symptoms that qualify for urgent referral.
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** a nipple rash can look like eczema (18), and a cancer drug can weaken the heart (56).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** none. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

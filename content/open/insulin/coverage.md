@@ -2,27 +2,29 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 23. **Agreed by two: 13.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 13.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 9. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7503727 | 2 | 1 |
 | pmc12308096 | 7 | 3 |
-| nhs-insulin | 8 | 6 |
+| nhs-insulin | 11 | 6 |
 | gov-insulin-amyloidosis | 3 | 3 |
 | pmc10887081 | 1 | 0 |
 | gov-insulin-high-strength | 1 | 0 |
 | pmc13764195 | 1 | 0 |
+| nhs-low-blood-sugar-hypoglycaemia | 3 | 0 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | How insulin lowers glucose | agreed | 2 |
+| 1 | Mechanism | How insulin lowers glucose | agreed | 2, 30, 31 |
 | 2 | Mechanism | Insulin and potassium | written, not agreed | 4, 24 |
 | 3 | Types | Rapid, short, intermediate, long and mixed insulins | partly | 5, 6 |
 | 4 | Uses | Type 1, type 2 and gestational diabetes | agreed | 7 |
 | 5 | Uses | Basal-bolus and mixed regimens | written, not agreed | 8 |
-| 6 | Side effects | Hypoglycaemia | partly | 9 |
+| 6 | Side effects | Hypoglycaemia | partly | 9, 25, 26, 27, 28, 29 |
 | 7 | Side effects | Weight gain, oedema and skin problems | partly | 10, 11, 12 |
 | 8 | Cautions | Kidney failure and illness | partly | 14, 17 |
 | 9 | Cautions | Pregnancy and breastfeeding | partly | 15 |

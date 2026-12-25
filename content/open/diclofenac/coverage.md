@@ -2,23 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 21. **Agreed by two: 0.**
+- Statements written: 25. Checked by at least one checker: 21. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-diclofenac-about | 6 | 0 |
+| nhs-diclofenac-about | 9 | 0 |
 | pmc10888557 | 1 | 0 |
 | mhra-diclofenac | 8 | 0 |
 | mhra-nsaid-balance | 1 | 0 |
 | mhra-nsaid-pregnancy | 2 | 0 |
 | pmc13207202 | 2 | 0 |
 | pmc8256335 | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Class | What kind of medicine it is | written, not agreed | 2 |
-| 2 | Uses | What it is used for | written, not agreed | 2, 21 |
+| 1 | Class | What kind of medicine it is | written, not agreed | 2, 23, 24, 25, 26 |
+| 2 | Uses | What it is used for | written, not agreed | 2, 21, 23, 24, 25, 26 |
 | 3 | Mechanism | Cyclo-oxygenase and prostaglandins | written, not agreed | 3 |
 | 4 | Side effects | Common ones | written, not agreed | 4 |
 | 5 | Side effects | Stomach ulcers and bleeding | written, not agreed | 5, 13, 22 |

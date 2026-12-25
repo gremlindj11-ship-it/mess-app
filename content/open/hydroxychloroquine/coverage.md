@@ -2,18 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 24. **Agreed by two: 0.**
+- Statements written: 27. Checked by at least one checker: 24. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hydroxychloroquine-questions | 14 | 0 |
+| nhs-hydroxychloroquine-questions | 16 | 0 |
 | pmc13358801 | 5 | 0 |
 | mhra-hydroxychloroquine-macrolides | 5 | 0 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | A disease-modifying drug that calms the immune system | written, not agreed | 2 |
+| 1 | How it works | A disease-modifying drug that calms the immune system | written, not agreed | 2, 26, 27, 28 |
 | 2 | How it works | Slow start | written, not agreed | 6 |
 | 3 | When it is used | Rheumatoid arthritis, lupus and skin conditions | written, not agreed | 3, 4, 5 |
 | 4 | Side effects | Common side effects | written, not agreed | 7 |

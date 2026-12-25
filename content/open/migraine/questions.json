@@ -7,7 +7,7 @@
    "id": "migraine-sba-aura",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What it is mistaken for",
+   "story_step": "Is it really migraine?",
    "stem": "A 32-year-old woman describes four episodes in a year. Zigzag lines spread slowly across her vision, then tingling creeps from her right hand to her face as the lines fade. A throbbing headache follows. Each time she recovers fully. Neurological examination is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "migraine-sba-coc",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "When treatment causes trouble",
+   "story_step": "What can treatment do to them?",
    "stem": "A 27-year-old woman has migraine about once a month. Before most attacks she sees shimmering zigzags for 20 minutes. She takes several medicines. Her blood pressure is 118/72 mmHg, she does not smoke, and she is not pregnant.",
    "task": "Which of her medicines is contraindicated?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "migraine-sba-triptan",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating an attack",
+   "story_step": "How do you treat an attack?",
    "stem": "A 35-year-old man has migraine without aura about once a month. He takes a full dose of ibuprofen as soon as the pain starts, but still misses a day of work each time. He is well between attacks and has no heart disease. Blood pressure is 122/76 mmHg.",
    "task": "Which medicine is most appropriate to offer for his attacks?",
    "options": [
@@ -172,7 +172,7 @@
    "id": "migraine-sba-prevent",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Preventing attacks",
+   "story_step": "How do you prevent attacks?",
    "stem": "A 30-year-old woman has six disabling migraines a month despite naproxen and a triptan taken early. She has no other illnesses. She and her partner hope to have a baby in the next year, so she is not using contraception. A pregnancy test today is negative.",
    "task": "Which medicine is most appropriate to start for prevention?",
    "options": [
@@ -227,61 +227,58 @@
    "id": "migraine-sba-moh",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When treatment causes trouble",
-   "stem": "A 41-year-old woman has had migraine for years. For five months she has had a headache on most days and has taken sumatriptan on about 20 days a month. She takes no opioids. Neurological examination is normal and there are no red flags.",
-   "task": "What is the most appropriate management?",
+   "story_step": "What can treatment do to them?",
+   "stem": "A 31-year-old woman who is 32 weeks pregnant has one of her usual migraine attacks, with a throbbing one-sided headache, nausea and light sensitivity. Her blood pressure is 112/70 mmHg, her urine dipstick is normal and there are no neurological signs.",
+   "task": "Which medicine is most appropriate to offer first?",
    "options": [
     {
-     "t": "Stop sumatriptan abruptly",
+     "t": "Paracetamol",
      "role": "key",
      "rows": [
-      47,
-      46
+      44
      ]
     },
     {
-     "t": "Reduce sumatriptan slowly",
+     "t": "Ibuprofen",
      "role": "elsewhere",
      "rows": [
-      47
+      44
      ],
-     "why": "Slow withdrawal is preferred for opioids; for other medicines abrupt withdrawal is preferred."
+     "why": "NSAIDs can be used only in the second trimester."
     },
     {
-     "t": "Swap sumatriptan for codeine",
-     "role": "do not",
+     "t": "Codeine",
+     "role": "elsewhere",
      "rows": [
       36,
-      47
+      44
      ],
-     "why": "Opioids should be avoided in migraine, and the overused medicine needs to be withdrawn."
+     "why": "Opioids should be avoided for migraine attacks."
     },
     {
-     "t": "Try a different triptan",
+     "t": "Ergotamine",
      "role": "elsewhere",
      "rows": [
-      34,
-      47
+      36
      ],
-     "why": "This may help when one triptan does not work in an attack; here the problem is overuse."
+     "why": "Ergot medicines should be avoided for migraine attacks."
     },
     {
-     "t": "Arrange an MRI of the brain",
+     "t": "Topiramate",
      "role": "elsewhere",
      "rows": [
-      25,
-      47
+      41
      ],
-     "why": "Neuroimaging is for suspected secondary causes with red flags, and she has none."
+     "why": "This prevents attacks and should not be used for migraine in pregnancy."
     }
    ],
-   "idea": "Medication-overuse headache needs withdrawal of the overused medicine, preferably abruptly except for opioids."
+   "idea": "In pregnancy, paracetamol is the first-line medicine for acute migraine; NSAIDs can be used only in the second trimester."
   },
   {
    "id": "migraine-sba-scan",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "Is it really migraine?",
    "stem": "A 24-year-old man has had one-sided throbbing headaches every few weeks since he was 15. They last most of a day, with nausea and dislike of light, and are worse on climbing stairs. His mother has the same. Examination, including the optic discs, is normal.",
    "task": "What is needed to make the diagnosis?",
    "options": [

@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 17. **Agreed by two: 14.**
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 14.**
 - Checklist items: 19. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9746873 | 14 | 5 |
+| pmc9746873 | 15 | 5 |
 | nhs-liver-cancer-causes | 4 | 4 |
-| nhs-liver-cancer-symptoms | 5 | 3 |
+| nhs-liver-cancer-symptoms | 6 | 3 |
 | nhs-liver-cancer-tests | 1 | 0 |
 | nhs-liver-cancer-treatment | 4 | 2 |
 
@@ -20,12 +20,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Pathophysiology | From inflammation and cirrhosis to cancer | agreed | 4 |
 | 4 | Risk factors | Cirrhosis, hepatitis and other conditions | agreed | 6 |
 | 5 | Risk factors | Lifestyle, chemicals and family history | agreed | 7, 8 |
-| 6 | Presentation | Few early symptoms | agreed | 10, 15 |
+| 6 | Presentation | Few early symptoms | agreed | 10, 15, 31 |
 | 7 | Presentation | Jaundice, weight loss and a mass | agreed | 11, 12 |
 | 8 | Confused with | Secondary cancer in the liver | agreed | 13, 23 |
 | 9 | Confused with | Other causes of jaundice and weight loss | agreed | 11, 14 |
 | 10 | Often missed | Cancer without cirrhosis | written, not agreed | 9, 18 |
-| 11 | Investigations | Surveillance in people at high risk | written, not agreed | 16, 17, 18, 19 |
+| 11 | Investigations | Surveillance in people at high risk | written, not agreed | 16, 17, 18, 19, 30 |
 | 12 | Investigations | Contrast CT and MRI | written, not agreed | 20 |
 | 13 | Investigations | Biopsy | agreed | 21, 22 |
 | 14 | Management | Resection, transplant and ablation | agreed | 24, 25, 26 |

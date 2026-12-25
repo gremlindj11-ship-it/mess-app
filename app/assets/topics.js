@@ -76,7 +76,7 @@ SIADH||Endocrine, diabetes and metabolic|Hyponatraemia,Lung cancer|
 Stroke|CVA,ischaemic stroke,haemorrhagic stroke|Neurosciences|Atrial fibrillation,Transient ischaemic attack,Hypertension|Aspirin,Clopidogrel,Alteplase
 Transient ischaemic attack|TIA|Neurosciences|Stroke,Atrial fibrillation|Aspirin,Clopidogrel
 Subarachnoid haemorrhage|SAH,thunderclap|Neurosciences|Hypertension|Nimodipine
-Subdural haematoma|subdural,extradural|Neurosciences|Stroke,Dementia|
+Subdural haematoma|subdural|Neurosciences|Stroke,Dementia|
 Meningitis|meningococcal|Infection|Sepsis,Subarachnoid haemorrhage|Ceftriaxone,Aciclovir
 Migraine||Neurosciences|Subarachnoid haemorrhage|Sumatriptan,Propranolol
 Epilepsy|seizure,status epilepticus|Neurosciences|Febrile seizure|Levetiracetam,Lamotrigine,Sodium valproate,Lorazepam
@@ -88,7 +88,7 @@ Guillain-Barre syndrome|GBS,Guillain Barre|Neurosciences||
 Spinal cord compression|cauda equina|Neurosciences|Prostate cancer,Back pain|Dexamethasone
 Dementia|Alzheimer's,vascular dementia,Lewy body|Medicine of the older adult|Delirium,Parkinson's disease|Donepezil
 Delirium|acute confusion|Medicine of the older adult|Dementia,Urinary tract infection,Pneumonia|
-Falls|frailty|Medicine of the older adult|Osteoporosis,Hip fracture|
+Falls||Medicine of the older adult|Osteoporosis,Hip fracture|
 Osteoporosis||Musculoskeletal|Hip fracture,Falls|Alendronic acid
 Hip fracture|neck of femur,NOF|Musculoskeletal|Falls,Osteoporosis|
 Back pain|sciatica|Musculoskeletal|Spinal cord compression|
@@ -276,7 +276,7 @@ Mastoiditis|acute mastoiditis,mastoid infection|Ear, nose and throat|Otitis medi
 Cholesteatoma||Ear, nose and throat|Otitis media,Mastoiditis,Otitis externa,Bell's palsy,Meningitis|
 Labyrinthitis|vestibular neuritis,inner ear infection|Ear, nose and throat|Vertigo,Meniere's disease,Stroke,Acoustic neuroma|
 Head and neck cancer|mouth cancer,oral cancer,throat cancer,laryngeal cancer,nasopharyngeal cancer|Cancer|Lung cancer,Oesophageal cancer,Lymphoma,Thyroid cancer|
-Thyroid cancer|papillary thyroid cancer,medullary thyroid cancer,anaplastic thyroid cancer,thyroid nodule|Cancer|Hypothyroidism,Hyperthyroidism,Phaeochromocytoma,Head and neck cancer,Lymphoma|Levothyroxine
+Thyroid cancer|papillary thyroid cancer,medullary thyroid cancer,anaplastic thyroid cancer|Cancer|Hypothyroidism,Hyperthyroidism,Phaeochromocytoma,Head and neck cancer,Lymphoma|Levothyroxine
 Hypopituitarism|pituitary failure,pituitary insufficiency,panhypopituitarism,Sheehan's syndrome,pituitary apoplexy|Endocrine, diabetes and metabolic|Addison's disease,Hypothyroidism,Prolactinoma,Diabetes insipidus,Brain tumours,Hyponatraemia,Postpartum haemorrhage|Hydrocortisone,Levothyroxine
 Prolactinoma|prolactin-secreting pituitary adenoma,hyperprolactinaemia,pituitary adenoma|Endocrine, diabetes and metabolic|Hypopituitarism,Acromegaly,Hypothyroidism,Brain tumours|
 Diabetes insipidus|arginine vasopressin deficiency,arginine vasopressin resistance,AVP deficiency,AVP resistance,AVP-D,AVP-R,cranial diabetes insipidus,nephrogenic diabetes insipidus|Endocrine, diabetes and metabolic|Hypopituitarism,Diabetes type 1,Diabetes type 2,Hypercalcaemia,Hyponatraemia,Bipolar disorder|Lithium
@@ -386,7 +386,34 @@ Schizoaffective disorder|schizoaffective psychosis,schizoaffective disorder bipo
 Malnutrition|undernutrition,protein-energy malnutrition,protein-energy undernutrition|Gastrointestinal (GI)|Refeeding syndrome,Eating disorders,Inflammatory bowel disease,Coeliac disease,Faltering growth,Pressure ulcers,Falls,Dementia,B12 deficiency,Iron deficiency anaemia,Alcohol misuse,Obesity|Thiamine
 Food allergy|food allergies,IgE-mediated food allergy,peanut allergy,nut allergy|Acute and emergency|Anaphylaxis,Urticaria,Eczema,Asthma,Cow's milk allergy,Coeliac disease,Irritable bowel syndrome,Malnutrition|Adrenaline,Cetirizine
 Delusional disorder|persistent delusional disorder,delusional jealousy,Othello syndrome,erotomania,de Clerambault's syndrome,delusional parasitosis,delusional infestation|Mental health|Schizophrenia,Schizoaffective disorder,Depression,Bipolar disorder,Dementia,Delirium,Parkinson's disease,Obsessive-compulsive disorder|Olanzapine,Clozapine
-Obesity|severe obesity,morbid obesity|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Sleep apnoea,Fatty liver disease,Osteoarthritis,Polycystic ovary syndrome,Hypothyroidism,Cushing's syndrome,Eating disorders,Hyperlipidaemia|Metformin,Olanzapine`;
+Obesity|severe obesity,morbid obesity|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Sleep apnoea,Fatty liver disease,Osteoarthritis,Polycystic ovary syndrome,Hypothyroidism,Cushing's syndrome,Eating disorders,Hyperlipidaemia|Metformin,Olanzapine
+Abnormal blood film|blood film,peripheral smear|Clinical haematology|Anaemia,Leukaemia,Sickle cell disease,Malaria,Immune thrombocytopenia|
+Acid-base abnormality|acid-base,metabolic acidosis,metabolic alkalosis,respiratory acidosis,respiratory alkalosis,anion gap|Acute and emergency|Diabetic ketoacidosis,Sepsis,Acute kidney injury,Respiratory failure,Shock|
+Acute limb ischaemia|acutely ischaemic limb,six Ps|Surgery|Peripheral arterial disease,Atrial fibrillation,Compartment syndrome|
+Adverse drug effects|adverse drug reaction,ADR|Acute and emergency|Anaphylaxis,Overdose,Acute kidney injury,Falls|
+Airway compromise and management|airway obstruction,airway management|Acute and emergency|Anaphylaxis,Cardiac arrest,Epiglottitis,Croup|
+Asthma-COPD overlap|ACO,ACOS|Respiratory|Asthma,COPD,Bronchiectasis|
+Autonomic neuropathy|dysautonomia,autonomic dysfunction|Neurosciences|Diabetes type 1,Diabetes type 2,Peripheral neuropathy,Parkinson's disease,Syncope|
+Bronchopulmonary dysplasia|chronic lung disease of prematurity|Child health|Bronchiolitis,Pulmonary hypertension|
+Complications of fractures|fracture complications,non-union,malunion,fat embolism|Musculoskeletal|Fractures,Compartment syndrome,Hip fracture,Pulmonary embolism|
+Extradural haemorrhage|EDH,extradural haematoma,epidural haematoma,extradural|Neurosciences|Subdural haematoma,Subarachnoid haemorrhage,Raised intracranial pressure|
+Fractures|fracture,broken bone,open fracture|Musculoskeletal|Hip fracture,Osteoporosis,Compartment syndrome,Complications of fractures|
+Frailty and sarcopenia|frailty,sarcopenia|Medicine of the older adult|Falls,Osteoporosis,Delirium,Dementia|
+Hyperthermia and heat stroke|heat stroke,heat exhaustion,hyperthermia|Acute and emergency|Shock,Acute kidney injury,Rhabdomyolysis|
+Incidental finding|incidentaloma,incidental findings|Cancer|Thyroid nodules,Lung cancer,Kidney cancer|
+Medically unexplained symptoms|MUS,persistent physical symptoms|Mental health|Somatic symptom disorder,Irritable bowel syndrome,Chronic fatigue syndrome,Fibromyalgia|
+Metastatic cancer|metastases,secondary cancer,metastatic disease|Cancer|Breast cancer,Lung cancer,Prostate cancer,Colorectal cancer,Spinal cord compression|
+Myeloproliferative disorders|MPN,myeloproliferative neoplasm,essential thrombocythaemia,myelofibrosis|Clinical haematology|Polycythaemia vera,Leukaemia,Deep vein thrombosis|
+Non-accidental injury|physical abuse,abusive head trauma|Child health|Fractures,Subdural haematoma,Burns|
+Opioid use disorder and withdrawal|opioid use disorder,opioid withdrawal,opioid dependence|Mental health|Overdose,Hepatitis,HIV,Alcohol misuse|
+Papilloedema|optic disc swelling,swollen optic disc|Ophthalmology|Raised intracranial pressure,Idiopathic intracranial hypertension|
+Raised intracranial pressure|raised ICP,intracranial hypertension|Neurosciences|Papilloedema,Idiopathic intracranial hypertension,Subdural haematoma,Extradural haemorrhage|
+Skin signs of systemic disease|cutaneous signs|Dermatology|Systemic lupus erythematosus,Sarcoidosis,Inflammatory bowel disease,Diabetes type 2|
+Somatic symptom disorder|somatisation,somatoform disorder|Mental health|Medically unexplained symptoms,Anxiety,Depression|
+Surgical site infection|SSI,wound infection|Surgery|Cellulitis,Sepsis|
+Thyroid nodules|thyroid nodule,thyroid lump|Endocrine, diabetes and metabolic|Thyroid cancer,Hyperthyroidism,Hypothyroidism|
+Transplantation|organ transplant,transplant rejection,kidney transplant,graft versus host disease|Renal and urology|Chronic kidney disease,Cirrhosis,Leukaemia|
+Visual field defects|hemianopia,bitemporal hemianopia,scotoma,visual field loss|Ophthalmology|Stroke,Retinal detachment|`;
 const DRUG_RAW = `Apixaban|Eliquis|DOAC
 Warfarin||Anticoagulant
 Enoxaparin|LMWH|Anticoagulant
@@ -513,7 +540,7 @@ Consent|informed consent,Montgomery,material risk|Law and ethics|Appendicitis,Hi
 Children and consent|Gillick,Fraser,parental responsibility|Law and ethics|Chlamydia,Self-harm,Eating disorders||Children Act 1989|https://www.legislation.gov.uk/ukpga/1989/41/contents|England and Wales|
 Confidentiality|breaking confidentiality,Caldicott|Law and ethics|HIV,Chlamydia,Gonorrhoea,Epilepsy,Tuberculosis||Confidentiality: good practice in handling patient information (GMC)|https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality|UK|disclosure
 Mental Health Act|sectioning,section 2,section 3,section 5(2),MHA|Law and ethics|Schizophrenia,Bipolar disorder,Depression,Eating disorders,Self-harm,Delirium||Code of practice: Mental Health Act 1983|https://www.gov.uk/government/publications/code-of-practice-mental-health-act-1983|UK|
-Safeguarding children|child protection,non-accidental injury,NAI,child abuse|Law and ethics|Newborn baby check,Self-harm,Eating disorders||Working together to safeguard children|https://www.gov.uk/government/publications/working-together-to-safeguard-children--2|England|
+Safeguarding children|child protection,child abuse|Law and ethics|Newborn baby check,Self-harm,Eating disorders||Working together to safeguard children|https://www.gov.uk/government/publications/working-together-to-safeguard-children--2|England|
 Safeguarding adults|elder abuse,self-neglect,domestic abuse|Law and ethics|Dementia,Falls,Hip fracture,Alcohol misuse|||||
 FGM|female genital mutilation|Law and ethics|||Mandatory reporting of female genital mutilation|https://www.gov.uk/government/publications/mandatory-reporting-of-female-genital-mutilation-procedural-information|England and Wales|mandatory reporting
 Duty of candour|raising concerns,whistleblowing,incident reporting,Datix|Law and ethics|Anaphylaxis||Openness and honesty when things go wrong: the professional duty of candour (GMC and NMC)|https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong|UK|

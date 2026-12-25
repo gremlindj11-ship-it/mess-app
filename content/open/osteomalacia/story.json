@@ -5,143 +5,180 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers defective mineralisation, vitamin D and calcium, risk groups, bone pain and weak muscles, blood tests, Looser's zones, osteoporosis as a mimic, treatment, prevention and low-phosphate causes.",
   "not_covered": "The gaps list vitamin D doses, blood level cut-offs and specialist treatment of low-phosphate forms.",
-  "idea": "In osteomalacia, too little vitamin D or calcium leaves new bone unmineralised, causing bone pain and weak muscles; vitamin D and calcium are replaced.",
+  "idea": "New bone is laid down but never hardens, usually because vitamin D or calcium is short. The bones ache, and the wrong treatment can do real harm.",
   "idea_rows": [
     2,
-    3,
     10,
-    11,
-    22
+    18
   ],
+  "predict": {
+    "q": "An older person with aching bones has a low bone density on the scan. Does that prove osteoporosis?",
+    "opts": [
+      "No, it is low in osteomalacia too",
+      "Yes, that is what the scan is for",
+      "Yes, if they have had a fracture"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Bone density is low in osteomalacia as well, at values similar to osteoporosis. Calling it osteoporosis can lead to antiresorptive drugs, with catastrophic consequences for the bone.",
+    "rows": [
+      19,
+      18
+    ]
+  },
+  "explain": {
+    "q": "How do you tell osteomalacia from osteoporosis, and why does it matter?",
+    "check": [
+      "Bone density is low in both, so a scan won't separate them",
+      "Send calcium, phosphate, alkaline phosphatase, vitamin D and PTH",
+      "Antiresorptive drugs can do catastrophic harm in osteomalacia"
+    ],
+    "rows": [
+      19,
+      14,
+      18
+    ]
+  },
   "steps": [
     {
-      "h": "Bone that does not mineralise",
-      "bridge": "Osteomalacia is defective mineralisation of newly formed bone matrix, called osteoid.",
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Pain in the back, shoulders, ribs, pelvis or legs."
+        },
+        {
+          "row": 11,
+          "short": "Trouble climbing stairs or getting out of a chair, because the muscles are weak."
+        },
+        {
+          "row": 12,
+          "short": "Fractures after little or nothing."
+        },
+        {
+          "row": 13,
+          "short": "Tingling, cramps or twitching."
+        },
+        {
+          "row": 20,
+          "short": "It can look like polymyalgia rheumatica or an inflammatory myopathy."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Calcium, phosphate and alkaline phosphatase, with vitamin D and PTH."
+        },
+        {
+          "row": 21,
+          "short": "Alkaline phosphatase is high, and phosphate is low."
+        },
+        {
+          "row": 15,
+          "short": "Looser's zones on X-ray are the most typical late sign, for example in the pubic rami or ribs."
+        },
+        {
+          "row": 16,
+          "short": "Early on, imaging can't tell it from osteoporosis."
+        },
+        {
+          "row": 19,
+          "short": "A bone density scan is of limited use. It is low in both."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "In the pre-osteomalacia phase, secondary hyperparathyroidism already exists and alkaline phosphatase is beginning to rise."
+        },
+        {
+          "row": 17,
+          "short": "The diagnostic gold standard for osteomalacia is microscopy of a bone biopsy without decalcification, which is not routinely available."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Replace vitamin D and calcium."
+        },
+        {
+          "row": 23,
+          "short": "If another condition is behind it, treat that too."
+        },
+        {
+          "row": 18,
+          "short": "Don't mistake it for osteoporosis: antiresorptive drugs can do catastrophic harm."
+        },
+        {
+          "row": 24,
+          "short": "A low calcium must be treated before denosumab."
+        },
+        {
+          "row": 25,
+          "short": "Treat low vitamin D before any injected osteoporosis drug, and alongside tablets."
+        }
+      ]
+    },
+    {
+      "h": "Why does the bone stay soft?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "Weak, soft bones are called rickets in children and osteomalacia in adults."
+          "row": 2,
+          "short": "New bone is made, but the mineral doesn't go in."
         },
         {
           "row": 4,
-          "short": "Calcium deficiency comes from low intake, vitamin D deficiency or both."
+          "short": "In the dietary kind, the body is short of calcium: too little eaten, too little vitamin D, or both."
         },
+        {
+          "row": 3,
+          "short": "In children the same problem is called rickets."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Covering clothing, dark skin and a low calcium intake can add up."
+        },
+        {
+          "row": 8,
+          "short": "Older age, severe obesity, coeliac disease, stomach or bowel surgery, kidney disease and long-term epilepsy drugs."
+        },
+        {
+          "row": 26,
+          "short": "Diuretics, steroids and some other drugs, usually by lowering phosphate."
+        },
+        {
+          "row": 27,
+          "short": "Rarely, a tumour makes the kidneys lose phosphate."
+        }
+      ],
+      "more": [
         {
           "row": 5,
           "short": "Active vitamin D favours the absorption of calcium in the intestine."
         },
         {
-          "row": 6,
-          "short": "In the pre-osteomalacia phase, secondary hyperparathyroidism already exists and alkaline phosphatase is beginning to rise."
-        }
-      ]
-    },
-    {
-      "h": "Where vitamin D and calcium run short",
-      "bridge": "Osteomalacia can come from too little sun or calcium, from illness or from drugs.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 7,
-          "short": "Low calcium intake, clothing with ample coverage and dark skin may combine."
-        },
-        {
-          "row": 8,
-          "short": "Advanced age, morbid obesity, malabsorption, chronic kidney disease and chronic anticonvulsant use can cause it."
-        },
-        {
-          "row": 26,
-          "short": "Diuretics and corticosteroids can cause it, generally through a low phosphate."
-        },
-        {
-          "row": 27,
-          "short": "Rarely, a tumour makes the kidneys lose phosphate."
+          "row": 9,
+          "short": "Enough vitamin D and calcium can prevent it; take a vitamin D supplement, especially if over 65, pregnant or breastfeeding."
         },
         {
           "row": 28,
           "short": "X-linked hypophosphataemia is the most relevant hereditary cause and appears in childhood."
-        }
-      ]
-    },
-    {
-      "h": "Pain, weakness and fractures",
-      "bridge": "Osteomalacia can cause bone pain, weak muscles and fractures.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 10,
-          "short": "Pain can be in the back, shoulders, ribs, pelvis or legs."
-        },
-        {
-          "row": 11,
-          "short": "Weak muscles make it hard to climb stairs or rise from a chair."
-        },
-        {
-          "row": 12,
-          "short": "Fractures are more frequent or follow a minor accident, especially at the hips, lower back and feet."
-        },
-        {
-          "row": 13,
-          "short": "Symptoms include tingling, cramping or twitching of muscles."
-        },
-        {
-          "row": 20,
-          "short": "The pain may resemble polymyalgia rheumatica or inflammatory myopathy."
-        }
-      ]
-    },
-    {
-      "h": "Bloods first, then X-ray",
-      "bridge": "A blood and urine study is essential in suspected osteomalacia.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 14,
-          "short": "Measure calcium, phosphate, alkaline phosphatase, vitamin D and PTH."
-        },
-        {
-          "row": 15,
-          "short": "Looser's zones, linear lucencies in the cortex, are the most characteristic finding of advanced disease."
-        },
-        {
-          "row": 16,
-          "short": "Early imaging is usually non-specific and hard to tell from osteoporosis."
-        },
-        {
-          "row": 18,
-          "short": "Osteopenia and fragility fractures sometimes lead to a wrong diagnosis of osteoporosis."
-        },
-        {
-          "row": 21,
-          "short": "Unlike spondyloarthritis, osteomalacia has generalised pain and extremely frequent muscle weakness; alkaline phosphatase is elevated and phosphate low."
-        }
-      ]
-    },
-    {
-      "h": "Replace, treat the cause, prevent",
-      "bridge": "Osteomalacia is usually caused by low vitamin D and calcium, so these are replaced.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 22,
-          "short": "Treatment for rickets includes vitamin D and calcium supplements and a balanced diet."
-        },
-        {
-          "row": 23,
-          "short": "When another condition is the cause, treating that condition will help."
-        },
-        {
-          "row": 25,
-          "short": "Vitamin D deficiency should be treated before parenteral anti-osteoporosis drugs start."
-        },
-        {
-          "row": 24,
-          "short": "Low calcium from vitamin D deficiency must be treated before denosumab."
-        },
-        {
-          "row": 9,
-          "short": "Enough vitamin D and calcium can prevent it; take a vitamin D supplement, especially if over 65, pregnant or breastfeeding."
         }
       ],
       "read_more": [
@@ -153,9 +190,20 @@
     }
   ],
   "remember": [
-    "Osteomalacia is unmineralised bone in adults; rickets is the name in children.",
-    "Bone pain with weak muscles and a raised alkaline phosphatase suggests osteomalacia.",
-    "In osteomalacia, antiresorptive drugs can do serious harm, so vitamin D deficiency is treated first."
+    "Osteomalacia mistaken for osteoporosis can be made far worse by antiresorptive drugs.",
+    "A bone density scan can't tell the two apart.",
+    "Looser's zones are the most typical X-ray sign of advanced disease."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      15
+    ]
   ],
   "moves": [
     {
@@ -172,6 +220,10 @@
     },
     {
       "t": "Specialist treatment of low-phosphate forms"
+    },
+    {
+      "t": "When a low calcium is an emergency"
     }
-  ]
+  ],
+  "trim": true
 }

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 13.**
+- Statements written: 34. Checked by at least one checker: 31. **Agreed by two: 13.**
 - Checklist items: 20. **With an agreed statement: 10.** Partly: 1. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10217501 | 19 | 10 |
-| nhs-conjunctivitis | 8 | 1 |
+| nhs-conjunctivitis | 11 | 1 |
 | nhs-chloramphenicol-about | 1 | 0 |
 | pmc10057170 | 2 | 2 |
 | gov-dsu-ceftriaxone-calcium | 1 | 0 |
@@ -21,11 +21,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Presentation | Bacterial features | written, not agreed | 5 |
 | 5 | Presentation | Viral features | agreed | 8 |
 | 6 | Presentation | Allergic features | agreed | 9 |
-| 7 | Red flags | Pain, light sensitivity and changed vision | partly | 11, 13 |
+| 7 | Red flags | Pain, light sensitivity and changed vision | partly | 11, 13, 33 |
 | 8 | Red flags | Contact lens wearers | written, not agreed | 15, 16 |
-| 9 | Red flags | Babies in the first month | written, not agreed | 17, 18, 19 |
+| 9 | Red flags | Babies in the first month | written, not agreed | 17, 18, 19, 34 |
 | 10 | Investigations | When tests are needed | agreed | 14 |
-| 11 | Management | Self-care and hygiene | written, not agreed | 16, 21, 22 |
+| 11 | Management | Self-care and hygiene | written, not agreed | 16, 21, 22, 35 |
 | 12 | Management | Bacterial conjunctivitis | agreed | 23, 24, 25 |
 | 13 | Management | Viral conjunctivitis | agreed | 26, 27 |
 | 14 | Management | Allergic conjunctivitis | agreed | 28 |

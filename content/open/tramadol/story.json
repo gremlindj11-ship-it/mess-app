@@ -5,103 +5,170 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how tramadol works on opioid receptors and on serotonin, its uses, seizures and low sodium, its interactions with warfarin and other medicines, and how to stop.",
   "not_covered": "The gaps list doses and the enzyme that activates tramadol.",
-  "idea": "Tramadol is an opioid that also raises serotonin and noradrenaline signalling, which explains its unusual interactions.",
+  "idea": "Tramadol is a strong opioid, and it clashes with more medicines than you'd guess. So check the drug chart before you prescribe it.",
   "idea_rows": [
-    3,
-    15
+    2,
+    14,
+    15,
+    16
   ],
+  "predict": {
+    "q": "Someone on warfarin starts tramadol for pain. What might you need to check more often?",
+    "opts": [
+      "Their INR",
+      "Their potassium",
+      "Their white cell count"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Tramadol with warfarin can raise the INR, with a risk of life-threatening bleeding. Consider extra INR monitoring when it is started.",
+    "rows": [
+      12,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Which medicines make tramadol dangerous, and how?",
+    "check": [
+      "Warfarin: a raised INR and bleeding",
+      "MAOIs, MDMA or cocaine: confusion, or serotonin syndrome",
+      "Benzodiazepines: sedation and slow breathing"
+    ],
+    "rows": [
+      12,
+      14,
+      15,
+      17
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Tramadol is an opioid with a second action.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "Tramadol is a weak µ-opioid agonist and a modest noradrenaline and serotonin reuptake inhibitor."
+          "row": 26,
+          "short": "It pulls only weakly on the mu receptor, and also stops serotonin and noradrenaline being taken back up."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Tramadol is used for moderate to severe pain.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
+          "row": 2,
+          "short": "Moderate to severe pain."
+        },
+        {
           "row": 19,
-          "short": "It can be taken with paracetamol, or with ibuprofen if ibuprofen suits the patient."
+          "short": "It can be taken with paracetamol, or with ibuprofen if ibuprofen suits them."
+        },
+        {
+          "row": 11,
+          "short": "Slow-release tablets: do not crush or chew them. That can release the whole dose at once."
+        },
+        {
+          "row": 10,
+          "short": "In advanced kidney disease, one review suggests avoiding it."
+        },
+        {
+          "row": 9,
+          "short": "It may not suit people with a seizure disorder, a head injury, breathing problems or an addiction."
+        }
+      ]
+    },
+    {
+      "h": "What must it not meet?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Warfarin: the INR can rise, with life-threatening bleeding."
+        },
+        {
+          "row": 13,
+          "short": "So consider extra INR checks when it starts."
+        },
+        {
+          "row": 14,
+          "short": "MAOIs should not be taken with it: anxiety, confusion and hallucinations can follow."
+        },
+        {
+          "row": 15,
+          "short": "MDMA, cocaine, amphetamines or LSD can bring on serotonin syndrome."
+        },
+        {
+          "row": 17,
+          "short": "Benzodiazepines add to the sedation and the slow breathing, and the two together can kill."
+        },
+        {
+          "row": 25,
+          "short": "SSRIs and tricyclics can trigger serotonin syndrome too."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Medicines containing codeine should not be taken with it, because side effects are more likely."
+        },
+        {
+          "row": 18,
+          "short": "Carbamazepine, buprenorphine, ondansetron and rifampicin may weaken or shorten the effect of tramadol."
         },
         {
           "row": 24,
           "short": "Ibuprofen may not be suitable for people with a stomach ulcer, a heart, liver or kidney condition, or who are pregnant or trying to get pregnant."
-        },
-        {
-          "row": 16,
-          "short": "Medicines containing codeine should not be taken with it, because side effects are more likely."
         }
       ]
     },
     {
-      "h": "Side effects",
-      "bridge": "Common side effects of tramadol include headache, sleepiness, nausea, constipation and sweating.",
+      "h": "What goes wrong?",
+      "section": "Complications",
       "pts": [
-        {
-          "row": 6,
-          "short": "Less common, serious side effects include seizures, hallucinations, confusion and shallow breathing."
-        },
         {
           "row": 7,
-          "short": "It may cause or worsen hyponatraemia."
+          "short": "Low sodium. Watch it closely in older adults when it starts or the dose changes."
+        },
+        {
+          "row": 6,
+          "short": "Seizures, hallucinations, confusion, trouble passing urine and shallow breathing are less common, but serious."
+        },
+        {
+          "row": 5,
+          "short": "Sleepiness, dizziness, nausea, constipation and headache are common."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Tramadol is a non-selective opioid that activates mu, delta and kappa receptors."
+        },
+        {
+          "row": 8,
+          "short": "In Asian people with diabetes, tramadol was linked with more hypoglycaemia."
         }
       ]
     },
     {
-      "h": "Cautions and interactions",
-      "bridge": "Tramadol has several important interactions.",
+      "h": "How do you stop it?",
+      "section": "Management",
       "pts": [
         {
-          "row": 12,
-          "short": "With warfarin, it can raise the INR, with a risk of life-threatening bleeding."
-        },
-        {
-          "row": 14,
-          "short": "It should not be taken with monoamine oxidase inhibitors."
-        },
-        {
-          "row": 15,
-          "short": "It can cause serotonin syndrome with MDMA, cocaine, amphetamines or LSD."
-        },
-        {
-          "row": 25,
-          "short": "Serotonin syndrome can be triggered by drugs such as tramadol, SSRIs and tricyclic antidepressants."
-        },
-        {
-          "row": 9,
-          "short": "It may not be suitable for people with a seizure disorder, a head injury or breathing difficulties."
-        },
-        {
-          "row": 11,
-          "short": "Slow-release forms should not be crushed or chewed, because the whole dose may enter the body at once."
-        }
-      ]
-    },
-    {
-      "h": "Monitoring and stopping",
-      "bridge": "When tramadol is started, some patients need extra blood tests.",
-      "pts": [
-        {
-          "row": 13,
-          "short": "Consider extra INR monitoring in a patient taking warfarin."
+          "row": 21,
+          "short": "Usually bring the dose down gradually, to prevent withdrawal."
         },
         {
           "row": 20,
-          "short": "Suddenly stopping tramadol after taking it for a long time can cause withdrawal symptoms, which may include agitation, shaking and sweating."
+          "short": "Sudden withdrawal can bring agitation, shaking and sweating."
         },
         {
-          "row": 21,
-          "short": "The dose is usually reduced gradually."
+          "row": 22,
+          "short": "Over time they may need more for the same relief, and addiction is possible."
         },
         {
           "row": 23,
-          "short": "Some people become more sensitive to pain with long-term use."
+          "short": "If long use makes pain feel worse, reduce it gradually."
         }
       ],
       "read_more": [
@@ -110,17 +177,64 @@
           "url": "https://www.nhs.uk/medicines/tramadol/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Swollen lips, mouth, throat or tongue, struggling to breathe or swallow, turning blue, grey or pale, suddenly very confused, drowsy or dizzy, or passed out: call 999. It can be anaphylaxis."
+        },
+        {
+          "row": 34,
+          "short": "Signs of too much include confusion, slurred speech, blue or purple lips, very small pupils, heavy snoring, trouble breathing, and not responding."
+        },
+        {
+          "row": 35,
+          "short": "If anyone may have taken too much: 999 immediately."
+        },
+        {
+          "row": 30,
+          "short": "A seizure, breathing difficulties, or short, shallow breathing: 999 or A&E now."
+        },
+        {
+          "row": 31,
+          "short": "Dizzy, weak, confused, very sleepy, hallucinating or having trouble passing urine: their doctor or NHS 111 now."
+        },
+        {
+          "row": 27,
+          "short": "Missed a dose: check the leaflet, or ask a pharmacist or doctor. Never double up."
+        }
+      ],
+      "more": [
+        {
+          "row": 32,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        }
+      ]
     }
   ],
   "remember": [
-    "With warfarin, watch the INR.",
-    "Avoid monoamine oxidase inhibitors.",
-    "It can cause seizures and low sodium."
+    "Tramadol with warfarin can raise the INR and cause life-threatening bleeding.",
+    "Tramadol should not be taken with an MAOI.",
+    "Tramadol may cause low sodium, above all worth watching in older adults."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      14
+    ],
+    [
+      7
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -133,5 +247,6 @@
     {
       "t": "How to manage serotonin syndrome"
     }
-  ]
+  ],
+  "trim": true
 }

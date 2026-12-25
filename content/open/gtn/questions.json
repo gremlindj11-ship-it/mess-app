@@ -7,7 +7,7 @@
    "id": "gtn-sba-sildenafil",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who should not have it",
+   "story_step": "Who should not have it?",
    "stem": "A 59-year-old man has had chest tightness for 20 minutes. Blood pressure is 126/78 mmHg and pulse is 84 beats/min. He takes amlodipine and atorvastatin. His partner says that he also took sildenafil two hours ago. A nurse has GTN spray ready.",
    "task": "Why should the GTN spray be withheld?",
    "options": [
@@ -57,7 +57,7 @@
    "id": "gtn-sba-tolerance",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Tolerance and stopping",
+   "story_step": "What about long-term use?",
    "stem": "A 68-year-old woman wears a GTN patch to prevent angina. It worked well at first, but her angina has returned over the past month. She changes the patch every morning and is never without one. Blood pressure and ECG are unchanged.",
    "task": "What best explains the loss of effect?",
    "options": [
@@ -109,7 +109,7 @@
    "id": "gtn-sba-rvinfarct",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who should not have it",
+   "story_step": "Who should not have it?",
    "stem": "A 64-year-old man has crushing chest pain and an inferior ST-elevation myocardial infarction. Right-sided ECG leads show right ventricular infarction. Blood pressure is 98/60 mmHg, the jugular venous pressure is raised and the lungs are clear.",
    "task": "Which treatment should be avoided?",
    "options": [
@@ -160,7 +160,7 @@
    "id": "gtn-sba-spray",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating and preventing angina",
+   "story_step": "How do they use it?",
    "stem": "A 70-year-old woman with stable angina is given her first GTN spray. She asks how to use it when chest pain comes on while she is shopping. She takes no other medicines apart from aspirin.",
    "task": "What is the most important advice for the first use?",
    "options": [
@@ -173,21 +173,20 @@
      ]
     },
     {
-     "t": "Keep walking, then spray under the tongue",
-     "role": "do not",
+     "t": "Stand still, then spray under the tongue",
+     "role": "elsewhere",
      "rows": [
       8
      ],
-     "why": "Patients should be sitting down, because GTN can cause syncope."
+     "why": "She should be sitting down, to avoid fainting."
     },
     {
-     "t": "Lie flat, then spray onto the chest",
-     "role": "do not",
+     "t": "Sit down, then breathe the spray in",
+     "role": "elsewhere",
      "rows": [
-      5,
-      8
+      5
      ],
-     "why": "The spray goes under the tongue, and sitting down is advised."
+     "why": "The spray is used under the tongue."
     },
     {
      "t": "Sit down, then swallow the spray with water",
@@ -198,12 +197,12 @@
      "why": "The spray is used under the tongue, not swallowed."
     },
     {
-     "t": "Wait an hour, then spray if pain continues",
-     "role": "do not",
+     "t": "Take aspirin, then spray if pain lasts",
+     "role": "elsewhere",
      "rows": [
       5
      ],
-     "why": "It is used when chest pain starts."
+     "why": "The spray should be used when the pain starts."
     }
    ],
    "idea": "GTN works quickly and can cause syncope, so patients sit down and spray under the tongue."

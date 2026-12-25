@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 40. **Agreed by two: 25.**
+- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 25.**
 - Checklist items: 25. **With an agreed statement: 2.** Partly: 17. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13727186 | 8 | 6 |
-| pmc13467174 | 19 | 12 |
+| pmc13467174 | 20 | 12 |
 | pmc13476179 | 4 | 2 |
 | pmc10808690 | 2 | 1 |
 | nhs-glaucoma | 3 | 2 |
@@ -29,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Investigations | Eye pressure and other findings on examination | partly | 17 |
 | 10 | Investigations | Medication history | written, not agreed | 19 |
 | 11 | Management | Emergency referral | partly | 20, 21 |
-| 12 | Management | Lowering the pressure | partly | 22, 23, 24 |
+| 12 | Management | Lowering the pressure | partly | 22, 23, 24, 42 |
 | 13 | Management | Laser iridotomy and the other eye | partly | 25, 26 |
 | 14 | Management | Surgery when laser is not possible and lens extraction | partly | 27, 28 |
 | 15 | Management | Medicine-induced angle closure | partly | 29, 30 |

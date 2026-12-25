@@ -63,7 +63,7 @@
    "id": "hydro-sba-varicocele",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What each one feels like",
+   "story_step": "What does it feel like?",
    "stem": "A 24-year-old man has had a dull ache on the left side of his scrotum for several months. It is worse after standing all day at work and eases when he lies down. On standing there is a soft, lumpy swelling above the left testis that increases when he bears down. The testis feels normal, and urine dipstick is negative.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -119,7 +119,7 @@
    "id": "hydro-sba-infant",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Often no treatment",
+   "story_step": "Does it need treating?",
    "stem": "A 7-month-old boy has a soft swelling around his right testis that is larger in the evening and smaller in the morning. Torchlight passes through it. Both testes are in the scrotum. There is no swelling in the groin, even when he cries. He is feeding and growing well, and the swelling does not seem to hurt.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -171,64 +171,61 @@
   },
   {
    "id": "hydro-sba-torsion",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Rule out danger",
-   "stem": "A 14-year-old boy has had severe pain in his left testis since waking 2 hours ago. He has vomited twice. The left testis is swollen, very tender and lies high in the scrotum. Stroking the inner thigh does not move it. A small hydrocele was found on that side last year. Temperature is 36.8°C, and urine dipstick is negative.",
-   "task": "What is the most appropriate next step?",
+   "story_step": "What can't wait?",
+   "stem": "A 24-year-old man is kicked in the scrotum during a football match. Over the next hour the right side swells. The swelling does not glow when a torch is shone through it. Ultrasound shows a normal testis with good blood flow, surrounded by cloudy fluid between the layers of the tunica vaginalis.",
+   "task": "What is the most likely diagnosis?",
    "options": [
     {
-     "t": "Emergency referral to urology",
+     "t": "Haematocele",
      "role": "key",
      "rows": [
-      16,
-      17
+      12
      ]
     },
     {
-     "t": "Routine outpatient ultrasound",
-     "role": "do not",
-     "rows": [
-      17,
-      16
-     ],
-     "why": "This would delay treatment; the blood supply to the testis may be cut off."
-    },
-    {
-     "t": "Antibiotics for epididymitis",
+     "t": "Simple hydrocele",
      "role": "elsewhere",
      "rows": [
-      7,
-      16
+      19,
+      12
      ],
-     "why": "Sudden pain with vomiting and a high testis suggests torsion, not infection."
+     "why": "A simple hydrocele looks black on ultrasound, not cloudy."
     },
     {
-     "t": "Reassurance about his hydrocele",
-     "role": "do not",
+     "t": "Pyocele",
+     "role": "elsewhere",
      "rows": [
-      8,
-      17
+      12
      ],
-     "why": "A hydrocele is most often painless, so it does not explain sudden, severe pain."
+     "why": "This is infected fluid; his swelling came on within an hour of an injury."
     },
     {
-     "t": "Pain relief and review tomorrow",
-     "role": "do not",
+     "t": "Varicocele",
+     "role": "elsewhere",
      "rows": [
-      17,
-      16
+      3,
+      22
      ],
-     "why": "Pain relief alone delays surgery, and the testis may be lost."
+     "why": "This is widened veins, not fluid around the testis."
+    },
+    {
+     "t": "Testicular rupture",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Ultrasound shows a normal testis."
     }
    ],
-   "idea": "Testicular torsion is a surgical emergency because the twisted cord cuts off the blood supply to the testis."
+   "idea": "A hydrocele containing blood is called a haematocele, and one containing infected fluid is called a pyocele."
   },
   {
    "id": "hydro-sba-fertility",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Varicocele and fertility",
+   "story_step": "Can it affect fertility?",
    "stem": "A 33-year-old man has a small swelling above his left testis, found by chance during a routine medical examination. It feels like a bag of worms on standing. He has no pain. He and his partner have been trying to conceive for 14 months. Both testes are the same size, and two semen analyses are normal.",
    "task": "What is the most appropriate advice about the swelling?",
    "options": [

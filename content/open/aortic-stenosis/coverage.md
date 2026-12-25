@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 80. Checked by at least one checker: 80. **Agreed by two: 57.**
-- Checklist items: 42. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 3. Nothing found in the sources: 6.
+- Statements written: 86. Checked by at least one checker: 80. **Agreed by two: 57.**
+- Checklist items: 48. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 9. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,6 +11,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8486019 | 33 | 26 |
 | pmc10417789 | 37 | 22 |
 | pmc8878614 | 3 | 3 |
+| pmc7463596 | 3 | 0 |
+| pmc8860891 | 2 | 0 |
+| pmc10117820 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -56,3 +59,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 40 | Elsewhere in the world | Rheumatic aortic valve disease where rheumatic fever is common | partly | 11, 12, 78 |
 | 41 | Elsewhere in the world | Access to valve replacement where resources are short | agreed | 78, 79, 80 |
 | 42 | Must know | When someone with symptoms is referred for a new valve | written, not agreed | 81 |
+| 43 | Clinical features | The bedside signs | written, not agreed | 82 |
+| 44 | Clinical features | Signs can be missing in older people | written, not agreed | 83 |
+| 45 | Clinical features | Severe but no symptoms | written, not agreed | 84 |
+| 46 | Risk factors | A bicuspid valve is congenital | written, not agreed | 85 |
+| 47 | Investigations | Look for coronary disease before replacing the valve | written, not agreed | 86 |
+| 48 | Management | Where TAVI fits now | written, not agreed | 87 |

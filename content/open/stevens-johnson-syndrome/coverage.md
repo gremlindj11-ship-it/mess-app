@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 42. **Agreed by two: 0.**
+- Statements written: 45. Checked by at least one checker: 42. **Agreed by two: 0.**
 - Checklist items: 26. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 25. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-stevens-johnson-syndrome | 13 | 0 |
-| pmc9495335 | 10 | 0 |
+| pmc9495335 | 11 | 0 |
 | pmc8472007 | 18 | 0 |
 | mhra-carbamazepine-skin | 3 | 0 |
 
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Risk factors | Infections and other risks | written, not agreed | 8, 9, 10 |
 | 5 | Risk factors | Genetic risk with carbamazepine | written, not agreed | 11, 12 |
 | 6 | Pathophysiology | T cells and death of skin cells | written, not agreed | 13, 14, 15 |
-| 7 | Presentation | Flu-like start and timing after a medicine | written, not agreed | 17, 18, 19 |
+| 7 | Presentation | Flu-like start and timing after a medicine | written, not agreed | 17, 18, 19, 46 |
 | 8 | Presentation | Rash and Nikolsky sign | written, not agreed | 20, 21 |
 | 9 | Presentation | Mouth, eye and genital involvement | written, not agreed | 22, 23 |
 | 10 | Investigations | Clinical diagnosis and skin histology | written, not agreed | 16, 25 |

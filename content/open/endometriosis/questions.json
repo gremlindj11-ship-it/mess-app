@@ -7,7 +7,7 @@
    "id": "endo-hormones",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Managing it",
+   "story_step": "Why do hormones help?",
    "stem": "A woman with endometriosis wants a baby soon. She asks whether the combined pill could help her pain.",
    "task": "Which advice fits best?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "endo-laparoscopy",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Why diagnosis takes time",
+   "story_step": "The scan is normal: rule it out?",
    "stem": "A GP suspects endometriosis after an examination and an ultrasound that looks normal.",
    "task": "Which test can confirm the diagnosis?",
    "options": [
@@ -77,7 +77,7 @@
    "id": "endo-sba-normal-scan",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Why diagnosis takes time",
+   "story_step": "The scan is normal: rule it out?",
    "stem": "A 27-year-old woman has had severe period pain since her teens, with pain on opening her bowels during each period and pain during sex. She misses work every month despite ibuprofen and a progestogen-only pill taken every day for six months. Pelvic examination and transvaginal ultrasound are normal. Tests for infection are negative.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -130,7 +130,7 @@
    "id": "endo-sba-first-line",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Managing it",
+   "story_step": "Why do hormones help?",
    "stem": "A 23-year-old woman has severe period pain and pelvic pain that is worst just before and during her periods. Regular paracetamol and naproxen have helped only a little. Endometriosis is suspected. Examination and transvaginal ultrasound are normal. She has no medical problems and does not want to become pregnant for several years. She would like treatment to start now.",
    "task": "What is the most appropriate treatment to offer?",
    "options": [
@@ -145,10 +145,9 @@
      "t": "A GnRH agonist injection",
      "role": "elsewhere",
      "rows": [
-      33,
       32
      ],
-     "why": "This is second-line therapy because of risks such as bone loss."
+     "why": "Continuous progestogens or combined pills are the first-line hormones in primary care."
     },
     {
      "t": "Laparoscopy before any hormones",
@@ -183,7 +182,7 @@
    "id": "endo-sba-deep",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Why diagnosis takes time",
+   "story_step": "What would make you think of it?",
    "stem": "A 35-year-old woman has pelvic pain and sees blood in her urine only during her periods. Repeated urine cultures are negative. Transvaginal ultrasound shows a cyst on the left ovary typical of an endometrioma and a solid nodule in the bladder wall. Her renal function is normal and she is not pregnant. She is otherwise well.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -236,7 +235,7 @@
    "id": "endo-sba-postop",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Managing it",
+   "story_step": "Why do hormones help?",
    "stem": "A 30-year-old woman has had laparoscopic surgery for endometriosis. All the areas that could be seen were removed, and her pain has settled. She has no children, does not plan a pregnancy in the next few years and asks how to lower the chance of the pain returning. She has no medical problems and takes no medicines.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -290,7 +289,7 @@
    "id": "endo-sba-bone",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Managing it",
+   "story_step": "Why do hormones help?",
    "stem": "A 34-year-old woman with severe endometriosis has been treated with a GnRH agonist, given without any other hormones. Her pelvic pain is much better, but she now has hot flushes and vaginal dryness. A bone density scan shows a fall since treatment began. Her calcium, vitamin D and thyroid function are normal.",
    "task": "What best explains the change in her bone density?",
    "options": [
@@ -342,7 +341,7 @@
    "id": "endo-sba-stage",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What it causes",
+   "story_step": "What would make you think of it?",
    "stem": "A 29-year-old woman has severe pelvic pain that stops her working for several days each month. Laparoscopy shows a few small patches of endometriosis on the pelvic lining, reported as minimal disease. Her ovaries, bowel and bladder look normal. She is upset and says, 'It must all be in my head if there is so little there.'",
    "task": "Which explanation is most appropriate?",
    "options": [
@@ -389,6 +388,60 @@
     }
    ],
    "idea": "Staging does not reliably match symptoms: minimal endometriosis can cause severe pain."
+  },
+  {
+   "id": "endo-sba-fertility",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When is surgery the answer?",
+   "stem": "A 33-year-old woman has endometriosis, confirmed on imaging, with severe period pain. Paracetamol and ibuprofen no longer help. She has been trying to get pregnant for 18 months, and tests on her partner are normal. She wants relief from the pain without giving up on a pregnancy.",
+   "task": "Which treatment is most appropriate to discuss?",
+   "options": [
+    {
+     "t": "Surgery to remove the affected areas",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "A combined contraceptive pill",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      32
+     ],
+     "why": "Hormone treatment for endometriosis is not given to someone who is trying to get pregnant."
+    },
+    {
+     "t": "A continuous course of a progestogen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      32
+     ],
+     "why": "This is a first-line hormonal treatment, but hormones are not given to someone who is trying to get pregnant."
+    },
+    {
+     "t": "Hysterectomy with removal of the ovaries",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "This removes the womb and the ovaries, so she could not carry a pregnancy."
+    },
+    {
+     "t": "No treatment until after her menopause",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "Symptoms usually stop after the menopause, but she has severe pain now and other treatment is not working."
+    }
+   ],
+   "idea": "Surgery for endometriosis may be offered if other treatments are not working or if it is affecting fertility. Hormone treatment is not given to someone trying to conceive."
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 20. **Agreed by two: 13.**
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 13.**
 - Checklist items: 17. **With an agreed statement: 10.** Partly: 3. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -16,12 +16,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13509295 | 3 | 3 |
 | nhs-antibiotics | 1 | 0 |
 | pmc11844117 | 1 | 1 |
+| pmc12341377 | 1 | 0 |
+| pmc8001510 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | How it works | Class and how it kills bacteria | written, not agreed | 2, 3 |
-| 2 | How it works | How it leaves the body | partly | 4, 5 |
-| 3 | When it is used | Serious infections | agreed | 6 |
+| 2 | How it works | How it leaves the body | partly | 4, 5, 29 |
+| 3 | When it is used | Serious infections | agreed | 6, 30 |
 | 4 | When it is used | Meningitis and its gap in cover | partly | 7, 8 |
 | 5 | When it is used | Gonorrhoea | agreed | 9 |
 | 6 | Side effects | Common side effects | written, not agreed | 10 |
@@ -30,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Side effects | Blood disorders | agreed | 15, 16 |
 | 10 | Cautions | Newborn babies | written, not agreed | 17, 18, 19 |
 | 11 | Cautions | Penicillin allergy | agreed | 22, 23 |
-| 12 | Cautions | Kidney and liver disease | agreed | 5 |
+| 12 | Cautions | Kidney and liver disease | agreed | 5, 29 |
 | 13 | Interactions | Calcium-containing fluids | partly | 24, 25, 26, 27, 28 |
 | 14 | Confused with | Cefotaxime | agreed | 4, 21 |
 | 15 | Often missed | Calcium in feeds and fluids | agreed | 25 |

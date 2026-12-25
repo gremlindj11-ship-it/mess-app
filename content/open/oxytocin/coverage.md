@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 19. **Agreed by two: 7.**
+- Statements written: 22. Checked by at least one checker: 20. **Agreed by two: 7.**
 - Checklist items: 18. **With an agreed statement: 5.** Partly: 1. Written but not agreed: 12. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11451219 | 1 | 0 |
 | pmc10770861 | 5 | 4 |
 | pmc13155169 | 3 | 0 |
-| pmc13860957 | 2 | 1 |
+| pmc13860957 | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | How it works | How it makes the uterus contract | written, not agreed | 3 |
 | 3 | When it is used | Starting and speeding up labour | agreed | 5 |
 | 4 | When it is used | Preventing bleeding after birth | partly | 6, 7 |
-| 5 | When it is used | Treating bleeding after birth | written, not agreed | 8, 9 |
+| 5 | When it is used | Treating bleeding after birth | written, not agreed | 8, 9, 23 |
 | 6 | How it is given | Into a vein or a muscle | agreed | 10, 11 |
 | 7 | Side effects | Heart and circulation | agreed | 12 |
 | 8 | Side effects | Water intoxication | written, not agreed | 13 |

@@ -1,15 +1,21 @@
 # Bacterial vaginosis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A shift in the normal vaginal bacteria.
-2. **The one idea.** Lactobacilli are lost, the pH rises and other bacteria overgrow.
-3. **Shape.** mechanism: shift, symptoms, tests, treatment, recurrence, complications.
-4. **Mixed up with.** Thrush and trichomoniasis.
-5. **Often got wrong.** Calling it sexually transmitted; expecting an itch; advising washes.
-6. **Arbitrary lists.** Causes of discharge are compared side by side.
-7. **Pictures or tables.** A table comparing the three discharges would help; none is made yet.
-8. **Not told by the agreed rows.** Doses, male partners, screening in pregnancy.
-9. **Which teaching moves, and why?** Cause first, because losing lactobacilli explains the pH, the tests and the recurrence.
+**The question that runs through it:** Someone has a fishy discharge but no itch. They've been washing with antiseptic to fix it. Good idea? Asked first (predict), answered in step 1 (8, 23) and asked again a week later (explain: 21, 22). 
 
-**Statements not used:** 7, 9, 14, 17, 19 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** It is an imbalance, not just an infection to kill. Antibiotics may clear it without bringing the healthy bacteria back. (21)
+3. **Shape.** Mechanism. The steps are: 1. Which discharge is it?; 2. Why does the balance tip?; 3. Prove it; 4. Treat it; 5. Why does it come back?; 6. Does it matter?.
+4. **Mixed up with.** Thrush and trichomoniasis (11, 12).
+5. **Often got wrong.** Washing more to get rid of it (23).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Antibiotic doses; Treatment of male partners; Screening in pregnancy.
+9. **Which teaching moves, and why?** Illness script in step 1.
+
+**Links students may not expect:** Smoking can upset the bacteria in the vagina (6).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 3, 7. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

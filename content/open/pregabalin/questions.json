@@ -7,7 +7,7 @@
    "id": "preg-sba-renal",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "When do you use it?",
    "stem": "A 72-year-old man with diabetic nerve pain has taken the same dose of pregabalin for a year. Over the past month his eGFR has fallen from 58 to 22. He is now drowsy, unsteady and breathing slowly. He takes no opioids or benzodiazepines.",
    "task": "What best explains his symptoms?",
    "options": [
@@ -58,7 +58,7 @@
    "id": "preg-sba-pregnancy",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "When do you use it?",
    "stem": "A 27-year-old woman has taken pregabalin for epilepsy for three years and has been free of seizures for two. She tells her GP that she plans to try for a baby this year. She is using reliable contraception and takes no other medicines.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -70,36 +70,38 @@
      ]
     },
     {
-     "t": "Stop pregabalin today",
-     "role": "do not",
-     "rows": [
-      20
-     ],
-     "why": "Stopping suddenly in epilepsy can cause seizures that will not stop."
-    },
-    {
-     "t": "Stop contraception and continue",
-     "role": "do not",
-     "rows": [
-      15
-     ],
-     "why": "Pregabalin should be avoided in pregnancy unless clearly necessary, with effective contraception meanwhile."
-    },
-    {
-     "t": "Swap to an opioid",
-     "role": "do not",
-     "rows": [
-      12
-     ],
-     "why": "An opioid does not treat epilepsy, and together with pregabalin it is risky."
-    },
-    {
-     "t": "Check blood sugar weekly",
+     "t": "Stop pregabalin over the next week",
      "role": "elsewhere",
      "rows": [
-      17
+      20,
+      16
      ],
-     "why": "This applies to people with diabetes."
+     "why": "Stopping without specialist advice risks seizures that will not stop."
+    },
+    {
+     "t": "Switch her to valproate now",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Changes to her treatment need specialist advice first."
+    },
+    {
+     "t": "Continue and refer once she is pregnant",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "She should be referred while planning; the first trimester carries the risk."
+    },
+    {
+     "t": "Add folic acid and make no referral",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "She should be referred urgently while she is planning."
     }
    ],
    "idea": "Anyone taking pregabalin for epilepsy who is planning a pregnancy needs urgent specialist advice."
@@ -108,7 +110,7 @@
    "id": "preg-sba-stop",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Monitoring and stopping",
+   "story_step": "How do you stop it?",
    "stem": "A 45-year-old man with generalised anxiety disorder ran out of pregabalin three days ago. He has sweating, nausea, pain and no sleep, and feels far more anxious than before he started treatment. His temperature and thyroid tests are normal.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -158,7 +160,7 @@
    "id": "preg-sba-misuse",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Monitoring and stopping",
+   "story_step": "How do you stop it?",
    "stem": "A 36-year-old woman with sciatica asks for pregabalin because it helped a friend. She takes methadone after past heroin use and has been stable for four years. Her kidney function is normal, and she is not pregnant.",
    "task": "What is the greatest danger of adding pregabalin?",
    "options": [

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 47. **Agreed by two: 40.**
+- Statements written: 54. Checked by at least one checker: 52. **Agreed by two: 39.**
 - Checklist items: 52. **With an agreed statement: 23.** Partly: 13. Written but not agreed: 10. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-asthma | 20 | 18 |
 | pmc6591438 | 1 | 1 |
 | pmc10649630 | 4 | 4 |
-| pmc10856115 | 11 | 10 |
+| pmc10856115 | 11 | 9 |
 | pmc6780340 | 5 | 2 |
 | pmc6787133 | 2 | 1 |
 | pmc8504309 | 4 | 0 |

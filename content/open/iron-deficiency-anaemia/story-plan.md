@@ -18,4 +18,6 @@ Rewritten by Claude on 23 Dec 2026 in the style of the giant cell arteritis pilo
 
 **Links students may not expect:** restless legs, tinnitus and craving ice or paper (4), and infection hiding low iron on the ferritin (16).
 
-**Statements not used:** 12 and 19 (not agreed); 7 and 18 (held by the figures check).
+**Statements not used:** 18, 19. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.

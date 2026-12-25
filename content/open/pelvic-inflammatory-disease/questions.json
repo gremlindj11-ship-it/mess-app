@@ -6,7 +6,7 @@
   {
    "id": "pid-sba-emergency",
    "kind": "safety",
-   "story_step": "Symptoms",
+   "story_step": "Which pain needs 999?",
    "stem": "A 23-year-old woman has had lower tummy pain and unusual vaginal discharge for three days. Today the pain has become sudden and intense, and she has pain under her right ribs and in her right shoulder. She feels faint.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -59,7 +59,7 @@
   {
    "id": "pid-sba-cause",
    "kind": "tell apart",
-   "story_step": "An infection that climbs",
+   "story_step": "How do bacteria get up there?",
    "stem": "A 20-year-old woman with pelvic pain, pain during sex and unusual discharge is diagnosed with PID. She has had two new sexual partners this year and does not use condoms.",
    "task": "What is the most likely cause of her PID?",
    "options": [
@@ -111,53 +111,54 @@
   },
   {
    "id": "pid-sba-sex",
-   "kind": "safety",
-   "story_step": "Treatment",
-   "stem": "A 26-year-old woman has started antibiotics for PID thought to come from an STI. She asks when she can have sex with her regular partner again.",
-   "task": "What is the most appropriate advice?",
+   "kind": "next step",
+   "story_step": "Who else needs treating?",
+   "stem": "A 26-year-old woman is treated for pelvic inflammatory disease caused by chlamydia. It is her second episode in a year. Her regular partner feels well and has never been tested.",
+   "task": "Which step is most likely to help prevent another episode?",
    "options": [
     {
-     "t": "When both are treated and tests are clear",
+     "t": "Testing her recent sexual partners",
      "role": "key",
      "rows": [
-      17,
-      16
+      16,
+      19
      ]
     },
     {
-     "t": "As soon as her pain has gone away",
-     "role": "do not",
+     "t": "Low-dose antibiotics for six months",
+     "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "She should wait until both have finished antibiotics, symptoms have gone and tests show the infection has gone."
+     "why": "Untested partners could infect her again."
     },
     {
-     "t": "Straight away if they use a condom",
-     "role": "do not",
+     "t": "A pelvic ultrasound every year",
+     "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "She is advised to stop having sex until treatment is complete; condoms are advised if she does have sex."
+     "why": "A scan can look for harm, but it does not prevent infection."
     },
     {
-     "t": "Once her own antibiotics are finished",
-     "role": "do not",
+     "t": "Starting the combined pill",
+     "role": "elsewhere",
      "rows": [
-      17
+      11,
+      16
      ],
-     "why": "Her partner also needs to finish antibiotics, and tests must show the infection has gone."
+     "why": "The cause was a sexually transmitted infection, so her partner needs testing."
     },
     {
-     "t": "After her next period has ended",
-     "role": "do not",
+     "t": "Regular vaginal douching",
+     "role": "elsewhere",
      "rows": [
-      17
+      16
      ],
-     "why": "Timing depends on finishing antibiotics, symptoms going and clear tests, not her periods."
+     "why": "An untested partner could infect her again."
     }
    ],
-   "idea": "People treated for PID should stop having sex until they and their partners have finished antibiotics, symptoms have gone and tests show the infection has gone."
+   "idea": "When PID is thought to come from an STI, a sexual health clinic contacts recent partners so that they can be tested."
   }
  ]
 }

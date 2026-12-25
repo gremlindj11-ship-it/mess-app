@@ -7,7 +7,7 @@
    "id": "predm-sba-dpp",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Lowering the risk",
+   "story_step": "How do you lower the risk?",
    "stem": "A 52-year-old man has blood tests after an NHS Health Check. His HbA1c is above the normal range but below the diabetes range, as it was three months ago. He feels well. His BMI is 31 kg/m2, he exercises little, and he takes no medicines.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "predm-sba-confirm",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Finding it",
+   "story_step": "How do you find it?",
    "stem": "A 57-year-old woman has a routine blood test while seeing her GP about knee pain. She has no thirst, weight loss or urinary symptoms. Her HbA1c comes back just inside the diabetes range. Last year it was in the prediabetes range.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -115,7 +115,7 @@
    "id": "predm-sba-steroid",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who gets it and how it shows",
+   "story_step": "What is it?",
    "stem": "A 63-year-old woman with known prediabetes started high-dose prednisolone for giant cell arteritis three weeks ago. She now has constant thirst, passes urine every hour and has lost 3 kg. Her headache has gone.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -170,61 +170,60 @@
    "id": "predm-sba-elig",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Lowering the risk",
-   "stem": "A GP practice nurse is choosing patients to refer to the NHS Diabetes Prevention Programme. All five have had a blood test in the last month, and all want help with diet and exercise.",
-   "task": "Which patient is eligible?",
+   "story_step": "How do you lower the risk?",
+   "stem": "A GP practice nurse is choosing one more patient to refer to the NHS Diabetes Prevention Programme. All five want help with diet and exercise. None of them has prediabetes on this month's blood tests.",
+   "task": "Which patient can still be supported by the programme?",
    "options": [
     {
-     "t": "A man with non-diabetic hyperglycaemia",
+     "t": "A woman with past gestational diabetes",
      "role": "key",
      "rows": [
-      17,
-      18
+      27
      ]
     },
     {
      "t": "A man with obesity and normal glucose",
      "role": "elsewhere",
      "rows": [
-      18,
-      6
+      17,
+      27
      ],
-     "why": "He has a risk factor, but people with a normal blood glucose are not eligible."
+     "why": "The programme is for people with prediabetes or gestational diabetes, past or present."
     },
     {
      "t": "A woman with new type 2 diabetes",
      "role": "elsewhere",
      "rows": [
-      18
+      17
      ],
-     "why": "People already diagnosed with type 2 diabetes are not eligible."
+     "why": "She already has diabetes, and the programme is for prediabetes or gestational diabetes."
     },
     {
-     "t": "A woman on metformin for type 2 diabetes",
+     "t": "A man with diabetes caused by steroids",
      "role": "elsewhere",
      "rows": [
-      18,
-      21
+      17,
+      8
      ],
-     "why": "She already has type 2 diabetes, so she is not eligible."
+     "why": "He already has diabetes, and the programme helps to prevent it."
     },
     {
-     "t": "A man with a diabetic father and normal glucose",
+     "t": "A man whose father has diabetes",
      "role": "elsewhere",
      "rows": [
-      18,
-      6
+      17,
+      27
      ],
-     "why": "Family history raises his risk, but his blood glucose is in the normal range."
+     "why": "Family history alone, with a normal glucose, is not an entry route."
     }
    ],
-   "idea": "The NHS Diabetes Prevention Programme is for prediabetes, not for normal glucose or established type 2 diabetes."
+   "idea": "People who have, or have had, gestational diabetes can be supported by the NHS Diabetes Prevention Programme."
   },
   {
    "id": "predm-sba-beta",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What prediabetes is",
+   "story_step": "What is it?",
    "stem": "A 45-year-old man with obesity has had insulin resistance for years with normal glucose results. This year his fasting glucose is above normal, though below the diabetes range. He takes no medicines and has no symptoms.",
    "task": "What best explains the new rise in his glucose?",
    "options": [

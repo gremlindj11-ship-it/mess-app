@@ -1,15 +1,19 @@
 # Spinal cord injury: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** An injury with a preventable second phase (prim, sec).
-2. **The one idea.** Protect the spine, breathing and blood pressure (imm, intub, map).
-3. **Shape.** Primary and secondary injury first, because it explains every early treatment.
-4. **Mixed up with.** Spinal shock and neurogenic shock (shock, neur).
-5. **Often got wrong.** Treating low blood pressure with fluid alone, or missing dysreflexia (map, ad).
-6. **Arbitrary lists.** The list of what MRI looks for stays a list.
-7. **Pictures or tables.** None yet; a picture of cord levels would help.
-8. **Not told by the agreed rows.** Who needs imaging, cord syndromes, drugs for dysreflexia and rehabilitation.
-9. **Which teaching moves, and why?** Second injury in step 1, treatment in step 5, dysreflexia in step 6.
+**The question that runs through it:** After a neck injury the blood pressure is low, but the pulse is slow. What does that suggest? Asked first (predict), answered in step 2 (9, 10) and asked again a week later (explain: 26, 27, 28, 23). Those rows also rule out the wrong options. No source shows that students pick them.
 
-**Statements not used:** 2, 6, 8, 13, 20, 24, 25 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** Keep the spine still, the lungs working and the blood pressure up. A high injury can weaken the breathing and cut the nerves that hold the pressure up, so both can fail at once.
+2. **The one idea.** Keep the spine still, the lungs working and the blood pressure up. A high injury can weaken the breathing and cut the nerves that hold the pressure up, so both can fail at once. (14, 11, 10)
+3. **Shape.** Emergency. What do you do first?; Is it neurogenic shock or spinal shock?; Which scan?; What helps the cord?; What can go wrong later?; Who gets it?.
+4. **Mixed up with.** Neurogenic shock against spinal shock (7 to 10).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
+7. **Pictures or tables.** None.
+8. **Not told by the rows.** Which patients need spinal imaging; Central, anterior and hemicord syndromes; Which drugs to use in autonomic dysreflexia; Rehabilitation and emotional support; Ruling out bleeding before you call it neurogenic shock; Preventing clots and pressure ulcers.
+9. **Which teaching moves, and why?** Cause first in step 1. 
+
+**Statements not used:** 30. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 3, 4, 5, 17, 18, 19, 21, 28, 29. "trim" drops them until they are agreed.

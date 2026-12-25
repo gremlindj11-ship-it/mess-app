@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 95. Checked by at least one checker: 95. **Agreed by two: 70.**
-- Checklist items: 38. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 3.
+- Statements written: 100. Checked by at least one checker: 95. **Agreed by two: 70.**
+- Checklist items: 43. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 9. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -20,6 +20,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-dsu-atorvastatin-interactions | 1 | 0 |
 | pmc13633432 | 2 | 0 |
 | pmc11816589 | 1 | 0 |
+| pmc11266816 | 3 | 0 |
+| pmc8588698 | 1 | 0 |
+| pmc9775211 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -61,3 +64,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 36 | Must know | Severe muscle pain or dark urine on a statin | written, not agreed | 92 |
 | 37 | Audit | Macrolide antibiotics with a statin | written, not agreed | 93 |
 | 38 | Audit | Muscle symptoms on a statin | written, not agreed | 94, 95 |
+| 39 | Clinical features | When to suspect familial hypercholesterolaemia | written, not agreed | 97 |
+| 40 | Management | Testing the family | written, not agreed | 98 |
+| 41 | Clinical features | No xanthomas does not rule it out | written, not agreed | 99 |
+| 42 | Investigations | Rule out a secondary cause first | written, not agreed | 100 |
+| 43 | Definition | How it is inherited | written, not agreed | 101 |

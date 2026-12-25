@@ -2,22 +2,23 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 25.**
+- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 25.**
 - Checklist items: 19. **With an agreed statement: 2.** Partly: 13. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11172699 | 9 | 9 |
-| nhs-ringworm | 3 | 3 |
+| nhs-ringworm | 4 | 3 |
 | nhs-athletes-foot | 5 | 4 |
 | nhs-fungal-nail-infection | 2 | 1 |
 | pmc11122068 | 9 | 6 |
 | pmc6162762 | 1 | 1 |
 | nhs-prednisolone-about | 1 | 1 |
+| nhs-cellulitis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What a fungal skin infection is and the usual fungi | partly | 2, 3 |
+| 1 | Definition | What a fungal skin infection is and the usual fungi | partly | 2, 3, 32, 33 |
 | 2 | Pathophysiology | How it spreads between people, animals and objects | agreed | 4 |
 | 3 | Risk factors | Who is more likely to get it | partly | 7 |
 | 4 | Presentation | Ringworm of the body | partly | 3, 5 |

@@ -1,15 +1,21 @@
 # Epididymo-orchitis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An ascending infection of the epididymis and testicle (2, 3).
-2. **The one idea.** Likely organism guides treatment, and torsion must not be missed (5, 6, 15).
-3. **Shape.** Mechanism, picture, torsion, tests, treatment, harm.
-4. **Mixed up with.** Torsion (14, 20); testicular cancer (29).
-5. **Often got wrong.** Waiting for a scan in torsion (15); antibiotics for mumps (26); forgetting amiodarone (9).
-6. **Arbitrary lists.** Rarer causes (9) and urinary risks (8) stay lists.
+**The question that runs through it:** Sudden, unbearable pain in one testicle. The Doppler scan can be done in two hours. Wait for it? Asked first (predict), answered in step 1 (15, 16) and asked again a week later (explain: 15, 16). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Germs usually travel backwards up the genital tract to the epididymis, and can spread to the testicle. (3, 4)
+3. **Shape.** Mechanism. The steps are: 1. Is it torsion?; 2. What does infection look like?; 3. How did it get there?; 4. Which tests?; 5. Treat the likely germ; 6. If it is missed.
+4. **Mixed up with.** Testicular torsion (14, 15, 20) and testicular cancer (29).
+5. **Often got wrong.** Trusting a normal cremasteric reflex (30).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses, fluoroquinolone safety, follow-up scans, tuberculosis.
-9. **Which teaching moves, and why?** Organism by age in step 1, so antibiotic choice follows in step 5 (5, 6, 22, 23).
+8. **Not told by the agreed rows.** Antibiotic doses and course lengths; Safety limits on ofloxacin and levofloxacin; When a swelling that does not settle needs a scan; Tuberculous epididymitis.
+9. **Which teaching moves, and why?** Illness script in step 1.
 
-**Statements not used:** 2, 7, 10, 21 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A heart drug, amiodarone, can inflame the epididymis (9).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 10, 32. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

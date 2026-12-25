@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 25.**
-- Checklist items: 19. **With an agreed statement: 16.** Partly: 1. Written but not agreed: 1. Nothing found in the sources: 1.
+- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 24.**
+- Checklist items: 19. **With an agreed statement: 15.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7345155 | 15 | 13 |
-| nhs-asbestosis | 6 | 5 |
+| nhs-asbestosis | 7 | 4 |
 | nhs-silicosis | 6 | 4 |
 | pmc11813918 | 1 | 0 |
 | pmc7947097 | 2 | 2 |
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Pathophysiology | How silica scars the lung | agreed | 21, 22 |
 | 6 | Presentation | Symptoms that improve away from work | agreed | 7, 8, 9 |
 | 7 | Presentation | Asbestosis and silicosis symptoms | agreed | 18, 23 |
-| 8 | Presentation | Long delay after exposure | agreed | 19, 23 |
+| 8 | Presentation | Long delay after exposure | written, not agreed | 19, 23, 33 |
 | 9 | Confused with | Idiopathic pulmonary fibrosis | agreed | 28 |
 | 10 | Confused with | Asthma that is not caused by work | agreed | 8 |
 | 11 | Often missed | The work history | partly | 8 |

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 28. **Agreed by two: 19.**
+- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 19.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 11. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8285185 | 17 | 11 |
+| pmc8285185 | 19 | 11 |
 | pmc10970506 | 9 | 6 |
 | gov-sglt2-dka | 2 | 2 |
 | pmc10572831 | 2 | 0 |
@@ -21,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Hyperfiltration and angiotensin II | partly | 4, 5 |
 | 3 | Risk factors | Who gets it | partly | 6 |
 | 4 | Presentation | How it progresses and when it appears | partly | 7, 8 |
-| 5 | Investigations | Screening tests and when they start | partly | 9, 10, 12 |
+| 5 | Investigations | Screening tests and when they start | partly | 9, 10, 12, 35, 36 |
 | 6 | Investigations | Confirming raised albumin | written, not agreed | 11 |
 | 7 | Confused with | Other kidney disease and when to biopsy | partly | 12, 14, 15, 30, 31 |
 | 8 | Confused with | Kidney disease in diabetes without albumin in the urine | agreed | 13 |

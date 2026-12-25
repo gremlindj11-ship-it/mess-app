@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 67. Checked by at least one checker: 38. **Agreed by two: 19.**
+- Statements written: 70. Checked by at least one checker: 38. **Agreed by two: 19.**
 - Checklist items: 47. **With an agreed statement: 3.** Partly: 22. Written but not agreed: 15. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
@@ -21,6 +21,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7825668 | 1 | 0 |
 | pmc8321897 | 1 | 0 |
 | nhs-transient-ischaemic-attack-tia-symptoms | 1 | 0 |
+| pmc9103417 | 1 | 0 |
+| pmc13804505 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -45,11 +47,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Assessment | Assessing swallowing function and rehabilitation needs | partly | 21, 22 |
 | 20 | Lifestyle | Lifestyle and prevention after a stroke | partly | 20 |
 | 21 | Lifestyle | Support for recovery and daily activities | partly | 21, 22 |
-| 22 | Drug treatment | Acute treatment and eligibility | written, not agreed | 18, 44, 46, 47, 48, 64 |
+| 22 | Drug treatment | Acute treatment and eligibility | written, not agreed | 18, 44, 46, 47, 48, 64, 70, 71 |
 | 23 | Drug treatment | Medicines for preventing another stroke | partly | 19, 20, 49, 58, 59, 60 |
 | 24 | Drug treatment | Treatment of associated conditions | partly | 19, 46, 50, 51, 52, 55, 57 |
 | 25 | Emergencies and referral | Immediate action for suspected stroke or transient symptoms | partly | 2, 3, 5, 17 |
-| 26 | Emergencies and referral | Urgent complications and deterioration | written, not agreed | 50, 53, 54 |
+| 26 | Emergencies and referral | Urgent complications and deterioration | written, not agreed | 50, 53, 54, 70, 71 |
 | 27 | Special groups | Younger people pregnancy and other special patient groups | partly | 6, 9, 62, 63 |
 | 28 | Outcomes | Mortality recurrence and complications | partly | 20 |
 | 29 | Confused with | Stroke compared with seizure or post-seizure deficits | nothing found |  |
@@ -66,7 +68,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 40 | Must know | Emergency treatment, including clot-busting and clot removal | written, not agreed | 26, 27, 28, 29, 38 |
 | 41 | Must know | Preventing another stroke: which medicine and why | written, not agreed | 30, 31, 32, 39 |
 | 42 | Must know | Symptoms that go away (TIA) | written, not agreed | 33, 34, 35, 36 |
-| 43 | Audit | Checking swallowing | written, not agreed | 37 |
+| 43 | Audit | Checking swallowing | written, not agreed | 37, 69 |
 | 44 | Risk factors | Hypertension and both kinds of stroke | written, not agreed | 65 |
 | 45 | Cautions | Migraine with aura and the combined pill | written, not agreed | 66 |
 | 46 | Clinical features | What FAST can miss | written, not agreed | 67 |

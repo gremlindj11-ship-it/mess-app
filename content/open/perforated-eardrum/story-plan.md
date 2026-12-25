@@ -1,15 +1,19 @@
 # Perforated eardrum: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A hole in the eardrum from infection, injury or pressure (def, start).
-2. **The one idea.** Keep it dry and let it heal; look for deeper damage; repair the ones that stay open (cons, mix, surg).
-3. **Shape.** Mechanism. Conduction first, because it explains the hearing loss.
-4. **Mixed up with.** Cholesteatoma and sensorineural loss.
-5. **Often got wrong.** Letting the ear get wet; using ototoxic drops; missing cholesteatoma.
-6. **Arbitrary lists.** Triggers stay a list.
+**The question that runs through it:** Someone burst an eardrum. It already feels better, and they are going swimming this week. What do you say? Asked first (predict), answered in step 3 (19) and asked again a week later (explain: 19, 20, 24). Those rows also rule out the wrong options. No source shows that students pick them.
+
+1. **What kind of thing is this?** The outer layer of the eardrum is skin, and it can grow back over a hole. The job is to let it, and to spot the ear where something else is going on.
+2. **The one idea.** The outer layer of the eardrum is skin, and it can grow back over a hole. The job is to let it, and to spot the ear where something else is going on. (9, 13)
+3. **Shape.** Mechanism. What do they notice?; Is there more to find?; How do you help it heal?; Why do some holes stay open?.
+4. **Mixed up with.** Nothing the rows name beyond what the steps say.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Antibiotic choice, tuning forks and follow-up.
-9. **Which teaching moves, and why?** Cause first in step 1; then symptoms, look-alikes, tests, healing and repair.
+8. **Not told by the rows.** Which antibiotic is used, and for how long; Rinne and Weber test findings; Follow-up after a traumatic perforation; How quickly sudden hearing loss should be seen; Which antibiotic is used, and for how long; Rinne and Weber test findings; Follow-up after a traumatic perforation.
+9. **Which teaching moves, and why?** Cause first in step 1. 
 
-**Statements not used:** 2, 9, 13, 15, 17, 20, 22, 28 (disputed, held or detail kept for questions and cards).
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 3, 4, 5, 6, 7, 11, 12, 17, 22, 26, 27, 28, 29. "trim" drops them until they are agreed.

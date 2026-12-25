@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 33.**
-- Checklist items: 15. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 33.**
+- Checklist items: 17. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9686482 | 3 | 3 |
 | nhs-testicle-pain | 1 | 1 |
 | pmc12213417 | 1 | 1 |
-| pmc8344968 | 4 | 0 |
+| pmc8344968 | 6 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,3 +32,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Must know | How long to wait before sex after treatment | written, not agreed | 39 |
 | 14 | Audit | Which antibiotic and for how long | written, not agreed | 40 |
 | 15 | Audit | When a test of cure is needed | written, not agreed | 41, 42 |
+| 16 | Cautions | Think of pelvic inflammatory disease early | written, not agreed | 43 |
+| 17 | Investigations | Testing again at 3 months | written, not agreed | 44 |

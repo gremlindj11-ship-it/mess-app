@@ -1293,6 +1293,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-4782e4812dbb1a80",
+      "topic": "Acute kidney injury",
+      "step": "management",
+      "text": "Prerenal AKI, one of the three categories of AKI, caused by low circulating volume and poor kidney perfusion, is often responsive to fluids, which help maintain kidney perfusion and counteract impaired autoregulation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11084889",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-54ee1c2c71bd7d56",
       "topic": "Acute kidney injury",
       "step": "management",
@@ -2432,19 +2445,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-a60a7d14c147f2a2",
-      "topic": "Angina",
-      "step": "management",
-      "text": "People with angina may sometimes be recommended surgery to increase blood flow to the heart, using coronary angioplasty or a coronary artery bypass.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-cc23658644eee68e",
       "topic": "Angina",
       "step": "management",
@@ -3228,19 +3228,6 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8878614",
       "checked_on": "2026-11-25",
       "jurisdiction": "LMIC",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-403d12d5f1690d32",
-      "topic": "Aortic stenosis",
-      "step": "management",
-      "text": "Surgical aortic valve replacement (SAVR) is the most common treatment for severe calcific aortic stenosis: open-heart surgery that replaces the valve with a mechanical or bioprosthetic valve after the calcified leaflets are removed.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8108,6 +8095,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e74ede23363960cd",
+      "topic": "COPD",
+      "step": "management",
+      "text": "Non-invasive ventilation added to standard care for acute hypercapnic respiratory failure in a COPD exacerbation is associated with a 46% reduction in mortality and a 65% reduction in the need for intubation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare 2018",
+      "source_url": "https://europepmc.org/article/PMC/PMC6315392",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -13915,6 +13915,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-efbd482730146602",
+      "topic": "Haemorrhoids",
+      "step": "pathophysiology",
+      "text": "Strangulated internal haemorrhoids occur when a prolapse that cannot be reduced (grade IV in the Goligher classification) is squeezed by the internal anal sphincter, impairing venous and lymphatic return, with swelling, congestion, thrombosis and, if untreated, mucosal necrosis with a risk of ulceration and superinfection.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13294052",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-d0070d61e51a2c78",
       "topic": "Haemorrhoids",
       "step": "risk factors",
@@ -14805,6 +14818,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): HIV and AIDS. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/hiv-and-aids/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bef651e2fa63ae72",
+      "topic": "HIV",
+      "step": "clinical features",
+      "text": "Acute HIV infection can cause a glandular-fever-like illness (acute retroviral syndrome) with fever, sore throat, swollen lymph nodes in many places, weight loss, gut symptoms and a rash.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moschese D, Lazzarin S, Colombo ML et al. Breakthrough Acute HIV Infections among Pre-Exposure Prophylaxis Users with High Adherence: A Narrative Review. Viruses 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11209220",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17635,6 +17661,19 @@ const EVIDENCE = {
       "topic": "Inflammatory bowel disease",
       "step": "pathophysiology",
       "text": "Ulcerative colitis is a chronic inflammatory condition that affects the mucosal surface of the colon, starting from the rectum and extending more proximally in a continuous fashion.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8354863",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-dde68ea834dedfc5",
+      "topic": "Inflammatory bowel disease",
+      "step": "prevention",
+      "text": "Because venous thromboembolism risk in inflammatory bowel disease is threefold higher and rises further in flares and in hospital on steroids, low molecular weight heparin and graduated compression stockings are advised unless contraindicated; rectal bleeding is not a contraindication to low molecular weight heparin.",
       "population": "",
       "numbers": "",
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
@@ -20986,6 +21025,32 @@ const EVIDENCE = {
       "topic": "Pericarditis",
       "step": "investigations",
       "text": "Cardiac magnetic resonance imaging is a comprehensive second-line test of increasing value in diagnosing and managing pericardial disease. T2-STIR signal and late gadolinium enhancement are typically increased in the acute phase. In the chronic phase the increased T2-STIR signal disappears, and late gadolinium enhancement correlates with severity and outcomes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12263481",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-11b2620d0c5f23a2",
+      "topic": "Pericarditis",
+      "step": "investigations",
+      "text": "PR segment depression is rather sensitive and specific for pericarditis, along with widespread ST elevation, and it may often be the only ECG change; nondiagnostic or atypical changes are found in up to 40% of patients.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11264016",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2cb9888574623fd8",
+      "topic": "Pericarditis",
+      "step": "investigations",
+      "text": "Pericardial calcification is suggestive of constrictive pericarditis.",
       "population": "",
       "numbers": "",
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",

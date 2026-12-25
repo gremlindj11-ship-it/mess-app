@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 23.**
+- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 23.**
 - Checklist items: 18. **With an agreed statement: 1.** Partly: 13. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11026019 | 10 | 6 |
 | pmc13359557 | 3 | 3 |
-| nhs-bleeding-between-periods | 6 | 6 |
-| gov-cervical-sample-taking | 6 | 5 |
+| nhs-bleeding-between-periods | 8 | 6 |
+| gov-cervical-sample-taking | 7 | 5 |
 | pmc4086375 | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What it is | partly | 2, 3, 4 |
+| 1 | Definition | What it is | partly | 2, 3, 4, 30, 31 |
 | 2 | Pathophysiology | Oestrogen and when it is common | partly | 5, 6 |
 | 3 | Pathophysiology | Squamous metaplasia and the transformation zone | agreed | 7, 8, 9 |
 | 4 | Presentation | No symptoms, discharge or bleeding after sex | partly | 10, 11 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Bleeding when a sample is taken | partly | 19, 20 |
 | 9 | Management | No treatment without symptoms | partly | 4, 21 |
 | 10 | Management | Symptoms: referral and treatment | partly | 22, 23 |
-| 11 | Management | Urgent referral when cancer is suspected | written, not agreed | 26 |
+| 11 | Management | Urgent referral when cancer is suspected | written, not agreed | 26, 32 |
 | 12 | Complications | Link with infections | written, not agreed | 27 |
 | 13 | Complications | Link with abnormal cells and cancer | partly | 9, 28 |
 | 14 | Confused with | Cervical cancer | partly | 14 |

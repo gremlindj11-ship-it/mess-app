@@ -2,20 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 22. **Agreed by two: 19.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 19.**
 - Checklist items: 15. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-indapamide-about | 15 | 13 |
+| nhs-indapamide-about | 19 | 13 |
 | pmc10722273 | 3 | 2 |
 | pmc13764195 | 4 | 3 |
 | pmc9865833 | 1 | 1 |
 | pmc9867198 | 2 | 0 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and where it acts | partly | 2, 3 |
+| 1 | Mechanism | Class and where it acts | partly | 2, 3, 27, 28, 29, 30, 31 |
 | 2 | Indications | What it is used for | agreed | 4 |
 | 3 | Side effects | Low potassium | partly | 5, 6 |
 | 4 | Side effects | Low sodium | partly | 9, 10 |

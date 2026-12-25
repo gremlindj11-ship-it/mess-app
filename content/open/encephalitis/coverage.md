@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 23.**
-- Checklist items: 19. **With an agreed statement: 7.** Partly: 8. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 20.**
+- Checklist items: 19. **With an agreed statement: 6.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13650609 | 20 | 14 |
+| pmc13650609 | 22 | 11 |
 | nhs-encephalitis-causes | 3 | 3 |
 | nhs-encephalitis | 3 | 3 |
 | nhs-encephalitis-symptoms | 3 | 3 |
@@ -23,13 +23,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Confused with | Meningitis | agreed | 12 |
 | 8 | Confused with | Psychiatric illness | written, not agreed | 13 |
 | 9 | Investigations | Lumbar puncture and PCR | partly | 14, 15, 16 |
-| 10 | Investigations | Brain imaging before and after | partly | 19, 20, 21 |
+| 10 | Investigations | Brain imaging before and after | partly | 19, 20, 21, 32 |
 | 11 | Investigations | EEG | written, not agreed | 13 |
-| 12 | Management | Aciclovir without delay | partly | 22, 23 |
+| 12 | Management | Aciclovir without delay | partly | 22, 23, 31 |
 | 13 | Management | Aciclovir safety and stopping | partly | 25, 26 |
 | 14 | Management | Critical care and seizures | partly | 27, 28 |
 | 15 | Complications | Lasting problems | agreed | 29 |
 | 16 | Complications | Relapse after herpes simplex encephalitis | agreed | 30 |
-| 17 | Often missed | A negative first PCR | agreed | 16, 17 |
+| 17 | Often missed | A negative first PCR | written, not agreed | 16, 17 |
 | 18 | Often missed | Normal cells in the CSF | written, not agreed | 18 |
-| 19 | Why | Why aciclovir comes before the cause is known | partly | 22, 24 |
+| 19 | Why | Why aciclovir comes before the cause is known | partly | 22, 24, 31 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 29.**
+- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 26.**
 - Checklist items: 22. **With an agreed statement: 17.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -12,7 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-coeliac-disease-diagnosis | 4 | 4 |
 | nhs-coeliac-disease-treatment | 4 | 3 |
 | nhs-coeliac-disease-causes | 1 | 1 |
-| pmc6647104 | 27 | 17 |
+| pmc6647104 | 27 | 14 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

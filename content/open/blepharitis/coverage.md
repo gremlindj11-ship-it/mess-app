@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 22.**
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 22.**
 - Checklist items: 18. **With an agreed statement: 6.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11594652 | 18 | 13 |
-| nhs-blepharitis | 9 | 8 |
+| nhs-blepharitis | 10 | 8 |
 | pmc11311291 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What it is, and acute against chronic | partly | 2, 3 |
+| 1 | Definition | What it is, and acute against chronic | partly | 2, 3, 31 |
 | 2 | Definition | Anterior and posterior types | agreed | 4 |
 | 3 | Risk factors | Skin bacteria, skin conditions, oil glands and mites | partly | 5, 8 |
 | 4 | Pathophysiology | How bacteria inflame the lid margin | written, not agreed | 6 |

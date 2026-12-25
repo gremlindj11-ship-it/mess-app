@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 20.**
+- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 20.**
 - Checklist items: 20. **With an agreed statement: 15.** Partly: 1. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,14 +10,16 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8394638 | 8 | 6 |
 | pmc9476068 | 1 | 1 |
 | pmc8396046 | 11 | 8 |
-| pmc12347526 | 3 | 2 |
+| pmc12347526 | 4 | 2 |
 | nhs-psychosis-diagnosis | 1 | 0 |
 | nhs-psychosis-treatment | 3 | 2 |
 | mhra-antipsychotics | 1 | 1 |
+| pmc12859896 | 1 | 0 |
+| nhs-psychosis-overview | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What schizoaffective disorder is | agreed | 2, 3 |
+| 1 | Definition | What schizoaffective disorder is | agreed | 2, 3, 32, 33, 34 |
 | 2 | Definition | Bipolar and depressive types | agreed | 4 |
 | 3 | Risk factors | Genes, family and surroundings | agreed | 5, 6, 7 |
 | 4 | Pathophysiology | Dopamine and brain changes | agreed | 8 |
@@ -26,9 +28,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Confused with | Bipolar disorder with psychosis | written, not agreed | 15 |
 | 8 | Confused with | Schizophrenia | agreed | 16 |
 | 9 | Confused with | Drugs and medical causes | written, not agreed | 17 |
-| 10 | Often missed | Late or wrong diagnosis | agreed | 18, 19 |
-| 11 | Investigations | The two time rules | partly | 11, 12, 13, 14 |
-| 12 | Investigations | Assessment | agreed | 19, 20 |
+| 10 | Often missed | Late or wrong diagnosis | agreed | 18, 19, 30 |
+| 11 | Investigations | The two time rules | partly | 11, 12, 13, 14, 31 |
+| 12 | Investigations | Assessment | agreed | 19, 20, 30 |
 | 13 | Management | Antipsychotics | agreed | 21, 22 |
 | 14 | Management | Mood stabilisers and antidepressants | agreed | 23, 24 |
 | 15 | Management | Talking therapies and family | agreed | 25 |

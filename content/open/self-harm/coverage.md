@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 13.**
+- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 13.**
 - Checklist items: 18. **With an agreed statement: 5.** Partly: 5. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8485342 | 3 | 0 |
 | gov-suicide-strategy | 5 | 4 |
 | pmc8926908 | 2 | 0 |
-| pmc11885408 | 1 | 0 |
+| pmc11885408 | 2 | 0 |
 | pmc7791570 | 3 | 0 |
 | gov-alcohol-16-hospital | 4 | 2 |
 | gov-alcohol-4-assessment | 2 | 0 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Confidentiality | Listening services and when they share | agreed | 9 |
 | 6 | Definition | What self-harm means and the range of intent | written, not agreed | 10, 11 |
 | 7 | Risk | Risk after a hospital visit and things that raise risk | partly | 12, 13, 15, 16, 17 |
-| 8 | Reasons | Why people self-harm | written, not agreed | 14 |
+| 8 | Reasons | Why people self-harm | written, not agreed | 14, 33 |
 | 9 | Assessment | Psychosocial assessment and who does it | partly | 18, 19, 22 |
 | 10 | Assessment | What to ask about | written, not agreed | 21, 32 |
 | 11 | Assessment | When someone cannot take part or wants to leave | partly | 25, 26 |

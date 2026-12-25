@@ -1,34 +1,69 @@
 {
   "topic": "Warts",
-  "shape": "mechanism",
+  "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how HPV causes warts, telling a plantar wart from callus, when to wait, salicylic acid and cryotherapy, and genital warts.",
   "not_covered": "The gaps list topical treatment of genital warts, warts in immunosuppression and salicylic acid in diabetes.",
-  "idea": "Most warts clear by themselves; treat those that bother the patient, and reassess any that bleed or change.",
+  "idea": "A wart is a harmless growth caused by a virus, and the immune system usually clears it in the end. So you treat the ones that bother someone, and look hard at any that bleed or change.",
   "idea_rows": [
-    13,
-    15,
-    16,
-    28
+    2,
+    14,
+    15
   ],
+  "predict": {
+    "q": "A hard patch on the sole might be a wart or a callus. What tells you it's a wart?",
+    "opts": [
+      "It breaks up the skin lines and has pinpoint bleeding",
+      "It only hurts when you press straight down",
+      "It is under a part that takes weight"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A plantar wart shows loss of the normal skin lines, pinpoint bleeding, and a positive pinch test. A callus keeps the skin lines.",
+    "rows": [
+      10,
+      12
+    ]
+  },
+  "explain": {
+    "q": "How do you tell a plantar wart from a callus?",
+    "check": [
+      "A wart breaks up the skin lines",
+      "It has pinpoint bleeding and a positive pinch test",
+      "A callus doesn't interrupt the lines"
+    ],
+    "rows": [
+      10,
+      12
+    ]
+  },
   "steps": [
     {
-      "h": "A virus in the skin",
-      "bridge": "Warts are benign growths caused by human papillomavirus (HPV).",
+      "h": "What are they?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "HPV damages the keratinocyte cell and causes papules or plaque with a rough surface."
+          "row": 2,
+          "short": "Harmless growths of skin, caused by human papillomavirus (HPV)."
         },
         {
           "row": 4,
-          "short": "It spreads by close skin contact or contaminated surfaces."
+          "short": "They spread by close skin contact or contaminated surfaces."
         },
         {
           "row": 5,
-          "short": "Wet or damaged skin makes spread more likely."
+          "short": "Wet or damaged skin lets them spread more easily."
+        },
+        {
+          "row": 7,
+          "short": "They aren't harmful, but some people find them itchy, painful or embarrassing. Verrucas are more likely to hurt."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "HPV damages the keratinocyte cell and causes papules or plaque with a rough surface."
         },
         {
           "row": 6,
@@ -38,105 +73,119 @@
     },
     {
       "h": "Wart or callus?",
-      "bridge": "Look at the skin lines and for dots.",
       "section": "Presentation",
       "pts": [
+        {
+          "row": 10,
+          "short": "Wart: the skin lines are broken, with pinpoint bleeding."
+        },
+        {
+          "row": 12,
+          "short": "Callus: the skin lines carry on through it, with no dots."
+        },
+        {
+          "row": 11,
+          "short": "Under a dermatoscope, a wart may show red, brown or black dots, probably tiny blood vessels."
+        }
+      ],
+      "more": [
         {
           "row": 8,
           "short": "Plantar warts typically appear as circular, flat, papular lesions of 0.5–5 mm, and tend to develop in weight-bearing areas."
         },
         {
-          "row": 7,
-          "short": "Some people find warts itchy or painful. Verrucas are more likely to hurt."
-        },
-        {
-          "row": 10,
-          "short": "Clues to a plantar wart: a positive pinch test, loss of the normal skin lines and pinpoint bleeding."
-        },
-        {
-          "row": 11,
-          "short": "Dermoscopy may show red, brown or black dots, which are probably dilated capillaries."
-        },
-        {
-          "row": 12,
-          "short": "Callus lacks the dots and does not interrupt the skin lines."
+          "row": 9,
+          "short": "Warts are diagnosed mainly by looking at them, and genotyping by polymerase chain reaction (PCR) is not used in regular day-to-day practice in many countries because of its cost."
         }
       ]
     },
     {
-      "h": "Treat or wait?",
-      "bridge": "Leaving a wart alone is a reasonable plan.",
+      "h": "Do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 13,
-          "short": "Warts usually go away by themselves, but may take months or even years."
+          "short": "They usually go by themselves, but it can take a long time."
         },
         {
           "row": 14,
-          "short": "Natural clearance is generally accepted to need cell-mediated immunity."
+          "short": "It is cell-mediated immunity that clears them."
         },
         {
           "row": 15,
-          "short": "Treat if it is bothersome, painful or keeps coming back."
+          "short": "Treat if they are bothersome, painful or keep coming back."
         },
         {
-          "row": 16,
-          "short": "Topical salicylic acid showed benefit for cutaneous warts; cryotherapy and immunotherapy showed less convincing evidence of effectiveness."
+          "row": 19,
+          "short": "A GP may be able to freeze it. That sometimes takes a few sessions."
         },
         {
           "row": 18,
-          "short": "Do not use pharmacy wart and verruca treatments on your face."
-        }
-      ]
-    },
-    {
-      "h": "When simple treatment fails",
-      "bridge": "Plantar warts are more resistant than warts elsewhere.",
-      "section": "Management",
-      "pts": [
+          "short": "Pharmacy creams, plasters and sprays should not go on the face."
+        },
         {
-          "row": 19,
-          "short": "A GP may be able to freeze a wart or verruca so it falls off a few weeks later; sometimes it takes a few sessions."
+          "row": 22,
+          "short": "Warts on the sole are more stubborn than warts elsewhere."
+        },
+        {
+          "row": 23,
+          "short": "On the face, or treatment hasn't worked: a dermatologist might help."
+        },
+        {
+          "row": 24,
+          "short": "Large or very painful, or feet at high risk: a podiatrist may see them."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Creams, plasters and sprays bought from pharmacies to treat warts and verrucas can take up to 3 months to complete, may irritate your skin and do not always work."
         },
         {
           "row": 21,
           "short": "Common side effects of cryotherapy for warts are pain, blistering and hypo- or hyperpigmentation, especially in dark skin."
-        },
-        {
-          "row": 23,
-          "short": "Treatment failure or a facial wart: a GP might refer to dermatology."
-        },
-        {
-          "row": 24,
-          "short": "A podiatrist may help if a verruca affects walking or the foot is at high risk."
         }
       ]
     },
     {
-      "h": "Genital warts and warning signs",
-      "bridge": "Site and change alter the plan.",
-      "section": "Complications",
+      "h": "What about genital warts?",
+      "section": "Management",
       "pts": [
         {
-          "row": 25,
-          "short": "Genital warts can be treated at a sexual health clinic."
+          "row": 26,
+          "short": "They are often diagnosed by looking, without a biopsy."
         },
         {
-          "row": 26,
-          "short": "They are frequently diagnosed by appearance, without a biopsy."
+          "row": 25,
+          "short": "A sexual health clinic can treat them."
         },
         {
           "row": 27,
-          "short": "In pregnancy with several genital warts, cryotherapy is the treatment of choice."
+          "short": "In pregnancy with several, freezing is the treatment of choice, because it only acts locally."
         },
         {
           "row": 29,
-          "short": "The HPV vaccine reduces the chance of HPV infection, which can cause genital warts."
+          "short": "The HPV vaccine lowers the chance of catching the virus."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Anogenital warts are usually diagnosed by looking, with a biopsy if the lesions are atypical."
+        }
+      ]
+    },
+    {
+      "h": "When should you worry?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Keeps coming back, very large or painful, bleeds or changes, or on the face or genitals: see a GP."
         },
         {
           "row": 28,
-          "short": "A wart that bleeds or changes in appearance should be assessed."
+          "short": "It bleeds, changes in how it looks, or worries you: a GP should assess it."
         }
       ],
       "read_more": [
@@ -148,9 +197,20 @@
     }
   ],
   "remember": [
-    "Pinpoint bleeding and lost skin lines suggest a plantar wart, not callus.",
-    "Salicylic acid has better evidence than cryotherapy.",
-    "A wart that bleeds or changes should be assessed."
+    "Most clear by themselves, slowly.",
+    "Broken skin lines and pinpoint bleeding: wart.",
+    "Bleeding or changing: get it looked at."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      10
+    ],
+    [
+      28
+    ]
   ],
   "moves": [
     {
@@ -170,6 +230,10 @@
     },
     {
       "t": "When a biopsy is needed"
+    },
+    {
+      "t": "Salicylic acid: who should not use it on their feet, such as people with diabetes or poor circulation"
     }
-  ]
+  ],
+  "trim": true
 }

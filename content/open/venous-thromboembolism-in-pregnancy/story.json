@@ -1,69 +1,70 @@
 {
   "topic": "Venous thromboembolism in pregnancy",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why pregnancy and the weeks after birth raise the risk of clots, how leg and lung clots show themselves, which tests are used, treatment with heparin, what to avoid, collapse, and prevention.",
   "not_covered": "The gaps list heparin around labour and epidurals, risk scores and doses, and the radiation trade-off between lung scans.",
-  "idea": "Pregnancy raises all three parts of Virchow's triad, so suspected clots are treated early with low-molecular-weight heparin, which does not cross the placenta.",
+  "idea": "Pregnancy makes blood clot more easily, which limits blood loss in labour but raises the risk of thrombosis. It also hides the clues, because breathlessness and a fast heart rate can be normal.",
   "idea_rows": [
     3,
-    19,
-    20
+    13
   ],
+  "predict": {
+    "q": "Can a D-dimer settle whether a pregnant woman has a pulmonary embolism?",
+    "opts": [
+      "Yes, a raised result confirms a clot",
+      "Yes, a normal result rules one out",
+      "No, it is hard to rely on in pregnancy"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "D-dimer rises in pregnancy anyway, and it can be normal in a confirmed pulmonary embolism.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why is D-dimer of limited use in pregnancy?",
+    "check": [
+      "It rises during pregnancy anyway",
+      "It can be normal in confirmed pulmonary embolism"
+    ],
+    "rows": [
+      18
+    ]
+  },
   "steps": [
     {
-      "h": "Why pregnancy makes clots",
-      "bridge": "Pregnancy increases all three parts of Virchow's triad.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Endothelial trauma, venous stasis and hypercoagulability all increase; this limits blood loss in labour but raises the risk of clots."
-        },
-        {
-          "row": 4,
-          "short": "The uterus presses on the inferior vena cava or iliac veins, so blood pools in the legs."
-        },
-        {
-          "row": 2,
-          "short": "The risk rises through pregnancy and is greatest in the postpartum period."
-        },
-        {
-          "row": 8,
-          "short": "The two strongest risk factors are previous VTE and/or high-risk thrombophilia."
-        },
-        {
-          "row": 9,
-          "short": "Others include age, BMI, smoking, twins, pre-eclampsia, caesarean section and haemorrhage."
-        },
-        {
-          "row": 10,
-          "short": "Some may emerge later in pregnancy, such as hyperemesis, ovarian hyperstimulation, hospital admission or immobility, bone fracture and surgery."
-        }
-      ]
-    },
-    {
-      "h": "Clues in the leg",
-      "bridge": "Pain and swelling mainly on one side are the most frequent symptoms.",
+      "h": "What makes you suspect a clot?",
       "section": "Presentation",
       "pts": [
         {
           "row": 11,
-          "short": "They can come with warmth, redness or tenderness."
+          "short": "In the leg: pain and swelling, mainly on one side, sometimes with warmth, redness or tenderness."
         },
         {
           "row": 7,
-          "short": "The left leg is affected more often, perhaps because the left iliac vein is compressed by the right iliac artery and the uterus."
+          "short": "It is more often the left leg."
         },
         {
           "row": 6,
-          "short": "In pregnancy, clots often start in the iliac or femoral veins rather than the calf."
+          "short": "It often starts high, in the iliac or femoral veins, not the calf."
         },
         {
           "row": 12,
-          "short": "Lower tummy pain may sometimes be the only symptom; this is a symptom of pelvic vein thrombosis, which is rare."
+          "short": "Pain low in the tummy can rarely be the only sign, from a pelvic vein clot."
         },
+        {
+          "row": 13,
+          "short": "In the chest: breathlessness, a fast heart rate and chest pain. All three can also be normal in pregnancy."
+        },
+        {
+          "row": 14,
+          "short": "Signs of a leg clot with breathlessness or chest pain: treat it as an emergency."
+        }
+      ],
+      "more": [
         {
           "row": 29,
           "short": "It can resemble normal cramps and lower limb swelling; conditions to exclude can be cellulitis, a Baker's cyst or muscle tears."
@@ -71,32 +72,34 @@
       ]
     },
     {
-      "h": "Clues in the chest",
-      "bridge": "Symptoms of a lung clot overlap with normal pregnancy.",
-      "section": "Presentation",
+      "h": "What do you treat it with?",
+      "section": "Management",
       "pts": [
         {
-          "row": 13,
-          "short": "The most frequent are shortness of breath, a fast heart rate and chest pain; these may also occur in normal pregnancy."
+          "row": 20,
+          "short": "Low-molecular-weight heparin is the first choice, with less bleeding and less osteoporosis than unfractionated heparin."
         },
         {
-          "row": 14,
-          "short": "Leg symptoms with shortness of breath or chest pain need emergency help at once."
+          "row": 21,
+          "short": "Heparin doesn't cross the placenta. Warfarin can."
+        },
+        {
+          "row": 22,
+          "short": "Direct oral anticoagulants should not be used in pregnancy or breastfeeding."
         }
       ]
     },
     {
-      "h": "Leg scan, then chest",
-      "bridge": "The first test avoids radiation.",
+      "h": "Which scan?",
       "section": "Investigations",
       "pts": [
         {
           "row": 15,
-          "short": "Doppler ultrasound is the first-line diagnostic tool for symptomatic deep vein thrombosis."
+          "short": "Start with a Doppler ultrasound of the leg. It gives the baby no radiation."
         },
         {
           "row": 16,
-          "short": "If ultrasound finds a DVT and PE is suspected, additional chest imaging is not required, since management would remain the same."
+          "short": "If it shows a clot, the chest doesn't need scanning, because the treatment is the same."
         },
         {
           "row": 17,
@@ -104,57 +107,87 @@
         },
         {
           "row": 18,
-          "short": "D-dimer rises in normal pregnancy, and can be normal even with a confirmed lung clot, which limits its value."
+          "short": "D-dimer rises in pregnancy and can be normal in embolism, so it is of limited use."
         }
       ]
     },
     {
-      "h": "Heparin first",
-      "bridge": "Treatment does not wait for the scan when suspicion is high or intermediate.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 19,
-          "short": "With high or intermediate clinical probability of PE, starting heparin without delay, before diagnostic imaging, is recommended."
-        },
-        {
-          "row": 20,
-          "short": "LMWH is preferred as first-line treatment, although UFH can be used as well; neither crosses the placental barrier."
-        },
-        {
-          "row": 21,
-          "short": "Warfarin can cross the placenta and may cause severe complications, such as stillbirth, miscarriage and teratogenicity; heparin is to be used."
-        },
-        {
-          "row": 22,
-          "short": "Direct oral anticoagulants should not be used in pregnancy or breastfeeding."
-        },
-        {
-          "row": 23,
-          "short": "After delivery, AVK (such as warfarin) and LMWH are recommended, and warfarin can be used during breastfeeding."
-        }
-      ]
-    },
-    {
-      "h": "Collapse, and prevention",
-      "bridge": "The most dangerous clots cause haemodynamic instability.",
+      "h": "What if she collapses?",
       "section": "Management",
       "pts": [
         {
           "row": 25,
-          "short": "With instability, start with bedside echocardiography; if the right ventricle is failing, reperfusion starts without further imaging."
+          "short": "Echo at the bedside first. If the right ventricle is failing, start reperfusion without more imaging."
         },
         {
           "row": 26,
-          "short": "Thrombolysis must be considered in these women, although pregnancy is a relative contraindication."
+          "short": "Pregnancy is a relative contraindication to thrombolysis, but in this situation it must be considered."
+        }
+      ]
+    },
+    {
+      "h": "Why does pregnancy do this?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It raises all three parts of Virchow's triad: vessel injury, slow flow and clotting tendency."
         },
         {
+          "row": 5,
+          "short": "Several clotting factors rise and protein S falls."
+        },
+        {
+          "row": 4,
+          "short": "The womb presses on the vena cava and iliac veins, so blood pools in the legs."
+        },
+        {
+          "row": 2,
+          "short": "The risk climbs through pregnancy and is highest after the birth."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent it, and what comes after?",
+      "section": "Complications",
+      "pts": [
+        {
           "row": 27,
-          "short": "It is essential to assess the risk in all pregnant women as early as possible."
+          "short": "Assess every pregnant woman's risk as early as possible."
+        },
+        {
+          "row": 8,
+          "short": "The strongest risk factors are a previous clot and high-risk thrombophilia."
+        },
+        {
+          "row": 9,
+          "short": "Others include age, BMI, smoking, twins, pre-eclampsia, caesarean section and haemorrhage."
         },
         {
           "row": 28,
-          "short": "Women at high risk should receive a prophylactic or intermediate dose of LMWH or UFH both before and after birth."
+          "short": "High-risk women should have heparin before and after the birth."
+        },
+        {
+          "row": 31,
+          "short": "After delivery, low-molecular-weight heparin or warfarin is recommended, and warfarin can be used while breastfeeding."
+        },
+        {
+          "row": 30,
+          "short": "Treatment usually carries on through the rest of the pregnancy, and for some time after the birth."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Some may emerge later in pregnancy, such as hyperemesis, ovarian hyperstimulation, hospital admission or immobility, bone fracture and surgery."
+        },
+        {
+          "row": 24,
+          "short": "Deep vein thrombosis in pregnancy usually needs blood-thinning injections for the rest of the pregnancy and until the baby is 6 weeks old."
+        },
+        {
+          "row": 23,
+          "short": "After delivery, AVK (such as warfarin) and LMWH are recommended, and warfarin can be used during breastfeeding."
         }
       ],
       "read_more": [
@@ -166,9 +199,20 @@
     }
   ],
   "remember": [
-    "The risk of clots is greatest in the postpartum period.",
-    "Heparin should start before imaging when a lung clot is of high or intermediate probability.",
-    "Direct oral anticoagulants should not be used in pregnancy or breastfeeding."
+    "D-dimer rises in pregnancy and can be normal in embolism, so its value is limited.",
+    "Pregnant or breastfeeding? No DOACs.",
+    "Thrombolysis must be considered in embolism with instability, even in pregnancy."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      22
+    ],
+    [
+      26
+    ]
   ],
   "moves": [
     {
@@ -187,7 +231,8 @@
       "t": "Radiation from a V/Q scan compared with CTPA"
     },
     {
-      "t": "Whether D-dimer can safely rule out a clot in pregnancy"
+      "t": "Starting heparin on suspicion, before the scan"
     }
-  ]
+  ],
+  "trim": true
 }

@@ -18,4 +18,6 @@ Rewritten by Claude on 23 Dec 2026 as the pilot for "One question runs through t
 
 **No hook or memory aid.** The pilot hung row 13 on Addison's disease row 14, but both only say steroids are not stopped suddenly, so it repeated the step. Cut on 23 Dec after Sofia said the aids were hardly useful in a story.
 
-**Statements not used:** 3 and 17 (held), 22, 26 (the second reader wanted its figure) and 32.
+**Statements not used:** 3, 5, 17, 22, 26, 36. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.

@@ -1,15 +1,21 @@
 # Diabetes insipidus: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A failure to keep water, of two types.
-2. **The one idea.** No signal, or no response to the signal.
-3. **Shape.** Mechanism: signal, causes, thirst, tests, treatment, safety.
-4. **Mixed up with.** Diabetes mellitus and primary polydipsia.
-5. **Often got wrong.** Withholding desmopressin in hospital; expecting a high sodium in everyone.
-6. **Arbitrary lists.** Causes stay in two short lists.
+**The question that runs through it:** Someone with AVP deficiency is nil by mouth before surgery. Can their desmopressin wait? Asked first (predict), answered in step 5 (29) and asked again a week later (explain: 4, 29). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** The kidney needs a hormone called AVP to hold on to water. Either there isn't enough, or the kidney doesn't respond. (4, 5)
+3. **Shape.** Mechanism. The steps are: 1. What do you notice?; 2. Not made, or not heard?; 3. Prove it; 4. Treat the type; 5. What can kill?.
+4. **Mixed up with.** Diabetes mellitus (13) and primary polydipsia (17).
+5. **Often got wrong.** Treating desmopressin as optional (29).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Cut-offs, correction rate, copeptin, postoperative pattern.
-9. **Which teaching moves, and why?** The signal comes before the tests, because the tests check the signal.
+8. **Not told by the agreed rows.** Urine osmolality cut-offs in the water deprivation test; How fast to correct a high sodium; When to use copeptin testing; The changing pattern of urine output after pituitary surgery.
+9. **Which teaching moves, and why?** Cause first in step 2.
 
-**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A mood stabiliser, lithium, can make the kidney ignore a brain hormone (8).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 12. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

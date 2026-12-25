@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 23. **Agreed by two: 13.**
+- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 13.**
 - Checklist items: 20. **With an agreed statement: 6.** Partly: 6. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11280284 | 15 | 5 |
+| pmc11280284 | 18 | 5 |
 | pmc8876683 | 9 | 5 |
 | nhs-shingles | 5 | 3 |
 
@@ -23,9 +23,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Confused with | Herpes simplex infection | agreed | 14 |
 | 9 | Confused with | Pain before the rash appears | agreed | 6, 17 |
 | 10 | Investigations | Clinical diagnosis and PCR | partly | 15, 16, 17 |
-| 11 | Management | Oral antivirals and when to start | written, not agreed | 18, 19, 20 |
-| 12 | Management | Intravenous aciclovir | written, not agreed | 21 |
-| 13 | Management | Eye and ear disease | written, not agreed | 22, 23 |
+| 11 | Management | Oral antivirals and when to start | written, not agreed | 18, 19, 20, 31 |
+| 12 | Management | Intravenous aciclovir | written, not agreed | 21, 32 |
+| 13 | Management | Eye and ear disease | written, not agreed | 22, 23, 33 |
 | 14 | Management | Pain relief | agreed | 24 |
 | 15 | Complications | Post-herpetic neuralgia | partly | 25, 26, 27 |
 | 16 | Complications | Brain and blood vessel disease | agreed | 28 |

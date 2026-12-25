@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 23. **Agreed by two: 18.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 18.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-sglt2-ketones | 4 | 3 |
 | pmc13627522 | 6 | 5 |
-| nhs-empagliflozin-questions | 10 | 9 |
+| nhs-empagliflozin-questions | 17 | 9 |
 | gov-sglt2-dka | 1 | 0 |
 | gov-sglt2-fournier | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | SGLT2 and glucose loss in the urine | partly | 2, 3 |
+| 1 | Mechanism | SGLT2 and glucose loss in the urine | partly | 2, 3, 25, 26, 27, 28, 29, 30, 31 |
 | 2 | Mechanism | Fluid loss and kidney blood flow | partly | 6 |
 | 3 | Uses | Type 2 diabetes, heart failure and chronic kidney disease | partly | 4, 5 |
 | 4 | Side effects | Thrush and other common effects | partly | 9, 10, 11 |

@@ -5,38 +5,98 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how macrogol softens stool, its uses, where it fits among laxatives, its side effects, and the danger of mixing it with starch-based thickeners.",
   "not_covered": "The gaps list doses and how faecal impaction is treated step by step.",
-  "idea": "Macrogol holds water in the bowel without being absorbed, so stool softens with few effects on the rest of the body.",
+  "idea": "Macrogol carries water through the bowel and is not absorbed. So most of its side effects stay in the gut.",
   "idea_rows": [
-    3,
-    4
+    4,
+    11
   ],
+  "predict": {
+    "q": "Someone with trouble swallowing has thickened drinks. Can you stir their macrogol into one?",
+    "opts": [
+      "No, it can turn the drink thin again",
+      "Yes, it hides the taste",
+      "Yes, it makes it thicker"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Macrogol added to a liquid thickened with starch can make it thin and watery again. They should not be mixed, especially when someone with dysphagia is at risk of aspiration.",
+    "rows": [
+      16,
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why does macrogol matter for someone with dysphagia?",
+    "check": [
+      "It thins drinks thickened with starch",
+      "A thin drink may be aspirated",
+      "So don't mix them directly"
+    ],
+    "rows": [
+      16,
+      17,
+      18
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Macrogol is an osmotic laxative.",
+      "h": "What must you check first?",
+      "section": "Management",
       "pts": [
         {
-          "row": 3,
-          "short": "It hydrates and decreases stool consistency through increments of dilution water."
+          "row": 18,
+          "short": "Thickened drinks: it should not be mixed with a starch-based thickener."
         },
         {
-          "row": 4,
-          "short": "Macrogol and its bound water pass through the whole gut without being absorbed."
+          "row": 17,
+          "short": "If the drink goes thin, someone with dysphagia may aspirate."
+        },
+        {
+          "row": 20,
+          "short": "It can affect how well some epilepsy medicines work."
+        },
+        {
+          "row": 19,
+          "short": "No other medicine should be taken at the same time."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Macrogol may not be suitable for people who have had an allergic reaction to macrogol, have a bowel condition such as diverticular disease or Crohn's disease, have a kidney or heart condition, or have been advised by their doctor to avoid medicines or supplements that contain potassium, to avoid medicines that contain sodium, or to limit how much sodium (salt) they have in their diet."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Macrogol is used to treat constipation and faecal impaction.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
-          "row": 6,
-          "short": "It is also taken to empty the bowel before procedures such as colonoscopy."
+          "row": 5,
+          "short": "Constipation, and faecal impaction."
         },
         {
           "row": 9,
-          "short": "For constipation, a bulk-forming laxative is usually used first, followed by an osmotic one."
+          "short": "A bulk-forming laxative usually comes first, then this or lactulose."
         },
+        {
+          "row": 10,
+          "short": "Still stuck? A stimulant may be added."
+        },
+        {
+          "row": 6,
+          "short": "It also empties the bowel before a colonoscopy."
+        },
+        {
+          "row": 23,
+          "short": "On opioids, choose this kind. Bulk-forming ones are generally contraindicated."
+        },
+        {
+          "row": 15,
+          "short": "It can be taken in pregnancy and while breastfeeding."
+        }
+      ],
+      "more": [
         {
           "row": 7,
           "short": "For opioid-induced constipation, osmotic laxatives, in particular macrogol, are preferred first."
@@ -48,56 +108,48 @@
       ]
     },
     {
-      "h": "Side effects",
-      "bridge": "Common side effects of macrogol include stomach ache, bloating, wind, nausea and diarrhoea.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
+          "row": 2,
+          "short": "It is osmotic: it brings water into the bowel, so stools soften."
+        },
+        {
+          "row": 4,
+          "short": "It passes straight through without being absorbed."
+        },
+        {
+          "row": 21,
+          "short": "They need to drink plenty as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "It hydrates and decreases stool consistency through increments of dilution water."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Bloating, wind, cramps, nausea and diarrhoea."
+        },
+        {
           "row": 12,
-          "short": "These may improve if the dose is reduced."
+          "short": "A lower dose may settle those."
         },
         {
           "row": 22,
-          "short": "Bloating and loose stools are reported less often than with lactulose."
+          "short": "Lactulose causes more bloating and diarrhoea."
         },
         {
           "row": 13,
-          "short": "Possible serious side effects include anaphylaxis, swelling of the hands or feet, and a high potassium."
-        }
-      ]
-    },
-    {
-      "h": "Cautions and interactions",
-      "bridge": "Macrogol may not be suitable for people with a kidney or heart condition, or some bowel conditions.",
-      "pts": [
-        {
-          "row": 16,
-          "short": "Added to a drink thickened with starch, macrogol can make it thin and watery again."
-        },
-        {
-          "row": 17,
-          "short": "Patients with dysphagia may then be at greater risk of aspiration."
-        },
-        {
-          "row": 18,
-          "short": "The two should not be mixed together directly."
-        },
-        {
-          "row": 15,
-          "short": "It can be taken during pregnancy and while breastfeeding."
-        }
-      ]
-    },
-    {
-      "h": "Giving and monitoring",
-      "bridge": "People taking macrogol should drink plenty of fluid to avoid dehydration.",
-      "pts": [
-        {
-          "row": 19,
-          "short": "Do not take other medicines at the same time."
-        },
-        {
-          "row": 20,
-          "short": "It can affect how well some epilepsy medicines work."
+          "short": "These can be anaphylaxis, swollen hands or feet, or high potassium with weak muscles and a slow heart."
         }
       ],
       "read_more": [
@@ -106,12 +158,49 @@
           "url": "https://www.nhs.uk/medicines/macrogol/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 27,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 24,
+          "short": "Another possible serious side effect: call NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "Too much, with vomiting, diarrhoea or bloating, or dizzy and weak: get help from NHS 111."
+        },
+        {
+          "row": 25,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Do not mix it with starch-thickened drinks.",
-    "Drink plenty of fluid.",
-    "It is preferred first for constipation from opioids."
+    "Don't mix macrogol with a starch-based thickener.",
+    "It isn't absorbed, so it does its work in the bowel.",
+    "It can affect how well some epilepsy medicines work."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      4
+    ],
+    [
+      20
+    ]
   ],
   "moves": [
     {
@@ -128,6 +217,19 @@
     },
     {
       "t": "Which epilepsy medicines are affected"
+    },
+    {
+      "t": "How to treat faecal impaction step by step"
+    },
+    {
+      "t": "Which epilepsy medicines are affected"
+    },
+    {
+      "t": "When not to give it, such as a blocked bowel, see bowel obstruction"
+    },
+    {
+      "t": "Leaking from impaction, which can look like diarrhoea"
     }
-  ]
+  ],
+  "trim": true
 }

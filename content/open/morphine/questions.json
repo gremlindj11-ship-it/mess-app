@@ -7,7 +7,7 @@
    "id": "morp-sba-renarc",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "Are they breathing too slowly?",
    "stem": "A 71-year-old man on a surgical ward was given the opioid antidote for drowsiness and slow breathing after morphine. His breathing recovered and he became easy to rouse. Forty minutes later he is hard to rouse, his pupils are small and his respiratory rate is 7. His airway is being supported.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "morp-sba-laxative",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "When do you use it?",
    "stem": "A 66-year-old woman with bone pain from breast cancer is starting regular modified-release morphine, which she is expected to need for months. She opens her bowels daily. Kidney function and calcium are normal, and she takes no other regular medicines.",
    "task": "What should be prescribed alongside her morphine?",
    "options": [
@@ -80,28 +80,30 @@
      "why": "Bulking agents may worsen bloating and are generally contraindicated in opioid-induced constipation."
     },
     {
-     "t": "A regular benzodiazepine",
-     "role": "do not",
-     "rows": [
-      19
-     ],
-     "why": "This combination should be used only if there is no alternative."
-    },
-    {
-     "t": "Regular naloxone injections",
+     "t": "A laxative only once constipated",
      "role": "elsewhere",
      "rows": [
-      11
+      7
      ],
-     "why": "Naloxone is for respiratory depression, which she does not have."
+     "why": "She will need morphine for months, so it should start at the same time."
     },
     {
-     "t": "Codeine as a second painkiller",
+     "t": "Loperamide if her bowels change",
      "role": "elsewhere",
      "rows": [
-      5
+      5,
+      7
      ],
-     "why": "This is another opioid and would add to the constipation and sedation."
+     "why": "Opioids already slow the bowel, so she needs a laxative."
+    },
+    {
+     "t": "Extra dietary fibre alone",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "Fibre can worsen bloating with opioids."
     }
    ],
    "idea": "Laxative treatment is strongly recommended when an opioid is started for long-term use."
@@ -110,7 +112,7 @@
    "id": "morp-sba-withdrawal",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Monitoring and stopping",
+   "story_step": "How do you stop it?",
    "stem": "A 52-year-old man took morphine for four months after major trauma. He ran out two days ago while travelling. He now has sweating, diarrhoea, body aches, yawning and a runny nose. His pupils are large and his temperature is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -160,7 +162,7 @@
    "id": "morp-sba-diazepam",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
+   "story_step": "Who needs extra care?",
    "stem": "A 58-year-old woman takes regular morphine for cancer pain, which is well controlled. She asks her GP for diazepam because she is sleeping badly. She is alert, breathing normally, and her kidney function is normal.",
    "task": "What is the main reason to avoid adding diazepam?",
    "options": [

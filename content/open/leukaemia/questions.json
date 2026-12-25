@@ -7,7 +7,7 @@
    "id": "leuk-sba-apl",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating each type",
+   "story_step": "Treat the type",
    "stem": "A 38-year-old man has bleeding gums and widespread bruising. His platelets are low, his clotting times are prolonged and his fibrinogen is low. The blood film shows many abnormal promyelocytes. Genetic results will take two days.",
    "task": "What is the most appropriate immediate treatment?",
    "options": [
@@ -58,7 +58,7 @@
    "id": "leuk-sba-child",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How acute leukaemia presents",
+   "story_step": "When the marrow fails",
    "stem": "A 4-year-old girl has two weeks of tiredness and leg pains. Her parents have noticed new bruises on her back and arms with no injury. She looks pale. She has no fever, no swelling of the face or neck, and is playing in the surgery.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -112,7 +112,7 @@
    "id": "leuk-sba-cll",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating each type",
+   "story_step": "Treat the type",
    "stem": "A 71-year-old woman has a blood count before a hip replacement. Her lymphocyte count is raised; her haemoglobin and platelets are normal. Blood tests confirm early chronic lymphocytic leukaemia. She feels well and has no enlarged nodes.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -165,7 +165,7 @@
    "id": "leuk-sba-cml",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How chronic leukaemia presents",
+   "story_step": "Found by chance",
    "stem": "A 66-year-old man has three months of tiredness, night sweats and fullness in his upper abdomen. His spleen is large. His white cell count is very high, with a left shift and basophilia. Genetic testing shows the BCR::ABL1 fusion gene.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -218,7 +218,7 @@
    "id": "leuk-sba-stasis",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Emergencies and complications",
+   "story_step": "Emergencies",
    "stem": "A 59-year-old man with newly diagnosed acute myeloid leukaemia becomes confused and breathless, with blurred vision. His oxygen saturation is low. He has no fever. His white cell count is extremely high, and his potassium, phosphate and uric acid are normal.",
    "task": "What is the most likely cause?",
    "options": [
@@ -269,7 +269,7 @@
    "id": "leuk-sba-infect",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Emergencies and complications",
+   "story_step": "Emergencies",
    "stem": "A 74-year-old man has had untreated chronic lymphocytic leukaemia for five years. He has had four chest infections and two episodes of sinusitis this year. His neutrophil count is normal.",
    "task": "What best explains his infections?",
    "options": [
@@ -315,6 +315,96 @@
     }
    ],
    "idea": "In chronic lymphocytic leukaemia, dysfunctional B cells interfere with normal antibody production."
+  },
+  {
+   "id": "leuk-data-lymphocytes",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Found by chance",
+   "stem": "A 72-year-old man has a full blood count as part of a yearly blood pressure check. He feels well and has had no recent infection. Examination is normal. The blood film shows many small mature lymphocytes and no blasts. The count was similar four months ago.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic lymphocytic leukaemia",
+     "role": "key",
+     "rows": [
+      19,
+      4
+     ]
+    },
+    {
+     "t": "Acute lymphoblastic leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      15
+     ],
+     "why": "This usually develops quickly, with symptoms such as tiredness, bruising and infections over a few weeks. He is well."
+    },
+    {
+     "t": "Acute myeloid leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Most people have symptoms of bone marrow failure, with low counts or circulating blasts. He has none of these."
+    },
+    {
+     "t": "Reactive white cell rise",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This is the commonest reason for a raised white cell count. He has no infection and the count has stayed high for months."
+    },
+    {
+     "t": "Lymphoblastic lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      47
+     ],
+     "why": "This is only in the lymph nodes, often as a mass in the chest. His abnormality is in the blood."
+    }
+   ],
+   "idea": "Chronic lymphocytic leukaemia is often diagnosed during routine medical visits, when a full blood count shows a high lymphocyte count.",
+   "data": [
+    {
+     "test": "White cell count",
+     "value": "48.2",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": "high"
+    },
+    {
+     "test": "Lymphocytes",
+     "value": "41.6",
+     "unit": "×10⁹/L",
+     "normal": "1.0–3.0",
+     "flag": "high"
+    },
+    {
+     "test": "Neutrophils",
+     "value": "4.9",
+     "unit": "×10⁹/L",
+     "normal": "1.80–7.50",
+     "flag": ""
+    },
+    {
+     "test": "Haemoglobin",
+     "value": "141",
+     "unit": "g/L",
+     "normal": "130–165",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "214",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 72-year-old man has a full blood count as part of a yearly blood pressure check. He feels well and has had no recent infection. Examination is normal. The blood film shows many small mature lymphocytes and no blasts. The count was similar four months ago. RESULTS: White cell count 48.2 ×10⁹/L (normal 4.0–11.0); Lymphocytes 41.6 ×10⁹/L (normal 1.0–3.0); Neutrophils 4.9 ×10⁹/L (normal 1.80–7.50); Haemoglobin 141 g/L (normal 130–165); Platelets 214 ×10⁹/L (normal 150–450)."
   }
  ]
 }

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 9.**
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 9.**
 - Checklist items: 15. **With an agreed statement: 2.** Partly: 5. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-lorazepam-about | 8 | 3 |
+| nhs-lorazepam-about | 13 | 3 |
 | pmc12898709 | 7 | 3 |
 | pmc9491413 | 2 | 0 |
 | pmc10805424 | 2 | 0 |
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and effect on GABA | agreed | 2, 3 |
+| 1 | Mechanism | Class and effect on GABA | agreed | 2, 3, 24, 25, 26, 27, 28 |
 | 2 | Uses | Anxiety, insomnia and sedation | written, not agreed | 4 |
 | 3 | Uses | Status epilepticus | written, not agreed | 5, 6 |
 | 4 | Uses | Alcohol withdrawal with liver disease | written, not agreed | 7, 8 |

@@ -2,20 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 11.**
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 11.**
 - Checklist items: 16. **With an agreed statement: 2.** Partly: 7. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-hyperkalaemia-spironolactone | 7 | 3 |
-| nhs-spironolactone | 10 | 7 |
+| nhs-spironolactone | 13 | 7 |
 | pmc11843904 | 2 | 0 |
 | pmc13207202 | 3 | 1 |
+| nhs-anaphylaxis | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and where it acts | written, not agreed | 2 |
-| 2 | Indications | What it is used for | written, not agreed | 3, 4, 5 |
+| 1 | Mechanism | Class and where it acts | written, not agreed | 2, 27, 28 |
+| 2 | Indications | What it is used for | written, not agreed | 3, 4, 5, 24, 25, 26 |
 | 3 | Side effects | High potassium | written, not agreed | 6, 7 |
 | 4 | Side effects | Breast changes and other hormonal effects | partly | 8, 9, 10 |
 | 5 | Side effects | Common and serious side effects | partly | 10, 11 |

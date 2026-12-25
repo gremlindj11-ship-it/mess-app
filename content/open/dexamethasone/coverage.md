@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 20. **Agreed by two: 14.**
+- Statements written: 35. Checked by at least one checker: 34. **Agreed by two: 14.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 8. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -13,13 +13,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11508929 | 1 | 1 |
 | pmc8001510 | 1 | 1 |
 | pmc12904692 | 1 | 0 |
-| nhs-dexamethasone-about | 13 | 10 |
+| nhs-dexamethasone-about | 18 | 10 |
 | pmc10943326 | 3 | 1 |
 | pmc9315913 | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | A potent, long-acting glucocorticoid | written, not agreed | 2 |
+| 1 | Mechanism | A potent, long-acting glucocorticoid | written, not agreed | 2, 31, 32, 33, 34, 35, 36 |
 | 2 | Mechanism | How it reduces swelling around a brain tumour | written, not agreed | 3 |
 | 3 | Uses | Swelling around a brain tumour | written, not agreed | 6, 7 |
 | 4 | Uses | Croup | agreed | 8 |

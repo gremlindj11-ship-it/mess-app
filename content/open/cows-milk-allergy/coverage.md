@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 15.**
+- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 15.**
 - Checklist items: 17. **With an agreed statement: 8.** Partly: 2. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10856892 | 21 | 10 |
+| pmc10856892 | 22 | 10 |
 | nhs-food-allergy | 2 | 0 |
 | pmc6689885 | 4 | 2 |
 | pmc8147250 | 4 | 1 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | Allergy-focused history, skin prick test and specific IgE | partly | 16, 17, 18 |
 | 8 | Investigations | Elimination and re-challenge | agreed | 19, 20, 21, 22 |
 | 9 | Management | Breastfed infants | written, not agreed | 23, 24 |
-| 10 | Management | Formula-fed infants | agreed | 25, 26, 27 |
+| 10 | Management | Formula-fed infants | agreed | 25, 26, 27, 35 |
 | 11 | Prognosis | Outgrowing the allergy and the milk ladder | agreed | 30, 31, 32, 33, 34 |
 | 12 | Confused with | Lactose intolerance | agreed | 27, 28 |
 | 13 | Confused with | Reflux and functional gut disorders | agreed | 29 |

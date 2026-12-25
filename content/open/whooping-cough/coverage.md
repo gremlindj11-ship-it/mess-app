@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 11.**
+- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 11.**
 - Checklist items: 19. **With an agreed statement: 5.** Partly: 4. Written but not agreed: 10. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11634942 | 11 | 5 |
+| pmc11634942 | 12 | 5 |
 | gov-pertussis-factsheet | 6 | 3 |
 | pmc6868560 | 5 | 2 |
 | pmc6669598 | 1 | 0 |
-| nhs-whooping-cough | 5 | 1 |
+| nhs-whooping-cough | 7 | 1 |
 | gov-notifiable-diseases | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -26,10 +26,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Confused with | Mild cough illness in older children and adults | agreed | 13 |
 | 9 | Confused with | Other causes of a long cough | written, not agreed | 14, 15 |
 | 10 | Investigations | PCR and culture | written, not agreed | 16, 17 |
-| 11 | Investigations | Antibody tests and blood count | written, not agreed | 18, 19 |
+| 11 | Investigations | Antibody tests and blood count | written, not agreed | 18, 19, 31 |
 | 12 | Management | Antibiotics | partly | 21, 22, 23 |
-| 13 | Management | Hospital and supportive care | agreed | 24, 25 |
-| 14 | Management | Reporting and staying away from others | written, not agreed | 26, 27 |
+| 13 | Management | Hospital and supportive care | agreed | 24, 25, 32 |
+| 14 | Management | Reporting and staying away from others | written, not agreed | 26, 27, 33 |
 | 15 | Complications | Common and severe complications | written, not agreed | 28, 29 |
 | 16 | Prevention | Vaccination, including in pregnancy | agreed | 30 |
 | 17 | Often missed | Babies without a whoop | written, not agreed | 12 |

@@ -5,83 +5,138 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers types of twins, finding out whether they share a placenta, the problems of a shared placenta, risks to the mother, and birth.",
   "not_covered": "The gaps list the timing of birth, screening for trisomies and the number of antenatal visits.",
-  "idea": "The key question in a twin pregnancy is whether the babies share a placenta, because a shared placenta brings its own complications and needs closer scans.",
+  "idea": "Twins can come from one egg or two. That is what everyone asks about, but it isn't what changes the scans.",
   "idea_rows": [
-    6,
-    9,
+    2,
+    3,
     11
   ],
+  "predict": {
+    "q": "Two women are each expecting twins. One pair shares a placenta. Which needs closer scans?",
+    "opts": [
+      "The pair with one each",
+      "The pair that shares",
+      "Both need the same scans"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Sharing a placenta brings a higher risk of complications, and they can become severe quickly. So these twins need different ultrasound checks.",
+    "rows": [
+      9,
+      11
+    ]
+  },
+  "explain": {
+    "q": "Why does it matter so much whether twins share a placenta?",
+    "check": [
+      "Twins who share have more complications",
+      "Blood can flow unevenly from one to the other",
+      "Trouble can become severe quickly, so they are scanned differently"
+    ],
+    "rows": [
+      9,
+      13,
+      11
+    ]
+  },
   "steps": [
     {
-      "h": "One egg or two",
-      "bridge": "A multiple pregnancy can start from one egg or more.",
+      "h": "One egg or two?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "Identical twins come from one fertilised egg that divides in two."
+          "short": "Identical twins: one fertilised egg divides."
         },
         {
           "row": 3,
-          "short": "Non-identical twins come from two separately fertilised eggs."
+          "short": "Non-identical twins: two eggs, each fertilised."
         },
         {
           "row": 5,
           "short": "Non-identical twins are more likely with older age, a family history on the mother's side and IVF."
         }
-      ]
-    },
-    {
-      "h": "Count the placentas",
-      "bridge": "The risk in a twin pregnancy depends on the placenta.",
-      "section": "Investigations",
-      "pts": [
+      ],
+      "more": [
         {
           "row": 4,
           "short": "Most monochorionic twins come from one fertilised oocyte that splits early; they share a placenta, with two amniotic sacs or, in <1% of cases, one."
+        }
+      ]
+    },
+    {
+      "h": "Do they share a placenta?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 29,
+          "short": "If they share one, they are identical. If they have one each, they can be identical or not."
         },
+        {
+          "row": 7,
+          "short": "If the first scan can't say, offer another."
+        },
+        {
+          "row": 9,
+          "short": "Sharing one means more complications."
+        },
+        {
+          "row": 30,
+          "short": "So they need close, regular scans, because trouble can become severe quickly."
+        }
+      ],
+      "more": [
         {
           "row": 6,
           "short": "The 12-week scan can usually find twins, and the woman should be told whether they share a placenta."
         },
         {
-          "row": 7,
-          "short": "If this is not clear, another scan should be offered."
-        },
-        {
-          "row": 9,
-          "short": "Monochorionic pregnancies have a higher risk of complications than dichorionic ones."
+          "row": 8,
+          "short": "Scanning before 14 weeks should allow the type of placenta in a twin pregnancy to be told accurately."
         },
         {
           "row": 11,
           "short": "They need different ultrasound surveillance, because complications can become severe quickly."
+        },
+        {
+          "row": 12,
+          "short": "Ultrasound monitoring of monochorionic twins is recommended every two weeks from 16 weeks."
         }
       ]
     },
     {
-      "h": "When the blood is shared",
-      "bridge": "Blood vessels can connect monochorionic twins through the shared placenta.",
+      "h": "What can go wrong when they share?",
       "section": "Complications",
       "pts": [
         {
           "row": 13,
-          "short": "In twin-twin transfusion syndrome, unbalanced flow overloads the recipient twin and depletes the donor twin."
+          "short": "Twin-twin transfusion: one twin gets too much blood, the other too little."
+        },
+        {
+          "row": 15,
+          "short": "Laser through a fetoscope, to seal the joined vessels, is the gold standard treatment."
+        },
+        {
+          "row": 16,
+          "short": "If it is mild, close watching may be reasonable, with laser if it progresses."
+        },
+        {
+          "row": 18,
+          "short": "Growth can be uneven too, probably because the placenta is shared unequally."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Blood vessel connections in the shared placenta of monochorionic twins can cause twin-twin transfusion syndrome, selective growth restriction, twin anaemia polycythaemia sequence and reversed arterial perfusion."
         },
         {
           "row": 14,
           "short": "Ultrasound after 16 weeks shows oligohydramnios of the donor twin with polyhydramnios of the recipient twin."
         },
         {
-          "row": 15,
-          "short": "The gold standard for fetal treatment is fetoscopic laser ablation of placental anastomosis."
-        },
-        {
           "row": 17,
           "short": "In twin anaemia polycythaemia syndrome, the donor twin becomes anaemic and the recipient polycythaemic, without the blood flow imbalance typical of TTTS."
-        },
-        {
-          "row": 18,
-          "short": "In selective fetal growth restriction, one twin is significantly smaller; the most accredited theory is unequal sharing of the placenta."
         },
         {
           "row": 19,
@@ -90,52 +145,56 @@
       ]
     },
     {
-      "h": "Risks to the mother",
-      "bridge": "A twin pregnancy raises the mother's risks too.",
+      "h": "What about the mother?",
       "section": "Complications",
       "pts": [
         {
           "row": 20,
-          "short": "Gestational hypertension, pre-eclampsia and eclampsia are more likely."
+          "short": "High blood pressure, pre-eclampsia and eclampsia are all more likely."
         },
         {
-          "row": 21,
-          "short": "Twins or triplets may raise the risk of pre-eclampsia; daily aspirin may be prescribed from week 12 until birth for those thought to be at higher risk."
+          "row": 31,
+          "short": "Aspirin every day may be prescribed if that risk is higher."
         },
         {
           "row": 22,
-          "short": "Twin pregnancies increase the risk of placenta praevia, placenta accreta, placental abruption, preterm labour and premature rupture of membranes."
+          "short": "So are placenta praevia, abruption, early labour and waters breaking early."
         },
         {
           "row": 23,
-          "short": "The stretched uterus contracts poorly after delivery, which raises the risk of postpartum haemorrhage."
+          "short": "After the birth, a stretched uterus contracts poorly, so expect bleeding."
+        },
+        {
+          "row": 24,
+          "short": "That is why active management of the third stage is encouraged."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Twins or triplets may raise the risk of pre-eclampsia; daily aspirin may be prescribed from week 12 until birth for those thought to be at higher risk."
         }
       ]
     },
     {
-      "h": "The birth",
-      "bridge": "Women having twins are normally advised to give birth in hospital.",
+      "h": "How are they born?",
       "section": "Management",
       "pts": [
         {
           "row": 25,
-          "short": "Electronic monitoring of the babies is usually advised, because complications are more likely."
+          "short": "In hospital, usually, with both babies monitored."
         },
         {
           "row": 26,
-          "short": "Many twins are born vaginally, which is more likely if the first twin is head down."
+          "short": "Many twins are born vaginally, more so if the first is head down."
         },
         {
           "row": 27,
-          "short": "A caesarean may be chosen or recommended if the first baby is breech, 1 twin is lying sideways, the placenta is low-lying or a past delivery was difficult."
+          "short": "A caesarean may be advised if the first is breech, one lies sideways or the placenta is low."
         },
         {
           "row": 28,
-          "short": "Triplets or more are almost always delivered by planned caesarean section."
-        },
-        {
-          "row": 24,
-          "short": "Routine active management of the third stage, including prompt oxytocin after birth, should be encouraged as it significantly reduces PPH."
+          "short": "Triplets or more: almost always a planned caesarean."
         }
       ],
       "read_more": [
@@ -147,9 +206,20 @@
     }
   ],
   "remember": [
-    "Early in a twin pregnancy, find out whether the twins share a placenta.",
-    "Too little fluid around one twin and too much around the other suggests twin-twin transfusion syndrome.",
-    "Twin pregnancies raise the risk of pre-eclampsia and postpartum haemorrhage."
+    "Twins who share a placenta have more complications.",
+    "Twin-twin transfusion: one overloaded, one depleted.",
+    "After twins, watch for a postpartum haemorrhage."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      13
+    ],
+    [
+      23
+    ]
   ],
   "moves": [
     {
@@ -166,6 +236,19 @@
     },
     {
       "t": "How often the mother is seen in antenatal clinic"
+    },
+    {
+      "t": "What a mother would notice when twin-twin transfusion starts"
+    },
+    {
+      "t": "The recommended week of birth for each type of twins"
+    },
+    {
+      "t": "Screening for trisomies in a multiple pregnancy"
+    },
+    {
+      "t": "How often the mother is seen in antenatal clinic"
     }
-  ]
+  ],
+  "trim": true
 }

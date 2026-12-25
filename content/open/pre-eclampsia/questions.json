@@ -5,118 +5,113 @@
  "questions": [
   {
    "id": "preecl-sba-asthma",
-   "kind": "next step",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Lowering blood pressure",
-   "stem": "A 31-year-old woman who is 34 weeks pregnant has a headache. Her blood pressure is 168/112 mmHg on repeated readings and a urine dipstick shows protein +++. Her booking blood pressure was normal. She has asthma, with two hospital admissions in the past year.",
-   "task": "What is the most appropriate medicine to lower her blood pressure?",
+   "story_step": "How do you bring the blood pressure down?",
+   "stem": "A 33-year-old woman at 35 weeks of pregnancy has pain under her right ribs and feels sick. Her blood pressure is 158/104 mmHg, with protein in her urine. Her platelets are 68 x 10⁹/L, her ALT is five times normal and her blood film shows broken red cells. Her glucose and clotting tests are normal.",
+   "task": "What is the most likely diagnosis?",
    "options": [
     {
-     "t": "Nifedipine",
+     "t": "HELLP syndrome",
      "role": "key",
      "rows": [
-      30,
-      32,
-      33
+      26
      ]
     },
     {
-     "t": "Labetalol",
+     "t": "Acute fatty liver of pregnancy",
      "role": "elsewhere",
      "rows": [
-      32,
-      30
+      26
      ],
-     "why": "It is considered safe in pregnancy, but other medicines should be considered when the patient has asthma."
+     "why": "Broken red cells, a raised ALT and low platelets with high blood pressure fit HELLP."
     },
     {
-     "t": "Ramipril",
-     "role": "do not",
-     "rows": [
-      31
-     ],
-     "why": "ACE inhibitors are contraindicated because they may be toxic to the fetus."
-    },
-    {
-     "t": "Losartan",
-     "role": "do not",
-     "rows": [
-      31
-     ],
-     "why": "Angiotensin receptor antagonists are contraindicated because they may be toxic to the fetus."
-    },
-    {
-     "t": "Magnesium sulfate",
+     "t": "Obstetric cholestasis",
      "role": "elsewhere",
      "rows": [
-      35,
-      33
+      26
      ],
-     "why": "It is used to prevent seizures; severe hypertension needs an antihypertensive medicine."
+     "why": "High blood pressure with protein in the urine points to a form of pre-eclampsia."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Her liver test and red cells are abnormal too."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This would not explain her blood pressure, urine protein and broken red cells."
     }
    ],
-   "idea": "In pre-eclampsia with asthma, medicines other than labetalol should be considered; nifedipine is among those considered safe in pregnancy."
+   "idea": "HELLP syndrome (haemolysis, elevated liver enzymes and low platelets) is a variant of severe pre-eclampsia."
   },
   {
    "id": "preecl-sba-magtox",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Seizures and timing of birth",
-   "stem": "A 28-year-old woman with severe pre-eclampsia is receiving an intravenous infusion to prevent seizures. Four hours later she is drowsy, her knee reflexes have gone and her respiratory rate is 8 breaths per minute. Urine output has fallen. The infusion is stopped.",
-   "task": "Which medicine should be given now?",
+   "story_step": "How do you prevent a seizure?",
+   "stem": "A 29-year-old woman has had a severe headache since yesterday, with flashing lights. She gave birth six days ago without an epidural. Her blood pressure was normal in pregnancy and is now 164/108 mmHg, with protein in her urine. The headache does not change with posture, and she has no weakness.",
+   "task": "What is the most likely diagnosis?",
    "options": [
     {
-     "t": "Calcium gluconate",
+     "t": "Pre-eclampsia",
      "role": "key",
      "rows": [
-      37,
-      36
+      6,
+      5
      ]
     },
     {
-     "t": "Diazepam",
-     "role": "do not",
-     "rows": [
-      35,
-      36
-     ],
-     "why": "This is an anticonvulsant; the picture is magnesium toxicity, not a seizure."
-    },
-    {
-     "t": "Phenytoin",
-     "role": "do not",
-     "rows": [
-      35,
-      36
-     ],
-     "why": "This is an anticonvulsant that is less effective than magnesium and does not reverse its toxicity."
-    },
-    {
-     "t": "Labetalol",
+     "t": "Migraine with aura",
      "role": "elsewhere",
      "rows": [
-      30,
-      36
+      6,
+      5
      ],
-     "why": "This lowers blood pressure; lost reflexes and slow breathing point to magnesium toxicity."
+     "why": "New high blood pressure with protein in the urine points to pre-eclampsia."
     },
     {
-     "t": "Methyldopa",
+     "t": "Post-dural puncture headache",
      "role": "elsewhere",
      "rows": [
-      30,
-      36
+      6
      ],
-     "why": "This lowers blood pressure; it is not an antidote to magnesium."
+     "why": "She had no epidural, and the headache does not change with posture."
+    },
+    {
+     "t": "Tension-type headache",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Severe headache with flashing lights can be a symptom of pre-eclampsia."
+    },
+    {
+     "t": "Subarachnoid haemorrhage",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "High blood pressure and protein in the urine soon after birth fit pre-eclampsia."
     }
    ],
-   "idea": "Calcium gluconate can be given as the antidote to magnesium toxicity, which causes loss of the patellar reflex and then respiratory depression."
+   "idea": "Pre-eclampsia sometimes develops in the days or weeks after birth."
   },
   {
    "id": "preecl-sba-gesthtn",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "How do you make the diagnosis?",
    "stem": "A 26-year-old woman in her first pregnancy attends a routine appointment at 31 weeks. Her blood pressure is 146/94 mmHg, and similar when repeated later that day. It was 112/70 mmHg at booking. She feels well and has mild ankle swelling. Urine shows no protein. Platelets, kidney and liver tests are normal, and fetal growth is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -170,7 +165,7 @@
    "id": "preecl-sba-eclampsia",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Seizures and timing of birth",
+   "story_step": "How do you prevent a seizure?",
    "stem": "A 35-year-old woman has a generalised seizure at home five days after giving birth. She had complained of a headache and flashing lights that morning. In hospital her blood pressure is 172/110 mmHg and her urine contains protein. She has no history of epilepsy. Brain imaging and blood glucose are normal.",
    "task": "Which medicine is most appropriate to prevent another seizure?",
    "options": [
@@ -224,7 +219,7 @@
    "id": "preecl-sba-growth",
    "kind": "why",
    "answer_first": true,
-   "story_step": "It starts in the placenta",
+   "story_step": "What goes wrong in the placenta?",
    "stem": "A 33-year-old woman at 30 weeks has new high blood pressure and proteinuria. Ultrasound shows a baby that is small for its age, with evidence of poor blood flow through the placenta.",
    "task": "Which change best explains the baby's poor growth?",
    "options": [
@@ -277,7 +272,7 @@
    "id": "preecl-sba-aspirin",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Who is at risk",
+   "story_step": "Who is at risk?",
    "stem": "A 34-year-old woman is seen at 9 weeks of pregnancy. She has type 1 diabetes, and her last pregnancy ended with birth at 32 weeks because of severe pre-eclampsia. Her blood pressure today is 118/72 mmHg and her urine is clear.",
    "task": "What is the most appropriate treatment to lower her risk in this pregnancy?",
    "options": [

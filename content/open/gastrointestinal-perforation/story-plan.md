@@ -1,15 +1,21 @@
 # Gastrointestinal perforation: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A hole in the gut wall that leaks (peri, bs).
-2. **The one idea.** Sudden pain, CT, resuscitation and surgery (sud, ct, res, op).
-3. **Shape.** Cause by site first, because the site decides the test and the operation.
-4. **Mixed up with.** Boerhaave syndrome against a heart attack and Mallory-Weiss tear (ddx, mw).
-5. **Often got wrong.** Trusting a normal X-ray (xrn).
-6. **Arbitrary lists.** Causes stay short, by site.
-7. **Pictures or tables.** None yet; an erect chest X-ray with free gas would help.
-8. **Not told by the agreed rows.** Resuscitation targets, antibiotic choice and oesophageal repair.
-9. **Which teaching moves, and why?** Site in step 1, imaging in step 4, surgery in step 5.
+**The question that runs through it:** You suspect a perforated ulcer, but the X-ray shows no free air. Is it ruled out? Asked first (predict), answered in step 4 (22, 20, 12) and asked again a week later (explain: 22, 20, 12). 
 
-**Statements not used:** 4, 5, 7, 8, 16, 17, 30, 35 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** A hole lets the gut leak. In the belly that can cause peritonitis. Around the oesophagus, it inflames and infects the chest. (8, 10)
+3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. Vomiting, then chest pain; 3. What makes a hole?; 4. Find it; 5. Act now; 6. If it is the oesophagus.
+4. **Mixed up with.** Mallory-Weiss (19), and a heart attack (18).
+5. **Often got wrong.** Trusting an X-ray without free air (22).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Resuscitation targets for blood pressure and urine output; Which antibiotics local guidelines recommend; When an oesophageal perforation is stented, repaired or left to heal.
+9. **Which teaching moves, and why?** Illness script in step 1.
+
+**Links students may not expect:** A swallowed painkiller can end in emergency surgery (2).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 4, 7, 17, 23, 30, 35. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

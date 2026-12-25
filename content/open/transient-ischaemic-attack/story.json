@@ -1,65 +1,91 @@
 {
-  "trim": true,
   "topic": "Transient ischaemic attack",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers why blood flow is briefly lost, the symptoms, common mimics, immediate aspirin and referral, tests for the cause, stroke prevention and driving.",
   "not_covered": "The gaps list what to do when someone already takes an anticoagulant, a TIA in pregnancy and how tight carotid narrowing must be for surgery.",
-  "idea": "In a TIA the blockage quickly resolves, but it warns of a stroke, so treatment to prevent one starts straight away.",
+  "idea": "In a TIA, blood flow to part of the brain is blocked, usually by a clot from elsewhere, and then quickly returns before significant damage, so the symptoms go.",
   "idea_rows": [
-    6,
-    8,
-    10
+    6
   ],
+  "predict": {
+    "q": "Someone's face drooped and their speech slurred, but it has all gone back to normal. Do they still need treatment now?",
+    "opts": [
+      "Yes: aspirin straight away unless there's a reason not to, and referral",
+      "No, the danger has passed",
+      "Not until a brain scan confirms it"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "If a clinician suspects a TIA, aspirin is given immediately unless a medical reason prevents it, with referral. The risk of stroke is highest in the days and weeks afterwards, and brain scans are not always necessary.",
+    "rows": [
+      8,
+      10,
+      26
+    ]
+  },
+  "explain": {
+    "q": "The symptoms of a TIA have gone. Why act straight away, and how?",
+    "check": [
+      "The risk of a stroke is highest in the days and weeks afterwards",
+      "Aspirin immediately, unless a medical reason prevents it",
+      "Referral for specialist testing"
+    ],
+    "rows": [
+      8,
+      10
+    ]
+  },
   "steps": [
     {
-      "h": "Why it happens",
-      "bridge": "A TIA is transient focal neurological dysfunction due to loss of blood flow to the brain, spinal cord or retina.",
+      "h": "What just happened?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 6,
-          "short": "A brain blood vessel becomes blocked, usually by a clot from elsewhere, but flow returns quickly, before significant damage."
+          "row": 14,
+          "short": "A TIA is a brief, focal loss of function from reduced blood flow to the brain, spinal cord or retina, without evident infarction."
         },
         {
-          "row": 14,
-          "short": "There is no evident acute infarction or tissue injury."
+          "row": 6,
+          "short": "A brain vessel is blocked, usually by a clot from elsewhere, and flow returns before significant damage is done."
         },
         {
           "row": 16,
-          "short": "Clots that cause TIAs may form where arteries have been narrowed or blocked by fatty plaques (atherosclerosis)."
+          "short": "The clot may form where fatty plaques have narrowed an artery."
         },
         {
           "row": 17,
-          "short": "Atrial fibrillation can cause a TIA: clots can escape from the heart and lodge in the vessels supplying the brain."
+          "short": "Or atrial fibrillation can send a clot from the heart."
         },
+        {
+          "row": 15,
+          "short": "If imaging shows infarction, it isn't called a TIA, whether or not the symptoms resolve."
+        }
+      ],
+      "more": [
         {
           "row": 19,
           "short": "Most TIAs are either large artery atherothromboembolic or cardiogenic, the two subtypes with the greatest stroke risk afterwards."
-        }
-      ]
-    },
-    {
-      "h": "How it shows itself",
-      "bridge": "FAST signs identify most strokes and TIAs.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 3,
-          "short": "FAST: facial drooping or difficulty smiling, one weak or numb arm, or slurred speech or difficulty speaking or understanding. Any such sign needs an immediate emergency call."
         },
         {
-          "row": 4,
-          "short": "Other TIA symptoms, occasionally: sudden one-sided paralysis, sight loss, blurred or double vision, vertigo, vomiting, dizziness, confusion, poor balance or difficulty swallowing."
+          "row": 18,
+          "short": "In very rare cases, a TIA can be caused by a small amount of bleeding in the brain."
         }
       ]
     },
     {
-      "h": "What else it could be",
-      "bridge": "Many transient neurological attacks turn out to be a mimic.",
+      "h": "Was it really a TIA?",
       "section": "Presentation",
       "pts": [
+        {
+          "row": 4,
+          "short": "FAST signs identify most strokes and TIAs. Others include sudden sight loss, double vision, vertigo and poor balance."
+        },
+        {
+          "row": 22,
+          "short": "Facial palsy, weakness, slurred speech and sensory loss point to a TIA. Impaired consciousness or orientation points to a mimic."
+        },
         {
           "row": 20,
           "short": "Migraine is the most common condition among mimics."
@@ -69,13 +95,11 @@
           "short": "Epilepsy is another of the most frequent mimics."
         },
         {
-          "row": 22,
-          "short": "Impaired consciousness and orientation predicted a mimic; facial palsy, motor weakness, dysarthria and sensory impairment predicted a TIA."
-        },
-        {
           "row": 24,
-          "short": "Transient global amnesia: sudden-onset anterograde memory loss, with no change of consciousness or loss of self-awareness."
-        },
+          "short": "Transient global amnesia is sudden memory loss with no change in consciousness and no other neurological symptoms besides dizziness or headache."
+        }
+      ],
+      "more": [
         {
           "row": 23,
           "short": "In elderly patients, mimics are more likely to be internal medicine diseases and epilepsy than in younger patients."
@@ -83,128 +107,147 @@
       ]
     },
     {
-      "h": "Act straight away",
-      "bridge": "If a clinician suspects a TIA, aspirin is given immediately and the patient is referred for specialist testing.",
+      "h": "What do you do today?",
       "section": "Management",
       "pts": [
         {
           "row": 8,
-          "short": "Aspirin is given immediately unless a medical reason prevents its use."
+          "short": "If you suspect a TIA, aspirin is given immediately, unless a medical reason prevents it, and the patient is referred for specialist testing."
         },
         {
           "row": 47,
-          "short": "Aspirin may not suit people with a past serious reaction to an NSAID, a stomach ulcer (now or before), asthma, heart failure, liver or kidney disease, or clotting problems."
+          "short": "Aspirin may not suit people with a past reaction to NSAIDs, a stomach ulcer, asthma, heart failure, liver or kidney disease, or clotting problems."
         },
         {
           "row": 48,
           "short": "Aspirin may not mix well with anticoagulants, such as warfarin or rivaroxaban."
         },
         {
-          "row": 49,
-          "short": "Anyone who thinks they have had a TIA should be assessed by a healthcare professional as soon as possible."
+          "row": 30,
+          "short": "A low risk score does not necessarily mean a low risk of stroke."
         },
         {
-          "row": 51,
-          "short": "When a sudden neurological syndrome that might be vascular has fully resolved, urgent specialist assessment is needed within 24 hours."
-        },
-        {
-          "row": 10,
-          "short": "Symptoms resolve without specific treatment, but stroke risk is highest in the days and weeks afterwards."
+          "row": 53,
+          "short": "Even if it has fully resolved, a sudden neurological syndrome needs urgent specialist assessment."
         }
       ],
       "more": [
+        {
+          "row": 25,
+          "short": "A neurological examination may still be needed even if the symptoms have gone."
+        },
         {
           "row": 31,
           "short": "There is increasing evidence that aspirin is the key interventional step in reducing the early risk of stroke following TIA."
         },
         {
-          "row": 30,
-          "short": "A low risk score does not necessarily mean a low stroke risk, particularly in the emergency department."
-        },
-        {
-          "row": 25,
-          "short": "A neurological examination may still be needed even if the symptoms have gone."
+          "row": 51,
+          "short": "Even if it has fully resolved, a sudden neurological syndrome needs urgent specialist assessment."
         }
       ]
     },
     {
-      "h": "Finding the cause",
-      "bridge": "Tests look for the cause and mechanism of the TIA.",
+      "h": "Where did the clot come from?",
       "section": "Investigations",
       "pts": [
         {
           "row": 28,
-          "short": "The cerebral blood vessels can be evaluated non-invasively with MR angiography, CT angiography or neurovascular ultrasound."
+          "short": "The brain's blood vessels can be checked with MR angiography, CT angiography or ultrasound."
         },
         {
           "row": 29,
-          "short": "Longer cardiac rhythm monitoring improves detection of hidden paroxysmal atrial fibrillation; implantable loop recorders do so even more."
+          "short": "Longer heart rhythm monitoring finds more hidden paroxysmal atrial fibrillation."
         },
         {
           "row": 26,
-          "short": "Brain scans are not always necessary; they are usually only done if it is not clear which part of the brain was affected."
-        },
-        {
-          "row": 52,
-          "short": "In a suspected TIA, MRI should be the main type of brain imaging used to show ischaemia and how it is distributed."
+          "short": "Brain scans aren't always necessary. They are usually done only if it isn't clear which part of the brain was affected."
         },
         {
           "row": 27,
-          "short": "After a TIA, MRI is more sensitive than CT in identifying infarcts."
+          "short": "After a TIA, MRI is more sensitive than CT for finding infarcts."
+        }
+      ],
+      "more": [
+        {
+          "row": 52,
+          "short": "In a suspected TIA, MRI should be the main type of brain imaging used to show ischaemia and how it is distributed."
         }
       ]
     },
     {
-      "h": "Preventing a stroke",
-      "bridge": "Most people need at least one medicine daily, long term, after a TIA.",
+      "h": "How do you prevent the stroke?",
       "section": "Management",
       "pts": [
         {
-          "row": 32,
-          "short": "Low-dose aspirin will probably be given straight away; other antiplatelets, such as clopidogrel or dipyridamole, may also be given."
-        },
-        {
           "row": 33,
-          "short": "Anticoagulants are usually offered when the clot came from the heart, often due to atrial fibrillation."
-        },
-        {
-          "row": 37,
-          "short": "People with high blood pressure are offered an antihypertensive medicine."
-        },
-        {
-          "row": 38,
-          "short": "A statin is advised for high cholesterol, and may be offered even if cholesterol is not particularly high."
+          "short": "If the clot came from the heart, often because of atrial fibrillation, anticoagulants are usually offered."
         },
         {
           "row": 12,
-          "short": "Carotid endarterectomy may be recommended: unblocking a moderately or severely narrowed carotid can substantially reduce recurrent TIA or stroke."
+          "short": "If a carotid artery is moderately or severely narrowed, clearing it can substantially reduce another TIA or stroke."
         },
+        {
+          "row": 32,
+          "short": "Otherwise antiplatelets: low-dose aspirin at first, and others such as clopidogrel may be given."
+        },
+        {
+          "row": 35,
+          "short": "Aspirin with clopidogrel is not recommended for long-term prevention."
+        },
+        {
+          "row": 37,
+          "short": "High blood pressure is treated, because it raises the risk of a TIA or stroke."
+        },
+        {
+          "row": 38,
+          "short": "A statin is advised for high cholesterol, and may be offered even if it is not particularly high."
+        }
+      ],
+      "bridge": "The cause decides the treatment.",
+      "more": [
         {
           "row": 40,
           "short": "After a TIA due to carotid stenosis on the matching side, endarterectomy or stenting should be done as soon as practical, by expert teams."
+        },
+        {
+          "row": 36,
+          "short": "The main side effects of antiplatelet medicines used after a TIA include indigestion and an increased risk of bleeding."
         }
       ]
     },
     {
-      "h": "Driving afterwards",
-      "bridge": "A person must stop driving immediately after a TIA.",
+      "h": "Can they drive home?",
       "section": "Management",
       "pts": [
         {
           "row": 41,
-          "short": "A TIA should not have a long-term impact on daily activities, but driving must stop immediately."
+          "short": "No. After a TIA, a person must stop driving immediately."
         },
         {
-          "row": 44,
-          "short": "Car and motorcycle drivers who have recovered do not need to tell DVLA. They must if they have lasting weakness or problems with eyesight, balance, memory or understanding, a seizure or brain surgery, or if their doctor thinks they are not safe to drive."
+          "row": 55,
+          "short": "They must not drive for a set period, which starts again after each further TIA."
         },
+        {
+          "row": 54,
+          "short": "Once recovered, they do not need to tell the DVLA. They must if problems persist after a set time, or if they had a seizure, needed brain surgery, or their doctor thinks they are not safe to drive."
+        }
+      ],
+      "more": [
         {
           "row": 45,
           "short": "Everyone must stop driving straight away. Bus, coach and lorry drivers must tell DVLA and stop for at least one year."
         },
         {
+          "row": 43,
+          "short": "Car drivers do not need to inform the DVLA, but people with a bus or lorry licence need to contact it."
+        },
+        {
           "row": 46,
           "short": "After a TIA, car and motorcycle drivers must not drive for 1 month; after more than one, 1 month off is required following each episode."
+        },
+        {
+          "row": 44,
+          "short": "Car drivers must tell the DVLA if problems such as weakness, eyesight, balance or memory trouble are still there after 1 month."
         }
       ],
       "read_more": [
@@ -216,9 +259,20 @@
     }
   ],
   "remember": [
-    "If a TIA is suspected, aspirin is given immediately unless a medical reason prevents its use.",
-    "Stroke risk is highest in the days and weeks after a TIA.",
-    "A person must stop driving immediately after a TIA."
+    "The symptoms of a TIA go without treatment, but treatment helps prevent another TIA or a stroke.",
+    "If a TIA is suspected, aspirin is given immediately unless a medical reason prevents it.",
+    "After a TIA, a person must stop driving immediately."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      8
+    ],
+    [
+      41
+    ]
   ],
   "moves": [
     {
@@ -239,5 +293,6 @@
     {
       "t": "Which antiplatelet to use long term"
     }
-  ]
+  ],
+  "trim": true
 }

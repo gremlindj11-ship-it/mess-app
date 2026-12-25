@@ -5,157 +5,196 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers too much and too little amniotic fluid: where the fluid comes from, causes, how each is found, the search for a cause, treatment and what can go wrong.",
   "not_covered": "The gaps list checking the newborn's oesophagus, when to deliver in severe cases and the risk of stillbirth.",
-  "idea": "Fluid is made mainly from fetal urine and removed mainly by swallowing, so too much points to swallowing or urine excess, and too little to kidneys, placenta or ruptured membranes.",
+  "idea": "Too much or too little fluid is a clue. It can point to the baby, the placenta or the mother.",
   "idea_rows": [
-    4,
-    5,
     9,
-    10
+    10,
+    19
   ],
+  "predict": {
+    "q": "A scan shows too much fluid around the baby. The mother feels well. What do you test her for?",
+    "opts": [
+      "An underactive thyroid",
+      "Kidney stones",
+      "Gestational diabetes"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "A test for gestational diabetes is part of the work-up for too much fluid, along with a closer look at the baby.",
+    "rows": [
+      19,
+      18
+    ]
+  },
+  "explain": {
+    "q": "What do you look for when there is too much fluid, and when there is too little?",
+    "check": [
+      "Too much: a detailed scan of the baby, and a test for gestational diabetes",
+      "Too little: the kidneys, the placenta and broken waters",
+      "Ask about ACE inhibitors, ARBs and indometacin"
+    ],
+    "rows": [
+      18,
+      19,
+      10,
+      9,
+      11
+    ]
+  },
   "steps": [
     {
-      "h": "Fluid in, fluid out",
-      "bridge": "Amniotic fluid depends on what the fetus passes and swallows.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "In late gestation the major inflows are fetal urine and lung liquid; the major outflows are fetal swallowing and intramembranous absorption."
-        },
-        {
-          "row": 2,
-          "short": "Polyhydramnios: too much fluid, not usually serious and often with no cause."
-        },
-        {
-          "row": 3,
-          "short": "Oligohydramnios: abnormally low fluid, traditionally considered a possible indicator of placental insufficiency or fetal compromise."
-        }
-      ]
-    },
-    {
-      "h": "Why there is too much",
-      "bridge": "A fetal problem can raise fluid in three main ways.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Impaired swallowing (such as oesophageal atresia), high cardiac output (such as severe fetal anaemia) or overproduction of fetal urine."
-        },
-        {
-          "row": 7,
-          "short": "In maternal diabetes, it is hypothesised that maternal hyperglycaemia may lead to fetal hyperglycaemia and fetal osmotic diuresis."
-        },
-        {
-          "row": 6,
-          "short": "Other possible causes include more than one baby, infection and a genetic condition in the baby."
-        },
-        {
-          "row": 8,
-          "short": "In twin-to-twin transfusion syndrome, oligohydramnios may be a sign in the donor twin and polyhydramnios is a sign in the recipient."
-        }
-      ]
-    },
-    {
-      "h": "Why there is too little",
-      "bridge": "Look at the kidneys, the placenta, the membranes and the medicines.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 9,
-          "short": "Causes may include fetal anomalies, infection, growth restriction, post-term pregnancy, premature rupture of membranes and pre-eclampsia."
-        },
-        {
-          "row": 10,
-          "short": "Major fetal anomalies such as renal agenesis or lower urinary tract obstruction are significantly more common."
-        },
-        {
-          "row": 12,
-          "short": "Placental insufficiency diverts fetal blood away from the kidneys, so less urine is made."
-        },
-        {
-          "row": 11,
-          "short": "ACE inhibitors, angiotensin receptor blockers and indometacin can lower the fluid."
-        }
-      ]
-    },
-    {
-      "h": "How it is found",
-      "bridge": "Polyhydramnios does not usually cause symptoms.",
+      "h": "How is it found?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 13,
-          "short": "When present, symptoms might be indigestion, heartburn, constipation, breathlessness, swollen legs and urinary infections, which can also be usual in pregnancy."
+          "row": 15,
+          "short": "On a scan, or because the belly is bigger than expected or the heartbeat is hard to hear."
         },
         {
-          "row": 15,
-          "short": "The tummy may be larger than expected, or the baby's heartbeat harder to hear."
+          "row": 13,
+          "short": "Too much often causes no symptoms. It can bring heartburn, breathlessness and swollen legs."
         },
+        {
+          "row": 31,
+          "short": "Tummy pain, or a belly that suddenly grows: an urgent GP appointment, their midwife or 111."
+        },
+        {
+          "row": 16,
+          "short": "Ultrasound measures the fluid."
+        }
+      ],
+      "more": [
         {
           "row": 14,
           "short": "Fluid that builds up quickly can cause pain and sudden swelling of the tummy, more often with more than one baby."
         },
         {
-          "row": 16,
-          "short": "Ultrasound most often measures the amniotic fluid index or the single deepest pocket."
+          "row": 17,
+          "short": "On ultrasound, polyhydramnios is diagnosed by a deepest pocket of 8 cm or more or an amniotic fluid index of 24 or 25 cm or more, and oligohydramnios by an index of 5 cm or less or no pocket of at least 2 cm."
         }
       ]
     },
     {
-      "h": "Find the cause, then treat",
-      "bridge": "A diagnosis leads to a search for the cause.",
-      "section": "Management",
+      "h": "Too much: why, and what do you check?",
+      "section": "Pathophysiology",
       "pts": [
         {
+          "row": 6,
+          "short": "Gestational diabetes, more than one baby, infection, or a baby who can't swallow."
+        },
+        {
+          "row": 5,
+          "short": "Oesophageal atresia blocks swallowing. Severe anaemia in the baby makes more urine."
+        },
+        {
           "row": 18,
-          "short": "Too much: a detailed scan to exclude fetal anomalies, though some cannot be seen before birth."
+          "short": "A detailed scan of the baby is indicated, above all if it is severe."
         },
         {
           "row": 19,
-          "short": "Too much: also screen for gestational diabetes, if not already done, and assess growth."
+          "short": "Test for gestational diabetes, and check the baby's growth."
         },
         {
-          "row": 21,
-          "short": "Oligohydramnios: initial assessment must include an ultrasound of fetal anatomy with particular reference to the fetal urinary tract."
+          "row": 20,
+          "short": "Check the mother's rhesus type and antibodies."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Polyhydramnios: too much fluid, not usually serious and often with no cause."
         },
         {
-          "row": 22,
-          "short": "Too little: evaluation for rupture of membranes is also advised."
-        },
-        {
-          "row": 23,
-          "short": "Polyhydramnios usually needs only extra check-ups, plus treatment of any cause."
-        },
-        {
-          "row": 24,
-          "short": "Draining fluid is only for significant breathing difficulty and discomfort in severe cases."
+          "row": 7,
+          "short": "In maternal diabetes, it is hypothesised that maternal hyperglycaemia may lead to fetal hyperglycaemia and fetal osmotic diuresis."
         }
       ]
     },
     {
-      "h": "Birth and complications",
-      "bridge": "Risks differ for too much and too little fluid.",
+      "h": "Too little: why, and what do you check?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Think of the baby's kidneys: missing, abnormal or blocked."
+        },
+        {
+          "row": 9,
+          "short": "Broken waters, poor growth, pre-eclampsia, infection or being overdue."
+        },
+        {
+          "row": 11,
+          "short": "Ask about ACE inhibitors, ARBs and indometacin."
+        },
+        {
+          "row": 21,
+          "short": "The scan must look at the urinary tract."
+        },
+        {
+          "row": 12,
+          "short": "A failing placenta sends blood to the brain and away from the kidneys, so less urine is made."
+        },
+        {
+          "row": 8,
+          "short": "In twins who share a placenta, one with too little and one with too much can mean twin-to-twin transfusion."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Oligohydramnios: abnormally low fluid, traditionally considered a possible indicator of placental insufficiency or fetal compromise."
+        },
+        {
+          "row": 4,
+          "short": "In late gestation the major inflows are fetal urine and lung liquid; the major outflows are fetal swallowing and intramembranous absorption."
+        },
+        {
+          "row": 26,
+          "short": "Management of oligohydramnios varies depending on the aetiology, e.g. hospitalisation and antibiotic therapy for preterm premature rupture of membranes after 24 weeks; amniocentesis for structural fetal anomalies or to confirm suspected congenital infection; medical treatment of infections if available; and close fetal surveillance and Doppler studies for fetal growth restriction (FGR)."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat too much?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Usually only extra check-ups. Treat a cause such as gestational diabetes."
+        },
+        {
+          "row": 24,
+          "short": "Draining fluid is only for severe cases with real breathlessness or discomfort."
+        },
+        {
+          "row": 25,
+          "short": "Mild, with nothing else wrong? Let labour start by itself."
+        },
+        {
+          "row": 32,
+          "short": "For too little fluid, treatment depends on the cause."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
       "section": "Complications",
       "pts": [
         {
           "row": 27,
-          "short": "Rarely, severe cases can include early breaking of the waters, placental abruption, cord prolapse, premature birth and low birth weight."
+          "short": "If the waters break early, call the midwife straight away. In severe cases the cord can slip down or the placenta can separate."
         },
         {
           "row": 28,
-          "short": "An overstretched uterus is believed to raise the risk of postpartum haemorrhage."
-        },
-        {
-          "row": 25,
-          "short": "Mild isolated polyhydramnios should not be a reason for induction of labour."
+          "short": "A stretched womb may bleed more after the birth."
         },
         {
           "row": 29,
-          "short": "Severe oligohydramnios during critical periods of gestation may result in fetal pulmonary hypoplasia."
+          "short": "Too little, if severe at a critical time, can leave the lungs small."
         },
         {
           "row": 30,
-          "short": "In the late second or third trimester, low fluid may also cause umbilical cord compression."
+          "short": "It can also squash the cord, so the baby's heart rate drops."
         }
       ],
       "read_more": [
@@ -167,9 +206,21 @@
     }
   ],
   "remember": [
-    "Too much fluid: think of diabetes, twins and a baby who cannot swallow.",
-    "Too little fluid: think of the fetal urinary tract, the placenta and ruptured membranes.",
-    "Severe oligohydramnios may cause underdeveloped lungs."
+    "Too much fluid: scan the baby closely and test for gestational diabetes.",
+    "Too little fluid: think of the baby's kidneys.",
+    "ACE inhibitors, ARBs and indometacin can lower the fluid."
+  ],
+  "remember_rows": [
+    [
+      18,
+      19
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ]
   ],
   "moves": [
     {
@@ -189,6 +240,16 @@
     },
     {
       "t": "The risk of stillbirth"
+    },
+    {
+      "t": "Changing a medicine that lowers the fluid, such as ramipril"
+    },
+    {
+      "t": "Checking the newborn's oesophagus after too much fluid"
+    },
+    {
+      "t": "When to deliver in severe cases"
     }
-  ]
+  ],
+  "trim": true
 }

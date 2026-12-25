@@ -7,7 +7,7 @@
    "id": "abruption-sba-concealed",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When it hides",
+   "story_step": "What does it look like?",
    "stem": "A 34-year-old woman who is 35 weeks pregnant has had sudden, constant abdominal pain for an hour. She has high blood pressure and smokes, and has had no operations. Her pulse is 118 beats per minute and her blood pressure is 88/54 mmHg. The uterus is rigid and tender. There is no vaginal bleeding. The fetal heart rate is 80 beats per minute.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -65,7 +65,7 @@
    "id": "abruption-sba-firststep",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "First steps and the birth",
+   "story_step": "What do you do?",
    "stem": "A 30-year-old woman who is 33 weeks pregnant is brought to the emergency department with severe abdominal pain and heavy vaginal bleeding. Her airway is clear and she is on oxygen. Pulse 128 beats per minute, blood pressure 84/50 mmHg. The uterus is hard and tender. She has no venous access.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -119,7 +119,7 @@
    "id": "abruption-sba-normalscan",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Making the diagnosis",
+   "story_step": "How do you confirm it?",
    "stem": "A 27-year-old woman who is 32 weeks pregnant has constant abdominal pain and a small amount of dark vaginal bleeding after falling down the stairs. Her uterus is tender and contracting often. Observations are normal. An ultrasound scan shows a placenta high in the womb and no blood clot behind it.",
    "task": "How should the scan result be interpreted?",
    "options": [
@@ -176,7 +176,7 @@
    "id": "abruption-sba-deliver",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "First steps and the birth",
+   "story_step": "What do you do?",
    "stem": "A 31-year-old woman who is 39 weeks pregnant has sudden abdominal pain and vaginal bleeding. Placental abruption is diagnosed. After fluids her pulse is 92 beats per minute and her blood pressure is 112/70 mmHg. The fetal heart rate has now been 75 beats per minute for several minutes. The cervix is closed.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -231,7 +231,7 @@
    "id": "abruption-sba-dic",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What can go wrong",
+   "story_step": "What can go wrong?",
    "stem": "A 35-year-old woman with a severe placental abruption starts to ooze from her cannula sites. Blood tests show a prolonged prothrombin time, a raised D-dimer and a falling fibrinogen.",
    "task": "Which process best explains these findings?",
    "options": [
@@ -280,6 +280,98 @@
     }
    ],
    "idea": "Disseminated intravascular coagulation from abruption raises the prothrombin time and D-dimer and lowers the fibrinogen."
+  },
+  {
+   "id": "plab-data-fibrinogen",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "How do you confirm it?",
+   "stem": "A 33-year-old woman who is 35 weeks pregnant has sudden, constant abdominal pain and light vaginal bleeding. Her uterus is hard and tender. Her pulse is 112 and blood pressure 104/62. Placental abruption is diagnosed.",
+   "task": "Which result best predicts severe haemorrhage?",
+   "options": [
+    {
+     "t": "Fibrinogen",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "D-dimer",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "D-dimer is raised in disseminated intravascular coagulation. The level tied to severe haemorrhage is fibrinogen."
+    },
+    {
+     "t": "Prothrombin time",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This lengthens in disseminated intravascular coagulation. The level tied to severe haemorrhage is fibrinogen."
+    },
+    {
+     "t": "APTT",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This lengthens in disseminated intravascular coagulation. The level tied to severe haemorrhage is fibrinogen."
+    },
+    {
+     "t": "Haemoglobin",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Bleeding may be hidden behind the placenta. The level tied to severe haemorrhage is fibrinogen."
+    }
+   ],
+   "idea": "In placental abruption, the fibrinogen level correlates with the extent of bleeding, and a level below 200 mg/dL (2 g/L) has a 100% positive predictive value for severe haemorrhage.",
+   "data": [
+    {
+     "test": "Haemoglobin",
+     "value": "101",
+     "unit": "g/L",
+     "normal": "115–165",
+     "flag": "low"
+    },
+    {
+     "test": "Fibrinogen",
+     "value": "1.3",
+     "unit": "g/L",
+     "normal": "1.7–4.2",
+     "flag": "low"
+    },
+    {
+     "test": "Prothrombin time",
+     "value": "15.5",
+     "unit": "seconds",
+     "normal": "9–14",
+     "flag": "high"
+    },
+    {
+     "test": "APTT",
+     "value": "41",
+     "unit": "seconds",
+     "normal": "26–38",
+     "flag": "high"
+    },
+    {
+     "test": "D-dimer",
+     "value": "6,200",
+     "unit": "ng/mL",
+     "normal": "0–500",
+     "flag": "high"
+    }
+   ],
+   "checker_text": "A 33-year-old woman who is 35 weeks pregnant has sudden, constant abdominal pain and light vaginal bleeding. Her uterus is hard and tender. Her pulse is 112 and blood pressure 104/62. Placental abruption is diagnosed. RESULTS: Haemoglobin 101 g/L (normal 115–165); Fibrinogen 1.3 g/L (normal 1.7–4.2); Prothrombin time 15.5 seconds (normal 9–14); APTT 41 seconds (normal 26–38); D-dimer 6,200 ng/mL (normal 0–500)."
   }
  ]
 }
