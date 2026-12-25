@@ -1,0 +1,215 @@
+{
+  "trim": true,
+  "topic": "Delusional disorder",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what delusional disorder is, how it differs from schizophrenia, how to talk with a person who has it, how it is treated, and what risks to look for.",
+  "not_covered": "The gaps list UK law on involuntary admission, driving, and first-choice drugs.",
+  "idea": "A fixed false belief takes over, but hallucinations and muddled thinking are usually absent.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Usually no hallucinations, muddled thinking or clear mood symptoms."
+        },
+        {
+          "row": 10,
+          "short": "Common themes: being persecuted, being cheated on, being loved by someone, being special, or something wrong with the body."
+        },
+        {
+          "row": 12,
+          "short": "Jealous type (Othello syndrome): dangerous for them, the partner and any imagined rival."
+        },
+        {
+          "row": 15,
+          "short": "It can be shared: someone close takes the belief on."
+        }
+      ]
+    },
+    {
+      "h": "Why won't it shift?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "They misread what is real. Persuasion or facts don't remove the belief."
+        },
+        {
+          "row": 31,
+          "short": "The rest of their life can stay largely intact."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "It usually comes to light in middle age or later."
+        },
+        {
+          "row": 6,
+          "short": "It is reported most in people with little money and in new immigrants."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Schizophrenia: hallucinations, muddled speech, and pulling away from people."
+        },
+        {
+          "row": 17,
+          "short": "Psychosis can also come from Alzheimer's, Parkinson's, low sugar, lupus, a brain tumour, alcohol or drugs."
+        },
+        {
+          "row": 18,
+          "short": "Depression can come with it. Suicide risk is reported most with persecutory and body beliefs."
+        }
+      ]
+    },
+    {
+      "h": "What do you ask?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Someone at risk now: take them to A&E if they agree, call their GP, or call 999."
+        },
+        {
+          "row": 33,
+          "short": "Symptoms of psychosis? They should see a GP immediately."
+        },
+        {
+          "row": 35,
+          "short": "Feeling suicidal? They can go to A&E, contact NHS 111 or call the Samaritans."
+        },
+        {
+          "row": 20,
+          "short": "Medicines, alcohol, drugs, mood, daily life, the belief itself, and self-harm. No test proves it."
+        },
+        {
+          "row": 21,
+          "short": "You must assess the risk of violence, and arrange admission without consent if it is needed."
+        },
+        {
+          "row": 19,
+          "short": "Many do not think they are ill, so they never seek treatment."
+        }
+      ]
+    },
+    {
+      "h": "How do you help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Trust should come first. Listen before you explore the belief."
+        },
+        {
+          "row": 23,
+          "short": "Arguing is futile. Pretending to agree is not advised either."
+        },
+        {
+          "row": 24,
+          "short": "An antipsychotic is usually the first treatment for psychosis."
+        },
+        {
+          "row": 27,
+          "short": "Antipsychotic doses need to be low: patients are older on average, and side effects matter more."
+        },
+        {
+          "row": 26,
+          "short": "Pimozide is rarely used now: it can stretch the QT interval."
+        },
+        {
+          "row": 28,
+          "short": "Antidepressants and CBT may help too."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Families need support as well."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Psychosis",
+          "url": "https://www.nhs.uk/mental-health/conditions/psychosis/overview/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check the risk of violence.",
+    "Many never think they are ill.",
+    "Keep antipsychotic doses low."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long the belief has to last"
+    },
+    {
+      "t": "Which antipsychotic to start with"
+    },
+    {
+      "t": "The legal rules for admission without consent"
+    },
+    {
+      "t": "Checking whether the belief could be true"
+    }
+  ],
+  "predict": {
+    "q": "Someone is certain that a neighbour is poisoning them. Should you argue, or agree?",
+    "opts": [
+      "Neither: listen, and respect them",
+      "Argue, with evidence",
+      "Agree, to win their trust"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Arguing is futile, because persuasion doesn't shift the belief. Pretending to agree is not advised either. Show respect.",
+    "rows": [
+      23,
+      7
+    ]
+  },
+  "explain": {
+    "q": "How do you talk to someone about a fixed false belief?",
+    "check": [
+      "Arguing is futile",
+      "Don't pretend to agree",
+      "Show respect and build trust"
+    ],
+    "rows": [
+      23,
+      22
+    ]
+  },
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      19
+    ],
+    [
+      27
+    ]
+  ]
+}

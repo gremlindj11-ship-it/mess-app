@@ -1,0 +1,243 @@
+{
+  "topic": "Clozapine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers when clozapine is used, agranulocytosis, myocarditis, constipation, other side effects, blood counts, clozapine levels, smoking and missed doses.",
+  "not_covered": "The gaps list doses, blood count schedules and treating excess saliva.",
+  "idea": "It works when other antipsychotics haven't. The price is close watching.",
+  "idea_rows": [
+    4,
+    7,
+    9
+  ],
+  "steps": [
+    {
+      "h": "Who gets it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "It is used for schizophrenia that hasn't responded to other antipsychotics."
+        },
+        {
+          "row": 4,
+          "short": "It is the gold standard there."
+        },
+        {
+          "row": 5,
+          "short": "It is much less likely than older drugs to cause movement problems."
+        },
+        {
+          "row": 2,
+          "short": "It blocks many different receptors, not only dopamine."
+        }
+      ]
+    },
+    {
+      "h": "Blood and heart",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "It can cause agranulocytosis and myocarditis. Both can kill."
+        },
+        {
+          "row": 7,
+          "short": "If that happens, stop it immediately."
+        },
+        {
+          "row": 31,
+          "short": "The white cell risk is highest early on, but it can come later."
+        },
+        {
+          "row": 9,
+          "short": "Inflamed heart muscle (myocarditis): it must be stopped."
+        },
+        {
+          "row": 30,
+          "short": "Myocarditis can kill, and tends to come early."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "The blood risk is highest in the first 18 weeks."
+        },
+        {
+          "row": 8,
+          "short": "Myocarditis comes on early, on average at 2 weeks."
+        }
+      ]
+    },
+    {
+      "h": "The bowel",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Constipation must be reported at once and treated."
+        },
+        {
+          "row": 10,
+          "short": "It is very common. Rarely it goes on to a blocked or paralysed bowel, and people have died."
+        },
+        {
+          "row": 11,
+          "short": "It probably slows the bowel by blocking acetylcholine."
+        },
+        {
+          "row": 14,
+          "short": "A paralysed bowel (ileus) means no clozapine."
+        },
+        {
+          "row": 28,
+          "short": "Take extra care in older people, after bowel disease or surgery, or with other constipating drugs."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Extra care over 60, after bowel surgery, or with other constipating drugs."
+        }
+      ]
+    },
+    {
+      "h": "What else?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "It lowers the seizure threshold. Seizures can be fatal."
+        },
+        {
+          "row": 16,
+          "short": "Drooling is frequent, and often fades."
+        },
+        {
+          "row": 17,
+          "short": "Blood pressure can drop on standing, and they can faint."
+        },
+        {
+          "row": 18,
+          "short": "Weight and blood sugar can go up."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "It makes seizures more likely."
+        }
+      ]
+    },
+    {
+      "h": "Why ask about smoking?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Tobacco smoke makes the liver clear it faster."
+        },
+        {
+          "row": 19,
+          "short": "So check the level when they stop smoking or switch to vaping."
+        },
+        {
+          "row": 22,
+          "short": "Also with a serious infection, or if they seem toxic."
+        }
+      ]
+    },
+    {
+      "h": "Missed doses",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "After a break, restart low. The old dose could poison them."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "After 48 hours without it, they need to build up again."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "MHRA: Clozapine and constipation",
+          "url": "https://www.gov.uk/drug-safety-update/clozapine-reminder-of-potentially-fatal-risk-of-intestinal-obstruction-faecal-impaction-and-paralytic-ileus"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Constipated on clozapine: report it at once.",
+    "White cells crash or the heart inflames: stop it.",
+    "Stopped smoking? Check the level."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and how to build them up"
+    },
+    {
+      "t": "The UK blood count schedule and cut-offs"
+    },
+    {
+      "t": "Treating excess saliva"
+    },
+    {
+      "t": "Trying clozapine again after a serious harm"
+    },
+    {
+      "t": "What to do about a fever or sore throat on clozapine"
+    },
+    {
+      "t": "What to do about chest pain or a fast pulse on clozapine"
+    }
+  ],
+  "predict": {
+    "q": "Someone on clozapine has been constipated for days. Buy a laxative and wait?",
+    "opts": [
+      "Yes, constipation is harmless",
+      "Yes, and mention it at the next blood test",
+      "No, report it at once"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Constipation on clozapine must be reported at once, recognised early and actively treated.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why take constipation on clozapine seriously?",
+    "check": [
+      "Clozapine slows the bowel",
+      "It must be reported at once and actively treated"
+    ],
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      19
+    ]
+  ],
+  "trim": true
+}

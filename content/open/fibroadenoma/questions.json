@@ -1,0 +1,270 @@
+{
+ "topic": "Fibroadenoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fib-sba-observe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or remove it",
+   "stem": "A 22-year-old woman found a lump in her left breast 2 months ago. It is 1.5 cm, smooth, rubbery and mobile, with no skin changes. Ultrasound shows a well-defined oval hypoechoic mass, and core biopsy confirms a simple fibroadenoma. It does not bother her and she would like to avoid surgery.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Monitoring without treatment",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Wide local excision with a margin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "This suits a phyllodes tumour, not a small, biopsy-proven fibroadenoma."
+    },
+    {
+     "t": "Vacuum-assisted excision",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "This can remove a small lump, but she has no symptoms and does not want a procedure."
+    },
+    {
+     "t": "Repeat biopsy to exclude cancer",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Clinical, imaging and biopsy findings already agree."
+    },
+    {
+     "t": "Tamoxifen until the lump resolves",
+     "role": "do not",
+     "rows": [
+      18,
+      4
+     ],
+     "why": "Many resolve without any active treatment."
+    }
+   ],
+   "idea": "Many fibroadenomas need no active treatment because they tend to shrink and resolve over time; they should be monitored."
+  },
+  {
+   "id": "fib-sba-grow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or remove it",
+   "stem": "A 16-year-old girl has a right breast lump that has grown rapidly over 4 months. The breast is visibly larger and uncomfortable. Examination shows a firm, mobile mass 8 cm across with stretched overlying skin. Ultrasound shows a solid mass and cannot tell a giant fibroadenoma from a phyllodes tumour.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Surgical excision of the mass",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Follow-up with repeat ultrasound",
+     "role": "do not",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "Monitoring suits a stable fibroadenoma, not one that grows rapidly."
+    },
+    {
+     "t": "Fine-needle aspiration and discharge",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "This is unreliable for telling the two apart."
+    },
+    {
+     "t": "Mammography to plan follow-up",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This is not routine in adolescents and would not settle the diagnosis."
+    },
+    {
+     "t": "Removal of the whole breast",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "Removing the lump itself is the usual operation."
+    }
+   ],
+   "idea": "Surgery is needed for giant fibroadenomas or phyllodes tumours, especially if they grow rapidly, cause symptoms or compress nearby breast tissue."
+  },
+  {
+   "id": "fib-sba-image",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Three-part assessment",
+   "stem": "A 17-year-old girl is seen in a breast clinic with a painless lump that she noticed 5 weeks ago. It is smooth, firm and mobile, and measures 2 cm. There is no nipple discharge, skin change or enlarged lymph node. Her aunt had breast cancer at the age of 68.",
+   "task": "Which imaging test is most appropriate?",
+   "options": [
+    {
+     "t": "Breast ultrasound",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Bilateral mammography",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Dense breast tissue at this age limits its value."
+    },
+    {
+     "t": "Breast MRI",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is not the first choice of imaging for a suspected fibroadenoma."
+    },
+    {
+     "t": "CT of the chest",
+     "role": "do not",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "This plays no part in assessing a likely benign breast lump."
+    },
+    {
+     "t": "Ductography",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This looks for a duct lesion when there is nipple discharge."
+    }
+   ],
+   "idea": "Ultrasound is the reference standard imaging for a juvenile fibroadenoma; mammography is not used routinely in adolescents."
+  },
+  {
+   "id": "fib-sba-phyllodes",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else could it be?",
+   "stem": "A 46-year-old woman has had a stable, painless breast lump for 5 years. In the last 3 months it has doubled in size. It is now 6 cm, lobulated, firm and mobile. Fine-needle aspiration is reported as a possible fibroadenoma. Ultrasound shows a lobulated solid mass containing cystic spaces.",
+   "task": "Which diagnosis most needs to be excluded by core biopsy?",
+   "options": [
+    {
+     "t": "Phyllodes tumour",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Simple breast cyst",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is filled with fluid, and the scan shows a solid mass."
+    },
+    {
+     "t": "Intraductal papilloma",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This typically causes nipple discharge rather than a large lump."
+    },
+    {
+     "t": "Fat necrosis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      14
+     ],
+     "why": "This may follow an injury and does not usually grow rapidly after years."
+    },
+    {
+     "t": "Lactating adenoma",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is linked to pregnancy and breastfeeding."
+    }
+   ],
+   "idea": "Phyllodes tumours can mimic a fibroadenoma and sometimes grow rapidly, and fine-needle aspiration is unreliable for telling them apart."
+  },
+  {
+   "id": "fib-sba-feel",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Smooth and mobile",
+   "stem": "A 20-year-old student has a lump in the upper outer part of her right breast. It has not changed with her last two periods and is not tender. On examination it is 2 cm, smooth and rubbery, and slips away from the examining fingers. Her nipples and axillae are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Fibroadenoma",
+     "role": "key",
+     "rows": [
+      8,
+      9,
+      5
+     ]
+    },
+    {
+     "t": "Breast cyst",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This often changes in size and may be painful."
+    },
+    {
+     "t": "Breast abscess",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This causes a tender, inflamed swelling."
+    },
+    {
+     "t": "Intraductal papilloma",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This typically causes nipple discharge."
+    },
+    {
+     "t": "Invasive breast cancer",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      9
+     ],
+     "why": "This is uncommon at her age, and a smooth, very mobile lump makes it less likely, though assessment is still needed."
+    }
+   ],
+   "idea": "The main feature of a fibroadenoma is a lump that is usually painless, well defined, smooth, rubbery and mobile."
+  }
+ ]
+}

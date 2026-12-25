@@ -1,0 +1,216 @@
+{
+  "topic": "Tonsillitis",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers telling viral from bacterial tonsillitis, scoring, antibiotics, quinsy, glandular fever and the carbimazole warning.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Tonsillitis is an infection of the tonsils at the sides of the throat. It is usually caused by a virus, but can also be a bacterial infection such as strep throat.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Can you tell viral from bacterial tonsillitis by looking and asking?",
+    "opts": [
+      "Often not, even a score only gives an estimate",
+      "Yes, white patches mean bacteria",
+      "Yes, viral tonsillitis has no fever"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Telling viral from bacterial tonsillitis on clinical symptoms is often not possible, and scoring systems only give a gross estimate of the probability.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "How do you decide who gets antibiotics for tonsillitis?",
+    "check": [
+      "Symptoms often cannot tell viral from bacterial",
+      "A score such as Centor or FeverPAIN estimates how likely a bacterial cause is",
+      "Antibiotics are started only when bacterial tonsillitis is highly probable"
+    ],
+    "rows": [
+      19,
+      35,
+      36
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Red, swollen tonsils, with symptoms that can include a sore throat, trouble swallowing, a high temperature, cough, headache, nausea and vomiting, earache and tiredness."
+        },
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "Virus or bacteria: can you tell?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Symptoms alone often can’t tell viral from bacterial tonsillitis, and scores only give a rough estimate of the probability that it is bacterial."
+        },
+        {
+          "row": 20
+        },
+        {
+          "row": 35
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 18
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "A doctor can usually diagnose tonsillitis from the symptoms and a look in the throat. They may take a throat swab, or a blood test for glandular fever if symptoms are severe or persist."
+        }
+      ]
+    },
+    {
+      "h": "Who needs antibiotics?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36
+        },
+        {
+          "row": 22,
+          "short": "Apparently uncomplicated, low score, immunocompetent and no comorbidity: wait, or treat the symptoms."
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 24
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 14
+        },
+        {
+          "row": 7,
+          "short": "Tonsillitis itself is not contagious, but most infections that cause it are. Try to stay at home with a high temperature or if too unwell for usual activities (hygiene advice in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "One side is bulging: what now?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Quinsy (peritonsillar abscess) typically causes sore throat, fever, painful swallowing, muffled voice and neck pain. Signs are a bulge beside one tonsil with deviation of the uvula, trismus and neck lymphadenopathy."
+        },
+        {
+          "row": 16,
+          "short": "Signs of quinsy that need 999 or A&E: a severe sore throat that quickly gets worse, swelling inside the mouth and throat, difficulty speaking, breathing or opening the mouth, or being unable to swallow."
+        },
+        {
+          "row": 28
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Quinsy is a collection of pus between the capsule of the tonsil and the superior constrictor muscle. It is traditionally considered a complication of acute tonsillitis."
+        },
+        {
+          "row": 29,
+          "short": "Late or inadequate treatment of quinsy may lead to parapharyngeal abscess, mediastinitis, necrotising fasciitis or Lemierre's syndrome, and to life-threatening airway obstruction or sepsis."
+        }
+      ]
+    },
+    {
+      "h": "When is it not tonsillitis?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 34,
+          "short": "A sore throat or fever in someone taking carbimazole may be agranulocytosis, which is potentially life-threatening. Do an immediate blood test, and stop carbimazole if it is suspected."
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 31,
+          "short": "The Monospot is used first line but often gives false negatives in the first week, and up to 10% never test positive. If doubt persists, Epstein-Barr serology is useful (accuracy in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 30
+        },
+        {
+          "row": 33,
+          "short": "Most people get better with no problems. Sometimes it may lead to hepatitis, heart inflammation, a ruptured spleen, Guillain-Barré syndrome or fatigue for several months (more in the full wording)."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Tonsillitis",
+          "url": "https://www.nhs.uk/conditions/tonsillitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Telling viral from bacterial tonsillitis on clinical symptoms is often not possible.",
+    "A sore throat or fever in someone taking carbimazole may be agranulocytosis, so the next step should be an immediate blood test.",
+    "A bulge beside one tonsil with deviation of the uvula and trismus are signs of quinsy."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      34
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What the Centor and FeverPAIN scores count"
+    },
+    {
+      "t": "How long antibiotics are given, and what to use in penicillin allergy"
+    },
+    {
+      "t": "How many episodes justify removing the tonsils"
+    },
+    {
+      "t": "Testing for glandular fever"
+    },
+    {
+      "t": "Amoxicillin and rash in glandular fever"
+    }
+  ],
+  "trim": true
+}
