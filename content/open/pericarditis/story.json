@@ -1,0 +1,246 @@
+{
+  "topic": "Pericarditis",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers how pericarditis feels, its ECG beside a heart attack, tests, first-line treatment, tamponade and constriction.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Pericarditis is inflammation of the pericardium, a protective fluid-filled sac around the heart. It causes chest pain, and blood or fluid can leak into the sac.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Chest pain with ST elevation. What on the ECG points to pericarditis, not a heart attack?",
+    "opts": [
+      "Concave ST elevation without reciprocal changes",
+      "T wave inversion",
+      "Q waves"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "ST elevation points to pericarditis when its upper curve is concave and to infarction when convex. Reciprocal changes are usually absent in pericarditis.",
+    "rows": [
+      26,
+      27
+    ]
+  },
+  "explain": {
+    "q": "How do you tell pericarditis from a heart attack on an ECG?",
+    "check": [
+      "Concave ST elevation points to pericarditis, convex to infarction",
+      "Reciprocal changes and Q waves point away from pericarditis",
+      "T wave inversion does not help, because it is seen in both"
+    ],
+    "rows": [
+      26,
+      27,
+      28,
+      40
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does leaning forward matter?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The main symptom is chest pain, usually sharp or stabbing. It spreads to the shoulders, arms or abdomen, worsens with deep breaths, swallowing, coughing or lying down, and improves on leaning forward."
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 3,
+          "short": "Autoimmune disorders such as systemic lupus erythematosus and Sjögren’s syndrome can involve the pericardium, and so can inflammatory bowel disease (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Pericarditis or a heart attack?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 43
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 22
+        }
+      ],
+      "table": {
+        "cap": "Two causes of ST elevation",
+        "head": [
+          "ECG",
+          "Acute pericarditis",
+          "Acute myocardial infarction"
+        ],
+        "rows": [
+          [
+            "ST elevation",
+            "Upper curve is concave",
+            "Upper curve is convex"
+          ],
+          [
+            "Reciprocal changes",
+            "Usually absent",
+            "Among the most important changes for diagnosis"
+          ],
+          [
+            "Q waves",
+            "Absent",
+            "Can be present"
+          ]
+        ],
+        "claims": [
+          26,
+          27,
+          40
+        ],
+        "rule": "Concave ST elevation points to pericarditis, and convex to infarction."
+      },
+      "more": [
+        {
+          "row": 25
+        },
+        {
+          "row": 21
+        }
+      ]
+    },
+    {
+      "h": "How do you make the diagnosis?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 23
+        },
+        {
+          "row": 10,
+          "short": "Clinical diagnosis is largely based on symptoms. A raised C-reactive protein (CRP) and ESR are the hallmark on blood tests."
+        },
+        {
+          "row": 11,
+          "short": "Transthoracic echocardiography is the first-line imaging test, because it is widely available and low in cost. It is key to assessing effusion size and signs of constriction."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Cardiac MRI is a comprehensive second-line test of increasing value in diagnosing and managing pericardial disease (findings in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What do you give first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29
+        },
+        {
+          "row": 30
+        },
+        {
+          "row": 31,
+          "short": "Long-term corticosteroids increase the risk of recurrence, in particular above 20 mg daily, so they should not be the mainstay, though they are widely used in autoimmune disorders."
+        },
+        {
+          "row": 33,
+          "short": "With no known autoimmune disease, suspect a cause other than post-viral or idiopathic if, on anti-inflammatory treatment, pain or fever lasts more than 1 week or an effusion appears or grows."
+        }
+      ],
+      "more": [
+        {
+          "row": 32
+        }
+      ]
+    },
+    {
+      "h": "What if the sac fills up?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 36
+        },
+        {
+          "row": 38
+        },
+        {
+          "row": 39,
+          "short": "Pericardiocentesis in acute tamponade improves cardiac index and lowers right atrial pressure. It can be done safely through the skin under echocardiographic or fluoroscopic guidance."
+        },
+        {
+          "row": 37,
+          "short": "Pulsus paradoxus: systolic pressure falls more than normal on breathing in (formally by 10 mmHg). Found in constrictive pericarditis and tamponade, but also in pulmonary embolism and severe asthma."
+        },
+        {
+          "row": 41
+        }
+      ]
+    },
+    {
+      "h": "What if it stiffens?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 34
+        },
+        {
+          "row": 35
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Constriction has two unique echocardiography features: intrathoracic and intracardiac pressures separate with respiration, and the ventricles depend on each other, with raised filling pressure on both sides."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "ST elevation points to acute pericarditis when its upper curve is concave, and to acute myocardial infarction when it is convex.",
+    "First-line treatment for acute pericarditis is a non-steroidal anti-inflammatory drug, such as ibuprofen or aspirin, combined with colchicine.",
+    "In shock, bulging neck veins should raise suspicion of obstructive shock, for example from cardiac tamponade."
+  ],
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      29
+    ],
+    [
+      38
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often the ECG is normal or atypical"
+    },
+    {
+      "t": "How long treatment lasts, and the doses"
+    },
+    {
+      "t": "When someone needs admission"
+    },
+    {
+      "t": "Pericarditis after a heart attack or heart surgery"
+    },
+    {
+      "t": "How constrictive pericarditis presents"
+    }
+  ],
+  "trim": true
+}

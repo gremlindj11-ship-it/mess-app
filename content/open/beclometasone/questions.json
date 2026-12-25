@@ -1,0 +1,221 @@
+{
+ "topic": "Beclometasone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "beclo-sba-adrenal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can it do?",
+   "stem": "A 47-year-old woman has used a high-dose beclometasone inhaler for many years. Over two months she has lost 5 kg, vomited on some mornings and felt faint when standing. She is tired and her muscles feel weak. Her chest is clear and peak flow is at her best.",
+   "task": "Which side effect of her inhaler best explains this?",
+   "options": [
+    {
+     "t": "Adrenal insufficiency",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Oral thrush",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "This is a common local side effect, but it would not explain vomiting, faintness and weakness."
+    },
+    {
+     "t": "Glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This is a rare serious effect that affects the eyes; she has no visual symptoms."
+    },
+    {
+     "t": "Sudden airway narrowing",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This causes sudden difficulty breathing; her chest is clear and peak flow is at her best."
+    },
+    {
+     "t": "Pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "This risk applies to inhaled steroids in COPD; she has asthma, a clear chest and no cough."
+    }
+   ],
+   "idea": "Adrenal insufficiency from a beclometasone inhaler can cause vomiting, weight loss, muscle weakness, and feeling dizzy, faint or very tired."
+  },
+  {
+   "id": "beclo-sba-hiv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who should you worry about?",
+   "stem": "An 8-year-old boy has used a regular beclometasone inhaler for 18 months. His asthma is well controlled and he feels well. His mother asks what will be checked at his reviews because he is taking a steroid.",
+   "task": "Which measurement should be checked regularly?",
+   "options": [
+    {
+     "t": "Height",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Bone density",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The regular check for a child on this inhaler is height."
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The regular check for a child on this inhaler is height."
+    },
+    {
+     "t": "Morning cortisol",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Steroids can suppress cortisol, but height is what is checked regularly in a well child."
+    },
+    {
+     "t": "Eye pressure",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The regular check for a child on this inhaler is height."
+    }
+   ],
+   "idea": "Children prescribed beclometasone inhalers have their height checked regularly, because steroids can sometimes affect how children grow."
+  },
+  {
+   "id": "beclo-sba-thrush",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you tell them?",
+   "stem": "A 58-year-old man started a beclometasone metered dose inhaler six weeks ago. His asthma is much better, but he has creamy white patches on his tongue that scrape off, and his voice is hoarse. He is given treatment for the patches.",
+   "task": "Which change is most likely to stop this coming back?",
+   "options": [
+    {
+     "t": "Rinse and spit after each use, with a spacer",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Stop the inhaler once his symptoms settle",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "He should not stop a preventer without talking to a doctor."
+    },
+    {
+     "t": "Use the inhaler only during an attack",
+     "role": "do not",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "It is a preventer, not the reliever inhaler used during an attack."
+    },
+    {
+     "t": "Take an antifungal tablet every week",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This does not reduce the amount of drug that lands in his mouth and throat."
+    },
+    {
+     "t": "Change to steroid tablets every morning",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "A spacer and rinsing reduce the drug left in his mouth and throat."
+    }
+   ],
+   "idea": "Using a spacer, and rinsing the mouth and spitting after each use, reduces the steroid left in the mouth and throat."
+  },
+  {
+   "id": "beclo-sba-stop",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What do you tell them?",
+   "stem": "A 31-year-old woman has used a beclometasone inhaler for a year. She has had no wheeze for four months and has not needed her reliever. She asks if she can stop beclometasone today, as she feels well and is 10 weeks pregnant.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue it, and review treatment with her doctor",
+     "role": "key",
+     "rows": [
+      21,
+      18
+     ]
+    },
+    {
+     "t": "Stop it today, as she has no symptoms",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Stopping suddenly could make asthma worse, even if the person feels well."
+    },
+    {
+     "t": "Stop it until after the baby is born",
+     "role": "do not",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "It can usually be used in pregnancy, when it is important that asthma is controlled."
+    },
+    {
+     "t": "Change it to a reliever inhaler alone",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "It is the preventer that is controlling her asthma."
+    },
+    {
+     "t": "Halve the dose each week until it stops",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "She should not come off it without a doctor, and control matters in pregnancy."
+    }
+   ],
+   "idea": "A beclometasone inhaler should not be stopped suddenly or without talking to a doctor, and can usually be used in pregnancy."
+  }
+ ]
+}
