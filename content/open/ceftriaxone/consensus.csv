@@ -1,10 +1,10 @@
 row,status,checked_by,confirmed_by,disagreement
 2,unresolved,"local-qwen","local-qwen",""
-3,unresolved,"local-qwen","","local-qwen: disputed — The claim incorrectly nests 'cephalosporins' under 'beta-lactam antibiotics' as if they are the same group, whereas the guideline explicitly states that cephalosporins belong to beta-lactams, indicating a distinct categorization rather than a simple inclusion."
+3,unresolved,"gemini local-qwen","gemini","local-qwen: disputed — The claim incorrectly nests 'cephalosporins' under 'beta-lactam antibiotics' as if they are the same group, whereas the guideline explicitly states that cephalosporins belong to beta-lactams, indicating a distinct categorization rather than a simple inclusion."
 4,unresolved,"gemini","gemini",""
 5,agreed,"gemini local-qwen","gemini local-qwen",""
 6,agreed,"gemini local-qwen","gemini local-qwen",""
-7,unresolved,"local-qwen","","local-qwen: disputed — The claim identifies the subject as 'ceftriaxone', but the guideline quote uses the pronoun 'it' without naming the drug, failing the standalone test for population identification."
+7,unresolved,"gemini local-qwen","gemini","local-qwen: disputed — The claim identifies the subject as 'ceftriaxone', but the guideline quote uses the pronoun 'it' without naming the drug, failing the standalone test for population identification."
 8,agreed,"gemini local-qwen","gemini local-qwen",""
 9,agreed,"gemini local-qwen","gemini local-qwen",""
 10,unresolved,"gemini local-qwen","gemini","local-qwen: disputed — The claim lists only common adverse effects but omits the serious safety warnings and additional adverse effects (hematoma, hemorrhage, bleeding, thrombocytopenia, angioedema, hypokalaemia) explicitly mentioned in the guideline quote."
@@ -27,4 +27,4 @@ row,status,checked_by,confirmed_by,disagreement
 27,unresolved,"local-qwen","local-qwen",""
 28,agreed,"gemini local-qwen","gemini local-qwen",""
 29,unresolved,"local-qwen","local-qwen",""
-30,unresolved,"local-qwen","","local-qwen: disputed — The claim specifies 'bacterial meningitis' as the trigger, but the guideline quote does not mention this specific diagnosis; additionally, the claim states these are the 'usual first choice', whereas the quote describes them as the 'usual empirical choice', which is a different action descriptor."
+30,unresolved,"gemini local-qwen","","gemini: disputed — The claim omits the specific target organisms (S. pneumoniae and N. meningitidis) mentioned in the guideline as the reason for the empirical choice. | local-qwen: disputed — The claim specifies 'bacterial meningitis' as the trigger, but the guideline quote does not mention this specific diagnosis; additionally, the claim states these are the 'usual first choice', whereas the quote describes them as the 'usual empirical choice', which is a different action descriptor."
