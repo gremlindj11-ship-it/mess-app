@@ -1,0 +1,286 @@
+{
+  "topic": "Upper GI bleed",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the causes of upper GI bleeding, how it looks, resuscitation, risk scores, medicines before and after endoscopy, endoscopic treatment and rebleeding.",
+  "not_covered": "The gaps list embolisation and surgery, exact timing of endoscopy and transfusion cut-offs, acid medicine before endoscopy and restarting blood thinners. Varices have their own topic.",
+  "idea": "Upper gastrointestinal bleeding starts above the ligament of Treitz, in the oesophagus, stomach or duodenum. Assessing and resuscitating the patient comes first, whatever the source.",
+  "idea_rows": [
+    2,
+    23
+  ],
+  "predict": {
+    "q": "Someone who takes aspirin because of a past heart attack has a confirmed upper gastrointestinal bleed. Do you stop the aspirin?",
+    "opts": [
+      "No, continue it: this is secondary prevention",
+      "Yes, aspirin always stops in a bleed",
+      "Yes, it only continues if it was for primary prevention"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "Aspirin should be stopped if it was for primary cardiovascular prevention, but continued for secondary prevention.",
+    "rows": [
+      40
+    ]
+  },
+  "explain": {
+    "q": "In an upper gastrointestinal bleed, when does aspirin stop and when does it continue?",
+    "check": [
+      "Stop it if it was for primary cardiovascular prevention",
+      "Continue it for secondary prevention"
+    ],
+    "rows": [
+      40
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where is the blood coming from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 44,
+          "short": "Peptic ulcer disease is the most common cause, followed by oesophagitis, duodenitis and gastritis, then varices."
+        },
+        {
+          "row": 45,
+          "short": "In people with liver cirrhosis, varices cause most upper gastrointestinal bleeds."
+        },
+        {
+          "row": 6,
+          "short": "Stomach ulcers mainly come from Helicobacter pylori infection and regular use of NSAIDs."
+        },
+        {
+          "row": 7,
+          "short": "NSAIDs greatly reduce prostaglandin production, which leaves the gastric mucosa less protected."
+        },
+        {
+          "row": 5,
+          "short": "Common risk factors: antiplatelets, anticoagulants, NSAIDs, corticosteroids, liver cirrhosis, multiple comorbidities and older age."
+        },
+        {
+          "row": 9,
+          "short": "Less common causes include cancer, blood conditions such as haemophilia, and poisoning."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Peptic ulcer disease is the most common cause, followed by oesophagitis, duodenitis and gastritis, then varices."
+        },
+        {
+          "row": 4,
+          "short": "In people with liver cirrhosis, varices cause most upper gastrointestinal bleeds."
+        }
+      ]
+    },
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The most common symptoms of upper gastrointestinal bleeding are melaena, haematemesis and coffee ground vomiting."
+        },
+        {
+          "row": 11,
+          "short": "Fresh blood from the rectum is a rare sign of an upper bleed, and commonly comes from lower down."
+        },
+        {
+          "row": 12,
+          "short": "Major bleeding can cause haemodynamic instability, hypotension, abdominal pain with lethargy, fatigue, syncope and angina."
+        },
+        {
+          "row": 16,
+          "short": "Ask about recent iron, bismuth, liquorice or charcoal: they can change the look of stools and mimic a bleed."
+        },
+        {
+          "row": 15,
+          "short": "Vomited blood may be swallowed blood, for example from a nosebleed."
+        }
+      ]
+    },
+    {
+      "h": "What comes first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Thorough assessment and appropriate resuscitation are essential to stabilise the patient."
+        },
+        {
+          "row": 24,
+          "short": "Patients should have a cannula in each antecubital fossa and early fluid resuscitation, which reduces the risk of death and myocardial infarction."
+        },
+        {
+          "row": 25,
+          "short": "Red cells should be transfused restrictively, with a higher haemoglobin threshold in cardiovascular disease."
+        },
+        {
+          "row": 28,
+          "short": "Tranexamic acid is not recommended: it carries a high risk of clots without reducing deaths."
+        },
+        {
+          "row": 22,
+          "short": "Urea is often raised in gastrointestinal bleeding."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "During resuscitation for upper gastrointestinal bleeding, the haemoglobin threshold for transfusing red cells is 7 g/dL, or below 8 g/dL in patients with cardiovascular disease."
+        }
+      ]
+    },
+    {
+      "h": "Who can go home, and who can't?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "The Glasgow Blatchford Score uses haemoglobin, urea, heart rate, systolic blood pressure, other illnesses, syncope and melaena."
+        },
+        {
+          "row": 18,
+          "short": "Very low-risk patients can be safely discharged for outpatient management."
+        },
+        {
+          "row": 21,
+          "short": "The full Rockall score predicts mortality and needs the endoscopy findings."
+        },
+        {
+          "row": 20,
+          "short": "In upper gastrointestinal bleeding, a Glasgow Blatchford Score of 0 to 1 best identifies very low-risk patients who will not need hospital-based intervention or die, and most guidelines recommend it for safe outpatient management."
+        }
+      ]
+    },
+    {
+      "h": "Do you suspect varices?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36,
+          "short": "If you do, a vasoactive drug such as terlipressin is recommended at admission."
+        },
+        {
+          "row": 37,
+          "short": "Prophylactic antibiotics are recommended too."
+        }
+      ]
+    },
+    {
+      "h": "What about their blood thinners?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "Aspirin should be stopped if it was for primary cardiovascular prevention, but continued for secondary prevention."
+        },
+        {
+          "row": 41,
+          "short": "In severe bleeding, warfarin should be stopped and anticoagulation reversed. In less severe bleeding, it has to be weighed up."
+        }
+      ]
+    },
+    {
+      "h": "What does endoscopy do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "In upper gastrointestinal bleeding, emergency endoscopy should be performed within 24 hours of presentation, or within 12 hours if variceal bleeding is suspected."
+        },
+        {
+          "row": 27,
+          "short": "Erythromycin beforehand, in stable patients, improves the view."
+        },
+        {
+          "row": 30,
+          "short": "Ulcers that are spurting, oozing or have a visible vessel should be treated during endoscopy."
+        },
+        {
+          "row": 33,
+          "short": "After endoscopy, a high-dose proton pump inhibitor is recommended, to reduce the risk of rebleeding and death."
+        },
+        {
+          "row": 34,
+          "short": "Less acid helps because blood clots better at a higher pH."
+        },
+        {
+          "row": 38,
+          "short": "If it bleeds again, the recommended next step is another endoscopic treatment."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Ulcers with only flat pigmented spots or a clean base are not an indication for endoscopic treatment."
+        },
+        {
+          "row": 32,
+          "short": "The Forrest classification of ulcers seen at endoscopy separates high-risk from low-risk ulcers, and spurting (Ia) or oozing (Ib) ulcers are independent risk factors for persistent or recurrent bleeding."
+        },
+        {
+          "row": 35,
+          "short": "In upper gastrointestinal bleeding, H2 receptor antagonists are less effective than proton pump inhibitors at stopping recurrent or persistent haemorrhage, in particular for Forrest Ia, Ib or IIa ulcers."
+        },
+        {
+          "row": 39,
+          "short": "Rebleeding manifests as externalised blood, tachycardia and hypotension, or a drop of more than 20 g/L after haemoglobin has stabilised."
+        },
+        {
+          "row": 42,
+          "short": "Patients may be offered antibiotics to treat H. pylori infection, or medicines to reduce stomach acid, such as proton pump inhibitors."
+        },
+        {
+          "row": 43,
+          "short": "The risk of death from an upper gastrointestinal bleed is higher in older patients than in the general population."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vomiting blood",
+          "url": "https://www.nhs.uk/symptoms/vomiting-blood/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Assessment and resuscitation come first in upper gastrointestinal bleeding.",
+    "Aspirin is stopped if it was for primary prevention, and continued for secondary prevention.",
+    "Suspected oesophageal varices: prophylactic antibiotics are recommended."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      40
+    ],
+    [
+      37
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Embolisation and surgery when endoscopy fails"
+    },
+    {
+      "t": "Exact endoscopy timing and transfusion cut-offs"
+    },
+    {
+      "t": "Acid medicine before endoscopy"
+    },
+    {
+      "t": "When to restart blood thinners"
+    }
+  ],
+  "trim": true
+}

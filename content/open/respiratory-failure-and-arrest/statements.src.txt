@@ -1,0 +1,19 @@
+# Respiratory arrest and respiratory failure: statements written from open sources only. Writer: Claude (gaps chat, 24 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-benzo-opioid, pmc10856115, pmc10933112, pmc11486880, pmc11546100, pmc9998250.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc11486880 | b4.s1 | Respiratory failure | is | failure of the lungs and breathing system to exchange gases, meaning to take up oxygen and clear carbon dioxide.
+2,12p | pathophysiology | always | core | pmc11486880 | b4.s2 | New (de novo) acute hypoxaemic respiratory failure | is | failure of oxygenation that is not caused by cardiogenic pulmonary oedema or a flare-up of chronic lung disease.
+4p | risk factors | most | core | pmc11486880 | b4.s3 | The main cause of new (de novo) acute hypoxaemic respiratory failure | is | pneumonia.
+3,6p,12p | investigations | always | core | pmc11546100 | b3.s1 | Type 2 acute respiratory failure | shows | a PaCO2 above 45 mmHg with a pH below 7.35.
+4p | risk factors | often | core | pmc11546100 | b4.s1 | Acute hypercapnic respiratory failure | is frequently caused by | an acute exacerbation of COPD.
+16 | mechanism | always | core | pmc11546100 | b3.s2 | In type 2 acute respiratory failure, carbon dioxide | builds up because of | reduced alveolar ventilation and increased production from high metabolic demand.
+5 | clinical features | case | core | pmc11486880 | b5.s4 | Signs of acute hypoxaemic respiratory failure | include | a respiratory rate above 25, use of accessory muscles, paradoxical abdominal breathing, cyanosis and breathlessness.
+8 | management | should | core | pmc11546100 | b5.s1 | Non-invasive ventilation with inspiratory pressure support | is | the cornerstone of the first treatment of acute hypercapnic respiratory failure.
+8p | management | always | core | pmc11546100 | b5.s3 | Even outside intensive care, non-invasive ventilation | improves | hypercapnic acidosis and reduces intubation and death.
+9 | management | always | core | pmc10933112 | b13.s1 | Opioid overdose with respiratory depression | is treated with | naloxone, airway management and continuous assessment of oxygenation and ventilation.
+14 | complications | may | core | pmc10856115 | b3.s2 | Severe asthma exacerbations | can progress to | respiratory failure, profound respiratory acidosis and respiratory arrest needing intubation and invasive ventilation.
+14p | management | case | core | pmc10856115 | b54.s1 | The main reasons for invasive ventilation in a severe asthma exacerbation | are | respiratory arrest, extreme respiratory muscle fatigue and encephalopathy.
+15 | cautions | must | core | mhra-benzo-opioid | b5 | If methadone is prescribed with a benzodiazepine or similar drug, | watch closely for | respiratory depression for at least 2 weeks after starting or changing the prescription, as methadone's effect on breathing may be delayed.
+11 | complications | always | core | pmc9998250 | b3.s1 | Acute respiratory distress syndrome (ARDS) | is | a serious form of acute respiratory failure with infiltrates in both lungs.
+17 | mechanism | may | extension | pmc11546100 | b4.s2 | In a COPD exacerbation, trapped air | increases lung volume and | flattens the diaphragm, which weakens it.
