@@ -1,0 +1,233 @@
+{
+  "topic": "Constipation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary and secondary causes, medicines that slow the bowel, symptoms, rectal examination and alarm features, the order of laxatives, opioid-induced constipation and faecal impaction.",
+  "not_covered": "The gaps list constipation in children, referral thresholds for suspected cancer, and laxative doses.",
+  "idea": "Most constipation comes from how people eat, drink and move, or from a medicine. A few times it is the first sign of something else.",
+  "idea_rows": [
+    9,
+    17
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Dry, hard or lumpy stool, straining or pain, and never feeling quite empty."
+        },
+        {
+          "row": 4,
+          "short": "Easily missed in older people, dementia or a learning disability. New confusion may be the clue."
+        },
+        {
+          "row": 16,
+          "short": "Blood, weight loss, tiredness, tummy pain or a sudden change in habit: they need to be checked."
+        },
+        {
+          "row": 17,
+          "short": "Rarely, it is bowel cancer or diverticular disease."
+        },
+        {
+          "row": 31,
+          "short": "If bowel cancer is possible, a FIT test and an urgent referral may follow."
+        }
+      ]
+    },
+    {
+      "h": "Why has it slowed?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Usually too little fibre or fluid, inactivity, ignoring the urge, a change in routine, medicines, stress or depression."
+        },
+        {
+          "row": 6,
+          "short": "Look at the drug chart: opioids and calcium channel blockers can do it."
+        },
+        {
+          "row": 5,
+          "short": "High calcium, bowel cancer and nerve disease can too."
+        },
+        {
+          "row": 8,
+          "short": "Sometimes the pelvic floor and sphincter don't work together, so stool can't get out."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "In most long-term constipation, stool moves through the colon at normal speed."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Do a rectal examination. It can find a mass, polyps or haemorrhoids."
+        },
+        {
+          "row": 13,
+          "short": "Better with simple laxatives or fibre? No more tests."
+        },
+        {
+          "row": 14,
+          "short": "Alarm signs: colonoscopy."
+        },
+        {
+          "row": 15,
+          "short": "Thyroid tests, a chemistry panel or a full blood count can look for a metabolic cause."
+        }
+      ]
+    },
+    {
+      "h": "Food first, then laxatives",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Treat the cause, and advise more fibre, fluids and activity."
+        },
+        {
+          "row": 19,
+          "short": "Then usually a bulk-forming laxative, such as ispaghula. Next, an osmotic one, such as a macrogol or lactulose."
+        },
+        {
+          "row": 21,
+          "short": "Osmotic laxatives draw water into the bowel, so stool is bigger and softer."
+        },
+        {
+          "row": 22,
+          "short": "Stimulants, such as senna, make the gut muscle push."
+        },
+        {
+          "row": 26,
+          "short": "If the muscles aren't working together, biofeedback retrains them."
+        }
+      ]
+    },
+    {
+      "h": "When a medicine is the cause",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Opioids: a macrogol is the preferred first choice."
+        },
+        {
+          "row": 25,
+          "short": "Senna or bisacodyl is the alternative, or can be added."
+        },
+        {
+          "row": 24,
+          "short": "Bulk-forming laxatives are generally contraindicated with opioids, and can worsen bloating."
+        },
+        {
+          "row": 33,
+          "short": "Clozapine: report and treat it at once. The bowel can stop or block, and a few people have died."
+        }
+      ]
+    },
+    {
+      "h": "When stool gets stuck",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Faecal impaction: stool builds up in the rectum, and diarrhoea leaks past it."
+        },
+        {
+          "row": 28,
+          "short": "Stronger laxatives, a suppository or a mini enema. A professional can remove some by hand, but patients should not do that themselves."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Constipation",
+          "url": "https://www.nhs.uk/conditions/constipation/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Look for a cause, then fibre, fluids and activity.",
+    "Opioids: a macrogol, not a bulk-forming laxative.",
+    "Diarrhoea in a constipated person can be overflow."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to manage constipation in children"
+    },
+    {
+      "t": "Which features need an urgent cancer referral"
+    },
+    {
+      "t": "Laxative doses"
+    },
+    {
+      "t": "When newer drugs such as prucalopride are used"
+    },
+    {
+      "t": "How to tell a blocked bowel before giving a laxative"
+    },
+    {
+      "t": "Which symptoms are the alarm signs for a colonoscopy"
+    },
+    {
+      "t": "Who to tell when clozapine causes constipation"
+    }
+  ],
+  "predict": {
+    "q": "Someone with long-term constipation now has watery diarrhoea leaking out. Loperamide?",
+    "opts": [
+      "No, it may be overflow around stuck stool",
+      "Yes, it has turned into diarrhoea",
+      "Yes, with more fibre"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "In faecal impaction, the main symptom is diarrhoea leaking past solid stool. The stuck stool is what needs treating.",
+    "rows": [
+      27,
+      28
+    ]
+  },
+  "explain": {
+    "q": "Why can constipation look like diarrhoea?",
+    "check": [
+      "Stool builds up and sticks in the rectum",
+      "Liquid leaks past the solid stool",
+      "Treat it with stronger laxatives, a suppository or a mini enema"
+    ],
+    "rows": [
+      27,
+      28
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}

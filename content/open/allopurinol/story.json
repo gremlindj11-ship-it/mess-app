@@ -1,0 +1,219 @@
+{
+  "topic": "Allopurinol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how allopurinol lowers uric acid, why attacks can increase at first, what to do about a rash, and the danger with azathioprine.",
+  "not_covered": "The gaps list doses, target levels, dosing in kidney disease, genetic testing, and what to do about allopurinol during an attack.",
+  "idea": "Allopurinol lowers uric acid, so it prevents gout. It is not what treats an attack.",
+  "idea_rows": [
+    3,
+    27
+  ],
+  "steps": [
+    {
+      "h": "What does it do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Too much uric acid can form painful crystals around the joints."
+        },
+        {
+          "row": 3,
+          "short": "Allopurinol lowers it."
+        },
+        {
+          "row": 2,
+          "short": "It blocks xanthine oxidase, the enzyme that makes uric acid."
+        }
+      ]
+    },
+    {
+      "h": "Prevent or treat?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "An attack: usually an NSAID. If pain and swelling don't improve, steroids may be given."
+        },
+        {
+          "row": 25,
+          "short": "Colchicine can calm an attack too."
+        },
+        {
+          "row": 6,
+          "short": "Frequent attacks or a high uric acid: they may need something to lower it."
+        },
+        {
+          "row": 8,
+          "short": "It can also prevent uric acid building up during some cancer treatments."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "It can prevent some kidney stones."
+        }
+      ]
+    },
+    {
+      "h": "The first weeks",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Gout attacks may be more likely when someone first starts."
+        },
+        {
+          "row": 24,
+          "short": "Colchicine can cover that time."
+        },
+        {
+          "row": 28,
+          "short": "They should not stop it unless a doctor says so. The exception is a rash."
+        },
+        {
+          "row": 11,
+          "short": "Take it with food, and drink plenty."
+        },
+        {
+          "row": 10,
+          "short": "It may be needed long term."
+        }
+      ]
+    },
+    {
+      "h": "Is that a rash?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Stop it and speak to a doctor straight away."
+        },
+        {
+          "row": 29,
+          "short": "Trouble breathing or a swollen throat, or signs of Stevens-Johnson syndrome or meningitis: call an ambulance."
+        },
+        {
+          "row": 14,
+          "short": "Rarely: Stevens-Johnson syndrome, anaphylaxis, meningitis or a serious white cell problem."
+        },
+        {
+          "row": 16,
+          "short": "Severe reactions may be more likely in people of Han Chinese, Thai, Korean, African or Indian origin."
+        }
+      ]
+    },
+    {
+      "h": "What else are they taking?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Azathioprine should not be combined with it. Allopurinol makes it more toxic to the bone marrow."
+        },
+        {
+          "row": 20,
+          "short": "Warfarin, theophylline, ACE inhibitors, diuretics and amoxicillin may not mix well either."
+        },
+        {
+          "row": 15,
+          "short": "It may not suit people with thyroid, kidney or liver problems."
+        },
+        {
+          "row": 17,
+          "short": "Not usually used in pregnancy."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Allopurinol",
+          "url": "https://www.nhs.uk/medicines/allopurinol/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Possible anaphylaxis, Stevens-Johnson syndrome or meningitis: call 999."
+        },
+        {
+          "row": 32,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Taken too much? A pharmacist as soon as possible, or NHS 111."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "An attack soon after starting doesn't mean it has failed.",
+    "Any rash: stop it and speak to a doctor straight away.",
+    "An attack is usually treated with an NSAID."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and target uric acid levels"
+    },
+    {
+      "t": "How the dose is chosen in kidney disease"
+    },
+    {
+      "t": "Whether genetic testing is offered before treatment in the UK"
+    },
+    {
+      "t": "What to do about allopurinol during an attack"
+    }
+  ],
+  "predict": {
+    "q": "Someone starts allopurinol and soon gets a gout attack. Has it failed?",
+    "opts": [
+      "Yes, stop it",
+      "Yes, double it",
+      "No, attacks can be more likely at first"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Attacks may be more likely when someone first starts it. They should not stop it unless a doctor tells them to.",
+    "rows": [
+      21,
+      23
+    ]
+  },
+  "explain": {
+    "q": "Why might someone get gout just after starting allopurinol, and should they stop?",
+    "check": [
+      "Attacks may be more likely at the start",
+      "They should not stop unless a doctor says so",
+      "A rash is different: stop and speak to a doctor straight away"
+    ],
+    "rows": [
+      23,
+      28
+    ]
+  },
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      28
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}

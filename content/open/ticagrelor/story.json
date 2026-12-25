@@ -1,0 +1,204 @@
+{
+  "topic": "Ticagrelor",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ticagrelor blocks platelets, its use with aspirin in acute coronary syndrome, bleeding, breathlessness, slow heart rhythms, and why it should not be stopped early.",
+  "not_covered": "The gaps list doses, timing before surgery and other interacting medicines.",
+  "idea": "Ticagrelor blocks platelets without needing to be activated first, and unlike clopidogrel, genes make no difference to how well it works. The price is more bleeding from the gut.",
+  "idea_rows": [
+    3,
+    4,
+    10
+  ],
+  "predict": {
+    "q": "Someone had a stent put in recently. Ticagrelor makes them bruise and they want to stop it today. What is the danger?",
+    "opts": [
+      "A clot in the stent",
+      "A rise in blood pressure",
+      "None, because aspirin is enough"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "After a recent stent, stopping antiplatelets early, above all this kind, is the strongest predictor of a clot in the stent.",
+    "rows": [
+      21
+    ]
+  },
+  "explain": {
+    "q": "Why don't you simply stop ticagrelor when it causes a problem after a stent?",
+    "check": [
+      "Stopping early is the strongest predictor of stent thrombosis",
+      "It bleeds from the gut more than clopidogrel does",
+      "Clarithromycin does not mix well with it"
+    ],
+    "rows": [
+      21,
+      10,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It binds the P2Y12 receptor on platelets, reversibly."
+        },
+        {
+          "row": 3,
+          "short": "It works without being activated first."
+        },
+        {
+          "row": 4,
+          "short": "Genes don't change how well it works, unlike clopidogrel."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In acute coronary syndrome, with aspirin, in people it suits."
+        },
+        {
+          "row": 6,
+          "short": "Compared with clopidogrel: fewer repeat clots, but more bleeding."
+        },
+        {
+          "row": 16,
+          "short": "Older people at higher risk of bleeding may have clopidogrel instead."
+        },
+        {
+          "row": 20,
+          "short": "With aspirin and an anticoagulant as well, clopidogrel is the one to choose, for as short a time as possible."
+        },
+        {
+          "row": 7,
+          "short": "In the years after a heart attack, longer ticagrelor with aspirin prevented more events than aspirin alone, but caused more major bleeding."
+        },
+        {
+          "row": 8,
+          "short": "It isn't approved for preventing another stroke."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "After coronary artery bypass surgery for acute coronary syndrome, adding ticagrelor to aspirin did not improve outcomes in a trial and increased major bleeding, so aspirin alone is the usual treatment."
+        },
+        {
+          "row": 22,
+          "short": "Ticagrelor is taken twice a day, while clopidogrel is usually taken once a day."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong, and can they just stop?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It bleeds from the gut more than clopidogrel does."
+        },
+        {
+          "row": 21,
+          "short": "After a recent stent, stopping early is the strongest predictor of a clot in the stent."
+        },
+        {
+          "row": 17,
+          "short": "So if they bleed on it, changing to clopidogrel may be an option."
+        },
+        {
+          "row": 18,
+          "short": "After an uncomplicated early period on both drugs, carrying on with ticagrelor alone cut bleeding in a trial."
+        },
+        {
+          "row": 19,
+          "short": "Clarithromycin does not mix well with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Reported side effects of ticagrelor include major bleeding, breathlessness, gut upset and slow heart rhythms."
+        },
+        {
+          "row": 12,
+          "short": "Ticagrelor can cause pauses in the heartbeat."
+        },
+        {
+          "row": 13,
+          "short": "Pauses are more common early in treatment, but rarely cause important symptoms."
+        },
+        {
+          "row": 14,
+          "short": "The exact mechanism of ticagrelor-induced bradyarrhythmia is unclear, although inhibition of adenosine reuptake is proposed as likely."
+        },
+        {
+          "row": 15,
+          "short": "If someone has long pauses or faints, consider ticagrelor as a possible cause and change it if needed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clopidogrel compared with ticagrelor",
+          "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "After a recent stent, stopping the antiplatelet early is the strongest predictor of stent thrombosis.",
+    "It works without needing to be activated first.",
+    "Ticagrelor is linked with more gut bleeding than clopidogrel."
+  ],
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      3
+    ],
+    [
+      10
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How long to stop it before surgery"
+    },
+    {
+      "t": "Other medicines that interact through CYP3A4"
+    },
+    {
+      "t": "How to treat breathlessness caused by ticagrelor"
+    },
+    {
+      "t": "Who should not have ticagrelor, such as someone who is bleeding"
+    },
+    {
+      "t": "Breathlessness and slow heart rhythms, which wait for a better source"
+    },
+    {
+      "t": "Ruling out other causes of breathlessness, pauses or a faint after a heart attack"
+    },
+    {
+      "t": "Who decides about stopping it, and what to do before surgery"
+    }
+  ],
+  "trim": true
+}

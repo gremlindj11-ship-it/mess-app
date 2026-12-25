@@ -1,0 +1,214 @@
+{
+  "topic": "Lung abscess",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how aspiration leads to an abscess, who is at risk, its slow presentation, how imaging tells it from cancer and empyema, and stepwise treatment.",
+  "not_covered": "The gaps list which lung segments are affected, antibiotic choice and course length, and drainage in adults.",
+  "idea": "A piece of infected lung dies and fills with pus, inside a thick wall.",
+  "idea_rows": [
+    2
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Fever and sweats that go on and on."
+        },
+        {
+          "row": 11,
+          "short": "Cough with pus, sharp chest pain, weight loss."
+        },
+        {
+          "row": 13,
+          "short": "Bad teeth are a clue. Clubbing means there may be lung disease underneath."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 35,
+          "short": "It can follow pneumonia."
+        },
+        {
+          "row": 7,
+          "short": "Usually several germs together. Some may be anaerobes."
+        },
+        {
+          "row": 10,
+          "short": "In children it is mostly aerobes, such as streptococci."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Alcohol, gum disease, vomiting, reflux and older age raise the risk."
+        },
+        {
+          "row": 30,
+          "short": "In a child it is primary when nothing set it up, and secondary when something in the lung or the whole body did."
+        },
+        {
+          "row": 8,
+          "short": "The anaerobes include Fusobacterium and Bacteroides."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Chest X-ray: a cavity with a flat fluid line."
+        },
+        {
+          "row": 15,
+          "short": "Some of it can look like cancer."
+        },
+        {
+          "row": 18,
+          "short": "CT helps to tell an abscess from cancer or empyema."
+        },
+        {
+          "row": 19,
+          "short": "Samples and bronchoscopy help you choose treatment."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Surgery might be needed if antibiotics into a vein alone do not work."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Clindamycin, or a penicillin with a beta-lactamase inhibitor."
+        }
+      ]
+    },
+    {
+      "h": "In a child",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Start with antibiotics into a vein, alone."
+        },
+        {
+          "row": 21,
+          "short": "Not getting better? Look for something underneath."
+        },
+        {
+          "row": 33,
+          "short": "X-ray is often the first scan. CT if treatment isn't working."
+        },
+        {
+          "row": 25,
+          "short": "If antibiotics fail, a needle through the skin comes before bigger procedures."
+        },
+        {
+          "row": 34,
+          "short": "Complicated, or no better after that? They might need surgery."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "With nothing underneath, it is mostly pneumococcus or Staphylococcus aureus."
+        }
+      ]
+    },
+    {
+      "h": "What comes with it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Empyema, or a leak between the airway and the pleura."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A lung abscess can look like cancer.",
+    "A child not getting better: look for a cause.",
+    "Look at the teeth."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which lung segments are most often affected"
+    },
+    {
+      "t": "Which antibiotic to start in adults, and for how long"
+    },
+    {
+      "t": "When to drain an abscess in adults"
+    },
+    {
+      "t": "How to tell a lung abscess from tuberculosis, which also brings long fevers, sweats and weight loss"
+    },
+    {
+      "t": "How adults are treated: the sources so far are mostly about children"
+    }
+  ],
+  "predict": {
+    "q": "A long illness with fevers and sweats. There is a cavity on the X-ray. Abscess or necrotising pneumonia?",
+    "opts": [
+      "More like necrotising pneumonia",
+      "They look the same from the story",
+      "More like an abscess"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "An abscess usually creeps up over time, with fever and sweats. Necrotising pneumonia comes on fast, often with sepsis.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "How does the story tell a lung abscess from necrotising pneumonia?",
+    "check": [
+      "An abscess creeps up slowly",
+      "Necrotising pneumonia is fast, often with sepsis"
+    ],
+    "rows": [
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      21
+    ],
+    [
+      13
+    ]
+  ],
+  "trim": true
+}

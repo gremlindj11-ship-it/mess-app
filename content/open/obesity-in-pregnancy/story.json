@@ -1,0 +1,261 @@
+{
+  "topic": "Obesity in pregnancy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what obesity adds to the risks of pregnancy, care before and early in pregnancy, tests, safe advice about weight, planning the birth, and the time after birth.",
+  "not_covered": "The gaps list when heparin is offered, the timing of birth and weight-gain targets.",
+  "idea": "Most of these pregnancies end with a healthy baby. The care is about looking harder for the problems that are more likely, and planning ahead for them.",
+  "idea_rows": [
+    7,
+    3,
+    23
+  ],
+  "predict": {
+    "q": "A pregnant woman with obesity has a normal anomaly scan. How sure can you be?",
+    "opts": [
+      "Just as sure",
+      "More sure, as the baby is bigger",
+      "Less sure than usual"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Ultrasound picks up fewer structural problems as BMI rises.",
+    "rows": [
+      11
+    ]
+  },
+  "explain": {
+    "q": "What changes in pregnancy care for someone with obesity, and why?",
+    "check": [
+      "A test for gestational diabetes",
+      "Scans pick up fewer structural problems",
+      "An early epidural is considered, as it can be harder to place",
+      "Birth may be advised in a hospital with easy access to care"
+    ],
+    "rows": [
+      10,
+      11,
+      22,
+      23
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is more likely?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 4,
+          "short": "For the mother: miscarriage, gestational diabetes, pre-eclampsia, clots, a stuck shoulder at birth and heavy bleeding afterwards."
+        },
+        {
+          "row": 5,
+          "short": "For the baby: being born early, stillbirth, or a neural tube defect."
+        },
+        {
+          "row": 3,
+          "short": "The higher the BMI, the higher the chance."
+        },
+        {
+          "row": 7,
+          "short": "Still, most have a healthy baby. Say so."
+        },
+        {
+          "row": 8,
+          "short": "Leptin from fat tissue is linked with poor placental blood flow, which probably explains the pre-eclampsia."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Obesity in pregnancy is usually defined as a body mass index (BMI) of 30 or above."
+        },
+        {
+          "row": 6,
+          "short": "Maternal obesity during pregnancy also affects fetal and neonatal outcomes, with increased risks of macrosomia, congenital anomalies and childhood obesity."
+        }
+      ]
+    },
+    {
+      "h": "What do you do before and during?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Don't advise losing weight during pregnancy. It won't lower the risks, and it may not be safe."
+        },
+        {
+          "row": 14,
+          "short": "Do advise a balanced diet and daily activity, and offer a dietitian."
+        },
+        {
+          "row": 31,
+          "short": "Before pregnancy, start folic acid well before trying to conceive."
+        },
+        {
+          "row": 30,
+          "short": "Aspirin is recommended if there is another risk factor for pre-eclampsia too."
+        },
+        {
+          "row": 17,
+          "short": "Low folate and vitamin D are more common."
+        },
+        {
+          "row": 15,
+          "short": "Gaining too much brings more high blood pressure and pre-eclampsia."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Obesity can reduce fertility by impairing ovulation, lowering egg quality and making the endometrium less receptive."
+        },
+        {
+          "row": 16,
+          "short": "With obesity it is even more important to begin folic acid at least 3 months before conception; guidelines do not agree on the dose."
+        },
+        {
+          "row": 18,
+          "short": "Most protective against hypertensive disease: a lower BMI on entering pregnancy, no inter-pregnancy weight gain, and low-dose aspirin during pregnancy."
+        },
+        {
+          "row": 19,
+          "short": "Aspirin is recommended for women with a BMI over 35 who have at least one other moderate risk factor for pre-eclampsia."
+        },
+        {
+          "row": 20,
+          "short": "It is not clear whether metformin reduces hypertensive disease in pregnancy in women with obesity."
+        }
+      ]
+    },
+    {
+      "h": "Which tests change?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Offer a test for gestational diabetes."
+        },
+        {
+          "row": 11,
+          "short": "Scans pick up fewer structural problems."
+        },
+        {
+          "row": 12,
+          "short": "The tape measure is less accurate, so consider scans to follow growth."
+        }
+      ]
+    },
+    {
+      "h": "How do you plan the birth?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "A hospital with easy access to medical care may be advised."
+        },
+        {
+          "row": 22,
+          "short": "Think about an early epidural: it can be harder to place and take longer."
+        },
+        {
+          "row": 24,
+          "short": "Forceps, ventouse or an emergency caesarean are more likely."
+        },
+        {
+          "row": 25,
+          "short": "A caesarean tends to take longer, with more blood lost."
+        },
+        {
+          "row": 27,
+          "short": "Sleep apnoea is more common."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "An anaesthetist may discuss pain relief in labour; it can be difficult for an epidural to be given."
+        }
+      ]
+    },
+    {
+      "h": "What about afterwards?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Breastfeeding is started less often and milk can come in later, so offer help early."
+        },
+        {
+          "row": 28,
+          "short": "Gaining weight between pregnancies raises the risk of high blood pressure in the next."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Women undergoing bariatric surgery are encouraged to wait 1–2 years before falling pregnant."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Overweight and pregnant",
+          "url": "https://www.nhs.uk/pregnancy/related-conditions/existing-health-conditions/overweight/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Offer a test for gestational diabetes.",
+    "Ultrasound is less good at finding structural problems.",
+    "Consider an early epidural, because placing it can be harder."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When heparin is offered to prevent clots"
+    },
+    {
+      "t": "When birth should be planned or induced"
+    },
+    {
+      "t": "How much weight gain is healthy in pregnancy"
+    },
+    {
+      "t": "Whether metformin reduces hypertensive disease"
+    },
+    {
+      "t": "The signs of a clot, see postnatal care"
+    },
+    {
+      "t": "When heparin is offered to prevent clots"
+    },
+    {
+      "t": "When birth should be planned or induced"
+    },
+    {
+      "t": "How much weight gain is healthy in pregnancy"
+    },
+    {
+      "t": "Whether metformin reduces hypertensive disease"
+    }
+  ],
+  "trim": true
+}

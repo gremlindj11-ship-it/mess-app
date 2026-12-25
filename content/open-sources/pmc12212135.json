@@ -1,0 +1,794 @@
+{
+ "id": "pmc12212135",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC12212135",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12212135/fullTextXML",
+ "doi": "10.1016/j.rpth.2025.102885",
+ "title": "External validation of the DAYS score for suspected deep vein thrombosis",
+ "authors": "Halstensen T, Hardeland C, Ghanima W et al",
+ "journal": "Research and Practice in Thrombosis and Haemostasis",
+ "year": "2025",
+ "updated": "2025-05-22",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+ "credit": "Halstensen T, Hardeland C, Ghanima W et al. External validation of the DAYS score for suspected deep vein thrombosis. Research and Practice in Thrombosis and Haemostasis. 2025. https://doi.org/10.1016/j.rpth.2025.102885. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "d99130205b4b93795d965866a5a0250c77543acb383ea325970e8ac450d2c494",
+ "sentences": 184,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "Diagnosing deep vein thrombosis (DVT) involves clinical assessment, D-dimer testing, and imaging.",
+    "The DAYS score, a novel 2-item prediction tool combined with D-dimer, demonstrated promising performance but required external validation."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Objectives",
+   "kind": "p",
+   "s": [
+    "This study aimed to validate 2 DVT prediction scores: the DAYS score and a newly developed DVT score."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "Data were collected from a prospective Norwegian DVT management study (2015-2018; NCT02486445).",
+    "The DAYS score includes 2 items (DVT most likely diagnosis and calf swelling), while the new score comprises tenderness along the deep veins and previous venous thromboembolism.",
+    "DVT was considered excluded if no items were present and D-dimer was < 1.0 μg/mL or if ≥1 item was present and D-dimer was < 0.5 μg/mL.",
+    "The 2-tier Wells score served as the reference.",
+    "Safety was defined as the number of missed DVT cases divided by the total number of patients classified as having DVT excluded and was set at 2%."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Among 1312 patients (median age, 64 years; IQR, 52-73 years; 55% women), 261 (20.0%) had confirmed DVT.",
+    "The DAYS score excluded DVT in 455 patients (34.6%), of whom 11 were diagnosed with DVT (failure rate, 2.4 %; 95% CI, 1.2-4.2).",
+    "The new score excluded DVT in 519 patients (39.6%) and missed 7 cases with confirmed DVT (failure rate, 1.3%; 95% CI, 0.5-2.8).",
+    "The Wells score excluded DVT in 271 patients (20.6%), missing only 2 cases with confirmed DVT."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "While both the DAYS score and the new score demonstrated low failure rates, they exceeded the predefined safety threshold."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: deep vein thrombosis, decision support systems, clinical, clinical decision rules, risk assessment"
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Deep vein thrombosis (DVT) is a frequent acute medical emergency .",
+    "Current guidelines recommend using a clinical decision rule to standardize management, with the Wells score being considered the gold standard .",
+    "However, while the Wells score in conjunction with D-dimer safely excludes DVT in 30% of patients with suspected DVT , the majority require further ultrasound evaluation, with only 20% of patients referred to ultrasound receiving a confirmed DVT diagnosis .",
+    "Apart from lacking efficiency, the Wells score has by some been regarded as overly cumbersome to use in time-constrained and crowded emergency departments, potentially leading to overriding or miscalculation of the score .",
+    "In addition, it has been argued that an optimal diagnostic decision rule should only include objective categories to enhance standardization ."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "To address these shortcomings a recent decision rule, the DAYS score, was developed and internally validated using individual patient data from 3368 patients and modeled from the items in the original Wells score .",
+    "The aim of the study was to create a decision rule with enhanced feasibility (fewer items) and efficiency (reducing the need for ultrasound), albeit retaining adequate safety .",
+    "However, the score is yet to be externally validated."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Following similar statistical standards as in the DAYS study, our group recently developed and internally validated a novel DVT score containing only objective categories .",
+    "While our score demonstrated adequate safety compared with the Wells score, it did not improve efficiency because the traditional threshold for D-dimer at 0.5 μg/mL was used ."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The primary aim of this study was to externally validate the DAYS score in an independent cohort.",
+    "The secondary aim was to evaluate the safety and efficiency of our score using a higher D-dimer cutoff of 1.0 μg/mL.",
+    "The performance and accuracy of both scores were compared with those of the Wells score."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods > Study design and participants",
+   "kind": "p",
+   "s": [
+    "This study is a retrospective analysis based on data acquired from the Ri-schedule study (NCT02486445) , which was originally designed as a prospective outcome study.",
+    "The Ri-schedule study encompassed consecutive patients referred to Østfold Hospital Trust’s emergency department in Norway between 2015 and 2018, with suspected DVT.",
+    "The primary focus of the study was to evaluate the safety of rivaroxaban during the prediagnostic phase of DVT.",
+    "All participants were followed up for 90 days.",
+    "In addition, the study collected numerous variables including all items in the original Wells score to enable future refinement of the management of patients with suspected DVT."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods > Clinical decision rules",
+   "kind": "p",
+   "s": [
+    "The DAYS score algorithm is detailed in the original study and illustrated in Figure .",
+    "In summary, the algorithm comprises 2 items: DVT assessed as the most likely diagnosis and the presence of calf swelling, defined as a difference of 3 cm in circumference between the affected and unaffected leg.",
+    "DVT being the most likely diagnosis was defined as the inverse of the alternative diagnoses being more likely in the Wells score.",
+    "Patients were categorized as having DVT unlikely or likely based on no items present (unlikely) or at least 1 item present (likely).",
+    "For those deemed unlikely to have DVT, a D-dimer threshold of < 1.0 μg/mL was applied, while the traditional threshold of 0.5 μg/mL was used for patients with at least 1 item present.",
+    "DVT was considered excluded (without further workup needed) by the DAYS score if the patients had 0 items present and D-dimer was <1.0 μg/mL or at least 1 item was present and D-dimer was < 0.5 μg/mL (Figure).",
+    "The DAYS score underwent internal validation, meeting the safety benchmark of missing <2% of DVT cases in those deemed not needing further workup .",
+    "All items in the original Wells score were assessed and registered for every included patient in the Ri-schedule study, thus enabling accurate calculation of the DAYS score."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Clinical decision rules",
+   "kind": "p",
+   "s": [
+    "In our previous study, which involved the development and internal validation of the new DVT score, we identified tenderness along the deep veins and a history of venous thromboembolism (VTE) as the most predictive items for DVT .",
+    "Notably, our aim was to develop an entirely objective score, thus the subjective category of the Wells score (alternative diagnosis more likely) was omitted from the analyses.",
+    "The score included 2 categories; DVT unlikely if none of the items were present and DVT likely if 1 or more of the items were present.",
+    "Patients with 0 items present and D-dimer < 0.5 μg/mL were regarded as having DVT excluded, whereas those categorized as having DVT likely required further evaluation with compression ultrasound (CUS).",
+    "The score was revealed to be equally safe as the Wells score ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Clinical decision rules",
+   "kind": "p",
+   "s": [
+    "The Wells score serves as the reference standard for clinical decision rules to which new scores are compared .",
+    "Both the DAYS score and the new DVT score are dichotomized as DVT being likely or unlikely based on the number of items present.",
+    "Consequentially, to facilitate comparison between the 3 scores we opted for including the 2-tier Wells score, which also categorizes the patients as either unlikely or likely to have DVT ."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > D-dimer test and CUS",
+   "kind": "p",
+   "s": [
+    "In the Ri-schedule study, the STA-Liatest D-Di Plus (Stago Diagnostics) D-dimer test was used in all patients.",
+    "A cutoff of ≥ 0.5 μg/mL fibrinogen equivalent units was considered as a positive test.",
+    "Patients with positive D-dimer were referred for whole-leg CUS.",
+    "The deep and saphenous veins were scanned with a linear probe (5-10 MHz).",
+    "For first DVT, recurrent contralateral DVT, recurrent ipsilateral DVT with documented resorption of thrombus, or recurrent DVT without available images for comparison, the diagnostic criterion was incompressibility of the vein or a grayscale visualization of the thrombus.",
+    "Recurrent ipsilateral DVT was defined as noncompressibility of, or visualization of, the thrombus in a venous segment not involved from reference CUS .",
+    "Distal DVT was defined as any thrombus located distal to the popliteal vein."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Outcomes",
+   "kind": "p",
+   "s": [
+    "The primary outcome of the study was to evaluate safety and efficiency of the DAYS compared with that of the Wells score.",
+    "Safety was deemed adequate if the upper bound of the 95% CI for the overall DVT prevalence among all patients classified as having DVT excluded did not exceed 2.0%.",
+    "This threshold for safety was used in the original DAYS study and is generally considered as acceptable .",
+    "Efficiency was defined as the proportion of patients who had ultrasound deferred according to the DAYS score compared with that of the Wells score."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Outcomes",
+   "kind": "p",
+   "s": [
+    "The secondary outcomes were the safety and efficiency of the new DVT score and the assessment of performance measures of all 3 scores by calculating the sensitivity, specificity, negative predictive value, positive predictive value, and accuracy."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "All analyses were performed using the statistical software programs STATA 18 (StataCorp) and R Statistical Software (v4.2.1; R Core Team 2021).",
+    "Continuous variables are presented as means with SDs for normally distributed data or as medians with IQRs for skewed data.",
+    "Categorical variables are presented as frequencies with percentages."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "DVT was considered as excluded by the scores if either no items were present and D-dimer was < 1.0 μg/mL or at least 1 item was present and D-dimer was <0.5 μg/mL.",
+    "If these criteria were not met, DVT was considered included, needing further workup.",
+    "Utility was defined as the total number of patients who were categorized as having DVT excluded by the 2 scores, ie, no further workup required."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "CIs for the proportions were calculated using the Clopper–Pearson exact method.",
+    "The accuracy of the scores was calculated as the proportion of correctly classified cases, defined as the sum of true positives and true negatives divided by the total number of cases (true positives + true negatives + false positives + false negatives)."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Between February 2015 and November 2018, 1653 patients were included in the Ri-schedule study.",
+    "Of these, 341 patients were excluded because of the following reasons: ongoing anticoagulant treatment (n = 249), at least 1 missing value in the explanatory variables such as body mass index (n = 52), Wells score (n = 14), red discoloration (n = 10), suspected infection (n = 8), D-dimer (n = 7), and VTE in first-degree relative (n = 1).",
+    "Thus, the final study population comprised 1312 patients."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Median age was 64 years (IQR, 52-73 years) and 55% were women; 261 (20%) patients were diagnosed with DVT.",
+    "Patient characteristics and risk factors are summarized in Table 1.",
+    "DVT was categorized as unlikely in 260 patients (20%) by the DAYS score, whereas 633 patients (48%) had DVT deemed as unlikely by the Wells score (Table 2)."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 1 Patient characteristics (N = 1312)."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Characteristic | Value"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Age (y), median (IQR) | 64 (52-73)"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Female sex | 723 (55)"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Body mass index > 30 kg/m 2 | 479 (37)"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Symptom duration (d), median (IQR) | 7 (3-14)"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Previous VTE | 187 (14)"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Active cancer a | 61 (5)"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Paralysis, paresis, or recent plaster immobilization of lower extremity | 53 (4)"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Bedridden recently | 86 (7)"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Tenderness along the deep venous system | 808 (62)"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Entire leg swollen | 269 (21)"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Calf swelling > 3 cm | 342 (26)"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Pitting edema confined to the symptomatic leg | 577 (44)"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Collateral superficial veins present | 154 (12)"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Recent surgery | 104 (8)"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Immobilization due to trauma | 64 (5)"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Immobilization neurologic disease | 28 (2)"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Travel >4 h | 373 (28)"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Hormone-replacement therapy | 118 (9)"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Pregnancy or puerperium | 19 (1)"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Hormonal contraceptives | 35 (3)"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "D-dimer (mg/L), median (IQR) | 0.8 (0.4-1.7)"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT | 261 (20)"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Proximal | 174 (67)"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Distal | 87 (33)"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "Values are n (%) unless specified.",
+    "DVT, deep vein thrombosis; VTE, venous thromboembolism.",
+    "Active cancer: cancer diagnosed in the previous 6 months."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 2 Patients categorized as unlikely or likely to have DVT with corresponding proportions of confirmed DVT according to the 3 scores."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Clinical probability score | All patients (N = 1312) | Confirmed DVT (n = 261)"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DAYS score"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT unlikely | 260 (20) | 18 (6.9)"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT likely | 1052 (80) | 243 (93)"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "New score"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT unlikely | 450 (34) | 36 (14)"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT likely | 862 (66) | 225 (86)"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Wells score a"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT unlikely | 633 (48) | 52 (20)"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DVT likely | 679 (52) | 209 (80)"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "Values are n (%).",
+    "DVT, deep vein thrombosis.",
+    "Two-tier Wells score."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Figure displays the number of patients categorized as having DVT unlikely or likely according to the 3 scores and the D-dimer thresholds.",
+    "According to the DAYS score, 201 patients (15%) were categorized as having DVT unlikely with a D-dimer of < 1.0 μg/mL.",
+    "Of these, 66 patients (33%) had a D-dimer of 0.5 to < 1.0 μg/mL.",
+    "An additional 254 patients (19%) were categorized as having DVT likely with a D-dimer of < 0.5 μg/mL.",
+    "Among the 455 (201 + 254) patients (35%) having DVT classified as excluded by the DAYS score, 11 patients received a final diagnosis of DVT, of which 8 were in the unlikely group with D-dimer of 0.5 to < 1.0 μg/mL, resulting in an overall failure rate of 2.4% (95% CI, 1.2-4.2) (Figure A).",
+    "The missed DVTs were distally located in 7 cases and proximally in 4 cases."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure (A–C) Categorization of patients according to the 3 scores and D-dimer.",
+    "DVT, deep vein thrombosis."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "A total of 519 patients (40%) were classified as having DVT excluded according to the new DVT score.",
+    "Of these, 7 patients were diagnosed with DVT (2 proximal and 5 distal), resulting in a failure rate of 1.3% (95% CI, 0.5-2.8) (Figure B)."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The Wells score deemed further workup as unnecessary in 271 patients (21%) (Figure C).",
+    "In contrast, the DAYS score and the new DVT score identified an additional 184 patients (14%) and 248 (22%), respectively, in whom ultrasound could be withheld."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Table 3 displays the performance of the 3 scores, among which the DAYS score exhibited the lowest sensitivity (95.8%; 95% CI, 92.6-97.9) and negative predictive value (98.2%; 95% CI, 96.9-99.0) (Table 3)."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 3 The diagnostic performance of the 3 scores."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Score performance | DAYS score, value (95% CI) | New score, value (95% CI) | Wells score a, value (95% CI)"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Sensitivity | 95.8 (92.6-97.9) | 97.3 (94.6-98.9) | 99.2 (97.3-99.9)"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Specificity | 42.3 (39.2-45.3) | 48.7 (45.7-51.8) | 25.6 (22.98-28.35)"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "NPV | 98.2 (96.9-99.0) | 98.7 (97.2-99.4) | 99.3 (97.1-99.8)"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PPV | 29.2 (28.0-30.4) | 32.0 (30.7-33.4) | 24.9 (24.2-25.6)"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Accuracy | 52.9 (50.2-55.6) | 58.4 (55.7-61.0) | 40.2 (37.6-43.0)"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "NPV, negative predicative value; PPV, positive predictive value. a 2-tier Wells score."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "This study assessed the external validity of the DAYS score and observed a failure rate of 2.4%, suggesting inadequate safety for clinical implementation.",
+    "In addition, the new DVT score developed by our group and tested with a D-dimer threshold of 1.0 μg/mL also did not demonstrate sufficient safety when the upper bound of the CI was set at 2.0.",
+    "However, both scores were able to identify significantly more patients for whom further workup was deemed unnecessary."
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The Wells score does not meet current health care requirements of cost-effectiveness and efficiency .",
+    "Consequently, an increasing number of patients are referred for ultrasound, given its noninvasive and radiation-free nature.",
+    "Similar to recent published decision rule studies in pulmonary embolism (4-Level Pulmonary Embolism Clinical Probability Score and YEARS) , the DAYS score was developed to enhance the number of patients deferred for further workup by increasing the D-dimer threshold while retaining sufficient safety .",
+    "The study identified DVT being the most likely diagnosis as one of the most predictive items.",
+    "The item was inversely scored to the alternative diagnosis being more likely category in the Wells score.",
+    "Although a reasonable methodological approach, it is uncertain whether the absence of an alternative diagnosis can be translated into that DVT is the most likely diagnosis.",
+    "Moreover, the implicitness of this item may indicate reproducibility issues."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The prevalence of DVT in this study was 20%, slightly higher than the overall prevalence reported in the DAYS study (17%) .",
+    "This discrepancy could potentially explain the increased number of false negatives in the DAYS score.",
+    "However, a more plausible explanation is the wide variation in DVT prevalence, which ranged from 6% to 39% among the individual studies from which the patients in DAYS study were derived .",
+    "However, the proportion of patients classified as having DVT unlikely in this cohort is similar to the original study (20% vs 27%).",
+    "Notably, the prevalence of DVT in patients classified as DVT unlikely was almost identical between the 2 studies (6.9% vs 6.8%), making it less likely that the reason for inadequate safety is the higher prevalence of DVT in our cohort, as most missed DVT cases were in the DVT unlikely group."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Most of the missed DVT cases by the DAYS score were distally located (n = 7) and occurred in the group classified unlikely with D-dimer between 0.5 μg/mL and 1.0 μg/mL.",
+    "Several potential explanations exist for this finding.",
+    "Two of the included studies in the DAYS study evaluated the patients only with proximal CUS .",
+    "In contrast, 33% of the patients in this study had a distal DVT, as all patients were evaluated with whole-leg CUS .",
+    "Additionally, distal DVTs are generally smaller in size, which may result in less frequent abnormal D-dimer .",
+    "Importantly, it has been argued that distal DVTs, particularly those located distal to the trifurcation of the popliteal vein, may not require anticoagulant treatment as it does not affect the 3-month incidence of VTE .",
+    "This statement was reinforced by a recent clinical management study, which only performed proximal CUS and reported no DVT events at follow-up in patients with low clinical probability and a D-dimer of <1.0 μg/mL .",
+    "Although speculative, if the 7 distally located DVTs in this study were not considered false negatives, the DAYS score would still not meet the overall safety threshold as the failure rate was 0.9% with the upper limit of the 95% CI reaching 2.8."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Notably, the failure rate defined in the DAYS score study is more stringent compared with current and historical literature, which suggests an average safety threshold of <2% or <4.4% when considering the upper bound of the CI .",
+    "We were unable to find any literature supporting the notion that the failure rate should not exceed the upper bound of the CI at 2%.",
+    "If adequate safety would have been defined according to previous thresholds (ie, 4.4%), the DAYS score would have met the safety margin and been regarded as externally validated."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The DAYS score was able to identify an additional 14% patients in whom further diagnostic workup would not be required, compelling results, albeit, in this study, at the cost of safety.",
+    "The new DVT score developed by our group demonstrated modestly improved safety and performance, as expected, compared with those of the DAYS score, given that it was tested on the same sample it was derived from."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The performance of the DAYS score and the new score highlight the challenge of balancing the need to ensure safety while reducing the use of diagnostic imaging.",
+    "Although safety thresholds have been established for clinical decision rules in VTE, there is a lack of clear guidance in the literature regarding acceptable levels of efficiency."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The strengths of this study are the utilization of prospectively collected data and the availability of the original Wells score for all patients.",
+    "Furthermore, the 20% prevalence of DVT ensures testing of the decision rules in a representative population, contributing to reliable diagnostic performance results.",
+    "Finally, all DVT diagnoses were confirmed by ultrasound."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "However, this study has some limitations that warrant mentioning.",
+    "While the data used to test the decision rules were collected prospectively, this study was retrospective, making it liable to bias.",
+    "Consequently, the subjective item of the DAYS score may have performed suboptimally, particularly since it required an inverse scoring.",
+    "However, this study adhered to identical methodology used in the original study to mitigate this potential issue.",
+    "A prospective management study, with proximal DVTs as the primary outcome, would probably offer the optimal method for thorough validation of the DAYS score by comparing it with an established diagnostic algorithm such as the simplified Wells score for DVT.",
+    "In addition, as we could not distinguish between acute and chronic DVT in cases with DVT recurrence in the ipsilateral leg, some cases might have been incorrectly regarded as acute DVT when in fact they were chronic.",
+    "Finally, distally located DVTs accounted for 33% of all confirmed DVTs, and due to the nature of the data, we were unable to differentiate between the types of distal DVTs.",
+    "Given the ongoing debate regarding the necessity of anticoagulant treatment for distal DVTs, including only proximal DVTs as an outcome may have been more appropriate.",
+    "However, even when considering only the proximally located missed DVTs, the DAYS score still failed to meet the predefined safety threshold.",
+    "Unfortunately, data on ethnicity were not recorded.",
+    "Given that most patients were Norwegian, the findings might have limited generalizability to populations comprising ethnic groups other than Caucasians."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "The DAYS score did not meet the predefined criteria of safety in this external validation study.",
+    "Although compelling to increase the D-dimer threshold, as has been the case with pulmonary embolism, further studies are needed to ensure the safety of such decision rules in patients with suspected DVT."
+   ]
+  }
+ ]
+}
