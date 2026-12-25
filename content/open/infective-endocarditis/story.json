@@ -1,0 +1,281 @@
+{
+  "topic": "Infective endocarditis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers how infection reaches the valves, why it is missed, how it is diagnosed, antibiotics, surgery, stroke caused by endocarditis, and recurrence.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Infective endocarditis usually develops after bacteria or fungi reach the heart through the blood. A vegetation can sustain bloodstream infection, damage valves and send emboli elsewhere.",
+  "idea_rows": [
+    5,
+    9
+  ],
+  "predict": {
+    "q": "A patient with infective endocarditis has a stroke. Should they have intravenous thrombolysis?",
+    "opts": [
+      "No, the risk of bleeding is too high",
+      "Yes, as soon as possible",
+      "Yes, once blood cultures have been taken"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "In stroke caused by infective endocarditis, intravenous thrombolysis is contraindicated because of the high risk of bleeding.",
+    "rows": [
+      27
+    ]
+  },
+  "explain": {
+    "q": "How does endocarditis change the treatment of a stroke?",
+    "check": [
+      "Pieces of the vegetation can break away and cause emboli",
+      "Intravenous thrombolysis is contraindicated because of the high risk of bleeding",
+      "Mechanical thrombectomy appears safe and effective only in carefully selected patients"
+    ],
+    "rows": [
+      9,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does infection settle on a valve?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 48,
+          "short": "Altered valve structure makes blood flow turbulent. That puts mechanical stress on the vessel wall and ultimately injures the endothelium."
+        },
+        {
+          "row": 5,
+          "short": "Endocarditis usually develops when bacteria or fungi enter the blood through the mouth or skin and travel to the heart, for example during a dental procedure or through a cut or graze."
+        },
+        {
+          "row": 9,
+          "short": "As the vegetation grows, it causes continuous bacteraemia that can seed distant infections. It can destroy valves and impair haemodynamics. Pieces can break away and cause distant emboli."
+        },
+        {
+          "row": 4,
+          "short": "Risk is higher with heart valve disease, an artificial valve, a pacemaker or implantable defibrillator, some congenital heart disease, hypertrophic cardiomyopathy, previous endocarditis, a heart transplant, close work with farm animals, or injecting illegal drugs."
+        },
+        {
+          "row": 49,
+          "short": "Risk factors increasingly found in high-income countries: degenerative valve disease, intracardiac devices, indwelling catheters and immunosuppression. Rheumatic heart disease is now found less often, but still matters in low-income countries."
+        }
+      ],
+      "more": [
+        {
+          "row": 26
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 6
+        }
+      ]
+    },
+    {
+      "h": "Why is it easy to miss?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14
+        },
+        {
+          "row": 10,
+          "short": "People may have a high temperature or feel hot, cold or shivery. Other possible symptoms are headache, marked tiredness, joint or muscle pain, heavy night sweats, breathlessness, loss of appetite or unintentional weight loss."
+        },
+        {
+          "row": 12,
+          "short": "They may also have small dark spots on the skin, red spots on the palms or soles, small dark spots or lines under the fingernails, or small painful lumps on the fingers or toes. Spots may be less obvious on brown or black skin."
+        },
+        {
+          "row": 11
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Take at least three sets of peripheral blood cultures about 30 minutes apart, using aseptic technique, before antibiotics are started."
+        },
+        {
+          "row": 3,
+          "short": "The modified Duke criteria combine clinical, microbiological and imaging information. Diagnosis relies mainly on blood cultures and imaging that can show changes such as valve vegetations or complications."
+        },
+        {
+          "row": 15
+        },
+        {
+          "row": 42,
+          "short": "Transthoracic echo is a mainstay, but has limited sensitivity in prosthetic valve endocarditis and paravalvular complications."
+        },
+        {
+          "row": 41,
+          "short": "Transoesophageal echo is indicated in prosthetic valve endocarditis, and to detect and characterise valvular and paravalvular complications."
+        },
+        {
+          "row": 44,
+          "short": "Streptococcus gallolyticus or Enterococcus faecalis? Colonoscopy is used to detect colorectal disease or neoplastic processes."
+        }
+      ],
+      "more": [
+        {
+          "row": 43,
+          "short": "A positive PET/CT is a major Duke criterion for prosthetic valve and device-associated endocarditis."
+        },
+        {
+          "row": 13,
+          "short": "Pulmonary emboli on chest CT may help diagnose right-sided endocarditis: of a native tricuspid valve in people who inject drugs intravenously, or associated with a pacemaker."
+        }
+      ]
+    },
+    {
+      "h": "Why does it take weeks of antibiotics?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19
+        },
+        {
+          "row": 38,
+          "short": "Vegetations hold very high concentrations of bacteria, protected from immune responses, and some may have reduced metabolism inside biofilms."
+        },
+        {
+          "row": 37,
+          "short": "So treatment, it is thought, must involve bactericidal antibiotics, given parenterally, in high doses and for prolonged periods, to eradicate the organism."
+        },
+        {
+          "row": 39,
+          "short": "Relapse is plausible even when the organism is susceptible. Treatment is typically 4 weeks for a native valve and 6 weeks for a prosthetic valve."
+        },
+        {
+          "row": 33,
+          "short": "High-dose beta-lactams are the cornerstone. Which one depends on the organism (listed in the full wording)."
+        },
+        {
+          "row": 34,
+          "short": "Allergic to beta-lactams, or a resistant strain: the usual alternative is another cell wall-active agent, such as vancomycin, or daptomycin for staphylococci."
+        }
+      ],
+      "more": [
+        {
+          "row": 35,
+          "short": "Native valve Staphylococcus aureus: adding an aminoglycoside to a beta-lactam is currently not recommended. It increases renal toxicity risk without any relevant clinical benefit."
+        },
+        {
+          "row": 36,
+          "short": "Rifampicin in a combination is discouraged in native valve Staphylococcus aureus endocarditis. It could be useful on prosthetic valves, because it is potent in biofilms."
+        },
+        {
+          "row": 40,
+          "short": "Culture-negative endocarditis: choosing an empirical antibiotic is difficult, so expert consultation is recommended."
+        }
+      ]
+    },
+    {
+      "h": "When does it need surgery?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30
+        },
+        {
+          "row": 45,
+          "short": "Left-sided disease: surgery is indicated for heart failure when severe acute regurgitation, obstruction or a fistula causes refractory pulmonary oedema or cardiogenic shock."
+        },
+        {
+          "row": 46,
+          "short": "It is also indicated for uncontrolled infection on the left side: such as an abscess, an enlarging vegetation, cultures that stay positive despite appropriate antibiotics, or certain organisms (listed in the full wording)."
+        },
+        {
+          "row": 47,
+          "short": "And to prevent embolism on the left side: a persistent vegetation over 10 mm, after an embolism despite appropriate antibiotics or with severe valve stenosis or regurgitation, or an isolated one over 30 mm."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Uncontrolled infection is shown by persistent fever or positive blood cultures despite appropriate antibiotics, particularly with growing vegetations, an abscess, a pseudoaneurysm, a fistula, prosthetic valve involvement or a new conduction abnormality."
+        },
+        {
+          "row": 21,
+          "short": "About half of people with endocarditis need surgery to remove or repair damaged heart tissue or valves. A pacemaker may need to be fitted, or an existing one removed and replaced."
+        }
+      ]
+    },
+    {
+      "h": "Then a stroke: thrombolysis or not?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "In stroke caused by infective endocarditis, intravenous thrombolysis is contraindicated because of the high risk of bleeding. Mechanical thrombectomy appears safe and effective only in carefully selected patients."
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 23,
+          "short": "Stroke can complicate endocarditis and needs immediate treatment (the signs, and calling 999, are in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What happens after treatment starts?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "During and after recovery, regular check-ups and blood tests are needed to make sure the infection has gone and look for damage that could cause other complications such as heart failure."
+        },
+        {
+          "row": 25
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "People at higher risk can lower it by looking after teeth and gums with regular dental check-ups, and by cleaning and covering cuts. They should not get piercings or tattoos without speaking to a doctor first."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A vegetation can sustain bloodstream infection, damage valves and send emboli elsewhere.",
+    "In stroke caused by infective endocarditis, intravenous thrombolysis is contraindicated because of the high risk of bleeding.",
+    "In infective endocarditis, heart failure is the most common complication and the leading reason for urgent surgery."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      27
+    ],
+    [
+      30
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often each organism causes it"
+    },
+    {
+      "t": "Exact antibiotic doses"
+    },
+    {
+      "t": "Who should have antibiotics before dental treatment"
+    }
+  ],
+  "trim": true
+}

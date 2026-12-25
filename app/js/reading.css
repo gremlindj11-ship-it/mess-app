@@ -1,0 +1,18 @@
+/* Easier reading (js/reading.js). Loaded with it. */
+@font-face{font-family:OpenDyslexic;src:url(../fonts/opendyslexic/opendyslexic-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../fonts/opendyslexic/opendyslexic-latin-700-normal.woff2) format('woff2');font-weight:600 700;font-display:swap}
+[data-rz="1"] :is(.story,.rdable,.exq,.exrb){zoom:1.15}[data-rz="2"] :is(.story,.rdable,.exq,.exrb){zoom:1.3}
+[data-rs="1"] :is(.story,.rdable,.exq,.exrb) :is(p,li,h1,h2,h3,td,th,.opt,.card,.ff,.fb),[data-rs="1"] p.rdable{letter-spacing:.035em!important;word-spacing:.08em!important;line-height:1.65!important}
+[data-rs="2"] :is(.story,.rdable,.exq,.exrb) :is(p,li,h1,h2,h3,td,th,.opt,.card,.ff,.fb),[data-rs="2"] p.rdable{letter-spacing:.07em!important;word-spacing:.18em!important;line-height:1.85!important}
+[data-rf=od] :is(.story,.rdable,.exq,.exrb) :is(p,li,h1,h2,h3,td,th,b,span,.opt,.card,.ff,.fb),[data-rf=od] p.rdable,.aaod{font-family:OpenDyslexic,Geist,sans-serif!important}
+[data-rf=od][data-rs] :is(.story,.rdable,.exq,.exrb) :is(p,li,h1,h2,h3,td,th,.opt,.card,.ff,.fb),[data-rf=od][data-rs] p.rdable{letter-spacing:.03em!important;word-spacing:.08em!important}
+.aabtn{font:600 16px Geist,system-ui,sans-serif;color:var(--acc)}
+#aabox{z-index:95}#aabox .aanote{margin:12px 0 0}.extools .exclock{margin-left:6px}#aabox h3{margin:12px 0 5px;font:600 14px Geist,sans-serif;letter-spacing:0}
+.aatry{margin:0;padding:12px 14px;border-radius:var(--r-card);background:var(--bg);font-size:17px;line-height:1.5}
+.aarow{display:flex;gap:8px}.aaopt{flex:1 1 0;min-height:44px;padding:4px 8px;border:0;border-radius:var(--r-ctl);background:var(--tint);color:var(--text);font:500 15px Geist,system-ui,sans-serif;cursor:pointer}
+.aaopt:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.aaz .aaopt:nth-child(2){font-size:19px}.aaz .aaopt:nth-child(3){font-size:24px}
+#aabox .row{margin-top:12px}
+.rdtools{display:inline-flex;gap:2px;align-items:center}
+body.exlock .rdbar{z-index:85;right:12px;bottom:calc(84px + env(safe-area-inset-bottom))}body.exlock:has(.rdbar) .exq{padding-bottom:70px}
+.extools{justify-self:end;display:flex;align-items:center;gap:2px}

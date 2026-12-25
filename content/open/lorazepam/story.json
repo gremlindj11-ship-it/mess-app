@@ -1,0 +1,225 @@
+{
+  "topic": "Lorazepam",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how lorazepam works, its uses, slow breathing and falls, why it suits liver disease, the danger of combining it with opioids or alcohol, toxicity, dependence and safe stopping.",
+  "not_covered": "The gaps list who can safely have flumazenil, how fast to reduce the dose and driving law.",
+  "idea": "It makes GABA, the brain's calming signal, work better. Stop it suddenly and seizures can follow.",
+  "idea_rows": [
+    3,
+    22
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds next to GABA's own site, so the chloride channel opens more easily."
+        },
+        {
+          "row": 2,
+          "short": "People feel more relaxed or sleepy."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Bad anxiety, or the bad sleep it causes, for a short time. Also to relax someone before a procedure."
+        },
+        {
+          "row": 7,
+          "short": "Liver disease? Lorazepam or oxazepam may be preferred: the liver still clears them."
+        },
+        {
+          "row": 8,
+          "short": "Diazepam and chlordiazepoxide leave active products, so they can last longer."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In status epilepticus, a benzodiazepine should go in first."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Sleepy, dizzy, weak, with a poor memory."
+        },
+        {
+          "row": 11,
+          "short": "Falls, above all in older people."
+        },
+        {
+          "row": 12,
+          "short": "It can do the opposite: agitated, impulsive or aggressive."
+        },
+        {
+          "row": 27,
+          "short": "Sleepy, dizzy or less alert? They should not drive, ride a bike or use machinery."
+        }
+      ]
+    },
+    {
+      "h": "What makes it dangerous?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "An opioid: they should only go together if there is no alternative."
+        },
+        {
+          "row": 16,
+          "short": "No alternative? Use the lowest doses for the shortest time, and watch the breathing."
+        },
+        {
+          "row": 17,
+          "short": "They should not drink alcohol. Breathing can suffer, and they can be very hard to wake."
+        },
+        {
+          "row": 14,
+          "short": "It is not usually used in pregnancy."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Sleep apnoea, breathing problems or myasthenia gravis? It may not suit them."
+        }
+      ]
+    },
+    {
+      "h": "What if they take too much?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Slurred speech, unsteady walking, flicking eyes, then stupor or coma."
+        },
+        {
+          "row": 19,
+          "short": "Breathing may slow. Flumazenil blocks the drug."
+        },
+        {
+          "row": 20,
+          "short": "Several drugs taken? Flumazenil may set off seizures."
+        }
+      ]
+    },
+    {
+      "h": "How do they stop?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "They should not stop suddenly. Confusion or seizures can follow, so it comes down gradually."
+        },
+        {
+          "row": 21,
+          "short": "The body gets used to it and depends on it, even at low doses."
+        },
+        {
+          "row": 23,
+          "short": "Anxiety, bad sleep and shaking? It is hard to tell withdrawal from the old anxiety."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lorazepam",
+          "url": "https://www.nhs.uk/medicines/lorazepam/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Trouble breathing, or possible anaphylaxis or a serious blood problem: call 999."
+        },
+        {
+          "row": 26,
+          "short": "Thoughts of harming themselves: call NHS 111."
+        },
+        {
+          "row": 24,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 28,
+          "short": "Missed a dose: they should not double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Falls are a real risk in older people.",
+    "They should not drink alcohol with it.",
+    "Withdrawal can look like the old anxiety."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How fast to bring the dose down"
+    },
+    {
+      "t": "When flumazenil should be given"
+    },
+    {
+      "t": "The longest it should be used for"
+    }
+  ],
+  "predict": {
+    "q": "Someone on morphine is also given lorazepam. What is the worry?",
+    "opts": [
+      "Their breathing slows down",
+      "Their blood pressure shoots up",
+      "The morphine stops working"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Together they raise the risk of deep sedation, slow breathing, coma and death. They should only be prescribed together if there is no alternative.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why avoid lorazepam with an opioid?",
+    "check": [
+      "The effects on the brain add up",
+      "Breathing can slow, with coma or death"
+    ],
+    "rows": [
+      15
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      17
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,240 @@
+{
+  "topic": "Clarithromycin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how clarithromycin works, its uses, side effects, QT prolongation, statin and anticoagulant interactions, cautions and advice.",
+  "not_covered": "The gaps list doses, what to do about warfarin or digoxin during a course, and local resistance.",
+  "idea": "It stops bacteria making protein. Before you give it, think of the heart and of their other tablets.",
+  "idea_rows": [
+    3,
+    9,
+    22
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a macrolide. It stops bacteria growing."
+        },
+        {
+          "row": 3,
+          "short": "It blocks the tunnel where new protein leaves the ribosome."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Some pneumococci change the ribosome so it can't bind."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Pneumonia, cellulitis, ear infections and H. pylori."
+        },
+        {
+          "row": 6,
+          "short": "It is an option when someone is allergic to penicillin."
+        }
+      ]
+    },
+    {
+      "h": "Why ask about the heart?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It can stretch the QT interval."
+        },
+        {
+          "row": 11,
+          "short": "It blocks a potassium channel, which can set off torsades de pointes."
+        },
+        {
+          "row": 12,
+          "short": "They should tell you about heart problems, or low potassium or magnesium."
+        },
+        {
+          "row": 13,
+          "short": "A long QT already? It should be avoided."
+        },
+        {
+          "row": 23,
+          "short": "High risk? They should have an ECG."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "In one analysis, sudden cardiac death was more common with it."
+        }
+      ]
+    },
+    {
+      "h": "What does it clash with?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18,
+          "short": "It blocks CYP3A4, a liver enzyme that clears many drugs."
+        },
+        {
+          "row": 20,
+          "short": "Atorvastatin: the muscles can break down."
+        },
+        {
+          "row": 21,
+          "short": "Rivaroxaban: its level can climb."
+        },
+        {
+          "row": 22,
+          "short": "Warfarin, digoxin, colchicine, carbamazepine, phenytoin, theophylline, ticagrelor and simvastatin do not mix well with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Simvastatin is contraindicated with it."
+        }
+      ]
+    },
+    {
+      "h": "What else can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Sickness, tummy cramps, diarrhoea."
+        },
+        {
+          "row": 14,
+          "short": "It can make myasthenia gravis worse."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Yellow skin, bad tummy pain, bloody diarrhoea or a racing heart: call a doctor or 111 now."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "They should finish the course, even if they feel better."
+        },
+        {
+          "row": 16,
+          "short": "Pregnant: it can be used, but another antibiotic may suit better."
+        },
+        {
+          "row": 17,
+          "short": "Breastfeeding: they can take it if the baby is healthy, after asking first."
+        },
+        {
+          "row": 25,
+          "short": "It doesn't stop the pill working. Vomiting or bad diarrhoea might."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "They should mention liver or kidney problems."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clarithromycin",
+          "url": "https://www.nhs.uk/medicines/clarithromycin/about-clarithromycin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 28,
+          "short": "Taken more than recommended, with stomach pain, diarrhoea or sickness: call NHS 111."
+        },
+        {
+          "row": 27,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Long QT: it should be avoided.",
+    "Look at the other medicines.",
+    "It can make myasthenia gravis worse."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "How to manage warfarin or digoxin during a course"
+    },
+    {
+      "t": "Which antibiotic to use when the QT interval is long"
+    }
+  ],
+  "predict": {
+    "q": "Someone on atorvastatin is given clarithromycin. What could go wrong?",
+    "opts": [
+      "The statin stops working",
+      "Their muscles can break down",
+      "The antibiotic stops working"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Taken together, they may raise the risk of muscle damage, including rhabdomyolysis.",
+    "rows": [
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why check for a statin before giving clarithromycin?",
+    "check": [
+      "The two interact",
+      "The risk of myopathy or rhabdomyolysis may go up"
+    ],
+    "rows": [
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      22
+    ],
+    [
+      14
+    ]
+  ],
+  "trim": true
+}

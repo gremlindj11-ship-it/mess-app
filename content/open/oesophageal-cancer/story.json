@@ -1,0 +1,358 @@
+{
+  "topic": "Oesophageal cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the two main types, how reflux can lead to adenocarcinoma, risk factors, symptoms, endoscopy and staging, treatment by stage, and complications of advanced disease.",
+  "not_covered": "The gaps list how fast a referral should be, follow-up of Barrett's oesophagus, complications of oesophagectomy and drug treatment for metastatic disease.",
+  "idea": "By the time this cancer makes swallowing difficult, it has often already progressed. So a new problem with swallowing always needs an explanation.",
+  "idea_rows": [
+    50,
+    56
+  ],
+  "predict": {
+    "q": "Someone is referred with trouble swallowing. What should come first?",
+    "opts": [
+      "A barium swallow",
+      "Endoscopy with biopsies",
+      "A CT scan"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Everyone referred for dysphagia should first have an upper gastrointestinal endoscopy with mucosal biopsies.",
+    "rows": [
+      26
+    ]
+  },
+  "explain": {
+    "q": "Why does everyone referred with dysphagia have an endoscopy first?",
+    "check": [
+      "It can find cancer, which is usually diagnosed late",
+      "Biopsies also find other causes, such as reflux disease and eosinophilic oesophagitis",
+      "It can show strictures, webs or rings"
+    ],
+    "rows": [
+      26,
+      50
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 56,
+          "short": "Trouble with solids first, then liquids, with pain on swallowing and weight loss."
+        },
+        {
+          "row": 18,
+          "short": "A cough that won't go, a hoarse voice or chest pain can be signs too."
+        },
+        {
+          "row": 22,
+          "short": "People with long-standing reflux may get used to their symptoms, so ask what has changed."
+        },
+        {
+          "row": 19,
+          "short": "Black stools and coughing up blood are uncommon."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Digestive symptoms may include dysphagia, feeling or being sick, heartburn or acid reflux, and indigestion such as burping a lot."
+        },
+        {
+          "row": 20,
+          "short": "Most patients with oesophageal adenocarcinoma present with rapidly progressive dysphagia for both solids and liquids."
+        },
+        {
+          "row": 21,
+          "short": "Dysphagia usually arises from obstruction of the oesophageal lumen, but it can also be caused by tumour-related dysmotility."
+        }
+      ]
+    },
+    {
+      "h": "What test comes first?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Endoscopy with biopsies, for everyone referred with dysphagia."
+        },
+        {
+          "row": 54,
+          "short": "If you suspect achalasia, look back at the top of the stomach for a small tumour copying it."
+        },
+        {
+          "row": 55,
+          "short": "True achalasia progresses slowly, for solids and liquids, with regurgitation."
+        },
+        {
+          "row": 53,
+          "short": "Barium swallow and manometry can rarely tell the two apart."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "When symptoms could be oesophageal cancer, the GP may feel the neck and tummy, arrange a blood test, and refer urgently for more tests or to a hospital specialist."
+        },
+        {
+          "row": 24,
+          "short": "If oesophageal cancer is suspected, you will probably be referred for a gastroscopy (a type of endoscopy) to look for problems in the oesophagus or stomach."
+        },
+        {
+          "row": 25,
+          "short": "During a gastroscopy for possible oesophageal cancer, a biopsy may be collected and sent to a laboratory to check for cancer."
+        }
+      ]
+    },
+    {
+      "h": "Which type is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Adenocarcinoma tends to grow in the lower oesophagus."
+        },
+        {
+          "row": 3,
+          "short": "In the West, adenocarcinoma is now the main type."
+        },
+        {
+          "row": 10,
+          "short": "Reflux with symptoms is its strongest known risk factor."
+        },
+        {
+          "row": 4,
+          "short": "Squamous cell carcinoma is the most common type worldwide, and can grow anywhere along the oesophagus."
+        },
+        {
+          "row": 13,
+          "short": "Smoking is linked to both, but more strongly to squamous."
+        },
+        {
+          "row": 14,
+          "short": "Alcohol raises the risk of squamous cell carcinoma but not adenocarcinoma."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Oesophageal cancer comprises mainly oesophageal adenocarcinoma and squamous cell carcinoma."
+        },
+        {
+          "row": 15,
+          "short": "Hot beverages have consistently been found to increase the risk of squamous cell carcinoma but not adenocarcinoma."
+        },
+        {
+          "row": 16,
+          "short": "A higher body mass index is frequently linked to a lower risk of squamous cell carcinoma and a higher risk of adenocarcinoma."
+        },
+        {
+          "row": 11,
+          "short": "Barrett's oesophagus and adenocarcinoma: older age, male sex, obesity, a history of smoking, hiatus hernia and white ethnicity."
+        }
+      ]
+    },
+    {
+      "h": "How does reflux become cancer?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Long exposure to acid changes the lining of the oesophagus."
+        },
+        {
+          "row": 6,
+          "short": "Barrett's oesophagus: squamous lining becomes intestinal-type columnar, with goblet cells."
+        },
+        {
+          "row": 8,
+          "short": "Over time those cells become disorganised, which is dysplasia."
+        },
+        {
+          "row": 9,
+          "short": "The worse the dysplasia, the higher the risk of cancer."
+        },
+        {
+          "row": 12,
+          "short": "Most people with Barrett's never get cancer: the extra risk is slight."
+        }
+      ]
+    },
+    {
+      "h": "How far has it gone?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Staging uses endoscopic ultrasound, contrast CT and PET-CT."
+        },
+        {
+          "row": 28,
+          "short": "Endoscopic ultrasound is best for how deep the tumour goes."
+        },
+        {
+          "row": 29,
+          "short": "PET-CT is the most sensitive for distant spread, and may prevent pointless surgery."
+        },
+        {
+          "row": 49,
+          "short": "The liver was the most common site of distant spread in one study."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "A laparoscopy may be needed to help find the size of the cancer and how far it has spread."
+        },
+        {
+          "row": 31,
+          "short": "In oesophageal adenocarcinoma, biomarkers including HER2 and PD-L1 may be tested to guide treatment, most commonly in inoperable locally advanced, metastatic or recurrent cancer."
+        }
+      ]
+    },
+    {
+      "h": "Can it be cured?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38,
+          "short": "If it is found early and has not spread, surgery may remove part of the oesophagus."
+        },
+        {
+          "row": 34,
+          "short": "For locally advanced adenocarcinoma, the usual first choice is chemotherapy before and after surgery."
+        },
+        {
+          "row": 37,
+          "short": "If they can't have surgery, chemoradiotherapy is an alternative."
+        },
+        {
+          "row": 36,
+          "short": "Squamous cell carcinoma responds better to radiotherapy than adenocarcinoma."
+        }
+      ],
+      "more": [
+        {
+          "row": 32,
+          "short": "In adenocarcinoma, endoscopic eradication treatments are typically reserved for superficial cancers (Tis, T1a) with low risk of lymph node metastasis."
+        },
+        {
+          "row": 33,
+          "short": "In high-grade dysplasia or mucosal invasion (T1a), the rarity of lymph node metastasis (<2%) supports a more targeted local approach."
+        },
+        {
+          "row": 35,
+          "short": "In locally advanced, resectable oesophageal adenocarcinoma, when chemotherapy is contraindicated because of comorbidity, older age or intolerance, an appropriate alternative is neoadjuvant chemoradiation followed by surgery."
+        },
+        {
+          "row": 39,
+          "short": "In surgery for oesophageal cancer, transthoracic oesophagectomy (TTO) comprises a two-stage (Ivor Lewis) oesophagectomy with an intrathoracic anastomosis or a three-stage oesophagectomy with a cervical anastomosis."
+        }
+      ]
+    },
+    {
+      "h": "What if it can't be cured?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "Treatment should aim to relieve symptoms, improve quality of life and prolong survival."
+        },
+        {
+          "row": 41,
+          "short": "To relieve dysphagia immediately, a covered metal stent is generally the first option."
+        },
+        {
+          "row": 42,
+          "short": "Radiotherapy is common too, and suits people expected to live longer."
+        },
+        {
+          "row": 43,
+          "short": "Watch their nutrition: the disease and its treatment both cause malnutrition."
+        },
+        {
+          "row": 44,
+          "short": "Give short-acting opioids as a liquid or under the tongue."
+        },
+        {
+          "row": 46,
+          "short": "Coughing and breathlessness when they eat or drink strongly suggests a fistula into the airway."
+        }
+      ],
+      "more": [
+        {
+          "row": 45,
+          "short": "A fistula in oesophageal cancer most commonly forms between the oesophagus and the respiratory tract."
+        },
+        {
+          "row": 47,
+          "short": "This fistula is life-threatening because it can lead to aspiration pneumonia and poor nutrition; a self-expandable metallic stent is the treatment of choice."
+        },
+        {
+          "row": 48,
+          "short": "In advanced disease, arterial bleeding can be massive and life-threatening, especially from an aortic fistula."
+        },
+        {
+          "row": 50,
+          "short": "Oesophageal cancer has a poor prognosis and is usually diagnosed late, when patients often have other illnesses that make them unfit for curative treatment."
+        },
+        {
+          "row": 51,
+          "short": "How serious oesophageal cancer is depends on where it is in the oesophagus, how big it is, whether it has spread and the person's general health."
+        },
+        {
+          "row": 52,
+          "short": "Losing weight if overweight, letting hot drinks cool, cutting down on alcohol (no more than 14 units a week) and quitting smoking can lower the chance of it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Oesophageal cancer",
+          "url": "https://www.nhs.uk/conditions/oesophageal-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Everyone referred with dysphagia should first have an endoscopy with biopsies.",
+    "Progressive dysphagia to solids, then liquids, with weight loss suggests oesophageal cancer.",
+    "Barrett's oesophagus raises the risk only slightly."
+  ],
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      56
+    ],
+    [
+      12
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How fast a referral for dysphagia should be"
+    },
+    {
+      "t": "How often Barrett's oesophagus is checked"
+    },
+    {
+      "t": "Complications after oesophagectomy"
+    },
+    {
+      "t": "Drug treatment for metastatic disease"
+    }
+  ],
+  "trim": true
+}

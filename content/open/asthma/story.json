@@ -1,0 +1,257 @@
+{
+  "topic": "Asthma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why airways narrow, testing, inhaler plans, signs of a dangerous attack, trapped air, emergency treatment and ventilation.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other irritants. The airways tighten, causing wheeze and shortness of breath.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "In a severe asthma attack, the carbon dioxide level comes back normal. Is that reassuring?",
+    "opts": [
+      "No, a normal level is a sign of severity",
+      "Yes, gas exchange is fine",
+      "Yes, only a raised level matters"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.",
+    "rows": [
+      45
+    ]
+  },
+  "explain": {
+    "q": "Which findings in an asthma attack look better than they are?",
+    "check": [
+      "A normal carbon dioxide level is a criterion of severity",
+      "A silent chest without wheeze signals imminent respiratory arrest",
+      "Absent pulsus paradoxus might imply muscle fatigue"
+    ],
+    "rows": [
+      43,
+      45
+    ]
+  },
+  "steps": [
+    {
+      "h": "What narrows the airway?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Variable airflow limitation comes from bronchoconstriction, airway oedema, mucus secretion, hyper-responsiveness and remodelling together. In some patients it may become persistent or fixed."
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 11
+        },
+        {
+          "row": 41
+        }
+      ],
+      "more": [
+        {
+          "row": 29
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 10,
+          "short": "Asthma may be more likely with allergies such as eczema or hay fever, relatives with asthma or allergies, premature birth, childhood smoke exposure or being overweight (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Tests may include a simple breathing test, sometimes a blood test, and a peak flow meter to use at home for a few weeks."
+        },
+        {
+          "row": 26,
+          "short": "FeNO testing has a greater role in confirming than in excluding asthma. Its specificity is higher than its sensitivity, especially early in the disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "FeNO is used with history, spirometry and other biomarkers to support the diagnosis, predict response to inhaled corticosteroids and find the best dose (more in the full wording)."
+        },
+        {
+          "row": 28,
+          "short": "Cough variant asthma shows as a dry cough without wheeze or breathlessness. Key criteria are a positive bronchial provocation test and bronchodilators preventing the cough."
+        }
+      ]
+    },
+    {
+      "h": "Which inhaler?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Options are an anti-inflammatory reliever (AIR) for symptoms only, one maintenance and reliever (MART) inhaler, or a daily preventer plus a blue reliever. A blue reliever should not be given on its own."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 15
+        },
+        {
+          "row": 16,
+          "short": "The care team explains medicines, monitoring, avoiding triggers and what to do if symptoms worsen. These go in an action plan to take to every appointment."
+        }
+      ],
+      "more": [
+        {
+          "row": 23
+        },
+        {
+          "row": 24,
+          "short": "In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife."
+        }
+      ]
+    },
+    {
+      "h": "Quiet chest, normal gas: better?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 45
+        },
+        {
+          "row": 43,
+          "short": "Signs of imminent respiratory arrest include paradoxical thoraco-abdominal movement, a silent chest without wheeze, and bradycardia (more in the full wording)."
+        },
+        {
+          "row": 42
+        },
+        {
+          "row": 47,
+          "short": "In acute severe asthma, it is imperative to look for pneumothorax, pneumomediastinum and pneumonia, which might worsen the exacerbation and need their own treatment."
+        }
+      ],
+      "more": [
+        {
+          "row": 21
+        }
+      ]
+    },
+    {
+      "h": "What do you give, and when to ventilate?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "A severe attack that does not get better may need hospital treatment: oxygen through a mask, high-dose nebulised medicine, or steroid tablets or injections."
+        },
+        {
+          "row": 46
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 33,
+          "short": "In adults with moderate-to-severe exacerbations, ipratropium with a short-acting beta-2-agonist is recommended in the emergency department, and is associated with fewer hospitalisations."
+        },
+        {
+          "row": 34,
+          "short": "IV magnesium sulphate can be beneficial in adults with acute severe asthma, with minimal side effects (dose in the full wording)."
+        },
+        {
+          "row": 38,
+          "short": "Main indications for invasive ventilation are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis or progressive fatigue."
+        }
+      ],
+      "more": [
+        {
+          "row": 37,
+          "short": "High-dose beta-2-agonist therapy can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first."
+        },
+        {
+          "row": 39,
+          "short": "Non-invasive ventilation reduces invasive ventilation and mortality in COPD exacerbations with respiratory failure, but similarly robust evidence does not exist for acute asthma."
+        },
+        {
+          "row": 40
+        },
+        {
+          "row": 36,
+          "short": "In acute attacks, oral and IV corticosteroids work equally well. The equivalent of prednisone 40 to 60 mg daily is standard; 60 to 80 mg every 6 to 8 hours is often given in severe ones."
+        }
+      ]
+    },
+    {
+      "h": "What does trapped air do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 30,
+          "short": "In an acute exacerbation, limited expiratory flow is thought to compromise alveolar emptying and trap air. This raises end-expiratory lung volume and lowers inspiratory capacity."
+        },
+        {
+          "row": 31,
+          "short": "These large lung volumes can reduce blood flow in thoracic vessels. This can lower cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus (more in the full wording)."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.",
+    "A silent chest with absence of wheeze is a sign of imminent respiratory arrest.",
+    "A blue reliever inhaler should not be given on its own for asthma."
+  ],
+  "remember_rows": [
+    [
+      45
+    ],
+    [
+      43
+    ],
+    [
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Peak flow cut-offs for severe and life-threatening attacks"
+    },
+    {
+      "t": "Steroid and magnesium treatment in an attack"
+    },
+    {
+      "t": "Inhaler steps and doses"
+    },
+    {
+      "t": "Biologic medicines"
+    },
+    {
+      "t": "Why a reliever should not be used alone"
+    },
+    {
+      "t": "When to give steroids in an attack"
+    }
+  ],
+  "trim": true
+}
