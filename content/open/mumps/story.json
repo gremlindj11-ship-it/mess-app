@@ -1,0 +1,243 @@
+{
+  "topic": "Mumps",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how mumps spreads, the parotid swelling, how it is confirmed, self-care, orchitis, meningitis, notification and vaccination.",
+  "not_covered": "The gaps list how often orchitis leads to infertility, incubation time and follow-up of hearing loss.",
+  "idea": "Painful swollen cheeks, and very unlikely after both vaccine doses. It mostly settles by itself, so the job is to spot the few with a problem beyond the salivary glands.",
+  "idea_rows": [
+    9,
+    14,
+    17
+  ],
+  "predict": {
+    "q": "A young man has sudden, severe pain in one testicle. He had swollen cheeks last week. Is it safe to assume it is mumps orchitis?",
+    "opts": [
+      "Yes, the swollen cheeks explain it",
+      "No, it could be torsion",
+      "Yes, if he missed his vaccines"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Sudden, severe pain in a testicle needs emergency care, because it can be testicular torsion.",
+    "rows": [
+      31
+    ]
+  },
+  "explain": {
+    "q": "A man with mumps has a painful testicle. What do you think of, and what do you check?",
+    "check": [
+      "Sudden, severe pain could be torsion: an emergency",
+      "Test the urine, to rule out bacterial infection",
+      "Orchitis: rest, support and pain relief"
+    ],
+    "rows": [
+      31,
+      28,
+      18
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Painful swelling of the cheeks and neck, building over a few days."
+        },
+        {
+          "row": 10,
+          "short": "It usually starts on one side, then the other follows."
+        },
+        {
+          "row": 12,
+          "short": "Before that: headache, fever, aches and a poor appetite."
+        },
+        {
+          "row": 11,
+          "short": "Earache, or trouble chewing, swallowing or speaking."
+        },
+        {
+          "row": 13,
+          "short": "Some have swelling on one side only, or none at all."
+        },
+        {
+          "row": 14,
+          "short": "It is very unlikely after both vaccine doses, or if they have had it before."
+        }
+      ]
+    },
+    {
+      "h": "Is it more than swollen cheeks?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Sudden, severe testicular pain needs emergency care: it could be torsion."
+        },
+        {
+          "row": 21,
+          "short": "A very bad headache, stiff neck, confusion or a seizure: think meningitis or encephalitis, and send them to A&E."
+        },
+        {
+          "row": 24,
+          "short": "Orchitis is the commonest complication in young men, mostly in one testis."
+        },
+        {
+          "row": 26,
+          "short": "It can also cause pancreatitis, swollen ovaries, or temporary hearing loss in one ear."
+        },
+        {
+          "row": 20,
+          "short": "Painful or swollen testicles need an urgent GP appointment."
+        },
+        {
+          "row": 25,
+          "short": "After orchitis, the testis can shrink."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Following parotitis, mumps can lead to orchitis, oophoritis, encephalitis and meningitis."
+        },
+        {
+          "row": 6,
+          "short": "Complications of mumps are more likely in teenagers and adults, but do not usually cause serious long-term problems."
+        },
+        {
+          "row": 7,
+          "short": "After puberty, males who catch mumps are at higher risk of serious complications."
+        },
+        {
+          "row": 8,
+          "short": "Males past puberty who have not been vaccinated are at high risk of mumps orchitis."
+        },
+        {
+          "row": 27,
+          "short": "Mumps mostly involves the head of the epididymis; bacterial epididymitis commonly affects the tail."
+        }
+      ]
+    },
+    {
+      "h": "How do you confirm it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A saliva swab goes to the lab."
+        },
+        {
+          "row": 28,
+          "short": "With a sore testis, test the urine to rule out bacteria."
+        },
+        {
+          "row": 23,
+          "short": "It is notifiable, so report it."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "There is no antiviral. It mostly settles by itself."
+        },
+        {
+          "row": 18,
+          "short": "For orchitis: bed rest, a scrotal support, and pain relief."
+        },
+        {
+          "row": 32,
+          "short": "They must stay off work, school or nursery for a set time."
+        },
+        {
+          "row": 19,
+          "short": "Steroids don't change the course or stop the testis shrinking."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Most cases of mumps clear up within 2 weeks, with no treatment."
+        },
+        {
+          "row": 22,
+          "short": "People with mumps must stay off work, school or nursery for at least 5 days after the swelling starts."
+        }
+      ]
+    },
+    {
+      "h": "How does it spread?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "By droplets and saliva. It is very infectious."
+        },
+        {
+          "row": 4,
+          "short": "It multiplies in the airway, then travels in the blood to other organs."
+        },
+        {
+          "row": 29,
+          "short": "The MMRV vaccine helps prevent it. Older children and adults who missed out can have MMR."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Mumps is caused by a single-stranded RNA virus of the paramyxovirus family."
+        },
+        {
+          "row": 30,
+          "short": "Large outbreaks have occurred, including in vaccinated populations."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Mumps",
+          "url": "https://www.nhs.uk/conditions/mumps/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sudden, severe testicular pain needs emergency care, even with mumps.",
+    "Mumps is very unlikely after both vaccine doses.",
+    "Mumps is notifiable."
+  ],
+  "remember_rows": [
+    [
+      31
+    ],
+    [
+      14
+    ],
+    [
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often mumps orchitis leads to infertility"
+    },
+    {
+      "t": "Time from contact to symptoms"
+    },
+    {
+      "t": "Follow-up after hearing loss"
+    }
+  ],
+  "trim": true
+}
