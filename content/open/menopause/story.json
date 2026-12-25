@@ -1,0 +1,336 @@
+{
+  "topic": "Menopause",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why menopause happens, its symptoms, when blood tests are needed, bleeding after the menopause, early menopause, types of HRT and their risks, and other treatments.",
+  "not_covered": "The gaps list exact ages and time limits, drug doses, testosterone and how HRT is stopped.",
+  "idea": "The menopause changes far more than periods. The benefits of HRT usually outweigh the risks, but the right choice depends on the person in front of you.",
+  "idea_rows": [
+    11,
+    12,
+    26
+  ],
+  "predict": {
+    "q": "A woman with hot flushes still has her womb and wants HRT. What does she need?",
+    "opts": [
+      "Oestrogen alone",
+      "Oestrogen with a progestogen",
+      "A progestogen alone"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "A woman who still has her womb needs both, because taking both helps to protect against womb cancer. Oestrogen alone is for after the womb has been removed.",
+    "rows": [
+      27,
+      28
+    ]
+  },
+  "explain": {
+    "q": "Why does having a womb change which HRT you give?",
+    "check": [
+      "With a womb, she needs oestrogen and progestogen",
+      "Taking both helps to protect against womb cancer",
+      "After a hysterectomy, oestrogen alone is recommended"
+    ],
+    "rows": [
+      27,
+      28
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does she notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Often the periods change first: closer or further apart, heavier or lighter."
+        },
+        {
+          "row": 9,
+          "short": "Hot flushes: the face, neck and chest suddenly feel very hot or cold, by day or night."
+        },
+        {
+          "row": 10,
+          "short": "There may be mood swings, low mood, and trouble with memory, concentration or sleep."
+        },
+        {
+          "row": 11,
+          "short": "Dryness, painful sex, urgency and repeated urine infections come from low oestrogen in the genital and urinary tissues."
+        },
+        {
+          "row": 12,
+          "short": "Palpitations, worse migraines, aching joints and low libido can be part of it too."
+        },
+        {
+          "row": 13,
+          "short": "Joint pain and dryness may carry on afterwards."
+        }
+      ],
+      "more": [
+        {
+          "row": 46,
+          "short": "Sleep problems may reflect night-time hot flushes, but also insomnia, depression or anxiety, sleep apnoea, restless legs, medicines, alcohol, pain or other causes."
+        },
+        {
+          "row": 48,
+          "short": "The presence, severity and duration of menopausal hot flushes and night sweats vary across population groups."
+        },
+        {
+          "row": 2,
+          "short": "Menopause is when you have not had a period for 12 months; perimenopause ends when it is reached, and postmenopause follows it."
+        },
+        {
+          "row": 3,
+          "short": "Menopause is when a woman has not had a period for 12 months."
+        },
+        {
+          "row": 4,
+          "short": "Menopause usually affects women between 45 and 55, but can happen earlier."
+        }
+      ]
+    },
+    {
+      "h": "When is it not just the menopause?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Any bleeding after the menopause needs checking, even one episode of spotting."
+        },
+        {
+          "row": 24,
+          "short": "It is not usually serious, but it can be a sign of cancer."
+        },
+        {
+          "row": 47,
+          "short": "On HRT, some early bleeding is common. If it persists, is heavy, is new or comes back, it needs assessing."
+        }
+      ]
+    },
+    {
+      "h": "Does she need a blood test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "At the typical age, no. They matter more in younger women, when early menopause is suspected."
+        },
+        {
+          "row": 16,
+          "short": "Hormone levels swing about in this phase, so be careful with fixed cut-offs."
+        },
+        {
+          "row": 17,
+          "short": "Anti-Mullerian hormone should not be used alone to diagnose it."
+        },
+        {
+          "row": 45,
+          "short": "Hormonal contraception can hide what the periods are doing."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "The age above which routine blood tests are not needed to diagnose typical perimenopause or menopause is 45 years."
+        }
+      ]
+    },
+    {
+      "h": "Which HRT?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "For moderate to severe hot flushes and sweats, hormone therapy works best."
+        },
+        {
+          "row": 27,
+          "short": "With a womb: oestrogen and progestogen, to protect against womb cancer."
+        },
+        {
+          "row": 28,
+          "short": "Without a womb: oestrogen alone is recommended."
+        },
+        {
+          "row": 29,
+          "short": "Still having periods: usually oestrogen daily, with progestogen for part of each cycle."
+        },
+        {
+          "row": 30,
+          "short": "After the menopause: usually both, every day."
+        },
+        {
+          "row": 43,
+          "short": "HRT is not contraception, so she may still need some."
+        }
+      ],
+      "more": [
+        {
+          "row": 44,
+          "short": "After the final period, contraception is still needed for 1 year in women aged 50 or over, and for 2 years in women aged 40 to 49."
+        }
+      ]
+    },
+    {
+      "h": "What are the risks?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "The benefits usually outweigh the risks. Both depend on age, symptoms and her own risk factors."
+        },
+        {
+          "row": 31,
+          "short": "Tablets can raise the risk of clots, though it stays very low. Patches, sprays and gels do not."
+        },
+        {
+          "row": 32,
+          "short": "So if she is at risk of clots, patches, spray or gel are usually advised."
+        },
+        {
+          "row": 34,
+          "short": "HRT can slightly raise the risk of breast cancer, more with longer use and older age."
+        },
+        {
+          "row": 36,
+          "short": "After breast cancer, HRT is usually not advised."
+        },
+        {
+          "row": 49,
+          "short": "HRT tablets slightly raise the risk of stroke, which stays very low. Patches, gel and spray do not."
+        }
+      ],
+      "more": [
+        {
+          "row": 35,
+          "short": "There is little or no increase in the risk of breast cancer from oestrogen-only HRT, which you can take if you have had a hysterectomy."
+        },
+        {
+          "row": 33,
+          "short": "Tablets (but not patches, gel or spray) slightly increase the risk of stroke, but the risk is still very low, particularly under 60 years old."
+        },
+        {
+          "row": 38,
+          "short": "It should not be prescribed for primary prevention of cardiovascular disease or dementia."
+        }
+      ]
+    },
+    {
+      "h": "What if she can't have it, or doesn't want it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "For flushes: CBT, then clonidine or an antidepressant may help."
+        },
+        {
+          "row": 41,
+          "short": "On tamoxifen, avoid paroxetine and fluoxetine: they can stop it working properly."
+        },
+        {
+          "row": 39,
+          "short": "For dryness alone, low-dose vaginal oestrogen helps, without the usual risks of HRT."
+        },
+        {
+          "row": 42,
+          "short": "Red clover and black cohosh have very little evidence."
+        }
+      ]
+    },
+    {
+      "h": "What if it comes early?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 21,
+          "short": "It is important to replace the missing hormones, because bone and heart problems are more likely."
+        },
+        {
+          "row": 22,
+          "short": "The main treatments replace the hormones: the combined pill or HRT."
+        },
+        {
+          "row": 19,
+          "short": "It can be natural, or follow chemotherapy, radiotherapy or removal of the ovaries."
+        },
+        {
+          "row": 6,
+          "short": "Low oestrogen speeds up bone loss and changes lipids and blood vessels."
+        },
+        {
+          "row": 37,
+          "short": "HRT helps to prevent osteoporosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Early menopause means periods stopping before the age of 45; premature menopause means before the age of 40."
+        },
+        {
+          "row": 20,
+          "short": "It is more likely if it runs in the family, or in women who started their periods early, smoke or are underweight."
+        }
+      ]
+    },
+    {
+      "h": "What is happening inside?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The main cause is loss of ovarian follicles."
+        },
+        {
+          "row": 7,
+          "short": "Without oestrogen, neurones that control temperature in the hypothalamus become overactive. This is the leading model of the flush."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Menopause and perimenopause",
+          "url": "https://www.nhs.uk/conditions/menopause/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "With a womb, HRT needs oestrogen and progestogen.",
+    "HRT patches, sprays and gels do not raise the risk of clots; tablets can.",
+    "Bleeding after the menopause can be a sign of cancer, so it needs checking."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      31
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The ages that define early and premature menopause"
+    },
+    {
+      "t": "How long contraception is needed after the final period"
+    },
+    {
+      "t": "Doses of HRT and how it is stopped"
+    },
+    {
+      "t": "Testosterone and newer non-hormonal medicines"
+    }
+  ],
+  "trim": true
+}

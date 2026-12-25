@@ -1,0 +1,214 @@
+{
+  "topic": "Retinal detachment",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers how a tear becomes a detachment, floaters and warning signs, why the macula decides urgency, choosing a repair, and problems afterwards.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Retinal detachment occurs when the retina, the thin layer at the back of the eye, comes loose. It needs rapid treatment to avoid permanent effects on vision.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "The retina is detaching but central vision is still good. Is this one less urgent?",
+    "opts": [
+      "No, a detachment with the macula still on is an emergency",
+      "Yes, surgery can wait until vision drops",
+      "Yes, good vision means it is only floaters"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Retinal detachment without macular involvement (macula on), especially of recent onset, is considered a surgical emergency.",
+    "rows": [
+      23
+    ]
+  },
+  "explain": {
+    "q": "Why is a detachment with good central vision still an emergency?",
+    "check": [
+      "The macula is still on",
+      "Delay risks further detachment and worse function if the macula becomes involved",
+      "It can lead to blindness of the affected eye"
+    ],
+    "rows": [
+      23,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it come loose?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 20
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 12,
+          "short": "Risk is higher with short-sightedness, previous eye surgery such as cataract surgery, eye injury or a family history (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "As the vitreous separates it can tear the retina, often as a flap-shaped horseshoe tear, especially where it sticks firmly (where this happens is in the full wording)."
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "Harmless floaters or not?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14
+        },
+        {
+          "row": 3
+        },
+        {
+          "row": 15,
+          "short": "First-time, sudden or increasing floaters or flashes, a dark curtain or shadow, or blur or eye pain with them, need urgent help from an optician or NHS 111 (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Floaters and flashes are common, particularly in older people, and usually come from harmless changes in the eye gel. Sometimes it is a detachment, which can permanently affect vision without treatment."
+        },
+        {
+          "row": 16
+        }
+      ]
+    },
+    {
+      "h": "Vision is still good: can it wait?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23
+        },
+        {
+          "row": 24,
+          "short": "Delayed surgery risks further detachment, proliferative vitreoretinopathy, worse function if the macula becomes involved, and blindness of the affected eye."
+        },
+        {
+          "row": 25
+        }
+      ]
+    },
+    {
+      "h": "Which repair suits which eye?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Surgery may replace the gel in the eye (vitrectomy), use a small band (scleral buckling), press the retina back with a gas bubble (pneumatic retinopexy), or seal the tear by laser or freezing."
+        },
+        {
+          "row": 26
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Scleral buckling is most often contraindicated by multiple tears a buckle cannot cover, very posterior breaks, proliferative vitreoretinopathy grade C, thin sclera and other findings in the full wording."
+        },
+        {
+          "row": 28,
+          "short": "Scleral buckling is chosen mainly for younger people who still have their natural lens, and by the number (preferably one), size and location of the breaks. How easily the buckle can be placed matters too."
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 30,
+          "short": "Pneumatic retinopexy has a better prognosis if the natural lens is still there and the breaks are fresh, superior, and single or close together."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 33
+        },
+        {
+          "row": 11
+        },
+        {
+          "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 6
+        },
+        {
+          "row": 31
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Detached retina",
+          "url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Retinal detachment with the macula still on, especially of recent onset, is considered a surgical emergency.",
+    "Floaters, light flashes, a dark curtain or shadow, or blurring can all come from a detached retina.",
+    "High myopia raises the risk of retinal detachment by thinning the retina and degenerating the vitreous."
+  ],
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      3
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The different types of detachment"
+    },
+    {
+      "t": "Positioning, flying and driving after surgery"
+    },
+    {
+      "t": "How quickly surgery should happen"
+    },
+    {
+      "t": "Detachment in diabetes"
+    },
+    {
+      "t": "What the macula does"
+    }
+  ],
+  "trim": true
+}
