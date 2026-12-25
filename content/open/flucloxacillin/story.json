@@ -1,0 +1,246 @@
+{
+  "topic": "Flucloxacillin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how flucloxacillin works, why MRSA resists it, its uses, cholestatic liver injury, acidosis with paracetamol, cautions, interactions and advice.",
+  "not_covered": "The gaps list doses, when to check liver blood tests, antibiotic choice in MRSA and choices in penicillin allergy.",
+  "idea": "Before you give it, ask about allergies, past jaundice, and paracetamol.",
+  "idea_rows": [
+    22,
+    23
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a penicillin. It kills bacteria."
+        },
+        {
+          "row": 4,
+          "short": "Staphylococci make an enzyme that breaks most penicillins. Not this one."
+        },
+        {
+          "row": 5,
+          "short": "MRSA is resistant to it."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Penicillins stop bacteria finishing their cell wall."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Mostly skin and wound infections, and bone, joint, ear or chest infections."
+        },
+        {
+          "row": 29,
+          "short": "Allergic to penicillin? Clarithromycin instead."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "It can also prevent lung infections in children with cystic fibrosis."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Rarely, the liver is hit: bile stops flowing (cholestatic hepatitis). It can be serious."
+        },
+        {
+          "row": 30,
+          "short": "Liver trouble can start long after the last dose: dark urine, pale poo, itchy or yellow skin."
+        },
+        {
+          "row": 8,
+          "short": "Tummy pain, diarrhoea and feeling sick."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Jaundice can come up to 2 months after the last dose."
+        },
+        {
+          "row": 9,
+          "short": "Rarely: colitis or a bad skin reaction."
+        }
+      ]
+    },
+    {
+      "h": "What if they take paracetamol too?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Rarely, long use of both builds up an acid, pyroglutamic acid. It can kill."
+        },
+        {
+          "row": 21,
+          "short": "Stop the drugs that did it."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Paracetamol makes a shortage of cysteine worse."
+        },
+        {
+          "row": 17,
+          "short": "In the reported cases it was usually flucloxacillin."
+        },
+        {
+          "row": 18,
+          "short": "Mostly adults, and women in particular, who are undernourished, pregnant, or have kidney disease or alcohol problems."
+        },
+        {
+          "row": 19,
+          "short": "Drowsy, breathing deeply, vomiting, with a high anion gap and low potassium."
+        }
+      ]
+    },
+    {
+      "h": "What do you ask, and tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Ask about allergy, past jaundice, and kidney or liver problems."
+        },
+        {
+          "row": 23,
+          "short": "It may not mix well with warfarin or methotrexate."
+        },
+        {
+          "row": 26,
+          "short": "They should take it on an empty stomach."
+        },
+        {
+          "row": 27,
+          "short": "They should sit or stand to take it, with a glass of water, and not lie down straight after."
+        },
+        {
+          "row": 24,
+          "short": "Pregnant: they can take it if a doctor recommends it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Flucloxacillin",
+          "url": "https://www.nhs.uk/medicines/flucloxacillin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Possible anaphylaxis or Stevens-Johnson syndrome: call 999."
+        },
+        {
+          "row": 35,
+          "short": "Taken too much and passed out, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 34,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 32,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 31,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it and take the next as usual."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Signs of anaphylaxis: call an ambulance.",
+    "Stay upright, with a glass of water.",
+    "Rarely, bile stops flowing in the liver."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "When to check liver blood tests"
+    },
+    {
+      "t": "Which antibiotic to use for MRSA"
+    },
+    {
+      "t": "Whether past jaundice from it rules it out for good"
+    },
+    {
+      "t": "How soon jaundice can start, and what to do about it"
+    },
+    {
+      "t": "The signs of the rare acid build-up"
+    }
+  ],
+  "predict": {
+    "q": "Someone is allergic to penicillin. Can they have flucloxacillin?",
+    "opts": [
+      "Yes, it is a different family",
+      "Yes, as a tablet",
+      "No, it is a penicillin"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Flucloxacillin is a penicillin. Someone allergic to penicillins can take clarithromycin instead.",
+    "rows": [
+      2,
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why can't someone allergic to penicillin have flucloxacillin, and what is another choice?",
+    "check": [
+      "Flucloxacillin is a penicillin",
+      "Clarithromycin is an alternative"
+    ],
+    "rows": [
+      2,
+      29
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      27
+    ],
+    [
+      14
+    ]
+  ],
+  "trim": true
+}
