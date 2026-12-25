@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 24.**
-- Checklist items: 29. **With an agreed statement: 3.** Partly: 15. Written but not agreed: 11. Nothing found in the sources: 0.
+- Statements written: 48. Checked by at least one checker: 46. **Agreed by two: 26.**
+- Checklist items: 29. **With an agreed statement: 3.** Partly: 16. Written but not agreed: 10. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-b12-folate-causes | 10 | 9 |
 | pmc9030741 | 16 | 3 |
-| pmc11050313 | 6 | 3 |
+| pmc11050313 | 6 | 4 |
 | nhs-b12-folate-symptoms | 4 | 4 |
-| nhs-b12-folate-treatment | 7 | 3 |
+| nhs-b12-folate-treatment | 9 | 3 |
 | nhs-hydroxocobalamin-questions | 2 | 2 |
-| nhs-vitamin-b12-or-folate-deficiency-anaemia | 1 | 0 |
+| nhs-vitamin-b12-or-folate-deficiency-anaemia | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -33,8 +33,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Investigations | Methylmalonic acid and homocysteine | written, not agreed | 27, 28 |
 | 15 | Investigations | Antibodies and gastroscopy in pernicious anaemia | partly | 29, 30 |
 | 16 | Management | Hydroxocobalamin injections | partly | 31, 32 |
-| 17 | Management | Diet-related and not diet-related deficiency | written, not agreed | 33, 34 |
-| 18 | Management | Neurological involvement | written, not agreed | 35, 36 |
+| 17 | Management | Diet-related and not diet-related deficiency | written, not agreed | 33, 34, 48 |
+| 18 | Management | Neurological involvement | partly | 35, 36, 49 |
 | 19 | Management | Side effects and who cannot have it | partly | 37, 38 |
 | 20 | Monitoring | Checking the response | written, not agreed | 39 |
 | 21 | Complications | Lasting nerve damage and other harm | partly | 40, 41 |

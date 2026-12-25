@@ -2,17 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 42. Checked by at least one checker: 24. **Agreed by two: 11.**
-- Checklist items: 35. **With an agreed statement: 5.** Partly: 9. Written but not agreed: 15. Nothing found in the sources: 6.
+- Statements written: 53. Checked by at least one checker: 51. **Agreed by two: 14.**
+- Checklist items: 44. **With an agreed statement: 7.** Partly: 9. Written but not agreed: 23. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9605578 | 32 | 7 |
 | pmc9602170 | 3 | 3 |
 | pmc8627055 | 1 | 1 |
-| bihs-2023-hypertensive-crisis | 4 | 0 |
-| pmc13517984 | 1 | 0 |
-| pmc12916025 | 1 | 0 |
+| bihs-2023-hypertensive-crisis | 4 | 3 |
+| pmc13517984 | 2 | 0 |
+| pmc12916025 | 2 | 0 |
+| pmc13303851 | 5 | 0 |
+| pmc10374381 | 2 | 0 |
+| pmc13116751 | 1 | 0 |
+| pmc13634295 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -26,10 +30,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Pathophysiology | Intimal entry tear and false lumen | agreed | 2, 19, 26 |
 | 9 | Pathophysiology | Branch-vessel malperfusion | partly | 13, 36 |
 | 10 | Presentation | Onset and distribution of pain | agreed | 9, 10 |
-| 11 | Presentation | Pulse or blood pressure differences | written, not agreed | 12 |
+| 11 | Presentation | Pulse or blood pressure differences | written, not agreed | 12, 54 |
 | 12 | Presentation | Neurological and limb symptoms | written, not agreed | 11 |
 | 13 | Presentation | Aortic regurgitation | nothing found |  |
-| 14 | Assessment | Clinical probability | nothing found |  |
+| 14 | Assessment | Clinical probability | written, not agreed | 54 |
 | 15 | Assessment | CT angiography | written, not agreed | 15 |
 | 16 | Assessment | Echocardiography | written, not agreed | 14, 15 |
 | 17 | Assessment | Role of D-dimer | partly | 16, 17 |
@@ -49,5 +53,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 31 | Why | How coronary involvement causes ischaemia | nothing found |  |
 | 32 | Why | How the dissection causes aortic regurgitation | nothing found |  |
 | 33 | Elsewhere in the world | Presentation and access to urgent imaging where resources are short | nothing found |  |
-| 34 | Must know | Emergency treatment | written, not agreed | 20, 21, 22, 23 |
-| 35 | Must know | What to avoid giving when it is suspected | written, not agreed | 24, 25 |
+| 34 | Must know | Emergency treatment | agreed | 20, 21, 22, 23 |
+| 35 | Must know | What to avoid giving when it is suspected | agreed | 24, 25 |
+| 36 | Must know | A missing pulse difference does not rule it out | written, not agreed | 44 |
+| 37 | Confused with | Dissection that looks like a heart attack or stroke | written, not agreed | 45 |
+| 38 | Must know | What happens if it is treated as a heart attack | written, not agreed | 46 |
+| 39 | Presentation | Less typical ways it presents | written, not agreed | 47 |
+| 40 | Presentation | What a new valve leak, tamponade or cold limb means | written, not agreed | 48 |
+| 41 | Investigations | Who goes straight to CT angiography | written, not agreed | 49 |
+| 42 | Treatment | The blood pressure to aim for | written, not agreed | 50, 51 |
+| 43 | Presentation | How it presents in women | written, not agreed | 52 |
+| 44 | Often missed | How often it is missed | written, not agreed | 53 |

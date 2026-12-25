@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 24.**
+- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 27.**
 - Checklist items: 22. **With an agreed statement: 6.** Partly: 9. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-pre-eclampsia | 14 | 11 |
+| nhs-pre-eclampsia | 15 | 11 |
 | pmc10931599 | 12 | 5 |
-| pmc9962022 | 15 | 8 |
+| pmc9962022 | 16 | 11 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,11 +23,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Fetal monitoring | partly | 7 |
 | 9 | Management | Blood pressure treatment | partly | 9, 30, 31, 32, 33, 34 |
 | 10 | Management | Seizure prevention | partly | 10, 35, 36, 37 |
-| 11 | Management | Timing of birth | written, not agreed | 11, 38, 39, 42 |
+| 11 | Management | Timing of birth | written, not agreed | 11, 38, 39, 42, 44 |
 | 12 | Complications | Maternal complications | agreed | 8, 24, 25, 26 |
 | 13 | Complications | Fetal complications | agreed | 8, 23 |
 | 14 | Monitoring | After birth | partly | 12, 40, 41 |
-| 15 | Confused with | Gestational hypertension | written, not agreed | 16 |
+| 15 | Confused with | Gestational hypertension | written, not agreed | 16, 43 |
 | 16 | Confused with | Other causes of headache in pregnancy | nothing found |  |
 | 17 | Often missed | First presentation after birth | agreed | 6 |
 | 18 | Often missed | Absence of symptoms | partly | 4, 17 |

@@ -361,12 +361,18 @@
    "id": "pe-sba-shock",
    "kind": "next step",
    "answer_first": true,
+<<<<<<< HEAD
    "story_step": "Who needs the clot cleared fast?",
    "stem": "A 68-year-old man on the orthopaedic ward, 3 days after a hip replacement, suddenly becomes breathless. He is cold and clammy, pulse 128/min, blood pressure 78/50 mmHg despite fluids. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism.",
    "task": "What is the most appropriate next step in management?",
+=======
+   "story_step": "How risk changes treatment",
+   "stem": "A 68-year-old man on a medical ward, recovering from pneumonia, suddenly becomes breathless. He is cold and clammy, with a pulse of 128 beats per minute and a blood pressure of 78/50 mmHg despite fluids and noradrenaline. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism. He has had no surgery, stroke or bleeding.",
+   "task": "What is the most appropriate treatment to add to heparin?",
+>>>>>>> origin/main
    "options": [
     {
-     "t": "Organ support and prompt reperfusion with thrombolysis",
+     "t": "Systemic thrombolysis",
      "role": "key",
      "rows": [
       42,
@@ -374,39 +380,39 @@
      ]
     },
     {
-     "t": "Subcutaneous low-molecular-weight heparin on the ward",
+     "t": "An inferior vena cava filter",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      42
+     ],
+     "why": "This may be considered for recurrence despite anticoagulation; it does not clear this clot."
+    },
+    {
+     "t": "A direct oral anticoagulant",
      "role": "elsewhere",
      "rows": [
       42,
       43
      ],
-     "why": "Anticoagulation is the main treatment for intermediate-risk PE; a high-risk PE in shock needs organ support and prompt reperfusion."
+     "why": "He has high-risk embolism and needs prompt reperfusion, not another anticoagulant."
     },
     {
-     "t": "Insertion of an inferior vena cava filter",
+     "t": "Aspirin and clopidogrel",
      "role": "elsewhere",
      "rows": [
-      52
-     ],
-     "why": "IVC filters are considered for recurrent PE despite anticoagulation, limited cardiopulmonary reserve, or contraindications to anticoagulation, not as reperfusion."
-    },
-    {
-     "t": "A direct oral anticoagulant with early discharge",
-     "role": "do not",
-     "rows": [
-      55,
-      34
-     ],
-     "why": "Outpatient treatment is only for low-risk PE without right ventricular dysfunction; patients at high risk of early mortality need immediate reperfusion."
-    },
-    {
-     "t": "Repeat CT pulmonary angiography later",
-     "role": "do not",
-     "rows": [
-      3,
       42
      ],
-     "why": "PE can be life-threatening if not treated quickly; high-risk PE needs prompt reperfusion, not delay."
+     "why": "High-risk embolism needs prompt reperfusion, such as thrombolysis."
+    },
+    {
+     "t": "Rapid intravenous fluid",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      42
+     ],
+     "why": "His right ventricle is already overloaded, and he needs prompt reperfusion."
     }
    ],
    "idea": "High-risk (shocked) PE is managed with organ support and prompt reperfusion, such as thrombolysis or thrombectomy."
@@ -670,6 +676,217 @@
     }
    ],
    "idea": "In suspected PE, an anticoagulant injection may be given before any test results, because anticoagulants stop clots growing and prevent new ones."
+  },
+  {
+   "id": "pe-sba-risk-group",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How diagnosis and risk assessment fit together",
+   "stem": "A 61-year-old woman has a pulmonary embolism confirmed on CT pulmonary angiography. Her blood pressure is 126/78 mmHg and she is alert. The scan shows that her right ventricle is wider than her left and that the septum is bowed.",
+   "task": "Which risk group is she in, and why?",
+   "options": [
+    {
+     "t": "Intermediate risk: her right ventricle is strained",
+     "role": "key",
+     "rows": [
+      37,
+      65
+     ]
+    },
+    {
+     "t": "Low risk: her blood pressure is normal",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      65
+     ],
+     "why": "Low risk needs stable haemodynamics and no right heart strain. Her scan shows strain."
+    },
+    {
+     "t": "High risk: her right ventricle is failing",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      65
+     ],
+     "why": "High risk means haemodynamic instability. Right heart strain in a stable patient makes it intermediate risk."
+    },
+    {
+     "t": "High risk: the embolism was seen on CT",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      65
+     ],
+     "why": "Seeing the clot confirms the diagnosis. High risk depends on haemodynamic instability."
+    },
+    {
+     "t": "Not yet known: an echocardiogram is needed first",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "CT can show right ventricular dysfunction too, and is often the first imaging done."
+    }
+   ],
+   "idea": "Unstable haemodynamics make a pulmonary embolism high risk. In a stable patient, right heart strain makes it intermediate risk, and no strain makes it low risk."
+  },
+  {
+   "id": "pe-sba-rv-failure",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the right ventricle comes under strain",
+   "stem": "A 57-year-old man collapses eight days after a hip replacement. His blood pressure is 78/50 mmHg and his neck veins are distended. CT shows large emboli in both pulmonary arteries.",
+   "task": "What best explains his low blood pressure?",
+   "options": [
+    {
+     "t": "The right ventricle dilates and the left underfills",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "The left ventricle dilates and the right underfills",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "It is the other way round: the clot raises the afterload of the right ventricle, which dilates."
+    },
+    {
+     "t": "The pulmonary vessels widen and afterload falls",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Hypoxia and released mediators cause vasoconstriction, which worsens the right ventricle's afterload."
+    },
+    {
+     "t": "The right ventricular wall is thickened and scarred",
+     "role": "elsewhere",
+     "rows": [
+      57
+     ],
+     "why": "Hypertrophy and fibrosis belong to chronic thromboembolic disease, not to a sudden event."
+    },
+    {
+     "t": "An embolus is lodged in a coronary artery",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      25
+     ],
+     "why": "The clot blocks a pulmonary artery. Coronary supply falls because the right ventricle is failing."
+    }
+   ],
+   "idea": "A sudden rise in pulmonary artery pressure dilates the right ventricle. The left ventricle then underfills, and output falls."
+  },
+  {
+   "id": "pe-sba-cteph",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the right ventricle comes under strain",
+   "stem": "A 64-year-old woman was treated for a large pulmonary embolism nine months ago and still takes an anticoagulant. She has become steadily more breathless since. Echocardiography shows a dilated, thick-walled right ventricle, a fast tricuspid regurgitation jet and a normal left ventricle. She has no leg swelling.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic thromboembolic pulmonary hypertension",
+     "role": "key",
+     "rows": [
+      24,
+      57
+     ]
+    },
+    {
+     "t": "High-risk acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      65
+     ],
+     "why": "High-risk embolism means haemodynamic instability. Her decline is gradual and her ventricle has had time to thicken."
+    },
+    {
+     "t": "Intermediate-risk acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      65
+     ],
+     "why": "A new embolism strains and dilates the right ventricle suddenly. A thick wall points to a long-standing problem."
+    },
+    {
+     "t": "Low-risk acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      65
+     ],
+     "why": "Low risk means no evidence of right heart strain. Her right ventricle is dilated and thick."
+    },
+    {
+     "t": "Expected recovery after a treated embolism",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "A full recovery is expected when it is treated early. Worsening breathlessness is not part of that."
+    }
+   ],
+   "idea": "Chronic thromboembolic pulmonary hypertension is a complication of pulmonary embolism. The right ventricle dilates and thickens until its oxygen supply cannot keep up."
+  },
+  {
+   "id": "pe-sba-first-step",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How diagnosis and risk assessment fit together",
+   "stem": "A 34-year-old woman has had mild pleuritic chest pain since yesterday. She takes the combined pill. Her pulse is 84 beats per minute, blood pressure 122/76 mmHg and oxygen saturation 98% on air. Her chest X-ray and ECG are normal, and the doctor is considering a pulmonary embolism.",
+   "task": "What should be done first?",
+   "options": [
+    {
+     "t": "Estimate the pre-test probability",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Request a CT pulmonary angiogram",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Thoracic imaging comes later in the sequence, after the probability has been assessed."
+    },
+    {
+     "t": "Send a blood sample for D-dimer",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "D-dimer is measured when indicated, which depends on the pre-test probability."
+    },
+    {
+     "t": "Arrange an echocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Echocardiography looks for right ventricular dysfunction once an embolism is known, to stratify risk."
+    },
+    {
+     "t": "Send a blood sample for troponin",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Troponin is a marker of a worse outcome in pulmonary embolism. It is not where the diagnosis starts."
+    }
+   ],
+   "idea": "Diagnosis often follows a sequence: assess the pre-test probability, measure D-dimer when it is indicated, then image the chest."
   }
  ]
 }

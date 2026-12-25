@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 44. **Agreed by two: 21.**
-- Checklist items: 24. **With an agreed statement: 1.** Partly: 16. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 48. Checked by at least one checker: 43. **Agreed by two: 23.**
+- Checklist items: 24. **With an agreed statement: 1.** Partly: 17. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7699475 | 13 | 3 |
-| pmc13858569 | 33 | 18 |
+| pmc13858569 | 35 | 20 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -20,13 +20,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Causes | Normal volume | partly | 8, 9, 10, 28 |
 | 7 | Causes | Oedematous states | written, not agreed | 7 |
 | 8 | Causes | Medicines | partly | 11, 12, 13, 39 |
-| 9 | Presentation | Acute or severe hyponatraemia | written, not agreed | 14, 15, 17, 34 |
+| 9 | Presentation | Acute or severe hyponatraemia | partly | 14, 15, 17, 34 |
 | 10 | Presentation | Mild or chronic hyponatraemia | partly | 18, 19 |
 | 11 | Investigations | Serum osmolality | partly | 21, 22 |
 | 12 | Investigations | Urine osmolality and urine sodium | partly | 23, 24, 25, 26, 27 |
-| 13 | Management | Severe symptoms and hypertonic saline | partly | 33, 34, 35, 36 |
+| 13 | Management | Severe symptoms and hypertonic saline | partly | 33, 34, 35, 36, 48 |
 | 14 | Management | Treatment by volume status | partly | 37, 38, 39 |
-| 15 | Management | Limits and monitoring of correction | partly | 40, 41, 43, 44, 45 |
+| 15 | Management | Limits and monitoring of correction | partly | 40, 41, 43, 44, 45, 49 |
 | 16 | Complications | Osmotic demyelination | partly | 42, 46 |
 | 17 | Prognosis | What raises mortality | partly | 2, 47 |
 | 18 | Confused with | Pseudohyponatraemia | agreed | 30 |

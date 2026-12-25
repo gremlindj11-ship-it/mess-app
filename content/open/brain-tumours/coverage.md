@@ -2,31 +2,31 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 24.**
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 23.**
 - Checklist items: 20. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-brain-tumours | 5 | 3 |
+| nhs-brain-tumours | 6 | 3 |
 | pmc11719842 | 10 | 10 |
-| pmc8004084 | 8 | 7 |
-| nhs-benign-brain-tumour | 5 | 4 |
+| pmc8004084 | 9 | 5 |
+| nhs-benign-brain-tumour | 6 | 5 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Primary and secondary tumours and the grades | partly | 2, 3 |
 | 2 | Definition | Which types are commonest | partly | 4, 5, 6 |
 | 3 | Pathophysiology | Why symptoms depend on site and pressure | partly | 5, 12 |
-| 4 | Risk factors | Age, radiation, family history and genetic conditions | written, not agreed | 7, 8 |
+| 4 | Risk factors | Age, radiation, family history and genetic conditions | written, not agreed | 7, 8, 31 |
 | 5 | Presentation | Headache, seizures, vomiting and personality change | partly | 9, 10 |
 | 6 | Presentation | Focal signs by site | partly | 9, 13, 14, 15 |
-| 7 | Red flags | When symptoms need urgent assessment | partly | 16, 17 |
+| 7 | Red flags | When symptoms need urgent assessment | partly | 16, 17, 30 |
 | 8 | Investigations | MRI and what it shows | partly | 18, 19, 20 |
 | 9 | Investigations | Biopsy and grading | agreed | 21 |
 | 10 | Management | Steroids for swelling | agreed | 23, 24 |
 | 11 | Management | Seizures and symptom control | partly | 25 |
 | 12 | Management | Glioblastoma: surgery, radiotherapy and temozolomide | agreed | 26 |
-| 13 | Management | Meningioma: watch or operate | partly | 27, 28 |
+| 13 | Management | Meningioma: watch or operate | partly | 27, 28, 32 |
 | 14 | Safety | Driving | agreed | 29 |
 | 15 | Complications | Hydrocephalus, seizures and effects of treatment | partly | 12, 15, 24 |
 | 16 | Prognosis | What the outlook depends on | nothing found |  |

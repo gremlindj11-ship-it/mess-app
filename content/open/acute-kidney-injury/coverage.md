@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 52. Checked by at least one checker: 48. **Agreed by two: 37.**
-- Checklist items: 30. **With an agreed statement: 14.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 3.
+- Statements written: 52. Checked by at least one checker: 50. **Agreed by two: 40.**
+- Checklist items: 30. **With an agreed statement: 16.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,12 +11,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6346585 | 3 | 3 |
 | pmc9408949 | 1 | 1 |
 | pmc9821234 | 15 | 13 |
-| pmc11084889 | 8 | 4 |
+| pmc11084889 | 8 | 6 |
 | pmc13858569 | 6 | 1 |
 | pmc6588653 | 1 | 1 |
 | pmc10816903 | 1 | 0 |
 | pmc10333414 | 1 | 0 |
-| pmc12025397 | 1 | 0 |
+| pmc12025397 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Elsewhere in the world | Access to kidney support | nothing found |  |
 | 25 | Must know | High potassium: spotting it and treating it | agreed | 38, 39, 40, 41, 42, 43, 49 |
 | 26 | Audit | How acute kidney injury is defined and grouped | agreed | 44, 45, 46 |
-| 27 | Management | Which medicines to avoid | written, not agreed | 50 |
+| 27 | Management | Which medicines to avoid | agreed | 50 |
 | 28 | Prevention | Medicines to pause when acutely ill | written, not agreed | 51 |
 | 29 | Prevention | How sure the sick day advice is | written, not agreed | 52 |
-| 30 | Investigations | ECG signs of high potassium | written, not agreed | 53 |
+| 30 | Investigations | ECG signs of high potassium | agreed | 53 |

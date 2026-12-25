@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 39. **Agreed by two: 33.**
-- Checklist items: 38. **With an agreed statement: 10.** Partly: 16. Written but not agreed: 0. Nothing found in the sources: 12.
+- Statements written: 42. Checked by at least one checker: 40. **Agreed by two: 34.**
+- Checklist items: 40. **With an agreed statement: 10.** Partly: 16. Written but not agreed: 2. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11262378 | 40 | 33 |
+| pmc11262378 | 42 | 34 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -49,3 +49,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 36 | Why | Why rate control can be difficult | partly | 30, 35, 41 |
 | 37 | Elsewhere in the world | Regional burden and presentation of atrial flutter | nothing found |  |
 | 38 | Elsewhere in the world | Detection and care of atrial flutter where resources are limited | nothing found |  |
+| 39 | Investigations | What the flutter waves look like | written, not agreed | 42 |
+| 40 | Investigations | How the ventricles follow | written, not agreed | 43 |

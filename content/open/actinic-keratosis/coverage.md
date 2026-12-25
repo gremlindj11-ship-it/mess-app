@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 17.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 8. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc6939186 | 17 | 11 |
 | pmc8247342 | 3 | 0 |
-| nhs-actinic-keratoses | 8 | 6 |
+| nhs-actinic-keratoses | 9 | 7 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What an actinic keratosis is | agreed | 2 |
+| 1 | Definition | What an actinic keratosis is | agreed | 2, 30 |
 | 2 | Pathophysiology | How sunlight damages keratinocytes | partly | 3, 4 |
 | 3 | Pathophysiology | Field cancerisation | partly | 5, 6 |
 | 4 | Risk factors | Who gets actinic keratoses | written, not agreed | 7, 8 |

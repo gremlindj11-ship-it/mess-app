@@ -1,15 +1,21 @@
 # Atorvastatin: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A medicine: a statin that lowers cholesterol and prevents heart attacks and strokes.
-2. **The one idea.** It blocks cholesterol synthesis in the liver; its level rises when CYP3A4 is blocked, and muscle can be damaged.
-3. **Shape.** Mechanism, uses, muscle and other side effects, cautions, interactions, response to muscle pain.
-4. **Mixed up with.** Statins that depend less on CYP3A4.
-5. **Often got wrong.** Leaving the statin running during clarithromycin or fusidic acid.
-6. **Arbitrary lists.** The interacting medicines.
-7. **Pictures or tables.** None needed.
-8. **Not told by the agreed rows.** Monitoring tests, the creatine kinase limit and the lipid target.
-9. **Which teaching moves, and why?** Cause first: one enzyme explains the benefit and another explains the interactions.
+**The question that runs through it:** Someone on atorvastatin needs fusidic acid tablets for a bone infection. Can they take both? Asked first (predict), answered in step 3 (18) and asked again a week later (explain: 18). 
 
-**Statements not used:** 5, 14, 15, 24 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A drug.
+2. **The one idea.** A statin is usually taken for years. The thing to catch is muscle damage, which runs from mild aches to a rare breakdown that can kill. (6, 23)
+3. **Shape.** Mechanism. The steps are: 1. What is it for?; 2. When muscles hurt; 3. Why would it build up?; 4. Before you prescribe; 5. Other harms.
+4. **Mixed up with.** An underactive thyroid as the cause of the muscle pain (21).
+5. **Often got wrong.** Forgetting the statin when an antibiotic is started (17, 18).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Which blood tests are done before and after starting; The creatine kinase result that means stopping; The cholesterol target on treatment.
+9. **Which teaching moves, and why?** Illness script in step 2.
+
+**Links students may not expect:** An untreated thyroid problem can look like a statin side effect (21).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 14, 15, 24. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

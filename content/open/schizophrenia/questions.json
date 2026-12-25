@@ -176,7 +176,7 @@
      "role": "key",
      "rows": [
       18,
-      19
+      40
      ]
     },
     {
@@ -216,61 +216,7 @@
      "why": "This is an option when raised prolactin is the problem; here the problem is treatment resistance."
     }
    ],
-   "idea": "Clozapine is the gold standard for treatment-resistant schizophrenia, when at least two different antipsychotics have failed."
-  },
-  {
-   "id": "scz-sba-sorethroat",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "Treatment and recovery",
-   "stem": "A 36-year-old man started clozapine for schizophrenia five weeks ago. He has had a sore throat, mouth ulcers and a temperature of 38.7°C since yesterday. He has no chest pain, breathlessness or stiffness. His pulse is 96 and his bowels are working normally.",
-   "task": "Which test is most urgent?",
-   "options": [
-    {
-     "t": "Full blood count",
-     "role": "key",
-     "rows": [
-      21,
-      20
-     ]
-    },
-    {
-     "t": "Clozapine plasma level",
-     "role": "elsewhere",
-     "rows": [
-      21
-     ],
-     "why": "Agranulocytosis can appear even at very low clozapine levels, so a level would not rule it out."
-    },
-    {
-     "t": "Creatine kinase",
-     "role": "elsewhere",
-     "rows": [
-      31,
-      21
-     ],
-     "why": "This is raised in neuroleptic malignant syndrome, but he has no rigidity or confusion."
-    },
-    {
-     "t": "Fasting glucose",
-     "role": "elsewhere",
-     "rows": [
-      29,
-      21
-     ],
-     "why": "Clozapine can raise glucose, but that does not explain fever with mouth ulcers."
-    },
-    {
-     "t": "Serum prolactin",
-     "role": "elsewhere",
-     "rows": [
-      25,
-      21
-     ],
-     "why": "Antipsychotics can raise prolactin, but that does not explain fever with mouth ulcers."
-    }
-   ],
-   "idea": "Agranulocytosis can appear in the first few days or weeks of clozapine, so fever and a sore throat need an urgent blood count."
+   "idea": "Clozapine is the gold-standard medicine when schizophrenia resists treatment."
   },
   {
    "id": "scz-sba-prolactin",
@@ -292,37 +238,33 @@
      "t": "Serotonin",
      "role": "elsewhere",
      "rows": [
-      24,
       25
      ],
-     "why": "With antipsychotics such as clozapine, blocking this is linked to increased appetite and weight gain."
+     "why": "Prolactin rises when antipsychotics block dopamine, not serotonin."
     },
     {
-     "t": "Histamine H1",
+     "t": "Histamine",
      "role": "elsewhere",
      "rows": [
-      24,
       25
      ],
-     "why": "With antipsychotics such as clozapine, blocking this is linked to increased appetite and weight gain."
+     "why": "Histamine blockade does not explain a high prolactin. Dopamine blockade does."
     },
     {
-     "t": "Muscarinic M1",
+     "t": "Muscarinic",
      "role": "elsewhere",
      "rows": [
-      23,
       25
      ],
-     "why": "With clozapine, binding to this receptor is mainly associated with constipation."
+     "why": "Muscarinic blockade does not explain milky discharge with a high prolactin."
     },
     {
-     "t": "Alpha-1 adrenergic",
+     "t": "Adrenergic",
      "role": "elsewhere",
      "rows": [
-      24,
       25
      ],
-     "why": "With clozapine, blocking this is linked to low blood pressure on standing, sedation and dizziness."
+     "why": "This does not explain a high prolactin, which follows dopamine blockade."
     }
    ],
    "idea": "Dopamine blockade can lead to hyperprolactinaemia, which disrupts the hormones that regulate libido and reproductive function."
@@ -347,28 +289,26 @@
      "t": "Olanzapine",
      "role": "elsewhere",
      "rows": [
-      29,
       30
      ],
-     "why": "This has one of the greatest metabolic burdens, which matters with obesity and prediabetes."
+     "why": "Partial dopamine agonists such as aripiprazole have a lower metabolic risk, which matters with obesity and prediabetes."
     },
     {
      "t": "Clozapine",
      "role": "elsewhere",
      "rows": [
-      18,
-      29
+      18
      ],
-     "why": "This is for treatment-resistant illness and has one of the greatest metabolic burdens."
+     "why": "This is for schizophrenia that resists treatment. She has not tried an antipsychotic yet."
     },
     {
      "t": "Risperidone",
      "role": "elsewhere",
      "rows": [
       27,
-      26
+      25
      ],
-     "why": "This is strongly associated with raised prolactin, which can disturb periods and fertility."
+     "why": "This is strongly associated with raised prolactin, which can affect reproductive function."
     },
     {
      "t": "Haloperidol",
@@ -393,7 +333,6 @@
      "t": "Send him to hospital as an emergency",
      "role": "key",
      "rows": [
-      23,
       20
      ]
     },
@@ -401,40 +340,91 @@
      "t": "Start a laxative and review in a week",
      "role": "do not",
      "rows": [
-      20,
-      23
+      20
      ],
-     "why": "Constipation on clozapine can be life-threatening, and these signs suggest paralytic ileus already."
+     "why": "Constipation on clozapine can be life-threatening. With vomiting and absent bowel sounds, a week's wait is unsafe."
     },
     {
-     "t": "Treat the pain as a likely delusion",
+     "t": "Arrange an outpatient abdominal X-ray",
      "role": "do not",
      "rows": [
-      4,
-      23
+      20
      ],
-     "why": "Delusions occur in schizophrenia, but he has physical signs of paralytic ileus."
+     "why": "Constipation on clozapine can be life-threatening. He is vomiting with no bowel sounds, so waiting is unsafe."
     },
     {
      "t": "Check his white cell count at the clinic",
      "role": "elsewhere",
      "rows": [
       21,
-      23
+      20
      ],
-     "why": "This matters for fever or infection on clozapine; these signs point to paralytic ileus."
+     "why": "This matters for fever or infection on clozapine. His signs point to the bowel."
     },
     {
      "t": "Switch him to olanzapine and review",
      "role": "elsewhere",
      "rows": [
       28,
-      23
+      20
      ],
-     "why": "Switching can help when a medicine raises prolactin; it does not treat a bowel emergency."
+     "why": "Switching can help when a medicine raises prolactin. It does not treat a bowel emergency."
     }
    ],
-   "idea": "Clozapine can cause severe constipation and paralytic ileus, which can be life-threatening."
+   "idea": "Clozapine can cause serious and even life-threatening constipation."
+  },
+  {
+   "id": "scz-sba-nofever",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two kinds of symptom",
+   "stem": "A 34-year-old man with schizophrenia had his risperidone dose raised a week ago. Since yesterday he has been confused and very stiff in all four limbs. He is sweating, his pulse is 126 beats per minute and his blood pressure has ranged from 178/104 to 102/60 mmHg. His temperature is 37.2°C. He drinks no alcohol and takes no other medicines.",
+   "task": "Which diagnosis should be considered first?",
+   "options": [
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "key",
+     "rows": [
+      49,
+      50
+     ]
+    },
+    {
+     "t": "Antipsychotic-induced parkinsonism",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      50
+     ],
+     "why": "Antipsychotics often cause stiffness, but this alone does not explain confusion with swings in blood pressure."
+    },
+    {
+     "t": "Relapse of schizophrenia",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      50
+     ],
+     "why": "Muddled thinking can be a symptom of schizophrenia, but limb rigidity and unstable blood pressure are not explained by it."
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "He takes no medicine that raises serotonin. Risperidone blocks dopamine, and neuroleptic malignant syndrome may follow drugs that do."
+    },
+    {
+     "t": "Alcohol withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "He drinks no alcohol. Rigidity, confusion and unstable blood pressure on an antipsychotic fit neuroleptic malignant syndrome."
+    }
+   ],
+   "idea": "Neuroleptic malignant syndrome can occur without a high temperature. A normal temperature does not rule it out in someone taking an antipsychotic."
   }
  ]
 }

@@ -110,8 +110,8 @@
      "wt",
      "Weight and appetite?",
      "I've lost about 4 kg in two months without trying. I'm eating more than usual.",
-     "Losing weight while eating more suggests an overactive thyroid.",
-     "hyperthyroidism 19"
+     "Losing weight without trying can be a symptom of an overactive thyroid.",
+     "hyperthyroidism 6"
     ],
     [
      "heat",
@@ -163,15 +163,15 @@
      "str",
      "Stroke, clots or diabetes?",
      "No.",
-     "Diabetes or a past stroke raises her stroke risk, which helps decide on an anticoagulant.",
-     "apixaban 4"
+     "Diabetes raises the risk of stroke, and atrial fibrillation can cause one too.",
+     "stroke 12; atrial-fibrillation 16"
     ],
     [
      "bleed",
      "Ulcers or bleeding?",
      "A bleeding stomach ulcer in 2015. Nothing since.",
-     "She may be offered an anticoagulant, so past bleeding matters.",
-     "apixaban 9; atrial-fibrillation 8"
+     "She may be offered an anticoagulant. Bleeding is the main side effect of warfarin, for example, so ask about it first.",
+     "atrial-fibrillation 8; warfarin 7"
     ],
     [
      "fall",
@@ -192,8 +192,8 @@
      "otc",
      "Anything over the counter?",
      "Ibuprofen, 400 mg most days, for my knees.",
-     "Ibuprofen may not mix well with an anticoagulant.",
-     "warfarin 13; apixaban 19"
+     "Regular ibuprofen is a main cause of stomach ulcers, and it may not mix well with warfarin.",
+     "peptic-ulcer 3; warfarin 13"
     ],
     [
      "all",
@@ -266,13 +266,13 @@
    "Paroxysmal atrial fibrillation",
    "Fast, irregular, starts and stops on its own, high blood pressure",
    "Needs a heart tracing to prove it",
-   "atrial-fibrillation 3; atrial-fibrillation 5; atrial-fibrillation 13"
+   "atrial-fibrillation 2; atrial-fibrillation 5; atrial-fibrillation 13; atrial-fibrillation 15"
   ],
   [
    "Overactive thyroid as the cause",
-   "Weight loss with a good appetite, feeling hot, shaky hands",
+   "Weight loss, feeling hot, shaky hands, a fuller neck",
    "Needs a blood test to prove it",
-   "hyperthyroidism 19; hyperthyroidism 6; atrial-fibrillation 13"
+   "hyperthyroidism 6; hyperthyroidism 7; atrial-fibrillation 13"
   ],
   [
    "Anxiety",
@@ -286,12 +286,20 @@
    "Which tests would you do?",
    [
     [
+     "Examine her first: pulse, blood pressure, and signs of heart failure or an overactive thyroid. High blood pressure, heart failure and an overactive thyroid can all cause atrial fibrillation.",
+     "atrial-fibrillation 2; atrial-fibrillation 13; hyperthyroidism 6"
+    ],
+    [
      "An ECG to look at the rhythm. She may also need an echocardiogram, a chest X-ray and blood tests.",
      "atrial-fibrillation 7"
     ],
     [
      "Include thyroid function in the bloods.",
      "hyperthyroidism 7; atrial-fibrillation 13"
+    ],
+    [
+     "If her thyroid tests are normal, the weight loss still needs explaining. It can be a symptom of cancer, such as bowel or lung cancer.",
+     "colorectal-cancer 16; lung-cancer 12"
     ]
    ]
   ],
@@ -316,12 +324,12 @@
    "What matters before an anticoagulant?",
    [
     [
-     "Her past bleeding ulcer may make one unsuitable, and ibuprofen may not mix well with it.",
-     "apixaban 9; apixaban 19"
+     "Look at both risks. Atrial fibrillation can cause clots and a stroke, and the main side effect of an anticoagulant such as warfarin is bleeding.",
+     "atrial-fibrillation 16; warfarin 7"
     ],
     [
-     "Advise her to stop the ibuprofen now, because she has had a bleeding ulcer.",
-     "ibuprofen 14"
+     "Lower her bleeding risk. Advise her to stop the ibuprofen: regular use is a main cause of stomach ulcers, and it may not mix well with warfarin.",
+     "peptic-ulcer 3; peptic-ulcer 14; warfarin 13"
     ]
    ]
   ],

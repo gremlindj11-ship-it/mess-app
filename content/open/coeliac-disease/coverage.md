@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 29.**
-- Checklist items: 22. **With an agreed statement: 17.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 2.
+- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 27.**
+- Checklist items: 22. **With an agreed statement: 17.** Partly: 2. Written but not agreed: 1. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,7 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-coeliac-disease-diagnosis | 4 | 4 |
 | nhs-coeliac-disease-treatment | 4 | 3 |
 | nhs-coeliac-disease-causes | 1 | 1 |
-| pmc6647104 | 27 | 17 |
+| pmc6647104 | 27 | 15 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Complications | Malabsorption and bone disease | agreed | 4, 11, 20, 40 |
 | 13 | Complications | Long-term risks | agreed | 11, 36, 37, 38, 39 |
 | 14 | Prognosis | Response to treatment | agreed | 9, 34, 42 |
-| 15 | Confused with | Wheat allergy | written, not agreed | 30 |
+| 15 | Confused with | Wheat allergy | partly | 30 |
 | 16 | Confused with | Irritable bowel syndrome | partly | 3, 18, 35 |
 | 17 | Often missed | Symptoms outside the gut | agreed | 5, 19, 21 |
 | 18 | Often missed | Testing after gluten withdrawal | agreed | 7 |

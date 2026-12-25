@@ -7,50 +7,49 @@
    "id": "gout-sba-flare",
    "kind": "next step",
    "story_step": "Treatment and prevention",
-   "stem": "A 58-year-old man wakes with sudden severe pain in his right big toe. The joint is hot, swollen and red. He has no fever, feels otherwise well and can eat normally. He has had a similar episode before.",
+   "stem": "A 58-year-old man wakes with sudden severe pain in his right big toe. The joint is hot, swollen and red. He has no fever and feels otherwise well. He had a similar episode last year. He has type 2 diabetes with a high HbA1c. His kidney function is normal, he has never had an ulcer or heart disease, and he takes only metformin.",
    "task": "What is the most appropriate first treatment for this flare?",
    "options": [
     {
-     "t": "An NSAID such as ibuprofen",
+     "t": "Ibuprofen",
      "role": "key",
      "rows": [
-      8,
-      3
+      8
      ]
     },
     {
-     "t": "Steroid tablets straight away",
+     "t": "Prednisolone tablets",
      "role": "elsewhere",
      "rows": [
       8
      ],
-     "why": "Steroid tablets or an injection are offered if pain and swelling do not improve with an NSAID."
+     "why": "Steroids may be offered if pain and swelling do not improve with an NSAID."
     },
     {
-     "t": "Start uric acid-lowering medication alone",
+     "t": "Allopurinol alone",
      "role": "elsewhere",
      "rows": [
       9,
       8
      ],
-     "why": "Uric acid-lowering medication is for frequent attacks or high uric acid, not to treat a flare."
+     "why": "This lowers uric acid to prevent attacks; it does not treat this flare."
     },
     {
-     "t": "Wait until the pain settles before treating",
-     "role": "do not",
-     "rows": [
-      13
-     ],
-     "why": "Treatment should be sought immediately as a flare starts."
-    },
-    {
-     "t": "Avoid sugary snacks alone",
+     "t": "Codeine",
      "role": "elsewhere",
      "rows": [
-      14,
       8
      ],
-     "why": "Healthy choices may reduce later attacks, but the flare itself is treated with an NSAID."
+     "why": "Flares are usually treated with an NSAID."
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      5
+     ],
+     "why": "This treats infection; he has no fever and feels well, with a similar attack before."
     }
    ],
    "idea": "Gout flares are usually treated with an NSAID such as ibuprofen; steroid tablets or an injection may be offered if pain and swelling do not improve."

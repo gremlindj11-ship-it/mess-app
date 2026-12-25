@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 25. **Agreed by two: 8.**
-- Checklist items: 19. **With an agreed statement: 6.** Partly: 2. Written but not agreed: 10. Nothing found in the sources: 1.
+- Statements written: 29. Checked by at least one checker: 26. **Agreed by two: 11.**
+- Checklist items: 19. **With an agreed statement: 8.** Partly: 3. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-sjogrens-syndrome | 7 | 4 |
-| pmc10851604 | 3 | 1 |
-| pmc12013823 | 17 | 3 |
+| nhs-sjogrens-syndrome | 7 | 5 |
+| pmc10851604 | 4 | 2 |
+| pmc12013823 | 18 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Autoimmune attack on tear and saliva glands | partly | 2, 3 |
-| 2 | Pathophysiology | Overactive B cells and autoantibodies | written, not agreed | 4 |
-| 3 | Risk factors | Sex, genes and infection | written, not agreed | 5 |
+| 2 | Pathophysiology | Overactive B cells and autoantibodies | agreed | 4 |
+| 3 | Risk factors | Sex, genes and infection | agreed | 5 |
 | 4 | Presentation | Dry eyes and dry mouth | agreed | 6 |
 | 5 | Presentation | Fatigue, joint pain and swollen glands | agreed | 7, 8 |
-| 6 | Presentation | Lung, nerve, skin and kidney disease | written, not agreed | 9, 10 |
-| 7 | Investigations | Anti-Ro and other antibodies | written, not agreed | 11, 12, 13 |
+| 6 | Presentation | Lung, nerve, skin and kidney disease | partly | 9, 10, 29 |
+| 7 | Investigations | Anti-Ro and other antibodies | written, not agreed | 11, 12, 13, 30 |
 | 8 | Investigations | Salivary gland ultrasound and lip biopsy | written, not agreed | 14, 15 |
 | 9 | Management | Eye drops and saliva substitutes | written, not agreed | 17, 18 |
 | 10 | Management | Pilocarpine | written, not agreed | 19 |

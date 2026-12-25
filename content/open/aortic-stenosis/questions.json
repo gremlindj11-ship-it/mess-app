@@ -675,6 +675,161 @@
     }
    ],
    "idea": "In rheumatic aortic valve disease, surgical valve replacement is still the first choice: less calcification, younger patients and limited evidence for TAVR."
+  },
+  {
+   "id": "as-sba-bridge",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the procedures differ",
+   "stem": "An 82-year-old man with severe aortic stenosis is in intensive care with pulmonary oedema and low blood pressure. He is on noradrenaline and has acute kidney and liver failure. The heart team would consider valve replacement if his organs recover.",
+   "task": "Which procedure is the most appropriate now?",
+   "options": [
+    {
+     "t": "Balloon aortic valvuloplasty",
+     "role": "key",
+     "rows": [
+      65,
+      66
+     ]
+    },
+    {
+     "t": "Native aortic valve repair",
+     "role": "elsewhere",
+     "rows": [
+      68
+     ],
+     "why": "Native valve repair has largely fallen out of favour because its durability is limited."
+    },
+    {
+     "t": "Surgical valve replacement",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      66
+     ],
+     "why": "This is open-heart surgery, and he is too unwell for a replacement now."
+    },
+    {
+     "t": "Transcatheter valve replacement",
+     "role": "elsewhere",
+     "rows": [
+      57,
+      66
+     ],
+     "why": "This is the plan once he recovers. Valvuloplasty can act as a bridge until then."
+    },
+    {
+     "t": "Diagnostic cardiac catheterisation",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This measures pressure in rare cases where Doppler measurements disagree. It does not open the valve."
+    }
+   ],
+   "idea": "Balloon valvuloplasty does not last, because the valve can narrow again. It is a bridge to replacement for high-risk patients who need urgent help."
+  },
+  {
+   "id": "as-sba-tissue-valve",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the procedures differ",
+   "stem": "A 52-year-old woman needs surgical replacement of a severely narrowed aortic valve. She works with heavy machinery and does not want to take an anticoagulant for life, so she chooses a bioprosthetic valve over a mechanical one.",
+   "task": "What is the main drawback of the valve she has chosen?",
+   "options": [
+    {
+     "t": "It often calcifies as the years pass",
+     "role": "key",
+     "rows": [
+      56
+     ]
+    },
+    {
+     "t": "It has a high risk of thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      63
+     ],
+     "why": "Thrombosis is the main risk of mechanical valves, which is why they need lifelong anticoagulants."
+    },
+    {
+     "t": "It does not improve survival",
+     "role": "do not",
+     "rows": [
+      56
+     ],
+     "why": "Surgical valve replacement improves both symptoms and survival."
+    },
+    {
+     "t": "It only works as a short-term bridge",
+     "role": "elsewhere",
+     "rows": [
+      66
+     ],
+     "why": "That describes balloon valvuloplasty, after which the native valve can narrow again."
+    },
+    {
+     "t": "It brings on acquired von Willebrand syndrome",
+     "role": "elsewhere",
+     "rows": [
+      73
+     ],
+     "why": "This comes from turbulent flow through the narrowed valve, and is often relieved by replacing it."
+    }
+   ],
+   "idea": "Mechanical valves need lifelong anticoagulants. Bioprosthetic valves often calcify over time, so how long they last is the problem."
+  },
+  {
+   "id": "as-sba-angina",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What pressure overload does",
+   "stem": "A 73-year-old man has chest tightness on climbing stairs. He has an ejection systolic murmur and severe aortic stenosis on echocardiography. His left ventricular wall measures 16 mm and contracts well. Coronary angiography is normal.",
+   "task": "What best explains his chest pain?",
+   "options": [
+    {
+     "t": "Muscle growth without a matching capillary supply",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Falling contractile function of the left ventricle",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Contraction declines later, once wall stress outstrips the compensation. His ventricle still contracts well."
+    },
+    {
+     "t": "Turbulent flow breaking down von Willebrand factor",
+     "role": "elsewhere",
+     "rows": [
+      73
+     ],
+     "why": "This causes bleeding, not chest pain."
+    },
+    {
+     "t": "Thrombosis on the leaflets of the calcified valve",
+     "role": "elsewhere",
+     "rows": [
+      56
+     ],
+     "why": "Thrombosis is a risk of mechanical valves after replacement, and he still has his own valve."
+    },
+    {
+     "t": "Conduction tissue damaged by the valve",
+     "role": "elsewhere",
+     "rows": [
+      71
+     ],
+     "why": "Conduction problems can follow valve deployment in a transcatheter replacement, which he has not had."
+    }
+   ],
+   "idea": "Pressure overload thickens the left ventricle. The muscle needs more oxygen, but its capillary network does not grow to match."
   }
  ]
 }

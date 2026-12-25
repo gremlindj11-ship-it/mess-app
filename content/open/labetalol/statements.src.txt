@@ -2,7 +2,7 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc9962022, pmc10722273, pmc10517705, pmc11881908, pmc13634295, nhs-beta-blockers, pmc11665365, pmc7825668, gov-ace-arb-pregnancy.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1p | mechanism | always | core | pmc9962022 | b131.s2 | Labetalol | is | a combined alpha- and beta-adrenoceptor-blocking agent with more potency on the beta receptor.
+1p | mechanism | always | core | pmc9962022 | b130.s2+b131.s2 | Labetalol, an antihypertensive medication, | is | a combined alpha- and beta-adrenoceptor-blocking agent with more potency on the beta receptor.
 1p,14 | mechanism | always | core | pmc10722273 | b76.s2+b76.s4 | Vasodilating beta blockers, such as labetalol and carvedilol, | reduce blood pressure while | decreasing peripheral vascular resistance, thereby boosting peripheral blood flow, which could lead to better tolerability and metabolic profiles; older beta blockers, such as propranolol and atenolol, lower blood pressure by reducing cardiac output, while peripheral vascular resistance is either maintained or elevated.
 1p | mechanism | always | extension | pmc9962022 | b131.s3 | Labetalol | has | a minimal effect on heart rate and cardiac output.
 2p | indications | always | core | pmc10517705 | b54.s2 | Labetalol | is regarded as | the recommended beta blocker of choice for high blood pressure in pregnancy.
@@ -23,3 +23,12 @@
 13 | management | should | core | pmc11881908 | b63.s2-s3 | A pregnant woman whose antihypertensive is not tolerated or does not work | should be offered | a first-line medicine from a different class, for example nifedipine instead of labetalol.
 11p | interactions | may | core | nhs-beta-blockers | b38+b39+b40+b41+b42 | Alcohol, NSAIDs, other medicines for high blood pressure and some heart rhythm medicines | may cause problems with | beta blockers.
 15 | cautions | should | core | gov-ace-arb-pregnancy | b22 | When pregnancy is diagnosed, an ACE inhibitor or ARB | should be stopped | as soon as possible and, if appropriate, alternative treatment should be started.
+# New sources for facts that rested on Cureus (Sofia, 24 Dec 2026: "Phase it out"). Writer: Claude (skills chat). Unchecked.
+6,8p,11p | cautions | may | core | pmc11856498 | b16.s1 | Beta blockers | can | cause complete heart block, as can digoxin-type drugs, calcium channel blockers and amiodarone.
+9p | side effects | some | core | pmc11881908 | b90.s5 | Beta blockers, including labetalol, taken in late pregnancy | may | cause low blood sugar and a slow heart rate in the newborn.
+# 25 Dec 2026: from newly saved papers, to replace lines that rest on Cureus. Writer: Claude (BUILD chat). Unchecked.
+16 | cautions | may | core | pmc9368631 | b1.s9 | Exposure to beta blockers before birth | has been linked in a meta-analysis to | a probable risk of hypoglycaemia and a possible risk of bradycardia in newborn babies.
+# Writer: Claude (gaps chat, 25 Dec 2026). Unchecked. Add to the end of the topic.
+10;16 | cautions | may | core | pmc9368631 | b2.s6 | Some beta blockers have been found in breast milk, which | may lead to | negative effects in the newborn baby.
+10 | cautions | usually | core | pmc9368631 | b2.s8 | Labetalol and propranolol pass into breast milk in low concentrations, while atenolol | reaches | a relatively higher concentration.
+10;14 | cautions | may | core | nhs-atenolol-questions | b57+b58.s2 | Taking atenolol while breastfeeding | may cause | side effects in the baby, so a doctor may recommend a different beta blocker.

@@ -5,57 +5,54 @@
  "questions": [
   {
    "id": "t1d-sba-emergency",
-   "kind": "safety",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is an emergency",
-   "stem": "The father of an 8-year-old boy phones for advice. For ten days the boy has been drinking constantly, wetting the bed and losing weight. Since this morning he has vomited twice, is sleepy and is breathing fast and deeply.",
-   "task": "What should the father be told to do?",
+   "story_step": "Toilet, thirsty, tired, thinner",
+   "stem": "A 9-year-old girl has had two weeks of thirst, bed-wetting and weight loss. She is alert, is not vomiting and is breathing normally. Her finger-prick glucose at the GP surgery is 19 mmol/L.",
+   "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Get emergency hospital care now",
+     "t": "Same-day hospital assessment",
      "role": "key",
      "rows": [
-      25
+      6
      ]
     },
     {
-     "t": "Ask for an urgent GP appointment",
+     "t": "Fasting glucose tomorrow",
      "role": "elsewhere",
      "rows": [
-      24,
-      25
+      6
      ],
-     "why": "This suits suspected type 1 diabetes without warning signs; vomiting, sleepiness and deep breathing need 999 or A&E."
+     "why": "Suspected type 1 diabetes with a high finger-prick result needs hospital review, usually the same day."
     },
     {
-     "t": "Bring a urine sample next week",
+     "t": "HbA1c and review next week",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Waiting is not safe; she needs hospital review, usually the same day."
+    },
+    {
+     "t": "Metformin and a clinic referral",
      "role": "elsewhere",
      "rows": [
       6,
-      25
+      26
      ],
-     "why": "A GP may test urine when diabetes is suspected, but these signs could be ketoacidosis."
+     "why": "The main treatment for type 1 diabetes is insulin, and she needs same-day review."
     },
     {
-     "t": "Book a diabetes education course",
+     "t": "Autoantibodies, then review",
      "role": "elsewhere",
      "rows": [
-      28,
-      25
+      6
      ],
-     "why": "Courses are part of the care plan after diagnosis."
-    },
-    {
-     "t": "Ask for an insulin pump assessment",
-     "role": "elsewhere",
-     "rows": [
-      29,
-      25
-     ],
-     "why": "A pump is one way to take insulin once diabetes is diagnosed; it is not the response to this emergency."
+     "why": "Further tests are arranged by the hospital; they should not delay review."
     }
    ],
-   "idea": "Thirst and peeing more with vomiting, sleepiness or fast, deep breathing could be ketoacidosis and needs 999 or A&E."
+   "idea": "When tests suggest type 1 diabetes, hospital specialist review and treatment are needed, usually the same day."
   },
   {
    "id": "t1d-sba-antibodies",
@@ -117,7 +114,7 @@
    "id": "t1d-sba-cpeptide",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Insulin for life",
+   "story_step": "Replace the insulin",
    "stem": "A 47-year-old man was diagnosed with type 1 diabetes 14 years ago. His insulin doses are small, his glucose readings are in range and he has never had ketoacidosis. He asks whether he could stop insulin.",
    "task": "What should be done before stopping insulin is considered?",
    "options": [
@@ -278,8 +275,8 @@
    "id": "t1d-sba-pump",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Insulin for life",
-   "stem": "A 26-year-old woman with type 1 diabetes injects insulin several times a day and counts carbohydrates carefully. She still has frequent hypos, and her glucose swings widely between them.",
+   "story_step": "Replace the insulin",
+   "stem": "A 26-year-old woman with type 1 diabetes injects insulin several times a day, counts carbohydrates carefully and checks her glucose often. She still has frequent hypos, and her glucose swings widely between them.",
    "task": "Which change is most likely to reduce her hypos?",
    "options": [
     {
@@ -290,40 +287,40 @@
      ]
     },
     {
-     "t": "Raise every insulin dose",
-     "role": "do not",
+     "t": "Change to twice-daily mixed insulin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "A pump can reduce hypos compared with insulin injections."
+    },
+    {
+     "t": "Add metformin to her insulin",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "A pump, not metformin, can reduce hypos compared with injections."
+    },
+    {
+     "t": "Aim for a lower glucose range",
+     "role": "elsewhere",
      "rows": [
       8,
       29
      ],
-     "why": "Too much insulin causes hypoglycaemia."
+     "why": "Too much insulin causes hypos."
     },
     {
-     "t": "Stop insulin on good days",
-     "role": "do not",
-     "rows": [
-      26,
-      23
-     ],
-     "why": "Insulin is the main treatment, and C-peptide should always be tested before considering stopping it."
-    },
-    {
-     "t": "Check glucose less often",
-     "role": "do not",
-     "rows": [
-      27,
-      29
-     ],
-     "why": "Regular checks guide insulin adjustment and help keep glucose in range."
-    },
-    {
-     "t": "Stop carbohydrate counting",
-     "role": "do not",
+     "t": "Take basal insulin alone",
+     "role": "elsewhere",
      "rows": [
       28,
       29
      ],
-     "why": "Counting carbohydrates matches the insulin dose to food and drink."
+     "why": "Insulin needs to be matched to food, and a pump can reduce hypos."
     }
    ],
    "idea": "An insulin pump can reduce hypos and improve blood glucose compared with injections."

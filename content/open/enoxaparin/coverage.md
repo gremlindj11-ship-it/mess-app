@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 22. **Agreed by two: 9.**
+- Statements written: 24. Checked by at least one checker: 21. **Agreed by two: 9.**
 - Checklist items: 15. **With an agreed statement: 3.** Partly: 4. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12133558 | 11 | 5 |
 | pmc12609676 | 4 | 1 |
-| nhs-dvt-pregnancy | 1 | 0 |
+| nhs-dvt-pregnancy | 2 | 0 |
 | pmc7916628 | 4 | 2 |
 | nhs-anticoagulants | 2 | 0 |
 | pmc10196933 | 1 | 1 |
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Mechanism | Antithrombin and factor Xa | written, not agreed | 2 |
 | 2 | Mechanism | Clearance by the kidneys | written, not agreed | 6 |
 | 3 | Uses | Preventing and treating venous thromboembolism | partly | 3 |
-| 4 | Uses | Pregnancy and after birth | partly | 11, 12, 13, 14, 15 |
+| 4 | Uses | Pregnancy and after birth | partly | 11, 12, 13, 14, 15, 25 |
 | 5 | Side effects | Bleeding | written, not agreed | 7, 22 |
 | 6 | Side effects | Heparin-induced thrombocytopenia | partly | 16, 18, 19, 20 |
 | 7 | Side effects | Bone loss with long-term use | agreed | 21 |

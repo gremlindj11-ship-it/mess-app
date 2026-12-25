@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 13.**
+- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 17.**
 - Checklist items: 18. **With an agreed statement: 1.** Partly: 10. Written but not agreed: 5. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9253417 | 1 | 0 |
-| pmc6490003 | 11 | 0 |
+| pmc6490003 | 11 | 3 |
 | nhs-penile-cancer-causes | 5 | 4 |
-| nhs-penile-cancer-symptoms | 5 | 3 |
+| nhs-penile-cancer-symptoms | 6 | 4 |
 | nhs-penile-cancer-tests | 2 | 2 |
 | nhs-penile-cancer-treatment | 6 | 4 |
 
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | The HPV route and the lichen sclerosus route | partly | 3, 4, 5, 6 |
 | 3 | Pathophysiology | How it spreads | written, not agreed | 7 |
 | 4 | Risk factors | Age, smoking, phimosis, PUVA and immune system | partly | 8, 9 |
-| 5 | Presentation | Site and main symptoms | partly | 10, 11, 12 |
+| 5 | Presentation | Site and main symptoms | partly | 10, 11, 12, 32 |
 | 6 | Presentation | Symptoms of spread | agreed | 13 |
 | 7 | Investigations | Biopsy | partly | 14, 15 |
 | 8 | Investigations | Swollen groin nodes | written, not agreed | 16, 17 |

@@ -2,25 +2,25 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 36.**
-- Checklist items: 24. **With an agreed statement: 7.** Partly: 13. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 55. Checked by at least one checker: 54. **Agreed by two: 42.**
+- Checklist items: 24. **With an agreed statement: 8.** Partly: 13. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13415029 | 18 | 12 |
-| pmc12495454 | 2 | 0 |
+| pmc13415029 | 18 | 14 |
+| pmc12495454 | 2 | 1 |
 | pmc9139759 | 5 | 3 |
 | nhs-breast-cancer-in-women-causes | 5 | 3 |
-| nhs-breast-cancer-in-women-symptoms | 5 | 4 |
+| nhs-breast-cancer-in-women-symptoms | 5 | 5 |
 | nhs-breast-lump | 1 | 1 |
 | nhs-breast-screening | 1 | 1 |
 | nhs-breast-cancer-in-women-tests-and-next-steps | 2 | 2 |
 | nhs-breast-cancer-in-women-treatment | 4 | 3 |
 | pmc8399130 | 7 | 6 |
 | pmc8156889 | 2 | 1 |
-| nhs-hrt-benefits-risks | 1 | 0 |
+| nhs-hrt-benefits-risks | 1 | 1 |
 | pmc7944494 | 1 | 0 |
-| pmc13843122 | 1 | 0 |
+| pmc13843122 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Often missed | Skin and nipple changes without a lump | agreed | 18 |
 | 11 | Often missed | Lobular cancer and its unusual spread | written, not agreed | 5, 6 |
 | 12 | Confused with | Benign causes of a breast lump | agreed | 21 |
-| 13 | Confused with | Breast pain on its own | written, not agreed | 20 |
+| 13 | Confused with | Breast pain on its own | agreed | 20 |
 | 14 | Investigations | Screening with mammography | agreed | 24, 25 |
 | 15 | Investigations | Triple assessment | partly | 26, 27, 28, 29, 52, 54, 55 |
 | 16 | Investigations | Receptor status and staging | partly | 30, 33, 34 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 31.**
+- Statements written: 47. Checked by at least one checker: 46. **Agreed by two: 30.**
 - Checklist items: 28. **With an agreed statement: 3.** Partly: 20. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-non-hodgkin-lymphoma-tests | 1 | 1 |
 | nhs-non-hodgkin-lymphoma-treatment | 2 | 1 |
 | pmc12994129 | 1 | 0 |
-| pmc11728391 | 4 | 4 |
+| pmc11728391 | 5 | 3 |
 | pmc10453099 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -40,7 +40,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Management | Fast-growing non-Hodgkin lymphoma | written, not agreed | 33, 34 |
 | 16 | Management | Slow-growing non-Hodgkin lymphoma | partly | 32, 35 |
 | 17 | Management | Relapse | partly | 36 |
-| 18 | Complications | Tumour lysis syndrome | partly | 37, 38, 40 |
+| 18 | Complications | Tumour lysis syndrome | partly | 37, 38, 40, 48 |
 | 19 | Complications | Superior vena cava obstruction | partly | 41 |
 | 20 | Complications | Late effects of treatment | partly | 42 |
 | 21 | Prognosis | Outlook | partly | 43 |

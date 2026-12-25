@@ -435,19 +435,17 @@
      "t": "Intravenous beta-blocker",
      "role": "elsewhere",
      "rows": [
-      35,
       26
      ],
-     "why": "This can be used for acute rate control, but high doses are usually needed. She is unstable because of the rapid rate."
+     "why": "She is unstable because of the rapid rate. Synchronised cardioversion is the preferred treatment when that happens."
     },
     {
      "t": "Transoesophageal echocardiography",
      "role": "elsewhere",
      "rows": [
-      25,
       26
      ],
-     "why": "This excludes left atrial thrombus before planned cardioversion of a longer-lasting episode. Three hours of flutter with shock should not wait for it."
+     "why": "She is in shock from the rapid rate, so cardioversion is preferred. Scanning the heart first would delay it."
     },
     {
      "t": "Urgent radiofrequency ablation",
@@ -480,10 +478,10 @@
      "t": "A second class IC antiarrhythmic drug",
      "role": "do not",
      "rows": [
-      28,
-      29
+      29,
+      30
      ],
-     "why": "Propafenone also promotes typical flutter and one-to-one conduction, so this would add to the risk."
+     "why": "Class IC drugs are what allow flutter to conduct one-to-one. A second one adds to that risk and does not block the atrioventricular node."
     },
     {
      "t": "A direct oral anticoagulant drug",
@@ -498,8 +496,7 @@
      "t": "A higher maintenance dose of flecainide",
      "role": "do not",
      "rows": [
-      29,
-      28
+      29
      ],
      "why": "Flecainide slows atrial conduction and is what allowed organised flutter with one-to-one conduction."
     },
@@ -608,7 +605,7 @@
      "role": "elsewhere",
      "rows": [
       29,
-      28
+      31
      ],
      "why": "Flecainide slows atrial conduction, which can promote typical flutter and one-to-one conduction."
     },
@@ -663,7 +660,7 @@
      "role": "elsewhere",
      "rows": [
       29,
-      28
+      32
      ],
      "why": "Flecainide can promote typical flutter and one-to-one conduction, and leaves the trigger untreated."
     },
@@ -678,6 +675,69 @@
     }
    ],
    "idea": "Flutter triggered by a reversible condition such as hyperthyroidism is an exception to considering ablation after the first symptomatic episode."
+  },
+  {
+   "id": "atri-ecg-variable-block",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 65-year-old man has been tired and aware of his heartbeat for a week. His pulse is irregular. His blood pressure is 134/82. This is his ECG.",
+   "task": "What best explains his irregular pulse?",
+   "options": [
+    {
+     "t": "Atrial flutter with changing AV block",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Atrial flutter with one-to-one conduction",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "One-to-one conduction can greatly speed up the ventricles. Here there are several flutter waves for each QRS complex."
+    },
+    {
+     "t": "Atrial flutter that keeps changing direction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      22
+     ],
+     "why": "The direction of the circuit defines the type of typical flutter. The irregular rate comes from different degrees of AV block."
+    },
+    {
+     "t": "Atrial fibrillation replacing the flutter",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "Many people with flutter develop fibrillation later. This ECG still shows uniform flutter waves."
+    },
+    {
+     "t": "A pause in the flutter between heartbeats",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "The uniform flutter waves carry on between the QRS complexes. It is conduction to the ventricles that varies."
+    }
+   ],
+   "idea": "The ECG diagnosis of atrial flutter should be based on atrial rather than ventricular activity, because different degrees of atrioventricular block can produce irregular ventricular rates.",
+   "image": {
+    "file": "ecg/atrial-flutter-variable-block.png",
+    "record": "PTB-XL 1773",
+    "label": "AFLT",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Lead II shows uniform saw-tooth flutter waves that carry on throughout. Narrow QRS complexes come irregularly, with several flutter waves for each one, at about 55 a minute.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 65-year-old man has been tired and aware of his heartbeat for a week. His pulse is irregular. His blood pressure is 134/82. This is his ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Lead II shows uniform saw-tooth flutter waves that carry on throughout. Narrow QRS complexes come irregularly, with several flutter waves for each one, at about 55 a minute."
   }
  ]
 }

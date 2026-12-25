@@ -167,14 +167,13 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "What it feels like",
-   "stem": "A 58-year-old man has two days of right upper quadrant pain. He is mildly jaundiced and haemodynamically stable. Bilirubin is 52 µmol/L and alkaline phosphatase is raised. Ultrasound shows an inflamed gallbladder with stones and a dilated common bile duct, but no stone is seen in the duct.",
+   "stem": "A 58-year-old man has two days of right upper quadrant pain. He is mildly jaundiced and haemodynamically stable. Bilirubin is 52 µmol/L and alkaline phosphatase is raised. Ultrasound shows an inflamed gallbladder with stones and a dilated common bile duct, but no stone is seen in the duct. The surgeon judges his risk of a duct stone to be moderate.",
    "task": "What is the most appropriate next investigation?",
    "options": [
     {
      "t": "Magnetic resonance cholangiopancreatography",
      "role": "key",
      "rows": [
-      28,
       27,
       26
      ]
@@ -183,9 +182,9 @@
      "t": "Endoscopic retrograde cholangiopancreatography",
      "role": "elsewhere",
      "rows": [
-      28
+      27
      ],
-     "why": "Going straight to this is for duct stones already seen on ultrasound; a less invasive test first avoids its complications."
+     "why": "For people at moderate risk of a duct stone, a scan of the duct is recommended first."
     },
     {
      "t": "Repeat liver function tests in one week",
@@ -204,16 +203,15 @@
      "why": "CT is the technique of choice for emphysematous cholecystitis; the question here is whether there is a duct stone."
     },
     {
-     "t": "No further test before cholecystectomy",
+     "t": "No further imaging of the bile duct",
      "role": "do not",
      "rows": [
-      27,
-      28
+      27
      ],
-     "why": "With a dilated duct and raised bilirubin, second-level tests for duct stones are recommended."
+     "why": "At moderate risk of a duct stone, further imaging of the duct is recommended before or during surgery."
     }
    ],
-   "idea": "In acute cholecystitis with a dilated duct and raised bilirubin but no duct stone seen, MRCP or endoscopic ultrasound should come before ERCP."
+   "idea": "In acute cholecystitis with a moderate risk of a common bile duct stone, MRCP or endoscopic ultrasound is recommended before surgery."
   },
   {
    "id": "chole-sba-icu",
@@ -253,7 +251,7 @@
      "role": "elsewhere",
      "rows": [
       9,
-      29
+      14
      ],
      "why": "This is a complication of cholecystitis and can let a stone reach the bowel; it does not start the inflammation."
     },
@@ -297,16 +295,15 @@
      "t": "Endoscopic retrograde cholangiopancreatography",
      "role": "elsewhere",
      "rows": [
-      28
+      24
      ],
-     "why": "This is for common bile duct stones; his duct is normal and the infection is in the gallbladder."
+     "why": "His bile duct is normal and the infection is in the gallbladder, so the gallbladder is what needs draining."
     },
     {
      "t": "Laparoscopic cholecystectomy in six weeks",
      "role": "elsewhere",
      "rows": [
-      24,
-      22
+      24
      ],
      "why": "Surgery later does not deal with sepsis now; drainage should be performed when cholecystectomy is contraindicated."
     },
@@ -359,19 +356,17 @@
      "t": "Repeat abdominal ultrasound the next day",
      "role": "elsewhere",
      "rows": [
-      18,
       19
      ],
-     "why": "Ultrasound is the usual first test, but suspected complications call for second-level imaging."
+     "why": "Ultrasound has already been hard to interpret. CT is the technique of choice because it can detect minute gas bubbles."
     },
     {
      "t": "Endoscopic retrograde cholangiopancreatography",
      "role": "elsewhere",
      "rows": [
-      28,
       19
      ],
-     "why": "This is for duct stones seen on ultrasound, not for finding gas in the gallbladder wall."
+     "why": "This examines the bile duct. CT is the technique of choice for finding gas in the gallbladder wall."
     }
    ],
    "idea": "CT is the technique of choice for diagnosing emphysematous cholecystitis because it can detect minute gas bubbles."
@@ -429,6 +424,60 @@
     }
    ],
    "idea": "In gallstone ileus, a large gallstone passes through a fistula and impacts in the terminal ileum, obstructing the bowel."
+  },
+  {
+   "id": "chole-sba-mirizzi",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A 57-year-old woman has three days of right upper quadrant pain, fever and jaundice with dark urine. Ultrasound shows an inflamed gallbladder with a 2 cm stone fixed in its neck. The bile ducts inside the liver are dilated. MRCP shows the common hepatic duct squeezed from outside next to the stone, and a normal common bile duct below with no stones.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Mirizzi syndrome",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Common bile duct stone",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      30
+     ],
+     "why": "Jaundice with cholecystitis may suggest this, but MRCP shows a normal common bile duct with no stones."
+    },
+    {
+     "t": "Emphysematous cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      30
+     ],
+     "why": "This is marked by gas in the gallbladder lumen or wall, which the scans do not show."
+    },
+    {
+     "t": "Acalculous cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      30
+     ],
+     "why": "This is gallbladder inflammation without stones, and she has a large one."
+    },
+    {
+     "t": "Gallbladder perforation",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      30
+     ],
+     "why": "This is a possible complication of cholecystitis, but it does not explain a duct pressed on by a stone."
+    }
+   ],
+   "idea": "In Mirizzi syndrome, a stone impacted in the cystic duct or gallbladder neck presses on the common hepatic duct from outside and causes cholestasis."
   }
  ]
 }

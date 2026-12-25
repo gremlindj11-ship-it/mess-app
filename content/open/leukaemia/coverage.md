@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 47. Checked by at least one checker: 44. **Agreed by two: 22.**
-- Checklist items: 28. **With an agreed statement: 3.** Partly: 13. Written but not agreed: 12. Nothing found in the sources: 0.
+- Statements written: 47. Checked by at least one checker: 44. **Agreed by two: 26.**
+- Checklist items: 28. **With an agreed statement: 3.** Partly: 16. Written but not agreed: 9. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-acute-lymphoblastic-leukaemia-what | 1 | 1 |
-| pmc9498246 | 16 | 10 |
+| pmc9498246 | 16 | 11 |
 | pmc10818903 | 2 | 2 |
 | pmc10341256 | 4 | 1 |
 | pmc11728391 | 3 | 0 |
-| nhs-acute-lymphoblastic-leukaemia-causes | 2 | 0 |
-| nhs-acute-myeloid-leukaemia-causes | 1 | 0 |
+| nhs-acute-lymphoblastic-leukaemia-causes | 2 | 1 |
+| nhs-acute-myeloid-leukaemia-causes | 1 | 1 |
 | nhs-chronic-lymphocytic-leukaemia-causes | 1 | 0 |
 | nhs-acute-lymphoblastic-leukaemia-symptoms | 3 | 1 |
-| nhs-chronic-myeloid-leukaemia-symptoms | 2 | 0 |
+| nhs-chronic-myeloid-leukaemia-symptoms | 2 | 1 |
 | nhs-acute-lymphoblastic-leukaemia-tests | 1 | 1 |
 | nhs-chronic-lymphocytic-leukaemia-tests | 1 | 1 |
 | nhs-chronic-myeloid-leukaemia-tests | 1 | 0 |
@@ -36,17 +36,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Pathophysiology | The Philadelphia chromosome in chronic myeloid leukaemia | written, not agreed | 5, 6, 7 |
 | 4 | Pathophysiology | The abnormal cell in chronic lymphocytic leukaemia | agreed | 4 |
 | 5 | Pathophysiology | Acute promyelocytic leukaemia and clotting | written, not agreed | 8, 9 |
-| 6 | Risk factors | Acute leukaemias | written, not agreed | 10, 11, 12, 13 |
+| 6 | Risk factors | Acute leukaemias | partly | 10, 11, 12, 13 |
 | 7 | Risk factors | Chronic leukaemias | written, not agreed | 14 |
 | 8 | Presentation | Acute lymphoblastic leukaemia | partly | 15 |
 | 9 | Presentation | Acute myeloid leukaemia | partly | 16, 17, 18 |
 | 10 | Presentation | Chronic lymphocytic leukaemia | partly | 19 |
-| 11 | Presentation | Chronic myeloid leukaemia | written, not agreed | 20 |
+| 11 | Presentation | Chronic myeloid leukaemia | partly | 20 |
 | 12 | Investigations | Blood count and who needs urgent review | partly | 22, 23, 24 |
 | 13 | Investigations | Bone marrow and flow cytometry in acute leukaemia | partly | 25, 26, 27, 28, 29 |
 | 14 | Investigations | Tests in chronic leukaemia | partly | 30, 31 |
 | 15 | Management | Acute lymphoblastic leukaemia | written, not agreed | 32 |
-| 16 | Management | Acute myeloid leukaemia | written, not agreed | 33, 34 |
+| 16 | Management | Acute myeloid leukaemia | partly | 33, 34 |
 | 17 | Management | Chronic lymphocytic leukaemia | partly | 36, 37 |
 | 18 | Management | Chronic myeloid leukaemia | partly | 38 |
 | 19 | Complications | Leukostasis | partly | 39, 40 |

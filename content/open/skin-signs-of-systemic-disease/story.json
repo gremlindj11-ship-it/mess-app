@@ -1,0 +1,220 @@
+{
+  "topic": "Skin signs of systemic disease",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers skin signs linked to bowel disease, cancer, diabetes and thyroid disease, and what sets off erythema multiforme.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "A skin sign can be the first clue to a disease somewhere else. Knowing which sign points to the gut, to cancer or to a hormone problem tells you what to ask next.",
+  "idea_rows": [
+    5,
+    6,
+    8,
+    12
+  ],
+  "predict": {
+    "q": "Dark, velvety plaques appear suddenly and widely on the neck and skin folds, with skin tags. What should this make you think of?",
+    "opts": [
+      "Simple weight gain only",
+      "An infection of the skin folds",
+      "An underlying cancer"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Acanthosis nigricans from an underlying cancer usually comes on suddenly and widely, commonly with skin tags.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "Which skin signs should make you think of cancer, and why?",
+    "check": [
+      "Acanthosis nigricans that comes on suddenly and widely usually fits an underlying cancer",
+      "Dermatomyositis has a strong link with cancer",
+      "Gottron's papules and Gottron's sign are pathognomonic for dermatomyositis"
+    ],
+    "rows": [
+      9,
+      12,
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "Signs that point to the gut",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "In inflammatory bowel disease, the commonest skin and mouth signs are erythema nodosum, pyoderma gangrenosum and aphthous mouth ulcers."
+        },
+        {
+          "row": 2,
+          "short": "Erythema nodosum: painful patches of skin that are red, or darker than the skin around them."
+        },
+        {
+          "row": 3,
+          "short": "It can sometimes be a sign of inflammatory bowel disease such as Crohn's disease, though it usually clears by itself."
+        },
+        {
+          "row": 4,
+          "short": "Pyoderma gangrenosum: rare, painful ulcers that develop quickly and are not caused by infection."
+        },
+        {
+          "row": 5,
+          "short": "It is strongly linked to inflammatory bowel disease or blood cancer."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Dermatitis herpetiformis develops in about 1 in 4 people with coeliac disease."
+        },
+        {
+          "row": 14,
+          "short": "It usually appears on the elbows, knees and buttocks, but can appear anywhere."
+        }
+      ]
+    },
+    {
+      "h": "Signs that point to cancer",
+      "section": "Presentation",
+      "bridge": "Pyoderma gangrenosum is also linked to blood cancer, and two more signs raise the same question.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Acanthosis nigricans from an underlying cancer usually comes on suddenly and widely, commonly with skin tags around the plaques."
+        },
+        {
+          "row": 12,
+          "short": "Dermatomyositis has a strong link with cancer."
+        },
+        {
+          "row": 10,
+          "short": "Gottron's papules and Gottron's sign are pathognomonic for dermatomyositis."
+        },
+        {
+          "row": 11,
+          "short": "The heliotrope rash is an itchy, symmetrical, purplish redness with swelling, mainly on the upper eyelids."
+        }
+      ]
+    },
+    {
+      "h": "Signs that point to hormones and diabetes",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Acanthosis nigricans: dark, thick, velvety, symmetrical plaques, mostly on the neck and in skin folds."
+        },
+        {
+          "row": 8,
+          "short": "It is linked with obesity, high insulin and insulin resistance, and less commonly with cancers such as gastrointestinal adenocarcinoma."
+        },
+        {
+          "row": 15,
+          "short": "Necrobiosis lipoidica, seen in diabetes, usually affects both lower legs, particularly the shins."
+        },
+        {
+          "row": 16,
+          "short": "Pretibial myxoedema comes from glycosaminoglycans building up in the skin in Graves' disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "It usually settles by itself, but in some people it leads to lasting damage of the skin's structure or function."
+        }
+      ],
+      "table": {
+        "cap": "What does the sign point to?",
+        "head": [
+          "Skin sign",
+          "Think of"
+        ],
+        "rows": [
+          [
+            "Erythema nodosum",
+            "Inflammatory bowel disease"
+          ],
+          [
+            "Pyoderma gangrenosum",
+            "Inflammatory bowel disease or blood cancer"
+          ],
+          [
+            "Gottron's papules",
+            "Dermatomyositis, which is linked with cancer"
+          ],
+          [
+            "Acanthosis nigricans",
+            "Insulin resistance, less commonly cancer"
+          ],
+          [
+            "Necrobiosis lipoidica",
+            "Diabetes"
+          ],
+          [
+            "Pretibial myxoedema",
+            "Graves' disease"
+          ]
+        ],
+        "claims": [
+          5,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16
+        ],
+        "rule": "Match the sign to the body system, then ask about that system."
+      }
+    },
+    {
+      "h": "One that points to a trigger",
+      "section": "Pathophysiology",
+      "bridge": "A viral infection or a medicine can also set off a skin reaction.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Erythema multiforme is typically set off by a viral infection, most commonly herpes simplex, or by certain medicines."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sudden, widespread acanthosis nigricans usually fits an underlying cancer.",
+    "Pyoderma gangrenosum is strongly linked to inflammatory bowel disease or blood cancer.",
+    "Gottron's papules mean dermatomyositis, which has a strong link with cancer."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      5
+    ],
+    [
+      10,
+      12
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What pretibial myxoedema looks like"
+    },
+    {
+      "t": "Treatment of each skin condition"
+    },
+    {
+      "t": "How more of these signs look on dark skin"
+    }
+  ]
+}

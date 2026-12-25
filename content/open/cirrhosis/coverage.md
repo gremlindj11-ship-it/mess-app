@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 40. **Agreed by two: 25.**
+- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 34.**
 - Checklist items: 22. **With an agreed statement: 10.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-cirrhosis | 8 | 6 |
-| pmc11843904 | 24 | 19 |
-| pmc9917479 | 2 | 0 |
-| pmc11356178 | 1 | 0 |
-| pmc10253886 | 1 | 0 |
-| pmc10047815 | 4 | 0 |
+| pmc11843904 | 24 | 21 |
+| pmc9917479 | 2 | 2 |
+| pmc11356178 | 2 | 0 |
+| pmc10253886 | 1 | 1 |
+| pmc10047815 | 4 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Presentation | Early and late symptoms | agreed | 3, 4 |
 | 5 | Presentation | Physical findings | agreed | 3, 4 |
 | 6 | Escalation | Emergency signs | agreed | 7 |
-| 7 | Investigations | Blood tests and imaging | written, not agreed | 36 |
+| 7 | Investigations | Blood tests and imaging | written, not agreed | 36, 42 |
 | 8 | Investigations | Biopsy and staging | partly | 16, 17, 31 |
 | 9 | Management | Treating cause | agreed | 8 |
 | 10 | Management | Ascites and encephalopathy | agreed | 6, 8, 14, 18, 20, 23, 24, 25, 28, 29, 34, 35 |

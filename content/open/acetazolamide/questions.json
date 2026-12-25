@@ -7,7 +7,7 @@
    "id": "aceta-sba-acidosis",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "What can it do?",
    "stem": "A 66-year-old woman takes several medicines for her eyes, heart and joints. She has been tired and off her food for a month, with tingling fingers. Blood tests show a low bicarbonate and a low pH, with normal glucose and lactate. Her urine is alkaline.",
    "task": "Which of her medicines is the most likely cause?",
    "options": [
@@ -58,7 +58,7 @@
    "id": "aceta-sba-eye",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it works",
+   "story_step": "How does it work?",
    "stem": "A 71-year-old man has sudden, severe pain in one eye, with haloes around lights and vomiting. The pressure in the eye is very high. He is given acetazolamide with eye drops, and the pressure falls over the next few hours.",
    "task": "How does acetazolamide lower the pressure in his eye?",
    "options": [
@@ -109,7 +109,7 @@
    "id": "aceta-sba-anuria",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Cautions",
+   "story_step": "Who should you worry about?",
    "stem": "A 58-year-old woman is on a ward taking acetazolamide for glaucoma. The nurse reports that she has passed no urine since yesterday, although she is drinking. Her bladder is empty on a scan, and her creatinine has doubled. Her blood pressure is normal.",
    "task": "What should be done with her acetazolamide?",
    "options": [
@@ -121,22 +121,20 @@
      ]
     },
     {
-     "t": "Double it to restore urine flow",
-     "role": "do not",
+     "t": "Change it to an intravenous dose",
+     "role": "elsewhere",
      "rows": [
-      6,
       18
      ],
-     "why": "It is only a weak diuretic and may itself be the cause."
+     "why": "Kidney failure from crystals has been reported, so the drug should stop at once."
     },
     {
-     "t": "Continue it and add mannitol",
-     "role": "do not",
+     "t": "Give it on alternate days",
+     "role": "elsewhere",
      "rows": [
-      18,
-      25
+      18
      ],
-     "why": "The drug may have formed crystals in the kidneys, so it should be stopped."
+     "why": "A sudden loss of urine means it must stop, not be given less often."
     },
     {
      "t": "Continue it with extra fluids",
@@ -161,49 +159,48 @@
    "id": "aceta-sba-allergy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Cautions",
-   "stem": "A 62-year-old man needs urgent treatment for acute angle-closure glaucoma. His notes list a rash after trimethoprim with sulfamethoxazole ten years ago, mild asthma as a child, and a penicillin allergy in his brother. The team is considering acetazolamide.",
-   "task": "Which part of his history is most relevant to this drug?",
+   "story_step": "Who should you worry about?",
+   "stem": "A 62-year-old man needs urgent treatment for acute angle-closure glaucoma. His notes record a rash with a sulfonamide antibiotic, wheeze with aspirin, a cough with ramipril, ankle swelling with amlodipine and nausea with codeine. The team is considering acetazolamide.",
+   "task": "Which past reaction is most relevant to this drug?",
    "options": [
     {
-     "t": "His rash after a sulfonamide",
+     "t": "Rash with a sulfonamide antibiotic",
      "role": "key",
      "rows": [
       17
      ]
     },
     {
-     "t": "His childhood asthma",
+     "t": "Wheeze with aspirin",
      "role": "elsewhere",
      "rows": [
       17
      ],
-     "why": "This is not among the cautions; a past reaction to a sulfonamide is."
+     "why": "It is his past reaction to a sulfonamide antibiotic that matters."
     },
     {
-     "t": "His brother's allergy",
+     "t": "Cough with ramipril",
      "role": "elsewhere",
      "rows": [
       17
      ],
-     "why": "An allergy in a relative, to an unrelated antibiotic, does not bear on this drug."
+     "why": "This is not a reaction to a sulfonamide."
     },
     {
-     "t": "His age",
+     "t": "Ankle swelling with amlodipine",
      "role": "elsewhere",
-     "rows": [
-      17,
-      8
-     ],
-     "why": "His age is not a caution, and this drug group is standard treatment in many cases."
-    },
-    {
-     "t": "None of it",
-     "role": "do not",
      "rows": [
       17
      ],
-     "why": "A past sulfonamide reaction means a possible risk, although a reaction is unlikely."
+     "why": "This is not a reaction to a sulfonamide."
+    },
+    {
+     "t": "Nausea with codeine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is not a reaction to a sulfonamide."
     }
    ],
    "idea": "People with a past sulfonamide reaction should be considered at possible risk of reacting to acetazolamide, although this is unlikely."

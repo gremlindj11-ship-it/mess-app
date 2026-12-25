@@ -5,133 +5,169 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how sertraline works, its uses, side effects, suicidal thoughts, bleeding, low sodium, serotonin syndrome, interactions, pregnancy and stopping.",
   "not_covered": "The gaps list doses, switching between antidepressants and the choice between SSRIs.",
-  "idea": "Sertraline raises serotonin in the synapse, and serotonin also matters to platelets, sodium balance and muscle tone.",
+  "idea": "Sertraline treats depression, OCD, panic disorder and more. Most of its dangers come at the start, at the stop, or when it is mixed with other medicines.",
   "idea_rows": [
-    2,
-    8,
-    14,
-    16
+    3,
+    7,
+    23,
+    11
   ],
+  "predict": {
+    "q": "Someone on sertraline wants to take ibuprofen every day for a sore knee. What is the added danger?",
+    "opts": [
+      "Serotonin syndrome",
+      "Bleeding from the upper gut",
+      "A withdrawal reaction"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Adding an SSRI to an NSAID raises the risk of upper gastrointestinal bleeding. Serotonin syndrome mostly needs another medicine that boosts serotonin.",
+    "rows": [
+      9,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Which medicines worry you alongside sertraline, and why?",
+    "check": [
+      "NSAIDs: upper gut bleeding",
+      "Other medicines that boost serotonin: serotonin syndrome",
+      "Anticoagulants may not mix well with it"
+    ],
+    "rows": [
+      9,
+      15,
+      11
+    ]
+  },
   "steps": [
     {
-      "h": "How it works and when it is used",
-      "bridge": "Sertraline is a selective serotonin reuptake inhibitor (SSRI).",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "It inhibits presynaptic serotonin reuptake at the serotonin transporter, increasing serotonin at the postsynaptic membrane."
-        },
-        {
-          "row": 3,
-          "short": "It can treat depression, OCD, panic disorder, PTSD and social anxiety disorder."
+          "short": "It blocks serotonin being taken back up, so more stays in the synapse."
         },
         {
           "row": 4,
-          "short": "The full benefit takes weeks, even though serotonin levels change at once."
+          "short": "The full benefit takes weeks, even though serotonin changes at once."
         }
       ]
     },
     {
-      "h": "Starting treatment",
-      "bridge": "People need to know what to expect.",
+      "h": "What do you say when you start it?",
+      "section": "Management",
       "pts": [
         {
-          "row": 5,
-          "short": "Common: nausea, vomiting, diarrhoea, headache, dry mouth, dizziness or drowsiness, and problems sleeping."
-        },
-        {
-          "row": 6,
-          "short": "Sexual problems are common and may continue after it is stopped."
+          "row": 3,
+          "short": "It treats depression, OCD, panic disorder, PTSD and social anxiety disorder."
         },
         {
           "row": 7,
-          "short": "People should be told about the risk of suicidal thoughts, and to seek urgent help for new or worsening ones."
+          "short": "Warn about suicidal thoughts when it starts or the dose changes, and to get urgent help if they are new or worse."
         },
         {
-          "row": 20,
-          "short": "Mania is a possible serious side effect."
+          "row": 5,
+          "short": "Nausea, vomiting, diarrhoea, headache, a dry mouth and poor sleep are common."
+        },
+        {
+          "row": 6,
+          "short": "So are sexual problems, and they may carry on after stopping."
         },
         {
           "row": 19,
-          "short": "May not suit people with epilepsy, heart disease, glaucoma, a bleeding disorder or past mania."
-        }
-      ]
-    },
-    {
-      "h": "Bleeding and low sodium",
-      "bridge": "Serotonin also acts outside the brain.",
-      "pts": [
-        {
-          "row": 8,
-          "short": "SSRIs may increase bleeding risk, thought to be because platelets cannot reuptake serotonin."
+          "short": "It may not suit people with epilepsy, diabetes, heart disease, glaucoma, a bleeding disorder or past mania."
         },
-        {
-          "row": 9,
-          "short": "Adding an SSRI to an NSAID increases the risk of upper gastrointestinal bleeding."
-        },
-        {
-          "row": 10,
-          "short": "If both are needed, clinicians should consider a proton pump inhibitor."
-        },
-        {
-          "row": 11,
-          "short": "Anticoagulants such as warfarin and apixaban may not mix well with it."
-        },
-        {
-          "row": 13,
-          "short": "SSRIs carry the highest risk of low sodium of all antidepressants, mostly in older people and early in treatment."
-        }
-      ]
-    },
-    {
-      "h": "Serotonin syndrome",
-      "bridge": "Too much serotonin activity can be dangerous.",
-      "pts": [
-        {
-          "row": 15,
-          "short": "Most severe cases occur when two or more medicines that enhance serotonin interact."
-        },
-        {
-          "row": 12,
-          "short": "St John's wort should not be used with sertraline."
-        },
-        {
-          "row": 24,
-          "short": "When drug interactions, mainly MAOIs and SSRIs, trigger serotonin syndrome, the symptoms are more severe and can lead to death."
-        },
-        {
-          "row": 16,
-          "short": "The triad: altered mental state, neuromuscular irritability and autonomic instability."
-        },
-        {
-          "row": 18,
-          "short": "Neuroleptic malignant syndrome develops gradually with rigidity; serotonin syndrome starts abruptly with myoclonus."
-        },
-        {
-          "row": 17,
-          "short": "Management: stop all serotonergic medicines, give supportive care, and sedate with a benzodiazepine."
-        }
-      ]
-    },
-    {
-      "h": "Pregnancy and stopping",
-      "bridge": "Treatment decisions weigh risks against benefits.",
-      "pts": [
         {
           "row": 21,
-          "short": "It can be used during pregnancy if needed, and often while breastfeeding."
-        },
+          "short": "It can be used in pregnancy if needed, and often while breastfeeding, after weighing it up."
+        }
+      ],
+      "more": [
         {
           "row": 22,
           "short": "Use in the last month before delivery may increase the risk of postpartum haemorrhage."
+        }
+      ]
+    },
+    {
+      "h": "What are the serious problems?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Low sodium: SSRIs carry the highest risk of any antidepressant, mostly in older people and early on."
         },
         {
+          "row": 8,
+          "short": "Bleeding: probably because platelets can't take serotonin back up."
+        },
+        {
+          "row": 9,
+          "short": "Adding an SSRI to an NSAID raises the risk of an upper gut bleed."
+        },
+        {
+          "row": 10,
+          "short": "If the two can't be avoided, consider a proton pump inhibitor."
+        },
+        {
+          "row": 20,
+          "short": "Mania is possible."
+        },
+        {
+          "row": 11,
+          "short": "Warfarin, apixaban and MAOIs may not mix well with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "SSRIs may lower sodium because serotonin may increase antidiuretic hormone (causing SIADH), although the mechanism is unknown; among antidepressants they carry the highest risk, especially early in treatment."
+        }
+      ]
+    },
+    {
+      "h": "Could it be serotonin syndrome?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Most severe cases come from combining medicines that boost serotonin."
+        },
+        {
+          "row": 16,
+          "short": "Look for three things: a changed mental state, neuromuscular irritability such as myoclonus and tremor, and unstable autonomic signs."
+        },
+        {
+          "row": 18,
+          "short": "It starts abruptly. Neuroleptic malignant syndrome comes on gradually, with lead-pipe rigidity and no myoclonus."
+        },
+        {
+          "row": 17,
+          "short": "Stop every serotonergic medicine, support them, and sedate with a benzodiazepine."
+        },
+        {
+          "row": 28,
+          "short": "An MAOI with an SSRI is strongly linked to severe serotonin syndrome."
+        },
+        {
+          "row": 12,
+          "short": "St John's wort should not be taken with sertraline."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it?",
+      "section": "Management",
+      "pts": [
+        {
           "row": 23,
-          "short": "It should not be stopped suddenly, because this may cause withdrawal symptoms; the dose is reduced gradually."
+          "short": "Bring the dose down gradually. Stopping suddenly may cause withdrawal symptoms."
         },
         {
           "row": 25,
-          "short": "When switching between an MAOI and an SSRI, there should be a set gap before the new drug starts."
+          "short": "Between an MAOI and an SSRI, leave a set gap before starting the new one."
         }
       ],
       "read_more": [
@@ -140,17 +176,54 @@
           "url": "https://www.nhs.uk/medicines/sertraline/"
         }
       ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 33,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 34,
+          "short": "Thoughts of harming themselves, or a serious side effect other than anaphylaxis: call NHS 111."
+        },
+        {
+          "row": 32,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 31,
+          "short": "Missed a dose: skip it, take the next the day after as usual, and never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Adding an SSRI to an NSAID increases the risk of upper gastrointestinal bleeding.",
-    "Low sodium with an SSRI mostly affects older people, early in treatment.",
+    "Warn about suicidal thoughts when an antidepressant is started or its dose changes.",
+    "Of all antidepressants, SSRIs carry the highest risk of low sodium.",
     "Sertraline should not be stopped suddenly."
+  ],
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      13
+    ],
+    [
+      23
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 2
     }
   ],
   "gaps": [
@@ -166,5 +239,6 @@
     {
       "t": "How often to review young people"
     }
-  ]
+  ],
+  "trim": true
 }

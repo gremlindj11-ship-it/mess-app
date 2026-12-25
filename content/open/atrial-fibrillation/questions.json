@@ -297,6 +297,215 @@
     }
    ],
    "idea": "AF can be caused by another condition such as an overactive thyroid, and treating that condition can improve symptoms."
+  },
+  {
+   "id": "af-sba-unstable",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 74-year-old woman is brought to hospital drowsy and clammy. Her blood pressure is 72/40 mmHg. The monitor shows an irregularly irregular rhythm at 178 beats per minute with no P waves. She had been well until an hour ago, when her palpitations started.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Emergency electrical cardioversion",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "A beta blocker to slow her heart",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      36
+     ],
+     "why": "Beta blockers control the rate in atrial fibrillation. She is haemodynamically unstable, so she needs cardioversion now."
+    },
+    {
+     "t": "Catheter ablation of the atrium",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "Ablation destroys a section of the heart to treat atrial fibrillation. It is not the emergency treatment for low blood pressure."
+    },
+    {
+     "t": "Fitting of a permanent pacemaker",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "A pacemaker is a possible treatment for atrial fibrillation, but not for a patient who is unstable now."
+    },
+    {
+     "t": "An echocardiogram, then a decision",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      36
+     ],
+     "why": "An echocardiogram is one of the tests for atrial fibrillation. It should not hold up emergency treatment."
+    }
+   ],
+   "idea": "In haemodynamically unstable patients with atrial fibrillation, emergency electrical cardioversion must be performed."
+  },
+  {
+   "id": "af-sba-diary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 61-year-old woman has intermittent atrial fibrillation. She wears a heart monitor for two weeks and keeps a diary. On three days she writes 'fluttering', but the monitor trace is normal at those times. On two other days it records hours of atrial fibrillation, and her diary says that she felt well.",
+   "task": "What is the best interpretation of these findings?",
+   "options": [
+    {
+     "t": "Her symptoms are a poor guide to her rhythm",
+     "role": "key",
+     "rows": [
+      21,
+      4
+     ]
+    },
+    {
+     "t": "Her atrial fibrillation has become permanent",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Permanent means that it is always present. Her monitor also shows a normal rhythm."
+    },
+    {
+     "t": "Her monitor must have recorded the wrong days",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "A mismatch between symptoms and rhythm is expected in intermittent atrial fibrillation."
+    },
+    {
+     "t": "Her fluttering shows undetected fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Her rhythm was normal at those times. The symptoms are not specific and may come from another condition."
+    },
+    {
+     "t": "Her silent episodes are not true fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      21
+     ],
+     "why": "Atrial fibrillation sometimes causes no symptoms, so feeling well does not rule it out."
+    }
+   ],
+   "idea": "In intermittent atrial fibrillation, symptoms and heart rhythm correlate poorly, because symptoms are not specific and may come from other conditions."
+  },
+  {
+   "id": "af-sba-fibrosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 66-year-old man has had atrial fibrillation for nine years. It has come back after two cardioversions and an ablation. Cardiac magnetic resonance imaging shows widespread fibrosis in the wall of his left atrium.",
+   "task": "How does the fibrosis help to keep his arrhythmia going?",
+   "options": [
+    {
+     "t": "It slows conduction and causes one-way block",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "It adds gap junctions between the muscle cells",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Fibrotic tissue interferes with the formation of gap junctions, so there are fewer good connections."
+    },
+    {
+     "t": "It joins the muscle bundles into a single path",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Fibrotic tissue breaks up the continuity of the muscle bundles."
+    },
+    {
+     "t": "It speeds up the impulse in all directions",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Conduction becomes slower in fibrotic tissue, not faster."
+    },
+    {
+     "t": "It shields the atrium from any inflammation",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Inflammation contributes to the remodelling of the atrium. It is linked to the start and upkeep of the arrhythmia."
+    }
+   ],
+   "idea": "Fibrotic tissue is thought to disrupt the muscle bundles and gap junctions of the atrium. Conduction slows, and one-way blocks help to maintain atrial fibrillation."
+  },
+  {
+   "id": "af-sba-stopping",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it matters",
+   "stem": "A 72-year-old man has permanent atrial fibrillation and high blood pressure. He takes bisoprolol and apixaban. His pulse is now 72 beats per minute and he feels well. He asks whether he can stop the apixaban, as the bisoprolol seems to have worked.",
+   "task": "What is the best answer about stopping apixaban?",
+   "options": [
+    {
+     "t": "No, as rate control does not prevent clots",
+     "role": "key",
+     "rows": [
+      8,
+      16
+     ]
+    },
+    {
+     "t": "No, as apixaban is what slows his heart",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The beta blocker controls his heart rate. Apixaban is an anticoagulant, which lowers the risk of clots and stroke."
+    },
+    {
+     "t": "No, as apixaban will cure the arrhythmia",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Atrial fibrillation currently has no cure. Treatment manages symptoms and lowers the risk of complications."
+    },
+    {
+     "t": "Yes, as his heart rate is now controlled",
+     "role": "do not",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "Controlling the rate treats his symptoms. He still has atrial fibrillation, with its risk of clots and stroke."
+    },
+    {
+     "t": "Yes, as he no longer has any symptoms",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "Atrial fibrillation can be present without symptoms, and it still carries a risk of clots and stroke."
+    }
+   ],
+   "idea": "In atrial fibrillation, medicines such as beta blockers control the rate and rhythm. Anticoagulants do a different job: they lower the risk of blood clots or stroke."
   }
  ]
 }

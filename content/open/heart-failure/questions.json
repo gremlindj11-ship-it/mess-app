@@ -413,6 +413,263 @@
     }
    ],
    "idea": "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical diagnostic thresholds."
+  },
+  {
+   "id": "hf-sba-cardiorenal",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it happens",
+   "stem": "A 73-year-old man with heart failure is admitted with worsening leg swelling and distended neck veins. His blood pressure is 102/64 mmHg and his hands are cool. His creatinine is 186 micromol/L; it was 88 two months ago. Urine dipstick and a renal ultrasound are normal.",
+   "task": "What best explains the change in his kidney function?",
+   "options": [
+    {
+     "t": "Raised venous pressure with low cardiac output",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Sodium and fluid retention by failing kidneys",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is how kidney disease worsens heart failure. His kidneys were working well until his heart failure got worse."
+    },
+    {
+     "t": "Uraemic toxins and anaemia affecting the heart",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is the opposite direction, from diseased kidneys to the heart. Here the heart failure came first."
+    },
+    {
+     "t": "Sympathetic nerves that are less active than usual",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "In heart failure the sympathetic system is activated, and that activation adds to the kidney damage."
+    },
+    {
+     "t": "Natriuretic peptides that have stopped being made",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The ventricles make more BNP in response to volume or pressure overload, so levels rise in heart failure."
+    }
+   ],
+   "idea": "Heart failure can cause kidney disease: raised venous pressure and low cardiac output lead to renal hypoperfusion, inflammation and sympathetic activation."
+  },
+  {
+   "id": "hf-sba-remodelling",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What heart failure means",
+   "stem": "A 59-year-old man had a large heart attack a year ago. Echocardiography then showed an ejection fraction of 35%. He was lost to follow-up and took no treatment. A repeat scan shows a ventricle that is much more dilated, with an ejection fraction of 24%. He has had no further heart attacks.",
+   "task": "Which process best explains why his ventricle has kept dilating?",
+   "options": [
+    {
+     "t": "Sympathetic and renin-angiotensin activation",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Accumulation of amyloid in the heart muscle",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Cardiac amyloidosis is a cause of heart failure with preserved ejection fraction. His is reduced after a heart attack."
+    },
+    {
+     "t": "Suppressed release of natriuretic peptides",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Natriuretic peptide release goes up in heart failure. The problem is that it does not adequately oppose the other systems."
+    },
+    {
+     "t": "Diastolic dysfunction with normal contraction",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is the pattern of preserved ejection fraction. His ejection fraction is low, which means systolic dysfunction."
+    },
+    {
+     "t": "Lower venous pressure from renal hypoperfusion",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Venous pressure is increased in heart failure, not lowered."
+    }
+   ],
+   "idea": "In reduced-ejection-fraction heart failure, sympathetic and renin-angiotensin-aldosterone activation is not adequately opposed by natriuretic peptides, which promotes progressive dilatation."
+  },
+  {
+   "id": "hf-sba-congestion",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 70-year-old woman with heart failure takes enalapril and bisoprolol. Over two weeks she has gained 4 kg, her ankles and tummy have swollen, and she now sleeps on three pillows. Her pulse is 58 beats per minute and regular, and her blood pressure is 118/70 mmHg.",
+   "task": "Which change to her treatment is most likely to relieve these symptoms?",
+   "options": [
+    {
+     "t": "Start a diuretic such as furosemide",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Start candesartan with her enalapril",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Both widen the blood vessels so that the heart does less work. Neither is the medicine given to clear fluid."
+    },
+    {
+     "t": "Increase the dose of her bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Beta blockers slow the heart so that it needs less oxygen. Her pulse is already slow, and the problem is fluid."
+    },
+    {
+     "t": "Fit a pacemaker to control her pulse",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A pacemaker controls the heart rate or corrects an irregular heartbeat. Her symptoms come from fluid build-up."
+    },
+    {
+     "t": "Offer a left ventricular assist device",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This may be offered in severe heart failure to help the heart pump. She has not yet had a medicine for the fluid."
+    }
+   ],
+   "idea": "In heart failure, a diuretic such as furosemide increases urination and reduces fluid build-up. Other medicines widen the blood vessels or slow the heart."
+  },
+  {
+   "id": "hf-sba-advanced",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 48-year-old man has severe heart failure from a cardiomyopathy. He is breathless at rest despite full doses of every medicine his specialist has advised. An implantable defibrillator was fitted last year and his rhythm is regular. His heart valves and coronary arteries are normal.",
+   "task": "Which option is most appropriate to consider next?",
+   "options": [
+    {
+     "t": "Assessment for a heart transplant",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Surgery to open blocked arteries",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This improves blood flow through blocked or damaged arteries. His coronary arteries are normal."
+    },
+    {
+     "t": "Replacement of a damaged valve",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is for heart failure with a damaged valve. His valves are normal."
+    },
+    {
+     "t": "A pacemaker to correct his rhythm",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A pacemaker controls the heart rate or corrects an irregular heartbeat. His rhythm is regular."
+    },
+    {
+     "t": "Waiting for his heart to recover",
+     "role": "do not",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "Heart failure currently has no cure, and his symptoms are severe even though he is on full treatment."
+    }
+   ],
+   "idea": "In severe heart failure, people may be offered a left ventricular assist device, or a heart transplant if treatments are not helping."
+  },
+  {
+   "id": "hf-sba-palliative",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Living with it",
+   "stem": "A 77-year-old woman has heart failure that makes her too breathless to climb her stairs. She is taking her medicines and wants to continue. Her nurse suggests a referral to the palliative care team. She is upset, and asks whether this means that everyone has given up.",
+   "task": "What is the best explanation of the referral?",
+   "options": [
+    {
+     "t": "It adds symptom care to her current treatment",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "It means her heart medicines will be stopped",
+     "role": "do not",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "The referral is one part of heart failure treatment. Her medicines still help to ease symptoms and prevent worsening."
+    },
+    {
+     "t": "It is care for the last days of life only",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "End-of-life care is included if appropriate, but palliative care also covers symptoms, comfort and practical needs."
+    },
+    {
+     "t": "It is needed because she has cancer as well",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Palliative care is for anyone with a lifelong incurable illness, and heart failure is one."
+    },
+    {
+     "t": "It takes the place of cardiac rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation. The two have different aims."
+    }
+   ],
+   "idea": "Palliative care is part of heart failure treatment. It focuses on quality of life: symptoms, comfort, practical needs and family support, with end-of-life care if appropriate."
   }
  ]
 }

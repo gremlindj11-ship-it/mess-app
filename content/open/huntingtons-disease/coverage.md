@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 17.**
-- Checklist items: 20. **With an agreed statement: 8.** Partly: 6. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 17.**
+- Checklist items: 20. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-huntingtons-disease | 9 | 5 |
-| pmc8394361 | 18 | 12 |
+| nhs-huntingtons-disease | 10 | 6 |
+| pmc8394361 | 18 | 11 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | An inherited, progressive disorder of movement, thinking and mood | agreed | 2 |
-| 2 | Pathophysiology | CAG repeat expansion and huntingtin | partly | 3, 5, 8 |
+| 1 | Definition | An inherited, progressive disorder of movement, thinking and mood | agreed | 2, 29 |
+| 2 | Pathophysiology | CAG repeat expansion and huntingtin | written, not agreed | 3, 5, 8 |
 | 3 | Pathophysiology | Loss of striatal neurones | agreed | 9, 10 |
-| 4 | Risk factors | Autosomal dominant inheritance | agreed | 3, 4 |
+| 4 | Risk factors | Autosomal dominant inheritance | written, not agreed | 3, 4 |
 | 5 | Mechanism | Repeat length, earlier onset and paternal transmission | written, not agreed | 6, 7 |
 | 6 | Presentation | Early mood, thinking and personality change | partly | 11, 14 |
 | 7 | Presentation | Chorea and other movement signs | partly | 11, 12, 13 |

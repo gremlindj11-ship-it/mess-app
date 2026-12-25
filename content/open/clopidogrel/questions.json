@@ -7,7 +7,7 @@
    "id": "clop-sba-ppi",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Interactions",
+   "story_step": "What are they taking with it?",
    "stem": "A 63-year-old man takes aspirin and clopidogrel after a recent coronary stent. He has started taking omeprazole, bought from a pharmacy, for heartburn. He needs a medicine to protect his stomach.",
    "task": "What is the most appropriate change?",
    "options": [
@@ -57,7 +57,7 @@
    "id": "clop-sba-variant",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it works",
+   "story_step": "How does it work?",
    "stem": "A 58-year-old woman has a clot in her coronary stent three weeks after it was placed. She has taken aspirin and clopidogrel every day. She takes no other medicines and does not drink grapefruit juice.",
    "task": "Which of these best explains why clopidogrel protected her poorly?",
    "options": [
@@ -105,61 +105,59 @@
   },
   {
    "id": "clop-sba-dental",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Stopping safely",
-   "stem": "A 70-year-old woman had a coronary stent six weeks ago and takes aspirin and clopidogrel. She has booked a tooth extraction and is worried about bleeding. She telephones her GP surgery for advice.",
-   "task": "What is the best advice about clopidogrel?",
+   "story_step": "Before you stop it",
+   "stem": "A 70-year-old man had a drug-eluting coronary stent six weeks ago and was prescribed aspirin and clopidogrel. He stopped clopidogrel five days ago because he was booked for a tooth extraction. He now has crushing central chest pain, and his ECG shows ST elevation in the leads supplied by the stented artery.",
+   "task": "What is the most likely cause?",
    "options": [
     {
-     "t": "Keep taking it unless her doctor or dentist advises a pause",
+     "t": "Stent thrombosis",
      "role": "key",
      "rows": [
-      21,
-      23
+      22
      ]
     },
     {
-     "t": "Stop it herself a few days before the extraction",
-     "role": "do not",
-     "rows": [
-      23,
-      22
-     ],
-     "why": "It may need to be paused, but only on the advice of a doctor or dentist."
-    },
-    {
-     "t": "Stop it for good, as the stent is now in place",
-     "role": "do not",
+     "t": "In-stent restenosis",
+     "role": "elsewhere",
      "rows": [
       22
      ],
-     "why": "Stopping early after a recent stent strongly predicts stent thrombosis."
+     "why": "Stopping clopidogrel early is the strongest predictor of a clot in the stent."
     },
     {
-     "t": "Swap it for ibuprofen until the gum has healed",
-     "role": "do not",
+     "t": "Coronary artery spasm",
+     "role": "elsewhere",
      "rows": [
-      19
+      22
      ],
-     "why": "NSAIDs may not mix well with clopidogrel and do not replace it."
+     "why": "The recent stent and stopped clopidogrel make a clot in the stent far more likely."
     },
     {
-     "t": "Drink grapefruit juice to weaken it before the extraction",
-     "role": "do not",
+     "t": "Acute pericarditis",
+     "role": "elsewhere",
      "rows": [
-      20
+      22
      ],
-     "why": "Grapefruit juice should not be drunk with clopidogrel."
+     "why": "The changes are limited to the stented artery's leads."
+    },
+    {
+     "t": "Aortic dissection",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The recent stent and stopped clopidogrel make a clot in the stent far more likely."
     }
    ],
-   "idea": "People should not stop clopidogrel without advice, because the risk of heart attack or stroke may rise."
+   "idea": "After a recent coronary stent, stopping antiplatelet treatment early, especially the P2Y12 inhibitor, is the strongest predictor of stent thrombosis."
   },
   {
    "id": "clop-sba-stroke",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "When is it used?",
    "stem": "A 66-year-old man had an ischaemic stroke four months ago. He does not have atrial fibrillation and has no bleeding history. He feels well and asks which antiplatelet treatment he should stay on.",
    "task": "Which is the most suitable long-term treatment?",
    "options": [

@@ -5,117 +5,64 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how levothyroxine replaces thyroid hormone, signs of too much, medicines and gut disease that reduce absorption, pregnancy, monitoring and advice on taking it.",
   "not_covered": "The gaps list doses, how often to test, TSH targets and mildly raised TSH.",
-  "idea": "Levothyroxine replaces thyroxine: too little absorbed lets TSH rise, and too much can cause atrial fibrillation and osteoporosis.",
+  "idea": "TSH and thyroid hormone work as a seesaw, which makes TSH the best single guide to the dose.",
   "idea_rows": [
-    2,
-    4,
-    9,
-    17
+    4
   ],
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Levothyroxine is a synthetic form of the thyroid hormone thyroxine.",
-      "pts": [
-        {
-          "row": 3,
-          "short": "In people taking it, mainly after thyroid surgery, the hormone triiodothyronine comes from removal of iodine from thyroxine in the peripheral tissues."
-        },
-        {
-          "row": 4,
-          "short": "TSH and thyroid hormones are linked by negative feedback, so TSH is the most sensitive marker of thyroid status."
-        }
-      ]
-    },
-    {
-      "h": "When it is used",
-      "bridge": "An underactive thyroid is usually treated with levothyroxine.",
+      "h": "What are you replacing?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 5,
-          "short": "It replaces the thyroid hormone that the body cannot make."
+          "short": "The hormone an underactive thyroid can't make."
         },
         {
-          "row": 6,
-          "short": "After total thyroidectomy, thyroid hormone has to be replaced permanently."
+          "row": 3,
+          "short": "The body's tissues turn it into the other thyroid hormone, by taking off an iodine."
+        },
+        {
+          "row": 4,
+          "short": "TSH moves the opposite way to thyroid hormone, so it is the most sensitive marker."
         },
         {
           "row": 23,
-          "short": "For an underactive thyroid, it is usually taken for life, to prevent symptoms returning."
+          "short": "It is usually for life."
+        },
+        {
+          "row": 6,
+          "short": "After the whole thyroid is taken out, it is permanent."
         }
       ]
     },
     {
-      "h": "Side effects and why",
-      "bridge": "Most side effects of levothyroxine usually happen when the dose is too high.",
+      "h": "Why isn't it working?",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 8,
-          "short": "Overtreatment causes hyperthyroidism and associated cardiac symptoms, weight loss, insomnia and heat intolerance."
+          "row": 31,
+          "short": "It should go on an empty stomach, before food, caffeine or other medicines, at about the same time each day."
         },
-        {
-          "row": 10,
-          "short": "Excess thyroid hormone increases heart rate, myocardial contractility, left ventricular mass and the predisposition to supraventricular arrhythmias."
-        },
-        {
-          "row": 9,
-          "short": "In cardiovascular patients, too much can cause atrial fibrillation and osteoporosis, especially in postmenopausal women and elderly patients."
-        }
-      ]
-    },
-    {
-      "h": "Interactions and cautions",
-      "bridge": "Many substances reduce absorption of levothyroxine from the gut.",
-      "pts": [
         {
           "row": 17,
-          "short": "They include calcium and iron salts, antacids, proton pump inhibitors, sucralfate, colestyramine and foods or drinks high in fibre, iodine or soy."
+          "short": "Calcium, iron, antacids, PPIs, soy and high-fibre food all cut how much is absorbed."
         },
         {
           "row": 19,
-          "short": "People with coeliac disease, ulcerative colitis, lactose intolerance, gastritis or giardiasis need a higher dose to reach the same TSH."
+          "short": "So can coeliac disease, ulcerative colitis, gastritis or giardiasis. They need a higher dose."
         },
         {
-          "row": 15,
-          "short": "In early pregnancy, rising oestrogen raises thyroxine-binding globulin and so adds to a greater need for levothyroxine."
-        },
-        {
-          "row": 11,
-          "short": "Older patients or patients with heart disease are recommended to use lower doses."
-        },
-        {
-          "row": 13,
-          "short": "For example, it may not be suitable for people with an overactive thyroid or diabetes."
-        },
-        {
-          "row": 26,
-          "short": "With central adrenal insufficiency, steroids should be started before thyroid hormone, to prevent an adrenal crisis."
-        }
-      ]
-    },
-    {
-      "h": "Monitoring and advice",
-      "bridge": "People taking levothyroxine have regular blood tests to check the dose.",
-      "pts": [
-        {
-          "row": 21,
-          "short": "Take it on an empty stomach 30 to 60 minutes before the first meal, any caffeine drink or any other medicine, and try to take it at the same time each day."
-        },
-        {
-          "row": 27,
-          "short": "In pregnancy, the dose is likely to need changing and further tests are needed: an untreated underactive thyroid raises the chance of serious complications."
-        },
-        {
-          "row": 12,
-          "short": "In the elderly, careful dose adjustments at regular intervals are required to avoid iatrogenic hyperthyroidism."
+          "row": 16,
+          "short": "Starting oestrogen after the menopause can push TSH up."
         },
         {
           "row": 24,
-          "short": "When symptoms appear after a change of product, thyroid function testing should be considered."
+          "short": "New symptoms after a change of product: consider a thyroid test."
         },
         {
           "row": 25,
-          "short": "If symptoms persist after switching, even with normal thyroid function, consider always prescribing one product known to be well tolerated."
+          "short": "Still not right on a new product, even with normal tests? Consider sticking to one that suits them."
         }
       ],
       "read_more": [
@@ -124,16 +71,96 @@
           "url": "https://www.nhs.uk/medicines/levothyroxine/"
         }
       ]
+    },
+    {
+      "h": "Is the dose too high?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Most side effects come from too much, and they often improve when the dose changes."
+        },
+        {
+          "row": 8,
+          "short": "Weight loss, poor sleep, feeling hot, and heart symptoms."
+        },
+        {
+          "row": 9,
+          "short": "Atrial fibrillation and thin bones, especially after the menopause and in older people."
+        },
+        {
+          "row": 12,
+          "short": "So in older people, adjust it carefully and often."
+        }
+      ]
+    },
+    {
+      "h": "Who needs extra care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Older people and people with heart disease: use a lower dose."
+        },
+        {
+          "row": 26,
+          "short": "Central hypothyroidism with adrenal insufficiency: steroids should come first, to prevent an adrenal crisis."
+        },
+        {
+          "row": 30,
+          "short": "In central hypothyroidism, TSH can't guide you. Use free T4."
+        },
+        {
+          "row": 27,
+          "short": "Pregnancy: the dose is likely to change. Left untreated, serious complications are more likely."
+        },
+        {
+          "row": 15,
+          "short": "Early in pregnancy, oestrogen raises the protein that binds thyroid hormone, so the body needs more."
+        },
+        {
+          "row": 32,
+          "short": "Pregnant while taking it? They should tell their doctor."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Also check for diabetes and adrenal problems."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 35,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 29,
+          "short": "Took more than prescribed? A pharmacist as soon as possible, or NHS 111."
+        },
+        {
+          "row": 33,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
     }
   ],
   "remember": [
-    "Most side effects of levothyroxine usually happen when the dose is too high.",
-    "Calcium and iron salts reduce absorption of levothyroxine from the gut.",
-    "TSH is the most sensitive marker of thyroid status."
+    "Iron, calcium and antacids may not mix well with it.",
+    "Most side effects mean the dose is too high.",
+    "Pregnant? The dose is likely to change."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "mechanism first",
       "step": 1
     }
   ],
@@ -149,6 +176,52 @@
     },
     {
       "t": "How far apart to take calcium or iron"
+    },
+    {
+      "t": "How to judge the dose when the pituitary is the problem, until that fact is checked"
+    },
+    {
+      "t": "Thyroid crisis: how to spot it, and who to call"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone takes levothyroxine every day, but TSH is still high. More levothyroxine?",
+    "opts": [
+      "First ask what else they take, and when",
+      "Yes, always raise the dose",
+      "No, a high TSH means too much"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Calcium, iron and antacids may not mix well with levothyroxine. A high TSH means the body still senses too little thyroid hormone.",
+    "rows": [
+      4,
+      18
+    ]
+  },
+  "explain": {
+    "q": "TSH stays high on levothyroxine. What do you ask before changing the dose?",
+    "check": [
+      "Do they take calcium, iron or antacids?",
+      "TSH rises when thyroid hormone is low",
+      "Has the product changed?"
+    ],
+    "rows": [
+      4,
+      18,
+      24
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      7
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
 }

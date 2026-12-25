@@ -130,66 +130,64 @@
   },
   {
    "id": "bp-sba-toxicity",
-   "kind": "next step",
+   "kind": "tell apart",
    "answer_first": true,
    "story_step": "Treatment and staying well",
    "stem": "A 71-year-old man on long-term lithium for bipolar disorder has had fever and diarrhoea for three days and has drunk very little. Today he is confused, falling and has a coarse tremor in both hands. A month ago he had only a slight tremor when lifting a cup.",
-   "task": "What is the most appropriate next step?",
+   "task": "What is the most likely explanation?",
    "options": [
     {
-     "t": "Send blood for an urgent drug level",
+     "t": "Lithium intoxication",
      "role": "key",
      "rows": [
-      23,
       24,
       25
      ]
     },
     {
-     "t": "Check calcium and parathyroid hormone",
+     "t": "Nephrogenic diabetes insipidus",
      "role": "elsewhere",
      "rows": [
-      34,
+      30,
       24
      ],
-     "why": "Calcium is monitored regularly on lithium; confusion, gross tremor and falls after dehydration need lithium intoxication ruled out."
+     "why": "This causes passing a lot of urine with great thirst. He has a gross tremor, confusion and falls after dehydration."
     },
     {
-     "t": "Check thyroid function within a week",
+     "t": "Relapse of mania",
      "role": "elsewhere",
      "rows": [
-      34,
+      6,
       24
      ],
-     "why": "TSH is monitored regularly, but hypothyroidism does not explain this sudden illness."
+     "why": "High mood brings energy and racing thoughts. It does not explain a gross tremor and falls after days of fever and diarrhoea."
     },
     {
-     "t": "Lower the dose and review in a month",
+     "t": "Chronic lithium nephropathy",
      "role": "elsewhere",
      "rows": [
-      35,
+      32,
       24
      ],
-     "why": "Lowering the dose suits a troublesome fine tremor; these signs suggest intoxication, which cannot wait."
+     "why": "This is a slow fall in kidney function with long-term lithium. His illness came on over three days."
     },
     {
-     "t": "Explain that tremor is expected",
+     "t": "Expected lithium side effect",
      "role": "do not",
      "rows": [
-      35,
       24
      ],
-     "why": "A fine tremor is a common side effect; a gross tremor with confusion and falls suggests intoxication."
+     "why": "The usual lithium tremor is fine, as his was a month ago. A gross tremor with confusion and falls is different."
     }
    ],
-   "idea": "Confusion, gross tremor, ataxia and falls suggest lithium intoxication, which dehydration and fever can bring on."
+   "idea": "Lithium intoxication causes confusion, gross tremor, ataxia and falls, and can be brought on by dehydration or infection with fever."
   },
   {
    "id": "bp-sba-polyuria",
    "kind": "why",
    "answer_first": true,
    "story_step": "Treatment and staying well",
-   "stem": "A 44-year-old woman with bipolar disorder has taken lithium for three years. She is passing about five litres of pale urine a day and wakes at night to drink. Her glucose, calcium and eGFR are normal, and her urine is very dilute. Her mood is stable.",
+   "stem": "A 44-year-old woman with bipolar disorder has taken lithium for three years. She is passing about five litres of pale urine a day and wakes at night to drink. Her lithium level is in range. Her glucose, calcium and eGFR are normal, and her urine is very dilute. Her mood is stable.",
    "task": "What is the most likely mechanism?",
    "options": [
     {
@@ -213,10 +211,9 @@
      "t": "Excess release of parathyroid hormone",
      "role": "elsewhere",
      "rows": [
-      33,
       30
      ],
-     "why": "Lithium may raise parathyroid hormone and calcium, but her calcium is normal."
+     "why": "Her calcium is normal. Lithium's effect on the kidney explains the dilute urine."
     },
     {
      "t": "Increased thirst during a manic episode",
@@ -231,10 +228,9 @@
      "t": "Reduced thyroid hormone production",
      "role": "elsewhere",
      "rows": [
-      33,
       30
      ],
-     "why": "Lithium raises the risk of hypothyroidism, but that does not explain large volumes of dilute urine."
+     "why": "This does not explain large volumes of dilute urine. Lithium's effect on the kidney does."
     }
    ],
    "idea": "Lithium acts on the collecting tubules and reduces the kidney's ability to concentrate urine, which can cause nephrogenic diabetes insipidus."
@@ -404,6 +400,59 @@
     }
    ],
    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+  },
+  {
+   "id": "bp-sba-planning",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 28-year-old woman has bipolar disorder and has been stable on lithium for three years. She tells her GP that she plans to stop her contraception in the spring to try for a baby. She has not mentioned it to her psychiatrist.",
+   "task": "What is the most appropriate action now?",
+   "options": [
+    {
+     "t": "Arrange specialist review before she tries",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Tell her to stop her lithium from today",
+     "role": "do not",
+     "rows": [
+      36,
+      16
+     ],
+     "why": "Lithium should never be stopped abruptly, and people should not stop their medicine unless a doctor says so."
+    },
+    {
+     "t": "Change her lithium to valproate instead",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Valproate must not be prescribed to anyone able to have children outside the Pregnancy Prevention Programme."
+    },
+    {
+     "t": "Change her lithium to an antidepressant",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      22
+     ],
+     "why": "Lithium is the first choice for preventing recurrences. Antidepressants may raise the risk of switching mood."
+    },
+    {
+     "t": "Reassure her, and review once pregnant",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Some medicines for bipolar disorder are not safe in pregnancy, so this should be discussed while she is planning."
+    }
+   ],
+   "idea": "Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
   }
  ]
 }

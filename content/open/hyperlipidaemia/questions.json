@@ -480,7 +480,7 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "How other medicines work",
-   "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
+   "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin at the highest dose he can tolerate for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
    "task": "Which medicine should be added next?",
    "options": [
     {
@@ -684,6 +684,214 @@
     }
    ],
    "idea": "Secondary dyslipidaemias are more common than primary ones; nephrotic syndrome is one driver of excessive VLDL production by the liver."
+  },
+  {
+   "id": "hl-sba-third-step",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 59-year-old man had a heart attack last year. He takes atorvastatin at the highest dose he can tolerate, together with ezetimibe. He eats well, exercises and has not missed a dose. His LDL cholesterol is 4.6 mmol/L, well above his target.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Add evolocumab to his current tablets",
+     "role": "key",
+     "rows": [
+      71,
+      76
+     ]
+    },
+    {
+     "t": "Add pravastatin to his current tablets",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      54
+     ],
+     "why": "Pravastatin blocks the same enzyme as atorvastatin, so it is not the next step."
+    },
+    {
+     "t": "Stop both tablets and start evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      76,
+      85
+     ],
+     "why": "The PCSK9 inhibitor is the next step after a statin plus ezetimibe. Stopping a statin may affect cholesterol levels."
+    },
+    {
+     "t": "Replace the statin with bempedoic acid",
+     "role": "elsewhere",
+     "rows": [
+      66
+     ],
+     "why": "This is an option when statins do not work or cannot be taken. He tolerates his."
+    },
+    {
+     "t": "Continue both and repeat the test in a year",
+     "role": "do not",
+     "rows": [
+      11,
+      76
+     ],
+     "why": "The risk rises with both the level of LDL and the time exposed to it, and a further treatment is available."
+    }
+   ],
+   "idea": "Ezetimibe is added to a statin first. A PCSK9 inhibitor comes next when the two together are not enough."
+  },
+  {
+   "id": "hl-sba-pcsk9",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 55-year-old woman with coronary artery disease starts injections of evolocumab, a monoclonal antibody, because a statin and ezetimibe have not lowered her LDL cholesterol enough.",
+   "task": "How does this drug lower LDL cholesterol?",
+   "options": [
+    {
+     "t": "It allows more liver LDL receptors to be recycled",
+     "role": "key",
+     "rows": [
+      71
+     ]
+    },
+    {
+     "t": "It cuts the messenger RNA that makes PCSK9",
+     "role": "elsewhere",
+     "rows": [
+      74
+     ],
+     "why": "This is how inclisiran, a small interfering RNA, works. Evolocumab binds the PCSK9 protein itself."
+    },
+    {
+     "t": "It inhibits the enzyme HMG-CoA reductase",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "This is how statins work."
+    },
+    {
+     "t": "It blocks cholesterol uptake in the small intestine",
+     "role": "elsewhere",
+     "rows": [
+      67
+     ],
+     "why": "This is how ezetimibe works, by blocking the NPC1L1 transporter."
+    },
+    {
+     "t": "It inhibits the enzyme ATP citrate lyase",
+     "role": "elsewhere",
+     "rows": [
+      70
+     ],
+     "why": "This is how bempedoic acid works, upstream of HMG-CoA reductase."
+    }
+   ],
+   "idea": "PCSK9 sends LDL receptors for degradation. Blocking it lets the liver recycle more receptors, which take more LDL out of the blood."
+  },
+  {
+   "id": "hl-sba-statin-glucose",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A 61-year-old man with obesity has taken atorvastatin since a stroke two years ago. He is now diagnosed with type 2 diabetes. He has no muscle symptoms. He has read that statins can cause diabetes and asks whether he should stop.",
+   "task": "What is the best advice about his statin?",
+   "options": [
+    {
+     "t": "Continue it, as the benefit exceeds this risk",
+     "role": "key",
+     "rows": [
+      55,
+      61
+     ]
+    },
+    {
+     "t": "Continue it, as statins do not affect diabetes risk",
+     "role": "do not",
+     "rows": [
+      61
+     ],
+     "why": "Long-term statins can lead to new type 2 diabetes. The point is that the benefit is much larger."
+    },
+    {
+     "t": "Pause it until his blood glucose is controlled",
+     "role": "do not",
+     "rows": [
+      55,
+      61
+     ],
+     "why": "He has had a stroke, so the statin lowers his risk of another. The benefit far exceeds the diabetes risk."
+    },
+    {
+     "t": "Change to ezetimibe, as he is statin intolerant",
+     "role": "elsewhere",
+     "rows": [
+      62,
+      66
+     ],
+     "why": "Ezetimibe is for when statins do not work or cannot be taken. True intolerance is rare, and he has no side effects."
+    },
+    {
+     "t": "Take a lower dose, as this shows statin toxicity",
+     "role": "elsewhere",
+     "rows": [
+      61,
+      62
+     ],
+     "why": "A lower dose can help people with muscle symptoms, which he does not have."
+    }
+   ],
+   "idea": "Long-term statins can bring on type 2 diabetes in people already prone to it, but their cardiovascular benefit far exceeds this risk."
+  },
+  {
+   "id": "hl-sba-lpa",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Causes and clues",
+   "stem": "A 44-year-old man has had a heart attack. He has never smoked, is slim, and has normal blood pressure and thyroid function. His total, LDL and HDL cholesterol and his triglycerides are all normal. His father and brother both had heart attacks in their forties.",
+   "task": "Which blood test could reveal an independent risk factor for his disease?",
+   "options": [
+    {
+     "t": "Lipoprotein(a)",
+     "role": "key",
+     "rows": [
+      81
+     ]
+    },
+    {
+     "t": "Non-HDL cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is total cholesterol minus HDL, and both of those are already known to be normal."
+    },
+    {
+     "t": "Apolipoprotein C-III",
+     "role": "elsewhere",
+     "rows": [
+      77
+     ],
+     "why": "This is a drug target for lowering triglycerides, and his are normal."
+    },
+    {
+     "t": "VLDL cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "The liver makes too much VLDL with obesity, insulin resistance or excess alcohol, which do not fit him."
+    },
+    {
+     "t": "A repeat fasting LDL level",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Whether he has eaten makes little difference to the levels a cholesterol test measures."
+    }
+   ],
+   "idea": "Lipoprotein(a) is a variant of LDL that contains apolipoprotein(a). A raised level is an independent risk factor for atherosclerosis."
   }
  ]
 }

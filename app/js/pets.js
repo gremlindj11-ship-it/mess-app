@@ -330,19 +330,19 @@ if (typeof document !== 'undefined') {
   document.addEventListener('pointerdown', (e) => { if (petDrag && petDrag.on) return; /* a second finger does not end the drag */ petDrag = null; let b = e.target && e.target.closest ? e.target.closest('.ask.askpet') : null, tour = false; if (!b && onStop() && e.target && e.target.id === 'tour') { const k = document.querySelector('.ask.askpet'), q = k && k.getBoundingClientRect(); if (q && e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top && e.clientY <= q.bottom) { b = k; tour = true; } } /* the tour's sheet lies over the buddy: a press on the buddy through it still picks it up */ if (!b || !may() || (e.pointerType === 'mouse' && e.button)) return; const r = b.getBoundingClientRect(); petDrag = { id: e.pointerId, x: e.clientX, y: e.clientY, ox: e.clientX - r.left, oy: e.clientY - r.top, on: false, tour }; });
   document.addEventListener('pointermove', (e) => {
     const d = petDrag; if (!d || e.pointerId !== d.id) return; const b = document.querySelector('.ask.askpet'); if (!b || !may()) { petDrag = null; return; }
-    if (!d.on) { if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 8) return; d.on = true; d.base = corner(b); } // under 8px is a wobbly tap
+    if (!d.on) { if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 8) return; d.on = true; if (typeof lhUndock === 'function') lhUndock(b); /* out of the header on a laptop's Home */ d.base = corner(b); } // under 8px is a wobbly tap
     b.classList.add('dragging'); const vw = document.documentElement.clientWidth || innerWidth, x = Math.max(4, Math.min(vw - d.base.width - 4, e.clientX - d.ox)), y = Math.max(8, Math.min(d.base.top, e.clientY - d.oy));
     d.dx = d.base.left - x; d.dy = d.base.top - y; b.style.transform = `translate(${-d.dx}px, ${-d.dy}px)`; e.preventDefault();
   }, { passive: false });
   const drop = (e, keep) => {
-    const d = petDrag; if (!d || e.pointerId !== d.id) return; petDrag = null; if (!d.on) return; const b = document.querySelector('.ask.askpet'); if (b) b.classList.remove('dragging');
+    const d = petDrag; if (!d || e.pointerId !== d.id) return; petDrag = null; if (!d.on) return; const b = document.querySelector('.ask.askpet'); if (b) b.classList.remove('dragging'); if (b && typeof lhRedock === 'function' && lhRedock(b, keep)) return settle();
     if (keep && b) { const vw = document.documentElement.clientWidth || innerWidth; petSpotSet(d.base.left - d.dx + d.base.width / 2 < vw / 2, d.dy); ui.askD = [d.dx, d.dy]; ui.eatClick = Date.now(); /* the click that ends a drag is not a tap */ }
     settle();
   };
   document.addEventListener('touchmove', (e) => { if (petDrag && (petDrag.on || petDrag.tour) && e.cancelable) e.preventDefault(); }, { passive: false }); // the finger is moving the buddy, not the page: no scroll and no fling, so the next tap is not swallowed as "stopping a fling"
   document.addEventListener('pointerup', (e) => drop(e, true)); document.addEventListener('pointercancel', (e) => drop(e, false));
   document.addEventListener('keydown', (e) => {
-    const b = e.target && e.target.closest ? e.target.closest('.ask.askpet') : null; if (!b || !may() || e.altKey || e.ctrlKey || e.metaKey || !/^Arrow(Up|Down|Left|Right)$/.test(e.key)) return; e.preventDefault();
+    const b = e.target && e.target.closest ? e.target.closest('.ask.askpet') : null; if (!b || !may() || e.altKey || e.ctrlKey || e.metaKey || !/^Arrow(Up|Down|Left|Right)$/.test(e.key)) return; e.preventDefault(); if (typeof lhUndock === 'function') { lhUndock(b); b.focus({ preventScroll: true }); if (typeof lhRedock === 'function') lhRedock(b, false); }
     const s = petSpot() || { left: false, up: (ui.askD || [0, 0])[1] }, top = corner(b).top - 8;
     petSpotSet(e.key === 'ArrowLeft' ? true : e.key === 'ArrowRight' ? false : s.left, Math.max(0, Math.min(top, s.up + (e.key === 'ArrowUp' ? 52 : e.key === 'ArrowDown' ? -52 : 0)))); settle();
   });
@@ -383,6 +383,10 @@ function buddyRow() {
 // No buddy: nothing. A wait keeps its clock across redraws by its key. MESS_PET_WAIT (ms) is a test hook, like MESS_PET_IDLE.
 const PET_WAIT_SAY = { lub: 'Big one. Hang on, I have it.', zip: 'Slower than I would like. Still on it.', nox: 'A long one. I have sat through worse.', vee: 'Still going. The big ones take a minute.', mito: 'Long set. Pacing myself.', pip: 'Taking the scenic route. Nearly round.' };
 const PET_WAITS = {}, PET_WAIT_LINE = {}; let petWaitT = 0;
+// Beat runner (petgame.js) comes in after the first screen, so opening Mess never waits for a game. Tapped before that, it opens once it is here.
+let PG_LOAD = null;
+const petGameLoad = () => PG_LOAD = PG_LOAD || loadScript('js/petgame.js', () => typeof petGameOpen === 'function').catch((e) => { PG_LOAD = null; throw e; });
+Object.assign(act, { petgame: (v) => typeof petGameOpen === 'function' ? petGameOpen(v) : petGameLoad().then(() => petGameOpen(v), () => toast('Beat runner could not load. Check your connection and tap it again.')) }); addEventListener('load', () => petGameLoad().catch(() => {}));
 const petWaitMs = () => Number(window.MESS_PET_WAIT) || 5000;
 function petWaitTick() {
   for (const k of Object.keys(PET_WAITS)) {

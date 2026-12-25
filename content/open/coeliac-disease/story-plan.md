@@ -1,15 +1,21 @@
 # Coeliac disease: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An autoimmune condition set off by gluten that damages the small bowel.
-2. **The one idea.** Test while the patient still eats gluten, and check total IgA.
-3. **Shape.** Cause, symptoms, blood tests, biopsy, diet, follow-up, complications.
-4. **Mixed up with.** Irritable bowel syndrome, drug-induced enteropathy, Giardia and Crohn's disease.
-5. **Often got wrong.** Starting the diet before testing, forgetting total IgA, and trusting negative antibodies as proof of healing.
-6. **Arbitrary lists.** Signs outside the gut and other causes of villous atrophy.
-7. **Pictures or tables.** None yet; a drawing of normal and flattened villi would help.
-8. **Not told by the agreed rows.** Wheat allergy, diagnosis without biopsy, follow-up intervals, refractory disease treatment.
-9. **Which teaching moves, and why?** Follow one patient from first symptom to test to diet to follow-up.
+**The question that runs through it:** A blood test suggests coeliac disease. Should they cut out gluten while waiting for the specialist? Asked first (predict), answered in step 3 (7) and asked again a week later (explain: 7). 
 
-**Statements not used:** 3, 5, 8, 9, 11, 16, 26 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** In people with the right genes, eating gluten makes the immune system attack the lining of the small bowel. The damage can show up almost anywhere in the body. (13, 2, 5)
+3. **Shape.** Mechanism. The steps are: 1. Gluten sets off the immune system; 2. Not always diarrhoea; 3. Test while still eating gluten; 4. Biopsy, and when it doesn't fit; 5. Gluten-free for life; 6. Follow-up; 7. Rare complications.
+4. **Mixed up with.** Irritable bowel syndrome and dyspepsia (18).
+5. **Often got wrong.** Stopping gluten before the tests are done (7), and expecting diarrhoea and weight loss in adults (18).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Wheat allergy and how it differs; When the diagnosis can be made without a biopsy; How often follow-up tests are repeated; Treatment of refractory disease.
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** It can show up as mouth ulcers, tooth enamel defects, infertility or poor balance (21, 5), and can stop the spleen working (39).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 3, 16. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

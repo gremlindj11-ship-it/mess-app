@@ -307,10 +307,10 @@
      "t": "Dementia with Lewy bodies",
      "role": "elsewhere",
      "rows": [
-      33,
+      30,
       29
      ],
-     "why": "This is suggested by visual hallucinations and fluctuating cognition, which he does not have."
+     "why": "This would not explain a vertical gaze palsy with early backward falls."
     },
     {
      "t": "Corticobasal syndrome",
@@ -399,10 +399,9 @@
      "t": "Give haloperidol if she becomes agitated",
      "role": "do not",
      "rows": [
-      28,
       25
      ],
-     "why": "Many antipsychotics block dopamine receptors and commonly worsen parkinsonism."
+     "why": "This leaves her without dopaminergic treatment, and mortality is substantial if that is not promptly restored."
     },
     {
      "t": "Withhold levodopa until her fever settles",
@@ -426,13 +425,65 @@
      "t": "Give metoclopramide to help absorption",
      "role": "do not",
      "rows": [
-      27,
-      25
+      25,
+      24
      ],
-     "why": "This dopamine antagonist may worsen her symptoms."
+     "why": "Her medicines were stopped, and this does not restore them. Dopaminergic treatment needs to be restored promptly."
     }
    ],
    "idea": "Parkinsonism-hyperpyrexia syndrome carries substantial mortality if dopaminergic therapy is not promptly restored."
+  },
+  {
+   "id": "pd-sba-antipsychotic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 52-year-old woman started an antipsychotic four months ago. Over the past two months she has become slow and stiff, with a tremor in both hands. She had no movement problems before. Her eye movements and balance are normal, and she has had no falls. Her mental health is stable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Review whether the drug can be stopped",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Start levodopa combined with carbidopa",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Levodopa treats Parkinson's disease. Her symptoms began after a medicine that can cause parkinsonism."
+    },
+    {
+     "t": "Start pramipexole at a low dose",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "Dopamine agonists treat Parkinson's disease. The likely cause here is a medicine, and symptoms usually improve after stopping it."
+    },
+    {
+     "t": "Add amantadine to control the movements",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Amantadine can be added for dyskinesia caused by levodopa, which she does not take."
+    },
+    {
+     "t": "Refer for deep brain stimulation",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This may be offered to some people with Parkinson's disease. A likely medicine cause should be dealt with first."
+    }
+   ],
+   "idea": "Certain antipsychotics can cause parkinsonism (tremor, rigidity and slowness), which usually improves after the medicine is stopped."
   }
  ]
 }

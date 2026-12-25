@@ -2,20 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 34. **Agreed by two: 27.**
-- Checklist items: 22. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 3.
+- Statements written: 40. Checked by at least one checker: 40. **Agreed by two: 35.**
+- Checklist items: 28. **With an agreed statement: 22.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-parkinsons-disease | 4 | 3 |
 | nhs-parkinsons-disease-causes | 2 | 2 |
-| nhs-parkinsons-disease-symptoms | 2 | 2 |
+| nhs-parkinsons-disease-symptoms | 3 | 2 |
 | nhs-parkinsons-disease-diagnosis | 1 | 1 |
-| nhs-parkinsons-disease-treatment | 3 | 3 |
-| pmc7851275 | 10 | 8 |
-| pmc13680828 | 5 | 2 |
-| pmc10199882 | 6 | 5 |
-| pmc11561004 | 1 | 1 |
+| nhs-parkinsons-disease-treatment | 5 | 5 |
+| pmc7851275 | 10 | 10 |
+| pmc13680828 | 5 | 3 |
+| pmc10199882 | 6 | 6 |
+| pmc11561004 | 3 | 2 |
+| pmc11765550 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -41,3 +42,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why levodopa helps | agreed | 9 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
+| 23 | Side effects | Dopamine agonists | agreed | 36 |
+| 24 | Side effects | Compulsive behaviour | agreed | 37 |
+| 25 | Management | Choosing the first medicine | written, not agreed | 38 |
+| 26 | Management | Levodopa is not a last resort | agreed | 39 |
+| 27 | Clinical features | Clues before the movement signs | agreed | 40 |
+| 28 | Clinical features | Constipation | written, not agreed | 41 |

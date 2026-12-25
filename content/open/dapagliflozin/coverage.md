@@ -2,21 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 23. **Agreed by two: 0.**
+- Statements written: 27. Checked by at least one checker: 26. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13627522 | 7 | 0 |
 | gov-dapagliflozin-t1 | 2 | 0 |
-| nhs-dapagliflozin-questions | 6 | 0 |
+| nhs-dapagliflozin-questions | 9 | 0 |
 | gov-sglt2-ketones | 3 | 0 |
 | gov-sglt2-dka | 4 | 0 |
 | gov-sglt2-fournier | 1 | 0 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | SGLT2 and glucose loss in the urine | written, not agreed | 2, 3 |
+| 1 | Mechanism | SGLT2 and glucose loss in the urine | written, not agreed | 2, 3, 25, 26, 27, 28 |
 | 2 | Mechanism | Fluid loss and kidney blood flow | written, not agreed | 4 |
 | 3 | Uses | Type 2 diabetes, heart failure and chronic kidney disease | written, not agreed | 5 |
 | 4 | Side effects | Thrush and other common effects | written, not agreed | 7, 8, 9 |

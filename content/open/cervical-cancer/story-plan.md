@@ -1,15 +1,21 @@
 # Cervical cancer: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A cancer caused by a virus that most people clear.
-2. **The one idea.** Persistent HPV leads to cell changes that screening can find; stage then decides between surgery and chemoradiotherapy.
-3. **Shape.** Cause first: the virus, the cell changes, prevention, symptoms, tests, then early and later disease.
-4. **Mixed up with.** Fibroids and endometriosis, and HPV infection that has not led to cancer.
-5. **Often got wrong.** Blaming known fibroids for new bleeding, relying on past screening when there are symptoms, and planning surgery when radiotherapy will be needed anyway.
-6. **Arbitrary lists.** E6 with p53 and E7 with pRb. They are placed side by side.
-7. **Pictures or tables.** A drawing of the transformation zone would help later.
-8. **Not told by the agreed rows.** HPV found without abnormal cells, treating precancer, FIGO stages, pregnancy.
-9. **Which teaching moves, and why?** Cause first, then a contrast of early and locally advanced treatment.
+**The question that runs through it:** She bleeds after sex, but her last cervical screening was normal. Is that reassuring enough? Asked first (predict), answered in step 1 (60, 27) and asked again a week later (explain: 60, 27). 
 
-**Statements not used:** 7, 11, 13, 16, 17, 20, 22, 40, 42, 44, 48, 51, 55, 56 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** Nearly all cervical cancer starts with HPV. Most people clear the virus; the danger is when it stays. (4, 5, 6)
+3. **Shape.** Mechanism. The steps are: 1. Bleeding that isn't normal; 2. A virus that stays; 3. Stop it before it starts; 4. What does the result mean?; 5. See it, sample it, stage it; 6. Early cancer; 7. Beyond the cervix.
+4. **Mixed up with.** Fibroids and endometriosis (29).
+5. **Often got wrong.** Being reassured by a normal screening test when there are symptoms (60).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** How precancerous changes are treated; How the FIGO stages are divided; How cervical cancer is managed in pregnancy.
+9. **Which teaching moves, and why?** Illness script in step 1.
+
+**Links students may not expect:** One vaccine covers a cancer and genital warts (19).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 11, 13, 14, 16, 17, 18, 22, 32, 33, 35, 38, 40, 42, 44, 47, 48, 51, 52, 54, 55, 56, 61. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

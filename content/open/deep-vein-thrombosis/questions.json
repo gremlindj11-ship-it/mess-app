@@ -374,11 +374,10 @@
    "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Repeat the proximal scan in a week",
+     "t": "Repeat the proximal scan after an interval",
      "role": "key",
      "rows": [
-      27,
-      28
+      27
      ]
     },
     {
@@ -387,16 +386,15 @@
      "rows": [
       27
      ],
-     "why": "The scan rules out proximal DVT but not isolated distal DVT, which can extend."
+     "why": "The scan rules out an important proximal DVT, but not an isolated distal one."
     },
     {
      "t": "Start long-term anticoagulation",
      "role": "elsewhere",
      "rows": [
-      30,
-      28
+      27
      ],
-     "why": "Anticoagulation is for confirmed proximal DVT. At standard risk it can be deferred until the repeat scan."
+     "why": "His proximal veins are clear and no clot has been shown. The scan may need to be repeated."
     },
     {
      "t": "Arrange catheter-directed thrombolysis",
@@ -414,10 +412,10 @@
       25,
       27
      ],
-     "why": "D-dimer has poor specificity and was already raised. Imaging is needed to look for extension."
+     "why": "D-dimer has poor specificity and was already raised. The scan is what may need repeating."
     }
    ],
-   "idea": "A negative proximal ultrasound does not exclude distal DVT, so the scan may need repeating and anticoagulation can wait for it."
+   "idea": "A negative ultrasound of the proximal leg veins does not exclude an isolated distal DVT, so the scan may need to be repeated."
   },
   {
    "id": "dvt-sba-pregnancy",
@@ -455,10 +453,10 @@
      "t": "Observation with repeat scanning",
      "role": "elsewhere",
      "rows": [
-      28,
-      30
+      27,
+      32
      ],
-     "why": "Waiting for a repeat scan is for people whose first scan is negative. She has a proximal DVT, which needs anticoagulation."
+     "why": "Repeat scanning is for a negative proximal scan. She has a proven clot, which needs low-molecular-weight heparin."
     },
     {
      "t": "Catheter-directed thrombolysis",
@@ -488,22 +486,21 @@
      ]
     },
     {
-     "t": "Compression and walking",
+     "t": "Heparin alone with leg elevation",
      "role": "elsewhere",
      "rows": [
-      36,
-      30
+      36
      ],
-     "why": "Her limb is tense, blue and poorly perfused, so she needs the clot removed quickly."
+     "why": "Heparin leaves the clot that threatens her limb. Catheter-directed thrombolysis is recommended for a clot this extensive."
     },
     {
      "t": "Repeat ultrasound in a week",
      "role": "elsewhere",
      "rows": [
-      28,
+      27,
       36
      ],
-     "why": "This is for a first proximal scan that is negative. Her scan shows extensive clot."
+     "why": "Repeat scanning is for a negative proximal scan. Hers shows extensive clot."
     },
     {
      "t": "Intravenous antibiotics for cellulitis",
@@ -600,19 +597,17 @@
      "t": "Repeat the scan before treating",
      "role": "elsewhere",
      "rows": [
-      28,
       29
      ],
-     "why": "Observation suits lower-risk people. Active cancer and being an inpatient put him at higher risk."
+     "why": "Anticoagulation is recommended over observation in people with active cancer and in hospital inpatients. He is both."
     },
     {
      "t": "Reassure that calf clots are harmless",
      "role": "do not",
      "rows": [
-      3,
       29
      ],
-     "why": "Distal clots embolise less often than proximal ones, but his risk is high enough to treat."
+     "why": "Anticoagulation is recommended for people with active cancer and for hospital inpatients, so his clot should not be left."
     },
     {
      "t": "Insert a catheter for thrombolysis",

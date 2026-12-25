@@ -1,83 +1,69 @@
 {
-  "trim": true,
   "topic": "Metabolic syndrome",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what makes up metabolic syndrome, how insulin resistance links the parts, who gets it, how it is recognised, and how it is treated.",
   "not_covered": "The gaps list the exact cut-offs, when a statin is started and weight-loss medicines.",
-  "idea": "Metabolic syndrome is a cluster of insulin resistance, atherogenic dyslipidaemia, central obesity and hypertension that raises the risk of cardiovascular disease and type 2 diabetes.",
+  "idea": "The waist, the blood pressure, the sugar and the fats tend to go wrong together, and insulin that works poorly links them. It raises the risk of heart disease and type 2 diabetes.",
   "idea_rows": [
     2,
     26
   ],
+  "predict": {
+    "q": "Someone starting olanzapine is gaining weight around the middle, and feels well. Do you need to check anything?",
+    "opts": [
+      "No, not until they have symptoms",
+      "Yes, blood pressure, glucose and lipids",
+      "No, weight gain is all it does"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "People with metabolic syndrome may have no symptoms, and olanzapine may be associated with it. When it is suspected, check BMI, waist and blood pressure, with blood tests for glucose and fats.",
+    "rows": [
+      13,
+      11,
+      18
+    ]
+  },
+  "explain": {
+    "q": "What do you measure when you suspect metabolic syndrome, and why does it matter?",
+    "check": [
+      "Waist, BMI and blood pressure",
+      "Glucose and blood fats",
+      "It raises the chance of cardiovascular disease and type 2 diabetes"
+    ],
+    "rows": [
+      18,
+      26
+    ]
+  },
   "steps": [
     {
-      "h": "The cluster",
-      "bridge": "Metabolic syndrome is a group of problems linked to insulin resistance.",
-      "section": "Pathophysiology",
+      "h": "Who do you look for it in?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 2,
-          "short": "It includes insulin resistance, atherogenic dyslipidaemia, central obesity and hypertension."
+          "row": 13,
+          "short": "They may feel well. It is usually found on a blood test or check-up."
         },
         {
           "row": 9,
-          "short": "It is more likely with obesity, a high-saturated-fat diet, little exercise, smoking, a lot of alcohol, or a Hispanic or South Asian background."
+          "short": "Obesity, too much saturated fat, little exercise, smoking and heavy drinking make it likelier. So does a Hispanic or South Asian background."
         },
         {
           "row": 10,
-          "short": "The risk increases with age."
+          "short": "It gets commoner with age."
         },
+        {
+          "row": 12,
+          "short": "Clozapine and olanzapine: weight, glucose, cholesterol and triglycerides can all climb."
+        }
+      ],
+      "more": [
         {
           "row": 11,
           "short": "Antipsychotics, notably olanzapine, may be associated with metabolic syndrome."
-        }
-      ]
-    },
-    {
-      "h": "How the parts connect",
-      "bridge": "Insulin resistance in fat tissue lets free fatty acids rise, and these worsen insulin resistance elsewhere.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Visceral fat matters more than subcutaneous fat because its free fatty acids go directly to the liver."
-        },
-        {
-          "row": 6,
-          "short": "High free fatty acids raise triglycerides and VLDL; triglyceride moves to HDL, which is cleared faster, so HDL falls."
-        },
-        {
-          "row": 7,
-          "short": "Insulin resistance adds to hypertension through loss of insulin's vasodilatory effect, sympathetic stimulation and sodium reabsorption."
-        },
-        {
-          "row": 8,
-          "short": "The end result is a pro-inflammatory state, which explains the raised C-reactive protein."
-        }
-      ]
-    },
-    {
-      "h": "How it is found",
-      "bridge": "It may cause no symptoms and is usually found after a blood test or check-up.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 14,
-          "short": "Three abnormal findings are needed. They include raised blood pressure, raised triglycerides, lowered HDL cholesterol, raised fasting glucose and central obesity."
-        },
-        {
-          "row": 16,
-          "short": "Blood insulin is not part of the five criteria; waist circumference is employed instead."
-        },
-        {
-          "row": 17,
-          "short": "Waist circumference must be interpreted along with body mass index."
-        },
-        {
-          "row": 18,
-          "short": "Checks include body mass index, waist, blood pressure and, usually, blood tests for glucose and blood fats."
         },
         {
           "row": 19,
@@ -86,44 +72,118 @@
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Treatment usually involves making changes to lifestyle.",
-      "section": "Management",
+      "h": "How do you find it?",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 22,
-          "short": "In the Diabetes Prevention Program, diet and exercise cut new cases of metabolic syndrome more than metformin did, each compared with placebo."
+          "row": 18,
+          "short": "BMI, waist and blood pressure, then blood tests for glucose and fats."
         },
         {
-          "row": 23,
-          "short": "A Mediterranean diet lowers the risk, and greater adherence is linked with greater reversal."
+          "row": 14,
+          "short": "Several abnormal findings together make it: blood pressure, triglycerides, HDL, fasting glucose and waist."
         },
         {
-          "row": 21,
-          "short": "Medicines may also be offered to help with weight, insulin resistance and glucose, cholesterol and blood pressure."
+          "row": 17,
+          "short": "Read the waist alongside the BMI."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Under the global definition of metabolic syndrome, a person qualifies with three abnormal findings."
         },
         {
-          "row": 25,
-          "short": "Patients on statins must be monitored for muscular symptoms, liver changes and diabetes, especially with metabolic syndrome or prediabetes."
+          "row": 16,
+          "short": "Blood insulin is not part of the five criteria; waist circumference is employed instead."
         }
       ]
     },
     {
-      "h": "What it leads to",
-      "bridge": "Metabolic syndrome increases the chances of cardiovascular disease and type 2 diabetes.",
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Changing lifestyle comes first."
+        },
+        {
+          "row": 21,
+          "short": "Medicines can help with weight, glucose, cholesterol and blood pressure."
+        },
+        {
+          "row": 22,
+          "short": "In a big trial, diet and exercise prevented more of it than metformin did."
+        },
+        {
+          "row": 23,
+          "short": "A Mediterranean diet lowers the risk, and can help to reverse it."
+        },
+        {
+          "row": 25,
+          "short": "On a statin, watch for muscle symptoms, diabetes and changes in liver tests."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Long-lasting statin treatment can result in new type 2 diabetes, particularly in people who have metabolic syndrome or are prone to type 2 diabetes."
+        }
+      ]
+    },
+    {
+      "h": "What does it lead to?",
       "section": "Complications",
       "pts": [
         {
           "row": 26,
-          "short": "Cardiovascular disease and type 2 diabetes are the main risks."
+          "short": "Cardiovascular disease and type 2 diabetes."
         },
         {
           "row": 27,
-          "short": "It may also increase the chances of fatty liver, osteoarthritis, gout and some cancers, and can sometimes affect fertility."
-        },
+          "short": "Fatty liver, osteoarthritis, gout and some cancers may be likelier too."
+        }
+      ],
+      "more": [
         {
           "row": 28,
           "short": "Excess visceral fat is often accompanied by fat in the liver, which may progress to cirrhosis or liver cancer."
+        }
+      ]
+    },
+    {
+      "h": "Why do they come together?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Fat stops obeying insulin and lets out fatty acids, which make insulin work even less well."
+        },
+        {
+          "row": 5,
+          "short": "Fat around the organs matters most, because it drains straight to the liver."
+        },
+        {
+          "row": 6,
+          "short": "The liver turns those fatty acids into triglycerides, and HDL falls."
+        },
+        {
+          "row": 7,
+          "short": "The kidneys hold on to sodium and the vessels tighten, so blood pressure rises."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "It includes insulin resistance, atherogenic dyslipidaemia, central obesity and hypertension."
+        },
+        {
+          "row": 3,
+          "short": "The cause of metabolic syndrome is not known, but it is linked to insulin resistance, in which the body does not respond to insulin properly."
+        },
+        {
+          "row": 8,
+          "short": "The end result is a pro-inflammatory state, which explains the raised C-reactive protein."
         }
       ],
       "read_more": [
@@ -135,9 +195,20 @@
     }
   ],
   "remember": [
-    "Raised triglycerides and low HDL cholesterol are the lipid changes that count.",
-    "Lifestyle change comes first; medicines treat each part.",
-    "Olanzapine may be associated with metabolic syndrome."
+    "Metabolic syndrome may cause no symptoms.",
+    "It raises the chance of cardiovascular disease and type 2 diabetes.",
+    "Treatment usually starts with changes to lifestyle."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      26
+    ],
+    [
+      20
+    ]
   ],
   "moves": [
     {
@@ -157,6 +228,16 @@
     },
     {
       "t": "How often to repeat the checks"
+    },
+    {
+      "t": "The cut-off for each finding"
+    },
+    {
+      "t": "When to start a statin, and why its benefit usually outweighs the side effects"
+    },
+    {
+      "t": "What to do about an antipsychotic that is causing it"
     }
-  ]
+  ],
+  "trim": true
 }

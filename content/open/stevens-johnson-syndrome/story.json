@@ -1,160 +1,135 @@
 {
   "topic": "Stevens-Johnson syndrome",
-  "shape": "mechanism",
+  "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what Stevens-Johnson syndrome is and how it relates to toxic epidermal necrolysis, the medicines behind it, why the skin peels, how it starts, how it is told apart from other blistering conditions, treatment and after-effects.",
   "not_covered": "The gaps list survival figures, choice of immune treatment, how each part of the prognosis score is counted and how to test which medicine was to blame.",
-  "idea": "Stevens-Johnson syndrome is a rare but serious skin reaction, usually caused by certain medicines; stopping the causative medicine and supportive care come first.",
+  "idea": "A medicine turns the immune system against the skin, and the skin lets go. The most important thing you do is find the drug and stop it.",
   "idea_rows": [
-    2,
-    30,
+    6,
+    14,
+    16,
     31
   ],
+  "predict": {
+    "q": "Someone with Stevens-Johnson syndrome has sheets of bare skin. Should they have antibiotics to prevent infection?",
+    "opts": [
+      "No, they do not improve outcomes",
+      "Yes, because the skin barrier has gone",
+      "Yes, and then wound care matters less"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Prophylactic antibiotics do not improve outcomes, but sterile handling and wound care do matter.",
+    "rows": [
+      37
+    ]
+  },
+  "explain": {
+    "q": "What matters most in the first hours of Stevens-Johnson syndrome, and what does not help?",
+    "check": [
+      "Identify and stop the causative drug",
+      "Supportive care: fluids, warmth, wound care and an early eye review",
+      "Preventive antibiotics do not improve outcomes"
+    ],
+    "rows": [
+      31,
+      36,
+      37,
+      39
+    ]
+  },
   "steps": [
     {
-      "h": "What it is",
-      "bridge": "Stevens-Johnson syndrome is a rare but serious skin reaction that needs immediate treatment in hospital.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Stevens-Johnson syndrome and toxic epidermal necrolysis are considered the same disease with different degrees of severity."
-        },
-        {
-          "row": 4,
-          "short": "They are classified by the body surface area involved."
-        }
-      ]
-    },
-    {
-      "h": "What sets it off",
-      "bridge": "Drugs are the most common trigger, but infection has also been implicated.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 6,
-          "short": "Often a reaction to certain medicines, particularly some types of epilepsy medicine, antibiotic and anti-inflammatory painkiller."
-        },
-        {
-          "row": 7,
-          "short": "Commonly linked: allopurinol, carbamazepine, lamotrigine, nevirapine, oxicams, phenobarbital, phenytoin, sulfamethoxazole and other sulfa antibiotics, and sulfasalazine."
-        },
-        {
-          "row": 9,
-          "short": "The infection most commonly implicated is Mycoplasma pneumoniae."
-        },
-        {
-          "row": 8,
-          "short": "In children, infections such as a cold or flu, cold sores and glandular fever can sometimes cause it."
-        },
-        {
-          "row": 10,
-          "short": "More likely in people who take the same or a similar medicine again after having it, and in people with a weakened immune system."
-        },
-        {
-          "row": 11,
-          "short": "A particular HLA-B allele is highly associated with carbamazepine-induced disease in certain Asian populations."
-        }
-      ]
-    },
-    {
-      "h": "Why the skin peels",
-      "bridge": "Stevens-Johnson syndrome and toxic epidermal necrolysis are believed to be T-cell-mediated, type IV hypersensitivity reactions.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 14,
-          "short": "Cytotoxic T cells and natural killer cells are believed to cause the death of keratinocytes, through an interaction with HLA and drug antigens."
-        },
-        {
-          "row": 15,
-          "short": "Granulysin is a major mediator, and its level in blister fluid correlates with disease severity."
-        },
-        {
-          "row": 16,
-          "short": "The hallmark is keratinocyte apoptosis with epidermal necrosis and separation of the epidermis from the dermis."
-        }
-      ]
-    },
-    {
-      "h": "How it presents",
-      "bridge": "Stevens-Johnson syndrome can start with flu-like symptoms.",
+      "h": "What makes you suspect it?",
       "section": "Presentation",
       "pts": [
         {
           "row": 18,
-          "short": "Fever, malaise, sore throat or cough come before the skin involvement in a majority of cases."
+          "short": "Most have a fever, malaise, sore throat or cough before the skin changes."
         },
         {
           "row": 20,
-          "short": "The rash usually starts on the upper body, then quickly spreads to the face, arms, legs and other areas such as the genitals. It may be itchy or painful."
+          "short": "The rash usually starts on the upper body and spreads quickly. It may itch or hurt."
         },
         {
           "row": 21,
-          "short": "Red macules or atypical target lesions become joined-up red areas with dusky centres, flaccid blisters with a positive Nikolsky sign, and sheets of bare skin."
+          "short": "Look for red spots or odd targets with dusky centres, loose blisters and sheets of bare skin."
         },
         {
           "row": 22,
-          "short": "Most patients have mucosal involvement, most commonly of the mouth."
+          "short": "Nearly everyone has sore mucosa, most commonly the mouth."
         },
         {
           "row": 23,
-          "short": "Blisters and sores can also affect the throat (painful swallowing), the urethra (pain when peeing) and the eyes (pain, pain with bright lights, problems with sight)."
+          "short": "Ask about pain on swallowing, on passing urine and in the eyes."
+        },
+        {
+          "row": 46,
+          "short": "The skin lesions typically begin some time after starting the drug, so ask about recent medicines too."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Stevens-Johnson syndrome can begin like flu, for example with fever, a sore throat, a cough and painful joints."
         },
         {
           "row": 24,
           "short": "A spreading, blistered or peeling rash, a swollen or sore mouth or eyes, or trouble breathing may be signs of a serious reaction like this and needs A&E."
+        },
+        {
+          "row": 19,
+          "short": "Skin lesions in Stevens-Johnson syndrome and toxic epidermal necrolysis typically begin to appear 4-28 days after starting the culprit drug."
         }
       ]
     },
     {
-      "h": "Working it out",
-      "bridge": "Other blistering conditions can look similar.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 25,
-          "short": "Erythema multiforme major is a distinct disease, but clinical and histological features can be similar, so the diagnosis must be made on clinical parameters."
-        },
-        {
-          "row": 26,
-          "short": "In staphylococcal scalded skin syndrome the split is subcorneal; here it is at the dermo-epidermal junction."
-        },
-        {
-          "row": 29,
-          "short": "Body surface area counts skin that is detachable or already detached, not red areas without evidence of detachment or impending detachment."
-        },
-        {
-          "row": 28,
-          "short": "SCORTEN is the most widely used tool for prognosis, which can guide placement in an intensive care or burn unit."
-        }
-      ]
-    },
-    {
-      "h": "Hospital treatment",
-      "bridge": "Withdrawing the culprit drug and supportive care should be prioritised over systemic treatment.",
+      "h": "What do you do?",
       "section": "Management",
       "pts": [
         {
           "row": 31,
-          "short": "Identifying and stopping the causative drug is the most important part of supportive care."
+          "short": "Find the drug and stop it. This is the most important part of care."
         },
         {
           "row": 33,
-          "short": "Patients should have multidisciplinary care in a specialised burn unit, because morbidity and mortality are high."
+          "short": "They should be looked after in a specialised burn unit, because the death rate is high."
         },
         {
           "row": 35,
-          "short": "Fluid, electrolyte and nutrition management matter because of insensible losses through wounds, though less fluid is needed than in burns of similar extent."
+          "short": "Replace fluid, electrolytes and nutrition, much as in burns, but with less fluid."
         },
         {
           "row": 36,
-          "short": "The environment should be kept warm, because the skin loses its thermoregulatory function."
+          "short": "Keep the room warm: the skin can no longer hold heat."
+        },
+        {
+          "row": 39,
+          "short": "Get an ophthalmologist early, to prevent long-term eye problems."
         },
         {
           "row": 37,
-          "short": "Prophylactic antibiotics do not improve outcomes, but proper wound care and sterile handling are important in preventing infection."
+          "short": "Preventive antibiotics do not improve outcomes. Sterile handling and wound care do matter."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "In Stevens-Johnson syndrome and toxic epidermal necrolysis, withdrawal of the culprit drug and multidisciplinary supportive care should be prioritised over systemic treatment, because evidence that systemic treatment works is scarce."
+        },
+        {
+          "row": 32,
+          "short": "If signs and symptoms suggest a severe skin reaction such as Stevens-Johnson syndrome, carbamazepine should be withdrawn at once and alternative treatment considered."
+        },
+        {
+          "row": 34,
+          "short": "Hospital treatment of Stevens-Johnson syndrome may include intravenous fluids to prevent dehydration, specialised wound care, creams and dressings, strong painkillers, and medicines to control inflammation and prevent infection."
+        },
+        {
+          "row": 38,
+          "short": "In Stevens-Johnson syndrome and toxic epidermal necrolysis, cutting away dead epidermis has been considered unnecessary in recent years, because detached epidermis acts as a natural biological dressing that speeds healing."
         },
         {
           "row": 40,
@@ -163,29 +138,132 @@
       ]
     },
     {
-      "h": "After-effects",
-      "bridge": "Stevens-Johnson syndrome can cause serious complications.",
+      "h": "What sets it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Drugs are the most common trigger. Infection can do it too, most commonly Mycoplasma."
+        },
+        {
+          "row": 7,
+          "short": "The usual suspects: allopurinol, carbamazepine, lamotrigine, phenytoin, sulfa antibiotics, and meloxicam or piroxicam."
+        },
+        {
+          "row": 8,
+          "short": "In children it can follow a cold, flu, cold sores or glandular fever."
+        },
+        {
+          "row": 10,
+          "short": "It is more likely after a previous reaction, or with a weak immune system."
+        },
+        {
+          "row": 11,
+          "short": "An HLA-B type makes carbamazepine much riskier in some Asian populations."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Often a reaction to certain medicines, particularly some types of epilepsy medicine, antibiotic and anti-inflammatory painkiller."
+        },
+        {
+          "row": 12,
+          "short": "A particular HLA-A allele may increase the risk of carbamazepine-induced skin reactions, which can include Stevens-Johnson syndrome, in people of European descent or Japanese origin."
+        }
+      ]
+    },
+    {
+      "h": "Why does the skin come off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 14,
+          "short": "T cells and natural killer cells are thought to kill keratinocytes when the drug and HLA meet."
+        },
+        {
+          "row": 16,
+          "short": "The epidermis dies and separates from the dermis."
+        },
+        {
+          "row": 3,
+          "short": "Toxic epidermal necrolysis is the same disease, more severe."
+        },
+        {
+          "row": 4,
+          "short": "The area of skin involved decides which name it gets."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Skin detachment is less than 10% of body surface area in Stevens-Johnson syndrome, 10-30% in overlap and greater than 30% in toxic epidermal necrolysis."
+        },
+        {
+          "row": 13,
+          "short": "Stevens-Johnson syndrome and toxic epidermal necrolysis are believed to be T-cell-mediated, type IV hypersensitivity reactions, although their pathophysiology is not fully understood."
+        },
+        {
+          "row": 15,
+          "short": "Granulysin is a major mediator, and its level in blister fluid correlates with disease severity."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Erythema multiforme major can look similar, but is a different disease."
+        },
+        {
+          "row": 26,
+          "short": "In staphylococcal scalded skin the split is higher up, within the epidermis."
+        },
+        {
+          "row": 27,
+          "short": "Also consider pemphigus vulgaris and linear IgA disease."
+        },
+        {
+          "row": 29,
+          "short": "To estimate the area, count skin that is off or coming off. Don't count skin that is only red."
+        },
+        {
+          "row": 28,
+          "short": "SCORTEN is the most widely used score for prognosis, and can guide who needs a burns or intensive care bed."
+        }
+      ]
+    },
+    {
+      "h": "What does it leave behind?",
       "section": "Complications",
       "pts": [
         {
           "row": 41,
-          "short": "Frequently reported complications include skin infection, pneumonia, hepatitis and sepsis, which may cause death."
-        },
-        {
-          "row": 39,
-          "short": "Early consultation with an ophthalmologist is essential to prevent long-term eye problems."
+          "short": "Skin infection, pneumonia, hepatitis and sepsis, which may cause death."
         },
         {
           "row": 42,
-          "short": "Eye complications include dry eyes, foreign body sensation, chronic conjunctivitis, trichiasis and even blindness."
+          "short": "The eyes can be left dry, scarred with ingrowing lashes, or even blind."
         },
         {
           "row": 44,
-          "short": "Full recovery may take several weeks or months."
+          "short": "Full recovery can be slow."
         },
         {
           "row": 45,
-          "short": "When a medicine was the cause, people need to avoid it, and possibly similar ones, for the rest of their life."
+          "short": "They need to avoid that drug for life, and possibly similar ones."
+        }
+      ],
+      "more": [
+        {
+          "row": 43,
+          "short": "Stevens-Johnson syndrome can cause skin infection, changes in skin colour and scarring; problems with organs such as the lungs, liver and kidneys; long-term eye inflammation or sight problems; and vaginal or penile problems from scarring."
+        },
+        {
+          "row": 2,
+          "short": "Stevens-Johnson syndrome is a rare but serious skin reaction, usually caused by taking certain medicines, that needs immediate treatment in hospital."
         }
       ],
       "read_more": [
@@ -197,9 +275,20 @@
     }
   ],
   "remember": [
-    "Identifying and stopping the causative drug is the most important part of supportive care.",
-    "Most patients have mucosal involvement, most commonly of the mouth.",
-    "Early consultation with an ophthalmologist is essential to prevent long-term eye problems."
+    "Identifying and stopping the drug is the most important part of care.",
+    "Preventive antibiotics do not improve outcomes.",
+    "Early eye review is essential to prevent long-term eye problems."
+  ],
+  "remember_rows": [
+    [
+      31
+    ],
+    [
+      37
+    ],
+    [
+      39
+    ]
   ],
   "moves": [
     {
@@ -220,5 +309,6 @@
     {
       "t": "How to test which medicine was to blame"
     }
-  ]
+  ],
+  "trim": true
 }

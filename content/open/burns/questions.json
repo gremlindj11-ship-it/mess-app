@@ -7,7 +7,7 @@
    "id": "burn-sba-airway",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Protect the airway",
+   "story_step": "Is the airway burnt?",
    "stem": "A 39-year-old man is rescued from a house fire. He has burns to his face and neck, a hoarse voice and soot in his mouth. He is talking, his oxygen saturation is normal on oxygen, and there is no stridor. Large-volume intravenous fluids are about to start.",
    "task": "What is the most important next step?",
    "options": [
@@ -61,7 +61,7 @@
    "id": "burn-sba-escharotomy",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Dangers to watch for",
+   "story_step": "What to watch for",
    "stem": "A 52-year-old woman has a full-thickness burn that goes right round her forearm. Over the past hour her hand has become cool and numb. The radial pulse is now hard to feel and the oximeter on her finger has lost its signal. She is otherwise stable.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -112,56 +112,58 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "First aid",
-   "stem": "A 30-year-old man has just spilled boiling water over his forearm at home. The skin is red with small blisters. He has taken off his watch and sleeve. The scald is small, and he feels well. He asks what to do now.",
-   "task": "What is the best immediate advice?",
+   "stem": "Five adults come to a minor injuries unit on the same afternoon. Each has one burn, smaller than their own palm, and feels well. Each burn has been cooled in water.",
+   "task": "Which burn most needs immediate emergency care?",
    "options": [
     {
-     "t": "Hold it under cool running water",
+     "t": "Drain cleaner burn on the calf",
      "role": "key",
      "rows": [
-      15
+      19
      ]
     },
     {
-     "t": "Apply butter to the area",
-     "role": "do not",
+     "t": "Red scald from tea on the thigh",
+     "role": "elsewhere",
      "rows": [
-      18
+      19,
+      4
      ],
-     "why": "Creams, oils and butter should not be put on burns."
+     "why": "This is small and superficial, and not in a high-risk place."
     },
     {
-     "t": "Burst the blisters and dry them",
-     "role": "do not",
+     "t": "Sunburn over one shoulder",
+     "role": "elsewhere",
      "rows": [
-      18
+      19,
+      4
      ],
-     "why": "Blisters should not be burst."
+     "why": "A small superficial burn does not need emergency care."
     },
     {
-     "t": "Cover it with a sticky plaster",
-     "role": "do not",
+     "t": "Oven burn on the forearm",
+     "role": "elsewhere",
      "rows": [
-      18
+      19
      ],
-     "why": "Sticky dressings should not be used on burns."
+     "why": "This is small, caused by heat, and not in a high-risk place."
     },
     {
-     "t": "Wrap cling film tightly round it",
-     "role": "do not",
+     "t": "Steam burn on the upper arm",
+     "role": "elsewhere",
      "rows": [
-      17
+      19
      ],
-     "why": "Cling film is laid over the burn once it has cooled, not wrapped round."
+     "why": "This is small, caused by heat, and not in a high-risk place."
     }
    ],
-   "idea": "Burns and scalds should be held under cool running water as soon as possible."
+   "idea": "Burns that are very large or deep, on the face, genitals or bottom, or caused by a chemical or electricity need immediate emergency care."
   },
   {
    "id": "burn-sba-depth",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How deep and how big?",
+   "story_step": "How deep, how big?",
    "stem": "A 61-year-old man has fallen against a radiator while drunk and lain there for an hour. The burn on his thigh is white, dry and leathery. He feels no pain when it is touched with a needle. The skin around it is red and sore.",
    "task": "How deep is the central burn?",
    "options": [
@@ -211,7 +213,7 @@
    "id": "burn-sba-co",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Hospital treatment",
+   "story_step": "In hospital",
    "stem": "A 47-year-old woman is brought in from a smoky flat fire with small burns to her hands. She has a headache and is confused. Her pulse oximeter reads 98%. Blood gas analysis shows a raised carboxyhaemoglobin. Her airway is clear and there are no facial burns.",
    "task": "What is the most important immediate treatment?",
    "options": [

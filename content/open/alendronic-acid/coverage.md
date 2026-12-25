@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 13.**
-- Checklist items: 18. **With an agreed statement: 1.** Partly: 9. Written but not agreed: 8. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 31. **Agreed by two: 16.**
+- Checklist items: 18. **With an agreed statement: 1.** Partly: 10. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-alendronic-acid-about | 4 | 2 |
 | pmc10916794 | 1 | 1 |
 | pmc8979902 | 5 | 2 |
-| nhs-alendronic-acid-how | 5 | 2 |
-| nhs-alendronic-acid-interactions | 3 | 2 |
+| nhs-alendronic-acid-how | 8 | 2 |
+| nhs-alendronic-acid-interactions | 3 | 3 |
 | gov-bisphosphonates-safety | 2 | 1 |
-| nhs-alendronic-acid-side-effects | 2 | 0 |
+| nhs-alendronic-acid-side-effects | 4 | 2 |
 | gov-bisphosphonates-ear | 1 | 0 |
 | gov-bisphosphonates-femur | 3 | 1 |
 | nhs-alendronic-acid-who | 1 | 0 |
@@ -22,11 +22,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | How it slows bone breakdown | partly | 2, 3 |
+| 1 | Mechanism | How it slows bone breakdown | partly | 2, 3, 31, 32, 33, 34, 35 |
 | 2 | Uses | Osteoporosis and steroid treatment | partly | 4, 5 |
 | 3 | Side effects | Common effects | agreed | 14 |
 | 4 | Side effects | Damage to the food pipe | written, not agreed | 15, 16 |
-| 5 | Side effects | Osteonecrosis of the jaw and ear canal | written, not agreed | 17, 19 |
+| 5 | Side effects | Osteonecrosis of the jaw and ear canal | partly | 17, 19 |
 | 6 | Side effects | Atypical thigh bone fracture | partly | 20, 21, 22 |
 | 7 | Side effects | Low calcium | written, not agreed | 23 |
 | 8 | Cautions | Food pipe problems and being unable to sit upright | written, not agreed | 24 |

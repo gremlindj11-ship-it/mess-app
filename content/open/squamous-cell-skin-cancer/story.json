@@ -5,78 +5,123 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how squamous cell skin cancer develops, its precursors, how it looks, high-risk features, biopsy and lymph node checks, surgery and radiotherapy, and follow-up.",
   "not_covered": "The gaps list exact margins, follow-up intervals and treatment of metastatic disease.",
-  "idea": "Squamous cell carcinoma of the skin comes from keratinocytes damaged mainly by ultraviolet light; it sometimes spreads, so it is excised with clear margins and the lymph nodes are checked.",
+  "idea": "Sunlight damages the DNA in skin cells until some grow out of control. Unlike basal cell carcinoma, this one sometimes spreads.",
   "idea_rows": [
-    2,
-    4,
-    16,
-    22,
-    20
+    8,
+    16
   ],
+  "predict": {
+    "q": "Histology confirms a squamous cell carcinoma on the scalp. Where do your hands go next?",
+    "opts": [
+      "The regional lymph nodes",
+      "The thyroid",
+      "The abdomen only"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "After histology confirms it, examination should include feeling the regional lymph nodes, and a full skin check for another cancer.",
+    "rows": [
+      20
+    ]
+  },
+  "explain": {
+    "q": "How is squamous cell carcinoma different from basal cell carcinoma, and what does that change?",
+    "check": [
+      "It sometimes spreads, while basal cell carcinoma rarely does",
+      "Feel the regional nodes and check all the skin",
+      "Cut it out with clear margins"
+    ],
+    "rows": [
+      16,
+      20,
+      22
+    ]
+  },
   "steps": [
     {
-      "h": "From sunlight to cancer",
-      "bridge": "Squamous cell carcinoma of the skin originates from keratinocytes.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Ultraviolet exposure is the main risk factor."
-        },
-        {
-          "row": 8,
-          "short": "Ultraviolet radiation can damage DNA in skin cells directly, leading to mutations that drive the cancer."
-        },
-        {
-          "row": 5,
-          "short": "The chance increases dramatically with age; male sex and light skin types, especially with pale complexions or freckles, are also at greater risk."
-        },
-        {
-          "row": 6,
-          "short": "Immunosuppressive therapies increase the risk because weakened immune systems are less capable of identifying and eliminating cancerous cells."
-        }
-      ]
-    },
-    {
-      "h": "Before it invades",
-      "bridge": "It may arise de novo or from actinic keratoses.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 9,
-          "short": "Actinic keratoses are proliferations of atypical keratinocytes after chronic ultraviolet exposure."
-        },
-        {
-          "row": 10,
-          "short": "Actinic keratosis: a small, red, rough, scaly lesion on light-exposed skin, more easily felt than seen."
-        },
-        {
-          "row": 11,
-          "short": "Bowen disease is squamous cell carcinoma in situ: a red, rough patch or slightly raised plaque, occasionally pigmented."
-        }
-      ]
-    },
-    {
-      "h": "Invasive disease",
-      "bridge": "The invasive form is a rough, red papule or plaque.",
+      "h": "What does it look like?",
       "section": "Presentation",
       "pts": [
         {
           "row": 12,
-          "short": "It is slightly elevated and frequently ulcerated in the centre."
+          "short": "A rough, red, slightly raised patch or lump, often with an ulcer in the middle."
         },
         {
           "row": 13,
-          "short": "It bleeds easily, even after mild trauma."
+          "short": "It bleeds easily, even after a small knock."
         },
         {
-          "row": 30,
-          "short": "It is important to get a growth that hurts, itches, bleeds, crusts or scabs for more than 4 weeks checked by a GP."
+          "row": 16,
+          "short": "It sometimes spreads. Basal cell carcinoma rarely does."
+        },
+        {
+          "row": 14,
+          "short": "A keratoacanthoma is a raised lump with a big plug of keratin in the centre."
         },
         {
           "row": 17,
-          "short": "Nodular basal cell carcinoma typically looks pearly or translucent, with raised, rolled borders and often a central ulceration."
+          "short": "Basal cell carcinoma is typically pearly, with rolled edges."
         },
+        {
+          "row": 31,
+          "short": "Any growth that hurts, itches, bleeds or crusts and does not go away should be checked."
+        }
+      ]
+    },
+    {
+      "h": "What comes before it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Actinic keratosis: small, red, rough and scaly, on skin that gets the sun. It is easier to feel than to see."
+        },
+        {
+          "row": 11,
+          "short": "Bowen disease: a red, rough patch. It is cancer that hasn't invaded yet."
+        },
+        {
+          "row": 9,
+          "short": "It can also start with nothing before it."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "It is important to get a growth that hurts, itches, bleeds, crusts or scabs for more than 4 weeks checked by a GP."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "If it could be cancer, refer. It may be an urgent referral."
+        },
+        {
+          "row": 19,
+          "short": "Biopsy it or cut it out. Histology makes the diagnosis."
+        },
+        {
+          "row": 20,
+          "short": "Then feel the regional nodes and check all the skin."
+        },
+        {
+          "row": 21,
+          "short": "If it is high risk, consider a scan even when no nodes can be felt."
+        },
+        {
+          "row": 28,
+          "short": "When a high-risk one spreads, it is usually to the nodes of the neck and parotid."
+        },
+        {
+          "row": 32,
+          "short": "High risk: large or deep, on the lip, ear or temple, into nerve or bone, or a weak immune system."
+        }
+      ],
+      "more": [
         {
           "row": 15,
           "short": "High-risk factors include diameter > 20 mm, thickness > 6 mm, a site on the temple, ear or lip, poor differentiation and immunosuppression."
@@ -84,71 +129,78 @@
       ]
     },
     {
-      "h": "Tissue, then nodes",
-      "bridge": "The diagnosis is made definitively by histology.",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 18,
-          "short": "If a GP thinks the symptoms could be cancer, the patient may get an urgent referral to a hospital specialist."
-        },
-        {
-          "row": 19,
-          "short": "The lesion is suspected clinically, then biopsied or excised for histology."
-        },
-        {
-          "row": 20,
-          "short": "Once confirmed, regional lymph nodes should be palpated and the entire skin examined for another cancer."
-        },
-        {
-          "row": 21,
-          "short": "European guidelines propose considering imaging in high-risk disease without palpable nodes, to rule out hidden nodal metastasis."
-        }
-      ]
-    },
-    {
-      "h": "Clear margins",
-      "bridge": "Surgical excision is the first-line treatment for resectable primary disease.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 22,
-          "short": "Surgery aims at complete resection with clear histological margins."
+          "short": "Cut it out with clear margins."
         },
         {
           "row": 23,
-          "short": "High-risk tumours need wider margins than low-risk ones."
+          "short": "High-risk tumours need wider margins."
         },
         {
           "row": 24,
-          "short": "High-risk tumour with positive margins: re-excision is recommended whenever possible, otherwise post-operative radiotherapy."
+          "short": "If a high-risk one has positive margins, cut again if possible. If not, give radiotherapy."
         },
         {
           "row": 25,
-          "short": "Radiotherapy may be considered as primary treatment when a patient is not eligible for surgery."
+          "short": "Consider radiotherapy when surgery isn't an option."
         },
         {
           "row": 26,
-          "short": "Bowen disease can be treated with topical fluorouracil or imiquimod."
-        }
-      ]
-    },
-    {
-      "h": "Spread and follow-up",
-      "bridge": "Squamous cell carcinoma sometimes spreads; basal cell carcinoma rarely does.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 28,
-          "short": "In high-risk disease, regional lymph nodes, particularly cervical and parotid, are the most frequent sites of metastasis."
+          "short": "Bowen disease can have fluorouracil or imiquimod cream."
         },
+        {
+          "row": 27,
+          "short": "Follow up for a recurrence, or a new skin cancer."
+        }
+      ],
+      "more": [
         {
           "row": 29,
           "short": "Localised disease with no metastasis at presentation has overall very good prognosis, with 5-year cure rates exceeding 90%."
         },
         {
-          "row": 27,
-          "short": "Follow-up aims to detect recurrence and to look for a new primary skin cancer."
+          "row": 33,
+          "short": "Common cutaneous squamous cell carcinoma that has not spread has a very good prognosis, and most cases are cured."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Ultraviolet light is the main risk."
+        },
+        {
+          "row": 8,
+          "short": "It damages the DNA in skin cells directly."
+        },
+        {
+          "row": 5,
+          "short": "Older people, men, and people with light skin get it more."
+        },
+        {
+          "row": 6,
+          "short": "So do people on immunosuppressants, such as after a transplant."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Squamous cell carcinoma (SCC) of the skin is a non-melanocytic skin cancer that originates from keratinocytes."
+        },
+        {
+          "row": 3,
+          "short": "Cutaneous squamous cell carcinoma is the second most common skin cancer."
+        },
+        {
+          "row": 7,
+          "short": "Genetic syndromes such as xeroderma pigmentosum and epidermodysplasia verruciformis increase susceptibility to SCC of the skin through inherent defects in DNA repair or immune function."
         }
       ],
       "read_more": [
@@ -160,9 +212,20 @@
     }
   ],
   "remember": [
-    "Immunosuppressive therapy, as after an organ transplant, raises the risk of squamous cell carcinoma of the skin.",
-    "Once histology confirms it, the regional lymph nodes should be palpated.",
-    "Positive margins in high-risk disease call for re-excision whenever possible."
+    "Squamous cell carcinoma sometimes spreads. Basal cell carcinoma rarely does.",
+    "Once it is confirmed, feel the regional lymph nodes and check all the skin.",
+    "Histology makes the diagnosis."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      20
+    ],
+    [
+      19
+    ]
   ],
   "moves": [
     {
@@ -182,6 +245,13 @@
     },
     {
       "t": "Screening the skin after a transplant"
+    },
+    {
+      "t": "Sun protection"
+    },
+    {
+      "t": "Cancers that start in old scars and ulcers"
     }
-  ]
+  ],
+  "trim": true
 }

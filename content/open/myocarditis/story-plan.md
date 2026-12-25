@@ -1,15 +1,19 @@
 # Myocarditis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** Inflammation of heart muscle with myocyte damage (2).
-2. **The one idea.** It mimics an infarct or heart failure; support, rest and early specialist care (7, 8, 20, 23).
-3. **Shape.** Triggers, picture, tests, treatment, traps.
-4. **Mixed up with.** Acute coronary syndrome (10, 12, 13); genetic cardiomyopathy (29).
-5. **Often got wrong.** Giving NSAIDs with ventricular dysfunction (25); starting a beta-blocker in decompensation (24); trusting a normal echocardiogram (14).
-6. **Arbitrary lists.** Triggers (3, 4) stay a list.
+**The question that runs through it:** A young person has chest pain and a raised troponin a week after a cold. Myocarditis is likely. What still has to be ruled out promptly? Asked first (predict), answered in step 2 (10, 14) and asked again a week later (explain: 12, 13, 10, 20). Those rows also rule out the wrong options. No source shows that students pick them.
+
+1. **What kind of thing is this?** Inflamed heart muscle can look exactly like a heart attack on the ECG and in the blood. Most people get better with support and rest, but the dangerous mistake is to guess which one it is.
+2. **The one idea.** Inflamed heart muscle can look exactly like a heart attack on the ECG and in the blood. Most people get better with support and rest, but the dangerous mistake is to guess which one it is. (12, 13, 19)
+3. **Shape.** Mechanism. What makes you suspect it?; How do you tell it from a heart attack?; When do you need a biopsy?; How do you treat it?; What inflames the heart?.
+4. **Mixed up with.** Acute coronary syndrome and genetic cardiomyopathy (10, 12, 13, 29).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None that needs a memory aid.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Sport duration, vaccine risk, antivirals, children.
-9. **Which teaching moves, and why?** Persistent inflammation in step 1 returns as dilated cardiomyopathy in step 5 (6, 28).
+8. **Not told by the rows.** How long to stop competitive sport; The size of the vaccine risk; Antiviral treatment for specific viruses; Children and babies; Rhythm problems, blackouts and heart block, and heart monitoring in hospital.
+9. **Which teaching moves, and why?** Cause first in step 1. 
 
-**Statements not used:** 2, 11, 17, 21 (disputed, held or detail kept for questions and cards).
+**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
+
+**Waiting or held rows it uses:** 2, 3, 4, 5, 6, 7, 8, 15, 23, 24. "trim" drops them until they are agreed.

@@ -95,7 +95,7 @@
       14,
       28
      ],
-     "why": "Tonsil removal is usually only for severe tonsillitis that keeps coming back; this collection of pus is usually drained now."
+     "why": "Tonsil removal is usually only for severe tonsillitis that keeps coming back. Quinsy is most often treated with needle aspiration, incision and drainage, or both."
     },
     {
      "t": "Epstein-Barr virus blood test",
@@ -116,13 +116,13 @@
      "why": "A swab looks for bacteria in tonsillitis; delay in quinsy may lead to airway obstruction or deep neck infection."
     },
     {
-     "t": "Discharge with a throat spray",
+     "t": "CT scan of the neck before any treatment",
      "role": "elsewhere",
      "rows": [
-      9,
-      29
+      27,
+      28
      ],
-     "why": "Sprays only ease a simple sore throat; quinsy needs hospital treatment."
+     "why": "Quinsy can be diagnosed from typical symptoms and signs like his."
     }
    ],
    "idea": "Needle aspiration, incision and drainage, or both are the most frequently used treatments for quinsy."
@@ -192,7 +192,6 @@
      "t": "Epstein-Barr virus serology",
      "role": "key",
      "rows": [
-      31,
       30
      ]
     },
@@ -210,7 +209,7 @@
      "role": "elsewhere",
      "rows": [
       27,
-      31
+      30
      ],
      "why": "This would be for suspected spread of a neck abscess; he has no trismus, bulge or uvular deviation."
     },
@@ -227,12 +226,12 @@
      "t": "No test, as glandular fever is excluded",
      "role": "elsewhere",
      "rows": [
-      31
+      30
      ],
-     "why": "The first test was done early in the illness, when false negatives are common."
+     "why": "A blood test for the Epstein-Barr virus can confirm glandular fever, and his picture still fits it."
     }
    ],
-   "idea": "The heterophile antibody test often gives false negatives early in glandular fever; when doubt persists, Epstein-Barr virus serology is useful."
+   "idea": "A blood test for the Epstein-Barr virus, which usually causes glandular fever, can confirm it."
   },
   {
    "id": "to-sba-spleen",
@@ -296,7 +295,6 @@
      "t": "Cough",
      "role": "key",
      "rows": [
-      18,
       20
      ]
     },
@@ -304,88 +302,36 @@
      "t": "Fever",
      "role": "elsewhere",
      "rows": [
-      18,
-      17
+      20
      ],
-     "why": "Fever scores a point for streptococcal infection."
+     "why": "Cough, coryza and conjunctivitis are what point away from strep throat. Fever does not."
     },
     {
      "t": "Tonsillar exudate",
      "role": "elsewhere",
      "rows": [
-      18
+      20
      ],
-     "why": "Exudate on the tonsils scores a point for streptococcal infection."
+     "why": "Exudate does not count against strep throat. A cough does."
     },
     {
      "t": "Tender neck glands",
      "role": "elsewhere",
      "rows": [
-      18
+      20
      ],
-     "why": "Cervical lymph nodes score a point for streptococcal infection."
+     "why": "Tender glands do not count against strep throat. A cough does."
     },
     {
-     "t": "Seeking help early",
+     "t": "Headache",
      "role": "elsewhere",
      "rows": [
-      17
+      20
      ],
-     "why": "Attending rapidly scores a point on FeverPAIN."
+     "why": "Strep throat typically comes without a cough or coryza. Headache is not on that list."
     }
    ],
-   "idea": "People with strep throat typically do not present with a cough, and its absence scores a point on the Centor score."
-  },
-  {
-   "id": "to-sba-lemierre",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "Quinsy",
-   "stem": "A 19-year-old woman was treated for quinsy with tablets alone and did not return for review. Eight days later she has rigors, a temperature of 39.6°C and pain and swelling along the left sternocleidomastoid muscle. Chest X-ray shows several small round shadows in both lungs. She has no stridor or central chest pain, and the mediastinum looks normal.",
-   "task": "Which complication best explains these findings?",
-   "options": [
-    {
-     "t": "Internal jugular vein thrombosis",
-     "role": "key",
-     "rows": [
-      29
-     ]
-    },
-    {
-     "t": "Mediastinitis",
-     "role": "elsewhere",
-     "rows": [
-      29
-     ],
-     "why": "This can follow quinsy but would cause chest pain and a widened mediastinum."
-    },
-    {
-     "t": "Glandular fever",
-     "role": "elsewhere",
-     "rows": [
-      30,
-      33
-     ],
-     "why": "This causes widespread glands and tiredness, not one-sided pain along the muscle with septic lung lesions."
-    },
-    {
-     "t": "Necrotising fasciitis of the neck",
-     "role": "elsewhere",
-     "rows": [
-      29
-     ],
-     "why": "This causes rapidly spreading skin and soft tissue damage; it does not explain the lung shadows."
-    },
-    {
-     "t": "Upper airway obstruction",
-     "role": "elsewhere",
-     "rows": [
-      29
-     ],
-     "why": "This would cause stridor and trouble breathing, which she does not have."
-    }
-   ],
-   "idea": "Delayed or inadequate treatment of quinsy may lead to internal jugular vein thrombosis (Lemierre's syndrome)."
+   "idea": "People with strep throat typically do not present with a cough, coryza or conjunctivitis."
   }
  ]
 }

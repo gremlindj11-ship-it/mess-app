@@ -7,7 +7,7 @@
    "id": "senn-sba-lowk",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "What goes wrong?",
    "stem": "A 70-year-old woman has bought senna every week for two years and passes loose stools most days. She now has weak legs, tiredness and palpitations. Her blood pressure is 118/70 mmHg, and she takes no other medicines. Her thyroid tests are normal.",
    "task": "Which result would best explain her symptoms?",
    "options": [
@@ -57,7 +57,7 @@
    "id": "senn-sba-ladder",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it is used",
+   "story_step": "When do you use it?",
    "stem": "A 44-year-old man has hard stools every few days. He has increased his fibre, fluids and exercise for a month, and has tried ispaghula husk, without enough effect. He takes no medicines. He has no weight loss, bleeding or abdominal pain.",
    "task": "What is the most appropriate treatment to try next?",
    "options": [
@@ -107,7 +107,7 @@
    "id": "senn-sba-urine",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Side effects",
+   "story_step": "What goes wrong?",
    "stem": "A 38-year-old woman started senna three days ago for constipation after surgery. Her urine has turned red-brown. She has no pain, fever or bruising. A urine dipstick is negative for blood, and her kidney function is normal.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -155,56 +155,54 @@
   },
   {
    "id": "senn-sba-weight",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cautions and interactions",
-   "stem": "A 19-year-old student asks a pharmacist for several large packs of senna. She says it keeps her weight down. She looks thin, and is often dizzy when she stands. She takes no other medicines and has not seen her GP for a year.",
-   "task": "What is the most appropriate response?",
+   "story_step": "What goes wrong?",
+   "stem": "A 19-year-old student is tired and dizzy. Her potassium is 2.9 mmol/L. She wears baggy clothes, avoids being weighed and says that she is fine. Her mother has found many empty packs of senna in her room. She has no abdominal pain, and her thyroid and coeliac tests are normal.",
+   "task": "Which condition is most likely to underlie this picture?",
    "options": [
     {
-     "t": "Explain the harm and offer a GP review",
+     "t": "An eating disorder",
      "role": "key",
      "rows": [
-      16,
-      15,
-      11
+      15
      ]
     },
     {
-     "t": "Supply the packs with more fluids",
-     "role": "do not",
-     "rows": [
-      16,
-      11
-     ],
-     "why": "Overuse can disturb fluids and electrolytes, and the medicine does not help with weight."
-    },
-    {
-     "t": "Suggest macrogol for the same purpose",
-     "role": "do not",
-     "rows": [
-      16
-     ],
-     "why": "She needs help for possible misuse, not another laxative."
-    },
-    {
-     "t": "Suggest a diuretic instead",
-     "role": "do not",
-     "rows": [
-      18
-     ],
-     "why": "Diuretics may not mix well with senna, and they do not address the misuse."
-    },
-    {
-     "t": "Refuse the sale and say nothing more",
-     "role": "do not",
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
      "rows": [
       15
      ],
-     "why": "Misuse is often linked with an eating disorder, so support matters."
+     "why": "Hidden laxatives and avoiding being weighed point to misuse."
+    },
+    {
+     "t": "Addison's disease",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Her empty senna packs point to laxative misuse."
+    },
+    {
+     "t": "Hyperthyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Her thyroid tests are normal."
+    },
+    {
+     "t": "Slow-transit constipation",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "She hides the laxatives and avoids being weighed, which points to misuse."
     }
    ],
-   "idea": "Stimulant laxatives do not help with weight loss, and misuse is often linked with eating disorders."
+   "idea": "Reported misuse of stimulant laxatives, the group that includes senna, often occurred in people with eating disorders."
   }
  ]
 }

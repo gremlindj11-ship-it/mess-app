@@ -2,7 +2,7 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc10891855, nhs-trichomoniasis, pmc6758837.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1p | pathophysiology | always | core | pmc10891855 | b1.s2 | Trichomonas vaginalis | is | the protozoan parasite behind a common, curable sexually transmitted infection, trichomoniasis.
+1p | pathophysiology | always | core | pmc10891855 | b1.s1-s2+b1.s4 | Trichomonas vaginalis | is | the protozoan parasite behind a common, curable sexually transmitted infection, trichomoniasis.
 1p | mechanism | always | core | nhs-trichomoniasis | b38+b39+b40+b41 | Trichomoniasis | is passed on by | vaginal sex without a condom, skin contact between genital areas, and sharing sex toys.
 2p | pathophysiology | always | core | pmc10891855 | b3.s1 | The symptoms of trichomoniasis | come from | the inflammatory response set off when the parasite settles.
 2p,14p | investigations | always | core | pmc10891855 | b7.s2 | Vaginal pH | increases above | 4.7 in patients with trichomoniasis or bacterial vaginosis.
@@ -12,7 +12,7 @@
 16p | clinical features | often | core | nhs-trichomoniasis | b4 | Many people with trichomoniasis | have | no symptoms at all.
 6p | clinical features | may | core | pmc10891855 | b6.s2-s3 | In trichomoniasis, examination | may show | a red vulva and vaginal discharge; frothy yellow-green discharge is suggestive but unusual.
 6p | clinical features | sometimes | core | pmc10891855 | b6.s3+b6.s6 | The pathognomonic sign of trichomoniasis, vaginal and/or exocervical punctate lesions, | can be observed by | colposcopy in 45% of patients.
-3 | investigations | should | core | nhs-trichomoniasis | b15+b16+b17+b18 | A sexual health check for trichomoniasis | is advised after | symptoms in the patient or a partner, recent sex without a condom with a new partner, or possible infection in pregnancy.
+3 | investigations | should | core | nhs-trichomoniasis | b15.h+b15+b16+b17+b18 | Someone who has, or whose partner has, symptoms of trichomoniasis; who has recently had sex without a condom with a new partner or with someone who has an STI; who has, or whose partner has, had sex without a condom with other partners; or who is pregnant or planning to be and might have it | should go to | a sexual health clinic or see a GP.
 7 | investigations | may | core | nhs-trichomoniasis | b19.s2+b21+b22 | To test for trichomoniasis, a swab from the vagina or penis | may be taken, and | a urine sample may also be requested.
 8p | investigations | always | core | pmc6758837 | b11.s3 | For Trichomonas vaginalis, molecular testing (NAAT) | has become | the preferred way to make the diagnosis.
 8p | investigations | always | core | pmc6758837 | b10.s1-s2 | Wet mount microscopy for Trichomonas vaginalis | looks for | moving parasites in vaginal fluid; it is quick and cheap, but misses many infections.
@@ -30,3 +30,7 @@
 14p | differential | usually | core | pmc10891855 | b6.s5 | Vulval irritation | is | more prominent in trichomoniasis than in bacterial vaginosis in some studies.
 15p | differential | usually | core | pmc10891855 | b8.s1-s3 | In the whiff test, adding a few drops of 10% potassium hydroxide (KOH) to the vaginal swab | produces | an unpleasant, fishy, amine-like odour; a positive odour test is observed in 75% of women with trichomoniasis and/or bacterial vaginosis, but not in those with vaginal candidiasis.
 18 | prevention | should | core | nhs-trichomoniasis | b43+b44 | Things people can do to lower their risk of catching or spreading trichomoniasis | include | not sharing sex toys, or washing them between uses and covering them with a new condom each time.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+5p,16p | clinical features | usually | core | pmc10891855 | b3.s1+b3.s4 | Men with trichomoniasis | are | mostly without symptoms.
+9p | management | usually | core | pmc6758837 | b16.s6 | In women with trichomoniasis, a longer course of metronidazole | was more effective than | taking it all at once, in trials.
+10p | management | never | core | nhs-trichomoniasis | b1.h+b30 | People with trichomoniasis | should not have sex | until they and any sexual partners have finished treatment and the waiting time after it is over.

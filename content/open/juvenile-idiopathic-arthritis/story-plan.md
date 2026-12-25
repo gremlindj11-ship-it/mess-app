@@ -1,15 +1,21 @@
 # Juvenile idiopathic arthritis: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** A common cause of lasting joint swelling in children.
-2. **The one idea.** The joint lining is inflamed, so cartilage and bone are damaged.
-3. **Shape.** Mechanism, types, exclusion, treatment, eyes, emergencies.
-4. **Mixed up with.** Septic arthritis, leukaemia, macrophage activation syndrome.
-5. **Often got wrong.** Waiting for eye symptoms; trusting antibody tests.
-6. **Arbitrary lists.** The names of the types stay a list.
+**The question that runs through it:** A child with juvenile arthritis has no eye symptoms. Do their eyes need checking? Asked first (predict), answered in step 6 (24) and asked again a week later (explain: 22, 23, 24). 
+
+1. **What kind of thing is this?** A condition.
+2. **The one idea.** No test proves it. You get there by ruling out everything else, above all infection and cancer. (11, 15)
+3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. What must you rule out?; 3. What do blood tests tell you?; 4. What is happening in the joint?; 5. Step up; 6. What can you miss?.
+4. **Mixed up with.** Septic arthritis (14) and leukaemia (30).
+5. **Often got wrong.** Waiting for a red eye (22).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Psoriatic type, drug monitoring, adult care.
-9. **Which teaching moves, and why?** Infection and cancer are ruled out before treatment.
+8. **Not told by the agreed rows.** Psoriatic arthritis in children; Monitoring of methotrexate and biological drugs; Moving from child to adult services.
+9. **Which teaching moves, and why?** Illness script in step 1.
 
-**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 (disputed, held or detail kept for questions and cards).
+**Links students may not expect:** A swollen knee can end in blindness if no one checks the eyes (24).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

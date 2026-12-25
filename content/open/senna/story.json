@@ -1,95 +1,173 @@
 {
   "topic": "Senna",
-  "shape": "mechanism",
+  "shape": "drug",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how senna works, where it fits among laxatives, its side effects including low potassium, interactions, misuse and when to seek advice.",
   "not_covered": "The gaps list doses, exact ages and pack sizes.",
-  "idea": "Senna makes the bowel push, which helps for a short time but can lose potassium if it is overused.",
+  "idea": "Senna makes the bowel muscles push. That helps for a short time, but overuse means diarrhoea, and diarrhoea loses potassium.",
   "idea_rows": [
     2,
     9
   ],
+  "predict": {
+    "q": "Someone has taken senna every day for months. Their muscles are weak and their heartbeat is irregular. What do you suspect?",
+    "opts": [
+      "Low iron",
+      "Too much calcium",
+      "Low potassium"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Long use of senna can cause frequent diarrhoea and low potassium, with weak muscles, tiredness and heart rhythm problems.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "How can long-term senna cause weak muscles and an irregular heartbeat?",
+    "check": [
+      "Long use can cause frequent diarrhoea",
+      "That can lower potassium",
+      "Low potassium causes weakness and heart rhythm problems"
+    ],
+    "rows": [
+      9
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Senna is a stimulant laxative.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 2,
-          "short": "It works by triggering the bowel muscles to push poo out."
+          "short": "It is a stimulant laxative: it triggers the bowel muscles to push."
         },
         {
           "row": 3,
-          "short": "Its main purgative agents, the sennosides, are reduced to rhein anthrone in the intestine."
+          "short": "In the gut, its sennosides are turned into rhein anthrone."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Senna is used for constipation.",
+      "h": "When do you use it?",
+      "section": "Management",
       "pts": [
         {
           "row": 5,
-          "short": "For adults, manage underlying causes and advise first-line measures such as increasing dietary fibre, fluid intake and activity levels."
+          "short": "Start with the cause, then fibre, fluids and moving more."
         },
         {
           "row": 6,
-          "short": "Stimulant laxatives such as senna should only be used if other laxatives (bulk-forming and osmotic) are ineffective."
+          "short": "A stimulant laxative should only be used if bulk-forming and osmotic laxatives haven't worked."
         },
         {
           "row": 7,
-          "short": "In opioid-induced constipation, it is an alternative option, especially for short-term use or when macrogol alone is insufficient."
+          "short": "With opioids, macrogol is the preferred first choice. Senna is an option, especially short term or if macrogol isn't enough."
+        },
+        {
+          "row": 14,
+          "short": "It can usually be taken in pregnancy, but a change of diet or another laxative may be suggested first."
+        }
+      ],
+      "bridge": "It pushes, but it doesn't fix why the bowel was slow. So it isn't first.",
+      "more": [
+        {
+          "row": 4,
+          "short": "Senna is used for constipation, such as passing stool rarely or having dry, hard stool."
         }
       ]
     },
     {
-      "h": "Side effects",
-      "bridge": "Possible side effects of senna include stomach cramps and diarrhoea.",
+      "h": "What goes wrong?",
+      "section": "Complications",
       "pts": [
-        {
-          "row": 8,
-          "short": "Another is yellow-brown or red-brown pee, which is harmless and will stop once the person stops taking senna."
-        },
         {
           "row": 9,
-          "short": "Low potassium, causing symptoms such as muscle weakness and heart rhythm problems, can happen with frequent diarrhoea from long-term use."
-        }
-      ]
-    },
-    {
-      "h": "Cautions and interactions",
-      "bridge": "Senna may not be suitable for people with bowel disease, a bowel blockage, or kidney or heart problems.",
-      "pts": [
-        {
-          "row": 18,
-          "short": "It may not mix well with diuretics, some types of heart medicine, steroids or anything made with liquorice root."
+          "short": "Low potassium after long use with a lot of diarrhoea: weak muscles, tiredness and heart rhythm problems."
         },
         {
-          "row": 13,
-          "short": "Children younger than 12 years should not use stimulant laxatives unless told to do so by their prescriber."
+          "row": 8,
+          "short": "Stomach cramps, diarrhoea, and yellow-brown or red-brown urine. The colour is harmless and stops when they stop."
+        },
+        {
+          "row": 17,
+          "short": "Long overuse could hide something more serious."
         },
         {
           "row": 15,
-          "short": "Reported misuse often occurred in people with eating disorders."
+          "short": "Ask gently about eating. Misuse often happened in people with eating disorders."
         },
         {
           "row": 16,
-          "short": "Stimulant laxatives do not help with weight loss."
+          "short": "It does not help with weight loss."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Warnings in the patient information leaflets of over-the-counter stimulant laxatives such as senna will advise patients that overuse of stimulant laxatives may be harmful due to the risk of fluid and electrolyte disturbances and potential disruption of intestinal function."
         }
       ]
     },
     {
-      "h": "Monitoring and stopping",
-      "bridge": "Senna should not be taken long term without advice.",
+      "h": "Who needs extra care?",
+      "section": "Management",
       "pts": [
         {
-          "row": 17,
-          "short": "Long-term overuse could mask more serious underlying conditions."
+          "row": 18,
+          "short": "Heart failure or rhythm medicines, diuretics, steroids and liquorice may not mix well with it."
+        },
+        {
+          "row": 12,
+          "short": "It may not suit people with a blocked bowel, Crohn's disease, IBS, diverticular disease, or heart or kidney problems."
+        },
+        {
+          "row": 20,
+          "short": "Not for long-term use, unless a doctor or pharmacist says so."
         },
         {
           "row": 19,
-          "short": "Consult a doctor if constipation persists after lifestyle changes and short-term laxatives, or for persistent abdominal pain or passing blood."
+          "short": "Constipation that won't settle, tummy pain that stays, or blood: they should see a doctor."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Children younger than 12 years should not use stimulant laxatives unless told to do so by their prescriber."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 23,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 24,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 22,
+          "short": "Too much, with vomiting, diarrhoea, stomach pain or dizziness: a pharmacist, or NHS 111 if they can't. If on purpose, NHS 111."
+        },
+        {
+          "row": 21,
+          "short": "Missed a dose: skip it and take the next at the usual time. Never double up."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Possible serious side effects of senna, most of which are rare, include an allergic reaction (anaphylaxis), causing symptoms such as a swollen throat or tongue, a raised itchy rash and difficulty breathing, and muscle spasms or swollen joints."
         }
       ],
       "read_more": [
@@ -101,14 +179,25 @@
     }
   ],
   "remember": [
-    "Try bulk-forming and osmotic laxatives first.",
-    "Long-term use can lower potassium.",
-    "Red-brown urine is harmless."
+    "It makes the bowel push.",
+    "Long use can lower potassium.",
+    "Blood, or pain that stays: see a doctor."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      9
+    ],
+    [
+      19
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 1
+      "step": 3
     }
   ],
   "gaps": [
@@ -120,6 +209,10 @@
     },
     {
       "t": "How to stop after long-term use"
+    },
+    {
+      "t": "What to do about low potassium with an irregular heartbeat"
     }
-  ]
+  ],
+  "trim": true
 }

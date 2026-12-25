@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 29. **Agreed by two: 18.**
-- Checklist items: 23. **With an agreed statement: 10.** Partly: 4. Written but not agreed: 8. Nothing found in the sources: 1.
+- Statements written: 40. Checked by at least one checker: 38. **Agreed by two: 20.**
+- Checklist items: 23. **With an agreed statement: 10.** Partly: 5. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-kawasaki-disease | 10 | 9 |
+| nhs-kawasaki-disease | 13 | 9 |
 | pmc10137588 | 7 | 1 |
-| pmc8669475 | 12 | 4 |
+| pmc8669475 | 12 | 6 |
 | pmc10530964 | 8 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What Kawasaki disease is | agreed | 2 |
-| 2 | Presentation | Fever and other features | agreed | 3, 4, 5 |
+| 2 | Presentation | Fever and other features | agreed | 3, 4, 5, 39, 40, 41 |
 | 3 | Investigations | No single test; bloods urine ECG echo | agreed | 6 |
 | 4 | Management | Aspirin IV medicine steroids | agreed | 7, 8 |
 | 5 | Complications | Coronary artery damage and follow-up | agreed | 9, 10 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Investigations | Blood results | written, not agreed | 22 |
 | 13 | Investigations | Echocardiogram and what a normal one means | partly | 23, 24 |
 | 14 | Management | Immunoglobulin and aspirin | partly | 25, 26, 27, 28, 29 |
-| 15 | Management | When the first treatment does not work | written, not agreed | 30, 31 |
+| 15 | Management | When the first treatment does not work | partly | 30, 31 |
 | 16 | Complications | Shock syndrome | agreed | 32 |
 | 17 | Prognosis | Effect of treatment on coronary damage | written, not agreed | 33 |
 | 18 | Confused with | Viral infections | agreed | 34 |

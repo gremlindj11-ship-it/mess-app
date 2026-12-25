@@ -1,6 +1,6 @@
 # Cardiac arrest: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
-# Sources: nhs-heart-attack, nhs-cpr, nhs-first-aid, pmc9214439, pmc9724368, pmc12194942, pmc11264139, pmc10143439.
+# Sources: nhs-heart-attack, nhs-cpr, nhs-first-aid, pmc9214439, pmc9724368, pmc12194942, pmc11264139, pmc10143439, pmc5584310.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
 1,19p | pathophysiology | always | core | nhs-heart-attack | b62.s1 | Cardiac arrest | is when | the heart stops suddenly and the person loses consciousness.
 19 | differential | always | core | nhs-heart-attack | b62.s1-s2 | Cardiac arrest | is | life-threatening but different to a heart attack, and needs different treatment.
@@ -40,7 +40,7 @@
 14p | management | should | core | pmc9214439 | b39.s1 | After initial resuscitation and return of spontaneous circulation (ROSC) in cardiac arrest, the focus | moves immediately towards | post-resuscitation care, where there is an effort to determine the cause of the cardiac arrest and instigate specific treatment (e.g. cardiac catheterisation with or without PCI), alongside neuroprotective strategies.
 14p | management | should | core | pmc9214439 | b41.s1 | Patients with ST elevation on the ECG after return of circulation from an out-of-hospital cardiac arrest | should have | emergency cardiac catheterisation.
 14p | management | consider | core | pmc9214439 | b41.s3 | Emergency cardiac catheterisation | should be considered in | unstable patients without ST elevation after return of circulation from an out-of-hospital cardiac arrest.
-15p | management | should | core | pmc10143439 | b10.s2+b10.h+b4.s1 | Post-resuscitation care for out-of-hospital cardiac arrest (OHCA) has been continually improved over the last few years, with the aim of improving survival with favourable neurological outcomes; in the 2021 guidelines, this | changed to | the avoidance of hypotension (MAP < 65 mm Hg), urine output of >0.5 mL/kg/h and normal or decreasing lactate levels.
+15p | management | case | core | pmc10143439 | b10.s2+b10.h+b4.s1 | After resuscitation from an out-of-hospital cardiac arrest, the 2021 guidelines | advised | avoiding hypotension (MAP below 65 mm Hg), with a urine output above 0.5 mL/kg/h and a normal or falling lactate.
 15p | management | should | core | pmc9214439 | b43.s6-s7 | In patients unresponsive after return of spontaneous circulation (ROSC) from cardiac arrest, fever (>37.7°C) | should be | actively prevented for at least 72 h.
 15p | management | should | core | pmc9214439 | b44.s1-s2 | Seizures after cardiac arrest | are treated first with | levetiracetam or sodium valproate, in addition to standard sedation.
 15p | management | do not | extension | pmc9214439 | b44.s3 | Preventive antiepileptic treatment after cardiac arrest | is not | supported by evidence, even though seizures are common in intensive care.
@@ -53,3 +53,21 @@
 18 | management | always | core | pmc9724368 | b23.s2+b23.s1 | Do-not-attempt-CPR decisions and treatment escalation plans | allow | clinicians and patients to plan resuscitation decisions before a cardiac arrest happens.
 18p | management | always | extension | pmc9724368 | b25.s4-s5 | In the UK, the ReSPECT form | promotes | advance care planning through shared decision making, across all healthcare settings.
 16p | prognosis | should | core | pmc9214439 | b45.s3+b43.s6 | After cardiac arrest, prognostication | should be | delayed until at least 72 h, and the patient should be rewarmed after targeted temperature management (TTM) and confounders excluded (e.g. sedation, neuromuscular block, hypotension, hypoglycaemia, sepsis, metabolic or respiratory derangements).
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+7p | management | should | core | nhs-cpr | b2.s2+b9+b8 | In CPR, the chest | should be allowed | to come back up after each compression.
+9p | management | should | core | pmc11264139 | b1.s3+b19.s1 | During cardiac arrest, adrenaline (epinephrine) | is recommended | every 3 to 5 minutes.
+15p | management | should | core | pmc9214439 | b43.s6-s7 | In patients who stay unresponsive after return of spontaneous circulation (ROSC) from cardiac arrest, fever (>37.7 °C) | should be | actively prevented for at least 72 h.
+16p | prognosis | should | core | pmc9214439 | b45.s3+b43.s6 | After cardiac arrest, judging the likely outcome (prognostication) | should be delayed, | and the patient should be rewarmed after targeted temperature management and confounders excluded (e.g. sedation, neuromuscular block, hypotension, hypoglycaemia, sepsis, metabolic or respiratory derangements).
+# New sources for facts that rested on Cureus (Sofia, 24 Dec 2026: "Phase it out"). Writer: Claude. Unchecked.
+5 | clinical features | often | core | pmc13853822 | b3.s4 | Cardiac arrest | is often | missed, particularly when the person still has agonal breathing.
+7p | management | always | core | pmc13181947 | b1.s2 | High-quality CPR, meaning the right depth and rate and letting the chest recoil fully, | is critical to | the return of circulation and to survival.
+7p | management | should | core | pmc5379649 | b7.s1 | In adult CPR, European guidance from 2015 | says to give | chest compressions at 100 to 120 a minute, with 30 compressions to 2 ventilations, and to try to change the person compressing every 2 minutes.
+7p | management | should | core | pmc5379649 | b7.s2 | During CPR, rescuers | should keep | pauses in chest compressions as short as possible, and no longer than 10 seconds for giving ventilations.
+7p | management | should | core | pmc5379649 | b7.s3 | During CPR, time without chest compressions | should be | as short as possible.
+6p,8p | management | may | core | pmc9214439 | b28.s2 | Recognising cardiac arrest sooner, calling the ambulance service at once, early CPR by bystanders and using a public defibrillator | all help to improve | survival after a cardiac arrest outside hospital.
+# 25 Dec 2026: recognising cardiac arrest from an open review, for The Royal Mess (the old line's page carries St John Ambulance's words). Writer: Claude (BUILD chat).
+5 | clinical features | always | core | pmc5584310 | b20.s1 | Out-of-hospital cardiac arrest | has occurred | if a patient is unconscious and not breathing normally.
+5 | cautions | always | core | pmc5584310 | b20.s2 | Recognising "not normal" breathing in out-of-hospital cardiac arrest | is difficult | for a layperson, because up to 45% of patients show agonal breathing at the time of the emergency call.
+5 | cautions | always | core | pmc5584310 | b3.s4 | Agonal breathing | is | the leading cause of out-of-hospital cardiac arrest not being recognised by the emergency call dispatcher.
+# 25 Dec 2026: from newly saved papers, to replace lines that rest on Cureus. Writer: Claude (BUILD chat). Unchecked.
+5 | cautions | always | core | pmc5584310 | b20.s3 | At the scene, telling agonal breathing from normal breathing | is | difficult for a layperson.

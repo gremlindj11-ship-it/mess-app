@@ -7,7 +7,7 @@
    "id": "malab-sba-cd",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Finding the cause",
+   "story_step": "How do you find the cause?",
    "stem": "A 33-year-old woman has had loose stools, bloating and tiredness for eight months and has lost 5 kg. She takes no medicines and has had no surgery. Ferritin and folate are low. She eats a normal mixed diet. Examination is normal.",
    "task": "What is the most appropriate next test?",
    "options": [
@@ -58,61 +58,61 @@
   },
   {
    "id": "malab-sba-panc",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "Finding the cause",
-   "stem": "A 58-year-old man who drinks heavily has had upper abdominal pain on and off for years. He now has pale, greasy stools that are hard to flush and has lost weight. Coeliac antibodies are negative with a normal total IgA. His stools are bulky but not watery.",
-   "task": "Which test best checks for the likely cause?",
+   "story_step": "How do you find the cause?",
+   "stem": "A 57-year-old man with chronic pancreatitis has a very low faecal elastase. He was prescribed pancreatic enzymes six weeks ago and takes the full daily dose at bedtime. He still has pale, greasy stools and is losing weight.",
+   "task": "What is the most appropriate change?",
    "options": [
     {
-     "t": "Faecal elastase",
+     "t": "Take the enzymes with each meal",
      "role": "key",
      "rows": [
-      22,
-      4
+      29
      ]
     },
     {
-     "t": "Faecal calprotectin",
+     "t": "Take the enzymes on waking",
      "role": "elsewhere",
      "rows": [
-      22
+      29
      ],
-     "why": "This looks for bowel inflammation, not for a lack of pancreatic enzymes."
+     "why": "They work best with meals or shortly after them."
     },
     {
-     "t": "SeHCAT scan",
+     "t": "Double the bedtime dose",
      "role": "elsewhere",
      "rows": [
-      7,
-      5
+      29
      ],
-     "why": "This tests for bile acid malabsorption, which causes watery diarrhoea."
+     "why": "They need to be there when food is, so a larger dose at bedtime will not help."
     },
     {
-     "t": "Hydrogen breath test",
+     "t": "Start a gluten-free diet",
      "role": "elsewhere",
      "rows": [
-      23
+      29,
+      21
      ],
-     "why": "This helps with lactose malabsorption, which does not give greasy stools."
+     "why": "His cause is known; it is the timing of his enzymes that is wrong."
     },
     {
-     "t": "Intrinsic factor antibodies",
+     "t": "Stop enzymes and start loperamide",
      "role": "elsewhere",
      "rows": [
-      3
+      29,
+      25
      ],
-     "why": "These help when vitamin B12 is low from autoimmune gastritis."
+     "why": "He needs the enzymes, taken with his meals."
     }
    ],
-   "idea": "Long-standing pain, heavy drinking and fatty stools suggest pancreatic insufficiency, and faecal elastase is a simple test for it."
+   "idea": "In exocrine insufficiency, pancreatic enzyme replacement works best when taken with meals or shortly after them."
   },
   {
    "id": "malab-sba-gluten",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Finding the cause",
+   "story_step": "How do you find the cause?",
    "stem": "A 27-year-old man with chronic diarrhoea has read about coeliac disease. He plans to cut out gluten this week. His GP has arranged an antibody test for three weeks from now.",
    "task": "What advice is most appropriate?",
    "options": [
@@ -162,7 +162,7 @@
    "id": "malab-sba-feed",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treating it",
+   "story_step": "How do you treat it?",
    "stem": "A 45-year-old woman with Crohn's disease has malabsorption and is losing weight despite treatment and advice from a dietitian on ordinary foods. She eats and drinks safely. Her bowel function is reduced, but she does not have intestinal failure.",
    "task": "What is the most appropriate next step for her nutrition?",
    "options": [
@@ -212,7 +212,7 @@
    "id": "malab-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How it shows",
+   "story_step": "What makes you suspect it?",
    "stem": "A 19-year-old man with cystic fibrosis has greasy stools. He bruises easily and his clotting test is prolonged. He takes no anticoagulant, and his platelet count and liver tests are normal.",
    "task": "What is the most likely reason for his bruising?",
    "options": [

@@ -92,7 +92,8 @@ const STORIES = {
       { t: 'Causes - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/' },
       { t: 'Symptoms - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/' },
       { t: 'Diagnosis - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/' },
-      { t: 'Treatment - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/' }
+      { t: 'Treatment - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/' },
+      { t: 'Taylor PC, Balsa Criado A, Mongey A et al. How to Get the Most from Methotrexate (MTX) Treatment for Your Rheumatoid Arthritis Patient?—MTX in the Treat-to-Target Strategy. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8040515. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm8040515' }
     ],
     must: ['Taking methotrexate safely, and when to stop it', 'One hot joint: ruling out infection'],
     gaps: [
@@ -488,46 +489,57 @@ const STORIES = {
   // built:Urinary tract infection:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Urinary tract infection': {
     shape: 'mechanism',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers how bacteria reach the bladder and kidneys, why women and some other groups get more UTIs, the causative bacteria, signs in children and frail older people, kidney infection and sepsis, testing, self-care and preventing recurrence. The gaps list the main symptoms, when to get urgent help, antibiotics and waiting, recurrent UTI treatment and asymptomatic bacteriuria (held by the figures check).',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers how bacteria get in, how a UTI shows at different ages, signs of kidney infection, first-line antibiotics, bacteria without symptoms, and recurrence. The gaps list what the agreed statements leave out.',
     idea: 'Urinary tract infections usually begin when bacteria from faeces enter through the urethra, and can affect the bladder, urethra and kidneys.',
     steps: [
-      { h: 'Bacteria travel up the urethra', section: 'Pathophysiology', rows: [2, 14, 15], pts: [
+      { h: 'How do bacteria get in?', section: 'Pathophysiology', rows: [2, 14, 15, 16, 18], pts: [
         'Urinary tract infections usually begin when bacteria from faeces enter through the urethra, the tube that carries urine out of the body [NHS]',
+        'Women generally have a shorter urethra than men, making it easier for bacteria to reach the bladder or kidneys and cause infection [NHS]',
+        { t: 'Uropathogenic Escherichia coli is the leading cause of both uncomplicated and complicated UTIs, followed by others such as Klebsiella pneumoniae, Proteus mirabilis, Enterococcus faecalis and Staphylococcus species. [Mancuso 2023]', full: 'Uropathogenic Escherichia coli is the leading cause of both uncomplicated and complicated urinary tract infections, followed by other pathogens such as Klebsiella pneumoniae, Proteus mirabilis, Enterococcus faecalis and Staphylococcus species' }],
+        more: [
         'Urinary tract infections can affect different sites, including the bladder (cystitis), urethra (urethritis) and kidneys [NHS]',
-        'Women generally have a shorter urethra than men, making it easier for bacteria to reach the bladder or kidneys and cause infection [NHS]'] },
-      { h: 'Who is more at risk, and which bacteria', section: 'Pathophysiology', rows: [16, 18, 20], bridge: 'Uropathogenic Escherichia coli is the leading cause of both uncomplicated and complicated urinary tract infections.', pts: [
-        { t: 'Bacteria enter the bladder more easily with pregnancy, wiping back to front, stones, incomplete emptying, a catheter, weakened immunity, menopause, spermicides or low fluid intake. [NHS]', full: 'Bacteria are more likely to enter the bladder with pregnancy, wiping back to front after using the toilet, obstruction such as stones, incomplete emptying such as with prostate enlargement or childhood constipation, a urinary drainage catheter, weakened immunity such as with poorly controlled diabetes or chemotherapy, previous menopause, spermicidal contraception or insufficient fluid intake' },
-        { t: 'Uropathogenic E. coli is the leading cause of UTIs, followed by Klebsiella pneumoniae, Proteus mirabilis, Enterococcus faecalis and Staphylococcus species. [Mancuso 2023]', full: 'Uropathogenic Escherichia coli is the leading cause of both uncomplicated and complicated urinary tract infections, followed by other pathogens such as Klebsiella pneumoniae, Proteus mirabilis, Enterococcus faecalis and Staphylococcus species' },
-        'Bacterial biofilms play an important role in urinary tract infections by allowing infections to persist, leading to recurrence and relapse [Mancuso 2023]'] },
-      { h: 'Signs that are easy to miss', section: 'Presentation', rows: [4, 5, 6], bridge: 'Children with urinary tract infection can also have fever, general illness with irritability and poor feeding, bedwetting or vomiting.', pts: [
-        { t: 'Children with UTI can also have fever, irritability and poor feeding, eating or drinking, bedwetting or other wetting, or vomiting. [NHS]', full: 'Children with urinary tract infection can also have fever with the neck, back or abdomen hotter to touch, general illness with irritability and poor feeding, eating or drinking in babies and young children, bedwetting or other wetting, or vomiting' },
-        { t: 'Frail older people with dementia or similar difficulties, and people with a catheter, may show agitation or delirium, worse incontinence, or new shivering with UTI. [NHS]', full: 'Older frail people with memory, learning or concentration difficulties such as dementia, and people with a urinary catheter, may also show agitation or delirium, worse urinary incontinence, or new shivering or shaking with urinary tract infection' },
+        { t: 'Bacteria are more likely to enter the bladder with pregnancy, wiping back to front, obstruction such as stones, incomplete emptying, a urinary catheter, weakened immunity, previous menopause, spermicidal contraception or not drinking enough. [NHS]', full: 'Bacteria are more likely to enter the bladder with pregnancy, wiping back to front after using the toilet, obstruction such as stones, incomplete emptying such as with prostate enlargement or childhood constipation, a urinary drainage catheter, weakened immunity such as with poorly controlled diabetes or chemotherapy, previous menopause, spermicidal contraception or insufficient fluid intake' }] },
+      { h: 'Does it always hurt to pass urine?', section: 'Presentation', rows: [4, 5, 6, 21], pts: [
+        { t: 'Symptoms may include pain or burning when passing urine (dysuria), passing urine more often than usual, including at night (nocturia), needing to go more suddenly or urgently, cloudy urine, and blood in the urine. [NHS]', full: 'Symptoms of a urinary tract infection may include pain or burning when passing urine (dysuria), passing urine more often than usual, including at night (nocturia), needing to pass urine more suddenly or urgently than usual, cloudy urine, and blood in the urine' },
+        { t: 'Older frail people with memory, learning or concentration difficulties, such as dementia, and people with a urinary catheter, may also show agitation or delirium, worse incontinence, or new shivering or shaking. [NHS]', full: 'Older frail people with memory, learning or concentration difficulties such as dementia, and people with a urinary catheter, may also show agitation or delirium, worse urinary incontinence, or new shivering or shaking with urinary tract infection' },
+        { t: 'Children can also have a fever, be generally unwell with irritability and poor feeding, wet the bed or themselves, or vomit. [NHS]', full: 'Children with urinary tract infection can also have fever with the neck, back or abdomen hotter to touch, general illness with irritability and poor feeding, eating or drinking in babies and young children, bedwetting or other wetting, or vomiting' },
         'Urine may look dark or smell, but when this is the sole symptom it may reflect inadequate water intake [NHS]'] },
-      { h: 'When it becomes serious', section: 'Complications', rows: [8, 9], pts: [
-        'Some symptoms of urinary tract infection may indicate a kidney infection, which can be serious without treatment because it can lead to sepsis [NHS]',
-        { t: 'With suspected UTI and confusion, drowsiness or difficulty speaking in an adult or child, call 999 or go to A&E immediately, and do not drive yourself. [NHS]', full: 'With suspected urinary tract infection and confusion, drowsiness or difficulty speaking in an adult or child, the NHS advises a 999 call or immediate A&E attendance. Do not drive yourself; arrange another driver or call for an ambulance, and bring any medicines being taken' }] },
-      { h: 'Testing and self-care', section: 'Management', rows: [10, 13, 17], pts: [
+      { h: 'Has it reached the kidneys?', section: 'Complications', rows: [9, 28], pts: [
+        { t: 'Pain in the back just under the ribs, or a very high or low temperature or shivering, could be symptoms of a kidney infection. This can be serious if not treated because it could cause sepsis. [NHS]', full: 'Pain in the back just under the ribs, or a very high or low temperature or shivering, could be symptoms of a kidney infection, which can be serious if it\'s not treated because it could cause sepsis' },
+        { t: 'With a suspected UTI and confusion, drowsiness or difficulty speaking, the NHS advises calling 999 or going to A&E immediately, and not driving yourself. [NHS]', full: 'With suspected urinary tract infection and confusion, drowsiness or difficulty speaking in an adult or child, the NHS advises a 999 call or immediate A&E attendance. Do not drive yourself; arrange another driver or call for an ambulance, and bring any medicines being taken' }] },
+      { h: 'Which antibiotic comes first?', section: 'Management', rows: [10, 13, 26], pts: [
         'A GP who suspects a urinary tract infection may request a urine test, although it is not needed in every case [NHS]',
-        { t: 'For symptom relief in UTI, rest, drink enough to pass pale urine regularly, and avoid possible bladder irritants such as fruit juice, coffee and alcohol. [NHS]', full: 'For symptom relief during a urinary tract infection, people can rest and drink enough to pass pale urine regularly during the day, and avoid potential bladder irritants such as fruit juice, coffee and alcohol' },
-        { t: 'Some evidence suggests daily D-mannose or cranberry products may help recurrent cystitis; check with a doctor in pregnancy, and avoid cranberry with warfarin. [NHS]', full: 'People with recurrent cystitis may benefit from daily D-mannose as powder or tablets or daily cranberry products as juice, tablets or capsules, according to some evidence. Consult a doctor before taking them in pregnancy; either can contain substantial sugar, and people taking warfarin should avoid cranberry products' }],
+        'For acute uncomplicated cystitis, international guidelines recommend three first-line options which are fosfomycin, nitrofurantoin and pivmecillinam [Mancuso 2023]'],
+        more: [
+        { t: 'For symptom relief, people can rest, drink enough to pass pale urine regularly during the day, and avoid possible bladder irritants such as fruit juice, coffee and alcohol. [NHS]', full: 'For symptom relief during a urinary tract infection, people can rest and drink enough to pass pale urine regularly during the day, and avoid potential bladder irritants such as fruit juice, coffee and alcohol' }] },
+      { h: 'Bacteria but no symptoms: treat it?', section: 'Management', rows: [23, 27], pts: [
+        { t: 'Asymptomatic UTI should be treated only in selected cases, such as pregnant women, neutropenic patients and people having genitourinary surgery, because antibiotics may add to resistance. [Mancuso 2023]', full: 'Asymptomatic urinary tract infection should be treated only in selected cases, such as pregnant women, neutropenic patients and people having genitourinary surgery, because antibiotics may add to resistance' }],
+        more: [
+        'Antibiotic treatment of asymptomatic bacteriuria is not advised except during pregnancy and in other special circumstances [GOV.UK]'] },
+      { h: 'Why does it keep coming back?', section: 'Management', rows: [17, 20], pts: [
+        'Bacterial biofilms play an important role in urinary tract infections by allowing infections to persist, leading to recurrence and relapse [Mancuso 2023]',
+        { t: 'Some evidence suggests daily D-mannose or cranberry products may help recurrent cystitis. Consult a doctor before taking them in pregnancy. Either can contain a lot of sugar, and people taking warfarin should avoid cranberry products. [NHS]', full: 'People with recurrent cystitis may benefit from daily D-mannose as powder or tablets or daily cranberry products as juice, tablets or capsules, according to some evidence. Consult a doctor before taking them in pregnancy; either can contain substantial sugar, and people taking warfarin should avoid cranberry products' }],
         read_more: [{ t: 'NHS: Urinary tract infections', url: 'https://www.nhs.uk/conditions/urinary-tract-infections-utis/' }] }
     ],
     remember: [
-      'Urinary tract infections usually begin when bacteria from faeces enter through the urethra, the tube that carries urine out of the body.',
-      'Women generally have a shorter urethra than men, making it easier for bacteria to reach the bladder or kidneys and cause infection.',
-      'Some symptoms of urinary tract infection may indicate a kidney infection, which can be serious without treatment because it can lead to sepsis.'
+      'For acute uncomplicated cystitis, the first-line options in international guidelines are fosfomycin, nitrofurantoin and pivmecillinam.',
+      'Antibiotic treatment of asymptomatic bacteriuria is not advised except during pregnancy and in other special circumstances.',
+      'Pain in the back just under the ribs, or a very high or low temperature or shivering, could be symptoms of a kidney infection.'
     ],
+    predict: { q: 'A urine test grows bacteria, but the person has no symptoms. Do you give antibiotics?', opts: ['Usually not, except in pregnancy and other special circumstances', 'Yes, bacteria in the urine always need treating', 'No, not in anyone'], a: 0, step: 4, why: 'Antibiotic treatment of asymptomatic bacteriuria is not advised except during pregnancy and in other special circumstances. Antibiotics may add to resistance.', rows: [23, 27] },
+    explain: { q: 'Why are bacteria in the urine without symptoms usually left untreated?', check: ['Antibiotics may add to resistance', 'Pregnancy is an exception', 'So are neutropenia and genitourinary surgery'], rows: [23, 27] },
     sources: [
       { t: 'Urinary tract infections (UTIs), www.nhs.uk (updated 2025-07-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/urinary-tract-infections-utis/' },
-      { t: 'Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens. 2023. https://doi.org/10.3390/pathogens12040623. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens12040623' }
+      { t: 'Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens. 2023. https://doi.org/10.3390/pathogens12040623. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens12040623' },
+      { t: 'Nitrofurantoin now contraindicated in most patients with an estimated glomerular filtration rate (eGFR) of less than 45 ml/min/1.73m2, www.gov.uk (updated 2015-02-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/nitrofurantoin-now-contraindicated-in-most-patients-with-an-estimated-glomerular-filtration-rate-egfr-of-less-than-45-ml-min-1-73m2' }
     ],
     must: ['Which antibiotic and for how long', 'UTI in pregnancy', 'Signs of a kidney infection'],
     gaps: [
-      { t: 'The main symptoms' },
+      { t: 'How long to give antibiotics, and when waiting is safe' },
       { t: 'When to get urgent help' },
-      { t: 'Antibiotics or waiting' },
       { t: 'Treating UTIs that keep coming back' },
-      { t: 'Bacteria in urine without symptoms' }
+      { t: 'Which antibiotics to avoid in pregnancy or kidney disease' },
+      { t: 'Treating a kidney infection' }
     ]
   },
   // built:Urinary tract infection:end
@@ -646,7 +658,7 @@ const STORIES = {
       { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' },
       { t: 'La Via L, Sangiorgio G, Stefani S et al. The Global Burden of Sepsis and Septic Shock. Epidemiologia. 2024. https://doi.org/10.3390/epidemiologia5030032. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/epidemiologia5030032' }
     ],
-    must: ['Signs in adults, children and babies', 'What the team does in the first hour'],
+    must: ['Signs in children and babies', 'What the team does in the first hour'],
     gaps: [
       { t: 'How soon to give antibiotics, and doses' },
       { t: 'How much fluid, and the blood pressure target' },
@@ -2855,8 +2867,7 @@ const STORIES = {
         'In calcific aortic stenosis, medicines have not been shown to slow the progression of the disease or to reverse the calcification process [Zebhi 2021]',
         'In aortic valve calcification, LDL suppression or lipid-lowering therapy with statins does not slow the progression of disease, even when given at early stages of calcification [Zebhi 2021]',
         'At late stages of calcific aortic stenosis the only effective treatment is valve repair or replacement, as no therapies can manage the progression of calcification [Zebhi 2021]'] },
-      { h: 'How the procedures differ', section: 'Management', rows: [55, 57, 65, 66, 67, 78], bridge: 'Aortic valve replacement can be surgical (SAVR) or transcatheter (TAVR).', pts: [
-        { t: 'SAVR is the most common treatment for severe calcific AS. Open-heart surgery removes calcified leaflets and fits a mechanical or bioprosthetic valve. [Zebhi 2021]', full: 'Surgical aortic valve replacement (SAVR) is the most common treatment for severe calcific aortic stenosis: open-heart surgery that replaces the valve with a mechanical or bioprosthetic valve after the calcified leaflets are removed' },
+      { h: 'How the procedures differ', section: 'Management', rows: [57, 65, 66, 67, 78], bridge: 'Aortic valve replacement can be surgical (SAVR) or transcatheter (TAVR).', pts: [
         { t: 'TAVR is less invasive. A catheter delivers a stented valve, which expands in place to replace the calcified native aortic valve and its leaflets. [Zebhi 2021]', full: 'Transcatheter aortic valve replacement (TAVR) is a less invasive technology in which a stented valve is delivered through a catheter to the native valve and expanded to replace the calcified native aortic valve and its leaflets' },
         { t: 'In adults with AS, balloon valvuloplasty gives no lasting improvement as renarrowing can occur. It temporarily bridges high-risk urgent cases to SAVR or TAVR. [Zebhi 2021]', full: 'Balloon aortic valvuloplasty in adults with aortic stenosis does not provide long-term improvement, as the valve can narrow again, so it is a temporary option and a bridge to SAVR or TAVR for high-risk patients needing urgent intervention' }],
         more: [
@@ -3257,7 +3268,7 @@ const STORIES = {
         'Tests for angina may include blood tests, an ECG to check cardiac electrical activity, measurement of blood oxygen and scans such as an angiogram, MRI or CT [NHS]'] },
       { h: 'What treatment aims to do', section: 'Management', rows: [14, 15, 16, 17, 18], bridge: 'Treatment can address an attack, reduce the chance of attacks or help reduce heart attack or stroke risk.', pts: [
         { t: 'Angina drugs may include glyceryl trinitrate for attacks, e.g. beta blockers to cut attack risk or e.g. low-dose aspirin or statins to cut MI or stroke risk. [NHS]', full: 'People with angina may receive medicines to treat an attack with glyceryl trinitrate, reduce the chance of an attack with medicines such as beta blockers, or reduce stroke or heart-attack risk with medicines such as low-dose aspirin or statins' },
-        'People with angina may sometimes be recommended surgery to increase blood flow to the heart, using coronary angioplasty or a coronary artery bypass [NHS]',
+        'People with angina may sometimes be recommended a coronary angioplasty or a coronary artery bypass to increase blood flow to the heart [NHS]',
         'Angina means a higher risk of heart attack or stroke, making treatment and healthy lifestyle changes important to reduce that risk [NHS]',
         'With treatment, angina symptoms should improve over time and may eventually stop [NHS]',
         'If angina symptoms are well controlled, angina will not usually have a major impact on life, and most activities, including exercise and sex, can usually continue [NHS]'] }

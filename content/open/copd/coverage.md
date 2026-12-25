@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 37. **Agreed by two: 27.**
+- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 27.**
 - Checklist items: 42. **With an agreed statement: 12.** Partly: 14. Written but not agreed: 8. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
@@ -10,8 +10,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-copd | 12 | 11 |
 | pmc8539950 | 7 | 7 |
 | pmc9087316 | 8 | 4 |
-| pmc10366209 | 5 | 3 |
-| pmc6315392 | 1 | 0 |
+| pmc10366209 | 5 | 2 |
+| pmc6315392 | 1 | 1 |
 | pmc11546100 | 2 | 2 |
 | pmc10179263 | 1 | 0 |
 | pmc11816589 | 1 | 0 |

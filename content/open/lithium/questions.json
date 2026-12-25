@@ -7,51 +7,48 @@
    "id": "lit-sba-nsaid",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What raises the level",
+   "story_step": "What pushes the level up?",
    "stem": "A 57-year-old woman has taken lithium for bipolar disorder for eight years, with stable levels. She has painful osteoarthritis of the knee and paracetamol has not helped. Kidney function is normal.",
    "task": "Which new medicine is most likely to raise her lithium level?",
    "options": [
     {
-     "t": "Naproxen, an NSAID",
+     "t": "Naproxen",
      "role": "key",
      "rows": [
       14
      ]
     },
     {
-     "t": "Aspirin",
+     "t": "Low-dose aspirin",
      "role": "elsewhere",
      "rows": [
       14
      ],
-     "why": "Aspirin does not reduce lithium clearance in the way NSAIDs do."
+     "why": "Aspirin does not raise lithium in the way that other NSAIDs do."
     },
     {
-     "t": "Levothyroxine",
+     "t": "Omeprazole",
      "role": "elsewhere",
      "rows": [
-      7,
       14
      ],
-     "why": "This treats lithium-related hypothyroidism; it does not reduce lithium clearance."
+     "why": "It is NSAIDs that reduce lithium clearance."
     },
     {
-     "t": "Furosemide",
+     "t": "Codeine",
      "role": "elsewhere",
      "rows": [
-      15,
       14
      ],
-     "why": "Loop diuretics have a lesser effect on lithium clearance."
+     "why": "It is NSAIDs that reduce lithium clearance."
     },
     {
-     "t": "Oral salt tablets",
-     "role": "do not",
+     "t": "Topical capsaicin",
+     "role": "elsewhere",
      "rows": [
-      24,
-      16
+      14
      ],
-     "why": "A low sodium intake, not extra salt, makes the kidney hold on to lithium."
+     "why": "It is NSAIDs that reduce lithium clearance."
     }
    ],
    "idea": "NSAIDs decrease lithium clearance and can lead to toxicity."
@@ -60,7 +57,7 @@
    "id": "lit-sba-toxic",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Toxicity",
+   "story_step": "Is this poisoning?",
    "stem": "A 68-year-old man who takes lithium has had gastroenteritis for four days. He is now drowsy, with a coarse tremor, nystagmus, slurred speech and unsteady gait. He has had one seizure. His lithium level is very high and he has an acute kidney injury.",
    "task": "Which treatment lowers his lithium level most quickly?",
    "options": [
@@ -111,7 +108,7 @@
    "id": "lit-sba-calcium",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Kidney, thyroid and calcium",
+   "story_step": "What does it do to the body?",
    "stem": "A 61-year-old woman has taken lithium for 18 years. She has constipation, low mood and tiredness. Adjusted calcium is 2.84 mmol/L, phosphate is low and parathyroid hormone is raised. Thyroid function and lithium level are within range.",
    "task": "What best explains her blood results?",
    "options": [
@@ -165,7 +162,7 @@
    "id": "lit-sba-monitor",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Monitoring and stopping",
+   "story_step": "Checks and stopping",
    "stem": "A 35-year-old woman with bipolar disorder has been stable on lithium for five years. She feels well. At review her serum lithium level is in range. She asks which other blood tests she needs because of the lithium.",
    "task": "Which tests should she have regularly?",
    "options": [

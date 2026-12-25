@@ -5,77 +5,173 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how zoledronic acid works, its uses in osteoporosis and cancer, the reaction after an infusion, low calcium, kidney damage, dental care, thigh pain and review.",
   "not_covered": "The gaps list doses, infusion times, kidney function limits and the length of treatment.",
-  "idea": "Zoledronic acid is an intravenous bisphosphonate; check kidney function, hydration, calcium and teeth before it is given.",
+  "idea": "Zoledronic acid shuts down the cells that dissolve bone. That protects the skeleton, but it can also drop the calcium and leave the jaw at risk.",
   "idea_rows": [
-    5,
-    16,
-    19,
-    25
+    3,
+    15,
+    24
   ],
+  "predict": {
+    "q": "Someone is about to have their first zoledronic acid infusion. What do you check in the blood besides kidney function?",
+    "opts": [
+      "Calcium",
+      "Amylase",
+      "Troponin"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Bisphosphonates are contraindicated in hypocalcaemia. Kidney function should be measured before each infusion.",
+    "rows": [
+      17,
+      19
+    ]
+  },
+  "explain": {
+    "q": "What do you check before a zoledronic acid infusion?",
+    "check": [
+      "Kidney function, every time",
+      "Calcium, because low calcium is a contraindication",
+      "Teeth, and that they are well hydrated"
+    ],
+    "rows": [
+      19,
+      17,
+      25,
+      20
+    ]
+  },
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Zoledronic acid is a nitrogen-containing bisphosphonate.",
+      "h": "How does it work?",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "It inhibits an enzyme in osteoclasts, so fewer are recruited, they die by apoptosis and bone resorption falls."
+          "short": "Fewer osteoclasts are made and more of them die, so less bone is dissolved."
         },
         {
           "row": 4,
-          "short": "Bisphosphonates bind strongly to bone mineral, and most stay on the bone surface for a long time."
+          "short": "It sticks to bone and stays there for a long time."
         }
       ]
     },
     {
-      "h": "When it is used",
-      "bridge": "Zoledronic acid is given by intravenous infusion.",
+      "h": "What do you check first?",
+      "section": "Management",
       "pts": [
         {
-          "row": 5,
-          "short": "It is recommended once yearly for postmenopausal osteoporosis, osteoporosis in men, and glucocorticoid-induced osteoporosis in men and postmenopausal women."
+          "row": 19,
+          "short": "Kidney function, before each infusion."
         },
+        {
+          "row": 17,
+          "short": "Calcium. If it is low, the drug is contraindicated, as it is in pregnancy and breastfeeding."
+        },
+        {
+          "row": 31,
+          "short": "Find out why the calcium is low, and treat a low vitamin D, first."
+        },
+        {
+          "row": 20,
+          "short": "They should be well hydrated, above all if they are older or on a diuretic."
+        },
+        {
+          "row": 25,
+          "short": "Everyone should have a dental check-up first, or as soon as possible if treatment can't wait."
+        },
+        {
+          "row": 23,
+          "short": "In severe kidney impairment it is generally not recommended. High calcium from cancer can be an exception."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Pre-existing hypocalcaemia must be investigated before treatment and, where due to vitamin D deficiency, treated with vitamin D."
+        },
+        {
+          "row": 22,
+          "short": "It should be used with caution alongside medicines that could affect renal function."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
         {
           "row": 7,
-          "short": "In postmenopausal women with osteoporosis, it reduces vertebral, non-vertebral and hip fractures."
-        },
-        {
-          "row": 8,
-          "short": "It is also used in Paget's disease of the bone, tumour-induced hypercalcaemia and advanced malignancies involving bone."
+          "short": "In osteoporosis after the menopause, it cuts fractures of the spine and hip."
         },
         {
           "row": 9,
-          "short": "In bone metastases, it helps prevent pathological fractures and spinal cord compression."
+          "short": "In bone metastases, it helps to prevent fractures and cord compression."
         },
+        {
+          "row": 11,
+          "short": "In high calcium from cancer, give intravenous fluids as well."
+        },
+        {
+          "row": 32,
+          "short": "In high calcium from cancer, give it soon, because it takes days to work."
+        },
+        {
+          "row": 33,
+          "short": "For osteoporosis, it is an infusion every year."
+        }
+      ],
+      "more": [
         {
           "row": 10,
           "short": "In hypercalcaemia of malignancy, bisphosphonates should be given within 48 hours of diagnosis at the latest, as they take about 2 to 4 days to take effect."
         },
         {
-          "row": 11,
-          "short": "Intravenous hydration is another mainstay of treating hypercalcaemia of malignancy."
+          "row": 2,
+          "short": "Zoledronic acid is a nitrogen-containing bisphosphonate, used for bone disease associated with cancer."
+        },
+        {
+          "row": 5,
+          "short": "It is recommended once yearly for postmenopausal osteoporosis, osteoporosis in men, and glucocorticoid-induced osteoporosis in men and postmenopausal women."
+        },
+        {
+          "row": 6,
+          "short": "Zoledronic acid for osteoporosis is given once a year."
+        },
+        {
+          "row": 8,
+          "short": "It is also used in Paget's disease of the bone, tumour-induced hypercalcaemia and advanced malignancies involving bone."
         }
       ]
     },
     {
-      "h": "Side effects and why",
-      "bridge": "An acute phase reaction is common, usually only after the first infusion.",
+      "h": "What goes wrong?",
+      "section": "Complications",
       "pts": [
         {
-          "row": 13,
-          "short": "About 10%–30% have an acute phase reaction to the first infusion: headache, arthralgia and myalgia with transient pyrexia."
+          "row": 12,
+          "short": "A flu-like reaction, usually only after the first infusion. Paracetamol can ease it."
         },
         {
           "row": 14,
-          "short": "Hypocalcaemia after treatment is linked to inhibited bone resorption, which transiently lowers serum calcium."
+          "short": "Calcium can fall, because less bone is being dissolved."
         },
         {
           "row": 15,
-          "short": "This is most frequent with high bone resorption, renal dysfunction, low vitamin D or undiagnosed hypoparathyroidism."
+          "short": "That is likelier with poor kidneys or low vitamin D."
         },
         {
           "row": 18,
-          "short": "Renal impairment and renal failure are reported, especially with existing renal dysfunction or other risk factors."
+          "short": "Kidney function can fall, above all if it was already poor."
+        },
+        {
+          "row": 24,
+          "short": "Osteonecrosis of the jaw is a greater risk with infusions for cancer than with tablets for osteoporosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "About 10%–30% have an acute phase reaction to the first infusion: headache, arthralgia and myalgia with transient pyrexia."
         },
         {
           "row": 29,
@@ -84,54 +180,26 @@
       ]
     },
     {
-      "h": "Before and during treatment",
-      "bridge": "Renal function should be measured before each infusion of zoledronic acid.",
+      "h": "What do you tell them to report?",
+      "section": "Management",
       "pts": [
-        {
-          "row": 20,
-          "short": "People should be well hydrated first, especially older people and those taking diuretics."
-        },
-        {
-          "row": 22,
-          "short": "It should be used with caution alongside medicines that could affect renal function."
-        },
-        {
-          "row": 21,
-          "short": "Consider checking renal function afterwards in people at risk, such as those with renal dysfunction or dehydration."
-        },
-        {
-          "row": 23,
-          "short": "In severe renal impairment it is generally not recommended, but may be considered for tumour-induced hypercalcaemia."
-        },
-        {
-          "row": 16,
-          "short": "Pre-existing hypocalcaemia must be investigated before treatment and, where due to vitamin D deficiency, treated with vitamin D."
-        },
-        {
-          "row": 17,
-          "short": "Bisphosphonates are contraindicated in hypocalcaemia, pregnancy and breastfeeding."
-        }
-      ]
-    },
-    {
-      "h": "Teeth, thigh and review",
-      "bridge": "The risk of osteonecrosis of the jaw is greater with intravenous bisphosphonates for cancer.",
-      "pts": [
-        {
-          "row": 25,
-          "short": "Everyone having an intravenous bisphosphonate should have a dental check-up first, or as soon as possible if treatment is urgent."
-        },
         {
           "row": 26,
-          "short": "They should be encouraged to keep good oral hygiene and report loose teeth, pain or swelling."
+          "short": "Loose teeth, pain or swelling in the mouth. Keep up dental check-ups."
         },
         {
           "row": 27,
-          "short": "Thigh, hip or groin pain should be reported and assessed for an incomplete femoral fracture."
+          "short": "Pain in the thigh, hip or groin. Look for an incomplete fracture of the femur."
         },
         {
           "row": 28,
-          "short": "With ear symptoms, consider osteonecrosis of the external auditory canal."
+          "short": "Ear symptoms, such as repeated infections, because the bone of the ear canal can be affected."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Consider checking renal function afterwards in people at risk, such as those with renal dysfunction or dehydration."
         },
         {
           "row": 30,
@@ -147,9 +215,20 @@
     }
   ],
   "remember": [
-    "Measure renal function before each infusion.",
-    "Correct low calcium and vitamin D deficiency before treatment.",
-    "New thigh, hip or groin pain may be an incomplete femoral fracture."
+    "Measure kidney function before each infusion.",
+    "Low calcium is a contraindication.",
+    "Everyone should have a dental check-up before treatment, or as soon as possible if it is urgent."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      17
+    ],
+    [
+      25
+    ]
   ],
   "moves": [
     {
@@ -169,6 +248,10 @@
     },
     {
       "t": "The interval between infusions in cancer"
+    },
+    {
+      "t": "What low calcium feels like, and when to check calcium afterwards"
     }
-  ]
+  ],
+  "trim": true
 }

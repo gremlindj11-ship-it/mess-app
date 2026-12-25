@@ -5,86 +5,136 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers inheritance, how cysts raise blood pressure and damage the kidneys, symptoms, imaging, blood pressure treatment, tolvaptan, pain relief, infected cysts and brain aneurysms.",
   "not_covered": "The gaps list how many cysts make the diagnosis at each age, screening of children and choice of antibiotic.",
-  "idea": "ADPKD is an inherited disease in which growing cysts raise blood pressure and slowly damage the kidneys.",
+  "idea": "One inherited fault makes cysts grow slowly for decades. They squash the kidney around them, and the first sign is often blood pressure, long before the kidneys fail.",
   "idea_rows": [
     2,
-    6,
-    8
+    10
   ],
+  "predict": {
+    "q": "Someone with autosomal dominant polycystic kidney disease has a sudden, agonising headache. What do you fear most?",
+    "opts": [
+      "A migraine from high blood pressure",
+      "A subarachnoid haemorrhage",
+      "An infected cyst"
+    ],
+    "a": 1,
+    "step": 5,
+    "why": "Brain aneurysms are more common in ADPKD, so a sudden agonising headache may mean subarachnoid haemorrhage, an emergency needing immediate treatment.",
+    "rows": [
+      27
+    ]
+  },
+  "explain": {
+    "q": "Why is a sudden severe headache an emergency in someone with polycystic kidneys?",
+    "check": [
+      "Brain aneurysms are more common in ADPKD",
+      "The headache may be a subarachnoid haemorrhage",
+      "It needs immediate treatment"
+    ],
+    "rows": [
+      27
+    ]
+  },
   "steps": [
     {
-      "h": "What goes wrong",
-      "bridge": "It is the most common inherited kidney condition.",
+      "h": "What goes wrong?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "A fault in either of two known genes causes it; the commoner fault tends to be more severe."
+          "short": "A fault in PKD1, or less often PKD2. It tends to be more severe with PKD1."
         },
         {
           "row": 6,
-          "short": "Expanding cysts compress renal tissue and vessels, activating the RAAS, which ultimately contributes to cyst enlargement and hypertension."
+          "short": "Growing cysts squash the kidney next to them and starve it of blood. That switches on renin and aldosterone, and leads to scarring."
+        },
+        {
+          "row": 7,
+          "short": "It is present from birth, but rarely causes noticeable trouble until the cysts are large."
+        },
+        {
+          "row": 28,
+          "short": "The recessive type is rarer: both parents must carry the gene, and it usually starts in childhood."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Autosomal dominant polycystic kidney disease (ADPKD), the most common inherited kidney condition, causes fluid-filled cysts to develop in the kidneys."
+        },
+        {
+          "row": 4,
+          "short": "A child of one parent with a faulty PKD1 or PKD2 gene has a 1 in 2 (50%) chance of developing ADPKD."
         },
         {
           "row": 5,
           "short": "In up to 1 in 4 cases there is no known family history; in around 1 in 10 cases the mutation is new in the affected person."
-        },
-        {
-          "row": 28,
-          "short": "The rarer recessive type needs a faulty gene from both parents, and usually starts in childhood."
         }
       ]
     },
     {
-      "h": "How it shows",
-      "bridge": "It rarely causes noticeable problems until the cysts are large.",
+      "h": "How does it show itself?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 8,
-          "short": "Growing cysts can cause abdominal, side or back pain, haematuria, hypertension, stones and urinary infections."
+          "row": 10,
+          "short": "High blood pressure, which many experts call the first effect. It is usually found on routine testing."
         },
         {
-          "row": 10,
-          "short": "Many experts consider high blood pressure its first effect; it is usually found only on routine testing."
+          "row": 8,
+          "short": "Later: pain in the side or back, blood in the urine, stones, urinary infections and chronic kidney disease."
         },
         {
           "row": 9,
-          "short": "Pain commonly comes from an enlarging cyst, bleeding into a cyst, a stone or an infection."
+          "short": "Sudden pain is commonly a growing cyst, a bleed into one, a stone or an infection."
         },
         {
           "row": 11,
-          "short": "Outside the kidneys it is associated with liver cysts, brain aneurysms and heart valve abnormalities."
+          "short": "Look beyond the kidneys: liver cysts, brain aneurysms and heart valve problems."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Liver cysts in ADPKD do not usually disrupt normal liver function, but can sometimes become infected or cause symptoms."
         }
       ]
     },
     {
-      "h": "Making the diagnosis",
-      "bridge": "Ultrasound looks for cysts in the kidneys and liver.",
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
         {
+          "row": 30,
+          "short": "An ultrasound, to look for cysts in the kidneys and other organs such as the liver."
+        },
+        {
           "row": 14,
-          "short": "Imaging may miss very small cysts in younger people, and needs repeating later in life."
+          "short": "A scan in a younger person may miss tiny cysts, and needs to be repeated later in life."
         },
         {
           "row": 15,
-          "short": "Genetic blood tests are not routine; they are used in special circumstances."
+          "short": "Genetic tests are not routine."
         },
         {
           "row": 29,
-          "short": "In acquired cystic kidney disease, unlike ADPKD, the kidneys are not enlarged."
+          "short": "In acquired cystic disease the kidneys are not enlarged."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "For suspected autosomal dominant polycystic kidney disease (ADPKD), which tends to be diagnosed in adults over 30 years of age because symptoms do not usually start before then, the GP will arrange an ultrasound scan to look for cysts in the kidneys or other organs, such as the liver."
         }
       ]
     },
     {
-      "h": "Protecting the kidneys",
-      "bridge": "There is no cure, so treatment limits the damage.",
+      "h": "How do you protect the kidneys?",
       "section": "Management",
       "pts": [
         {
           "row": 16,
-          "short": "ACE inhibitors and angiotensin receptor blockers are the most widely used blood pressure medicines."
+          "short": "For blood pressure, ACE inhibitors and ARBs are the most widely used."
         },
         {
           "row": 17,
@@ -92,21 +142,30 @@
         },
         {
           "row": 18,
-          "short": "It blocks vasopressin receptors in the kidney, which lowers cAMP and slows kidney growth."
+          "short": "Tolvaptan blocks vasopressin, which slows kidney growth and loss of function."
         },
         {
           "row": 19,
-          "short": "It commonly causes thirst and frequent urination; liver damage has also been reported."
+          "short": "It commonly causes thirst and passing a lot of urine. Liver damage has been reported too."
+        },
+        {
+          "row": 20,
+          "short": "NSAIDs are usually avoided, because they could harm the kidneys and interfere with blood pressure medicines."
         },
         {
           "row": 25,
-          "short": "When the kidneys fail, the main treatments are dialysis and a kidney transplant."
+          "short": "When the kidneys fail, the main treatments are dialysis and a transplant."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Contact sport is usually best avoided in ADPKD because a blow to the kidneys could cause cysts to split and bleed."
         }
       ]
     },
     {
-      "h": "Pain and infection",
-      "bridge": "The cause of the pain is treated where possible.",
+      "h": "What about pain and infection?",
       "section": "Management",
       "pts": [
         {
@@ -114,31 +173,26 @@
           "short": "Paracetamol is the painkiller to try first."
         },
         {
-          "row": 20,
-          "short": "NSAIDs are usually avoided, because they could disrupt kidney function and interfere with blood pressure medicines."
-        },
-        {
           "row": 22,
-          "short": "A lower urinary infection can spread to the kidneys and become serious."
+          "short": "A bladder infection can spread to the kidneys and become serious."
         },
         {
           "row": 23,
-          "short": "Antibiotics penetrate infected cysts poorly, so a cyst may need draining if infection persists."
+          "short": "Antibiotics get into cysts poorly, so an infected one is hard to cure and may need draining."
         }
       ]
     },
     {
-      "h": "Brain aneurysms",
-      "bridge": "These are more common in ADPKD than in other people.",
+      "h": "Who needs a brain scan?",
       "section": "Complications",
       "pts": [
         {
           "row": 26,
-          "short": "People with a family history of subarachnoid haemorrhage are usually offered an MRA scan."
+          "short": "People with a family history of subarachnoid haemorrhage are usually offered an MRA to look for aneurysms."
         },
         {
           "row": 27,
-          "short": "A sudden agonising headache may mean subarachnoid haemorrhage, which needs immediate treatment."
+          "short": "A sudden agonising headache may be a subarachnoid haemorrhage: it needs immediate treatment."
         }
       ],
       "read_more": [
@@ -150,9 +204,20 @@
     }
   ],
   "remember": [
-    "ACE inhibitors and angiotensin receptor blockers are the most widely used blood pressure medicines in ADPKD.",
-    "NSAIDs are usually avoided in ADPKD.",
-    "A family history of subarachnoid haemorrhage is a reason to offer an MRA scan."
+    "A sudden agonising headache in ADPKD may be a subarachnoid haemorrhage.",
+    "ACE inhibitors and ARBs are the most widely used blood pressure drugs in ADPKD.",
+    "NSAIDs are usually avoided in ADPKD."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      16
+    ],
+    [
+      20
+    ]
   ],
   "moves": [
     {
@@ -173,5 +238,6 @@
     {
       "t": "Blood pressure targets"
     }
-  ]
+  ],
+  "trim": true
 }

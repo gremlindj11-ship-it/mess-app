@@ -5,150 +5,229 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers dry and wet age-related macular degeneration, central vision loss, urgent referral, retinal scanning, treatment, low vision support and driving.",
   "not_covered": "The gaps list injection schedules, harms of injections and home checks of vision.",
-  "idea": "Macular degeneration takes central vision: dry disease is slow, but wet disease is fast and needs urgent referral because it can be treated.",
+  "idea": "The macula gives the sharp middle of your vision, for faces and reading. When it fails, the edges stay. One type is fast, and it is the one that can be treated.",
   "idea_rows": [
     2,
-    13,
-    14,
+    8,
+    9,
     20,
-    27
+    23
   ],
+  "predict": {
+    "q": "Straight lines suddenly look wavy, and central vision has dropped fast. Which type of macular degeneration?",
+    "opts": [
+      "Wet",
+      "Dry",
+      "Early"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "In wet disease new vessels leak into the retina, causing distortion and fast loss of vision. Early disease is typically asymptomatic.",
+    "rows": [
+      9,
+      7
+    ]
+  },
+  "explain": {
+    "q": "Why does it matter whether macular degeneration is wet or dry?",
+    "check": [
+      "Wet causes distortion and fast loss, because new vessels leak",
+      "Wet can be treated with anti-VEGF injections, and delay can make results worse",
+      "Dry has no treatment at present, but support helps"
+    ],
+    "rows": [
+      9,
+      20,
+      21,
+      23
+    ]
+  },
   "steps": [
     {
-      "h": "The centre of sight",
-      "bridge": "The macula is the part of the retina that gives sharp central vision.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 8,
-          "short": "Cones are concentrated in the fovea, so damage there causes significant visual impairment."
-        },
-        {
-          "row": 6,
-          "short": "Drusen are yellow, lipoprotein-rich deposits in the macula and characterise the disease."
-        },
-        {
-          "row": 7,
-          "short": "Early disease is typically asymptomatic."
-        },
-        {
-          "row": 4,
-          "short": "It has been linked to ageing, smoking, high blood pressure, being overweight and family history."
-        }
-      ]
-    },
-    {
-      "h": "Slow and fast forms",
-      "bridge": "Advanced disease takes one of two forms.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 13,
-          "short": "Dry: approximately 80–90% of cases. Progressive atrophy of the RPE and photoreceptors, with gradual vision loss."
-        },
-        {
-          "row": 9,
-          "short": "Wet: new choroidal vessels leak into the retina, with distortion and fast loss of vision."
-        },
-        {
-          "row": 15,
-          "short": "Dry AMD may evolve into wet AMD after new blood vessels develop."
-        }
-      ]
-    },
-    {
-      "h": "Wavy lines and missing faces",
-      "bridge": "The middle of vision is affected, not the edges.",
+      "h": "What do they notice?",
       "section": "Presentation",
       "pts": [
         {
           "row": 10,
-          "short": "Reading, driving and recognising faces can be difficult, and straight lines can look wavy."
+          "short": "Trouble reading, driving and recognising faces. Straight lines can look wavy."
+        },
+        {
+          "row": 2,
+          "short": "The middle goes, not the edges."
         },
         {
           "row": 11,
-          "short": "It is not painful and does not change how the eyes look."
+          "short": "It doesn't hurt, and the eye looks normal."
+        },
+        {
+          "row": 7,
+          "short": "Early on there is typically nothing to notice."
+        },
+        {
+          "row": 12,
+          "short": "So it is sometimes found at a routine eye test."
         },
         {
           "row": 30,
-          "short": "Other symptoms include seeing things that are not there (hallucinations)."
-        },
+          "short": "Some people see things that aren't there."
+        }
+      ],
+      "more": [
         {
           "row": 32,
           "short": "In cataracts the lens becomes cloudy: symptoms usually develop slowly and include blurred vision, halos and faded colours."
-        },
-        {
-          "row": 16,
-          "short": "For suddenly worse vision, or a dark curtain or shadow across it, get an urgent opticians appointment or help from NHS 111."
         }
       ]
     },
     {
-      "h": "Looking at the macula",
-      "bridge": "An optometrist looks at the back of the eye.",
+      "h": "Is it wet or dry?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Wet: new vessels leak into the retina, with distortion and fast loss of vision."
+        },
+        {
+          "row": 14,
+          "short": "Wet comes on abruptly."
+        },
+        {
+          "row": 34,
+          "short": "Dry: the retina slowly wastes away. It accounts for most cases."
+        },
+        {
+          "row": 15,
+          "short": "Dry AMD may evolve into wet AMD after new blood vessels develop."
+        },
+        {
+          "row": 16,
+          "short": "Sudden loss, or a dark curtain across the vision: get an urgent optician's appointment or help from 111. It may be something else."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Advanced age-related macular degeneration is classified as wet (exudative) or dry."
+        },
+        {
+          "row": 13,
+          "short": "Dry: approximately 80–90% of cases. Progressive atrophy of the RPE and photoreceptors, with gradual vision loss."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
       "section": "Investigations",
       "pts": [
+        {
+          "row": 17,
+          "short": "Optical coherence tomography is the gold standard for wet disease."
+        },
+        {
+          "row": 6,
+          "short": "Look for drusen: yellow deposits in the macula."
+        },
+        {
+          "row": 36,
+          "short": "Suspected macular degeneration needs quick referral to a specialist."
+        }
+      ],
+      "more": [
         {
           "row": 18,
           "short": "There may be more tests, such as a scan of the back of the eyes."
         },
         {
-          "row": 17,
-          "short": "Optical coherence tomography is the gold standard for detecting choroidal neovascularisation and exudation."
+          "row": 19,
+          "short": "A person referred to a specialist for suspected age-related macular degeneration should be referred within 1 week."
         }
       ]
     },
     {
-      "h": "Treating what can be treated",
-      "bridge": "Treatment depends on the form.",
+      "h": "What can you do?",
       "section": "Management",
       "pts": [
         {
           "row": 20,
-          "short": "Wet: anti-VEGF injections into the eye, or light treatment to destroy the vessels."
+          "short": "Wet: anti-VEGF injections into the eye, or light treatment to destroy the new vessels."
         },
         {
           "row": 22,
-          "short": "Blocking vascular endothelial growth factor stops the signal for vessel growth."
+          "short": "The injections block the signal that makes new vessels grow."
         },
         {
           "row": 21,
-          "short": "Delayed treatment can lead to worse results in wet disease."
+          "short": "Delay and missed injections can make the result worse."
         },
         {
           "row": 23,
-          "short": "Dry: no treatment at present, but low vision help and lifestyle changes."
+          "short": "Dry: no treatment at present, but low vision support and lifestyle changes help."
         },
         {
-          "row": 24,
-          "short": "A low-vision clinic can offer magnifying lenses and advice on lighting."
+          "row": 26,
+          "short": "Some supplements might slow it, but they don't suit everyone."
         },
         {
-          "row": 25,
-          "short": "Stopping smoking, a balanced diet, exercise and weight loss if overweight are advised."
+          "row": 27,
+          "short": "Any new change in vision: contact the specialist as soon as possible."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "Subretinal fibrosis and a fibrotic scar may develop from untreated exudative (wet) disease."
         }
       ]
     },
     {
-      "h": "Living with it",
-      "bridge": "It does not cause total blindness, but daily life can change.",
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Cones crowd into the fovea, so damage there takes the sharpest vision."
+        },
+        {
+          "row": 4,
+          "short": "It is linked with age, smoking, high blood pressure, being overweight and family history."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Smoking, a risk factor for age-related macular degeneration, increases oxidative stress in the retina."
+        },
+        {
+          "row": 33,
+          "short": "Age-related macular degeneration is most common in non-Hispanic White European populations."
+        }
+      ]
+    },
+    {
+      "h": "How do they live with it?",
       "section": "Complications",
       "pts": [
         {
-          "row": 27,
-          "short": "If vision gets worse or new symptoms appear, the advice is to contact the specialist as soon as possible."
+          "row": 24,
+          "short": "A low-vision clinic can offer magnifiers and advice on lighting."
         },
         {
-          "row": 28,
-          "short": "Subretinal fibrosis and a fibrotic scar may develop from untreated exudative (wet) disease."
+          "row": 35,
+          "short": "If it affects both eyes they must tell the DVLA. With one eye, it depends on what the other can see."
         },
+        {
+          "row": 25,
+          "short": "Advise them to stop smoking, eat well, exercise, and lose weight if they need to."
+        },
+        {
+          "row": 29,
+          "short": "Age-related macular degeneration does not cause total blindness."
+        }
+      ],
+      "more": [
         {
           "row": 31,
           "short": "The law requires telling the DVLA if both eyes are affected, or 1 eye when remaining vision is below the minimum driving standards."
-        },
-        {
-          "row": 26,
-          "short": "Some supplements might help, but are not suitable for everyone and should be discussed with a GP or specialist first."
         }
       ],
       "read_more": [
@@ -160,9 +239,20 @@
     }
   ],
   "remember": [
-    "Straight lines that suddenly look wavy suggest wet disease, which needs urgent referral.",
-    "Anti-VEGF injections treat wet disease, not dry disease.",
-    "Central vision is lost, but peripheral vision is spared."
+    "Wet disease causes distortion and fast loss of vision.",
+    "Macular degeneration takes the middle of the vision, not the edges.",
+    "In wet disease, delayed treatment can lead to worse results."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      2
+    ],
+    [
+      21
+    ]
   ],
   "moves": [
     {
@@ -183,5 +273,6 @@
     {
       "t": "Who benefits from supplements"
     }
-  ]
+  ],
+  "trim": true
 }

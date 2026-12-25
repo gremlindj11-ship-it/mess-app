@@ -223,8 +223,7 @@
      "t": "Gonorrhoea is still possible, so the NAAT result is needed",
      "role": "key",
      "rows": [
-      26,
-      24
+      26
      ]
     },
     {
@@ -248,19 +247,17 @@
      "t": "Gonorrhoea is possible only if the slide is repeated and positive",
      "role": "elsewhere",
      "rows": [
-      24,
       26
      ],
-     "why": "NAAT is the gold-standard test; a repeat slide would have the same low sensitivity."
+     "why": "A repeat slide would miss infection of the cervix in the same way. A molecular test can confirm it."
     },
     {
-     "t": "Gonorrhoea is now less likely than a resistant infection elsewhere",
-     "role": "elsewhere",
+     "t": "Gonorrhoea is unlikely, so the NAAT matters only if discharge persists",
+     "role": "do not",
      "rows": [
-      26,
-      25
+      26
      ],
-     "why": "Microscopy does not show resistance, and the result does not point to infection elsewhere."
+     "why": "Microscopy can miss infection of the cervix, so the NAAT matters now, whatever happens to her discharge."
     }
    ],
    "idea": "Microscopy is less sensitive for gonorrhoea of the cervix, so a negative slide does not exclude it."
@@ -277,9 +274,9 @@
      "t": "Send throat and rectal swabs for NAAT",
      "role": "key",
      "rows": [
+      6,
       20,
-      24,
-      8
+      12
      ]
     },
     {
@@ -295,8 +292,7 @@
      "t": "Repeat the urine NAAT in two weeks",
      "role": "elsewhere",
      "rows": [
-      20,
-      24
+      20
      ],
      "why": "A second urine test would still miss infection of the throat or rectum."
     },
@@ -305,7 +301,7 @@
      "role": "do not",
      "rows": [
       20,
-      10
+      9
      ],
      "why": "People without symptoms can be tested, and infection at these sites often causes none."
     },
@@ -318,7 +314,7 @@
      "why": "Microscopy helps in men with symptoms; he has none, and it would not sample the throat or rectum."
     }
    ],
-   "idea": "Gonorrhoea of the throat and rectum often causes no symptoms, so the exposed sites need testing."
+   "idea": "Gonorrhoea outside the genital area often causes no symptoms, and people without symptoms can still be tested."
   },
   {
    "id": "gon-sba-throat",
@@ -425,6 +421,58 @@
     }
    ],
    "idea": "Doxycycline after sex is scarcely effective against gonorrhoea because tetracycline resistance is very common."
+  },
+  {
+   "id": "gon-sba-partners",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 24-year-old man has just been treated for gonorrhoea at a sexual health clinic. He has a regular girlfriend, and had sex with someone else two weeks ago. Neither has symptoms. He is embarrassed and says that he cannot face telling them.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Offer to contact both partners without naming him",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Contact both partners and tell them who he is",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "The clinic can contact partners without naming the patient."
+    },
+    {
+     "t": "Contact his girlfriend only, as she is regular",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Both current and recent sexual partners need testing."
+    },
+    {
+     "t": "Wait to see if either partner gets symptoms",
+     "role": "do not",
+     "rows": [
+      3,
+      12
+     ],
+     "why": "Not everyone with gonorrhoea gets symptoms, so partners need testing even if they feel well."
+    },
+    {
+     "t": "Wait for his repeat test before any contact",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "His repeat test checks that his own infection has gone. His partners need testing whatever it shows."
+    }
+   ],
+   "idea": "Current and recent sexual partners need testing. A sexual health clinic can help the patient contact them, or contact them itself, without naming the patient."
   }
  ]
 }

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 26. **Agreed by two: 20.**
-- Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 22.**
+- Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10177247 | 8 | 2 |
-| nhs-ards | 4 | 4 |
+| pmc10177247 | 8 | 3 |
+| nhs-ards | 6 | 5 |
 | pmc13447641 | 11 | 11 |
 | pmc9855693 | 1 | 1 |
 | pmc9967510 | 3 | 1 |
@@ -16,11 +16,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What ARDS is | written, not agreed | 2 |
+| 1 | Definition | What ARDS is | agreed | 2, 30, 31 |
 | 2 | Causes | Direct and indirect triggers | agreed | 3, 4, 5 |
 | 3 | Pathophysiology | Leaky alveolar-capillary barrier | agreed | 6, 7 |
 | 4 | Pathophysiology | Shunt and hypoxaemia | agreed | 8 |
-| 5 | Pathophysiology | Later fibrosis | written, not agreed | 9 |
+| 5 | Pathophysiology | Later fibrosis | agreed | 9 |
 | 6 | Presentation | Breathlessness and fast breathing | agreed | 10, 11 |
 | 7 | Investigations | Criteria, not a single test | agreed | 12 |
 | 8 | Investigations | Chest imaging | agreed | 13, 15 |

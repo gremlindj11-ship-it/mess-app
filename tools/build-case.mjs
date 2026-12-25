@@ -8,6 +8,7 @@
 // Usage: node tools/build-case.mjs [content/open/cases/<id> ...]   (default: every case folder)
 //        --check: change nothing; exit 1 if app/assets/cases.js is out of date (a card still being checked is listed, not an error)
 //        --items <file>: write the lines to read ({writer, items}) for one folder, even before it is agreed
+import { pathToFileURL } from 'node:url';
 import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -81,7 +82,7 @@ const HEAD = `// Bedside case cards (app/js/game/bedside.js). BUILD writes these
 `;
 const render = (cards) => HEAD + (cards.length ? `const CASES = [\n${cards.map(c => '  ' + JSON.stringify(c)).join(',\n')}\n];\n` : 'const CASES = [];\n');
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2), CHECK = args.includes('--check'), itemsOut = args.includes('--items') ? args[args.indexOf('--items') + 1] : '';
   const dirs = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--items');
   const all = existsSync(ROOT) ? readdirSync(ROOT).map(d => join(ROOT, d)).filter(d => existsSync(join(d, 'card.json'))).sort() : [];

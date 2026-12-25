@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 20.**
-- Checklist items: 19. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 24.**
+- Checklist items: 19. **With an agreed statement: 12.** Partly: 6. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12188380 | 20 | 13 |
+| pmc12188380 | 20 | 17 |
 | pmc6854889 | 3 | 2 |
 | nhs-coeliac-disease-symptoms | 1 | 1 |
 | nhs-coeliac-disease-diagnosis | 1 | 1 |
@@ -18,15 +18,15 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What fails to be absorbed | agreed | 2 |
-| 2 | Causes | Diseases of the small bowel, pancreas and stomach | written, not agreed | 3, 4 |
+| 2 | Causes | Diseases of the small bowel, pancreas and stomach | partly | 3, 4 |
 | 3 | Causes | Bile acid malabsorption | partly | 5, 6, 7 |
 | 4 | Risk factors | Older adults, medicines and surgery | partly | 8, 9 |
 | 5 | Presentation | Diarrhoea, fatty stools and weight loss | agreed | 10, 11 |
 | 6 | Presentation | Vitamin and mineral deficiencies | agreed | 12, 13 |
 | 7 | Presentation | Children | agreed | 16, 17 |
 | 8 | Investigations | First assessment | agreed | 18 |
-| 9 | Investigations | Testing for coeliac disease | partly | 19, 20, 21 |
-| 10 | Investigations | Faecal elastase | written, not agreed | 22 |
+| 9 | Investigations | Testing for coeliac disease | agreed | 19, 20, 21 |
+| 10 | Investigations | Faecal elastase | agreed | 22 |
 | 11 | Confused with | Lactose intolerance | agreed | 23 |
 | 12 | Confused with | Irritable bowel syndrome | agreed | 24 |
 | 13 | Management | Treating the cause | agreed | 25 |

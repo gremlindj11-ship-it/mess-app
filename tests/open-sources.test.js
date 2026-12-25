@@ -26,7 +26,7 @@ const { join } = require('node:path');
   const n = F.number([{ text: 'Fig. 1 A pathway. a Consider lifestyle first. b Check for postural hypotension.', kind: 'caption' }, { text: 'BIHS recommends treatment. NICE recommends something else in NG136. The BNF lists doses. Signs of GOLD standard care are nice.', kind: 'p' }, { text: F.SET_ASIDE_ART, kind: 'aside' }]);
   ok('footnotes split', n.blocks[0].s.length === 3 && n.blocks[0].s[1] === 'Consider lifestyle first.', n.blocks[0].s);
   ok('restricted sentences set aside', n.blocks[1].s.join('|') === ['BIHS recommends treatment.', F.SET_ASIDE, F.SET_ASIDE, 'Signs of GOLD standard care are nice.'].join('|') && n.set_aside === 3 && n.kept === 5, [n.blocks[1].s, n.set_aside, n.kept]);
-  for (const t of ['NICE says so', 'see NG136', 'SIGN 158', 'the British National Formulary', 'BTS guideline', 'GOLD 2026 report', 'the 2023 GOLD recommends', 'GOLD suggests', 'CKS topic']) ok('restricted: ' + t, F.RESTRICTED.test(t));
+  for (const t of ['NICE says so', 'see NG136', 'SIGN 158', 'the British National Formulary', 'BTS guideline', 'GOLD 2026 report', 'the 2023 GOLD recommends', 'GOLD suggests', 'CKS topic', 'the guidelines (www.sign.ac.uk > sign-157-delirium)', 'see nice.org.uk']) ok('restricted: ' + t, F.RESTRICTED.test(t));
   for (const t of ['a nice result', 'signs of disease', 'the gold standard', 'a SIGN of improvement', 'ESC/ESH guidelines', 'the MHRA']) ok('not restricted: ' + t, !F.RESTRICTED.test(t));
 
   // An article's own licence decides. Anything non-commercial or no-derivatives is not open.

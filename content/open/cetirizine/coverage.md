@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 24. **Agreed by two: 19.**
-- Checklist items: 15. **With an agreed statement: 11.** Partly: 1. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 24.**
+- Checklist items: 15. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-cetirizine-questions | 9 | 9 |
 | pmc11382105 | 2 | 1 |
-| nhs-cetirizine-about | 12 | 9 |
+| nhs-cetirizine-about | 16 | 13 |
 | pmc8139870 | 1 | 0 |
-| pmc6898951 | 1 | 0 |
+| pmc6898951 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | Class and how it blocks histamine | agreed | 2, 3 |
-| 2 | When it is used | Hay fever, year-round allergies, hives and atopic eczema | written, not agreed | 5 |
+| 1 | How it works | Class and how it blocks histamine | agreed | 2, 3, 27, 28, 29, 30 |
+| 2 | When it is used | Hay fever, year-round allergies, hives and atopic eczema | agreed | 5 |
 | 3 | Side effects | Common side effects | agreed | 6, 7 |
 | 4 | Side effects | Serious side effects | agreed | 8 |
 | 5 | Cautions | Kidney disease and epilepsy | agreed | 9, 10, 11, 26 |

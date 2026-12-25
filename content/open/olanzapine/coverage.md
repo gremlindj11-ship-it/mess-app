@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 0.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-olanzapine-about | 3 | 0 |
-| nhs-olanzapine-side | 7 | 0 |
+| nhs-olanzapine-side | 12 | 0 |
 | pmc12653644 | 4 | 0 |
 | mhra-antipsychotics | 2 | 0 |
 | pmc6944154 | 1 | 0 |
@@ -16,12 +16,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | mhra-smoking-interactions | 2 | 0 |
 | nhs-olanzapine-inter | 1 | 0 |
 | nhs-olanzapine-questions | 1 | 0 |
+| nhs-olanzapine-how | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Dopamine and serotonin | written, not agreed | 2 |
+| 1 | Mechanism | Dopamine and serotonin | written, not agreed | 2, 24, 25, 26 |
 | 2 | Uses | Schizophrenia and mania | written, not agreed | 3 |
-| 3 | Side effects | Weight and appetite | written, not agreed | 4, 5 |
+| 3 | Side effects | Weight and appetite | written, not agreed | 4, 5, 27, 28, 29, 30, 31 |
 | 4 | Side effects | Blood sugar and cholesterol | written, not agreed | 7, 8 |
 | 5 | Side effects | Sleepiness, dizziness and constipation | written, not agreed | 9 |
 | 6 | Side effects | Movement disorders | written, not agreed | 10, 11 |

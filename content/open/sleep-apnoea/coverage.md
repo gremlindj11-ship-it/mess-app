@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 32.**
+- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 35.**
 - Checklist items: 25. **With an agreed statement: 0.** Partly: 22. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-sleep-apnoea | 17 | 15 |
-| pmc13706037 | 12 | 7 |
+| nhs-sleep-apnoea | 17 | 16 |
+| pmc13706037 | 12 | 8 |
 | pmc7961570 | 6 | 3 |
-| pmc13029657 | 7 | 6 |
+| pmc13029657 | 7 | 7 |
 | gov-excessive-sleepiness-driving | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |

@@ -2,23 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 48. **Agreed by two: 41.**
+- Statements written: 51. Checked by at least one checker: 51. **Agreed by two: 42.**
 - Checklist items: 25. **With an agreed statement: 4.** Partly: 20. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-womb-cancer | 1 | 1 |
-| pmc11856752 | 11 | 9 |
+| pmc11856752 | 11 | 10 |
 | pmc9349105 | 7 | 6 |
 | pmc11593242 | 5 | 5 |
 | nhs-womb-cancer-causes | 4 | 3 |
 | nhs-womb-cancer-symptoms | 4 | 3 |
-| pmc13430443 | 1 | 1 |
+| pmc13430443 | 2 | 1 |
 | pmc9464475 | 3 | 2 |
 | pmc11121131 | 4 | 4 |
 | nhs-womb-cancer-tests-and-next-steps | 3 | 3 |
 | nhs-womb-cancer-treatment | 5 | 4 |
 | pmc8320249 | 1 | 0 |
+| pmc12757818 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -40,9 +41,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Complications | Spread and recurrence | partly | 39, 47 |
 | 17 | Prognosis | What the outlook depends on | partly | 46, 47 |
 | 18 | Prevention | Lowering the risk | partly | 13, 49 |
-| 19 | Confused with | Atrophy, polyps and fibroids | partly | 18, 19, 25 |
+| 19 | Confused with | Atrophy, polyps and fibroids | partly | 18, 19, 25, 51, 52 |
 | 20 | Confused with | Hyperplasia without atypia | partly | 5, 42 |
-| 21 | Often missed | Bleeding with a thin or poorly seen endometrium | partly | 4, 25, 26, 27 |
+| 21 | Often missed | Bleeding with a thin or poorly seen endometrium | partly | 4, 25, 26, 27, 52 |
 | 22 | Often missed | Unusual bleeding before the menopause | partly | 15, 20 |
 | 23 | Why | Why extra weight raises the risk | agreed | 7 |
 | 24 | Why | Why most cases are found early | agreed | 48 |

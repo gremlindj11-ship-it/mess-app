@@ -5,122 +5,167 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how dopamine controls prolactin, presentation in women and men, pressure effects, misleading prolactin results, other causes of a high prolactin, dopamine agonists, surgery, pregnancy and side effects.",
   "not_covered": "The gaps list prolactin cut-offs, heart valve checks on cabergoline, cabergoline doses and planning a pregnancy on treatment.",
-  "idea": "A prolactinoma is the commonest pituitary neuroendocrine tumour; high prolactin suppresses gonadotrophins, and dopamine agonists are the primary treatment for most.",
+  "idea": "Dopamine normally holds prolactin down. When a tumour makes too much, prolactin switches off the hormones that drive the ovaries, or the tumour itself presses on what is near it.",
   "idea_rows": [
-    2,
+    5,
     17,
-    18
+    10
   ],
+  "predict": {
+    "q": "A prolactin comes back raised after a difficult blood test. Does that mean a tumour?",
+    "opts": [
+      "Yes, only a tumour raises it",
+      "Yes, if it was above normal",
+      "No, the stress of the needle can raise it"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "The stress of having blood taken can cause a quick rise in prolactin. Pregnancy, breastfeeding, and a lump that blocks dopamine can raise it as well.",
+    "rows": [
+      12,
+      16,
+      15
+    ]
+  },
+  "explain": {
+    "q": "What else raises prolactin, before you call it a prolactinoma?",
+    "check": [
+      "The stress of having blood taken",
+      "Pregnancy and breastfeeding",
+      "A lump that blocks dopamine, or a drug such as an antipsychotic"
+    ],
+    "rows": [
+      12,
+      16,
+      15,
+      14
+    ]
+  },
   "steps": [
     {
-      "h": "Dopamine normally holds prolactin down",
-      "bridge": "Prolactinomas are the commonest pituitary neuroendocrine tumours.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "Hypothalamic dopamine is the main regulator of prolactin secretion, and it is inhibitory."
-        },
-        {
-          "row": 17,
-          "short": "Elevated prolactin suppresses gonadotrophin secretion, leading to cycles without ovulation."
-        },
-        {
-          "row": 4,
-          "short": "Microprolactinomas rarely increase in size, even if left untreated."
-        }
-      ]
-    },
-    {
-      "h": "What high prolactin and the tumour do",
-      "bridge": "Prolactinoma shows itself through reproductive symptoms or pressure from the tumour.",
+      "h": "What do they notice?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 6,
-          "short": "Women: menstrual disturbance and galactorrhoea."
+          "row": 7,
+          "short": "In women: periods that are infrequent or stop, and trouble conceiving."
         },
         {
-          "row": 7,
-          "short": "Women with hyperprolactinaemia present with infrequent or absent periods and subfertility."
+          "row": 6,
+          "short": "Milk from the breast can be the clue."
         },
         {
           "row": 8,
-          "short": "Men: erectile dysfunction, loss of libido and, rarely, galactorrhoea."
+          "short": "In men: erectile dysfunction, low libido and, rarely, milk."
         },
         {
           "row": 9,
-          "short": "It is less common in men, but a higher proportion have macroadenomas, particularly large, invasive ones."
+          "short": "It is less common in men, but more of theirs are large."
         },
         {
           "row": 10,
-          "short": "Pressure effects include a bitemporal visual field defect; some tumours are found by chance on a scan."
+          "short": "A big one can take away the outer half of vision on both sides."
         }
       ]
     },
     {
-      "h": "Prove the prolactin is real",
-      "bridge": "A high prolactin has other explanations besides a prolactinoma.",
+      "h": "Is the prolactin real?",
       "section": "Investigations",
       "pts": [
+        {
+          "row": 16,
+          "short": "Pregnancy and breastfeeding are the commonest natural causes."
+        },
+        {
+          "row": 12,
+          "short": "Stress from the needle can push it up. Taking blood through a cannula avoids that."
+        },
+        {
+          "row": 29,
+          "short": "Check the drug chart: antipsychotics and antiemetics raise it."
+        },
+        {
+          "row": 15,
+          "short": "Any lump that blocks dopamine from the hypothalamus can raise it too. That is the stalk effect."
+        },
+        {
+          "row": 31,
+          "short": "An extremely high level can read falsely low. If in doubt, dilute the sample and test again."
+        }
+      ],
+      "more": [
         {
           "row": 11,
           "short": "A macroprolactinoma is usually associated with a serum prolactin of >10-fold the upper limit of the reference range."
         },
         {
-          "row": 16,
-          "short": "Pregnancy and breastfeeding are the commonest physiological causes of a high prolactin."
+          "row": 13,
+          "short": "An extremely high prolactin may read falsely low (the hook effect); if in doubt, serial dilution to 1:100 should be undertaken."
         },
         {
           "row": 14,
           "short": "Be aware of drug causes, particularly antipsychotics and antiemetics, and of macroprolactin, an inactive complex causing approximately 10% of cases."
-        },
-        {
-          "row": 12,
-          "short": "The stress of venepuncture may raise prolactin; sampling through a cannula avoids this."
-        },
-        {
-          "row": 15,
-          "short": "A non-functioning mass may raise prolactin by interrupting dopamine transport: the stalk effect."
-        },
-        {
-          "row": 13,
-          "short": "An extremely high prolactin may read falsely low (the hook effect); if in doubt, serial dilution to 1:100 should be undertaken."
         }
       ]
     },
     {
-      "h": "Shrink it with a dopamine agonist",
-      "bridge": "Dopamine agonists have been the primary treatment for most prolactinomas, with surgery second line.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 19,
-          "short": "Cabergoline remains an appropriate and reliable choice for most patients."
+          "short": "Cabergoline, a dopamine agonist, suits most people."
         },
         {
           "row": 20,
-          "short": "Compared with bromocriptine, cabergoline was better at restoring normal prolactin and ovulation, with fewer gut effects."
-        },
-        {
-          "row": 23,
-          "short": "One position statement suggests surgery if visual impairment is not reversed by a dopamine agonist."
+          "short": "It works better than bromocriptine for bringing periods back, with less stomach upset."
         },
         {
           "row": 24,
-          "short": "With an expert, high-volume surgeon, first-line surgery should be offered as an option for a newly diagnosed, well-circumscribed microprolactinoma."
+          "short": "For a small, well-defined tumour, surgery as the first treatment is an option to offer, if there is an expert pituitary surgeon."
+        },
+        {
+          "row": 23,
+          "short": "If sight is affected and tablets don't bring it back, surgery is suggested."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Dopamine agonists have traditionally been the primary treatment for most prolactinomas, with surgery considered second line."
         }
       ]
     },
     {
-      "h": "What to watch for on treatment",
-      "bridge": "Dopamine agonists have side effects that can limit treatment.",
-      "section": "Complications",
+      "h": "What do you watch for on treatment?",
+      "section": "Management",
       "pts": [
         {
           "row": 21,
-          "short": "These include nausea, vomiting, fatigue, headache and dizziness."
+          "short": "Nausea, vomiting, tiredness, headache and dizziness."
         },
+        {
+          "row": 30,
+          "short": "Ask about gambling, sex and spending: dopamine agonists can cause impulse control problems."
+        },
+        {
+          "row": 25,
+          "short": "If the tumour is small or stays within the sella, stop the drug once pregnancy is confirmed."
+        },
+        {
+          "row": 26,
+          "short": "New or worse headaches in pregnancy: check the visual fields and get an MRI without gadolinium."
+        },
+        {
+          "row": 28,
+          "short": "Some stay well after stopping, but a visible remnant makes it likelier to return."
+        },
+        {
+          "row": 32,
+          "short": "A big, invasive tumour that shrinks can let brain fluid leak from the nose, with a major risk of meningitis."
+        }
+      ],
+      "more": [
         {
           "row": 22,
           "short": "Impulse control disorders (prevalence 8–25%) include hypersexuality, pathological gambling and compulsive buying."
@@ -128,26 +173,54 @@
         {
           "row": 27,
           "short": "Cerebrospinal fluid may leak when dopamine agonists shrink a large, invasive tumour plugging the skull base, with a major risk of serious infection."
+        }
+      ]
+    },
+    {
+      "h": "Why does it do this?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Dopamine from the hypothalamus holds prolactin down."
         },
         {
-          "row": 25,
-          "short": "For microprolactinomas and tumours within the sella, treatment is withdrawn once pregnancy is confirmed."
+          "row": 17,
+          "short": "High prolactin suppresses the gonadotrophins, so ovulation stops."
         },
         {
-          "row": 26,
-          "short": "In pregnancy, new or worsening headaches should lead to a visual field examination and MRI without gadolinium."
+          "row": 4,
+          "short": "Small ones rarely grow, even untreated."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Prolactinomas are the commonest form of pituitary neuroendocrine tumour."
         },
         {
-          "row": 28,
-          "short": "Some patients stay in remission after cabergoline is stopped; a visible remnant makes recurrence more likely."
+          "row": 3,
+          "short": "A pituitary tumour such as a prolactinoma is called a microadenoma if under 10 mm in diameter and a macroadenoma if 10 mm or more."
         }
       ]
     }
   ],
   "remember": [
-    "Hypothalamic dopamine inhibits prolactin, so interrupting its transport may raise prolactin.",
-    "Consider pregnancy, antipsychotics and antiemetics when prolactin is high.",
-    "Dopamine agonists are the primary treatment for most prolactinomas, even though the tumour is in the pituitary."
+    "Rule out pregnancy, breastfeeding and a stressful blood test before you call it a tumour.",
+    "Cabergoline suits most people with a prolactinoma.",
+    "Losing the outer half of vision on both sides can be the first clue."
+  ],
+  "remember_rows": [
+    [
+      16,
+      12
+    ],
+    [
+      19
+    ],
+    [
+      10
+    ]
   ],
   "moves": [
     {
@@ -167,6 +240,13 @@
     },
     {
       "t": "Planning a pregnancy while on treatment"
+    },
+    {
+      "t": "Which scan to ask for, and what to do about a sudden severe headache or loss of sight"
+    },
+    {
+      "t": "An underactive thyroid as a cause of raised prolactin"
     }
-  ]
+  ],
+  "trim": true
 }

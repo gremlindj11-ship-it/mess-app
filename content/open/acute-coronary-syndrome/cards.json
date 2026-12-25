@@ -114,26 +114,6 @@
    "story_step": "What does it look like?"
   },
   {
-   "id": "acute-coronary-syndrome-12",
-   "kind": "recall",
-   "front": "Which emergency number should someone call for possible heart attack symptoms such as tight chest pain?",
-   "back": "999.",
-   "rows": [
-    16
-   ],
-   "story_step": "Do you wait and see?"
-  },
-  {
-   "id": "acute-coronary-syndrome-13",
-   "kind": "trap",
-   "front": "What is the advice about driving yourself to A&E during a possible heart attack?",
-   "back": "Do not drive yourself to A&E. Call 999.",
-   "rows": [
-    16
-   ],
-   "story_step": "Do you wait and see?"
-  },
-  {
    "id": "acute-coronary-syndrome-14",
    "kind": "recall",
    "front": "Where may pale, blue or grey changes be easier to see on brown or black skin in a possible heart attack?",
@@ -232,6 +212,26 @@
     20
    ],
    "story_step": "What stops the next one?"
+  },
+  {
+   "id": "acs-spectrum",
+   "kind": "recall",
+   "front": "Which three conditions make up acute coronary syndrome?",
+   "back": "Unstable angina, NSTEMI and STEMI.",
+   "rows": [
+    44
+   ],
+   "story_step": "Is it always a clot?"
+  },
+  {
+   "id": "acs-cardiac-arrest",
+   "kind": "trap",
+   "front": "How is cardiac arrest different from a heart attack?",
+   "back": "In cardiac arrest the heart stops suddenly and the person loses consciousness.",
+   "rows": [
+    33
+   ],
+   "story_step": "What does it look like?"
   }
  ],
  "edited_by": "claude"

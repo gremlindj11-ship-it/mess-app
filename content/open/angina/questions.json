@@ -346,12 +346,11 @@
    "task": "What is the most appropriate change to her treatment?",
    "options": [
     {
-     "t": "Replace bisoprolol with diltiazem",
+     "t": "Swap bisoprolol for a calcium channel blocker",
      "role": "key",
      "rows": [
-      31,
-      30,
-      32
+      32,
+      30
      ]
     },
     {
@@ -373,7 +372,7 @@
      "why": "Ranolazine is a third-line medicine in angina. This leaves her on a beta-blocker, which is relatively contraindicated."
     },
     {
-     "t": "Replace bisoprolol with ivabradine",
+     "t": "Swap bisoprolol for ivabradine",
      "role": "elsewhere",
      "rows": [
       29,
@@ -422,10 +421,9 @@
      "t": "Fractional flow reserve measurement",
      "role": "elsewhere",
      "rows": [
-      40,
       35
      ],
-     "why": "This assesses the ischaemic potential of an indeterminate lesion. She has no obstructive lesion to assess."
+     "why": "This measures the effect of a narrowing, and she has none. Invasive function testing is the reference standard for disorders of small vessels and spasm."
     },
     {
      "t": "Resting ECG between episodes",
@@ -467,26 +465,24 @@
      "t": "Coronary artery bypass grafting",
      "role": "elsewhere",
      "rows": [
-      15,
       39
      ],
-     "why": "This increases blood flow past narrowed coronary arteries. His are not obstructed; the narrowing is at the aortic valve."
+     "why": "His coronary arteries are not obstructed. In aortic stenosis with clear arteries, angina improves after the valve is replaced."
     },
     {
      "t": "Percutaneous coronary intervention",
      "role": "elsewhere",
      "rows": [
-      15,
       39
      ],
-     "why": "Angioplasty treats coronary narrowing. His angiogram shows no obstructive disease."
+     "why": "His angiogram shows no obstructive disease to treat. The narrowing is at the aortic valve."
     },
     {
      "t": "Diltiazem for coronary spasm",
      "role": "elsewhere",
      "rows": [
-      31,
-      24
+      24,
+      39
      ],
      "why": "This suits vasospastic angina, which tends to be non-exertional and to occur at night or early in the morning."
     },
@@ -610,6 +606,58 @@
     }
    ],
    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
+  },
+  {
+   "id": "angina-sba-tadalafil",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A 63-year-old man has newly diagnosed angina from coronary heart disease. He has no asthma. He takes tadalafil every day for erectile dysfunction and does not want to stop it. His GP is planning his heart medicines.",
+   "task": "Which medicine is contraindicated by his current treatment?",
+   "options": [
+    {
+     "t": "Glyceryl trinitrate",
+     "role": "key",
+     "rows": [
+      42,
+      45
+     ]
+    },
+    {
+     "t": "Daily low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This lowers the risk of heart attack and stroke. The interaction with tadalafil is with nitrates."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      44
+     ],
+     "why": "Beta blockers reduce the chance of an attack. They should usually be avoided in asthma, which he does not have."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Statins lower the risk of heart attack and stroke. The interaction with tadalafil is with nitrates."
+    },
+    {
+     "t": "Ivabradine",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is a third-line medicine that can be combined with others. It is not a nitrate."
+    }
+   ],
+   "idea": "Nitrates are contraindicated in people taking a phosphodiesterase-5 inhibitor, such as sildenafil or tadalafil."
   }
  ]
 }

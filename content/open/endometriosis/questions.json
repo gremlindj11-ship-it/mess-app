@@ -145,10 +145,9 @@
      "t": "A GnRH agonist injection",
      "role": "elsewhere",
      "rows": [
-      33,
       32
      ],
-     "why": "This is second-line therapy because of risks such as bone loss."
+     "why": "Continuous progestogens or combined pills are the first-line hormones in primary care."
     },
     {
      "t": "Laparoscopy before any hormones",
@@ -389,6 +388,60 @@
     }
    ],
    "idea": "Staging does not reliably match symptoms: minimal endometriosis can cause severe pain."
+  },
+  {
+   "id": "endo-sba-fertility",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 33-year-old woman has endometriosis, confirmed on imaging, with severe period pain. Paracetamol and ibuprofen no longer help. She has been trying to get pregnant for 18 months, and tests on her partner are normal. She wants relief from the pain without giving up on a pregnancy.",
+   "task": "Which treatment is most appropriate to discuss?",
+   "options": [
+    {
+     "t": "Surgery to remove the affected areas",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "A combined contraceptive pill",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      32
+     ],
+     "why": "Hormone treatment for endometriosis is not given to someone who is trying to get pregnant."
+    },
+    {
+     "t": "A continuous course of a progestogen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      32
+     ],
+     "why": "This is a first-line hormonal treatment, but hormones are not given to someone who is trying to get pregnant."
+    },
+    {
+     "t": "Hysterectomy with removal of the ovaries",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "This removes the womb and the ovaries, so she could not carry a pregnancy."
+    },
+    {
+     "t": "No treatment until after her menopause",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "Symptoms usually stop after the menopause, but she has severe pain now and other treatment is not working."
+    }
+   ],
+   "idea": "Surgery for endometriosis may be offered if other treatments are not working or if it is affecting fertility. Hormone treatment is not given to someone trying to conceive."
   }
  ]
 }

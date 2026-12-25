@@ -1,15 +1,21 @@
 # Codeine: story plan
 
-Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
 
-1. **What kind of thing is this?** An opioid painkiller.
-2. **The one idea.** The liver converts it to morphine.
-3. **Shape.** Mechanism, uses, side effects, contraindications, stopping.
-4. **Mixed up with.** Poor and ultra-rapid metabolisers.
-5. **Often got wrong.** Missing codeine toxicity at normal doses.
-6. **Arbitrary lists.** The conversion step.
-7. **Pictures or tables.** None needed.
-8. **Not told by the agreed rows.** Doses, testing, alternatives.
-9. **Which teaching moves, and why?** Cause first: conversion explains effect and harm.
+**The question that runs through it:** Someone takes a normal dose of codeine and becomes very drowsy, with slow breathing. How? Asked first (predict), answered in step 1 (4, 6) and asked again a week later (explain: 4, 5, 6). 
 
-**Statements not used:** 2, 8, 12, 14, 15, 19, 21 (disputed, held or detail kept for questions and cards).
+1. **What kind of thing is this?** A drug.
+2. **The one idea.** Codeine hardly does the work itself. The morphine it turns into does. (4, 5)
+3. **Shape.** Mechanism. The steps are: 1. How does it work?; 2. When is it used?; 3. What can it do?; 4. Who should not have it?; 5. Coming off it.
+4. **Mixed up with.** Morphine, which codeine becomes (4).
+5. **Often got wrong.** Assuming a normal dose is safe for everyone (6).
+6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Doses; When to test for metaboliser status; Which painkiller to choose instead.
+9. **Which teaching moves, and why?** Mechanism first in step 1.
+
+**Links students may not expect:** A gene can make a painkiller useless or dangerous (5, 6).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 14, 19. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

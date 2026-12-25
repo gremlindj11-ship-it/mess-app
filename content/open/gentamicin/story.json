@@ -5,115 +5,132 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how gentamicin works, when it is used, kidney damage, hearing and balance damage, who is at risk, interactions and monitoring.",
   "not_covered": "The gaps list doses, target levels, when to take blood levels, and use in pregnancy.",
-  "idea": "Gentamicin is a powerful antibiotic with a narrow therapeutic window: it can injure the kidneys and the inner ear, so levels and kidney function are monitored.",
+  "idea": "There is little room between a dose that works and one that harms. The damage lands on the kidney and the inner ear.",
   "idea_rows": [
-    2,
-    8,
-    24,
-    25
+    8
   ],
   "steps": [
     {
-      "h": "How it works",
-      "bridge": "Gentamicin is an aminoglycoside, a group of broad-spectrum bactericidal antibiotics.",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Aminoglycosides bind to the bacterial ribosome, causing misreading of messenger RNA and errors in protein synthesis."
-        },
-        {
-          "row": 4,
-          "short": "Their killing is concentration-dependent."
-        }
-      ]
-    },
-    {
-      "h": "When it is used",
-      "bridge": "Gentamicin is widely used for life-threatening Gram-negative infections.",
+      "h": "When is it used?",
+      "section": "Management",
       "pts": [
         {
           "row": 5,
-          "short": "Aminoglycosides tend to only be used in hospital, for very serious illnesses such as sepsis, as they can cause serious side effects."
-        },
+          "short": "Usually only in hospital, for very serious infections such as sepsis. It can also be ear or eye drops."
+        }
+      ],
+      "more": [
         {
           "row": 7,
-          "short": "They are often combined with beta-lactams for severe sepsis or nosocomial infection when mortality risk is high or the pathogen may be resistant."
+          "short": "Often alongside a beta-lactam. They work better together."
         }
       ]
     },
     {
-      "h": "Kidney damage",
-      "bridge": "Gentamicin builds up in the proximal tubular cells of the kidney and injures them.",
+      "h": "How does it kill bacteria?",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 10,
-          "short": "Aminoglycosides are excreted unchanged by glomerular filtration, so clearance falls when kidney function is poor."
+          "row": 3,
+          "short": "It binds the bacterial ribosome. The bacteria misread their own code and make faulty proteins."
         },
         {
-          "row": 12,
-          "short": "Nephrotoxicity shows as non-oliguric renal failure and decreased glomerular filtration rate, typically a few days after treatment starts."
+          "row": 27,
+          "short": "The higher the concentration, the more it kills."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the kidney?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 30,
+          "short": "It typically shows a few days in. They still pass urine, but the filtration rate falls."
+        },
+        {
+          "row": 10,
+          "short": "It leaves unchanged through the kidney, so poor kidneys mean it stays."
         },
         {
           "row": 13,
-          "short": "Acute kidney injury creates a positive feedback cycle: impaired clearance elevates drug concentrations, which exacerbate nephrotoxicity."
+          "short": "Then a vicious circle: the level climbs, and that harms the kidney more."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "About 5% of a dose collects in the kidney's tubule cells and lingers there."
         }
       ]
     },
     {
-      "h": "Hearing and balance",
-      "bridge": "Aminoglycosides can cause ototoxicity, which can lead to permanent hearing loss.",
+      "h": "What does it do to the ear?",
+      "section": "Complications",
       "pts": [
         {
           "row": 14,
-          "short": "Gentamicin primarily causes vestibular damage; amikacin, kanamycin and neomycin mainly affect the cochlea."
+          "short": "Mostly balance. Amikacin and neomycin go for hearing."
         },
         {
           "row": 15,
-          "short": "At therapeutic doses it causes balance disturbances, with relative cochlear sparing."
+          "short": "It prefers the hair cells of the balance organs, and spares hearing more."
+        },
+        {
+          "row": 8,
+          "short": "Hearing can go too, and the loss can be permanent."
         },
         {
           "row": 17,
-          "short": "The damage is irreversible because hair cells do not have the ability to regenerate."
+          "short": "It is permanent. Hair cells don't grow back."
         }
       ]
     },
     {
-      "h": "Who is at risk",
-      "bridge": "Toxicity is related to the dose and duration, and is more likely in older people and newborn babies.",
+      "h": "Who is most at risk?",
+      "section": "Management",
       "pts": [
         {
           "row": 9,
-          "short": "Renal or hepatic impairment or both exacerbates it."
+          "short": "Older people, newborns, poor kidney or liver function, high doses and long courses."
         },
         {
           "row": 23,
-          "short": "Loop diuretics and vancomycin increase ototoxicity when given with an aminoglycoside."
+          "short": "People also on a loop diuretic or vancomycin."
+        },
+        {
+          "row": 28,
+          "short": "It can worsen myasthenia gravis."
         },
         {
           "row": 20,
-          "short": "Some mitochondrial mutations are linked to a higher risk, even with blood levels in the recommended range."
+          "short": "Some mitochondrial mutations raise the risk, even when blood levels look fine."
+        },
+        {
+          "row": 22,
+          "short": "So ask about a known mutation, or relatives who lost hearing with it."
         },
         {
           "row": 21,
-          "short": "Testing for these mutations should be considered, but urgent treatment should not be delayed to test."
-        },
-        {
-          "row": 19,
-          "short": "Aminoglycosides have been associated with worsening symptoms of myasthenia gravis."
+          "short": "Consider testing, but urgent treatment should not be delayed for it."
         }
       ]
     },
     {
-      "h": "Monitoring",
-      "bridge": "Regular blood level monitoring is recommended with systemic aminoglycosides.",
+      "h": "What do you monitor?",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 25,
-          "short": "Monitoring of kidney function, hearing, and liver and laboratory tests is recommended before, during and after treatment, for all patients."
+          "row": 24,
+          "short": "Regular blood levels, to stay below what harms the ear."
         },
         {
-          "row": 26,
-          "short": "Meta-analyses have shown a significantly lower incidence of nephrotoxicity with once-daily dosing."
+          "row": 25,
+          "short": "Kidney function, hearing and bloods: before, during and after."
+        },
+        {
+          "row": 29,
+          "short": "Once-daily dosing: slightly better results, and less kidney damage."
         }
       ],
       "read_more": [
@@ -125,14 +142,14 @@
     }
   ],
   "remember": [
-    "Gentamicin mainly damages the balance organs rather than hearing.",
-    "Inner ear damage from aminoglycosides is irreversible, because hair cells cannot regenerate.",
-    "Poor kidney function raises aminoglycoside levels, and high levels damage the kidneys further."
+    "Kidney and ear: check both.",
+    "Poor kidneys clear it slowly.",
+    "Family history of hearing loss with this drug? Ask first."
   ],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
+      "move": "mechanism first",
+      "step": 2
     }
   ],
   "gaps": [
@@ -147,6 +164,48 @@
     },
     {
       "t": "How to adjust the dose after a high level"
+    },
+    {
+      "t": "How to check balance, and what to do if someone gets dizzy"
     }
-  ]
+  ],
+  "predict": {
+    "q": "Someone on gentamicin also needs furosemide. Why does that worry you?",
+    "opts": [
+      "Furosemide stops gentamicin working",
+      "It doesn't, they are safe together",
+      "Together they are harder on the inner ear"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Loop diuretics increase the ear damage that aminoglycosides can do. So does vancomycin.",
+    "rows": [
+      23
+    ]
+  },
+  "explain": {
+    "q": "Which drugs make gentamicin more harmful to the ear, and what do you monitor?",
+    "check": [
+      "Loop diuretics and vancomycin",
+      "Blood levels of gentamicin",
+      "Kidney function and hearing"
+    ],
+    "rows": [
+      23,
+      24,
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      10
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
 }

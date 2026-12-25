@@ -1,130 +1,161 @@
 {
-  "trim": true,
   "topic": "Osteoarthritis",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what changes in the joint, who gets it, the joints it affects, diagnosis without routine tests, exercise, medicines, steroid injections and joint replacement.",
   "not_covered": "The gaps list why stiffness follows rest, sudden flares, medicine doses and recovery after joint replacement.",
-  "idea": "Osteoarthritis is a whole joint disease that is usually diagnosed without tests, and exercise is one of its most important treatments.",
+  "idea": "Osteoarthritis affects the whole joint, not just the cartilage: bone, lining and capsule all change too.",
   "idea_rows": [
     16,
-    27,
-    31
+    15
   ],
+  "predict": {
+    "q": "An older person's knee hurts more the more they use it, with nothing to suggest another cause. What matters most now?",
+    "opts": [
+      "An X-ray and blood tests to confirm it",
+      "Regular exercise",
+      "Resting the knee until the pain goes"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Exercise is one of the most important treatments. X-rays and blood tests are not usually necessary, and not using the joints can cause muscle wasting and may worsen stiffness.",
+    "rows": [
+      31,
+      27,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why do you suggest exercise rather than rest for osteoarthritis?",
+    "check": [
+      "Exercise is one of the most important treatments, and usually improves symptoms",
+      "Not using the joints can waste the muscles",
+      "Rest may make stiffness worse"
+    ],
+    "rows": [
+      31,
+      13
+    ]
+  },
   "steps": [
     {
-      "h": "A whole joint disease",
-      "bridge": "In osteoarthritis the cartilage deteriorates and the rest of the joint changes with it.",
+      "h": "What is happening in the joint?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 14,
-          "short": "It is a chronic joint disease with progressive cartilage deterioration, and differs fundamentally from autoimmune arthritis such as rheumatoid arthritis."
+          "short": "The cartilage slowly breaks down. This is not an autoimmune disease like rheumatoid arthritis."
         },
         {
           "row": 15,
-          "short": "Secondary changes: subchondral bone sclerosis, osteophytes, synovial inflammation and joint capsule stiffness."
-        },
-        {
-          "row": 16,
-          "short": "It is now seen as a whole joint disease, because all the tissues in or around the joint are affected."
-        }
-      ]
-    },
-    {
-      "h": "Who gets it",
-      "bridge": "Obesity is one of the most important modifiable risk factors for primary osteoarthritis.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Being overweight or obese increases joint strain and the risk of osteoarthritis."
+          "short": "Then the bone hardens and grows spurs, the lining gets inflamed and the capsule stiffens."
         },
         {
           "row": 17,
-          "short": "Load is not the whole story: adipose tissue secretes proinflammatory cytokines that can disrupt cartilage and promote synovial inflammation."
+          "short": "Obesity adds more than weight: fat tissue releases chemicals that inflame the joint."
         },
         {
           "row": 18,
-          "short": "Other risks: joint injury, older age, family history, being a woman, and joints severely damaged by another condition such as rheumatoid arthritis or gout."
+          "short": "Old injuries, age, family history and being a woman raise the risk too."
         }
       ]
     },
     {
-      "h": "Which joints and how they feel",
-      "bridge": "Osteoarthritis causes painful and stiff joints.",
+      "h": "Which joints, and what do they feel like?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 24,
+          "short": "A GP may suspect osteoarthritis if joint pain gets worse the more the joints are used."
+        },
+        {
           "row": 5,
-          "short": "It can affect any joint, most commonly the knees, hips and small joints of the hands."
-        },
-        {
-          "row": 19,
-          "short": "May also cause joint tenderness, more stiffness after not moving for a while, knobbly joints, grating, limited movement and muscle wasting."
-        },
-        {
-          "row": 20,
-          "short": "Hands: often the base of the thumb, the joints closest to the fingertips and the middle finger joints."
+          "short": "Knees, hips and the small joints of the hands are the usual ones."
         },
         {
           "row": 21,
-          "short": "Distal interphalangeal joint involvement frequently presents as Heberden's nodes."
+          "short": "Bony swellings at the end joints of the fingers are called Heberden's nodes."
         },
         {
           "row": 22,
-          "short": "Hip: often difficulty with shoes and socks, usually with pain in the groin or outside the hip."
+          "short": "A bad hip often gives groin pain, and trouble putting on shoes and socks."
         },
         {
           "row": 23,
-          "short": "Knee: pain may be worst on walking, particularly on hills or stairs, and the knee may sometimes give way."
+          "short": "A bad knee hurts most on walking, particularly hills or stairs, and may give way."
+        },
+        {
+          "row": 19,
+          "short": "Expect stiffness after rest, grating, limited movement and wasted muscles."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Hands: often the base of the thumb, the joints closest to the fingertips and the middle finger joints."
         }
       ]
     },
     {
-      "h": "Diagnosis without tests",
-      "bridge": "A GP may suspect osteoarthritis when joint pain gets worse the more the joints are used.",
-      "section": "Investigations",
+      "h": "What else could it be?",
+      "section": "Presentation",
       "pts": [
-        {
-          "row": 27,
-          "short": "X-rays and blood tests are not usually necessary, but may be used to rule out rheumatoid arthritis or a fracture."
-        },
-        {
-          "row": 44,
-          "short": "On X-ray: narrowed joint space, subchondral bone hardening or cystic changes, or both, and marginal osteophytes."
-        },
-        {
-          "row": 26,
-          "short": "Morning stiffness in osteoarthritis usually wears off within 30 minutes of getting up. In rheumatoid arthritis it often lasts longer."
-        },
         {
           "row": 8,
           "short": "Prolonged morning stiffness can be a sign of rheumatoid arthritis."
         },
         {
           "row": 29,
-          "short": "Septic arthritis: sudden severe pain, unable to move or load the joint, hot, swollen or red skin, and a high temperature, although not everyone has one."
+          "short": "Sudden severe pain in a hot, swollen joint they can't move suggests septic arthritis, even without a fever."
         },
         {
           "row": 30,
           "short": "Suspected septic arthritis needs urgent medical help."
         }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Morning stiffness in osteoarthritis usually wears off within 30 minutes of getting up. In rheumatoid arthritis it often lasts longer."
+        }
       ]
     },
     {
-      "h": "Exercise first",
-      "bridge": "Exercise is one of the most important treatments for osteoarthritis.",
+      "h": "Do you need an X-ray?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Usually not. X-rays and blood tests may be used to rule out other causes, such as rheumatoid arthritis or a fracture."
+        },
+        {
+          "row": 28,
+          "short": "If you do see one: narrowed joint space, osteophytes and hardened bone under the cartilage."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "A GP may suspect osteoarthritis in a person aged 45 or older with joint pain that worsens with use and with no morning stiffness or stiffness lasting less than 30 minutes."
+        },
+        {
+          "row": 44,
+          "short": "On X-ray: narrowed joint space, subchondral bone hardening or cystic changes, or both, and marginal osteophytes."
+        }
+      ]
+    },
+    {
+      "h": "What helps most?",
       "section": "Management",
       "pts": [
         {
           "row": 31,
-          "short": "This applies at any age or fitness level, and regular exercise usually helps to improve symptoms."
+          "short": "Exercise is one of the most important treatments, at any age or fitness level."
         },
         {
           "row": 13,
-          "short": "Not using the joints can waste muscle and may worsen stiffness."
+          "short": "Not using the joint can waste the muscle, and may make the stiffness worse."
         },
         {
           "row": 32,
@@ -137,62 +168,78 @@
       ]
     },
     {
-      "h": "Medicines",
-      "bridge": "Topical NSAIDs can be particularly effective in osteoarthritis of the knees or hands.",
+      "h": "Which painkiller?",
       "section": "Management",
       "pts": [
         {
-          "row": 34,
-          "short": "Paracetamol is only normally tried if the person cannot take other medicines, because many find it does not work very well."
+          "row": 33,
+          "short": "NSAID gels or creams can work particularly well for knees and hands."
         },
         {
-          "row": 35,
-          "short": "NSAID tablets may not suit people with asthma, a stomach ulcer, angina, or a past heart attack or stroke."
+          "row": 10,
+          "short": "If they don't ease the pain, NSAID tablets may be needed."
+        },
+        {
+          "row": 36,
+          "short": "With NSAID tablets, a proton pump inhibitor is usually prescribed too, to protect the stomach."
         },
         {
           "row": 45,
-          "short": "NSAIDs should also be used with caution in elderly patients and in kidney, liver or heart disease."
+          "short": "Use NSAIDs with caution in older people, and in kidney, liver or heart disease."
+        },
+        {
+          "row": 34,
+          "short": "Paracetamol is only normally tried if they can't take other medicines, because it often does not work well."
+        },
+        {
+          "row": 37,
+          "short": "Opioids are usually short term only, because of drowsiness, nausea and constipation."
+        }
+      ],
+      "more": [
+        {
+          "row": 35,
+          "short": "NSAID tablets may not suit people with asthma, a stomach ulcer, angina, or a past heart attack or stroke."
         },
         {
           "row": 46,
           "short": "Ibuprofen, an NSAID, may not mix well with anticoagulants such as warfarin."
         },
         {
-          "row": 36,
-          "short": "With an oral NSAID, a GP usually also prescribes a proton pump inhibitor to reduce the risk of damage to the stomach lining."
-        },
-        {
-          "row": 37,
-          "short": "Opioids such as codeine are usually short-term only, because of drowsiness, nausea and constipation."
-        }
-      ],
-      "more": [
-        {
           "row": 38,
           "short": "Steroid injections may be offered to some people when other treatments have not worked. They can ease pain for several weeks or months."
+        },
+        {
+          "row": 39,
+          "short": "In osteoarthritis, corticosteroid injections give temporary pain relief but pose potential risks of joint damage, including faster progression of the disease."
         }
       ]
     },
     {
-      "h": "Surgery and living with it",
-      "bridge": "Osteoarthritis has no cure, but it does not necessarily worsen and can sometimes gradually improve.",
-      "section": "Complications",
+      "h": "When is it time for a new joint?",
+      "section": "Management",
       "pts": [
         {
           "row": 40,
-          "short": "Surgery is only needed in a small number of cases, when other treatments have not been effective or daily life is seriously affected."
-        },
-        {
-          "row": 41,
-          "short": "Joint replacement is for severe joint damage, symptoms that do not respond, and difficulty with daily living despite other treatment."
+          "short": "Only a small number need surgery: when other treatments fail or daily life is seriously affected."
         },
         {
           "row": 42,
           "short": "Total hip arthroplasty is the most effective treatment for end-stage hip osteoarthritis."
         },
         {
+          "row": 7,
+          "short": "It has no cure, but it does not necessarily get worse, and can sometimes improve."
+        },
+        {
           "row": 43,
-          "short": "In lower-limb osteoarthritis chronic pain makes depressive symptoms more likely, and pain and inactivity feed each other."
+          "short": "Long-term pain makes depression more likely, and pain and inactivity feed each other."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Surgery for osteoarthritis may greatly improve symptoms, mobility and quality of life."
         }
       ],
       "read_more": [
@@ -204,9 +251,21 @@
     }
   ],
   "remember": [
-    "X-rays and blood tests are not usually necessary to diagnose osteoarthritis.",
-    "Prolonged morning stiffness can be a sign of rheumatoid arthritis.",
-    "Regular exercise usually helps to improve the symptoms of osteoarthritis."
+    "Exercise is one of the most important treatments for osteoarthritis.",
+    "X-rays and blood tests are not usually needed to diagnose osteoarthritis.",
+    "Sudden severe pain in a hot, swollen joint could be septic arthritis, which needs urgent help."
+  ],
+  "remember_rows": [
+    [
+      31
+    ],
+    [
+      27
+    ],
+    [
+      29,
+      30
+    ]
   ],
   "moves": [
     {
@@ -227,5 +286,6 @@
     {
       "t": "Recovery after joint replacement"
     }
-  ]
+  ],
+  "trim": true
 }

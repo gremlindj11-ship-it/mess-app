@@ -3,7 +3,7 @@
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
 - Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 21.**
-- Checklist items: 17. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 1.
+- Checklist items: 17. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Looser's zones on X-ray | agreed | 15, 16, 17 |
 | 9 | Management | Vitamin D and calcium | agreed | 22 |
 | 10 | Management | Treating the cause | agreed | 23 |
-| 11 | Prevention | Supplements and safe sun | agreed | 9 |
+| 11 | Prevention | Supplements and safe sun | written, not agreed | 9 |
 | 12 | Causes | Low phosphate: drugs, tumours and inherited disease | agreed | 26, 27, 28 |
 | 13 | Confused with | Osteoporosis | agreed | 16, 18, 19 |
 | 14 | Confused with | Polymyalgia rheumatica and spondyloarthritis | agreed | 20, 21 |

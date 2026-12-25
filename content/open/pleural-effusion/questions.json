@@ -408,7 +408,7 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "What thoracoscopy can add",
-   "stem": "A 68-year-old man who worked for many years as a shipyard fitter with asbestos exposure has a unilateral pleural effusion. He has lived in the UK all his life. Aspiration shows an exudate without lymphocyte predominance, adenosine deaminase is not raised and cytology shows no malignant cells. He is being seen in a well-resourced UK hospital.",
+   "stem": "A 68-year-old man who worked for many years as a shipyard fitter with asbestos exposure has a unilateral pleural effusion. He has lived in the UK all his life. Aspiration shows an exudate without lymphocyte predominance, adenosine deaminase is not raised and cytology shows no malignant cells. Contrast CT shows pleural thickening but gives no diagnosis. He is being seen in a well-resourced UK hospital.",
    "task": "What is the most appropriate next step to reach a diagnosis?",
    "options": [
     {
@@ -568,10 +568,9 @@
      "t": "Aspirate one side for protein and LDH",
      "role": "elsewhere",
      "rows": [
-      51,
-      48
+      51
      ],
-     "why": "Light's criteria help when the cause is in doubt; here the clinical picture is clear and the result would not change her care."
+     "why": "Heart failure already explains the effusions, so sampling the fluid is not required as a first step."
     },
     {
      "t": "Aspirate both sides for cytology",
@@ -586,10 +585,10 @@
      "t": "Arrange a CT-guided pleural biopsy",
      "role": "elsewhere",
      "rows": [
-      51,
-      35
+      35,
+      51
      ],
-     "why": "Pleural biopsy is for suspected pleural disease such as malignancy, not a clear picture of heart failure."
+     "why": "Pleural biopsy is considered to confirm tuberculosis, and nothing here suggests it."
     },
     {
      "t": "Arrange medical thoracoscopy",
@@ -724,7 +723,6 @@
      "t": "Increased capillary permeability",
      "role": "key",
      "rows": [
-      57,
       46
      ]
     },
@@ -749,9 +747,9 @@
      "role": "elsewhere",
      "rows": [
       29,
-      57
+      46
      ],
-     "why": "This starts a tuberculous effusion through a T-cell reaction; she has acute pneumonia."
+     "why": "This is how a tuberculous effusion starts. She has acute pneumonia."
     },
     {
      "t": "Tumour deposits on the pleura",
@@ -763,7 +761,109 @@
      "why": "This would suggest malignancy; she has pneumonia and neutrophil-rich fluid."
     }
    ],
-   "idea": "In a parapneumonic effusion, inflammation increases capillary permeability, so fluid rich in neutrophils and protein enters the pleural space."
+   "idea": "Exudative pleural effusions are thought to result from increased permeability of the pleural membranes and small blood vessels."
+  },
+  {
+   "id": "pl-sba-trapped",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What affects treatment and outcomes",
+   "stem": "A 71-year-old woman has a malignant pleural effusion from breast cancer. All the fluid is drained through a chest tube, but the X-ray shows that her lung has not expanded back to the chest wall. The team decides against pleurodesis.",
+   "task": "What is the main reason why pleurodesis is likely to fail?",
+   "options": [
+    {
+     "t": "The two pleural layers cannot meet",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "The lymphatic channels are blocked",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Blocked lymphatic channels slow the return of fluid in tuberculous effusion. This is not why pleurodesis fails here."
+    },
+    {
+     "t": "The fluid holds few malignant cells",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This explains why cytology can miss cancer. It has no bearing on pleurodesis."
+    },
+    {
+     "t": "The pleural membranes leak protein",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "Increased permeability explains how an exudate forms. The problem here is a lung that stays down."
+    },
+    {
+     "t": "The fluid collected over a long time",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "The speed of build-up affects how breathless a person feels. The problem here is a lung that stays down."
+    }
+   ],
+   "idea": "A trapped lung does not re-expand to its normal position. Pleurodesis then fails because the two layers of the pleura cannot come together enough."
+  },
+  {
+   "id": "pl-sba-negative-cytology",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "A 69-year-old retired shipyard worker has a large effusion around his right lung, weight loss and a dull chest ache. The fluid is an exudate. Cytology shows no malignant cells, and adenosine deaminase is low. His lung re-expands after drainage, and he is fit for procedures.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Thoracoscopy with pleural biopsy",
+     "role": "key",
+     "rows": [
+      43,
+      35
+     ]
+    },
+    {
+     "t": "Reassurance that this is not cancer",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Cytology can miss cancer, because a tumour below the surface may shed only a few cells into the fluid."
+    },
+    {
+     "t": "A trial of tuberculosis treatment",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "A low adenosine deaminase makes tuberculosis unlikely where it is uncommon."
+    },
+    {
+     "t": "Pleurodesis at the time of drainage",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      43
+     ],
+     "why": "This is a treatment, and the cause has not been found yet."
+    },
+    {
+     "t": "A LENT score to guide his treatment",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This score estimates survival in malignant pleural effusion, and he has no diagnosis yet."
+    }
+   ],
+   "idea": "Pleural fluid cytology can miss cancer. Medical thoracoscopy gives the highest diagnostic yield for both pleural malignancy and tuberculosis."
   }
  ]
 }

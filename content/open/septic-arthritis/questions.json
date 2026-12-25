@@ -259,13 +259,13 @@
      "why": "No blood test can confirm or exclude septic arthritis, and waiting risks joint damage."
     },
     {
-     "t": "Start joint exercises today",
+     "t": "Inject a steroid into the joint",
      "role": "elsewhere",
      "rows": [
-      31,
-      22
+      22,
+      21
      ],
-     "why": "Movement should start early, but only once the infection is under control."
+     "why": "Crystals do not rule out infection, so it should be treated as septic arthritis."
     }
    ],
    "idea": "Crystals in the joint fluid do not rule out septic arthritis, so suspected coexisting infection needs empirical treatment."
@@ -433,6 +433,59 @@
     }
    ],
    "idea": "Antibiotics before aspiration can make culture falsely negative; PCR of the joint fluid is then recommended."
+  },
+  {
+   "id": "sa-sba-prosthesis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 71-year-old man had a hip replacement three years ago. For four months the hip has been increasingly painful, and he now has a fever. X-rays show that the artificial joint is loose. Two samples of joint fluid have grown the same bacteria.",
+   "task": "Which plan is he most likely to need?",
+   "options": [
+    {
+     "t": "Removal, then a new joint after treatment",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A new joint now, then antibiotic tablets",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "A new joint may be put in once the infection has been treated, not before."
+    },
+    {
+     "t": "Antibiotic tablets at home for one week",
+     "role": "do not",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "Septic arthritis is usually treated in hospital, with antibiotic tablets for several weeks after discharge."
+    },
+    {
+     "t": "Arthroscopic washout with the joint left in",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      10
+     ],
+     "why": "Washout is recommended for a native joint. His infected artificial joint is loose and may need removing."
+    },
+    {
+     "t": "Physiotherapy first, to prevent stiffness",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      31
+     ],
+     "why": "Movement matters once the infection is under control, and his is not."
+    }
+   ],
+   "idea": "When septic arthritis affects an artificial joint, the joint may need removing. It may be replaced with a new one once the infection has been treated."
   }
  ]
 }

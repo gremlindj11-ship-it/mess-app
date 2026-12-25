@@ -5,135 +5,163 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how chickenpox spreads and stays latent, the rash, who becomes seriously ill, care of a well child, contact and infection in pregnancy, newborn babies, and complications.",
   "not_covered": "The gaps list antiviral timing and doses, when a well adult needs antivirals, brain complications in children and isolation in hospital.",
-  "idea": "Chickenpox usually gets better on its own, but it can be life-threatening in people who are immunosuppressed, in pregnant women who are not immune and in newborn babies.",
+  "idea": "Usually it only needs comfort care. In pregnancy it is different: pneumonia is the complication to watch for.",
   "idea_rows": [
-    14,
-    7
+    15,
+    26
   ],
   "steps": [
     {
-      "h": "Spread and latency",
-      "bridge": "Chickenpox is the primary infection with varicella-zoster virus and mainly affects children.",
+      "h": "The rash",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Itchy spots, then blisters, then scabs, with all three there at the same time."
+        },
+        {
+          "row": 10,
+          "short": "Fever, aches, feeling unwell and poor appetite can come before or after."
+        },
+        {
+          "row": 11,
+          "short": "In someone with eczema, think of eczema herpeticum, which can look similar."
+        }
+      ]
+    },
+    {
+      "h": "How does it spread, and where does it go?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 4,
-          "short": "It spreads mainly by breathing in aerosols from the vesicle fluid of chickenpox or shingles lesions."
+          "short": "Mainly by breathing in droplets from the blister fluid."
         },
         {
           "row": 6,
-          "short": "Transmission may continue until all the lesions have crusted over."
-        },
-        {
-          "row": 5,
-          "short": "Someone who has not had chickenpox can catch it from a person with shingles."
+          "short": "They can pass it on until every spot has crusted over."
         },
         {
           "row": 3,
-          "short": "The virus then stays latent in sensory nerve root ganglia, and reactivation causes shingles."
-        }
-      ]
-    },
-    {
-      "h": "The rash",
-      "bridge": "The itchy rash passes through spots, fluid-filled blisters and scabs, and new spots can appear while others are scabbing.",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 10,
-          "short": "There may also be a high temperature, aches and pains, a general feeling of being unwell and loss of appetite."
+          "short": "The virus then sleeps in the sensory nerve roots. If it wakes up, that is shingles."
         },
         {
-          "row": 11,
-          "short": "In a blistering rash, eczema herpeticum, impetigo and contact dermatitis are on the same differential list as chickenpox."
+          "row": 5,
+          "short": "Someone who has never had chickenpox can catch it from shingles."
         }
       ]
     },
     {
-      "h": "A well child",
-      "bridge": "Chickenpox usually gets better on its own, but it can be serious in some people.",
+      "h": "A child who is otherwise well",
       "section": "Management",
       "pts": [
         {
           "row": 15,
-          "short": "Care is symptom relief: calamine lotion or cooling gels for itch and paracetamol for fever."
+          "short": "Ease the symptoms: calamine or cooling gel for the itch, paracetamol for fever."
         },
         {
           "row": 16,
-          "short": "Ibuprofen should not be used unless a doctor advises it, because it may cause serious skin infections."
+          "short": "Ibuprofen should not be used unless a doctor advises it. It may cause serious skin infections."
         },
         {
-          "row": 17,
-          "short": "In chickenpox, aspirin should not be given to children under 16 years."
+          "row": 32,
+          "short": "Aspirin should not be given to children."
         },
         {
           "row": 30,
-          "short": "Children in the UK are now offered the MMRV vaccine, which includes chickenpox."
+          "short": "In the UK, children are now offered the MMRV vaccine, which covers chickenpox."
+        },
+        {
+          "row": 35,
+          "short": "Hot, painful skin around the blisters, a dry child, or more breathless: urgent NHS help the same day."
         }
       ]
     },
     {
-      "h": "Contact in someone at risk",
-      "bridge": "Chickenpox can be life-threatening in people who are immunosuppressed, in pregnant women who are not immune and in newborn babies.",
+      "h": "Contact with someone at risk",
       "section": "Management",
       "pts": [
         {
+          "row": 33,
+          "short": "Pregnant or weak immunity, and near someone with it: urgent NHS help the same day."
+        },
+        {
+          "row": 34,
+          "short": "The same for a newborn baby."
+        },
+        {
           "row": 18,
-          "short": "A pregnant woman with contact but no history, or an unknown history, of chickenpox should have an antibody test."
+          "short": "Pregnant with no history of chickenpox, or not sure: test for antibodies."
         },
         {
           "row": 19,
-          "short": "If she has already had chickenpox or a full vaccine course, she can be reassured and needs no prophylaxis."
-        },
-        {
-          "row": 20,
-          "short": "In an immunosuppressed person, a past history is not reliable proof of immunity, so antibodies should be checked urgently."
+          "short": "Pregnant and already had it, or fully vaccinated: reassure her."
         },
         {
           "row": 21,
-          "short": "If they are not immune, oral aciclovir or valaciclovir is the first choice."
+          "short": "Not immune, and pregnant or immunosuppressed: oral aciclovir or valaciclovir."
+        },
+        {
+          "row": 36,
+          "short": "Antivirals after contact are timed from the first day of exposure. They should not start straight away."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Weak immunity: a past infection isn't proof. Check antibodies urgently."
         },
         {
           "row": 23,
-          "short": "The aim is a milder illness with fewer complications such as pneumonitis, rather than preventing infection."
+          "short": "That is to make the illness milder, not to prevent it."
         }
       ]
     },
     {
-      "h": "Infection in pregnancy and newborns",
-      "bridge": "A pregnant woman with a chickenpox rash needs oral antiviral treatment from the start of the rash; severe disease needs admission for intravenous aciclovir.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 26,
-          "short": "Varicella pneumonia is the most frequent complication in pregnant women; encephalitis and hepatitis are rare."
-        },
-        {
-          "row": 27,
-          "short": "Infection in early or mid-pregnancy can cause fetal varicella syndrome: microcephaly, eye abnormalities, skin scarring and limb hypoplasia."
-        },
-        {
-          "row": 28,
-          "short": "Newborns exposed around the time of birth may develop fulminant infection, because they lack protective antibodies from the mother."
-        },
-        {
-          "row": 29,
-          "short": "If the mother develops chickenpox close to delivery, the newborn should receive intravenous immunoglobulin and aciclovir as soon as possible."
-        }
-      ]
-    },
-    {
-      "h": "Complications",
-      "bridge": "In a study of children in hospital with chickenpox, bacterial infection of the skin lesions was the most common complication.",
+      "h": "If a pregnant woman gets the rash",
       "section": "Complications",
       "pts": [
         {
+          "row": 24,
+          "short": "Already on preventive antivirals? Change to a treatment dose from the day the rash starts."
+        },
+        {
+          "row": 25,
+          "short": "Severe chickenpox: hospital, and IV aciclovir."
+        },
+        {
+          "row": 26,
+          "short": "Pneumonia is the most common complication in pregnancy."
+        },
+        {
+          "row": 27,
+          "short": "Early or mid-pregnancy: it can harm the baby's brain, eyes, skin and limbs."
+        },
+        {
+          "row": 28,
+          "short": "Around birth: the baby has no antibodies from the mother, so infection can be overwhelming."
+        },
+        {
+          "row": 29,
+          "short": "That baby needs IV immunoglobulin and aciclovir as soon as possible, without waiting for tests."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "In hospital, the most common complication in children is a bacterial infection of the spots."
+        },
+        {
           "row": 13,
-          "short": "Other complications in these children included sepsis, otitis media and pneumonia."
+          "short": "Sepsis, ear infection and pneumonia can follow too."
         },
         {
           "row": 8,
-          "short": "Chickenpox is usually more serious in adults than in children, with a higher risk of complications."
+          "short": "Adults are usually more ill than children, with more complications."
         }
       ],
       "read_more": [
@@ -145,13 +173,13 @@
     }
   ],
   "remember": [
-    "Ibuprofen should not be used in chickenpox unless a doctor advises it.",
-    "A pregnant woman with contact and no history of chickenpox should have an antibody test.",
-    "In immunosuppressed people, a history of chickenpox is not reliable proof of immunity."
+    "Ibuprofen should not be used unless a doctor advises it.",
+    "Already had chickenpox or both vaccine doses? A pregnant woman can be reassured.",
+    "In pregnancy, watch for pneumonia."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "illness script",
       "step": 1
     }
   ],
@@ -168,5 +196,46 @@
     {
       "t": "Isolation in hospital"
     }
-  ]
+  ],
+  "predict": {
+    "q": "A pregnant woman spent the afternoon with a child who has chickenpox. She can't remember having it. What first?",
+    "opts": [
+      "Reassure her, adults are immune",
+      "Test her for varicella antibodies",
+      "Wait for a rash"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "If she has no history of chickenpox or isn't sure, she should have an antibody test. If she isn't immune, antivirals make the illness milder.",
+    "rows": [
+      18,
+      21,
+      23
+    ]
+  },
+  "explain": {
+    "q": "What do you do for a pregnant woman exposed to chickenpox?",
+    "check": [
+      "Ask about past infection and vaccination",
+      "If neither or unsure, test for antibodies",
+      "If not immune, oral aciclovir or valaciclovir"
+    ],
+    "rows": [
+      18,
+      19,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      19
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
 }

@@ -3,7 +3,7 @@
 // the things below that are not a picker: navigation, switches, progress dots, or a scene with its own painted look.
 const fs = require('fs'), path = require('path');
 const APP = path.join(__dirname, '..', 'app'), errs = [];
-const OWN = /^(html\[data-rail=colour\] )?\.(tab|railb|bbar|trail|choice|toggle|calcitem|tswitch|calcworkb|pfseg|lmic|gico|ghopt|ghlen|hxt|bwi)\b|( |^|\.)i\.on\b| i$|\.cbox\.on|li\.on/;
+const OWN = /^(:where\(\.lhpage\) )?(html\[data-rail=colour\] )?\.(tab|railb|bbar|trail|choice|toggle|calcitem|tswitch|calcworkb|pfseg|lmic|gico|ghopt|ghlen|hxt|bwi|osw|opk|wts)\b|( |^|\.)i\.on\b| i$|\.cbox\.on|li\.on/;
 const files = ['styles.css', ...fs.readdirSync(path.join(APP, 'js'), { recursive: true }).filter(f => f.endsWith('.css')).map(f => 'js/' + f)];
 const css = files.map(f => [f, fs.readFileSync(path.join(APP, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')]);
 const one = css[0][1].match(/([^{}]*\.seg\.on[^{}]*)\{([^{}]*)\}/); let n = 0;

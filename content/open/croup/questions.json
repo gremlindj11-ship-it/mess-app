@@ -7,7 +7,7 @@
    "id": "croup-sba-epiglottitis",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Croup or something else",
+   "story_step": "Croup or something worse?",
    "stem": "A 5-year-old boy who has had no vaccines has been unwell since this morning with fever and a very sore throat. He looks toxic, sits upright leaning forward, and saliva runs from his mouth. His voice is muffled. He has no cough.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -63,7 +63,7 @@
    "id": "croup-sba-adrenaline",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "Steroid for all, adrenaline for some",
    "stem": "A 2-year-old girl has had a runny nose for two days and a barking cough since last night. She has stridor at rest and marked chest wall retractions. She is alert and has no drooling. Oral dexamethasone has just been given.",
    "task": "Which additional treatment is most appropriate now?",
    "options": [
@@ -118,7 +118,7 @@
    "id": "croup-sba-mild",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "Steroid for all, adrenaline for some",
    "stem": "A 3-year-old boy has a hoarse voice and a barking cough that began overnight after two days of a cold. He is playing in the clinic, with no stridor at rest, no retractions and normal air entry. The doctor diagnoses mild croup.",
    "task": "Which treatment is most appropriate?",
    "options": [
@@ -174,7 +174,7 @@
    "id": "croup-sba-foreignbody",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Croup or something else",
+   "story_step": "Croup or something worse?",
    "stem": "An 11-month-old girl suddenly coughed and gagged while playing with small beads. She then developed stridor and was treated for croup with dexamethasone and nebulised adrenaline. She improved, but the stridor has returned. She has no fever or runny nose.",
    "task": "Which diagnosis best explains her illness?",
    "options": [
@@ -229,7 +229,7 @@
    "id": "croup-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How the airway narrows",
+   "story_step": "A swollen, narrow airway",
    "stem": "A 2-year-old boy has a barking cough, hoarse voice and a high-pitched noise on breathing in, two days after a cold began. He is drinking normally and does not have a sore throat. Viral croup is diagnosed.",
    "task": "What best explains the noise when he breathes in?",
    "options": [
@@ -282,56 +282,55 @@
   },
   {
    "id": "croup-sba-airway",
-   "kind": "safety",
+   "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When it is an emergency",
-   "stem": "A 4-year-old girl is brought to the emergency department with fever, a severe sore throat, drooling and a muffled voice. She is sitting upright and leaning forward on her mother's lap. The team suspects epiglottitis.",
-   "task": "What is the most appropriate first action?",
+   "story_step": "How bad is it?",
+   "stem": "A 2-year-old boy has had a runny nose for two days and woke last night with a barking cough and a hoarse voice. He is playing and drinking well. He has no stridor at rest, no drooling and no chest recession. His temperature is 37.8°C.",
+   "task": "Which investigation is needed to confirm the diagnosis?",
    "options": [
     {
-     "t": "Keep her comfortable and call for airway support",
+     "t": "No investigation",
      "role": "key",
      "rows": [
-      34,
-      31
+      20
      ]
     },
     {
-     "t": "Examine her throat with a tongue depressor and torch",
-     "role": "do not",
-     "rows": [
-      34
-     ],
-     "why": "Manipulation of the throat should be kept to a minimum in possible epiglottitis."
-    },
-    {
-     "t": "Lie her flat to obtain a frontal neck radiograph first",
-     "role": "do not",
-     "rows": [
-      34,
-      39
-     ],
-     "why": "She should stay in a position of comfort, and subglottic narrowing on this film is not specific."
-    },
-    {
-     "t": "Take a throat swab to identify the bacterium involved",
-     "role": "do not",
-     "rows": [
-      34
-     ],
-     "why": "Airway management comes first, with minimal manipulation of the throat."
-    },
-    {
-     "t": "Give oral dexamethasone and observe her for an hour",
+     "t": "Neck radiograph",
      "role": "elsewhere",
      "rows": [
-      23,
-      34
+      39,
+      20
      ],
-     "why": "Dexamethasone is the mainstay in croup; possible epiglottitis needs airway management first."
+     "why": "Narrowing below the glottis is also seen in other conditions, and croup is a clinical diagnosis."
+    },
+    {
+     "t": "Chest radiograph",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "In most cases no tests are needed."
+    },
+    {
+     "t": "Viral throat swab",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Many viruses cause croup, and no test is needed to confirm it."
+    },
+    {
+     "t": "Full blood count",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "In most cases no tests are needed."
     }
    ],
-   "idea": "A patient with possible epiglottitis should stay in a position of comfort, with airway management as the first step and minimal manipulation of the throat."
+   "idea": "Croup is a clinical diagnosis, and in most cases no additional tests are needed to confirm it."
   }
  ]
 }

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 49. **Agreed by two: 22.**
+- Statements written: 51. Checked by at least one checker: 51. **Agreed by two: 22.**
 - Checklist items: 25. **With an agreed statement: 3.** Partly: 10. Written but not agreed: 12. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10145700 | 9 | 3 |
-| pmc11467073 | 24 | 6 |
+| pmc11467073 | 26 | 6 |
 | nhs-testicular-cancer-causes | 2 | 1 |
 | nhs-testicular-cancer-symptoms | 3 | 3 |
 | nhs-testicle-pain | 4 | 3 |
@@ -25,8 +25,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Risk factors | Undescended testicle | partly | 10, 11, 12 |
 | 7 | Risk factors | Family history, previous cancer and other conditions | partly | 9, 10, 13 |
 | 8 | Presentation | Lump or swelling | partly | 14, 15, 16 |
-| 9 | Presentation | Symptoms of spread | written, not agreed | 17 |
-| 10 | Often missed | Gynaecomastia or back pain as the first sign | written, not agreed | 17 |
+| 9 | Presentation | Symptoms of spread | written, not agreed | 17, 51 |
+| 10 | Often missed | Gynaecomastia or back pain as the first sign | written, not agreed | 17, 51 |
 | 11 | Often missed | Normal tumour markers | written, not agreed | 29 |
 | 12 | Confused with | Testicular torsion and epididymitis | partly | 18, 19, 20, 21 |
 | 13 | Confused with | Cysts and varicocele | partly | 22, 23 |
@@ -35,7 +35,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Investigations | CT staging | written, not agreed | 27, 28 |
 | 17 | Management | Inguinal orchidectomy | partly | 32, 33, 35 |
 | 18 | Management | Sperm banking | partly | 36, 37, 38 |
-| 19 | Management | Surveillance and treatment after surgery for early disease | written, not agreed | 39, 40, 41 |
+| 19 | Management | Surveillance and treatment after surgery for early disease | written, not agreed | 39, 40, 41, 52 |
 | 20 | Management | Chemotherapy for advanced disease | partly | 42, 43, 44 |
 | 21 | Complications | Side effects of chemotherapy and late effects | written, not agreed | 45, 46, 47 |
 | 22 | Prognosis | Cure and advanced disease | written, not agreed | 48, 49 |

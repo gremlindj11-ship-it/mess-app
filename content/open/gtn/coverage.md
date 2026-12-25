@@ -2,17 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 23. **Agreed by two: 15.**
-- Checklist items: 18. **With an agreed statement: 6.** Partly: 7. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 27. Checked by at least one checker: 26. **Agreed by two: 19.**
+- Checklist items: 18. **With an agreed statement: 7.** Partly: 7. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9737178 | 10 | 5 |
-| nhs-gtn-about | 14 | 10 |
+| pmc9737178 | 10 | 7 |
+| nhs-gtn-about | 15 | 12 |
+| nhs-angina | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | How nitrates relax blood vessels | written, not agreed | 2 |
+| 1 | Mechanism | How nitrates relax blood vessels | agreed | 2, 26, 27, 28 |
 | 2 | Mechanism | Why this relieves angina | written, not agreed | 3 |
 | 3 | Indications | Spray or tablet for an angina attack and before exercise | partly | 4, 5, 6 |
 | 4 | Indications | Patches to prevent attacks | agreed | 7 |

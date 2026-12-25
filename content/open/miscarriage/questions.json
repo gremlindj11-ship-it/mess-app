@@ -7,7 +7,7 @@
    "id": "miscarr-sba-threatened",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Types and symptoms",
+   "story_step": "What does it look like?",
    "stem": "A 27-year-old woman who is 9 weeks pregnant has had light vaginal bleeding and mild period-like cramps since last night. Her observations are normal. On speculum examination the cervical os is closed. Transvaginal ultrasound shows a pregnancy in the uterus with a heartbeat.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "miscarr-sba-cervix",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When it keeps happening",
+   "story_step": "What if it keeps happening?",
    "stem": "A 33-year-old woman is seen after losing two pregnancies, at 18 and 20 weeks. Each time she felt pressure but no pain, and was found to have an open cervix before any bleeding or contractions. Both babies had normal chromosomes.",
    "task": "What is the most likely cause of her losses?",
    "options": [
@@ -111,7 +111,7 @@
    "id": "miscarr-sba-aps",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it keeps happening",
+   "story_step": "What if it keeps happening?",
    "stem": "A 30-year-old woman has had three miscarriages. Tests between pregnancies found lupus anticoagulant and anticardiolipin antibodies, and these were still present when repeated. She has just had a positive pregnancy test and feels well.",
    "task": "Which treatment should be considered to help prevent another loss?",
    "options": [
@@ -119,45 +119,41 @@
      "t": "Low-dose aspirin plus heparin",
      "role": "key",
      "rows": [
-      34,
-      32
+      34
      ]
     },
     {
-     "t": "Supportive care without medication",
+     "t": "Low-dose aspirin alone",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Aspirin is considered together with heparin in antiphospholipid syndrome."
+    },
+    {
+     "t": "Vaginal progesterone",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Her losses are linked to antiphospholipid antibodies, which aspirin plus heparin treats."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Aspirin plus heparin is the treatment to consider in antiphospholipid syndrome."
+    },
+    {
+     "t": "Supportive care alone",
      "role": "elsewhere",
      "rows": [
       39,
       34
      ],
-     "why": "This suits unexplained recurrent loss; she has a treatable cause."
-    },
-    {
-     "t": "Anti-D immunoglobulin",
-     "role": "elsewhere",
-     "rows": [
-      46,
-      34
-     ],
-     "why": "This helps prevent haemolytic disease in later pregnancies of D-negative women; it does not treat antiphospholipid syndrome."
-    },
-    {
-     "t": "Referral to a clinical geneticist",
-     "role": "elsewhere",
-     "rows": [
-      31,
-      34
-     ],
-     "why": "This follows an abnormal parental karyotype, which has not been found."
-    },
-    {
-     "t": "Medicine to help pass the pregnancy",
-     "role": "elsewhere",
-     "rows": [
-      44,
-      34
-     ],
-     "why": "This is an option once a miscarriage is confirmed; her pregnancy is continuing."
+     "why": "This suits unexplained recurrent loss; she has a cause that can be treated."
     }
    ],
    "idea": "Pregnant women with antiphospholipid syndrome should be considered for low-dose aspirin plus heparin to prevent pregnancy loss."
@@ -166,7 +162,7 @@
    "id": "miscarr-sba-scan",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Confirming it",
+   "story_step": "How do you confirm it?",
    "stem": "A 29-year-old woman who is about 8 weeks pregnant attends with light bleeding. Abdominal imaging shows a fetus in the uterus, but the operator cannot detect a heartbeat. She is stable and has no pain.",
    "task": "What should be done next?",
    "options": [
@@ -220,7 +216,7 @@
    "id": "miscarr-sba-aneuploidy",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Why it happens",
+   "story_step": "Why did it happen?",
    "stem": "A 42-year-old woman has a first miscarriage at 7 weeks. She has two healthy children, no medical conditions and does not smoke. Her partner is well. She asks what is most likely to have caused it.",
    "task": "What is the most likely cause?",
    "options": [
@@ -273,7 +269,7 @@
    "id": "miscarr-sba-antid",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Managing it",
+   "story_step": "What are her options?",
    "stem": "A 31-year-old woman has a miscarriage at 15 weeks. Her bleeding has settled and she is well. Her blood group is A, D-negative. She hopes to become pregnant again next year.",
    "task": "What should she be offered to protect a future baby?",
    "options": [

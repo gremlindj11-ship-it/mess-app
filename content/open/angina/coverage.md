@@ -2,16 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 43. **Agreed by two: 37.**
-- Checklist items: 40. **With an agreed statement: 17.** Partly: 18. Written but not agreed: 0. Nothing found in the sources: 5.
+- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 40.**
+- Checklist items: 44. **With an agreed statement: 22.** Partly: 16. Written but not agreed: 1. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-angina | 17 | 14 |
-| pmc7035719 | 14 | 11 |
+| pmc7035719 | 15 | 11 |
 | pmc9409871 | 9 | 9 |
-| pmc8310704 | 3 | 2 |
+| pmc8310704 | 2 | 2 |
+| pmc9737178 | 1 | 0 |
 | pmc11881908 | 1 | 1 |
+| pmc10531720 | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -44,8 +46,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 27 | Outcomes | Prognosis and complications | agreed | 16, 17, 25 |
 | 28 | Confused with | Stable angina compared with an acute coronary syndrome | nothing found |  |
 | 29 | Confused with | Angina compared with gastrointestinal or chest-wall pain | nothing found |  |
-| 30 | Confused with | Obstructive compared with microvascular or vasospastic angina | partly | 19, 21, 22, 31, 33 |
-| 31 | Often missed | Angina without obstructive coronary disease | partly | 19, 22, 24, 25, 34, 35 |
+| 30 | Confused with | Obstructive compared with microvascular or vasospastic angina | agreed | 19, 21, 22, 31, 33 |
+| 31 | Often missed | Angina without obstructive coronary disease | agreed | 19, 22, 24, 25, 34, 35 |
 | 32 | Often missed | Patients with less typical symptom descriptions | partly | 24, 25 |
 | 33 | Often missed | Worsening symptoms in a person with established angina | agreed | 9 |
 | 34 | Why | Why exertion can provoke discomfort | agreed | 5, 20 |
@@ -55,3 +57,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Elsewhere in the world | Recognition and access to assessment for angina where resources are limited | nothing found |  |
 | 39 | Must know | Medicines that must not be mixed with nitrates | agreed | 42, 43, 45 |
 | 40 | Must know | When beta blockers are the wrong choice | agreed | 44 |
+| 41 | Management | The statin | agreed | 46 |
+| 42 | Management | Aspirin | agreed | 47 |
+| 43 | Management | No symptoms does not mean no disease | agreed | 48 |
+| 44 | Investigations | What CT coronary angiography shows | written, not agreed | 49 |

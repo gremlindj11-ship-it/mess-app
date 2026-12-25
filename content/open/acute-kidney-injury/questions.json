@@ -109,10 +109,10 @@
      "t": "Urgent haemodialysis",
      "role": "elsewhere",
      "rows": [
-      35,
-      36
+      36,
+      31
      ],
-     "why": "Dialysis can wait while a reversible cause is treated, and he has no urgent indication."
+     "why": "Dialysis may be delayed in a stable person while a reversible cause is treated. A catheter treats his."
     },
     {
      "t": "Kidney biopsy",
@@ -289,14 +289,14 @@
    "kind": "threshold",
    "answer_first": true,
    "story_step": "Treat the cause",
-   "stem": "A 70-year-old man in intensive care has acute kidney injury from sepsis. He has passed almost no urine for a day despite good blood pressure. He is now breathless with pulmonary oedema that has not improved with high-dose furosemide. His potassium is 6.9 mmol/L and remains high after repeated medical treatment.",
+   "stem": "A 70-year-old man in intensive care has stage 3 acute kidney injury after a crush injury to both thighs. He has passed almost no urine for a day despite good blood pressure. He is now breathless with pulmonary oedema that has not improved with high-dose furosemide. His potassium is 6.9 mmol/L and remains high after repeated medical treatment.",
    "task": "What is the most appropriate management?",
    "options": [
     {
-     "t": "Start kidney replacement therapy",
+     "t": "Arrange emergency dialysis",
      "role": "key",
      "rows": [
-      35,
+      43,
       36
      ]
     },
@@ -328,12 +328,12 @@
      "t": "Arrange an urgent kidney biopsy",
      "role": "elsewhere",
      "rows": [
-      25
+      43
      ],
-     "why": "Sepsis is a likely cause of tubular necrosis. A biopsy would not treat his overload or potassium."
+     "why": "A biopsy would not lower his potassium or clear the fluid from his lungs."
     }
    ],
-   "idea": "Volume overload and electrolyte disturbance are common indications for dialysis, which can be delayed only if the person is stable."
+   "idea": "When severe hyperkalaemia comes with almost no urine, continuing potassium release and fluid overload that loop diuretics are unlikely to shift, emergency dialysis is needed."
   },
   {
    "id": "aki-sba-onekidney",

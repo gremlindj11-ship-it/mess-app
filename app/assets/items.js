@@ -226,16 +226,6 @@ const ITEMS = {
     "story_step": "When rupture is suspected"
    },
    {
-    "id": "abdominal-aortic-aneurysm-23",
-    "kind": "recall",
-    "front": "Which emergency number should be called for signs of possible abdominal aortic aneurysm rupture?",
-    "back": "999.",
-    "rows": [
-     7
-    ],
-    "story_step": "When rupture is suspected"
-   },
-   {
     "id": "abdominal-aortic-aneurysm-24",
     "kind": "recall",
     "front": "What treatment is needed when an abdominal aortic aneurysm ruptures?",
@@ -357,14 +347,6 @@ const ITEMS = {
       "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
      },
      {
-      "t": "Conservative management",
-      "role": "key",
-      "rows": [
-       55,
-       54
-      ]
-     },
-     {
       "t": "Coronary artery bypass surgery",
       "role": "elsewhere",
       "rows": [
@@ -373,6 +355,14 @@ const ITEMS = {
        18
       ],
       "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+     },
+     {
+      "t": "Conservative management",
+      "role": "key",
+      "rows": [
+       55,
+       54
+      ]
      },
      {
       "t": "Staged stenting of non-culprit lesions",
@@ -483,19 +473,19 @@ const ITEMS = {
       "why": "The default is two antiplatelets, and clopidogrel is reserved for when potent agents are unsuitable."
      },
      {
-      "t": "Aspirin and prasugrel",
-      "role": "key",
-      "rows": [
-       64
-      ]
-     },
-     {
       "t": "Prasugrel and ticagrelor",
       "role": "do not",
       "rows": [
        64
       ],
       "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
+     },
+     {
+      "t": "Aspirin and prasugrel",
+      "role": "key",
+      "rows": [
+       64
+      ]
      }
     ],
     "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
@@ -579,20 +569,20 @@ const ITEMS = {
       "why": "The culprit lesion is treated acutely; the non-culprit lesions follow."
      },
      {
-      "t": "Treat the culprit now and the others before discharge",
-      "role": "key",
-      "rows": [
-       63,
-       62
-      ]
-     },
-     {
       "t": "Treat none of them until his breathlessness has settled",
       "role": "do not",
       "rows": [
        63
       ],
       "why": "The culprit lesion is treated acutely; it is the non-culprit lesions that are staged."
+     },
+     {
+      "t": "Treat the culprit now and the others before discharge",
+      "role": "key",
+      "rows": [
+       63,
+       62
+      ]
      },
      {
       "t": "Treat all three arteries now in a single procedure",
@@ -613,6 +603,13 @@ const ITEMS = {
     "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
     "task": "What is the central part of her treatment?",
     "options": [
+     {
+      "t": "Prompt revascularisation",
+      "role": "key",
+      "rows": [
+       76
+      ]
+     },
      {
       "t": "Revascularisation once shock settles",
       "role": "do not",
@@ -647,13 +644,6 @@ const ITEMS = {
        76
       ],
       "why": "This suits a stable patient with spontaneous coronary artery dissection, not infarction with shock."
-     },
-     {
-      "t": "Prompt revascularisation",
-      "role": "key",
-      "rows": [
-       76
-      ]
      }
     ],
     "idea": "In cardiogenic shock from acute MI, recognise low flow early and revascularise promptly."
@@ -667,13 +657,6 @@ const ITEMS = {
     "task": "Which investigation is most appropriate next?",
     "options": [
      {
-      "t": "CT coronary angiography",
-      "role": "key",
-      "rows": [
-       60
-      ]
-     },
-     {
       "t": "Echocardiography",
       "role": "elsewhere",
       "rows": [
@@ -681,6 +664,13 @@ const ITEMS = {
        60
       ],
       "why": "This checks for heart damage after a heart attack; it does not show whether her arteries are obstructed."
+     },
+     {
+      "t": "CT coronary angiography",
+      "role": "key",
+      "rows": [
+       60
+      ]
      },
      {
       "t": "A single further troponin",
@@ -853,26 +843,6 @@ const ITEMS = {
      10
     ],
     "story_step": "What does it look like?"
-   },
-   {
-    "id": "acute-coronary-syndrome-12",
-    "kind": "recall",
-    "front": "Which emergency number should someone call for possible heart attack symptoms such as tight chest pain?",
-    "back": "999.",
-    "rows": [
-     16
-    ],
-    "story_step": "Do you wait and see?"
-   },
-   {
-    "id": "acute-coronary-syndrome-13",
-    "kind": "trap",
-    "front": "What is the advice about driving yourself to A&E during a possible heart attack?",
-    "back": "Do not drive yourself to A&E. Call 999.",
-    "rows": [
-     16
-    ],
-    "story_step": "Do you wait and see?"
    },
    {
     "id": "acute-coronary-syndrome-14",
@@ -1119,16 +1089,6 @@ const ITEMS = {
     "back": "Chronic kidney disease.",
     "rows": [
      15
-    ],
-    "story_step": "Recovery and prevention"
-   },
-   {
-    "id": "aki-urine",
-    "kind": "recall",
-    "front": "To lower the risk of acute kidney injury, what colour of urine should someone drink enough to pass?",
-    "back": "Pale urine.",
-    "rows": [
-     16
     ],
     "story_step": "Recovery and prevention"
    }
@@ -1567,14 +1527,6 @@ const ITEMS = {
     "task": "What best explains her chest tightness?",
     "options": [
      {
-      "t": "Reduced oxygen supply due to anaemia",
-      "role": "key",
-      "rows": [
-       38,
-       20
-      ]
-     },
-     {
       "t": "Reduced flow from aortic stenosis",
       "role": "elsewhere",
       "rows": [
@@ -1582,6 +1534,14 @@ const ITEMS = {
        38
       ],
       "why": "This can cause angina with unobstructed arteries, but she has no murmur."
+     },
+     {
+      "t": "Reduced oxygen supply due to anaemia",
+      "role": "key",
+      "rows": [
+       38,
+       20
+      ]
      },
      {
       "t": "Low blood oxygen from lung disease",
@@ -1640,13 +1600,6 @@ const ITEMS = {
       "why": "This causes angina without coronary obstruction, but would not appear and resolve with an allergic reaction."
      },
      {
-      "t": "Coronary spasm during hypersensitivity",
-      "role": "key",
-      "rows": [
-       34
-      ]
-     },
-     {
       "t": "Vasoconstriction caused by a beta-blocker",
       "role": "elsewhere",
       "rows": [
@@ -1654,6 +1607,13 @@ const ITEMS = {
        34
       ],
       "why": "Beta-blockers are relatively contraindicated in vasospastic angina, but he is not described as taking one."
+     },
+     {
+      "t": "Coronary spasm during hypersensitivity",
+      "role": "key",
+      "rows": [
+       34
+      ]
      },
      {
       "t": "Fatty narrowing of the coronary arteries",
@@ -2429,78 +2389,6 @@ const ITEMS = {
     "idea": "Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy. It varies through the cardiac cycle and prevails in mid-to-late systole, with a late velocity peak."
    },
    {
-    "id": "as-mild-follow-up",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When treatment changes",
-    "stem": "A patient has mild heart valve disease and reports no symptoms.",
-    "task": "What is the usual management approach?",
-    "options": [
-     {
-      "t": "Regular check-ups to look for progression",
-      "role": "key",
-      "rows": [
-       54
-      ]
-     },
-     {
-      "t": "Balloon dilation as a bridge to replacement",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       66
-      ],
-      "why": "In adults with aortic stenosis, balloon valvuloplasty is a temporary bridge for high-risk patients needing urgent intervention. Mild valve disease without symptoms usually calls for regular check-ups."
-     },
-     {
-      "t": "Open surgery to replace the affected valve",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       55
-      ],
-      "why": "Surgical aortic valve replacement is the most common treatment for severe calcific aortic stenosis. Mild heart valve disease without symptoms usually calls for regular check-ups."
-     }
-    ],
-    "idea": "People with mild heart valve disease and no symptoms may not need treatment. They usually have regular check-ups to see if the condition worsens."
-   },
-   {
-    "id": "as-replacement-procedure",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How the procedures differ",
-    "stem": "A patient with calcific aortic stenosis has a stented valve delivered by catheter and expanded within the native valve.",
-    "task": "Which procedure does this describe?",
-    "options": [
-     {
-      "t": "Balloon aortic valvuloplasty",
-      "role": "elsewhere",
-      "rows": [
-       57,
-       65
-      ],
-      "why": "Balloon valvuloplasty inflates a balloon to dilate the native valve opening. The expanded stented valve in this case replaces the native valve."
-     },
-     {
-      "t": "Transcatheter aortic valve replacement",
-      "role": "key",
-      "rows": [
-       57
-      ]
-     },
-     {
-      "t": "Surgical aortic valve replacement",
-      "role": "elsewhere",
-      "rows": [
-       55,
-       57
-      ],
-      "why": "Surgical replacement uses open-heart surgery. The calcified leaflets are removed before the valve is replaced."
-     }
-    ],
-    "idea": "Transcatheter aortic valve replacement delivers a stented valve through a catheter and expands it to replace the calcified native valve and its leaflets."
-   },
-   {
     "id": "as-bleeding-mechanism",
     "kind": "why",
     "answer_first": true,
@@ -2590,6 +2478,13 @@ const ITEMS = {
       "why": "People with severe aortic stenosis often limit activity to avoid symptoms, so they can be wrongly classed as having none."
      },
      {
+      "t": "Exercise stress echocardiography",
+      "role": "key",
+      "rows": [
+       45
+      ]
+     },
+     {
       "t": "Chest X-ray",
       "role": "elsewhere",
       "rows": [
@@ -2613,13 +2508,6 @@ const ITEMS = {
        48
       ],
       "why": "Catheterisation is used in rare cases where Doppler echocardiography measurements disagree."
-     },
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       45
-      ]
      }
     ],
     "idea": "Severe aortic stenosis can be wrongly classed as asymptomatic when patients limit their activity, so exercise stress echocardiography is recommended to unmask symptoms."
@@ -2735,14 +2623,6 @@ const ITEMS = {
     "task": "What is the most appropriate definitive treatment?",
     "options": [
      {
-      "t": "Surgical aortic valve replacement",
-      "role": "key",
-      "rows": [
-       78,
-       11
-      ]
-     },
-     {
       "t": "Transcatheter aortic valve replacement",
       "role": "elsewhere",
       "rows": [
@@ -2767,6 +2647,14 @@ const ITEMS = {
        61
       ],
       "why": "No medicine slows aortic stenosis, and symptomatic severe disease is an indication for valve replacement."
+     },
+     {
+      "t": "Surgical aortic valve replacement",
+      "role": "key",
+      "rows": [
+       78,
+       11
+      ]
      },
      {
       "t": "Balloon aortic valvuloplasty",
@@ -2958,16 +2846,6 @@ const ITEMS = {
     "back": "Turbulent flow.",
     "rows": [
      73
-    ],
-    "story_step": "Complications and access"
-   },
-   {
-    "id": "as-dental-endocarditis",
-    "kind": "recall",
-    "front": "Which dental care measures are likely to help prevent infective endocarditis?",
-    "back": "Good dental hygiene and regular dental cleaning.",
-    "rows": [
-     77
     ],
     "story_step": "Complications and access"
    },
@@ -3298,13 +3176,6 @@ const ITEMS = {
       "why": "Exhaustion shows as progressive fatigue and worsening respiratory acidosis; her work of breathing is easing and PaCO2 is normal."
      },
      {
-      "t": "Metabolic effect of the beta-2 agonist",
-      "role": "key",
-      "rows": [
-       37
-      ]
-     },
-     {
       "t": "Muscarinic blockade by ipratropium",
       "role": "elsewhere",
       "rows": [
@@ -3312,6 +3183,13 @@ const ITEMS = {
        37
       ],
       "why": "Ipratropium is given with salbutamol in exacerbations; the lactic acidosis is an effect of high-dose beta-2 agonists."
+     },
+     {
+      "t": "Metabolic effect of the beta-2 agonist",
+      "role": "key",
+      "rows": [
+       37
+      ]
      },
      {
       "t": "Tissue hypoperfusion from shock",
@@ -3387,16 +3265,6 @@ const ITEMS = {
     "story_step": "How symptoms vary"
    },
    {
-    "id": "asthma-first-assessment",
-    "kind": "recall",
-    "front": "What will a GP or nurse do when first assessing an adult or child with asthma symptoms?",
-    "back": "They will ask questions and listen to the chest.",
-    "rows": [
-     12
-    ],
-    "story_step": "How asthma is assessed"
-   },
-   {
     "id": "asthma-peak-flow",
     "kind": "recall",
     "front": "What device may someone use at home for a few weeks to check how well their lungs work when asthma is suspected?",
@@ -3463,16 +3331,6 @@ const ITEMS = {
     "back": "Montelukast.",
     "rows": [
      18
-    ],
-    "story_step": "How daily care is planned"
-   },
-   {
-    "id": "asthma-pregnancy",
-    "kind": "recall",
-    "front": "Who should a person with asthma tell if they are pregnant?",
-    "back": "Their doctor or midwife.",
-    "rows": [
-     24
     ],
     "story_step": "How daily care is planned"
    }
@@ -3748,16 +3606,6 @@ const ITEMS = {
     "back": "Resets the heart rhythm.",
     "rows": [
      9
-    ],
-    "story_step": "Treatment"
-   },
-   {
-    "id": "af-exercise",
-    "kind": "recall",
-    "front": "Apart from avoiding intense exercise, when should people with atrial fibrillation try not to exercise?",
-    "back": "While they are having symptoms.",
-    "rows": [
-     11
     ],
     "story_step": "Treatment"
    },
@@ -4409,6 +4257,15 @@ const ITEMS = {
     "task": "What is the most appropriate next step in general practice?",
     "options": [
      {
+      "t": "Refer him to a mental health specialist",
+      "role": "key",
+      "rows": [
+       11,
+       12,
+       6
+      ]
+     },
+     {
       "t": "Start sertraline and review in a few weeks",
       "role": "do not",
       "rows": [
@@ -4443,15 +4300,6 @@ const ITEMS = {
        11
       ],
       "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
-     },
-     {
-      "t": "Refer him to a mental health specialist",
-      "role": "key",
-      "rows": [
-       11,
-       12,
-       6
-      ]
      }
     ],
     "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
@@ -5291,16 +5139,6 @@ const ITEMS = {
      16
     ],
     "story_step": "If it is not treated"
-   },
-   {
-    "id": "chl-toys",
-    "kind": "recall",
-    "front": "To avoid spreading chlamydia, what should cover a sex toy before someone else uses it?",
-    "back": "A new condom, after washing it.",
-    "rows": [
-     18
-    ],
-    "story_step": "If it is not treated"
    }
   ]
  },
@@ -5618,6 +5456,14 @@ const ITEMS = {
     "task": "What is the main reason for her low calcium?",
     "options": [
      {
+      "t": "Too little active vitamin D",
+      "role": "key",
+      "rows": [
+       36,
+       37
+      ]
+     },
+     {
       "t": "Loss of calcium in the urine",
       "role": "elsewhere",
       "rows": [
@@ -5632,14 +5478,6 @@ const ITEMS = {
        36
       ],
       "why": "This is a response to low calcium. The hormone acts to raise calcium."
-     },
-     {
-      "t": "Too little active vitamin D",
-      "role": "key",
-      "rows": [
-       36,
-       37
-      ]
      },
      {
       "t": "Failure of the parathyroid glands",
@@ -5792,16 +5630,6 @@ const ITEMS = {
      21
     ],
     "story_step": "What else kidney disease affects"
-   },
-   {
-    "id": "ckd-treatment-severity",
-    "kind": "recall",
-    "front": "What feature of chronic kidney disease determines which treatment may be needed?",
-    "back": "The severity of the condition.",
-    "rows": [
-     17
-    ],
-    "story_step": "How care changes with severity"
    },
    {
     "id": "ckd-advanced-treatment",
@@ -7190,20 +7018,20 @@ const ITEMS = {
     "task": "What is the most likely diagnosis?",
     "options": [
      {
-      "t": "Diverticular bleeding",
-      "role": "key",
-      "rows": [
-       19,
-       18
-      ]
-     },
-     {
       "t": "Perforated diverticulum",
       "role": "elsewhere",
       "rows": [
        11
       ],
       "why": "Perforation is a complication of diverticulitis that can cause peritonitis; his abdomen is soft and not tender."
+     },
+     {
+      "t": "Diverticular bleeding",
+      "role": "key",
+      "rows": [
+       19,
+       18
+      ]
      },
      {
       "t": "Diverticulosis without symptoms",
@@ -7468,13 +7296,6 @@ const ITEMS = {
       "why": "Minimal disease can still cause severe symptoms, and treatment can help to manage them."
      },
      {
-      "t": "Pain in endometriosis does not reliably match its extent",
-      "role": "key",
-      "rows": [
-       24
-      ]
-     },
-     {
       "t": "Pain in endometriosis becomes severe only if ovaries are affected",
       "role": "elsewhere",
       "rows": [
@@ -7482,6 +7303,13 @@ const ITEMS = {
        3
       ],
       "why": "Symptoms do not reliably follow the stage or extent of disease."
+     },
+     {
+      "t": "Pain in endometriosis does not reliably match its extent",
+      "role": "key",
+      "rows": [
+       24
+      ]
      },
      {
       "t": "Pain this severe means that deep disease has been missed",
@@ -8953,13 +8781,6 @@ const ITEMS = {
       "why": "Reduced-ejection-fraction heart failure is predominantly systolic dysfunction from direct cardiac damage."
      },
      {
-      "t": "Heart failure with preserved ejection fraction",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
       "t": "Chronic kidney disease alone",
       "role": "elsewhere",
       "rows": [
@@ -8967,6 +8788,13 @@ const ITEMS = {
        19
       ],
       "why": "Kidney disease can worsen heart failure, but diastolic dysfunction with breathlessness and oedema is heart failure itself."
+     },
+     {
+      "t": "Heart failure with preserved ejection fraction",
+      "role": "key",
+      "rows": [
+       19
+      ]
      },
      {
       "t": "Chronic Chagas cardiomyopathy",
@@ -9006,19 +8834,19 @@ const ITEMS = {
       "why": "A low BNP is a known limitation in preserved-EF heart failure; reduced EF is systolic dysfunction from cardiac damage."
      },
      {
+      "t": "It does not exclude preserved-EF heart failure",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
       "t": "It shows the BNP came from the atria",
       "role": "elsewhere",
       "rows": [
        22
       ],
       "why": "BNP is produced primarily by ventricular cardiomyocytes."
-     },
-     {
-      "t": "It does not exclude preserved-EF heart failure",
-      "role": "key",
-      "rows": [
-       24
-      ]
      },
      {
       "t": "It excludes heart failure as the cause",
@@ -9200,16 +9028,6 @@ const ITEMS = {
      18
     ],
     "story_step": "Living with it"
-   },
-   {
-    "id": "hf-emergency",
-    "kind": "recall",
-    "front": "Someone with heart failure is gasping and cannot speak. Which number should be called?",
-    "back": "999.",
-    "rows": [
-     16
-    ],
-    "story_step": "When to get help"
    },
    {
     "id": "hf-chagas",
@@ -9858,15 +9676,6 @@ const ITEMS = {
       "why": "Nephrotic syndrome can drive excess VLDL production, but his urine is normal and the skin and eye signs suggest a familial cause."
      },
      {
-      "t": "Primary (familial) dyslipidaemia",
-      "role": "key",
-      "rows": [
-       29,
-       30,
-       24
-      ]
-     },
-     {
       "t": "Dyslipidaemia secondary to diabetes",
       "role": "elsewhere",
       "rows": [
@@ -9892,6 +9701,15 @@ const ITEMS = {
        29
       ],
       "why": "Alcohol can drive VLDL production, but he does not drink."
+     },
+     {
+      "t": "Primary (familial) dyslipidaemia",
+      "role": "key",
+      "rows": [
+       29,
+       30,
+       24
+      ]
      }
     ],
     "idea": "Very high cholesterol with xanthomas and corneal arcus, and a strong family history, points to a primary (familial) dyslipidaemia."
@@ -9904,6 +9722,13 @@ const ITEMS = {
     "stem": "A 29-year-old woman with familial hypercholesterolaemia takes atorvastatin 20 mg daily. She tells you she and her partner have started trying for a baby.",
     "task": "What is the most appropriate advice about her statin?",
     "options": [
+     {
+      "t": "She should not take it while trying to conceive",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     },
      {
       "t": "Switch to rosuvastatin for the pregnancy",
       "role": "do not",
@@ -9921,13 +9746,6 @@ const ITEMS = {
        57
       ],
       "why": "Grapefruit can increase statin side effects, but the issue here is that statins should not be taken when trying to conceive."
-     },
-     {
-      "t": "She should not take it while trying to conceive",
-      "role": "key",
-      "rows": [
-       57
-      ]
      },
      {
       "t": "Continue it, as her cardiovascular risk is high",
@@ -9957,6 +9775,14 @@ const ITEMS = {
     "task": "What is the most appropriate next step after checking the cause of her symptoms?",
     "options": [
      {
+      "t": "Use another statin or a lower dose",
+      "role": "key",
+      "rows": [
+       62,
+       59
+      ]
+     },
+     {
       "t": "Stop statins and give no lipid-lowering",
       "role": "do not",
       "rows": [
@@ -9964,14 +9790,6 @@ const ITEMS = {
        84
       ],
       "why": "Stopping statins may affect cholesterol levels; they are usually taken long term to keep heart attack and stroke risk low."
-     },
-     {
-      "t": "Use another statin or a lower dose",
-      "role": "key",
-      "rows": [
-       62,
-       59
-      ]
      },
      {
       "t": "Add ezetimibe and keep the same dose",
@@ -10010,13 +9828,6 @@ const ITEMS = {
     "task": "Which medicine has he most likely started?",
     "options": [
      {
-      "t": "Ezetimibe",
-      "role": "key",
-      "rows": [
-       67
-      ]
-     },
-     {
       "t": "Alirocumab",
       "role": "elsewhere",
       "rows": [
@@ -10047,6 +9858,13 @@ const ITEMS = {
        70
       ],
       "why": "Bempedoic acid inhibits ATP citrate lyase, upstream of HMG-CoA reductase."
+     },
+     {
+      "t": "Ezetimibe",
+      "role": "key",
+      "rows": [
+       67
+      ]
      }
     ],
     "idea": "Ezetimibe blocks the NPC1L1 sterol transporter in the small intestine, lowering cholesterol absorption and increasing clearance from the blood."
@@ -10086,20 +9904,20 @@ const ITEMS = {
       "why": "Familial disease is suggested by family history and xanthomas, which he does not have."
      },
      {
-      "t": "Thyroid disease",
-      "role": "elsewhere",
-      "rows": [
-       19
-      ],
-      "why": "Thyroid disease is a secondary cause, but heavy proteinuria with oedema points to nephrotic syndrome."
-     },
-     {
       "t": "Nephrotic syndrome",
       "role": "key",
       "rows": [
        20,
        19
       ]
+     },
+     {
+      "t": "Thyroid disease",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Thyroid disease is a secondary cause, but heavy proteinuria with oedema points to nephrotic syndrome."
      }
     ],
     "idea": "Secondary dyslipidaemias are more common than primary ones; nephrotic syndrome is one driver of excessive VLDL production by the liver."
@@ -10581,13 +10399,6 @@ const ITEMS = {
       "why": "Malignant hypertension is a severe form with vascular damage, usually in chronic, uncontrolled hypertension."
      },
      {
-      "t": "White coat hypertension",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
       "t": "Masked hypertension",
       "role": "elsewhere",
       "rows": [
@@ -10603,6 +10414,13 @@ const ITEMS = {
        77
       ],
       "why": "Resistant hypertension is blood pressure that stays above target despite treatment; she is not on treatment."
+     },
+     {
+      "t": "White coat hypertension",
+      "role": "key",
+      "rows": [
+       13
+      ]
      }
     ],
     "idea": "White coat hypertension is a high clinic blood pressure with a normal home or ambulatory blood pressure."
@@ -10615,13 +10433,6 @@ const ITEMS = {
     "stem": "A 79-year-old woman with atrial fibrillation is being assessed for hypertension. Readings from the semi-automatic machine in clinic vary widely from one minute to the next.",
     "task": "How should her blood pressure be measured?",
     "options": [
-     {
-      "t": "Manually, with a stethoscope and cuff",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
      {
       "t": "Use the arm with the lower reading",
       "role": "do not",
@@ -10653,6 +10464,13 @@ const ITEMS = {
        7
       ],
       "why": "A cuff placed over clothing may overestimate blood pressure."
+     },
+     {
+      "t": "Manually, with a stethoscope and cuff",
+      "role": "key",
+      "rows": [
+       9
+      ]
      }
     ],
     "idea": "Semi-automatic blood pressure devices are unreliable in abnormal heart rhythms such as atrial fibrillation, so blood pressure should be measured manually."
@@ -11593,16 +11411,6 @@ const ITEMS = {
     "story_step": "What can go wrong"
    },
    {
-    "id": "endocarditis-stroke-urgency",
-    "kind": "trap",
-    "front": "What should someone do immediately if a person with endocarditis develops possible stroke symptoms?",
-    "back": "Call 999 immediately.",
-    "rows": [
-     23
-    ],
-    "story_step": "What can go wrong"
-   },
-   {
     "id": "endocarditis-recovery-monitoring",
     "kind": "why",
     "front": "Why are regular check-ups and blood tests needed during and after recovery from endocarditis?",
@@ -11621,16 +11429,6 @@ const ITEMS = {
      21
     ],
     "story_step": "What can go wrong"
-   },
-   {
-    "id": "endocarditis-recurrence-action",
-    "kind": "trap",
-    "front": "What should someone who has had endocarditis do if they develop symptoms suggesting it has returned?",
-    "back": "Seek help quickly.",
-    "rows": [
-     25
-    ],
-    "story_step": "How recovery and prevention fit together"
    },
    {
     "id": "endocarditis-low-income-organism",
@@ -12097,16 +11895,6 @@ const ITEMS = {
      3
     ],
     "story_step": "Hard lumps from urine chemicals"
-   },
-   {
-    "id": "ks-help",
-    "kind": "recall",
-    "front": "What should a person with symptoms of kidney stones do?",
-    "back": "Seek urgent medical help.",
-    "rows": [
-     6
-    ],
-    "story_step": "The pain"
    }
   ]
  },
@@ -12472,20 +12260,20 @@ const ITEMS = {
       "why": "Ventricular functional regurgitation comes from left ventricular remodelling and dysfunction, and her ventricle is normal."
      },
      {
-      "t": "Acute chordal rupture",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "Sudden chordal rupture makes mitral regurgitation worsen acutely; her history is long and slow."
-     },
-     {
       "t": "Atrial functional regurgitation",
       "role": "key",
       "rows": [
        9,
        10
       ]
+     },
+     {
+      "t": "Acute chordal rupture",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "Sudden chordal rupture makes mitral regurgitation worsen acutely; her history is long and slow."
      }
     ],
     "idea": "Atrial functional mitral regurgitation comes from annular enlargement with marked left atrial dilatation while left ventricular size and function are preserved; loss of the atrial kick in AF has been proposed as a cause."
@@ -12623,16 +12411,6 @@ const ITEMS = {
     "story_step": "How imaging guides assessment"
    },
    {
-    "id": "mr-exercise-advice",
-    "kind": "recall",
-    "front": "What advice about strenuous exercise might a care team give someone with heart valve disease?",
-    "back": "They may advise avoiding strenuous exercise.",
-    "rows": [
-     18
-    ],
-    "story_step": "How care is planned"
-   },
-   {
     "id": "mr-diuretics",
     "kind": "why",
     "front": "Why might a person with symptomatic or severe heart valve disease need diuretics?",
@@ -12651,16 +12429,6 @@ const ITEMS = {
      20
     ],
     "story_step": "How care is planned"
-   },
-   {
-    "id": "mr-severe-breathing",
-    "kind": "recall",
-    "front": "What should someone do immediately if they are struggling to breathe, choking, gasping and unable to speak?",
-    "back": "Call 999 or go to A&E. Do not drive yourself.",
-    "rows": [
-     21
-    ],
-    "story_step": "When to seek urgent or specialist help"
    },
    {
     "id": "mr-primary-care-referral",
@@ -13413,16 +13181,6 @@ const ITEMS = {
     "story_step": "What becomes inflamed"
    },
    {
-    "id": "pericarditis-autoimmune-timing",
-    "kind": "trap",
-    "front": "When can pericardial symptoms appear in relation to other systemic manifestations of autoimmune disease?",
-    "back": "They sometimes appear before the other systemic manifestations are present.",
-    "rows": [
-     3
-    ],
-    "story_step": "What becomes inflamed"
-   },
-   {
     "id": "pericarditis-pain-quality",
     "kind": "recall",
     "front": "How does the chest pain of pericarditis usually feel?",
@@ -13480,7 +13238,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What can recur or complicate the illness"
+    "story_step": "What becomes inflamed"
    },
    {
     "id": "pericarditis-myocarditis-coexistence",
@@ -13490,7 +13248,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "What can recur or complicate the illness"
+    "story_step": "How tests help"
    },
    {
     "id": "pericarditis-acute-mri",
@@ -13510,7 +13268,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "What can recur or complicate the illness"
+    "story_step": "What becomes inflamed"
    },
    {
     "id": "pericarditis-constriction-pressures",
@@ -13886,16 +13644,6 @@ const ITEMS = {
   ],
   "cards": [
    {
-    "id": "pad-affected-blood-supply",
-    "kind": "recall",
-    "front": "Which part of the body has its blood supply affected by peripheral arterial disease?",
-    "back": "The legs.",
-    "rows": [
-     2
-    ],
-    "story_step": "Why blood flow falls"
-   },
-   {
     "id": "pad-fatty-deposits",
     "kind": "why",
     "front": "How does atherosclerosis restrict blood flow to the legs in peripheral arterial disease?",
@@ -13974,16 +13722,6 @@ const ITEMS = {
      10
     ],
     "story_step": "How leg symptoms differ"
-   },
-   {
-    "id": "pad-leg-examination",
-    "kind": "recall",
-    "front": "What part of the body will a GP examine if they suspect peripheral arterial disease?",
-    "back": "The legs.",
-    "rows": [
-     8
-    ],
-    "story_step": "How PAD is assessed"
    },
    {
     "id": "pad-exercise-support",
@@ -14854,20 +14592,20 @@ const ITEMS = {
     "task": "What is the most appropriate initial treatment?",
     "options": [
      {
-      "t": "Routine systemic thrombolysis",
-      "role": "do not",
-      "rows": [
-       50
-      ],
-      "why": "Routine systemic thrombolysis in intermediate-risk PE is not recommended."
-     },
-     {
       "t": "Systemic anticoagulation with LMWH or a DOAC",
       "role": "key",
       "rows": [
        43,
        47
       ]
+     },
+     {
+      "t": "Routine systemic thrombolysis",
+      "role": "do not",
+      "rows": [
+       50
+      ],
+      "why": "Routine systemic thrombolysis in intermediate-risk PE is not recommended."
      },
      {
       "t": "Outpatient DOAC with clinic follow-up",
@@ -14923,19 +14661,19 @@ const ITEMS = {
       "why": "PE can be life-threatening if not treated quickly; outpatient care is for low-risk PE that is being treated."
      },
      {
+      "t": "An inferior vena cava filter",
+      "role": "key",
+      "rows": [
+       52
+      ]
+     },
+     {
       "t": "A direct oral anticoagulant",
       "role": "elsewhere",
       "rows": [
        52
       ],
       "why": "Anticoagulation is contraindicated here; an IVC filter can be considered instead."
-     },
-     {
-      "t": "An inferior vena cava filter",
-      "role": "key",
-      "rows": [
-       52
-      ]
      },
      {
       "t": "Systemic thrombolysis",
@@ -14982,6 +14720,14 @@ const ITEMS = {
       "why": "IVC filters are for recurrent PE despite anticoagulation, limited reserve or contraindications to anticoagulation."
      },
      {
+      "t": "Anticoagulation as an outpatient",
+      "role": "key",
+      "rows": [
+       55,
+       44
+      ]
+     },
+     {
       "t": "Admission for close monitoring",
       "role": "elsewhere",
       "rows": [
@@ -14989,14 +14735,6 @@ const ITEMS = {
        55
       ],
       "why": "Hospital monitoring is for patients at increased risk of complications; low-risk PE without RV dysfunction can be treated as an outpatient."
-     },
-     {
-      "t": "Anticoagulation as an outpatient",
-      "role": "key",
-      "rows": [
-       55,
-       44
-      ]
      }
     ],
     "idea": "Low-risk PE (by PESI, sPESI or Hestia) without right ventricular dysfunction can be treated with anticoagulation as an outpatient."
@@ -15078,14 +14816,6 @@ const ITEMS = {
       "why": "Anticoagulant may be given before any test results, and PE can be life-threatening if not treated quickly."
      },
      {
-      "t": "Anticoagulant injection before the scan",
-      "role": "key",
-      "rows": [
-       44,
-       11
-      ]
-     },
-     {
       "t": "Discharge with outpatient follow-up",
       "role": "do not",
       "rows": [
@@ -15101,6 +14831,14 @@ const ITEMS = {
        50
       ],
       "why": "Thrombolysis is reperfusion for high-risk PE; she is haemodynamically stable."
+     },
+     {
+      "t": "Anticoagulant injection before the scan",
+      "role": "key",
+      "rows": [
+       44,
+       11
+      ]
      }
     ],
     "idea": "In suspected PE, an anticoagulant injection may be given before any test results, because anticoagulants stop clots growing and prevent new ones."
@@ -15154,16 +14892,6 @@ const ITEMS = {
     "back": "The calf.",
     "rows": [
      7
-    ],
-    "story_step": "When to suspect pulmonary embolism"
-   },
-   {
-    "id": "pe-urgent-help",
-    "kind": "recall",
-    "front": "What urgent action should someone take for sudden difficulty breathing that could be a pulmonary embolism?",
-    "back": "Call 999 or go to A&E.",
-    "rows": [
-     8
     ],
     "story_step": "When to suspect pulmonary embolism"
    },
@@ -15288,32 +15016,12 @@ const ITEMS = {
     "story_step": "How risk changes treatment"
    },
    {
-    "id": "pe-early-recovery",
-    "kind": "recall",
-    "front": "What recovery should someone make if a pulmonary embolism is spotted and treated early?",
-    "back": "A full recovery.",
-    "rows": [
-     46
-    ],
-    "story_step": "Recovery and prevention"
-   },
-   {
     "id": "pe-cteph-right-ventricle-oxygen",
     "kind": "why",
     "front": "How do right ventricular dilatation and wall thickening affect oxygen demand in chronic thromboembolic pulmonary hypertension?",
     "back": "They increase oxygen demand beyond what coronary blood flow can meet.",
     "rows": [
      57
-    ],
-    "story_step": "Recovery and prevention"
-   },
-   {
-    "id": "pe-travel-movement",
-    "kind": "recall",
-    "front": "How should a traveller change their sitting habits to reduce the risk of deep vein thrombosis?",
-    "back": "Avoid sitting for long periods without moving.",
-    "rows": [
-     62
     ],
     "story_step": "Recovery and prevention"
    }
@@ -15717,16 +15425,6 @@ const ITEMS = {
      7
     ],
     "story_step": "Surgery"
-   },
-   {
-    "id": "rd-recur",
-    "kind": "trap",
-    "front": "After retinal detachment surgery, what should someone do if their symptoms come back?",
-    "back": "Get medical help as soon as possible, because retinal detachment can recur.",
-    "rows": [
-     13
-    ],
-    "story_step": "Surgery"
    }
   ]
  },
@@ -16022,16 +15720,6 @@ const ITEMS = {
     "back": "Granulomas.",
     "rows": [
      2
-    ],
-    "story_step": "What sarcoidosis is"
-   },
-   {
-    "id": "sarcoid-cause",
-    "kind": "recall",
-    "front": "What is known about the exact cause of sarcoidosis?",
-    "back": "Its exact cause is unknown.",
-    "rows": [
-     3
     ],
     "story_step": "What sarcoidosis is"
    },
@@ -16839,16 +16527,6 @@ const ITEMS = {
      20
     ],
     "story_step": "What else is easy to forget?"
-   },
-   {
-    "id": "sep-post",
-    "kind": "recall",
-    "front": "What does treatment for post-sepsis syndrome address?",
-    "back": "The symptoms, with physiotherapy, counselling and extra support.",
-    "rows": [
-     15
-    ],
-    "story_step": "What happens after sepsis?"
    }
   ]
  },
@@ -18063,14 +17741,6 @@ const ITEMS = {
     "task": "Which additional treatment is most appropriate for her severe lupus?",
     "options": [
      {
-      "t": "An immunosuppressant or biological",
-      "role": "key",
-      "rows": [
-       11,
-       17
-      ]
-     },
-     {
       "t": "Sun avoidance as the only change",
       "role": "elsewhere",
       "rows": [
@@ -18102,6 +17772,14 @@ const ITEMS = {
        16
       ],
       "why": "Hydroxychloroquine is used for fatigue and skin and joint problems, not to control severe organ inflammation."
+     },
+     {
+      "t": "An immunosuppressant or biological",
+      "role": "key",
+      "rows": [
+       11,
+       17
+      ]
      }
     ],
     "idea": "Immunosuppressant or biological medicines are sometimes used to treat severe lupus; they help to calm or control the body's immune system."
@@ -18125,16 +17803,6 @@ const ITEMS = {
     "back": "Lupus is not contagious.",
     "rows": [
      4
-    ],
-    "story_step": "What lupus is"
-   },
-   {
-    "id": "lupus-possible-causes",
-    "kind": "recall",
-    "front": "How well are the causes of lupus understood?",
-    "back": "They are not fully understood.",
-    "rows": [
-     5
     ],
     "story_step": "What lupus is"
    },
@@ -18367,7 +18035,7 @@ const ITEMS = {
    {
     "id": "uti-sba-emergency",
     "kind": "safety",
-    "story_step": "When it becomes serious",
+    "story_step": "Has it reached the kidneys?",
     "stem": "A 70-year-old woman has had burning on passing urine and needing to go more often for two days. Her daughter phones because her mother has become drowsy and is struggling to get her words out this afternoon.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -18421,7 +18089,7 @@ const ITEMS = {
    {
     "id": "uti-sba-warfarin",
     "kind": "safety",
-    "story_step": "Testing and self-care",
+    "story_step": "Why does it keep coming back?",
     "stem": "A 58-year-old woman has recurrent cystitis. She takes warfarin for atrial fibrillation. She asks what she could take every day to make infections less likely.",
     "task": "What is the most appropriate option for her?",
     "options": [
@@ -18477,7 +18145,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Bacteria travel up the urethra"
+    "story_step": "How do bacteria get in?"
    },
    {
     "id": "uti-women",
@@ -18487,7 +18155,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Who is more at risk, and which bacteria"
+    "story_step": "How do bacteria get in?"
    },
    {
     "id": "uti-ecoli",
@@ -18497,7 +18165,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "Who is more at risk, and which bacteria"
+    "story_step": "How do bacteria get in?"
    },
    {
     "id": "uti-biofilm",
@@ -18507,7 +18175,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "Who is more at risk, and which bacteria"
+    "story_step": "Why does it keep coming back?"
    },
    {
     "id": "uti-warfarin",
@@ -18517,7 +18185,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Testing and self-care"
+    "story_step": "Why does it keep coming back?"
    },
    {
     "id": "uti-kidney",
@@ -18527,7 +18195,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "When it becomes serious"
+    "story_step": "Has it reached the kidneys?"
    }
   ]
  },
@@ -18635,26 +18303,6 @@ const ITEMS = {
     "story_step": "Mostly the inner ear"
    },
    {
-    "id": "vert-neuritis",
-    "kind": "recall",
-    "front": "In vestibular neuritis, a cause of vertigo, what is inflamed?",
-    "back": "The vestibular nerve.",
-    "rows": [
-     11
-    ],
-    "story_step": "Mostly the inner ear"
-   },
-   {
-    "id": "vert-bending",
-    "kind": "recall",
-    "front": "To ease vertigo, what should someone do instead of bending over to pick things up?",
-    "back": "Squat.",
-    "rows": [
-     5
-    ],
-    "story_step": "Assessment and treatment"
-   },
-   {
     "id": "vert-dvla",
     "kind": "recall",
     "front": "Which body must drivers with vertigo tell?",
@@ -18663,16 +18311,6 @@ const ITEMS = {
      10
     ],
     "story_step": "Assessment and treatment"
-   },
-   {
-    "id": "vert-gp",
-    "kind": "recall",
-    "front": "Vertigo often gets better on its own: when should a GP be seen?",
-    "back": "If it keeps coming back or affects daily life.",
-    "rows": [
-     4
-    ],
-    "story_step": "More than dizzy"
    }
   ]
  }

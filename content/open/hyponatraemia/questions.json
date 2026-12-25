@@ -7,7 +7,7 @@
    "id": "hypon-sba-seizure",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "Treat the cause",
    "stem": "A 48-year-old woman drank large volumes of water with bowel preparation yesterday. She has vomited since this morning and has just had a generalised seizure. She remains drowsy. Glucose is 5.8 mmol/L, serum sodium 113 mmol/L and serum osmolality 238 mOsm/kg.",
    "task": "What is the most appropriate immediate treatment of her low sodium?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "hypon-sba-thiazide",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "Treat the cause",
    "stem": "An 81-year-old woman feels a little unsteady. She started bendroflumethiazide three weeks ago. She is alert and orientated, with moist mucous membranes, no oedema and no postural drop. Serum sodium is 125 mmol/L; it was 138 mmol/L last month.",
    "task": "What is the most appropriate first action?",
    "options": [
@@ -117,7 +117,7 @@
    "id": "hypon-sba-saline-falls",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Treatment",
+   "story_step": "Treat the cause",
    "stem": "A 67-year-old man with small cell lung cancer has a serum sodium of 123 mmol/L. After a litre of isotonic saline it is 119 mmol/L. He looks well hydrated and drinks under a litre a day. Serum osmolality is 250 mOsm/kg, urine osmolality 560 mOsm/kg and urine sodium 70 mmol/L. Glucose and a CT head are normal.",
    "task": "What best explains the change in his sodium after the infusion?",
    "options": [
@@ -173,7 +173,7 @@
    "id": "hypon-sba-overcorrection",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Correcting it safely",
+   "story_step": "The danger: going too fast",
    "stem": "A 55-year-old man with alcohol use disorder and malnutrition had a serum sodium of 109 mmol/L after a week of diarrhoea. He was given isotonic saline. Ten hours later he is alert, but is passing large volumes of dilute urine. His sodium has reached the limit set for the first day.",
    "task": "What is the most appropriate change to his treatment?",
    "options": [
@@ -332,6 +332,97 @@
     }
    ],
    "idea": "In disease inside the skull, cerebral salt wasting has a similar laboratory picture to SIADH but causes hypovolaemia."
+  },
+  {
+   "id": "hypn-data-pseudo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 44-year-old man is admitted with abdominal pain. He is alert, with a normal pulse, blood pressure and neurological examination. He takes no medicines. The laboratory phones to say that his blood sample looks milky.",
+   "task": "What best explains his sodium result?",
+   "options": [
+    {
+     "t": "A false low reading caused by fat in his blood",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Water drawn out of cells by a high glucose",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This happens in hyperglycaemia. His glucose is normal."
+    },
+    {
+     "t": "Vasopressin release that does not switch off",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "This holds on to water despite a low plasma osmolality. His measured osmolality is normal."
+    },
+    {
+     "t": "Drinking more water than the kidneys can clear",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "This gives true hypotonic hyponatraemia. His measured osmolality is normal."
+    },
+    {
+     "t": "Too little cortisol from adrenal failure",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      21
+     ],
+     "why": "This is a less frequent cause of true hyponatraemia. His measured osmolality is normal."
+    }
+   ],
+   "idea": "Pseudohyponatraemia is a false low result: with some analysers, severe hypertriglyceridaemia lowers the measured sodium while plasma osmolality stays normal.",
+   "data": [
+    {
+     "test": "Sodium",
+     "value": "121",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": "low"
+    },
+    {
+     "test": "Potassium",
+     "value": "4.2",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": ""
+    },
+    {
+     "test": "Glucose",
+     "value": "5.1",
+     "unit": "mmol/L",
+     "normal": "4.0–7.0",
+     "flag": ""
+    },
+    {
+     "test": "Triglycerides",
+     "value": "52 mmol/L",
+     "unit": "",
+     "normal": "",
+     "flag": "very high"
+    },
+    {
+     "test": "Serum osmolality (measured)",
+     "value": "288",
+     "unit": "mOsm/kg",
+     "normal": "280–295",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 44-year-old man is admitted with abdominal pain. He is alert, with a normal pulse, blood pressure and neurological examination. He takes no medicines. The laboratory phones to say that his blood sample looks milky. RESULTS: Sodium 121 mmol/L (normal 133–146); Potassium 4.2 mmol/L (normal 3.5–5.3); Glucose 5.1 mmol/L (normal 4.0–7.0); Triglycerides 52 mmol/L (very high); Serum osmolality (measured) 288 mOsm/kg (normal 280–295)."
   }
  ]
 }

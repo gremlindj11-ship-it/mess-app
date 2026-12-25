@@ -234,10 +234,9 @@
      "t": "Embolisation by interventional radiology",
      "role": "elsewhere",
      "rows": [
-      27,
       26
      ],
-     "why": "This is suggested when repeated endoscopic treatment fails or is not feasible; he has had one attempt."
+     "why": "Endoscopy is the first-line treatment for recurrent bleeding, and he has had only one attempt."
     },
     {
      "t": "Open surgery to oversew the ulcer",
@@ -261,10 +260,9 @@
      "t": "Computed tomography of the abdomen",
      "role": "elsewhere",
      "rows": [
-      18,
       26
      ],
-     "why": "CT is recommended for a suspected perforation; he has signs of rebleeding."
+     "why": "He has clear signs of rebleeding. Endoscopy can treat it; this scan would not."
     }
    ],
    "idea": "Endoscopy is the first-line treatment for recurrent bleeding from a peptic ulcer."
@@ -396,10 +394,9 @@
      "t": "Lifelong proton pump inhibitor",
      "role": "elsewhere",
      "rows": [
-      31,
       30
      ],
-     "why": "Long-term use is not recommended after a bleeding ulcer unless NSAID use is ongoing."
+     "why": "He takes no NSAIDs and has finished his course. What is missing is proof that the infection has gone."
     },
     {
      "t": "A second course of eradication therapy",
@@ -421,12 +418,171 @@
      "t": "Computed tomography of the abdomen",
      "role": "elsewhere",
      "rows": [
-      18
+      30
      ],
-     "why": "CT is recommended for a suspected perforation; he feels well."
+     "why": "He feels well. The open question is whether the infection has gone, which a scan cannot show."
     }
    ],
    "idea": "After Helicobacter pylori eradication for a bleeding ulcer, the effect of treatment should be assessed."
+  },
+  {
+   "id": "pu-sba-nothealing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the cause, treat the cause",
+   "stem": "A 63-year-old woman had a gastric ulcer found at gastroscopy ten weeks ago. The report describes only its size and position. She was negative for Helicobacter pylori, has never taken NSAIDs, and has taken a proton pump inhibitor every day. Repeat gastroscopy today shows an ulcer of the same size. She has no bleeding, and her haemoglobin is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Take biopsies from the ulcer today",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Continue the proton pump inhibitor for longer",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      34
+     ],
+     "why": "Acid-reducing medicine treats ulcers, but this one has not healed and cancer has not been ruled out."
+    },
+    {
+     "t": "Give Helicobacter pylori eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      34
+     ],
+     "why": "Eradication is for people with a positive test, and hers was negative."
+    },
+    {
+     "t": "Treat the ulcer base with clips",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      34
+     ],
+     "why": "Endoscopic treatment is used when an ulcer bleeds. Hers is not bleeding."
+    },
+    {
+     "t": "Refer for surgical removal of the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      34
+     ],
+     "why": "Resection or biopsy is advised when a bleeding gastric ulcer is treated surgically. She needs a tissue diagnosis first."
+    }
+   ],
+   "idea": "Biopsy of all gastric ulcers is strongly recommended to rule out cancer, especially when an ulcer is not healing."
+  },
+  {
+   "id": "pu-sba-stopnsaid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Two main causes",
+   "stem": "A 55-year-old man has taken ibuprofen three times a day for six weeks for a shoulder strain that has nearly settled. He has burning upper abdominal pain at night. Gastroscopy shows a small duodenal ulcer that is not bleeding, and his Helicobacter pylori test is negative. He takes no other medicines.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Stop ibuprofen and start a proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Continue ibuprofen and start a proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "A proton pump inhibitor alongside the NSAID is for people who cannot stop it. His shoulder has nearly settled."
+    },
+    {
+     "t": "Change ibuprofen to naproxen with food",
+     "role": "do not",
+     "rows": [
+      3,
+      33
+     ],
+     "why": "Naproxen is also an NSAID, so the cause of the ulcer would remain."
+    },
+    {
+     "t": "Stop ibuprofen and repeat gastroscopy",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Stopping the NSAID is right, but the ulcer also needs anti-ulcer medicine."
+    },
+    {
+     "t": "Stop ibuprofen and start eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "Eradication is for people with a positive Helicobacter pylori test, and his is negative."
+    }
+   ],
+   "idea": "In a peptic ulcer caused by an NSAID, the treatment is to stop the NSAID and give anti-ulcer medicine."
+  },
+  {
+   "id": "pu-sba-hptest",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Two main causes",
+   "stem": "A 49-year-old man is recovering after endoscopic treatment of a bleeding duodenal ulcer. He had taken naproxen for a sports injury for a month, and this has been stopped. He is on a proton pump inhibitor, his haemoglobin is stable and he is eating. His only tests so far are blood counts and the endoscopy, at which no samples were taken. The team is planning his discharge.",
+   "task": "Which investigation does he still need?",
+   "options": [
+    {
+     "t": "Helicobacter pylori test",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "CT scan of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "He is recovering with no sign of a perforation, and a scan would not look for infection."
+    },
+    {
+     "t": "Serum gastrin level",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      29
+     ],
+     "why": "This looks for a rare cause. Helicobacter pylori infection is a main cause and should be tested for in everyone with a bleeding ulcer."
+    },
+    {
+     "t": "Repeat gastroscopy tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "Endoscopy is first-line if bleeding recurs. His haemoglobin is stable."
+    },
+    {
+     "t": "Mesenteric angiography",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Embolisation is used for bleeding that endoscopy has not controlled. His bleeding has stopped."
+    }
+   ],
+   "idea": "All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori, even when another cause seems likely."
   }
  ]
 }

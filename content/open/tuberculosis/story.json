@@ -1,34 +1,59 @@
 {
-  "trim": true,
   "topic": "Tuberculosis",
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how tuberculosis spreads, latent infection and reactivation, symptoms, tests for active and latent disease, the four main medicines and their side effects, notification and BCG.",
   "not_covered": "The gaps list how long treatment lasts, what else causes a long cough, multidrug-resistant disease and how contacts are followed up.",
-  "idea": "Tuberculosis is an infection that usually affects the lungs; it can stay latent without symptoms and turn into active disease in the future.",
+  "idea": "Tuberculosis is caught by breathing in droplets. The immune system walls the bacteria off in granulomas, where they can lie silent and wake up later, often when immunity falls.",
   "idea_rows": [
-    2,
-    6,
-    18
+    14,
+    16,
+    18,
+    19
   ],
+  "predict": {
+    "q": "Someone from a TB clinic has a positive Mantoux test. Do they have active tuberculosis?",
+    "opts": [
+      "Yes, a positive test means active disease",
+      "No, a positive test always means latent infection",
+      "It can't tell you: they could have latent infection or active disease"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "The tuberculin skin test does not differentiate latent tuberculosis infection from tuberculosis disease.",
+    "rows": [
+      30
+    ]
+  },
+  "explain": {
+    "q": "What can't a Mantoux test tell you, and what is the gold standard for active disease?",
+    "check": [
+      "It can't tell latent infection from active disease",
+      "Culture is the gold standard",
+      "Culture can also show which drugs will work"
+    ],
+    "rows": [
+      30,
+      24
+    ]
+  },
   "steps": [
     {
-      "h": "How it reaches the lungs",
-      "bridge": "Tuberculosis is an infection that usually affects the lungs.",
+      "h": "What happens after you breathe it in?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 14,
-          "short": "Spreads by aerosol droplets containing Mycobacterium tuberculosis, released when people with active disease cough, sneeze or talk."
+          "short": "People with active TB release droplets when they cough, sneeze or talk."
         },
         {
           "row": 15,
-          "short": "Inhaled bacteria reach the lung, where alveolar macrophages take them up as part of the innate immune response."
+          "short": "In the lung, alveolar macrophages take the bacteria up."
         },
         {
           "row": 16,
-          "short": "The granuloma is the cardinal feature of pulmonary tuberculosis: a collection of macrophages and other immune cells that aims to restrict the spread of the bacteria."
+          "short": "Immune cells gather around them in a granuloma, to stop them spreading."
         },
         {
           "row": 17,
@@ -37,41 +62,49 @@
       ]
     },
     {
-      "h": "Latent infection and reactivation",
-      "bridge": "Tuberculosis without symptoms is known as latent tuberculosis.",
+      "h": "Why can it come back years later?",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 18,
-          "short": "Latent tuberculosis cannot be spread to others, but it can turn into active disease in the future."
+          "short": "Latent TB can't be passed on, but it can become active in the future."
+        },
+        {
+          "row": 20,
+          "short": "When immunity fails, the granuloma liquefies, leaving a cavity and releasing contagious bacteria."
+        },
+        {
+          "row": 19,
+          "short": "Triggers include HIV above all, and immunosuppressants, chemotherapy, uncontrolled diabetes, malnutrition and kidney failure."
         },
         {
           "row": 45,
           "short": "Diabetes increases the likelihood of reactivation."
-        },
-        {
-          "row": 46,
-          "short": "Other conditions or treatments that suppress immunity, such as renal failure, chemotherapy or HIV, can also lead to reactivation."
-        },
-        {
-          "row": 20,
-          "short": "In an immunocompromised host, dormant bacilli reactivate and replicate; the granuloma liquefies and cavitates, releasing contagious bacteria and leaving cavitary lesions."
         }
       ]
     },
     {
-      "h": "Symptoms",
-      "bridge": "Symptoms of tuberculosis usually come on gradually.",
+      "h": "How does it show?",
       "section": "Presentation",
       "pts": [
         {
           "row": 43,
-          "short": "Common symptoms: a persistent cough, which may bring up phlegm or blood, fever or night sweats, weight loss without trying, loss of appetite, constant tiredness and feeling generally unwell."
+          "short": "A persistent cough, sometimes with blood, tiredness, fever or night sweats, and weight loss."
+        },
+        {
+          "row": 42,
+          "short": "Symptoms of tuberculosis usually come on gradually."
         },
         {
           "row": 5,
-          "short": "Disease outside the lungs can cause swollen glands, aches, swollen joints or ankles, abdominal or pelvic pain, constipation, dark or cloudy urine, headache, vomiting, confusion or irritability, and a rash."
+          "short": "Outside the lungs it can cause swollen glands, joint swelling, abdominal pain, headache or confusion."
         },
+        {
+          "row": 22,
+          "short": "A stiff neck, severe headache, seizure or sudden confusion could mean TB meningitis, an emergency."
+        }
+      ],
+      "more": [
         {
           "row": 21,
           "short": "Extrapulmonary tuberculosis can affect the pleura, lymph nodes, abdomen, genitourinary tract, skin, joints, bones and meninges, and occurs especially in people with HIV."
@@ -79,41 +112,36 @@
         {
           "row": 23,
           "short": "Coughing up blood, or phlegm with blood in it, needs an urgent GP appointment or help from NHS advice services."
-        },
-        {
-          "row": 22,
-          "short": "Stiff neck with severe headache, pain in bright light, a seizure, sudden confusion, or weakness in part of the body needs emergency help: it could be spread to the brain (meningitis)."
         }
       ]
     },
     {
-      "h": "Confirming active disease",
-      "bridge": "Someone with symptoms may have chest imaging and testing of any sputum they cough up.",
+      "h": "How do you prove active disease?",
       "section": "Investigations",
       "pts": [
         {
           "row": 28,
-          "short": "Chest X-ray findings often seen in pulmonary tuberculosis: cavitation, consolidation, masses, pleural effusion, calcification and nodules."
-        },
-        {
-          "row": 25,
-          "short": "Sputum smear microscopy finds acid-fast bacilli (Ziehl-Neelsen stain), but cannot tell Mycobacterium tuberculosis from other mycobacteria or show drug resistance."
+          "short": "A chest X-ray often shows cavities, consolidation, an effusion or nodules."
         },
         {
           "row": 24,
-          "short": "Culture remains the gold standard, including for extrapulmonary disease, and can also show which antimicrobials will work."
+          "short": "Culture is the gold standard, and can show which drugs the bacteria are susceptible to."
         },
         {
-          "row": 47,
-          "short": "In prolonged fever, suspected active tuberculosis is one of only a few exceptions in which treatment needs to start on suspicion alone."
+          "row": 25,
+          "short": "A sputum smear finds acid-fast bacilli quickly, but can't tell TB from other mycobacteria."
         },
         {
           "row": 27,
-          "short": "The Xpert MTB/RIF assay is an automated PCR test that detects the Mycobacterium tuberculosis complex and rifampicin resistance."
+          "short": "Xpert MTB/RIF is a PCR test that detects TB and rifampicin resistance."
         },
         {
           "row": 44,
           "short": "HIV testing should be offered to anyone diagnosed with tuberculosis."
+        },
+        {
+          "row": 26,
+          "short": "Culture is slow, because the bacteria grow slowly."
         }
       ],
       "more": [
@@ -122,103 +150,113 @@
           "short": "Chest X-ray cannot tell it from lung disease caused by non-tuberculous mycobacteria, because the findings overlap."
         },
         {
-          "row": 26,
-          "short": "Culture is slow, because Mycobacterium tuberculosis is a slow-growing organism."
+          "row": 47,
+          "short": "In prolonged fever, suspected active tuberculosis is one of only a few exceptions in which treatment needs to start on suspicion alone."
         }
       ]
     },
     {
-      "h": "Testing for latent infection",
-      "bridge": "People at risk who have no symptoms, such as close contacts, may have a Mantoux test or blood tests.",
+      "h": "And latent infection?",
       "section": "Investigations",
       "pts": [
         {
           "row": 30,
-          "short": "The tuberculin skin test does not tell latent infection from active disease."
+          "short": "A tuberculin skin test (Mantoux) can't tell latent infection from active disease."
         },
         {
           "row": 31,
-          "short": "BCG vaccination leads to false positive skin tests; false negatives can occur in people on immunosuppressants."
+          "short": "BCG can make it falsely positive. A weakened immune system can make it falsely negative."
         },
         {
           "row": 32,
-          "short": "Interferon gamma release assays are more specific than the skin test, because they use antigens that are absent from BCG."
-        },
-        {
-          "row": 48,
-          "short": "Interferon gamma release assays detect infection; they are not recommended as a diagnostic test for active disease."
+          "short": "Interferon gamma release assays are more specific, because they use antigens that aren't in BCG."
         },
         {
           "row": 49,
-          "short": "Neither the skin test nor interferon gamma release assays should be used to exclude active tuberculosis."
+          "short": "Neither test should be used to exclude active TB."
+        }
+      ],
+      "bridge": "Culture finds active disease. Latent infection is found through the immune response.",
+      "more": [
+        {
+          "row": 48,
+          "short": "Interferon gamma release assays detect infection; they are not recommended as a diagnostic test for active disease."
         }
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "The recommended treatment for drug-sensitive tuberculosis combines four antibiotics.",
+      "h": "How do you treat it?",
       "section": "Management",
       "pts": [
         {
           "row": 33,
-          "short": "The four antibiotics are isoniazid, rifampicin, pyrazinamide and ethambutol."
+          "short": "Four antibiotics: rifampicin, isoniazid, pyrazinamide and ethambutol."
+        },
+        {
+          "row": 54,
+          "short": "All four drugs come first. Isoniazid and rifampicin then carry on alone, to kill the dormant bacteria."
         },
         {
           "row": 13,
-          "short": "The whole course should be completed even when the person feels better, because the disease could come back if treatment stops early."
+          "short": "The whole course should be completed, or it could come back."
+        },
+        {
+          "row": 40,
+          "short": "All suspected and confirmed active TB is notifiable by law, wherever it is in the body."
         },
         {
           "row": 50,
-          "short": "Only pulmonary and laryngeal tuberculosis are generally infectious."
+          "short": "Only TB of the lungs or larynx is generally infectious."
         },
+        {
+          "row": 41,
+          "short": "BCG gives moderate protection in children, especially against severe forms."
+        }
+      ],
+      "more": [
         {
           "row": 51,
           "short": "In secure settings, residents with suspected or confirmed infectious tuberculosis should be isolated in a single room or cell with the door kept shut."
         },
         {
-          "row": 40,
-          "short": "All suspected and confirmed active tuberculosis is notifiable by law, whatever the site of disease."
+          "row": 12,
+          "short": "The BCG vaccine is recommended for some people at higher risk of tuberculosis or serious illness from it, including babies in higher-incidence UK areas, babies and children who live with someone with TB, were born or lived in a higher-incidence country, or have parents or grandparents born in one, people aged 35 or under spending more than three months in such a country, and people at risk at work such as healthcare workers who work with people with TB."
         },
         {
-          "row": 41,
-          "short": "The BCG vaccine can give moderate protection in infants and children, especially from miliary tuberculosis and tuberculous meningitis."
+          "row": 34,
+          "short": "In drug-sensitive tuberculosis, all four drugs are given for two months in the initial phase, and the continuation phase is isoniazid and rifampicin for the last four months, to kill the dormant bacteria."
         }
       ]
     },
     {
-      "h": "Side effects of the medicines",
-      "bridge": "Isoniazid, rifampicin, pyrazinamide and ethambutol each have their own side effects.",
-      "section": "Complications",
+      "h": "What do the drugs do?",
+      "section": "Management",
       "pts": [
         {
-          "row": 35,
-          "short": "Isoniazid: neuropathy and hepatotoxicity. It reduces pyridoxine activity, so keeping up intake of this vitamin is essential as prevention."
+          "row": 36,
+          "short": "Rifampicin turns body fluids red-orange and causes many drug interactions."
         },
         {
           "row": 37,
-          "short": "Rifampicin raises liver enzyme activity, which can make oral and other systemic hormonal contraceptives less reliable, so another method is needed."
+          "short": "It speeds up liver enzymes, so hormonal contraceptives can become less reliable and another method is needed."
+        },
+        {
+          "row": 35,
+          "short": "Isoniazid can cause neuropathy and liver damage. Vitamin B6 helps prevent the neuropathy."
         },
         {
           "row": 38,
-          "short": "Pyrazinamide: mainly hepatotoxicity; also gout attacks, rash, photosensitivity, arthralgia and gastrointestinal upset."
+          "short": "Pyrazinamide: liver damage above all, and gout."
         },
         {
           "row": 39,
-          "short": "Ethambutol: optic neuropathy, which can be irreversible and is preventable with regular eye screening."
-        },
-        {
-          "row": 53,
-          "short": "In hospital, baseline blood tests including liver function are usually done before treatment starts, even with no signs of liver injury."
-        },
-        {
-          "row": 52,
-          "short": "Treatment may cause liver toxicity and other toxicities that blood tests can detect; local NHS tuberculosis services advise which tests to do and when."
+          "short": "Ethambutol can damage the optic nerve, sometimes for good. Regular eye screening can prevent it."
         }
       ],
       "more": [
         {
-          "row": 36,
-          "short": "Rifampicin: many drug interactions and red-orange discolouration."
+          "row": 52,
+          "short": "Treatment may cause liver toxicity and other toxicities that blood tests can detect; local NHS tuberculosis services advise which tests to do and when."
         }
       ],
       "read_more": [
@@ -230,9 +268,20 @@
     }
   ],
   "remember": [
-    "Latent tuberculosis cannot be spread to others, but it can turn into active disease.",
-    "Culture remains the gold standard for diagnosis and can also show which antimicrobials will work.",
-    "All suspected and confirmed active tuberculosis is notifiable by law."
+    "A tuberculin skin test does not tell latent tuberculosis from active disease.",
+    "All suspected and confirmed active tuberculosis is notifiable by law.",
+    "Rifampicin can make oral and other systemic hormonal contraceptives less reliable."
+  ],
+  "remember_rows": [
+    [
+      30
+    ],
+    [
+      40
+    ],
+    [
+      37
+    ]
   ],
   "moves": [
     {
@@ -242,9 +291,6 @@
   ],
   "gaps": [
     {
-      "t": "How long each phase of treatment lasts"
-    },
-    {
       "t": "Other causes of a long-lasting cough"
     },
     {
@@ -253,5 +299,6 @@
     {
       "t": "How close contacts are followed up"
     }
-  ]
+  ],
+  "trim": true
 }

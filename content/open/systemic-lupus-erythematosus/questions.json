@@ -369,6 +369,267 @@
     }
    ],
    "idea": "Immunosuppressant or biological medicines are sometimes used to treat severe lupus; they help to calm or control the body's immune system."
+  },
+  {
+   "id": "sle-sba-antibody-only",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How doctors assess and monitor lupus",
+   "stem": "A 34-year-old woman has a blood test for a research study. It shows a high level of an antibody linked with lupus. She feels well and has no joint pain, rash, tiredness or mouth ulcers. Her examination, blood count, kidney function and urine are normal.",
+   "task": "What is the best interpretation of the antibody result?",
+   "options": [
+    {
+     "t": "It does not diagnose lupus without symptoms",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "It shows that she has mild lupus already",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Mild lupus causes joint and skin problems and tiredness. She has none of these."
+    },
+    {
+     "t": "It shows lupus that is now in remission",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      13
+     ],
+     "why": "Remission follows a flare of symptoms. She has had no symptoms at any time."
+    },
+    {
+     "t": "It shows severe lupus that is still silent",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Severe lupus means inflammation with severe organ damage. Her kidney tests and examination are normal."
+    },
+    {
+     "t": "It shows that she caught lupus from someone",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "Lupus is not contagious. It is an autoimmune condition."
+    }
+   ],
+   "idea": "Lupus may be diagnosed when tests show high levels of a certain antibody and the person also has the typical symptoms of lupus."
+  },
+  {
+   "id": "sle-sba-remission-checks",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors assess and monitor lupus",
+   "stem": "A 39-year-old woman was diagnosed with lupus three years ago. Her last flare settled five months ago, and she has no symptoms now. She asks what checks she still needs while she feels this well.",
+   "task": "What is the most appropriate plan for her?",
+   "options": [
+    {
+     "t": "Regular blood and urine tests",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Tests only when she next flares",
+     "role": "do not",
+     "rows": [
+      15,
+      9
+     ],
+     "why": "Regular checks are advised in confirmed lupus. They look for problems such as anaemia and kidney disease."
+    },
+    {
+     "t": "Urine tests only if she conceives",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "Pregnancy needs its own discussion, but urine tests for kidney problems are part of regular checks."
+    },
+    {
+     "t": "A repeat of the antibody test only",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "The antibody test helps to make the diagnosis. Her checks look for anaemia and kidney problems."
+    },
+    {
+     "t": "Scans of all her organs every year",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Scans are arranged if the doctor thinks that an organ might be affected."
+    }
+   ],
+   "idea": "A person with confirmed lupus is advised to have regular checks, such as blood tests for anaemia and urine tests for kidney problems."
+  },
+  {
+   "id": "sle-sba-hydroxychloroquine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A 26-year-old woman with lupus has constant fatigue, a rash on her cheeks and painful hands. She already avoids the sun and takes ibuprofen, which has not helped enough. Her urine, kidney function, chest X-ray and echocardiogram are normal.",
+   "task": "Which treatment is most appropriate to add?",
+   "options": [
+    {
+     "t": "Hydroxychloroquine tablets",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "A biological medicine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Biological medicines are sometimes used for severe lupus. She has no sign of organ damage."
+    },
+    {
+     "t": "An immunosuppressant medicine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Immunosuppressants are sometimes used for severe lupus. She has no sign of organ damage."
+    },
+    {
+     "t": "A long course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "Lupus is an autoimmune condition, in which the immune system attacks healthy tissue."
+    },
+    {
+     "t": "Steroid cream for her hands",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Steroid creams are used for lupus rashes. They are not given for joint pain or fatigue."
+    }
+   ],
+   "idea": "Hydroxychloroquine is used in lupus for fatigue and for skin and joint problems."
+  },
+  {
+   "id": "sle-sba-workplace",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A 31-year-old woman with lupus keeps getting flares of her facial rash, even in winter. She wears sunscreen, avoids the midday sun and has never smoked. She takes her hydroxychloroquine every day. She works long shifts in a basement archive lit by strip tubes.",
+   "task": "Which change is most likely to help her?",
+   "options": [
+    {
+     "t": "Less time under fluorescent light",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Less contact with her colleagues",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Lupus is not contagious, and keeping apart from others is not part of its treatment."
+    },
+    {
+     "t": "More rest breaks during each shift",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "The tiredness of lupus does not go away however much the person rests, and her problem here is a rash."
+    },
+    {
+     "t": "Stopping her tablets in the winter",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Hydroxychloroquine is a treatment for skin problems in lupus."
+    },
+    {
+     "t": "Short spells of sunlight each day",
+     "role": "do not",
+     "rows": [
+      19,
+      7
+     ],
+     "why": "People with lupus should not sit in direct sunlight. Their rashes usually come on after being in the sun."
+    }
+   ],
+   "idea": "A person with lupus should not sit in direct sunlight or spend a lot of time in rooms with fluorescent lights."
+  },
+  {
+   "id": "sle-sba-planning",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A 29-year-old woman has lupus that has been quiet for a year on two regular medicines. She has just married and would like to have a baby soon. She still uses contraception, and asks what she should do first.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "See her doctor before she tries to conceive",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Stop both medicines, then try to conceive",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A doctor should check whether her medicines need to be changed. She should not stop them on her own."
+    },
+    {
+     "t": "Try now, and see her doctor once pregnant",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "The risks and her medicines should be discussed before she tries to get pregnant."
+    },
+    {
+     "t": "Wait until her lupus has been fully cured",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Lupus has no cure. She can discuss the risks of pregnancy with her doctor now."
+    },
+    {
+     "t": "Go ahead, as quiet lupus carries no risk",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Lupus can cause complications in pregnancy, so she needs advice even though she feels well."
+    }
+   ],
+   "idea": "Lupus can cause complications in pregnancy. See a doctor before trying to get pregnant, to discuss the risks and check whether medicines need to change."
   }
  ]
 }
