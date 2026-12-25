@@ -1,0 +1,236 @@
+{
+  "topic": "Malabsorption",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what malabsorption is, its main causes, how it shows itself, first tests, and treating the cause while replacing nutrients.",
+  "not_covered": "The gaps list breath tests, treatment of bacterial overgrowth and bile acid malabsorption, and infections seen after travel.",
+  "idea": "Food goes in, but the nutrients don't. The clues are in the stool, the growth chart and the blood tests, and which vitamins are missing depends on the part of the gut affected.",
+  "idea_rows": [
+    10,
+    12,
+    16
+  ],
+  "predict": {
+    "q": "You suspect coeliac disease. Your patient wants to stop eating gluten today. What do you say?",
+    "opts": [
+      "Stop now, it can only help",
+      "Cut down before the blood test",
+      "Keep eating it until a specialist confirms the diagnosis"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "People being tested for coeliac disease need to keep eating gluten, and should not start a gluten-free diet until a specialist confirms the diagnosis.",
+    "rows": [
+      21
+    ]
+  },
+  "explain": {
+    "q": "Someone has greasy stools that won't flush. What do you check, and what do you tell them about gluten?",
+    "check": [
+      "History, examination and screening blood tests",
+      "Coeliac tests while they are still eating gluten",
+      "Look for the cause, and replace what is missing"
+    ],
+    "rows": [
+      18,
+      21,
+      25
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Greasy, frothy, smelly stools that are hard to flush."
+        },
+        {
+          "row": 16,
+          "short": "In a child: failure to thrive, weight loss and chronic diarrhoea."
+        },
+        {
+          "row": 12,
+          "short": "Missing vitamins and minerals. Which ones depends on the part of the gut affected."
+        },
+        {
+          "row": 13,
+          "short": "Low folate points to the duodenum or jejunum, as in coeliac disease."
+        },
+        {
+          "row": 8,
+          "short": "It should not be put down to normal ageing."
+        },
+        {
+          "row": 9,
+          "short": "Older people do have more of the drugs and operations that can cause it."
+        }
+      ]
+    },
+    {
+      "h": "How do you find the cause?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Start with the history, examination and screening bloods. Some need an ultrasound."
+        },
+        {
+          "row": 19,
+          "short": "Always look for coeliac disease if nothing else explains it."
+        },
+        {
+          "row": 20,
+          "short": "In a child, send tTG IgA with total IgA first."
+        },
+        {
+          "row": 21,
+          "short": "They should not stop gluten until a specialist confirms it."
+        },
+        {
+          "row": 22,
+          "short": "For the pancreas, send faecal elastase. Watery stools may make it falsely positive."
+        },
+        {
+          "row": 7,
+          "short": "For bile acid malabsorption, SeHCAT is the most accurate test."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Treat the cause, and replace what is missing."
+        },
+        {
+          "row": 26,
+          "short": "Get a dietitian. Supplement drinks come first."
+        },
+        {
+          "row": 29,
+          "short": "If the pancreas has failed, give enzymes with meals or just after."
+        },
+        {
+          "row": 27,
+          "short": "Keep feeding into a vein for intestinal failure."
+        },
+        {
+          "row": 28,
+          "short": "That means the gut can't meet the body's minimum needs."
+        }
+      ]
+    },
+    {
+      "h": "Why don't the nutrients get in?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "They don't pass properly from the gut into the blood and lymph."
+        },
+        {
+          "row": 3,
+          "short": "Coeliac disease, cystic fibrosis, a failing pancreas and too many bacteria in the small bowel can all do it."
+        },
+        {
+          "row": 15,
+          "short": "Vitamin A travels with fat, so losing fat can mean losing it too."
+        },
+        {
+          "row": 4,
+          "short": "A failing pancreas can come from chronic pancreatitis, surgery or pancreatic cancer."
+        },
+        {
+          "row": 5,
+          "short": "Bile acid malabsorption is often missed as a cause of chronic diarrhoea."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "One type of bile acid malabsorption is due to disease of the ileum, such as Crohn's disease, surgical removal or radiation damage."
+        },
+        {
+          "row": 11,
+          "short": "Chronic diarrhoea, weight loss and steatorrhoea may depend on how severe exocrine pancreatic insufficiency is."
+        },
+        {
+          "row": 17,
+          "short": "Sustained malabsorption in a child or adolescent can have long-lasting effects on height, head growth and, in severe cases, cognitive skills or immune function."
+        },
+        {
+          "row": 14,
+          "short": "Conditions with fat malabsorption are among the most common causes of vitamin K deficiency."
+        }
+      ]
+    },
+    {
+      "h": "What can look similar?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24,
+          "short": "IBS: cramps, bloating and diarrhoea."
+        },
+        {
+          "row": 23,
+          "short": "Lactose intolerance: pain, bloating and wind after dairy."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Coeliac disease",
+          "url": "https://www.nhs.uk/conditions/coeliac-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Keep eating gluten until coeliac disease has been confirmed by a specialist.",
+    "Don't put malabsorption down to normal ageing.",
+    "Treat the cause, and replace what is missing."
+  ],
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      8
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How breath tests are used"
+    },
+    {
+      "t": "Treatment of small intestinal bacterial overgrowth"
+    },
+    {
+      "t": "Treatment of bile acid malabsorption"
+    },
+    {
+      "t": "Infections that cause malabsorption after travel"
+    },
+    {
+      "t": "Iron, vitamin B12 and vitamin D: which part of the gut each one points to"
+    },
+    {
+      "t": "Restarting food in someone starved: see refeeding syndrome"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,486 @@
+{
+ "at": "2026-12-12T10:20:59.181Z",
+ "items": 68,
+ "named": 63,
+ "topics": 158,
+ "models": {
+  "minilm": {
+   "id": "Xenova/all-MiniLM-L6-v2",
+   "top1": 43,
+   "top3": 52,
+   "combTop3": 55,
+   "noWord": 4,
+   "noWordTop3": 3,
+   "safe": {
+    "s": 0.64,
+    "g": 0,
+    "wrong": 0,
+    "ok": 2,
+    "askSure": 0
+   },
+   "misses": [
+    {
+     "id": "h01",
+     "want": [
+      "Acute coronary syndrome"
+     ],
+     "top": [
+      [
+       "Pneumonia",
+       0.449
+      ],
+      [
+       "Heart failure",
+       0.4166
+      ],
+      [
+       "Pericarditis",
+       0.4047
+      ]
+     ]
+    },
+    {
+     "id": "h05",
+     "want": [
+      "Pulmonary embolism"
+     ],
+     "top": [
+      [
+       "Shock",
+       0.4004
+      ],
+      [
+       "Heart failure",
+       0.3413
+      ],
+      [
+       "Pneumonia",
+       0.3411
+      ]
+     ]
+    },
+    {
+     "id": "h09",
+     "want": [
+      "Heart failure"
+     ],
+     "top": [
+      [
+       "Pyloric stenosis",
+       0.3755
+      ],
+      [
+       "Transient ischaemic attack",
+       0.349
+      ],
+      [
+       "Anaphylaxis",
+       0.3413
+      ]
+     ]
+    },
+    {
+     "id": "h15",
+     "want": [
+      "Acute kidney injury"
+     ],
+     "top": [
+      [
+       "Chronic kidney disease",
+       0.4495
+      ],
+      [
+       "Hyperkalaemia",
+       0.3944
+      ],
+      [
+       "Benign prostatic hyperplasia",
+       0.3637
+      ]
+     ]
+    },
+    {
+     "id": "h21",
+     "want": [
+      "Gout"
+     ],
+     "top": [
+      [
+       "Appendicitis",
+       0.374
+      ],
+      [
+       "Septic arthritis",
+       0.3739
+      ],
+      [
+       "Tonsillitis",
+       0.3209
+      ]
+     ]
+    },
+    {
+     "id": "h33",
+     "want": [
+      "Dementia"
+     ],
+     "top": [
+      [
+       "Intussusception",
+       0.2922
+      ],
+      [
+       "Falls",
+       0.2905
+      ],
+      [
+       "Delirium",
+       0.2402
+      ]
+     ]
+    },
+    {
+     "id": "h35",
+     "want": [
+      "Croup"
+     ],
+     "top": [
+      [
+       "Pneumonia",
+       0.4012
+      ],
+      [
+       "Tonsillitis",
+       0.3653
+      ],
+      [
+       "Bronchiolitis",
+       0.31
+      ]
+     ]
+    },
+    {
+     "id": "h39",
+     "want": [
+      "Giant cell arteritis"
+     ],
+     "top": [
+      [
+       "Transient ischaemic attack",
+       0.4123
+      ],
+      [
+       "Polymyalgia rheumatica",
+       0.4096
+      ],
+      [
+       "Migraine",
+       0.3615
+      ]
+     ]
+    },
+    {
+     "id": "x09",
+     "want": [
+      "Atrial fibrillation"
+     ],
+     "top": [
+      [
+       "Atrial flutter",
+       0.3965
+      ],
+      [
+       "Pericarditis",
+       0.2957
+      ],
+      [
+       "Heart failure",
+       0.2919
+      ]
+     ]
+    },
+    {
+     "id": "L2",
+     "want": [
+      "area:Cardiovascular"
+     ],
+     "top": [
+      [
+       "Atrial flutter",
+       0.5557
+      ],
+      [
+       "Mitral regurgitation",
+       0.4619
+      ],
+      [
+       "Aortic stenosis",
+       0.4561
+      ]
+     ]
+    },
+    {
+     "id": "L5",
+     "want": [
+      "area:Pharmacology"
+     ],
+     "top": [
+      [
+       "Overdose",
+       0.3254
+      ],
+      [
+       "Cirrhosis",
+       0.1995
+      ],
+      [
+       "Urinary retention",
+       0.1994
+      ]
+     ]
+    }
+   ]
+  },
+  "bge": {
+   "id": "Xenova/bge-small-en-v1.5",
+   "top1": 42,
+   "top3": 52,
+   "combTop3": 55,
+   "noWord": 4,
+   "noWordTop3": 3,
+   "safe": {
+    "s": 0.4,
+    "g": 0.08,
+    "wrong": 0,
+    "ok": 3,
+    "askSure": 0
+   },
+   "misses": [
+    {
+     "id": "h03",
+     "want": [
+      "Pneumonia"
+     ],
+     "top": [
+      [
+       "Pleural effusion",
+       0.6374
+      ],
+      [
+       "Neutropenic sepsis",
+       0.6184
+      ],
+      [
+       "Pneumothorax",
+       0.6171
+      ]
+     ]
+    },
+    {
+     "id": "h05",
+     "want": [
+      "Pulmonary embolism"
+     ],
+     "top": [
+      [
+       "Shock",
+       0.5957
+      ],
+      [
+       "Postpartum haemorrhage",
+       0.5755
+      ],
+      [
+       "Pericarditis",
+       0.5744
+      ]
+     ]
+    },
+    {
+     "id": "h08",
+     "want": [
+      "Appendicitis"
+     ],
+     "top": [
+      [
+       "Irritable bowel syndrome",
+       0.6243
+      ],
+      [
+       "Bowel obstruction",
+       0.603
+      ],
+      [
+       "Intussusception",
+       0.5882
+      ]
+     ]
+    },
+    {
+     "id": "h15",
+     "want": [
+      "Acute kidney injury"
+     ],
+     "top": [
+      [
+       "Urinary retention",
+       0.6612
+      ],
+      [
+       "Chronic kidney disease",
+       0.61
+      ],
+      [
+       "Hyperosmolar state",
+       0.599
+      ]
+     ]
+    },
+    {
+     "id": "h21",
+     "want": [
+      "Gout"
+     ],
+     "top": [
+      [
+       "Tonsillitis",
+       0.5325
+      ],
+      [
+       "Septic arthritis",
+       0.5216
+      ],
+      [
+       "Urinary tract infection",
+       0.5003
+      ]
+     ]
+    },
+    {
+     "id": "h26",
+     "want": [
+      "Anaemia"
+     ],
+     "top": [
+      [
+       "Hyperosmolar state",
+       0.5824
+      ],
+      [
+       "Iron deficiency anaemia",
+       0.5815
+      ],
+      [
+       "B12 deficiency",
+       0.5778
+      ]
+     ]
+    },
+    {
+     "id": "h31",
+     "want": [
+      "Hyperthyroidism"
+     ],
+     "top": [
+      [
+       "Hyperosmolar state",
+       0.6181
+      ],
+      [
+       "Hyperparathyroidism",
+       0.6126
+      ],
+      [
+       "Hypothyroidism",
+       0.6103
+      ]
+     ]
+    },
+    {
+     "id": "h33",
+     "want": [
+      "Dementia"
+     ],
+     "top": [
+      [
+       "Delirium",
+       0.5798
+      ],
+      [
+       "Schizophrenia",
+       0.507
+      ],
+      [
+       "Alcohol misuse",
+       0.4974
+      ]
+     ]
+    },
+    {
+     "id": "h39",
+     "want": [
+      "Giant cell arteritis"
+     ],
+     "top": [
+      [
+       "Migraine",
+       0.5894
+      ],
+      [
+       "Subarachnoid haemorrhage",
+       0.5846
+      ],
+      [
+       "Transient ischaemic attack",
+       0.559
+      ]
+     ]
+    },
+    {
+     "id": "L2",
+     "want": [
+      "area:Cardiovascular"
+     ],
+     "top": [
+      [
+       "Atrial flutter",
+       0.6426
+      ],
+      [
+       "Atrial fibrillation",
+       0.6155
+      ],
+      [
+       "Aortic stenosis",
+       0.6015
+      ]
+     ]
+    },
+    {
+     "id": "L5",
+     "want": [
+      "area:Pharmacology"
+     ],
+     "top": [
+      [
+       "Hyperosmolar state",
+       0.5657
+      ],
+      [
+       "Hypoglycaemia",
+       0.555
+      ],
+      [
+       "Cirrhosis",
+       0.5547
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "wordMatch": {
+  "top1": 39,
+  "top3": 50
+ }
+}

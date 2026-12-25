@@ -1,0 +1,258 @@
+{
+  "topic": "Malaria",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how malaria spreads and relapses, who is at risk, how severe disease develops, symptoms and danger signs, blood films, treatment of severe and uncomplicated malaria, and preventing relapse.",
+  "not_covered": "The gaps list drug doses, the second medicine that follows artesunate, treatment in pregnancy and which tablets suit which country.",
+  "idea": "Parasites grow inside red cells. In falciparum malaria those cells stick in the small vessels of vital organs, so a patient can be far sicker than the blood film suggests.",
+  "idea_rows": [
+    2,
+    9,
+    10
+  ],
+  "predict": {
+    "q": "Fever after a trip to Ghana, tablets taken, and the first blood film is negative. Is malaria ruled out?",
+    "opts": [
+      "Yes, the film is negative",
+      "No, one negative film does not exclude it",
+      "Yes, they took their tablets"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "One negative blood film or rapid test does not exclude malaria. It should be considered in anyone with fever who has been in a malaria area in the last year, whether or not they took prophylaxis.",
+    "rows": [
+      20,
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why isn't one negative blood film enough to rule out malaria?",
+    "check": [
+      "One negative film or rapid test does not exclude it",
+      "The film shows only circulating parasites, and many are stuck in small vessels",
+      "The history counts even if they took prophylaxis"
+    ],
+    "rows": [
+      20,
+      10,
+      12
+    ]
+  },
+  "steps": [
+    {
+      "h": "When must you think of it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Any fever, even months after being in a malaria area, even with tablets taken and a normal temperature today."
+        },
+        {
+          "row": 15,
+          "short": "In a traveller back from the tropics, fever is malaria until proven otherwise."
+        },
+        {
+          "row": 11,
+          "short": "It may look like flu or a stomach bug: sweats, headache, aching, diarrhoea, cough."
+        },
+        {
+          "row": 7,
+          "short": "People who grew up with malaria and moved to the UK are still at risk: their immunity fades."
+        },
+        {
+          "row": 6,
+          "short": "People visiting family abroad are at particularly high risk, and often don't know it."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "The parasite is transmitted by the bite of an Anopheles mosquito between dusk and dawn."
+        },
+        {
+          "row": 8,
+          "short": "Higher risk of serious illness: people who are pregnant, young children, people aged over 65, and people with a weak immune system or no spleen."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Suspect it, and send an urgent blood film. Symptoms alone can't confirm it."
+        },
+        {
+          "row": 18,
+          "short": "Thick and thin films, on an EDTA blood sample."
+        },
+        {
+          "row": 19,
+          "short": "Take the blood without waiting for a spike of fever."
+        },
+        {
+          "row": 20,
+          "short": "One negative film or rapid test does not exclude it."
+        },
+        {
+          "row": 34,
+          "short": "While you still suspect it, films should be examined daily for a few days. Consider other diagnoses too."
+        },
+        {
+          "row": 21,
+          "short": "Rapid tests are useful alongside films, not instead of them."
+        },
+        {
+          "row": 22,
+          "short": "In pregnancy films may be negative, because parasites hide in the placenta. Seek expert advice early."
+        }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "If every daily blood film is negative and malaria is still possible, expert advice should be sought from a specialist in tropical or infectious diseases."
+        },
+        {
+          "row": 32,
+          "short": "Where malaria is suspected, blood films should be examined daily for 3 days while other diagnoses are also considered."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Suspected malaria is a medical emergency."
+        },
+        {
+          "row": 24,
+          "short": "If it could be severe, artesunate should start as soon as possible."
+        },
+        {
+          "row": 25,
+          "short": "Check glucose often and treat low glucose promptly. Adults should start renal replacement early."
+        },
+        {
+          "row": 26,
+          "short": "Don't load them with fluid as you would in sepsis: it has proved harmful."
+        },
+        {
+          "row": 27,
+          "short": "Uncomplicated malaria: an artemisinin-based combination."
+        },
+        {
+          "row": 30,
+          "short": "Malaria is notifiable."
+        }
+      ]
+    },
+    {
+      "h": "Is it severe?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "In adults, look for confusion, seizures, kidney failure, acidosis, low glucose, lung oedema, bleeding or shock."
+        },
+        {
+          "row": 14,
+          "short": "In children: confusion, seizures, breathing trouble, low glucose, severe anaemia or collapse."
+        },
+        {
+          "row": 16,
+          "short": "A coma could also be bacterial meningitis or viral encephalitis."
+        }
+      ]
+    },
+    {
+      "h": "Why can falciparum kill?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Infected red cells block the small vessels of vital organs."
+        },
+        {
+          "row": 10,
+          "short": "The film only counts parasites in the circulation, so it underestimates them."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Malaria is a febrile illness due to infection of red blood cells with Plasmodium parasites."
+        },
+        {
+          "row": 4,
+          "short": "Plasmodium falciparum causes the most malaria deaths worldwide and around 86% of UK cases."
+        }
+      ]
+    },
+    {
+      "h": "Why does it come back, and how do you stop it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Vivax and ovale can hide in the liver as hypnozoites and relapse."
+        },
+        {
+          "row": 28,
+          "short": "Primaquine clears the liver stage."
+        },
+        {
+          "row": 29,
+          "short": "Test for G6PD deficiency first: primaquine can cause haemolysis if they have it."
+        },
+        {
+          "row": 31,
+          "short": "It is almost completely preventable, by avoiding bites and taking tablets."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Malaria",
+          "url": "https://www.nhs.uk/conditions/malaria/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever after the tropics is malaria until proven otherwise.",
+    "One negative film or rapid test does not exclude malaria.",
+    "Aggressive fluids, as in sepsis, have proved harmful in severe malaria."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      20
+    ],
+    [
+      26
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses, and which medicine follows artesunate"
+    },
+    {
+      "t": "Treatment of malaria in pregnancy"
+    },
+    {
+      "t": "Which prevention tablets suit which country"
+    }
+  ],
+  "trim": true
+}

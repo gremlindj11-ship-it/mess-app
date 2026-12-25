@@ -1,0 +1,359 @@
+{
+  "topic": "Stroke",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers what happens in the brain, recognising a stroke, TIA, the first tests, treating a clot and a bleed, problems on the ward, who is at risk, and preventing another.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "A stroke happens when blood stops flowing to part of the brain. An ischaemic stroke is caused by a blood clot and is the most common type. A haemorrhagic stroke occurs when a blood vessel bursts.",
+  "idea_rows": [
+    2,
+    15,
+    16
+  ],
+  "predict": {
+    "q": "Someone's face drooped and their speech slurred, but it has all gone back to normal. Is the danger over?",
+    "opts": [
+      "No, it is a warning sign of an increased risk of a full stroke",
+      "Yes, once the symptoms have gone the risk has passed",
+      "Yes, unless the same symptoms come back"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it.",
+    "rows": [
+      35
+    ]
+  },
+  "explain": {
+    "q": "Stroke symptoms have fully gone. Why does it still matter?",
+    "check": [
+      "A TIA is a warning sign of an increased risk of a full stroke",
+      "The risk is highest in the days and weeks after it",
+      "Aspirin will probably be given straight after a TIA"
+    ],
+    "rows": [
+      35,
+      36
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is happening in the brain?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A stroke happens when blood stops flowing to part of the brain. It can affect speech and movement, can be life-threatening and needs urgent hospital medical help."
+        },
+        {
+          "row": 23
+        }
+      ]
+    },
+    {
+      "h": "Would you recognise it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The main symptoms can begin suddenly: facial weakness, with one side drooping; being unable to lift both arms and keep them raised; and slurred or confused speech. FAST: face, arms, speech, time to call 999."
+        },
+        {
+          "row": 4,
+          "short": "Other signs include weakness or numbness down one side, blurred vision or loss of sight, difficulty speaking or thinking of words, confusion and memory loss, dizziness or falling, a severe headache, and feeling or being sick."
+        }
+      ]
+    },
+    {
+      "h": "The symptoms have gone. Is it over?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 35
+        },
+        {
+          "row": 36
+        },
+        {
+          "row": 61,
+          "short": "In suspected ischaemic stroke or TIA, imaging of the neck arteries is recommended: severe internal carotid stenosis may benefit from urgent endarterectomy or stenting."
+        }
+      ]
+    },
+    {
+      "h": "Clot or bleed: why does it matter?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "Everyone with suspected acute stroke should have a CT head or MRI brain without delay on arrival, before any specific stroke treatment."
+        },
+        {
+          "row": 41,
+          "short": "Check capillary blood glucose immediately."
+        },
+        {
+          "row": 42,
+          "short": "Low blood glucose should be treated with intravenous dextrose."
+        },
+        {
+          "row": 43,
+          "short": "An ECG and bloods (full blood count, electrolytes, creatinine, clotting, troponin) should be done too, but should not delay the start of reperfusion therapy."
+        }
+      ],
+      "table": {
+        "cap": "The two types of stroke",
+        "head": [
+          "Type",
+          "What happens",
+          "An early treatment decision"
+        ],
+        "rows": [
+          [
+            "Ischaemic",
+            "A blood clot blocks blood flow to the brain",
+            "Eligible patients should receive intravenous thrombolysis, even if mechanical thrombectomy is being considered"
+          ],
+          [
+            "Haemorrhagic",
+            "A blood vessel bursts",
+            "If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop it immediately and reverse its effect as soon as possible"
+          ]
+        ],
+        "claims": [
+          15,
+          16,
+          27,
+          29
+        ],
+        "rule": "A clot blocks the vessel in one and the vessel bursts in the other."
+      },
+      "more": [
+        {
+          "row": 14,
+          "short": "If a stroke is suspected, tests include blood tests, CT, MRI and ultrasound scans in and around the brain, and an ECG. These tests can show the stroke type."
+        }
+      ]
+    },
+    {
+      "h": "It is a clot: what opens the vessel?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27
+        },
+        {
+          "row": 46,
+          "short": "Too high for thrombolysis? If otherwise eligible, lower blood pressure below 185/110 mmHg before it starts."
+        },
+        {
+          "row": 45,
+          "short": "If a large vessel occlusion is suspected, non-invasive angiography, such as CT angiography, should be done."
+        },
+        {
+          "row": 38,
+          "short": "Six to 24 hours after last known well, with a large vessel occlusion in the anterior circulation: advanced imaging (CT perfusion or diffusion-weighted MRI) should show if thrombectomy is an option."
+        },
+        {
+          "row": 47,
+          "short": "Why not open every artery? If the brain tissue is irreversibly damaged, it cannot improve the outcome, and it substantially increases the risk of haemorrhagic transformation and symptomatic bleeding."
+        },
+        {
+          "row": 49,
+          "short": "After intravenous thrombolysis, aspirin is generally delayed until more than 24 hours afterwards."
+        }
+      ],
+      "more": [
+        {
+          "row": 48,
+          "short": "Parenteral anticoagulants such as heparin are key in acute coronary syndrome, but in acute ischaemic stroke they are contraindicated, at least in full therapeutic doses."
+        },
+        {
+          "row": 64,
+          "short": "Emergency treatment of high blood pressure is indicated if there is also acute myocardial ischaemia, aortic dissection, or pre-eclampsia or eclampsia."
+        },
+        {
+          "row": 62,
+          "short": "Cerebral venous sinus thrombosis is different: anticoagulation should be started immediately after diagnosis, even if there is intracranial haemorrhage."
+        },
+        {
+          "row": 63,
+          "short": "If cerebral venous sinus thrombosis is suspected and the plain CT or MRI is inconclusive, a CT or MR venogram should be done."
+        }
+      ]
+    },
+    {
+      "h": "It is a bleed: what do you reverse?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 50
+        },
+        {
+          "row": 51,
+          "short": "Bleed related to heparin: protamine sulfate is the recommended treatment."
+        },
+        {
+          "row": 52,
+          "short": "Bleed on dabigatran: idarucizumab is recommended to reverse it."
+        },
+        {
+          "row": 70,
+          "short": "Bleed on apixaban or rivaroxaban: where andexanet alfa isn't authorised, prothrombin complex concentrate is the only option for reversal."
+        }
+      ],
+      "more": [
+        {
+          "row": 71,
+          "short": "Andexanet alfa was associated with more thrombotic events, including ischaemic stroke, than usual care in a trial of people with bleeding in the brain."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong on the ward?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 55,
+          "short": "Patients should be admitted to a stroke unit, or to intensive care if critically ill."
+        },
+        {
+          "row": 37
+        },
+        {
+          "row": 56,
+          "short": "Limited mobility: use thigh-high intermittent pneumatic compression devices, if available."
+        },
+        {
+          "row": 54,
+          "short": "Massive hemispheric infarction and getting worse: decompressive hemicraniectomy is indicated within 48 hours of onset, with much greater functional benefit in patients under 60."
+        },
+        {
+          "row": 53,
+          "short": "Cerebellar infarct with symptomatic obstructive hydrocephalus: ventriculostomy is recommended, with decompressive craniectomy, then or later, if the brainstem is compressed."
+        }
+      ],
+      "more": [
+        {
+          "row": 57,
+          "short": "Antiseizure medicines are only indicated for documented secondary seizures."
+        }
+      ]
+    },
+    {
+      "h": "Who is at higher risk?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke."
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Stroke risk may increase with sickle cell disease."
+        },
+        {
+          "row": 7,
+          "short": "Stroke risk may increase with migraines."
+        },
+        {
+          "row": 8,
+          "short": "Stroke risk may increase in pregnancy with pre-eclampsia."
+        }
+      ]
+    },
+    {
+      "h": "What stops the next one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 39,
+          "short": "Not from the heart, and no oral anticoagulant needed? Antiplatelet agents are recommended to prevent another stroke."
+        },
+        {
+          "row": 58,
+          "short": "With non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, oral anticoagulation is recommended after an ischaemic stroke or TIA."
+        },
+        {
+          "row": 59,
+          "short": "In non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists."
+        },
+        {
+          "row": 60,
+          "short": "Suitable for anticoagulation? Then antiplatelets should not be given for secondary prevention of stroke."
+        },
+        {
+          "row": 32,
+          "short": "After a TIA, a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level."
+        },
+        {
+          "row": 20,
+          "short": "After a stroke or TIA the risk of another is higher. Quitting smoking, a balanced diet, exercise, less alcohol and medicines for underlying conditions can lower it."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "After discharge, a home recovery plan may include physiotherapy, CBT for anxiety, depression and tiredness, cognitive rehabilitation, exercises for speech, swallowing and vision, and help with bowel or bladder problems."
+        },
+        {
+          "row": 31,
+          "short": "Anticoagulants are usually offered to people whose TIA was caused by a blood clot in the heart, often due to atrial fibrillation."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A TIA is a warning sign of an increased risk of a full stroke, highest in the days and weeks after it.",
+    "Everyone with suspected acute stroke should have brain imaging without delay, before any specific stroke treatment.",
+    "If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop the anticoagulant immediately and reverse its effect as soon as possible."
+  ],
+  "remember_rows": [
+    [
+      35
+    ],
+    [
+      40
+    ],
+    [
+      29
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The time window and dose for thrombolysis, and who can have thrombectomy in the first 6 hours"
+    },
+    {
+      "t": "Blood pressure targets after a bleed"
+    },
+    {
+      "t": "What else can look like a stroke, such as a seizure or migraine"
+    },
+    {
+      "t": "Working out which part of the brain is affected, and scoring severity"
+    },
+    {
+      "t": "When to start aspirin if there was no thrombolysis"
+    }
+  ],
+  "trim": true
+}
