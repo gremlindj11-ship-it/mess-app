@@ -1,0 +1,224 @@
+{
+  "topic": "Aciclovir",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how aciclovir works, when it is used, kidney damage, new confusion on treatment, interactions and monitoring.",
+  "not_covered": "The gaps list doses, time limits for starting treatment, and what happens to dormant virus.",
+  "idea": "The virus's own enzyme switches it on. Then it stops the virus copying its DNA.",
+  "idea_rows": [
+    3,
+    4
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The virus's own enzyme switches it on."
+        },
+        {
+          "row": 4,
+          "short": "It gets built into the viral DNA, and the copying stops."
+        },
+        {
+          "row": 5,
+          "short": "Not much of a tablet gets into the blood, so tablets are for milder infections."
+        },
+        {
+          "row": 6,
+          "short": "Valaciclovir gets in better, then turns into aciclovir."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Cold sores, shingles, chickenpox, genital herpes and herpes in the eye."
+        },
+        {
+          "row": 7,
+          "short": "Herpes encephalitis: into a vein."
+        },
+        {
+          "row": 8,
+          "short": "Eczema herpeticum: it should be started promptly."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Sometimes to prevent herpes in a weak immune system."
+        }
+      ]
+    },
+    {
+      "h": "What can it do to the kidneys?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "It can form crystals in the tubules and block them."
+        },
+        {
+          "row": 12,
+          "short": "It happens more with a drip. With tablets it is rare."
+        },
+        {
+          "row": 13,
+          "short": "Less urine, creatinine up, sickness."
+        },
+        {
+          "row": 25,
+          "short": "NSAIDs, vancomycin and aminoglycosides add to the risk."
+        },
+        {
+          "row": 24,
+          "short": "It may be stopped or cut down. Some people need dialysis."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Weak kidneys need a different dose."
+        }
+      ]
+    },
+    {
+      "h": "Is it the drug or the brain infection?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Weak kidneys, then visual hallucinations, slurred speech or jerks soon after starting: strongly suspect the drug."
+        },
+        {
+          "row": 16,
+          "short": "Herpes encephalitis: high fever, seizures and a changed personality, usually before treatment starts."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "The drug's effects clear once it stops."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "They should start as soon as possible and drink plenty of water."
+        },
+        {
+          "row": 21,
+          "short": "Into a vein? It should go in slowly, and they should be well hydrated."
+        },
+        {
+          "row": 27,
+          "short": "Pregnant: they can usually take it, after checking."
+        },
+        {
+          "row": 10,
+          "short": "Common: headache, dizziness, sickness, diarrhoea and a rash."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Aciclovir",
+          "url": "https://www.nhs.uk/medicines/aciclovir/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 32,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 31,
+          "short": "Too much, with sickness or vomiting: get help from NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "They should drink plenty of water.",
+    "NSAIDs add to the kidney risk.",
+    "Eczema herpeticum: it should be started promptly."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses, and how to change them in kidney disease"
+    },
+    {
+      "t": "How long treatment lasts for each infection"
+    },
+    {
+      "t": "How to be sure before stopping aciclovir, because encephalitis gets worse without it: see Encephalitis"
+    }
+  ],
+  "predict": {
+    "q": "Someone is having aciclovir into a vein. They pass less urine, and their creatinine climbs. Could it be the drug?",
+    "opts": [
+      "No, it only acts on the virus",
+      "Yes, it can damage the kidneys",
+      "Only with tablets"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Kidney damage from aciclovir shows as acute kidney injury, with less urine and a rising creatinine. It is more common with a drip than with tablets.",
+    "rows": [
+      13,
+      12
+    ]
+  },
+  "explain": {
+    "q": "How would you spot kidney damage from aciclovir?",
+    "check": [
+      "Less urine",
+      "Urea and creatinine go up",
+      "More common when it goes into a vein"
+    ],
+    "rows": [
+      13,
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      28
+    ],
+    [
+      25
+    ],
+    [
+      8
+    ]
+  ],
+  "trim": true
+}

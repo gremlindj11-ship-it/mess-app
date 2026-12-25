@@ -1,0 +1,326 @@
+{
+  "topic": "Ovarian cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers where ovarian cancer starts, risk factors, symptoms and why they are missed, CA125 and ultrasound, confirming the diagnosis, surgery, chemotherapy, PARP inhibitors and recurrence.",
+  "not_covered": "The gaps list test cut-offs, staging, how surgery is timed around chemotherapy, and treatment of the rarer types.",
+  "idea": "Ovarian cancer is rare and its symptoms are vague, so it is hard for a GP to spot. The tests help, but each one can mislead, so know what to do when they disagree with your suspicion.",
+  "idea_rows": [
+    45,
+    22,
+    25
+  ],
+  "predict": {
+    "q": "Blood tests and a scan for possible ovarian cancer are done, and the scan is normal. What next?",
+    "opts": [
+      "Reassure them that it cannot be ovarian cancer",
+      "Look for other causes, and ask them to return if it carries on",
+      "Refer them straight to the cancer service"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "If the scan is normal, the GP should check for other causes and, if none is apparent, advise the person to come back if symptoms continue or become more frequent. Ovaries are sometimes too small to show on a scan.",
+    "rows": [
+      24,
+      25
+    ]
+  },
+  "explain": {
+    "q": "Why isn't a normal scan the end of the story when you suspected ovarian cancer?",
+    "check": [
+      "Ovaries are sometimes too small to show up, especially after the menopause",
+      "Other causes should be checked",
+      "They should come back if symptoms continue or become more frequent"
+    ],
+    "rows": [
+      25,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where does it start?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "High-grade serous carcinoma is the most common type, and the most lethal."
+        },
+        {
+          "row": 4,
+          "short": "Recent evidence suggests it comes from the fallopian tube, not the surface of the ovary."
+        },
+        {
+          "row": 7,
+          "short": "So it is still possible after the ovaries have been removed."
+        },
+        {
+          "row": 20,
+          "short": "Germ cell tumours typically affect young women, with pain, a mass and raised tumour markers."
+        },
+        {
+          "row": 21,
+          "short": "Sex cord-stromal tumours often make hormones, which causes endocrine syndromes."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "90% are of the epithelial type, and serous is the most common sub-type."
+        },
+        {
+          "row": 5,
+          "short": "In the origin of high-grade serous ovarian cancer, TP53 mutations and genotoxic stress in the fallopian tube lead to serous tubal intraepithelial carcinomas, which can progress to invasive cancer."
+        },
+        {
+          "row": 6,
+          "short": "Cancers of the ovary, fallopian tubes and peritoneum are often grouped together because they are similar and are treated in the same way."
+        },
+        {
+          "row": 14,
+          "short": "Endometrioid and clear cell types are often associated with endometriosis."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "The risk rises with age."
+        },
+        {
+          "row": 11,
+          "short": "An inherited faulty gene, such as BRCA or one linked to Lynch syndrome, may raise the risk."
+        },
+        {
+          "row": 9,
+          "short": "Early periods, a late menopause and never having a baby may raise it, perhaps because more eggs are released."
+        },
+        {
+          "row": 13,
+          "short": "Having had children and taking oral contraceptives are protective."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "The chance of ovarian cancer may be higher in people who have had breast or bowel cancer, have had radiotherapy for a previous cancer, have endometriosis or diabetes, have never used hormonal contraception, are overweight or smoke."
+        },
+        {
+          "row": 12,
+          "short": "High-grade serous ovarian carcinoma is often associated with BRCA1 and BRCA2 mutations."
+        },
+        {
+          "row": 43,
+          "short": "The chance of getting ovarian cancer may be lowered by quitting smoking and staying a healthy weight; when it runs in the family, a GP may refer for genetic testing."
+        }
+      ]
+    },
+    {
+      "h": "Why is it caught late?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "The symptoms are vague, easily blamed on something else, and frequently don't appear until a late stage."
+        },
+        {
+          "row": 46,
+          "short": "Ask about frequent bloating, tummy or pelvic pain, feeling full quickly, and needing to pass urine more often or urgently."
+        },
+        {
+          "row": 16,
+          "short": "It can also look like bowel trouble or back pain, with tiredness, weight loss or unusual vaginal bleeding."
+        },
+        {
+          "row": 18,
+          "short": "More advanced disease can show as a pelvic mass, ascites or a pleural effusion."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Frequent symptoms: bloating, tummy or pelvic pain, no appetite or feeling full quickly, and an urgent or more frequent need to pee."
+        }
+      ]
+    },
+    {
+      "h": "Bloods, scan or straight to a specialist?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "In the NHS, ascites or an abdominal mass needs immediate referral to a specialist."
+        },
+        {
+          "row": 22,
+          "short": "Otherwise a CA125 blood test may come first. If it is high, the next test is an ultrasound of the abdomen and pelvis."
+        },
+        {
+          "row": 23,
+          "short": "If both suggest ovarian cancer, the GP should refer to the gynaecological cancer service."
+        },
+        {
+          "row": 24,
+          "short": "If the scan is normal, look for other causes and ask them to return if symptoms continue."
+        }
+      ],
+      "more": [
+        {
+          "row": 45,
+          "short": "Ovarian cancer is hard for GPs to diagnose because it is rare and presents with non-specific symptoms."
+        }
+      ]
+    },
+    {
+      "h": "When can the tests mislead?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 26,
+          "short": "CA125 is also raised in endometriosis, pregnancy, ovarian cysts and inflammation of the peritoneum."
+        },
+        {
+          "row": 27,
+          "short": "It can be normal at first in some women who do have ovarian cancer."
+        },
+        {
+          "row": 25,
+          "short": "Ovaries are sometimes too small to see on ultrasound, especially after the menopause."
+        },
+        {
+          "row": 28,
+          "short": "The risk of malignancy index combines CA125, the scan and whether she has been through the menopause."
+        },
+        {
+          "row": 44,
+          "short": "Screening everyone can't be justified yet: in a large UK trial it found more early cancers but didn't reduce deaths."
+        }
+      ]
+    },
+    {
+      "h": "How is it confirmed?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 29,
+          "short": "A specialist may arrange a CT, a needle biopsy, a laparoscopy or an operation to take tissue."
+        },
+        {
+          "row": 30,
+          "short": "International guidelines recommend BRCA testing for everyone with ovarian cancer, whatever their age or family history."
+        }
+      ]
+    },
+    {
+      "h": "How is it treated?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "If it hasn't left the ovaries, surgery may remove one or both ovaries and tubes, and the womb."
+        },
+        {
+          "row": 32,
+          "short": "Standard treatment is surgery to remove the tumour plus platinum-based chemotherapy, given before or after."
+        },
+        {
+          "row": 33,
+          "short": "In advanced disease, how completely the visible tumour is removed is a key factor in outcome."
+        },
+        {
+          "row": 35,
+          "short": "PARP inhibitors delay progression in patients with a BRCA mutation or a fault in the same DNA repair pathway."
+        },
+        {
+          "row": 42,
+          "short": "For women at high risk, removing the tubes and ovaries is the most effective prevention, despite notable side effects."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "Paclitaxel-carboplatin has been the cornerstone of first-line treatment for epithelial ovarian cancer."
+        },
+        {
+          "row": 36,
+          "short": "They block repair of single-strand DNA breaks, leading to double-strand breaks that BRCA-mutated cancer cells cannot efficiently repair."
+        }
+      ]
+    },
+    {
+      "h": "What if it comes back?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Most patients with recurrent disease get bowel obstruction in the late stages. Symptom control is the main treatment."
+        },
+        {
+          "row": 40,
+          "short": "In a trial, treating a rising CA125 before symptoms came back gave no survival gain and a worse quality of life."
+        },
+        {
+          "row": 37,
+          "short": "If it can't be cured, treatment aims to limit symptoms and help them live longer, with palliative care involved."
+        }
+      ],
+      "more": [
+        {
+          "row": 39,
+          "short": "Looking for recurrence of ovarian cancer involves physical examination, imaging and serum CA125 monitoring."
+        },
+        {
+          "row": 41,
+          "short": "Stage at diagnosis directly affects prognosis, which also correlates strongly with performance status, FIGO stage and disease left after primary surgery."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ovarian cancer",
+          "url": "https://www.nhs.uk/conditions/ovarian-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "After high CA125, the next test is an ultrasound of the abdomen and pelvis.",
+    "International guidelines recommend BRCA testing for everyone with ovarian cancer, whatever their age or family history.",
+    "A normal scan does not end it: they should come back if symptoms continue."
+  ],
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      30
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The CA125 level and index score that count as high"
+    },
+    {
+      "t": "How ovarian cancer is staged"
+    },
+    {
+      "t": "How surgery is timed around chemotherapy"
+    },
+    {
+      "t": "How germ cell and sex cord-stromal tumours are treated"
+    }
+  ],
+  "trim": true
+}

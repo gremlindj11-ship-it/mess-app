@@ -1,0 +1,251 @@
+{
+  "topic": "Phenoxymethylpenicillin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how phenoxymethylpenicillin works, why its narrow spectrum suits a streptococcal throat, treatment and prevention uses, side effects, cautions and advice.",
+  "not_covered": "The gaps list doses, course lengths, choices in penicillin allergy and vaccines after splenectomy.",
+  "idea": "A narrow drug for a sore throat that needs one. Some people take it for much longer, even for life, to keep infection away.",
+  "idea_rows": [
+    5,
+    9
+  ],
+  "predict": {
+    "q": "Someone on penicillin V has sores in the mouth and a painful, blistering rash. What do you do?",
+    "opts": [
+      "Switch to amoxicillin",
+      "Give an antihistamine and wait",
+      "Treat it as a 999 emergency"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "An itchy or painful rash with blisters, or sores in the mouth, eyes or genitals, could be Stevens-Johnson syndrome. That needs an immediate emergency call.",
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "explain": {
+    "q": "What serious reactions can penicillin V cause, and what do you do?",
+    "check": [
+      "Anaphylaxis, angioedema and Stevens-Johnson syndrome",
+      "Call 999",
+      "Clarithromycin is an option for someone allergic to penicillin"
+    ],
+    "rows": [
+      11,
+      14,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is an emergency?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Possible anaphylaxis, angioedema or Stevens-Johnson syndrome: 999."
+        },
+        {
+          "row": 13,
+          "short": "Stevens-Johnson: a painful rash, or blisters or sores in the mouth, eyes or genitals."
+        },
+        {
+          "row": 12,
+          "short": "Angioedema swells the lips, tongue and face. It is likelier in people with black skin."
+        },
+        {
+          "row": 25,
+          "short": "Severe diarrhoea with blood or mucus, or another serious side effect: call NHS 111."
+        },
+        {
+          "row": 10,
+          "short": "Feeling sick, diarrhoea and tummy cramps are common."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Serious side effects are mostly rare: anaphylaxis, angioedema, Stevens-Johnson syndrome and severe diarrhoea with blood or mucus."
+        }
+      ]
+    },
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks the last step in building the bacterial cell wall. Human cells don't have one."
+        },
+        {
+          "row": 6,
+          "short": "Group A streptococcus has no known resistance to penicillin."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Phenoxymethylpenicillin is a penicillin, like amoxicillin and flucloxacillin; these antibiotics are widely used for infections of the skin, dental, throat and chest."
+        },
+        {
+          "row": 4,
+          "short": "It is effective against Gram-positive bacteria, with a narrow spectrum of activity."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "A narrow drug suits a group A streptococcal throat."
+        },
+        {
+          "row": 7,
+          "short": "Some ear, chest and skin infections too."
+        },
+        {
+          "row": 8,
+          "short": "To prevent infection in sickle cell disease, or after the spleen is removed."
+        },
+        {
+          "row": 9,
+          "short": "For that, they may take it for life."
+        },
+        {
+          "row": 17,
+          "short": "It can usually be taken in pregnancy."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Phenoxymethylpenicillin can usually be taken while breastfeeding, after checking with a doctor or pharmacist."
+        }
+      ]
+    },
+    {
+      "h": "What do you check and tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Ask about any past reaction to penicillin or another antibiotic."
+        },
+        {
+          "row": 24,
+          "short": "If they are allergic, clarithromycin is an alternative."
+        },
+        {
+          "row": 16,
+          "short": "It may not suit someone with kidney problems, or who often vomits."
+        },
+        {
+          "row": 19,
+          "short": "Methotrexate and warfarin may not mix well with it."
+        },
+        {
+          "row": 22,
+          "short": "Finish the course, even if they feel better."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Phenoxymethylpenicillin is best taken 30 minutes before food or at least 2 to 3 hours after food."
+        },
+        {
+          "row": 21,
+          "short": "They should try to limit alcohol, which can increase the risk of side effects."
+        },
+        {
+          "row": 23,
+          "short": "If they miss a dose, they should not take two together."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Phenoxymethylpenicillin",
+          "url": "https://www.nhs.uk/medicines/phenoxymethylpenicillin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Possible anaphylaxis, angioedema or Stevens-Johnson syndrome: 999."
+        },
+        {
+          "row": 28,
+          "short": "Might be poisoned by too much, and unconscious, not breathing, struggling to breathe or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 27,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Possible anaphylaxis, angioedema or Stevens-Johnson syndrome is a 999 call.",
+    "Penicillin V helps to prevent infection in sickle cell disease and after the spleen is removed.",
+    "Someone allergic to penicillin can have clarithromycin instead."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      8
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "Which antibiotic to use in penicillin allergy"
+    },
+    {
+      "t": "Vaccines after splenectomy"
+    },
+    {
+      "t": "Which sore throats need an antibiotic"
+    },
+    {
+      "t": "Stopping the drug and treating anaphylaxis, see anaphylaxis"
+    },
+    {
+      "t": "Fever in someone without a spleen"
+    },
+    {
+      "t": "What to check with methotrexate or warfarin"
+    },
+    {
+      "t": "Which sore throats need an antibiotic"
+    },
+    {
+      "t": "Vaccines after the spleen is removed"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,189 @@
+{
+  "topic": "Health inequalities",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers what health inequalities are, the gap in the UK, why it lasts, and what helps.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Health follows disadvantage, and care often does not reach where it is needed most. Closing the gap means tackling the causes, and doing more where the need is greater.",
+  "idea_rows": [
+    2,
+    12,
+    15,
+    17
+  ],
+  "predict": {
+    "q": "You launch a healthy living app for everyone. What could happen to health inequalities?",
+    "opts": [
+      "They could widen",
+      "They must narrow, as everyone can use it",
+      "Nothing, as it treats everyone the same"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Interventions that focus on the individual can widen health inequalities, because people with more resources are more likely to be able to take part and benefit.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why can a programme aimed at individuals widen health inequalities?",
+    "check": [
+      "People with more resources are more likely to be able to take part and benefit",
+      "Proportionate universalism is for everyone, with intensity in proportion to need"
+    ],
+    "rows": [
+      15,
+      18
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes it an inequality?",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Health inequalities are systematic, avoidable and unfair differences in health between populations, or between social groups or positions within one."
+        },
+        {
+          "row": 3,
+          "short": "Social groups can be defined by age, gender, ethnicity, where people live, income, education, and characteristics such as disability (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "How big is the gap?",
+      "bridge": "Unfair is a strong word, so look at the size of it.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In the UK (2017 to 2019), people in the most deprived areas were four times more likely to die early from cardiovascular disease than those in the most affluent."
+        },
+        {
+          "row": 8,
+          "short": "Multimorbidity occurs more often, and 10 to 15 years earlier, in the most deprived areas than in the least deprived."
+        },
+        {
+          "row": 10,
+          "short": "In a London study, life expectancy in people with schizophrenia-spectrum or bipolar disorders was 14.5 years shorter in men and 13.2 in women."
+        },
+        {
+          "row": 6,
+          "short": "In England, health inequality within regions is greater than inequality between regions, so deprivation needs to be tackled in all regions."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In 2013, the range in life expectancy among 45 regional deprivation areas in England was 8.2 years for men and 6.9 years for women."
+        },
+        {
+          "row": 9,
+          "short": "Around 30% of people with multimorbidity have both physical and mental health conditions, rising to over 40% in the most deprived fifth of areas."
+        },
+        {
+          "row": 4,
+          "short": "In the Global Burden of Disease 2013 analysis of England, deprivation was measured by ranking areas of residence nationally by their Index of Multiple Deprivation score."
+        },
+        {
+          "row": 22,
+          "short": "Between 1990 and 2013, England ranked better than the UK average and the average of comparable countries for years of life lost and years lived with disability."
+        }
+      ]
+    },
+    {
+      "h": "Why does it last?",
+      "bridge": "More illness should mean more care. Often it doesn't.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "The inverse care law (Julian Tudor Hart, 1971): the availability of good medical care tends to vary inversely with the need for it."
+        },
+        {
+          "row": 13,
+          "short": "The inverse care law persists in English general practice: the most deprived areas have high health needs but fewer GPs."
+        },
+        {
+          "row": 21,
+          "short": "Low socioeconomic status is associated with less access to care and more risk factors for cardiovascular disease."
+        },
+        {
+          "row": 14,
+          "short": "In a study in England, consultations averaged 10.9 minutes, but were half a minute shorter in the most deprived fifth of areas than in the least deprived."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "In England in 2013, the leading behavioural risk factors for ill health and early death were suboptimal diet and tobacco."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "bridge": "If the causes sit upstream of the clinic, so may the answers.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Upstream actions are often seen as among the most promising, because they tackle the fundamental causes."
+        },
+        {
+          "row": 18,
+          "short": "Interventions that focus on the individual can widen inequalities: people with more resources are more likely to be able to take part and benefit."
+        },
+        {
+          "row": 15,
+          "short": "Proportionate universalism means a policy or intervention for everyone, with a scale or intensity in proportion to the level of disadvantage or need."
+        },
+        {
+          "row": 16,
+          "short": "Proportionate universal interventions can support uptake among disadvantaged groups by reducing stigma."
+        },
+        {
+          "row": 19,
+          "short": "Welfare advice workers attached to GP practices in deprived areas of Scotland increased financial gain among eligible patients."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Community link workers in Scottish general practice made no difference to outcomes overall, but wellbeing improved in patients who saw them three or more times."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Systematic, avoidable and unfair.",
+    "Inverse care law: good care tends to be scarcer where need is greater.",
+    "For everyone, but more where the need is greater."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      12
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Newer figures for England: the life expectancy gap here is from 2013"
+    },
+    {
+      "t": "Inclusion health, such as homelessness"
+    },
+    {
+      "t": "What one doctor can do in a clinic"
+    }
+  ]
+}
