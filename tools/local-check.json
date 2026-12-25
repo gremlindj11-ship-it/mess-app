@@ -1,0 +1,131 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-x1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "aspirin:3,4,5,6,7,8,9,11,12,13,28 compartment-syndrome:47,48,49,50,51,53,55,56 tramadol:26,27,28,29,30,31,32,33 hyperthyroidism:45,47,48,49,50 levothyroxine:32,33,34,35,36 placenta-praevia:2,6,12,13 carbimazole:28,29,31 ovarian-cancer:19,47,48 back-pain:57,58 fungal-skin-infection:32,33 neutropenic-sepsis:19,47 brain-tumours:30 epiglottitis:44 miscarriage:42 pressure-ulcers:29 zoledronic-acid:18",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "allopurinol:2,8,10,11,12,13,20,24,31,32,33 corneal-abrasion:32,33,35,36,37,38,39,40 sodium-valproate:13,26,27,29,30,31,32,33 hyposplenism:30,31,34,36,37 indapamide:27,28,29,30,31 schizoaffective-disorder:20,32,33,34 candidiasis:31,35,36 peptic-ulcer:15,27,31 autism:35,36 genital-herpes:32,33 neuroleptic-malignant-syndrome:30,32 breast-cancer:20 empyema:33 motor-neurone-disease:28 postnatal-depression:26",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x3",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "genitourinary-syndrome-of-menopause:34,35,36,37,38,39,40,41,42,43 kidney-stones:42,43,44,45,46,47,48,49,51 empagliflozin:20,25,26,27,28,29,30 macrogol:7,24,25,26,27,28 amlodipine:22,23,24,25 gentamicin:16,27,28,29 tonsillitis:21,24,31,40 peripheral-nerve-injury:28,35,36 asthma:36,41 gtn:26,27 meningitis:7,8 breast-cyst:30 ectopic-pregnancy:6 myocarditis:7 polymyalgia-rheumatica:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x4",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "fibroadenoma:31,32,35,36,37,40,41,42,43,44 labyrinthitis:3,4,10,17,30,40,41,42,43 eczema:51,52,53,55,56,58,59 ramipril:25,26,27,28,29,30 alendronic-acid:8,32,34,35 gonorrhoea:32,40,41,43 syphilis:3,5,6,7 prematurity:6,9,25 anal-fissure:34,35 haemophilia:33,34 mastitis:28,33 bronchiectasis:9 croup:42 obsessive-compulsive-disorder:14 polyhydramnios:3",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x5",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hyperosmolar-state:55,56,57,58,60,61,62,63,64,65,66,68 gliclazide:32,35,36,37,38,39,40,41 candesartan:28,29,30,31,32,33 gangrene:30,31,32,33,34,35 budesonide:25,26,27,28 flucloxacillin:31,32,34,35 amiodarone:11,30,31 head-and-neck-cancer:6,30,31 warts:9,28,32 hand-foot-and-mouth-disease:35,36 macular-degeneration:37,38 bursitis:31 covid-19:13 obstetric-cholestasis:13 pneumothorax:4",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x6",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "tamsulosin:3,7,18,20,22,23,24,25,26,27 colchicine:27,28,29,30,31,32,33,34,35 levetiracetam:27,28,29,30,31,32,33 gastrointestinal-perforation:36,37,38,39,40,41 beclometasone:25,26,27,28 food-allergy:30,31,32,33 adrenaline:28,29,31 hidradenitis-suppurativa:3,10,32 toxoplasmosis:6,11,32 hydroxocobalamin:27,28 lipoma:31,32 cataracts:38 copd:30 occupational-lung-disease:22 piperacillin-tazobactam:20",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x7",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "lithium:4,8,28,29,30,31,32,33,34,35 digoxin:33,34,35,36,37,38,39,40,41 hiatus-hernia:35,36,40,41,44,48,49 kawasaki-disease:12,16,17,25,31,36 atorvastatin:28,30,31,32 furosemide:27,31,32,33 acute-respiratory-distress-syndrome:9,30,31 hospital-acquired-infections:32,33,34 thyroid-cancer:12,13,18 hypoglycaemia:20,22 joint-dislocation:33,34 central-retinal-artery-occlusion:13 coeliac-disease:30 oesophageal-cancer:20 perthes-disease:16",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x8",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hydronephrosis:5,7,9,10,11,12,13,30,31,32 doxycycline:8,11,12,13,23,28,29,30,31 gabapentin:24,25,26,27,28,29,30 levodopa:28,29,30,31,32,33 angina:15,19,40,43 gallstones:40,42,43,44 acute-pancreatitis:12,35,37 hydrocele:13,32,33 tetanus:8,23,26 infertility:33,34 intussusception:5,11 chickenpox:21 cirrhosis:15 osteoporosis:47 perianal-abscess:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x9",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "liver-cancer:12,15,16,18,19,20,21,23,24,27,28 trimethoprim:20,27,31,32,33,35,36,37,38 chronic-pancreatitis:3,14,17,19,26,31 falls:49,53,54,55,56,57 dementia:47,48,50,51 essential-tremor:30,32,34,35 atrial-flutter:25,28,35 fexofenadine:12,24,25 adhd:23,37 delusional-disorder:33,34 inflammatory-bowel-disease:26,27 acoustic-neuroma:34 chronic-glaucoma:32 helicobacter-pylori:35 pancytopenia:23 siadh:21",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x10",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "candidiasis:8,9,10,11,12,13,16,19,26,27,28,29 salbutamol:26,27,30,31,32,34,35,36 propranolol:26,30,31,32,33,34,35 clopidogrel:25,26,27,28,30 losartan:15,25,26,27,28 phenoxymethylpenicillin:25,26,27,28 carbon-monoxide-poisoning:32,33,34 mumps:15,16,21 bowel-obstruction:47,48 fibromyalgia:3,30 overdose:10,57 bone-cancer:30 erythema-nodosum:34 lichen-planus:30 prolactinoma:11 whooping-cough:29",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x11",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "delirium:34,59,60,61,62,63,64,65,66,67,68,69 pregabalin:8,10,24,25,26,27,29,30 sumatriptan:14,26,30,32,33,34,35 buprenorphine:27,28,29,30,31 metformin:22,28,29,30,31 penile-cancer:6,12,24,30 cerebral-venous-sinus-thrombosis:9,30,31 morphine:29,30,31 cervical-ectropion:30,31 faltering-growth:30,31 oxytocin:17,22 blepharitis:31 gambling-disorder:31 leg-ulcers:25 prostate-cancer:44 urticaria:19",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x12",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "dexamethasone:3,4,5,6,16,19,22,23,25,29,31,32 methotrexate:31,32,33,34,35,36,37,38 superior-vena-cava-obstruction:48,49,50,51,52,53,54 bells-palsy:40,41,42,43,44 nitrofurantoin:32,33,34,35,36 neonatal-jaundice:23,42,43,44 cetirizine:27,28,30 mesalazine:28,30,31 cholesteatoma:33,34 epistaxis:30,35 pleural-effusion:26,56 bacterial-vaginosis:29 gastroenteritis:8 klinefelter-syndrome:31 raynauds-phenomenon:7 urinary-tract-infection:24",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x13",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "fatty-liver-disease:27,28,30,31,32,34,35,36,37,41,42,43 lamotrigine:26,27,28,29,30,31,32,33 warfarin:20,25,27,28,29,30,31 acute-bronchitis:7,28,29,30,31 paracetamol:10,25,26,27,28 mirtazapine:29,30,31,33 cholecystitis:18,22,29 malabsorption:2,14,19 chronic-kidney-disease:47,48 epididymo-orchitis:33,37 pneumonia:11,55 alcohol-misuse:55 giant-cell-arteritis:43 juvenile-idiopathic-arthritis:32 refeeding-syndrome:13 urinary-incontinence:20",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x14",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "brain-abscess:9,19,20,21,22,23,24,25,27,29,30 codeine:24,25,26,28,29,30,31,32 aciclovir:9,17,29,30,31,32,33 soft-tissue-injury:2,3,7,30,31,32 postural-hypotension:9,21,27,29,35 lorazepam:24,25,27,28 clarithromycin:27,28,29 lichen-sclerosus:28,29,40 clostridioides-difficile-infection:34,39 endometrial-cancer:51,52 rubella:19,20 addisons-disease:50 gord:49 idiopathic-intracranial-hypertension:33 rosacea:26 upper-respiratory-tract-infection:35",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x15",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "ferrous-sulfate:8,10,12,15,19,22,29,30,31,32,33 amoxicillin:6,14,19,22,25,27,28,29 acne:8,10,12,13,31,32,33 shingles:2,18,21,23,26,29 retinal-vein-occlusion:2,3,8,18,29 impetigo:9,15,16,41 contraception:32,33,34 keratitis:31,36,37 conjunctivitis:5,20 ehlers-danlos-syndrome:30,31 sickle-cell-disease:35,37 acute-kidney-injury:22 guillain-barre-syndrome:6 hypothyroidism:20 scarlet-fever:24 undescended-testicle:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x16",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hypopituitarism:3,10,11,12,15,16,18,26,27,32,33 acute-stress-reaction:3,4,5,6,15,26,29,30 ceftriaxone:2,3,7,11,22,27,29 sertraline:28,30,31,32,33,35 spironolactone:24,25,26,27,28 hypertensive-retinopathy:8,33,34,35 cystic-fibrosis:36,37,38 iga-vasculitis:9,30,31 cord-prolapse:14,17 diverticulitis:26,27 slipped-upper-femoral-epiphysis:17,37 actinic-keratosis:30 haemangioma:31 hypothermia:30 schizophrenia:29 trichomoniasis:12",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x17",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "co-amoxiclav:28,29,34,35,36,37,38,39,40,41 myositis:15,28,29,30,31,33,34,36,37 contact-dermatitis:3,5,7,8,16,32,33 senna:14,21,22,23,24,25 typhoid:3,12,19,20,32 heart-block:38,39,40,42 dexamethasone:33,35,36 hyperemesis-gravidarum:31,32,33 deep-vein-thrombosis:45,46 developmental-dysplasia-of-the-hip:30,31 syncope:5,11 acromegaly:28 haemochromatosis:26 huntingtons-disease:29 seborrhoeic-keratosis:27 subconjunctival-haemorrhage:2",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-x18",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "mastoiditis:5,7,9,15,17,23,27,33,35,36,37 pericarditis:24,25,33,35,56,57,58,59,63 clozapine:6,10,13,15,22,27 co-codamol:11,26,27,28,29,30 depression:17,49,50,51 donepezil:24,25,26,27 bisoprolol:25,26,27 diabetic-retinopathy:34,35,36 alcohol-withdrawal:20,29 delirium:70,71 insulin:30,31 venous-thromboembolism-in-pregnancy:16,29 haemorrhoids:27 hepatitis:48 serotonin-syndrome:43 sinusitis:20",
+   "batch": "4"
+  }
+ ]
+}

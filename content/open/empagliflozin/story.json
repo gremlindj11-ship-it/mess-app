@@ -1,0 +1,233 @@
+{
+  "topic": "Empagliflozin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how empagliflozin works in the kidney, its uses, genital infections, ketoacidosis, Fournier's gangrene, interactions, and what to do around surgery and serious illness.",
+  "not_covered": "The gaps list doses, kidney function cut-offs and trial results.",
+  "idea": "It makes the kidneys let sugar go. That treats diabetes, and it makes genital thrush more likely.",
+  "idea_rows": [
+    4,
+    8,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It stops the kidney taking sugar back, so sugar leaves in the urine."
+        },
+        {
+          "row": 8,
+          "short": "When kidneys filter less, less sugar is lost."
+        },
+        {
+          "row": 6,
+          "short": "More salt reaches a sensor in the kidney, which may ease the pressure in its filters."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Type 2 diabetes, heart failure and chronic kidney disease."
+        },
+        {
+          "row": 5,
+          "short": "It can make the heart's work easier."
+        }
+      ]
+    },
+    {
+      "h": "Could it be ketoacidosis?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Yes, even when sugar isn't very high."
+        },
+        {
+          "row": 14,
+          "short": "Ketones should be checked in blood. Urine tests are less reliable here."
+        },
+        {
+          "row": 17,
+          "short": "Suspect it? It must be stopped immediately."
+        },
+        {
+          "row": 15,
+          "short": "Big operation or serious illness? It should be paused."
+        },
+        {
+          "row": 16,
+          "short": "It should restart once ketones are normal and they are stable."
+        },
+        {
+          "row": 18,
+          "short": "They should limit alcohol. It can raise the risk."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Empagliflozin",
+          "url": "https://www.nhs.uk/medicines/empagliflozin/"
+        }
+      ]
+    },
+    {
+      "h": "What else can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Sugar in the urine: genital fungal infections are more likely."
+        },
+        {
+          "row": 9,
+          "short": "They pass more urine and get thirsty. Some get a rash."
+        },
+        {
+          "row": 11,
+          "short": "With other diabetes medicines, sugar may go too low."
+        },
+        {
+          "row": 23,
+          "short": "Fournier's gangrene: it must be stopped, with antibiotics and surgery urgently if needed."
+        },
+        {
+          "row": 12,
+          "short": "Also rare: anaphylaxis and severe urine infections."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Severe pain or swelling around the genitals: urgent medical help."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Type 1 diabetes, past ketoacidosis, low blood pressure or lots of urine infections: it may not suit them."
+        },
+        {
+          "row": 7,
+          "short": "eGFR dips at first. That is generally a change in blood flow, not damage."
+        },
+        {
+          "row": 21,
+          "short": "Diuretics, blood pressure tablets, phenytoin and rifampicin may not mix well with it."
+        },
+        {
+          "row": 29,
+          "short": "Pregnant or trying to be? They should tell their doctor. It is not usually taken then."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "It is not usually used in pregnancy or breastfeeding."
+        },
+        {
+          "row": 24,
+          "short": "Vomiting, diarrhoea or a fever: they should ask a pharmacist or doctor. They may get dehydrated."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Possible anaphylaxis, ketoacidosis or Fournier's gangrene: call 999."
+        },
+        {
+          "row": 27,
+          "short": "Ketoacidosis: very thirsty, confused or unusually tired, or sweet-smelling breath."
+        },
+        {
+          "row": 28,
+          "short": "Fournier's gangrene: severe pain, swelling, redness and blisters around the genitals."
+        },
+        {
+          "row": 25,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check blood ketones, not urine.",
+    "They should limit alcohol.",
+    "An early dip in eGFR is usually not damage."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long before surgery to stop it"
+    },
+    {
+      "t": "The eGFR below which it isn't started"
+    },
+    {
+      "t": "What ketoacidosis feels like, and when to call 999"
+    },
+    {
+      "t": "What to do about vomiting, which can be ketoacidosis"
+    }
+  ],
+  "predict": {
+    "q": "Someone on empagliflozin has a bad acidosis, but their sugar isn't very high. Could it be ketoacidosis?",
+    "opts": [
+      "Yes, and it is easy to miss",
+      "No, sugar would be very high",
+      "Only if they have type 1 diabetes"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "With this group of drugs, ketoacidosis may come without a very high sugar, so it can be hard to recognise. Check ketones in blood, not urine.",
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why is ketoacidosis easy to miss on empagliflozin?",
+    "check": [
+      "Sugar may not be very high",
+      "Urine ketone tests are less reliable"
+    ],
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      18
+    ],
+    [
+      7
+    ]
+  ],
+  "trim": true
+}

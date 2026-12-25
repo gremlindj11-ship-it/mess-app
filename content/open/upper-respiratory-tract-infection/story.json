@@ -1,0 +1,279 @@
+{
+  "topic": "Upper respiratory tract infection",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers which infections count as upper respiratory, why most are viral, how a cold runs, when to worry, and what helps.",
+  "not_covered": "The gaps list antibiotic choice and dose, repeat visits, complications in children and throat examination in suspected epiglottitis.",
+  "idea": "Most of it is colds and sore throats from a virus. The skill is to say no to antibiotics kindly, and to notice the one patient whose airway is closing.",
+  "idea_rows": [
+    5,
+    6,
+    26,
+    16
+  ],
+  "predict": {
+    "q": "Early in a cold, someone feels awful and has thick green discharge from the nose. Do they need antibiotics?",
+    "opts": [
+      "Yes, green means bacteria",
+      "No, neither of those means bacteria",
+      "Yes, because the symptoms are so strong"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Very intense symptoms early on don't point to bacteria, and antibiotics have no benefit in viral rhinosinusitis even when the discharge is purulent.",
+    "rows": [
+      12,
+      27
+    ]
+  },
+  "explain": {
+    "q": "How do you explain to someone with a cold why antibiotics won't help?",
+    "check": [
+      "Colds are viral",
+      "Antibiotics don't ease the symptoms or speed recovery",
+      "That holds even with purulent discharge"
+    ],
+    "rows": [
+      26,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is the airway in danger?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Trouble breathing, can't swallow, drooling or stridor, or getting worse fast: that is an emergency."
+        },
+        {
+          "row": 15,
+          "short": "Epiglottitis: looks very ill, with high fever, muffled voice, drooling and stridor."
+        },
+        {
+          "row": 32,
+          "short": "It can block the windpipe, so it needs hospital straight away."
+        },
+        {
+          "row": 33,
+          "short": "Stabilise them and secure the airway promptly."
+        },
+        {
+          "row": 36,
+          "short": "Quinsy: a bulge on one side, the uvula pushed over, and a jaw that won't open."
+        },
+        {
+          "row": 35,
+          "short": "Quinsy needs A&E as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "Sometimes an abscess forms between the tonsils and the wall of the throat, called quinsy, but complications of tonsillitis are very rare."
+        }
+      ]
+    },
+    {
+      "h": "Is it just a cold?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Blocked or runny nose, sneezing, sore throat, hoarse voice and cough."
+        },
+        {
+          "row": 10,
+          "short": "Fever, aches, and loss of taste or smell can happen too."
+        },
+        {
+          "row": 6,
+          "short": "A sore throat is usually from a virus or smoking."
+        },
+        {
+          "row": 14,
+          "short": "Flu looks similar, but tends to be worse."
+        },
+        {
+          "row": 38,
+          "short": "Getting better, then much worse? Suspect bacterial sinusitis."
+        },
+        {
+          "row": 12,
+          "short": "Feeling dreadful early on doesn't make it bacterial, and should not be a reason for antibiotics."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Young children can be ill for longer, with irritability, poor feeding, mouth breathing and vomiting after coughing."
+        },
+        {
+          "row": 2,
+          "short": "They include the common cold, sinusitis, tonsillitis and laryngitis."
+        },
+        {
+          "row": 3,
+          "short": "Lower respiratory tract infections affect the airways and lungs, and include bronchitis, bronchiolitis and pneumonia."
+        },
+        {
+          "row": 4,
+          "short": "Flu and COVID-19 can each be an upper or a lower respiratory tract infection (RTI)."
+        },
+        {
+          "row": 11,
+          "short": "Acute viral rhinosinusitis (the common cold) follows a clear pattern of an intense peak in the first few days, then gradual improvement that usually takes several more days but can last up to 3 to 4 weeks."
+        },
+        {
+          "row": 17,
+          "short": "Suspect acute bacterial rhinosinusitis when symptoms worsen significantly after initial improvement during the first 5 days."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "No routine virus panel. Most of these settle by themselves."
+        },
+        {
+          "row": 19,
+          "short": "No scan either. Most people with a cold have opaque sinuses anyway."
+        },
+        {
+          "row": 39,
+          "short": "Sore throat with a high FeverPAIN or Centor score: antibiotics may be given, straight away or delayed."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "The Centor score allocates one point to cervical lymph nodes, fever, tonsillar exudates, or absence of cough."
+        },
+        {
+          "row": 21,
+          "short": "In UK primary care, neither FeverPAIN nor Centor performs well in a low-prevalence setting."
+        },
+        {
+          "row": 30,
+          "short": "Group A streptococcus is responsible for 5%–15% of sore throat visits in adults and 20%–30% in children."
+        },
+        {
+          "row": 31,
+          "short": "These rules are more accurate than clinical assessment alone, but a FeverPAIN score ≥ 4 still means streptococcal infection in only 62–65% of cases."
+        },
+        {
+          "row": 34,
+          "short": "At FeverPAIN ≥ 4 or Centor ≥ 3, taken in one study as a high probability of streptococcal throat infection, delayed or immediate antibiotics may be given."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Rest and fluids at home."
+        },
+        {
+          "row": 26,
+          "short": "Antibiotics are not recommended for a cold. They do not ease symptoms or speed recovery."
+        },
+        {
+          "row": 24,
+          "short": "Decongestant sprays are for short use only. Longer use can bring the blockage back."
+        },
+        {
+          "row": 40,
+          "short": "Aspirin should not be given to children below the age limit."
+        },
+        {
+          "row": 37,
+          "short": "Quinsy is drained, by needle or by a cut."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Aspirin should not be given to children under 16 with a respiratory tract infection."
+        },
+        {
+          "row": 25,
+          "short": "Decongestants for a cold should not be used by children under 6."
+        }
+      ]
+    },
+    {
+      "h": "How does it spread?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Colds are viral, and spread easily."
+        },
+        {
+          "row": 8,
+          "short": "They can pass it on from shortly before the symptoms begin until they have finished."
+        },
+        {
+          "row": 29,
+          "short": "Washing hands and not sharing towels is the best protection."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Colds spread through germs from coughs and sneezes, which can survive on hands and surfaces for 24 hours."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Respiratory tract infections",
+          "url": "https://www.nhs.uk/conditions/respiratory-tract-infection/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Antibiotics are not recommended for colds.",
+    "Drooling, stridor or being unable to swallow is an emergency.",
+    "Purulent discharge doesn't make a viral infection bacterial."
+  ],
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      16
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Choice, dose and length of antibiotics"
+    },
+    {
+      "t": "Repeat attendances and frequent infections"
+    },
+    {
+      "t": "Complications in children, such as otitis media"
+    },
+    {
+      "t": "Examining the throat when epiglottitis is suspected"
+    }
+  ],
+  "trim": true
+}
