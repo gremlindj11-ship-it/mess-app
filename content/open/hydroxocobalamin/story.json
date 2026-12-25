@@ -1,0 +1,225 @@
+{
+  "topic": "Hydroxocobalamin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why vitamin B12 is injected, who needs it for life, how it differs from cyanocobalamin and folic acid, and its use for cyanide poisoning.",
+  "not_covered": "The gaps list doses, exact intervals, how high-dose tablets compare with injections, and whether the cyanide use can harm the kidneys.",
+  "idea": "It is a made version of vitamin B12. The body needs B12 to make red blood cells, and it can also mop up cyanide.",
+  "idea_rows": [
+    2,
+    11
+  ],
+  "steps": [
+    {
+      "h": "Why do they need it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a made version of vitamin B12, which red blood cells need."
+        },
+        {
+          "row": 7,
+          "short": "In the UK, low B12 is most often from pernicious anaemia."
+        },
+        {
+          "row": 6,
+          "short": "There the immune system attacks the stomach cells that make intrinsic factor, so B12 can't be absorbed."
+        },
+        {
+          "row": 3,
+          "short": "Without B12 or folate, DNA isn't made properly and red cells come out large."
+        }
+      ]
+    },
+    {
+      "h": "Could their nerves be at risk?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Yes, even without anaemia or large red cells."
+        },
+        {
+          "row": 26,
+          "short": "It should be treated as soon as possible, or it can become permanent."
+        },
+        {
+          "row": 23,
+          "short": "B12 must be checked before folic acid. Folic acid can hide the deficiency while the nerves are harmed."
+        },
+        {
+          "row": 24,
+          "short": "Numb or tingling hands and feet? They should be referred to a haematologist."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hydroxocobalamin",
+          "url": "https://www.nhs.uk/medicines/hydroxocobalamin/"
+        }
+      ]
+    },
+    {
+      "h": "How is it given?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "By injection: often at first, then less often as they get better."
+        },
+        {
+          "row": 21,
+          "short": "It is preferred to cyanocobalamin in the UK because it stays in the body longer."
+        },
+        {
+          "row": 9,
+          "short": "If it is from their diet, tablets may be enough."
+        },
+        {
+          "row": 20,
+          "short": "Missing an injection may let B12 fall again and symptoms get worse."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "If it isn't from their diet, injections every 2 to 3 months, usually for life."
+        },
+        {
+          "row": 4,
+          "short": "Injections are the usual treatment."
+        }
+      ]
+    },
+    {
+      "h": "What about smoke and cyanide?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "It binds cyanide, and they pass it out in urine."
+        },
+        {
+          "row": 12,
+          "short": "Unlike older antidotes, it leaves the blood able to carry oxygen."
+        },
+        {
+          "row": 14,
+          "short": "It can turn the skin and urine a different colour, and nudge blood pressure up. That is generally harmless and short-lived."
+        },
+        {
+          "row": 19,
+          "short": "It can also upset the pulse oximeter and the creatinine result."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Smoke inhalation, with cyanide suspected: get them out, support breathing, and give oxygen and the antidote."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A sore or itchy injection site, sickness, diarrhoea, headache, dizziness and hot flushes."
+        },
+        {
+          "row": 15,
+          "short": "Rare but serious: anaphylaxis, a heart rhythm problem or a blistering rash."
+        },
+        {
+          "row": 16,
+          "short": "It may not suit someone allergic to cobalt."
+        },
+        {
+          "row": 17,
+          "short": "It can usually be given in pregnancy."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "It may not mix well with the pill."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 27,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check B12 before starting folic acid.",
+    "Numb or tingling from low B12: diagnose and treat it as soon as possible.",
+    "Pernicious anaemia is the most common cause in the UK."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How often to repeat it with nerve symptoms"
+    },
+    {
+      "t": "Who to call for a serious reaction"
+    }
+  ],
+  "predict": {
+    "q": "Someone has numb feet. Their blood count is normal. Can it still be B12 deficiency?",
+    "opts": [
+      "No, anaemia always comes first",
+      "No, the red cells would be large",
+      "Yes, nerves can be damaged without anaemia"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Nerve damage from B12 deficiency can happen without anaemia or large red cells.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "Can B12 deficiency damage nerves when the blood count is normal?",
+    "check": [
+      "Yes",
+      "It can happen without anaemia or large red cells"
+    ],
+    "rows": [
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      26
+    ],
+    [
+      7
+    ]
+  ],
+  "trim": true
+}

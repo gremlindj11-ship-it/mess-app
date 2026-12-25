@@ -1,0 +1,250 @@
+{
+  "trim": true,
+  "topic": "Helicobacter pylori",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how H. pylori survives in the stomach, the diseases it causes, breath, stool and biopsy tests, medicines that spoil tests, eradication and checking that it worked.",
+  "not_covered": "The gaps list exact UK regimens, course length, penicillin allergy, local resistance and when endoscopy comes first.",
+  "idea": "It makes its own ammonia to survive stomach acid. Then it inflames the stomach it lives in.",
+  "idea_rows": [
+    5,
+    9
+  ],
+  "steps": [
+    {
+      "h": "When do you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Vomiting blood or something like ground coffee, or black, sticky poo: 999 or A&E."
+        },
+        {
+          "row": 12,
+          "short": "A stomach ulcer. This and NSAIDs are the main causes."
+        },
+        {
+          "row": 11,
+          "short": "Iron or vitamin B12 deficiency that nobody can explain."
+        },
+        {
+          "row": 9,
+          "short": "Gastritis, MALT lymphoma and stomach cancer are linked with it too."
+        },
+        {
+          "row": 32,
+          "short": "Ulcer symptoms with weight loss, trouble swallowing or pain getting worse: urgent GP appointment."
+        }
+      ]
+    },
+    {
+      "h": "How does it live in acid?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Most people catch it in childhood."
+        },
+        {
+          "row": 4,
+          "short": "It spreads mostly from mouth to mouth within families, or in dirty water."
+        },
+        {
+          "row": 5,
+          "short": "Its urease turns urea into ammonia, which soaks up the acid around it."
+        },
+        {
+          "row": 6,
+          "short": "It swims into the mucus and holds on."
+        },
+        {
+          "row": 7,
+          "short": "Inflamed near the exit: peptic ulcers. Inflamed in the body with thinning: a risk of cancer."
+        }
+      ]
+    },
+    {
+      "h": "Which test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "The urea breath test is used the most, and it can check if treatment worked."
+        },
+        {
+          "row": 36,
+          "short": "A stool antigen test also works, and confirms it has gone after treatment."
+        },
+        {
+          "row": 37,
+          "short": "Having an endoscopy? A rapid urease test on a biopsy is quick, cheap and easy."
+        },
+        {
+          "row": 16,
+          "short": "Histology is the gold standard."
+        },
+        {
+          "row": 19,
+          "short": "Blood antibodies stay for a long time. They can't tell an old infection from a new one."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "A stool antigen test also works, before and after treatment."
+        },
+        {
+          "row": 15,
+          "short": "If they are having an endoscopy, a rapid urease test on a biopsy is quick."
+        }
+      ]
+    },
+    {
+      "h": "When is a negative wrong?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "After recent antibiotics or a proton pump inhibitor. Both should be stopped for a while before a breath test."
+        },
+        {
+          "row": 31,
+          "short": "The stool test has the same problem."
+        },
+        {
+          "row": 18,
+          "short": "Bleeding makes the stool test miss it."
+        },
+        {
+          "row": 38,
+          "short": "Before a breath test, proton pump inhibitors should stop for a while, and antibiotics for longer."
+        }
+      ],
+      "more": [
+        {
+          "row": 33,
+          "short": "Stop proton pump inhibitors 2 weeks before, and antibiotics 4 weeks before."
+        }
+      ]
+    },
+    {
+      "h": "Clear it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "A proton pump inhibitor plus a pair of antibiotics, often from amoxicillin, clarithromycin and metronidazole."
+        },
+        {
+          "row": 21,
+          "short": "Antibiotics are combined because resistance to a single drug comes fast. They need less acid to work."
+        },
+        {
+          "row": 24,
+          "short": "Clarithromycin resistance is a growing reason for failure."
+        },
+        {
+          "row": 25,
+          "short": "If the next treatment fails too: culture it and test what it is sensitive to."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Where resistance is common: a quadruple treatment with bismuth."
+        }
+      ]
+    },
+    {
+      "h": "Why bother?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Bleeding ulcer: everyone should be tested, and treated if positive, to prevent another bleed."
+        },
+        {
+          "row": 27,
+          "short": "Then check it has gone. If not, treat again."
+        },
+        {
+          "row": 28,
+          "short": "It is classed as a cause of cancer. Clearing it lowers the risk but does not remove it."
+        },
+        {
+          "row": 29,
+          "short": "An ulcer left untreated raises that risk."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stomach ulcer",
+          "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Recent omeprazole or antibiotics: don't trust a negative.",
+    "A bleeding ulcer: test for it, and check it has gone.",
+    "Blood antibodies can't tell old from new."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact UK regimens and how long to take them"
+    },
+    {
+      "t": "What to use in penicillin allergy"
+    },
+    {
+      "t": "Local resistance to clarithromycin"
+    },
+    {
+      "t": "Which symptoms need endoscopy instead of a breath or stool test"
+    }
+  ],
+  "predict": {
+    "q": "Someone on omeprazole has a negative breath test. Is H. pylori ruled out?",
+    "opts": [
+      "No, the drug can hide it",
+      "Yes, the breath test never misses it",
+      "Yes, omeprazole would have cured it"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "The breath test is less accurate after recent antibiotics or a proton pump inhibitor. Researchers recommend stopping both for a set time first.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why ask about recent drugs before an H. pylori breath test?",
+    "check": [
+      "Proton pump inhibitors make it less accurate",
+      "So do antibiotics",
+      "Both should be stopped for a set time first"
+    ],
+    "rows": [
+      17
+    ]
+  },
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      19
+    ]
+  ]
+}
