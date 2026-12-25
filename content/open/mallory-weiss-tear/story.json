@@ -1,0 +1,258 @@
+{
+  "topic": "Mallory-Weiss tear",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers a mucosal tear at the gastro-oesophageal junction, vomiting blood after retching, endoscopy, resuscitation, and how it differs from Boerhaave syndrome.",
+  "not_covered": "The gaps list how soon to do endoscopy, which endoscopic method is best and when to restart anticoagulants.",
+  "idea": "Repeated retching splits the lining where the stomach meets the oesophagus. It usually stops by itself, so the work is to resuscitate, and to make sure it isn't something worse.",
+  "idea_rows": [
+    8,
+    25,
+    27
+  ],
+  "predict": {
+    "q": "After repeated vomiting, someone has severe chest pain and brings up only a little blood. Is a Mallory-Weiss tear the best fit?",
+    "opts": [
+      "Yes, there is blood after vomiting",
+      "Yes, pain is typical",
+      "No, think of a ruptured oesophagus"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Pain is uncommon in a Mallory-Weiss tear unless complications occur. Boerhaave syndrome, a full rupture, comes from the same high pressure during vomiting.",
+    "rows": [
+      12,
+      7
+    ]
+  },
+  "explain": {
+    "q": "How does Boerhaave syndrome differ from a Mallory-Weiss tear?",
+    "check": [
+      "In a Mallory-Weiss tear, pain is uncommon",
+      "Boerhaave goes through the whole wall",
+      "Both come from high pressure during vomiting"
+    ],
+    "rows": [
+      12,
+      14,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Assess and resuscitate."
+        },
+        {
+          "row": 24,
+          "short": "Very low-risk patients can go home. Higher-risk ones stay in."
+        },
+        {
+          "row": 26,
+          "short": "Tranexamic acid is not recommended: more clots, and no fewer deaths."
+        },
+        {
+          "row": 18,
+          "short": "Upper gut bleeding after vomiting? Consider this, and confirm it by endoscopy."
+        },
+        {
+          "row": 29,
+          "short": "If the bleeding is severe, stopping it through the endoscope comes first."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "The Glasgow Blatchford Score uses haemoglobin, urea, heart rate, systolic blood pressure, co-morbidity, syncope and melaena."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A lot of pain with little blood points to Boerhaave syndrome. A lot of blood with little pain points here."
+        },
+        {
+          "row": 14,
+          "short": "Boerhaave goes through the whole wall. This tear stays in the inner layers."
+        },
+        {
+          "row": 15,
+          "short": "A peptic ulcer is the commonest cause of upper gut bleeding, and varices in cirrhosis."
+        },
+        {
+          "row": 17,
+          "short": "Forceful, repeated vomiting before the blood? Look for small bowel obstruction."
+        }
+      ]
+    },
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Vomiting blood, or black stools, depending on how much it bleeds."
+        },
+        {
+          "row": 12,
+          "short": "Pain is uncommon unless something has gone wrong."
+        },
+        {
+          "row": 16,
+          "short": "It can happen without vomiting, if something else suddenly raises the pressure."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "In people having haemodialysis, even mild vomiting can lead to Mallory-Weiss syndrome, whose mild early symptoms are easy to misdiagnose."
+        },
+        {
+          "row": 10,
+          "short": "In Mallory-Weiss syndrome, haematemesis is the main symptom in 85% of cases."
+        }
+      ]
+    },
+    {
+      "h": "What happens next?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Most stop by themselves, and it rarely comes back."
+        },
+        {
+          "row": 28,
+          "short": "Acid suppression, with endoscopy or embolisation if it keeps bleeding."
+        },
+        {
+          "row": 19,
+          "short": "Endoscopy finds the tear, treats it, and rules out other causes."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Radiological tests are not useful for diagnosing it."
+        },
+        {
+          "row": 21,
+          "short": "A mucosal tear without perforation of the full wall, as in Mallory-Weiss tear, can be hidden on imaging."
+        },
+        {
+          "row": 22,
+          "short": "When Boerhaave syndrome is unlikely, endoscopy is recommended to diagnose and treat Mallory-Weiss syndrome, because the bleeding source is hard to find even with contrast-enhanced imaging."
+        },
+        {
+          "row": 30,
+          "short": "Mallory-Weiss tear typically has a favourable prognosis."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Long vomiting, coughing or straining raises the pressure."
+        },
+        {
+          "row": 4,
+          "short": "Heavy drinking is the big risk. Bulimia and reflux raise it too."
+        },
+        {
+          "row": 9,
+          "short": "Most stay in the lining, but a deep one can reach a vessel and bleed heavily."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "A Mallory-Weiss tear is a longitudinal mucosal tear, typically in the lower oesophagus or at the gastro-oesophageal junction, whereas Boerhaave syndrome involves the entire wall."
+        },
+        {
+          "row": 5,
+          "short": "Mallory-Weiss tear predominantly affects younger people and males."
+        },
+        {
+          "row": 7,
+          "short": "Boerhaave and Mallory-Weiss syndromes both result from abnormally high pressure inside the cardia and oesophagus during vomiting."
+        },
+        {
+          "row": 8,
+          "short": "Mallory-Weiss tears are caused by repeated retching, and mainly involve the gastric cardia at the gastro-oesophageal junction."
+        },
+        {
+          "row": 31,
+          "short": "Mallory-Weiss syndrome accounts for 1% to 15% of upper gastrointestinal bleeding in adults."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vomiting blood",
+          "url": "https://www.nhs.uk/conditions/vomiting-blood/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Upper gut bleeding after vomiting: consider a Mallory-Weiss tear, and confirm it by endoscopy.",
+    "Pain is uncommon in a Mallory-Weiss tear.",
+    "Most stop by themselves, but assess and resuscitate first."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      12
+    ],
+    [
+      27,
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How soon endoscopy should be done after a suspected tear"
+    },
+    {
+      "t": "Which endoscopic treatment works best for a bleeding tear"
+    },
+    {
+      "t": "When to restart anticoagulants after a tear"
+    },
+    {
+      "t": "Which patients are low-risk, and how to resuscitate, see upper gastrointestinal bleeding"
+    },
+    {
+      "t": "Which scan finds a suspected ruptured oesophagus"
+    },
+    {
+      "t": "Blood tests and when to transfuse, see upper gastrointestinal bleeding"
+    },
+    {
+      "t": "What to do about a suspected ruptured oesophagus"
+    },
+    {
+      "t": "When to restart anticoagulants after a tear"
+    }
+  ],
+  "trim": true
+}
