@@ -1,0 +1,45 @@
+# Apixaban: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-apixaban-questions, mhra-doac-reversal, mhra-doac-antiphospholipid, mhra-warfarin-monitoring, pmc12609676.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,2 | mechanism | always | core | mhra-doac-reversal | b9.s2 | Apixaban | is | a direct-acting oral anticoagulant (DOAC) that directly inhibits factor Xa, like edoxaban and rivaroxaban, whereas dabigatran is a direct thrombin inhibitor.
+3p | indications | always | core | nhs-apixaban-questions | b2.s1+b3+b4+b5+b6+b7+b8 | Apixaban | is used | to treat or prevent deep vein thrombosis and pulmonary embolism, and to prevent clots and stroke in atrial fibrillation and clots after knee or hip replacement surgery.
+3p | indications | always | core | mhra-doac-reversal | b29 | Direct-acting oral anticoagulants (DOACs) in atrial fibrillation | are indicated for | prevention of stroke and systemic embolism in adults with non-valvular atrial fibrillation and one or more risk factors, such as heart failure, hypertension, older age, diabetes, or a prior stroke or TIA.
+4p | side effects | always | core | nhs-apixaban-questions | b25.s1 | Bleeding more than usual | is | one of the most common side effects of taking apixaban.
+4p | side effects | may | core | nhs-apixaban-questions | b39+b40+b41+b42+b43 | Heavy or internal bleeding, a more common serious side effect of apixaban, | might include | blood in the urine, stool or vomit, coughing up blood, bleeding from a surgical wound, or bleeding in the brain, which can cause a sudden bad headache with confusion or slurred speech.
+5 | side effects | may | core | nhs-apixaban-questions | b31+b32+b33+b34+b24 | Other side effects of apixaban | could include | anaemia, nausea and a rash.
+4p,6p | cautions | should | core | mhra-doac-reversal | b11.s1 | Direct-acting oral anticoagulants (DOACs) | should be used with caution in | patients at increased risk of bleeding, such as older people and patients with low body weight or renal impairment.
+6p | cautions | may | core | nhs-apixaban-questions | b56+b57+b58+b59+b60+b61+b62 | Apixaban | may not be suitable for | people who, for example, are allergic to it or another anticoagulant, have heavily bleeding injuries, a stomach or bowel ulcer, a recent brain bleed, or liver or kidney disease, or are pregnant or breastfeeding.
+7p,16 | cautions | always | core | mhra-doac-reversal | b13.s1 | Exposure to direct-acting oral anticoagulants (DOACs) | is increased in | patients with renal impairment, so it is important that the dose suits their renal function.
+7p | monitoring | should | core | mhra-doac-reversal | b13.s2-s3 | Renal function for dosing direct-acting oral anticoagulants (DOACs) | should be determined by | calculating creatinine clearance, because eGFR can overestimate renal function and increase the risk of bleeding.
+8p | cautions | never | core | nhs-apixaban-questions | b65 | Women who are pregnant or planning a pregnancy | should tell | their doctor, because apixaban is not used during pregnancy.
+8p | cautions | do not | core | nhs-apixaban-questions | b64 | Women who are breastfeeding | should tell | their doctor and should not use apixaban.
+8p | cautions | usually | core | pmc12609676 | b31.s4+b31.s6 | In pregnancy, low-molecular-weight heparin (LMWH) | is | the anticoagulant of choice for venous thromboembolism, except with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta; vitamin K antagonists and direct oral anticoagulants (DOACs) do cross it and are avoided.
+15p | cautions | do not | core | mhra-doac-reversal | b31.s1 | Direct-acting oral anticoagulants (DOACs) | are not recommended in | patients with antiphospholipid syndrome.
+15p | cautions | do not | core | mhra-doac-reversal | b9.s2+b31.s2 | Apixaban, a direct-acting oral anticoagulant (DOAC), | is not recommended in | patients with prosthetic heart valves.
+9 | interactions | may | core | mhra-doac-reversal | b12.s4 | Strong inhibitors of P-glycoprotein, CYP3A4 or both | increase | circulating levels of direct-acting oral anticoagulants (DOACs), so they may be not recommended or the DOAC dose may need reducing.
+10p | interactions | do not | core | mhra-doac-reversal | b12.s3 | Direct-acting oral anticoagulants (DOACs) | should not be taken with | other anticoagulants.
+9p,10p | interactions | may | core | nhs-apixaban-questions | b66+b67+b68+b69+b71+b72+b73+b74 | Medicines that may not mix well with apixaban | include | other anticoagulants such as warfarin, antifungals, antidepressants such as SSRIs, NSAIDs, St John's wort and HIV medicines such as ritonavir.
+11,14 | monitoring | should | core | mhra-doac-reversal | b11.s2 | Patients taking a direct-acting oral anticoagulant (DOAC) | do not need | the routine anticoagulant monitoring that vitamin K antagonists need, but should be made aware of the bleeding risk and routinely examined for signs of bleeding or anaemia.
+12p | management | should | core | mhra-doac-reversal | b11.s4 | Treatment with a direct-acting oral anticoagulant (DOAC) | should be | discontinued if severe bleeding occurs.
+11p | monitoring | may | extension | mhra-doac-reversal | b24.s1 | A calibrated quantitative anti-factor Xa assay | may help | decisions about apixaban, edoxaban or rivaroxaban in exceptional situations, such as overdose and emergency surgery.
+13p | cautions | should | core | nhs-apixaban-questions | b51 | People taking apixaban | should | always carry their anticoagulant alert card and show it to a doctor or dentist before any medical or dental procedure.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+1,2 | mechanism | should | core | nhs-apixaban-questions | b17 | Someone who forgets a dose of apixaban | should take | it as soon as they remember, take the next dose at the usual time, and then continue as normal.
+1,2 | mechanism | should | core | nhs-apixaban-questions | b19+b20.h+b20 | Someone who has taken more than their prescribed dose of apixaban | should call | NHS 111, because extra doses can be dangerous.
+1,2 | mechanism | may | core | nhs-apixaban-questions | b39+b42 | In someone taking apixaban, a sudden bad headache with confusion, sensitivity to light, slurred speech, difficulty moving the arms or legs, or feeling or being sick | might be | bleeding in the brain.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+1,2 | mechanism | should | core | nhs-apixaban-questions | b47.h+b47+b48 | Someone taking apixaban who has symptoms of bleeding | should call | NHS 111.
+# Figure-free versions of rows held for a number (24 Dec 2026). Writer: Claude (gaps chat). Unchecked.
+1,2 | mechanism | must | core | nhs-anaphylaxis | b1.s2+b14.h+b14+b15+b16+b22.s1 | Sudden swelling of the lips, mouth, throat or tongue, struggling to breathe, or a tight throat | needs | a 999 call, because it can be a sign of a serious allergic reaction, which a medicine can cause.
+1,2 | mechanism | must | core | nhs-subarachnoid-haemorrhage | b11.h+b11+b12+b13+b14 | A sudden headache that is extremely painful and does not go away, weakness of the face or one arm, or problems with speech | needs | a 999 call.
+# 25 Dec 2026: the NHS head injury page sends anyone on a blood thinner to A&E; the medicine page says 111. The safer one is kept. Same line as falls 28. Unchecked here.
+1,2 | mechanism | should | core | nhs-subdural-haematoma-symptoms | b16.h+b16+b24 | A person who has had a head injury and has a clotting disorder or takes blood-thinning medicine | should go to | A&E.
+# Writer: Claude (gaps chat, 25 Dec 2026). Unchecked. Add to the end of the topic.
+13 | management | may | core | nhs-apixaban-questions | b76.h+b76 | People taking apixaban | can | eat and drink as normal.
+13 | management | always | core | nhs-apixaban-questions | b10 | How much apixaban to take, and for how long, | depends on | why the person is taking it.
+9;10;13 | management | should | core | nhs-apixaban-questions | b75 | Before taking apixaban, a person | should tell | their doctor or a pharmacist if they are taking any other medicines, herbal remedies, vitamins or supplements.
+13 | management | should | core | nhs-apixaban-questions | b12+b13 | People taking apixaban | should try to take | it at the same time each day.
+# Writer: Claude (gaps chat, 25 Dec 2026). Unchecked. Add to the end of the topic.
+12 | management | may | core | pmc13804505 | b53 | Where andexanet alfa is not authorised, prothrombin complex concentrate | is | the only option for reversing factor Xa inhibitors such as apixaban.
+12 | cautions | case | core | pmc13804505 | b52.s1-s2 | The safety of andexanet alfa, which reverses factor Xa inhibitors such as apixaban, | has been | questioned, because a trial in people with bleeding in the brain found more thrombotic events than with usual care.

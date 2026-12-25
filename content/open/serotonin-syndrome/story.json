@@ -1,0 +1,239 @@
+{
+  "topic": "Serotonin syndrome",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers serotonergic drugs and combinations, clonus and brisk reflexes, similar drug reactions, the Hunter criteria, stopping the drugs, benzodiazepines and cooling.",
+  "not_covered": "The gaps list safe gaps when switching antidepressants, when to call intensive care, cyproheptadine use in the UK and restarting an antidepressant.",
+  "idea": "Too much serotonin makes nerves and muscles overactive: twitching, shaking, sweating and confusion. It usually starts soon after a drug is added or a dose goes up.",
+  "idea_rows": [
+    3,
+    10,
+    9
+  ],
+  "predict": {
+    "q": "Someone with serotonin syndrome has a high temperature. Does paracetamol help?",
+    "opts": [
+      "Yes, it resets the hypothalamus",
+      "Yes, if given early",
+      "No, the heat comes from the muscles"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Fever medicines generally don't work, because the high temperature comes from overactive muscles, not the brain's thermostat. Active cooling is part of the treatment.",
+    "rows": [
+      43,
+      41
+    ]
+  },
+  "explain": {
+    "q": "Why don't antipyretics work in serotonin syndrome, and what does?",
+    "check": [
+      "The heat comes from overactive muscles, not the brain's thermostat",
+      "Cool them actively",
+      "Stop every serotonergic drug"
+    ],
+    "rows": [
+      43,
+      41,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It usually comes soon after a dose increase, a second serotonergic drug or an overdose."
+        },
+        {
+          "row": 10,
+          "short": "Look for three things: confusion, overactive nerves and muscles, and an unstable pulse or blood pressure."
+        },
+        {
+          "row": 40,
+          "short": "Look for agitation, sweating, diarrhoea, brisk reflexes, muscle jerks and clonus of the eyes."
+        },
+        {
+          "row": 14,
+          "short": "It can be little more than diarrhoea and flu-like symptoms, so it is easily missed."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Stop every serotonergic drug. Give oxygen and fluids, watch the heart, and sedate with a benzodiazepine."
+        },
+        {
+          "row": 41,
+          "short": "If they are hot, cool them actively."
+        },
+        {
+          "row": 43,
+          "short": "Fever medicines such as paracetamol generally don't work: the heat comes from overactive muscles."
+        },
+        {
+          "row": 37,
+          "short": "Cyproheptadine has been suggested, with some documented success."
+        },
+        {
+          "row": 29,
+          "short": "It usually settles once the drugs are stopped."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Benzodiazepines can be used for akathisia, anxiety, myoclonus, muscle rigidity and seizures."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Neuroleptic malignant syndrome: recent serotonin reuptake inhibitor use, brisk reflexes and myoclonus point to serotonin syndrome instead."
+        },
+        {
+          "row": 39,
+          "short": "Timing helps too. Serotonin syndrome follows the trigger straight away, while neuroleptic malignant syndrome typically takes several days."
+        },
+        {
+          "row": 18,
+          "short": "Serotonin syndrome often has brisk reflexes, dilated pupils and overactive bowels, unlike neuroleptic malignant syndrome."
+        },
+        {
+          "row": 19,
+          "short": "Anticholinergic toxicity: dry, hot skin and silent bowels, instead of sweating and noisy ones."
+        },
+        {
+          "row": 20,
+          "short": "Stopping an antidepressant can look similar, but doesn't usually cause fever or a fast heart."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 34,
+          "short": "You can't with a test. It is a purely clinical diagnosis, and it looks very varied."
+        },
+        {
+          "row": 35,
+          "short": "The Hunter criteria are generally considered the gold standard."
+        },
+        {
+          "row": 42,
+          "short": "The Hunter criteria look for clonus, tremor with brisk reflexes, or stiff muscles with a high temperature and clonus."
+        }
+      ]
+    },
+    {
+      "h": "Which drugs cause it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Antidepressants, most often."
+        },
+        {
+          "row": 6,
+          "short": "Severe cases mostly come from combining serotonergic drugs."
+        },
+        {
+          "row": 8,
+          "short": "Linezolid can do it too, with another serotonergic drug, though rarely."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "It is caused by drugs, can threaten life and needs prompt action."
+        },
+        {
+          "row": 3,
+          "short": "Serotonin syndrome results from overactive serotonin signalling at synapses in the central and peripheral nervous systems."
+        },
+        {
+          "row": 4,
+          "short": "Medications that increase serotonin receptor activation include SSRIs, monoamine oxidase inhibitors, opioids, antiemetics and illicit drugs."
+        },
+        {
+          "row": 7,
+          "short": "Some medications can cause it when taken with serotonin reuptake blockers, such as methadone and tramadol, or alone in high doses."
+        },
+        {
+          "row": 11,
+          "short": "Serotonin syndrome, a rare but serious side effect of sertraline, causes a fast heartbeat, sweating, shaking, twitching muscles, and confusion or agitation."
+        }
+      ]
+    },
+    {
+      "h": "What if it's missed?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "It can move quickly to rigidity, extreme heat and death."
+        },
+        {
+          "row": 16,
+          "short": "Severe cases can bring seizures, rhabdomyolysis, acidosis, organ failure and coma."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: About sertraline",
+          "url": "https://www.nhs.uk/medicines/sertraline/about-sertraline/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ordinary fever medicines generally don't work in serotonin syndrome.",
+    "Stop every serotonergic drug.",
+    "Most severe cases come from combining serotonergic drugs."
+  ],
+  "remember_rows": [
+    [
+      43
+    ],
+    [
+      24
+    ],
+    [
+      6
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Safe gaps when switching antidepressants"
+    },
+    {
+      "t": "When to involve intensive care"
+    },
+    {
+      "t": "How cyproheptadine is used in the UK"
+    },
+    {
+      "t": "Restarting an antidepressant afterwards"
+    }
+  ],
+  "trim": true
+}

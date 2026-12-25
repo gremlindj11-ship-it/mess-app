@@ -1,0 +1,248 @@
+{
+  "topic": "Viral-induced wheeze",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the viral trigger, risk factors, how it differs from asthma and bronchiolitis, salbutamol by spacer, when steroids are considered, and later asthma.",
+  "not_covered": "The gaps list how severity is graded, salbutamol doses, discharge advice and which children need a specialist.",
+  "idea": "A young child catches a cold and starts to wheeze. The job is to treat the attack, and to spot the child who is wheezy for another reason.",
+  "idea_rows": [
+    5,
+    19,
+    20
+  ],
+  "predict": {
+    "q": "A toddler with a cold is wheezy, and settles with salbutamol. The parents ask for antibiotics. Do they help?",
+    "opts": [
+      "Yes, the cause is usually bacterial",
+      "Yes, they stop it coming back",
+      "No, they aren't recommended"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Antibiotics are not recommended in attacks of preschool wheezing. The infections behind episodic viral wheeze are mostly viral, such as rhinovirus and RSV.",
+    "rows": [
+      25,
+      5
+    ]
+  },
+  "explain": {
+    "q": "What helps in an attack of preschool wheeze, and what isn't recommended?",
+    "check": [
+      "An inhaled short-acting beta-2 agonist comes first",
+      "Antibiotics and montelukast aren't recommended",
+      "Oral steroids aren't routine, but can be considered in a severe attack"
+    ],
+    "rows": [
+      20,
+      25,
+      26,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "How do you treat an attack?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "An inhaled short-acting beta-2 agonist, such as salbutamol, comes first."
+        },
+        {
+          "row": 21,
+          "short": "Use an inhaler with a spacer if it is mild to moderate."
+        },
+        {
+          "row": 22,
+          "short": "Keep the oxygen-driven nebuliser for severe attacks."
+        },
+        {
+          "row": 24,
+          "short": "Oral steroids aren't routine. Consider them in a severe attack that needs the emergency department."
+        },
+        {
+          "row": 25,
+          "short": "Antibiotics aren't recommended."
+        },
+        {
+          "row": 26,
+          "short": "Neither is montelukast during an attack."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "In children using a pressurised metered dose inhaler (pMDI), the concomitant use of a spacer device is particularly important as it improves the absorption of a short-acting beta-2 agonist (SABA) by approximately 20–30% even in the presence of poor technique."
+        }
+      ]
+    },
+    {
+      "h": "Is it something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Think of a chest infection, asthma or an inhaled foreign body."
+        },
+        {
+          "row": 17,
+          "short": "In an infant, consider bronchiolitis."
+        },
+        {
+          "row": 18,
+          "short": "Bronchiolitis doesn't respond to salbutamol, because the problem is mucus and swelling, not tight muscle."
+        },
+        {
+          "row": 4,
+          "short": "True wheeze is usually high-pitched, with a long breath out."
+        },
+        {
+          "row": 16,
+          "short": "Parents and doctors often disagree about what counts as wheeze, so listen for yourself."
+        }
+      ]
+    },
+    {
+      "h": "Which kind of wheeze is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Viral: set off by a cold, with few or no symptoms in between."
+        },
+        {
+          "row": 11,
+          "short": "Multiple-trigger: they also wheeze between colds, and with activity, crying or laughing."
+        },
+        {
+          "row": 10,
+          "short": "With the viral kind, asthma later is less likely."
+        },
+        {
+          "row": 12,
+          "short": "With the multiple-trigger kind, allergy is usual, and they usually go on to have asthma at school age."
+        },
+        {
+          "row": 13,
+          "short": "Check again from time to time, because the pattern can change."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Preschool wheezing is an umbrella term for different diseases with different features."
+        },
+        {
+          "row": 14,
+          "short": "Lung function tests are difficult to perform in preschool children."
+        },
+        {
+          "row": 15,
+          "short": "Wheeze that settles with an inhaled short-acting beta agonist is often used as a stand-in sign of reversible airway obstruction."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Rhinovirus, RSV, metapneumovirus and flu are mostly behind it."
+        },
+        {
+          "row": 8,
+          "short": "Being premature or having a low birth weight raises the risk."
+        },
+        {
+          "row": 9,
+          "short": "So does having had bronchiolitis."
+        },
+        {
+          "row": 7,
+          "short": "Smoking in pregnancy and smoke at home raise it too."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Human rhinovirus is the most common trigger of acute preschool wheeze episodes."
+        },
+        {
+          "row": 29,
+          "short": "About one out of three children experiences wheezing during the first 3 years of life, but not all will develop asthma in later age."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it coming back?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "If it keeps coming back, or the attacks are severe, try a daily inhaled steroid and check whether it helps."
+        },
+        {
+          "row": 28,
+          "short": "The flu vaccine can cut flu infections and wheezing."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Recurrent wheezing or severe exacerbations: a trial of daily inhaled corticosteroids is recommended, and efficacy should be assessed 4–8 weeks after starting."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bronchiolitis",
+          "url": "https://www.nhs.uk/conditions/bronchiolitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "An inhaled short-acting beta-2 agonist is the first-line treatment.",
+    "Antibiotics are not recommended in attacks of preschool wheeze.",
+    "Wheeze between colds as well points to multiple-trigger wheeze."
+  ],
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      25
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How the severity of an attack is graded"
+    },
+    {
+      "t": "Salbutamol doses and when to go home"
+    },
+    {
+      "t": "Which children need a specialist"
+    },
+    {
+      "t": "How long preventer treatment should last"
+    },
+    {
+      "t": "What a severe attack looks like, and when to call for help"
+    },
+    {
+      "t": "How to spot an inhaled foreign body"
+    }
+  ],
+  "trim": true
+}

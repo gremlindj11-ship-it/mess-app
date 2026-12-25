@@ -1,0 +1,226 @@
+{
+  "topic": "Ovarian cyst",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers functional and pathological cysts, symptoms, torsion and bleeding, ultrasound and tumour markers, watchful waiting and surgery.",
+  "not_covered": "The gaps list size cut-offs, scan intervals and cysts in pregnancy.",
+  "idea": "Most ovarian cysts do no harm, and many are never noticed. The work is spotting the few that twist, bleed or turn out to be cancer.",
+  "idea_rows": [
+    8,
+    9,
+    12,
+    15
+  ],
+  "predict": {
+    "q": "A cyst on the ovary has bled, and it looks alarming on the scan. What decides how urgent it is?",
+    "opts": [
+      "How stable they are and how much they've bled",
+      "How it looks on the scan",
+      "How large the cyst is"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Urgency depends on circulation, a falling haemoglobin, how much blood is in the abdomen and whether bleeding continues, not on how the cyst looks alone.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Someone with an ovarian cyst has sudden severe pain. What are you thinking of, and what decides the urgency?",
+    "check": [
+      "Torsion: an emergency, because the ovary can die",
+      "Bleeding into the cyst, which can mimic an ectopic pregnancy",
+      "Circulation, haemoglobin, blood in the abdomen and active bleeding"
+    ],
+    "rows": [
+      12,
+      15,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is it an emergency?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Torsion cuts off the ovary's blood supply. Untreated, the ovary can die."
+        },
+        {
+          "row": 13,
+          "short": "Most have sudden, severe pain on one side low down, with vomiting. But the signs are often vague."
+        },
+        {
+          "row": 14,
+          "short": "Dermoid cysts are the cysts most linked with it."
+        },
+        {
+          "row": 15,
+          "short": "Bleeding into a cyst can cause sudden pain too, and can mimic an ectopic pregnancy or torsion."
+        },
+        {
+          "row": 16,
+          "short": "With a bleed, go by the circulation, haemoglobin, blood in the abdomen and active bleeding."
+        }
+      ]
+    },
+    {
+      "h": "What do most people notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Usually nothing. Cysts are very common and do not usually cause symptoms."
+        },
+        {
+          "row": 10,
+          "short": "Symptoms usually mean it has ruptured, twisted or grown very large."
+        },
+        {
+          "row": 11,
+          "short": "Then: pelvic pain, pain during sex, bloating, needing to pee often, or trouble emptying the bowels."
+        }
+      ]
+    },
+    {
+      "h": "What kind is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Functional cysts are the commonest, and usually harmless and short-lived."
+        },
+        {
+          "row": 3,
+          "short": "The follicle didn't release its egg, or didn't shrink afterwards."
+        },
+        {
+          "row": 4,
+          "short": "Pathological: abnormal cell growth, before or after the menopause."
+        },
+        {
+          "row": 7,
+          "short": "A dermoid is a mature teratoma, made only of mature tissue."
+        },
+        {
+          "row": 6,
+          "short": "An endometrioma holds thick, dark brown fluid. It comes from endometriosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "An ovarian cyst is a sac of fluid that grows on an ovary."
+        }
+      ]
+    },
+    {
+      "h": "Could it be cancer?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Most are benign. The few that are cancer are commoner after the menopause."
+        },
+        {
+          "row": 17,
+          "short": "Start with a transvaginal ultrasound."
+        },
+        {
+          "row": 18,
+          "short": "If cancer is possible, send tumour markers."
+        },
+        {
+          "row": 20,
+          "short": "The risk of malignancy index puts together CA-125, menopausal status and the ultrasound."
+        },
+        {
+          "row": 19,
+          "short": "Endometriosis, pelvic infection, fibroids and periods raise the markers as well."
+        },
+        {
+          "row": 26,
+          "short": "If the risk of cancer looks high, treatment should ideally be in a specialist centre."
+        }
+      ]
+    },
+    {
+      "h": "Watch it, or take it out?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Watchful waiting suits most. Another scan later may check it has gone."
+        },
+        {
+          "row": 23,
+          "short": "After the menopause, it is usually followed with scans and blood tests."
+        },
+        {
+          "row": 24,
+          "short": "Surgery may be needed if it is large, causing symptoms or possibly cancer."
+        },
+        {
+          "row": 25,
+          "short": "Keyhole surgery is preferred, but a very large or suspicious cyst may need an open operation."
+        },
+        {
+          "row": 22,
+          "short": "The pill doesn't make a functional cyst go away."
+        },
+        {
+          "row": 27,
+          "short": "Surgery lowers the ovary's reserve of eggs, above all for endometriomas."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ovarian cyst",
+          "url": "https://www.nhs.uk/conditions/ovarian-cyst/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Torsion is an emergency: untreated, the ovary can die.",
+    "In a bleeding cyst, go by the patient, not by the scan alone.",
+    "Raised markers aren't always cancer: endometriosis, infection and fibroids do it too."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      16
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The size at which a cyst needs a repeat scan or surgery"
+    },
+    {
+      "t": "How ovarian cysts are managed in pregnancy"
+    },
+    {
+      "t": "The score at which the risk of malignancy index prompts referral"
+    },
+    {
+      "t": "How torsion is treated: see ovarian torsion"
+    },
+    {
+      "t": "When to do a pregnancy test: see ectopic pregnancy"
+    }
+  ],
+  "trim": true
+}
