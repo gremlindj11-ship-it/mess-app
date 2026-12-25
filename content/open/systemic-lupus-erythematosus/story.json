@@ -1,0 +1,208 @@
+{
+  "topic": "Systemic lupus erythematosus",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers what lupus attacks, flares, severity, diagnosis, urine checks for the kidneys, treatment, sun and smoking, and pregnancy.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Lupus is an autoimmune condition, which means the immune system attacks healthy parts of the body. It is a long-term condition causing joint pain, skin rashes and tiredness.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Someone with lupus feels well. Why still test their urine?",
+    "opts": [
+      "To check for kidney problems",
+      "To see whether lupus is contagious",
+      "To measure how much sun they have had"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A person with confirmed lupus is advised to have regular checks, such as urine tests to check for kidney problems and blood tests to check for anaemia.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why does someone with lupus need regular urine tests?",
+    "check": [
+      "To check for kidney problems",
+      "Moderate lupus can inflame the kidneys",
+      "Severe lupus can damage the kidneys, heart, lungs or brain"
+    ],
+    "rows": [
+      11,
+      15
+    ]
+  },
+  "steps": [
+    {
+      "h": "What sets the immune system off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        }
+      ]
+    },
+    {
+      "h": "What does the sun do?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The main symptoms include joint and muscle pain, extreme tiredness that rest does not relieve, and rashes that usually come on after being in the sun, often over the nose and cheeks."
+        },
+        {
+          "row": 9,
+          "short": "Lupus often flares up, with symptoms becoming worse for a few weeks, sometimes longer, and then settling down. The reason is not known."
+        },
+        {
+          "row": 8,
+          "short": "Other symptoms might include headaches, mouth ulcers, a high temperature, hair loss, swollen glands, depression and anxiety, chest or tummy pain, and Raynaud’s (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 10
+        }
+      ]
+    },
+    {
+      "h": "Feeling well: why test the urine?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 13,
+          "short": "A GP will usually do blood tests, and may diagnose lupus if they show high levels of a certain type of antibody and the person has the typical symptoms."
+        },
+        {
+          "row": 12
+        }
+      ],
+      "table": {
+        "cap": "How severe is it?",
+        "head": [
+          "Severity",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Mild",
+            "Joint and skin problems and tiredness"
+          ],
+          [
+            "Moderate",
+            "Inflammation of other parts of the skin and body, including the lungs, heart and kidneys"
+          ],
+          [
+            "Severe",
+            "Severe damage to the heart, lungs, brain or kidneys, which can be life-threatening"
+          ]
+        ],
+        "claims": [
+          11
+        ],
+        "rule": "Kidney involvement means the lupus is more than mild."
+      },
+      "more": [
+        {
+          "row": 14
+        }
+      ]
+    },
+    {
+      "h": "What calms it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Hydroxychloroquine may be used for fatigue and for skin and joint problems, steroids for kidney inflammation and rashes, and anti-inflammatory medicines such as ibuprofen."
+        },
+        {
+          "row": 17
+        },
+        {
+          "row": 20
+        },
+        {
+          "row": 18
+        }
+      ],
+      "more": [
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "What if they want a baby?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Lupus can cause complications in pregnancy. Before trying to get pregnant, a person should see a doctor to discuss the risks and check whether medicines need to change."
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 25
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Regular urine tests in lupus check for kidney problems.",
+    "Hydroxychloroquine is used in lupus for fatigue and for skin and joint problems.",
+    "A person with lupus should see a doctor before trying to get pregnant, to discuss risks and medicines."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibodies point to lupus"
+    },
+    {
+      "t": "Lupus nephritis"
+    },
+    {
+      "t": "Which lupus medicines are unsafe in pregnancy"
+    },
+    {
+      "t": "Antiphospholipid syndrome"
+    },
+    {
+      "t": "Which antibodies to test for, and what each shows"
+    }
+  ],
+  "trim": true
+}

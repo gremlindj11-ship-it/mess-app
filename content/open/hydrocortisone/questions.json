@@ -1,0 +1,215 @@
+{
+ "topic": "Hydrocortisone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hydro-sba-crisis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Sick days, crisis and stopping",
+   "stem": "A 36-year-old woman with Addison's disease is brought to the emergency department. She has had a chest infection for three days and has been vomiting since this morning. She is drowsy. Blood pressure is 78/44 mmHg, sodium 124 mmol/L, potassium 5.9 mmol/L and glucose 3.6 mmol/L. An intravenous line is in place.",
+   "task": "What should be done first?",
+   "options": [
+    {
+     "t": "Give hydrocortisone and intravenous fluids",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      23
+     ]
+    },
+    {
+     "t": "Send a cortisol level and wait for the result",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Treatment for suspected adrenal crisis is not delayed by tests."
+    },
+    {
+     "t": "Give fludrocortisone and intravenous fluids",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      25
+     ],
+     "why": "Fludrocortisone is part of daily treatment; the crisis needs a glucocorticoid."
+    },
+    {
+     "t": "Give a double dose of her usual tablets",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "A bigger tablet dose suits milder illness, not vomiting with shock."
+    },
+    {
+     "t": "Give intravenous insulin and dextrose",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "The potassium is raised because of steroid deficiency, and insulin could lower her glucose further."
+    }
+   ],
+   "idea": "Treatment for suspected adrenal crisis should start as quickly as possible, without being delayed by diagnostic tests."
+  },
+  {
+   "id": "hydro-sba-buccal",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 9-year-old boy with congenital adrenal hyperplasia has taken hydrocortisone tablets for years. His pharmacy could not get them, so he was given buccal tablets of the same strength a month ago. He is now tired, dizzy and losing weight. His parents have not missed a dose, and he has no fever or vomiting.",
+   "task": "What best explains his symptoms?",
+   "options": [
+    {
+     "t": "Too little cortisol from the buccal tablets",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Too much cortisol from the buccal tablets",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "These tablets release less cortisol, and excess would cause weight gain."
+    },
+    {
+     "t": "An allergic reaction to the new tablets",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "There is no rash, swelling or wheeze; the pattern fits cortisol deficiency."
+    },
+    {
+     "t": "Normal growth outpacing his usual dose",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Doses are reviewed as children grow, but the change came with the switch."
+    },
+    {
+     "t": "Slower growth caused by long treatment",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is a long-term effect and does not cause dizziness with weight loss."
+    }
+   ],
+   "idea": "Hydrocortisone buccal tablets should not be used for adrenal insufficiency, because too little cortisol may be absorbed and a life-threatening adrenal crisis can follow."
+  },
+  {
+   "id": "hydro-sba-fludro",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 41-year-old man has started hydrocortisone for newly diagnosed Addison's disease. His appetite and energy are better. He still feels faint on standing and craves salt. Sodium is 129 mmol/L, potassium 5.6 mmol/L and plasma renin is raised. He takes his tablets as prescribed.",
+   "task": "What is the best addition to his treatment?",
+   "options": [
+    {
+     "t": "Fludrocortisone",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Prednisolone",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "This adds glucocorticoid and has less mineralocorticoid action than hydrocortisone."
+    },
+    {
+     "t": "Dexamethasone",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "It has no mineralocorticoid action, so it would not correct his salt loss."
+    },
+    {
+     "t": "Spironolactone",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This blocks the hormone action he is missing, and would raise potassium further."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Thyroid disease can occur alongside Addison's disease, but these results point to mineralocorticoid deficiency."
+    }
+   ],
+   "idea": "People with primary adrenal insufficiency need both glucocorticoid replacement, with hydrocortisone as a standard option, and fludrocortisone for mineralocorticoid deficiency."
+  },
+  {
+   "id": "hydro-sba-inducer",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 52-year-old woman with Addison's disease has been stable on hydrocortisone for ten years. Six weeks ago she started carbamazepine, a strong CYP3A4 inducer, for trigeminal neuralgia. She is now tired and nauseated, with a blood pressure of 94/58 mmHg. She has not missed any tablets and has no infection.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Faster inactivation of her hydrocortisone",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Slower inactivation of her hydrocortisone",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Slower breakdown would cause steroid excess, not deficiency."
+    },
+    {
+     "t": "Poor absorption of her hydrocortisone",
+     "role": "do not",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "This is the concern with buccal tablets; her tablets have not changed."
+    },
+    {
+     "t": "Loss of response to her hydrocortisone",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The change followed the inducer, which acts on breakdown and not on the receptor."
+    },
+    {
+     "t": "Recovery of her adrenal glands",
+     "role": "do not",
+     "rows": [
+      3,
+      17
+     ],
+     "why": "Recovery would raise cortisol, so she would not feel faint or nauseated from too little."
+    }
+   ],
+   "idea": "Drugs that induce CYP3A4 may inactivate cortisol faster, so a higher glucocorticoid dose is needed."
+  }
+ ]
+}

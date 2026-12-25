@@ -1,0 +1,293 @@
+{
+  "topic": "Fractures",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers when to suspect a fracture, who needs an ankle X-ray, hidden scaphoid fractures, open fractures, hip fractures, fragile bones and children.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Point tenderness and being unable to bear weight raise suspicion, and the nerves and blood supply matter as well as the bone.",
+  "idea_rows": [
+    4,
+    13,
+    25
+  ],
+  "predict": {
+    "q": "Someone falls on their hand and is tender in the anatomical snuffbox. The first X-ray looks normal. What now?",
+    "opts": [
+      "A scaphoid fracture is still a concern",
+      "It must be a sprain",
+      "A normal X-ray rules out a fracture"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Snuffbox tenderness after wrist trauma raises concern even when the first X-rays appear normal.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why does a normal first X-ray not end the worry about a scaphoid fracture?",
+    "check": [
+      "Snuffbox tenderness raises concern even when the first X-rays appear normal",
+      "A scaphoid break can disrupt the blood flow, with a high risk of avascular necrosis and non-union",
+      "Non-union leads to carpal instability and, over years, osteoarthritis"
+    ],
+    "rows": [
+      8,
+      46
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is it broken?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Point tenderness over a bone should raise suspicion of a fracture, particularly after trauma; diffuse tenderness along a muscle or ligament may suggest a strain or sprain."
+        },
+        {
+          "row": 13,
+          "short": "Being unable to bear weight after acute trauma raises concern for fracture, complete ligament disruption or tendon rupture."
+        },
+        {
+          "row": 16,
+          "short": "In a leg injury, ask two things: could they take steps at the time, and can they bear weight now? Both should be asked."
+        }
+      ]
+    },
+    {
+      "h": "Who needs an ankle X-ray?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 62,
+          "short": "Ottawa ankle X-ray rule: pain around the malleoli, plus bony tenderness at the back or tip of either one, or unable to bear weight for four steps both straight away and in the emergency department."
+        },
+        {
+          "row": 15,
+          "short": "In adults the rules have a sensitivity of 97.3% and a specificity of 36.6% for ankle fracture."
+        },
+        {
+          "row": 17,
+          "short": "Syndesmosis injuries can occur with ankle fractures, and can account for up to 20% of presentations."
+        },
+        {
+          "row": 36,
+          "short": "Ottawa foot X-ray rule: pain in the midfoot zone plus tenderness at the base of the fifth metatarsal or the navicular, or being unable to bear weight as in the ankle rule."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Syndesmosis injury: external rotation stress and squeeze tests cause pain above the ankle joint line."
+        }
+      ]
+    },
+    {
+      "h": "When the X-ray looks normal",
+      "section": "Investigations",
+      "bridge": "A scaphoid fracture can be there even when the first X-rays appear normal.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Snuffbox tenderness after wrist trauma raises concern for a scaphoid fracture, even when the first X-rays appear normal."
+        },
+        {
+          "row": 44,
+          "short": "Tender in the snuffbox, tender over the scaphoid tubercle, or sore when you compress the thumb: sensitive signs, but not specific."
+        },
+        {
+          "row": 45,
+          "short": "Hidden on X-ray? MRI is the first choice of scan, with CT second."
+        },
+        {
+          "row": 46,
+          "short": "A break, especially at the waist or proximal pole, can cut the blood flow: a high risk of avascular necrosis and non-union. Over years, non-union leads to osteoarthritis."
+        },
+        {
+          "row": 37,
+          "short": "A fall on an outstretched hand with snuffbox tenderness, scaphoid tubercle tenderness or pain on axial thumb loading should be treated as a scaphoid fracture until proven otherwise."
+        },
+        {
+          "row": 39,
+          "short": "In an elderly patient with a suspected hip fracture that X-rays and CT do not show, MRI should be considered before discharge if suspicion stays high."
+        }
+      ],
+      "more": [
+        {
+          "row": 47,
+          "short": "It is the most commonly fractured carpal bone, mainly in young, active people who fall onto an outstretched hand."
+        }
+      ]
+    },
+    {
+      "h": "When it can't wait",
+      "section": "Management",
+      "bridge": "A broken hip needs hospital straight away, and an open fracture needs its nerves and blood supply checked.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "An open fracture is one where the broken bone is exposed to the outside through a break in the soft tissue and skin."
+        },
+        {
+          "row": 25,
+          "short": "Hospital care of an open fracture: check the limb's nerves and blood supply, judge contamination, dress the wound, and assess for compartment syndrome."
+        },
+        {
+          "row": 27,
+          "short": "Proper debridement and prompt intravenous antibiotics are crucial in open fractures."
+        },
+        {
+          "row": 26,
+          "short": "Patients with an open fracture may also require realignment and a splint, tetanus prophylaxis and adequate imaging."
+        },
+        {
+          "row": 7,
+          "short": "A broken hip: pain in the hip, upper leg and groin, not being able to stand on that leg, and a leg at an odd angle or shorter."
+        },
+        {
+          "row": 22,
+          "short": "A broken hip needs hospital treatment straight away, with surgery."
+        }
+      ],
+      "more": [
+        {
+          "row": 52,
+          "short": "In severe open shin fractures, early soft tissue cover by orthopaedic and plastic surgeons significantly reduces infection."
+        },
+        {
+          "row": 24,
+          "short": "Hip surgery is usually done on the same day or the day after arriving at hospital."
+        },
+        {
+          "row": 23,
+          "short": "Hip surgery fixes the bones, or replaces some or all of the joint, depending on things like age and type of break."
+        }
+      ]
+    },
+    {
+      "h": "Cast or operation?",
+      "section": "Management",
+      "bridge": "For other fractures, displacement helps decide between a cast and surgery.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "A distal radius fracture can have a cast or surgery, depending on displacement, instability, the patient's needs and functional demands."
+        },
+        {
+          "row": 64,
+          "short": "Many collarbone fractures can be treated without surgery. Displaced ones have more non-union and malunion."
+        },
+        {
+          "row": 5,
+          "short": "Mid-collarbone fractures typically follow a direct blow to the shoulder or a fall onto an outstretched hand."
+        },
+        {
+          "row": 6,
+          "short": "The collarbone breaks at the middle of the shaft because that is its structurally weakest point."
+        },
+        {
+          "row": 38,
+          "short": "Distal pulses, capillary refill, movement and sensation should be documented carefully before and after reduction or splinting."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Non-surgical treatment of a collarbone fracture remains valid, particularly for less active people or minimal displacement."
+        }
+      ]
+    },
+    {
+      "h": "Fragile bones and growing bones",
+      "section": "Presentation",
+      "bridge": "In osteoporosis minor trauma may be enough, and in children the growth plate is weaker than the ligaments.",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Vertebral compression fracture is the most common fracture in osteoporosis, and even minor trauma may cause it."
+        },
+        {
+          "row": 30,
+          "short": "It may even happen on picking something up or rising from a chair."
+        },
+        {
+          "row": 31,
+          "short": "It brings severe back pain for weeks to months, and can bring spinal deformity, reduced lung function, impaired mobility and depression."
+        },
+        {
+          "row": 32,
+          "short": "A child's growth plate is weaker than the nearby ligaments, so an apparent sprain should prompt careful assessment for a growth plate fracture."
+        },
+        {
+          "row": 58,
+          "short": "A child with a supracondylar fracture: check the distal pulse and capillary refill on both sides when they arrive."
+        },
+        {
+          "row": 57,
+          "short": "Test the anterior interosseous nerve too: ask them to bend the tips of the thumb and index finger, like an OK sign."
+        }
+      ],
+      "more": [
+        {
+          "row": 54,
+          "short": "Salter-Harris is the most commonly used way to sort growth plate fractures in children."
+        },
+        {
+          "row": 55,
+          "short": "In one large study, Salter-Harris type II was the most common."
+        },
+        {
+          "row": 59,
+          "short": "It typically follows a fall onto an outstretched hand with the elbow straight."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Snuffbox tenderness after wrist trauma raises concern for a scaphoid fracture, even when the first X-rays appear normal.",
+    "In an open fracture, check the nerves and blood supply; debridement and prompt intravenous antibiotics are crucial.",
+    "In a child, an apparent sprain should prompt careful assessment for a growth plate fracture."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      25,
+      27
+    ],
+    [
+      32
+    ]
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    },
+    {
+      "move": "sequence",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The Ottawa rules for the midfoot"
+    },
+    {
+      "t": "Ankle fracture classes and which need surgery"
+    },
+    {
+      "t": "Colles, Smith and Barton fractures"
+    },
+    {
+      "t": "What UK hospitals do for a suspected scaphoid fracture with a normal X-ray"
+    },
+    {
+      "t": "UK timings and antibiotic choice for open fractures"
+    }
+  ]
+}
