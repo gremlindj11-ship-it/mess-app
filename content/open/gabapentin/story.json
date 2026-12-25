@@ -1,0 +1,228 @@
+{
+  "topic": "Gabapentin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how gabapentin acts on nerves, its uses, side effects including slow breathing, kidney disease, antacids, opioids, and how to stop.",
+  "not_covered": "The gaps list doses and kidney dosing.",
+  "idea": "It quietens nerves, for nerve pain and focal seizures. It can quieten breathing too.",
+  "idea_rows": [
+    2,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds to a calcium channel, so nerves release less transmitter."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Pregabalin does the same."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Focal seizures, and nerve pain such as in diabetes or after shingles."
+        },
+        {
+          "row": 23,
+          "short": "It can make absence and myoclonic seizures worse."
+        },
+        {
+          "row": 5,
+          "short": "Pregabalin is similar, but is also used for anxiety."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Sleepy, dizzy, sick, swollen legs, blurred vision."
+        },
+        {
+          "row": 10,
+          "short": "It can slow breathing badly, even without an opioid."
+        },
+        {
+          "row": 8,
+          "short": "Rare: a sore pancreas, hallucinations, or thoughts of suicide."
+        },
+        {
+          "row": 9,
+          "short": "On dialysis with muscle pain or weakness: urgent medical advice."
+        },
+        {
+          "row": 27,
+          "short": "Sleepy, tired or dizzy? They should not drive, cycle or use machinery until they feel better."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Also dry mouth, weight gain, memory and erection problems."
+        }
+      ]
+    },
+    {
+      "h": "Who is at risk?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Weak kidneys: the dose should be adjusted."
+        },
+        {
+          "row": 11,
+          "short": "Older people, or with lung or nerve disease: consider changing the dose."
+        },
+        {
+          "row": 18,
+          "short": "With an opioid: they should be watched for drowsiness and slow breathing."
+        },
+        {
+          "row": 15,
+          "short": "Ask about past drug misuse before you prescribe it."
+        },
+        {
+          "row": 16,
+          "short": "Antacids stop some of it getting in."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Leave a gap of at least 2 hours."
+        }
+      ]
+    },
+    {
+      "h": "How do they stop?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Bit by bit. That can prevent seizures and other symptoms."
+        },
+        {
+          "row": 21,
+          "short": "Stopping suddenly: anxiety, bad sleep, sickness, pain, sweating."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "In epilepsy, stopping suddenly can bring on seizures that won't stop."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gabapentin",
+          "url": "https://www.nhs.uk/medicines/gabapentin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Too much, and dizzy, sleepy, seeing double, slurring words or passing out: 999 or A&E."
+        },
+        {
+          "row": 29,
+          "short": "Thoughts of harming themselves or ending their life: 999 or A&E."
+        },
+        {
+          "row": 28,
+          "short": "Trouble breathing: a doctor or NHS 111 now."
+        },
+        {
+          "row": 25,
+          "short": "Taken more than prescribed, without those signs: still contact NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "With epilepsy, missed doses may trigger a seizure."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Set the dose by the kidneys.",
+    "It can slow breathing, even without opioids.",
+    "Come off it slowly."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How far to lower the dose in kidney disease"
+    },
+    {
+      "t": "How to swap to pregabalin"
+    },
+    {
+      "t": "Driving while sleepy or dizzy"
+    }
+  ],
+  "predict": {
+    "q": "Someone with failing kidneys gets very drowsy on gabapentin. Why?",
+    "opts": [
+      "The kidneys clear it, so it builds up",
+      "The liver turns it into something stronger",
+      "It always does that"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Gabapentin leaves through the kidneys, so the dose should be set by how well they work. Too much can depress the brain and breathing.",
+    "rows": [
+      12,
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why does kidney function matter with gabapentin?",
+    "check": [
+      "The kidneys clear it",
+      "Too much can depress the brain and breathing"
+    ],
+    "rows": [
+      12,
+      10
+    ]
+  },
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      10
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

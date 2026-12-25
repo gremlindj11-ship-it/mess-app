@@ -1,0 +1,230 @@
+{
+  "topic": "Spironolactone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how spironolactone blocks aldosterone, its uses in heart failure, ascites and high blood pressure, high potassium, breast changes, interactions and blood tests.",
+  "not_covered": "The gaps list the potassium levels at which the dose changes, the timing of blood tests, and emergency treatment of high potassium.",
+  "idea": "With spironolactone, the blood result to fear is a high potassium. Poor kidneys, ACE inhibitors and ARBs all make it likelier.",
+  "idea_rows": [
+    12,
+    16
+  ],
+  "predict": {
+    "q": "A man taking spironolactone has sore, enlarged breasts. Why?",
+    "opts": [
+      "His potassium is high",
+      "It is a sign of an allergy",
+      "It acts on hormone receptors"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Spironolactone isn't selective. It also acts on androgen and progesterone receptors, so it can cause gynaecomastia.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "What are the two big problems with spironolactone, and why do they happen?",
+    "check": [
+      "High potassium, above all with poor kidneys, an ACE inhibitor or an ARB",
+      "Gynaecomastia, because it acts on androgen and progesterone receptors"
+    ],
+    "rows": [
+      16,
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It blocks aldosterone in the distal tubule, so the kidney loses sodium and holds on to potassium."
+        },
+        {
+          "row": 6,
+          "short": "That is why potassium can climb, above all when the kidneys are poor."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Heart failure, oedema, and high blood pressure when other medicines haven't worked."
+        },
+        {
+          "row": 4,
+          "short": "It is the first choice for ascites in cirrhosis."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "High potassium can show as weak muscles, tiredness, numbness or an irregular heartbeat."
+        },
+        {
+          "row": 8,
+          "short": "Gynaecomastia and irregular periods, from its effect on hormone receptors."
+        },
+        {
+          "row": 10,
+          "short": "Dizziness, nausea and leg cramps are common."
+        },
+        {
+          "row": 11,
+          "short": "Rarely: Stevens-Johnson syndrome, anaphylaxis, or liver or kidney problems."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "A meta-analysis implied that spironolactone, but not eplerenone, dramatically increased the risk of gynaecomastia."
+        }
+      ]
+    },
+    {
+      "h": "Who should not have it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Anyone with severe kidney impairment or a potassium that is already high."
+        },
+        {
+          "row": 16,
+          "short": "With an ACE inhibitor or an ARB, severe high potassium is likelier, so use it with caution."
+        },
+        {
+          "row": 17,
+          "short": "If they really need both, use the lowest doses that work."
+        },
+        {
+          "row": 18,
+          "short": "In older people, co-trimoxazole raises the risk of hospital admission for high potassium and of cardiac arrest, because trimethoprim holds on to potassium."
+        },
+        {
+          "row": 19,
+          "short": "NSAIDs, potassium supplements, digoxin and eplerenone may not mix well with it."
+        },
+        {
+          "row": 14,
+          "short": "It isn't usually recommended in pregnancy."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Addison's disease, an inability to pass urine properly and past high potassium are other reasons it may not suit."
+        },
+        {
+          "row": 15,
+          "short": "Spironolactone may be possible during breastfeeding, after checking with a doctor or other healthcare professional."
+        }
+      ]
+    },
+    {
+      "h": "What do you keep an eye on?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Potassium and kidney function, regularly."
+        },
+        {
+          "row": 22,
+          "short": "If potassium is high, interrupt or stop the drug."
+        },
+        {
+          "row": 20,
+          "short": "Salt substitutes such as Lo-Salt can push potassium up further."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "It induces a delayed natriuretic effect 3 to 5 days after administration."
+        },
+        {
+          "row": 23,
+          "short": "An extra dose of spironolactone is unlikely to cause problems, but taking too much can sometimes be dangerous, so medical advice is important."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Spironolactone",
+          "url": "https://www.nhs.uk/medicines/spironolactone/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Might be poisoned by too much, and unconscious, not breathing, struggling to breathe or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 27,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 26,
+          "short": "A serious side effect other than anaphylaxis: call NHS 111."
+        },
+        {
+          "row": 25,
+          "short": "Taken more than prescribed: get help from NHS 111. Too much can sometimes be dangerous."
+        },
+        {
+          "row": 24,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Spironolactone should not be used in severe kidney impairment or when potassium is already high.",
+    "With an ACE inhibitor or an ARB, the risk of severe high potassium rises.",
+    "If potassium is high, interrupt or stop spironolactone."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      16
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The potassium levels at which the dose is changed"
+    },
+    {
+      "t": "When blood tests are due after starting"
+    },
+    {
+      "t": "Emergency treatment of high potassium"
+    }
+  ],
+  "trim": true
+}

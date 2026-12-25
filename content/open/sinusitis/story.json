@@ -1,0 +1,229 @@
+{
+  "topic": "Sinusitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers viral and bacterial causes, clinical diagnosis, chronic disease and polyps, self-care, nasal steroids, antibiotics, referral, surgery and spread to the orbit or brain.",
+  "not_covered": "The gaps list the choice and dose of antibiotic, steroid tablets, decongestants and fungal disease.",
+  "idea": "The lining of the nose and sinuses becomes inflamed. Most of the skill is spotting the few where something else is going on, such as a bad tooth.",
+  "idea_rows": [
+    3,
+    17
+  ],
+  "predict": {
+    "q": "You suspect uncomplicated acute sinusitis. Which test do you ask for?",
+    "opts": [
+      "A sinus X-ray",
+      "None, it is a clinical diagnosis",
+      "A CT scan"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Uncomplicated acute rhinosinusitis should be diagnosed clinically, and X-rays are not recommended.",
+    "rows": [
+      11
+    ]
+  },
+  "explain": {
+    "q": "When does sinusitis need a scan, and when not?",
+    "check": [
+      "Uncomplicated acute sinusitis is a clinical diagnosis, without X-rays",
+      "A single stubborn sinus needs a dental cause looked for"
+    ],
+    "rows": [
+      11,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Pain and tenderness over the cheeks, eyes or forehead, a blocked or runny nose, less smell, and fever."
+        },
+        {
+          "row": 7,
+          "short": "Toothache, bad breath, cough and ear pressure can come with it."
+        },
+        {
+          "row": 11,
+          "short": "It should be diagnosed clinically. X-rays are not recommended."
+        },
+        {
+          "row": 5,
+          "short": "It is usually viral, so antibiotics are rarely needed."
+        }
+      ]
+    },
+    {
+      "h": "Has it spread?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 26,
+          "short": "A swollen or bulging eye, limited eye movement, double vision or poor vision suggests orbital spread."
+        },
+        {
+          "row": 31,
+          "short": "Drowsiness, seizures or a focal deficit should raise concern about the brain."
+        },
+        {
+          "row": 27,
+          "short": "Suspected orbital spread: contrast CT, admission and intravenous antibiotics."
+        },
+        {
+          "row": 30,
+          "short": "It can end in an orbital abscess, cavernous sinus thrombosis, meningitis or a brain abscess."
+        },
+        {
+          "row": 29,
+          "short": "The ethmoid and frontal sinuses sit right next to the orbit and the skull."
+        },
+        {
+          "row": 32,
+          "short": "If it has spread to the eye: immediate surgery if vision gets worse, or if the eye signs do not improve on intravenous antibiotics."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "Immediate surgery is needed if vision deteriorates or orbital signs do not improve after 48 h of intravenous antibiotics."
+        }
+      ]
+    },
+    {
+      "h": "What do you do for most people?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Rest, fluids, paracetamol or ibuprofen, and salt water rinses usually do it."
+        },
+        {
+          "row": 9,
+          "short": "Bad symptoms in the first few days do not mean bacteria, and should not lead to antibiotics."
+        },
+        {
+          "row": 10,
+          "short": "Getting better then clearly worse, or symptoms on one side, should make you suspect bacteria."
+        },
+        {
+          "row": 19,
+          "short": "Keep antibiotics for definite bacterial sinusitis."
+        },
+        {
+          "row": 20,
+          "short": "They need urgent assessment if very unwell, getting worse or immunosuppressed."
+        },
+        {
+          "row": 21,
+          "short": "A steroid nasal spray may be prescribed for the swelling."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Sinusitis usually clears up on its own within 4 weeks."
+        }
+      ]
+    },
+    {
+      "h": "What if it doesn't go away?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Chronic sinusitis needs typical symptoms plus inflammation seen on endoscopy or CT."
+        },
+        {
+          "row": 15,
+          "short": "Polyps often go with asthma, aspirin sensitivity or cystic fibrosis."
+        },
+        {
+          "row": 16,
+          "short": "A polyp on one side only: consider something else, such as a tumour."
+        },
+        {
+          "row": 17,
+          "short": "If one sinus won't clear, look for a dental cause."
+        },
+        {
+          "row": 22,
+          "short": "A nasal steroid is the first-line medicine, with or without polyps."
+        },
+        {
+          "row": 33,
+          "short": "Refer to ENT if it keeps coming back, carries on despite treatment, or only affects one side."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Polyps usually cause blockage on both sides, loss of smell, runny nose and facial pressure."
+        },
+        {
+          "row": 13,
+          "short": "Chronic rhinosinusitis is defined by symptoms lasting more than 12 weeks."
+        },
+        {
+          "row": 23,
+          "short": "A GP may refer to ENT if sinusitis persists after 3 months of treatment, keeps coming back, or only affects 1 side of the face."
+        },
+        {
+          "row": 24,
+          "short": "Endoscopic sinus surgery is typically reserved for persistent or recurrent disease despite optimal medical therapy."
+        },
+        {
+          "row": 25,
+          "short": "Patients with severe, recurrent, or steroid-dependent chronic rhinosinusitis with nasal polyps may benefit from biologic therapies (e.g., dupilumab, mepolizumab, omalizumab), with treatment response assessed at 16-24 weeks."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Sinusitis",
+          "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Uncomplicated acute sinusitis is diagnosed clinically, without X-rays.",
+    "If one sinus will not clear, look for a dental cause.",
+    "A nasal steroid is first line for chronic sinusitis, with or without polyps."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      17
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic to choose, and its dose"
+    },
+    {
+      "t": "When steroid tablets help"
+    },
+    {
+      "t": "Use of decongestants"
+    },
+    {
+      "t": "Invasive fungal sinusitis"
+    }
+  ],
+  "trim": true
+}

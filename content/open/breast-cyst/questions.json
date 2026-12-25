@@ -1,0 +1,273 @@
+{
+ "topic": "Breast cyst",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bcyst-sba-simple",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Simple or complex",
+   "stem": "A 43-year-old woman attends a breast clinic with a smooth, mobile lump in the left breast for 3 weeks. It is not painful. Her mother had breast cancer at age 75. Ultrasound shows a thin-walled, black, well-defined lesion with bright echoes behind it and no solid part. Her mammogram shows nothing else.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Reassurance without a biopsy",
+     "role": "key",
+     "rows": [
+      15,
+      13,
+      22
+     ]
+    },
+    {
+     "t": "Core biopsy of the wall",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Biopsy is usually needed for complex cystic and solid masses; this is a simple cyst."
+    },
+    {
+     "t": "Surgical removal of the cyst",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Most breast lumps are harmless and may go away without treatment."
+    },
+    {
+     "t": "Oestrogen replacement therapy",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This is a known risk factor for breast cysts."
+    },
+    {
+     "t": "A course of flucloxacillin",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "An abscess is another cause of a lump, but the scan shows a simple cyst."
+    }
+   ],
+   "idea": "In a woman, a simple breast cyst with classic benign features on imaging does not need a biopsy."
+  },
+  {
+   "id": "bcyst-sba-complex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Simple or complex",
+   "stem": "A 51-year-old woman has a firm lump in the right breast, found while washing. She has no pain, no discharge and no family history of breast cancer. Ultrasound shows a mass that contains fluid, with a thick wall and a solid nodule growing into it. The other breast is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the mass",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Reassurance and discharge",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This is for a simple cyst with classic benign features; this one has a solid part."
+    },
+    {
+     "t": "Review after her next period",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "Simple cysts may change with the cycle, but a mass with a solid part needs a biopsy."
+    },
+    {
+     "t": "Wait for it to go after the menopause",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "Cysts usually disappear after the menopause, but cancer has not been ruled out here."
+    },
+    {
+     "t": "Treat as a breast abscess",
+     "role": "do not",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "An abscess can cause a lump, but this mass has a solid part that needs a biopsy."
+    }
+   ],
+   "idea": "Complex cystic and solid breast masses usually need a biopsy to rule out cancer."
+  },
+  {
+   "id": "bcyst-sba-us",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Do not guess",
+   "stem": "A 39-year-old woman has a tender lump in the left breast. She first felt it two months ago. It grows and hurts in the days before each period, then becomes smaller. It is smooth, rubbery and mobile. She has no fever, the skin is normal, and she is not breastfeeding.",
+   "task": "Which diagnosis is most likely?",
+   "options": [
+    {
+     "t": "Breast cyst",
+     "role": "key",
+     "rows": [
+      8,
+      7,
+      23
+     ]
+    },
+    {
+     "t": "Fibroadenoma",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This can feel similar, but a cyst is the one that often changes in size and may be painful."
+    },
+    {
+     "t": "Breast abscess",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is another cause of a lump, but she has no fever or skin change."
+    },
+    {
+     "t": "Breast cancer",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      7
+     ],
+     "why": "Sometimes a lump is cancer, so tests are needed, but this pattern fits a cyst best."
+    },
+    {
+     "t": "Fat necrosis",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "A lump that grows before each period and then shrinks fits a cyst."
+    }
+   ],
+   "idea": "Breast cysts can resemble fibroadenomas but often change in size, and they may grow and become tender just before a period."
+  },
+  {
+   "id": "bcyst-sba-man",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "A cyst in a man",
+   "stem": "A 46-year-old man has a tender lump beneath the left nipple. He takes no medicines. Ultrasound shows a well-defined black lesion with no solid part, and the radiologist reports that it looks like a simple cyst. There are no swollen nodes in the armpit. He asks if he can now be discharged.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "He needs a biopsy, as cysts are so rare in men",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "He can be discharged, as simple cysts need no biopsy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "This applies to women; in men, cysts are extremely rare."
+    },
+    {
+     "t": "It will settle once his hormone levels fall with age",
+     "role": "do not",
+     "rows": [
+      5,
+      28
+     ],
+     "why": "Cysts settle after the menopause in women; this does not apply to him."
+    },
+    {
+     "t": "It is a normal finding, as men have many breast lobules",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Male breasts lack lobules, which is why cysts are rare."
+    },
+    {
+     "t": "He should have the breast removed without more tests",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "A biopsy came first in the reported case, to rule out cancer."
+    }
+   ],
+   "idea": "Breast cysts are extremely rare in men, so biopsy was used to rule out cancer even when the scan looked benign."
+  },
+  {
+   "id": "bcyst-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 57-year-old woman develops two breast cysts, confirmed on ultrasound. She had none on earlier mammograms. Her periods stopped at 51. She has started one new medicine in the past year and has gained 3 kg. She does not smoke, and her breast examination was normal last year.",
+   "task": "Which new medicine best explains the cysts?",
+   "options": [
+    {
+     "t": "Oestrogen replacement therapy",
+     "role": "key",
+     "rows": [
+      6,
+      3
+     ]
+    },
+    {
+     "t": "Alendronic acid for osteoporosis",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Amlodipine for high blood pressure",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Atorvastatin for high cholesterol",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Cysts are linked with oestrogen, which this medicine does not contain."
+    },
+    {
+     "t": "Vaginal moisturiser without hormones",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This contains no oestrogen, so it does not act on breast tissue."
+    }
+   ],
+   "idea": "Oestrogen replacement therapy is a known risk factor for breast cysts, which otherwise usually disappear after the menopause."
+  }
+ ]
+}

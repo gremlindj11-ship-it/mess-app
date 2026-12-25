@@ -1,0 +1,233 @@
+{
+  "topic": "Neuroleptic malignant syndrome",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers dopamine blockade and withdrawal, fever, rigidity, confusion and autonomic instability, serotonin syndrome, creatine kinase, stopping the drug and supportive care.",
+  "not_covered": "The gaps list temperature and creatine kinase thresholds, cooling methods, restarting antipsychotics and drug doses.",
+  "idea": "Take dopamine's effect away suddenly, by blocking it or by stopping the drug that replaces it, and the body overheats, stiffens and becomes confused.",
+  "idea_rows": [
+    3,
+    6,
+    7,
+    10
+  ],
+  "predict": {
+    "q": "Fever, rigidity and confusion on an antipsychotic. Which sign would point to serotonin syndrome instead?",
+    "opts": [
+      "Brisk reflexes",
+      "Normal pupils",
+      "Reduced reflexes"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Neuroleptic malignant syndrome typically has reduced reflexes, normal pupils and normal bowel sounds. Serotonin syndrome often causes brisk reflexes, dilated pupils and overactive bowels.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "How do you tell neuroleptic malignant syndrome from serotonin syndrome?",
+    "check": [
+      "Neuroleptic: reduced reflexes, normal pupils and normal bowel sounds",
+      "Serotonin: brisk reflexes, dilated pupils and overactive bowels",
+      "Rigidity and fever are less severe in serotonin syndrome"
+    ],
+    "rows": [
+      18,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Fever, rigidity, confusion and an unstable pulse or blood pressure, after a drug that blocks dopamine."
+        },
+        {
+          "row": 11,
+          "short": "Confusion is often first, and may progress to coma."
+        },
+        {
+          "row": 12,
+          "short": "The stiffness runs from mild to severe \"lead-pipe\" rigidity."
+        },
+        {
+          "row": 13,
+          "short": "Watch for a fast heart, swings in blood pressure, sweating and arrhythmias."
+        },
+        {
+          "row": 14,
+          "short": "Fever or rigidity may be missing, and that doesn't rule it out."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Stop the drug that caused it. That is the single most important treatment."
+        },
+        {
+          "row": 26,
+          "short": "If a dopamine medicine was stopped, restart it."
+        },
+        {
+          "row": 22,
+          "short": "Do it immediately, alongside intensive supportive care."
+        },
+        {
+          "row": 27,
+          "short": "If it followed stopping a dopamine medicine, giving levodopa may be lifesaving."
+        },
+        {
+          "row": 24,
+          "short": "Drug treatments include bromocriptine, dantrolene and benzodiazepines."
+        },
+        {
+          "row": 23,
+          "short": "In severe cases, expect intensive care: breathing, kidneys and other organs can fail."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "In refractory cases, drugs such as bromocriptine, dantrolene and amantadine, as well as electroconvulsive therapy, may be given."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Serotonin syndrome often has brisk reflexes, dilated pupils and overactive bowels. This doesn't."
+        },
+        {
+          "row": 19,
+          "short": "In serotonin syndrome the fever and rigidity are less severe."
+        },
+        {
+          "row": 20,
+          "short": "Malignant catatonia is hard to tell apart, but behaviour usually changes for some weeks first."
+        },
+        {
+          "row": 17,
+          "short": "Exclude brain infection, malignant hyperthermia and heat stroke too."
+        }
+      ]
+    },
+    {
+      "h": "Which tests help?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Creatine kinase is often very high."
+        },
+        {
+          "row": 15,
+          "short": "A raised white cell count, metabolic acidosis and low iron support it, but none is required."
+        },
+        {
+          "row": 28,
+          "short": "Muscle breakdown can injure the kidneys."
+        }
+      ]
+    },
+    {
+      "h": "Which drugs do it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Antipsychotics, older and newer: haloperidol, clozapine, risperidone and olanzapine are among them."
+        },
+        {
+          "row": 5,
+          "short": "Antiemetics that block dopamine too, such as metoclopramide and prochlorperazine."
+        },
+        {
+          "row": 6,
+          "short": "In Parkinson's disease, suddenly stopping or changing a dopamine agonist can cause it."
+        },
+        {
+          "row": 7,
+          "short": "So can suddenly stopping or cutting levodopa."
+        },
+        {
+          "row": 8,
+          "short": "It usually follows starting an antipsychotic, or raising the dose."
+        },
+        {
+          "row": 3,
+          "short": "Blocked dopamine in the hypothalamus is thought to cause the fever, and in the nigrostriatal pathway the rigidity."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Neuroleptic malignant syndrome is a rare, life-threatening neurological emergency caused by severe disruption of dopamine signalling."
+        },
+        {
+          "row": 9,
+          "short": "Neuroleptic malignant syndrome is reported more often in males and young adults, but age and sex are not independent risk factors."
+        },
+        {
+          "row": 29,
+          "short": "Most episodes resolve in two weeks, but some persist for six months with residual motor signs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Schizophrenia",
+          "url": "https://www.nhs.uk/mental-health/conditions/schizophrenia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Removing the causative drug is the single most important treatment.",
+    "Suddenly stopping a Parkinson's medicine can cause it.",
+    "Reflexes are typically reduced, but often brisk in serotonin syndrome."
+  ],
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Temperature and creatine kinase thresholds"
+    },
+    {
+      "t": "How to cool the patient"
+    },
+    {
+      "t": "When and how to restart an antipsychotic"
+    },
+    {
+      "t": "Doses of bromocriptine and dantrolene"
+    }
+  ],
+  "trim": true
+}
