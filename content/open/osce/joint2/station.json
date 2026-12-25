@@ -126,8 +126,8 @@
      "calf",
      "Calf pain or swelling?",
      "My calf is fine.",
-     "Keyhole knee surgery raises the risk of a clot too.",
-     "pulmonary-embolism 16"
+     "Surgery raises the risk of a clot too.",
+     "deep-vein-thrombosis 11; pulmonary-embolism 16"
     ],
     [
      "sob",
@@ -271,12 +271,6 @@
    "Previous gout, and it can affect the knee",
    "Fever, shaking and recent surgery make infection the one to act on",
    "gout 3; gout 5; septic-arthritis 12"
-  ],
-  [
-   "Pseudogout",
-   "It can look like an infected joint, and the two can happen together",
-   "Fever and recent surgery point to infection, and infection must be treated even if crystals are there too",
-   "septic-arthritis 22; septic-arthritis 12; septic-arthritis 3"
   ]
  ],
  "qs": [
@@ -284,12 +278,12 @@
    "What would you do now?",
    [
     [
-     "Do a set of observations straight away and work out his NEWS score. He is shaking with a fever, and any infection can lead to sepsis.",
-     "sepsis 17; sepsis 30"
-    ],
-    [
      "Send him to hospital straight away. It needs checking the same day.",
      "septic-arthritis 4"
+    ],
+    [
+     "Do a set of observations straight away. Any infection can lead to sepsis.",
+     "sepsis 17; sepsis 30"
     ],
     [
      "Do not treat it as gout and send him home.",
@@ -301,12 +295,12 @@
    "What will happen in hospital?",
    [
     [
-     "Blood cultures and a sample of fluid from the joint, both before antibiotics. If he has sepsis, antibiotics must not wait.",
+     "A sample of fluid from the joint before antibiotics, unless he has sepsis. Then antibiotics must not wait.",
      "septic-arthritis 18; septic-arthritis 19"
     ],
     [
-     "Antibiotics into a vein, and the joint drained. Keyhole washout is recommended, particularly in a large joint such as the knee, so call the surgeons early.",
-     "septic-arthritis 6; septic-arthritis 28"
+     "Antibiotics into a vein, and the joint drained.",
+     "septic-arthritis 6"
     ],
     [
      "Antibiotic tablets for several weeks after going home.",

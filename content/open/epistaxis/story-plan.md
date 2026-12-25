@@ -1,21 +1,15 @@
 # Epistaxis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A nosebleed won't stop. You can see a bleeding point on both sides of the septum. Cauterise both now? Asked first (predict), answered in step 3 (22) and asked again a week later (explain: 22). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Most nosebleeds are minor and stop at home. The worrying ones come from further back, usually from an artery. (2, 6)
-3. **Shape.** Mechanism. The steps are: 1. Where is it coming from?; 2. Why did it bleed?; 3. Stop it; 4. They take a blood thinner; 5. Stop the next one.
-4. **Mixed up with.** Coughing or vomiting blood, which can be a posterior nosebleed (13).
-5. **Often got wrong.** Stopping the anticoagulant for a small nosebleed (27).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** Bleeding from the nose, usually minor and usually from the front of the septum (2, 3).
+2. **The one idea.** Correct first aid, then a stepwise hospital approach (14, 21, 23, 25).
+3. **Shape.** Anatomy then steps: site, cause, first aid, assessment, treatment ladder, medicines and prevention.
+4. **Mixed up with.** Coughed or vomited blood from a posterior bleed (13); a nasal tumour (11).
+5. **Often got wrong.** Stopping anticoagulants by reflex (28); cautery of both sides (22); missing shock (20).
+6. **Arbitrary lists.** Emergency signs (16) and causes (9) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How long to pinch the nose, and when to go to A&E, until those facts are checked.
-9. **Which teaching moves, and why?** Cause first in step 1.
+8. **Not told by the agreed rows.** Tranexamic acid, antibiotics with packing, reversal, inherited vessel disease.
+9. **Which teaching moves, and why?** Site first in step 1, then the treatment ladder in step 5 (3, 6, 21, 25).
 
-**Links students may not expect:** An antiseptic nose cream can be a problem in peanut allergy (32).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 8, 15, 17, 19, 25, 26, 29. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 5, 8, 10, 15, 17, 18, 19, 26, 32 (disputed, held or detail kept for questions and cards).

@@ -7,7 +7,7 @@
    "id": "hbp-confirm-raised-reading",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "When clinic and home disagree",
    "stem": "An adult has a raised blood pressure at a first clinic visit, with no hypertensive crisis.",
    "task": "What is the next step to establish the diagnosis?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "hbp-masked-pattern",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "When clinic and home disagree",
    "stem": "An adult has normal clinic blood pressure and raised readings on home monitoring.",
    "task": "Which blood pressure pattern fits best?",
    "options": [
@@ -76,7 +76,7 @@
    "id": "hbp-standing-pressure",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "Groups that change the plan",
    "stem": "An adult with diabetes feels dizzy on getting out of a chair and has a seated clinic blood pressure recorded.",
    "task": "Which additional blood pressure measurements address the symptom?",
    "options": [
@@ -112,7 +112,7 @@
    "id": "hbp-aldosteronism-clue",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is something causing it?",
+   "story_step": "Looking for a cause",
    "stem": "An adult with hypertension develops hypokalaemia on a thiazide.",
    "task": "Which secondary cause should be considered for screening?",
    "options": [
@@ -148,7 +148,7 @@
    "id": "hbp-radiofemoral-delay",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is something causing it?",
+   "story_step": "Looking for a cause",
    "stem": "An adult with hypertension has a radio-femoral delay and lower blood pressure in the legs.",
    "task": "Which investigation best addresses the suspected secondary cause?",
    "options": [
@@ -184,7 +184,7 @@
    "id": "hbp-treatment-threshold",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "How do you bring it down?",
+   "story_step": "Starting a drug, and the target",
    "stem": "An adult follows diet and lifestyle advice and records sustained raised home blood pressure.",
    "task": "What is the BIHS minimum sustained home blood pressure threshold for starting antihypertensive drugs, whatever the cardiovascular risk?",
    "options": [
@@ -218,7 +218,7 @@
    "id": "hbp-acute-organ-damage",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Very high: how fast should it fall?",
+   "story_step": "Severe and emergency",
    "stem": "An adult presents with raised blood pressure and acute pulmonary oedema.",
    "task": "What is the appropriate referral or follow-up action?",
    "options": [
@@ -254,7 +254,7 @@
    "id": "hbp-severe-without-damage",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Very high: how fast should it fall?",
+   "story_step": "Severe and emergency",
    "stem": "Urgent assessment finds severe hypertension without life-threatening end-organ damage.",
    "task": "Which approach to lowering blood pressure is appropriate?",
    "options": [
@@ -289,7 +289,7 @@
    "id": "hbp-irregular-pulse",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "Measuring it properly",
    "stem": "A man with atrial fibrillation comes for a blood pressure check. The surgery normally uses a semi-automatic monitor.",
    "task": "How should his blood pressure be measured?",
    "options": [
@@ -324,7 +324,7 @@
    "id": "hbp-which-arm",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "Measuring it properly",
    "stem": "A woman's blood pressure differs markedly between her two arms at every check.",
    "task": "Which arm should be used for her readings?",
    "options": [
@@ -359,7 +359,7 @@
    "id": "hbp-white-coat-review",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "When clinic and home disagree",
    "stem": "A man has white-coat hypertension: his clinic readings are high but his home readings are normal. He is now on treatment.",
    "task": "How should his treatment be judged?",
    "options": [
@@ -394,7 +394,7 @@
    "id": "hbp-nsaid-resistant",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Still high on treatment: why?",
+   "story_step": "When it won't come down",
    "stem": "A woman with resistant hypertension takes an anti-inflammatory painkiller most days for an old knee injury that has since settled.",
    "task": "What is the first change to make?",
    "options": [
@@ -429,7 +429,7 @@
    "id": "hbp-fundoscopy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What has it already damaged?",
+   "story_step": "What it damages, and looking for it",
    "stem": "A man presents with a severely raised blood pressure. His doctor is considering malignant hypertension.",
    "task": "Which examination should be done?",
    "options": [
@@ -465,8 +465,8 @@
    "id": "htn-sba-severe",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Very high: how fast should it fall?",
-   "stem": "A 58-year-old man with hypertension confirmed on ambulatory monitoring has a clinic blood pressure of 196/118 mmHg on repeated readings. He feels well. Fundoscopy is normal, and there is no evidence of acute end-organ damage on examination, ECG or blood tests.",
+   "story_step": "Severe and emergency",
+   "stem": "A 58-year-old man has a clinic blood pressure of 196/118 mmHg on repeated readings. He feels well. Fundoscopy is normal, and there is no evidence of acute end-organ damage on examination, ECG or blood tests.",
    "task": "What is the most appropriate management?",
    "options": [
     {
@@ -517,7 +517,7 @@
    "id": "htn-sba-white-coat",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "When clinic and home disagree",
    "stem": "A 46-year-old woman has clinic blood pressures of 158/96 and 162/98 mmHg on two visits. Her home blood pressure monitoring over a week averages within the normal range.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -569,7 +569,7 @@
    "id": "htn-sba-af-cuff",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it really high?",
+   "story_step": "Measuring it properly",
    "stem": "A 79-year-old woman with atrial fibrillation is being assessed for hypertension. Readings from the semi-automatic machine in clinic vary widely from one minute to the next.",
    "task": "How should her blood pressure be measured?",
    "options": [
@@ -619,8 +619,8 @@
    "id": "htn-sba-masked",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is it really high?",
-   "stem": "A 47-year-old man who smokes and has a body mass index of 32 kg/m2 has had normal blood pressure readings at three GP visits. A workplace health check found a raised reading, so he did a week of home monitoring with a validated device. It averaged 152/96 mmHg. He takes no medicines.",
+   "story_step": "When clinic and home disagree",
+   "stem": "A 47-year-old man who smokes and has a body mass index of 32 kg/m2 has had normal blood pressure readings at three GP visits. A workplace health check found a raised reading, so he did a week of home monitoring, which averaged 152/96 mmHg using a validated device.",
    "task": "What is the most likely diagnosis?",
    "options": [
     {
@@ -637,7 +637,7 @@
      "rows": [
       13
      ],
-     "why": "This is the reverse pattern: high clinic readings with normal home or ambulatory readings."
+     "why": "White coat hypertension is the reverse: high clinic readings with normal home or ambulatory readings."
     },
     {
      "t": "Pseudo-resistant hypertension",
@@ -645,7 +645,7 @@
      "rows": [
       76
      ],
-     "why": "This is apparent resistance to treatment, often from inaccurate measurement. He is not on treatment."
+     "why": "Pseudo-resistance is apparent treatment failure from inaccurate measurement; he is not on treatment."
     },
     {
      "t": "Isolated systolic hypertension",
@@ -653,24 +653,16 @@
      "rows": [
       42
      ],
-     "why": "Both his systolic and his diastolic home readings are raised."
-    },
-    {
-     "t": "Malignant hypertension",
-     "role": "elsewhere",
-     "rows": [
-      86
-     ],
-     "why": "In this form the diastolic pressure is typically 120 mmHg or higher, with bilateral retinopathy. His average is 152/96."
+     "why": "Both his systolic and diastolic home readings are raised."
     }
    ],
-   "idea": "Masked hypertension is a normal clinic blood pressure with a raised home or ambulatory one. It is more common in men, smokers and people with a higher body mass index."
+   "idea": "Masked hypertension is normal clinic blood pressure with raised home or ambulatory pressure; it is more common in men, smokers and people with a higher BMI, and treatment follows out-of-office targets."
   },
   {
    "id": "htn-sba-coarctation",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Is something causing it?",
+   "story_step": "Looking for a cause",
    "stem": "A 22-year-old man has hypertension confirmed on ambulatory monitoring. He has no symptoms and takes no medicines. On examination there is radio-femoral delay, and his blood pressure is lower in his legs than in his arms. Serum potassium is normal.",
    "task": "What is the most likely underlying cause?",
    "options": [
@@ -721,7 +713,7 @@
    "id": "htn-sba-pill",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is something causing it?",
+   "story_step": "Groups that change the plan",
    "stem": "A 29-year-old woman has hypertension confirmed on home monitoring. She has taken a combined oral contraceptive pill for six years and wants to keep using hormonal contraception. She has no symptoms and no other medical problems.",
    "task": "What is the most appropriate change to her contraception?",
    "options": [
@@ -739,7 +731,7 @@
      "rows": [
       39
      ],
-     "why": "The link between combined pills and hypertension is dose-dependent, and rises with oestrogen strength."
+     "why": "The link between combined pills and hypertension is dose-dependent with oestrogen strength."
     },
     {
      "t": "Keep the combined pill and add amlodipine",
@@ -748,7 +740,7 @@
       36,
       39
      ],
-     "why": "The combined pill can cause drug-induced hypertension. Changing it deals with the likely cause."
+     "why": "The combined pill can cause drug-induced hypertension; changing it deals with the cause."
     },
     {
      "t": "Keep the combined pill and refer same day",
@@ -756,24 +748,16 @@
      "rows": [
       79
      ],
-     "why": "Same-day referral is for malignant hypertension, hypertensive crisis, or severe hypertension in pregnancy."
-    },
-    {
-     "t": "Stop the pill and use a non-hormonal method",
-     "role": "elsewhere",
-     "rows": [
-      40
-     ],
-     "why": "This is an option for women with hypertension, but she wants to keep using hormonal contraception."
+     "why": "Same-day referral is for malignant hypertension, hypertensive crisis or pre-eclampsia with severe hypertension."
     }
    ],
-   "idea": "Combined oral contraceptives are linked with hypertension in a dose-dependent way with oestrogen. This risk is not seen with progesterone-only pills."
+   "idea": "Combined oral contraceptives are associated with hypertension in an oestrogen dose-dependent way; this risk is not seen with progesterone-only pills."
   },
   {
    "id": "htn-sba-oedema",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you bring it down?",
+   "story_step": "Starting a drug, and the target",
    "stem": "A 63-year-old man started amlodipine 10 mg daily for hypertension two months ago. His home blood pressure is now at target, but he has troublesome swelling of both ankles. Heart, kidney and liver tests are normal.",
    "task": "What is the most appropriate change to his treatment?",
    "options": [
@@ -785,12 +769,12 @@
      ]
     },
     {
-     "t": "Add spironolactone",
+     "t": "Add a fourth-line drug",
      "role": "elsewhere",
      "rows": [
       66
      ],
-     "why": "Spironolactone is a fourth drug for blood pressure that stays raised on optimal triple therapy. His is at target."
+     "why": "A fourth-line drug is for blood pressure still raised despite optimal triple therapy."
     },
     {
      "t": "Switch to a short-acting drug",
@@ -798,443 +782,18 @@
      "rows": [
       64
      ],
-     "why": "Long-acting drugs are strongly preferred. They limit the effect of a missed dose and reduce variability."
+     "why": "Long-acting drugs are strongly preferred to limit the effect of a missed dose and variability."
     },
     {
-     "t": "Add hydrochlorothiazide",
+     "t": "Add low-dose hydrochlorothiazide",
      "role": "elsewhere",
      "rows": [
       70
      ],
-     "why": "His blood pressure is already at target, and low-dose thiazides lack placebo-controlled trial evidence of benefit."
-    },
-    {
-     "t": "Stop drug treatment",
-     "role": "do not",
-     "rows": [
-      94
-     ],
-     "why": "Untreated high blood pressure raises the risk of heart disease, stroke and kidney disease. The swelling can be dealt with by a switch."
+     "why": "His blood pressure is at target; low-dose thiazides also lack trial evidence of outcome benefit."
     }
    ],
-   "idea": "In people who cannot tolerate standard doses of amlodipine because of ankle oedema, a more lipophilic agent such as lercanidipine or lacidipine may help."
-  },
-  {
-   "id": "htn-sba-fourth-line",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "Still high on treatment: why?",
-   "stem": "A 63-year-old man has a home blood pressure average of 158/94 mmHg despite the best tolerated doses of ramipril, amlodipine and indapamide. A pharmacist confirms that he takes them all. His cuff fits, secondary causes have been excluded, his eGFR is 82 and his potassium is 4.1 mmol/L.",
-   "task": "Which drug is likely to lower his blood pressure the most?",
-   "options": [
-    {
-     "t": "Spironolactone",
-     "role": "key",
-     "rows": [
-      66
-     ]
-    },
-    {
-     "t": "Bisoprolol",
-     "role": "elsewhere",
-     "rows": [
-      66
-     ],
-     "why": "A beta-blocker is a possible fourth drug, but spironolactone lowered blood pressure more when the classes were compared."
-    },
-    {
-     "t": "Doxazosin",
-     "role": "elsewhere",
-     "rows": [
-      66
-     ],
-     "why": "An alpha-blocker is a possible fourth drug, but spironolactone lowered blood pressure more when the classes were compared."
-    },
-    {
-     "t": "Lercanidipine",
-     "role": "elsewhere",
-     "rows": [
-      69
-     ],
-     "why": "Lercanidipine is a swap for people whose ankles swell on amlodipine, not a fourth drug."
-    },
-    {
-     "t": "Labetalol",
-     "role": "elsewhere",
-     "rows": [
-      89
-     ],
-     "why": "Labetalol is mainly used in hypertensive emergencies, and he has no emergency."
-    }
-   ],
-   "idea": "When blood pressure stays raised despite optimal triple therapy, a fourth drug is added. In PATHWAY-2, spironolactone beat a beta-blocker and an alpha-blocker."
-  },
-  {
-   "id": "htn-sba-phaeo",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "Is something causing it?",
-   "stem": "A 38-year-old woman has had three months of sudden attacks of pounding headache, palpitations and drenching sweats, each lasting about 20 minutes. She has lost 4 kg. Her blood pressure is 196/112 mmHg during an attack and 148/92 mmHg between attacks. Her arm and leg pulses are equal.",
-   "task": "Which investigation is most likely to find the cause?",
-   "options": [
-    {
-     "t": "Plasma free metanephrines",
-     "role": "key",
-     "rows": [
-      30
-     ]
-    },
-    {
-     "t": "Thyroid stimulating hormone",
-     "role": "elsewhere",
-     "rows": [
-      48
-     ],
-     "why": "TSH is part of the general screen in resistant hypertension. Attacks of high pressure with headache and sweating point to a catecholamine-secreting tumour."
-    },
-    {
-     "t": "MR angiography of the aorta",
-     "role": "elsewhere",
-     "rows": [
-      34
-     ],
-     "why": "This looks for coarctation, which gives radio-femoral delay and lower pressure in the legs."
-    },
-    {
-     "t": "Overnight sleep study",
-     "role": "elsewhere",
-     "rows": [
-      33
-     ],
-     "why": "Sleep apnoea causes night-time spikes and sustained daytime hypertension, not attacks with sweating and headache."
-    },
-    {
-     "t": "Renal tract ultrasound",
-     "role": "elsewhere",
-     "rows": [
-      48
-     ],
-     "why": "Renal imaging looks for scarring and other gross abnormalities of the kidneys, which would not explain these attacks."
-    }
-   ],
-   "idea": "Attacks of hypertension with headache, palpitations and sweating suggest phaeochromocytoma. Test plasma free or urinary fractionated metanephrines."
-  },
-  {
-   "id": "htn-sba-malignant",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "Very high: how fast should it fall?",
-   "stem": "A 46-year-old man has two weeks of headache and blurred vision. His blood pressure is 228/134 mmHg on repeated readings. Fundoscopy shows flame haemorrhages and cotton-wool spots in both eyes. He is alert, with no chest pain or breathlessness. His ECG and kidney function are normal.",
-   "task": "What is the most appropriate management?",
-   "options": [
-    {
-     "t": "Same-day referral and oral treatment",
-     "role": "key",
-     "rows": [
-      79,
-      86,
-      90
-     ]
-    },
-    {
-     "t": "Same-day referral, with no drug until a cause is found",
-     "role": "do not",
-     "rows": [
-      86,
-      90
-     ],
-     "why": "Loss of autoregulation is damaging his vessels now. Uncomplicated malignant hypertension is treated with oral drugs, not left while a cause is sought."
-    },
-    {
-     "t": "Oral treatment and a GP review in two weeks",
-     "role": "elsewhere",
-     "rows": [
-      79,
-      84
-     ],
-     "why": "Severe hypertension without serious organ damage can be managed over days to weeks, but malignant hypertension needs same-day referral."
-    },
-    {
-     "t": "Home monitoring, then a routine referral",
-     "role": "elsewhere",
-     "rows": [
-      79,
-      80
-     ],
-     "why": "Confirming at home comes before a routine referral. Malignant hypertension needs same-day referral."
-    },
-    {
-     "t": "Same-day referral to reach normal pressure in an hour",
-     "role": "do not",
-     "rows": [
-      88
-     ],
-     "why": "His autoregulation is impaired, so a fall to low values can compromise blood flow to vital organs."
-    }
-   ],
-   "idea": "Severe hypertension with bilateral retinal haemorrhages and cotton-wool spots is malignant hypertension: refer the same day. If it is uncomplicated, oral treatment is safest."
-  },
-  {
-   "id": "htn-sba-pseudo",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "Still high on treatment: why?",
-   "stem": "A 79-year-old man has clinic readings of 190/80 mmHg on three drugs, and similar readings at home. He feels faint after each dose increase and has no organ damage. The cuff is the right size and the device is accurate. A blood test confirms that he takes his tablets. His radial artery can still be felt when the cuff is inflated well above his systolic pressure.",
-   "task": "What best explains the high readings?",
-   "options": [
-    {
-     "t": "An artery the cuff cannot compress",
-     "role": "key",
-     "rows": [
-      76
-     ]
-    },
-    {
-     "t": "The white-coat phenomenon",
-     "role": "elsewhere",
-     "rows": [
-      13,
-      76
-     ],
-     "why": "In the white-coat phenomenon readings are normal away from the clinic, and his home readings are high too."
-    },
-    {
-     "t": "Poor adherence to his treatment",
-     "role": "elsewhere",
-     "rows": [
-      76
-     ],
-     "why": "This is a frequent cause of apparent resistance, but the blood test shows he takes his tablets."
-    },
-    {
-     "t": "Masked hypertension",
-     "role": "elsewhere",
-     "rows": [
-      14
-     ],
-     "why": "Masked hypertension means normal clinic readings with raised readings at home."
-    },
-    {
-     "t": "Obstructive sleep apnoea",
-     "role": "elsewhere",
-     "rows": [
-      33
-     ],
-     "why": "Sleep apnoea truly raises blood pressure. A stiff, calcified artery gives a falsely high reading."
-    }
-   ],
-   "idea": "Marked calcification can make the brachial artery incompressible (the Osler phenomenon), so the cuff reads falsely high and hypertension looks resistant."
-  },
-  {
-   "id": "htn-sba-preconception",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "Could pregnancy change the plan?",
-   "stem": "A 31-year-old woman has primary hypertension, well controlled on ramipril. She has stopped her contraception because she would like to become pregnant. Her blood pressure is 128/78 mmHg and her kidney function is normal.",
-   "task": "What is the most appropriate change to her treatment?",
-   "options": [
-    {
-     "t": "Switch to modified-release nifedipine",
-     "role": "key",
-     "rows": [
-      93
-     ]
-    },
-    {
-     "t": "Switch to candesartan",
-     "role": "do not",
-     "rows": [
-      93
-     ],
-     "why": "Candesartan is an angiotensin II receptor antagonist, which can also be harmful in pregnancy."
-    },
-    {
-     "t": "Switch to spironolactone",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      93
-     ],
-     "why": "Spironolactone also blocks the renin-angiotensin-aldosterone system. Its place is as a fourth drug in resistant hypertension."
-    },
-    {
-     "t": "Continue ramipril until a positive test",
-     "role": "do not",
-     "rows": [
-      93
-     ],
-     "why": "ACE inhibitors can be harmful in pregnancy, so the change is discussed while she is planning one."
-    },
-    {
-     "t": "Stop treatment until after the birth",
-     "role": "do not",
-     "rows": [
-      93,
-      94
-     ],
-     "why": "Untreated high blood pressure can cause harm, and there are drugs that can be routinely used in pregnancy."
-    }
-   ],
-   "idea": "ACE inhibitors and angiotensin II receptor antagonists can be harmful in pregnancy. Modified-release nifedipine, amlodipine or a beta blocker can be used instead."
-  },
-  {
-   "id": "htn-sba-skin-cancer",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "How do you bring it down?",
-   "stem": "A 67-year-old retired roofer needs a further drug for his blood pressure, which is 156/92 mmHg at home. Two years ago he had a squamous cell carcinoma removed from his ear. He takes amlodipine and has no ankle swelling. His kidney function is normal.",
-   "task": "Which drug should be avoided because of his history?",
-   "options": [
-    {
-     "t": "Hydrochlorothiazide",
-     "role": "key",
-     "rows": [
-      70
-     ]
-    },
-    {
-     "t": "Spironolactone",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      70
-     ],
-     "why": "Spironolactone is a possible fourth-line drug. The skin cancer warning is about hydrochlorothiazide."
-    },
-    {
-     "t": "Doxazosin",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      70
-     ],
-     "why": "Alpha-blockers are a possible fourth-line drug. The skin cancer warning is about hydrochlorothiazide."
-    },
-    {
-     "t": "Bisoprolol",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      70
-     ],
-     "why": "Beta-blockers are a possible fourth-line drug. The skin cancer warning is about hydrochlorothiazide."
-    },
-    {
-     "t": "Lercanidipine",
-     "role": "elsewhere",
-     "rows": [
-      69,
-      70
-     ],
-     "why": "Lercanidipine can replace amlodipine if the ankles swell. The skin cancer warning is about hydrochlorothiazide."
-    }
-   ],
-   "idea": "Long-term hydrochlorothiazide has been linked to skin cancer, so it should not be used in people who have had one."
-  },
-  {
-   "id": "htn-sba-dissection-drug",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "Very high: how fast should it fall?",
-   "stem": "A 58-year-old man has sudden tearing chest pain that spreads to his back. His blood pressure is 212/118 mmHg and his pulse is 104 beats per minute. CT confirms an aortic dissection, and the surgical team is on its way.",
-   "task": "Which drug is commonly used first to lower his blood pressure?",
-   "options": [
-    {
-     "t": "Labetalol",
-     "role": "key",
-     "rows": [
-      89
-     ]
-    },
-    {
-     "t": "Amlodipine",
-     "role": "elsewhere",
-     "rows": [
-      84,
-      85
-     ],
-     "why": "Tablets that work over days suit severe hypertension without life-threatening organ damage. This is an emergency."
-    },
-    {
-     "t": "Spironolactone",
-     "role": "elsewhere",
-     "rows": [
-      66
-     ],
-     "why": "Spironolactone is a fourth drug for resistant hypertension, not for an emergency."
-    },
-    {
-     "t": "Doxazosin",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      89
-     ],
-     "why": "This blocks alpha receptors only and is a fourth-line choice. Labetalol blocks both alpha and beta receptors."
-    },
-    {
-     "t": "Lercanidipine",
-     "role": "elsewhere",
-     "rows": [
-      69
-     ],
-     "why": "Lercanidipine is a swap for people whose ankles swell on amlodipine."
-    }
-   ],
-   "idea": "Labetalol blocks both alpha and beta receptors. It is commonly used first in hypertensive emergencies, especially aortic dissection, encephalopathy and intracerebral haemorrhage."
-  },
-  {
-   "id": "htn-sba-nsaid",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "Still high on treatment: why?",
-   "stem": "A 60-year-old woman has a home blood pressure average of 154/92 mmHg on three drugs at full doses. She takes them all, and her cuff fits. Screening for secondary causes is normal. She still takes naproxen twice a day for a knee injury that healed last year.",
-   "task": "What is the most appropriate first step?",
-   "options": [
-    {
-     "t": "Stop the painkiller",
-     "role": "key",
-     "rows": [
-      38
-     ]
-    },
-    {
-     "t": "Add spironolactone",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      38
-     ],
-     "why": "This is a fourth drug for pressure that stays raised on optimal triple therapy. A drug that weakens her treatment should go first."
-    },
-    {
-     "t": "Add a beta blocker",
-     "role": "elsewhere",
-     "rows": [
-      66,
-      38
-     ],
-     "why": "This is a possible fourth drug, and spironolactone lowered pressure more in a trial. The naproxen should go first."
-    },
-    {
-     "t": "Refer to a specialist",
-     "role": "elsewhere",
-     "rows": [
-      77,
-      38
-     ],
-     "why": "Referral is considered once drug and non-drug measures have been used. She has a simple cause to remove first."
-    },
-    {
-     "t": "Switch to lercanidipine",
-     "role": "elsewhere",
-     "rows": [
-      69
-     ],
-     "why": "This helps people whose ankles swell on amlodipine, which is not her problem."
-    }
-   ],
-   "idea": "NSAIDs lower the efficacy of antihypertensive drugs. In resistant hypertension, withdraw them if no longer needed, or use the minimum dose."
+   "idea": "If ankle oedema stops someone tolerating amlodipine, switching to a more lipophilic agent such as lercanidipine or lacidipine may help."
   }
  ]
 }

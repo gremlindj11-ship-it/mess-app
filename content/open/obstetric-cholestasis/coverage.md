@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 10.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 10.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 6. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12385523 | 20 | 9 |
+| pmc12385523 | 19 | 9 |
 | pmc9688989 | 6 | 1 |
 | nhs-intrahepatic-cholestasis | 3 | 0 |
 
@@ -28,6 +28,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Management | Timing of birth | partly | 23, 24 |
 | 14 | Complications | For the baby | written, not agreed | 26 |
 | 15 | Complications | For the mother | partly | 28 |
-| 16 | Prognosis | After birth and the next pregnancy | written, not agreed | 29, 30 |
+| 16 | Prognosis | After birth and the next pregnancy | written, not agreed | 29 |
 | 17 | Why | Why the baby is at risk | partly | 24, 27 |
 | 18 | Elsewhere in the world | Where it is more common | nothing found |  |

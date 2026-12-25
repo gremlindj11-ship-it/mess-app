@@ -5,122 +5,98 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers which events cause PTSD, re-experiencing, avoidance and hypervigilance, children, complex PTSD, what it is confused with, therapy, medicines and what to avoid after a trauma.",
   "not_covered": "The gaps list the formal criteria and time limits, screening questionnaires and medicine doses.",
-  "idea": "Most of us think of flashbacks. But PTSD can also show up as headaches, irritability, or a child replaying the event in their games.",
+  "idea": "In PTSD, a traumatic event keeps returning as distressing thoughts, flashbacks or nightmares; treatment includes trauma-focused therapy.",
   "idea_rows": [
+    2,
     10,
-    11,
-    12,
-    13
+    22
   ],
-  "predict": {
-    "q": "Someone has just been through a terrible accident. Which medicine prevents PTSD?",
-    "opts": [
-      "An SSRI",
-      "A benzodiazepine",
-      "None can be recommended"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "After trauma, no medicine can be recommended to prevent PTSD.",
-    "rows": [
-      32
-    ]
-  },
-  "explain": {
-    "q": "What do you know about medicines before and after PTSD develops?",
-    "check": [
-      "None can be recommended to prevent it",
-      "Once it has developed, an SSRI or venlafaxine may be considered first",
-      "They should not stop it without a doctor's advice"
-    ],
-    "rows": [
-      32,
-      24,
-      29
-    ]
-  },
   "steps": [
     {
-      "h": "What does it look like?",
+      "h": "After a trauma",
+      "bridge": "PTSD is caused by very stressful, frightening or distressing events.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Causes include a serious accident, assault, abuse, serious health problems, a difficult birth or the death of one's baby, and war."
+        },
+        {
+          "row": 4,
+          "short": "The person may have experienced the event themselves, seen it happen to someone else, or heard about it happening to someone they're close to."
+        },
+        {
+          "row": 5,
+          "short": "Severe trauma does not always lead to PTSD."
+        },
+        {
+          "row": 6,
+          "short": "Increased rates are associated with past mental disorders, family psychiatric history, childhood adversity and female gender, among other factors."
+        },
+        {
+          "row": 8,
+          "short": "The disposition to develop PTSD may be influenced by genetic and neurobiological factors, but the search for reliable markers has thus far been unsuccessful."
+        }
+      ]
+    },
+    {
+      "h": "What it looks like",
+      "bridge": "The main symptom is repeated distressing thoughts about the traumatic event.",
       "section": "Presentation",
       "pts": [
         {
           "row": 10,
-          "short": "The event keeps coming back: distressing thoughts, flashbacks, vivid images or nightmares."
+          "short": "These may be felt as flashbacks, vivid or intrusive images, and recurring dreams or nightmares."
         },
         {
           "row": 11,
-          "short": "They avoid reminders, sleep badly, lose enjoyment, and are constantly on the lookout for danger."
+          "short": "Adults can avoid reminders, forget parts of the event, lose enjoyment, feel low or irritable, sleep badly, and look for danger all the time (hypervigilance)."
         },
         {
           "row": 12,
-          "short": "It can also be headaches, tummy trouble or pain with no physical cause."
+          "short": "Adults can also have repeated headaches, tummy problems or pain with no physical cause."
         },
         {
           "row": 13,
-          "short": "In children: nightmares, acting out the event in play, and bedwetting."
+          "short": "Children may have nightmares about monsters, re-enact the trauma through play, sleep badly or wet the bed."
         },
         {
           "row": 14,
-          "short": "It may start soon after the event, or be delayed for a long time."
-        },
-        {
-          "row": 5,
-          "short": "Severe trauma does not always lead to it."
+          "short": "PTSD may appear soon after the event, or months or years afterwards."
         }
       ]
     },
     {
-      "h": "Is it something else?",
+      "h": "Complex PTSD and look-alikes",
+      "bridge": "PTSD must be told apart from acute stress disorder, adjustment disorder, depression and anxiety disorders.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 20,
-          "short": "Consider acute stress disorder, adjustment disorder, depression and anxiety."
-        },
-        {
-          "row": 17,
-          "short": "Most people with acute stress disorder do not go on to PTSD."
-        },
-        {
           "row": 15,
-          "short": "Complex PTSD adds trouble controlling emotions, or feeling cut off from other people."
+          "short": "Complex PTSD: largely the same symptoms, plus difficulty controlling emotions, persistent negative beliefs about oneself and relationship problems."
         },
         {
           "row": 16,
-          "short": "It can follow child abuse, domestic abuse, or seeing violence again and again."
+          "short": "Its causes can include child abuse or neglect, ongoing domestic abuse, and repeatedly witnessing violence."
+        },
+        {
+          "row": 17,
+          "short": "Most people with acute stress disorder do not go on to develop PTSD."
         },
         {
           "row": 19,
-          "short": "Borderline personality disorder can occur without a severe trauma. PTSD can't."
-        },
-        {
-          "row": 33,
-          "short": "Depression, substance use and anxiety are common alongside it."
-        }
-      ],
-      "more": [
-        {
-          "row": 18,
-          "short": "Acute stress disorder is meant to have a clear link in time to an acute traumatic event, lasting 4 weeks after exposure."
-        },
-        {
-          "row": 21,
-          "short": "When PTSD is suspected, a GP asks about symptoms and refers to a mental health specialist, such as a talking therapies service or a psychiatrist."
+          "short": "PTSD requires a severe trauma; borderline personality disorder can occur without one."
         }
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Treatment",
+      "bridge": "A GP asks about symptoms and refers to a mental health specialist.",
       "section": "Management",
       "pts": [
         {
-          "row": 34,
-          "short": "If they may harm themselves or someone else, they may need a crisis team or admission."
-        },
-        {
           "row": 22,
-          "short": "Trauma-focused therapy, such as trauma-focused cognitive behavioural therapy or EMDR."
+          "short": "Treatments people may have include trauma-focused CBT, EMDR, and medicines, usually an antidepressant."
         },
         {
           "row": 23,
@@ -128,93 +104,45 @@
         },
         {
           "row": 24,
-          "short": "If a medicine is needed: fluoxetine, paroxetine, sertraline or venlafaxine may be considered first."
-        },
-        {
-          "row": 25,
-          "short": "Amitriptyline and imipramine come later: more side effects, and more dangerous in overdose."
+          "short": "If a medicine is used, an SSRI (fluoxetine, paroxetine or sertraline) or venlafaxine may be considered a first choice."
         },
         {
           "row": 29,
-          "short": "They should not stop it without a doctor's advice, even if they feel better."
-        }
-      ],
-      "more": [
-        {
-          "row": 26,
-          "short": "In PTSD, the antipsychotic risperidone should be considered a third-line option due to the risk of adverse effects, including extrapyramidal symptoms and akathisia, even at doses lower than those used for schizophrenia."
-        },
-        {
-          "row": 27,
-          "short": "When medicine is used for PTSD, trials suggest continuing it for at least one year to reduce the risk of relapse."
-        },
-        {
-          "row": 28,
-          "short": "In PTSD, although switching studies are lacking, where a medication is ineffective, other standard medications should first be tried, such as switching from an SSRI to an SNRI; switching can also be tried within the same pharmacological class, for example, switching from one SSRI to another is appropriate, as these substances differ chemically."
+          "short": "Medicine should not be stopped without a doctor's advice, even when the person feels better."
         }
       ]
     },
     {
-      "h": "What should you not do after a trauma?",
+      "h": "What to avoid after a trauma",
+      "bridge": "Early preventive psychotherapy for everyone exposed to trauma may be harmful.",
       "section": "Management",
       "pts": [
         {
-          "row": 32,
-          "short": "Don't give a medicine to prevent PTSD. None can be recommended."
-        },
-        {
-          "row": 30,
-          "short": "Don't give everyone therapy straight after a trauma to prevent PTSD. It isn't effective and may even harm."
-        },
-        {
           "row": 31,
-          "short": "Going back over the event straight away may get in the way of natural recovery."
+          "short": "Repeated exposure to trauma-related content during immediate debriefing may interfere with spontaneous recovery."
+        },
+        {
+          "row": 32,
+          "short": "No medicine can be recommended after trauma to prevent PTSD."
         }
       ]
     },
     {
-      "h": "Who gets it?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 6,
-          "short": "It is more likely with past mental illness, substance misuse or childhood trauma."
-        },
-        {
-          "row": 4,
-          "short": "They may have lived through it, seen it, or heard about it happening to someone close."
-        },
-        {
-          "row": 7,
-          "short": "Little support and constant reminders may keep it going."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Very stressful, frightening or distressing events can lead to PTSD (post-traumatic stress disorder), a mental health condition."
-        },
-        {
-          "row": 3,
-          "short": "Causes include a serious accident, assault, abuse, serious health problems, a difficult birth or the death of one's baby, and war."
-        },
-        {
-          "row": 8,
-          "short": "The disposition to develop PTSD may be influenced by genetic and neurobiological factors, but the search for reliable markers has thus far been unsuccessful."
-        },
-        {
-          "row": 9,
-          "short": "In a large neuroimaging study, PTSD was associated with a smaller hippocampus."
-        }
-      ]
-    },
-    {
-      "h": "How does it turn out?",
+      "h": "Outlook and risk",
+      "bridge": "PTSD usually gets better for most people, but can last longer for some.",
       "section": "Complications",
       "pts": [
         {
-          "row": 35,
-          "short": "It usually improves, though in some it is worse and lasts longer."
+          "row": 7,
+          "short": "Persistent PTSD may be promoted by later adverse events, trauma-related losses, repeated upsetting reminders and lack of social support."
+        },
+        {
+          "row": 33,
+          "short": "PTSD commonly occurs with depression, substance use and anxiety disorders."
+        },
+        {
+          "row": 34,
+          "short": "When there may be a risk of self-harm, suicide or harm to others, a hospital stay or a crisis team at home may be needed."
         }
       ],
       "read_more": [
@@ -226,20 +154,9 @@
     }
   ],
   "remember": [
-    "No medicine can be recommended to prevent PTSD after trauma.",
-    "PTSD can have a delayed onset, long after the event.",
-    "Tricyclics are later options because they are more dangerous in overdose."
-  ],
-  "remember_rows": [
-    [
-      32
-    ],
-    [
-      14
-    ],
-    [
-      25
-    ]
+    "Flashbacks, intrusive images and nightmares about a traumatic event are the main symptom of PTSD.",
+    "PTSD may appear months or years after the event.",
+    "Early preventive psychotherapy for everyone exposed to a trauma may be harmful."
   ],
   "moves": [
     {
@@ -260,6 +177,5 @@
     {
       "t": "Choice between trauma-focused CBT and EMDR"
     }
-  ],
-  "trim": true
+  ]
 }

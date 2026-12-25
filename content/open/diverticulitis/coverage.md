@@ -2,18 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 41. **Agreed by two: 28.**
-- Checklist items: 20. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 34. **Agreed by two: 28.**
+- Checklist items: 15. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-diverticular-disease-and-diverticulitis | 13 | 13 |
-| pmc13073761 | 8 | 4 |
+| pmc13073761 | 4 | 4 |
 | pmc12182447 | 2 | 2 |
 | pmc7206757 | 12 | 8 |
 | nhs-bowel-cancer-symptoms | 1 | 0 |
 | pmc9605603 | 2 | 1 |
-| pmc10410187 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,8 +31,3 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Confused with | Diverticular bleeding | agreed | 18, 19 |
 | 14 | Must know | Ruling out bowel cancer | agreed | 32, 35 |
 | 15 | Must know | When colonoscopy is safe | agreed | 33, 34 |
-| 16 | Causes | Low-fibre diet | written, not agreed | 36, 37 |
-| 17 | Definition | How complicated disease looks and how common it is | written, not agreed | 38, 39 |
-| 18 | Must know | Why the colonoscopy waits | written, not agreed | 40 |
-| 19 | Investigations | What CT adds | written, not agreed | 41 |
-| 20 | Confused with | Other bowel diseases | written, not agreed | 42 |

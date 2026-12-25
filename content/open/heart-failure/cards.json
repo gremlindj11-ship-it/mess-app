@@ -6,12 +6,12 @@
   {
    "id": "hf-not-stopped",
    "kind": "recall",
-   "front": "What is heart failure?",
-   "back": "The heart cannot pump blood properly. It does not mean the heart has stopped.",
+   "front": "In plain words, what does heart failure mean?",
+   "back": "The heart cannot pump blood properly.",
    "rows": [
     2
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-ref-dysfunction",
@@ -21,7 +21,7 @@
    "rows": [
     20
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-pef-dysfunction",
@@ -31,7 +31,7 @@
    "rows": [
     19
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-ref-neuro",
@@ -41,17 +41,17 @@
    "rows": [
     21
    ],
-   "story_step": "Why does the body make it worse?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-type-stage",
    "kind": "recall",
-   "front": "What does the stage of heart failure describe?",
+   "front": "On the NHS website, what does the stage of heart failure describe?",
    "back": "How severe the symptoms are.",
    "rows": [
     9
    ],
-   "story_step": "Can you trust a low BNP?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-type",
@@ -61,7 +61,7 @@
    "rows": [
     9
    ],
-   "story_step": "Can you trust a low BNP?"
+   "story_step": "What heart failure means"
   },
   {
    "id": "hf-iron",
@@ -71,7 +71,7 @@
    "rows": [
     5
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "Why it happens"
   },
   {
    "id": "hf-symptoms",
@@ -81,7 +81,7 @@
    "rows": [
     3
    ],
-   "story_step": "Who gets missed?"
+   "story_step": "How it shows"
   },
   {
    "id": "hf-bnp-trigger",
@@ -91,7 +91,7 @@
    "rows": [
     22
    ],
-   "story_step": "Can you trust a low BNP?"
+   "story_step": "Tests"
   },
   {
    "id": "hf-furosemide",
@@ -101,7 +101,7 @@
    "rows": [
     11
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Treatment"
   },
   {
    "id": "hf-candesartan",
@@ -111,17 +111,17 @@
    "rows": [
     11
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Treatment"
   },
   {
    "id": "hf-beta-blocker",
    "kind": "why",
-   "front": "How do beta blockers help in heart failure?",
-   "back": "They slow the heart, so it needs less oxygen.",
+   "front": "On the NHS website, beta blockers in heart failure slow the heart so that it needs less of what?",
+   "back": "Oxygen.",
    "rows": [
     11
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Treatment"
   },
   {
    "id": "hf-devices",
@@ -131,7 +131,7 @@
    "rows": [
     12
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Treatment"
   },
   {
    "id": "hf-severe",
@@ -141,17 +141,17 @@
    "rows": [
     13
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Treatment"
   },
   {
    "id": "hf-rehab",
    "kind": "recall",
-   "front": "Which people with heart failure should be offered cardiac rehabilitation?",
-   "back": "Everyone diagnosed with it.",
+   "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
+   "back": "Everyone diagnosed with heart failure.",
    "rows": [
     14
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Living with it"
   },
   {
    "id": "hf-palliative",
@@ -161,7 +161,7 @@
    "rows": [
     18
    ],
-   "story_step": "What does each treatment do?"
+   "story_step": "Living with it"
   },
   {
    "id": "hf-urgent",
@@ -171,7 +171,17 @@
    "rows": [
     15
    ],
-   "story_step": "When is it an emergency?"
+   "story_step": "When to get help"
+  },
+  {
+   "id": "hf-emergency",
+   "kind": "recall",
+   "front": "Someone with heart failure is gasping and cannot speak. Which number should be called?",
+   "back": "999.",
+   "rows": [
+    16
+   ],
+   "story_step": "When to get help"
   },
   {
    "id": "hf-chagas",
@@ -181,7 +191,7 @@
    "rows": [
     28
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "Elsewhere in the world"
   },
   {
    "id": "hf-peripartum",
@@ -191,7 +201,7 @@
    "rows": [
     29
    ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "Elsewhere in the world"
   },
   {
    "id": "hf-older-trap",
@@ -201,7 +211,7 @@
    "rows": [
     23
    ],
-   "story_step": "Who gets missed?"
+   "story_step": "How it shows"
   },
   {
    "id": "hf-bnp-trap",
@@ -211,17 +221,7 @@
    "rows": [
     24
    ],
-   "story_step": "Can you trust a low BNP?"
-  },
-  {
-   "id": "hf-long-term-causes",
-   "kind": "recall",
-   "front": "Which two long-term conditions can strain the heart and lead to heart failure?",
-   "back": "High blood pressure and coronary heart disease.",
-   "rows": [
-    4
-   ],
-   "story_step": "Weak pump or stiff pump?"
+   "story_step": "Tests"
   }
  ],
  "edited_by": "claude"

@@ -1,19 +1,15 @@
 # Shingles: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone has shingles on the forehead, close to the eye. What do they need? Asked first (predict), answered in step 2 (10, 8) and asked again a week later (explain: 10). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** Reactivation of a latent virus: a mechanism story.
+2. **The one idea.** Latent virus travels down one nerve; early antivirals help and the eye is an emergency.
+3. **Shape.** Reactivation, typical rash, dangerous sites, diagnosis, treatment, aftermath.
+4. **Mixed up with.** Herpes simplex infection.
+5. **Often got wrong.** Missing eye risk when the nose is involved; thinking shingles is caught from someone else.
+6. **Arbitrary lists.** Eye complications, kept short.
+7. **Pictures or tables.** None planned.
+8. **Not told by the agreed rows.** Exact time limit, doses, vaccine ages, tests for immune disease.
+9. **Which teaching moves, and why?** Cause first, because the nerve explains the one-sided rash and the special sites.
 
-1. **What kind of thing is this?** Chickenpox never fully leaves. The virus sleeps in a nerve root, and when immunity drops it travels back down that one nerve to the skin.
-2. **The one idea.** Chickenpox never fully leaves. The virus sleeps in a nerve root, and when immunity drops it travels back down that one nerve to the skin. (3, 4)
-3. **Shape.** Mechanism. What does it look like?; When is it dangerous?; What do you do?; Do you need a test?; Why one strip of skin?; What comes after?.
-4. **Mixed up with.** Herpes simplex (14).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** The exact time limit for starting treatment; Antiviral doses; Who is offered the shingles vaccine; When to look for a hidden immune problem.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 5, 7, 9, 11, 12, 16, 18, 19, 20, 21, 22, 23, 26, 29, 30, 31, 32, 33. "trim" drops them until they are agreed.
+**Statements not used:** 2, 7, 10, 15, 18, 19, 25 (disputed, held or detail kept for questions and cards).

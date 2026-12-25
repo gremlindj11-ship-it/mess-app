@@ -7,7 +7,7 @@
    "id": "enox-sba-kidney",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Check the kidneys",
+   "story_step": "Kidneys and bleeding",
    "stem": "An 81-year-old woman has treatment with enoxaparin for a pulmonary embolism. She develops acute kidney injury after three days of vomiting. She now has large new bruises and black stools. Her platelet count is normal.",
    "task": "What best explains the bleeding?",
    "options": [
@@ -58,7 +58,7 @@
    "id": "enox-sba-hit",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When platelets fall",
+   "story_step": "Low platelets on heparin",
    "stem": "A 67-year-old man has had enoxaparin since a hip replacement eight days ago. His platelet count has halved, and he has a new deep vein thrombosis. His 4T score is high. Blood has been sent for antibody testing.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -110,59 +110,60 @@
   },
   {
    "id": "enox-sba-pregnant",
-   "kind": "next step",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "Who gets it?",
-   "stem": "A 74-year-old man on treatment-dose enoxaparin for a deep vein thrombosis has a sudden headache and right-sided weakness. His last injection was three hours ago. CT shows an intracerebral haemorrhage.",
-   "task": "Which treatment should be given to reverse his anticoagulant?",
+   "story_step": "When it is used",
+   "stem": "A 29-year-old woman is 24 weeks pregnant. She has a swollen, painful left calf, and a scan confirms a deep vein thrombosis. Her kidney function and platelet count are normal.",
+   "task": "Which is the most suitable treatment?",
    "options": [
     {
-     "t": "Protamine sulfate",
+     "t": "Low-molecular-weight heparin",
      "role": "key",
      "rows": [
-      23
+      11,
+      15
      ]
     },
     {
-     "t": "Vitamin K",
+     "t": "Unfractionated heparin",
      "role": "elsewhere",
      "rows": [
-      23
+      12
      ],
-     "why": "For bleeding in the brain related to heparin, protamine is recommended."
+     "why": "This would be used if she had severe kidney impairment."
     },
     {
-     "t": "Prothrombin complex concentrate",
-     "role": "elsewhere",
+     "t": "Apixaban",
+     "role": "do not",
      "rows": [
-      23
+      13
      ],
-     "why": "Protamine is the reversal treatment recommended for heparin."
+     "why": "Direct oral anticoagulants are avoided in pregnancy, because they cross the placenta."
     },
     {
-     "t": "Idarucizumab",
-     "role": "elsewhere",
+     "t": "Warfarin",
+     "role": "do not",
      "rows": [
-      23
+      13
      ],
-     "why": "The recommended reversal treatment for heparin is protamine."
+     "why": "Vitamin K antagonists are avoided in pregnancy, because they cross the placenta."
     },
     {
-     "t": "Tranexamic acid",
+     "t": "Argatroban",
      "role": "elsewhere",
      "rows": [
-      23
+      20
      ],
-     "why": "Protamine is what is recommended to reverse heparin."
+     "why": "This non-heparin anticoagulant is used in heparin-induced thrombocytopenia."
     }
    ],
-   "idea": "In intracerebral haemorrhage related to heparin, protamine sulfate is the recommended reversal treatment."
+   "idea": "Low-molecular-weight heparin is the anticoagulant of choice in pregnancy because it does not cross the placenta."
   },
   {
    "id": "enox-sba-monitor",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Check the kidneys",
+   "story_step": "Kidneys and bleeding",
    "stem": "A 74-year-old man with severe kidney impairment is having enoxaparin for a pulmonary embolism. He has no bleeding, and his platelet count is stable. The ward team wants to check how strongly the drug is working.",
    "task": "Which test is most useful?",
    "options": [

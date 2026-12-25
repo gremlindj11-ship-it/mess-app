@@ -5,49 +5,25 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how infection reaches the meninges, the common causes by age, symptoms in adults and babies, lumbar puncture findings, first treatment, and hearing and other after-effects.",
   "not_covered": "The gaps list contact management, why a rash may not blanch, brain imaging before lumbar puncture and adult antibiotic choice.",
-  "idea": "Meningitis is infection of the layers around the brain and spinal cord. Most people recover fully from the viral kind; the bacterial kind is rarer, but can kill or leave lasting damage.",
+  "idea": "Meningitis is infection of the layers around the brain and spinal cord; bacterial meningitis is the rarer, more serious kind and treatment should start without delay.",
   "idea_rows": [
     2,
-    13
+    13,
+    24
   ],
-  "predict": {
-    "q": "You strongly suspect bacterial meningitis, but there is no rash. What do you do?",
-    "opts": [
-      "Wait for a rash before calling it meningitis",
-      "Wait for the lumbar puncture culture before treating",
-      "Start treatment without delay"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "Treatment should start without delay when suspicion is high, and a rash can be absent.",
-    "rows": [
-      24,
-      5
-    ]
-  },
-  "explain": {
-    "q": "Why don't you wait for a rash, or for the culture, when you strongly suspect bacterial meningitis?",
-    "check": [
-      "A rash can be absent",
-      "Treatment should start without delay when suspicion is high"
-    ],
-    "rows": [
-      24,
-      5
-    ]
-  },
   "steps": [
     {
-      "h": "How do germs get there?",
+      "h": "How bacteria reach the brain",
+      "bridge": "Meningitis is an infection of the layers that protect the brain and spinal cord.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 18,
-          "short": "In bacterial meningitis, bacteria often first settle on mucosal surfaces, then enter the bloodstream and cross the barriers of the brain."
+          "short": "Colonisation of mucosal surfaces is often the first step, then bacteria enter the bloodstream, counteract immune defences and cross the barriers of the brain."
         },
         {
           "row": 17,
-          "short": "They can also spread directly, from sinusitis or mastoiditis, and then multiply in the subarachnoid space."
+          "short": "The pathogen invades through the blood (bacteraemia) or by direct extension from sinusitis or mastoiditis, and multiplies in the subarachnoid space."
         },
         {
           "row": 19,
@@ -56,24 +32,21 @@
       ]
     },
     {
-      "h": "Which germ, and in whom?",
+      "h": "Which germ",
+      "bridge": "Many viruses or bacteria can cause meningitis.",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 41,
-          "short": "Beyond infancy, the common bacteria are Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae type b."
+          "row": 14,
+          "short": "Most common: Streptococcus pneumoniae, Neisseria meningitidis and Hib (essentially eradicated by the Hib vaccine). In infants, group B streptococcus."
         },
         {
           "row": 15,
           "short": "In neonates, group B streptococcus and Escherichia coli remain the leading causes."
         },
         {
-          "row": 16,
-          "short": "Listeria monocytogenes, although an uncommon cause of bacterial meningitis, should be considered in neonates."
-        },
-        {
           "row": 38,
-          "short": "Listeria can sometimes lead to meningitis or sepsis in babies and people with a weakened immune system."
+          "short": "Listeria: pregnant people, newborns, older people and those with weakened immunity have a higher risk of serious infection. In babies and people with weakened immunity it can sometimes lead to meningitis."
         },
         {
           "row": 10,
@@ -83,48 +56,70 @@
           "row": 11,
           "short": "NHS vaccines for children and teenagers cover major causes: MenB, MenACWY, pneumococcal, 6-in-1 and MMRV."
         }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "Beyond infancy, the common bacteria are Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae type b."
-        }
       ]
     },
     {
-      "h": "How do you spot it?",
+      "h": "Symptoms",
+      "bridge": "The symptoms of meningitis develop suddenly.",
       "section": "Presentation",
       "pts": [
         {
           "row": 34,
-          "short": "It comes on suddenly: fever, very cold hands and feet, a worsening severe headache, a stiff neck, pain in bright light, vomiting, drowsiness, or a rash that does not fade under a glass."
+          "short": "Fever, very cold hands and feet, stiff neck, joint and muscle pain, worsening severe headache, eye pain in bright light, seizures, vomiting and diarrhoea, confusion, marked sleepiness, or a rash that does not fade under a glass (may be harder to see on brown or black skin)."
         },
         {
           "row": 4,
-          "short": "Babies and young children may also refuse feeds, have a high-pitched cry, be stiff, floppy or unresponsive, or have a bulging soft spot."
+          "short": "Babies and children under five may also refuse feeds, have an unusual high-pitched cry, be stiff, floppy or unresponsive, or have a bulging soft spot."
         },
         {
           "row": 5,
-          "short": "Early on it may look like flu, a stomach bug or a hangover, and a rash can be absent."
-        },
-        {
-          "row": 37,
-          "short": "In a baby or young child, watch for a weak or high-pitched cry, not feeding, not responding normally, being floppy or being hard to wake."
-        },
-        {
-          "row": 6,
-          "short": "Not every symptom has to be there. Suspected meningitis needs medical help immediately."
+          "short": "Early symptoms can look like flu, a stomach bug or a hangover, and not everyone gets a rash."
         }
       ]
     },
     {
-      "h": "What do you do first?",
-      "section": "Management",
+      "h": "Get help at once",
+      "bridge": "Suspected meningitis needs immediate medical help.",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 24,
-          "short": "When suspicion of bacterial meningitis is high, treatment should start without delay."
+          "row": 6,
+          "short": "Not every symptom has to be present."
         },
+        {
+          "row": 36,
+          "short": "Adults and older children: very high or very low temperature or shivering, very painful headache, confusion or slurred speech, stiff neck and cannot look at bright lights, a rash that does not fade, or a first seizure."
+        },
+        {
+          "row": 37,
+          "short": "Babies and young children: weak, high-pitched or continuous cry, a rash that does not fade, not responding normally, not feeding, floppy, difficult to wake or unusually sleepy."
+        }
+      ]
+    },
+    {
+      "h": "Lumbar puncture",
+      "bridge": "Bacterial meningitis in children is diagnosed from the clinical features and cerebrospinal fluid from a lumbar puncture.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Elevated protein, a low CSF: blood glucose ratio, or decreased glucose with >80–90% neutrophils suggest bacterial meningitis."
+        },
+        {
+          "row": 22,
+          "short": "Gram staining and culture of the fluid is the traditional gold standard for confirming it and naming the bacterium."
+        },
+        {
+          "row": 23,
+          "short": "False-negative results can occur when children receive antibiotic therapy before lumbar puncture."
+        }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "When bacterial meningitis is strongly suspected, treatment should start without delay.",
+      "section": "Management",
+      "pts": [
         {
           "row": 25,
           "short": "Children: the usual first antibiotic is a cephalosporin such as cefotaxime or ceftriaxone, covering S. pneumoniae and N. meningitidis."
@@ -139,82 +134,38 @@
         },
         {
           "row": 39,
-          "short": "All adults with suspected bacterial meningitis should be given empirical steroids: they reduce deaths in pneumococcal meningitis."
+          "short": "All adults with suspected bacterial meningitis should be given empirical steroids, which reduce mortality in pneumococcal meningitis."
         },
         {
           "row": 35,
-          "short": "Bacterial meningitis is treated in hospital. Viral meningitis tends to get better on its own and can often be managed at home."
-        }
-      ],
-      "more": [
-        {
-          "row": 27,
-          "short": "In children, dexamethasone is generally recommended before or with the first antibiotic dose when Haemophilus influenzae is confirmed or strongly suspected."
+          "short": "Viral meningitis tends to get better on its own and can often be treated at home; bacterial meningitis needs hospital treatment."
         }
       ]
     },
     {
-      "h": "How do you prove it?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 20,
-          "short": "In children, the diagnosis rests on the clinical features and cerebrospinal fluid from a lumbar puncture."
-        },
-        {
-          "row": 42,
-          "short": "High protein, low glucose and mostly neutrophils in the cerebrospinal fluid suggest bacterial meningitis."
-        },
-        {
-          "row": 22,
-          "short": "Gram staining and culture of the fluid is the traditional gold standard for confirming it and naming the bacterium."
-        },
-        {
-          "row": 23,
-          "short": "False-negative results can occur when children receive antibiotic therapy before lumbar puncture."
-        }
-      ],
-      "bridge": "Treatment has started, so what can the spinal fluid still tell you?",
-      "more": [
-        {
-          "row": 21,
-          "short": "High protein, low glucose and mostly neutrophils in the cerebrospinal fluid suggest bacterial meningitis."
-        }
-      ]
-    },
-    {
-      "h": "What can it leave behind?",
+      "h": "After-effects",
+      "bridge": "Bacterial meningitis can be fatal or leave lasting problems.",
       "section": "Complications",
       "pts": [
         {
           "row": 13,
-          "short": "Bacterial meningitis can be fatal, or cause lasting loss of hearing or sight, seizures, and problems with movement or memory."
+          "short": "Most people with viral meningitis recover fully; bacterial meningitis is rarer and more serious."
+        },
+        {
+          "row": 28,
+          "short": "Short term: seizures, focal neurological deficits and subdural effusions. Long term: hearing loss, cognitive impairment, hydrocephalus, learning disability and epilepsy."
         },
         {
           "row": 29,
           "short": "Sensorial hearing loss is the most widely reported neurological sequela."
         },
         {
-          "row": 30,
-          "short": "The hearing is lost when bacteria reach the cochlea and cause severe labyrinthitis."
-        },
-        {
           "row": 31,
-          "short": "Every child diagnosed with meningitis should have a hearing assessment, even if hearing loss is not suspected."
+          "short": "Children should have a hearing assessment before discharge or within a month of it, even if hearing loss is not suspected."
         },
         {
           "row": 32,
           "short": "Young age, late presentation and Streptococcus pneumoniae are linked with a higher risk of neurological complications."
-        }
-      ],
-      "more": [
-        {
-          "row": 28,
-          "short": "Short term: seizures, focal neurological deficits and subdural effusions. Long term: hearing loss, cognitive impairment, hydrocephalus, learning disability and epilepsy."
-        },
-        {
-          "row": 33,
-          "short": "In children with bacterial meningitis, an altered level of consciousness is associated with a poor prognosis."
         }
       ],
       "read_more": [
@@ -226,25 +177,14 @@
     }
   ],
   "remember": [
-    "When suspicion of bacterial meningitis is high, treatment should start without delay.",
-    "No rash? It can still be meningitis.",
-    "Children diagnosed with meningitis should have a hearing assessment, even if hearing loss is not suspected."
-  ],
-  "remember_rows": [
-    [
-      24
-    ],
-    [
-      5
-    ],
-    [
-      31
-    ]
+    "Not everyone with meningitis gets a rash.",
+    "Raised protein, low glucose and mostly neutrophils in the cerebrospinal fluid suggest bacterial meningitis.",
+    "Children should have a hearing assessment after meningitis, even if hearing loss is not suspected."
   ],
   "moves": [
     {
       "move": "cause first",
-      "step": 2
+      "step": 1
     }
   ],
   "gaps": [
@@ -260,6 +200,5 @@
     {
       "t": "Antibiotic choice in adults"
     }
-  ],
-  "trim": true
+  ]
 }

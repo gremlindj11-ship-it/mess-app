@@ -7,7 +7,7 @@
    "id": "ugib-sba-variceal",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What about their blood thinners?",
+   "story_step": "Medicines at the start",
    "stem": "A 51-year-old man is brought to A&E after vomiting fresh blood twice. He drinks heavily. He has jaundice, spider naevi and ascites. He takes no regular medicines. He is being resuscitated and is awaiting endoscopy.",
    "task": "Which medicine should be started now to act on the most likely source of bleeding?",
    "options": [
@@ -59,7 +59,7 @@
    "id": "ugib-sba-aspirin",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What about their blood thinners?",
+   "story_step": "Medicines at the start",
    "stem": "A 72-year-old man had a coronary stent after a heart attack two years ago and takes aspirin. He passes black, tarry stools. Endoscopy shows a clean-based duodenal ulcer, and he is haemodynamically stable. His ward team asks what to do about his aspirin.",
    "task": "What is the most appropriate advice?",
    "options": [
@@ -79,12 +79,13 @@
      "why": "This applies to primary prevention; he takes it for secondary prevention."
     },
     {
-     "t": "Swap it for clopidogrel",
-     "role": "elsewhere",
+     "t": "Swap it for ibuprofen",
+     "role": "do not",
      "rows": [
-      40
+      5,
+      7
      ],
-     "why": "Aspirin taken after a heart attack is continued."
+     "why": "NSAIDs leave the gastric mucosa less protected and are a risk factor for bleeding."
     },
     {
      "t": "Swap it for warfarin",
@@ -110,7 +111,7 @@
    "id": "ugib-sba-cleanbase",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What does endoscopy do?",
+   "story_step": "Endoscopy",
    "stem": "A 45-year-old woman who takes ibuprofen most days has had two episodes of melaena. Her pulse and blood pressure are normal. Endoscopy shows a gastric ulcer with a clean base and no visible vessel, clot or bleeding.",
    "task": "What should be done to the ulcer during this endoscopy?",
    "options": [
@@ -164,7 +165,7 @@
    "id": "ugib-sba-nsaid",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Where is the blood coming from?",
+   "story_step": "Where it comes from and why",
    "stem": "A 67-year-old woman with knee osteoarthritis has taken naproxen daily for three months. She now has melaena, and endoscopy shows an antral ulcer. Tests for Helicobacter pylori are negative.",
    "task": "Which mechanism best explains her ulcer?",
    "options": [
@@ -212,59 +213,60 @@
   },
   {
    "id": "ugib-sba-rebleed",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "What does endoscopy do?",
-   "stem": "A 72-year-old man feels light-headed and has had one very dark stool. He takes naproxen. His haemoglobin is 86 g/L. Other blood tests show several changes from last month, but his creatinine is unchanged.",
-   "task": "Which result most supports bleeding from the upper gut?",
+   "story_step": "Rebleeding and aftercare",
+   "stem": "A 70-year-old man had an oozing duodenal ulcer treated successfully at endoscopy yesterday. He is on a high-dose proton pump inhibitor. He now has fresh melaena, a pulse of 118 and a falling blood pressure. Resuscitation has started.",
+   "task": "What is the most appropriate next step to stop the bleeding?",
    "options": [
     {
-     "t": "A raised urea",
+     "t": "Repeat endoscopic treatment",
      "role": "key",
      "rows": [
-      22
+      38,
+      39
      ]
     },
     {
-     "t": "A raised C-reactive protein",
-     "role": "elsewhere",
+     "t": "Tranexamic acid infusion",
+     "role": "do not",
      "rows": [
-      22
+      28
      ],
-     "why": "It is urea that is often raised in gastrointestinal bleeding."
+     "why": "It is not recommended, because of a high risk of clots without a benefit for mortality."
     },
     {
-     "t": "A low folate",
-     "role": "elsewhere",
+     "t": "Switch to an H2 antagonist",
+     "role": "do not",
      "rows": [
-      22
+      35
      ],
-     "why": "The blood test often raised by gastrointestinal bleeding is urea."
+     "why": "These are less effective than proton pump inhibitors at stopping recurrent haemorrhage."
     },
     {
-     "t": "A raised bilirubin",
+     "t": "Helicobacter pylori eradication",
      "role": "elsewhere",
      "rows": [
-      22
+      42
      ],
-     "why": "It is urea, not bilirubin, that points to bleeding here."
+     "why": "This treats the cause of many ulcers, but it does not stop a bleed now."
     },
     {
-     "t": "A raised calcium",
+     "t": "Discharge with an outpatient scope",
      "role": "elsewhere",
      "rows": [
-      22
+      18
      ],
-     "why": "A raised urea is the result that supports bleeding."
+     "why": "Outpatient management is for very low-risk patients."
     }
    ],
-   "idea": "Blood urea nitrogen is often raised in gastrointestinal bleeding."
+   "idea": "In upper gastrointestinal bleeding that recurs after successful endoscopic treatment, the recommended next step is a new endoscopic treatment with clips."
   },
   {
    "id": "ugib-sba-erythro",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What about their blood thinners?",
+   "story_step": "Medicines at the start",
    "stem": "A 60-year-old woman has vomited blood and has a stomach full of clot and food. She has been resuscitated and is haemodynamically stable. She has no chest signs or fever. The endoscopist asks for a dose of intravenous erythromycin before the procedure.",
    "task": "What is the purpose of this medicine here?",
    "options": [
@@ -309,93 +311,6 @@
     }
    ],
    "idea": "Erythromycin given before endoscopy to haemodynamically stable patients as a prokinetic improves visualisation."
-  },
-  {
-   "id": "ugib-data-urea",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "What comes first?",
-   "stem": "A 74-year-old woman has felt faint for two days, with black, sticky, foul-smelling stools. She takes ibuprofen for knee pain and started iron tablets last month. Her pulse is 108 and blood pressure 102/58. Her haemoglobin was 128 g/L last month.",
-   "task": "What best explains her black stools?",
-   "options": [
-    {
-     "t": "Bleeding from the stomach or duodenum",
-     "role": "key",
-     "rows": [
-      2,
-      10,
-      22
-     ]
-    },
-    {
-     "t": "The iron tablets she started last month",
-     "role": "elsewhere",
-     "rows": [
-      16,
-      22
-     ],
-     "why": "Iron can make stools look like bleeding. It does not explain a falling haemoglobin with a raised urea."
-    },
-    {
-     "t": "Bleeding from a colonic diverticulum",
-     "role": "elsewhere",
-     "rows": [
-      17,
-      10
-     ],
-     "why": "This is the most common cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
-    },
-    {
-     "t": "Bleeding from internal haemorrhoids",
-     "role": "elsewhere",
-     "rows": [
-      17,
-      10
-     ],
-     "why": "This is a cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
-    },
-    {
-     "t": "Bleeding from a rectal ulcer",
-     "role": "elsewhere",
-     "rows": [
-      17,
-      10
-     ],
-     "why": "This is a cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
-    }
-   ],
-   "idea": "Melaena is one of the most common symptoms of upper gastrointestinal bleeding, and blood urea is often raised in gastrointestinal bleeding.",
-   "data": [
-    {
-     "test": "Haemoglobin",
-     "value": "82",
-     "unit": "g/L",
-     "normal": "115–165",
-     "flag": "low"
-    },
-    {
-     "test": "Urea",
-     "value": "18.6",
-     "unit": "mmol/L",
-     "normal": "2.5–7.8",
-     "flag": "high"
-    },
-    {
-     "test": "Creatinine",
-     "value": "71",
-     "unit": "µmol/L",
-     "normal": "45–84",
-     "flag": ""
-    },
-    {
-     "test": "Platelets",
-     "value": "288",
-     "unit": "×10⁹/L",
-     "normal": "150–450",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 74-year-old woman has felt faint for two days, with black, sticky, foul-smelling stools. She takes ibuprofen for knee pain and started iron tablets last month. Her pulse is 108 and blood pressure 102/58. Her haemoglobin was 128 g/L last month. RESULTS: Haemoglobin 82 g/L (normal 115–165); Urea 18.6 mmol/L (normal 2.5–7.8); Creatinine 71 µmol/L (normal 45–84); Platelets 288 ×10⁹/L (normal 150–450)."
   }
  ]
 }

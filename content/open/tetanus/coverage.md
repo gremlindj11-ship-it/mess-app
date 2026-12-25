@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 26. **Agreed by two: 16.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 16.**
 - Checklist items: 18. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-tetanus | 23 | 10 |
+| gov-tetanus | 22 | 10 |
 | pmc12845932 | 2 | 2 |
 | nhs-tetanus | 4 | 4 |
 
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Management | Emergency treatment | partly | 19, 20, 29 |
 | 10 | Management | Immunoglobulin and vaccine | partly | 21, 23 |
 | 11 | Management | Supportive care | agreed | 22 |
-| 12 | Management | Treating a tetanus-prone wound | partly | 25, 26, 27, 30 |
+| 12 | Management | Treating a tetanus-prone wound | partly | 25, 26, 27 |
 | 13 | Complications | Breathing and autonomic problems | partly | 24 |
 | 14 | Confused with | Botulism | agreed | 5, 6 |
 | 15 | Often missed | Negative tests do not exclude it | written, not agreed | 16, 18 |

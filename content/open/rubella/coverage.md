@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 16.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 16.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 10. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-schools-a-to-z | 4 | 1 |
+| gov-schools-a-to-z | 3 | 1 |
 | pmc6801530 | 3 | 1 |
-| nhs-rubella | 12 | 7 |
+| nhs-rubella | 11 | 7 |
 | pmc12865257 | 10 | 5 |
 | gov-notifiable-diseases | 1 | 1 |
 | nhs-ibuprofen-about | 1 | 1 |
@@ -26,11 +26,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Testing after contact in pregnancy | partly | 14, 15 |
 | 9 | Investigations | Diagnosing congenital infection | written, not agreed | 16 |
 | 10 | Management | Self-care at home | partly | 17, 18, 19, 30 |
-| 11 | Management | Rash or contact in pregnancy | written, not agreed | 20, 27, 32 |
-| 12 | Management | Staying away and notification | partly | 21, 22, 31 |
+| 11 | Management | Rash or contact in pregnancy | written, not agreed | 20, 27 |
+| 12 | Management | Staying away and notification | partly | 21, 22 |
 | 13 | Complications | Miscarriage and birth defects | partly | 5, 23 |
 | 14 | Complications | Late problems after congenital infection | agreed | 25 |
 | 15 | Confused with | Measles | partly | 10, 11 |
 | 16 | Often missed | Rubella without a rash | agreed | 7 |
-| 17 | Why | Why early pregnancy matters most | partly | 4, 26, 27, 32 |
+| 17 | Why | Why early pregnancy matters most | partly | 4, 26, 27 |
 | 18 | Prevention | MMRV and MMR vaccines | partly | 28, 29 |

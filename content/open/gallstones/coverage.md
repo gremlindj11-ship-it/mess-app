@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 18.**
+- Statements written: 37. Checked by at least one checker: 37. **Agreed by two: 18.**
 - Checklist items: 22. **With an agreed statement: 7.** Partly: 9. Written but not agreed: 4. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-gallstones | 10 | 7 |
 | pmc9026518 | 4 | 0 |
 | pmc11252534 | 8 | 4 |
-| pmc11084823 | 16 | 5 |
+| pmc11084823 | 12 | 5 |
 | nhs-acute-cholecystitis | 2 | 1 |
 | pmc10380792 | 1 | 1 |
-| pmc7643471 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,12 +23,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Biliary colic | partly | 3, 38 |
 | 6 | Presentation | Signs of complications | partly | 4, 18, 19 |
 | 7 | Escalation | Urgent assessment | written, not agreed | 4, 21 |
-| 8 | Investigations | Ultrasound and blood tests | agreed | 5, 22, 23, 25, 39, 40 |
-| 9 | Investigations | Duct imaging | partly | 26, 27, 28, 41, 42 |
+| 8 | Investigations | Ultrasound and blood tests | agreed | 5, 22, 23, 25 |
+| 9 | Investigations | Duct imaging | partly | 26, 27, 28 |
 | 10 | Management | Conservative care | agreed | 6, 8, 32 |
 | 11 | Management | Cholecystectomy | agreed | 2, 6, 30, 31, 33 |
-| 12 | Management | Bile duct stones | agreed | 6, 7, 24, 29, 43 |
-| 13 | Complications | Inflammation and obstruction | agreed | 9, 17, 34, 36, 37, 44 |
+| 12 | Management | Bile duct stones | agreed | 6, 7, 24, 29 |
+| 13 | Complications | Inflammation and obstruction | agreed | 9, 17, 34, 36, 37 |
 | 14 | Prevention | Diet and lifestyle | partly | 8 |
 | 15 | Confused with | Other causes of upper abdominal pain | written, not agreed | 3 |
 | 16 | Confused with | Uncomplicated colic versus complicated disease | partly | 9, 18, 19, 20 |

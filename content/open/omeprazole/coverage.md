@@ -2,28 +2,26 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 22. **Agreed by two: 0.**
+- Statements written: 23. Checked by at least one checker: 22. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-omeprazole-about | 9 | 0 |
-| pmc12471631 | 8 | 0 |
+| nhs-omeprazole-about | 5 | 0 |
+| pmc12471631 | 7 | 0 |
 | mhra-ppi-magnesium | 5 | 0 |
 | pmc13764195 | 1 | 0 |
 | mhra-ppi-fracture | 2 | 0 |
 | pmc9821234 | 1 | 0 |
 | mhra-ppi-scle | 1 | 0 |
 | pmc11122117 | 1 | 0 |
-| nhs-anaphylaxis | 1 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Class | What kind of medicine it is | written, not agreed | 2, 26, 27, 28, 29, 30, 31 |
+| 1 | Class | What kind of medicine it is | written, not agreed | 2 |
 | 2 | Mechanism | The proton pump and activation | written, not agreed | 3, 4 |
-| 3 | Uses | What it is used for | written, not agreed | 2, 26, 27, 28, 29, 30, 31 |
-| 4 | Uses | Protecting the gut from other medicines | written, not agreed | 5, 25 |
+| 3 | Uses | What it is used for | written, not agreed | 2 |
+| 4 | Uses | Protecting the gut from other medicines | written, not agreed | 5 |
 | 5 | Side effects | Common ones | written, not agreed | 6 |
 | 6 | Side effects | Low magnesium | written, not agreed | 7, 8, 9, 10 |
 | 7 | Side effects | Vitamin B12, iron and bones | written, not agreed | 12, 13, 14 |

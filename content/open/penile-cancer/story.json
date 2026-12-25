@@ -5,101 +5,94 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the two routes to penile cancer, how it shows itself, biopsy, why groin nodes decide so much, treatments that spare the penis, and prevention.",
   "not_covered": "The gaps list survival by stage, radiotherapy to the groin, and follow-up.",
-  "idea": "Penile cancer is rare, and at first it can look like no more than a rash. It usually starts on the foreskin or the head of the penis.",
+  "idea": "Penile cancer is almost always a squamous cell carcinoma that spreads first to the groin nodes, so a biopsy and rapid tests of the nodes guide treatment.",
   "idea_rows": [
-    11,
-    10
+    2,
+    7,
+    15
   ],
-  "predict": {
-    "q": "Someone who smokes has a tight foreskin, with a rash and a smelly discharge under it. Which test would prove or rule out cancer?",
-    "opts": [
-      "A biopsy",
-      "A swab of the discharge",
-      "A blood test"
-    ],
-    "a": 0,
-    "step": 0,
-    "why": "A rash, a smelly discharge and a tight foreskin are among the common symptoms of penile cancer. Biopsy is the main test.",
-    "rows": [
-      11,
-      15
-    ]
-  },
-  "explain": {
-    "q": "What might penile cancer look like, and what do you do about the groin?",
-    "check": [
-      "A rash, bleeding, a smelly discharge, or a foreskin that won't go back",
-      "Biopsy is the main test",
-      "A node you can feel is scanned and sampled quickly"
-    ],
-    "rows": [
-      11,
-      15,
-      16
-    ]
-  },
   "steps": [
     {
-      "h": "What do they notice?",
-      "section": "Presentation",
+      "h": "Two routes to one cancer",
+      "bridge": "Penile cancer is rare, and almost all cases are squamous cell carcinoma.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 32,
-          "short": "A growth, lump or sore that doesn't heal is the commonest sign."
+          "row": 3,
+          "short": "Two pathways are proposed: one caused by HPV and one through lichen sclerosus."
         },
         {
-          "row": 11,
-          "short": "A rash, bleeding, a smelly discharge, a change in skin colour, or a foreskin that won't pull back."
+          "row": 5,
+          "short": "Most people affected by HPV will not get penile cancer."
         },
         {
-          "row": 10,
-          "short": "It usually starts on the foreskin or the head of the penis."
+          "row": 6,
+          "short": "Penile intraepithelial neoplasia is a pre-malignant change."
         },
         {
-          "row": 13,
-          "short": "A lump in the groin, tiredness or weight loss can come too."
-        },
-        {
-          "row": 14,
-          "short": "If it could be cancer, they may need an urgent referral."
-        }
-      ],
-      "more": [
-        {
-          "row": 12,
-          "short": "A growth, lump or sore that does not heal within 4 weeks is among the most common symptoms."
+          "row": 9,
+          "short": "Smoking, phimosis, earlier PUVA treatment and a weakened immune system may raise the risk."
         }
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "How it shows itself",
+      "bridge": "Most penile cancers affect the foreskin or the glans.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "A growth, lump or sore that does not heal within 4 weeks is among the most common symptoms."
+        },
+        {
+          "row": 11,
+          "short": "Others are a rash, bleeding, a smelly discharge, phimosis and a change in skin colour."
+        },
+        {
+          "row": 13,
+          "short": "A lump in the groin, tiredness, tummy pain or weight loss may also occur."
+        }
+      ]
+    },
+    {
+      "h": "Prove it",
+      "bridge": "The diagnosis rests on tissue.",
       "section": "Investigations",
       "pts": [
+        {
+          "row": 14,
+          "short": "Symptoms that could be cancer may lead to an urgent referral."
+        },
         {
           "row": 15,
           "short": "Biopsy is the main test."
         },
         {
+          "row": 20,
+          "short": "Further tests may include MRI, CT or PET scans and a lymph node biopsy."
+        }
+      ]
+    },
+    {
+      "h": "Follow it to the groin",
+      "bridge": "It spreads in steps.",
+      "section": "Investigations",
+      "pts": [
+        {
           "row": 7,
-          "short": "It spreads step by step, starting with the groin nodes."
+          "short": "The inguinal lymph nodes are the first place it spreads to."
         },
         {
           "row": 16,
-          "short": "Nodes you can feel: CT and an ultrasound-guided sample, quickly."
+          "short": "Groin nodes that can be felt are investigated rapidly with CT and ultrasound-guided needle sampling."
         },
-        {
-          "row": 18,
-          "short": "Nodes you can't feel: a sentinel node sample can find hidden spread."
-        },
-        {
-          "row": 20,
-          "short": "MRI, CT or PET may follow."
-        }
-      ],
-      "more": [
         {
           "row": 17,
           "short": "Observing them for 6 weeks in case they are due to infection could lead to a critical delay."
+        },
+        {
+          "row": 18,
+          "short": "Sentinel node sampling is used to find spread in nodes that cannot be felt."
         },
         {
           "row": 19,
@@ -108,86 +101,44 @@
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Treat it and spare the penis",
+      "bridge": "The stage decides the treatment.",
       "section": "Management",
       "pts": [
         {
-          "row": 22,
-          "short": "Early, on the foreskin or tip: fluorouracil or imiquimod cream."
+          "row": 30,
+          "short": "For pre-malignant change, surgery such as circumcision is the recommendation if a course of topical chemotherapy has failed."
         },
         {
           "row": 31,
-          "short": "Laser may be used for a small area or an early cancer."
+          "short": "For cancer, laser treatment may be used if the affected area is small or the cancer is early."
         },
         {
           "row": 23,
-          "short": "Found later: surgery, chemotherapy and radiotherapy."
-        },
-        {
-          "row": 25,
-          "short": "Removing part or all of the penis is only for when nothing else is possible."
-        },
-        {
-          "row": 26,
-          "short": "Many still need the groin nodes taken out."
-        },
-        {
-          "row": 27,
-          "short": "If it can't be cured, treatment slows it and eases symptoms."
-        }
-      ],
-      "more": [
-        {
-          "row": 21,
-          "short": "Treatment for early penile cancer often involves non-surgical treatments, such as fluorouracil cream and laser therapy."
+          "short": "If it is found later, treatment may include surgery, chemotherapy and radiotherapy."
         },
         {
           "row": 24,
           "short": "The most crucial advance in surgery is tissue preservation and reconstruction without oncological compromise."
         },
         {
-          "row": 30,
-          "short": "For pre-malignant change, surgery such as circumcision is the recommendation if a course of topical chemotherapy has failed."
+          "row": 25,
+          "short": "Removing part or all of the penis is offered only if no other treatment is possible."
+        },
+        {
+          "row": 27,
+          "short": "If cure is not possible, treatment aims to slow growth, ease symptoms and lengthen life."
         }
       ]
     },
     {
-      "h": "Who gets it?",
-      "section": "Pathophysiology",
+      "h": "Lower the risk",
+      "bridge": "Several of the causes can be avoided or treated.",
+      "section": "Complications",
       "pts": [
         {
-          "row": 3,
-          "short": "There are two routes: HPV and lichen sclerosus."
-        },
-        {
-          "row": 5,
-          "short": "Most people with HPV never get it."
-        },
-        {
-          "row": 9,
-          "short": "Smoking, a tight foreskin, PUVA for psoriasis and a weak immune system raise the risk."
-        },
-        {
           "row": 28,
-          "short": "HPV vaccination, condoms and stopping smoking may lower it."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Penile cancer is rare, and almost all cases are squamous cell carcinoma."
-        },
-        {
-          "row": 4,
-          "short": "Certain types of human papillomavirus (HPV) cause roughly half of all penile cancers."
-        },
-        {
-          "row": 6,
-          "short": "Penile intraepithelial neoplasia is a pre-malignant change."
-        },
-        {
-          "row": 8,
-          "short": "Men over 50 are the group in whom penile cancer is most common."
+          "short": "HPV vaccination, condoms, stopping smoking, and circumcision when recommended for phimosis may lower the chance."
         },
         {
           "row": 29,
@@ -203,20 +154,9 @@
     }
   ],
   "remember": [
-    "Biopsy is the main test for penile cancer.",
-    "A rash or discharge under the foreskin can be cancer.",
-    "A tight foreskin and smoking raise the risk."
-  ],
-  "remember_rows": [
-    [
-      15
-    ],
-    [
-      11
-    ],
-    [
-      9
-    ]
+    "Penile cancer spreads first to the inguinal lymph nodes.",
+    "Palpable groin nodes are investigated rapidly, because watching them can cause a critical delay.",
+    "Pre-cancerous change is usually treated with chemotherapy cream, with surgery if this fails."
   ],
   "moves": [
     {
@@ -233,13 +173,6 @@
     },
     {
       "t": "Follow-up after treatment that spares the penis"
-    },
-    {
-      "t": "The place of radiotherapy for the groin nodes"
-    },
-    {
-      "t": "Follow-up after treatment that spares the penis"
     }
-  ],
-  "trim": true
+  ]
 }

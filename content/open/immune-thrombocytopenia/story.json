@@ -5,143 +5,135 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers platelet destruction, bruising and petechiae, the basic work-up, who needs treatment, children, corticosteroids, immunoglobulin, emergencies, second-line treatment and splenectomy.",
   "not_covered": "The gaps list platelet count thresholds, drug doses, pregnancy and anti-D.",
-  "idea": "The body coats its own platelets with antibodies and destroys them, and doesn't make enough to keep up.",
+  "idea": "ITP is an autoimmune cause of isolated low platelets, diagnosed by exclusion; bleeding, more than the platelet count, decides who is treated.",
   "idea_rows": [
-    3,
-    4
+    2,
+    13
   ],
   "steps": [
     {
-      "h": "What do you see?",
+      "h": "Why platelets fall",
+      "bridge": "Primary immune thrombocytopenia (ITP) is an acquired autoimmune disorder with isolated thrombocytopenia.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Platelets are cleared faster, and production is impaired."
+        },
+        {
+          "row": 4,
+          "short": "Platelets coated with autoantibodies are destroyed early by macrophages."
+        },
+        {
+          "row": 5,
+          "short": "Secondary ITP goes with another disease, such as HIV, hepatitis C, lupus or lymphoma, or follows drugs such as heparin and quinidine."
+        }
+      ]
+    },
+    {
+      "h": "What it looks like",
+      "bridge": "The most common symptom of ITP is an increased bleeding tendency.",
       "section": "Presentation",
       "pts": [
         {
           "row": 6,
-          "short": "Bruises and tiny red spots (petechiae)."
+          "short": "It often shows as bruising and petechiae."
         },
         {
           "row": 7,
-          "short": "Many adults have mild bleeding or none. Some bleed badly."
-        },
-        {
-          "row": 8,
-          "short": "A big spleen, swollen glands, fever or weight loss don't fit. Look for another disease."
+          "short": "Many adults have no symptoms, or only mild bleeding of the skin and mucous membranes; some have severe bleeding."
         },
         {
           "row": 22,
-          "short": "In children it often follows a virus and settles by itself. In most adults it lasts."
+          "short": "In children it often follows a viral infection and usually settles; in most adults it becomes chronic."
+        },
+        {
+          "row": 8,
+          "short": "Splenomegaly, fever, weight loss or enlarged lymph nodes are unusual and should be investigated further."
         }
       ]
     },
     {
-      "h": "Why do platelets fall?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Antibodies coat them, and the body's clean-up cells eat them early."
-        },
-        {
-          "row": 3,
-          "short": "The bone marrow doesn't make enough either."
-        },
-        {
-          "row": 5,
-          "short": "Sometimes something sets it off: HIV, hepatitis C, H. pylori, lupus or another immune disease."
-        }
-      ]
-    },
-    {
-      "h": "How do you prove it?",
+      "h": "A diagnosis of exclusion",
+      "bridge": "ITP is a diagnosis of exclusion because there is no definitive test.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 2,
-          "short": "There is no test for it. You rule out the rest."
-        },
-        {
           "row": 9,
-          "short": "Start with a full blood count and a blood film."
+          "short": "Start with history, examination, full blood count and a blood film."
         },
         {
           "row": 10,
-          "short": "Add HIV, hepatitis B and C, immunoglobulins and a blood group."
+          "short": "Also recommended: reticulocytes, immunoglobulins, blood group, and serology for HIV, hepatitis B and hepatitis C."
         },
         {
           "row": 11,
-          "short": "Look-alikes: myelodysplasia, cancer, other immune disease and drugs."
+          "short": "Look-alikes: myelodysplastic syndrome, and low platelets due to autoimmune disease, malignancy, immune deficiency or drugs."
         },
         {
           "row": 12,
-          "short": "If treatment isn't working or something new appears, question the diagnosis."
+          "short": "Re-evaluate the diagnosis if treatment works poorly or anything new appears."
         }
       ]
     },
     {
-      "h": "Who needs treatment?",
+      "h": "Who needs treatment",
+      "bridge": "In ITP, bleeding matters more than the platelet count when deciding on treatment.",
       "section": "Management",
       "pts": [
         {
-          "row": 13,
-          "short": "Bleeding decides, more than the count."
-        },
-        {
           "row": 14,
-          "short": "More risk: older, other illnesses, or on a blood thinner or antiplatelet."
+          "short": "Bleeding risk rises with older age, low counts, other illnesses, and anticoagulant or antiplatelet medicines."
         },
         {
           "row": 19,
-          "short": "Most children do not need any. If they bleed more, a short course of steroids."
+          "short": "Most children have short-lived disease and do not need treatment; short steroid courses are for newly diagnosed children with increased bleeding."
         },
         {
           "row": 21,
-          "short": "In a child, a low count alone is not a reason to treat."
-        }
-      ],
-      "more": [
-        {
-          "row": 26,
-          "short": "A bleed in the brain is very rare in children."
+          "short": "In newly diagnosed children or adolescents, low platelet counts alone are not an indication to initiate treatment."
         }
       ]
     },
     {
-      "h": "Treat it",
+      "h": "Treating adults",
+      "bridge": "Corticosteroids are the cornerstone of initial treatment in adults with ITP.",
       "section": "Management",
       "pts": [
         {
-          "row": 18,
-          "short": "Life-threatening bleed: immunoglobulin, steroids and platelets, all together."
-        },
-        {
-          "row": 15,
-          "short": "Adults: steroids first."
-        },
-        {
           "row": 16,
-          "short": "Prolonged courses are not recommended, because of the side effects."
+          "short": "Prolonged corticosteroid courses are not recommended because of adverse effects."
         },
         {
           "row": 17,
-          "short": "Immunoglobulin works fast, but the effect usually wears off."
+          "short": "Intravenous immunoglobulin can raise platelets rapidly, but the response is usually transient."
+        },
+        {
+          "row": 18,
+          "short": "Life-threatening bleeding: intravenous immunoglobulin, intravenous corticosteroids and platelet transfusion together, with supportive care."
         }
       ]
     },
     {
-      "h": "If it comes back",
-      "section": "Management",
+      "h": "Relapse and splenectomy",
+      "bridge": "When initial treatment for ITP fails, there are medical and surgical options.",
+      "section": "Complications",
       "pts": [
         {
           "row": 23,
-          "short": "Medicines that push the marrow to make platelets, such as eltrombopag, or rituximab."
+          "short": "Medical options include thrombopoietic agents such as eltrombopag or romiplostim, rituximab and fostamatinib."
         },
         {
           "row": 24,
-          "short": "Taking out the spleen works, but most guidelines say wait. Some people recover by themselves."
+          "short": "Splenectomy is effective, but most guidelines advise delaying it because some patients recover or stabilise."
         },
         {
           "row": 25,
-          "short": "Before the spleen comes out, vaccinate against pneumococcus, meningococcus and Haemophilus."
+          "short": "Infection risk rises after splenectomy, so vaccinate first against pneumococcus, meningococcus and Haemophilus influenzae."
+        },
+        {
+          "row": 26,
+          "short": "Life-threatening intracranial haemorrhage is very rare in children."
         }
       ],
       "read_more": [
@@ -153,13 +145,13 @@
     }
   ],
   "remember": [
-    "Big spleen, fever or weight loss: look for something else.",
-    "Treat the bleeding, not only the number.",
-    "Do not use long courses of steroids."
+    "In ITP, treat the bleeding, not the platelet count alone.",
+    "Splenomegaly or fever is unusual in ITP and needs further investigation.",
+    "Life-threatening bleeding needs immunoglobulin, corticosteroids and platelets together."
   ],
   "moves": [
     {
-      "move": "illness script",
+      "move": "cause first",
       "step": 1
     }
   ],
@@ -175,47 +167,6 @@
     },
     {
       "t": "The place of anti-D"
-    },
-    {
-      "t": "When someone with it should go to A&E, such as after a head injury"
     }
-  ],
-  "predict": {
-    "q": "Someone with ITP has a very low platelet count but no bleeding. Does the number decide the treatment?",
-    "opts": [
-      "Yes, treat every low count",
-      "No, bleeding matters more",
-      "Yes, transfuse platelets straight away"
-    ],
-    "a": 1,
-    "step": 3,
-    "why": "When deciding whether to treat, bleeding matters more than the count. Age, other illnesses and blood thinners add to the risk.",
-    "rows": [
-      13,
-      14
-    ]
-  },
-  "explain": {
-    "q": "What decides whether someone with ITP needs treatment?",
-    "check": [
-      "Bleeding, more than the platelet count",
-      "Older age, other illnesses and blood thinners raise the risk"
-    ],
-    "rows": [
-      13,
-      14
-    ]
-  },
-  "remember_rows": [
-    [
-      8
-    ],
-    [
-      13
-    ],
-    [
-      16
-    ]
-  ],
-  "trim": true
+  ]
 }

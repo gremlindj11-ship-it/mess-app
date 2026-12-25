@@ -5,196 +5,127 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers spread, the stages from painless ulcer to late disease, mimics, the two kinds of blood test, penicillin, partners and pregnancy.",
   "not_covered": "The gaps list doses for each stage, what antibody fall shows cure, treatment of newborn babies and testing after recent contact.",
-  "idea": "Syphilis goes quiet, and quiet doesn't mean gone. The sore heals, the rash fades, and the infection stays, ready to damage the heart, vessels or brain.",
+  "idea": "Symptoms of untreated syphilis can go away, but the infection remains and can cause serious problems later.",
   "idea_rows": [
-    12,
-    11,
-    13
+    12
   ],
-  "predict": {
-    "q": "Someone was treated for syphilis years ago. Their treponemal test is still positive. Does that mean they are infected?",
-    "opts": [
-      "Not necessarily, it usually stays positive for life",
-      "Yes, a positive test means active infection",
-      "Yes, the treatment failed"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "Treponemal tests usually stay positive for life, so a cured person still tests positive. Response to treatment is followed with non-treponemal tests, mainly RPR and VDRL.",
-    "rows": [
-      18,
-      19
-    ]
-  },
-  "explain": {
-    "q": "How do you use the two kinds of syphilis blood test?",
-    "check": [
-      "Treponemal tests usually stay positive for life, even after a cure",
-      "Follow treatment with RPR or VDRL"
-    ],
-    "rows": [
-      18,
-      19
-    ]
-  },
   "steps": [
     {
-      "h": "What do you see, and when?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 31,
-          "short": "First, a chancre: usually a single, painless, firm ulcer where it got in."
-        },
-        {
-          "row": 8,
-          "short": "It may be missed if it is painless and inside the vagina or anus."
-        },
-        {
-          "row": 9,
-          "short": "Then a rash on the trunk and limbs, often on the palms and soles, and typically not itchy."
-        },
-        {
-          "row": 10,
-          "short": "Also wart-like growths, white mouth patches, swollen glands and patchy hair loss."
-        },
-        {
-          "row": 11,
-          "short": "Then nothing. In latent syphilis, a reactive blood test is the only evidence."
-        },
-        {
-          "row": 16,
-          "short": "Neurosyphilis can mimic a stroke, normal pressure hydrocephalus or B12 deficiency."
-        }
-      ],
-      "more": [
-        {
-          "row": 6,
-          "short": "A painless chancre (primary syphilis) is typically the first stage of syphilis; it can progress to secondary syphilis, with its characteristic systemic symptoms and lesions of the skin and mucous membranes."
-        },
-        {
-          "row": 17,
-          "short": "Secondary syphilis is the stage most prone to misdiagnosis, for example as psoriasis."
-        },
-        {
-          "row": 7,
-          "short": "The typical chancre is a single, painless, indurated ulcer, usually anogenital, with regional lymphadenopathy."
-        }
-      ]
-    },
-    {
-      "h": "Which test tells you what?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 18,
-          "short": "Treponemal tests usually stay positive for life, even once cured."
-        },
-        {
-          "row": 19,
-          "short": "RPR and VDRL show whether treatment is working."
-        },
-        {
-          "row": 20,
-          "short": "In neurosyphilis the spinal fluid can be normal, especially early."
-        }
-      ]
-    },
-    {
-      "h": "How do you treat it?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 22,
-          "short": "Penicillin, at every stage."
-        },
-        {
-          "row": 23,
-          "short": "Early syphilis: typically one intramuscular dose of benzathine penicillin."
-        },
-        {
-          "row": 24,
-          "short": "That form doesn't reach the brain well enough, so it isn't suitable for neurosyphilis."
-        },
-        {
-          "row": 21,
-          "short": "If you strongly suspect neurosyphilis, penicillin should not be delayed for the spinal fluid."
-        },
-        {
-          "row": 25,
-          "short": "Allergic to penicillin: doxycycline is an option, particularly early on. It is no option in pregnancy."
-        },
-        {
-          "row": 26,
-          "short": "Treatment can bring on a flu-like reaction, with fever and aching."
-        }
-      ]
-    },
-    {
-      "h": "Who else needs help?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 27,
-          "short": "Current and recent partners need testing and treatment."
-        },
-        {
-          "row": 28,
-          "short": "In pregnancy it can pass to the baby, and raises the risk of miscarriage, premature birth and stillbirth."
-        },
-        {
-          "row": 29,
-          "short": "So screening is offered in pregnancy."
-        },
-        {
-          "row": 30,
-          "short": "Penicillin is the only recommended treatment in pregnancy."
-        }
-      ]
-    },
-    {
-      "h": "What happens if it's missed?",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 12,
-          "short": "The symptoms can go away, but the infection stays and can still be passed on."
-        },
-        {
-          "row": 13,
-          "short": "Late disease inflames organs, including the heart, vessels and brain."
-        },
-        {
-          "row": 14,
-          "short": "It can cause aortitis, an aortic aneurysm and aortic valve disease."
-        },
-        {
-          "row": 15,
-          "short": "Neurosyphilis may come at any stage, as meningitis, stroke or dementia."
-        }
-      ]
-    },
-    {
-      "h": "How is it caught?",
+      "h": "From one site to the whole body",
+      "bridge": "Syphilis is a sexually and vertically transmitted infection caused by Treponema pallidum.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Mostly through sex without a condom."
+          "short": "The most common way of getting it is vaginal, anal or oral sex without a condom with someone who is infected."
         },
         {
           "row": 4,
-          "short": "The bacteria enter through mucosa or broken skin, multiply there, then spread."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Syphilis is a sexually and vertically transmitted infection caused by Treponema pallidum."
+          "short": "The bacteria penetrate intact mucous membranes or skin abrasions, and shortly after disseminate through lymphatics and the bloodstream."
         },
         {
           "row": 5,
           "short": "Its resurgence is closely associated with HIV infection and high-risk sexual behaviours, such as multiple sex partners."
+        }
+      ]
+    },
+    {
+      "h": "Ulcer, then rash",
+      "bridge": "Primary syphilis typically causes a painless ulcer called a chancre.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The typical chancre is a single, painless, indurated ulcer, usually anogenital, with regional lymphadenopathy."
+        },
+        {
+          "row": 8,
+          "short": "It may not be noticed if it is painless and inside the vagina or anus."
+        },
+        {
+          "row": 9,
+          "short": "The secondary rash is typically not itchy, and is often on the palms and soles."
+        },
+        {
+          "row": 10,
+          "short": "There may also be wart-like growths, white mouth patches, swollen glands and patchy hair loss."
+        },
+        {
+          "row": 17,
+          "short": "Secondary syphilis is the stage most prone to misdiagnosis, for example as psoriasis."
+        }
+      ]
+    },
+    {
+      "h": "Silence, then late damage",
+      "bridge": "Symptoms can go away without treatment, but the infection remains.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Latent syphilis causes no symptoms or signs. A reactive blood test is the only evidence."
+        },
+        {
+          "row": 13,
+          "short": "Tertiary syphilis is marked by granulomatous inflammation, including in the heart, vessels and nervous system."
+        },
+        {
+          "row": 14,
+          "short": "Cardiovascular syphilis includes aortitis, aortic aneurysm, aortic valve disease and coronary ostial occlusion."
+        },
+        {
+          "row": 15,
+          "short": "Neurosyphilis can occur at any stage. It may present as meningitis, stroke or dementia."
+        }
+      ]
+    },
+    {
+      "h": "Two kinds of blood test",
+      "bridge": "Treponemal and non-treponemal tests answer different questions.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Treponemal tests usually stay positive for life, even in a person who is cured."
+        },
+        {
+          "row": 19,
+          "short": "Non-treponemal tests, mainly RPR and VDRL, are used to follow the response to treatment."
+        },
+        {
+          "row": 20,
+          "short": "Cerebrospinal fluid can be normal in neurosyphilis, especially in early or mild disease."
+        }
+      ]
+    },
+    {
+      "h": "Treat the patient, partners and pregnancy",
+      "bridge": "Penicillin is the cornerstone of treatment at every stage.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Early syphilis is typically treated with a single intramuscular dose of benzathine penicillin G."
+        },
+        {
+          "row": 24,
+          "short": "Benzathine penicillin G fails to achieve adequate CNS levels, making it unsuitable for neurosyphilis and congenital syphilis."
+        },
+        {
+          "row": 25,
+          "short": "Doxycycline is an option in penicillin allergy, particularly in early disease."
+        },
+        {
+          "row": 30,
+          "short": "In pregnancy, penicillin is the only recommended treatment to prevent maternal–fetal transmission."
+        },
+        {
+          "row": 26,
+          "short": "Treatment can cause a flu-like reaction, with fever, headache and aching muscles."
+        },
+        {
+          "row": 27,
+          "short": "Current and recent sexual partners need testing and treatment."
         }
       ],
       "read_more": [
@@ -206,20 +137,9 @@
     }
   ],
   "remember": [
-    "Treponemal tests usually stay positive for life, even after a cure.",
-    "Penicillin treats syphilis at every stage.",
-    "Do not wait for spinal fluid results if you strongly suspect neurosyphilis."
-  ],
-  "remember_rows": [
-    [
-      18
-    ],
-    [
-      22
-    ],
-    [
-      21
-    ]
+    "Symptoms can go away while the infection remains.",
+    "Treponemal tests usually stay positive for life.",
+    "Penicillin is the cornerstone of treatment at every stage."
   ],
   "moves": [
     {
@@ -239,10 +159,6 @@
     },
     {
       "t": "When to repeat a test after recent contact"
-    },
-    {
-      "t": "Which penicillin to use for neurosyphilis"
     }
-  ],
-  "trim": true
+  ]
 }

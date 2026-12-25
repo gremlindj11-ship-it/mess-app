@@ -5,244 +5,170 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how the pylorus thickens, why vomiting causes alkalosis, symptoms, reflux and pylorospasm, ultrasound, correcting fluids, and surgery.",
   "not_covered": "The gaps list usual age, ultrasound cut-offs, stopping feeds, fluid plans and how to tell malrotation apart.",
-  "idea": "The muscle at the stomach's exit thickens until milk cannot get through. Surgery fixes the blockage, but the baby has lost more than milk by the time you see it.",
+  "idea": "In pyloric stenosis a thickened pylorus blocks the stomach outlet; the imbalance caused by vomiting must be corrected before surgery.",
   "idea_rows": [
-    7,
-    28,
-    10
+    2,
+    23
   ],
-  "predict": {
-    "q": "A baby has pyloric stenosis on ultrasound, and the bloods are deranged. What comes first?",
-    "opts": [
-      "Operate immediately",
-      "Try a different milk",
-      "Correct the fluids and electrolytes"
-    ],
-    "a": 2,
-    "step": 4,
-    "why": "Any fluid, electrolyte or acid-base imbalance must be corrected before surgery, which is the mainstay of treatment.",
-    "rows": [
-      23,
-      28
-    ]
-  },
-  "explain": {
-    "q": "Why isn't surgery for pyloric stenosis done straight away?",
-    "check": [
-      "Repeated vomiting causes dehydration and an alkalosis",
-      "Any fluid, electrolyte or acid-base imbalance must be corrected first",
-      "Surgery follows once that is done"
-    ],
-    "rows": [
-      23,
-      28,
-      24
-    ]
-  },
   "steps": [
     {
-      "h": "What does it look like?",
-      "section": "Presentation",
+      "h": "The outlet thickens",
+      "bridge": "In pyloric stenosis, abnormal thickening of the pyloric muscle leads to progressive, near-complete gastric outlet obstruction.",
+      "section": "Pathophysiology",
       "pts": [
-        {
-          "row": 44,
-          "short": "Projectile vomiting, with no bile."
-        },
-        {
-          "row": 10,
-          "short": "The baby vomits undigested milk and is hungry straight after. Dehydration and poor growth are not uncommon."
-        },
-        {
-          "row": 11,
-          "short": "You may feel the olive: a firm, non-tender lump, easier to find when the stomach is empty."
-        },
-        {
-          "row": 12,
-          "short": "In a thin baby you may see waves crossing the upper abdomen, left to right."
-        },
-        {
-          "row": 42,
-          "short": "It typically occurs in very young babies."
-        },
-        {
-          "row": 5,
-          "short": "Being a boy and having a family history are the consistent risk factors."
-        }
-      ],
-      "more": [
-        {
-          "row": 4,
-          "short": "The exact cause is unclear, but genetic, hormonal and neurogenic factors and triggers such as maternal macrolide exposure, smoking and bottle feeding are thought to be involved."
-        },
-        {
-          "row": 2,
-          "short": "Infantile hypertrophic pyloric stenosis is abnormal thickening of the pyloric muscle in young infants that leads to progressive, near-complete gastric outlet obstruction."
-        },
         {
           "row": 3,
           "short": "It is the most common cause of gastric outlet obstruction in infancy."
         },
         {
-          "row": 6,
-          "short": "Hypertrophic pyloric stenosis typically occurs between the 2nd and 12th week of life."
-        }
-      ]
-    },
-    {
-      "h": "Is it something else?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 40,
-          "short": "Green or yellow-green vomit is not pyloric stenosis: it needs immediate hospital care."
-        },
-        {
-          "row": 35,
-          "short": "Reflux is very common: milk comes up during or shortly after a feed, and it usually gets better on its own."
-        },
-        {
-          "row": 36,
-          "short": "A baby with reflux who is happy and gaining weight doesn't usually need to see a doctor."
-        },
-        {
-          "row": 37,
-          "short": "Projectile vomiting, no fluids kept down or refusing feeds needs urgent review."
-        }
-      ],
-      "more": [
-        {
-          "row": 41,
-          "short": "Ask for an urgent GP appointment or call NHS 111 if the baby is projectile vomiting, cannot keep fluid down or is refusing to feed."
-        }
-      ]
-    },
-    {
-      "h": "Why does the blood turn alkaline?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 46,
-          "short": "By the time of surgery, dehydration and weight loss are usual."
-        },
-        {
-          "row": 16,
-          "short": "Only stomach contents come up, so the baby loses acid and nothing to balance it."
-        },
-        {
-          "row": 47,
-          "short": "The result is a low chloride, low potassium metabolic alkalosis."
-        },
-        {
-          "row": 27,
-          "short": "The baby breathes less to compensate, so carbon dioxide rises. Alkalosis can depress breathing."
-        }
-      ],
-      "more": [
-        {
           "row": 7,
           "short": "Progressive hypertrophy of the pylorus also lengthens the pyloric canal."
         },
         {
-          "row": 8,
-          "short": "The pathophysiology of infantile hypertrophic pyloric stenosis is multifactorial and thought to involve a complex dysfunction involving the enteric nervous system, parietal cells, gastrointestinal hormones and interstitial cells of Cajal, which results in failure of muscle relaxation coupled with increased synthesis of growth factors, ultimately leading to muscle hyperplasia, hypertrophy and obstruction."
+          "row": 4,
+          "short": "The exact cause is unclear, but genetic, hormonal and neurogenic factors and triggers such as maternal macrolide exposure, smoking and bottle feeding are thought to be involved."
+        },
+        {
+          "row": 5,
+          "short": "Male sex and a family history are consistently reported risk factors."
+        }
+      ]
+    },
+    {
+      "h": "Why the blood becomes alkaline",
+      "bridge": "Vomiting stomach contents alone causes metabolic alkalosis.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Vomiting only stomach contents loses hydrochloric acid secreted by the gastric mucosa, resulting in metabolic alkalosis."
+        },
+        {
+          "row": 15,
+          "short": "The electrolyte disturbance seen is hypochloraemic, hypokalaemic metabolic alkalosis."
+        },
+        {
+          "row": 27,
+          "short": "Recurrent vomiting leads to metabolic alkalosis and compensatory hypercapnia; alkalosis is the main causal factor for respiratory depression on admission."
+        }
+      ]
+    },
+    {
+      "h": "Symptoms and signs",
+      "bridge": "Pyloric stenosis classically presents with forceful, projectile, non-bilious vomiting.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The infant often vomits undigested milk forcefully and is hungry, not uncommonly with dehydration or even failure to thrive."
+        },
+        {
+          "row": 14,
+          "short": "If not treated, dehydration follows, with signs such as depressed fontanelles, dry mucous membranes, poor skin turgor and lethargy."
+        },
+        {
+          "row": 11,
+          "short": "The pylorus can sometimes be felt as a firm, non-tender, hard mass (the \"olive sign\"), especially when the stomach is emptied."
+        },
+        {
+          "row": 12,
+          "short": "In thin patients, a peristaltic wave can be seen travelling from the left upper quadrant across the epigastrium."
+        },
+        {
+          "row": 13,
+          "short": "With early ultrasound evaluation, it is less common to identify a peristaltic wave or a palpable \"olive-shaped\" mass."
+        }
+      ]
+    },
+    {
+      "h": "What it is confused with",
+      "bridge": "Reflux in babies is very common and usually gets better on its own.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Reflux is bringing up milk, or being sick, during or shortly after feeding."
+        },
+        {
+          "row": 36,
+          "short": "A baby with reflux does not usually need to see a doctor, as long as they are happy, healthy and gaining weight."
+        },
+        {
+          "row": 40,
+          "short": "Yellow-green or green vomit in a child needs immediate action: call 999 or go to A&E."
+        },
+        {
+          "row": 41,
+          "short": "Ask for an urgent GP appointment or call NHS 111 if the baby is projectile vomiting, cannot keep fluid down or is refusing to feed."
+        },
+        {
+          "row": 21,
+          "short": "Pylorospasm can mimic pyloric stenosis on ultrasound, but the spasm resolves and shows peristalsis, while pyloric stenosis does not change its appearance."
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "Ultrasound is the imaging test of choice for pyloric stenosis, because of its high accuracy.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20,
+          "short": "The key ultrasound measurements include pyloric muscle thickness, channel length and pyloric diameter."
         },
         {
           "row": 17,
           "short": "In a study, as symptoms lasted longer, sodium, potassium and chloride levels tended to decrease, while bicarbonate tended to increase."
-        }
-      ]
-    },
-    {
-      "h": "How do you prove it?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 18,
-          "short": "Ultrasound is the test of choice."
-        },
-        {
-          "row": 20,
-          "short": "It measures the muscle's thickness, and the length and width of the channel."
-        },
-        {
-          "row": 21,
-          "short": "A spasm can mimic it, but a spasm lets go. Pyloric stenosis does not change."
         },
         {
           "row": 22,
-          "short": "A contrast study may show a string sign, but it takes time and uses radiation."
-        }
-      ],
-      "more": [
-        {
-          "row": 19,
-          "short": "Ultrasound criteria for hypertrophic pyloric stenosis are a pyloric muscle thickness of more than 3 mm and a pyloric canal length of more than 15 mm."
-        },
-        {
-          "row": 39,
-          "short": "Ultrasound, the gold standard for diagnosing hypertrophic pyloric stenosis, is still not available in many parts of the world."
+          "short": "An upper gastrointestinal contrast study may show a string sign, but it is less favoured because it takes time and exposes the infant to radiation."
         }
       ]
     },
     {
-      "h": "What comes before the operation?",
+      "h": "Correct the fluids first",
+      "bridge": "In pyloric stenosis, any fluid, electrolyte or acid-base imbalance must be corrected before surgery.",
       "section": "Management",
       "pts": [
         {
-          "row": 23,
-          "short": "Correct any fluid, electrolyte or acid-base imbalance. This must happen before surgery."
+          "row": 26,
+          "short": "Uncorrected alkalosis can adversely affect breathing in neonates in the perioperative period."
         },
         {
           "row": 24,
-          "short": "Sodium chloride works because the extra chloride displaces bicarbonate."
+          "short": "Sodium chloride solution corrects the alkalosis because it gives a relative excess of chloride, which displaces bicarbonate."
         },
         {
           "row": 25,
-          "short": "Potassium is needed too in more severe cases."
-        },
-        {
-          "row": 26,
-          "short": "Uncorrected alkalosis can affect the baby's breathing around the operation."
+          "short": "Sodium chloride is the mainstay of correcting the alkalosis, and potassium is also needed in more severe cases."
         }
       ]
     },
     {
-      "h": "What is the operation?",
+      "h": "Surgery and after",
+      "bridge": "The mainstay of treatment for pyloric stenosis is surgery, a Ramstedt pyloromyotomy.",
       "section": "Management",
       "pts": [
-        {
-          "row": 28,
-          "short": "Ramstedt pyloromyotomy, once dehydration and electrolytes have been corrected."
-        },
-        {
-          "row": 30,
-          "short": "Keyhole means a faster recovery, but a higher risk of an incomplete cut or a perforation."
-        },
-        {
-          "row": 31,
-          "short": "Some vomiting in the first few days is common, and usually settles as feeding continues."
-        },
-        {
-          "row": 34,
-          "short": "Found and treated early, the outcome is excellent."
-        }
-      ],
-      "more": [
         {
           "row": 29,
           "short": "Management increases the size of the pyloric canal so that food may pass; pyloromyotomy is the current mainstay of care."
         },
         {
-          "row": 32,
-          "short": "Vomiting that persists for more than five days after pyloromyotomy for pyloric stenosis should raise suspicion of incomplete pyloromyotomy."
+          "row": 30,
+          "short": "Laparoscopic surgery offers a shorter hospital stay and faster recovery than open surgery, but a higher risk of incomplete pyloromyotomy and mucosal perforation."
+        },
+        {
+          "row": 31,
+          "short": "Vomiting is the most common complication in the first few days after surgery and usually resolves as feeding continues."
         },
         {
           "row": 33,
           "short": "Recurrence after successful surgery is rare."
         },
         {
-          "row": 38,
-          "short": "Pyloric stenosis is not a contraindication for rotavirus vaccine, unless the infant's consultant advises otherwise."
+          "row": 34,
+          "short": "Early diagnosis and surgery result in excellent outcomes."
         }
       ],
       "read_more": [
@@ -254,20 +180,9 @@
     }
   ],
   "remember": [
-    "Correct fluids, electrolytes and acid-base before surgery.",
-    "Ultrasound is the imaging test of choice.",
-    "A baby with pyloric stenosis vomits forcefully, and is hungry."
-  ],
-  "remember_rows": [
-    [
-      23
-    ],
-    [
-      18
-    ],
-    [
-      10
-    ]
+    "Pyloric stenosis classically causes forceful, projectile, non-bilious vomiting.",
+    "The electrolyte disturbance is hypochloraemic, hypokalaemic metabolic alkalosis.",
+    "Any fluid, electrolyte or acid-base imbalance must be corrected before surgery."
   ],
   "moves": [
     {
@@ -288,6 +203,5 @@
     {
       "t": "How to tell malrotation apart"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -5,49 +5,21 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how excess antidiuretic hormone lowers sodium, the usual causes, the pattern of results, what must be excluded, first and second choice treatments, and the risk of correcting too fast.",
   "not_covered": "The gaps list how much fluid to allow, tolvaptan and urea doses, how far to search for a cancer, and SIADH in children.",
-  "idea": "In SIADH, antidiuretic hormone is released when the body doesn't need it. The kidneys keep water, so sodium is diluted rather than lost.",
+  "idea": "In SIADH, antidiuretic hormone is secreted without its normal triggers, so the kidneys hold on to water and serum sodium falls; first-line treatment is fluid restriction.",
   "idea_rows": [
     4,
     5,
-    2
+    30
   ],
-  "predict": {
-    "q": "A patient with SIADH has a low sodium. Would a drip of normal (isotonic) saline fix it?",
-    "opts": [
-      "Yes, it replaces the missing salt",
-      "Yes, because they are dehydrated",
-      "No, it can make the sodium fall further"
-    ],
-    "a": 2,
-    "step": 5,
-    "why": "Isotonic saline can lower serum sodium further in SIADH. These patients usually have a normal extracellular volume, and fluid restriction comes first.",
-    "rows": [
-      39,
-      17,
-      30
-    ]
-  },
-  "explain": {
-    "q": "Why isn't isotonic saline the answer in SIADH, and what is?",
-    "check": [
-      "It can lower serum sodium further",
-      "Patients usually have a normal extracellular volume",
-      "Fluid restriction is first line"
-    ],
-    "rows": [
-      39,
-      17,
-      30
-    ]
-  },
   "steps": [
     {
-      "h": "Why does the sodium fall?",
+      "h": "Water held back without a reason",
+      "bridge": "SIADH is characterised by excessive antidiuretic hormone secretion, leading to water retention and dilutional hyponatraemia.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 4,
-          "short": "Normally high osmolality, low volume or low blood pressure trigger the hormone. In SIADH, none of these does."
+          "short": "In classic SIADH, secretion is not driven by the normal triggers: high plasma osmolality, low plasma volume or hypotension."
         },
         {
           "row": 5,
@@ -55,12 +27,13 @@
         },
         {
           "row": 6,
-          "short": "Drinking matters too: taking in more liquid is needed for the sodium to fall."
+          "short": "Increased intake of liquids also plays an essential role in lowering serum sodium."
         }
       ]
     },
     {
-      "h": "What sets it off?",
+      "h": "What sets it off",
+      "bridge": "SIADH may be due to numerous underlying conditions.",
       "section": "Pathophysiology",
       "pts": [
         {
@@ -68,201 +41,132 @@
           "short": "Usual causes: pulmonary and central nervous system disease, malignancy, pain, nausea, the postoperative state and drugs."
         },
         {
-          "row": 7,
-          "short": "Small cell lung cancer can make the hormone itself."
-        },
-        {
-          "row": 11,
-          "short": "Lung diseases, especially pneumonia, can cause it."
-        },
-        {
-          "row": 13,
-          "short": "Among drugs, antidepressants and antiepileptics are most often to blame."
-        },
-        {
-          "row": 12,
-          "short": "SIADH frequently complicates viral, bacterial, fungal and tuberculous infections that affect mainly the lungs and the central nervous system."
-        }
-      ],
-      "more": [
-        {
           "row": 8,
           "short": "SIADH is a known paraneoplastic syndrome of small cell lung cancer."
         },
         {
-          "row": 9,
-          "short": "SIADH is extremely rare in non-small cell lung cancer."
+          "row": 7,
+          "short": "In small cell lung cancer, the tumour produces antidiuretic hormone."
         },
         {
-          "row": 46,
-          "short": "Some chemotherapy drugs and pain relievers, including opioids, can also cause it."
+          "row": 11,
+          "short": "Lung diseases, especially viral, bacterial or tuberculous pneumonia, can result in SIADH; the exact mechanism remains unclear."
+        },
+        {
+          "row": 13,
+          "short": "Among drugs, antidepressants and antiepileptic agents are most often implicated in practice."
         }
       ]
     },
     {
-      "h": "What would you notice?",
+      "h": "How it looks",
+      "bridge": "SIADH has a non-specific presentation, which makes early recognition challenging.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 15,
-          "short": "Not much that is specific, so it is easy to miss."
-        },
-        {
           "row": 16,
-          "short": "In people with chronic lung disease, it often shows as nausea, headache, confusion and seizures, and coma if severe."
+          "short": "In chronic respiratory illness it frequently presents with nausea, headache, confusion and seizures and, in severe cases, coma."
         },
         {
           "row": 17,
-          "short": "They usually have a normal extracellular volume."
+          "short": "Patients usually have a normal extracellular volume."
         },
-        {
-          "row": 43,
-          "short": "In older adults, long-term low sodium is linked with falls, delirium and memory problems."
-        }
-      ],
-      "more": [
         {
           "row": 18,
           "short": "Suggested bedside criteria include no hypotension, postural hypotension, dry mucous membranes or tachycardia."
+        },
+        {
+          "row": 43,
+          "short": "In older adults, chronic hyponatraemia is associated with an increased risk of falls, delirium and cognitive impairment."
         }
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "Proving the diagnosis",
+      "bridge": "Key criteria are hyponatraemia with a low plasma osmolality, inappropriately concentrated urine, and no other cause of water retention.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 19,
-          "short": "You need low sodium with low plasma osmolality, urine that is too concentrated, and no other cause of water retention."
-        },
-        {
           "row": 20,
-          "short": "Expect a high urine sodium and a low serum urate, with no oedema."
+          "short": "Laboratory findings also include a high urine sodium and a low serum urate, with normal renal, adrenal, thyroid and cardiac function and no oedema."
         },
         {
           "row": 23,
-          "short": "It is a diagnosis of exclusion: check cortisol and thyroid-stimulating hormone, and ask about recent diuretics."
+          "short": "SIAD is a diagnosis of exclusion: serum cortisol and thyroid-stimulating hormone must be measured, and recent diuretic use considered."
         },
         {
           "row": 24,
-          "short": "Hypopituitarism is an often-missed mimic."
+          "short": "Hypopituitarism with secondary adrenal insufficiency is overlooked and often presents with a SIADH-like picture."
         },
-        {
-          "row": 26,
-          "short": "Cerebral salt wasting gives strikingly similar results, but the patient is hypovolaemic. In classic SIADH they are euvolaemic."
-        }
-      ],
-      "more": [
         {
           "row": 25,
           "short": "A urine osmolality below 100 mOsm/kg points to excess water intake or low solute intake."
         },
         {
-          "row": 21,
-          "short": "Criteria: serum sodium below 135, plasma osmolality below 275, urine osmolality above 100 and urine sodium above 40, with euvolaemia, normal kidney, adrenal and thyroid function, and no recent diuretic."
-        },
-        {
-          "row": 22,
-          "short": "In patients with chronic SIADH who have a low salt diet or anorexia, urine sodium can be low."
+          "row": 26,
+          "short": "Cerebral salt wasting has strikingly similar laboratory findings, but those patients are hypovolaemic, while SIADH patients are euvolaemic."
         }
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Treatment",
+      "bridge": "Fluid restriction is the first-line treatment for hyponatraemia due to SIADH.",
       "section": "Management",
       "pts": [
         {
           "row": 28,
-          "short": "Treat the cause, and correct the sodium."
-        },
-        {
-          "row": 30,
-          "short": "Fluid restriction is first line."
+          "short": "Management involves identifying and treating the underlying cause, and correcting serum sodium."
         },
         {
           "row": 29,
-          "short": "Stopping the offending drug and treating infection, pain or nausea are essential too."
-        },
-        {
-          "row": 34,
-          "short": "Tolvaptan is second line: it blocks vasopressin in the kidney, so more water is lost."
-        },
-        {
-          "row": 52,
-          "short": "Severe neurological symptoms from the low sodium: a bolus of hypertonic saline is recommended."
+          "short": "Discontinuing the offending drugs and treating other factors, such as infection, pain and nausea, are also essential."
         },
         {
           "row": 33,
           "short": "A higher solute intake, such as salt tablets or urea, and loop diuretics can also be used to increase water clearance."
-        }
-      ],
-      "more": [
-        {
-          "row": 31,
-          "short": "In most cases of mild to moderate hyponatraemia from SIADH, fluid restriction is the first-line treatment recommended by European and US guidelines, although evidence that it works is limited."
         },
         {
-          "row": 37,
-          "short": "In SIADH, urea increases free water excretion by acting as an osmotic diuretic."
+          "row": 34,
+          "short": "Tolvaptan, a second-line treatment, blocks vasopressin at its receptor in the kidney and causes a water diuresis."
         },
         {
-          "row": 35,
-          "short": "In SIADH, the use of tolvaptan is limited by the risk of correcting serum sodium too rapidly and by its cost."
-        },
-        {
-          "row": 32,
-          "short": "In subarachnoid haemorrhage with non-hypovolaemic hyponatraemia, first-line fluid restriction is an exception, because it may lead to cerebral vasoconstriction."
+          "row": 38,
+          "short": "Severe hyponatraemia that causes delirium, seizures or coma should be treated urgently with hypertonic saline."
         }
       ]
     },
     {
-      "h": "How can treatment do harm?",
+      "h": "What can go wrong",
+      "bridge": "Correcting sodium too rapidly causes osmotic demyelination, a major consequence, so treatment must be individualised.",
       "section": "Complications",
       "pts": [
         {
           "row": 39,
-          "short": "Isotonic saline can lower the sodium further."
-        },
-        {
-          "row": 49,
-          "short": "Cerebral salt wasting is different: fluid restriction, furosemide and vaptans are contraindicated."
-        },
-        {
-          "row": 36,
-          "short": "Vaptans should not be used with hypertonic saline, because osmotic demyelination has been reported."
+          "short": "Isotonic saline given to a patient with SIADH can lower serum sodium further."
         },
         {
           "row": 41,
-          "short": "Sodium can shoot up when the cause resolves or a thiazide is stopped, so keep monitoring."
+          "short": "Once the cause of SIADH resolves, an abrupt water diuresis can begin and sodium can rise unmonitored."
+        },
+        {
+          "row": 36,
+          "short": "Vaptans should not be used in hypovolaemic hyponatraemia or together with hypertonic saline, because osmotic demyelination has been reported."
+        },
+        {
+          "row": 27,
+          "short": "SIADH needs fluid restriction or forced fluid excretion; cerebral salt wasting needs fluid to be given."
         },
         {
           "row": 42,
           "short": "SIADH is associated with a poorer prognosis in patients with lung cancer who are in hospital, and in those with advanced disease."
         }
-      ],
-      "more": [
-        {
-          "row": 40,
-          "short": "In patients with persistent respiratory illnesses, treatment of SIADH regularly incorporates fluid restriction, administration of hypertonic saline in extreme cases, and the use of vasopressin receptor antagonists (vaptans) to block the impacts of ADH; however, individualisation is necessary to avoid osmotic demyelination, a major consequence caused by rapidly correcting sodium levels."
-        }
       ]
     }
   ],
   "remember": [
-    "Fluid restriction is first line for low sodium due to SIADH.",
-    "Isotonic saline can lower sodium further in SIADH.",
-    "Adrenal insufficiency and hypothyroidism must be excluded before SIADH is diagnosed."
-  ],
-  "remember_rows": [
-    [
-      30
-    ],
-    [
-      39
-    ],
-    [
-      23
-    ]
+    "Fluid restriction is the first-line treatment for hyponatraemia due to SIADH.",
+    "SIADH is a diagnosis of exclusion: check cortisol and thyroid function.",
+    "Isotonic saline can lower serum sodium further in SIADH."
   ],
   "moves": [
     {
@@ -283,6 +187,5 @@
     {
       "t": "SIADH in children"
     }
-  ],
-  "trim": true
+  ]
 }

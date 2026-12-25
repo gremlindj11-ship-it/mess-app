@@ -1,21 +1,15 @@
 # Erythema nodosum: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Tender lumps on the legs, and they will fade. Why look for a cause? Asked first (predict), answered in step 2 (8, 25) and asked again a week later (explain: 8, 25). 
+1. **What kind of thing is this?** An inflammatory reaction in the fat under the skin that often points to another disease.
+2. **The one idea.** Treat the cause, not just the lumps.
+3. **Shape.** Mechanism first: what is inflamed, what triggers it, how it looks, which tests find the cause, treatment.
+4. **Mixed up with.** Cellulitis, Henoch-Schönlein purpura, other panniculitis and infections under the skin.
+5. **Often got wrong.** Assuming raised inflammatory markers point to a cause; giving steroids before infection is excluded.
+6. **Arbitrary lists.** The causes; they are grouped as infection, sarcoidosis, bowel disease and medicines.
+7. **Pictures or tables.** None is needed.
+8. **Not told by the agreed rows.** Referral, pregnancy, first tests in adults.
+9. **Which teaching moves, and why?** Cause first, then the test that finds each cause, because the lumps themselves settle.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** The skin can tell you what it is. It can't tell you why. (11, 18)
-3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. What set it off?; 3. How do you find the cause?; 4. What helps?.
-4. **Mixed up with.** Cellulitis and Henoch-Schönlein purpura in a child (16).
-5. **Often got wrong.** Giving an NSAID without asking about the bowel (28).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** When to refer to a specialist; How it is treated in pregnancy; Which tests come first in adults; How often no cause is ever found in UK patients.
-9. **Which teaching moves, and why?** Illness script in step 1.
-
-**Links students may not expect:** The painkiller for the lumps can flare the bowel disease that caused them (28).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 4, 5, 30. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 17, 18, 20, 25 (disputed, held or detail kept for questions and cards).

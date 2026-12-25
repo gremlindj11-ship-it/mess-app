@@ -5,57 +5,44 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers low-lying placenta and placenta praevia, who gets it, the bleeding, ultrasound, what to do when it bleeds, planning the birth and placenta accreta spectrum.",
   "not_covered": "The gaps list exact timing of birth, what to do about anti-D, vasa praevia and advice about sex and travel.",
-  "idea": "A placenta that starts low usually moves out of the way as the womb grows. When it doesn't, it is a main cause of bleeding late in pregnancy.",
+  "idea": "A placenta that stays low in the womb and completely covers the cervix can block the baby's way out and cause painless bleeding.",
   "idea_rows": [
-    5,
+    2,
     9
   ],
-  "predict": {
-    "q": "A woman with known placenta praevia has a small, painless bleed in the third trimester. What next?",
-    "opts": [
-      "Admit her promptly for close monitoring",
-      "Reassure her, because it doesn't hurt",
-      "Book a clinic visit for later in the week"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "Any patient with suspected or confirmed placenta praevia and new bleeding should be promptly admitted. The bleeding is painless, but it can be life-threatening.",
-    "rows": [
-      18,
-      9
-    ]
-  },
-  "explain": {
-    "q": "Why does a painless bleed late in pregnancy need admission?",
-    "check": [
-      "Placenta praevia is a primary cause of bleeding in the third trimester",
-      "The bleeding is painless, but can be life-threatening for mother and baby",
-      "New bleeding with suspected or confirmed praevia should mean prompt admission"
-    ],
-    "rows": [
-      9,
-      18
-    ]
-  },
   "steps": [
     {
-      "h": "What does it look like?",
+      "h": "Where the placenta sits",
+      "bridge": "A placenta that stays low in the womb may block the baby's way out.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Placenta praevia: the placenta completely covers the cervix. Low-lying placenta: it is less than 2cm from the cervix."
+        },
+        {
+          "row": 5,
+          "short": "As the womb expands, the area where the placenta is attached usually stretches upwards, away from the cervix."
+        },
+        {
+          "row": 4,
+          "short": "Risk factors include previous caesarean section, prior uterine surgeries, advanced maternal age, multiparity, multiple pregnancies and smoking."
+        }
+      ]
+    },
+    {
+      "h": "How it shows",
+      "bridge": "Placenta praevia is a primary cause of third-trimester haemorrhage, which can be life-threatening for mother and infant.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 9,
-          "short": "Painless bleeding in the third trimester. It can be life-threatening for mother and baby."
-        },
-        {
           "row": 10,
-          "short": "The blood is typically bright red."
+          "short": "A low-lying placenta can be associated with painless, bright red bleeding from the vagina late in pregnancy."
         },
         {
           "row": 11,
-          "short": "Pain with frequent contractions suggests placental abruption instead."
-        }
-      ],
-      "more": [
+          "short": "Placental abruption is different: it can cause stomach pain, vaginal bleeding and frequent contractions."
+        },
         {
           "row": 12,
           "short": "Causes of bleeding include changes to blood vessels in the cervix, infection, miscarriage, ectopic pregnancy, placenta praevia, or a show."
@@ -63,127 +50,87 @@
       ]
     },
     {
-      "h": "What do you do when she bleeds?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 18,
-          "short": "If placenta praevia is suspected or confirmed, admit her promptly for close monitoring."
-        },
-        {
-          "row": 17,
-          "short": "Don't do a digital vaginal examination."
-        },
-        {
-          "row": 13,
-          "short": "Heavy bleeding, severe pain or collapse is an emergency."
-        }
-      ]
-    },
-    {
-      "h": "How is it found?",
+      "h": "Finding it on a scan",
+      "bridge": "The diagnosis of placenta praevia relies primarily on ultrasound.",
       "section": "Investigations",
       "pts": [
         {
           "row": 15,
-          "short": "On ultrasound, at a routine appointment or after a bleed."
+          "short": "It is found on ultrasound either at a routine antenatal appointment or after an episode of vaginal bleeding."
         },
         {
           "row": 14,
-          "short": "A transvaginal scan is particularly good at showing the cervix."
+          "short": "Transvaginal ultrasonography is particularly valuable for diagnosing placenta praevia."
         },
         {
           "row": 7,
-          "short": "If the placenta is significantly low on the screening scan, another scan is offered later in pregnancy."
-        },
-        {
-          "row": 5,
-          "short": "Many sort themselves out: as the womb grows, a low placenta usually moves up and away from the cervix."
-        },
-        {
-          "row": 16,
-          "short": "MRI isn't routine. It can help if ultrasound is unclear or placenta accreta is suspected."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Placenta praevia: the placenta completely covers the cervix. Low-lying placenta: it is less than 2cm from the cervix."
-        },
-        {
-          "row": 3,
-          "short": "A low-lying placenta is defined as a placenta less than 2 cm from the cervix, while in placenta praevia the placenta completely covers the cervix."
+          "short": "A significantly low placenta at the screening scan means an extra scan is offered later in pregnancy to check its position again."
         },
         {
           "row": 6,
           "short": "By the later scan (usually at about 32 weeks), the placenta will have moved into the upper part of the womb in 9 out of 10 pregnancies."
         },
         {
-          "row": 8,
-          "short": "When the placenta is significantly low at the 20-week screening scan, the extra ultrasound scan is usually at about 32 weeks."
+          "row": 16,
+          "short": "MRI is not routine; it may be used, especially when ultrasound is inconclusive or there is a high suspicion of placenta accreta."
         }
       ]
     },
     {
-      "h": "Who gets it?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 33,
-          "short": "The risk rises with the number of previous caesareans."
-        }
-      ]
-    },
-    {
-      "h": "How is the baby born?",
+      "h": "When it bleeds",
+      "bridge": "Any patient with suspected or confirmed placenta praevia and new vaginal bleeding should be promptly admitted to hospital.",
       "section": "Management",
       "pts": [
         {
-          "row": 20,
-          "short": "By caesarean section, if the placenta is near or covering the cervix."
+          "row": 13,
+          "short": "Bleeding in pregnancy needs an emergency ambulance if it is heavy, or comes with severe tummy pain, shoulder pain, or feeling sick, faint or dizzy or losing consciousness."
         },
         {
-          "row": 21,
-          "short": "She may be advised to stay in hospital at the end of pregnancy, so a bleed can be treated very quickly."
+          "row": 17,
+          "short": "Management typically includes avoidance of digital vaginal examination."
         },
         {
-          "row": 22,
-          "short": "Bleeding or signs of preterm labour might mean delivering earlier than planned."
-        },
-        {
-          "row": 24,
-          "short": "If the birth is likely to be preterm, antenatal corticosteroids improve the outcome for the baby."
-        }
-      ],
-      "more": [
-        {
-          "row": 23,
-          "short": "In placenta praevia, recommendations favour delivery between 36 and 37 weeks, to balance the risk of bleeding against the dangers of prematurity."
+          "row": 19,
+          "short": "New vaginal bleeding should mean prompt hospital admission; care should prioritise maternal haemodynamic stability and fetal well-being."
         }
       ]
     },
     {
-      "h": "What if it grows too deep?",
+      "h": "Planning the birth",
+      "bridge": "When the placenta is near or covering the cervix, a caesarean section is recommended because the baby cannot be delivered through the vagina.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "People whose placenta is still low may be advised to come into hospital at the end of pregnancy, so treatment such as a blood transfusion can be given very quickly if they bleed."
+        },
+        {
+          "row": 22,
+          "short": "Delivery earlier than planned might be warranted because of the bleeding pattern, earlier bleeding or signs of preterm labour."
+        },
+        {
+          "row": 24,
+          "short": "Antenatal corticosteroids, given to women anticipating preterm birth, reduce the incidence and mortality of infant respiratory distress syndrome."
+        }
+      ]
+    },
+    {
+      "h": "When it grows too deep",
+      "bridge": "Placenta praevia is a common risk factor for placenta accreta spectrum, as are previous caesarean delivery and previous uterine surgery.",
       "section": "Complications",
       "pts": [
         {
-          "row": 26,
-          "short": "A previous caesarean and placenta praevia are both risks for placenta accreta."
-        },
-        {
           "row": 25,
-          "short": "The placenta invades the muscle of the womb. Accreta, increta and percreta differ in how deep they go."
+          "short": "Placenta accreta spectrum is abnormal invasion of trophoblast into the myometrium: accreta, increta and percreta differ in how deeply they invade."
         },
         {
           "row": 27,
-          "short": "Trying to remove it by hand significantly raises the risk of life-threatening bleeding."
+          "short": "It significantly raises the risk of life-threatening haemorrhage when someone tries to remove the placenta by hand."
         },
         {
           "row": 28,
-          "short": "Praevia itself can end in severe haemorrhage, an emergency caesarean and possibly hysterectomy."
-        }
-      ],
-      "more": [
+          "short": "For the mother, placenta praevia can lead to severe haemorrhage, hypovolaemic shock, preterm labour, emergency caesarean delivery and possibly hysterectomy."
+        },
         {
           "row": 29,
           "short": "Newborns are at higher risk of illness and death, from factors including preterm birth, low birth weight, birth asphyxia and neonatal sepsis."
@@ -198,20 +145,9 @@
     }
   ],
   "remember": [
-    "Placenta praevia bleeds without pain, and can be life-threatening.",
-    "New bleeding with suspected or confirmed praevia: admit promptly.",
-    "Trying to remove a placenta accreta by hand raises the risk of life-threatening bleeding."
-  ],
-  "remember_rows": [
-    [
-      9
-    ],
-    [
-      18
-    ],
-    [
-      27
-    ]
+    "A low-lying placenta can be associated with painless, bright red bleeding late in pregnancy.",
+    "Digital vaginal examination should be avoided in placenta praevia.",
+    "Previous caesarean delivery and placenta praevia are common risk factors for placenta accreta spectrum."
   ],
   "moves": [
     {
@@ -232,6 +168,5 @@
     {
       "t": "How often it happens in different parts of the world"
     }
-  ],
-  "trim": true
+  ]
 }

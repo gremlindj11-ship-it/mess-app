@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 30.**
-- Checklist items: 24. **With an agreed statement: 6.** Partly: 15. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 31.**
+- Checklist items: 24. **With an agreed statement: 7.** Partly: 15. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12248846 | 17 | 12 |
 | nhs-prostate-cancer-symptoms | 6 | 5 |
 | nhs-prostate-cancer-causes | 2 | 1 |
-| pmc7352908 | 7 | 4 |
+| pmc7352908 | 7 | 5 |
 | pmc9918161 | 4 | 2 |
 | nhs-prostate-cancer-tests-and-next-steps | 1 | 1 |
 | nhs-prostate-cancer-treatment | 6 | 5 |
@@ -40,5 +40,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Management | Hormone therapy | partly | 36, 37, 38 |
 | 21 | Management | Advanced and castration-resistant disease | partly | 37, 41, 42, 45 |
 | 22 | Complications | Harms of treatment | partly | 35, 39, 40 |
-| 23 | Complications | Bone metastases | written, not agreed | 43 |
+| 23 | Complications | Bone metastases | agreed | 43 |
 | 24 | Prognosis | Relapse and outlook | written, not agreed | 44 |

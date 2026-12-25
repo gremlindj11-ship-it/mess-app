@@ -1,249 +1,167 @@
 {
-  "trim": true,
-  "topic": "Levetiracetam",
-  "shape": "mechanism",
-  "writer": "claude",
-  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers how levetiracetam works, its place in epilepsy and status epilepticus, side effects including mood change, pregnancy, interactions and how to stop it.",
-  "not_covered": "The gaps list blood level testing, dose changes in kidney disease and how often mood changes happen.",
-  "idea": "It holds back the signals that nerve cells send, so they get less excitable.",
-  "idea_rows": [
-    3
-  ],
-  "steps": [
+ "trim": true,
+ "topic": "Levetiracetam",
+ "shape": "mechanism",
+ "writer": "claude",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers how levetiracetam works, its place in epilepsy and status epilepticus, side effects including mood change, pregnancy, interactions and how to stop it.",
+ "not_covered": "The gaps list blood level testing, dose changes in kidney disease and how often mood changes happen.",
+ "idea": "Levetiracetam binds a synaptic vesicle protein, which makes nerve cells less excitable; irritability and low mood are the side effects to ask about.",
+ "idea_rows": [
+  3,
+  8
+ ],
+ "steps": [
+  {
+   "h": "How it works",
+   "bridge": "Levetiracetam is a second-generation antiseizure medicine.",
+   "pts": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "It binds a protein that helps nerves release transmitters. Less comes out, so nerves are less excitable."
-        },
-        {
-          "row": 2,
-          "short": "Most other seizure medicines work in another way."
-        }
-      ]
+     "row": 2,
+     "short": "It modulates a synaptic vesicle protein, which is different from the way most other antiseizure medicines work."
     },
     {
-      "h": "What is it for?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 4,
-          "short": "Preventing seizures in epilepsy."
-        },
-        {
-          "row": 5,
-          "short": "Status epilepticus: a benzodiazepine should go in first, fast and at a proper dose."
-        }
-      ],
-      "more": [
-        {
-          "row": 6,
-          "short": "Levetiracetam, valproate or phenytoin comes after the benzodiazepine."
-        },
-        {
-          "row": 7,
-          "short": "Still fitting after levetiracetam? Next is probably an anaesthetic drug."
-        }
-      ]
-    },
-    {
-      "h": "What can it do?",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 8,
-          "short": "Irritable, agitated or aggressive. Also sleepy, dizzy, shaky, with headaches."
-        },
-        {
-          "row": 9,
-          "short": "The protein it binds also helps control dopamine, serotonin and noradrenaline."
-        },
-        {
-          "row": 11,
-          "short": "Past low mood, self-harm or suicidal thoughts, or kidney problems? It may not suit them."
-        },
-        {
-          "row": 10,
-          "short": "Rare but serious: anaphylaxis, Stevens-Johnson syndrome and kidney problems."
-        }
-      ]
-    },
-    {
-      "h": "Can they drive?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 24,
-          "short": "After any seizure, they must stop driving immediately and tell DVLA, unless DVLA has agreed an exception."
-        },
-        {
-          "row": 21,
-          "short": "Sleepy or dizzy on it? They should not drive, cycle or use machinery."
-        }
-      ],
-      "more": [
-        {
-          "row": 25,
-          "short": "They may drive again after long enough without a seizure."
-        }
-      ]
-    },
-    {
-      "h": "What about pregnancy?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 30,
-          "short": "It can be used in pregnancy if needed."
-        },
-        {
-          "row": 31,
-          "short": "Planning a baby, or pregnant? They should tell their doctor."
-        },
-        {
-          "row": 12,
-          "short": "At usual doses, the data don't suggest more major birth defects."
-        },
-        {
-          "row": 14,
-          "short": "The level falls in pregnancy, so plan for it."
-        },
-        {
-          "row": 16,
-          "short": "Carbamazepine, phenytoin, phenobarbital and topiramate carry a higher risk of birth defects."
-        },
-        {
-          "row": 17,
-          "short": "Valproate must not be prescribed to anyone who could get pregnant, unless they follow the prevention programme."
-        }
-      ],
-      "more": [
-        {
-          "row": 13,
-          "short": "The data do not suggest delayed development either, but can't rule it out."
-        }
-      ]
-    },
-    {
-      "h": "What do you tell them?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 20,
-          "short": "They should not take St John's wort. Alcohol is best avoided."
-        },
-        {
-          "row": 26,
-          "short": "It doesn't speed up liver enzymes, so it is preferred when interactions matter, as in cancer treatment."
-        },
-        {
-          "row": 19,
-          "short": "Macrogol and methotrexate may not mix well with it."
-        },
-        {
-          "row": 22,
-          "short": "Coming off it? Usually bit by bit."
-        }
-      ],
-      "read_more": [
-        {
-          "t": "NHS: Levetiracetam",
-          "url": "https://www.nhs.uk/medicines/levetiracetam/"
-        }
-      ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 29,
-          "short": "Possible anaphylaxis or Stevens-Johnson syndrome: call 999."
-        },
-        {
-          "row": 33,
-          "short": "Taken too much and passed out, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 32,
-          "short": "Another serious side effect, not on the 999 list: call NHS 111."
-        },
-        {
-          "row": 28,
-          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
-        },
-        {
-          "row": 27,
-          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
-        }
-      ]
+     "row": 3,
+     "short": "Binding this protein reduces neurotransmitter release; the net effect appears to be less neuronal excitability."
     }
-  ],
-  "remember": [
-    "Ask about past low mood or self-harm.",
-    "The level falls in pregnancy.",
-    "They should not take St John's wort."
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 3
-    }
-  ],
-  "gaps": [
-    {
-      "t": "Doses, and how to change them in kidney disease"
-    },
-    {
-      "t": "How long without a seizure before driving again"
-    },
-    {
-      "t": "What to do about irritability that won't settle"
-    },
-    {
-      "t": "Whether to carry on with it in pregnancy, and who to tell"
-    },
-    {
-      "t": "New thoughts of self-harm on it"
-    }
-  ],
-  "predict": {
-    "q": "Someone starts levetiracetam and becomes irritable and angry. Could it be the drug?",
-    "opts": [
-      "No, it is stress",
-      "Only after an overdose",
-      "Yes, it is a common side effect"
-    ],
-    "a": 2,
-    "step": 2,
-    "why": "Feeling agitated, irritable or aggressive is a common side effect of levetiracetam.",
-    "rows": [
-      8
-    ]
+   ]
   },
-  "explain": {
-    "q": "What change in mood should you ask about on levetiracetam?",
-    "check": [
-      "Feeling agitated, irritable or aggressive",
-      "Past low mood or thoughts of suicide"
-    ],
-    "rows": [
-      8,
-      11
-    ]
+  {
+   "h": "When it is used",
+   "bridge": "Levetiracetam is used to prevent seizures and in status epilepticus.",
+   "pts": [
+    {
+     "row": 4,
+     "short": "Used to stop seizures from happening in people with epilepsy."
+    },
+    {
+     "row": 5,
+     "short": "In status epilepticus, a benzodiazepine comes first, given fast and at an adequate dose."
+    },
+    {
+     "row": 6,
+     "short": "If seizures persist, a second-line intravenous medication is recommended: levetiracetam, valproic acid or fosphenytoin/phenytoin."
+    }
+   ]
   },
-  "remember_rows": [
-    [
-      11
-    ],
-    [
-      14
-    ],
-    [
-      20
-    ]
-  ]
+  {
+   "h": "Side effects and why",
+   "bridge": "Most serious side effects of levetiracetam are rare.",
+   "pts": [
+    {
+     "row": 8,
+     "short": "Common: dizziness, sleepiness, headache, unsteady movements, nausea, tremor, and feeling agitated, irritable or aggressive."
+    },
+    {
+     "row": 9,
+     "short": "The effects on mood and behaviour likely reflect the protein's role in regulating dopamine, serotonin and noradrenaline."
+    },
+    {
+     "row": 10,
+     "short": "Possible serious effects: anaphylaxis, skin reactions such as Stevens-Johnson syndrome, and kidney problems."
+    },
+    {
+     "row": 11,
+     "short": "May not suit people with kidney problems, or past low mood or thoughts of self-harm or suicide."
+    }
+   ]
+  },
+  {
+   "h": "Driving",
+   "bridge": "",
+   "pts": [
+    {
+     "row": 21,
+     "short": "People who feel tired, sleepy or dizzy on it should not drive, cycle or use machinery until this has gone."
+    },
+    {
+     "row": 24,
+     "short": "Separately, a car driver or motorcyclist who has any epileptic seizure must stop driving at once and notify DVLA, unless DVLA has accepted a special exception."
+    },
+    {
+     "row": 25,
+     "short": "With epilepsy, a person may qualify for a car or motorcycle licence after 1 year free from any seizure, including minor ones."
+    }
+   ]
+  },
+  {
+   "h": "Pregnancy",
+   "bridge": "Levetiracetam can be used in pregnancy, with the lowest effective dose.",
+   "pts": [
+    {
+     "row": 12,
+     "short": "Data at usual maintenance doses do not suggest an increased risk of major congenital malformations."
+    },
+    {
+     "row": 13,
+     "short": "Data do not suggest more neurodevelopmental disorders, but this cannot be definitively ruled out."
+    },
+    {
+     "row": 14,
+     "short": "Plasma concentrations decrease during pregnancy, so clinical management needs care."
+    },
+    {
+     "row": 15,
+     "short": "In pregnancy, monotherapy is recommended whenever possible, at the lowest effective dose."
+    },
+    {
+     "row": 16,
+     "short": "Carbamazepine, phenobarbital, phenytoin and topiramate are linked with more major malformations."
+    }
+   ]
+  },
+  {
+   "h": "Interactions and stopping",
+   "bridge": "Levetiracetam is not broken down by the liver's cytochrome enzymes, which contributes to its favourable drug interaction profile.",
+   "pts": [
+    {
+     "row": 19,
+     "short": "Macrogol and methotrexate may not mix well with it."
+    },
+    {
+     "row": 20,
+     "short": "People should not use St John's wort with it, and it is best not to drink alcohol."
+    },
+    {
+     "row": 23,
+     "short": "People with side effects that bother them should speak to a pharmacist or doctor, and keep taking it unless advised to stop."
+    },
+    {
+     "row": 22,
+     "short": "The dose usually needs to be reduced gradually when it is stopped."
+    }
+   ],
+   "read_more": [
+    {
+     "t": "NHS: Levetiracetam",
+     "url": "https://www.nhs.uk/medicines/levetiracetam/"
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Levetiracetam can make people agitated, irritable or aggressive.",
+  "In status epilepticus, a benzodiazepine comes before levetiracetam.",
+  "Levetiracetam concentrations fall during pregnancy."
+ ],
+ "moves": [
+  {
+   "move": "cause first",
+   "step": 1
+  }
+ ],
+ "gaps": [
+  {
+   "t": "When to measure a blood level"
+  },
+  {
+   "t": "How the dose changes in kidney disease"
+  },
+  {
+   "t": "How often mood changes happen"
+  },
+  {
+   "t": "Which seizure types respond best"
+  }
+ ]
 }

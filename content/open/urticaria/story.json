@@ -5,59 +5,57 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers what wheals are, how mast cells cause them, triggers, warning signs of anaphylaxis, conditions that resemble urticaria, antihistamines and what comes next.",
   "not_covered": "The gaps list treatment of anaphylaxis, antihistamine choice in pregnancy and treatment of hereditary angioedema.",
-  "idea": "Mast cells in the skin release histamine, vessels leak, and itchy wheals appear. The same triggers can cause anaphylaxis, which is treated differently, so check for that first.",
+  "idea": "In urticaria, mast cells release histamine and cause itchy wheals that come and go; second-generation antihistamines are the mainstay of treatment.",
   "idea_rows": [
+    2,
     13,
-    17
+    22
   ],
-  "predict": {
-    "q": "Someone on an ACE inhibitor gets a swollen face, with no hives, and is breathing normally. What do you do about the tablet?",
-    "opts": [
-      "Carry on, and add an antihistamine",
-      "Stop it",
-      "Carry on, as there is no rash"
-    ],
-    "a": 1,
-    "step": 0,
-    "why": "ACE inhibitor-induced angioedema should be suspected in anyone taking one who develops angioedema without urticaria, and the ACE inhibitor should be stopped.",
-    "rows": [
-      29
-    ]
-  },
-  "explain": {
-    "q": "Why does swelling without hives make you think of a different cause?",
-    "check": [
-      "Suspect an ACE inhibitor if they take one, and stop it",
-      "Urticaria comes from mast cells releasing histamine and other mediators"
-    ],
-    "rows": [
-      29,
-      13
-    ]
-  },
   "steps": [
     {
-      "h": "Is this anaphylaxis?",
+      "h": "Mast cells and wheals",
+      "bridge": "Urticaria is recurrent itchy wheals.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Mast cells release histamine, leukotrienes and prostaglandins, which widen vessels and let plasma leak in and below the skin."
+        },
+        {
+          "row": 5,
+          "short": "It is classed as acute or chronic, by how long symptoms last and whether there are inducing stimuli."
+        },
+        {
+          "row": 7,
+          "short": "The most common causes of acute urticaria are medicines, foods, viral infections, stress, parasites, insect venom and contact allergens such as latex."
+        },
+        {
+          "row": 8,
+          "short": "Common culprit medicines: antibiotics (particularly beta-lactams and sulfonamides), NSAIDs, aspirin and opiates."
+        },
+        {
+          "row": 9,
+          "short": "In chronic spontaneous urticaria, an external trigger usually cannot be identified."
+        },
+        {
+          "row": 10,
+          "short": "Inducible urticaria follows physical stimuli such as scratching, cold, heat, sunlight, vibration and pressure."
+        }
+      ]
+    },
+    {
+      "h": "What the rash does",
+      "bridge": "The wheals often resolve quickly, without scarring.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 16,
-          "short": "Sudden swelling of the lips, mouth, throat or tongue, or a struggle to breathe, is an emergency."
+          "row": 2,
+          "short": "Wheals have pale central swelling with surrounding redness and can appear anywhere on the body."
         },
         {
-          "row": 17,
-          "short": "Food, medicines and stings can cause either, but anaphylaxis is treated differently."
+          "row": 4,
+          "short": "The rash can itch, sting or burn; its colour can be harder to see on brown and black skin."
         },
-        {
-          "row": 29,
-          "short": "Swelling with no hives in someone on an ACE inhibitor: suspect the tablet, and stop it."
-        },
-        {
-          "row": 30,
-          "short": "Hereditary angioedema isn't driven by histamine, so antihistamines and steroids don't work."
-        }
-      ],
-      "more": [
         {
           "row": 15,
           "short": "Approximately 40% of patients also experience angioedema: swelling that occurs beneath the skin."
@@ -65,146 +63,90 @@
       ]
     },
     {
-      "h": "What does the rash do?",
+      "h": "Is this anaphylaxis?",
+      "bridge": "Acute urticaria should be differentiated from anaphylaxis.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 2,
-          "short": "Itchy wheals, pale in the middle and red around, that keep coming and going."
+          "row": 17,
+          "short": "Both share triggers, including food, medicines and insect stings, but treatment differs."
         },
         {
-          "row": 4,
-          "short": "Many shapes and sizes, and it can sting or burn. The colour can be harder to see on brown and black skin."
-        },
-        {
-          "row": 32,
-          "short": "Each one is often short-lived, and leaves no scar."
-        },
-        {
-          "row": 21,
-          "short": "If they hurt, last longer and leave bruises, think of urticarial vasculitis."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "It is classed as acute or chronic, by how long symptoms last and whether there are inducing stimuli."
-        },
-        {
-          "row": 6,
-          "short": "Acute urticaria lasts less than 6 weeks, whereas chronic urticaria has been continuous or intermittent for at least 6 weeks."
-        },
-        {
-          "row": 3,
-          "short": "The lesions of urticaria are often transient, resolving within about 24 h without scarring; however, some lesions may last up to 48 h."
+          "row": 16,
+          "short": "Call 999 if hives come with sudden swelling of the lips, mouth, throat or tongue, a struggle to breathe or swallow, or blue, grey or pale skin."
         }
       ]
     },
     {
-      "h": "What set it off?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 7,
-          "short": "If it is acute: medicines, foods, viral infections, stress, parasites, insect venom or latex."
-        },
-        {
-          "row": 8,
-          "short": "The usual medicines: antibiotics (particularly beta-lactams), NSAIDs, aspirin and opiates."
-        },
-        {
-          "row": 10,
-          "short": "Physical triggers: scratching, cold, heat, sunlight, vibration and pressure."
-        },
-        {
-          "row": 11,
-          "short": "The most common physical type is dermatographism, from stroking or scratching the skin."
-        },
-        {
-          "row": 9,
-          "short": "In chronic spontaneous urticaria, you usually can't find an external trigger."
-        }
-      ],
-      "more": [
-        {
-          "row": 12,
-          "short": "Cholinergic urticaria results from a rise in body temperature after physical exertion or exposure to heat."
-        }
-      ]
-    },
-    {
-      "h": "Do you need tests?",
+      "h": "History, tests and mimics",
+      "bridge": "The diagnosis is based primarily on history and examination.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 18,
-          "short": "The history and examination make the diagnosis."
-        },
-        {
           "row": 19,
-          "short": "If it follows a likely allergen, skin prick or specific IgE tests may confirm it."
+          "short": "Skin prick and specific IgE tests may help confirm acute urticaria from allergy to common foods, latex, stinging insects or certain antibiotics."
         },
         {
           "row": 20,
-          "short": "For a physical trigger, challenge testing under supervision is often needed."
+          "short": "Challenge testing under supervision is often used to confirm inducible urticaria."
+        },
+        {
+          "row": 21,
+          "short": "Urticarial vasculitis is usually painful rather than itchy, lasts longer and leaves bruises or discoloration."
+        },
+        {
+          "row": 29,
+          "short": "Angioedema without urticaria in someone taking an ACE inhibitor: suspect the drug, which should be stopped."
+        },
+        {
+          "row": 30,
+          "short": "That angioedema is bradykinin-mediated."
         }
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Antihistamines first",
+      "bridge": "Second-generation, non-sedating antihistamines are the mainstay of treatment.",
       "section": "Management",
       "pts": [
         {
           "row": 22,
-          "short": "A non-sedating antihistamine, such as cetirizine or loratadine."
+          "short": "Examples are cetirizine, loratadine and fexofenadine."
         },
         {
           "row": 23,
-          "short": "Avoid the older, sedating ones: they are anticholinergic and cloud thinking."
-        },
-        {
-          "row": 24,
-          "short": "If it is chronic, take it every day, not only when it flares."
-        },
-        {
-          "row": 33,
-          "short": "If a standard dose isn't enough, it is common to increase it beyond the usual dose, which is off label."
-        },
-        {
-          "row": 26,
-          "short": "If higher doses fail, omalizumab is the next add-on."
+          "short": "First-generation antihistamines should be avoided: they have anticholinergic effects, sedate and impair cognition."
         },
         {
           "row": 27,
-          "short": "A short course of oral steroids can be used in a severe acute attack, but not long term."
+          "short": "A short course of oral corticosteroids can be used in severe cases of acute spontaneous urticaria; long-term therapy should be avoided."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "When it persists",
+      "bridge": "Chronic spontaneous urticaria is treated in steps.",
+      "section": "Management",
+      "pts": [
         {
-          "row": 28,
-          "short": "NSAIDs, alcohol and opiates should be avoided because they can significantly worsen the condition."
+          "row": 24,
+          "short": "Antihistamines are most effective when taken daily rather than as needed."
+        },
+        {
+          "row": 25,
+          "short": "If standard doses do not control symptoms in 2–4 weeks, it is common practice to increase the dose; guidelines recommend up to four times the usual dose."
         },
         {
           "row": 31,
           "short": "Doses above the licensed dose are off label."
         },
         {
-          "row": 25,
-          "short": "If standard doses do not control symptoms in 2–4 weeks, it is common practice to increase the dose; guidelines recommend up to four times the usual dose."
-        }
-      ]
-    },
-    {
-      "h": "Why does it itch and swell?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 13,
-          "short": "Mast cells release histamine, leukotrienes and prostaglandins, so vessels widen and leak."
+          "row": 26,
+          "short": "If increased doses fail, omalizumab, an anti-IgE antibody, is the third-line add-on."
         },
         {
-          "row": 14,
-          "short": "In many people with the chronic spontaneous type, antibodies trigger the mast cells."
+          "row": 28,
+          "short": "NSAIDs, alcohol and opiates should be avoided because they can significantly worsen the condition."
         }
       ],
       "read_more": [
@@ -216,20 +158,9 @@
     }
   ],
   "remember": [
-    "Swelling without hives in someone on an ACE inhibitor: suspect the drug, and stop it.",
-    "Avoid sedating antihistamines in urticaria.",
-    "In chronic spontaneous urticaria, an external trigger usually cannot be found."
-  ],
-  "remember_rows": [
-    [
-      29
-    ],
-    [
-      23
-    ],
-    [
-      9
-    ]
+    "Hives with sudden swelling of the mouth or throat, or difficulty breathing, needs a 999 call.",
+    "Second-generation antihistamines are the mainstay; first-generation ones should be avoided.",
+    "Angioedema without wheals in someone taking an ACE inhibitor should raise suspicion of the drug."
   ],
   "moves": [
     {
@@ -250,6 +181,5 @@
     {
       "t": "When to refer to a specialist"
     }
-  ],
-  "trim": true
+  ]
 }

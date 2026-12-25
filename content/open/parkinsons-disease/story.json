@@ -3,221 +3,96 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers the loss of dopamine, motor and other symptoms, look-alikes, levodopa and its wearing off, the danger of stopping it, and other treatments.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Parkinson’s disease results from loss of dopamine-producing nerve cells in the substantia nigra. Less dopamine disrupts movement control, causing slow and abnormal movements.",
+  "covers": "It covers why Parkinson's happens, its movement and other symptoms, diagnosis, other causes of parkinsonism, medicines, deep brain stimulation and outlook.",
+  "not_covered": "The gaps list the medicine side effects, on-off fluctuations and who gets it (held by the figures check).",
+  "idea": "In Parkinson's disease, dopamine-making nerve cells in the substantia nigra are lost, so movement control is disrupted, causing tremor, slowness and stiffness; most people eventually need levodopa, which the brain turns into dopamine.",
   "idea_rows": [
-    3
+    3,
+    5,
+    9
   ],
-  "predict": {
-    "q": "Someone with Parkinson’s disease cannot take tablets before surgery. Can the levodopa just stop?",
-    "opts": [
-      "No, stopping abruptly can bring on severe symptoms",
-      "Yes, a day or two makes no difference",
-      "Yes, as long as they are given metoclopramide"
-    ],
-    "a": 0,
-    "step": 4,
-    "why": "Stopping dopaminergic medicine abruptly, especially levodopa, can bring on severe slowness, rigidity and prolonged off times, and rarely parkinsonism-hyperpyrexia syndrome.",
-    "rows": [
-      24
-    ]
-  },
-  "explain": {
-    "q": "What can happen if levodopa is stopped suddenly?",
-    "check": [
-      "Severe slowness, rigidity and prolonged off times",
-      "Rarely, parkinsonism-hyperpyrexia syndrome, with high temperature and altered consciousness",
-      "Mortality from that syndrome is substantial unless dopaminergic treatment is restored quickly"
-    ],
-    "rows": [
-      24,
-      25
-    ]
-  },
   "steps": [
     {
-      "h": "What is missing?",
+      "h": "Losing dopamine",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "Nerve cells in the substantia nigra that produce dopamine are lost. Dopamine carries signals that control and coordinate movement, so less of it causes slow and abnormal movements."
-        }
-      ],
-      "more": [
-        {
           "row": 2
+        },
+        {
+          "row": 3,
+          "short": "Parkinson's comes from loss of dopamine-making nerve cells in the substantia nigra; less dopamine disrupts movement control, causing slow and abnormal movements."
         }
       ]
     },
     {
-      "h": "What might come before the tremor?",
+      "h": "Movement symptoms",
+      "bridge": "Parkinson's symptoms usually start gradually and mildly.",
       "section": "Presentation",
       "pts": [
         {
           "row": 5,
-          "short": "The main motor features are tremor, usually starting in a resting hand or arm, bradykinesia (slowness) that can give a small-step shuffling gait, and rigidity. They usually start gradually and mildly."
-        },
-        {
-          "row": 6,
-          "short": "Loss of smell sometimes comes years before other symptoms. Others include falls, dysphagia, anxiety or depression, mild memory problems, and dementia (more in the full wording)."
-        },
-        {
-          "row": 7,
-          "short": "Diagnosis uses symptoms, history and detailed examination, as no test is conclusive. A scan such as SPECT may help exclude other causes in some cases."
+          "short": "Symptoms start gradually. The main ones (parkinsonism) are a tremor starting in a resting hand or arm, slowness (bradykinesia) with a shuffling walk, and stiffness (rigidity)."
         }
       ]
     },
     {
-      "h": "Is it really Parkinson’s?",
+      "h": "Beyond movement",
+      "bridge": "Other Parkinson's symptoms can include impaired balance and loss of smell.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Other symptoms can include poor balance and falls, loss of smell (sometimes years before), swallowing problems, anxiety or depression, memory problems and dementia."
+        }
+      ]
+    },
+    {
+      "h": "Making the diagnosis",
+      "bridge": "No test for Parkinson's disease is conclusive.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 8,
-          "short": "Parkinsonism describes tremor, rigidity and slowness, and Parkinson’s disease is the most common form. Rarer causes include certain antipsychotics, multiple small strokes and progressive supranuclear palsy."
+          "row": 7,
+          "short": "It is diagnosed from symptoms, history and examination, as no test is conclusive; a neurologist or geriatrician assesses movement, and a SPECT scan may help exclude other causes."
         },
         {
-          "row": 31,
-          "short": "A good response to dopaminergic therapy is typical in Parkinson’s disease. A poor or absent response, and rapid progression, suggest an atypical parkinsonian syndrome but not which one."
-        }
-      ],
-      "table": {
-        "cap": "Clues to another diagnosis",
-        "head": [
-          "Clue",
-          "May point to"
-        ],
-        "rows": [
-          [
-            "Early postural instability and falls",
-            "Probably progressive supranuclear palsy"
-          ],
-          [
-            "Vertical supranuclear gaze palsy",
-            "Progressive supranuclear palsy"
-          ],
-          [
-            "Severe orthostatic hypotension",
-            "Typically multiple system atrophy, and it can occur in dementia with Lewy bodies"
-          ],
-          [
-            "Apraxia",
-            "Probably corticobasal syndrome"
-          ]
-        ],
-        "claims": [
-          29,
-          30,
-          32,
-          34
-        ],
-        "rule": "A poor or absent response to dopaminergic therapy suggests an atypical parkinsonian syndrome."
-      },
-      "more": [
-        {
-          "row": 33,
-          "short": "Psychosis, visual hallucinations, or fluctuating cognition and wakefulness probably point to Lewy body dementia. Slowed thinking points to that or PSP, and cortical sensory loss to corticobasal syndrome."
+          "row": 8,
+          "short": "Parkinsonism means tremor, stiffness and slowness; Parkinson's is the commonest cause. Others include some antipsychotics, other brain diseases and multiple small strokes."
         }
       ]
     },
     {
-      "h": "Why does levodopa wear off?",
+      "h": "Replacing dopamine",
+      "bridge": "Most people with Parkinson's eventually need levodopa.",
       "section": "Management",
       "pts": [
-        {
-          "row": 10,
-          "short": "Three commonly used types of medicine are levodopa, dopamine agonists and monoamine oxidase-B inhibitors. They can improve motor symptoms but vary in usefulness and effects."
-        },
         {
           "row": 9,
-          "short": "Levodopa is converted in brain nerve cells to dopamine. It is often combined with benserazide or carbidopa to reduce breakdown in blood before reaching the brain, and to reduce nausea."
+          "short": "Most people eventually need levodopa, which brain cells turn into dopamine; it is combined with benserazide or carbidopa so less breaks down in the blood."
         },
         {
-          "row": 14,
-          "short": "Levodopa is the most effective medicine for the motor symptoms. Over time its effect becomes shorter and less reliable (motor fluctuations) and involuntary movements appear (dyskinesia)."
-        },
-        {
-          "row": 15,
-          "short": "Wearing off is a gradual return of symptoms after one dose and before the next. In more advanced disease there can be very rapid or unexpected switches between on and off."
-        }
-      ],
-      "more": [
-        {
-          "row": 16
-        },
-        {
-          "row": 18
-        },
-        {
-          "row": 20
-        },
-        {
-          "row": 17,
-          "short": "Options include shortening the interval between doses, a longer-acting oral form, adding a regular or as-needed second medicine, or infusion therapy."
-        },
-        {
-          "row": 19
-        }
-      ]
-    },
-    {
-      "h": "No tablets today: can levodopa stop?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 24,
-          "short": "Stopping dopaminergic medicine abruptly, especially levodopa, can bring on severe slowness, rigidity and prolonged off times. Rarely it causes parkinsonism-hyperpyrexia syndrome, with high temperature and altered consciousness."
-        },
-        {
-          "row": 25
-        },
-        {
-          "row": 26,
-          "short": "A rotigotine skin patch delivers a dopamine agonist without needing the gut. It may be particularly useful when medicines by mouth are not possible, such as fasting around surgery or difficulty swallowing."
-        },
-        {
-          "row": 27
-        }
-      ],
-      "more": [
-        {
-          "row": 28,
-          "short": "Many antipsychotics that block dopamine receptors commonly cause or worsen parkinsonism. Clozapine has a low propensity to, because it only weakly blocks D2 receptors."
-        }
-      ]
-    },
-    {
-      "h": "What else can help?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 35
-        },
-        {
-          "row": 12,
-          "short": "Some may have deep brain stimulation if suitable. A pulse generator in the chest wall sends a tiny current through fine wires to specific brain areas. It can ease symptoms but is not a cure."
+          "row": 10,
+          "short": "Medicines help movement symptoms. Three common types are levodopa, dopamine agonists and monoamine oxidase-B inhibitors."
         },
         {
           "row": 11,
-          "short": "There is no current cure, but physiotherapy or occupational therapy, medicines and sometimes brain surgery can reduce major symptoms. Mild early symptoms may not need treatment."
+          "short": "There is no cure, but therapy, medicines and sometimes surgery reduce symptoms; mild early symptoms may not need treatment yet."
+        },
+        {
+          "row": 12,
+          "short": "Some people have deep brain stimulation: a pacemaker-like device sends a tiny current to set areas of the brain. It can ease symptoms but is not a cure."
         }
-      ],
-      "more": [
-        {
-          "row": 21,
-          "short": "MAO-B inhibitors (selegiline, rasagiline, safinamide) slow the breakdown of dopamine in the synapse, so there is more of it and it acts on postsynaptic receptors for longer."
-        },
-        {
-          "row": 22,
-          "short": "The patients who most need non-oral treatment (older, multimorbid, cognitively impaired or end-stage) are also at highest risk of dopamine-agonist toxicity, such as hallucinations, impulse-control disorders and sleep attacks."
-        },
-        {
-          "row": 23
-        },
+      ]
+    },
+    {
+      "h": "Outlook",
+      "bridge": "Progression of Parkinson's disease can make symptoms and independent daily activities worse.",
+      "section": "Complications",
+      "pts": [
         {
           "row": 13,
-          "short": "Parkinson’s does not directly cause death, but can increase vulnerability to serious or fatal infections in some people. Most now have normal or near-normal life expectancy."
+          "short": "Symptoms can get worse over time. Parkinson's does not directly cause death, but can make serious infections more likely; most now have normal or near-normal life expectancy."
         }
       ],
       "read_more": [
@@ -229,44 +104,22 @@
     }
   ],
   "remember": [
-    "Stopping dopaminergic medicine abruptly, especially levodopa, can bring on severe slowness, rigidity and prolonged off times.",
-    "A good response to dopaminergic therapy is typical in Parkinson’s disease, and a poor or absent response suggests an atypical parkinsonian syndrome.",
-    "Impulse control disorders can occur with any dopaminergic treatment, but the risk is greater with dopamine agonists than with levodopa."
-  ],
-  "remember_rows": [
-    [
-      24
-    ],
-    [
-      31
-    ],
-    [
-      35
-    ]
+    "Parkinson's comes from losing dopamine-making cells in the substantia nigra.",
+    "The main movement signs are resting tremor, slowness and stiffness.",
+    "Levodopa is turned into dopamine in the brain; there is no cure."
   ],
   "moves": [
     {
-      "move": "cause first",
+      "move": "mechanism first",
       "step": 1
-    },
-    {
-      "move": "tell apart",
-      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "Medicines to avoid, such as metoclopramide and most antipsychotics"
+      "t": "Medicine side effects and on-off fluctuations"
     },
     {
-      "t": "When to start treatment and which medicine first"
-    },
-    {
-      "t": "Treating dementia and hallucinations in Parkinson’s disease"
-    },
-    {
-      "t": "Whether symptoms start on one side"
+      "t": "Who gets it"
     }
-  ],
-  "trim": true
+  ]
 }

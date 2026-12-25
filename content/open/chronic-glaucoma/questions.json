@@ -7,7 +7,7 @@
    "id": "cgl-sba-asthma",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Lower the pressure",
+   "story_step": "Safe follow-up",
    "stem": "A 66-year-old man has newly diagnosed primary open-angle glaucoma. He has asthma that has needed two courses of oral steroids this year. His ophthalmologist is choosing eye drops.",
    "task": "Which eye drop is most likely to be unsuitable for him?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "cgl-sba-slt",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Lower the pressure",
+   "story_step": "Lowering the pressure",
    "stem": "A 58-year-old woman has raised pressure in both eyes, open angles on gonioscopy, early optic disc cupping and small visual field defects. She has had no treatment and would prefer to avoid daily drops.",
    "task": "Which treatment is most appropriate to offer first?",
    "options": [
@@ -120,7 +120,7 @@
    "id": "cgl-sba-diag",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Who confirms it?",
+   "story_step": "Found at the optician",
    "stem": "A 63-year-old man attends a routine eye test. He has no symptoms and reads the bottom line of the chart with each eye. His mother lost her sight in old age. Both optic discs have large, deep cups, and perimetry shows defects in both eyes.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -178,49 +178,50 @@
    "id": "cgl-sba-acute",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Is it the emergency kind?",
-   "stem": "A 70-year-old woman is seen at her GP surgery at 6 pm. For two hours she has had severe pain in her right eye, which is red, with blurred vision. She sees haloes around lights and has vomited twice.",
-   "task": "What is the most appropriate next step?",
+   "story_step": "Blindness and emergency",
+   "stem": "A 70-year-old woman rings her GP surgery at 6 pm. For two hours she has had severe pain in her right eye, which is red. She sees haloes around lights and has vomited twice.",
+   "task": "What is the most appropriate advice?",
    "options": [
     {
-     "t": "Send her to emergency eye care now",
+     "t": "Go to the emergency department now",
      "role": "key",
      "rows": [
       29
      ]
     },
     {
-     "t": "Start latanoprost and review tomorrow",
-     "role": "elsewhere",
+     "t": "Book an optician visit for tomorrow",
+     "role": "do not",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "Routine eye tests find silent glaucoma; a sudden painful red eye is an emergency."
+    },
+    {
+     "t": "Start latanoprost drops tonight",
+     "role": "do not",
      "rows": [
       29,
       19
      ],
-     "why": "This is used for long-term raised pressure; sudden glaucoma needs emergency care."
+     "why": "These treat long-term raised pressure; she needs emergency assessment."
     },
     {
-     "t": "Start chloramphenicol drops for a week",
-     "role": "elsewhere",
+     "t": "Buy chloramphenicol from a pharmacy",
+     "role": "do not",
      "rows": [
       29
      ],
-     "why": "Sudden severe pain, blurred vision and vomiting point to an emergency, not an infection."
+     "why": "This treats bacterial conjunctivitis, which does not explain her pain and vomiting."
     },
     {
-     "t": "Give sumatriptan and rest in the dark",
-     "role": "elsewhere",
+     "t": "Rest in a dark room with paracetamol",
+     "role": "do not",
      "rows": [
       29
      ],
-     "why": "Sudden eye pain with a red eye and vomiting is an emergency."
-    },
-    {
-     "t": "Refer for visual field testing",
-     "role": "elsewhere",
-     "rows": [
-      29
-     ],
-     "why": "Glaucoma that comes on suddenly needs emergency care, not a routine test."
+     "why": "This treats a migraine; a painful red eye with haloes suggests acute glaucoma."
     }
    ],
    "idea": "Glaucoma that develops suddenly is a medical emergency that needs 999 or A&E."
@@ -229,53 +230,55 @@
    "id": "cgl-sba-why",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Lower the pressure",
-   "stem": "A 61-year-old man with open-angle glaucoma has raised pressure in both eyes. He declines laser treatment and starts latanoprost eye drops.",
-   "task": "How does latanoprost lower the pressure in his eyes?",
+   "story_step": "Safe follow-up",
+   "stem": "A 61-year-old man with open-angle glaucoma feels well and sees clearly. He asks why he should keep using latanoprost, because the drops make his eyes sting.",
+   "task": "Which explanation is most accurate?",
    "options": [
     {
-     "t": "It helps aqueous humour to drain",
+     "t": "Lower eye pressure slows further nerve damage",
      "role": "key",
      "rows": [
-      19
+      15,
+      16
      ]
     },
     {
-     "t": "It reduces aqueous humour production",
+     "t": "The drops repair nerve fibres that have been lost",
      "role": "elsewhere",
      "rows": [
-      22,
-      19
+      16
      ],
-     "why": "This is how beta blocker eye drops work."
+     "why": "Lost nerve function does not return; treatment slows further damage."
     },
     {
-     "t": "It draws water out of the eye by osmosis",
+     "t": "The drops stop his eyes from becoming infected",
      "role": "elsewhere",
      "rows": [
-      19
+      19,
+      15
      ],
-     "why": "Latanoprost helps fluid to drain from the eye."
+     "why": "Latanoprost lowers pressure; it is not an antibiotic."
     },
     {
-     "t": "It blocks carbonic anhydrase in the eye",
+     "t": "Clear vision shows that his glaucoma has been cured",
      "role": "elsewhere",
      "rows": [
-      19
+      8,
+      16
      ],
-     "why": "It works by helping fluid to drain."
+     "why": "Glaucoma cannot be cured, and it does not usually have symptoms."
     },
     {
-     "t": "It makes a new channel through the sclera",
+     "t": "Stinging shows that the drops are draining the eye",
      "role": "elsewhere",
      "rows": [
-      26,
+      21,
       19
      ],
-     "why": "This is surgery, for more advanced glaucoma. Latanoprost helps fluid to drain."
+     "why": "Irritation is a common side effect; it does not show that treatment works."
     }
    ],
-   "idea": "Latanoprost is a prostaglandin eye drop that lowers pressure by helping fluid to drain from the eye."
+   "idea": "Glaucoma cannot be cured, but lowering intraocular pressure slows the damage and helps to stop vision getting worse."
   }
  ]
 }

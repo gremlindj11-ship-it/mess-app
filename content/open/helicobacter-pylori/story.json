@@ -6,175 +6,152 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how H. pylori survives in the stomach, the diseases it causes, breath, stool and biopsy tests, medicines that spoil tests, eradication and checking that it worked.",
   "not_covered": "The gaps list exact UK regimens, course length, penicillin allergy, local resistance and when endoscopy comes first.",
-  "idea": "It makes its own ammonia to survive stomach acid. Then it inflames the stomach it lives in.",
+  "idea": "H. pylori survives acid, inflames the stomach and causes ulcers and cancer; test for active infection, then clear it with a PPI and two antibiotics.",
   "idea_rows": [
     5,
-    9
+    9,
+    22
   ],
   "steps": [
     {
-      "h": "When do you suspect it?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 35,
-          "short": "Vomiting blood or something like ground coffee, or black, sticky poo: 999 or A&E."
-        },
-        {
-          "row": 12,
-          "short": "A stomach ulcer. This and NSAIDs are the main causes."
-        },
-        {
-          "row": 11,
-          "short": "Iron or vitamin B12 deficiency that nobody can explain."
-        },
-        {
-          "row": 9,
-          "short": "Gastritis, MALT lymphoma and stomach cancer are linked with it too."
-        },
-        {
-          "row": 32,
-          "short": "Ulcer symptoms with weight loss, trouble swallowing or pain getting worse: urgent GP appointment."
-        }
-      ]
-    },
-    {
-      "h": "How does it live in acid?",
+      "h": "Living in acid",
+      "bridge": "It is a Gram-negative bacterium that can colonise the stomach.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "Most people catch it in childhood."
+          "short": "Infection is mostly acquired in childhood."
         },
         {
           "row": 4,
-          "short": "It spreads mostly from mouth to mouth within families, or in dirty water."
+          "short": "It spreads mainly by the oral-oral route, which explains infection within families."
         },
         {
           "row": 5,
-          "short": "Its urease turns urea into ammonia, which soaks up the acid around it."
+          "short": "Its urease turns urea into ammonia and carbon dioxide, so it can survive acid."
         },
         {
           "row": 6,
-          "short": "It swims into the mucus and holds on."
+          "short": "Flagella carry it into the mucus, and adhesins hold it there."
+        }
+      ]
+    },
+    {
+      "h": "What it causes",
+      "bridge": "Disease depends partly on where the gastritis is.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It is associated with gastritis, peptic ulcers, MALT lymphoma and gastric cancer."
         },
         {
           "row": 7,
-          "short": "Inflamed near the exit: peptic ulcers. Inflamed in the body with thinning: a risk of cancer."
+          "short": "Antral gastritis is linked with peptic ulcer; corpus gastritis with atrophy is linked with gastric cancer."
+        },
+        {
+          "row": 12,
+          "short": "NSAIDs are the other main cause of stomach ulcers."
+        },
+        {
+          "row": 11,
+          "short": "It is also linked to unexplained iron deficiency anaemia."
         }
       ]
     },
     {
-      "h": "Which test?",
+      "h": "Test for active infection",
+      "bridge": "Breath and stool tests are non-invasive, but some symptoms need an urgent appointment first.",
       "section": "Investigations",
       "pts": [
         {
+          "row": 32,
+          "short": "Urgent GP appointment: ulcer symptoms with worsening or persistent pain, appetite or weight loss, early fullness, a tummy lump, swallowing trouble, repeated vomiting or constant tiredness."
+        },
+        {
           "row": 13,
-          "short": "The urea breath test is used the most, and it can check if treatment worked."
+          "short": "The urea breath test is the most popular non-invasive test."
         },
-        {
-          "row": 36,
-          "short": "A stool antigen test also works, and confirms it has gone after treatment."
-        },
-        {
-          "row": 37,
-          "short": "Having an endoscopy? A rapid urease test on a biopsy is quick, cheap and easy."
-        },
-        {
-          "row": 16,
-          "short": "Histology is the gold standard."
-        },
-        {
-          "row": 19,
-          "short": "Blood antibodies stay for a long time. They can't tell an old infection from a new one."
-        }
-      ],
-      "more": [
         {
           "row": 14,
-          "short": "A stool antigen test also works, before and after treatment."
+          "short": "The stool antigen test is a sensitive and specific test for infection."
+        },
+        {
+          "row": 30,
+          "short": "The breath test is excellent for checking eradication after treatment."
         },
         {
           "row": 15,
-          "short": "If they are having an endoscopy, a rapid urease test on a biopsy is quick."
+          "short": "The rapid urease test on a biopsy is considered the most useful invasive test: quickly available, not expensive and easy to perform."
+        },
+        {
+          "row": 19,
+          "short": "Blood antibodies cannot tell current infection from past exposure."
         }
       ]
     },
     {
-      "h": "When is a negative wrong?",
+      "h": "Do not trust every negative",
+      "bridge": "Some medicines and bleeding make tests less accurate.",
       "section": "Investigations",
       "pts": [
         {
           "row": 17,
-          "short": "After recent antibiotics or a proton pump inhibitor. Both should be stopped for a while before a breath test."
+          "short": "The urea breath test is less accurate after recent PPIs or antibiotics, so both should be stopped beforehand, antibiotics for longer than PPIs."
+        },
+        {
+          "row": 33,
+          "short": "Many researchers recommend stopping PPIs two weeks, and antibiotics four weeks, before a urea breath test."
         },
         {
           "row": 31,
-          "short": "The stool test has the same problem."
+          "short": "PPIs and antibiotics also affect the accuracy of the stool antigen test."
         },
         {
           "row": 18,
-          "short": "Bleeding makes the stool test miss it."
-        },
-        {
-          "row": 38,
-          "short": "Before a breath test, proton pump inhibitors should stop for a while, and antibiotics for longer."
-        }
-      ],
-      "more": [
-        {
-          "row": 33,
-          "short": "Stop proton pump inhibitors 2 weeks before, and antibiotics 4 weeks before."
+          "short": "Upper gastrointestinal bleeding makes stool tests less sensitive."
         }
       ]
     },
     {
-      "h": "Clear it",
+      "h": "Clear it with a combination",
+      "bridge": "Resistance to a single antibiotic develops rapidly.",
       "section": "Management",
       "pts": [
         {
-          "row": 22,
-          "short": "A proton pump inhibitor plus a pair of antibiotics, often from amoxicillin, clarithromycin and metronidazole."
+          "row": 21,
+          "short": "Acid suppression is combined with several antibiotics, which work better when acid is reduced."
         },
         {
-          "row": 21,
-          "short": "Antibiotics are combined because resistance to a single drug comes fast. They need less acid to work."
+          "row": 22,
+          "short": "Standard triple therapy is a PPI and two antibiotics."
         },
         {
           "row": 24,
-          "short": "Clarithromycin resistance is a growing reason for failure."
+          "short": "Triple therapy can fail because clarithromycin resistance is increasing."
         },
         {
           "row": 25,
-          "short": "If the next treatment fails too: culture it and test what it is sensitive to."
-        }
-      ],
-      "more": [
-        {
-          "row": 23,
-          "short": "Where resistance is common: a quadruple treatment with bismuth."
+          "short": "If a second line of treatment fails, culture and susceptibility testing is recommended."
         }
       ]
     },
     {
-      "h": "Why bother?",
+      "h": "Why clearing it matters",
+      "bridge": "Untreated infection has serious consequences.",
       "section": "Complications",
       "pts": [
         {
           "row": 26,
-          "short": "Bleeding ulcer: everyone should be tested, and treated if positive, to prevent another bleed."
+          "short": "Everyone with a bleeding peptic ulcer should be tested, and treated if positive."
         },
         {
           "row": 27,
-          "short": "Then check it has gone. If not, treat again."
+          "short": "After a bleed, check that eradication worked and treat again if it failed."
         },
         {
           "row": 28,
-          "short": "It is classed as a cause of cancer. Clearing it lowers the risk but does not remove it."
-        },
-        {
-          "row": 29,
-          "short": "An ulcer left untreated raises that risk."
+          "short": "Eradication reduced gastric cancer in several studies, but some people still developed it."
         }
       ],
       "read_more": [
@@ -186,14 +163,14 @@
     }
   ],
   "remember": [
-    "Recent omeprazole or antibiotics: don't trust a negative.",
-    "A bleeding ulcer: test for it, and check it has gone.",
-    "Blood antibodies can't tell old from new."
+    "Breath and stool tests look for current infection; blood antibodies cannot prove it.",
+    "PPIs and antibiotics make breath tests less accurate.",
+    "Treatment is a PPI with at least two antibiotics."
   ],
   "moves": [
     {
-      "move": "mechanism first",
-      "step": 2
+      "move": "cause first",
+      "step": 1
     }
   ],
   "gaps": [
@@ -209,42 +186,5 @@
     {
       "t": "Which symptoms need endoscopy instead of a breath or stool test"
     }
-  ],
-  "predict": {
-    "q": "Someone on omeprazole has a negative breath test. Is H. pylori ruled out?",
-    "opts": [
-      "No, the drug can hide it",
-      "Yes, the breath test never misses it",
-      "Yes, omeprazole would have cured it"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "The breath test is less accurate after recent antibiotics or a proton pump inhibitor. Researchers recommend stopping both for a set time first.",
-    "rows": [
-      17
-    ]
-  },
-  "explain": {
-    "q": "Why ask about recent drugs before an H. pylori breath test?",
-    "check": [
-      "Proton pump inhibitors make it less accurate",
-      "So do antibiotics",
-      "Both should be stopped for a set time first"
-    ],
-    "rows": [
-      17
-    ]
-  },
-  "remember_rows": [
-    [
-      17
-    ],
-    [
-      26,
-      27
-    ],
-    [
-      19
-    ]
   ]
 }

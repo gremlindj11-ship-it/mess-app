@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 109. Checked by at least one checker: 103. **Agreed by two: 51.**
+- Statements written: 107. Checked by at least one checker: 103. **Agreed by two: 51.**
 - Checklist items: 57. **With an agreed statement: 33.** Partly: 3. Written but not agreed: 18. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -15,12 +15,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | clinmed-2026-secondary-hypertension | 8 | 3 |
 | bihs-2023-hypertensive-crisis | 10 | 7 |
 | gov-ace-arb-pregnancy | 3 | 0 |
-| pmc11881908 | 3 | 0 |
+| pmc11881908 | 2 | 0 |
 | pmc11389756 | 1 | 0 |
 | gov-hyperkalaemia-spironolactone | 3 | 0 |
 | nhs-ramipril-questions | 1 | 0 |
 | pmc10517705 | 1 | 0 |
-| pmc7825668 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -74,10 +73,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 48 | Outcomes | What treatment achieves | agreed | 95, 96 |
 | 49 | Telling it apart | White coat effect, pain and anxiety, measurement error | agreed | 8 |
 | 50 | Must know | Stopping ACE inhibitors and ARBs in pregnancy | written, not agreed | 97, 98, 99 |
-| 51 | Must know | Who should not have labetalol | written, not agreed | 100, 101, 109 |
+| 51 | Must know | Who should not have labetalol | written, not agreed | 100, 101 |
 | 52 | Must know | Checking potassium before a fourth drug | written, not agreed | 102, 103 |
 | 53 | Audit | How fast to lower blood pressure in an emergency | written, not agreed | 104 |
 | 54 | Cautions | Never an ACE inhibitor with an ARB | written, not agreed | 105 |
 | 55 | Investigations | Tests for everyone with hypertension | written, not agreed | 106 |
 | 56 | Cautions | Combined contraception and high blood pressure | written, not agreed | 107 |
-| 57 | Management | Drugs used in pregnancy | written, not agreed | 108, 110 |
+| 57 | Management | Drugs used in pregnancy | written, not agreed | 108 |

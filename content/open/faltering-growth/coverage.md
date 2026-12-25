@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 15.**
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 15.**
 - Checklist items: 18. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7468984 | 12 | 8 |
-| pmc10259217 | 17 | 7 |
+| pmc10259217 | 15 | 7 |
 | nhs-baby-height-weight | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Faltering growth as a sign of inadequate nutrition | written, not agreed | 2, 3 |
-| 2 | Causes | Undernutrition and feeding problems | written, not agreed | 4, 7, 30, 31 |
+| 2 | Causes | Undernutrition and feeding problems | written, not agreed | 4, 7 |
 | 3 | Causes | Social and psychological factors | written, not agreed | 5, 6 |
 | 4 | Causes | Disease: low intake, losses and high requirements | agreed | 8, 9, 10 |
 | 5 | Presentation | Weight first, then length and head circumference; crossing centiles | agreed | 11, 13, 14 |

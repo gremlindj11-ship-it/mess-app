@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 17.**
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 17.**
 - Checklist items: 18. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-muscular-dystrophy | 6 | 5 |
-| pmc6462977 | 8 | 5 |
+| pmc6462977 | 7 | 5 |
 | pmc10667703 | 7 | 3 |
 | pmc8998570 | 3 | 1 |
 | pmc10797703 | 2 | 0 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Confused with | Liver disease when ALT and AST are raised | agreed | 15 |
 | 10 | Often missed | Creatine kinase not tested in developmental delay | agreed | 14, 16, 17 |
 | 11 | Investigations | Creatine kinase | agreed | 14 |
-| 12 | Investigations | Genetic testing and muscle biopsy | agreed | 18, 19, 30 |
+| 12 | Investigations | Genetic testing and muscle biopsy | agreed | 18, 19 |
 | 13 | Management | Physiotherapy, aids and team care | agreed | 20 |
 | 14 | Management | Steroids in Duchenne and their harms | written, not agreed | 21, 22 |
 | 15 | Management | Heart, breathing and spine | agreed | 23, 24 |

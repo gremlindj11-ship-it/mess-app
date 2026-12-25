@@ -9,7 +9,6 @@
 // Ready stations go into app/assets/histories.js (app: partner mode) with checked: true; the rest stay out.
 //        --check: change nothing; exit 1 if a statements.csv copy or histories.js is out of date
 //        --items <file>: write the lines to read ({writer, items}) for one folder
-import { pathToFileURL } from 'node:url';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { seat, blocked } from './checkers.mjs';
@@ -55,7 +54,7 @@ export function build(dir) {
   return { dir, errs, items, copy, writer: st.writer, station: st };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2), CHECK = args.includes('--check'), out = args.includes('--items') ? args[args.indexOf('--items') + 1] : '';
   const named = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--items').map(d => d.replace(/\/$/, ''));
   const res = (named.length ? named : existsSync(ROOT) ? readdirSync(ROOT).map(d => join(ROOT, d)).filter(d => existsSync(join(d, 'station.json'))).sort() : []).map(build);

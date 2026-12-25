@@ -1,21 +1,15 @@
 # Congenital heart disease: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A newborn is blue and has no murmur. Can you rule out a heart defect? Asked first (predict), answered in step 1 (17) and asked again a week later (explain: 11, 17). 
+1. **What kind of thing is this?** A group of structural defects, taught through what each does to blood flow (birth, duct).
+2. **The one idea.** Duct closure is the turning point (duct, close, pge).
+3. **Shape.** Mechanism. The change at birth comes first because it explains why a well baby deteriorates.
+4. **Mixed up with.** Benign murmurs against significant murmurs (inno, sig).
+5. **Often got wrong.** Being reassured by the absence of a murmur (nomur).
+6. **Arbitrary lists.** Risk factors stay a list.
+7. **Pictures or tables.** None yet; a picture of the fetal circulation would help.
+8. **Not told by the agreed rows.** Septal defects, shunt reversal, the four features of tetralogy, and adult follow-up.
+9. **Which teaching moves, and why?** Cause first in step 1; each defect is then matched to its treatment.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Some babies rely on the ductus arteriosus to get blood to the lungs or the body. When it closes after birth, they can collapse. (3, 4)
-3. **Shape.** Mechanism. The steps are: 1. What do you see?; 2. Why do they collapse after birth?; 3. Keep the blood flowing; 4. Which defect?; 5. Who is at risk, and how is it found?; 6. What comes later?.
-4. **Mixed up with.** Harmless and worrying murmurs (18, 19).
-5. **Often got wrong.** Trusting a silent chest (17).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Septal defects, and what happens when a shunt reverses; The four features of tetralogy of Fallot; How a hypercyanotic spell is treated; Follow-up and pregnancy in adult life.
-9. **Which teaching moves, and why?** Illness script in step 1.
-
-**Links students may not expect:** Oxygen can make one kind of blue baby worse (24).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 6. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 6, 14, 17, 28 (disputed, held or detail kept for questions and cards).

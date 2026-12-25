@@ -1,21 +1,15 @@
 # Genitourinary syndrome of menopause: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone bleeds once, years after the menopause. You see dry, thin skin. Blame the dryness? Asked first (predict), answered in step 3 (17, 18) and asked again a week later (explain: 17, 18). 
+1. **What kind of thing is this?** Vaginal, sexual and urinary symptoms from low oestrogen (def, cause).
+2. **The one idea.** Dryness and painful sex, a clinical diagnosis, then moisturisers and vaginal oestrogen (def, clin, moi, oes).
+3. **Shape.** Low oestrogen first, because it explains every symptom.
+4. **Mixed up with.** Lichen sclerosus and thrush (ddx, thr).
+5. **Often got wrong.** Blaming bleeding on atrophy, and adding progestogen to vaginal oestrogen (pmb, vprog).
+6. **Arbitrary lists.** The list of similar conditions stays short.
+7. **Pictures or tables.** None yet; a photograph for a clinician would help.
+8. **Not told by the agreed rows.** Doses, review and treatment after breast cancer.
+9. **Which teaching moves, and why?** Oestrogen in step 1, treatment in step 5, safety in step 6.
 
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Without oestrogen, the lining gets thinner, less stretchy and easily hurt. The bladder feels it as well as the vagina. (8, 2)
-3. **Shape.** Mechanism. The steps are: 1. Why does it happen?; 2. What do they notice?; 3. What if there is bleeding?; 4. How do you know?; 5. What helps?; 6. Is vaginal oestrogen safe?.
-4. **Mixed up with.** Lichen sclerosus and other skin conditions of the vulva (a disputed line, so not shown).
-5. **Often got wrong.** Blaming a bleed on dryness (17, 18).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How long to carry on with vaginal oestrogen; Whether they need progestogen as well; How urgently to refer a bleed after the menopause.
-9. **Which teaching moves, and why?** Cause first in step 1.
-
-**Links students may not expect:** Repeated urine infections can come from low oestrogen (2).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 22, 27, 28, 29, 30, 32, 34, 35, 39. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 3, 6, 9, 10, 11, 13, 22, 24, 28, 31, 32 (disputed, held or detail kept for questions and cards).

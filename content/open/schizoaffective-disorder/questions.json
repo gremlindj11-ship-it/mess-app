@@ -7,7 +7,7 @@
    "id": "schaff-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What does the timeline show?",
+   "story_step": "The timeline decides",
    "stem": "A 27-year-old man is reviewed after three years of illness. For most of that time he has had low mood, early waking and guilt, and has heard voices commenting on him. Twice, for about a month, his mood was normal but the voices and a belief that he was being filmed continued. He takes no drugs.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -114,7 +114,7 @@
    "id": "schaff-sba-tx",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Starting treatment",
    "stem": "A 35-year-old woman has a new diagnosis of schizoaffective disorder, bipolar type. She is irritable and overactive, sleeps three hours a night and hears voices when her mood is high and when it is normal. She takes no medicines and is not pregnant. ECG and blood tests are normal.",
    "task": "Which treatment is most appropriate to start?",
    "options": [
@@ -167,62 +167,62 @@
   },
   {
    "id": "schaff-sba-stop",
-   "kind": "next step",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "How do they stay well?",
-   "stem": "A 31-year-old woman has schizoaffective disorder, depressive type. She has voices, delusions and a severe low mood that has lasted for months. She has never had mania. She is taking no medicine, is medically well and agrees to treatment.",
-   "task": "Which medicine plan is most appropriate to start?",
+   "story_step": "Staying well",
+   "stem": "A 42-year-old man with schizoaffective disorder has been well on olanzapine for two years. He has gained weight and tells his GP that he plans to throw his tablets away tonight. He has no psychotic symptoms, his mood is stable and he has no thoughts of self-harm.",
+   "task": "What is the best advice?",
    "options": [
     {
-     "t": "An antipsychotic with an antidepressant",
+     "t": "Continue it and arrange a medication review",
      "role": "key",
      "rows": [
-      23
+      27,
+      28
      ]
     },
     {
-     "t": "An antidepressant alone",
-     "role": "elsewhere",
+     "t": "Stop it tonight and return if voices come back",
+     "role": "do not",
      "rows": [
-      21,
-      23
+      27
      ],
-     "why": "Her voices and delusions need an antipsychotic."
+     "why": "A sudden stop could bring his symptoms back."
     },
     {
-     "t": "Lithium alone",
-     "role": "elsewhere",
+     "t": "Halve it himself and see the GP in a year",
+     "role": "do not",
      "rows": [
-      21,
-      23
+      27
      ],
-     "why": "Her voices and delusions need an antipsychotic, and she has never had mania."
+     "why": "Withdrawal is gradual and planned with the team, and he needs a much earlier review."
     },
     {
-     "t": "Two antipsychotics together",
-     "role": "elsewhere",
+     "t": "Take it only on days when he feels stressed",
+     "role": "do not",
      "rows": [
-      23
+      27,
+      21
      ],
-     "why": "Treatment for the depressive type adds an antidepressant, not a second antipsychotic."
+     "why": "Irregular doses leave him at risk of relapse."
     },
     {
-     "t": "A regular benzodiazepine",
-     "role": "elsewhere",
+     "t": "Swap it for an antidepressant from tomorrow",
+     "role": "do not",
      "rows": [
-      21,
-      23
+      23,
+      27
      ],
-     "why": "An antipsychotic with an antidepressant is an accepted first treatment."
+     "why": "This stops his antipsychotic suddenly and leaves psychosis untreated."
     }
    ],
-   "idea": "For the depressive type of schizoaffective disorder, an antipsychotic with an antidepressant is an acceptable first treatment."
+   "idea": "Antipsychotics should not be stopped suddenly, because symptoms could return; side effects are a reason to review the medicine."
   },
   {
    "id": "schaff-sba-lai",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do they stay well?",
+   "story_step": "Staying well",
    "stem": "A 38-year-old woman with schizoaffective disorder has relapsed three times in two years. Each relapse followed weeks of missed tablets, which she says she forgets. Tablets work well when she takes them, with few side effects. She is now well and wants to avoid another admission.",
    "task": "Which change to her treatment is most suitable?",
    "options": [

@@ -7,7 +7,7 @@
    "id": "tor-sba-doppler",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Which scan, and can it miss it?",
+   "story_step": "Scans help but cannot exclude it",
    "stem": "A 24-year-old woman has six hours of sudden, severe right-sided pelvic pain and has vomited three times. Her temperature is 37.6°C. A pregnancy test is negative. The right adnexa is very tender. Ultrasound shows an enlarged, rounded right ovary with a cyst. Doppler shows blood flow in the ovary. The pain persists despite morphine.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -63,7 +63,7 @@
    "id": "tor-sba-black",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Untwist and keep the ovary",
    "stem": "A 27-year-old woman has a laparoscopy for suspected ovarian torsion. The left ovary is twisted around its ligaments, and is dark and swollen. It contains a simple cyst with no features of malignancy. After untwisting, the colour begins to improve. She hopes to have children.",
    "task": "What is the most appropriate management of the ovary?",
    "options": [
@@ -94,22 +94,22 @@
      "why": "Conservative surgery is preferred whenever possible, and the other ovary is not affected."
     },
     {
-     "t": "Take a biopsy before deciding",
-     "role": "elsewhere",
+     "t": "Twist it back and remove it later",
+     "role": "do not",
      "rows": [
       23,
-      22
+      2
      ],
-     "why": "Untwisting that keeps the ovary is advised even when it looks dead."
+     "why": "Studies show no severe complications such as embolism after untwisting, and leaving it twisted obstructs its blood flow."
     },
     {
-     "t": "Remove the ovary but keep the tube",
-     "role": "elsewhere",
+     "t": "Remove the uterus and both ovaries",
+     "role": "do not",
      "rows": [
-      23,
-      22
+      22,
+      24
      ],
-     "why": "The ovary should be kept whenever possible, even if it looks dark."
+     "why": "Nothing suggests malignancy, and conservative surgery is preferred."
     }
    ],
    "idea": "In ovarian torsion, untwisting that conserves the ovary is advocated even for ovaries that look necrotic."
@@ -118,7 +118,7 @@
    "id": "tor-sba-postmeno",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Untwist and keep the ovary",
    "stem": "A 66-year-old woman has a laparoscopy for sudden left-sided pelvic pain and vomiting. The left ovary contains a cyst and has twisted. After untwisting, it regains a normal colour. Her last period was 14 years ago.",
    "task": "What is the preferred operation?",
    "options": [
@@ -157,12 +157,13 @@
      "why": "This is a conservative option; after the menopause the ovary and tube are removed even if viable."
     },
     {
-     "t": "Fixing the ovary in place",
+     "t": "Myomectomy",
      "role": "elsewhere",
      "rows": [
+      28,
       25
      ],
-     "why": "After the menopause the ovary and tube are removed instead."
+     "why": "This removes fibroids; a twisted fibroid can mimic torsion, but here the ovary was twisted."
     }
    ],
    "idea": "In postmenopausal patients with ovarian torsion, salpingo-oophorectomy is the preferred approach, whether or not the ovary is viable."
@@ -171,7 +172,7 @@
    "id": "tor-sba-whirl",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Which scan, and can it miss it?",
+   "story_step": "Scans help but cannot exclude it",
    "stem": "A 30-year-old woman has sudden left-sided pelvic pain with nausea. A pregnancy test is negative. Ultrasound shows an enlarged left ovary, with a spiral of vessels at its pedicle. The uterus is normal and there is no pelvic collection.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -226,7 +227,7 @@
    "id": "tor-sba-flow",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What happens inside the ovary?",
+   "story_step": "The ovary twists on its ligaments",
    "stem": "A 21-year-old woman has ovarian torsion confirmed at laparoscopy. Her ultrasound two hours earlier had shown arterial flow within the twisted ovary, and a student asks how this is possible.",
    "task": "What best explains the arterial flow?",
    "options": [

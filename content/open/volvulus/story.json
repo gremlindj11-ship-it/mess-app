@@ -1,183 +1,160 @@
 {
   "topic": "Volvulus",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how a twisted bowel becomes ischaemic, sigmoid, caecal, gastric and midgut types, the coffee bean sign, endoscopic decompression, when to operate, and recurrence.",
   "not_covered": "The gaps list midgut volvulus in babies, gastric volvulus treatment, and how to choose between a stoma and a join.",
-  "idea": "The bowel twists, so it is blocked, and the twist can squeeze off its own blood supply. What you do first depends on which part has twisted.",
+  "idea": "Volvulus is a twist of the gut that obstructs it and can cut off its blood supply; an uncomplicated sigmoid volvulus is decompressed by endoscopy first.",
   "idea_rows": [
     2,
-    4,
-    28
+    21,
+    23
   ],
-  "predict": {
-    "q": "The caecum has twisted. Which treatment?",
-    "opts": [
-      "Surgery: a right hemicolectomy",
-      "Endoscopy to untwist it",
-      "A flatus tube"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "In caecal volvulus endoscopy has no role, and the treatment is surgery: a right hemicolectomy.",
-    "rows": [
-      28
-    ]
-  },
-  "explain": {
-    "q": "How does treating a caecal volvulus differ from a sigmoid one, and why does every twist matter?",
-    "check": [
-      "Caecal: surgery, as endoscopy has no role",
-      "Any twist can lead to ischaemia, necrosis and perforation",
-      "Without definitive surgery, it tends to come back"
-    ],
-    "rows": [
-      28,
-      2,
-      25
-    ]
-  },
   "steps": [
     {
-      "h": "What do you see?",
-      "section": "Presentation",
+      "h": "A twist that cuts off its own blood",
+      "bridge": "Volvulus is abnormal twisting of a segment of the gastrointestinal tract.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 9,
-          "short": "Tummy pain and constipation. Vomiting comes late."
+          "row": 3,
+          "short": "In the colon, it most often involves the sigmoid, followed by the caecum."
         },
         {
-          "row": 10,
-          "short": "A swollen abdomen, quiet bowel sounds and often an empty rectum."
+          "row": 5,
+          "short": "A long sigmoid colon on a narrow mesenteric base is the most commonly cited predisposing factor."
         },
         {
-          "row": 11,
-          "short": "Lopsided swelling with an empty left iliac fossa is typical of sigmoid volvulus, but hard to spot."
+          "row": 4,
+          "short": "Distension raises pressure and lowers capillary flow; compression and rotation of the mesenteric vessels worsen the ischaemia."
         },
         {
-          "row": 8,
-          "short": "The classic patient is elderly, lives in an institution and is constipated by psychotropic medicines."
-        },
-        {
-          "row": 13,
-          "short": "Pain, retching and a nasogastric tube that won't pass: think of the stomach (Borchardt's triad)."
-        },
-        {
-          "row": 14,
-          "short": "In children it is mainly the midgut, often with malrotation."
+          "row": 2,
+          "short": "Without prompt treatment it can lead to ischaemia, necrosis and perforation."
         }
-      ],
-      "more": [
+      ]
+    },
+    {
+      "h": "Who gets it",
+      "bridge": "Colonic volvulus probably has several causes.",
+      "section": "Pathophysiology",
+      "pts": [
         {
-          "row": 12,
-          "short": "Sudden severe stomach ache, or being unable to pass stool or wind at all, needs emergency care."
+          "row": 6,
+          "short": "Chronic constipation, a high-fibre diet, frequent laxative use and anatomical predisposition are among them."
         },
         {
           "row": 7,
           "short": "In Western countries, sigmoid volvulus preferentially affects males over 70; caecal volvulus affects somewhat younger females (age ≤ 60)."
+        },
+        {
+          "row": 8,
+          "short": "The classic sigmoid patient is elderly, lives in an institution and takes psychotropic medicines that cause chronic constipation."
+        },
+        {
+          "row": 14,
+          "short": "Midgut volvulus mainly affects children, often with malrotation."
         }
       ]
     },
     {
-      "h": "How do you prove it, and is the bowel dying?",
+      "h": "A swollen, empty-sided abdomen",
+      "bridge": "Symptoms of sigmoid volvulus include pain, constipation and, late on, vomiting.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Classic signs: abdominal distension, diminished bowel sounds and often an empty rectum."
+        },
+        {
+          "row": 11,
+          "short": "Asymmetric gaseous abdominal distension with an empty left iliac fossa is pathognomonic, but can be very challenging to detect."
+        },
+        {
+          "row": 13,
+          "short": "Gastric volvulus can present with Borchardt's triad: pain, retching and inability to pass a nasogastric tube."
+        },
+        {
+          "row": 12,
+          "short": "Sudden severe stomach ache, or being unable to pass stool or wind at all, needs emergency care."
+        }
+      ]
+    },
+    {
+      "h": "Look for the coffee bean, and for ischaemia",
+      "bridge": "Plain abdominal X-ray is the first imaging test.",
       "section": "Investigations",
       "pts": [
         {
           "row": 18,
-          "short": "Start with an abdominal X-ray, looking for the coffee bean sign."
+          "short": "Plain X-ray is often diagnostic of sigmoid volvulus, showing the classic coffee bean sign."
         },
         {
           "row": 19,
-          "short": "Urgent CT if that doesn't settle it, or you suspect ischaemia."
+          "short": "Urgent CT if the diagnosis is unconfirmed or a complication such as ischaemia is suspected."
         },
         {
           "row": 15,
-          "short": "Send bloods with a gas and lactate, to look for ischaemia."
+          "short": "Blood gas and lactate look for bowel ischaemia."
         },
         {
           "row": 16,
-          "short": "A normal lactate doesn't rule ischaemia out."
+          "short": "Ischaemia may be present even when lactate is not raised."
         },
         {
           "row": 17,
-          "short": "Nor does a tummy without peritonitis."
+          "short": "Absence of peritonitis does not indicate absence of ischaemia."
         },
         {
           "row": 20,
-          "short": "A tumour or pseudo-obstruction can look the same."
+          "short": "Obstruction from a tumour and pseudo-obstruction can mimic colonic volvulus."
         }
       ]
     },
     {
-      "h": "How do you untwist it?",
+      "h": "Untwist or resect",
+      "bridge": "The choice depends on whether ischaemia or perforation is suspected.",
       "section": "Management",
       "pts": [
         {
           "row": 21,
-          "short": "Sigmoid, with no sign of ischaemia or perforation: urgent flexible endoscopy first."
+          "short": "Sigmoid, no suspected ischaemia or perforation: urgent flexible endoscopy to decompress and untwist it."
         },
         {
           "row": 22,
-          "short": "Leave a flatus tube in afterwards, so it stays untwisted."
+          "short": "A flatus tube should be left in place afterwards to maintain the reduction."
         },
         {
           "row": 23,
-          "short": "If that fails, or the bowel is dead or perforated: urgent resection. With peritonitis or septic shock, operate from the start."
+          "short": "Failed detorsion, or a non-viable or perforated colon: urgent sigmoid resection."
         },
         {
           "row": 24,
-          "short": "Give broad-spectrum antibiotics if there is peritonitis, ischaemia or sepsis."
+          "short": "Peritonitis, ischaemic bowel or sepsis: give broad-spectrum antibiotics during initial resuscitation."
         },
         {
           "row": 28,
-          "short": "Caecal: endoscopy has no role. The treatment is a right hemicolectomy."
+          "short": "Caecal volvulus: endoscopy has no role; the treatment is right hemicolectomy."
         }
       ]
     },
     {
-      "h": "Will it happen again?",
+      "h": "Stopping it coming back",
+      "bridge": "Without definitive surgery, colonic volvulus tends to recur.",
       "section": "Complications",
       "pts": [
         {
           "row": 25,
-          "short": "It tends to, without definitive surgery, and each time risks ischaemia and perforation."
+          "short": "Each episode carries a risk of ischaemia and perforation."
         },
         {
           "row": 26,
-          "short": "So offer removal of the sigmoid soon after a successful untwisting, even in the same admission."
+          "short": "After successful decompression, sigmoid colectomy should be offered as early as possible, even in the same admission."
         },
         {
           "row": 27,
-          "short": "If surgery is too risky, fixing the sigmoid by endoscopy may be considered."
-        }
-      ]
-    },
-    {
-      "h": "Why does the bowel twist?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 5,
-          "short": "A long sigmoid on a narrow base twists easily."
-        },
-        {
-          "row": 6,
-          "short": "Constipation, frequent laxatives and a high-fibre diet probably play a part."
-        },
-        {
-          "row": 4,
-          "short": "As it swells, the pressure inside cuts capillary flow, and the twisted vessels make it worse."
-        },
-        {
-          "row": 3,
-          "short": "The sigmoid is the usual site, then the caecum."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Without prompt treatment it can lead to ischaemia, necrosis and perforation."
+          "short": "Endoscopic fixation may be considered in selected patients for whom surgery is too risky."
         }
       ],
       "read_more": [
@@ -189,20 +166,9 @@
     }
   ],
   "remember": [
-    "In sigmoid volvulus, a normal lactate does not rule out ischaemia.",
-    "No peritonitis does not mean no ischaemia.",
-    "Caecal volvulus needs surgery; endoscopy has no role."
-  ],
-  "remember_rows": [
-    [
-      16
-    ],
-    [
-      17
-    ],
-    [
-      28
-    ]
+    "A coffee bean sign on a plain abdominal X-ray points to sigmoid volvulus.",
+    "Uncomplicated sigmoid volvulus needs urgent endoscopic decompression; peritonitis needs surgery.",
+    "Caecal volvulus is treated by surgery, not endoscopy."
   ],
   "moves": [
     {
@@ -223,6 +189,5 @@
     {
       "t": "The outlook after surgery"
     }
-  ],
-  "trim": true
+  ]
 }

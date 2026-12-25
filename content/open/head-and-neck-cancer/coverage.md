@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 11.**
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 11.**
 - Checklist items: 19. **With an agreed statement: 8.** Partly: 2. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,15 +11,15 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc4873944 | 5 | 2 |
 | pmc4873915 | 5 | 1 |
 | pmc4873914 | 3 | 2 |
-| nhs-mouth-cancer-symptoms | 3 | 1 |
-| nhs-laryngeal-cancer-symptoms | 6 | 4 |
+| nhs-mouth-cancer-symptoms | 2 | 1 |
+| nhs-laryngeal-cancer-symptoms | 4 | 4 |
 | pmc4873921 | 3 | 0 |
 | pmc4873922 | 2 | 0 |
 | pmc4873917 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What it is | written, not agreed | 2, 30, 31, 32 |
+| 1 | Definition | What it is | written, not agreed | 2 |
 | 2 | Risk factors | Smoking and alcohol | written, not agreed | 3, 4 |
 | 3 | Pathophysiology | HPV and oropharyngeal cancer | written, not agreed | 5, 6 |
 | 4 | Pathophysiology | Epstein-Barr virus and nasopharyngeal cancer | agreed | 7 |

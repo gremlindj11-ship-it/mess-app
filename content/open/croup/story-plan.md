@@ -1,21 +1,15 @@
 # Croup: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A child with noisy breathing is drooling, can't swallow and won't lie down. Is this ordinary croup? Asked first (predict), answered in step 6 (10) and asked again a week later (explain: 9, 10). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** A virus swells the narrowest part of a small child's airway. That gives the barking cough and the rasp on breathing in. (12, 15, 3)
-3. **Shape.** Mechanism. The steps are: 1. A swollen, narrow airway; 2. A cold, then a bark; 3. Croup or something worse?; 4. How bad is it?; 5. Steroid for all, adrenaline for some; 6. When it is an emergency.
-4. **Mixed up with.** Epiglottitis, deep neck infection, foreign body, bronchiolitis and whooping cough (33, 35, 37, 5).
-5. **Often got wrong.** Taking a response to treatment as proof of croup (38, disputed, so not shown).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** An acute airway illness, usually viral and usually mild.
+2. **The one idea.** A narrowed larynx explains the signs; severity decides the treatment (12, 22, 26).
+3. **Shape.** Mechanism. Narrowing first, because it explains the stridor and the treatments.
+4. **Mixed up with.** Epiglottitis, deep neck infection and a foreign body in the larynx (31, 32, 35, 38).
+5. **Often got wrong.** Improvement after croup treatment does not prove croup (38).
+6. **Arbitrary lists.** Other viral causes (15) and other conditions to consider (36) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How long to observe a child after nebulised adrenaline; Which children need admission; Oxygen and intensive care for severe croup; Doses of dexamethasone.
-9. **Which teaching moves, and why?** Cause first in step 1.
+8. **Not told by the agreed rows.** Observation after adrenaline, admission rules, intensive care, doses.
+9. **Which teaching moves, and why?** Cause first in step 1, then mechanism in step 2 to explain the signs.
 
-**Links students may not expect:** An inhaled object can look like a cold (37).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 6, 13, 21, 26, 40. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 5, 6, 7, 8, 18, 21, 23, 24, 27, 33, 37, 40 (disputed, held or detail kept for questions and cards).

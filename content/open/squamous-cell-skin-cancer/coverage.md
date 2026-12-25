@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 16.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 16.**
 - Checklist items: 19. **With an agreed statement: 9.** Partly: 2. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11394133 | 15 | 8 |
-| pmc9323313 | 12 | 6 |
+| pmc9323313 | 10 | 6 |
 | nhs-non-melanoma-skin-cancer-tests-and-next-steps | 1 | 1 |
 | pmc11941642 | 1 | 0 |
-| nhs-non-melanoma-skin-cancer-symptoms | 3 | 1 |
+| nhs-non-melanoma-skin-cancer-symptoms | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,15 +21,15 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Pathophysiology | How ultraviolet light leads to cancer | agreed | 8 |
 | 5 | Presentation | Precursors, actinic keratosis and Bowen disease | partly | 9, 10, 11 |
 | 6 | Presentation | Invasive squamous cell carcinoma | agreed | 12, 13, 14 |
-| 7 | Presentation | High-risk features | written, not agreed | 15, 32 |
-| 8 | Investigations | Biopsy | agreed | 18, 19, 30, 31 |
+| 7 | Presentation | High-risk features | written, not agreed | 15 |
+| 8 | Investigations | Biopsy | agreed | 18, 19, 30 |
 | 9 | Investigations | Checking lymph nodes and imaging | agreed | 20, 21 |
 | 10 | Management | Surgical excision | agreed | 22, 23 |
 | 11 | Management | Positive margins | agreed | 24 |
 | 12 | Management | Radiotherapy | agreed | 25 |
 | 13 | Management | Bowen disease | written, not agreed | 26 |
 | 14 | Management | Follow-up | agreed | 27 |
-| 15 | Complications | Recurrence and metastasis | written, not agreed | 28, 29, 33 |
+| 15 | Complications | Recurrence and metastasis | written, not agreed | 28, 29 |
 | 16 | Confused with | Basal cell carcinoma and actinic keratosis | partly | 10, 16, 17 |
 | 17 | Often missed | Risk after an organ transplant | written, not agreed | 6 |
 | 18 | Why | Why the lymph nodes are examined | agreed | 20, 28 |

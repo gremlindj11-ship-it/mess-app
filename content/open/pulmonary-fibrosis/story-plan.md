@@ -1,19 +1,15 @@
 # Pulmonary fibrosis: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with idiopathic pulmonary fibrosis suddenly gets much more breathless. Is it an acute exacerbation? Asked first (predict), answered in step 6 (49) and asked again a week later (explain: 49). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** In idiopathic pulmonary fibrosis, repeated injury to the lung lining switches on cells that lay down collagen. The walls of the air sacs thicken and scar, so oxygen struggles to cross.
-2. **The one idea.** In idiopathic pulmonary fibrosis, repeated injury to the lung lining switches on cells that lay down collagen. The walls of the air sacs thicken and scar, so oxygen struggles to cross. (11, 12, 13)
-3. **Shape.** Mechanism. How does the lung scar?; Is there a cause you can find?; What do you find?; Which tests show it?; What can you offer?; What lies ahead?.
-4. **Mixed up with.** Heart failure, fluid overload and pulmonary embolism when it suddenly worsens (49).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A scarring lung disease, usually with no cause found (2, 3).
+2. **The one idea.** Repeated injury leaves scar that treatment can slow but not reverse (11, 12, 32).
+3. **Shape.** Mechanism. Scarring first, then causes, signs, tests, diagnosis, treatment and complications.
+4. **Mixed up with.** Connective tissue disease with the same CT pattern (26, 27) and combined fibrosis and emphysema (53).
+5. **Often got wrong.** No misconception column is filled; normal early lung function (21) and the old steroid combination (38) are flagged.
+6. **Arbitrary lists.** Medicines and connective tissue diseases to ask about (4, 5) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** The lung function or oxygen level that triggers each treatment; How an acute exacerbation is treated; How fibrosis with a known cause is treated; How sarcoidosis and hypersensitivity pneumonitis differ.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Oxygen cut-offs, treating an exacerbation, fibrosis with a known cause.
+9. **Which teaching moves, and why?** Cause first in step 1: scar explains the crackles, the low DLCO and why treatment only slows it.
 
-**Statements not used:** 2, 22, 31, 54. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 4, 6, 7, 10, 17, 18, 19, 20, 21, 23, 24, 25, 27, 32, 34, 35, 36, 37, 38, 40, 44, 46, 47, 48, 50, 52, 55, 56. "trim" drops them until they are agreed.
+**Statements not used:** 5, 7, 10, 17, 19, 26, 31, 33, 37, 41, 43, 44, 46, 52, 53, 54 (disputed, held or detail kept for questions and cards).

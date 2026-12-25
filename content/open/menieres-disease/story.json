@@ -5,80 +5,73 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the typical attack, audiometry, MRI, acute treatment, betahistine, injections, support, driving and look-alikes.",
   "not_covered": "The gaps list doses, diuretics, diet and which operation to choose.",
-  "idea": "Vertigo, a full ear, tinnitus and hearing that dips, all in attacks. Each attack passes, but over time the hearing may slowly go.",
+  "idea": "Repeated attacks of vertigo with changing hearing loss, tinnitus and fullness in one ear suggest Ménière's disease; audiometry confirms the hearing loss.",
   "idea_rows": [
     6,
-    9
+    12
   ],
-  "predict": {
-    "q": "An attack of Ménière's vertigo has settled. Should they carry on with the vestibular suppressant?",
-    "opts": [
-      "No, not for long",
-      "Yes, to prevent the next attack",
-      "Yes, until the hearing is back to normal"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Vestibular suppressants should not be continued for long after an attack, because they can delay the brain's compensation.",
-    "rows": [
-      17
-    ]
-  },
-  "explain": {
-    "q": "How do you treat an attack of Ménière's, and what do you do afterwards?",
-    "check": [
-      "A vestibular suppressant, such as an antihistamine, and an antiemetic",
-      "Stop them soon, because they can delay the brain's compensation"
-    ],
-    "rows": [
-      16,
-      17
-    ]
-  },
   "steps": [
     {
-      "h": "What is an attack like?",
-      "section": "Presentation",
+      "h": "What goes wrong",
+      "bridge": "It is a rare inner ear condition affecting balance and hearing.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 6,
-          "short": "Vertigo from nowhere, with tinnitus, a full ear and hearing loss that comes and goes, usually in one ear."
+          "row": 3,
+          "short": "Endolymphatic hydrops is the hallmark, though whether it is a cause or a result is debated."
         },
-        {
-          "row": 7,
-          "short": "It can bring nausea, vomiting, loss of balance, and pressure or pain deep in the ear."
-        },
-        {
-          "row": 31,
-          "short": "A definite diagnosis needs repeated attacks, each lasting from minutes to hours."
-        },
-        {
-          "row": 9,
-          "short": "Over time the hearing may slowly get worse, and the tinnitus may become constant."
-        },
-        {
-          "row": 10,
-          "short": "Both ears at the start is rare, but the second can follow."
-        }
-      ],
-      "more": [
         {
           "row": 5,
           "short": "Onset is typically between the third and fifth decades of life, with a slight female predominance."
-        },
-        {
-          "row": 8,
-          "short": "In definite Ménière's disease, two or more spontaneous vertigo attacks each last between 20 minutes and 12 hours."
         }
       ]
     },
     {
-      "h": "What else could it be?",
+      "h": "The attack",
+      "bridge": "Symptoms come and go, and can start without warning.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Spontaneous vertigo, usually with changing hearing loss in one ear, tinnitus and a full feeling in the ear."
+        },
+        {
+          "row": 7,
+          "short": "Nausea, vomiting and loss of balance can come with it."
+        },
+        {
+          "row": 9,
+          "short": "Over time, hearing may slowly get worse and tinnitus may become constant."
+        }
+      ]
+    },
+    {
+      "h": "Proving it",
+      "bridge": "Diagnosis rests mainly on clinical criteria, as there is no gold-standard test.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "A definite diagnosis needs audiometry showing low- to mid-frequency sensorineural hearing loss in the affected ear."
+        },
+        {
+          "row": 13,
+          "short": "Audiometry is repeated to show that hearing comes and goes early on."
+        },
+        {
+          "row": 14,
+          "short": "One-sided symptoms with asymmetric hearing need contrast MRI to exclude an acoustic neuroma."
+        }
+      ]
+    },
+    {
+      "h": "What else it could be",
+      "bridge": "Other causes of vertigo can look alike.",
       "section": "Presentation",
       "pts": [
         {
           "row": 29,
-          "short": "Vestibular migraine is the main alternative. It doesn't usually cause low-frequency hearing loss."
+          "short": "Vestibular migraine does not usually cause low-frequency hearing loss; migraine headache with light or sound sensitivity supports it."
         },
         {
           "row": 30,
@@ -86,119 +79,53 @@
         },
         {
           "row": 28,
-          "short": "Spinning with a drooping face, arms they cannot lift, trouble speaking or sudden vision problems in one eye: call 999. It can be a stroke."
-        },
-        {
-          "row": 14,
-          "short": "Hearing loss on one side: MRI, to exclude a vestibular schwannoma."
+          "short": "Spinning with facial droop, arm weakness, difficulty speaking or sudden vision problems in one eye can be signs of a stroke, an emergency."
         }
       ]
     },
     {
-      "h": "How do you prove it?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 11,
-          "short": "Mainly from the history: there is no gold-standard test."
-        },
-        {
-          "row": 12,
-          "short": "For a definite diagnosis, audiometry must show low- to mid-frequency sensorineural loss."
-        },
-        {
-          "row": 13,
-          "short": "Repeat the audiometry, to catch the hearing going up and down."
-        },
-        {
-          "row": 15,
-          "short": "If a GP suspects it, they should refer to a specialist."
-        }
-      ]
-    },
-    {
-      "h": "How do you treat an attack?",
+      "h": "Treating and preventing attacks",
+      "bridge": "Treatment eases symptoms; there is no cure.",
       "section": "Management",
       "pts": [
         {
           "row": 16,
-          "short": "A vestibular suppressant, such as an antihistamine, and an antiemetic."
+          "short": "In an attack: a vestibular suppressant, such as an antihistamine, and an antiemetic."
         },
         {
           "row": 17,
-          "short": "They should not be continued for long: they can delay the brain's compensation."
-        }
-      ]
-    },
-    {
-      "h": "How do you prevent the next one?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 18,
-          "short": "Betahistine may be used, although the evidence is limited."
+          "short": "These are not continued for long, because they can delay the brain's compensation."
         },
         {
-          "row": 20,
-          "short": "Less salt and caffeine is commonly advised, but good studies are lacking."
+          "row": 18,
+          "short": "Betahistine may be used to prevent attacks, although the evidence is limited."
         },
         {
           "row": 21,
-          "short": "Next come injections into the middle ear: a steroid or gentamicin."
-        },
-        {
-          "row": 23,
-          "short": "Gentamicin controls vertigo better, but is more likely to cost hearing."
+          "short": "Next step: local drug administration into the tympanic cavity, where corticosteroids or aminoglycosides may be indicated."
         },
         {
           "row": 22,
-          "short": "So it is kept for resistant disease, when that risk is acceptable."
-        },
-        {
-          "row": 24,
-          "short": "Surgery is rarely offered."
-        }
-      ],
-      "more": [
-        {
-          "row": 19,
-          "short": "In Europe, the first-line tablet for Ménière's disease is betahistine."
+          "short": "Gentamicin is kept for resistant disease when the risk of hearing loss is acceptable."
         }
       ]
     },
     {
-      "h": "How do they live with it?",
-      "section": "Complications",
+      "h": "Living with it",
+      "bridge": "Hearing, balance, mood and driving all need attention.",
+      "section": "Management",
       "pts": [
         {
-          "row": 27,
-          "short": "They must tell the DVLA about sudden or frequent dizziness, and not drive if they feel dizzy."
-        },
-        {
           "row": 25,
-          "short": "Hearing aids, help with tinnitus and balance training can all help."
+          "short": "Treatment includes hearing aids, help to manage tinnitus and vestibular rehabilitation."
         },
         {
           "row": 26,
-          "short": "It can wear people down. Counselling and relaxation can help."
+          "short": "It can affect daily life and mental health; counselling and relaxation techniques can help."
         },
         {
-          "row": 2,
-          "short": "There is no cure, but the symptoms can be treated."
-        }
-      ]
-    },
-    {
-      "h": "What is going wrong in the ear?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "The hallmark is too much fluid in the inner ear (endolymphatic hydrops). Whether it is cause or result is debated."
-        },
-        {
-          "row": 4,
-          "short": "It isn't enough to explain the disease by itself."
+          "row": 27,
+          "short": "A person with dizziness that is sudden or happens often must tell the DVLA. Do not drive if dizzy or if vertigo is coming on."
         }
       ],
       "read_more": [
@@ -210,20 +137,9 @@
     }
   ],
   "remember": [
-    "Do not continue vestibular suppressants for long after an attack.",
-    "There is no gold-standard test for Ménière's disease.",
-    "Vestibular migraine does not usually cause low-frequency hearing loss."
-  ],
-  "remember_rows": [
-    [
-      17
-    ],
-    [
-      11
-    ],
-    [
-      29
-    ]
+    "Vertigo, changing hearing loss, tinnitus and fullness come in attacks.",
+    "Audiometry is needed for a definite diagnosis.",
+    "Gentamicin injections control vertigo but can cost hearing."
   ],
   "moves": [
     {
@@ -241,6 +157,5 @@
     {
       "t": "Which operation to choose for resistant disease"
     }
-  ],
-  "trim": true
+  ]
 }

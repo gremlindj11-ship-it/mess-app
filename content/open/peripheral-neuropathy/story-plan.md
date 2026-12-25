@@ -1,19 +1,15 @@
 # Peripheral neuropathy: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with a sore, burning neuropathy asks for ibuprofen. Will it help? Asked first (predict), answered in step 4 (21) and asked again a week later (explain: 21, 23, 20). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** Nerve damage often shows in the hands and feet. Diabetes is the most common cause, and the danger is the wound nobody feels.
-2. **The one idea.** Nerve damage often shows in the hands and feet. Diabetes is the most common cause, and the danger is the wound nobody feels. (2, 3, 24)
-3. **Shape.** Mechanism. What does it feel like?; What do you examine and test?; What caused it?; How do you treat it?; What do you protect them from?.
-4. **Mixed up with.** Guillain-Barré syndrome (11).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** A pattern of nerve damage with many causes, not one disease.
+2. **The one idea.** Find the cause, treat neuropathic pain properly, protect the feet.
+3. **Shape.** Mechanism: causes, pattern, urgent mimic, tests, treatment, complications.
+4. **Mixed up with.** Guillain-Barré syndrome.
+5. **Often got wrong.** Normal nerve conduction does not exclude small fibre neuropathy; ordinary painkillers usually fail.
+6. **Arbitrary lists.** The list of causes stays a list.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** How often to check the feet in diabetes; Inherited neuropathies; Chronic inflammatory demyelinating neuropathy; Leprosy as a cause.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Screening intervals, inherited and inflammatory neuropathies, leprosy.
+9. **Which teaching moves, and why?** Cause first in step 1.
 
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 5, 7, 10, 12, 13, 14, 15, 16, 17, 18, 22, 25, 26, 27, 28. "trim" drops them until they are agreed.
+**Statements not used:** 2, 7, 12, 14, 17, 20, 27 (disputed, held or detail kept for questions and cards).

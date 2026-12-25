@@ -5,193 +5,137 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the definition, the main groups of cause, how to look for clues, and why treatment usually waits.",
   "not_covered": "The gaps list drug fever, inherited fever syndromes, which UK clinic to refer to, and how often to repeat tests.",
-  "idea": "In a fever that goes on with no answer, the history and the examination matter most. A few people can't wait for one.",
+  "idea": "Pyrexia of unknown origin is a prolonged fever without a diagnosis, and it is solved by following clues, not by treating blindly.",
   "idea_rows": [
-    14,
-    19,
-    20,
-    21
+    3,
+    5,
+    22
   ],
-  "predict": {
-    "q": "Someone has had a fever for weeks. They are stable, and every test so far is normal. Do you try a course of steroids to see if they help?",
-    "opts": [
-      "No, it may hide the diagnosis",
-      "Yes, a good response tells you the cause",
-      "Yes, it is safe if they are stable"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Treating blindly is not recommended in prolonged fever, because it may hide the diagnosis and delay it. Steroids on a guess are needed only in highly exceptional cases.",
-    "rows": [
-      22,
-      24
-    ]
-  },
-  "explain": {
-    "q": "In a prolonged fever, when do you treat before you know the cause?",
-    "check": [
-      "Usually don't, because it can hide the diagnosis",
-      "Suspected temporal arteritis, because sight is at risk",
-      "Suspected endocarditis with negative cultures, or active tuberculosis",
-      "Fever with neutropenia, promptly"
-    ],
-    "rows": [
-      22,
-      23,
-      21,
-      30
-    ]
-  },
   "steps": [
     {
-      "h": "Who can't wait?",
-      "section": "Management",
+      "h": "What the name means",
+      "bridge": "The label is for a fever that lasts and has no cause after proper tests.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 31,
-          "short": "Sepsis strongly suspected? Antimicrobials immediately."
+          "row": 3,
+          "short": "The updated definition asks for an appropriate, intelligent standard set of tests, not a fixed number of days."
         },
         {
-          "row": 19,
-          "short": "Back from the tropics? Assume the fever is malaria until proven otherwise."
+          "row": 4,
+          "short": "It is divided into classical, nosocomial, neutropenic and HIV-associated types."
         },
         {
-          "row": 20,
-          "short": "Neutropenia during chemotherapy: fever may be the only sign of a bloodstream infection."
+          "row": 5,
+          "short": "The main groups of cause are infections, cancers and non-infectious inflammatory diseases."
         },
         {
-          "row": 30,
-          "short": "With neutropenia, start antimicrobials promptly, as soon as the fever occurs."
-        },
-        {
-          "row": 21,
-          "short": "Giant cell (temporal) arteritis: steroids before the diagnosis is confirmed, because sight is at risk."
-        }
-      ],
-      "more": [
-        {
-          "row": 29,
-          "short": "If sepsis is highly suspected, guidelines propose giving antimicrobials immediately, ideally within 1 hour."
+          "row": 6,
+          "short": "Many cases remain undiagnosed."
         }
       ]
     },
     {
-      "h": "What are the usual causes?",
-      "section": "Presentation",
+      "h": "The usual suspects",
+      "bridge": "The likely cause changes with age and background.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "The name means a fever with no diagnosis after a sensible set of tests."
-        },
-        {
-          "row": 5,
-          "short": "Infection, cancer, and inflammation that isn't infection."
-        },
-        {
           "row": 7,
-          "short": "Among infections: abscesses, endocarditis, tuberculosis and complicated urine infections."
-        },
-        {
-          "row": 8,
-          "short": "Among inflammation: Still's disease and lupus in the young, temporal arteritis and polymyalgia rheumatica in older people."
-        },
-        {
-          "row": 10,
-          "short": "In someone with cancer, it may be the tumour, but more often an infection on top."
-        },
-        {
-          "row": 13,
-          "short": "Night sweats, weight loss, itching, or glands that hurt after alcohol: think of Hodgkin lymphoma."
-        }
-      ],
-      "more": [
-        {
-          "row": 4,
-          "short": "It is divided into classical, nosocomial, neutropenic and HIV-associated types."
+          "short": "Infections, dominated by abscesses, endocarditis, tuberculosis and complicated urinary tract infections, were the leading cause in most published studies."
         },
         {
           "row": 9,
           "short": "In older people, non-infectious inflammatory diseases are more frequent causes than infections."
         },
         {
-          "row": 11,
-          "short": "Infection is usually the cause of a high temperature (fever)."
+          "row": 8,
+          "short": "Still's disease and lupus are the most frequent of these in younger patients, and temporal arteritis in older ones."
         },
         {
-          "row": 12,
-          "short": "Common symptoms of tuberculosis include a cough that lasts more than 3 weeks (possibly with mucus, or mucus with blood in it), feeling tired all the time, a high temperature or night sweats, loss of appetite, losing weight without trying and feeling generally unwell."
+          "row": 10,
+          "short": "In people with cancer, it can be due to the tumour or, more often, to a complicating infection."
         }
       ]
     },
     {
-      "h": "How do you look for the cause?",
+      "h": "Emergencies first",
+      "bridge": "Some fevers cannot wait for a slow search.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "In someone back from the tropics, fever should be treated as malaria until proven to be something else."
+        },
+        {
+          "row": 20,
+          "short": "In neutropenia during chemotherapy, fever may be the only symptom of a bloodstream infection that can be fatal."
+        },
+        {
+          "row": 30,
+          "short": "In neutropenia, antibiotics are started promptly, as soon as fever occurs, to reduce the risk of sepsis and death."
+        },
+        {
+          "row": 21,
+          "short": "Temporal arteritis is treated with steroids before the diagnosis is confirmed, because of the risk of vision loss."
+        }
+      ]
+    },
+    {
+      "h": "Following clues",
+      "bridge": "Each clue decides the next test.",
       "section": "Investigations",
       "pts": [
         {
           "row": 14,
-          "short": "A detailed history and a full examination matter most."
+          "short": "A detailed history and physical examination are crucial."
         },
         {
           "row": 16,
-          "short": "Then the standard tests: bloods, urine, stool, cultures, a chest X-ray and an abdominal ultrasound."
+          "short": "Most authors support a broad panel of blood tests, urinalysis, cultures, a chest X-ray and abdominal ultrasound."
         },
         {
           "row": 17,
-          "short": "Let a clue choose the next test."
+          "short": "A potentially diagnostic clue requires a directed choice of further tests."
+        },
+        {
+          "row": 13,
+          "short": "High temperature, night sweats, itchy skin and sudden weight loss can be symptoms of Hodgkin lymphoma."
         },
         {
           "row": 18,
-          "short": "FDG-PET/CT can help when the basics don't, though when to use it isn't settled."
-        },
-        {
-          "row": 15,
-          "short": "The pattern of the fever does not tell you the disease, apart possibly from malaria."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Fever of unknown origin (FUO) was first defined as an illness with fever above 38.3 °C on several occasions for more than three weeks, with no certain diagnosis after one week of study in hospital."
+          "short": "PET-CT may contribute substantially, although its place in the order of tests is not settled."
         }
       ]
     },
     {
-      "h": "When do you hold back?",
+      "h": "When to hold back",
+      "bridge": "Treating without a diagnosis can hide it.",
       "section": "Management",
       "pts": [
         {
           "row": 22,
-          "short": "Don't treat blindly. It may hide the diagnosis."
+          "short": "In a stable person with prolonged fever, empirical treatment is not recommended: it may hide the diagnosis and delay it."
+        },
+        {
+          "row": 29,
+          "short": "If sepsis is highly suspected, guidelines propose giving antimicrobials immediately, ideally within 1 hour."
         },
         {
           "row": 23,
-          "short": "The exceptions: suspected culture-negative endocarditis, active tuberculosis, or temporal arteritis."
+          "short": "Treatment on suspicion is also needed for culture-negative endocarditis, active tuberculosis, and temporal arteritis threatening vision."
         },
-        {
-          "row": 25,
-          "short": "Drugs that bring the fever down can be used if they can't bear it, but they can mask it."
-        },
-        {
-          "row": 6,
-          "short": "Many cases never get a name."
-        }
-      ],
-      "more": [
         {
           "row": 24,
           "short": "Empirical steroids are needed only in highly exceptional cases."
         },
         {
-          "row": 26,
-          "short": "Response to a non-steroidal anti-inflammatory drug such as naproxen is not helpful in finding the cause of a prolonged fever, according to one research group."
+          "row": 25,
+          "short": "Medicines that lower the temperature may be necessary for people who cannot tolerate the fever."
         },
         {
           "row": 27,
           "short": "People whose fever of unknown origin stays undiagnosed have overall a good prognosis."
-        },
-        {
-          "row": 28,
-          "short": "In classical fever of unknown origin (FUO), mortality depends on the nature of the underlying disease, and prognosis is worse if diagnostic delay occurs; overall, 12–35% of patients were reported to die from diseases underlying classical FUO."
         }
       ],
       "read_more": [
@@ -203,20 +147,9 @@
     }
   ],
   "remember": [
-    "Fever after the tropics is malaria until proven otherwise.",
-    "Suspected temporal arteritis gets steroids before the diagnosis is confirmed.",
-    "In a prolonged fever, blind treatment may hide the diagnosis."
-  ],
-  "remember_rows": [
-    [
-      19
-    ],
-    [
-      21
-    ],
-    [
-      22
-    ]
+    "Start with the history and examination, and repeat them.",
+    "Think of infection, inflammation and cancer.",
+    "Do not give antibiotics or steroids blindly to a stable person."
   ],
   "moves": [
     {
@@ -236,19 +169,6 @@
     },
     {
       "t": "How often to repeat tests that were normal"
-    },
-    {
-      "t": "The malaria film, see malaria"
-    },
-    {
-      "t": "The symptoms of giant cell arteritis, see giant cell arteritis"
-    },
-    {
-      "t": "Medicines as a cause of fever"
-    },
-    {
-      "t": "Inherited fever syndromes"
     }
-  ],
-  "trim": true
+  ]
 }

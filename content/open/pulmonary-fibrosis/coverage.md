@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 53. **Agreed by two: 24.**
+- Statements written: 53. Checked by at least one checker: 51. **Agreed by two: 24.**
 - Checklist items: 24. **With an agreed statement: 1.** Partly: 15. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12283196 | 8 | 3 |
-| nhs-idiopathic-pulmonary-fibrosis | 10 | 7 |
+| pmc12283196 | 7 | 3 |
+| nhs-idiopathic-pulmonary-fibrosis | 9 | 7 |
 | pmc12839371 | 34 | 11 |
 | pmc8807692 | 1 | 1 |
 | pmc11856631 | 2 | 2 |
@@ -17,11 +17,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 |---|---|---|---|---|
 | 1 | Definition | What pulmonary fibrosis and idiopathic pulmonary fibrosis are | partly | 2, 3 |
 | 2 | Causes | Known causes: exposures, medicines and connective tissue disease | partly | 4, 5 |
-| 3 | Risk factors | Age, sex, smoking, dust and family history | partly | 6, 7, 8, 9, 10, 56 |
+| 3 | Risk factors | Age, sex, smoking, dust and family history | partly | 6, 7, 8, 9, 10 |
 | 4 | Pathophysiology | How repeated epithelial injury becomes scar | partly | 11, 12 |
 | 5 | Pathophysiology | Why oxygen levels fall | partly | 13, 14 |
 | 6 | Presentation | Symptoms | partly | 15, 16, 17 |
-| 7 | Presentation | Examination findings | written, not agreed | 18, 19, 55 |
+| 7 | Presentation | Examination findings | written, not agreed | 18, 19 |
 | 8 | Investigations | Lung function tests | written, not agreed | 20, 21 |
 | 9 | Investigations | Chest X-ray and high-resolution CT | written, not agreed | 22, 23, 24, 25 |
 | 10 | Investigations | Blood tests and biopsy | partly | 27, 29 |

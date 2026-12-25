@@ -15,7 +15,6 @@
 //   co-occurrence read as cause, lost qualifier, wrong population, and (where a quote has one) a lost "not". Controls: each
 //   link's own agreed statement, which must pass. One agreed fault or one failed control, and nothing is saved.
 // L4: a link is agreed when two checkers agreed both its wordings on the current stamp and nobody failed either.
-import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -24,7 +23,7 @@ import { ON, say as quiet, verdictOf, clean, isFull, unread, recordByHand } from
 import { allowSend, stamp as rowStamp } from './rights.mjs';
 
 const args = process.argv.slice(2), has = (k) => args.includes(k), opt = (k) => has(k) ? args[args.indexOf(k) + 1] || '' : '';
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), DIR = join(ROOT, 'content', 'open');
+const ROOT = new URL('..', import.meta.url).pathname, DIR = join(ROOT, 'content', 'open');
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 const csv = (text) => { const rows = []; let row = [], f = '', q = false; text = text.replace(/^﻿/, '');
   for (let i = 0; i < text.length; i++) { const c = text[i];

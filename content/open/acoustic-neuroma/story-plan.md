@@ -1,21 +1,15 @@
 # Acoustic neuroma: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Hearing has gone in one ear, and the balance tests are normal. Can you stop there? Asked first (predict), answered in step 3 (15, 17) and asked again a week later (explain: 15, 17). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** It is a benign tumour that usually grows slowly. The harm comes from what it presses on. (2, 6)
-3. **Shape.** Mechanism. The steps are: 1. What do they notice?; 2. What is it?; 3. How do you find it?; 4. Do you have to treat it?; 5. What comes after?.
-4. **Mixed up with.** Ménière's disease (19) and meningioma (20).
-5. **Often got wrong.** Stopping at normal balance tests (17).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A benign tumour of the eighth nerve, found through one-sided hearing loss (2, 10).
+2. **The one idea.** Many are watched, some treated, and hearing may not recover (22, 26, 31).
+3. **Shape.** Tumour, who, symptoms, finding it, watch or treat, risks and follow-up.
+4. **Mixed up with.** Ménière's disease (19); meningioma (20).
+5. **Often got wrong.** Putting one-sided hearing loss down to another cause without MRI (15, 17); missing a large tumour (12, 29).
+6. **Arbitrary lists.** Features of a large tumour (12) stay a list.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Size cut-offs and how often to scan; How big a hearing difference should prompt a scan; Which surgical route to choose; Drug treatment in neurofibromatosis type 2.
-9. **Which teaching moves, and why?** Cause first in step 1.
+8. **Not told by the agreed rows.** Size cut-offs, scan intervals, surgical routes, drug treatment.
+9. **Which teaching moves, and why?** Mechanism first in step 1, then watch against treat in step 5 (6, 22, 26).
 
-**Links students may not expect:** Hearing can go on failing even when the tumour stays the same size (23).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 4, 8, 9, 13, 18, 21, 25, 28. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 11, 13, 18, 20, 21, 25, 28 (disputed, held or detail kept for questions and cards).

@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 39. **Agreed by two: 27.**
+- Statements written: 40. Checked by at least one checker: 38. **Agreed by two: 27.**
 - Checklist items: 25. **With an agreed statement: 3.** Partly: 17. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13325401 | 4 | 4 |
-| pmc11327489 | 13 | 7 |
+| pmc11327489 | 11 | 7 |
 | pmc10383968 | 8 | 8 |
-| pmc13764432 | 11 | 4 |
+| pmc13764432 | 10 | 4 |
 | nhs-back-pain | 1 | 0 |
 | nhs-enlarged-prostate | 2 | 2 |
 | nhs-urinary-catheters | 3 | 2 |
@@ -30,11 +30,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Examination and ultrasound | partly | 16, 17 |
 | 11 | Investigations | Finding the cause | partly | 22 |
 | 12 | Management | Emergency catheterisation | partly | 23, 24, 36 |
-| 13 | Management | Trial without catheter and alpha-blockers | partly | 25, 27, 28, 29, 43 |
+| 13 | Management | Trial without catheter and alpha-blockers | partly | 25, 27, 28, 29 |
 | 14 | Management | Longer-term catheters and prostate surgery | partly | 30, 31 |
 | 15 | Complications | Kidney damage | partly | 33, 34, 35, 36 |
-| 16 | Complications | Post-obstructive diuresis | written, not agreed | 37, 38, 39, 42 |
-| 17 | Complications | Catheter problems | partly | 26, 31, 32, 44 |
+| 16 | Complications | Post-obstructive diuresis | written, not agreed | 37, 38, 39 |
+| 17 | Complications | Catheter problems | partly | 26, 31, 32 |
 | 18 | Prognosis | Recurrence and kidney recovery | written, not agreed | 25, 41 |
 | 19 | Confused with | Urinary incontinence from overflow | agreed | 20 |
 | 20 | Confused with | Painless swelling or kidney failure without urinary complaints | partly | 18, 19 |

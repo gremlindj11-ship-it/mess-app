@@ -2,29 +2,28 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 47. Checked by at least one checker: 47. **Agreed by two: 28.**
+- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 28.**
 - Checklist items: 26. **With an agreed statement: 7.** Partly: 12. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc6489175 | 32 | 18 |
+| pmc6489175 | 30 | 18 |
 | pmc12236547 | 8 | 6 |
 | nhs-inguinal-hernia-repair | 1 | 0 |
 | pmc11086050 | 3 | 3 |
 | pmc7063712 | 1 | 1 |
-| pmc10186802 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Mechanical and functional obstruction | partly | 2, 3 |
-| 2 | Causes | Small bowel obstruction | written, not agreed | 5, 45 |
-| 3 | Causes | Large bowel obstruction | written, not agreed | 6, 46 |
+| 2 | Causes | Small bowel obstruction | written, not agreed | 5 |
+| 3 | Causes | Large bowel obstruction | written, not agreed | 6 |
 | 4 | Pathophysiology | What happens above the blockage | agreed | 7, 8 |
 | 5 | Presentation | Pain, vomiting, distension and constipation | agreed | 10, 11 |
 | 6 | Presentation | Telling small from large bowel obstruction | agreed | 12 |
 | 7 | Presentation | Clues in the history to the cause | written, not agreed | 16, 17 |
 | 8 | Presentation | Examination including hernias | written, not agreed | 13, 15, 18 |
-| 9 | Presentation | Sigmoid volvulus | partly | 20, 21, 47, 48 |
+| 9 | Presentation | Sigmoid volvulus | partly | 20, 21 |
 | 10 | Red flags | Signs of ischaemia or perforation | agreed | 14, 15, 24 |
 | 11 | Investigations | Blood tests | partly | 23, 24, 25 |
 | 12 | Investigations | X-ray and CT | partly | 26, 27, 28 |

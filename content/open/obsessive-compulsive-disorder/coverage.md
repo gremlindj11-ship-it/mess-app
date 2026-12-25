@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 23.**
+- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 23.**
 - Checklist items: 18. **With an agreed statement: 6.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,9 +11,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-ocd-overview | 8 | 5 |
 | pmc10726089 | 4 | 4 |
 | nhs-ocd-treatment | 9 | 8 |
-| pmc4120194 | 4 | 0 |
+| pmc4120194 | 2 | 0 |
 | pmc12028769 | 3 | 0 |
-| pmc12724097 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,9 +23,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Common compulsions | written, not agreed | 11 |
 | 6 | Presentation | Hidden mental compulsions and insight | partly | 12, 13 |
 | 7 | Special groups | Pregnancy and after birth | written, not agreed | 14 |
-| 8 | Management | Therapy with exposure and response prevention | partly | 18, 19, 20, 27, 32, 38 |
-| 9 | Management | SSRIs and when to add them | partly | 20, 21, 22, 23, 27, 32, 38 |
-| 10 | Management | What to try next | partly | 24, 25, 26, 33, 34, 35, 36, 37, 39 |
+| 8 | Management | Therapy with exposure and response prevention | partly | 18, 19, 20, 27, 32 |
+| 9 | Management | SSRIs and when to add them | partly | 20, 21, 22, 23, 27, 32 |
+| 10 | Management | What to try next | partly | 24, 25, 26, 33, 34, 35, 36 |
 | 11 | Management | Stopping an SSRI | agreed | 28 |
 | 12 | Complications | Related mental health problems and suicidal thoughts | partly | 29, 30 |
 | 13 | Prognosis | What happens without treatment | partly | 23, 31 |

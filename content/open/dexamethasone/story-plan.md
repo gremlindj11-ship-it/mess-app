@@ -1,21 +1,15 @@
 # Dexamethasone: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone on dexamethasone has been near a child with chickenpox. What should they do? Asked first (predict), answered in step 3 (18, 17) and asked again a week later (explain: 17, 18). 
+1. **What kind of thing is this?** A drug topic: a potent, long-acting glucocorticoid.
+2. **The one idea.** It is chosen when strong anti-inflammatory action is wanted without salt retention.
+3. **Shape.** Mechanism, uses, side effects, cautions, monitoring and stopping.
+4. **Mixed up with.** Hydrocortisone; swelling from an infarct.
+5. **Often got wrong.** Using it for every cause of brain swelling.
+6. **Arbitrary lists.** The list of interacting medicines.
+7. **Pictures or tables.** None needed.
+8. **Not told by the agreed rows.** Doses, tapering, spinal cord compression, preterm birth and the suppression test.
+9. **Which teaching moves, and why?** Potency and lack of salt retention explain the choice; potency also explains the harm.
 
-1. **What kind of thing is this?** A drug.
-2. **The one idea.** A steroid with many jobs, from croup to cancer. Too much steroid shrinks the adrenal glands. (8, 11, 27)
-3. **Shape.** Mechanism. The steps are: 1. How does it work?; 2. What is it for?; 3. What can it do?; 4. Who should you worry about?; 5. What do you tell them?.
-4. **Mixed up with.** Hydrocortisone, which has a strong mineralocorticoid effect (5).
-5. **Often got wrong.** Waiting for spots after contact with chickenpox (18).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** How to come off it step by step; Who gets it in suspected meningitis before the germ is known; When a steroid card is needed.
-9. **Which teaching moves, and why?** Cause first in step 3.
-
-**Links students may not expect:** A steroid can cause mania (13).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 7, 14, 21, 29, 30. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 12, 14, 21 (disputed, held or detail kept for questions and cards).

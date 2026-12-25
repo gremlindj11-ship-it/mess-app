@@ -1,21 +1,15 @@
 # Hyponatraemia: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone's sodium has been low for weeks. Once you treat it, what is the main danger? Asked first (predict), answered in step 7 (40, 16, 46) and asked again a week later (explain: 16, 46). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** Sodium falls when more water goes in than the kidneys can get rid of. In hospital, that is most often because antidiuretic hormone stays switched on. (5, 6)
-3. **Shape.** Mechanism. The steps are: 1. More water than the kidneys can clear; 2. Common causes; 3. What it does to the brain; 4. Severe symptoms: treat first; 5. Finding the cause; 6. Treat the cause; 7. The danger: going too fast.
-4. **Mixed up with.** No agreed row names one.
-5. **Often got wrong.** Row 38: saline is not always the answer to a low sodium.
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A sign with many causes, sorted by osmolality, then urine tests and volume (21, 23, 37).
+2. **The one idea.** Too much water for the sodium present; treat severe symptoms quickly but correct slowly (5, 35, 40).
+3. **Shape.** Mechanism. Water balance first, because it explains the causes, the tests and why saline can make SIADH worse.
+4. **Mixed up with.** Pseudohyponatraemia (30) and cerebral salt wasting (31).
+5. **Often got wrong.** That saline always raises sodium (38), and that faster correction is better (40).
+6. **Arbitrary lists.** Causes of SIADH (8) stay a list.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Doses and volumes of hypertonic saline; How to judge volume status at the bedside; Second-choice treatments for SIADH; Hyponatraemia after endurance sport.
-9. **Which teaching moves, and why?** Cause first in step 1.
+8. **Not told by the agreed rows.** Saline doses, bedside volume assessment, second-line SIADH treatment, sport.
+9. **Which teaching moves, and why?** Cause first in step 1; the brain's adaptation in step 3 sets up the correction limit in step 6.
 
-**Links students may not expect:** high triglycerides can fake a low sodium (30), and mild cases go with falls and fractures (20).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 3, 47. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 3, 22, 26, 27, 29, 32, 41, 47 (disputed, held or detail kept for questions and cards).

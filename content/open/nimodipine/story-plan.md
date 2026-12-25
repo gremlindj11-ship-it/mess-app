@@ -1,21 +1,15 @@
 # Nimodipine: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** A patient on nimodipine after a subarachnoid haemorrhage has a falling blood pressure. Why does that matter so much? Asked first (predict), answered in step 3 (13) and asked again a week later (explain: 12, 13). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A hospital medicine: a calcium channel blocker given after subarachnoid haemorrhage.
+2. **The one idea.** It acts on vessels in the brain and helps prevent delayed ischaemia, but it lowers blood pressure.
+3. **Shape.** Mechanism, use and route, low blood pressure, interactions and errors, monitoring and response.
+4. **Mixed up with.** Amlodipine, which is used for high blood pressure and angina.
+5. **Often got wrong.** Stopping it at the first fall in blood pressure, or giving an oral form into a vein.
+6. **Arbitrary lists.** The dose timing.
+7. **Pictures or tables.** None needed.
+8. **Not told by the agreed rows.** Conditions that rule it out, the pressure at which to hold a dose, and liver disease.
+9. **Which teaching moves, and why?** Cause first: one action on vessels explains the benefit and the harm.
 
-1. **What kind of thing is this?** After a subarachnoid haemorrhage, the brain can be starved of blood later on. Nimodipine makes that less likely, as long as it doesn't drop the blood pressure.
-2. **The one idea.** After a subarachnoid haemorrhage, the brain can be starved of blood later on. Nimodipine makes that less likely, as long as it doesn't drop the blood pressure. (5, 6, 12)
-3. **Shape.** Drug. How does it work?; When do you use it?; What goes wrong?; What makes it dangerous?.
-4. **Mixed up with.** Nothing the rows name beyond what the steps say.
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** Which conditions rule nimodipine out; The blood pressure at which a dose is held; Dose changes in liver disease.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23. "trim" drops them until they are agreed.
-
-**Added 24 Dec (student read, READ-25):** rows 24, unchecked, from plain-facts-M-to-Z-11.
+**Statements not used:** 2, 6, 10, 11, 14, 21 (disputed, held or detail kept for questions and cards).

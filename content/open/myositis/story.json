@@ -1,127 +1,74 @@
 {
   "topic": "Myositis",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers immune muscle damage, proximal weakness, skin signs, dysphagia, creatine kinase, antibodies, MRI, biopsy, steroids, steroid-sparing drugs, exercise, cancer, lung disease and heart disease.",
   "not_covered": "The gaps list inclusion body myositis, statin-related muscle disease and specialist drugs.",
-  "idea": "The immune system attacks muscle, so stairs, chairs and combing hair get hard. The skin can give it away, sometimes before the muscles do.",
+  "idea": "In myositis, immune damage makes proximal muscles weak; confirm it with creatine kinase, antibodies, MRI and biopsy, treat with high-dose steroid, and consider cancer in every adult.",
   "idea_rows": [
     2,
-    4,
-    7
+    5,
+    9,
+    16,
+    24
   ],
-  "predict": {
-    "q": "Someone can't get out of a chair and has a violet rash on the eyelids. What else must you look for in an adult?",
-    "opts": [
-      "Cancer",
-      "A thyroid lump",
-      "Kidney stones"
-    ],
-    "a": 0,
-    "step": 4,
-    "why": "Adult inflammatory myopathy is associated with cancer, so the risk should be considered in every adult.",
-    "rows": [
-      24
-    ]
-  },
-  "explain": {
-    "q": "Why does a new diagnosis of myositis in an adult make you think of cancer?",
-    "check": [
-      "Adult-onset disease is associated with cancer",
-      "The risk should be considered in every adult",
-      "Screening matters more with risk factors, such as older age or trouble swallowing"
-    ],
-    "rows": [
-      24,
-      25
-    ]
-  },
   "steps": [
     {
-      "h": "What is going wrong?",
+      "h": "Muscle under immune attack",
+      "bridge": "Myositis is a group of rare conditions that cause weak muscles, and most types are autoimmune.",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2,
-          "short": "A group of rare conditions that weaken muscle. Most are autoimmune."
+          "row": 3,
+          "short": "In dermatomyositis, damaged capillaries leave muscle short of blood, so fibres die and weakness follows."
         },
         {
-          "row": 35,
-          "short": "In dermatomyositis, antibodies and complement damage the small blood vessels in the muscle."
+          "row": 5,
+          "short": "Dermatomyositis combines proximal weakness with distinctive skin lesions."
         }
       ]
     },
     {
-      "h": "How does it show itself?",
+      "h": "Weak shoulders and hips, and a telling rash",
+      "bridge": "The main symptom of myositis is muscle weakness.",
       "section": "Presentation",
       "pts": [
         {
           "row": 4,
-          "short": "Weakness that often comes on gradually: rising from a chair, climbing stairs, lifting, combing hair."
-        },
-        {
-          "row": 30,
-          "short": "Gottron papules are violet bumps over the knuckles. A heliotrope rash is red or pink, swollen eyelids."
-        },
-        {
-          "row": 7,
-          "short": "The skin can change before the muscles do, or without them."
-        },
-        {
-          "row": 8,
-          "short": "Trouble swallowing comes from weak throat muscles, and risks aspiration pneumonia and malnutrition."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "Dermatomyositis combines proximal weakness with distinctive skin lesions."
+          "short": "It is hard to rise from a chair, climb stairs, lift things or comb hair."
         },
         {
           "row": 6,
           "short": "Gottron's papules and the heliotrope sign are highly specific for dermatomyositis."
         },
         {
-          "row": 29,
-          "short": "Dermatomyositis primarily shows as skeletal muscle weakness, multiple skin abnormalities, and problems outside muscle such as poor oesophageal movement and interstitial lung disease."
+          "row": 7,
+          "short": "Skin signs may come before, with or without muscle disease."
         },
         {
-          "row": 31,
-          "short": "Dermatomyositis can flare without noticeable change in muscle function; this is called amyopathic dermatomyositis."
+          "row": 8,
+          "short": "Dysphagia comes from weak throat muscles and is a risk factor for aspiration pneumonia."
+        },
+        {
+          "row": 28,
+          "short": "Complete symptom resolution within 48–72 h of starting treatment supports polymyalgia rheumatica; a delayed or partial response should prompt a rethink."
         }
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "Enzymes, antibodies, MRI, biopsy",
+      "bridge": "In dermatomyositis, creatine kinase is the most sensitive marker of muscle damage.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 37,
-          "short": "Symptoms of myositis: see a GP."
-        },
-        {
-          "row": 32,
-          "short": "Muscle enzymes such as creatine kinase are raised in most people with dermatomyositis."
-        },
-        {
           "row": 10,
-          "short": "But a normal or slightly raised creatine kinase doesn't rule out real weakness."
+          "short": "A normal creatine kinase does not exclude significant weakness."
         },
         {
           "row": 11,
-          "short": "Myositis autoantibodies help with diagnosis and outlook. They don't track activity."
+          "short": "Patients should be tested for myositis autoantibodies."
         },
-        {
-          "row": 33,
-          "short": "MRI is non-invasive, and helps to show the inflammation."
-        },
-        {
-          "row": 34,
-          "short": "A muscle biopsy often confirms it. A skin biopsy can look like lupus."
-        }
-      ],
-      "more": [
         {
           "row": 12,
           "short": "Anti-synthetase antibodies suggest a raised risk of interstitial lung disease, arthritis and mechanic's hands."
@@ -131,76 +78,62 @@
           "short": "MRI is the imaging of choice and guides biopsy to inflamed muscle."
         },
         {
-          "row": 15,
-          "short": "If a GP thinks a person has myositis, they will do a blood test and refer to a specialist, who may do more tests, including blood tests, an MRI scan, an electromyography (EMG) scan to look at the electrical activity in the muscles, and a biopsy to take samples of muscle."
+          "row": 14,
+          "short": "Biopsy remains the gold standard for diagnostic confirmation in doubtful cases."
         }
       ]
     },
     {
-      "h": "How do you treat it?",
+      "h": "Steroid plus a sparing drug",
+      "bridge": "In myositis, active muscle inflammation should be treated with high-dose glucocorticoids.",
       "section": "Management",
       "pts": [
         {
-          "row": 16,
-          "short": "High-dose steroid to settle active inflammation."
-        },
-        {
           "row": 17,
-          "short": "Add a second drug to reach remission and cut down the steroid."
-        },
-        {
-          "row": 18,
-          "short": "In children, high-dose steroid with methotrexate is first in most cases."
-        },
-        {
-          "row": 22,
-          "short": "Severe or not responding: consider immunoglobulin into a vein."
+          "short": "Disease-modifying drugs should be used to achieve remission and reduce steroid use."
         },
         {
           "row": 19,
-          "short": "Safe exercise, led by a physiotherapist or occupational therapist, is part of the treatment."
+          "short": "Management should include a safe exercise programme led by a specialist therapist."
         },
         {
           "row": 21,
-          "short": "Every adult should have their bones assessed, on steroids or not."
-        }
-      ],
-      "more": [
+          "short": "Adults should have a bone health assessment, whether or not they take steroids."
+        },
         {
           "row": 20,
           "short": "Sun avoidance and sun cream should be considered in dermatomyositis."
+        },
+        {
+          "row": 23,
+          "short": "A swallowing assessment should be considered in those with dysphagia."
+        },
+        {
+          "row": 22,
+          "short": "Intravenous immunoglobulin should be considered for severe or refractory disease."
         }
       ]
     },
     {
-      "h": "What else must you look for?",
+      "h": "Cancer, lungs and heart",
+      "bridge": "Adult-onset myositis is associated with cancer, lung disease and heart disease.",
       "section": "Complications",
       "pts": [
         {
           "row": 24,
-          "short": "Cancer: consider the risk in every adult. Routine screening isn't needed in children."
+          "short": "The risk of cancer should be considered in all adult patients; routine screening is not warranted in juvenile-onset disease."
         },
         {
           "row": 25,
-          "short": "More worrying: older age, trouble swallowing, skin necrosis, a rapid start, or certain antibodies."
+          "short": "Older age, dysphagia, skin necrosis, rapid onset and anti-TIF antibodies raise the risk of cancer."
         },
         {
           "row": 26,
-          "short": "Lungs: screen high-risk adults for interstitial lung disease, with an X-ray and lung function tests."
+          "short": "High-risk adults should be screened for interstitial lung disease."
         },
         {
           "row": 27,
-          "short": "Heart: use troponin I. Healing muscle can release troponin T and mislead you."
-        },
-        {
-          "row": 23,
-          "short": "Swallowing: consider speech and language therapy or gastroenterology."
-        }
-      ],
-      "more": [
-        {
-          "row": 28,
-          "short": "Complete symptom resolution within 48–72 h of starting treatment supports polymyalgia rheumatica; a delayed or partial response should prompt a rethink."
+          "short": "Troponin I should be used for the heart, because healing muscle can release the other form."
         }
       ],
       "read_more": [
@@ -212,20 +145,9 @@
     }
   ],
   "remember": [
-    "Stairs, chairs, hair: weak big muscles.",
-    "A normal CK can still mean real weakness.",
-    "Every adult: think cancer."
-  ],
-  "remember_rows": [
-    [
-      4
-    ],
-    [
-      10
-    ],
-    [
-      24
-    ]
+    "In myositis, weakness rather than pain is the main symptom.",
+    "In every adult with new myositis, consider cancer.",
+    "In myositis, use troponin I rather than troponin T to look for heart disease."
   ],
   "moves": [
     {
@@ -242,10 +164,6 @@
     },
     {
       "t": "Specialist drugs for resistant disease"
-    },
-    {
-      "t": "How fast to act if swallowing or breathing gets hard"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -1,158 +1,105 @@
 {
   "topic": "Oxytocin",
-  "shape": "drug",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how oxytocin contracts the uterus, its use in labour and after birth, why the baby can become distressed, and the drugs that sit beside it.",
   "not_covered": "The gaps list doses, infusion rates, fluid limits, when to stop the infusion, and how the third stage is managed in UK units.",
-  "idea": "Oxytocin squeezes the uterus. That one action starts labour, speeds it up, and prevents a haemorrhage after the birth.",
+  "idea": "Oxytocin contracts the uterus: this moves labour on and stops bleeding, but too much contraction cuts blood flow to the baby.",
   "idea_rows": [
-    5,
-    7
+    2,
+    3,
+    14,
+    15
   ],
-  "predict": {
-    "q": "A woman on an oxytocin drip in labour has contractions with almost no gap. Why might the baby become distressed?",
-    "opts": [
-      "Oxytocin crosses over and sedates the baby",
-      "The mother's blood sugar has fallen",
-      "The tight muscle squeezes the vessels to the placenta"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "Too much contraction closes off blood vessels in the uterus and cuts blood flow to the placenta, so the baby becomes distressed.",
-    "rows": [
-      15
-    ]
-  },
-  "explain": {
-    "q": "How can oxytocin cause fetal distress?",
-    "check": [
-      "It can overstimulate the uterus",
-      "The contracted muscle closes the blood vessels",
-      "Less blood reaches the placenta"
-    ],
-    "rows": [
-      15
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Oxytocin is a hormone that makes the uterus contract.",
       "pts": [
         {
           "row": 3,
-          "short": "It binds its receptor and calcium floods into the muscle, so it contracts."
+          "short": "Oxytocin receptors trigger calcium release from the SR, but stimulation of calcium entry is oxytocin's most prominent effect."
         },
         {
           "row": 4,
-          "short": "The uterus grows more receptors in pregnancy, which may be why it is so sensitive at term."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Oxytocin is a nona-peptide hormone released in pulses from the posterior pituitary, with a number of roles including stimulating contraction of the myometrium (uterine muscle) and the myo-epithelium of the mammary ducts, and influencing maternal behaviour."
+          "short": "The number of receptors rises in pregnancy, which may partly explain why the uterus is more sensitive at term."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "Oxytocin is widely used to start labour, to speed it up and to prevent bleeding after birth.",
       "pts": [
         {
-          "row": 5,
-          "short": "To start labour, or to speed it up."
-        },
-        {
-          "row": 17,
-          "short": "It only works to start labour if the cervix is ready."
-        },
-        {
-          "row": 18,
-          "short": "If it isn't, a prostaglandin such as dinoprostone is often used first to ripen it."
-        },
-        {
-          "row": 7,
-          "short": "After the birth, it is the first choice for preventing a haemorrhage."
-        },
-        {
           "row": 6,
-          "short": "That goes with controlled cord traction and massaging the uterus after the placenta is out."
+          "short": "Key components of active management of the third stage include prompt oxytocin following birth, controlled cord traction and uterine massage."
         },
-        {
-          "row": 10,
-          "short": "It can go into a vein or a muscle."
-        }
-      ],
-      "more": [
         {
           "row": 8,
           "short": "It remains the preferred first-line drug to contract the uterus in most guidelines."
         },
         {
-          "row": 11,
-          "short": "Oxytocin into a vein or into a muscle to prevent postpartum haemorrhage showed no significant difference in side effects."
+          "row": 17,
+          "short": "To achieve successful labour induction with oxytocin, the cervix must be favourable."
+        },
+        {
+          "row": 18,
+          "short": "Dinoprostone is frequently used for cervical ripening owing to its greater safety."
         }
       ]
     },
     {
-      "h": "What if she is bleeding?",
-      "section": "Management",
+      "h": "How it is given",
+      "bridge": "Oxytocin can be given into a vein or into a muscle.",
       "pts": [
         {
-          "row": 23,
-          "short": "If the uterus is soft, massage it with two hands and give medicines to make it contract, usually oxytocin first."
+          "row": 9,
+          "short": "For uterine atony, management begins with bimanual uterine massage and uterotonics, typically starting with an oxytocin infusion."
         },
         {
           "row": 22,
-          "short": "Start oxytocin, tranexamic acid, IV access, fluids and the search for the cause together. Don't wait for each to fail."
-        },
-        {
-          "row": 19,
-          "short": "Know the traps in the next drugs: methylergometrine is out in hypertension, and carboprost is out in asthma."
+          "short": "Tranexamic acid, fluids and the search for a cause should be started at the same time."
         }
       ]
     },
     {
-      "h": "What goes wrong?",
-      "section": "Complications",
+      "h": "Harms",
+      "bridge": "Oxytocin can cause too many contractions, rupture of the uterus and fetal distress.",
       "pts": [
         {
           "row": 15,
-          "short": "Too much contraction, or a rupture, with fetal distress as blood flow to the placenta falls."
+          "short": "Foetal distress arises as the over-contracted myometrium occludes blood vessels and diminishes placental perfusion."
         },
         {
           "row": 16,
-          "short": "So monitor carefully in slow labour, and never go past the maximum dose."
+          "short": "In poor or slow progress in the first stage of labour, its effects should always be carefully monitored."
         },
         {
           "row": 12,
-          "short": "Low blood pressure, a fast heart and ECG changes are the side effects most often reported when it goes into a vein."
+          "short": "Low blood pressure and a fast heart rate are the most common side effects when it is given into a vein."
         },
         {
           "row": 13,
-          "short": "Water intoxication and seizures have been reported too."
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "Administration of oxytocin is not without risk: the risks are uterine hyperstimulation or rupture and foetal distress, which arises as the over-contracted myometrium occludes blood vessels and diminishes placental perfusion."
+          "short": "Severe water intoxication and convulsion have also been mentioned in several clinical trials of intravenous oxytocin."
         }
       ]
     },
     {
-      "h": "What is it easily mixed up with?",
-      "section": "Pathophysiology",
+      "h": "What it is not",
+      "bridge": "Atosiban does the opposite of oxytocin.",
       "pts": [
         {
-          "row": 21,
-          "short": "Carbetocin: acts on the same receptor, but lasts longer, so it's given once."
+          "row": 20,
+          "short": "Atosiban, an oxytocin derivative, is a competitive inhibitor of the oxytocin receptor as well as the vasopressin (V1a) receptor."
         },
         {
-          "row": 20,
-          "short": "Atosiban: the opposite. It blocks the receptor to calm contractions."
+          "row": 21,
+          "short": "Carbetocin acts on the same receptor as oxytocin, but for longer."
+        },
+        {
+          "row": 19,
+          "short": "If bleeding persists, second-line uterotonics include carboprost, which is contraindicated in asthma."
         }
       ],
       "read_more": [
@@ -164,21 +111,9 @@
     }
   ],
   "remember": [
-    "It squeezes the uterus, for labour or for bleeding.",
-    "Too much squeeze means less blood for the baby.",
-    "Atosiban does the opposite."
-  ],
-  "remember_rows": [
-    [
-      5,
-      7
-    ],
-    [
-      15
-    ],
-    [
-      20
-    ]
+    "Too many contractions reduce blood flow to the placenta.",
+    "Carboprost should not be used in asthma.",
+    "Atosiban blocks the oxytocin receptor."
   ],
   "moves": [
     {
@@ -198,10 +133,6 @@
     },
     {
       "t": "How long to wait after a prostaglandin before starting it"
-    },
-    {
-      "t": "When to slow or stop the drip if the baby is distressed"
     }
-  ],
-  "trim": true
+  ]
 }

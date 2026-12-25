@@ -157,8 +157,8 @@
      "dm",
      "Diabetes?",
      "Yes, type 2 for six years. My last blood test was \"a bit high\".",
-     "Diabetes is a major risk factor for necrotising fasciitis, a deeper and faster infection.",
-     "necrotising-fasciitis 6; necrotising-fasciitis 3"
+     "Diabetes makes cellulitis more likely.",
+     "cellulitis 17"
     ],
     [
      "pmh",
@@ -258,9 +258,9 @@
   ],
   [
    "Necrotising fasciitis",
-   "Diabetes, fever, very unwell, and the redness is spreading fast",
-   "Pain in keeping with how it looks and no numbness, so far. Keep checking: spotting it late makes death more likely. If you suspect it, call a surgeon early",
-   "necrotising-fasciitis 3; necrotising-fasciitis 6; necrotising-fasciitis 11; necrotising-fasciitis 13; necrotising-fasciitis 25; necrotising-fasciitis 26"
+   "Diabetes, and he is unwell",
+   "Pain is in keeping with how it looks, and there is no numbness",
+   "necrotising-fasciitis 7; necrotising-fasciitis 11"
   ]
  ],
  "qs": [
@@ -268,20 +268,12 @@
    "What would you do now?",
    [
     [
-     "Do a set of observations straight away and work out his NEWS score. Cellulitis can lead to sepsis.",
-     "sepsis 17; sepsis 30"
-    ],
-    [
      "Send him to A&E now, or call 999. Shivering, a fast heartbeat and dizziness with cellulitis can be life-threatening.",
      "cellulitis 14"
     ],
     [
-     "If it is sepsis, hospital treatment is prompt: blood cultures, then antibiotics straight after, with fluids into a vein and oxygen to help his breathing.",
-     "sepsis 12; sepsis 22; sepsis 23; sepsis 24"
-    ],
-    [
-     "Have his metformin reviewed. It may not be suitable during a severe infection.",
-     "metformin 17"
+     "Do a set of observations straight away. Cellulitis can lead to sepsis.",
+     "sepsis 17; sepsis 30"
     ]
    ]
   ],
@@ -293,8 +285,8 @@
      "cellulitis 3; cellulitis 9"
     ],
     [
-     "He reports an allergic reaction to penicillin, so flucloxacillin and amoxicillin may not be suitable. He needs an antibiotic that is not a penicillin.",
-     "flucloxacillin 22; amoxicillin 13; flucloxacillin 29"
+     "Check the penicillin reaction before choosing one.",
+     "flucloxacillin 22"
     ],
     [
      "Raise the leg to bring the swelling down, and give pain relief.",

@@ -1,21 +1,15 @@
 # B12 deficiency: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone has numb feet and poor balance, but no anaemia. Could it still be B12 deficiency? Asked first (predict), answered in step 1 (21, 17) and asked again a week later (explain: 21, 17, 40). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** The body needs vitamin B12 for making red cells and for its nerves. When it runs short, the damage can become permanent. (2, 17, 40)
-3. **Shape.** Mechanism. The steps are: 1. Two sets of symptoms; 2. Why has it run out?; 3. Why are the red cells large?; 4. Prove it; 5. Replace it; 6. If it is missed.
-4. **Mixed up with.** Folate deficiency (43) and copper deficiency (45).
-5. **Often got wrong.** Waiting for anaemia (21), trusting a normal B12 level (26), and giving folic acid first (43).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A failure to absorb or eat enough vitamin B12, which harms marrow and nerves (3, 4, 7, 19).
+2. **The one idea.** Large red cells or nerve symptoms; test B12; inject early (22, 25, 31, 36).
+3. **Shape.** Mechanism: absorption, cell effects, symptoms, tests, treatment, harm from delay.
+4. **Mixed up with.** Folate deficiency (44) and copper deficiency (45).
+5. **Often got wrong.** Giving folic acid without checking vitamin B12 (43).
+6. **Arbitrary lists.** Causes (8, 10, 11, 12) stay short lists.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Serum B12 cut-offs; Injection doses and exact spacing; Deficiency in pregnancy and infancy; How often to repeat gastroscopy in pernicious anaemia.
-9. **Which teaching moves, and why?** Illness script in step 1.
+8. **Not told by the agreed rows.** B12 cut-offs, doses, pregnancy and infancy, gastroscopy interval.
+9. **Which teaching moves, and why?** Cause first in step 1: where absorption fails explains who gets it and who needs injections for life.
 
-**Links students may not expect:** Metformin and nitrous oxide can both lower it (12), and it can look like dementia (17).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 6, 13, 14, 22, 28, 37, 44, 47. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 6, 13, 14, 28, 47 (disputed, held or detail kept for questions and cards).

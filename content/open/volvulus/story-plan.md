@@ -1,19 +1,15 @@
 # Volvulus: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** The caecum has twisted. Which treatment? Asked first (predict), answered in step 3 (28) and asked again a week later (explain: 28, 2, 25). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A mechanical twist of the gut.
+2. **The one idea.** Uncomplicated sigmoid volvulus is untwisted from inside; dead bowel is removed.
+3. **Shape.** Mechanism: twist, risk, signs, imaging, treatment, recurrence.
+4. **Mixed up with.** Obstructing cancer and pseudo-obstruction.
+5. **Often got wrong.** Trusting a normal lactate; sending caecal volvulus for endoscopy.
+6. **Arbitrary lists.** Risk factors.
+7. **Pictures or tables.** An X-ray with the coffee bean sign would help.
+8. **Not told by the agreed rows.** Midgut and gastric volvulus treatment, stoma choice.
+9. **Which teaching moves, and why?** Cause first, then one decision: is the bowel at risk?
 
-1. **What kind of thing is this?** The bowel twists, so it is blocked, and the twist can squeeze off its own blood supply. What you do first depends on which part has twisted.
-2. **The one idea.** The bowel twists, so it is blocked, and the twist can squeeze off its own blood supply. What you do first depends on which part has twisted. (2, 4, 28)
-3. **Shape.** Emergency. What do you see?; How do you prove it, and is the bowel dying?; How do you untwist it?; Will it happen again?; Why does the bowel twist?.
-4. **Mixed up with.** Tumour and pseudo-obstruction (20).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** How midgut volvulus in a baby is recognised and treated; How gastric volvulus is treated; When a stoma is safer than a join; The outlook after surgery.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 3, 7, 8, 10, 11, 15, 18, 21, 22, 23, 26, 27. "trim" drops them until they are agreed.
+**Statements not used:** 9 (disputed, held or detail kept for questions and cards).

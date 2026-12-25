@@ -1,23 +1,15 @@
 # Aortic stenosis: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 
-**The question that runs through it:** Severe aortic stenosis, and they say they have no symptoms. What should you wonder? Asked first (predict), answered in step 3 (27, 45) and asked again a week later (explain: 45, 61). Row 45 supports the answer. Row 51 rules out a valve that gets better by itself. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** A valve disease. The agreed rows take the reader from restricted opening and pressure overload to presentation, assessment and treatment (2, 17, 19, 24, 28, 51, 53).
+2. **The one idea.** Calcification restricts leaflet movement, narrows the valve opening and obstructs flow. Untreated left ventricular pressure overload can lead to hypertrophy, and long-term overload can eventually lead to systolic failure and congestive heart failure (17, 19).
+3. **Shape.** Mechanism. Start with the valve, follow the pressure load on the heart, then use the patient's symptoms and the echo to organise assessment and management (17, 19, 24, 27, 28, 31, 54, 61).
+4. **Mixed up with.** Valvular, subvalvular and supravalvular obstruction can be told apart with Doppler and anatomical assessment. Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy and has a late velocity peak (49, 50).
+5. **Often got wrong.** The agreed rows have no recorded misconception. The story includes the documented pitfall that people with severe aortic stenosis may appear symptom-free after cutting back on daily activities (27, 45).
+6. **Arbitrary lists.** The risk factors and possible symptoms stay with their own steps (14, 24, 25). Neither needs a memory aid.
+7. **Pictures or tables.** Compare mechanical and bioprosthetic valves by how long anticoagulation is needed (63, 64).
+8. **Not told by the agreed rows.** The character and radiation of the murmur, the pulse and second heart sound, the duration of the symptom-free period, differentials for chest pain and syncope, aortic sclerosis, the mechanism of exertional syncope, specific ECG and chest X-ray findings, numerical grading and low-gradient criteria, CT calcium cut-offs, UK follow-up intervals and how to choose a replacement procedure in UK practice.
+9. **Which teaching moves, and why?** Cause first in step 1 starts with restricted leaflet movement and the resulting obstruction (2, 17). Mechanism first in step 2 follows pressure overload to hypertrophy and possible failure (19, 20). Sequence in step 4 follows the initial valve views, the first Doppler measurement and the search for the highest velocity (30, 32, 33). Tell apart in step 7 highlights anticoagulation duration as the practical difference between the two prostheses (63, 64).
 
-1. **What kind of thing is this?** A valve that does not open fully (2).
-2. **The one idea.** A stiff valve makes the ventricle work harder until it cannot, and symptoms set the clock (17, 21, 61).
-3. **Shape.** Mechanism. The valve, the muscle, the quiet patient, measuring, why tablets fail, choosing a valve.
-4. **Mixed up with.** Hypertrophic cardiomyopathy as a subvalvular obstruction (49, 50).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** Risk factors (14).
-7. **Pictures or tables.** One table: open surgery beside the catheter valve.
-8. **Not told by the agreed rows.** Symptoms and timing (81).
-9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 6.
-
-**Links students may not expect:** bleeding from the gut that stops when the valve is replaced (73).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 10, 12, 18, 20, 23, 25, 29, 30, 33, 34, 37, 38, 39, 40, 41, 42, 43, 44, 47, 49, 50, 59, 60, 62, 64, 65, 68, 72, 74, 75, 79, 80, 81. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What stiffens the valve?; 2. Why is thick muscle a bad bargain?; 3. No symptoms, or no stairs?; 4. How tight is it?; 5. Will a statin slow it down?; 6. Open surgery or a catheter?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** Among the agreed rows, 10 and 12 give detailed cusp-fusion and worldwide rheumatic disease figures beyond the story's scope. Rows 16, 18, 21 and 23 give cellular and remodelling detail beyond the valve-to-ventricle explanation. Rows 56, 58, 59 and 68 give further surgical outcomes, trial background and repair detail. Row 70 lists additional transcatheter complications. Row 80 discusses proposed explanations for differences in access. Rows 21, 23 and 56 are used only to explain question distractors. The 16 held rows were ineligible.

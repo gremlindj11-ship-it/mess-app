@@ -1,19 +1,15 @@
 # Oesophageal cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone is referred with trouble swallowing. What should come first? Asked first (predict), answered in step 2 (26) and asked again a week later (explain: 26, 50). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A cancer of a tube, with two main types that behave differently.
+2. **The one idea.** See the idea line in story.json: two types, usually found late, endoscopy first for dysphagia.
+3. **Shape.** Mechanism first: types, reflux to dysplasia, risks, symptoms, endoscopy, staging, treatment by stage, advanced disease.
+4. **Mixed up with.** Achalasia and pseudoachalasia, and reflux symptoms that change.
+5. **Often got wrong.** That alcohol raises the risk of adenocarcinoma (it does not), and that a high body mass index raises the risk of both types.
+6. **Arbitrary lists.** Risk factors are split by type rather than given as one list.
+7. **Pictures or tables.** A two-column table of the types would help; not drawn yet.
+8. **Not told by the agreed rows.** How fast a referral should be, Barrett's follow-up, complications of oesophagectomy, drugs for metastatic disease.
+9. **Which teaching moves, and why?** Cause first, because the reflux to dysplasia sequence explains site and risk factors of adenocarcinoma.
 
-1. **What kind of thing is this?** By the time this cancer makes swallowing difficult, it has often already progressed. So a new problem with swallowing always needs an explanation.
-2. **The one idea.** By the time this cancer makes swallowing difficult, it has often already progressed. So a new problem with swallowing always needs an explanation. (50, 56)
-3. **Shape.** Mechanism. What makes you suspect it?; What test comes first?; Which type is it?; How does reflux become cancer?; How far has it gone?; Can it be cured?; What if it can't be cured?.
-4. **Mixed up with.** Achalasia, pseudoachalasia, eosinophilic oesophagitis and benign strictures (26, 53 to 55).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** How fast a referral for dysphagia should be; How often Barrett's oesophagus is checked; Complications after oesophagectomy; Drug treatment for metastatic disease.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 4, 5, 9, 10, 13, 14, 15, 16, 20, 21, 22, 23, 24, 25, 31, 32, 33, 34, 35, 36, 39, 41, 42, 45, 46, 47, 49, 52. "trim" drops them until they are agreed.
+**Statements not used:** 10, 20, 23, 25, 31, 35, 39, 42, 44, 45, 49, 51, 54 (disputed, held or detail kept for questions and cards).

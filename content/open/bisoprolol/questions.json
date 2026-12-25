@@ -7,7 +7,7 @@
    "id": "bisoprolol-sba-asthma",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Who needs care?",
+   "story_step": "Cautions and interactions",
    "stem": "A 54-year-old woman has high blood pressure that has stayed raised on two medicines. Her notes list migraine, atrial fibrillation, anxiety, a heart attack five weeks ago and asthma that wakes her with wheeze twice a week. Her pulse is 84 beats per minute and her blood pressure is 158/94 mmHg. Bisoprolol is being considered.",
    "task": "Which item in her history is the main reason for caution with bisoprolol?",
    "options": [
@@ -60,7 +60,7 @@
    "id": "bisoprolol-sba-stop",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Can they stop it?",
+   "story_step": "Stopping it safely",
    "stem": "A 67-year-old man takes bisoprolol for angina. He has had no chest pain for a year and now finds his hands and feet are often cold. He asks to come off it before his holiday next week. His pulse is 62 beats per minute and his blood pressure is 128/76 mmHg.",
    "task": "If the decision is made to stop bisoprolol, how should this be done?",
    "options": [
@@ -112,7 +112,7 @@
    "id": "bisoprolol-sba-failure",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What do they notice?",
+   "story_step": "Side effects and why",
    "stem": "A 72-year-old man with heart failure had his bisoprolol dose increased ten days ago. Since then he has become more breathless, sleeps propped on three pillows and has gained 3 kg. He has crackles at both lung bases and no wheeze. His pulse is 58 beats per minute, blood pressure 124/74 mmHg and temperature 36.7°C.",
    "task": "What is the most likely explanation?",
    "options": [
@@ -163,54 +163,56 @@
   },
   {
    "id": "bisoprolol-sba-fasting",
-   "kind": "why",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "Who needs care?",
-   "stem": "A 66-year-old man with heart failure and mild, well-controlled asthma needs a beta blocker. His cardiologist chooses bisoprolol instead of propranolol and will watch his breathing closely.",
-   "task": "What is the main reason for this choice?",
+   "story_step": "Cautions and interactions",
+   "stem": "A 59-year-old man with type 2 diabetes takes bisoprolol for angina, which is well controlled. Next month he plans to go without food and drink from dawn to sunset each day, as he did before he started the tablets. He asks if this is still all right.",
+   "task": "What is the best advice about his plan?",
    "options": [
     {
-     "t": "It acts mostly on beta-1 receptors",
+     "t": "Fasting is not recommended, as his blood sugar may be affected",
      "role": "key",
      "rows": [
-      23
+      16,
+      13
      ]
     },
     {
-     "t": "It opens the airways through beta-2 receptors",
-     "role": "elsewhere",
+     "t": "Fasting is fine, as bisoprolol acts on the heart alone",
+     "role": "do not",
      "rows": [
-      23
+      16
      ],
-     "why": "It blocks beta-1 receptors more than beta-2 receptors."
+     "why": "Bisoprolol can affect blood sugar, so fasting is not recommended."
     },
     {
-     "t": "It also blocks alpha-1 receptors",
-     "role": "elsewhere",
+     "t": "Fasting is fine if he stops bisoprolol for the month",
+     "role": "do not",
      "rows": [
-      23
+      22,
+      16
      ],
-     "why": "It is its greater effect on beta-1 receptors that lowers the risk to his airways."
+     "why": "Stopping without a plan may make his angina worse."
     },
     {
-     "t": "It does not enter the brain",
-     "role": "elsewhere",
+     "t": "Fasting is fine if he doubles each evening dose",
+     "role": "do not",
      "rows": [
-      23
+      21,
+      16
      ],
-     "why": "The reason is its lower effect on the airways."
+     "why": "Taking too much bisoprolol can be dangerous."
     },
     {
-     "t": "It has no effect on the airways",
+     "t": "Fasting is not recommended, as the tablets need food",
      "role": "elsewhere",
      "rows": [
-      23,
-      13
+      16
      ],
-     "why": "The risk of bronchospasm is lower, not absent, so his breathing is watched."
+     "why": "The reason is the effect on blood sugar, not a need to take the tablets with food."
     }
    ],
-   "idea": "Beta-1 selective beta blockers have a lower risk of bronchospasm in people with asthma than non-selective ones."
+   "idea": "Fasting is not recommended for people taking bisoprolol, because it can affect blood sugar."
   }
  ]
 }

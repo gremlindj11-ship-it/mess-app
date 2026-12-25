@@ -1,241 +1,68 @@
 {
   "topic": "Varices",
-  "shape": "emergency",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how portal hypertension forms varices, how they are found, how a first bleed is prevented, how an acute bleed is treated and how further bleeds are prevented.",
   "not_covered": "The gaps list how often to repeat endoscopy, medicine doses, how gastric varices are prevented from bleeding and care in children.",
-  "idea": "Scarring in the liver backs up the portal vein, so blood takes a detour through thin veins in the oesophagus. They stay silent until one bursts.",
+  "idea": "Oesophageal varices develop as a result of portal hypertension; they generally cause no symptoms until they leak or burst.",
   "idea_rows": [
     6,
-    7,
     10
   ],
-  "predict": {
-    "q": "Someone with a variceal bleed has a prolonged clotting time. Should they have fresh frozen plasma?",
-    "opts": [
-      "Yes, straight away",
-      "Yes, with tranexamic acid",
-      "No, it is not recommended"
-    ],
-    "a": 2,
-    "step": 2,
-    "why": "Fresh frozen plasma is not recommended during acute variceal bleeding, because it will not correct the coagulopathy and may worsen portal hypertension. Tranexamic acid is not recommended either.",
-    "rows": [
-      30,
-      31
-    ]
-  },
-  "explain": {
-    "q": "Why is fresh frozen plasma not recommended in an acute variceal bleed?",
-    "check": [
-      "It does not correct the clotting problem",
-      "It may overload the circulation",
-      "It may worsen portal hypertension"
-    ],
-    "rows": [
-      30
-    ]
-  },
   "steps": [
     {
-      "h": "What does a bleed look like?",
+      "h": "How varices form",
+      "bridge": "Oesophageal varices develop as a result of portal hypertension.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Obstruction to flow raises portal venous pressure, and the body develops collateral vessels in an effort to decompress the portal circulation."
+        },
+        {
+          "row": 2,
+          "short": "Oesophageal varices are dilated submucosal veins of the distal oesophagus that connect the portal and systemic circulations."
+        },
+        {
+          "row": 3,
+          "short": "Cirrhosis is the most common cause in the Western world."
+        },
+        {
+          "row": 4,
+          "short": "Prehepatic causes of portal hypertension include portal vein obstruction and massive splenomegaly."
+        },
+        {
+          "row": 5,
+          "short": "Post-hepatic causes include severe right-sided heart failure, constrictive pericarditis and Budd-Chiari syndrome."
+        },
+        {
+          "row": 8,
+          "short": "Varices may rupture when they increase in size, causing severe haemorrhage."
+        }
+      ]
+    },
+    {
+      "h": "Signs and diagnosis",
+      "bridge": "Varices generally cause no symptoms until they leak or burst.",
       "section": "Presentation",
       "pts": [
         {
           "row": 11,
-          "short": "Vomiting blood, melaena or both, severe anaemia and sometimes loss of consciousness."
+          "short": "Rupture is a medical emergency: haematemesis, melaena or both, severe anaemia and possible loss of consciousness."
         },
-        {
-          "row": 12,
-          "short": "It is commonly the first symptom, and can be how cirrhosis is first found."
-        },
-        {
-          "row": 14,
-          "short": "Look for signs of portal hypertension: caput medusae, or a large liver or spleen."
-        },
-        {
-          "row": 18,
-          "short": "The haemoglobin may look normal at first."
-        },
-        {
-          "row": 17,
-          "short": "A low platelet count is the best blood clue to large varices."
-        },
-        {
-          "row": 44,
-          "short": "Ulcers are still a more common cause of upper GI bleeding."
-        }
-      ],
-      "more": [
         {
           "row": 13,
           "short": "In diagnosed cirrhosis, vomiting blood, very dark or black stools, or sudden confusion or slurred speech needs an ambulance or A&E."
-        }
-      ]
-    },
-    {
-      "h": "What do you give first?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 46,
-          "short": "Resuscitate first. Endoscopy should follow haemodynamic resuscitation."
         },
         {
-          "row": 25,
-          "short": "A vasoactive drug as soon as possible, alongside endoscopy."
+          "row": 14,
+          "short": "Examination may show portal hypertension: caput medusae, enlarged haemorrhoids, platypnoea, orthodeoxia or hepatosplenomegaly."
         },
-        {
-          "row": 26,
-          "short": "Terlipressin narrows the gut arteries, which lowers portal pressure."
-        },
-        {
-          "row": 27,
-          "short": "Antibiotics are recommended for everyone with a suspected variceal bleed."
-        },
-        {
-          "row": 28,
-          "short": "Infection raises the risk of bleeding again and of death."
-        }
-      ]
-    },
-    {
-      "h": "Which blood products?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 29,
-          "short": "Be sparing with red cells, but weigh up age, heart disease and ongoing bleeding."
-        },
-        {
-          "row": 30,
-          "short": "Fresh frozen plasma is not recommended: it won't fix the clotting, and may worsen portal hypertension."
-        },
-        {
-          "row": 31,
-          "short": "Tranexamic acid is not recommended."
-        },
-        {
-          "row": 32,
-          "short": "Anticoagulants should be stopped for a time, until the bleeding is controlled."
-        }
-      ]
-    },
-    {
-      "h": "How do you stop the bleeding?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 34,
-          "short": "If they are unstable, endoscopy should happen as soon as possible."
-        },
-        {
-          "row": 35,
-          "short": "Band ligation is the preferred treatment."
-        },
-        {
-          "row": 36,
-          "short": "For isolated gastric varices, injecting tissue adhesive is recommended."
-        },
-        {
-          "row": 38,
-          "short": "Balloon tamponade buys time until something definitive can be done."
-        },
-        {
-          "row": 39,
-          "short": "If drugs and endoscopy fail, TIPS is the rescue."
-        }
-      ],
-      "more": [
-        {
-          "row": 37,
-          "short": "Acute gastric variceal bleeding is less common than oesophageal variceal bleeding, but more severe, with higher mortality and treatment failure."
-        },
-        {
-          "row": 33,
-          "short": "In suspected acute variceal bleeding, upper endoscopy should be performed within 12 hours of presentation, after haemodynamic resuscitation."
-        }
-      ]
-    },
-    {
-      "h": "Why do varices form?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "In the Western world cirrhosis is the most common cause."
-        },
-        {
-          "row": 7,
-          "short": "Pressure rises in the portal vein, so the body opens up side channels."
-        },
-        {
-          "row": 2,
-          "short": "One route runs through the veins at the lower end of the oesophagus."
-        },
-        {
-          "row": 4,
-          "short": "Blockage before the liver: portal vein obstruction."
-        },
-        {
-          "row": 5,
-          "short": "Blockage after it: right heart failure, constrictive pericarditis or Budd-Chiari syndrome."
-        },
-        {
-          "row": 8,
-          "short": "The bigger they get, the more likely they are to rupture."
-        }
-      ],
-      "more": [
-        {
-          "row": 6,
-          "short": "Oesophageal varices develop as a result of portal hypertension, which comes from increased resistance to portal flow and is worsened by increased portal collateral flow."
-        },
-        {
-          "row": 9,
-          "short": "In patients at risk of oesophageal varices, a hepatic venous pressure gradient above 10 mmHg defines clinically significant portal hypertension."
-        },
-        {
-          "row": 10,
-          "short": "Oesophageal varices generally cause no symptoms until they leak or burst."
-        },
-        {
-          "row": 45,
-          "short": "Schistosomiasis has been linked to oesophageal varices in certain parts of the developing world."
-        }
-      ]
-    },
-    {
-      "h": "How do you stop the first bleed?",
-      "section": "Management",
-      "pts": [
         {
           "row": 15,
-          "short": "Endoscopy is the gold standard for finding them."
+          "short": "Upper gastrointestinal endoscopy is the gold standard for diagnosing oesophageal and gastric varices."
         },
-        {
-          "row": 20,
-          "short": "High-risk varices should be treated: a non-selective beta blocker or banding lowers the risk."
-        },
-        {
-          "row": 21,
-          "short": "Carvedilol should be preferred in compensated cirrhosis with significant portal hypertension."
-        },
-        {
-          "row": 24,
-          "short": "It slows the heart's output and narrows the gut arteries, so less blood reaches the portal vein."
-        },
-        {
-          "row": 23,
-          "short": "Cut down or stop the beta blocker in ascites with persistently low blood pressure or hepatorenal syndrome."
-        },
-        {
-          "row": 22,
-          "short": "If they can't take a beta blocker, banding is recommended."
-        }
-      ],
-      "more": [
         {
           "row": 16,
           "short": "Oesophageal varices are classified by size and by the presence of red wale marks."
@@ -247,23 +74,118 @@
       ]
     },
     {
-      "h": "How do you stop the next one?",
+      "h": "Preventing the first bleed",
+      "bridge": "Patients with advanced chronic liver disease and high-risk varices should receive primary prophylaxis.",
       "section": "Management",
       "pts": [
         {
+          "row": 24,
+          "short": "Beta blockers lower cardiac output, and lower portal blood flow by constricting the splanchnic arteries."
+        },
+        {
+          "row": 21,
+          "short": "Carvedilol should be the preferred non-selective beta blocker in compensated cirrhosis with clinically significant portal hypertension."
+        },
+        {
+          "row": 22,
+          "short": "Band ligation is recommended for compensated patients with high-risk varices who cannot take non-selective beta blockers."
+        },
+        {
+          "row": 23,
+          "short": "Beta blockers should be reduced or stopped in ascites with persistently low blood pressure, hepatorenal syndrome with acute kidney injury, or both."
+        }
+      ]
+    },
+    {
+      "h": "Acute bleed: medicines",
+      "bridge": "Rupture of oesophageal varices is a medical emergency.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "In suspected variceal bleeding, vasoactive medicine should start as soon as possible, in combination with endoscopic treatment."
+        },
+        {
+          "row": 26,
+          "short": "Terlipressin constricts the mesenteric artery, which lowers portal venous flow and so portal pressure."
+        },
+        {
+          "row": 27,
+          "short": "Antibiotic prophylaxis is recommended for upper GI bleeding from suspected oesophageal varices."
+        },
+        {
+          "row": 28,
+          "short": "These patients are predisposed to bacterial infection, which raises the risk of re-bleeding and death."
+        }
+      ]
+    },
+    {
+      "h": "Acute bleed: blood products and clotting",
+      "bridge": "Fresh frozen plasma, tranexamic acid and recombinant factor VIIa are not recommended in acute variceal bleeding.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Red blood cell transfusion should be conservative, taking cardiovascular status, age and ongoing bleeding into account."
+        },
+        {
+          "row": 30,
+          "short": "Fresh frozen plasma is not recommended: it will not correct the coagulopathy and may cause volume overload and worse portal hypertension."
+        },
+        {
+          "row": 31,
+          "short": "Tranexamic acid and recombinant factor VIIa are not recommended."
+        },
+        {
+          "row": 32,
+          "short": "Anticoagulants should be stopped temporarily until the haemorrhage is under control."
+        }
+      ]
+    },
+    {
+      "h": "Acute bleed: endoscopy and rescue",
+      "bridge": "Vasoactive medicine is combined with endoscopic treatment.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34,
+          "short": "If the patient is unstable, endoscopy should be performed as soon as possible."
+        },
+        {
+          "row": 35,
+          "short": "Band ligation is the preferred endoscopic treatment: an elastic band strangulates the varix and stops the bleeding."
+        },
+        {
+          "row": 36,
+          "short": "For isolated gastric varices, the recommended endoscopic treatment is injection of tissue adhesive, such as cyanoacrylate."
+        },
+        {
+          "row": 38,
+          "short": "Balloon tamponade gives temporary control until more definitive treatment can be given."
+        },
+        {
+          "row": 39,
+          "short": "TIPS (a shunt placed through the liver) is a salvage option when medicines and endoscopic treatment together fail."
+        }
+      ]
+    },
+    {
+      "h": "After the bleed",
+      "bridge": "After a first variceal bleed, treatment aims to prevent recurrent bleeding.",
+      "section": "Complications",
+      "pts": [
+        {
           "row": 40,
-          "short": "Use both: a non-selective beta blocker and banding."
+          "short": "Patients should have a combination of non-selective beta blockers and endoscopic band ligation."
         },
         {
           "row": 41,
-          "short": "Repeat the banding until the varices are gone."
+          "short": "Band ligation should be repeated at regular intervals until the varices are completely eradicated."
         },
         {
           "row": 42,
-          "short": "Banding can cause trouble swallowing, chest pain, bleeding, a stricture or perforation."
-        }
-      ],
-      "more": [
+          "short": "Complications of banding include transient dysphagia, retrosternal pain, bleeding, stricture, ulceration, perforation and infection."
+        },
         {
           "row": 43,
           "short": "Mortality from a first acute bleed is higher in decompensated than in compensated cirrhosis."
@@ -278,21 +200,9 @@
     }
   ],
   "remember": [
-    "Start a vasoactive drug as soon as possible in a suspected variceal bleed.",
-    "Antibiotics are recommended in a suspected variceal bleed.",
-    "Fresh frozen plasma and tranexamic acid are not recommended."
-  ],
-  "remember_rows": [
-    [
-      25
-    ],
-    [
-      27
-    ],
-    [
-      30,
-      31
-    ]
+    "Oesophageal varices develop as a result of portal hypertension.",
+    "In suspected variceal bleeding, vasoactive medicine should start as soon as possible, in combination with endoscopic treatment.",
+    "After a first variceal bleed, patients should have a combination of non-selective beta blockers and band ligation."
   ],
   "moves": [
     {
@@ -313,6 +223,5 @@
     {
       "t": "How care differs in children"
     }
-  ],
-  "trim": true
+  ]
 }

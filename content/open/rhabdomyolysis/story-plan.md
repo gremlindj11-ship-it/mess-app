@@ -1,19 +1,15 @@
 # Rhabdomyolysis: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** The urine dipstick is positive for blood, but there are no red cells under the microscope. What is it? Asked first (predict), answered in step 2 (16) and asked again a week later (explain: 16, 24). Those rows also rule out the wrong options. No source shows that students pick them.
-
-1. **What kind of thing is this?** Muscle dies and spills what was inside it into the blood. The potassium threatens the heart, often silently, and the kidneys need fluid early.
-2. **The one idea.** Muscle dies and spills what was inside it into the blood. The potassium threatens the heart, often silently, and the kidneys need fluid early. (2, 21, 24)
-3. **Shape.** Emergency. When do you suspect it?; How do you prove it?; What do you do?; What set it off?; Why do the kidneys fail?.
-4. **Mixed up with.** Myocardial infarction, stroke and chronic muscle disorders (15).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
+1. **What kind of thing is this?** Muscle death that spills its contents into the blood (2).
+2. **The one idea.** Fluids protect the kidneys, potassium threatens the heart (24, 21).
+3. **Shape.** Mechanism, medicines, picture, tests, complications, treatment.
+4. **Mixed up with.** True haematuria (16); heart attack or stroke with a raised creatine kinase (15).
+5. **Often got wrong.** Waiting for the full triad (10); missing it after a long lie (11); relying on bicarbonate (26).
+6. **Arbitrary lists.** Causes (7, 9) and complications (20) stay lists.
 7. **Pictures or tables.** None.
-8. **Not told by the rows.** Fluid volumes and urine output targets; When compartment syndrome needs surgery; When a statin can be restarted; How long to monitor creatine kinase.
-9. **Which teaching moves, and why?** Cause first in step 1. 
+8. **Not told by the agreed rows.** Fluid targets, surgery for compartment syndrome, restarting statins, length of monitoring.
+9. **Which teaching moves, and why?** Mechanism first, so the kidney injury and the fluids make sense (19, 24).
 
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 4, 6, 10, 11, 12, 14, 17, 18, 19, 20, 22, 23, 26, 27, 28, 29, 32. "trim" drops them until they are agreed.
+**Statements not used:** 2, 11, 13, 22, 23 (disputed, held or detail kept for questions and cards).

@@ -578,33 +578,69 @@ const STORIES = {
   // built:Sepsis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Sepsis': {
     shape: 'emergency',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what sepsis is, the infections that cause it, how fast it develops, why it is easy to miss, getting help, hospital treatment and source control, and recovery. The gaps list the signs in adults and in children, who is at higher risk and how long post-sepsis syndrome lasts (held by the figures check).',
-    idea: 'Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection; it typically develops within a few hours, so anyone suspecting it needs medical help straight away.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what sepsis is, the signs, screening scores, cultures and antimicrobials, why blood pressure falls, fluids and vasopressors, source control, complications and recovery. The gaps list what the agreed statements leave out, including timings and doses held by the figures check.',
+    idea: 'Sepsis is life-threatening organ dysfunction resulting from a dysregulated response of the host to infection. It typically develops within a few hours.',
     steps: [
-      { h: 'The body\'s response to infection goes wrong', section: 'Pathophysiology', rows: [3, 16, 17], pts: [
+      { h: 'How does an infection damage organs?', section: 'Pathophysiology', rows: [3, 16, 17, 29], pts: [
         'Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection [Guarino 2023]',
         'The exact cause of sepsis remains unknown; the immune system is thought to overreact to an infection and begin damaging organs [NHS]',
-        { t: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections. [NHS]', full: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, urinary tract infections, abdominal infections such as appendicitis, and skin infections such as cellulitis or infected wounds' }] },
-      { h: 'Fast and easy to miss', section: 'Presentation', rows: [5, 8, 9], pts: [
-        'Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock [NHS]',
+        { t: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections. [NHS]', full: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, urinary tract infections, abdominal infections such as appendicitis, and skin infections such as cellulitis or infected wounds' }],
+        more: [
+        { t: 'Most frequently isolated Gram-positive pathogens in sepsis or septic shock: Staphylococcus aureus and Streptococcus pneumoniae. Most commonly identified Gram-negative bacteria: Escherichia coli, Klebsiella and Pseudomonas species. [Guarino 2023]', full: 'In sepsis or septic shock, the most frequently isolated Gram-positive pathogens are Staphylococcus aureus and Streptococcus pneumoniae; the most commonly identified Gram-negative bacteria are Escherichia coli, Klebsiella and Pseudomonas species' }] },
+      { h: 'Would you spot it?', section: 'Presentation', rows: [5, 8, 9, 30, 53, 55], pts: [
+        { t: 'Common symptoms in adults include confusion or slurred speech, uncontrollable shivering, muscle pain, difficulty breathing, blue, pale, grey or blotchy skin, lips or tongue (may be easier to see on the palms or soles on black or brown skin), and a high or low temperature. A high temperature is less common in older adults. [NHS]', full: 'Common symptoms of sepsis in adults include confusion or slurred speech, uncontrollable shivering, muscle pain, difficulty breathing, blue, pale, grey or blotchy skin, lips or tongue (which may be easier to see on the palms or soles on black or brown skin), and a high or low temperature, though a high temperature is less common in older adults' },
         'Signs of sepsis can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating [NHS]',
-        'A child or adult with sepsis may lack some listed symptoms; seek immediate medical help if you or your child is unwell and you suspect something seriously wrong [NHS]'] },
-      { h: 'Getting help', section: 'Management', rows: [10, 11], pts: [
-        'Anyone suspecting sepsis in themselves or their child needs medical help straight away [NHS]',
-        { t: 'For suspected sepsis, have someone else drive you to A&E or call 999 for an ambulance rather than driving yourself, and bring any medicines you take. [NHS]', full: 'In the NHS sepsis emergency advice, people are advised to have someone else drive them to A&E or call 999 for an ambulance rather than driving themselves, and to bring any medicines they take' }] },
-      { h: 'Treatment in hospital', section: 'Management', rows: [12, 20], bridge: 'Sepsis is treated in hospital, with care depending in part on age and severity.', pts: [
+        { t: 'A child or adult with sepsis may lack some of the listed symptoms. [NHS]', full: 'A child or adult with sepsis may lack some listed symptoms; seek immediate medical help if you or your child is unwell and you suspect something seriously wrong' },
+        'Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock [NHS]',
+        { t: 'Sepsis guidelines discourage using qSOFA as the only screening tool. They recommend the National Early Warning Score (NEWS) or the SIRS score instead, which have better sensitivity than qSOFA in predicting outcome. [Guarino 2023]', full: 'Sepsis guidelines discourage using qSOFA as the only screening tool; they recommend the National Early Warning Score (NEWS) or the SIRS score instead, because these have better sensitivity than qSOFA in predicting the patient\'s outcome' }],
+        more: [
+        { t: 'Symptoms in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature, blue, grey, pale or blotchy skin, lips or tongue, a rash that does not fade when pressed (rare in sepsis, may be meningitis), and being sleepier than normal or difficult to wake. [NHS]', full: 'Symptoms of sepsis in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature (feeling very hot or cold to touch), blue, grey, pale or blotchy skin, lips or tongue (which may be easier to see on the palms or soles on black or brown skin), a rash that does not fade when pressed (rare in sepsis, but it may be a symptom of meningitis), and being sleepier than normal or difficult to wake' }] },
+      { h: 'Cultures or antibiotics first?', section: 'Management', rows: [12, 22, 23, 24, 27, 28, 31], pts: [
         { t: 'Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit. [NHS]', full: 'Sepsis is treated in hospital, with care depending in part on age and severity. Treatment includes antibiotics, which may initially be general and later narrowed once the cause is confirmed, oxygen to support breathing and intravenous fluids for rehydration. Close monitoring in a specialist unit is sometimes needed' },
-        { t: 'In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage. [La 2024]', full: 'In sepsis from certain infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage, although timely and appropriate source control may be restricted in resource-limited settings' }] },
-      { h: 'Recovery', rows: [13, 15], pts: [
+        'In sepsis or septic shock, appropriate culture samples are required before antibiotic therapy is started [Guarino 2023]',
+        'In sepsis, giving prompt empirical antimicrobials is a crucial step, done when sepsis is identified and after the appropriate cultures have been collected [Guarino 2023]',
+        { t: 'On admission to the emergency department, samples should be assessed as soon as possible: blood, plus other sites judged appropriate, such as urine or cerebrospinal fluid. [Guarino 2023]', full: 'In sepsis, microbiological samples should be assessed as soon as possible on admission to the emergency department, and include blood and fluid or tissue from other sites judged appropriate on clinical evaluation, such as urine or cerebrospinal fluid' },
+        { t: 'The choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria. [Guarino 2023]', full: 'In sepsis, the choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria' }],
+        more: [
+        { t: 'For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, according to the Surviving Sepsis Campaign guidelines. [Guarino 2023]', full: 'For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, as expressed in the Surviving Sepsis Campaign guidelines' },
+        'Antimicrobial treatment for sepsis should be re-evaluated daily, aiming to de-escalate correctly as soon as culture results are available [Guarino 2023]'] },
+      { h: 'Why does the blood pressure fall?', section: 'Pathophysiology', rows: [36, 37, 38], pts: [
+        'The pathogenesis of septic shock is closely related to loss of vasomotor tone, with consequent systemic vasodilation and hypotension [Guarino 2023]',
+        { t: 'In sepsis, shedding of the endothelial glycocalyx leads to increased vascular permeability with oedema. This raises interstitial pressure and worsens tissue perfusion. [Guarino 2023]', full: 'In sepsis, shedding of the endothelial glycocalyx leads to leukocyte diapedesis and increased vascular permeability with oedema, which raises interstitial pressure and worsens tissue perfusion' }],
+        more: [
+        'In sepsis, fluid overload can damage the glycocalyx, leading to poor clinical outcomes [Guarino 2023]'] },
+      { h: 'Which fluid, and what if it is not enough?', section: 'Management', rows: [32, 33, 34, 35, 41, 42, 43, 44, 45], pts: [
+        { t: 'In sepsis or septic shock, crystalloids should be considered the fluids of choice, and balanced crystalloids are the choice over chloride-rich ones. [Guarino 2023]', full: 'In sepsis or septic shock, crystalloids should be considered the fluids of choice; of their two main categories, chloride-rich solutions and balanced crystalloids, balanced crystalloids are the fluid of choice' },
+        { t: 'Noradrenaline (norepinephrine) acts mainly on the vessels, enhancing vascular filling pressure and redistributing blood flow through venoconstriction. [Guarino 2023]', full: 'Norepinephrine (noradrenaline) is an alpha-1/beta-1 adrenergic agonist that acts mainly on the vessels, enhancing vascular filling pressure and redistributing blood flow through venoconstriction' },
+        { t: 'In refractory septic shock, combine vasopressin, rather than adrenaline (epinephrine), with noradrenaline (norepinephrine) to reach an acceptable level of pressure control. [Guarino 2023]', full: 'In refractory septic shock, vasopressin, rather than epinephrine (adrenaline), should be combined with norepinephrine (noradrenaline) to reach an acceptable level of pressure control' },
+        { t: 'Adrenaline (epinephrine) should be considered only after noradrenaline and vasopressin, limited to cases where mean arterial pressure is inadequate despite both. [Guarino 2023]', full: 'Epinephrine (adrenaline) should be considered for septic shock only after norepinephrine and vasopressin, limited to cases where mean arterial pressure is inadequate despite both' },
+        'In septic shock, hydrocortisone may be considered for patients whose mean arterial pressure stays inadequate and is resistant to vasopressors [Guarino 2023]'],
+        more: [
+        { t: 'Adrenaline (epinephrine) may lead to more side effects than noradrenaline, such as tachycardia, tachyarrhythmia and raised blood lactate. [Guarino 2023]', full: 'In septic shock, epinephrine (adrenaline) may lead to more side effects than norepinephrine, such as tachycardia, tachyarrhythmia and raised blood lactate' }],
+        table: { cap: 'Fluids in sepsis', head: ['Fluid', 'What the evidence says'], rows: [
+          ['Balanced crystalloids', 'Preferable for fluid resuscitation: electrolyte composition closer to that of plasma'],
+          ['Chloride-rich solutions', 'High risk of hyperchloraemic acidosis, especially in large volumes'],
+          ['Colloids', 'Linked in different studies to an increased risk of tubular necrosis and acute kidney injury'],
+          ['Albumin', 'Did not improve short- or long-term mortality in multiple randomised trials and meta-analyses']], src: 'Guarino 2023' } },
+      { h: 'What else is easy to forget?', section: 'Management', rows: [20, 48, 49, 50, 51, 52], pts: [
+        { t: 'In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage. [La 2024]', full: 'In sepsis from certain infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage, although timely and appropriate source control may be restricted in resource-limited settings' },
+        { t: 'Give patients with sepsis or septic shock venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin. Mechanical prophylaxis may be advised if there are absolute contraindications to heparin. [Guarino 2023]', full: 'Patients with sepsis or septic shock should be given venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin; mechanical prophylaxis may be advised for patients with absolute contraindications to heparin treatment' },
+        { t: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication which often leads to multiple organ failure. [Guarino 2023]', full: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication characterised by suppression of fibrinolysis, which often leads to multiple organ failure' },
+        'Acute kidney injury is a common complication in septic patients, but sepsis alone is not an indication for renal replacement therapy [Guarino 2023]',
+        { t: 'Paracetamol should be given to treat symptoms in sepsis. It is not considered a pillar of treatment. [Guarino 2023]', full: 'In sepsis, acetaminophen (paracetamol) is not considered a pillar of treatment and should be given as a symptomatic drug' }],
+        more: [
+        { t: 'Renal replacement therapy is commonly required in septic acute kidney injury with other absolute indications for dialysis, such as severe metabolic acidosis, refractory fluid overload, electrolyte imbalance or uraemic complications. [Guarino 2023]', full: 'Renal replacement therapy is commonly required in septic acute kidney injury associated with other absolute indications for dialysis, such as severe metabolic acidosis, refractory fluid overload, electrolyte imbalance and uraemic complications' }] },
+      { h: 'What happens after sepsis?', rows: [13, 15], pts: [
         'Recovery from sepsis can take weeks or months because sepsis is a serious illness [NHS]',
         'Post-sepsis syndrome treatment addresses symptoms and may include physiotherapy, counselling and additional help and support [NHS]'],
         read_more: [{ t: 'NHS: Sepsis', url: 'https://www.nhs.uk/conditions/sepsis/' }] }
     ],
     remember: [
-      'Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection.',
-      'Signs of sepsis can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating.',
-      'Anyone suspecting sepsis in themselves or their child needs medical help straight away.'
+      'In sepsis, collect the appropriate cultures, then give prompt empirical antimicrobials.',
+      'In sepsis from intra-abdominal or soft-tissue infections, source control is essential.'
     ],
+    predict: { q: 'You suspect sepsis. What comes first: cultures or antibiotics?', opts: ['Cultures, then prompt antibiotics without waiting for the results', 'Antibiotics, with cultures once the patient is stable', 'Cultures, then antibiotics once the results are back'], a: 0, step: 2, why: 'In sepsis, appropriate cultures are required before antibiotic therapy is started. Prompt empirical antimicrobials then follow, given when sepsis is identified and after the cultures have been collected.', rows: [23, 24] },
+    explain: { q: 'In suspected sepsis, how do cultures and antibiotics fit together?', check: ['Appropriate cultures are required before antibiotic therapy is started', 'Prompt empirical antimicrobials are a crucial step once the cultures are collected', 'Treatment is re-evaluated daily, aiming to de-escalate as soon as culture results are available'], rows: [23, 24, 28] },
     sources: [
       { t: 'Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12093188. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12093188' },
       { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' },
@@ -612,8 +648,11 @@ const STORIES = {
     ],
     must: ['Signs in adults, children and babies', 'What the team does in the first hour'],
     gaps: [
-      { t: 'Signs of sepsis in adults' },
-      { t: 'Signs of sepsis in babies and children' },
+      { t: 'How soon to give antibiotics, and doses' },
+      { t: 'How much fluid, and the blood pressure target' },
+      { t: 'Lactate and the first-hour bundle' },
+      { t: 'Oxygen targets' },
+      { t: 'Passing little or no urine, a common sign in adults' },
       { t: 'Who is at higher risk' },
       { t: 'How long post-sepsis syndrome lasts' }
     ]

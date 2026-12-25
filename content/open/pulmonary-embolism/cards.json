@@ -64,10 +64,20 @@
    "story_step": "Would you spot it?"
   },
   {
+   "id": "pe-urgent-help",
+   "kind": "recall",
+   "front": "What urgent action should someone take for sudden difficulty breathing that could be a pulmonary embolism?",
+   "back": "Call 999 or go to A&E.",
+   "rows": [
+    8
+   ],
+   "story_step": "Would you spot it?"
+  },
+  {
    "id": "pe-baseline-afterload",
-   "kind": "why",
-   "front": "Why can a massive pulmonary embolism make the right ventricle fail?",
-   "back": "The right ventricle is built for a low-resistance afterload, and the embolism raises it.",
+   "kind": "recall",
+   "front": "What kind of afterload is the right ventricle designed to accommodate?",
+   "back": "A low-resistance afterload.",
    "rows": [
     24
    ],
@@ -184,6 +194,16 @@
    "story_step": "Who needs the clot cleared fast?"
   },
   {
+   "id": "pe-early-recovery",
+   "kind": "recall",
+   "front": "What recovery should someone make if a pulmonary embolism is spotted and treated early?",
+   "back": "A full recovery.",
+   "rows": [
+    46
+   ],
+   "story_step": "What happens afterwards?"
+  },
+  {
    "id": "pe-cteph",
    "kind": "recall",
    "front": "Which chronic, progressive pulmonary vascular complication of acute pulmonary embolism can progressively impair the right ventricle?",
@@ -204,35 +224,14 @@
    "story_step": "What happens afterwards?"
   },
   {
-   "id": "pe-high-risk",
+   "id": "pe-travel-movement",
    "kind": "recall",
-   "front": "What makes an acute pulmonary embolism high-risk?",
-   "back": "Haemodynamic instability.",
+   "front": "How should a traveller change their sitting habits to reduce the risk of deep vein thrombosis?",
+   "back": "Avoid sitting for long periods without moving.",
    "rows": [
-    63,
-    65
+    62
    ],
-   "story_step": "How dangerous is this one?"
-  },
-  {
-   "id": "pe-before-results",
-   "kind": "recall",
-   "front": "What treatment may be given in hospital for suspected pulmonary embolism before any test results?",
-   "back": "An injection of an anticoagulant.",
-   "rows": [
-    44
-   ],
-   "story_step": "Who needs the clot cleared fast?"
-  },
-  {
-   "id": "pe-hormones",
-   "kind": "recall",
-   "front": "Which two hormone treatments are established risk factors for venous thrombosis?",
-   "back": "Combined oral contraceptives and hormone replacement therapy.",
-   "rows": [
-    19
-   ],
-   "story_step": "Where does the clot come from?"
+   "story_step": "What happens afterwards?"
   }
  ],
  "edited_by": "claude"

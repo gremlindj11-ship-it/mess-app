@@ -5,55 +5,60 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers common causes, the usual symptoms and pattern, how Guillain-Barré syndrome differs, examination, nerve conduction studies, vitamin B12, neuropathic pain and foot complications.",
   "not_covered": "The gaps list screening intervals in diabetes, inherited and inflammatory neuropathies, and leprosy.",
-  "idea": "Nerve damage often shows in the hands and feet. Diabetes is the most common cause, and the danger is the wound nobody feels.",
+  "idea": "Peripheral neuropathy is nerve damage that often shows first in the hands and feet; find the cause, treat neuropathic pain with the right medicines, and protect the feet.",
   "idea_rows": [
     2,
-    3,
+    20,
+    22,
     24
   ],
-  "predict": {
-    "q": "Someone with a sore, burning neuropathy asks for ibuprofen. Will it help?",
-    "opts": [
-      "Yes, it is the first choice",
-      "Yes, with paracetamol",
-      "Usually not"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "Neuropathic pain cannot usually be treated with painkillers such as paracetamol and ibuprofen.",
-    "rows": [
-      21
-    ]
-  },
-  "explain": {
-    "q": "How is the pain of neuropathy treated differently?",
-    "check": [
-      "Paracetamol and ibuprofen don't usually work",
-      "Tramadol is sometimes used for short periods if other treatments fail",
-      "Treat the cause as well, to stop more damage"
-    ],
-    "rows": [
-      21,
-      23,
-      20
-    ]
-  },
   "steps": [
     {
-      "h": "What does it feel like?",
+      "h": "What damages the nerves",
+      "bridge": "Peripheral neuropathy is a type of nerve damage that often affects the hands and feet.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Diabetes is the most common cause; often no obvious cause is found."
+        },
+        {
+          "row": 5,
+          "short": "In diabetes, it seems that hyperglycaemia and reduced oxygen delivery through the vasa nervorum can determine inflammatory damage."
+        },
+        {
+          "row": 4,
+          "short": "Others include B12 deficiency, long-term heavy alcohol use, nerve injury, surgery, shingles, HIV, Lyme disease, coeliac disease, kidney disease, some cancers, some antibiotics and chemotherapy."
+        }
+      ]
+    },
+    {
+      "h": "The usual pattern",
+      "bridge": "The commonest diabetic form is a symmetric sensory-motor axonal neuropathy.",
       "section": "Presentation",
       "pts": [
         {
           "row": 6,
-          "short": "Numb or tingling hands and feet, shooting or burning pain, poor balance and weakness."
+          "short": "Numbness or tingling, burning or stabbing pain, poor balance, weakness, and bowel, bladder or erectile problems."
         },
         {
           "row": 8,
-          "short": "From alcohol: slow, legs more than arms, mostly sensory."
+          "short": "The alcohol-related form usually comes on slowly, starts distally, affects legs more than arms and is mainly sensory."
         },
         {
+          "row": 9,
+          "short": "It is primarily axonal and length-dependent."
+        }
+      ]
+    },
+    {
+      "h": "The pattern that cannot wait",
+      "bridge": "Symptoms of neuropathy that appear suddenly need urgent assessment.",
+      "section": "Presentation",
+      "pts": [
+        {
           "row": 11,
-          "short": "Tingling feet followed by weakness: think of Guillain-Barré syndrome, which needs hospital urgently."
+          "short": "Guillain-Barré syndrome may start with tingling in the feet and hands, usually followed by weakness, and needs urgent hospital treatment."
         },
         {
           "row": 10,
@@ -62,34 +67,17 @@
       ]
     },
     {
-      "h": "What do you examine and test?",
+      "h": "Finding the cause",
+      "bridge": "In diabetes, the diagnosis of peripheral neuropathy is mainly clinical.",
       "section": "Investigations",
       "pts": [
         {
           "row": 13,
-          "short": "Look at the feet. Test vibration, ankle reflexes, and touch with a monofilament."
+          "short": "Inspect the feet; test vibration, ankle reflexes and touch with a monofilament."
         },
         {
-          "row": 12,
-          "short": "In diabetes, the diagnosis is mainly clinical."
-        },
-        {
-          "row": 17,
-          "short": "If only small fibres are affected, nerve conduction studies are normal."
-        },
-        {
-          "row": 19,
-          "short": "Check B12 before giving folic acid, which can mask a deficiency."
-        },
-        {
-          "row": 18,
-          "short": "In patients on metformin presenting with neuropathy or anaemia, the advice is to test vitamin B12."
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "In suspected diabetic peripheral neuropathy (DPN), the history, together with screening scores and neurological physical examination of the lower limbs, could exclude other types/causes of peripheral neuropathy (e.g. alcoholic, vasculitic, nutritional and drug-induced/toxic neuropathies, tarsal tunnel) and identify the typical characteristics of DPN."
+          "row": 28,
+          "short": "It is necessary to exclude other causes, including vitamin B12 deficiency, alcohol abuse, hypothyroidism, renal disease, vasculitis and malignancies."
         },
         {
           "row": 15,
@@ -100,86 +88,50 @@
           "short": "Nerve conduction studies evaluate the large fibres; they cannot identify the function of the small fibres."
         },
         {
-          "row": 28,
-          "short": "It is necessary to exclude other causes, including vitamin B12 deficiency, alcohol abuse, hypothyroidism, renal disease, vasculitis and malignancies."
+          "row": 18,
+          "short": "In patients on metformin presenting with neuropathy or anaemia, the advice is to test vitamin B12."
         }
       ]
     },
     {
-      "h": "What caused it?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 3,
-          "short": "Diabetes most often. Commonly, no cause is found."
-        },
-        {
-          "row": 4,
-          "short": "Look for low B12, alcohol, shingles, HIV, coeliac or kidney disease, and medicines, including chemotherapy and some antibiotics."
-        },
-        {
-          "row": 7,
-          "short": "In diabetes it is usually symmetrical, with sensory and motor nerves both affected."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "Peripheral neuropathy is a type of nerve damage that often affects the hands and feet but can affect other parts of the body too."
-        },
-        {
-          "row": 5,
-          "short": "In diabetes, it seems that hyperglycaemia and reduced oxygen delivery through the vasa nervorum can determine inflammatory damage."
-        },
-        {
-          "row": 9,
-          "short": "It is primarily axonal and length-dependent."
-        }
-      ]
-    },
-    {
-      "h": "How do you treat it?",
+      "h": "Treating the cause and the pain",
+      "bridge": "Treating the cause can help stop further nerve damage.",
       "section": "Management",
       "pts": [
         {
-          "row": 20,
-          "short": "Treat the cause, to stop more damage, and the symptoms."
+          "row": 21,
+          "short": "Neuropathic pain cannot usually be treated with paracetamol or ibuprofen."
         },
         {
           "row": 22,
-          "short": "For pain: amitriptyline, gabapentin, pregabalin or duloxetine, or capsaicin cream."
-        },
-        {
-          "row": 21,
-          "short": "Paracetamol and ibuprofen don't usually work."
+          "short": "Treatments for pain include medicines, such as amitriptyline, gabapentin, pregabalin or duloxetine, and capsaicin cream."
         },
         {
           "row": 23,
-          "short": "If other treatments aren't working, tramadol is sometimes used for a short time. A pain clinic may help."
-        }
-      ],
-      "more": [
+          "short": "Tramadol is sometimes used for short periods if other treatments are not working."
+        },
         {
-          "row": 27,
-          "short": "In a small study of patients with alcohol-related neuropathy who stopped drinking and ate normally, symptoms and strength improved, but the neuropathy did not resolve completely."
+          "row": 19,
+          "short": "Check vitamin B12 before starting folic acid, which can mask B12 deficiency."
         }
       ]
     },
     {
-      "h": "What do you protect them from?",
+      "h": "Feet and falls",
+      "bridge": "Diabetic peripheral neuropathy is the main risk factor for lower limb ulcers and amputation.",
       "section": "Complications",
       "pts": [
         {
           "row": 24,
-          "short": "Foot wounds they can't feel, which can get infected and lead to sepsis or gangrene."
+          "short": "Foot wounds may not be felt, and can become infected, causing sepsis or gangrene."
         },
         {
           "row": 26,
-          "short": "In diabetes, it is the main risk factor for leg ulcers and amputation."
+          "short": "Diabetic peripheral neuropathy is the main risk factor for lower limb ulcers and amputations."
         },
         {
           "row": 25,
-          "short": "Falls may be more likely, so give advice on preventing them."
+          "short": "Falls may be more likely, and advice will be given to help prevent falling; physiotherapy is for muscle weakness and balance."
         }
       ],
       "read_more": [
@@ -191,20 +143,9 @@
     }
   ],
   "remember": [
-    "Tingling feet then weakness could be Guillain-Barré syndrome.",
-    "Check vitamin B12 before starting folic acid.",
-    "Wounds may not be felt, and can lead to sepsis or gangrene."
-  ],
-  "remember_rows": [
-    [
-      11
-    ],
-    [
-      19
-    ],
-    [
-      24
-    ]
+    "Neuropathic pain cannot usually be treated with paracetamol or ibuprofen.",
+    "In patients on metformin with neuropathy, test vitamin B12.",
+    "Foot wounds in neuropathy may not be felt."
   ],
   "moves": [
     {
@@ -225,6 +166,5 @@
     {
       "t": "Leprosy as a cause"
     }
-  ],
-  "trim": true
+  ]
 }

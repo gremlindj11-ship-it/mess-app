@@ -7,7 +7,7 @@
    "id": "bp-hypomania",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How high is too high?",
+   "story_step": "High mood",
    "stem": "A woman with bipolar disorder describes a few days of a mild high: more energy, less need for sleep and racing thoughts, without hallucinations.",
    "task": "What is this mild high mood called?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "bp-pregnancy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Which other medicines are traps?",
+   "story_step": "Treatment and staying well",
    "stem": "A woman with bipolar disorder on long-term medicine tells you she is planning a pregnancy next year.",
    "task": "What should she do?",
    "options": [
@@ -77,7 +77,7 @@
    "id": "bp-sba-ibuprofen",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Shaky and confused on lithium: why?",
+   "story_step": "Treatment and staying well",
    "stem": "A 59-year-old woman has taken the same dose of lithium for bipolar disorder for eight years, with stable levels. Two weeks after starting one new medicine she is vomiting, unsteady and confused, with a coarse tremor. Her serum lithium is well above the target range.",
    "task": "Which new medicine is most likely to have caused this?",
    "options": [
@@ -130,63 +130,65 @@
   },
   {
    "id": "bp-sba-toxicity",
-   "kind": "tell apart",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "Shaky and confused on lithium: why?",
+   "story_step": "Treatment and staying well",
    "stem": "A 71-year-old man on long-term lithium for bipolar disorder has had fever and diarrhoea for three days and has drunk very little. Today he is confused, falling and has a coarse tremor in both hands. A month ago he had only a slight tremor when lifting a cup.",
-   "task": "What is the most likely explanation?",
+   "task": "What is the most appropriate next step?",
    "options": [
     {
-     "t": "Lithium intoxication",
+     "t": "Send blood for an urgent drug level",
      "role": "key",
      "rows": [
+      23,
       24,
       25
      ]
     },
     {
-     "t": "Nephrogenic diabetes insipidus",
+     "t": "Check calcium and parathyroid hormone",
      "role": "elsewhere",
      "rows": [
-      30,
+      34,
       24
      ],
-     "why": "This causes passing a lot of urine with great thirst. He has a gross tremor, confusion and falls after dehydration."
+     "why": "Calcium is monitored regularly on lithium; confusion, gross tremor and falls after dehydration need lithium intoxication ruled out."
     },
     {
-     "t": "Relapse of mania",
+     "t": "Check thyroid function within a week",
      "role": "elsewhere",
      "rows": [
-      6,
+      34,
       24
      ],
-     "why": "High mood brings energy and racing thoughts. It does not explain a gross tremor and falls after days of fever and diarrhoea."
+     "why": "TSH is monitored regularly, but hypothyroidism does not explain this sudden illness."
     },
     {
-     "t": "Chronic lithium nephropathy",
+     "t": "Lower the dose and review in a month",
      "role": "elsewhere",
      "rows": [
-      32,
+      35,
       24
      ],
-     "why": "This is a slow fall in kidney function with long-term lithium. His illness came on over three days."
+     "why": "Lowering the dose suits a troublesome fine tremor; these signs suggest intoxication, which cannot wait."
     },
     {
-     "t": "Expected lithium side effect",
+     "t": "Explain that tremor is expected",
      "role": "do not",
      "rows": [
+      35,
       24
      ],
-     "why": "The usual lithium tremor is fine, as his was a month ago. A gross tremor with confusion and falls is different."
+     "why": "A fine tremor is a common side effect; a gross tremor with confusion and falls suggests intoxication."
     }
    ],
-   "idea": "Lithium intoxication causes confusion, gross tremor, ataxia and falls, and can be brought on by dehydration or infection with fever."
+   "idea": "Confusion, gross tremor, ataxia and falls suggest lithium intoxication, which dehydration and fever can bring on."
   },
   {
    "id": "bp-sba-polyuria",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Always thirsty on lithium: why?",
+   "story_step": "Treatment and staying well",
    "stem": "A 44-year-old woman with bipolar disorder has taken lithium for three years. She is passing about five litres of pale urine a day and wakes at night to drink. Her glucose, calcium and eGFR are normal, and her urine is very dilute. Her mood is stable.",
    "task": "What is the most likely mechanism?",
    "options": [
@@ -211,9 +213,10 @@
      "t": "Excess release of parathyroid hormone",
      "role": "elsewhere",
      "rows": [
+      33,
       30
      ],
-     "why": "Her calcium is normal. Lithium's effect on the kidney explains the dilute urine."
+     "why": "Lithium may raise parathyroid hormone and calcium, but her calcium is normal."
     },
     {
      "t": "Increased thirst during a manic episode",
@@ -228,9 +231,10 @@
      "t": "Reduced thyroid hormone production",
      "role": "elsewhere",
      "rows": [
+      33,
       30
      ],
-     "why": "This does not explain large volumes of dilute urine. Lithium's effect on the kidney does."
+     "why": "Lithium raises the risk of hypothyroidism, but that does not explain large volumes of dilute urine."
     }
    ],
    "idea": "Lithium acts on the collecting tubules and reduces the kidney's ability to concentrate urine, which can cause nephrogenic diabetes insipidus."
@@ -239,7 +243,7 @@
    "id": "bp-sba-thyroid",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Why start with lithium?",
+   "story_step": "Treatment and staying well",
    "stem": "A 38-year-old woman with bipolar disorder has had no mood episodes since starting lithium two years ago. She is now tired, cold and constipated. Her TSH is 24 mU/L and her free T4 is low. Her lithium level is in range and her kidney function is normal. She is not pregnant.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -294,7 +298,7 @@
    "id": "bp-sba-calcium",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Always thirsty on lithium: why?",
+   "story_step": "Treatment and staying well",
    "stem": "A 56-year-old man has taken lithium for bipolar disorder for 15 years. He has constipation, aching bones and a recent kidney stone. His calcium is 2.84 mmol/L (normal 2.2–2.6) and parathyroid hormone is raised. His lithium level, TSH and eGFR are normal.",
    "task": "Which complication of lithium is most likely?",
    "options": [
@@ -349,7 +353,7 @@
    "id": "bp-sba-lowmood",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What sets it off?",
+   "story_step": "Getting a diagnosis",
    "stem": "A 26-year-old man has had low mood, poor sleep and no interest in his hobbies for six weeks. He has no thoughts of harming himself. Last year he had ten days of unusual energy, slept two hours a night, talked non-stop and spent his savings. He has never been treated.",
    "task": "What is the most appropriate next step in general practice?",
    "options": [
@@ -400,59 +404,6 @@
     }
    ],
    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
-  },
-  {
-   "id": "bp-sba-planning",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "Why start with lithium?",
-   "stem": "A 28-year-old woman has bipolar disorder and has been stable on lithium for three years. She tells her GP that she plans to stop her contraception in the spring to try for a baby. She has not mentioned it to her psychiatrist.",
-   "task": "What is the most appropriate action now?",
-   "options": [
-    {
-     "t": "Arrange specialist review before she tries",
-     "role": "key",
-     "rows": [
-      17,
-      16
-     ]
-    },
-    {
-     "t": "Tell her to stop her lithium from today",
-     "role": "do not",
-     "rows": [
-      36,
-      16
-     ],
-     "why": "Lithium should never be stopped abruptly, and people should not stop their medicine unless a doctor says so."
-    },
-    {
-     "t": "Change her lithium to valproate instead",
-     "role": "do not",
-     "rows": [
-      39
-     ],
-     "why": "Valproate must not be prescribed to anyone able to have children outside the Pregnancy Prevention Programme."
-    },
-    {
-     "t": "Change her lithium to an antidepressant",
-     "role": "elsewhere",
-     "rows": [
-      37,
-      22
-     ],
-     "why": "Lithium is the first choice for preventing recurrences. Antidepressants may raise the risk of switching mood."
-    },
-    {
-     "t": "Reassure her, and review once pregnant",
-     "role": "do not",
-     "rows": [
-      17
-     ],
-     "why": "Some medicines for bipolar disorder are not safe in pregnancy, so this should be discussed while she is planning."
-    }
-   ],
-   "idea": "Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
   }
  ]
 }

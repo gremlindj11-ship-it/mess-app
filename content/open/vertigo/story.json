@@ -3,166 +3,97 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what vertigo is, danger signs, the inner ear causes, assessment, treatment and driving.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Vertigo is a feeling that you or everything around you is spinning, enough to affect balance. It is more than just feeling dizzy.",
+  "covers": "It covers what vertigo is, its common causes, warning signs, assessment, treatment and driving.",
+  "not_covered": "The gaps list the head-movement tests by name, telling central from peripheral vertigo, and repositioning manoeuvres.",
+  "idea": "Vertigo is a feeling that you or everything around you is spinning, more than just feeling dizzy; it is most often caused by inner ear problems, often gets better on its own, and needs emergency help when it comes with signs such as double vision, trouble speaking or weakness.",
   "idea_rows": [
-    2
+    2,
+    4,
+    7,
+    11
   ],
-  "predict": {
-    "q": "Sudden spinning, and now one arm is weak. Is this safe to leave as an ear problem?",
-    "opts": [
-      "No, call 999 or go to A&E",
-      "Yes, inner ear problems are the most common cause",
-      "Yes, unless there is a headache"
-    ],
-    "a": 0,
-    "step": 0,
-    "why": "Inner ear problems are the most common cause, but a person with vertigo should call 999 or go to A&E if they also have weakness, numbness or tingling in an arm or leg, trouble speaking, double vision or vision loss, or hearing loss.",
-    "rows": [
-      7
-    ]
-  },
-  "explain": {
-    "q": "Which signs with vertigo mean 999 or A&E?",
-    "check": [
-      "Weakness, numbness or tingling in an arm or leg",
-      "Trouble speaking",
-      "Double vision or vision loss, or hearing loss"
-    ],
-    "rows": [
-      7
-    ]
-  },
   "steps": [
     {
-      "h": "What came with the spinning?",
-      "section": "Presentation",
+      "h": "More than dizzy",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 7
-        },
-        {
-          "row": 17
-        },
-        {
-          "row": 36
-        },
-        {
-          "row": 31
+          "row": 2
         },
         {
           "row": 3
-        }
-      ],
-      "more": [
+        },
         {
-          "row": 6
+          "row": 4
         }
       ]
     },
     {
-      "h": "What can the bedside tell you?",
-      "section": "Investigations",
+      "h": "Mostly the inner ear",
+      "bridge": "The most common causes of vertigo are inner ear problems.",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 14
+          "row": 11,
+          "short": "The commonest causes are inner ear problems: BPPV (set off by certain head movements), labyrinthitis, vestibular neuritis, and Ménière's disease, a rare condition that sometimes involves tinnitus or hearing loss."
         },
         {
-          "row": 16
-        },
-        {
-          "row": 32
-        }
-      ],
-      "more": [
-        {
-          "row": 13
-        },
-        {
-          "row": 19
-        },
-        {
-          "row": 8,
-          "short": "A GP asks about symptoms to find the cause, and may do a simple test of moving quickly from sitting to lying, which could bring on symptoms."
+          "row": 12
         }
       ]
     },
     {
-      "h": "Which ear problem is it?",
+      "h": "Warning signs",
+      "bridge": "Some symptoms alongside vertigo need urgent help.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 12
+          "row": 6,
+          "short": "Get an urgent GP appointment or NHS 111 help if vertigo comes with a severe headache, vomiting or feeling very sick, or a very high temperature."
         },
         {
-          "row": 37,
-          "short": "Episodes under a minute, triggered by moving the head and absent when still, may be BPPV. Confirm with the Dix-Hallpike test (posterior canal) or a roll test (horizontal canal)."
-        },
-        {
-          "row": 27,
-          "short": "Ménière's is easy to diagnose when attacks come with tinnitus and fullness in one ear and a fluctuating low-frequency sensorineural hearing loss. That loss may not be obvious in the first few attacks."
+          "row": 7
         }
       ],
       "table": {
-        "cap": "Inner ear causes",
+        "cap": "How fast to get help",
         "head": [
-          "Cause",
-          "Clue"
+          "Vertigo with",
+          "Where to go"
         ],
         "rows": [
           [
-            "Benign paroxysmal positional vertigo (BPPV)",
-            "Specific head movements cause it"
+            "Severe headache, vomiting or feeling very sick, very high temperature",
+            "Urgent GP appointment or NHS 111"
           ],
           [
-            "Labyrinthitis",
-            "An inner ear infection from a cold or flu virus"
-          ],
-          [
-            "Vestibular neuritis",
-            "An inflamed vestibular nerve"
-          ],
-          [
-            "Ménière’s disease",
-            "Rare, and sometimes involves tinnitus or hearing loss"
+            "Double vision or vision loss, hearing loss, trouble speaking, weakness, numbness or tingling in an arm or leg",
+            "999 or A&E"
           ]
         ],
         "claims": [
-          11
-        ],
-        "rule": "BPPV is the one caused by specific head movements."
-      },
-      "more": [
-        {
-          "row": 24,
-          "short": "In BPPV, otoconia come loose from an otolith membrane. They move under gravity in a semicircular canal, or stuck to its cupula, and change the canal nerves' signal, giving vertigo and nystagmus."
-        }
-      ]
+          6,
+          7
+        ]
+      }
     },
     {
-      "h": "What helps, and can they drive?",
+      "h": "Assessment and treatment",
+      "bridge": "A GP assessing vertigo asks about symptoms to find the cause.",
       "section": "Management",
       "pts": [
+        {
+          "row": 8,
+          "short": "A GP asks about symptoms to find the cause, may test balance by moving quickly from sitting to lying (which can bring on symptoms), and may refer to a specialist."
+        },
+        {
+          "row": 5
+        },
         {
           "row": 9
         },
         {
-          "row": 26
-        },
-        {
-          "row": 29
-        },
-        {
           "row": 10
-        }
-      ],
-      "more": [
-        {
-          "row": 4
-        },
-        {
-          "row": 5
         }
       ],
       "read_more": [
@@ -174,40 +105,23 @@
     }
   ],
   "remember": [
-    "Vertigo with hearing loss, vision loss, trouble speaking or limb weakness needs 999 or A&E.",
-    "The most common causes of vertigo are inner ear problems.",
-    "Drivers with vertigo must tell the DVLA."
+    "Vertigo is a spinning feeling, more than just feeling dizzy.",
+    "Most causes are inner ear problems: BPPV, labyrinthitis, vestibular neuritis and Ménière's disease.",
+    "Vertigo with double vision, trouble speaking or limb weakness means 999."
   ],
-  "remember_rows": [
-    [
-      7
-    ],
-    [
-      11
-    ],
-    [
-      10
-    ]
-  ],
+  "remember_rows": [[2], [11], [7]],
   "moves": [
     {
-      "move": "tell apart",
+      "move": "threshold ladder",
       "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "How to tell a stroke from an ear problem at the bedside"
+      "t": "Telling inner ear vertigo from a stroke"
     },
     {
-      "t": "The Dix-Hallpike test and the Epley manoeuvre"
-    },
-    {
-      "t": "Which scan to choose"
-    },
-    {
-      "t": "Treating Ménière’s disease"
+      "t": "Head-movement tests and repositioning manoeuvres"
     }
-  ],
-  "trim": true
+  ]
 }

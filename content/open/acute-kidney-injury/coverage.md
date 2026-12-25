@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 52. Checked by at least one checker: 51. **Agreed by two: 38.**
+- Statements written: 52. Checked by at least one checker: 48. **Agreed by two: 37.**
 - Checklist items: 30. **With an agreed statement: 14.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6346585 | 3 | 3 |
 | pmc9408949 | 1 | 1 |
 | pmc9821234 | 15 | 13 |
-| pmc11084889 | 8 | 5 |
+| pmc11084889 | 8 | 4 |
 | pmc13858569 | 6 | 1 |
 | pmc6588653 | 1 | 1 |
 | pmc10816903 | 1 | 0 |

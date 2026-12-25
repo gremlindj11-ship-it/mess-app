@@ -7,7 +7,7 @@
    "id": "neph-sba-child",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Treating the leak and the swelling",
    "stem": "A 4-year-old boy has had puffy eyes each morning for a week and now has swollen legs. He is otherwise well. Blood pressure, creatinine and complement levels are normal. Urine dipstick shows 4+ protein and no blood. Serum albumin is 16 g/L. He has never had this before.",
    "task": "What is the most appropriate initial treatment?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "neph-sba-clot",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What else leaves with the protein?",
+   "story_step": "Losing proteins that protect",
    "stem": "A 52-year-old man with membranous nephropathy has leg oedema and a serum albumin of 14 g/L. He develops sudden breathlessness and pleuritic chest pain. A CT scan confirms a pulmonary embolism. He has not travelled, had surgery or been immobile, and has no family history of clots.",
    "task": "Which mechanism best explains this complication?",
    "options": [
@@ -117,7 +117,7 @@
    "id": "neph-sba-nephritic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Nephrotic or nephritic?",
+   "story_step": "Swelling and frothy urine",
    "stem": "A 24-year-old woman has had ankle swelling and dark urine for four days. Her blood pressure is 168/102 mmHg; it was normal last month. Creatinine has risen from 62 to 148 µmol/L. Urine microscopy shows dysmorphic red cells and red cell casts. Serum albumin is 36 g/L.",
    "task": "Which syndrome best fits these findings?",
    "options": [
@@ -175,7 +175,7 @@
    "id": "neph-sba-pla2r",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How do you confirm it?",
+   "story_step": "Proving it and finding the cause",
    "stem": "A 58-year-old man has had slowly increasing leg swelling for five months. Urine dipstick shows 4+ protein. Serum albumin is 21 g/L and creatinine is normal. Glucose, hepatitis and HIV tests are normal, and he takes no regular medicines. Blood tests for anti-PLA2R antibodies are strongly positive.",
    "task": "What is the most likely cause of his nephrotic syndrome?",
    "options": [
@@ -232,7 +232,7 @@
    "id": "neph-sba-diuretic",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you treat it?",
+   "story_step": "Treating the leak and the swelling",
    "stem": "A 6-year-old girl with nephrotic syndrome is in hospital with marked oedema. Her furosemide dose was increased twice yesterday and she has passed large volumes of urine. Today she is dizzy on standing, with cool hands, a fast pulse and low blood pressure. She has no fever, abdominal pain or breathlessness.",
    "task": "What is the most likely cause of her deterioration?",
    "options": [
@@ -286,7 +286,7 @@
    "id": "neph-sba-biopsy",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you confirm it?",
+   "story_step": "Proving it and finding the cause",
    "stem": "A 7-year-old girl was diagnosed with nephrotic syndrome and took the full course of prednisolone as prescribed. Her urine still shows 4+ protein and her serum albumin remains low. She has no infection. Blood pressure and creatinine are normal.",
    "task": "Which investigation is most appropriate now?",
    "options": [
@@ -336,87 +336,6 @@
     }
    ],
    "idea": "In children, kidney biopsy is generally reserved for atypical presentations, steroid resistance or a suspected secondary cause."
-  },
-  {
-   "id": "neph-data-cholesterol",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "What else leaves with the protein?",
-   "stem": "A 5-year-old boy has had a puffy face for a week, and now his legs are swollen. He is otherwise well. His blood pressure is normal. A urine dipstick shows large amounts of protein and no blood.",
-   "task": "What best explains his cholesterol result?",
-   "options": [
-    {
-     "t": "The liver making more lipoproteins",
-     "role": "key",
-     "rows": [
-      42
-     ]
-    },
-    {
-     "t": "The kidneys holding on to salt and water",
-     "role": "elsewhere",
-     "rows": [
-      7
-     ],
-     "why": "This adds to the swelling. It is not why the cholesterol is high."
-    },
-    {
-     "t": "Immunoglobulins being lost in the urine",
-     "role": "elsewhere",
-     "rows": [
-      39
-     ],
-     "why": "This raises the risk of infection. It is not why the cholesterol is high."
-    },
-    {
-     "t": "Clot-preventing proteins lost in the urine",
-     "role": "elsewhere",
-     "rows": [
-      36
-     ],
-     "why": "This makes the blood clot more easily. It is not why the cholesterol is high."
-    },
-    {
-     "t": "Plasma leaking out of the circulation",
-     "role": "elsewhere",
-     "rows": [
-      43
-     ],
-     "why": "This can reduce the circulating volume and injure the kidneys. It is not why the cholesterol is high."
-    }
-   ],
-   "idea": "In children with nephrotic syndrome, high cholesterol and triglycerides result from the liver making more lipoproteins in response to the low albumin.",
-   "data": [
-    {
-     "test": "Albumin",
-     "value": "14",
-     "unit": "g/L",
-     "normal": "35–50",
-     "flag": "low"
-    },
-    {
-     "test": "Total cholesterol",
-     "value": "11.4 mmol/L",
-     "unit": "",
-     "normal": "",
-     "flag": "high"
-    },
-    {
-     "test": "Sodium",
-     "value": "138",
-     "unit": "mmol/L",
-     "normal": "133–146",
-     "flag": ""
-    },
-    {
-     "test": "Potassium",
-     "value": "4.1",
-     "unit": "mmol/L",
-     "normal": "3.5–5.3",
-     "flag": ""
-    }
-   ],
-   "checker_text": "A 5-year-old boy has had a puffy face for a week, and now his legs are swollen. He is otherwise well. His blood pressure is normal. A urine dipstick shows large amounts of protein and no blood. RESULTS: Albumin 14 g/L (normal 35–50); Total cholesterol 11.4 mmol/L (high); Sodium 138 mmol/L (normal 133–146); Potassium 4.1 mmol/L (normal 3.5–5.3)."
   }
  ]
 }

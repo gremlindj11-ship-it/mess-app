@@ -5,191 +5,114 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers the burst vessel, local and general causes, the flat painless red patch, features that point to a more serious red eye, blood pressure and clotting checks, and reassurance.",
   "not_covered": "The gaps list clotting tests after a first episode, how to change antithrombotic drugs and skull fracture.",
-  "idea": "A small vessel bursts and blood spreads under the clear skin of the eye. It looks dreadful and is usually harmless, so the work is in the few that mean something else.",
+  "idea": "Subconjunctival haemorrhage is a painless red patch that usually clears without treatment; look for injury, hypertension and a bleeding tendency.",
   "idea_rows": [
-    3,
-    25,
-    13
+    14,
+    28,
+    21,
+    23
   ],
-  "predict": {
-    "q": "Someone wakes with a bright red patch on the white of one eye. There is no pain and they see normally. What do you check?",
-    "opts": [
-      "Their blood pressure",
-      "Their eye pressure, today",
-      "Nothing at all"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "In a haemorrhage that wasn't caused by an injury, the assessment should look for unnoticed high blood pressure and bleeding disorders.",
-    "rows": [
-      23
-    ]
-  },
-  "explain": {
-    "q": "Which red eyes are not a simple subconjunctival haemorrhage, and what do you check when it is one?",
-    "check": [
-      "A change in sight, or pain on looking at light: emergency",
-      "An injury or a chemical splash: emergency",
-      "Blood pressure, and a bleeding disorder if it comes back"
-    ],
-    "rows": [
-      19,
-      21,
-      23
-    ]
-  },
   "steps": [
     {
-      "h": "Is it an emergency?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 19,
-          "short": "A change in sight, or pain on looking at light: send them to A&E."
-        },
-        {
-          "row": 20,
-          "short": "So is a severe headache with nausea, or one pupil bigger than the other."
-        },
-        {
-          "row": 21,
-          "short": "And any injury, something stuck in the eye, or a chemical splash."
-        },
-        {
-          "row": 22,
-          "short": "A red eye in a contact lens wearer needs an urgent appointment. It could be an infection."
-        }
-      ]
-    },
-    {
-      "h": "What does a simple one look like?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 14,
-          "short": "Sudden redness with no pain."
-        },
-        {
-          "row": 17,
-          "short": "Flat, with sharp edges."
-        },
-        {
-          "row": 16,
-          "short": "Sight is hardly ever affected."
-        },
-        {
-          "row": 18,
-          "short": "It turns orange, then yellow, as the blood clears."
-        },
-        {
-          "row": 30,
-          "short": "Watery discharge as well? Think conjunctivitis."
-        }
-      ],
-      "more": [
-        {
-          "row": 15,
-          "short": "Subconjunctival haemorrhage can be without symptoms, apart from the sudden appearance of redness."
-        }
-      ]
-    },
-    {
-      "h": "What do you look for?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 23,
-          "short": "High blood pressure and bleeding disorders, above all if it persists or comes back."
-        },
-        {
-          "row": 24,
-          "short": "If it comes back soon, check the clotting."
-        },
-        {
-          "row": 11,
-          "short": "Ask about aspirin, and look for purpura."
-        },
-        {
-          "row": 26,
-          "short": "On an anticoagulant or aspirin? The prescriber should decide whether it needs changing."
-        }
-      ],
-      "more": [
-        {
-          "row": 13,
-          "short": "A small proportion of non-traumatic subconjunctival haemorrhages are associated with platelet or clotting disorders, anticoagulant or antiplatelet therapy, or vascular disease such as hypertension or diabetes."
-        }
-      ]
-    },
-    {
-      "h": "What do you tell them?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 25,
-          "short": "It normally needs no treatment."
-        },
-        {
-          "row": 28,
-          "short": "It clears by itself."
-        },
-        {
-          "row": 27,
-          "short": "It looks frightening, so say clearly that it is usually harmless."
-        }
-      ],
-      "more": [
-        {
-          "row": 29,
-          "short": "The results of a study revealed no significant association between subconjunctival haemorrhage (SCH) and acute coronary syndrome (ACS)."
-        }
-      ]
-    },
-    {
-      "h": "Why does it bleed?",
+      "h": "A burst vessel under the conjunctiva",
+      "bridge": "Subconjunctival haemorrhage is caused by rupture of a conjunctival vessel.",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 3,
-          "short": "A vessel in the conjunctiva bursts, and blood spreads in the loose tissue under it."
-        },
-        {
           "row": 7,
-          "short": "Most happen by themselves."
-        },
-        {
-          "row": 10,
-          "short": "Straining can do it."
-        },
-        {
-          "row": 9,
-          "short": "So can a damaged contact lens."
+          "short": "Most come from spontaneous rupture of a vessel, with or without an obvious cause."
         },
         {
           "row": 6,
-          "short": "Or a knock to the eye."
-        }
-      ],
-      "more": [
-        {
-          "row": 2,
-          "short": "It is usually benign, and causes painless redness under the conjunctiva."
-        },
-        {
-          "row": 4,
-          "short": "A subconjunctival haemorrhage becomes visible in the exposed part of the bulbar conjunctiva, where blood easily finds space in the loose tissue."
-        },
-        {
-          "row": 5,
-          "short": "In people with hypertension, subconjunctival haemorrhage may occur because their conjunctival vessels are fragile and can rupture."
+          "short": "Local trauma is one of the most common causes."
         },
         {
           "row": 8,
           "short": "Other local causes: acute conjunctival inflammation, tumours, eye surgery and contact lens use."
         },
         {
-          "row": 12,
-          "short": "From early adulthood, non-traumatic subconjunctival haemorrhage becomes more common with age, as hypertension, thrombocytopenia and use of antithrombotic drugs become more common."
+          "row": 11,
+          "short": "Major risk factors for the non-traumatic form: hypertension, purpura and thrombocytopenia, and use of aspirin."
+        }
+      ]
+    },
+    {
+      "h": "A flat, painless red patch",
+      "bridge": "It typically causes sudden but painless redness of the eye.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "The haemorrhage is usually flat, with sharply defined edges."
+        },
+        {
+          "row": 16,
+          "short": "It seldom reduces visual acuity."
+        },
+        {
+          "row": 18,
+          "short": "It usually turns from red to orange and yellow as the blood is broken down and absorbed."
+        }
+      ]
+    },
+    {
+      "h": "Is it another red eye?",
+      "bridge": "Pain, a change in sight or an injury points to something more serious.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 19,
+          "short": "A red eye with a change in sight, or pain on looking at light, needs emergency care."
+        },
+        {
+          "row": 20,
+          "short": "So does a red eye with severe headache and nausea, or with one pupil bigger than the other."
+        },
+        {
+          "row": 21,
+          "short": "A red eye after an injury or a chemical splash also needs emergency care."
+        },
+        {
+          "row": 22,
+          "short": "People who wear contact lenses should have an urgent appointment, because they could have an eye infection."
+        },
+        {
+          "row": 30,
+          "short": "Acute haemorrhagic conjunctivitis can cause these haemorrhages, with watery discharge."
+        }
+      ]
+    },
+    {
+      "h": "Blood pressure and bleeding",
+      "bridge": "A small proportion are linked to bleeding disorders, antithrombotic drugs or vascular disease.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Look for unnoticed hypertension and bleeding disorders, especially if it persists or recurs."
+        },
+        {
+          "row": 24,
+          "short": "If a spontaneous haemorrhage soon recurs, the doctor should check clotting tests."
+        },
+        {
+          "row": 26,
+          "short": "In patients taking aspirin or anticoagulants, it requires a consultation with their physicians to consider stopping the drug or adjusting the dosage."
+        }
+      ]
+    },
+    {
+      "h": "Reassure and explain",
+      "bridge": "Subconjunctival haemorrhage normally needs no treatment.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "It usually has a benign course and is self-limiting."
+        },
+        {
+          "row": 27,
+          "short": "It frequently causes considerable alarm to the patient, although its natural course is benign."
         }
       ],
       "read_more": [
@@ -201,20 +124,9 @@
     }
   ],
   "remember": [
-    "A red eye with a change in sight, or pain on looking at light, is an emergency.",
-    "Check for high blood pressure, and for a bleeding disorder if it comes back.",
-    "It normally needs no treatment."
-  ],
-  "remember_rows": [
-    [
-      19
-    ],
-    [
-      23
-    ],
-    [
-      25
-    ]
+    "Sudden but painless redness with sharply defined edges is typical.",
+    "A red eye with a change in sight or after an injury needs emergency care.",
+    "Look for unnoticed hypertension and bleeding disorders, especially if it persists or recurs."
   ],
   "moves": [
     {
@@ -231,13 +143,6 @@
     },
     {
       "t": "Which signs after a head injury suggest a skull fracture"
-    },
-    {
-      "t": "Safeguarding: a bleed in a baby or child with no clear injury"
-    },
-    {
-      "t": "When to check the INR in someone on warfarin"
     }
-  ],
-  "trim": true
+  ]
 }

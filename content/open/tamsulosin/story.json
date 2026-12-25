@@ -5,82 +5,38 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers how tamsulosin eases peeing, its uses, dizziness and other harms, the eye risks, interactions, and how it differs from finasteride.",
   "not_covered": "The gaps list doses, how long to try it, how the evidence stands in kidney stones and why some medicines interact with it.",
-  "idea": "Tamsulosin relaxes the muscle around the prostate and bladder, so passing urine gets easier. It acts in other places too, and that is where the trouble comes from.",
+  "idea": "Tamsulosin relaxes the muscles around the prostate and bladder; it can cause dizziness on standing and trouble in cataract surgery.",
   "idea_rows": [
     2,
     8,
-    15
+    13
   ],
-  "predict": {
-    "q": "Someone on tamsulosin is booked for an operation. Which one needs the surgeon to know?",
-    "opts": [
-      "A knee replacement",
-      "A tooth extraction",
-      "Cataract surgery"
-    ],
-    "a": 2,
-    "step": 3,
-    "why": "Alpha blockers are linked to intraoperative floppy iris syndrome, which can cause complications during cataract surgery.",
-    "rows": [
-      13
-    ]
-  },
-  "explain": {
-    "q": "Why should an eye surgeon know about tamsulosin, even if it was stopped?",
-    "check": [
-      "It is linked to floppy iris syndrome",
-      "That can complicate cataract surgery",
-      "Anyone who has ever taken it should say so"
-    ],
-    "rows": [
-      13,
-      14
-    ]
-  },
   "steps": [
     {
-      "h": "How does it work?",
-      "section": "Pathophysiology",
+      "h": "How it works",
+      "bridge": "Tamsulosin works by relaxing the muscles around the prostate and bladder, which can make it easier to pee.",
       "pts": [
         {
-          "row": 2,
-          "short": "It relaxes the muscles around the prostate and bladder, so passing urine is easier."
+          "row": 3,
+          "short": "It is an α-1 adrenoreceptor antagonist."
         },
         {
-          "row": 3,
-          "short": "It blocks alpha receptors in that muscle."
+          "row": 22,
+          "short": "Finasteride and dutasteride help stop the prostate growing, by reducing hormone levels, if there is a high risk of the condition getting worse."
         }
       ]
     },
     {
-      "h": "When do you use it?",
-      "section": "Management",
+      "h": "When it is used",
+      "bridge": "Tamsulosin is mainly used to treat difficulty peeing caused by an enlarged prostate.",
       "pts": [
-        {
-          "row": 4,
-          "short": "When an enlarged prostate makes it hard to pass urine."
-        },
-        {
-          "row": 22,
-          "short": "Finasteride does a different job: it stops the prostate growing."
-        },
-        {
-          "row": 6,
-          "short": "It is sometimes used for kidney stones."
-        },
-        {
-          "row": 20,
-          "short": "Swallow it whole. Do not crush or chew it."
-        }
-      ],
-      "more": [
-        {
-          "row": 5,
-          "short": "In men with moderate or severe symptoms of an enlarged prostate, medicines that help them to pee, such as tamsulosin, doxazosin or alfuzosin, may be offered."
-        },
         {
           "row": 7,
           "short": "When benign prostatic hyperplasia is the likely cause, starting an alpha-blocker before trial without catheter reduces the risk of recurrent retention."
+        },
+        {
+          "row": 6,
+          "short": "It is sometimes also used for kidney stones."
         },
         {
           "row": 23,
@@ -89,72 +45,52 @@
       ]
     },
     {
-      "h": "What goes wrong?",
-      "section": "Complications",
+      "h": "Side effects",
+      "bridge": "Common side effects of tamsulosin are dizziness, particularly on sitting down or standing up, and ejaculation problems.",
       "pts": [
         {
-          "row": 8,
-          "short": "Dizziness on standing, and ejaculation problems."
-        },
-        {
-          "row": 24,
-          "short": "An erection that lasts more than 2 hours: 999 or A&E."
-        },
-        {
           "row": 9,
-          "short": "Rarely: fainting, priapism, anaphylaxis and Stevens-Johnson syndrome."
-        },
-        {
-          "row": 15,
-          "short": "It has been linked with acute angle-closure glaucoma."
-        },
-        {
-          "row": 16,
-          "short": "So tell them to get urgent eye assessment if symptoms of that develop."
+          "short": "Serious side effects are mostly rare: fainting, priapism, anaphylaxis and Stevens-Johnson syndrome."
         },
         {
           "row": 10,
-          "short": "Possible anaphylaxis or Stevens-Johnson syndrome is a 999 call."
+          "short": "Suspected anaphylaxis or Stevens-Johnson syndrome needs an immediate emergency call."
         }
       ]
     },
     {
-      "h": "What do you ask before you prescribe it?",
-      "section": "Management",
+      "h": "The eyes",
+      "bridge": "Tamsulosin is an alpha-blocker, and these drugs are linked to floppy iris syndrome during cataract surgery.",
       "pts": [
         {
           "row": 14,
-          "short": "Any eye surgery coming up? Anyone who has ever taken it should tell the cataract surgeon."
+          "short": "People who take or have ever taken an alpha-blocker should tell their cataract surgeon before surgery."
         },
         {
+          "row": 16,
+          "short": "Patients starting an alpha-blocker should be told to seek urgent eye assessment if symptoms of acute angle-closure glaucoma develop."
+        }
+      ]
+    },
+    {
+      "h": "Cautions, interactions and advice",
+      "bridge": "Tamsulosin may not be suitable for people with orthostatic hypotension, or liver or kidney problems.",
+      "pts": [
+        {
           "row": 11,
-          "short": "It may not suit people with liver or kidney problems, low blood pressure on standing, a past faint when passing urine, or a past serious reaction to it."
+          "short": "A past faint during or after peeing is also a reason it may not be suitable."
         },
         {
           "row": 18,
-          "short": "Do they take doxazosin, diltiazem, erythromycin or sildenafil? These may not mix well with it."
-        }
-      ],
-      "more": [
-        {
-          "row": 12,
-          "short": "Tamsulosin may not be suitable for people who are about to have eye surgery."
-        },
-        {
-          "row": 13,
-          "short": "Alpha-1 adrenoreceptor antagonists are linked to intraoperative floppy iris syndrome, which can lead to surgical complications during cataract surgery."
-        },
-        {
-          "row": 17,
-          "short": "Tamsulosin is not usually used during pregnancy or breastfeeding."
+          "short": "It may not mix well with doxazosin, diltiazem, erythromycin, sildenafil, some medicines for fungal infections, or medicines to treat HIV."
         },
         {
           "row": 19,
           "short": "Alcohol is best avoided, because it can increase the risk of side effects."
         },
         {
-          "row": 21,
-          "short": "A missed dose of tamsulosin should be taken when remembered unless the next is nearly due, when it is skipped; two doses should not be taken to make up for it."
+          "row": 20,
+          "short": "Swallow the tablet or capsule whole with water; do not crush or chew it."
         }
       ],
       "read_more": [
@@ -163,46 +99,12 @@
           "url": "https://www.nhs.uk/medicines/tamsulosin/"
         }
       ]
-    },
-    {
-      "h": "What if something goes wrong?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 10,
-          "short": "Possible anaphylaxis or Stevens-Johnson syndrome is a 999 call."
-        },
-        {
-          "row": 27,
-          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
-        },
-        {
-          "row": 26,
-          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
-        },
-        {
-          "row": 25,
-          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
-        }
-      ]
     }
   ],
   "remember": [
-    "Tell the cataract surgeon about tamsulosin, even if it was taken in the past.",
-    "It commonly causes dizziness on standing.",
-    "Symptoms of acute angle-closure glaucoma need urgent eye assessment."
-  ],
-  "remember_rows": [
-    [
-      13,
-      14
-    ],
-    [
-      8
-    ],
-    [
-      16
-    ]
+    "Tamsulosin relaxes muscle around the prostate, whereas finasteride helps stop the prostate growing.",
+    "People who take or have ever taken an alpha-blocker should tell their cataract surgeon.",
+    "Tamsulosin can cause dizziness, particularly on sitting down or standing up."
   ],
   "moves": [
     {
@@ -222,16 +124,6 @@
     },
     {
       "t": "Why some antibiotics and antifungals interact with it"
-    },
-    {
-      "t": "What acute angle-closure glaucoma feels like, see acute angle-closure glaucoma"
-    },
-    {
-      "t": "How fast a painful erection that will not go down needs treating"
-    },
-    {
-      "t": "Whether stopping it before eye surgery helps"
     }
-  ],
-  "trim": true
+  ]
 }

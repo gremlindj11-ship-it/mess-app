@@ -2,23 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 14.**
+- Statements written: 22. Checked by at least one checker: 22. **Agreed by two: 14.**
 - Checklist items: 16. **With an agreed statement: 4.** Partly: 7. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-beta-blockers | 3 | 2 |
 | pmc10722273 | 3 | 1 |
-| nhs-bisoprolol-about | 15 | 8 |
+| nhs-bisoprolol-about | 13 | 8 |
 | pmc11665365 | 1 | 1 |
 | pmc7035719 | 1 | 1 |
 | pmc10517705 | 1 | 1 |
-| nhs-bisoprolol-questions | 1 | 0 |
-| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class and how it works | written, not agreed | 2, 3, 24, 25, 26, 27 |
+| 1 | Mechanism | Class and how it works | written, not agreed | 2, 3 |
 | 2 | Mechanism | Selective and non-selective beta blockers | agreed | 4, 23 |
 | 3 | Indications | What it is used for | agreed | 5, 6 |
 | 4 | Side effects | Common side effects | partly | 8, 9 |

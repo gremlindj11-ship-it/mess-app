@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 16.**
+- Statements written: 28. Checked by at least one checker: 26. **Agreed by two: 16.**
 - Checklist items: 20. **With an agreed statement: 9.** Partly: 7. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9409690 | 19 | 9 |
+| pmc9409690 | 18 | 9 |
 | pmc12878444 | 4 | 3 |
 | pmc9655250 | 6 | 4 |
 
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Severe attacks | agreed | 22 |
 | 11 | Management | When steroids are used | agreed | 24 |
 | 12 | Management | Treatments that do not help | agreed | 25, 26 |
-| 13 | Management | Preventer treatment | written, not agreed | 27, 30 |
+| 13 | Management | Preventer treatment | written, not agreed | 27 |
 | 14 | Prevention | Smoke and flu vaccine | agreed | 28 |
 | 15 | Prognosis | Risk of asthma later | partly | 12, 29 |
 | 16 | Confused with | Asthma and multiple-trigger wheeze | partly | 10, 11, 12 |

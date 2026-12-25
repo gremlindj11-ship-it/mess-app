@@ -1,19 +1,15 @@
 # Urticaria: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone on an ACE inhibitor gets a swollen face, with no hives, and is breathing normally. What do you do about the tablet? Asked first (predict), answered in step 1 (29) and asked again a week later (explain: 29, 13). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A mast cell skin reaction with itchy wheals.
+2. **The one idea.** Histamine from mast cells makes the wheals, so antihistamines are the mainstay.
+3. **Shape.** Mechanism: trigger, wheal, danger signs, mimics, treatment steps.
+4. **Mixed up with.** Anaphylaxis, urticarial vasculitis and bradykinin angioedema.
+5. **Often got wrong.** ACE inhibitor angioedema; sedating antihistamines.
+6. **Arbitrary lists.** Trigger lists.
+7. **Pictures or tables.** A photograph of wheals would help.
+8. **Not told by the agreed rows.** Anaphylaxis treatment, pregnancy and hereditary angioedema.
+9. **Which teaching moves, and why?** Cause first, then contrast of wheals with the mimics.
 
-1. **What kind of thing is this?** Mast cells in the skin release histamine, vessels leak, and itchy wheals appear. The same triggers can cause anaphylaxis, which is treated differently, so check for that first.
-2. **The one idea.** Mast cells in the skin release histamine, vessels leak, and itchy wheals appear. The same triggers can cause anaphylaxis, which is treated differently, so check for that first. (13, 17)
-3. **Shape.** Mechanism. Is this anaphylaxis?; What does the rash do?; What set it off?; Do you need tests?; How do you treat it?; Why does it itch and swell?.
-4. **Mixed up with.** Anaphylaxis, urticarial vasculitis and hereditary angioedema (17, 21, 30).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** How to treat anaphylaxis; Which antihistamine to use in pregnancy; How to treat hereditary angioedema; When to refer to a specialist.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 6, 14, 15, 16, 18, 19, 21, 22, 24, 25, 26, 27, 30, 31, 32, 33. "trim" drops them until they are agreed.
+**Statements not used:** 3, 6, 11, 12, 14, 18 (disputed, held or detail kept for questions and cards).

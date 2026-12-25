@@ -1,21 +1,15 @@
 # Fibromyalgia: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app as checked. Until then it shows only as a draft, behind the "Not checked yet" tap.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone with fibromyalgia hurts all over, and the tests are normal. What do you tell them? Asked first (predict), answered in step 4 (19) and asked again a week later (explain: 19). 
-
-1. **What kind of thing is this?** A condition.
-2. **The one idea.** The nervous system turns the pain signals up too loud. (4, 5)
-3. **Shape.** Mechanism. The steps are: 1. What do they feel?; 2. Why does it happen?; 3. How do you diagnose it?; 4. What comes first?; 5. Do medicines help?; 6. What happens over time?.
-4. **Mixed up with.** An underactive thyroid, iron deficiency (15), rheumatoid arthritis and lupus (16).
-5. **Often got wrong.** Giving opioids for pain this bad (25).
-6. **Arbitrary lists.** None beyond the lists of symptoms and causes.
+1. **What kind of thing is this?** A common cause of long-term widespread pain.
+2. **The one idea.** The volume of pain is turned up, but nothing is damaged.
+3. **Shape.** Mechanism, picture, exclusion, support.
+4. **Mixed up with.** Thyroid disease, anaemia, rheumatoid arthritis, lupus.
+5. **Often got wrong.** Chasing scans; prescribing opioids.
+6. **Arbitrary lists.** Symptoms stay a list.
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Pregabalin and gabapentin; Criteria scores; How common it is.
-9. **Which teaching moves, and why?** Cause first in step 2.
+8. **Not told by the agreed rows.** Pregabalin, scores, prevalence.
+9. **Which teaching moves, and why?** Amplified pain is taught before the symptoms.
 
-**Links students may not expect:** A strong painkiller can make pain worse (25).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 2, 3, 13. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 (disputed, held or detail kept for questions and cards).

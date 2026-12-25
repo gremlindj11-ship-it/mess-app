@@ -7,7 +7,7 @@
    "id": "mirt-sba-fever",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What must you check before you add it?",
+   "story_step": "Less common harms",
    "stem": "A 52-year-old man has taken mirtazapine for five weeks. He now has a temperature of 38.6°C, a very sore throat and several mouth ulcers. He has no cough or rash.",
    "task": "Which test is most important now?",
    "options": [
@@ -57,7 +57,7 @@
    "id": "mirt-sba-sodium",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What must you check before you add it?",
+   "story_step": "Less common harms",
    "stem": "A 79-year-old woman became confused three weeks after starting citalopram. Serum sodium was 121 mmol/L. Citalopram was stopped and her sodium is now normal. She still has moderate depression, with poor sleep and a poor appetite.",
    "task": "Which antidepressant is the most suitable alternative?",
    "options": [
@@ -108,7 +108,7 @@
    "id": "mirt-sba-weight",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What goes wrong?",
+   "story_step": "Sleep, appetite and weight",
    "stem": "A 41-year-old woman has taken mirtazapine for three months. Her mood and sleep are much better, but she is hungry all the time and has gained 5 kg. Thyroid function is normal.",
    "task": "Which action of the medicine best explains her weight gain?",
    "options": [
@@ -159,53 +159,54 @@
   },
   {
    "id": "mirt-sba-sedation",
-   "kind": "tell apart",
+   "kind": "safety",
    "answer_first": true,
-   "story_step": "What goes wrong?",
-   "stem": "A 45-year-old woman has taken mirtazapine for a year and her mood has been good. She ran out of tablets four days ago. For two days she has felt dizzy, sick, anxious and unable to sleep. Her mood is still good. She takes no other medicines, and her temperature, pulse and reflexes are normal.",
-   "task": "What is the most likely cause?",
+   "story_step": "Sleep, appetite and weight",
+   "stem": "A 60-year-old man starts mirtazapine at night. He takes no other medicines. Next morning he feels sleepy for several hours. He asks what he should avoid while his body gets used to it.",
+   "task": "Which of these would be most likely to make his sleepiness worse?",
    "options": [
     {
-     "t": "Mirtazapine withdrawal",
+     "t": "Drinking alcohol",
      "role": "key",
      "rows": [
-      23
+      19
      ]
     },
     {
-     "t": "Relapse of depression",
+     "t": "Taking paracetamol",
      "role": "elsewhere",
      "rows": [
-      23
+      19
      ],
-     "why": "Her mood is still good, and symptoms began within days of stopping."
+     "why": "This is not one of the medicines that adds to sedation."
     },
     {
-     "t": "Serotonin syndrome",
+     "t": "Eating before the dose",
      "role": "elsewhere",
      "rows": [
-      23
+      7
      ],
-     "why": "She has stopped the medicine and has normal temperature and reflexes."
+     "why": "Mirtazapine is timed for bedtime because it causes sleepiness, not because of food."
     },
     {
-     "t": "Panic disorder",
+     "t": "Taking the dose earlier",
      "role": "elsewhere",
      "rows": [
-      23
+      7,
+      4
      ],
-     "why": "Her symptoms are new and began within days of stopping the tablets."
+     "why": "This tends to move the sedation into the night."
     },
     {
-     "t": "Agranulocytosis",
+     "t": "Drinking coffee at breakfast",
      "role": "elsewhere",
      "rows": [
-      13
+      4
      ],
-     "why": "This causes fever, sore throat and mouth ulcers."
+     "why": "Sedation comes from histamine H1 blockade, which caffeine does not add to."
     }
    ],
-   "idea": "Mirtazapine should not be stopped suddenly, because this can cause withdrawal symptoms; the dose is reduced gradually."
+   "idea": "Alcohol with mirtazapine can make people very drowsy."
   }
  ]
 }

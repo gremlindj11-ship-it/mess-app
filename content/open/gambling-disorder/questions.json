@@ -61,7 +61,7 @@
    "id": "gamb-sba-tx",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What helps?",
+   "story_step": "Treatment",
    "stem": "A 29-year-old warehouse worker has bet on sports every day for two years. He chases his losses, has taken out three loans and has hidden this from his partner. He wants to stop. He is not depressed, has no thoughts of suicide, drinks little alcohol and takes no medicines.",
    "task": "What is the most appropriate treatment to offer first?",
    "options": [
@@ -219,53 +219,56 @@
   },
   {
    "id": "gamb-sba-access",
-   "kind": "safety",
+   "kind": "next step",
    "answer_first": true,
-   "story_step": "What helps?",
-   "stem": "A 29-year-old man has schizophrenia that is not controlled by his current antipsychotic. He also has gambling disorder and is having cognitive behavioural therapy for it. His psychiatrist is choosing a new antipsychotic. His weight, glucose and ECG are normal.",
-   "task": "Which antipsychotic is most likely to worsen his gambling?",
+   "story_step": "Practical help",
+   "stem": "A 37-year-old nurse starts cognitive behavioural therapy for gambling disorder at an NHS clinic in England. She gambles only on her phone, mostly at night, and pays with a debit card. She is up to date with rent, has no debts and feels safe. She asks what she can do while she waits for the next session.",
+   "task": "Which practical step is most suitable?",
    "options": [
     {
-     "t": "Aripiprazole",
+     "t": "Block betting sites and card payments",
      "role": "key",
      "rows": [
-      10
+      25
      ]
     },
     {
-     "t": "Olanzapine",
-     "role": "elsewhere",
+     "t": "Set a weekly limit and use betting shops",
+     "role": "do not",
      "rows": [
-      10
+      25,
+      13
      ],
-     "why": "It is partial dopamine agonists that should be avoided if possible."
+     "why": "This keeps her gambling, and betting shop machines are also linked with harmful gambling."
     },
     {
-     "t": "Quetiapine",
-     "role": "elsewhere",
+     "t": "Use a credit card to keep her savings safe",
+     "role": "do not",
      "rows": [
-      10
+      25,
+      26
      ],
-     "why": "It is partial dopamine agonists that should be avoided if possible."
+     "why": "This would let her gamble with borrowed money and could create debt."
     },
     {
-     "t": "Risperidone",
+     "t": "Apply for an individual voluntary arrangement",
      "role": "elsewhere",
      "rows": [
-      10
+      26
      ],
-     "why": "It is partial dopamine agonists that should be avoided if possible."
+     "why": "This is for people with debts, and she has none."
     },
     {
-     "t": "Haloperidol",
-     "role": "elsewhere",
+     "t": "Swap to small weekly stakes on casino games",
+     "role": "do not",
      "rows": [
-      10
+      13,
+      22
      ],
-     "why": "It is partial dopamine agonists that should be avoided if possible."
+     "why": "High use of casino games is part of harmful gambling."
     }
    ],
-   "idea": "Partial dopamine agonist antipsychotics such as aripiprazole should be avoided if possible in patients who already have problem gambling."
+   "idea": "People with gambling-related harms can block gambling websites and apps, and ask their bank to block payments."
   }
  ]
 }

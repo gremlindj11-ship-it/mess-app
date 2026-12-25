@@ -1,19 +1,15 @@
 # Pancreatic cancer: story plan
 
-Rewritten by Claude on 24 Dec 2026 as a draft behind "Not checked yet". Claude wrote it, so two other model families read it before it goes in the app.
+Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check it: two other model families read it before it is marked as checked.
 
-**The question that runs through it:** Someone has painless jaundice, and a pancreatic tumour is found. Which part of the pancreas is it most likely to be in? Asked first (predict), answered in step 2 (14, 16, 17) and asked again a week later (explain: 14, 16, 17). Those rows also rule out the wrong options. No source shows that students pick them.
+1. **What kind of thing is this?** A cancer that hides, then declares itself by what it blocks or invades.
+2. **The one idea.** See the idea line in story.json: starts in the ducts, quiet early, mostly found late.
+3. **Shape.** Mechanism first: ducts and precursors, risks, early signs, site and symptoms, tests, treatment, blockages, complications.
+4. **Mixed up with.** Chronic pancreatitis, unexplained acute pancreatitis and ordinary type 2 diabetes.
+5. **Often got wrong.** That a low-fat diet helps malabsorption (it should be avoided), and that CA19-9 can be used to screen.
+6. **Arbitrary lists.** Symptoms are tied to the site of the tumour rather than listed.
+7. **Pictures or tables.** A labelled pancreas showing head, body and tail would help; not drawn yet.
+8. **Not told by the agreed rows.** Drainage before surgery, clot prevention, follow-up of relatives, details of operations.
+9. **Which teaching moves, and why?** Cause first, then site, because the site explains the symptoms and the blockages.
 
-1. **What kind of thing is this?** Pancreatic cancer hides early, which is why so many people are diagnosed late. Where the tumour sits decides what they notice first.
-2. **The one idea.** Pancreatic cancer hides early, which is why so many people are diagnosed late. Where the tumour sits decides what they notice first. (10, 14, 16, 17)
-3. **Shape.** Mechanism. What are the quiet clues?; Where is the tumour?; Where does it come from?; How do you prove it?; Can it be cured?; What makes them feel better?; What else can go wrong?.
-4. **Mixed up with.** Chronic pancreatitis (26, 49).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None that needs a memory aid.
-7. **Pictures or tables.** None.
-8. **Not told by the rows.** Whether jaundice is drained before surgery; How blood clots are prevented and treated; How relatives with an inherited risk are followed up; What each operation involves.
-9. **Which teaching moves, and why?** Cause first in step 1. 
-
-**Statements not used:** none. Left out because they repeat another row, are disputed, or add little.
-
-**Waiting or held rows it uses:** 2, 3, 4, 5, 7, 9, 11, 15, 19, 20, 22, 25, 26, 32, 34, 35, 39, 44, 46, 48. "trim" drops them until they are agreed.
+**Statements not used:** 4, 10, 14, 20, 24, 27, 28, 30, 34, 36, 37, 43, 47 (disputed, held or detail kept for questions and cards).

@@ -5,119 +5,88 @@
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
   "covers": "It covers rupture of an aneurysm, thunderclap headache and warning leaks, CT and lumbar puncture, finding and closing the aneurysm, nimodipine, and the complications that follow.",
   "not_covered": "The gaps list how long to wait before a lumbar puncture, blood pressure targets, screening relatives and other causes of a sudden severe headache.",
-  "idea": "Subarachnoid haemorrhage usually comes from a ruptured aneurysm. The first bleed is only the start: the aneurysm can bleed again, and arteries can narrow and starve the brain.",
+  "idea": "Subarachnoid haemorrhage usually comes from a ruptured aneurysm, which should be closed off as early as possible, while the team watches for rebleeding, hydrocephalus and vasospasm.",
   "idea_rows": [
     11,
+    27,
     31,
+    34,
     36
   ],
-  "predict": {
-    "q": "Someone has a sudden, very severe headache, but they are alert and the examination is normal. Can you rule out a subarachnoid haemorrhage?",
-    "opts": [
-      "Yes, they would be drowsy",
-      "No, they still need a test",
-      "Yes, they would have weakness on one side"
-    ],
-    "a": 1,
-    "step": 1,
-    "why": "No single feature of the history or examination is enough to rule subarachnoid haemorrhage in or out.",
-    "rows": [
-      17
-    ]
-  },
-  "explain": {
-    "q": "Why can't a normal examination rule out a subarachnoid haemorrhage, and what does a lumbar puncture add?",
-    "check": [
-      "No single feature of the history or examination rules it in or out",
-      "Lumbar puncture tests for blood in the cerebrospinal fluid",
-      "It plays a critical role when imaging is inconclusive"
-    ],
-    "rows": [
-      17,
-      21
-    ]
-  },
   "steps": [
     {
-      "h": "Why does it bleed?",
+      "h": "Why it bleeds",
+      "bridge": "Aneurysmal subarachnoid haemorrhage is typically caused by blood leaking from a ruptured aneurysm.",
       "section": "Pathophysiology",
       "pts": [
         {
           "row": 6,
-          "short": "It most commonly affects people with a brain aneurysm, a bulging vessel. Most aneurysms cause no problems, but one that ruptures can bleed into the space around the brain."
+          "short": "Most brain aneurysms cause no problems, but one that ruptures can bleed into the space between the skull and brain. Severe head trauma or an arteriovenous malformation can also cause this bleed."
         },
         {
           "row": 13,
-          "short": "The risk factors for rupture you can change are smoking, high systolic blood pressure, alcohol abuse and drugs."
+          "short": "Modifiable risk factors for rupture: smoking, high systolic blood pressure, alcohol abuse and drugs."
         },
         {
           "row": 4,
           "short": "It can happen at any time, but may be more likely with coughing, using the toilet, heavy lifting or sex."
-        },
-        {
-          "row": 12,
-          "short": "Other causes include trauma, venous bleeding, dissection of the vessels, coagulopathy and cocaine."
         }
       ]
     },
     {
-      "h": "What does it feel like?",
+      "h": "Recognising it",
+      "bridge": "Rapid onset of a most severe headache is a typical sign of subarachnoid haemorrhage.",
       "section": "Presentation",
       "pts": [
         {
           "row": 14,
-          "short": "The typical sign is the rapid onset of a most severe headache, besides reduced consciousness and neurological deficits."
+          "short": "Other typical signs: a reduced level of consciousness and neurological deficits."
         },
         {
-          "row": 45,
-          "short": "There can be a warning leak, or sentinel headache, before the main bleed."
+          "row": 15,
+          "short": "A warning leak (\"sentinel headache\", a minor haemorrhage) can occur up to eight weeks earlier, in 10 to 43% of patients."
         },
         {
           "row": 16,
-          "short": "A thunderclap headache is not specific for subarachnoid haemorrhage."
+          "short": "Thunderclap headache is not specific for subarachnoid haemorrhage."
         },
         {
           "row": 17,
           "short": "No single feature of the history or examination is enough to rule it in or out."
         }
-      ],
-      "more": [
-        {
-          "row": 15,
-          "short": "A warning leak (\"sentinel headache\", a minor haemorrhage) can occur up to eight weeks earlier, in 10 to 43% of patients."
-        }
       ]
     },
     {
-      "h": "How do you prove there is blood?",
+      "h": "Proving there is blood",
+      "bridge": "If subarachnoid haemorrhage is suspected, immediate cerebral imaging is essential.",
       "section": "Investigations",
       "pts": [
         {
           "row": 18,
-          "short": "If you suspect it, immediate brain imaging is essential, preferably CT with CT angiography."
+          "short": "CT is preferred, including CT angiography."
         },
         {
           "row": 19,
-          "short": "The time from the first symptom to the CT is critical to how accurate the scan is."
+          "short": "The time from symptom onset to CT is a critical determinant of diagnostic accuracy."
         },
         {
           "row": 21,
-          "short": "Lumbar puncture looks for blood in the cerebrospinal fluid, and is critical when imaging is inconclusive."
+          "short": "Lumbar puncture tests for blood rather than for the aneurysm, and plays a critical role when imaging is inconclusive."
         },
         {
           "row": 22,
-          "short": "Xanthochromia is a colour change from broken-down blood. It usually appears after the bleed and can last for several days."
+          "short": "Xanthochromia is a colour change in cerebrospinal fluid from breakdown products of blood. It usually appears after the bleed and can remain for several days."
         },
         {
           "row": 23,
-          "short": "A traumatic tap can put red cells in the sample without a bleed, and checking whether they clear from tube to tube is unreliable."
+          "short": "A traumatic tap may add red cells without a true bleed; checking whether they clear across the tubes is unreliable."
         }
-      ],
-      "bridge": "The examination can't settle it, so the next step is a scan."
+      ]
     },
     {
-      "h": "Is there an aneurysm to blame?",
-      "section": "Investigations",
+      "h": "Finding the aneurysm",
+      "bridge": "The aneurysm should be closed off as early as possible.",
+      "section": "Management",
       "pts": [
         {
           "row": 24,
@@ -128,93 +97,73 @@
           "short": "An aneurysm on CT angiography may be incidental: evidence of haemorrhage is needed before blaming it."
         },
         {
-          "row": 26,
-          "short": "Digital subtraction angiography is the most definitive test for an aneurysm, but it is invasive and not routinely first."
-        }
-      ]
-    },
-    {
-      "h": "How do you stop the next bleed?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 43,
-          "short": "Close off the aneurysm as early as possible, by coiling or clipping."
-        },
-        {
-          "row": 28,
-          "short": "If both are available and equally suitable, coiling should be preferred, for a better long-term outcome."
-        },
-        {
-          "row": 32,
-          "short": "High blood pressure is associated with rebleeding and a poor outcome."
-        },
-        {
-          "row": 30,
-          "short": "Care should aim for a normal circulating volume and normal blood pressure."
-        },
-        {
-          "row": 44,
-          "short": "Most patients whose bleed was not caused by an injury should be given oral nimodipine, because it improves neurological outcomes."
-        }
-      ],
-      "bridge": "Until the aneurysm is closed off, only an unstable clot is sealing the tear.",
-      "more": [
-        {
-          "row": 41,
-          "short": "There is no evidence that steroids reduce early brain injury or improve outcome."
-        },
-        {
           "row": 27,
           "short": "The aneurysm should be occluded by endovascular coiling or surgical clipping as early as possible, but no later than 72 h after the haemorrhage."
         },
         {
-          "row": 29,
-          "short": "Most patients whose bleed was not caused by an injury should be given oral nimodipine, because it improves neurological outcomes."
-        },
-        {
-          "row": 42,
-          "short": "Long-term tranexamic acid before aneurysm treatment reduced rebleeding but did not improve functional outcome."
+          "row": 28,
+          "short": "If both are available and equally suitable, coiling should be preferred, for a better long-term outcome."
         }
       ]
     },
     {
-      "h": "Why might they get worse?",
+      "h": "Protecting the brain",
+      "bridge": "All patients with aneurysmal subarachnoid haemorrhage should be given oral nimodipine from the beginning.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Nimodipine has been shown to improve neurological outcome, although its mechanism of action remains debated."
+        },
+        {
+          "row": 30,
+          "short": "Aim for a normal circulating volume and normal blood pressure."
+        },
+        {
+          "row": 41,
+          "short": "There is no evidence that steroids reduce early brain injury or improve outcome."
+        }
+      ]
+    },
+    {
+      "h": "Why patients get worse",
+      "bridge": "Early on, the clot sealing the aneurysm is unstable, so it is prone to bleed again.",
       "section": "Complications",
       "pts": [
+        {
+          "row": 32,
+          "short": "Rebleeding: high blood pressure is associated with it."
+        },
         {
           "row": 33,
           "short": "A seizure early on, before the aneurysm is closed off, should always raise suspicion of rebleeding."
         },
         {
           "row": 34,
-          "short": "Consciousness falling gradually over hours typically means acute hydrocephalus, with enlarged ventricles on imaging."
+          "short": "Acute hydrocephalus: consciousness typically falls gradually over hours, with enlarged ventricles on imaging."
         },
         {
           "row": 35,
-          "short": "Draining cerebrospinal fluid, most often by an external ventricular drain, can rapidly improve consciousness."
+          "short": "Draining cerebrospinal fluid can rapidly improve consciousness."
         },
         {
           "row": 36,
-          "short": "Vasospasm, a narrowing of the brain's arteries, is common and can cause delayed cerebral ischaemia."
+          "short": "Vasospasm (narrowed cerebral arteries) is common and can cause delayed cerebral ischaemia, though each can occur without the other."
         },
         {
           "row": 38,
-          "short": "Low sodium can follow. Fluid restriction for it is unfavourable, because it raises the risk of delayed cerebral ischaemia."
-        },
+          "short": "Fluid restriction for hyponatraemia is unfavourable: it increases the risk of delayed cerebral ischaemia."
+        }
+      ]
+    },
+    {
+      "h": "Recovery",
+      "bridge": "Outcome depends most on early brain injury, rebleeding and delayed cerebral ischaemia.",
+      "section": "Complications",
+      "pts": [
         {
           "row": 9,
-          "short": "Recovery can be slow. Most people improve with treatment, and some recover fully."
-        }
-      ],
-      "more": [
-        {
-          "row": 37,
-          "short": "Vasospasm after aneurysmal subarachnoid haemorrhage occurs most often seven to ten days after the haemorrhage."
-        },
-        {
-          "row": 40,
-          "short": "The most important determinants of outcome after subarachnoid haemorrhage are early brain injury, rebleeding of the ruptured aneurysm and delayed cerebral ischaemia."
+          "short": "Recovery can take months or years. Most improve with treatment and some recover fully."
         },
         {
           "row": 10,
@@ -230,20 +179,9 @@
     }
   ],
   "remember": [
-    "No single feature of the history or examination rules subarachnoid haemorrhage in or out.",
-    "Lumbar puncture plays a critical role in confirming subarachnoid haemorrhage when imaging is inconclusive.",
-    "Fluid restriction for low sodium after an aneurysmal bleed is unfavourable, because it raises the risk of delayed cerebral ischaemia."
-  ],
-  "remember_rows": [
-    [
-      17
-    ],
-    [
-      21
-    ],
-    [
-      38
-    ]
+    "If subarachnoid haemorrhage is suspected, immediate cerebral imaging is essential, preferably CT.",
+    "All patients with aneurysmal subarachnoid haemorrhage should be given oral nimodipine from the beginning.",
+    "A seizure before the aneurysm is closed off should always raise suspicion of rebleeding."
   ],
   "moves": [
     {
@@ -264,6 +202,5 @@
     {
       "t": "Which other conditions cause thunderclap headache"
     }
-  ],
-  "trim": true
+  ]
 }

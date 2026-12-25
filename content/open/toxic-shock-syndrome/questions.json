@@ -7,7 +7,7 @@
    "id": "tss-sba-tampon",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What do you do?",
+   "story_step": "Emergency treatment",
    "stem": "A 17-year-old girl is brought to the emergency department with fever, vomiting and confusion that began this morning. She is on day three of her period. Temperature is 39.6°C, pulse 134/min and blood pressure 78/40 mmHg. She has a diffuse red rash and red conjunctivae. Oxygen, intravenous fluids and broad-spectrum antibiotics have been started.",
    "task": "Which further step is needed immediately?",
    "options": [
@@ -62,7 +62,7 @@
    "id": "tss-sba-pain",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What makes you suspect it?",
+   "story_step": "Recognising it",
    "stem": "A 52-year-old man with diabetes has severe pain in his left thigh, which has worsened since yesterday despite morphine. The skin shows only faint redness. Temperature is 38.9°C, pulse 126/min and blood pressure 84/46 mmHg after two litres of fluid. Creatinine is 212 µmol/L and platelets are 74 × 10⁹/L. Intravenous antibiotics have been given.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -116,63 +116,62 @@
   },
   {
    "id": "tss-sba-clinda",
-   "kind": "next step",
+   "kind": "why",
    "answer_first": true,
-   "story_step": "What do you do?",
-   "stem": "A 22-year-old woman has recovered from menstrual toxic shock syndrome. She used high-absorbency tampons. She has no allergies and is otherwise well, and she asks how to lower the chance of it happening again.",
-   "task": "Which change is most appropriate?",
+   "story_step": "Emergency treatment",
+   "stem": "A 44-year-old woman has streptococcal toxic shock syndrome from necrotising fasciitis of her arm. The organism is fully sensitive to benzylpenicillin, which she is receiving. The microbiologist advises adding clindamycin.",
+   "task": "What is the main reason for adding it?",
    "options": [
     {
-     "t": "Use sanitary pads in place of tampons",
+     "t": "To reduce production of bacterial toxin",
      "role": "key",
      "rows": [
-      29,
-      8
+      25
      ]
     },
     {
-     "t": "Use a menstrual cup in place of tampons",
-     "role": "elsewhere",
+     "t": "To cover resistant Gram-negative bacteria",
+     "role": "do not",
      "rows": [
-      5,
-      29
+      25,
+      24
      ],
-     "why": "Toxic shock syndrome can also follow use of a menstrual cup."
+     "why": "Clindamycin does not cover these; it acts on Gram-positive and anaerobic bacteria."
     },
     {
-     "t": "Use a diaphragm for contraception",
-     "role": "elsewhere",
+     "t": "To prevent an allergic reaction to penicillin",
+     "role": "do not",
      "rows": [
-      5,
-      29
+      25
      ],
-     "why": "Doctors may advise against caps and diaphragms after this illness."
+     "why": "Clindamycin has no effect on allergy."
     },
     {
-     "t": "Take antibiotics during each period",
-     "role": "elsewhere",
+     "t": "To avoid the need for surgical debridement",
+     "role": "do not",
      "rows": [
-      29
+      26,
+      23
      ],
-     "why": "The advice is to avoid the products that favour the toxin."
+     "why": "Antibiotics alone are not enough, and dead tissue still has to be removed."
     },
     {
-     "t": "Use one tampon for the whole night",
+     "t": "To neutralise toxin already in the circulation",
      "role": "elsewhere",
      "rows": [
-      6,
-      29
+      27,
+      25
      ],
-     "why": "Tampons favour growth of the bacteria and their toxin."
+     "why": "This is the idea behind immunoglobulin; clindamycin acts on bacterial protein synthesis."
     }
    ],
-   "idea": "Toxic shock syndrome is more likely after a first episode, so doctors may advise against tampons, contraceptive caps or diaphragms."
+   "idea": "Clindamycin blocks bacterial protein synthesis and so may reduce toxin production."
   },
   {
    "id": "tss-sba-dx",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What makes you suspect it?",
+   "story_step": "Recognising it",
    "stem": "A 29-year-old woman had a breast reduction four days ago. She now has fever, watery diarrhoea and severe muscle aches. Her blood pressure is 82/44 mmHg and pulse 128/min. She has a widespread red rash like sunburn. The wound looks almost clean. Creatinine and bilirubin are raised. She has had no new medicines.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -229,7 +228,7 @@
    "id": "tss-sba-culture",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you find the source?",
+   "story_step": "Looking for the source",
    "stem": "An 18-year-old woman is in intensive care with suspected menstrual toxic shock syndrome. She is improving on fluids, noradrenaline and intravenous antibiotics. Two sets of blood cultures taken before antibiotics are negative at 48 hours. A vaginal swab result is awaited.",
    "task": "How should the negative blood cultures be interpreted?",
    "options": [

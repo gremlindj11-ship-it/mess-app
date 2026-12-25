@@ -7,13 +7,12 @@
 // and only then by how many of these reasons it has. Wanted links go to stage 1 (sources) of the content pipeline as things
 // to look for; Wanted topics (links pointing at topics Mess hasn't written) go to the queue. Neither is filled from memory.
 // Held: every link the log rejected, with why, so nobody suggests it again.
-import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import vm from 'node:vm';
 import { objs } from './rights.mjs';
 
-const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open'), OUT = process.argv[2] || OPEN;
+const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open'), OUT = process.argv[2] || OPEN;
 const read = (f) => existsSync(f) ? objs(readFileSync(f, 'utf8')) : [];
 const RAW = {}; vm.runInNewContext(readFileSync(join(ROOT, 'app/assets/topics.js'), 'utf8') + ';this.T=TOPIC_RAW', RAW);
 const web = RAW.T.split('\n').filter(l => l.includes('|')).map(l => l.split('|')).map(([n, al, , rel]) => ({ name: n.trim(), names: [n.trim(), ...(al || '').split(',').map(x => x.trim()).filter(x => x.length > 2)], related: (rel || '').split(',').map(x => x.trim()).filter(Boolean) }));
