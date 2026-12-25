@@ -1,0 +1,272 @@
+{
+  "topic": "Testicular torsion",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how twisting starves the testis of blood, who is at risk, typical and atypical signs, the TWIST score and ultrasound, surgery, look-alikes, and shrinkage or recurrence afterwards.",
+  "not_covered": "The gaps list how the operation is done, pain relief while waiting, torsion found before birth and treatment of a twisted appendix testis.",
+  "idea": "In testicular torsion the testis twists on its spermatic cord and loses its blood supply. The longer it stays twisted, the less likely it is to be saved.",
+  "idea_rows": [
+    24,
+    29
+  ],
+  "predict": {
+    "q": "A teenager has sudden pain in one testicle, but the cremasteric reflex is normal. Can you rule out torsion?",
+    "opts": [
+      "Yes, the reflex is lost in torsion",
+      "No, it can still be torsion",
+      "Yes, if an ultrasound is inconclusive too"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A normal cremasteric reflex does not rule out torsion. If there is doubt and ultrasound is inconclusive, immediate exploratory surgery should be performed.",
+    "rows": [
+      10,
+      21
+    ]
+  },
+  "explain": {
+    "q": "The reflex is normal and the ultrasound is inconclusive. Why does a suspected torsion still go to theatre?",
+    "check": [
+      "A normal cremasteric reflex does not rule out torsion",
+      "Surgery is still the gold standard for diagnosing it",
+      "How long it has lasted is the main predictor of saving the testis"
+    ],
+    "rows": [
+      10,
+      21,
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does it twist?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In the bell-clapper deformity the tunica vaginalis wraps completely around the testis, so it is free to twist."
+        },
+        {
+          "row": 6,
+          "short": "This type occurs during puberty. In newborns, the twist is more often outside the tunica, which isn't yet well attached."
+        },
+        {
+          "row": 4,
+          "short": "There are two peaks: one in neonates and one during puberty."
+        },
+        {
+          "row": 8,
+          "short": "An undescended testis is connected with a higher risk of torsion."
+        },
+        {
+          "row": 7,
+          "short": "Most torsions cannot be related to any particular event, although 4–10% are diagnosed following a testicular trauma."
+        }
+      ]
+    },
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "One or more of: sudden, severe pain on one side, nausea and vomiting, a high or rotated testis, swelling, and no cremasteric reflex."
+        },
+        {
+          "row": 10,
+          "short": "An absent reflex is a highly sensitive sign, but a normal one does not rule torsion out."
+        },
+        {
+          "row": 11,
+          "short": "It can occur without severe pain, and missing that may delay treatment."
+        },
+        {
+          "row": 12,
+          "short": "In an undescended testis, the pain may be in the groin and look less alarming."
+        },
+        {
+          "row": 39,
+          "short": "Delay is common: boys are embarrassed to say, and doctors confuse it with epididymo-orchitis."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 37,
+          "short": "Epididymitis may come on suddenly or gradually, with a warm, tender, swollen scrotum, difficulty passing urine or discharge."
+        },
+        {
+          "row": 36,
+          "short": "In children, think of a twisted appendix testis, hernia, hydrocele, varicocele, infection, tumour and trauma too."
+        }
+      ],
+      "more": [
+        {
+          "row": 38,
+          "short": "Epididymitis is often caused by an infection and is usually treated with antibiotics."
+        },
+        {
+          "row": 40,
+          "short": "In a UK hospital audit of scrotal exploration for suspected torsion, most patients had another diagnosis, most often epididymo-orchitis or a twisted hydatid."
+        }
+      ]
+    },
+    {
+      "h": "Do you wait for a scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 22,
+          "short": "If you suspect torsion, seek urgent advice from a urologist."
+        },
+        {
+          "row": 15,
+          "short": "The TWIST score adds up a hard testis, swelling, nausea and vomiting, a high-riding testis and an absent cremasteric reflex."
+        },
+        {
+          "row": 18,
+          "short": "Avoid ultrasound when the TWIST score is high, because it delays treatment."
+        },
+        {
+          "row": 19,
+          "short": "Ultrasound can be used selectively when the risk is intermediate."
+        },
+        {
+          "row": 21,
+          "short": "If there is still doubt after an inconclusive ultrasound, immediate exploratory surgery should be performed."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "High-risk scores (≥5) correlate strongly with torsion, justifying urgent surgery."
+        },
+        {
+          "row": 17,
+          "short": "A score below 5 does not rule out torsion."
+        },
+        {
+          "row": 20,
+          "short": "On ultrasound for testicular torsion, multiple factors such as small testicle volume or incomplete torsion may lead to misdiagnosis, although ultrasound has been shown to delay treatment only minimally while having a high sensitivity of 88.9% in the diagnosis of testicular torsion."
+        },
+        {
+          "row": 23,
+          "short": "A child or young person with suspected testicular torsion should be assessed by the on-call surgical team within one hour of arriving in A&E and operated on within 60 minutes of the decision to operate."
+        }
+      ]
+    },
+    {
+      "h": "What happens in theatre?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "The testis is untwisted and then fixed in place, so that it can't twist again."
+        },
+        {
+          "row": 25,
+          "short": "If it can't be saved, it is removed."
+        },
+        {
+          "row": 26,
+          "short": "The other side is generally fixed in the same operation, because it is also at risk."
+        },
+        {
+          "row": 28,
+          "short": "Untwisting by hand may ease the pain for a while, but should be followed by surgery."
+        },
+        {
+          "row": 29,
+          "short": "How long it has been twisted is the main predictor of saving the testis. How far it has twisted matters too."
+        },
+        {
+          "row": 31,
+          "short": "The damage builds continuously, and no single hour marks the loss."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "In scrotal exploration for torsion, fixing the opposite testis removes the substantial risk from the bell-clapper anomaly, which is usually bilateral."
+        },
+        {
+          "row": 30,
+          "short": "Testicular torsion treated within six hours of the start of pain has a greater chance of saving the affected testis."
+        },
+        {
+          "row": 41,
+          "short": "In torsion, series from high-income and low-income settings alike report removal of the testis in a substantial minority of explored patients, driven almost entirely by late presentation."
+        }
+      ]
+    },
+    {
+      "h": "Is it fine once it's untwisted?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Not always. Returning blood brings a burst of inflammation, so many saved testes still shrink and lose function."
+        },
+        {
+          "row": 32,
+          "short": "A testis that looks healthy in theatre may still shrink over the following months."
+        },
+        {
+          "row": 34,
+          "short": "After orchidopexy or orchidectomy, patients need urological follow-up to assess for atrophy and discuss a prosthesis later."
+        },
+        {
+          "row": 35,
+          "short": "Torsion can happen again even after surgery, though it is rarely reported. Urgent re-exploration should be considered."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Testicle pain",
+          "url": "https://www.nhs.uk/conditions/testicle-pain/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A normal cremasteric reflex does not rule out testicular torsion.",
+    "Testicular torsion can occur without severe pain.",
+    "If there is doubt and ultrasound is inconclusive, immediate exploratory surgery should be performed."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How the operation is done"
+    },
+    {
+      "t": "What pain relief to give while waiting for theatre"
+    },
+    {
+      "t": "Torsion that happens before birth"
+    },
+    {
+      "t": "How a twisted appendix testis is treated"
+    }
+  ],
+  "trim": true
+}

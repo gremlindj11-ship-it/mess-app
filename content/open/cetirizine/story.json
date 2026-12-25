@@ -1,0 +1,204 @@
+{
+  "trim": true,
+  "topic": "Cetirizine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how cetirizine blocks histamine, its uses, how sleepy it makes people beside similar drugs, who it may not suit, and stopping it.",
+  "not_covered": "The gaps list doses, how the dose changes in kidney disease, higher doses for hives and how the itching after stopping comes about.",
+  "idea": "It blocks histamine, which causes the itch, the sneezing and the streaming eyes.",
+  "idea_rows": [
+    2
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Histamine causes most of its trouble through the H1 receptor. That is what it blocks."
+        },
+        {
+          "row": 4,
+          "short": "Newer antihistamines are more specific, and less gets into the brain."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Hay fever, dust mite, pet and food allergies, and hives."
+        },
+        {
+          "row": 22,
+          "short": "Loratadine and fexofenadine seem to work just as well."
+        },
+        {
+          "row": 25,
+          "short": "Anaphylaxis: antihistamines don't fix the breathing or the circulation."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 21,
+          "short": "It can still make people sleepy."
+        },
+        {
+          "row": 24,
+          "short": "Less than older ones, such as chlorphenamine."
+        },
+        {
+          "row": 23,
+          "short": "More than loratadine or fexofenadine, it seems."
+        },
+        {
+          "row": 6,
+          "short": "Headache, dizziness, dry mouth, sickness and tummy pain."
+        },
+        {
+          "row": 8,
+          "short": "Rare but serious: anaphylaxis, seizures and hallucinations."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "The kidneys clear it."
+        },
+        {
+          "row": 9,
+          "short": "Serious kidney problems? It may not suit them."
+        },
+        {
+          "row": 10,
+          "short": "Nor may it with epilepsy."
+        },
+        {
+          "row": 14,
+          "short": "They should not take it with another antihistamine unless a doctor recommends it."
+        },
+        {
+          "row": 15,
+          "short": "Alcohol is best avoided. It can add to the sleepiness."
+        },
+        {
+          "row": 12,
+          "short": "Pregnant or breastfeeding: it can be used if needed."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "It is best taken only for as long as they need it."
+        },
+        {
+          "row": 18,
+          "short": "Stopping suddenly after long, regular use can, very rarely, bring severe itching."
+        },
+        {
+          "row": 19,
+          "short": "Taken it daily for a long time? They should talk to a doctor before stopping."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "No better after a while? They should see a GP."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Cetirizine",
+          "url": "https://www.nhs.uk/medicines/cetirizine/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Possible anaphylaxis, a seizure, or passing out and not waking: call 999."
+        },
+        {
+          "row": 28,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Serious kidney disease or epilepsy: it may not suit them.",
+    "Loratadine seems to work just as well.",
+    "Alcohol is best avoided."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses by age"
+    },
+    {
+      "t": "When a stronger treatment is needed for hives"
+    }
+  ],
+  "predict": {
+    "q": "Cetirizine is sold as non-drowsy. Can it still make someone sleepy?",
+    "opts": [
+      "Yes, but less than older antihistamines",
+      "No, never",
+      "Only with alcohol"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "It can still make people feel sleepy. Older ones such as chlorphenamine are more likely to.",
+    "rows": [
+      21,
+      24
+    ]
+  },
+  "explain": {
+    "q": "How sleepy does cetirizine make people, compared with others?",
+    "check": [
+      "Less than chlorphenamine",
+      "It seems more than loratadine or fexofenadine"
+    ],
+    "rows": [
+      23,
+      24
+    ]
+  },
+  "remember_rows": [
+    [
+      9,
+      10
+    ],
+    [
+      22
+    ],
+    [
+      15
+    ]
+  ]
+}
