@@ -1,0 +1,253 @@
+{
+  "topic": "Pleural effusion",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access papers",
+  "covers": "It covers transudate and exudate, when to sample, malignant and tuberculous effusion, infected effusion, and trapped lung.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "A pleural effusion is most commonly caused by pleural infection, heart failure or malignancy.",
+  "idea_rows": [
+    47
+  ],
+  "predict": {
+    "q": "Cancer is suspected, but the pleural fluid shows no malignant cells. Is cancer ruled out?",
+    "opts": [
+      "No, few malignant cells may reach the fluid",
+      "Yes, cancer cells always shed into the fluid",
+      "Yes, if the fluid is an exudate"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "The low diagnostic performance of pleural fluid cytology is due to the tumour not always being on the surface, so only a few malignant cells reach the pleural space.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why can pleural fluid cytology miss cancer?",
+    "check": [
+      "The tumour is not always on the surface of the mesothelial cells",
+      "It may involve the layer below, so few malignant cells reach the fluid",
+      "Medical thoracoscopy gives the highest diagnostic yield"
+    ],
+    "rows": [
+      14,
+      43
+    ]
+  },
+  "steps": [
+    {
+      "h": "Pressure or a leaky membrane?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 46,
+          "short": "Transudates are often due to a disrupted balance of hydrostatic and oncotic pressures. Exudates are traditionally thought to come from leakier pleural membranes and small vessels."
+        },
+        {
+          "row": 47,
+          "short": "The most common causes are pleural infection, heart failure and malignancy. Less common ones include liver or kidney disease, rheumatoid arthritis and pulmonary embolism (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 45
+        }
+      ]
+    },
+    {
+      "h": "Does every effusion need a needle?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 48,
+          "short": "Exudate if one or more: fluid to serum protein ratio over 0.5, fluid to serum LDH ratio over 0.6, or fluid LDH over 200 IU (later changed to over two-thirds of the upper limit of normal)."
+        },
+        {
+          "row": 51,
+          "short": "If the history, examination and radiology are satisfactory and fluid would not change management, thoracocentesis first line is not required, above all in congestive cardiac failure."
+        },
+        {
+          "row": 49,
+          "short": "Light's criteria overcall exudates: some 27% of heart failure effusions may be labelled exudates (pseudo-exudates), more so after diuretics."
+        },
+        {
+          "row": 50,
+          "short": "To put a pseudo-exudate right: a serum to fluid difference of more than 12 g/L for albumin, or more than 31 g/L for total protein, makes it a transudate."
+        },
+        {
+          "row": 10,
+          "short": "Ultrasound is recommended before thoracentesis. In a retrospective study of more than 62,000 procedures it cut the risk of pneumothorax by 19%, and it has no associated complications."
+        }
+      ],
+      "more": [
+        {
+          "row": 54
+        }
+      ]
+    },
+    {
+      "h": "No cancer cells in the fluid: relax?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Cytology can miss cancer because the tumour is not always on the surface. It may involve the layer below, so only a few malignant cells reach the pleural space."
+        },
+        {
+          "row": 43,
+          "short": "Medical thoracoscopy gives the highest diagnostic yield for pleural malignancy and tuberculosis. Where it is hard to access, repeating ultrasound-guided thoracentesis may be reasonable (more in the full wording)."
+        },
+        {
+          "row": 3
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Immunohistochemistry can help tell reactive mesothelial cells from mesothelioma and adenocarcinoma cells, using different antibody panels."
+        },
+        {
+          "row": 24,
+          "short": "Before local anaesthetic thoracoscopy, take a detailed history, including past occupational exposure (such as asbestos) and past malignant disease. Careful patient selection is required."
+        },
+        {
+          "row": 18,
+          "short": "A trapped lung does not re-expand to its normal position. Pleurodesis fails because the two layers of the pleura cannot come together enough (more in the full wording)."
+        },
+        {
+          "row": 19,
+          "short": "Predicting survival in malignant effusion can help choose treatment. The LENT score uses fluid LDH, performance score, the neutrophil/lymphocyte ratio and tumour type."
+        }
+      ]
+    },
+    {
+      "h": "Cancer or tuberculosis?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Most malignant effusions are symptomatic and frequently cause breathlessness, which depends on size, how fast the fluid collects and other heart or lung disease."
+        },
+        {
+          "row": 29,
+          "short": "In tuberculous effusion, mycobacterial antigens set off a T-cell-mediated hypersensitivity reaction. Leaky capillaries and blocked lymphatics let fluid collect (more in the full wording)."
+        },
+        {
+          "row": 35,
+          "short": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in high-prevalence settings. Elsewhere, absence of both makes it unlikely (more in the full wording)."
+        }
+      ],
+      "table": {
+        "cap": "Two causes compared",
+        "head": [
+          "",
+          "Malignant effusion",
+          "Tuberculous effusion"
+        ],
+        "rows": [
+          [
+            "Common features",
+            "Breathlessness, chest pain, dry cough or early fullness",
+            "Pleuritic chest pain, dry cough, fever, night sweats, breathlessness and weight loss"
+          ],
+          [
+            "A telling result",
+            "Malignant cells in the fluid or pleural tissue",
+            "A lymphocyte-predominant exudate with raised ADA, in high-prevalence settings"
+          ]
+        ],
+        "claims": [
+          3,
+          6,
+          7,
+          35,
+          37
+        ],
+        "rule": "Fever and night sweats are common features of tuberculous effusion."
+      },
+      "more": [
+        {
+          "row": 37,
+          "short": "Tuberculous effusion may be acute, particularly in younger immunocompetent people, or more subacute. It is typically on one side and varies widely in size (more in the full wording)."
+        },
+        {
+          "row": 26,
+          "short": "Tuberculous effusion is more often seen in endemic areas, especially with HIV, as weakened immunity raises the risk of tuberculosis."
+        }
+      ]
+    },
+    {
+      "h": "Pneumonia is not getting better: why?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 59
+        },
+        {
+          "row": 58
+        },
+        {
+          "row": 53
+        },
+        {
+          "row": 23,
+          "short": "Pleural infection starts as a simple exudate, then becomes fibrinopurulent, then forms a pleural peel. Local anaesthetic thoracoscopy is only feasible in the first two stages (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 55
+        },
+        {
+          "row": 57,
+          "short": "Inflammation from a lung infection spreads across the visceral pleura. IL-8 and TNF-alpha make capillaries leakier, so fluid rich in neutrophils and protein seeps out."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pleural fluid cytology can miss cancer, because only a few malignant cells may reach the pleural space.",
+    "If a presumed simple pneumonia does not respond to appropriate antibiotics, look for a pleural effusion.",
+    "Pleural infection needs early appropriate antibiotics and drainage of the infected fluid."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      59
+    ],
+    [
+      58
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Light’s criteria"
+    },
+    {
+      "t": "Ultrasound guidance for sampling"
+    },
+    {
+      "t": "The fluid values that mean a chest drain"
+    },
+    {
+      "t": "Treatment of tuberculous effusion"
+    },
+    {
+      "t": "What you find on examination and chest X-ray"
+    }
+  ],
+  "trim": true
+}

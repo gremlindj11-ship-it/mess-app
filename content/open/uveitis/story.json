@@ -1,0 +1,248 @@
+{
+  "topic": "Uveitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what uveitis is, its types and causes, acute anterior uveitis, urgent referral, the search for a cause, treatment and complications.",
+  "not_covered": "The gaps list steroid tapering, uveitis in children and pupil signs.",
+  "idea": "The inflammation is inside the eye, not on its surface. That makes it a red eye that can cost someone their sight, and sometimes the first clue to a disease elsewhere.",
+  "idea_rows": [
+    2,
+    9,
+    16
+  ],
+  "predict": {
+    "q": "Someone with ankylosing spondylitis has one red, painful eye that hates the light. What do they need?",
+    "opts": [
+      "Immediate eye care, with a slit lamp examination",
+      "Antibiotic drops for conjunctivitis",
+      "A routine optician appointment"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "A red eye with pain on looking at light needs immediate care. Acute anterior uveitis is diagnosed by slit lamp, and typically causes redness, pain, photophobia and blurred vision in spondyloarthritis.",
+    "rows": [
+      14,
+      15,
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why can't you assume a red eye with photophobia is conjunctivitis?",
+    "check": [
+      "A red eye with pain in bright light or a change in sight needs immediate care",
+      "Anterior uveitis is diagnosed on the slit lamp",
+      "Uveitis can cause loss of sight"
+    ],
+    "rows": [
+      14,
+      15,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "Which red eye is not simple?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "In someone with a spondyloarthritis: sudden redness, pain, blurred vision and photophobia."
+        },
+        {
+          "row": 14,
+          "short": "A red eye with any change in sight, or pain in light, needs immediate care."
+        },
+        {
+          "row": 11,
+          "short": "It can also cause flashes and floaters, or no symptoms at all."
+        },
+        {
+          "row": 8,
+          "short": "With HLA-B27 it typically comes back, in one eye at a time."
+        },
+        {
+          "row": 28,
+          "short": "Glaucoma, keratitis, scleritis, conjunctivitis and an eye injury can look similar."
+        }
+      ]
+    },
+    {
+      "h": "What do you see and send?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "A GP who suspects it will refer to an ophthalmologist, because early treatment prevents lasting sight loss."
+        },
+        {
+          "row": 15,
+          "short": "The slit lamp makes the diagnosis."
+        },
+        {
+          "row": 12,
+          "short": "In HLA-B27 disease, look for cells and flare in the anterior chamber."
+        },
+        {
+          "row": 13,
+          "short": "There may be a hypopyon, or an iris stuck to the lens."
+        },
+        {
+          "row": 16,
+          "short": "The cause is usually looked for, except after a first mild anterior attack."
+        },
+        {
+          "row": 17,
+          "short": "Send inflammatory markers, FBC, ACE, liver and kidney tests and syphilis serology. Add HLA-B27 for anterior disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "A person with suspected uveitis is referred to an ophthalmologist and is usually seen within 24 hours."
+        }
+      ]
+    },
+    {
+      "h": "What sits behind it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "The uvea is the iris, ciliary body and choroid."
+        },
+        {
+          "row": 6,
+          "short": "HLA-B27 goes with ankylosing spondylitis, reactive arthritis and similar diseases."
+        },
+        {
+          "row": 5,
+          "short": "Infections can cause it: herpes simplex, shingles and toxoplasmosis."
+        },
+        {
+          "row": 18,
+          "short": "Granulomas or inflamed veins on the slit lamp should make you consider sarcoidosis."
+        },
+        {
+          "row": 19,
+          "short": "In a child, measure antinuclear antibodies, because of the link with juvenile arthritis."
+        },
+        {
+          "row": 30,
+          "short": "Mouth and genital ulcers with eye disease suggest Behçet's disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "It is classified as anterior, intermediate, posterior or panuveitis, by the part affected."
+        },
+        {
+          "row": 4,
+          "short": "About 30% is associated with systemic disease, 30% is caused by an infectious agent, and 40% remains idiopathic."
+        },
+        {
+          "row": 7,
+          "short": "Of all patients with acute anterior uveitis about 50% are HLA-B27 positive."
+        },
+        {
+          "row": 29,
+          "short": "Rheumatoid arthritis, granulomatosis with polyangiitis, relapsing polychondritis and systemic lupus erythematosus are more likely to be associated with scleritis and episcleritis than uveitis."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Anterior: steroid drops, usually with drops that relax the iris. They ease pain and stop it sticking."
+        },
+        {
+          "row": 23,
+          "short": "Whole-body treatment is for a poor response, disease at the back of the eye, or severe disease on both sides."
+        },
+        {
+          "row": 26,
+          "short": "Always exclude syphilis before starting immunosuppressants."
+        },
+        {
+          "row": 25,
+          "short": "If it is an infection, the infection itself must be treated."
+        },
+        {
+          "row": 24,
+          "short": "Infliximab and adalimumab work in stubborn, non-infectious disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "In children, treatment is not expected to start in primary care: ophthalmology grades the inflammation, then starts topical steroids."
+        }
+      ]
+    },
+    {
+      "h": "What threatens sight?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Macular oedema, scarring at the back of the eye, glaucoma and cataract."
+        },
+        {
+          "row": 32,
+          "short": "Steroids can let eye infections in, or make them worse."
+        },
+        {
+          "row": 27,
+          "short": "Topical corticosteroids can raise intraocular pressure and are associated with posterior subcapsular cataract."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Uveitis",
+          "url": "https://www.nhs.uk/conditions/uveitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A red eye with a change in sight or pain in light needs immediate care.",
+    "Exclude syphilis before starting systemic immunosuppressants.",
+    "Anterior uveitis starts with steroid drops, usually with cycloplegic drops."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      26
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How steroid drops are tapered"
+    },
+    {
+      "t": "How children with arthritis are screened for uveitis"
+    },
+    {
+      "t": "What the pupil looks like in anterior uveitis"
+    },
+    {
+      "t": "How often uveitis recurs"
+    }
+  ],
+  "trim": true
+}

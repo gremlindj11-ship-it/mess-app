@@ -1,0 +1,226 @@
+{
+  "trim": true,
+  "topic": "Gangrene",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the two main causes of gangrene, how it looks, gas gangrene, Fournier's gangrene, tests and treatment.",
+  "not_covered": "The gaps list dry and wet gangrene, UK antibiotic choice and foot care after treatment.",
+  "idea": "Part of the body is dying, because blood can't reach it or an infection is destroying it.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Dark red, purple or black. Numb, cold, and swollen around it."
+        },
+        {
+          "row": 7,
+          "short": "The colour can be harder to see on brown or black skin."
+        },
+        {
+          "row": 8,
+          "short": "Pain that builds or comes suddenly. Sores that leak smelly pus or blood."
+        },
+        {
+          "row": 9,
+          "short": "Think it is this? They need to call 999 or go to A&E immediately."
+        },
+        {
+          "row": 35,
+          "short": "They should not drive themselves to A&E."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The blood supply is blocked, or there is an infection, usually after a serious injury."
+        },
+        {
+          "row": 4,
+          "short": "High blood sugar, bad arteries or a weak immune system."
+        },
+        {
+          "row": 5,
+          "short": "Smoking, heavy drinking and injecting drugs damage blood vessels."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "When leg arteries are very narrow, toes and forefoot go first."
+        }
+      ]
+    },
+    {
+      "h": "What if the pain is worse than it looks?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Gas gangrene: pain at an injury that gets worse and worse is the first reliable sign."
+        },
+        {
+          "row": 32,
+          "short": "Skin goes pale, then bronze, then purple-red."
+        },
+        {
+          "row": 34,
+          "short": "Fast heart, fever and sweating follow quickly, then shock."
+        },
+        {
+          "row": 30,
+          "short": "Gas you can feel or see usually comes late. Don't wait for it."
+        },
+        {
+          "row": 33,
+          "short": "Strongly suspect it? Scans must not delay surgery."
+        },
+        {
+          "row": 26,
+          "short": "For clostridial gas gangrene, penicillin with clindamycin is recommended. Clindamycin works against the toxin."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Clostridium perfringens makes toxins that destroy tissue."
+        },
+        {
+          "row": 21,
+          "short": "Cellulitis doesn't typically hurt in the muscle."
+        }
+      ]
+    },
+    {
+      "h": "What if it is around the genitals?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Fournier's gangrene. It is rare, can kill, and has been linked to SGLT2 inhibitors."
+        },
+        {
+          "row": 17,
+          "short": "Stop the SGLT2 inhibitor. Antibiotics and surgery must start urgently."
+        }
+      ]
+    },
+    {
+      "h": "How do you find the cause?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Blood tests, a biopsy for infection, and scans."
+        },
+        {
+          "row": 19,
+          "short": "Angiography shows the blood vessels."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Cut away dead tissue, or restore the blood supply."
+        },
+        {
+          "row": 25,
+          "short": "Antibiotics for infection, painkillers, and medicines for blood flow."
+        },
+        {
+          "row": 28,
+          "short": "Nothing else works? Amputation may be needed."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Pain at rest from bad arteries: they should be considered for surgery or a stent."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gangrene",
+          "url": "https://www.nhs.uk/conditions/gangrene/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Clostridial gas gangrene: penicillin with clindamycin.",
+    "Fournier's: stop the SGLT2 inhibitor.",
+    "Sometimes amputation is the only way."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The difference between dry and wet gangrene"
+    },
+    {
+      "t": "Which antibiotics are used first in the UK"
+    },
+    {
+      "t": "Foot care after a toe has been removed"
+    },
+    {
+      "t": "How fast gas gangrene spreads"
+    }
+  ],
+  "predict": {
+    "q": "A toe has turned dark and numb. How fast do they need help?",
+    "opts": [
+      "See the GP this week",
+      "Watch it for a few days",
+      "Ambulance or A&E, immediately"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Gangrene means part of the body is dying. Someone who thinks they have it needs to call an ambulance or go to A&E immediately.",
+    "rows": [
+      9,
+      2
+    ]
+  },
+  "explain": {
+    "q": "What should someone do if they think they have gangrene?",
+    "check": [
+      "Call an ambulance or go to A&E",
+      "Immediately, because part of the body is dying"
+    ],
+    "rows": [
+      9,
+      2
+    ]
+  },
+  "remember_rows": [
+    [
+      26
+    ],
+    [
+      17
+    ],
+    [
+      28
+    ]
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "topic": "Contraception",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how hormones and coils prevent pregnancy, real-life effectiveness, when oestrogen is unsafe, alternatives and their side effects, drug interactions and emergency contraception.",
+  "not_covered": "The gaps list missed-pill rules, how long each device lasts, and the time limits for emergency contraception, which rest on one source.",
+  "idea": "Some methods stop an egg being released, some work inside the womb. Which one is right depends on what else is going on with her health and medicines.",
+  "idea_rows": [
+    4,
+    6,
+    7,
+    11,
+    23
+  ],
+  "steps": [
+    {
+      "h": "How does each one work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Combined pill: stops the ovaries releasing an egg."
+        },
+        {
+          "row": 3,
+          "short": "The progestogen does most of that work, by blocking the LH surge."
+        },
+        {
+          "row": 4,
+          "short": "Hormones also thicken cervical mucus and thin the lining of the womb."
+        },
+        {
+          "row": 6,
+          "short": "Copper coil: a local inflammation in the womb that is toxic to sperm and eggs."
+        },
+        {
+          "row": 7,
+          "short": "Hormonal coil: works mainly locally, so most users keep ovulating regularly."
+        },
+        {
+          "row": 5,
+          "short": "Implant: a small rod under the skin of the arm that releases progestogen and stops ovulation."
+        }
+      ]
+    },
+    {
+      "h": "Does it work in real life?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Methods work less well in typical use, because pills get missed and condoms come off."
+        },
+        {
+          "row": 10,
+          "short": "Long-acting methods are highly effective and need little upkeep."
+        },
+        {
+          "row": 23,
+          "short": "Enzyme inducers such as carbamazepine weaken oral contraceptives."
+        },
+        {
+          "row": 29,
+          "short": "A coil doesn't stop infections. Use a condom every time as well."
+        }
+      ]
+    },
+    {
+      "h": "Who should avoid oestrogen?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Oestrogen raises the risk of clots. Pregnancy raises it more."
+        },
+        {
+          "row": 11,
+          "short": "Generally no combined method with uncontrolled hypertension, ischaemic heart disease, heart failure or past clots."
+        },
+        {
+          "row": 12,
+          "short": "Migraine with aura: avoid it, because of stroke. Without aura, it is generally fine."
+        },
+        {
+          "row": 13,
+          "short": "The combined pill may not suit people living with obesity, or older people who smoke."
+        },
+        {
+          "row": 20,
+          "short": "If oestrogen is out, prefer progestogen only: the pill, injection, implant or hormonal coil."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Smokers may not be able to take it from the age of 35."
+        },
+        {
+          "row": 30,
+          "short": "Several cardiovascular risk factors together usually rule it out too."
+        },
+        {
+          "row": 18,
+          "short": "Measure blood pressure before starting, and again at follow-up."
+        }
+      ]
+    },
+    {
+      "h": "What else changes the choice?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Heavy periods: the hormonal coil can make them lighter, shorter and less painful."
+        },
+        {
+          "row": 15,
+          "short": "Breast cancer, now or in the past: hormones are generally out. Use a non-hormonal method."
+        },
+        {
+          "row": 19,
+          "short": "The combined pill slightly raises the risk of breast and cervical cancer, and can lower the risk of womb, ovarian and bowel cancer."
+        },
+        {
+          "row": 21,
+          "short": "Long-term injections can weaken bones. They are likely to recover after stopping."
+        },
+        {
+          "row": 22,
+          "short": "The injection can change periods and cause weight gain."
+        }
+      ]
+    },
+    {
+      "h": "After unprotected sex",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Two choices: a copper coil, which is the most effective, or an emergency pill."
+        },
+        {
+          "row": 25,
+          "short": "The sooner, the better."
+        },
+        {
+          "row": 28,
+          "short": "On medicines for tuberculosis, epilepsy or HIV, or St John's wort: ask before taking the emergency pill. A copper coil may be advised instead."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "A coil can be fitted within 120 hours."
+        },
+        {
+          "row": 26,
+          "short": "Levonorgestrel: within 72 hours. Ulipristal: within 120 hours."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Contraception",
+          "url": "https://www.nhs.uk/contraception/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ask about blood pressure, clots, heart disease and migraine before anything with oestrogen.",
+    "The copper coil is the most effective emergency contraception.",
+    "A coil doesn't protect against infections. Use a condom too."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Missed-pill rules"
+    },
+    {
+      "t": "How long each device lasts"
+    },
+    {
+      "t": "Time limits for emergency contraception"
+    }
+  ],
+  "predict": {
+    "q": "Someone on carbamazepine for epilepsy needs emergency contraception. Is the emergency pill the obvious choice?",
+    "opts": [
+      "Not necessarily, a copper coil may be advised instead",
+      "Yes, the pill always works best",
+      "No, nothing works with epilepsy medicine"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "The copper coil is the most effective kind, and people on medicines for epilepsy may be advised to have one instead of the pill.",
+    "rows": [
+      24,
+      28
+    ]
+  },
+  "explain": {
+    "q": "Why might someone on epilepsy medicine be offered a coil for emergency contraception?",
+    "check": [
+      "Carbamazepine speeds up enzymes and weakens oral contraceptives",
+      "People on epilepsy medicine should ask before taking the emergency pill",
+      "The copper coil is the most effective kind"
+    ],
+    "rows": [
+      23,
+      28,
+      24
+    ]
+  },
+  "remember_rows": [
+    [
+      11,
+      12
+    ],
+    [
+      24
+    ],
+    [
+      29
+    ]
+  ],
+  "trim": true
+}
