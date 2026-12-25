@@ -1,0 +1,202 @@
+{
+  "topic": "Lipoma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what a lipoma is, how it feels, what can look like it, which lumps need a scan, and why most are left alone.",
+  "not_covered": "The gaps list the UK urgent referral rule, inherited conditions with many lipomas, and removal techniques.",
+  "idea": "A soft, fatty lump under the skin. What matters is spotting the lump that isn't one.",
+  "idea_rows": [
+    2,
+    21
+  ],
+  "steps": [
+    {
+      "h": "What is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "A harmless tumour of fat, and the most common one under the skin."
+        },
+        {
+          "row": 4,
+          "short": "Mostly in middle age or later, but it can come at any age."
+        },
+        {
+          "row": 6,
+          "short": "Superficial or deep: above or below the sheet that covers the muscles."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Most have a thin capsule."
+        }
+      ]
+    },
+    {
+      "h": "How does it feel?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Soft and squishy. It may move when pressed, isn't usually painful, and grows slowly."
+        },
+        {
+          "row": 10,
+          "short": "Small, tender and several of them? Possibly angiolipomas."
+        }
+      ]
+    },
+    {
+      "h": "What else could the lump be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A skin cyst: round, just under the skin, sometimes with a small dark spot."
+        },
+        {
+          "row": 12,
+          "short": "An abscess: full of pus, maybe sore and warm, with a soft centre."
+        },
+        {
+          "row": 15,
+          "short": "A low-grade fatty cancer: painless and slow, often deep in a limb."
+        }
+      ]
+    },
+    {
+      "h": "When do you worry?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "A lump that is painful, red or hot, hard and stuck, or growing: they should see a GP."
+        },
+        {
+          "row": 17,
+          "short": "An adult in middle age whose lump is large, hard, knobbly, stuck down or changing: it should be looked into."
+        },
+        {
+          "row": 28,
+          "short": "Deep, in the trunk or a limb? It should go to a sarcoma centre."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Atypical lipomatous tumours can usually be cured with surgery."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lipoma",
+          "url": "https://www.nhs.uk/conditions/lipoma/"
+        }
+      ]
+    },
+    {
+      "h": "What tests help?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "A GP can usually tell by examining it, and may refer for a scan if in doubt."
+        },
+        {
+          "row": 19,
+          "short": "A worrying one should have an ultrasound or MRI first."
+        },
+        {
+          "row": 21,
+          "short": "On MRI, a lipoma has thin, even walls inside. Thick, uneven ones that take up contrast suggest an atypical tumour."
+        },
+        {
+          "row": 23,
+          "short": "The surest test is a sample under the microscope."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "A gene test (MDM2) is negative in a lipoma."
+        }
+      ]
+    },
+    {
+      "h": "Do you take it out?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "It doesn't usually need it. But any lump should be checked by a GP."
+        },
+        {
+          "row": 26,
+          "short": "On the NHS, only if it is growing, or causes symptoms where it is."
+        },
+        {
+          "row": 27,
+          "short": "The lab may check it afterwards."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In doubt? Refer for a scan.",
+    "Thick, uneven walls on MRI: not a simple lipoma.",
+    "Take it out only if it grows or is in the way."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How big is too big"
+    },
+    {
+      "t": "How quickly a worrying lump should be seen"
+    }
+  ],
+  "predict": {
+    "q": "A soft lump under the skin feels like fat. Does everyone with one need a scan?",
+    "opts": [
+      "No, a GP can usually tell by examining it",
+      "Yes, to rule out cancer",
+      "Yes, before any lump is left alone"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "A GP can usually tell from the examination, and may refer for a scan if there is any doubt.",
+    "rows": [
+      18
+    ]
+  },
+  "explain": {
+    "q": "When does a fatty lump need a scan?",
+    "check": [
+      "A GP can usually tell by examining it",
+      "If there is any doubt, they may refer for a scan"
+    ],
+    "rows": [
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      21
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
+}
