@@ -1,0 +1,256 @@
+{
+  "topic": "Abnormal blood film",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers red cell fragments, spherocytes, target cells, Heinz bodies, bite cells, rouleaux, teardrop cells, Howell-Jolly bodies, hypersegmented neutrophils, smudge cells and Auer rods.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Each abnormal shape on a blood film points to a cause. In suspected thrombotic microangiopathy it should always be read alongside the clinical picture and laboratory results.",
+  "idea_rows": [
+    6,
+    7,
+    9,
+    10
+  ],
+  "predict": {
+    "q": "You suspect thrombotic microangiopathy, but the film shows no schistocytes. What does that mean?",
+    "opts": [
+      "It rules it out",
+      "It proves the film was made badly",
+      "It does not rule it out"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Finding no schistocytes does not rule out thrombotic microangiopathy, though finding them supports it.",
+    "rows": [
+      5
+    ]
+  },
+  "explain": {
+    "q": "Why isn't a film without schistocytes enough to rule out thrombotic microangiopathy?",
+    "check": [
+      "Finding none does not rule it out",
+      "Counting schistocytes remains difficult",
+      "The film is read with the clinical picture and laboratory results"
+    ],
+    "rows": [
+      5,
+      6
+    ]
+  },
+  "steps": [
+    {
+      "h": "Red cell fragments",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 3,
+          "short": "TTP almost always causes severe thrombocytopenia and a microangiopathic haemolytic anaemia with schistocytes."
+        },
+        {
+          "row": 2,
+          "short": "In haemolytic uraemic syndrome from Shiga toxin-producing E. coli, fragments are commonly seen, with clots forming in arterioles."
+        },
+        {
+          "row": 4,
+          "short": "DIC shows them less commonly than that syndrome, because its clots form mainly in microvenules."
+        },
+        {
+          "row": 5,
+          "short": "Finding no schistocytes does not rule out thrombotic microangiopathy, though finding them supports it."
+        },
+        {
+          "row": 6,
+          "short": "The film should always be read alongside the clinical picture and laboratory results, because counting schistocytes remains difficult."
+        }
+      ]
+    },
+    {
+      "h": "Why do the cells look like that?",
+      "section": "Pathophysiology",
+      "bridge": "The shape often records what happened to the cell.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In warm autoimmune haemolytic anaemia, spherocytes are often seen when macrophages do not fully engulf red cells coated in antibody."
+        },
+        {
+          "row": 16,
+          "short": "Bite cells are left when the spleen removes the parts of the red cell membrane that hold Heinz bodies."
+        },
+        {
+          "row": 18,
+          "short": "In acute myeloid leukaemia (AML), lysosomes fuse to form Auer rods."
+        },
+        {
+          "row": 20,
+          "short": "Rouleaux are red blood cells stacked together because of raised plasma proteins."
+        },
+        {
+          "row": 12,
+          "short": "Smudge cells, abundant in chronic lymphocytic leukaemia, are an artefact: fragile lymphocytes break when the smear is made."
+        }
+      ]
+    },
+    {
+      "h": "Inherited red cell problems",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Target cells have a central spot of haemoglobin, a clearer ring and an outer ring. They are reported more often in haemoglobin disorders than in iron deficiency."
+        },
+        {
+          "row": 14,
+          "short": "Beta-thalassaemia: small, pale red cells of varied size and shape, with target cells and nucleated red cells."
+        },
+        {
+          "row": 15,
+          "short": "In haemolysis with a negative direct antiglobulin test, Heinz bodies or bite cells should make you consider G6PD deficiency, an unstable haemoglobin or haemoglobin H disease."
+        },
+        {
+          "row": 21,
+          "short": "Hereditary spherocytosis: anaemia, chronic haemolysis, a large spleen, jaundice and gallstones are among the most typical features."
+        },
+        {
+          "row": 22,
+          "short": "Spherocytes may also be seen in other conditions, such as autoimmune haemolytic anaemia and G6PD deficiency."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Heinz bodies may be detected by supravital staining of the red cells."
+        }
+      ]
+    },
+    {
+      "h": "Match the cell to the cause",
+      "section": "Investigations",
+      "bridge": "Other findings point to the marrow, the spleen or a missing vitamin.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Primary myelofibrosis: teardrop red cells, nucleated red cells and immature granulocytes."
+        },
+        {
+          "row": 10,
+          "short": "In macrocytic anaemia, hypersegmented neutrophils fit with vitamin B12 deficiency."
+        },
+        {
+          "row": 23,
+          "short": "Think B12 is low? Send a full blood count and a serum B12."
+        },
+        {
+          "row": 19,
+          "short": "In multiple myeloma, the film may show rouleaux, because of raised protein in the serum."
+        },
+        {
+          "row": 8,
+          "short": "In a moderate percentage of adults with coeliac disease, Howell-Jolly bodies suggest an underactive spleen."
+        }
+      ],
+      "table": {
+        "cap": "What the film points to",
+        "head": [
+          "On the film",
+          "Points to"
+        ],
+        "rows": [
+          [
+            "Schistocytes",
+            "Thrombotic microangiopathy such as TTP"
+          ],
+          [
+            "Spherocytes",
+            "Warm autoimmune haemolytic anaemia, hereditary spherocytosis"
+          ],
+          [
+            "Target cells",
+            "A haemoglobin disorder, such as thalassaemia"
+          ],
+          [
+            "Heinz bodies or bite cells",
+            "G6PD deficiency, an unstable haemoglobin or haemoglobin H disease"
+          ],
+          [
+            "Rouleaux",
+            "Multiple myeloma"
+          ],
+          [
+            "Auer rods",
+            "Acute myeloid leukaemia"
+          ],
+          [
+            "Teardrop cells",
+            "Primary myelofibrosis"
+          ],
+          [
+            "Howell-Jolly bodies",
+            "An underactive spleen"
+          ],
+          [
+            "Hypersegmented neutrophils",
+            "Vitamin B12 deficiency"
+          ],
+          [
+            "Smudge cells",
+            "Chronic lymphocytic leukaemia"
+          ]
+        ],
+        "claims": [
+          3,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          15,
+          18,
+          19,
+          21
+        ],
+        "rule": "Name the cell first, then ask what could make it."
+      }
+    }
+  ],
+  "remember": [
+    "Schistocytes support thrombotic microangiopathy, but finding none does not rule it out.",
+    "Hypersegmented neutrophils in macrocytic anaemia fit with vitamin B12 deficiency.",
+    "Smudge cells are an artefact of fragile lymphocytes in chronic lymphocytic leukaemia."
+  ],
+  "remember_rows": [
+    [
+      5
+    ],
+    [
+      10
+    ],
+    [
+      12
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 4
+    },
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Folate deficiency as another cause of hypersegmented neutrophils"
+    },
+    {
+      "t": "Target cells in liver disease or after losing the spleen"
+    },
+    {
+      "t": "Blasts in acute leukaemia"
+    }
+  ]
+}
