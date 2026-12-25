@@ -1,0 +1,180 @@
+{
+  "topic": "Pelvic inflammatory disease",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers symptoms, how bacteria reach the pelvis, emergency signs, assessment, treatment and partners, and fertility and ectopic pregnancy afterwards.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Pelvic inflammatory disease (PID) is an infection of the womb, fallopian tubes and ovaries. If it is not treated early, it can cause fertility problems.",
+  "idea_rows": [
+    2,
+    18
+  ],
+  "predict": {
+    "q": "Tests for chlamydia and gonorrhoea are negative. Can it still be pelvic inflammatory disease?",
+    "opts": [
+      "Yes, vaginal bacteria can cause it too",
+      "No, it always comes from an STI",
+      "No, unless there is a fever"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "PID is usually caused by sexually transmitted infections such as chlamydia and gonorrhoea, but can also be caused by common bacteria that live in the vagina.",
+    "rows": [
+      11
+    ]
+  },
+  "explain": {
+    "q": "How can someone have PID without an STI?",
+    "check": [
+      "Common bacteria that live in the vagina can cause it",
+      "It is more likely after previous PID, a birth or miscarriage",
+      "Procedures that open the cervix also make it more likely, such as having a coil fitted"
+    ],
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "steps": [
+    {
+      "h": "How quiet can it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3
+        },
+        {
+          "row": 4,
+          "short": "Symptoms may include pelvic or lower abdominal pain, pain deep inside during sex, unusually heavy or painful periods, bleeding between periods or after sex, and unusual discharge."
+        },
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "How do bacteria get up there?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11
+        },
+        {
+          "row": 12,
+          "short": "Vaginal bacteria are a more likely cause after previous PID, a birth or miscarriage, or any procedure that opens the cervix, such as having a coil fitted (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Which pain needs 999?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Call 999 or go to A&E for pelvic pain that is severe, worsening or hurts on moving, sudden sharp pain, pain with heavy bleeding, faintness, or a very high temperature (more in the full wording)."
+        },
+        {
+          "row": 21,
+          "short": "Tell it apart from ectopic pregnancy, acute appendicitis, and ovarian cyst or torsion. Starting antibiotics is unlikely to impair diagnosing or managing those."
+        }
+      ]
+    },
+    {
+      "h": "How do you check, and when do you treat?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 22
+        },
+        {
+          "row": 27,
+          "short": "In a sexually active young woman, or another at risk of STIs, with pelvic or lower abdominal pain: treat if no other cause is found, or if there is cervical motion, uterine or adnexal tenderness."
+        },
+        {
+          "row": 8,
+          "short": "Assessment may include a pregnancy test, blood test or ultrasound. A GP will ask about symptoms, recent partners, contraception and possible pregnancy, and may refer to a sexual health clinic."
+        },
+        {
+          "row": 9
+        }
+      ],
+      "more": [
+        {
+          "row": 10
+        }
+      ]
+    },
+    {
+      "h": "Who else needs treating?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 23,
+          "short": "Antibiotics should cover a broad spectrum and be effective against gonorrhoea and chlamydia, because negative cervical swabs do not rule out upper genital tract infection."
+        }
+      ]
+    },
+    {
+      "h": "What does it leave behind?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18
+        },
+        {
+          "row": 19
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pelvic inflammatory disease",
+          "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "PID is usually caused by sexually transmitted infections, but common vaginal bacteria can cause it too.",
+    "Some people with PID have no symptoms.",
+    "PID not treated early can cause fertility problems and a higher risk of ectopic pregnancy."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      3
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotics to use"
+    },
+    {
+      "t": "The examination signs that are enough to start treatment"
+    },
+    {
+      "t": "Telling PID from ectopic pregnancy and appendicitis"
+    },
+    {
+      "t": "PID in pregnancy"
+    }
+  ],
+  "trim": true
+}

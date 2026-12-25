@@ -1,0 +1,248 @@
+{
+  "trim": true,
+  "topic": "Diabetic nephropathy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how diabetes damages the kidney, how it is found by screening, when to suspect another kidney disease, and the medicines that slow it.",
+  "not_covered": "The gaps list blood pressure targets, eGFR limits and treatment in pregnancy.",
+  "idea": "The kidney's filters get overworked, then leak albumin. The leak usually shows before the kidney fails.",
+  "idea_rows": [
+    4,
+    8
+  ],
+  "steps": [
+    {
+      "h": "What do you find?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Albumin in the urine that stays, eye disease as well, and nothing else to explain it."
+        },
+        {
+          "row": 8,
+          "short": "First a little albumin, then a lot, then the kidney function falls."
+        },
+        {
+          "row": 13,
+          "short": "Some lose kidney function without any protein."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Type 1: typically after 10 years. Type 2: it may be there at diagnosis."
+        }
+      ]
+    },
+    {
+      "h": "What does diabetes do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The vessel into the filter widens and the one out narrows. The filter is pushed too hard."
+        },
+        {
+          "row": 6,
+          "short": "High glucose, high blood pressure, obesity, smoking and genes make it more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Angiotensin II adds to the pressure and the leak."
+        }
+      ]
+    },
+    {
+      "h": "Look before it shows",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 35,
+          "short": "Type 2: everyone is checked at diagnosis, then every year."
+        },
+        {
+          "row": 36,
+          "short": "The test is the urine albumin-creatinine ratio, with kidney function from the blood."
+        },
+        {
+          "row": 12,
+          "short": "Found albumin? Check the eyes and the big vessels too."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Type 2: check at diagnosis, then every year. Type 1: start 5 years after diagnosis."
+        },
+        {
+          "row": 11,
+          "short": "Confirm a raised result with a repeat over 3 to 6 months."
+        },
+        {
+          "row": 10,
+          "short": "The test is the urine albumin-creatinine ratio, with kidney function from the blood."
+        }
+      ]
+    },
+    {
+      "h": "Is it something else?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Healthy eyes, short type 1 diabetes, autoimmune disease or red cell casts should make you think again, and biopsy."
+        },
+        {
+          "row": 30,
+          "short": "But in type 2, healthy eyes don't rule it out."
+        },
+        {
+          "row": 14,
+          "short": "Biopsy when it doesn't fit, and something treatable could be behind it."
+        },
+        {
+          "row": 31,
+          "short": "The biopsy rules aren't agreed by everyone. It is a judgement."
+        }
+      ]
+    },
+    {
+      "h": "Slow it down",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Glucose and blood pressure control come first."
+        },
+        {
+          "row": 18,
+          "short": "An ACE inhibitor or an angiotensin receptor blocker, above all with albumin in the urine."
+        },
+        {
+          "row": 23,
+          "short": "Still leaking on that and an SGLT2 inhibitor? Finerenone is recommended for many."
+        },
+        {
+          "row": 17,
+          "short": "Losing weight, less protein, lower lipids and stopping smoking still matter."
+        },
+        {
+          "row": 27,
+          "short": "The heart is at risk too."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "An SGLT2 inhibitor for most people with an eGFR of at least 25."
+        },
+        {
+          "row": 19,
+          "short": "Blocking the renin-angiotensin system is described as the best way to slow it."
+        }
+      ]
+    },
+    {
+      "h": "Use the drugs safely",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "An ACE inhibitor with an angiotensin receptor blocker is not recommended. High potassium is more common."
+        },
+        {
+          "row": 32,
+          "short": "Ramipril: check kidneys and potassium before you start and at each dose change."
+        },
+        {
+          "row": 34,
+          "short": "Vomiting, diarrhoea or a fever on ramipril: they should call their doctor, who may pause it."
+        },
+        {
+          "row": 25,
+          "short": "On an SGLT2 inhibitor, ketoacidosis suspected: stop it immediately. They must know the signs."
+        },
+        {
+          "row": 26,
+          "short": "Pause the SGLT2 inhibitor for major surgery or serious illness."
+        },
+        {
+          "row": 24,
+          "short": "Finerenone can raise potassium too."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Diabetes",
+          "url": "https://www.nhs.uk/conditions/diabetes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Leaky kidneys, healthy eyes: think again.",
+    "Do not combine an ACE inhibitor with an angiotensin receptor blocker.",
+    "On an SGLT2 inhibitor and unwell: think ketoacidosis."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Blood pressure and glucose targets"
+    },
+    {
+      "t": "The eGFR limits for each medicine"
+    },
+    {
+      "t": "How it is managed in pregnancy"
+    },
+    {
+      "t": "When to refer to a kidney specialist"
+    }
+  ],
+  "predict": {
+    "q": "Someone with diabetes and protein in the urine has healthy retinas. Is it the diabetes?",
+    "opts": [
+      "Maybe not, think of another kidney disease",
+      "Yes, protein in diabetes is always diabetic",
+      "Yes, if the glucose is high"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "The hallmark is albumin in the urine that stays, with eye disease too. With mild or no retinopathy, always consider another kidney disease.",
+    "rows": [
+      2,
+      15
+    ]
+  },
+  "explain": {
+    "q": "Protein in the urine, diabetes, but no eye disease. What should you consider, and what test?",
+    "check": [
+      "A non-diabetic kidney disease",
+      "A kidney biopsy, if other criteria fit"
+    ],
+    "rows": [
+      15
+    ]
+  },
+  "remember_rows": [
+    [
+      2,
+      15
+    ],
+    [
+      20
+    ],
+    [
+      25
+    ]
+  ]
+}
