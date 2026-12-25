@@ -1,0 +1,260 @@
+{
+  "topic": "Cataracts",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers why a lens clouds, the three types, when surgery is needed, danger signs afterwards, late clouding of the capsule, and cataract in babies.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Cataract is clouding of the eye’s lens that causes blurred vision and sight loss. It usually affects older adults and can be treated surgically.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Sight clouds again a year after cataract surgery. What has probably happened?",
+    "opts": [
+      "The lens capsule left behind has clouded",
+      "The cataract has grown back",
+      "The new lens has worn out"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Vision sometimes clouds months or years later due to possible posterior capsule opacification. Leftover lens cells multiply on the capsule, and Nd:YAG laser remains the main treatment.",
+    "rows": [
+      16,
+      28,
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why can sight cloud again after cataract surgery, and what treats it?",
+    "check": [
+      "Leftover lens epithelial cells multiply on the lens capsule",
+      "The capsule becomes opaque months or years later",
+      "Nd:YAG laser is the main treatment"
+    ],
+    "rows": [
+      16,
+      28,
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does a clear lens go cloudy?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Symptoms usually develop slowly and often affect both eyes. They include blurry sight, poor night vision, glare, halos around lights and faded colours, especially blue (more in the full wording)."
+        },
+        {
+          "row": 22,
+          "short": "Diabetes raises cataract risk, particularly cortical and posterior subcapsular, and brings surgery at an earlier age. Risk rises with age, diabetes duration and severity of hyperglycaemia."
+        }
+      ],
+      "more": [
+        {
+          "row": 4
+        },
+        {
+          "row": 23
+        }
+      ]
+    },
+    {
+      "h": "Which part of the lens is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 21
+        }
+      ],
+      "table": {
+        "cap": "Three types of cataract",
+        "head": [
+          "Type",
+          "Where",
+          "Clue"
+        ],
+        "rows": [
+          [
+            "Nuclear",
+            "Centre of the lens",
+            "Typically linked to ageing, and may at first improve near vision"
+          ],
+          [
+            "Cortical",
+            "Outer cortex, as wedge-shaped opacities",
+            "Often slower than nuclear, and frequently linked to conditions such as diabetes"
+          ],
+          [
+            "Posterior subcapsular",
+            "Back of the lens, under its capsule",
+            "Often progresses faster and tends to cause significant symptoms earlier"
+          ]
+        ],
+        "claims": [
+          18,
+          19,
+          20
+        ],
+        "rule": "The part of the lens affected decides how early sight suffers."
+      }
+    },
+    {
+      "h": "Operate now or wait?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Cataracts usually need no immediate treatment, but worsen over time and need surgery if the patient wants improved vision. The choice may depend on daily life and whether one or both eyes are affected."
+        },
+        {
+          "row": 7,
+          "short": "Surgery uses local anaesthesia, so the patient is awake but feels no pain. An artificial lens replaces the cloudy one, and the patient should go home the same day."
+        },
+        {
+          "row": 8,
+          "short": "Stronger spectacles and brighter reading light may help temporarily. Surgery improves vision in most people, recovery is quick and serious complications are rare."
+        },
+        {
+          "row": 9
+        }
+      ],
+      "more": [
+        {
+          "row": 11
+        }
+      ]
+    },
+    {
+      "h": "Red, sore eye after surgery: how urgent?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31
+        },
+        {
+          "row": 30,
+          "short": "Acute postoperative endophthalmitis is sudden inflammation from infection inside the eye by microbes. It mostly causes loss of vision if not diagnosed and treated in time."
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 17,
+          "short": "After surgery, floaters that appear or multiply suddenly, flashes, a dark curtain or shadow, or sudden blurring could indicate retinal detachment. The NHS advises contacting NHS 111."
+        },
+        {
+          "row": 33
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Expect a few hours of blurred vision from the drops, eye pain for a few days, a night shield, and several days before vision improves (more in the full wording)."
+        },
+        {
+          "row": 15,
+          "short": "Serious complications are rare. They can include cloudy sight, retinal detachment, infection, bleeding, inflammation or displacement of the new lens (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Why is it cloudy again?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16
+        },
+        {
+          "row": 28,
+          "short": "Leftover lens epithelial cells multiply, change type and deposit extracellular matrix, clouding the capsule (what drives them is in the full wording)."
+        },
+        {
+          "row": 29
+        }
+      ]
+    },
+    {
+      "h": "What if a baby has one?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24
+        },
+        {
+          "row": 25,
+          "short": "In the UK, all eligible newborns should be offered the NHS physical examination. The main purpose of its eye check is to detect congenital eye abnormalities, including cataract."
+        },
+        {
+          "row": 27,
+          "short": "Timing surgery means balancing the risks of general anaesthesia and secondary glaucoma from early surgery against irreversible deprivational amblyopia from delay."
+        },
+        {
+          "row": 34
+        },
+        {
+          "row": 26,
+          "short": "A possible congenital cataract on screening should be referred urgently. Surgery for a visually significant one is best in the first few weeks of life, and visual outcomes decline rapidly after that."
+        }
+      ],
+      "more": [
+        {
+          "row": 35
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Cataracts",
+          "url": "https://www.nhs.uk/conditions/cataracts/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Vision that clouds months or years after cataract surgery may be posterior capsule opacification, and Nd:YAG laser is the main treatment.",
+    "Reduced vision, pain and a red eye after cataract surgery can be endophthalmitis, which mostly causes loss of vision if not treated in time.",
+    "A white pupil in a child can be the first sign of retinoblastoma."
+  ],
+  "remember_rows": [
+    [
+      16,
+      29
+    ],
+    [
+      30,
+      31
+    ],
+    [
+      34
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How quickly a baby must be seen and operated on"
+    },
+    {
+      "t": "The steps of the operation and the drops afterwards"
+    },
+    {
+      "t": "Full list of risk factors"
+    },
+    {
+      "t": "What to check before surgery in people on certain medicines"
+    },
+    {
+      "t": "How a cataract looks on examination"
+    },
+    {
+      "t": "What to do about a white pupil in a child"
+    }
+  ],
+  "trim": true
+}

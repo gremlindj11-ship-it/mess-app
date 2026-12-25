@@ -1,0 +1,196 @@
+{
+  "topic": "Gambling disorder",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what gambling disorder is, who is at risk, how to ask about it, which conditions it can be confused with, and how it is treated in England.",
+  "not_covered": "The gaps list the full diagnostic criteria, when specialist clinics start medicines, and services outside England.",
+  "idea": "It is an addiction with no substance. It feels rewarding, and they can't stop despite the harm.",
+  "idea_rows": [
+    4,
+    5
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Betting more than they can afford, chasing losses, borrowing or selling things to gamble."
+        },
+        {
+          "row": 12,
+          "short": "When they can't gamble: restless, tense, anxious."
+        },
+        {
+          "row": 14,
+          "short": "Debt can hurt relationships and health, and lead to crime."
+        },
+        {
+          "row": 15,
+          "short": "At work: late, distracted, absent, or out of a job."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "A score helps show whether it is causing harm."
+        }
+      ]
+    },
+    {
+      "h": "Why can't they stop?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It feels rewarding and exciting, like a drug, and they can't control it."
+        },
+        {
+          "row": 5,
+          "short": "The brain's reward circuits are disturbed. More dopamine seems to be released."
+        }
+      ]
+    },
+    {
+      "h": "Who is at risk?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Young people who are impulsive, use drugs or alcohol, are male or have depression."
+        },
+        {
+          "row": 8,
+          "short": "Dopamine agonists for Parkinson's, above all at high doses. High libido can come with it."
+        },
+        {
+          "row": 9,
+          "short": "So patients should be warned, and told to get help if anyone notices odd behaviour."
+        },
+        {
+          "row": 31,
+          "short": "But they should not stop co-beneldopa, a Parkinson's medicine, suddenly: stiff muscles, a high temperature and confusion can follow."
+        },
+        {
+          "row": 10,
+          "short": "Aripiprazole should be avoided if possible in someone who already has a gambling problem."
+        }
+      ]
+    },
+    {
+      "h": "What else is going on?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Deaths from suicide are more common."
+        },
+        {
+          "row": 30,
+          "short": "Feeling suicidal? They can go to A&E, contact NHS 111 or call the Samaritans."
+        },
+        {
+          "row": 21,
+          "short": "Alcohol, drugs and mood disorders often come with it."
+        },
+        {
+          "row": 17,
+          "short": "Mania can also make people spend wildly, with a high mood."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "CBT and motivational interviewing."
+        },
+        {
+          "row": 23,
+          "short": "Any other mental illness should be treated at the same time."
+        },
+        {
+          "row": 27,
+          "short": "No medicine is approved for it."
+        },
+        {
+          "row": 25,
+          "short": "They should get support. They can also block gambling sites, and ask the bank to block payments."
+        },
+        {
+          "row": 24,
+          "short": "In England, they can refer themselves to an NHS gambling clinic."
+        },
+        {
+          "row": 29,
+          "short": "Clinics and charities help families too."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Help for problems with gambling",
+          "url": "https://www.nhs.uk/live-well/addiction-support/gambling-addiction/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Warn people who start a dopamine agonist.",
+    "CBT and motivational interviewing come first.",
+    "No medicine is approved for it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Treatment for children and young people"
+    },
+    {
+      "t": "The score that counts as harm"
+    }
+  ],
+  "predict": {
+    "q": "Someone with Parkinson's has started gambling heavily. What do you check first?",
+    "opts": [
+      "Their blood sugar",
+      "Their medicines",
+      "Nothing, it is a choice"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Dopamine agonists for Parkinson's have been reported to cause this. It generally goes when the dose is cut or the medicine is stopped.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why look at the medicine list when someone with Parkinson's starts gambling?",
+    "check": [
+      "Dopamine agonists can cause it",
+      "It generally reverses when the dose is cut or it is stopped"
+    ],
+    "rows": [
+      8
+    ]
+  },
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      22
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}

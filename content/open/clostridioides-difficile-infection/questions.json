@@ -1,0 +1,275 @@
+{
+ "topic": "Clostridioides difficile infection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cdi-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the trigger, treat the gut",
+   "stem": "A 79-year-old woman in a care home has loose stools six times a day. She finished co-amoxiclav for pneumonia five days ago. Temperature is 37.9 °C, pulse 92, BP 128/74, and her abdomen is soft with mild lower tenderness. Stool testing shows C. difficile toxin. This is her first episode.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral vancomycin",
+     "role": "key",
+     "rows": [
+      20,
+      18
+     ]
+    },
+    {
+     "t": "Oral loperamide",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This can prevent the infection being cleared from the body."
+    },
+    {
+     "t": "Faecal microbiota transplant",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This may be offered when the infection keeps coming back."
+    },
+    {
+     "t": "Intravenous metronidazole",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is one part of treatment for fulminant disease; she is stable."
+    },
+    {
+     "t": "Urgent colectomy",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Surgery may be needed only in severe forms."
+    }
+   ],
+   "idea": "In a first C. difficile infection, vancomycin and fidaxomicin are preferred to metronidazole."
+  },
+  {
+   "id": "cdi-sba-fulminant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the trigger, treat the gut",
+   "stem": "A 72-year-old man with confirmed C. difficile infection becomes drowsy on the ward. BP is 82/48, pulse 124 and lactate is raised. His abdomen is distended with no bowel sounds, and he has stopped passing stool. CT shows an ileus without perforation. Fluids are running and the surgeons are on their way.",
+   "task": "Which antibiotic treatment should be started?",
+   "options": [
+    {
+     "t": "Vancomycin by mouth and enema, with intravenous metronidazole",
+     "role": "key",
+     "rows": [
+      24,
+      11
+     ]
+    },
+    {
+     "t": "The usual dose of oral vancomycin as the only medicine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "He has fulminant disease, which needs a higher dose and combined routes."
+    },
+    {
+     "t": "Oral fidaxomicin, chosen to lower the risk of a further recurrence",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "Its benefit here is in recurrence; fulminant disease needs combined treatment."
+    },
+    {
+     "t": "No antibiotic, because he has stopped passing stool",
+     "role": "do not",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "Fulminant disease may present with ileus rather than diarrhoea."
+    },
+    {
+     "t": "Oral metronidazole as the only medicine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "Metronidazole should be considered in first infection only for the mildest cases."
+    }
+   ],
+   "idea": "Fulminant C. difficile infection is treated with higher-dose oral vancomycin, intravenous metronidazole and a vancomycin enema."
+  },
+  {
+   "id": "cdi-sba-test",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Test the stool in two steps",
+   "stem": "A 68-year-old man has had watery diarrhoea for two days on the ward. He is taking ceftriaxone. He is comfortable and his abdomen is soft. A nucleic acid amplification test on his stool finds the C. difficile toxin gene.",
+   "task": "Which test best shows whether toxin is being produced?",
+   "options": [
+    {
+     "t": "Immunoassay for free toxins A and B",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Immunoassay for glutamate dehydrogenase",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is another option for the first step, not the confirming test."
+    },
+    {
+     "t": "Repeat nucleic acid amplification test",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This finds the gene again but cannot show that toxin is being made."
+    },
+    {
+     "t": "CT of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Imaging is crucial with an acute abdomen; his is soft."
+    },
+    {
+     "t": "Look for pseudomembranes at colonoscopy",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      13
+     ],
+     "why": "Pseudomembranes do not always form, and diagnosis uses two stool tests."
+    }
+   ],
+   "idea": "C. difficile is diagnosed in two steps, with an immunoassay for free toxins as the second."
+  },
+  {
+   "id": "cdi-sba-ileus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "From loose stool to shock",
+   "stem": "An 81-year-old woman was treated with clindamycin for cellulitis. She had four days of watery stools, which then stopped. She now has a distended, tender abdomen, temperature 38.9 °C, BP 88/50 and a white cell count of 31. CT shows a dilated colon with thickened walls throughout and no twist or blocked vessel.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Fulminant C. difficile colitis",
+     "role": "key",
+     "rows": [
+      11,
+      16,
+      8
+     ]
+    },
+    {
+     "t": "Osmotic antibiotic-associated diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "This is a common cause of diarrhoea with antibiotics, but colitis points to C. difficile."
+    },
+    {
+     "t": "Asymptomatic C. difficile colonisation",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Colonised people have no symptoms; she is in shock."
+    },
+    {
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "This is a non-infectious cause of diarrhoea to consider, but it does not explain colitis with shock."
+    },
+    {
+     "t": "Microscopic colitis",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "This is another cause of diarrhoea to consider; shock with distension after antibiotics points to fulminant disease."
+    }
+   ],
+   "idea": "Fulminant C. difficile colitis may cause shock and distension, and may present with ileus rather than diarrhoea."
+  },
+  {
+   "id": "cdi-sba-hands",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Stop it spreading",
+   "stem": "Three patients in one bay develop C. difficile infection within ten days. An audit shows that staff wear gloves and aprons, isolate patients promptly and use alcohol gel after each contact. The audit asks why their hand hygiene is not enough.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "Spores must be removed with soap and water",
+     "role": "key",
+     "rows": [
+      27,
+      3
+     ]
+    },
+    {
+     "t": "The bacteria have become resistant to vancomycin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "Recurrence is not put down to antibiotic resistance, and this does not explain spread on hands."
+    },
+    {
+     "t": "Toxins pass through the skin of the hands",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "Toxins damage the lining of the colon."
+    },
+    {
+     "t": "Vegetative bacteria survive in gel but spores do not",
+     "role": "do not",
+     "rows": [
+      27,
+      2
+     ],
+     "why": "This is the wrong way round: alcohol may reduce the vegetative form."
+    },
+    {
+     "t": "Protective equipment has no part in control",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Personal protective equipment is one of the control measures."
+    }
+   ],
+   "idea": "Alcohol rub may reduce the vegetative form of C. difficile, but soap and water are needed to remove spores."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+  "topic": "Thyroid nodules",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers how common nodules are, what raises the risk of cancer, the tests in order, and what happens next.",
+  "not_covered": "The gaps list what no open source covered.",
+  "idea": "Lumps in the thyroid are common and most are harmless. The job is to find the few that matter without testing everyone for everything.",
+  "idea_rows": [
+    10,
+    11,
+    13
+  ],
+  "predict": {
+    "q": "Someone has a painless thyroid lump and normal thyroid blood tests. Does that rule out cancer?",
+    "opts": [
+      "No",
+      "Yes",
+      "Only if they feel well"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Most cancerous nodules cause no symptoms, and most of these patients have normal thyroid function.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "What do normal thyroid tests tell you about a nodule, and what does a low TSH tell you?",
+    "check": [
+      "Normal thyroid function does not rule out cancer",
+      "A low TSH may mean the nodule makes its own hormone, which is very rarely cancer"
+    ],
+    "rows": [
+      6,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "How worried should you be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Some healthy people have a nodule you can feel. Ultrasound finds them in many more."
+        },
+        {
+          "row": 11,
+          "short": "Most are benign. The risk of cancer depends on the size, the scan and the patient."
+        },
+        {
+          "row": 6,
+          "short": "Most cancerous nodules cause no symptoms, and thyroid function is usually normal."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "They can be found in up to 10% of healthy people by feeling the neck, and in up to 68% on ultrasound."
+        },
+        {
+          "row": 3,
+          "short": "Most are benign. The risk of cancer depends on size, scan findings and the patient."
+        }
+      ]
+    },
+    {
+      "h": "Which ones are riskier?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "In the history: fast growth, radiotherapy to the head and neck (especially in childhood), whole-body irradiation, or a family history of thyroid cancer."
+        },
+        {
+          "row": 12,
+          "short": "On examination: a fixed, firm or large nodule, enlarged neck nodes, obstructive symptoms, a changed voice or vocal cord paralysis."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Examination: a fixed, firm nodule, enlarged neck nodes, obstructive symptoms, a changed voice and vocal cord paralysis (size limit in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Which tests come first?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 7,
+          "short": "History, examination, TSH, and ultrasound of the nodule and the neck nodes."
+        },
+        {
+          "row": 9,
+          "short": "If TSH is low, an isotope scan looks for a nodule making its own hormone. That kind is very rarely cancer."
+        },
+        {
+          "row": 8,
+          "short": "Most worrying on ultrasound: solid and dark, taller than wide, with irregular borders and tiny calcifications."
+        }
+      ]
+    },
+    {
+      "h": "Who needs a needle?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Only a minority: nodules that don't make hormone and look high risk on ultrasound."
+        },
+        {
+          "row": 14,
+          "short": "Cytology is the cornerstone, but some samples can't tell benign from cancer."
+        }
+      ]
+    },
+    {
+      "h": "What happens next?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Once the results are put together, options include surgery, watching and waiting, or thermal ablation."
+        },
+        {
+          "row": 16,
+          "short": "For patients: a lump in the neck, or hoarseness or trouble swallowing that isn't getting better, means see a GP."
+        },
+        {
+          "row": 18,
+          "short": "Severe difficulty breathing, such as gasping, choking or can't get words out: call 999 or go to A&E."
+        },
+        {
+          "row": 17,
+          "short": "More short of breath than usual with a neck lump: an urgent GP appointment or NHS 111."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Hoarse, or a lump that is fixed in place: more worrying.",
+    "Normal thyroid tests don't rule out cancer.",
+    "Low TSH: do an isotope scan."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      6
+    ],
+    [
+      9
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK ultrasound grading, who has a needle sample and when to refer"
+    },
+    {
+      "t": "Telling a thyroid lump from other lumps in the neck"
+    },
+    {
+      "t": "Which nodules are treated and which are watched"
+    }
+  ],
+  "trim": true
+}

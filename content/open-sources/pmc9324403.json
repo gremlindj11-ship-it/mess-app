@@ -1,0 +1,407 @@
+{
+ "id": "pmc9324403",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC9324403",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9324403/fullTextXML",
+ "doi": "10.3390/jpm12071150",
+ "title": "A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram",
+ "authors": "Liu Y, Lin C, Cheng C et al",
+ "journal": "Journal of Personalized Medicine",
+ "year": "2022",
+ "updated": "2022-07-15",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+ "credit": "Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12071150. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "ac720770c3c8843744cf5c0ab1e8df49f93865fb129ebfc69d36abcac2346288",
+ "sentences": 189,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "(1) Background: Acute pericarditis is often confused with ST-segment elevation myocardial infarction (STEMI) among patients presenting with acute chest pain in the emergency department (ED).",
+    "Since a deep learning model (DLM) has been validated to accurately identify STEMI cases via 12-lead electrocardiogram (ECG), this study aimed to develop another DLM for the detection of acute pericarditis in the ED.",
+    "(2) Methods: This study included 128 ECGs from patients with acute pericarditis and 66,633 ECGs from patients visiting the ED between 1 January 2010 and 31 December 2020.",
+    "The ECGs were randomly allocated based on patients to the training, tuning, and validation sets, at a 3:1:1 ratio.",
+    "We used raw ECG signals to train a pericarditis-DLM and used traditional ECG features to train a machine learning model.",
+    "A human–machine competition was conducted using a subset of the validation set, and the performance of the Philips automatic algorithm was also compared.",
+    "STEMI cases in the validation set were extracted to analyze the DLM ability of differential diagnosis between acute pericarditis and STEMI using ECG.",
+    "We also followed the hospitalization events in non-pericarditis cases to explore the meaning of false-positive predictions.",
+    "(3) Results: The pericarditis-DLM exceeded the performance of all participating human experts and algorithms based on traditional ECG features in the human–machine competition.",
+    "In the validation set, the pericarditis-DLM could detect acute pericarditis with an area under the receiver operating characteristic curve (AUC) of 0.954, a sensitivity of 78.9%, and a specificity of 97.7%.",
+    "However, our pericarditis-DLM also misinterpreted 10.2% of STEMI ECGs as pericarditis cases.",
+    "Therefore, we generated an integrating strategy combining pericarditis-DLM and a previously developed STEMI-DLM, which provided a sensitivity of 73.7% and specificity of 99.4%, to identify acute pericarditis in patients with chest pains.",
+    "Compared to the true-negative cases, patients with false-positive results using this strategy were associated with higher risk of hospitalization within 3 days due to cardiac disorders (hazard ratio (HR): 8.09; 95% confidence interval (CI): 3.99 to 16.39).",
+    "(4) Conclusions: The AI-enhanced algorithm may be a powerful tool to assist clinicians in the early detection of acute pericarditis and differentiate it from STEMI using 12-lead ECGs."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Acute pericarditis, a pericardial inflammatory disorder, accounts for approximately 5% of patients with nonischemic chest pain that are admitted to the emergency department (ED) .",
+    "The etiologies of acute pericarditis could be infectious or noninfectious causes, and the mainstay treatments include nonsteroidal anti-inflammatory drugs (NSAIDs) or aspirin, and specific therapy for the underlying causes if identified .",
+    "The prognosis is generally favorable in the most common viral or idiopathic pericarditis.",
+    "However, severe complications may accompany this, such as cardiac tamponade and pericardial constriction, which are associated with poor prognosis .",
+    "Early diagnosis and proper management help to prevent catastrophic outcomes."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The diagnosis of acute pericarditis is established if at least two of the following criteria are met: chest pain compatible with pericarditis, pericardial friction rubs, new widespread ST elevation or PR depression on electrocardiogram (ECG), and new or worsening pericardial effusion .",
+    "Chest pain is the most common symptom of acute pericarditis, with variable clinical manifestations and severity among patients, which often resembles acute myocardial ischemia and provokes a diagnostic dilemma in clinical practice.",
+    "Approximately 19–25% of patients with acute pericarditis are mistaken for ST-segment elevation myocardial infarction (STEMI).",
+    "This incorrect diagnosis may lead to inappropriate thrombolytic therapy and false activation of the cardiac catheterization laboratory, which has several adverse consequences, such as patient distrust, decreased productivity of the medical staff, and unnecessary procedural risk .",
+    "Therefore, a diagnostic supportive tool is necessary to improve the accurate diagnosis of acute pericarditis."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "A 12-lead ECG remains the most important tool in the diagnosis of acute pericarditis .",
+    "The classical ECG appearance is widespread ST-segment elevation .",
+    "From approximately 0.5% to 3.4% of the presumed STEMI patients in the emergency department are later diagnosed with acute pericarditis .",
+    "Some ECG findings have been proposed to distinguish between STEMI and acute pericarditis.",
+    "The ST-segment depression in leads other than V1 and aVR, greater ST-segment elevation in lead III than in lead II, the RT checkmark sign, and convex ST-segment elevation are more common in STEMI ECGs.",
+    "Spodick’s sign and PR-segment depression are more prevalent in acute pericarditis.",
+    "However, these ECG features lack specificity in clinical applications.",
+    "Computerized analysis in the 12-lead ECG machines has been widely used and has enhanced the correct ECG interpretation.",
+    "The automated diagnosis appeared to influence the decision-making of the physicians, but overdiagnosis of STEMI by the automated ECG analysis, which was detected by a simple algorithm, was reported, with a false-positive rate up to 42% with acute pericarditis as one of the leading causes .",
+    "As artificial intelligence (AI) techniques rapidly evolved, several deep learning models (DLMs) were developed and shown to achieve the performance of human experts in detecting numerous cardiac diseases .",
+    "Several AI-based algorithms have been used to detect STEMI; however, to the best of our knowledge, there is no study regarding the application of AI to recognize acute pericarditis .",
+    "For young faculties, ECG interpretation between these two diseases might be confusing, especially in the rushed environment of an emergency room.",
+    "We anticipated that the application of DLM in ECG interpretation may help to differentiate acute pericarditis from STEMI and serve as an excellent diagnostic supportive tool for front-line physicians."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "We have developed a DLM for STEMI detection (STEMI-DLM) .",
+    "In this study, we aimed to train and validate a DLM for detecting acute pericarditis by ECG and compared this to the commercial algorithm in standard 12-lead ECG machines.",
+    "Moreover, we incorporated the previously developed STEMI-DLM and generated a new strategy to improve the diagnostic accuracy and assist physicians in solving this clinical dilemma."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "2. Method > 2.1. Study Population",
+   "kind": "p",
+   "s": [
+    "This retrospective cohort study was performed at Tri-Service General Hospital, a single specialist tertiary referral center in northern Taiwan.",
+    "Ethical approval was obtained through the center’s institutional review board (IRB) (IRB No. C202005055).",
+    "We included all adult patients (18 years or older) who visited our emergency department with at least 1 digital, standard, 10-s, 12-lead ECG acquired in the supine position between 1 January 2010 and 31 December 2020.",
+    "The pericarditis cases were primarily identified by ICD-9-CM diagnoses codes of 420.",
+    "X or ICD-10-CM codes of I30.",
+    "X, and the corresponding medical records were reviewed by two independent cardiologists.",
+    "The diagnosis of acute pericarditis was established if at least two of the following criteria were met: chest pain consistent with pericarditis, pericardial friction rubs upon auscultation, typical ECG changes, or pericardial effusion (new or worsening).",
+    "Patients with correlating ICD codes who did not meet the above criteria were excluded, and the remaining cases without correlating ICD codes were defined as the control group."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "2. Method > 2.1. Study Population",
+   "kind": "p",
+   "s": [
+    "For patients with multiple ECGs, each ECG record was defined as the basic unit in this study.",
+    "A total of 66,761 ECGs from patients aged from 25 to 84 years were included in this study and randomly assigned into three groups: development, tuning, and validation sets.",
+    "The development set was used to train the DLM and comprised 99 pericarditis ECGs and 39,820 non-pericarditis ECGs.",
+    "The tuning set was used to optimize the DLM and select the hyperparameters, and contained 10 pericarditis ECGs and 13,767 non-pericarditis ECGs.",
+    "The validation set was used to test the DLM performance, and consisted of 19 pericarditis ECGs and 13,046 non-pericarditis ECGs."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "2. Method > 2.1. Study Population",
+   "kind": "p",
+   "s": [
+    "Since the differential diagnosis between pericarditis and ST-elevation myocardial infarction (STEMI) is challenging in clinical practice, we also identified patients with STEMI by coronary artery acute occlusion in coronary angiography.",
+    "There were 671, 42, and 49 STEMI ECGs in the development set, tuning set, and validation set, respectively."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Method > 2.2. Data Source",
+   "kind": "p",
+   "s": [
+    "ECGs in both the pericarditis and the non-pericarditis groups were collected by Philips 12-Lead ECG machines (PH080A, Philips Medical Systems, Andover, MA, USA) with 10 s and a sampling rate of 500 Hz.",
+    "Since we also trained a machine learning model to compare with the DLM, the 8 quantitative ECG measures and 31 most popular diagnostic pattern classes were also collected.",
+    "The eight ECG measurements included heart rate, PR interval, QRS duration, QT interval, correct QT interval, P wave axis, RS wave axis, and T wave axis.",
+    "Data for these variables were 90–100% complete, and missing values were imputed using multiple imputations.",
+    "The 31 clinical diagnosis patterns were parsed from the structured findings statements based on key phrases that are standard within the Philips system, which included abnormal T wave, atrial fibrillation, atrial flutter, atrial premature complex, complete AV block, complete left bundle branch block, complete right bundle branch block, first degree AV block, incomplete left bundle branch block, incomplete right bundle branch block, ischemia/infarction, junctional rhythm, left anterior fascicular block, left atrial enlargement, left axis deviation, left posterior fascicular block, left ventricular hypertrophy, low QRS voltage, pacemaker rhythm, prolonged QT interval, right atrial enlargement, right ventricular hypertrophy, second degree AV block, sinus bradycardia, sinus pause, sinus rhythm, sinus tachycardia, supraventricular tachycardia, ventricular premature complex, ventricular tachycardia, and Wolff–Parkinson–White syndrome .",
+    "The above features were used to develop the machine learning model described in the next section."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Method > 2.2. Data Source",
+   "kind": "p",
+   "s": [
+    "We collected patient characteristics from electronic medical records with follow-up information.",
+    "The corresponding laboratory data within 3 days before enrollment were assigned to each ECG.",
+    "Baseline comorbidities were extracted by ICD-9 and ICD-10 codes .",
+    "Admission within 3 days was the outcome of interest, where CV-caused hospitalization was defined by an individual cardiologist, making any cardiac disease the major diagnosis."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "2. Method > 2.3. The Implementation of the Deep Learning Model",
+   "kind": "p",
+   "s": [
+    "We previously developed an 82-layer convolutional neural network called ECG12Net, and the technological details were provided in previous studies .",
+    "Based on the same architecture, a new DLM was developed for the detection of acute pericarditis, which required about 15–20 s from inputting the ECG signals to generating the interpretation results.",
+    "To compare the use of ECG voltage–time traces and the corresponding, clinically reported ECG measures, we trained an Xtreme gradient-boosting model (XGB model) using 31 diagnostic pattern classes and 8 ECG measurements to recognize pericarditis in the training set.",
+    "The XGB model used gradient-boosted decision trees to calculate the loss function and provides excellent computational speed and accuracy in terms of both time and prediction .",
+    "It displayed the following advantages: (1) effectively handling missing values; (2) preventing overfitting; (3) reducing computation time using parallel and distributed computation."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "2. Method > 2.4. Human–Machine Competition",
+   "kind": "p",
+   "s": [
+    "We held a human–machine competition to evaluate the performance of our DLM.",
+    "The database used 87 ECGs sampled from the validation set, including 17 pericarditis cases and 70 non-pericarditis cases.",
+    "Seven doctors participated in the competition (two internal medicine residents, two emergency medicine residents, one emergency physician, and two cardiologists), and all the doctors completed the tests using an online standardized data entry program without any patient information except the ECGs.",
+    "In addition, the Philips 12-lead algorithm was also included to detect pericarditis in the competition .",
+    "We calculated the sensitivity and specificity of the doctors for comparison with those of the DLM."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "2. Method > 2.5. Statistical Analysis",
+   "kind": "p",
+   "s": [
+    "The characteristics and laboratory results were presented as the means and standard deviations for continuous variables and as numbers and percentages for categorical variables, respectively.",
+    "We used Student’s t -test or the chi-square test to compare the results between the two groups, as appropriate, and p values < 0.05 were considered statistically significant.",
+    "The statistical analysis was performed with R version 3.4.4, and the package MXNet version 1.3.0 was used to implement our DLM ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "2. Method > 2.5. Statistical Analysis",
+   "kind": "p",
+   "s": [
+    "In the primary analysis, we compared the performance of our DLM to human experts, Philips 12-lead algorithm, and the XGB model.",
+    "Receiver-operating characteristic (ROC) curves and areas under the curve (AUCs) were applied to evaluate the performance of pericarditis recognition of DLMs and machine-learning algorithms.",
+    "The operating point was selected based on the maximum Youden’s index derived from the tuning set.",
+    "To identify the relationship between clinical characteristics and pericarditis, and which of these characteristics leads to misdiagnosis by DLMs; logistic regression was applied to calculate the odds ratios (ORs) of each clinical characteristic."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "2. Method > 2.5. Statistical Analysis",
+   "kind": "p",
+   "s": [
+    "In the secondary analysis, we also included the DLM to recognize STEMI that was previously developed in the pericarditis identification process .",
+    "We analyzed the non-pericarditis ECGs in the validation set: “false-positive” cases that were identified and “true negative” cases that were not identified were stratified by this process.",
+    "Kaplan–Meier survival analysis was performed with the available follow-up data, which were stratified by the DLM predictions on each outcome of interest.",
+    "The data were censored based on the most recent encounter.",
+    "The hazard ratios (HRs) were calculated through the Cox proportional hazard model, and the values with 95% confidence intervals (95% CIs) were reported for all data."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "The patient characteristics in the development, tuning and validation sets are shown in Table 1.",
+    "Patients with pericarditis in all the datasets were younger, had a higher estimated glomerular filtration rate, had a higher hemoglobin level, and had fewer comorbidities, such as diabetes mellitus, hypertension, and hyperlipidemia.",
+    "All pericarditis cases and from 16.8% to 19.2% non-pericarditis cases had chest pain."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "Figure 1 shows the performance of our DLM in three subsets.",
+    "In the human–machine competition, the AUC of the DLM used to detect pericarditis was 0.943, with a corresponding sensitivity of 76.5% and a specificity of 100.0%.",
+    "The DLM had the best performance compared to all human experts, Philips automatic ECG interpretation, and the XGB model.",
+    "The specificities of Philips automatic ECG interpretation and human experts were high, but the sensitivities were much lower than our DLM in terms of pericarditis detection.",
+    "The AUCs were 0.954 and 0.952 in the validation dataset and chest pain subset, respectively, with the same sensitivities of 78.9% and similar specificities of 97.7% and 97.6%, which were significantly better than the XGB model and Philips automatic ECG interpretation.",
+    "The consistency analysis in the human–machine competition is demonstrated in Supplementary Figure S1.",
+    "We shared two representative ECGs of acute pericarditis.",
+    "The ECG in Supplementary Case S1 revealed sinus rhythm with an inverted T wave, which was precisely recognized by our DLM as acute pericarditis ECG but misidentified as non-pericarditis ECG by all participating physicians.",
+    "The ECG in Supplementary Case S2 showed sinus tachycardia with diffuse ST-segment elevation and PR-segment elevation in lead aVR, which was correctly identified by all physicians but not the DLM."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "The predictive abilities of the individual lead are shown in Supplementary Figure S2, and there was no single lead showing a better performance than the integration of all 12 leads.",
+    "We tried to enhance the predictive accuracy using additional patient characteristics, and Supplementary Figure S3 shows that male sex, younger age, a history of coronary artery disease, and non-diabetes contributed to a significant risk of pericarditis.",
+    "We then incorporated these risk factors into our DLM.",
+    "However, the diagnostic value of the integration model was not better than a simple DLM using ECG alone, as shown in Supplementary Figure S4."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "Since false-positive prediction by DLM may identify a “previvor” of cardiovascular diseases , Supplementary Figure S5 analyzed the association between patient characteristics and DLM predictions in non-pericarditis patients.",
+    "The most dominant characteristic was STEMI, which is easily confused with acute pericarditis in clinical practice and has the highest association (OR: 4.97, 95% CI: 1.96–12.62).",
+    "Therefore, we evaluated the prediction abilities for both diseases between our pericarditis DLM and the previously developed STEMI-DLM .",
+    "In 19 patients with pericarditis, 14 of the ECGs were simultaneously identified as STEMI and pericarditis, and 3 of them were misidentified by both DLMs.",
+    "Only two inconsistent predictions implied that STEMI-DLM can initially identify potential pericarditis cases.",
+    "In 49 patients with STEMI, STEMI-DLM identified 44 with a sensitivity of 89.8%, and pericarditis-DLM correctly identified 39 of them as non-pericarditis.",
+    "We considered merging two DLMs as a new strategy for differential diagnosis between STEMI and pericarditis.",
+    "All ED cases were initially analyzed by STEMI-DLM, and the ECGs with a high STEMI likelihood were reanalyzed by pericarditis-DLM for further diagnosis.",
+    "Figure 2 C shows a sensitivity of 73.7% and a specificity of 99.4% using this new strategy for identifying pericarditis, which significantly improved the positive predictive value in the validation set to 14.4%.",
+    "Figure 2 D shows the results in the chest pain subset.",
+    "Due to the similar sensitivity and specificity but higher prevalence of pericarditis, the positive predictive value was further increased to 50.0%, which emphasized the clinical impact of this new strategy."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "3. Results",
+   "kind": "p",
+   "s": [
+    "We analyzed the clinical outcomes in non-pericarditis patients who were misidentified using the strategy mentioned in Figure 3.",
+    "The risk of CV-caused hospitalization within 3 days in the DLM-identified group was significantly higher than that in the DLM-unidentified group, with an HR of 3.13 (95% CI: 1.67–5.85).",
+    "Importantly, this risk difference is evident on the first day.",
+    "In contrast, the risk of non-CV-caused hospitalization was similar between the DLM-identified and DLM-unidentified groups.",
+    "This risk difference was more pronounced in patients with chest pain, with an HR of 8.09 (95% CI: 3.99–16.39)."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "To the best of our knowledge, machine learning and deep learning are not used to detect acute pericarditis, and we described the first DLM for the detection of acute pericarditis.",
+    "The AUC of the DLM in detecting acute pericarditis was 0.94, and the DLM performance was superior to that of cardiologists, emergency physicians, and Philips automatic ECG interpretation.",
+    "Of note, we proposed a new AI-based strategy, integrating STEMI-AI and our pericarditis-AI to evaluate patients with acute chest pain at the ED.",
+    "Intriguingly, among non-pericarditis patients, those who were misidentified as pericarditis by this strategy had a higher risk of hospitalization related to other cardiac disorders compared to those who were correctly diagnosed.",
+    "Our DLM for acute pericarditis detection provides both decision support and prognosis prediction."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "In the human–machine competition, the DLM had a better performance than the human experts and the Philips algorithm, with both high sensitivities and specificities for detecting acute pericarditis.",
+    "Possible reasons for the low sensitivities of human experts in detecting acute pericarditis include diverse ECG presentations and disease stages of acute pericarditis.",
+    "The typical ECG pattern of acute pericarditis is a generalized, concave-upward ST-segment elevation with PR-segment depression, which was only exhibited in less than 60% of the cases .",
+    "In addition, the ECGs in acute pericarditis differ over time, with a four-stage evolution.",
+    "The classic manifestation of diffuse ST-segment elevation and PR-segment depression is present in stage 1.",
+    "The J points return to baseline, and T waves start to flatten in stage 2.",
+    "T waves are inverted in almost all leads in stage 3, and the generalized T-wave inversion is gradually resolved in stage 4, with focal T-wave flattening or inversion persisting in rare cases .",
+    "Interestingly, in most circumstances, only the ECG appearance in stage 1 can be recognized by the physicians and the Philips automatic ECG interpretation.",
+    "The difference in diagnostic sensitivity implied the probably undiscovered ECG characteristics of acute pericarditis that were identified by our DLM."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "In real-world practice, acute pericarditis and STEMI have similar presentations, including acute chest pain and ST-segment elevation on ECG, which lead to challenges in differential diagnosis.",
+    "Figure 4 emphasized the different mechanisms of acute pericarditis and STEMI, which resulted in the distinct management of the two disorders.",
+    "The management of acute pericarditis and STEMI is distinct.",
+    "Supportive treatment with medications of anti-inflammatory therapy with either NSAID or aspirin and colchicine is recommended to shorten the symptom persistence and reduce the recurrence rate .",
+    "On the other hand, immediate coronary angiography with a timely reperfusion strategy is essential to preserve the myocardium in STEMI patients .",
+    "Many of the AI-enabled ECG studies were devoted to STEMI identification to promptly activate the PCI team and reduce the door-to-balloon time.",
+    "To date, this is the first DLM study to distinguish acute pericarditis from STEMI.",
+    "In our study, STEMI-DLM failed to differentiate STEMI from acute pericarditis by ECGs in patients with acute pericarditis, with a rate of misdiagnosis up to 78.9%.",
+    "Importantly, our pericarditis-DLM successfully recognized STEMI ECGs as non-pericarditis cases.",
+    "Accordingly, we developed a new AI-based strategy by integrating our STEMI-DLM and pericarditis-DLM using a two-step process to evaluate patients with acute chest pain.",
+    "The first step consists of screening the raw ECGs using our STEMI-DLM.",
+    "This step allows for us to include the ECGs of both STEMI and acute pericarditis with similar sensitivities in both DLMs to detect acute pericarditis, and to use the much higher sensitivity of STEMI-DLM to identify STEMI ECGs.",
+    "Then, in the second step, the included ECGs were analyzed by the pericarditis-DLM and were divided into acute pericarditis ECGs and non-pericarditis ECGs.",
+    "The latter are the true STEMI ECGs.",
+    "This new strategy is capable of both detecting acute pericarditis and discriminating it from STEMI ECGs in chest pain patients with high sensitivity and positive predictive values."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "We noticed a substantial portion of false-positive results in non-pericarditis patients.",
+    "Interestingly, compared to the non-pericarditis cases, who were accurately diagnosed by our strategy, these patients with false-positive results had an eight-fold increased risk of hospitalization due to other cardiac disorders that occurred within 3 days of the index ECGs.",
+    "Although the underlying mechanism is not well-understood, AI-ECG models have demonstrated the possibility of predicting the risk of certain diseases and clinical outcomes in the future by learning hidden ECG signals .",
+    "False-positive cases carry a higher risk of arrhythmia, leading to poorer prognosis compared with true-negative cases .",
+    "Our findings supported the existence of unknown ECG features preceding the onset of clinical symptoms.",
+    "Accordingly, in a patient who was initially identified as having acute pericarditis using our strategy, we suggest a careful cardiovascular evaluation even if acute pericarditis is later excluded."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "Our pericarditis-DLM exhibits several powerful applications.",
+    "Current ECG features differentiating STEMI from acute pericarditis have low specificity in clinical scenarios .",
+    "Our pericarditis-DLM correctly diagnosed 78.9% of pericarditis cases and identified 89.8% of STEMI cases as non-pericarditis ECGs, which may effectively help the differential diagnosis between these two diseases in the ED.",
+    "Moreover, our AI-based strategy may be useful in rural health services, where experienced physicians are lacking, particularly in situations where decisions must be made regarding transfers to a PCI available center.",
+    "Additionally, acute pericarditis emerged as an important disorder during the COVID-19 pandemic.",
+    "The incidence was reported to be approximately 1.5% in COVID-19 patients .",
+    "Unlike other viral etiologies, pericarditis related to COVID-19 is associated with a poor prognosis compared to pericarditis without cardiac involvement in either hospitalized or non-hospitalized patients.",
+    "Acute pericarditis after COVID-19 vaccination is another prominent issue, with an overall incidence of from 1.88 to 13.5 cases per million doses, which affects older patients after either the first or second immunization .",
+    "The application of telemedicine technologies and virtual software is shown to provide a promising opportunity to reduce ED visits, preserves health care resources, and prevents direct transmission of the pathogen .",
+    "Equipping wearable devices with algorithms can help to detect pericarditis cases in the COVID-19 pandemic era (Central Illustration).",
+    "All the evidence highlights the unmet clinical needs of our pericarditis-DLM."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "Central Illustration.",
+    "The flow diagram of the development, validation, and future application of the pericarditis deep learning model (DLM).",
+    "The pericarditis-DLM was developed and trained by 39,919 ECGs.",
+    "The DLM had the best performance compared to the built-in algorithm of ECG machine, another machine-learning model, and human specialists.",
+    "The DLM achieved a good diagnostic ability, with an AUC of 0.95, a sensitivity of 78.9% and a specificity of 97.7%.",
+    "The pericarditis-DLM and the previously developed STEMI-DLM were combined to a new strategy, which exhibited an excellent power to differentiate between acute pericarditis and STEMI, with a sensitivity of 73.7% and a positive predictive value of 50%.",
+    "The applications of our DLM in emergency department, telemedicine and wearable devices may possibly help to improve the healthcare and outcomes of cardiovascular diseases in the future."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "4. Discussion > Limitation",
+   "kind": "p",
+   "s": [
+    "Several limitations of this study should be acknowledged.",
+    "First, this is a retrospective single-center study.",
+    "Since the incidence of acute pericarditis was low, pericarditis-DLM may perform better using a larger number of patients.",
+    "Due to the limited number of patients in this research, we did not further classify the ECGs according to the stages of acute pericarditis and calculate the AUCs.",
+    "Second, the AI models in our study require further external validation.",
+    "Future studies are required to validate the performance of our pericarditis-DLM in other populations.",
+    "Third, the algorithms in our study were primarily developed by analyzing ECG signals, whereas clinical symptoms and signs are the fundamentals for diagnosing acute pericarditis and differentiating it from STEMI.",
+    "A focused history and a careful physical examination are required to overcome this limitation of our pericarditis-DLM.",
+    "Fourth, patients with chronic pericarditis were not included in this study.",
+    "Fifth, information regarding the history of recent infection, fever symptoms, and CRP levels was not available in our research, despite the potential of increasing differentiation between acute pericarditis and STEMI.",
+    "Hence, our pericarditis-DLM provides diagnostic support, which should not be used as the sole evidence when making a diagnosis.",
+    "Finally, the methodological drawbacks of the existing DLMs are unknown during the process of DLM interpretation .",
+    "Even with these limitations, our integrated pericarditis-DLM and STEMI-DLM systems provide novel information for patients with acute chest pain at the ED."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "5. Conclusions",
+   "kind": "p",
+   "s": [
+    "This is the first DLM using ECG signals to detect acute pericarditis.",
+    "We further developed a new AI-based strategy by incorporating the pericarditis-DLM and the STEMI-DLM to discriminate acute pericarditis from STEMI ECGs in patients with acute chest pain.",
+    "Furthermore, patients with false-positive results using the integrated strategy carry a higher risk of hospitalization due to cardiac disorders, and should be comprehensively evaluated.",
+    "Although large-scale, population-based studies are needed, our pericarditis-DLM is definitely a promising diagnosis support tool to detect pericarditis in the ED, and could be applied for telemedicine and wearable technologies in the COVID-19 pandemic era."
+   ]
+  }
+ ]
+}
