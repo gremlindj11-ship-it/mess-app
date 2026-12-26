@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 26.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 24.**
 - Checklist items: 17. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hypothermia | 6 | 4 |
-| pmc8744717 | 19 | 18 |
+| nhs-hypothermia | 6 | 3 |
+| pmc8744717 | 19 | 17 |
 | pmc8904885 | 3 | 3 |
 | pmc7175497 | 1 | 1 |
 

@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 30.**
-- Checklist items: 20. **With an agreed statement: 19.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 1.
+- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 26.**
+- Checklist items: 20. **With an agreed statement: 18.** Partly: 1. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-haemophilia | 20 | 20 |
-| pmc10779541 | 6 | 3 |
+| pmc10779541 | 6 | 2 |
 | pmc11733103 | 1 | 1 |
-| pmc11677678 | 4 | 4 |
-| pmc10305031 | 1 | 1 |
-| pmc8955888 | 1 | 1 |
+| pmc11677678 | 4 | 3 |
+| pmc10305031 | 1 | 0 |
+| pmc8955888 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Types A and B | agreed | 3 |
 | 3 | Risk factors | X-linked inheritance, affected women and carriers | agreed | 3, 4, 5 |
 | 4 | Presentation | Prolonged bleeding and bruising in early childhood | agreed | 6, 7 |
-| 5 | Presentation | Joint and muscle bleeds | agreed | 8, 19, 33 |
+| 5 | Presentation | Joint and muscle bleeds | partly | 8, 19, 33 |
 | 6 | Presentation | Severity follows the factor level | agreed | 9 |
 | 7 | Investigations | Prolonged APTT and factor assay | agreed | 10, 11, 12, 31 |
 | 8 | Investigations | Testing in pregnancy and at birth | agreed | 13 |

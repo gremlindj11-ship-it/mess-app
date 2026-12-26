@@ -1,15 +1,23 @@
 # Asthma: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A disease involving airway inflammation and variable airflow limitation, with symptoms that usually come and go (2–4, 8).
-2. **The one idea.** Airway swelling, narrowing and other changes in asthma can limit airflow. Symptoms usually vary over time and may be worse at night or early in the morning (2, 3, 5, 8).
-3. **Shape.** Mechanism. Start with why the airways narrow, then follow the fluctuating symptoms through assessment, everyday care and acute deterioration (3, 5, 8, 12–19, 21).
-4. **Mixed up with.** Asthma can take time to diagnose because symptoms vary and breathing problems have different causes. The agreed rows do not give a diagnostic rule for distinguishing asthma from COPD or other causes (4, 14).
-5. **Often got wrong.** No agreed row has a recorded misconception. The story includes the documented safety instruction that a blue reliever should not be given on its own (17).
-6. **Arbitrary lists.** Triggers, factors associated with likelihood and workplace causes are grouped by their meaning. No memory aid is needed (9–11).
-7. **Pictures or tables.** One table separates symptom triggers, factors associated with the likelihood of asthma and examples of occupational causes. Another compares inhaler arrangements. A flow shows when to call 999 during an attack (9–11, 17, 19, 21, 22).
-8. **Not told by the agreed rows.** Diagnostic thresholds and interpretation, spirometry reversibility and peak-flow variability, FeNO and eosinophil testing, distinctions from alternative diagnoses, a complete prescribing and review pathway, immediate inhaler dosing in an attack, and treatment pathways for different age groups or occupational asthma.
-9. **Which teaching moves, and why?** Mechanism first in step 1 links airway changes to airflow limitation (2–5). Illness script in step 2 groups the main symptoms, their timing and triggers (7–9). Tell apart in step 4 compares the role of each inhaler arrangement (17). Sequence in step 5 starts with the attack, shows when to call 999 and connects a severe attack that does not improve to possible hospital treatment (19, 21, 22).
+**The question that runs through it:** In a severe asthma attack, the carbon dioxide level comes back normal. Is that reassuring? Asked first (predict), answered in step 6 (45) and asked again a week later (explain: 43, 45). Row 45 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** None of the agreed rows. Held row 20 was ineligible.
+1. **What kind of thing is this?** Inflamed airways that narrow variably (2, 4).
+2. **The one idea.** Several things narrow the airway at once, so treatment opens it and calms it (4, 17).
+3. **Shape.** Mechanism. Why it narrows, proving it, everyday treatment, the attack, trapped air, the ward.
+4. **Mixed up with.** Cough variant asthma (28), and pneumothorax or pneumonia during an attack (47).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Triggers (9) and risk factors (10).
+7. **Pictures or tables.** None.
+8. **Not told by the agreed rows.** Steroids and magnesium (34 to 36), oxygen range (46), drug triggers (41), severe signs (42).
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** trapped air lowering the output of the heart (31), and the reliever itself raising lactate (37).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 3, 5, 12, 14, 19, 20, 25, 35, 44, 48. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What narrows the airway?; 2. How do you prove it?; 3. Which inhaler?; 4. Quiet chest, normal gas: better?; 5. What do you give, and when to ventilate?; 6. What does trapped air do?. Where an answer above names a step by number, this list is the one to follow.

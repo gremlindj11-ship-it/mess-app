@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 62. Checked by at least one checker: 59. **Agreed by two: 36.**
+- Statements written: 62. Checked by at least one checker: 61. **Agreed by two: 34.**
 - Checklist items: 25. **With an agreed statement: 10.** Partly: 12. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11941113 | 11 | 7 |
+| pmc11941113 | 11 | 6 |
 | pmc8229781 | 1 | 0 |
 | nhs-cervical-cancer-causes | 9 | 3 |
 | nhs-hpv-vaccine | 1 | 1 |
@@ -21,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8871036 | 2 | 0 |
 | nhs-cervical-screening-when | 2 | 0 |
 | gov-cervical-topic-6 | 1 | 0 |
-| gov-cervical-sample-taking | 2 | 1 |
+| gov-cervical-sample-taking | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

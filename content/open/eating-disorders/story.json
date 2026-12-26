@@ -3,103 +3,174 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what an eating disorder is, the main types, symptoms and warning signs, getting help, treatment and recovery.",
-  "not_covered": "The gaps list a table telling the types apart.",
-  "idea": "An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations; treatment usually includes a talking therapy, and with treatment most people can recover.",
+  "covers": "It covers how eating disorders differ, warning signs, physical effects, how to raise it, and treatment by type.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.",
   "idea_rows": [
-    2,
-    12,
-    3
+    2
   ],
+  "predict": {
+    "q": "A teenager avoids most foods but has no worries about weight or shape. Can this be an eating disorder?",
+    "opts": [
+      "Yes, avoidant/restrictive food intake disorder",
+      "No, fear of weight gain is always needed",
+      "No, this is only fussy eating"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Avoidant/restrictive food intake disorder (ARFID) involves avoiding certain foods, limiting intake or both, not driven by beliefs about weight or shape.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "How is ARFID different from anorexia nervosa?",
+    "check": [
+      "ARFID is not driven by beliefs about weight or shape",
+      "Reasons include dislike of smell or texture, an upsetting experience such as choking, or little hunger",
+      "Anorexia means controlling weight by eating too little, over-exercising or both"
+    ],
+    "rows": [
+      4,
+      6
+    ]
+  },
   "steps": [
     {
-      "h": "Food as a way to cope",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 2,
-          "short": "An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations, with behaviours such as eating too much or too little or worrying about weight or shape."
-        },
-        {
-          "row": 3
-        },
-        {
-          "row": 16,
-          "short": "The cause of eating disorders is unknown; they are more likely with a personal or family history of eating disorders, depression or alcohol or drug misuse, criticism of eating habits, shape or weight, strong worry about being slim (especially with social or job pressure), anxiety, low self-esteem, an obsessive or perfectionist personality, or sexual abuse."
-        }
-      ]
-    },
-    {
-      "h": "The main types",
-      "bridge": "Other specified feeding or eating disorder (OSFED), which a person may have if their symptoms do not exactly fit any specific eating disorder, is the most common eating disorder overall.",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 4,
-          "short": "The most common named eating disorders are anorexia nervosa (controlling weight by eating too little, over-exercising or both), bulimia (losing control over eating, then drastic action to avoid weight gain) and binge eating disorder (eating large amounts until uncomfortably full)."
-        },
-        {
-          "row": 5,
-          "short": "OSFED, which a person may have if their symptoms do not exactly fit the expected symptoms of any specific eating disorder, is the most common eating disorder."
-        },
-        {
-          "row": 6,
-          "short": "ARFID is avoiding certain foods, limiting intake or both, not driven by weight or shape beliefs; reasons include a food's smell, taste or texture, a past upset such as choking, or little hunger."
-        }
-      ]
-    },
-    {
-      "h": "Symptoms and signs",
-      "bridge": "Symptoms of eating disorders include spending a lot of time worrying about weight and body shape, avoiding social events involving food, eating very little, making oneself sick or taking laxatives after eating, over-exercising, very strict food habits or routines, and mood changes such as being withdrawn, anxious or depressed.",
+      "h": "Which one is it?",
       "section": "Presentation",
       "pts": [
         {
+          "row": 5,
+          "short": "Other specified feeding or eating disorder (OSFED), when symptoms do not exactly fit any specific eating disorder, is the most common eating disorder."
+        }
+      ],
+      "table": {
+        "cap": "What drives each one",
+        "head": [
+          "Disorder",
+          "Pattern"
+        ],
+        "rows": [
+          [
+            "Anorexia nervosa",
+            "Controlling weight by eating too little, over-exercising or both"
+          ],
+          [
+            "Bulimia",
+            "Losing control over how much is eaten, then drastic action to avoid weight gain"
+          ],
+          [
+            "Binge eating disorder",
+            "Eating large amounts until uncomfortably full"
+          ],
+          [
+            "ARFID",
+            "Avoiding foods or limiting intake, not driven by beliefs about weight or shape"
+          ]
+        ],
+        "claims": [
+          4,
+          6
+        ],
+        "rule": "ARFID is the one not driven by beliefs about weight or shape."
+      },
+      "more": [
+        {
+          "row": 3
+        }
+      ]
+    },
+    {
+      "h": "What might give it away?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Warning signs can be very hard to spot. They include dramatic weight loss, lying about eating or weight, eating a lot very fast, going to the bathroom a lot after eating, and baggy clothes (more in the full wording)."
+        },
+        {
           "row": 7,
           "short": "Eating disorder symptoms include worry about weight and shape, avoiding social eating, eating very little, being sick or taking laxatives after eating, over-exercising, strict food routines, and mood changes."
-        },
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "The exact cause is unknown. Risk is higher with a personal or family history of eating disorders, depression or substance misuse, anxiety, low self-esteem or sexual abuse (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the body?",
+      "section": "Presentation",
+      "pts": [
         {
           "row": 8,
           "short": "Physical signs of an eating disorder can include feeling cold, tired or dizzy, pain, tingling or numb limbs, a racing heart, fainting, bloating, constipation or diarrhoea, very high or low weight, and missed periods or delayed puberty."
         },
         {
-          "row": 9,
-          "short": "Warning signs of an eating disorder in someone else include dramatic weight loss, lying about eating or weight, eating a lot very fast, bathroom trips after eating, lots of exercise, avoiding eating with others, tiny pieces or slow eating, and baggy clothes."
+          "row": 19
         }
       ]
     },
     {
-      "h": "Getting help",
-      "bridge": "Anyone who thinks they may have an eating disorder should see a GP as soon as possible.",
+      "h": "How do you bring it up?",
       "section": "Management",
       "pts": [
         {
-          "row": 11,
-          "short": "Anyone who thinks they may have an eating disorder should see a GP as soon as possible; the GP asks about eating and feelings, checks health and weight, and may refer to a specialist team."
-        },
-        {
           "row": 10,
-          "short": "Someone worried that another person has an eating disorder should tell them and encourage them to see a GP, perhaps offering to go along; the person may not realise, or may deny it or be secretive."
+          "short": "Say you are worried and encourage them to see a GP. The person may not realise they have an eating disorder, or may deny it or be secretive (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "See a GP as soon as possible. They will ask about eating habits and feelings, check general health and weight, and may refer to a specialist team."
         }
       ]
     },
     {
-      "h": "Treatment and recovery",
-      "bridge": "Treatment for an eating disorder depends on the type but usually includes a talking therapy.",
+      "h": "What treats each one?",
       "section": "Management",
       "pts": [
         {
           "row": 12,
-          "short": "Eating disorder treatment depends on the type but usually includes a talking therapy; a specialist team is then responsible for care, and regular health checks may be needed if physical health is affected."
+          "short": "Treatment depends on the type but usually includes a talking therapy. Regular health checks may be needed if physical health is affected (more in the full wording)."
         },
         {
           "row": 13,
-          "short": "For bulimia or binge eating disorder, treatment may include guided self-help; most people are offered individual therapy, but people with binge eating disorder may be offered group therapy."
-        },
+          "short": "For bulimia or binge eating disorder, treatment may include guided self-help. Most people are offered individual therapy, but binge eating disorder may be treated in a group."
+        }
+      ],
+      "more": [
         {
           "row": 14
         },
         {
           "row": 15
+        }
+      ]
+    },
+    {
+      "h": "Can feeding someone be dangerous?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Refeeding syndrome can follow rapid feeding after severe undernourishment. Symptoms generally appear within 2 to 5 days, from absent or mild to life-threatening."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 20
         }
       ],
       "read_more": [
@@ -111,19 +182,40 @@
     }
   ],
   "remember": [
-    "An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.",
-    "Other specified feeding or eating disorder (OSFED) is the most common eating disorder.",
-    "Recovery from an eating disorder is possible, but it may take time and differs for everyone."
+    "ARFID is not driven by beliefs about weight or shape.",
+    "OSFED is the most common eating disorder.",
+    "Treatment for an eating disorder depends on the type, but usually includes a talking therapy."
+  ],
+  "remember_rows": [
+    [
+      6
+    ],
+    [
+      5
+    ],
+    [
+      12
+    ]
   ],
   "moves": [
     {
-      "move": "illness script",
-      "step": 3
+      "move": "tell apart",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "A table telling the types apart"
+      "t": "Refeeding syndrome"
+    },
+    {
+      "t": "When someone needs admission to hospital"
+    },
+    {
+      "t": "Blood tests and ECG changes"
+    },
+    {
+      "t": "Medicines for eating disorders"
     }
-  ]
+  ],
+  "trim": true
 }

@@ -426,6 +426,59 @@
    "idea": "After Helicobacter pylori eradication for a bleeding ulcer, the effect of treatment should be assessed."
   },
   {
+   "id": "pu-sba-sealed",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What if it goes right through?",
+   "stem": "A 46-year-old man has had severe upper abdominal pain for eight hours. CT shows a perforated duodenal ulcer with a small amount of free gas. His pulse is 84 beats per minute, blood pressure 128/76 mmHg and temperature 37.1°C, and his tenderness is limited to the upper abdomen. He is very keen to avoid an operation.",
+   "task": "Which finding would be needed before treatment without surgery could be considered?",
+   "options": [
+    {
+     "t": "Contrast study showing the leak has sealed",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Pain that settles after intravenous morphine",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Pain relief does not show that the hole has closed. A water-soluble contrast study does."
+    },
+    {
+     "t": "Endoscopic view showing a clip could close it",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Clips, glue and stents are suggested to be avoided in perforated peptic ulcer."
+    },
+    {
+     "t": "Positive test for Helicobacter pylori",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      22
+     ],
+     "why": "A positive test guides eradication therapy. It says nothing about whether the hole has closed."
+    },
+    {
+     "t": "Improvement after a day of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Broad-spectrum antibiotics are given to people with a perforated ulcer, but feeling better does not show that the leak has sealed."
+    }
+   ],
+   "idea": "In perforated peptic ulcer, treatment without surgery could be considered only in extremely selected cases, when a contrast study confirms that the perforation has sealed."
+  },
+  {
    "id": "pu-sba-nothealing",
    "kind": "next step",
    "answer_first": true,
@@ -530,6 +583,57 @@
     }
    ],
    "idea": "In a peptic ulcer caused by an NSAID, the treatment is to stop the NSAID and give anti-ulcer medicine."
+  },
+  {
+   "id": "pu-sba-lastresort",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "It is bleeding: how is it stopped?",
+   "stem": "A 74-year-old woman has a bleeding duodenal ulcer. Endoscopic treatment was tried yesterday and again this morning, and embolisation this afternoon did not control the bleeding. Despite eight units of blood, her pulse is 134 beats per minute and blood pressure 76/44 mmHg, and fresh blood is still coming up her nasogastric tube.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency surgery on the ulcer",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Third attempt at endoscopic treatment",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Endoscopy is first-line for recurrent bleeding, but it has failed twice and she is unstable."
+    },
+    {
+     "t": "Second attempt at embolisation tomorrow",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "She is in shock now, and embolisation has already failed to control the bleeding."
+    },
+    {
+     "t": "Higher-dose proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Lowering acid will not control bleeding that endoscopy and embolisation have failed to stop."
+    },
+    {
+     "t": "Transfusion and observation overnight",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Blood replaces losses but does not control the source, and she remains unstable."
+    }
+   ],
+   "idea": "Unstable patients with a bleeding peptic ulcer that does not respond to endoscopy or embolisation are suggested to have immediate surgery."
   },
   {
    "id": "pu-sba-hptest",

@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 35. **Agreed by two: 24.**
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 22.**
 - Checklist items: 19. **With an agreed statement: 9.** Partly: 9. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-autism-overview2 | 4 | 4 |
 | pmc13683301 | 9 | 6 |
-| nhs-autism-signs | 8 | 8 |
-| nhs-autism-signs-adults | 3 | 2 |
+| nhs-autism-signs | 8 | 7 |
+| nhs-autism-signs-adults | 3 | 1 |
 | nhs-autism-diagnosis | 4 | 3 |
 | pmc9777418 | 8 | 1 |
 

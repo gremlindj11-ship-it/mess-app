@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 30. **Agreed by two: 23.**
+- Statements written: 33. Checked by at least one checker: 29. **Agreed by two: 21.**
 - Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8684888 | 8 | 3 |
-| pmc11945612 | 13 | 11 |
+| pmc11945612 | 13 | 9 |
 | nhs-chronic-pancreatitis | 10 | 9 |
 | pmc7073203 | 1 | 0 |
 | pmc7356684 | 1 | 0 |

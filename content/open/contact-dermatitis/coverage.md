@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 30. **Agreed by two: 22.**
-- Checklist items: 18. **With an agreed statement: 5.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 32. Checked by at least one checker: 32. **Agreed by two: 12.**
+- Checklist items: 18. **With an agreed statement: 4.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10239928 | 16 | 9 |
-| nhs-contact-dermatitis | 3 | 3 |
+| pmc10239928 | 16 | 6 |
+| nhs-contact-dermatitis | 3 | 1 |
 | nhs-contact-dermatitis-causes | 3 | 1 |
 | nhs-contact-dermatitis-diagnosis | 2 | 1 |
-| nhs-contact-dermatitis-treatment | 7 | 7 |
+| nhs-contact-dermatitis-treatment | 7 | 2 |
 | nhs-contact-dermatitis-symptoms | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | Irritant and allergic types and which is commoner | partly | 2, 3, 32, 33 |
+| 1 | Definition | Irritant and allergic types and which is commoner | written, not agreed | 2, 3, 32, 33 |
 | 2 | Pathophysiology | How irritants damage skin | agreed | 4 |
 | 3 | Pathophysiology | Sensitisation and the delayed allergic reaction | partly | 5, 6 |
 | 4 | Risk factors | Wet work, occupation and atopic eczema | partly | 7, 8, 9 |
@@ -25,8 +25,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | Patch testing | partly | 17, 18, 19 |
 | 8 | Investigations | What to stop before patch testing | written, not agreed | 20, 30, 31 |
 | 9 | Management | Finding and avoiding the cause | agreed | 22 |
-| 10 | Management | Emollients | agreed | 23 |
-| 11 | Management | Topical corticosteroids and strength by site | partly | 24, 25 |
+| 10 | Management | Emollients | written, not agreed | 23 |
+| 11 | Management | Topical corticosteroids and strength by site | written, not agreed | 24, 25 |
 | 12 | Management | Severe or resistant disease | partly | 21, 26, 27 |
 | 13 | Complications | Infected dermatitis | agreed | 28 |
 | 14 | Confused with | Irritant against allergic dermatitis | written, not agreed | 14, 15 |

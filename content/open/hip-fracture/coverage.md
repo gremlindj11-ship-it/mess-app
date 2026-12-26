@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 45. **Agreed by two: 32.**
+- Statements written: 46. Checked by at least one checker: 45. **Agreed by two: 29.**
 - Checklist items: 18. **With an agreed statement: 8.** Partly: 9. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-hip-fracture | 12 | 10 |
-| pmc8335457 | 27 | 18 |
+| pmc8335457 | 27 | 15 |
 | pmc11050858 | 2 | 2 |
 | pmc7999190 | 3 | 2 |
 | pmc4652353 | 2 | 0 |

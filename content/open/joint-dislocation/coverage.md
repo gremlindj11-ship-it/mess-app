@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 32. **Agreed by two: 21.**
-- Checklist items: 20. **With an agreed statement: 14.** Partly: 2. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 35. Checked by at least one checker: 32. **Agreed by two: 16.**
+- Checklist items: 20. **With an agreed statement: 11.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-dislocated-shoulder | 6 | 6 |
+| nhs-dislocated-shoulder | 6 | 4 |
 | pmc12640429 | 3 | 1 |
-| pmc13455169 | 7 | 4 |
-| nhs-dislocated-kneecap | 3 | 3 |
+| pmc13455169 | 7 | 3 |
+| nhs-dislocated-kneecap | 3 | 2 |
 | pmc13770316 | 5 | 2 |
-| pmc12795878 | 3 | 2 |
+| pmc12795878 | 3 | 1 |
 | pmc13419882 | 4 | 3 |
 | pmc10229450 | 1 | 0 |
 | pmc12248805 | 1 | 0 |
@@ -29,14 +29,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Presentation | Knee and hip | agreed | 9, 10, 12 |
 | 8 | Confused with | Dislocation of the kneecap or of the knee | agreed | 9 |
 | 9 | Often missed | A knee that has gone back by itself | written, not agreed | 11 |
-| 10 | Often missed | Rotator cuff tear in older people | agreed | 22, 32 |
+| 10 | Often missed | Rotator cuff tear in older people | written, not agreed | 22, 32 |
 | 11 | Investigations | X-ray before and after reduction | agreed | 8, 19, 20 |
 | 12 | Management | Nerve and blood supply checks | agreed | 13, 14 |
 | 13 | Management | Reduction and pain relief | agreed | 23, 24 |
 | 14 | Management | Vascular injury | partly | 16, 18 |
 | 15 | Management | Sling and physiotherapy | agreed | 25 |
-| 16 | Management | Surgery | agreed | 26 |
-| 17 | Complications | Nerve injury, avascular necrosis and arthritis | agreed | 15, 17, 21, 28, 30, 31 |
+| 16 | Management | Surgery | written, not agreed | 26 |
+| 17 | Complications | Nerve injury, avascular necrosis and arthritis | partly | 15, 17, 21, 28, 30, 31 |
 | 18 | Prognosis | Repeat dislocation | written, not agreed | 27 |
 | 19 | Why | Why reduction should be prompt | written, not agreed | 23 |
 | 20 | Elsewhere in the world | Shorter sling use | nothing found |  |

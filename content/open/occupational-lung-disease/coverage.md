@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 25.**
+- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 24.**
 - Checklist items: 19. **With an agreed statement: 15.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7345155 | 15 | 13 |
 | nhs-asbestosis | 7 | 4 |
 | nhs-silicosis | 6 | 4 |
-| pmc11813918 | 1 | 1 |
+| pmc11813918 | 1 | 0 |
 | pmc7947097 | 2 | 2 |
 | nhs-mesothelioma | 1 | 1 |
 

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 21.**
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 19.**
 - Checklist items: 17. **With an agreed statement: 13.** Partly: 2. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hydroxocobalamin-questions | 10 | 9 |
+| nhs-hydroxocobalamin-questions | 10 | 7 |
 | pmc8471716 | 2 | 1 |
 | nhs-b12-folate-treatment | 7 | 4 |
 | nhs-b12-folate-causes | 2 | 2 |

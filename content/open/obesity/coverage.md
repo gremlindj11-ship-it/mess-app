@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 26. **Agreed by two: 16.**
-- Checklist items: 18. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 31. Checked by at least one checker: 27. **Agreed by two: 14.**
+- Checklist items: 18. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-obesity | 17 | 9 |
+| nhs-obesity | 17 | 8 |
 | govuk-adult-obesity | 3 | 3 |
-| pmc12372088 | 9 | 3 |
+| pmc12372088 | 9 | 2 |
 | pmc8533625 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Pathophysiology | Energy balance, appetite and leptin | partly | 9, 10 |
 | 4 | Pathophysiology | How excess fat harms metabolism and breathing | partly | 13, 14, 15 |
 | 5 | Risk factors | Why people gain weight | partly | 8, 11 |
-| 6 | Confused with | Conditions and medicines that cause weight gain | agreed | 11, 12 |
+| 6 | Confused with | Conditions and medicines that cause weight gain | written, not agreed | 11, 12 |
 | 7 | Presentation | Day-to-day symptoms | agreed | 16 |
 | 8 | Complications | Linked diseases | agreed | 15, 17 |
 | 9 | Often missed | Stigma, mental health and eating disorders | agreed | 18 |
