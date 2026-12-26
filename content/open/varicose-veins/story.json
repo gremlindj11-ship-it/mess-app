@@ -1,0 +1,241 @@
+{
+  "topic": "Varicose veins",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why leg vein valves fail, who is affected, symptoms, skin changes, duplex ultrasound, checking the arteries before compression, and the order of treatments.",
+  "not_covered": "The gaps list bleeding first aid, clot treatment and named tests of the saphenous junctions.",
+  "idea": "Vein valves stop blood falling back down the leg. When they fail, pressure builds, the vein swells and twists, and in time the skin can suffer too.",
+  "idea_rows": [
+    3,
+    4,
+    28
+  ],
+  "predict": {
+    "q": "Someone with varicose veins asks for compression stockings. What do you check first?",
+    "opts": [
+      "Whether they have had a clot",
+      "Their kidney function",
+      "The blood supply through the arteries"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Arterial disease can make compression unsuitable, so work out the ankle brachial index before stockings are used.",
+    "rows": [
+      16,
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why measure an ankle brachial index before giving compression stockings?",
+    "check": [
+      "It shows whether arterial blood flow to the leg is poor",
+      "Compression isn't suitable if it is",
+      "So work out the index before any stockings go on"
+    ],
+    "rows": [
+      30,
+      16,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do they form?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Valves in the vein do not work properly, so blood pools, and the vein swells and twists."
+        },
+        {
+          "row": 5,
+          "short": "It is likelier in women, with age, weight, pregnancy, long hours standing or sitting, or a family history."
+        },
+        {
+          "row": 6,
+          "short": "A past deep vein thrombosis makes it likelier too."
+        },
+        {
+          "row": 13,
+          "short": "Spider veins are different: small, and usually harmless."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Varicose veins are widened veins that look swollen and twisted under the skin, may feel lumpy, and are usually on the legs."
+        },
+        {
+          "row": 4,
+          "short": "Valves within the veins act as a barrier, preventing blood flowing backwards when the muscles relax."
+        },
+        {
+          "row": 7,
+          "short": "A previous acute deep vein thrombosis is the most common event behind secondary disease, in which vein walls and valves are damaged."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Aching, heavy legs, swollen ankles, and itchy, dry or discoloured skin."
+        },
+        {
+          "row": 9,
+          "short": "It may be worse after standing, and ease with the legs up."
+        },
+        {
+          "row": 10,
+          "short": "Left alone, it may move on to eczema, lasting skin colour changes, hardened skin and ulcers."
+        },
+        {
+          "row": 14,
+          "short": "If the ankles are swollen, rule out heart failure, low albumin and an underactive thyroid."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Pigmentation in chronic venous insufficiency appears to be caused mainly by haemosiderin deposits."
+        },
+        {
+          "row": 12,
+          "short": "Lipodermatosclerosis is a chronic fibrosing panniculitis related to chronic venous insufficiency."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Duplex ultrasound confirms it and plans the treatment."
+        },
+        {
+          "row": 16,
+          "short": "An ankle brachial index, before any compression."
+        },
+        {
+          "row": 17,
+          "short": "Refer if there are symptoms, skin changes or an ulcer."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "An ankle brachial pressure index (ABPI) test, which compares blood pressure readings from the ankles and upper arms, may be done by a GP to see if compression stockings are suitable; a significant difference in the readings suggests a problem with the flow of blood in the arteries, in which case compression stockings may not be safe to use."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Endothermal ablation is usually the first choice."
+        },
+        {
+          "row": 20,
+          "short": "Heat from radio waves or a laser closes the vein off."
+        },
+        {
+          "row": 21,
+          "short": "If that isn't suitable: foam sclerotherapy."
+        },
+        {
+          "row": 22,
+          "short": "Then surgery, to tie off and strip the vein."
+        },
+        {
+          "row": 24,
+          "short": "Stockings are for when procedures aren't suitable or needed, and not if the arteries are poor."
+        },
+        {
+          "row": 26,
+          "short": "In pregnancy, stockings may help. Procedures aren't usually recommended, and the veins often improve after the birth."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Treatment only to improve how varicose veins look is not usually available on the NHS if they are not causing other problems."
+        },
+        {
+          "row": 23,
+          "short": "Absolute contraindications to sclerotherapy for varicose veins include known hypersensitivity to the sclerosant, acute venous thromboembolism, local or severe systemic infection and, especially for foam, a symptomatic right-to-left shunt."
+        },
+        {
+          "row": 25,
+          "short": "Self-care includes a healthy weight, legs up when possible, regular exercise, not smoking, and not standing for long periods."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Serious problems are not usual. They include bleeding, varicose eczema, slow-healing ulcers, and clots in the surface veins or deep in the leg (DVT)."
+        },
+        {
+          "row": 28,
+          "short": "Ulcers come from high pressure damaging the skin."
+        },
+        {
+          "row": 29,
+          "short": "An ulcer is cleaned and dressed, and compression may help it heal."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Varicose veins",
+          "url": "https://www.nhs.uk/conditions/varicose-veins/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check the arteries before you use compression.",
+    "Endothermal ablation is usually the first choice.",
+    "Swollen ankles may be heart failure, low albumin or an underactive thyroid."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      19
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "First aid for a bleeding varicose vein"
+    },
+    {
+      "t": "How superficial vein thrombosis is treated"
+    },
+    {
+      "t": "Bedside tests for reflux at the saphenous junctions"
+    },
+    {
+      "t": "What to do when deep and superficial veins are both diseased"
+    }
+  ],
+  "trim": true
+}
