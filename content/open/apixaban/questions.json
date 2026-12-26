@@ -1,0 +1,214 @@
+{
+ "topic": "Apixaban",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "apix-sba-renal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "An 84-year-old woman who weighs 47 kg has newly diagnosed non-valvular atrial fibrillation, hypertension and mild chronic kidney disease. The team plans to start apixaban and needs to choose a safe dose.",
+   "task": "Which result should guide the dose?",
+   "options": [
+    {
+     "t": "Creatinine clearance",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Estimated GFR",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "It can overestimate renal function, which increases the risk of bleeding."
+    },
+    {
+     "t": "INR",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Routine anticoagulant monitoring is for vitamin K antagonists, not DOACs."
+    },
+    {
+     "t": "Anti-factor Xa level",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This may help in exceptional situations, such as overdose or emergency surgery."
+    },
+    {
+     "t": "Haemoglobin",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Anaemia can be a sign of harm from bleeding; it does not show how much drug the kidneys clear."
+    }
+   ],
+   "idea": "Creatinine clearance should be calculated for DOAC dosing, because eGFR can overestimate renal function."
+  },
+  {
+   "id": "apix-sba-valve",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs care",
+   "stem": "A 72-year-old man has atrial fibrillation. He has hypertension, type 2 diabetes, a previous TIA and a prosthetic mitral valve. A colleague suggests apixaban for stroke prevention.",
+   "task": "Which part of his history makes apixaban unsuitable?",
+   "options": [
+    {
+     "t": "Prosthetic mitral valve",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Hypertension",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "In non-valvular atrial fibrillation, this is a risk factor that supports using a DOAC."
+    },
+    {
+     "t": "Diabetes",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "In non-valvular atrial fibrillation, this is a risk factor that supports using a DOAC."
+    },
+    {
+     "t": "Previous TIA",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "In non-valvular atrial fibrillation, this is a risk factor that supports using a DOAC."
+    },
+    {
+     "t": "Older age",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "Older age calls for caution but is also a reason for stroke prevention."
+    }
+   ],
+   "idea": "Apixaban is not recommended in patients with prosthetic heart valves."
+  },
+  {
+   "id": "apix-sba-pregnancy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs care",
+   "stem": "A 31-year-old woman has taken apixaban for two months for a pulmonary embolism. She has just had a positive pregnancy test. Her kidney function and platelet count are normal, and she has never had a reaction to heparin.",
+   "task": "Which anticoagulant is the most appropriate for her now?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Apixaban at the same dose",
+     "role": "do not",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Apixaban is not used during pregnancy."
+    },
+    {
+     "t": "Warfarin with INR testing",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Vitamin K antagonists cross the placenta and are avoided in pregnancy."
+    },
+    {
+     "t": "Rivaroxaban",
+     "role": "do not",
+     "rows": [
+      2,
+      14
+     ],
+     "why": "This is also a DOAC; DOACs cross the placenta and are avoided."
+    },
+    {
+     "t": "Dabigatran",
+     "role": "do not",
+     "rows": [
+      2,
+      14
+     ],
+     "why": "This is also a DOAC; DOACs cross the placenta and are avoided."
+    }
+   ],
+   "idea": "Low-molecular-weight heparin is the anticoagulant of choice for venous thromboembolism in pregnancy because it does not cross the placenta."
+  },
+  {
+   "id": "apix-sba-inhibitor",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 67-year-old man has taken apixaban for a year without problems. Five days ago he started a new medicine that strongly inhibits both CYP3A4 and P-glycoprotein. He now has nosebleeds and large bruises. His kidney function is unchanged.",
+   "task": "What best explains the bleeding?",
+   "options": [
+    {
+     "t": "A rise in the level of apixaban",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "A fall in active vitamin K",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      20
+     ],
+     "why": "That is how vitamin K antagonists work; apixaban inhibits factor Xa directly."
+    },
+    {
+     "t": "Direct inhibition of thrombin",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Dabigatran inhibits thrombin; apixaban inhibits factor Xa."
+    },
+    {
+     "t": "Poor clearance by failing kidneys",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Renal impairment does increase exposure to DOACs, but his kidney function is unchanged."
+    },
+    {
+     "t": "An allergic reaction to apixaban",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Allergy is a reason to avoid it, but the timing with a strong inhibitor points to an interaction."
+    }
+   ],
+   "idea": "Strong inhibitors of P-glycoprotein, CYP3A4 or both increase circulating levels of DOACs."
+  }
+ ]
+}

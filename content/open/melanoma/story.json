@@ -1,0 +1,372 @@
+{
+  "topic": "Melanoma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how melanoma grows, who gets it, the features of a suspicious mole, less typical forms, excision biopsy, depth and staging, surgery, targeted treatment, and immunotherapy with its side effects.",
+  "not_covered": "The gaps list surgical margins, thickness cut-offs, follow-up schedules, and melanoma of the eye and mucosa.",
+  "idea": "Finding melanoma early makes it easier to treat. A changing mole is the clue, histology proves it, and what the report says guides the treatment.",
+  "idea_rows": [
+    54,
+    39,
+    36
+  ],
+  "predict": {
+    "q": "A melanoma has just been removed. Which finding on the report tells you most about survival?",
+    "opts": [
+      "How wide it is",
+      "What colour it is",
+      "How thick it is"
+    ],
+    "a": 2,
+    "step": 5,
+    "why": "Breslow thickness, age and ulceration are the three most important influences on melanoma-specific survival.",
+    "rows": [
+      53
+    ]
+  },
+  "explain": {
+    "q": "Why does the thickness of a melanoma matter so much?",
+    "check": [
+      "Thickness is one of the most important influences on survival",
+      "It decides how much normal skin is taken",
+      "It mainly predicts spread to the lymph nodes"
+    ],
+    "rows": [
+      53,
+      39,
+      36
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does a melanoma grow?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It usually starts in the epidermis and at first spreads sideways, when cutting it out mostly cures it."
+        },
+        {
+          "row": 4,
+          "short": "Once it grows down into the dermis, it can metastasise."
+        },
+        {
+          "row": 5,
+          "short": "BRAF is the most frequent mutation, and it switches on the MAPK pathway."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Cutaneous melanoma, a skin cancer, develops when melanocytes in the epidermis multiply abnormally."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Bursts of strong sun, especially sunburn when young, and sunbeds are important risks."
+        },
+        {
+          "row": 7,
+          "short": "So are pale skin that burns easily, red or blonde hair, many freckles or moles, and a family history."
+        },
+        {
+          "row": 9,
+          "short": "Many moles, atypical moles or large congenital naevi raise the risk."
+        },
+        {
+          "row": 11,
+          "short": "People with black or brown skin can still get it, most often on the soles, palms or under a nail."
+        },
+        {
+          "row": 55,
+          "short": "Staying safe in the sun is the best way to lower the risk."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Ultraviolet light, from the sun and sunbeds, is the most common cause of melanoma, which is more common in older people but can affect younger people too."
+        },
+        {
+          "row": 10,
+          "short": "CDKN2A is the gene most often affected in familial melanoma, and it is also linked to pancreatic cancer."
+        },
+        {
+          "row": 56,
+          "short": "Routine population screening for melanoma is not recommended by most healthcare systems, including that of the United Kingdom."
+        },
+        {
+          "row": 32,
+          "short": "Non-melanoma skin cancer is more common and usually less serious than melanoma."
+        }
+      ]
+    },
+    {
+      "h": "Which mole worries you?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "One that changes size, shape or colour, or becomes sore, itchy, crusty or bleeds."
+        },
+        {
+          "row": 13,
+          "short": "Melanomas are often uneven, with a mix of colours. Normal moles are usually round, smooth-edged and one colour."
+        },
+        {
+          "row": 19,
+          "short": "The ugly duckling sign: one mole that doesn't match the person's others."
+        },
+        {
+          "row": 57,
+          "short": "ABCDE: asymmetry, irregular border, varied colouring, large diameter and evolution. Check for nodules too."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "A new mole or a change in an existing mole may be a sign of melanoma, which can appear anywhere but is more common on areas often exposed to the sun."
+        },
+        {
+          "row": 14,
+          "short": "Normal moles are usually small, whereas melanomas tend to be bigger, often more than 6 mm wide, but they can sometimes be smaller if they are diagnosed early."
+        },
+        {
+          "row": 18,
+          "short": "Challenges of ABCDE include recognising small lesions (<6 mm) and nodular, amelanotic and desmoplastic melanoma, which commonly lack ABCD features."
+        },
+        {
+          "row": 54,
+          "short": "Finding melanoma as early as possible can make it easier to treat."
+        },
+        {
+          "row": 17,
+          "short": "ABCDE: assess for asymmetry, an irregular border, varied colouring, a diameter > 6 mm and evolution; also assess for nodularity."
+        }
+      ]
+    },
+    {
+      "h": "Which ones break the rules?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Superficial spreading melanoma is the commonest type."
+        },
+        {
+          "row": 21,
+          "short": "Nodular melanoma grows straight down, usually as a brown, grey or black lump."
+        },
+        {
+          "row": 22,
+          "short": "Lentigo maligna melanoma starts as a freckle-like patch on skin with long-term sun damage."
+        },
+        {
+          "row": 23,
+          "short": "Acral lentiginous melanoma can be a dark band along a nail. Pigment on the nail fold is an important clue."
+        },
+        {
+          "row": 31,
+          "short": "A misdiagnosed melanoma is sometimes first thought to be a seborrhoeic keratosis or a benign mole."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "See a GP about a dark area under a nail not caused by an injury, or a new or unusual skin mark that has not gone away after a few weeks."
+        },
+        {
+          "row": 30,
+          "short": "When melanoma mimics seborrhoeic keratosis, a delayed diagnosis and treatment can occur."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 24,
+          "short": "A GP may refer urgently when the symptoms could be cancer."
+        },
+        {
+          "row": 25,
+          "short": "Dermoscopy by someone trained can mean fewer negative biopsies."
+        },
+        {
+          "row": 26,
+          "short": "Every suspicious lesion should have an excision biopsy, because histology is the gold standard."
+        },
+        {
+          "row": 29,
+          "short": "A partial biopsy risks under-staging, because one melanoma is often mixed."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "The specialist may cut out the mole and a small area of surrounding skin so it can be checked for cancer in a lab."
+        },
+        {
+          "row": 28,
+          "short": "If the complete lesion cannot be excised, a partial biopsy may be acceptable and should include the most atypical portion."
+        }
+      ]
+    },
+    {
+      "h": "How bad is it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Breslow thickness measures how deep it has gone. It predicts outcome better than the Clark level."
+        },
+        {
+          "row": 34,
+          "short": "For the same thickness, ulceration means a worse outlook."
+        },
+        {
+          "row": 36,
+          "short": "If the nodes seem clear, sentinel node biopsy is recommended according to the risk of spread, mainly from thickness."
+        },
+        {
+          "row": 35,
+          "short": "More tests are usually needed: these may include CT or MRI, blood tests and tests of the lymph nodes."
+        }
+      ],
+      "more": [
+        {
+          "row": 53,
+          "short": "Breslow thickness, age and ulceration are the three most important influences on melanoma-specific survival."
+        }
+      ]
+    },
+    {
+      "h": "What is the treatment?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 38,
+          "short": "Surgery is the main treatment, especially if it is found early."
+        },
+        {
+          "row": 39,
+          "short": "Thickness also decides how much normal skin is taken around it."
+        },
+        {
+          "row": 37,
+          "short": "If a sentinel node biopsy is needed, it should come before the wide excision, in the same operation if possible."
+        },
+        {
+          "row": 40,
+          "short": "If the sentinel node is positive, ultrasound follow-up is standard. Taking out all the nodes adds harm without better survival."
+        },
+        {
+          "row": 52,
+          "short": "After the diagnosis, patients should be instructed to perform regular skin self-examinations and educated in sun safety."
+        }
+      ]
+    },
+    {
+      "h": "What if it has spread?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 43,
+          "short": "With a BRAF mutation, drugs that block BRAF/MEK have improved outcomes."
+        },
+        {
+          "row": 44,
+          "short": "Checkpoint inhibitors block CTLA-4 or PD-1, so the person's own immune system attacks the tumour."
+        },
+        {
+          "row": 45,
+          "short": "They can also inflame normal tissue, most commonly the skin, gut, liver and endocrine glands."
+        },
+        {
+          "row": 46,
+          "short": "That can appear at any time in treatment, or even months after it stops."
+        },
+        {
+          "row": 47,
+          "short": "Late hypothyroidism, adrenal insufficiency or diabetes can creep in and be mistaken for something else."
+        },
+        {
+          "row": 51,
+          "short": "If it can't be cured, treatment aims to control symptoms and help them live longer, with palliative care involved."
+        }
+      ],
+      "more": [
+        {
+          "row": 41,
+          "short": "Targeted medicines or immunotherapy are sometimes used for melanomas that cannot be treated with surgery or that have spread to nearby lymph glands or elsewhere."
+        },
+        {
+          "row": 42,
+          "short": "Before targeted medicines, a sample of the melanoma is usually tested for changes in certain genes, to help decide whether the treatment is likely to work."
+        },
+        {
+          "row": 48,
+          "short": "In a study of late-onset immune-related adverse events (irAEs) in patients with advanced melanoma treated with immune checkpoint inhibitors, approximately 60% of patients who developed irAEs required systemic steroids; a significant proportion of patients with colitis warranted intravenous steroids, and some also required additional immunosuppressive agents, most frequently infliximab and vedolizumab."
+        },
+        {
+          "row": 49,
+          "short": "Radiotherapy is sometimes used to shrink large melanomas and help relieve symptoms."
+        },
+        {
+          "row": 50,
+          "short": "Chemotherapy works less well, so it might be used when the other medicines are not possible."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Melanoma skin cancer",
+          "url": "https://www.nhs.uk/conditions/melanoma-skin-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Thickness, age and ulceration matter most for survival from melanoma.",
+    "Thickness decides how much normal tissue is taken around a melanoma.",
+    "Checkpoint inhibitors can inflame any organ, most commonly the skin, gut, liver and endocrine glands."
+  ],
+  "remember_rows": [
+    [
+      53
+    ],
+    [
+      39
+    ],
+    [
+      45
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How wide the surgical margin should be"
+    },
+    {
+      "t": "The thickness at which sentinel node biopsy is offered"
+    },
+    {
+      "t": "How often people are followed up and scanned"
+    },
+    {
+      "t": "Melanoma of the eye and mucosa"
+    }
+  ],
+  "trim": true
+}
