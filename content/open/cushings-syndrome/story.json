@@ -3,70 +3,49 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers where the extra cortisol comes from, the signs, tests, treatment by cause and what happens without treatment.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Cushing’s syndrome is a rare condition caused by too much of the hormone cortisol in the body.",
+  "covers": "It covers what causes too much cortisol, Cushing's disease, symptoms, tests, treatment by cause and complications.",
+  "not_covered": "The gaps list the dexamethasone suppression test, ACTH levels, ectopic ACTH and how steroids are reduced.",
+  "idea": "Cushing's syndrome is caused by too much cortisol, most often from taking high-dose steroid medicine for a long time, and sometimes from a small growth in the pituitary or adrenal glands; treatment depends on the cause.",
   "idea_rows": [
-    2
+    2,
+    3,
+    4
   ],
-  "predict": {
-    "q": "Someone has a round face, thin arms and new stretch marks. What is the most likely source of the extra cortisol?",
-    "opts": [
-      "Steroid medicine they take",
-      "A pituitary growth",
-      "An adrenal growth"
-    ],
-    "a": 0,
-    "step": 0,
-    "why": "The most common cause of Cushing’s syndrome is taking high-dose steroid medicine, such as hydrocortisone or prednisolone, for a long time.",
-    "rows": [
-      3
-    ]
-  },
-  "explain": {
-    "q": "What should you ask about first in suspected Cushing’s syndrome, and why?",
-    "check": [
-      "Ask about steroid medicine",
-      "Long-term high-dose steroids are the most common cause",
-      "A small growth in the pituitary or adrenal glands is a less common source"
-    ],
-    "rows": [
-      3,
-      4
-    ]
-  },
   "steps": [
     {
-      "h": "Where is the cortisol coming from?",
+      "h": "Too much cortisol",
       "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 2
+        },
         {
           "row": 3
         },
         {
           "row": 4,
-          "short": "A small non-cancerous growth in the pituitary or adrenal glands can sometimes release too much cortisol."
+          "short": "A small non-cancerous growth in the pituitary gland (near the brain) or the adrenal glands (near the kidneys) can sometimes cause too much cortisol to be released."
         },
         {
           "row": 5
-        }
-      ],
-      "more": [
+        },
         {
           "row": 6
         }
       ]
     },
     {
-      "h": "What gives it away?",
+      "h": "What too much cortisol looks like",
+      "bridge": "Symptoms often come on gradually.",
       "section": "Presentation",
       "pts": [
         {
           "row": 7,
-          "short": "Symptoms often come on gradually: extra fat on the neck, upper back, chest and tummy, arms and legs that may look thin, a red round face (redness harder to see on brown or black skin), easy bruising, stretch marks, and muscle weakness at the tops of the arms and legs."
+          "short": "Symptoms include extra fat on the neck, upper back and tummy with thin-looking arms and legs, a red round face, easy bruising, stretch marks and weakness at the tops of the arms and legs."
         },
         {
-          "row": 8
+          "row": 8,
+          "short": "Other symptoms include low sex drive, mood changes such as irritability, anxiety or depression, irregular or stopped periods, and excess hair growth."
         },
         {
           "row": 9
@@ -74,85 +53,48 @@
       ]
     },
     {
-      "h": "How do you prove it?",
+      "h": "Checking cortisol",
+      "bridge": "Symptoms, especially in someone taking steroids, are a reason to see a GP.",
       "section": "Investigations",
       "pts": [
         {
-          "row": 19
-        },
-        {
-          "row": 17,
-          "short": "With highly suggestive signs, first-line screening is 24-hour urinary free cortisol, the overnight dexamethasone suppression test and late-night salivary cortisol. A random cortisol is unreliable."
-        },
-        {
-          "row": 18
-        },
-        {
-          "row": 21
-        },
-        {
-          "row": 12,
-          "short": "People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands (listed in the full wording)."
-        }
-      ],
-      "more": [
-        {
-          "row": 22
+          "row": 10
         },
         {
           "row": 11
+        },
+        {
+          "row": 12,
+          "short": "People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands, such as blood tests and scans of the brain and kidneys."
         }
       ]
     },
     {
-      "h": "How do you turn it off?",
+      "h": "Treat the cause",
+      "bridge": "Treatment depends on the cause and how severe the symptoms are.",
       "section": "Management",
       "pts": [
         {
-          "row": 15
+          "row": 13,
+          "short": "Treatment depends on the cause: gradually cutting down steroid medicine when steroids are the cause, or medicine to control how much cortisol the adrenal glands make."
         },
         {
-          "row": 20
+          "row": 14,
+          "short": "Other treatments include radiotherapy or surgery for a pituitary growth, or surgery on the adrenal glands; removing both adrenals means lifelong hormone replacement."
+        },
+        {
+          "row": 15
         }
-      ],
-      "table": {
-        "cap": "Treatment depends on the cause",
-        "head": [
-          "Cause",
-          "Treatment can include"
-        ],
-        "rows": [
-          [
-            "Steroid medicine",
-            "Gradually cutting down the steroid"
-          ],
-          [
-            "Pituitary growth",
-            "Surgery to remove it, or radiotherapy"
-          ],
-          [
-            "Adrenal growth",
-            "Surgery to remove the growth"
-          ],
-          [
-            "Adrenal glands removed",
-            "Medicines to replace adrenal hormones for life"
-          ]
-        ],
-        "claims": [
-          13,
-          14
-        ],
-        "rule": "Steroid medicine is cut down gradually."
-      }
+      ]
     },
     {
-      "h": "What does it do if nobody notices?",
+      "h": "If it is not treated",
+      "bridge": "Untreated, too much cortisol harms many systems.",
       "section": "Complications",
       "pts": [
         {
           "row": 16,
-          "short": "Untreated, it can cause heart attack and stroke, high blood pressure, type 2 diabetes, a higher risk of blood clots, osteoporosis and kidney stones."
+          "short": "Untreated, it can cause heart attack and stroke, high blood pressure, type 2 diabetes, blood clots, osteoporosis and kidney stones."
         }
       ],
       "read_more": [
@@ -164,40 +106,29 @@
     }
   ],
   "remember": [
-    "The most common cause of Cushing’s syndrome is taking high-dose steroid medicine for a long time.",
-    "When a pituitary problem causes Cushing’s syndrome, it is called Cushing’s disease.",
-    "When steroids are the cause, treatment can include gradually cutting them down."
-  ],
-  "remember_rows": [
-    [
-      3
-    ],
-    [
-      5
-    ],
-    [
-      13
-    ]
+    "Cushing's syndrome is too much cortisol; the commonest cause is long-term high-dose steroid medicine.",
+    "Cushing's disease means the cause is in the pituitary gland.",
+    "Treatment depends on the cause."
   ],
   "moves": [
     {
       "move": "cause first",
       "step": 1
+    },
+    {
+      "move": "mechanism first",
+      "step": 2
     }
   ],
   "gaps": [
     {
-      "t": "Which screening tests to do first and how to read them"
+      "t": "Dexamethasone suppression test and ACTH levels"
     },
     {
-      "t": "What ACTH shows"
+      "t": "Ectopic ACTH"
     },
     {
-      "t": "What happens if steroids are stopped suddenly"
-    },
-    {
-      "t": "Cushing’s syndrome from lung tumours"
+      "t": "How steroid doses are reduced"
     }
-  ],
-  "trim": true
+  ]
 }

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 23.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 24.**
 - Checklist items: 21. **With an agreed statement: 16.** Partly: 3. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-haemochromatosis-symptoms | 2 | 2 |
 | nhs-haemochromatosis-diagnosis | 4 | 4 |
 | pmc8304945 | 1 | 0 |
-| nhs-haemochromatosis-treatment | 4 | 2 |
+| nhs-haemochromatosis-treatment | 4 | 3 |
 | nhs-haemochromatosis-complications | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |

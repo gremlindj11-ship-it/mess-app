@@ -175,3 +175,84 @@ Saved so a figure in an agreed row can be matched in a second allowed source (co
 | sarcoidosis | Sarcoidosis | wikipedia-sarcoidosis |
 | stroke | Stroke | wikipedia-stroke |
 | systemic-lupus-erythematosus | Systemic lupus erythematosus | wikipedia-lupus |
+
+## Second sources for figures, 25 Dec 2026
+Saved sources that repeat a figure another topic was held for (found by script, read once by Claude). Every match waits for the judge.
+
+| Folder | Topic name in Mess | Saved sources |
+|---|---|---|
+| abdominal-aortic-aneurysm | Abdominal aortic aneurysm (figures) | nhs-abdominal-aortic-aneurysm-screening |
+| acute-kidney-injury | Acute kidney injury (figures) | pmc10179263, pmc13135147 |
+| acute-pancreatitis | Acute pancreatitis (figures) | pmc13115593, pmc9406704 |
+| acute-stress-reaction | Acute stress reaction (figures) | pmc13527836 |
+| alcohol-activity-and-diet-advice | Alcohol, activity and diet advice (figures) | govuk-cmo-alcohol, nhs-transient-ischaemic-attack-tia-treatment |
+| alcohol-misuse | Alcohol misuse (figures) | nhs-alcohol-misuse-treatment, gov-alcohol-10-medicines, pmc6539562 |
+| alendronic-acid | Alendronic acid (figures) | nhs-alendronic-acid-how |
+| alteplase | Alteplase (figures) | pmc11091392 |
+| aortic-stenosis | Aortic stenosis (figures) | nhs-mitral-valve-problems |
+| aspirin | Aspirin (figures) | nhs-low-dose-aspirin-who |
+| atorvastatin | Atorvastatin (figures) | nhs-atorvastatin-questions |
+| atrial-fibrillation | Atrial fibrillation (figures) | pmc9225082 |
+| autonomic-neuropathy | Autonomic neuropathy (figures) | pmc11604676, pmc5533816 |
+| b12-deficiency | B12 deficiency (figures) | pmc8471716 |
+| cardiac-arrest | Cardiac arrest (figures) | pmc3226361 |
+| ceftriaxone | Ceftriaxone (figures) | pmc13509295 |
+| cervical-cancer | Cervical cancer (figures) | nhs-vulval-cancer-causes, nhs-cervical-screening |
+| children-and-consent | Children and consent (figures) | govuk-confidentiality-code, nhs-consent-to-treatment |
+| chlamydia | Chlamydia (figures) | nhs-epididymitis, pmc9224192 |
+| chronic-kidney-disease | Chronic kidney disease (figures) | pmc10970506 |
+| cirrhosis | Cirrhosis (figures) | pmc12251219 |
+| clostridioides-difficile-infection | Clostridioides difficile infection (figures) | pmc13700855 |
+| controlled-drugs | Controlled drugs (figures) | mhra-pregabalin-resp |
+| covid-19 | COVID-19 (figures) | nhs-covid-19 |
+| cystic-fibrosis | Cystic fibrosis (figures) | nhs-cystic-fibrosis-causes |
+| deep-vein-thrombosis | Deep vein thrombosis (figures) | nhs-dvt-pregnancy |
+| diabetes-type-2 | Diabetes type 2 (figures) | pmc7356684, pmc9572242, pmc11595154 |
+| diabetic-ketoacidosis | Diabetic ketoacidosis (figures) | pmc10289692 |
+| diabetic-retinopathy | Diabetic retinopathy (figures) | gov-diabetic-eye-screening-programme-overview |
+| epilepsy | Epilepsy (figures) | pmc6352402 |
+| equality-and-adjustments | Equality and adjustments (figures) | gov-health-disparities-and-health-inequalities-apply, pmc7422602, nhs-kidney-pharmacy-remedies, gov-learning-disabilities-applying-all-our-health, govuk-overprescribing-review |
+| essential-tremor | Essential tremor (figures) | pmc7774361 |
+| falls | Falls (figures) | bihs-2024-young-onset |
+| fitness-to-drive | Fitness to drive (figures) | neurological-disorders-assessing-fitness-to-drive, gov-dvla-appendices |
+| fractures | Fractures (figures) | pmc13731475 |
+| health-inequalities | Health inequalities (figures) | gov-health-disparities-and-health-inequalities-apply |
+| hepatitis | Hepatitis (figures) | pmc12472343 |
+| hydroxocobalamin | Hydroxocobalamin (figures) | pmc8471716 |
+| idiopathic-intracranial-hypertension | Idiopathic intracranial hypertension (figures) | pmc8307434 |
+| iron-deficiency-anaemia | Iron deficiency anaemia (figures) | pmc9827648 |
+| irritable-bowel-syndrome | Irritable bowel syndrome (figures) | pmc10644864 |
+| kawasaki-disease | Kawasaki disease (figures) | pmc10530964 |
+| levothyroxine | Levothyroxine (figures) | pmc5680379 |
+| lung-cancer | Lung cancer (figures) | nhs-bowel-cancer-causes |
+| magnesium-sulfate | Magnesium sulfate (figures) | pmc6780340 |
+| malaria | Malaria (figures) | gov-malaria-migrant |
+| menieres-disease | Meniere's disease (figures) | pmc13683429 |
+| mental-capacity | Mental capacity (figures) | gov-ipc-diarrhoea, govuk-mca-code, law-ukpga-2025-33 |
+| mental-health-act | Mental Health Act (figures) | law-ukpga-2025-33, law-ukpga-2005-9-section-39 |
+| mirtazapine | Mirtazapine (figures) | nhs-mirtazapine-questions |
+| multiple-myeloma | Multiple myeloma (figures) | pmc11202048 |
+| mumps | Mumps (figures) | gov-schools-a-to-z |
+| neonatal-jaundice | Neonatal jaundice (figures) | nhs-newborn-jaundice-causes |
+| obesity-in-pregnancy | Obesity in pregnancy (figures) | pmc9964264 |
+| peripheral-arterial-disease | Peripheral arterial disease (figures) | pmc11908747 |
+| peritonitis | Peritonitis (figures) | pmc9917479 |
+| pleural-effusion | Pleural effusion (figures) | pmc11130797 |
+| polymyalgia-rheumatica | Polymyalgia rheumatica (figures) | nhs-polymyalgia-rheumatica-diagnosis |
+| postpartum-haemorrhage | Postpartum haemorrhage (figures) | pmc11451219 |
+| pre-eclampsia | Pre-eclampsia (figures) | nhs-pre-eclampsia-causes |
+| respiratory-failure | Respiratory failure (figures) | pmc9998250, pmc9648030, pmc11486880, pmc4629769 |
+| respiratory-failure-and-arrest | Respiratory arrest and respiratory failure (figures) | pmc9648030, pmc11486880, mhra-benzodiazepines-opioids |
+| scarlet-fever | Scarlet fever (figures) | nhs-scarlet-fever |
+| screening-programmes | Screening programmes (figures) | gov-bowel-cancer-screening-programme-overview, nhs-diabetic-retinopathy, nhs-type-2-diabetes-understanding-medication, gov-diabetic-eye-screening-programme-overview |
+| sepsis | Sepsis (figures) | pmc11277140, pmc11084889, pmc6720037, pmc10179263 |
+| septic-arthritis | Septic arthritis (figures) | pmc4053218, pmc7797010 |
+| serotonin-syndrome | Serotonin syndrome (figures) | pmc13260176, pmc4941011 |
+| statistical-tests | Statistical tests (figures) | pmc13359557, pmc12724097 |
+| stroke | Stroke (figures) | pmc7825668 |
+| transient-ischaemic-attack | Transient ischaemic attack (figures) | nhs-transient-ischaemic-attack-tia-symptoms |
+| travel-health | Travel health (figures) | gov-malaria-migrant |
+| upper-gi-bleed | Upper GI bleed (figures) | pmc12387228 |
+| vertigo | Vertigo (figures) | pmc13647463, pmc13683429 |
+| whooping-cough | Whooping cough (figures) | gov-pertussis-factsheet |
+| zoledronic-acid | Zoledronic acid (figures) | gov-bisphosphonates-safety |

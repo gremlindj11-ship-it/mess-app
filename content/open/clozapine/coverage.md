@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 26. **Agreed by two: 12.**
-- Checklist items: 16. **With an agreed statement: 8.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 13.**
+- Checklist items: 16. **With an agreed statement: 9.** Partly: 3. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9317288 | 2 | 1 |
 | pmc8191852 | 2 | 0 |
-| pmc10813979 | 13 | 4 |
+| pmc10813979 | 13 | 5 |
 | mhra-clozapine-constipation | 6 | 4 |
 | pmc8378287 | 2 | 2 |
 | mhra-clozapine-levels | 2 | 1 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Side effects | Saliva, sedation and low blood pressure | agreed | 16, 17, 26 |
 | 8 | Side effects | Weight and blood sugar | written, not agreed | 18 |
 | 9 | Interactions | Smoking | agreed | 19, 20 |
-| 10 | Monitoring | Blood counts | written, not agreed | 21, 27 |
+| 10 | Monitoring | Blood counts | agreed | 21, 27 |
 | 11 | Monitoring | Clozapine levels | written, not agreed | 22 |
 | 12 | Missed doses | Starting again | agreed | 23, 24 |
 | 13 | Contraindications | Paralytic ileus | agreed | 14 |

@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 14.**
-- Checklist items: 19. **With an agreed statement: 10.** Partly: 3. Written but not agreed: 6. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 19.**
+- Checklist items: 19. **With an agreed statement: 11.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8965283 | 11 | 7 |
-| pmc13303847 | 8 | 3 |
-| nhs-henoch-schonlein-purpura | 9 | 3 |
+| pmc8965283 | 11 | 9 |
+| pmc13303847 | 8 | 4 |
+| nhs-henoch-schonlein-purpura | 9 | 5 |
 | pmc11532042 | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What IgA vasculitis is | written, not agreed | 2, 3 |
+| 1 | Definition | What IgA vasculitis is | agreed | 2, 3 |
 | 2 | Pathophysiology | Galactose-deficient IgA1 and immune complexes | agreed | 4, 5 |
 | 3 | Risk factors | Age and triggers | partly | 6, 7 |
 | 4 | Presentation | Purpura | agreed | 8 |

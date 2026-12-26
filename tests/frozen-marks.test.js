@@ -27,7 +27,7 @@ const root = join(__dirname, '..'), errs = [], made = [];
   }
   const tool = join(root, 'tools/frozen-marks.mjs');
   if (fs.existsSync(tool)) {
-    const T = await import(tool);
+    const T = await import(require('node:url').pathToFileURL(tool).href);
     // Pinned values, so the app's copy of norm and hash can be checked against these.
     if (T.hash('') !== '811c9dc5' || T.hash('a') !== 'e40c292c' || T.hash('foobar') !== 'bf9cf968') errs.push('hash is not FNV-1a 32-bit');
     if (T.norm('  Café’s  BP: 140/90 — Raised!') !== 'cafe s bp 140 90 raised') errs.push('norm changed');

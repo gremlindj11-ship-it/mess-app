@@ -3,59 +3,23 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers silent infection, spread to the pelvis, testes, joints and liver capsule, testing, antibiotics including in pregnancy, and why treatment seems to fail.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Chlamydia is a sexually transmitted infection, often passed on through sex without a condom. Most people have no symptoms, and it can cause serious health problems if untreated.",
+  "covers": "It covers how chlamydia spreads, symptoms by body site, testing, treatment, partners, complications and prevention.",
+  "not_covered": "The gaps list which antibiotics are used, screening programmes and lymphogranuloma venereum.",
+  "idea": "Chlamydia is a sexually transmitted infection that most people with it have no symptoms of, so testing matters; it is treated with antibiotics, and untreated it can cause pelvic inflammatory disease, infertility or ectopic pregnancy.",
   "idea_rows": [
     2,
-    5
+    5,
+    11,
+    15
   ],
-  "predict": {
-    "q": "Chlamydia was treated, but the test is positive again. What are the main reasons?",
-    "opts": [
-      "Missed doses, testing too early, or an untreated partner",
-      "The bacteria have become resistant",
-      "The first diagnosis was wrong"
-    ],
-    "a": 0,
-    "step": 4,
-    "why": "The main reasons for treatment failure are poor adherence, a test of cure done too early, and partners who are not told and treated and so can reinfect the patient.",
-    "rows": [
-      33
-    ]
-  },
-  "explain": {
-    "q": "Why might chlamydia treatment seem to fail?",
-    "check": [
-      "Poor adherence",
-      "A test of cure done too early",
-      "Partners who are not told and treated, who can reinfect the patient"
-    ],
-    "rows": [
-      33
-    ]
-  },
   "steps": [
     {
-      "h": "How would anyone know?",
-      "section": "Presentation",
+      "h": "A silent STI",
+      "section": "Pathophysiology",
       "pts": [
         {
-          "row": 5
+          "row": 2
         },
-        {
-          "row": 6,
-          "short": "In anyone with a vagina, it may cause unusual discharge, bleeding after sex or between periods, burning on passing urine and lower abdominal pain."
-        },
-        {
-          "row": 7,
-          "short": "In anyone with a penis, it may cause white, cloudy or watery discharge, burning and itching, testicular pain and swelling, and burning on passing urine."
-        },
-        {
-          "row": 8
-        }
-      ],
-      "more": [
         {
           "row": 3
         },
@@ -63,78 +27,32 @@
           "row": 4
         },
         {
-          "row": 25,
-          "short": "Lymphogranuloma venereum starts with painless genital ulcers that often go unnoticed and may heal by themselves. Tender groin (inguinal or femoral) lymph nodes usually follow: the second stage."
-        },
-        {
-          "row": 28,
-          "short": "A baby can pick up chlamydia passing through the birth canal. Conjunctivitis is its most common sign in newborns: red, swollen eyelids and discharge."
+          "row": 5
         }
       ]
     },
     {
-      "h": "Where can it spread?",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 20
-        },
-        {
-          "row": 22
-        },
-        {
-          "row": 23
-        }
-      ],
-      "more": [
-        {
-          "row": 15
-        },
-        {
-          "row": 16
-        },
-        {
-          "row": 24
-        },
-        {
-          "row": 21,
-          "short": "Pelvic inflammatory disease may lead to Fitz-Hugh-Curtis syndrome (perihepatitis). The liver and surrounding peritoneum become inflamed, causing right upper abdominal or pleuritic pain."
-        }
-      ]
-    },
-    {
-      "h": "Sudden testicle pain: still chlamydia?",
+      "h": "Symptoms when there are any",
+      "bridge": "When chlamydia does cause symptoms, they depend on where the infection is.",
       "section": "Presentation",
       "pts": [
         {
-          "row": 37
+          "row": 6
         },
         {
-          "row": 38
+          "row": 7,
+          "short": "In anyone with a penis it may cause white, cloudy or watery discharge, burning and itching around the penis and testicles, testicular pain and swelling, and burning on passing urine."
+        },
+        {
+          "row": 8
         }
       ]
     },
     {
-      "h": "Which sample, which antibiotic?",
+      "h": "Test, treat, test again",
+      "bridge": "People without symptoms can still be tested for chlamydia.",
       "section": "Management",
       "pts": [
-        {
-          "row": 31
-        },
-        {
-          "row": 34
-        },
-        {
-          "row": 35
-        },
-        {
-          "row": 36
-        },
-        {
-          "row": 30
-        }
-      ],
-      "more": [
         {
           "row": 9
         },
@@ -142,31 +60,56 @@
           "row": 10
         },
         {
-          "row": 32
-        }
-      ]
-    },
-    {
-      "h": "Why is the test positive again?",
-      "section": "Management",
-      "pts": [
+          "row": 11
+        },
         {
-          "row": 33
+          "row": 12
         },
         {
           "row": 13
         },
         {
-          "row": 39
-        },
-        {
-          "row": 41
-        },
-        {
-          "row": 42
+          "row": 14
         }
       ],
-      "more": [
+      "flow": {
+        "cap": "From test to all clear",
+        "claims": [
+          9,
+          11,
+          12,
+          14
+        ],
+        "steps": [
+          {
+            "t": "Urine or swab test"
+          },
+          {
+            "t": "Antibiotics, sometimes started before results"
+          },
+          {
+            "t": "No sex until treatment is finished and tests show it has gone"
+          },
+          {
+            "t": "Repeat test if needed to check it has gone"
+          }
+        ]
+      }
+    },
+    {
+      "h": "If it is not treated",
+      "bridge": "Untreated chlamydia can spread and cause lasting harm.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 17
+        },
         {
           "row": 18
         }
@@ -180,45 +123,23 @@
     }
   ],
   "remember": [
-    "When chlamydia treatment seems to fail, think of poor adherence, testing too early and partners who were not treated.",
-    "Doxycycline is the first-line treatment for uncomplicated genital chlamydia, but it is contraindicated in pregnancy.",
-    "Most people with chlamydia have no symptoms, but untreated it can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
+    "Most people with chlamydia have no symptoms, so testing matters.",
+    "It is treated with antibiotics; partners need testing too.",
+    "Untreated, it can cause pelvic inflammatory disease, infertility or ectopic pregnancy."
   ],
-  "remember_rows": [
-    [
-      33
-    ],
-    [
-      34,
-      35
-    ],
-    [
-      5,
-      15
-    ]
-  ],
+  "remember_rows": [[5], [11, 13], [15]],
   "moves": [
     {
-      "move": "cause first",
-      "step": 2
+      "move": "sequence",
+      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "The antibiotic doses and how long to avoid sex"
+      "t": "Which antibiotics are used"
     },
     {
-      "t": "When to repeat the test, including in pregnancy"
-    },
-    {
-      "t": "Lymphogranuloma venereum"
-    },
-    {
-      "t": "Chlamydia in newborns"
-    },
-    {
-      "t": "Screening young people without symptoms"
+      "t": "Screening programmes"
     }
-  ],
-  "trim": true
+  ]
 }

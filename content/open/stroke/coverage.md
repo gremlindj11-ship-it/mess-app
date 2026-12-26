@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 70. Checked by at least one checker: 38. **Agreed by two: 19.**
-- Checklist items: 47. **With an agreed statement: 3.** Partly: 22. Written but not agreed: 15. Nothing found in the sources: 7.
+- Statements written: 70. Checked by at least one checker: 49. **Agreed by two: 24.**
+- Checklist items: 47. **With an agreed statement: 5.** Partly: 22. Written but not agreed: 13. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,8 +14,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-stroke-diagnosis | 4 | 3 |
 | nhs-stroke-treatment | 2 | 1 |
 | nhs-stroke-recovery | 2 | 1 |
-| pmc10196933 | 32 | 2 |
-| nhs-transient-ischaemic-attack-tia-treatment | 5 | 0 |
+| pmc10196933 | 32 | 5 |
+| nhs-transient-ischaemic-attack-tia-treatment | 5 | 2 |
 | nhs-transient-ischaemic-attack-tia | 2 | 0 |
 | pmc8713735 | 1 | 0 |
 | pmc7825668 | 1 | 0 |
@@ -65,9 +65,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Why | Why a stroke may affect swallowing or communication | nothing found |  |
 | 38 | Elsewhere in the world | Stroke burden and presentation in different world regions | nothing found |  |
 | 39 | Elsewhere in the world | Diagnosis treatment and rehabilitation where resources are limited | partly | 24, 25 |
-| 40 | Must know | Emergency treatment, including clot-busting and clot removal | written, not agreed | 26, 27, 28, 29, 38 |
+| 40 | Must know | Emergency treatment, including clot-busting and clot removal | agreed | 26, 27, 28, 29, 38 |
 | 41 | Must know | Preventing another stroke: which medicine and why | written, not agreed | 30, 31, 32, 39 |
-| 42 | Must know | Symptoms that go away (TIA) | written, not agreed | 33, 34, 35, 36 |
+| 42 | Must know | Symptoms that go away (TIA) | agreed | 33, 34, 35, 36 |
 | 43 | Audit | Checking swallowing | written, not agreed | 37, 69 |
 | 44 | Risk factors | Hypertension and both kinds of stroke | written, not agreed | 65 |
 | 45 | Cautions | Migraine with aura and the combined pill | written, not agreed | 66 |

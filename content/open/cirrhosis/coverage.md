@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 25.**
+- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 34.**
 - Checklist items: 22. **With an agreed statement: 10.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-cirrhosis | 8 | 6 |
-| pmc11843904 | 24 | 19 |
-| pmc9917479 | 2 | 0 |
+| pmc11843904 | 24 | 21 |
+| pmc9917479 | 2 | 2 |
 | pmc11356178 | 2 | 0 |
-| pmc10253886 | 1 | 0 |
-| pmc10047815 | 4 | 0 |
+| pmc10253886 | 1 | 1 |
+| pmc10047815 | 4 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

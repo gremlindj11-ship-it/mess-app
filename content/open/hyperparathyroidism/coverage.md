@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 32.**
+- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 34.**
 - Checklist items: 24. **With an agreed statement: 2.** Partly: 19. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13802938 | 21 | 15 |
-| pmc13350269 | 17 | 12 |
+| pmc13350269 | 17 | 13 |
 | nhs-hyperparathyroidism | 5 | 5 |
 | pmc10118813 | 2 | 0 |
-| pmc13858569 | 2 | 0 |
+| pmc13858569 | 2 | 1 |
 | pmc13764195 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 47. **Agreed by two: 35.**
-- Checklist items: 20. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 8. Nothing found in the sources: 0.
+- Statements written: 49. Checked by at least one checker: 44. **Agreed by two: 39.**
+- Checklist items: 20. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-addisons-disease | 20 | 20 |
-| pmc10217071 | 10 | 8 |
+| pmc10217071 | 10 | 9 |
 | pmc10667925 | 6 | 6 |
 | pmc8072923 | 1 | 1 |
 | pmc8429826 | 1 | 0 |
 | pmc13835603 | 2 | 0 |
-| pmc10522175 | 5 | 0 |
-| pmc9968740 | 1 | 0 |
-| pmc13641282 | 1 | 0 |
+| pmc10522175 | 5 | 1 |
+| pmc9968740 | 1 | 1 |
+| pmc13641282 | 1 | 1 |
 | pmc12550515 | 1 | 0 |
 | pmc11508259 | 1 | 0 |
 
@@ -33,11 +33,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Confused with | Secondary and steroid-induced adrenal insufficiency | agreed | 23, 24, 27, 37 |
 | 11 | Why | Feedback and aldosterone control | agreed | 22, 23 |
 | 12 | Often missed | Falling insulin needs and hypoglycaemia | agreed | 26 |
-| 13 | Must know | Hospital treatment of an adrenal crisis | written, not agreed | 38, 39 |
+| 13 | Must know | Hospital treatment of an adrenal crisis | agreed | 38, 39 |
 | 14 | Audit | Thyroid hormone and the adrenals | written, not agreed | 40, 41, 50 |
 | 15 | Must know | How much to raise the steroid dose with a fever | written, not agreed | 42, 43 |
-| 16 | Must know | Vomiting or diarrhoea in someone on steroids | written, not agreed | 44, 45 |
+| 16 | Must know | Vomiting or diarrhoea in someone on steroids | agreed | 44, 45 |
 | 17 | Must know | First hour of an adrenal crisis | written, not agreed | 46 |
-| 18 | Confused with | Primary and secondary adrenal insufficiency: skin darkening | written, not agreed | 47 |
-| 19 | Often missed | Normal sodium and potassium do not rule it out | written, not agreed | 48 |
+| 18 | Confused with | Primary and secondary adrenal insufficiency: skin darkening | agreed | 47 |
+| 19 | Often missed | Normal sodium and potassium do not rule it out | agreed | 48 |
 | 20 | Presentation | Where to look for darkening | written, not agreed | 49 |

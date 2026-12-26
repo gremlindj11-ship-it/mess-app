@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 27. **Agreed by two: 12.**
-- Checklist items: 18. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 9. Nothing found in the sources: 1.
+- Statements written: 32. Checked by at least one checker: 27. **Agreed by two: 15.**
+- Checklist items: 18. **With an agreed statement: 10.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11259407 | 2 | 0 |
-| pmc13169946 | 6 | 3 |
+| pmc13169946 | 6 | 4 |
 | pmc7146872 | 3 | 0 |
-| nhs-mastitis | 14 | 4 |
+| nhs-mastitis | 14 | 6 |
 | nhs-breast-abscess | 5 | 5 |
 | nhs-sepsis | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | Inflammation of breast tissue, lactational or not | written, not agreed | 2, 33 |
-| 2 | Pathophysiology | Milk stasis and Staphylococcus aureus | partly | 3, 4 |
+| 1 | Definition | Inflammation of breast tissue, lactational or not | agreed | 2, 33 |
+| 2 | Pathophysiology | Milk stasis and Staphylococcus aureus | agreed | 3, 4 |
 | 3 | Risk factors | Early breastfeeding | written, not agreed | 5 |
-| 4 | Risk factors | Causes when not breastfeeding | written, not agreed | 6 |
+| 4 | Risk factors | Causes when not breastfeeding | agreed | 6 |
 | 5 | Presentation | One hot, painful, swollen breast and fever | written, not agreed | 7, 8, 9 |
 | 6 | Investigations | A clinical diagnosis; when to culture | written, not agreed | 10 |
 | 7 | Investigations | Ultrasound | written, not agreed | 11 |

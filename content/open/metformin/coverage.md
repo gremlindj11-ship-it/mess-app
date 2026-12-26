@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 12.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 16.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 6. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | mhra-par-metformin | 4 | 2 |
 | pmc7915435 | 2 | 2 |
 | pmc7846086 | 1 | 1 |
-| nhs-metformin-questions | 14 | 4 |
+| nhs-metformin-questions | 14 | 7 |
 | gov-metformin-b12 | 5 | 3 |
 | pmc12845219 | 3 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

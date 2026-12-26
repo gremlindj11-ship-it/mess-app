@@ -26,7 +26,9 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 | A light action inside text | `button.tlink` |
 | A menu of extra actions | `details.dd > summary.btn` with a `.ddmenu` of `role="menuitem"` buttons, each with a `<b>` title and a `<small>` line saying what it does |
 | A fold inside a page | `details.dd.ddinline > summary.tlink` ending in ▾ |
-| Pick one of a few | `button.seg` (`.on` for the current one) |
+| Pick one of a few | `button.seg` (`.on` for the current one). Not picked yet is a soft fill with no outline, so it never makes a box inside a box |
+| A setting | Its label says what changes ("Turn Zip off", not "Turn off"), and what is on now shows as picked, a student's own colour too |
+| Small text | 12 px at least; only the tab bars, hour marks and door signs go smaller |
 | Topic and drug chips | `button.tag` |
 | Text inputs and dropdowns | `.f`. Never a browser-default `<select>` ✓ |
 | A card | `.card`, or `.sstep` in stories |

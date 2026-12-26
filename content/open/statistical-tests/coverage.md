@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 20. Checked by at least one checker: 20. **Agreed by two: 12.**
-- Checklist items: 24. **With an agreed statement: 9.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 2.
+- Statements written: 20. Checked by at least one checker: 20. **Agreed by two: 11.**
+- Checklist items: 24. **With an agreed statement: 9.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13677108 | 4 | 2 |
-| pmc11333961 | 9 | 4 |
+| pmc11333961 | 9 | 3 |
 | pmc11506617 | 7 | 6 |
 
 | # | Area | Item | State | Statement rows |
@@ -29,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Interpretation | Multiple testing | partly | 18, 20 |
 | 15 | Interpretation | Presenting effect sizes | agreed | 4, 7 |
 | 16 | Interpretation | Reporting assumptions and limitations | partly | 2, 4 |
-| 17 | Confused with | Statistical versus clinical importance | partly | 5, 7, 10 |
+| 17 | Confused with | Statistical versus clinical importance | written, not agreed | 5, 7, 10 |
 | 18 | Confused with | Association versus causation | agreed | 19 |
 | 19 | Often missed | Small cell counts | partly | 13 |
 | 20 | Often missed | Repeated measures | agreed | 17 |

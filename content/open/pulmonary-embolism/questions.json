@@ -290,8 +290,8 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "Who needs the clot cleared fast?",
-   "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation. She has been taking it as prescribed, and changing the anticoagulant has been discussed.",
-   "task": "Which option can also be considered?",
+   "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
+   "task": "Which additional option can be considered because of the recurrence?",
    "options": [
     {
      "t": "Place an inferior vena cava filter",
@@ -725,57 +725,6 @@
     }
    ],
    "idea": "Unstable haemodynamics make a pulmonary embolism high risk. In a stable patient, right heart strain makes it intermediate risk, and no strain makes it low risk."
-  },
-  {
-   "id": "pe-sba-filter-out",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "Who needs the clot cleared fast?",
-   "stem": "A 68-year-old man had an inferior vena cava filter placed for a pulmonary embolism, because a bleeding ulcer ruled out anticoagulation. Three months later the ulcer has healed and he now takes apixaban.",
-   "task": "What is the best plan for the filter?",
-   "options": [
-    {
-     "t": "Remove it, as it raises the risk of leg clots",
-     "role": "key",
-     "rows": [
-      53
-     ]
-    },
-    {
-     "t": "Keep it, as it lowers his overall mortality",
-     "role": "do not",
-     "rows": [
-      53
-     ],
-     "why": "Filters reduce the short-term risk of another embolism but have no impact on overall mortality."
-    },
-    {
-     "t": "Keep it, and stop the anticoagulant instead",
-     "role": "do not",
-     "rows": [
-      52,
-      53
-     ],
-     "why": "The filter was for when he could not be anticoagulated. Now he can, and the filter carries long-term risks."
-    },
-    {
-     "t": "Replace it, as old filters stop catching clots",
-     "role": "do not",
-     "rows": [
-      53
-     ],
-     "why": "A filter is retrieved when it is no longer necessary. A new one would carry the same risks."
-    },
-    {
-     "t": "Leave it, as removal is needed only if it fractures",
-     "role": "do not",
-     "rows": [
-      53
-     ],
-     "why": "Fracture is one complication, but a filter should be retrieved at the earliest when it is no longer needed."
-    }
-   ],
-   "idea": "Filters cut the short-term risk of another embolism but increase deep vein thrombosis in the long run, so retrieve them as soon as they are not needed."
   },
   {
    "id": "pe-sba-rv-failure",

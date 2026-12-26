@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 30. **Agreed by two: 25.**
+- Statements written: 33. Checked by at least one checker: 30. **Agreed by two: 26.**
 - Checklist items: 17. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-malaria-migrant | 12 | 9 |
+| gov-malaria-migrant | 12 | 10 |
 | pmc8064578 | 2 | 2 |
 | nhs-malaria | 2 | 1 |
 | pmc9536054 | 6 | 5 |

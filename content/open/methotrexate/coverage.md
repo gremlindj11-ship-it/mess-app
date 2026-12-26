@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 18.**
-- Checklist items: 16. **With an agreed statement: 4.** Partly: 8. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 22.**
+- Checklist items: 16. **With an agreed statement: 4.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-methotrexate-questions | 20 | 11 |
+| nhs-methotrexate-questions | 20 | 14 |
 | pmc12828435 | 4 | 2 |
 | pmc6518419 | 5 | 2 |
 | mhra-methotrexate-weekly | 4 | 2 |
 | mhra-methotrexate-sun | 1 | 1 |
 | nhs-ectopic-pregnancy-treatment | 1 | 0 |
 | pmc12497682 | 1 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 1 |
 | pmc11446969 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | How it works | A folate antagonist that calms the immune system | written, not agreed | 2, 3, 4, 32, 33, 34, 35, 36, 37, 38 |
+| 1 | How it works | A folate antagonist that calms the immune system | partly | 2, 3, 4, 32, 33, 34, 35, 36, 37, 38 |
 | 2 | When it is used | Autoimmune conditions and cancer | written, not agreed | 5 |
 | 3 | How it is taken | Weekly dosing and folic acid | partly | 6, 7, 8, 9 |
 | 4 | Side effects | Common side effects and sun sensitivity | partly | 10, 11 |

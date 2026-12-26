@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 16.**
-- Checklist items: 18. **With an agreed statement: 9.** Partly: 4. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 28. Checked by at least one checker: 27. **Agreed by two: 21.**
+- Checklist items: 18. **With an agreed statement: 10.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,13 +11,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10341596 | 2 | 1 |
 | nhs-clarithromycin-side-effects | 2 | 0 |
 | gov-dsu-erythromycin | 2 | 2 |
-| pmc9996752 | 5 | 2 |
-| nhs-clarithromycin-who | 3 | 2 |
+| pmc9996752 | 5 | 3 |
+| nhs-clarithromycin-who | 3 | 3 |
 | nhs-clarithromycin-pregnancy | 2 | 2 |
 | gov-dsu-atorvastatin-interactions | 2 | 1 |
 | nhs-clarithromycin-interactions | 1 | 1 |
-| nhs-clarithromycin-questions | 3 | 1 |
-| nhs-clarithromycin-how | 2 | 0 |
+| nhs-clarithromycin-questions | 3 | 2 |
+| nhs-clarithromycin-how | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -36,6 +36,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Interactions | Other medicines that do not mix well | agreed | 22 |
 | 14 | Monitoring | ECG in people at high risk | agreed | 23 |
 | 15 | Advice for patients | Finishing the course and contraception | agreed | 24, 25 |
-| 16 | Confused with | Azithromycin and erythromycin | written, not agreed | 18, 26 |
+| 16 | Confused with | Azithromycin and erythromycin | agreed | 18, 26 |
 | 17 | Often missed | A statin that needs pausing | written, not agreed | 19 |
 | 18 | Why | Why it can cause torsades de pointes | written, not agreed | 11 |

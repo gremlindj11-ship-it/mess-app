@@ -54,6 +54,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-f5275e16dcdd4c18",
+      "topic": "Abdominal aortic aneurysm",
+      "step": "complications",
+      "text": "An endoleak after endovascular aneurysm repair (EVAR) is defined as persistent blood flow inside the aneurysm sac, resulting in a rise in pressure, renewed aneurysm growth, and eventual rupture; the various types of endoleaks are the most common complication of EVAR and often require reintervention.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC8773452",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-616376a37bc77053",
       "topic": "Abdominal aortic aneurysm",
       "step": "investigations",
@@ -84,6 +97,19 @@ const EVIDENCE = {
       "topic": "Abdominal aortic aneurysm",
       "step": "investigations",
       "text": "Magnetic resonance imaging is not suitable for emergencies such as impending or suspected rupture of an abdominal aortic aneurysm.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC8773452",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b7e2981033f45fb1",
+      "topic": "Abdominal aortic aneurysm",
+      "step": "investigations",
+      "text": "Ultrasonography (US) and computed tomography angiography (CTA) are first-line imaging tools for detection and management of abdominal aortic aneurysms (AAAs); CTA is the gold standard for the diagnosis of AAA rupture, therapeutic decision making, and treatment planning, as well as post-surgical assessment and follow-up.",
       "population": "",
       "numbers": "",
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
@@ -166,6 +192,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d25b1ca35de72146",
+      "topic": "Abdominal aortic aneurysm",
+      "step": "management",
+      "text": "In abdominal aortic aneurysm, antiplatelet drugs and statins help to reduce long-term cardiovascular risk, but no known drug reduces the aneurysm's growth or rupture.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10749949",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -258,6 +297,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ccb8f0a6f79384b7",
+      "topic": "Abdominal aortic aneurysm",
+      "step": "prevention",
+      "text": "Someone who is not eligible for NHS aneurysm screening but thinks they are at higher risk should talk to a GP about the possibility of getting a scan.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 241226 (24 December 2026): Abdominal aortic aneurysm (AAA) screening. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/tests-and-treatments/abdominal-aortic-aneurysm-screening/",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -381,6 +433,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-b5acc8537b927dea",
+      "topic": "Acute coronary syndrome",
+      "step": "differential",
+      "text": "Acute pericarditis and ST-elevation myocardial infarction (STEMI) are hard to tell apart because both cause acute chest pain and ST elevation on the ECG.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9324403",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d1c9dfa119ff57c1",
+      "topic": "Acute coronary syndrome",
+      "step": "differential",
+      "text": "Acute pericarditis can be mistaken for ST-elevation myocardial infarction, because its chest pain often resembles that of a heart attack and it can cause new widespread ST elevation on the ECG.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9324403",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-469b4640994f053e",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -494,6 +572,19 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-cc95f1a768af0a3e",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "Acute blockage of a coronary artery does not always cause ST elevation that meets STEMI criteria, so some patients with an acutely blocked artery may be classed as NSTEMI and have delayed reperfusion.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mashiah G, Elbassel R, Zornitzki L. Occlusive Myocardial Infarction: A Practical Review of STEMI-Negative Coronary Occlusion in Acute Coronary Syndromes. Medicina 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13707315",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -1267,6 +1358,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-43dc88c49baf3520",
+      "topic": "Acute kidney injury",
+      "step": "investigations",
+      "text": "Early ECG signs of high potassium include tall T waves and wide, flat P waves, with the QRS complex lengthening as potassium rises.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12025397",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-fa27536bbfcb1cf6",
       "topic": "Acute kidney injury",
       "step": "investigations",
@@ -1341,6 +1445,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Acute kidney injury (AKI). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/acute-kidney-injury/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-850598fcf932c27f",
+      "topic": "Acute kidney injury",
+      "step": "management",
+      "text": "In acute kidney injury, nephrotoxic medicines such as NSAIDs and aminoglycosides should be avoided as far as possible, more to limit harm than for any unique benefit.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11084889",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -1648,6 +1765,19 @@ const EVIDENCE = {
   ],
   "Addison's disease": [
     {
+      "id": "open-657023ea72f7a1cc",
+      "topic": "Addison's disease",
+      "step": "cautions",
+      "text": "Gastroenteritis may be especially dangerous in adrenal insufficiency, because vomiting and diarrhoea undermine the absorption of oral medicine and may worsen dehydration.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bizzarri C, Capalbo D, Wasniewska MG et al. Adrenal crisis in infants and young children with adrenal insufficiency: Management and prevention. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9968740",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-28140c3ef810e45b",
       "topic": "Addison's disease",
       "step": "clinical features",
@@ -1774,6 +1904,32 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2f2aa4dd2cda0416",
+      "topic": "Addison's disease",
+      "step": "differential",
+      "text": "In adrenal insufficiency, skin darkening happens only in the primary type, and comes from raised proopiomelanocortin-derived peptides.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lousada LM, Mendonca BB, Bachega TASS. Adrenal crisis and mortality rate in adrenal insufficiency and congenital adrenal hyperplasia. Archives of Endocrinology and Metabolism 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC10522175",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-18abdc76eecbbfcb",
+      "topic": "Addison's disease",
+      "step": "investigations",
+      "text": "In a study of adrenal crisis, most patients with known primary adrenal insufficiency had normal electrolyte levels when admitted, and severe low sodium and high potassium were uncommon.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Stokland AM, Breivik L, Dalen I et al. Risk and outcomes of adrenal crisis in primary adrenal insufficiency: Evidence from a 24‐year nationwide cohort study. Journal of Internal Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13641282",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -1930,6 +2086,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Addison's disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/addisons-disease/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-635b80129684ee71",
+      "topic": "Addison's disease",
+      "step": "management",
+      "text": "In patients with signs and symptoms of primary adrenal insufficiency, especially when they are acutely unwell, treatment should not be delayed, as delays may be associated with a catastrophic adrenal crisis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10217071",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -2263,6 +2432,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-283c02b761a83f73",
+      "topic": "Angina",
+      "step": "differential",
+      "text": "Around half of people with angina have no obstructive coronary disease. Many of them have microvascular angina, vasospastic angina or both.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7035719",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-c5a6b0bbded68d99",
       "topic": "Angina",
       "step": "interactions",
@@ -2419,6 +2601,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-55409d8169cc4fee",
+      "topic": "Angina",
+      "step": "management",
+      "text": "People with angina may sometimes be recommended a coronary angioplasty or a coronary artery bypass to increase blood flow to the heart.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-73c7b3fbea0e9bc0",
       "topic": "Angina",
       "step": "management",
@@ -2428,6 +2623,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/angina/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8682b638f4f98224",
+      "topic": "Angina",
+      "step": "management",
+      "text": "In chronic coronary syndromes, which include stable angina, aspirin has long been considered the basic part of antithrombotic treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10531720",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9ac3b2e312b35da9",
+      "topic": "Angina",
+      "step": "management",
+      "text": "People with chronic coronary syndromes, even without symptoms, need regular follow-up to check cardiovascular risk and whether they are keeping to lifestyle advice and medicines.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10531720",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -2467,6 +2688,19 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e08fc88bb42f298e",
+      "topic": "Angina",
+      "step": "management",
+      "text": "In chronic coronary syndromes, which include stable angina, a high-intensity statin at the highest tolerated dose is the first-line lipid-lowering treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10531720",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -2748,6 +2982,19 @@ const EVIDENCE = {
   ],
   "Aortic dissection": [
     {
+      "id": "open-aba748c2b2b393fd",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "In aortic dissection, medicines that make the heart beat faster, such as nitroprusside and/or glyceryl trinitrate (GTN), are used only after beta blockade.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
+      "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3b834222f769fadc",
       "topic": "Aortic dissection",
       "step": "clinical features",
@@ -2796,6 +3043,32 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d2a5ff4f3b6e4046",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "Surgical treatment is preferred in type A aortic dissection, and in some type B dissections, including where there is evidence of a leak or impending rupture compromising blood flow to the visceral (internal) organs, whereas medical management is the treatment of choice for acute uncomplicated type B and chronic dissections.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
+      "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d8d50e92b3870ed2",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "In aortic dissection, an intravenous labetalol or esmolol infusion (preferred for its shorter half-life), with or without morphine, is usually considered first line to lower blood pressure.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
+      "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -3716,6 +3989,19 @@ const EVIDENCE = {
   ],
   "Asthma": [
     {
+      "id": "open-04957eabe73fe0e1",
+      "topic": "Asthma",
+      "step": "cautions",
+      "text": "In asthma, short-acting beta-2 agonists such as salbutamol can still be used for relief, but always in combination with a regular inhaled corticosteroid.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-048d23b6a4df8a55",
       "topic": "Asthma",
       "step": "clinical features",
@@ -4028,6 +4314,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-fc2330d3701b9dc6",
+      "topic": "Asthma",
+      "step": "management",
+      "text": "Inhaled corticosteroids are the mainstay of asthma medicines: they suppress eosinophilic inflammation, with fewer symptoms, attacks and asthma deaths.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-13b414b255e7401b",
       "topic": "Asthma",
       "step": "mechanism",
@@ -4193,6 +4492,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Asthma. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/asthma/",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3db5b96dbe960366",
+      "topic": "Asthma",
+      "step": "side effects",
+      "text": "Montelukast can cause neuropsychiatric effects, including irritability, agitation, nightmares, depression, anxiety, hallucinations, sleep problems, and suicidal thoughts and attempts.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Altaş U, Altaş ZM, Öz F et al. Evaluation of Neuropsychiatric Effects of Montelukast–Levocetirizine Combination Therapy in Children with Asthma and Allergic Rhinitis. Children 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10453715",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -4695,6 +5007,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-eb7979ebcf1d011a",
+      "topic": "Atrial flutter",
+      "step": "management",
+      "text": "In people with atrial flutter who need acute heart rate control and are not candidates for electrical cardioversion, verapamil, diltiazem, digoxin, intravenous beta-blockers or amiodarone may be used in some cases, and high doses or combinations are usually needed to slow the heart rate enough.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11262378",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-ed0f86ae89d4e994",
       "topic": "Atrial flutter",
       "step": "management",
@@ -5102,6 +5427,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-07fc941f43b05051",
+      "topic": "Bipolar disorder",
+      "step": "clinical features",
+      "text": "Stomach ache with nausea and diarrhoea, blurred vision, great thirst with passing a lot of urine or losing control of urine or faeces, feeling lightheaded or drowsy, confusion and blackouts, shaking, muscle weakness, or muscle twitches, jerks or spasms in the face, tongue, eyes or neck, or difficulty speaking, in someone taking lithium, need 999 or A&E now, and lithium stopped straight away, because these are signs of lithium toxicity, which is an emergency.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Common questions about lithium - Brand names: Priadel, Camcolit, Liskonum, Li-Liquid. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/",
+      "checked_on": "2026-12-01",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-41549a65b1fe3e1c",
       "topic": "Bipolar disorder",
       "step": "clinical features",
@@ -5258,6 +5596,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-21cf54a9fdf9d6da",
+      "topic": "Bipolar disorder",
+      "step": "investigations",
+      "text": "One manic episode is enough to diagnose bipolar I disorder, whereas bipolar II disorder needs at least one hypomanic episode and one major depressive episode.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC11189790",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-a5676709d249543f",
       "topic": "Bipolar disorder",
       "step": "investigations",
@@ -5306,6 +5657,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-467c16158d905528",
+      "topic": "Bipolar disorder",
+      "step": "management",
+      "text": "In a network meta-analysis of acute mania, lithium and valproate were effective but ranked lower than most antipsychotics.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kishi T, Ikuta T, Matsuda Y et al. Pharmacological treatment for bipolar mania: a systematic review and network meta-analysis of double-blind randomized controlled trials. Molecular Psychiatry 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC9054678",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4c7e1a59def71ec9",
+      "topic": "Bipolar disorder",
+      "step": "management",
+      "text": "In suspected lithium toxicity, lithium should be stopped straight away and medical help sought.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Common questions about lithium - Brand names: Priadel, Camcolit, Liskonum, Li-Liquid. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -5384,6 +5761,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f4bd57a702bc601b",
+      "topic": "Bipolar disorder",
+      "step": "management",
+      "text": "In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC11189790",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -5860,6 +6250,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7bc147c52ea5ebb3",
+      "topic": "Bronchiolitis",
+      "step": "management",
+      "text": "In bronchiolitis, inhaled bronchodilators, nebulised adrenaline, steroids and antibiotics are not recommended.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9912214",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-84b3d049200cfd3b",
       "topic": "Bronchiolitis",
       "step": "management",
@@ -6053,6 +6456,19 @@ const EVIDENCE = {
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b2e5868d8c6ded5d",
+      "topic": "Bronchiolitis",
+      "step": "risk factors",
+      "text": "Prematurity, bronchopulmonary dysplasia (a chronic lung disease), congenital heart disease, immunodeficiency, neuromuscular disease, cystic fibrosis and Down syndrome raise the risk of severe bronchiolitis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9912214",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Cataracts": [
@@ -6079,6 +6495,19 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4226b4df59975982",
+      "topic": "Cataracts",
+      "step": "clinical features",
+      "text": "After cataract surgery, suspected endophthalmitis is defined by increasing inflammation inside the eye, based on reduced visual acuity, increasing pain, a red eye, more flare in the anterior chamber, hypopyon and infiltration of the vitreous.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8053629",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -6144,6 +6573,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Cataract surgery. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/cataract-surgery/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-540afb2414184eb1",
+      "topic": "Cataracts",
+      "step": "complications",
+      "text": "Endophthalmitis after surgery inside the eye is a rare but dreaded complication that often results in severe visual impairment or blindness.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8053629",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -6291,6 +6733,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-531d973f1505148a",
+      "topic": "Cataracts",
+      "step": "management",
+      "text": "Infants identified with possible congenital cataract (CC) by non-specialist screening procedures should be referred urgently to specialists to confirm diagnosis, as surgery for visually significant cataract is best performed in the first few weeks of life and visual outcomes decline rapidly thereafter; subsequent referral to a specialist paediatric cataract service should be considered similarly urgent.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7784951",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6828eef121ccb0c3",
       "topic": "Cataracts",
       "step": "management",
@@ -6300,6 +6755,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Cataracts in adults. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/cataracts/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-78e7a8356e63a12a",
+      "topic": "Cataracts",
+      "step": "management",
+      "text": "Cataract surgery in children needs a general anaesthetic.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7784951",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -6711,6 +7179,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-25f78a918e78c2ec",
+      "topic": "Chlamydia",
+      "step": "complications",
+      "text": "Neonates may become infected with C. trachomatis from their mothers when passing through the vaginal canal during childbirth; interactions with infected genital secretions can result in conjunctivitis, or ophthalmia neonatorum, in the newborn, characterised by erythema and oedema of the eyelids, palpebral conjunctivae and conjunctival discharge; conjunctivitis is considered the most common clinical manifestation of chlamydia in newborns.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10221348",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-36f84f6485619ab2",
       "topic": "Chlamydia",
       "step": "complications",
@@ -7051,6 +7532,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-e7a08f2dd3ca4847",
+      "topic": "Cholecystitis",
+      "step": "clinical features",
+      "text": "Features from the history and examination that help diagnose acute calculous cholecystitis are fever, right upper quadrant pain or tenderness, vomiting or food intolerance, and Murphy's sign.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7643471",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-fbe3cfd26100e4a2",
       "topic": "Cholecystitis",
       "step": "clinical features",
@@ -7311,6 +7805,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d8076bbe9062ac0a",
+      "topic": "Cholecystitis",
+      "step": "risk factors",
+      "text": "Losing weight quickly, for example through weight loss surgery, may make gallstones more likely.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Gallstones. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/gallstones/causes/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-e4ff2d970f3b31de",
       "topic": "Cholecystitis",
       "step": "risk factors",
@@ -7456,6 +7963,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-3ed558fcbd667f6d",
+      "topic": "Chronic kidney disease",
+      "step": "investigations",
+      "text": "In clinical practice, chronic kidney disease is commonly classified by its cause, and staged using both the eGFR and the urinary protein-creatinine ratio, especially the albumin-creatinine ratio in diabetic kidney disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13207202",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-4659cf71c6320f5c",
       "topic": "Chronic kidney disease",
       "step": "investigations",
@@ -7465,6 +7985,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-85930d9c7bccbbd4",
+      "topic": "Chronic kidney disease",
+      "step": "investigations",
+      "text": "In chronic kidney disease, a decreased eGFR and increased urinary protein are risk factors for death from any cause, cardiovascular events and progression of the disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13207202",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -7659,6 +8192,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0efa8a9138a3d565",
+      "topic": "Chronic kidney disease",
+      "step": "risk factors",
+      "text": "Chronic kidney disease of unknown cause (CKDu) mainly affects young men in rural farming communities, and is not related to hypertension, kidney stones, diabetes or other known causes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11677577",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -8807,6 +9353,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-6a809576ef2d2548",
+      "topic": "Deep vein thrombosis",
+      "step": "management",
+      "text": "Anticoagulation is the cornerstone of deep vein thrombosis (DVT) treatment; if it is contraindicated, an inferior vena cava filter is an option, preferably a retrievable one.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zhang Y, Guo S, Xu J. Multifunctional applications and research advances of low-molecular-weight heparin. Frontiers in Pharmacology 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12133558",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6ddd1138189cdd79",
       "topic": "Deep vein thrombosis",
       "step": "management",
@@ -8950,7 +9509,61 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
+  "Delirium": [
+    {
+      "id": "open-910b600ea9042484",
+      "topic": "Delirium",
+      "step": "management",
+      "text": "In delirium, where primary prevention with non-pharmacological multicomponent approaches is widely accepted as the most effective strategy, neuro-geriatric approaches should then ensure adequate oxygenation, hydration, nutrition, and normal levels of metabolites of the patient and remove drugs that could produce negative effects on the brain.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7177924",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a77dab7724a34ab1",
+      "topic": "Delirium",
+      "step": "management",
+      "text": "In delirium, physical restraints should be avoided, as they can increase agitation and risk of injury; primary prevention with non-pharmacological multicomponent approaches is widely accepted as the most effective strategy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7177924",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
   "Depression": [
+    {
+      "id": "open-36d194959d751ece",
+      "topic": "Depression",
+      "step": "cautions",
+      "text": "Postpartum psychosis is a serious mental illness that should be treated as a medical emergency, because it can get worse rapidly and can risk the safety of the mother and baby.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Postpartum psychosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3c202b75b00fd2e2",
+      "topic": "Depression",
+      "step": "cautions",
+      "text": "The risk of suicidal thoughts and behaviours should be discussed when starting an antidepressant, changing its dose or at the next review.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Antidepressants: new safety measures for all patients to improve communication of the risk of suicidal thoughts and behaviours and persistent sexual dysfunction",
+      "source_url": "https://www.gov.uk/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-777d600d98d39fe0",
       "topic": "Depression",
@@ -8960,6 +9573,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12028769",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c186168fb59ce99b",
+      "topic": "Depression",
+      "step": "cautions",
+      "text": "People starting an antidepressant should be advised to get urgent medical attention if they have new or worsening suicidal feelings, especially early in treatment or after a dose change.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Antidepressants: new safety measures for all patients to improve communication of the risk of suicidal thoughts and behaviours and persistent sexual dysfunction",
+      "source_url": "https://www.gov.uk/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -9108,6 +9734,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1d8ee1e2d0a2c509",
+      "topic": "Depression",
+      "step": "management",
+      "text": "Brain stimulation, which includes electroconvulsive therapy (ECT) and repetitive transcranial magnetic stimulation (rTMS), is sometimes recommended by a specialist for severe depression that has not responded to other treatments.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Depression in adults. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-45eb86107e5f61f8",
+      "topic": "Depression",
+      "step": "management",
+      "text": "Sertraline can often be used while breastfeeding, though it can pass into breast milk in small amounts, so it is best to check.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Sertraline - Common brands: Lustral. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/sertraline/common-questions-about-sertraline/",
+      "checked_on": "2026-12-01",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-4c7b8a9ecfc8635c",
       "topic": "Depression",
       "step": "management",
@@ -9117,6 +9769,19 @@ const EVIDENCE = {
       "source": "Article: Berlin Viniegra JP. Management of Treatment-Resistant Depression: An Updated Narrative Review of Current and Emerging Treatments. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13186301",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-5456a14a1cd8ad5f",
+      "topic": "Depression",
+      "step": "management",
+      "text": "ECT works better than ketamine or magnetic stimulation in severe depression, particularly when it is life-threatening and quick relief is essential.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Țăpoi C, Alexander L, Pinto da Costa M et al. Editorial: Electroconvulsive therapy: from mechanisms to clinical practice. Frontiers in Psychiatry 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12642602",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -9199,6 +9864,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-fe4a38f2bf9e7057",
+      "topic": "Depression",
+      "step": "management",
+      "text": "When several different antidepressants have brought no improvement in depression, a specialist may offer lithium in addition to the current treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Depression in adults. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-ff4f7d8384beb2cb",
       "topic": "Depression",
       "step": "management",
@@ -9220,6 +9898,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6d075ddfb6750439",
+      "topic": "Depression",
+      "step": "monitoring",
+      "text": "For patients who are indicated for a tricyclic for major depressive disorder (MDD), monitoring the blood level may be necessary; a baseline and periodical ECG are essential, especially for those who have cardiac diseases and other cardiac risk factors.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12028769",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -12789,6 +13480,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2c06cf1122718a8e",
+      "topic": "Giant cell arteritis",
+      "step": "clinical features",
+      "text": "Polymyalgia rheumatica may come before, with or after the start of giant cell arteritis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Petzinna SM, Bauer C, Schäfer VS. Vascular-adhesion protein 1 in giant cell arteritis and polymyalgia rheumatica. Frontiers in Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11349539",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9aa21dad9eae2678",
       "topic": "Giant cell arteritis",
       "step": "clinical features",
@@ -12880,6 +13584,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2c7ad5667e103d21",
+      "topic": "Giant cell arteritis",
+      "step": "investigations",
+      "text": "A false-negative temporal artery biopsy is usually due to patchy disease, where inflamed areas of artery alternate with normal areas (skip lesions).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Monti S, Schäfer VS, Muratore F et al. Updates on the diagnosis and monitoring of giant cell arteritis. Frontiers in Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9995793",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3e28790b02b77df6",
       "topic": "Giant cell arteritis",
       "step": "investigations",
@@ -12936,6 +13653,32 @@ const EVIDENCE = {
       "topic": "Giant cell arteritis",
       "step": "investigations",
       "text": "No routine blood marker definitively diagnoses giant cell arteritis: CRP, ESR or plasma viscosity, and platelet count are not specific, but used together with the clinical findings, vascular imaging or biopsy they may add diagnostic certainty.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9927059",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f1c73d4a707326e1",
+      "topic": "Giant cell arteritis",
+      "step": "investigations",
+      "text": "Giant cell arteritis and polymyalgia rheumatica are both characterised by a rise in inflammatory markers such as ESR and CRP.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ramon A, Greigert H, Ornetti P et al. Predictive Factors of Giant Cell Arteritis in Polymyalgia Rheumatica Patients. Journal of Clinical Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9785629",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f8e90f4186d26be3",
+      "topic": "Giant cell arteritis",
+      "step": "investigations",
+      "text": "ESR and CRP have been normal in some people with giant cell arteritis.",
       "population": "",
       "numbers": "",
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
@@ -13272,6 +14015,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-5fdb8cdb428a57b7",
+      "topic": "Gonorrhoea",
+      "step": "investigations",
+      "text": "In American guidance, people with genital or rectal gonorrhoea should be asked about oral sex and have a throat test if they have had it.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8344968",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-649e0a9e129afe19",
+      "topic": "Gonorrhoea",
+      "step": "investigations",
+      "text": "In American guidance, symptoms that persist after gonorrhoea treatment should be tested with culture and antibiotic sensitivities.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8344968",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-7a0f71fee67c1fd2",
       "topic": "Gonorrhoea",
       "step": "investigations",
@@ -13372,6 +14141,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/gonorrhoea/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e9ee277d238d1400",
+      "topic": "Gonorrhoea",
+      "step": "pathophysiology",
+      "text": "Several commensal Neisseria species that subsist in the pharynx ecosystem act as the reservoirs of resistance-coding genes; these genes can be easily transferred to pathogenic Neisseria in the context of an asymptomatic pharyngeal infection, or even during a temporary colonisation after oral sex.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Colón Pérez J, Villarino Fernández R, Domínguez Lago A et al. Addressing Sexually Transmitted Infections Due to Neisseria gonorrhoeae in the Present and Future. Microorganisms 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11124187",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a92d5ed15140cf67",
+      "topic": "Gonorrhoea",
+      "step": "prevention",
+      "text": "Tetracycline resistance is very common among gonococci strains, therefore rendering doxycycline post-exposure prophylaxis (doxyPEP) against bacterial STIs (especially syphilis and chlamydia) following sexual exposure scarcely effective against gonorrhoea.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10744250",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -14909,6 +15704,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): HIV and AIDS. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/hiv-and-aids/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-74dcb7993c507a9f",
+      "topic": "HIV",
+      "step": "management",
+      "text": "Antiretroviral treatment should be started as soon as possible in everyone with HIV, whatever their CD4 count.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8344968",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17055,6 +17863,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-8506ddab6a545910",
+      "topic": "Hypothyroidism",
+      "step": "management",
+      "text": "Women with treated hypothyroidism may need to increase their levothyroxine dose in pregnancy, to prevent hypothyroidism and the harm it can do to the pregnancy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Centanni M, Benvenga S, Sachmechi I. Diagnosis and management of treatment-refractory hypothyroidism: an expert consensus report. Journal of Endocrinological Investigation 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5680379",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-dfa3e53138723ff1",
       "topic": "Hypothyroidism",
       "step": "management",
@@ -17121,6 +17942,32 @@ const EVIDENCE = {
     }
   ],
   "Infective endocarditis": [
+    {
+      "id": "open-0c7ec727ccb83477",
+      "topic": "Infective endocarditis",
+      "step": "cautions",
+      "text": "In newly diagnosed infective endocarditis, starting an antiplatelet or anticoagulant solely to prevent stroke is not recommended.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Hayat S, Faisal A, Ans H et al. Therapeutic Dilemmas in the Management of Stroke Among Patients With Infective Endocarditis (IE): A Literature Review. Cureus 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12702090",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-254cbd1e862cba8e",
+      "topic": "Infective endocarditis",
+      "step": "cautions",
+      "text": "In stroke caused by infective endocarditis, intravenous thrombolysis is contraindicated because of the high risk of bleeding, while mechanical thrombectomy appears safe and effective only in carefully selected patients.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Hayat S, Faisal A, Ans H et al. Therapeutic Dilemmas in the Management of Stroke Among Patients With Infective Endocarditis (IE): A Literature Review. Cureus 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12702090",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-0107ad4a9d617aed",
       "topic": "Infective endocarditis",
@@ -17278,6 +18125,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-cb46f94dc7496e27",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "In infective endocarditis, heart failure is the most common complication and the leading reason for urgent surgery.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13514560",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-a58773f82e775951",
       "topic": "Infective endocarditis",
       "step": "monitoring",
@@ -17384,6 +18244,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0d8d3eca6a1f3344",
+      "topic": "Inflammatory bowel disease",
+      "step": "clinical features",
+      "text": "In ulcerative colitis, unlike Crohn's disease, continuous abdominal pain is rare; in severe ulcerative colitis, its presence suggests possible toxic megacolon.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gisbert JP, Chaparro M. Common Mistakes in Managing Patients with Inflammatory Bowel Disease. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11355176",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2fcc6f477f45d919",
       "topic": "Inflammatory bowel disease",
       "step": "clinical features",
@@ -17393,6 +18266,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Ulcerative colitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/ulcerative-colitis/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3177af838837b202",
+      "topic": "Inflammatory bowel disease",
+      "step": "clinical features",
+      "text": "Crohn's disease has skip lesions and transmural inflammation, and may affect the whole gastrointestinal tract from the mouth to the anus.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Włodarczyk J, Burzyński J, Czerwiński B et al. Management of Pelvic Pain in Patients with Crohn’s Disease—Current Overview. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9862261",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17453,6 +18339,19 @@ const EVIDENCE = {
       "topic": "Inflammatory bowel disease",
       "step": "complications",
       "text": "Patients with inflammatory bowel disease have a threefold higher risk of venous thromboembolism than people without it, which rises even more during flares and hospitalisation with need of steroids.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8354863",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-fbac0ddae4aaf576",
+      "topic": "Inflammatory bowel disease",
+      "step": "complications",
+      "text": "People with inflammatory bowel disease have a threefold higher risk of venous thromboembolism than people without it, which rises even more during flares and hospitalisation with need of steroids.",
       "population": "",
       "numbers": "",
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
@@ -17575,6 +18474,19 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b864c98bb114f943",
+      "topic": "Inflammatory bowel disease",
+      "step": "management",
+      "text": "In left-sided ulcerative colitis and ulcerative proctitis, topical (rectal) 5-ASA works better than oral 5-ASA or topical steroids.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gisbert JP, Chaparro M. Common Mistakes in Managing Patients with Inflammatory Bowel Disease. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11355176",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -18027,6 +18939,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-43db10a85c8f57a1",
+      "topic": "Kidney stones",
+      "step": "clinical features",
+      "text": "Obstructive pyelonephritis is a blockage of the upper urinary tract, most often by a stone in the ureter, together with fever, a raised white cell count or other signs of infection.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Latcu S, Novacescu D, Baloi A et al. Pyonephrosis—An Updated Morphological Glimpse into the Contemporary Management of an Immemorial Pathology: A Narrative Review. Diagnostics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13703377",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-8c67737f1ab46d83",
       "topic": "Kidney stones",
       "step": "clinical features",
@@ -18066,10 +18991,75 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-47992c9d8ab6fe27",
+      "topic": "Kidney stones",
+      "step": "differential",
+      "text": "An iliac artery aneurysm, which typically presents together with an abdominal aortic aneurysm, commonly mimics renal colic, and can present with hydronephrosis even without kidney stones.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bouwsema M, Bell C. Hickam’s Dictum Incarnate: A Case of Simultaneous Left-Sided Urolithiasis and Ruptured Iliac Artery Aneurysm. POCUS Journal 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9979919",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e868b919406873af",
+      "topic": "Kidney stones",
+      "step": "differential",
+      "text": "Renal colic is a possible red herring in someone with a symptomatic abdominal aortic aneurysm, so the aneurysm can be underdiagnosed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Seu R, Gartenberg A, Mirsky R et al. Point of Care Ultrasound (POCUS) Used to Rapidly Diagnose Both Renal Colic and a Symptomatic Abdominal Aortic Aneurysm in an Elderly Man with Left Flank Pain. POCUS Journal 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12057473",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2d258bf2a1cdf9cb",
       "topic": "Kidney stones",
       "step": "indications",
       "text": "Active removal of a urinary stone by shock wave lithotripsy or ureteroscopy is warranted when it is unlikely to pass, causes obstruction or reduced kidney function, or pain continues despite adequate pain relief.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2c645fe3a28b319d",
+      "topic": "Kidney stones",
+      "step": "investigations",
+      "text": "An X-ray of the kidneys, ureters and bladder can show whether a stone is radiopaque, but is not needed if non-contrast CT is being considered.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-db7a94abab9f64b7",
+      "topic": "Kidney stones",
+      "step": "investigations",
+      "text": "Microscopic blood in the urine is, on its own, a poor diagnostic test for acute renal colic or urinary stones.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Minotti B, Treglia G, Pascale M et al. Prevalence of microhematuria in renal colic and urolithiasis: a systematic review and meta-analysis. BMC Urology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7414650",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-fa00c7588f19481f",
+      "topic": "Kidney stones",
+      "step": "investigations",
+      "text": "Urolithiasis (kidney stones) in pregnancy should be managed with a multidisciplinary approach involving radiologists, urologists, obstetricians, and the patient; although NCCT has a higher positive predictive value than MRI and ultrasound (US), it should still be used as the last line, with US being the initial investigation, followed by MRI.",
       "population": "",
       "numbers": "",
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
@@ -18131,6 +19121,58 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7d53287116cbbfa3",
+      "topic": "Kidney stones",
+      "step": "management",
+      "text": "Oral chemolitholysis, based on the alkalinisation of the urine by alkaline citrate or sodium bicarbonate, can be used to dissolve uric acid stones in urolithiasis (kidney stones).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-89e0064c93a67422",
+      "topic": "Kidney stones",
+      "step": "management",
+      "text": "In sepsis from an infected, obstructed urinary system caused by stones, European and American urology guidelines strongly recommend urgent decompression with a percutaneous nephrostomy or a ureteric stent (neither is proven better), and delaying definitive stone treatment until the sepsis has resolved.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-94db0ad56b5cad99",
+      "topic": "Kidney stones",
+      "step": "management",
+      "text": "In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4051b4216462487f",
+      "topic": "Kidney stones",
+      "step": "mechanism",
+      "text": "A diet rich in oxalate or low in calcium leaves more free oxalate in the gut to be absorbed, because less of it is bound to calcium as calcium oxalate that cannot be absorbed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ormanji MS, Rodrigues FG, Heilberg IP. Dietary Recommendations for Bariatric Patients to Prevent Kidney Stone Formation. Nutrients 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7284744",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-61746f9a91b1b163",
       "topic": "Kidney stones",
       "step": "mechanism",
@@ -18153,6 +19195,19 @@ const EVIDENCE = {
       "source": "Article: Wróblewski K, Wróblewska P, Szukalska S et al. Current Perspectives on Urolithiasis: Pathogenesis, Clinical Management, and Treatment. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12883049",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b44d450373a2673d",
+      "topic": "Kidney stones",
+      "step": "mechanism",
+      "text": "Kidney stones cause pain by blocking the flow of urine and raising pressure in the urinary tract, which promotes the release of prostaglandins; NSAIDs relieve the pain mainly by inhibiting cyclooxygenase, and so prostaglandin synthesis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gu H, Luo J, Wu J et al. Increasing Nonsteroidal Anti-inflammatory Drugs and Reducing Opioids or Paracetamol in the Management of Acute Renal Colic: Based on Three-Stage Study Design of Network Meta-Analysis of Randomized Controlled Trials. Frontiers in Pharmacology 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6395447",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -18192,6 +19247,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Kidney stones. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/kidney-stones/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-215b63cf9a7c2942",
+      "topic": "Kidney stones",
+      "step": "risk factors",
+      "text": "Medicines linked to kidney stones include sulfonamides and protease inhibitors such as indinavir.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dobrek L. Lower Urinary Tract Disorders as Adverse Drug Reactions—A Literature Review. Pharmaceuticals 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10383968",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -19655,6 +20723,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2ec44b96c2c76987",
+      "topic": "Obsessive-compulsive disorder",
+      "step": "management",
+      "text": "Drug treatment options for obsessive-compulsive disorder (OCD) include SSRIs, or SSRIs with an atypical antipsychotic added.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ledwos N, Baer J, Husain MI et al. Psilocybin-assisted psychotherapy for treatment-resistant obsessive–compulsive disorder: protocol for an open-label pilot study. BJPsych Open 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12724097",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-44d9afaddd0ec539",
       "topic": "Obsessive-compulsive disorder",
       "step": "management",
@@ -20038,7 +21119,35 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
+  "Overdose": [
+    {
+      "id": "open-59774ae4affaa9ad",
+      "topic": "Overdose",
+      "step": "mechanism",
+      "text": "After normal doses of paracetamol, a healthy liver quickly detoxifies NAPQI with glutathione; in overdose more NAPQI is made, glutathione can be critically depleted, and the excess NAPQI injures liver cells.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Caparrotta TM, Antoine DJ, Dear JW. Are some people at increased risk of paracetamol-induced liver injury? A critical review of the literature. European Journal of Clinical Pharmacology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5765191",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
   "Parkinson's disease": [
+    {
+      "id": "open-04444d910768f43d",
+      "topic": "Parkinson's disease",
+      "step": "cautions",
+      "text": "Clozapine, an atypical neuroleptic with strong antagonist activity at serotonin 2A (5-HT2A) and dopamine D4 receptors but weak antagonistic activity at dopamine D2 receptors, has antipsychotic benefit with low propensity to cause or worsen parkinsonism, as commonly occurs with many other dopamine receptor blocking neuroleptics.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7851275",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-bfba6c5d293ac536",
       "topic": "Parkinson's disease",
@@ -20088,6 +21197,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Symptoms - Parkinson's disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ec95f57d4ffc52b8",
+      "topic": "Parkinson's disease",
+      "step": "clinical features",
+      "text": "REM sleep behaviour disorder is often found to come before some alpha-synucleinopathies, such as Parkinson's disease, multiple system atrophy or Lewy body dementia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Grosu C, Noea O, Maștaleru A et al. Neurogenic Orthostatic Hypotension in Parkinson Disease—A Narrative Review of Diagnosis and Management. Journal of Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC11765550",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -20170,6 +21292,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7afe804b813a38ea",
+      "topic": "Parkinson's disease",
+      "step": "differential",
+      "text": "Psychosis and visual hallucinations are probably indicative for dementia with Lewy bodies (DLB); bradyphrenia is probably indicative for DLB and progressive supranuclear palsy (PSP), a cortical sensory deficit for corticobasal syndrome (CBS) and fluctuating cognition and wakefulness for DLB.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10199882",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-7bece928b3c1c5ed",
       "topic": "Parkinson's disease",
       "step": "differential",
@@ -20230,6 +21365,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2222fa32cc764967",
+      "topic": "Parkinson's disease",
+      "step": "management",
+      "text": "Levodopa can be used on its own in early-stage Parkinson's disease, depending on the reasons for choosing one medicine over another.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Höllerhage M, Becktepe J, Classen J et al. Pharmacotherapy of motor symptoms in early and mid-stage Parkinson’s disease: guideline “Parkinson’s disease” of the German Society of Neurology. Journal of Neurology 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11561004",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -20326,6 +21474,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-fe5b0dd48b05f1f4",
+      "topic": "Parkinson's disease",
+      "step": "mechanism",
+      "text": "Monoamine oxidase inhibitors reduce the enzymatic degradation of dopamine within the synapse, thereby increasing its concentration and extending the time over which it can activate postsynaptic dopamine receptors; three selective MAO-B inhibitors are approved for the treatment of Parkinson's disease: selegiline, rasagiline, and safinamide.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7851275",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2390b3ae0e106345",
       "topic": "Parkinson's disease",
       "step": "pathophysiology",
@@ -20378,6 +21539,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-32c2c0e96d33ef85",
+      "topic": "Parkinson's disease",
+      "step": "side effects",
+      "text": "In Parkinson's disease, patients who most need non-oral delivery (advanced age, multimorbidity, cognitive impairment, or end-stage disease) are also those at highest risk of dopamine-agonist toxicity (hallucinations/psychosis, impulse-control disorders, orthostatic hypotension, somnolence/sleep attacks, peripheral oedema, and cognitive worsening).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sun X, Qian D, Zhao W et al. Rotigotine transdermal patch in Parkinson’s disease: a narrative review of pharmacology, clinical evidence, special-population management, and health economics. Frontiers in Pharmacology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13680828",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b2ab5fc140f1b9dd",
       "topic": "Parkinson's disease",
       "step": "side effects",
@@ -20387,6 +21561,32 @@ const EVIDENCE = {
       "source": "Article: Höllerhage M, Becktepe J, Classen J et al. Pharmacotherapy of motor symptoms in early and mid-stage Parkinson’s disease: guideline “Parkinson’s disease” of the German Society of Neurology. Journal of Neurology 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11561004",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c6be24eb18289899",
+      "topic": "Parkinson's disease",
+      "step": "side effects",
+      "text": "Dopamine agonists, especially at high doses, have been linked in some people to compulsive behaviour, including gambling, shopping and an excessive interest in sex.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Parkinson's disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/parkinsons-disease/treatment/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e471926981945847",
+      "topic": "Parkinson's disease",
+      "step": "side effects",
+      "text": "Dopamine agonists for Parkinson's disease can cause hallucinations and increased confusion, so they need caution, particularly in older people.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Parkinson's disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/parkinsons-disease/treatment/",
+      "checked_on": "2026-12-07",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     }
@@ -20629,6 +21829,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-81d234cba1c71ecc",
+      "topic": "Peptic ulcer",
+      "step": "clinical features",
+      "text": "A perforated stomach or duodenal ulcer usually starts with sudden abdominal pain.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d3c4827bfc0317c3",
+      "topic": "Peptic ulcer",
+      "step": "clinical features",
+      "text": "Upper gastrointestinal bleeding is usually obvious once there is blood in the vomit or melaena.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Beales I. Recent advances in the management of peptic ulcer bleeding. F1000Research 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5621101",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-0cc306cf4cd77014",
       "topic": "Peptic ulcer",
       "step": "investigations",
@@ -20668,6 +21894,45 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-37850cfcb4ef3c9b",
+      "topic": "Peptic ulcer",
+      "step": "investigations",
+      "text": "A Glasgow-Blatchford score of 0 or 1 in upper gastrointestinal bleeding best identifies very low-risk patients who will not need hospital treatment or die, and most guidelines recommend it for safe outpatient care.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10253886",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4f22ce9c73c0c71b",
+      "topic": "Peptic ulcer",
+      "step": "investigations",
+      "text": "In a hospital without prompt access to a CT scan, free air on X-ray with a clear history and signs of peritonitis is enough to justify surgical exploration for a perforated peptic ulcer.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-cc9e5005db30d4a0",
+      "topic": "Peptic ulcer",
+      "step": "investigations",
+      "text": "In patients with acute abdomen from suspected perforated peptic ulcer, chest/abdominal X-ray is recommended as the initial routine diagnostic assessment in case a CT scan is not promptly available (strong recommendation based on low-quality evidence, 1C).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-cddc6991688aa2d7",
       "topic": "Peptic ulcer",
       "step": "investigations",
@@ -20677,6 +21942,19 @@ const EVIDENCE = {
       "source": "Article: Steyn PF, Karusseit O. Gastric perforation biopsy: is it obsolete?. Langenbeck's Archives of Surgery 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11055769",
       "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f788f995dc32a425",
+      "topic": "Peptic ulcer",
+      "step": "investigations",
+      "text": "In patients with acute abdomen from suspected perforated peptic ulcer, CT scan imaging is recommended (strong recommendation based on low-quality evidence, 1C).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -20785,6 +22063,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-604082791add8589",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "In patients with perforated peptic ulcer with significant pneumoperitoneum or extraluminal contrast extravasation or signs of peritonitis, operative treatment is recommended (strong recommendation based on low-quality evidence, 1C).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6e2b596495e518b6",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "In upper gastrointestinal bleeding, a common medical emergency, thorough initial assessment and appropriate resuscitation are essential to stabilise the patient.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10253886",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-835645475b51a80f",
       "topic": "Peptic ulcer",
       "step": "management",
@@ -20863,6 +22167,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2f3514855e91aecc",
+      "topic": "Peptic ulcer",
+      "step": "mechanism",
+      "text": "Ibuprofen, naproxen, and diclofenac, which suppress both COX-1 and COX-2, can interfere with COX-1's protective mechanisms in the stomach lining, increasing the risk of perforation and ulcers.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Amalia R, Vidyani A, I’tishom R et al. The Prevalence, Etiology and Treatment of Gastroduodenal Ulcers and Perforation: A Systematic Review. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10888557",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-0ab79ee5669ef686",
       "topic": "Peptic ulcer",
       "step": "pathophysiology",
@@ -20872,6 +22189,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ee6e44e0d1049c82",
+      "topic": "Peptic ulcer",
+      "step": "pathophysiology",
+      "text": "Acid and pepsin cause peptic ulcers by damaging the lining of the stomach and duodenum: the mucosa erodes, and the tissue beneath is exposed to the digestive action of the secretions.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -20956,6 +22286,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1a6ebbec1d49eb28",
+      "topic": "Pericarditis",
+      "step": "differential",
+      "text": "Causes of ST elevation other than acute ischaemia include pericarditis, raised potassium, Osborn waves, acute myocarditis, certain cardiac tumours, and early repolarisation, which is a normal variant.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Alhammouri AT, Omar BA. Regional Pericarditis Mimicking Inferior Myocardial Infarction following Abdominal Surgery. Case Reports in Medicine 2014",
+      "source_url": "https://europepmc.org/article/PMC/PMC3970338",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-4267597241c8a6be",
       "topic": "Pericarditis",
       "step": "differential",
@@ -20965,6 +22308,19 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4a3da1c078170065",
+      "topic": "Pericarditis",
+      "step": "differential",
+      "text": "Benign early repolarisation with diffuse ST elevation on the ECG can resemble acute perimyocarditis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13806885",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -21008,6 +22364,45 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a74a76095b327d10",
+      "topic": "Pericarditis",
+      "step": "differential",
+      "text": "Acute pericarditis is hard to tell apart from ST-elevation myocardial infarction, because both cause acute chest pain and ST elevation on the ECG.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9324403",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bbb1a2e064716e37",
+      "topic": "Pericarditis",
+      "step": "differential",
+      "text": "Sudden chest pain is not specific to pericarditis: it can also come from myocardial infarction, pulmonary embolism, aortic dissection, or gut and musculoskeletal problems.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mangas GdM, Rodriguez JGV, dos Santos JARdB et al. Fundamentos da Pericardite Aguda: Estado da Arte. Arquivos Brasileiros de Cardiologia 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13128203",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d9e7d30a71f8a95a",
+      "topic": "Pericarditis",
+      "step": "differential",
+      "text": "In myopericarditis, the ST elevation is typically concave, while in acute myocardial infarction it is commonly convex.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13806885",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-f9680512bfecf167",
       "topic": "Pericarditis",
       "step": "differential",
@@ -21043,6 +22438,19 @@ const EVIDENCE = {
       "source": "Article: Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264016",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2a0e292c42f87094",
+      "topic": "Pericarditis",
+      "step": "investigations",
+      "text": "In acute pericarditis, the T waves change in stages: they flatten in stage 2, turn upside down in almost all leads in stage 3, and gradually recover in stage 4, though some flattening or inversion rarely stays.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9324403",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -21164,6 +22572,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-59ea546c1608ec32",
+      "topic": "Pericarditis",
+      "step": "management",
+      "text": "Pericardiectomy, open-heart surgery to remove the constricting layers of the pericardium, is typically reserved for chronic constrictive pericarditis, and less often for inflammatory pericarditis that medicines do not control.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12263481",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5c0d2558d4a6b2a0",
       "topic": "Pericarditis",
       "step": "management",
@@ -21242,6 +22663,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-edfb726cba7b86aa",
+      "topic": "Pericarditis",
+      "step": "pathophysiology",
+      "text": "Myopericarditis is inflammation of the heart muscle and the pericardium at the same time, often caused by viruses, autoimmune triggers or adverse drug reactions.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13806885",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-fa1c2809d7b502c4",
       "topic": "Pericarditis",
       "step": "pathophysiology",
@@ -21251,6 +22685,19 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1f61253909675227",
+      "topic": "Pericarditis",
+      "step": "risk factors",
+      "text": "Pericarditis can be caused by infection, autoimmune disease, metabolic disorders, myocardial infarction, injury, heart surgery (post-pericardiotomy syndrome), cancer, radiotherapy and medicines.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mangas GdM, Rodriguez JGV, dos Santos JARdB et al. Fundamentos da Pericardite Aguda: Estado da Arte. Arquivos Brasileiros de Cardiologia 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13128203",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -21331,6 +22778,19 @@ const EVIDENCE = {
       "source": "Article: Popescu AI, Rata AL, Barac S et al. Narrative Review of Biological Markers in Chronic Limb-Threatening Ischemia. Biomedicines 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11047884",
       "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8523654f664143bf",
+      "topic": "Peripheral arterial disease",
+      "step": "clinical features",
+      "text": "Loss of sensory and motor function are symptoms of a limb in need of immediate revascularisation; patients with deep vein thrombosis or neurological impairment may have similar symptoms of acute limb ischaemia (ALI).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10254060",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -22093,6 +23553,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-e35e113f53810fb8",
+      "topic": "Pneumonia",
+      "step": "investigations",
+      "text": "The CURB-65 score in pneumonia sorts patients into low-, intermediate- or high-risk groups based on five variables: confusion, urea, respiratory rate, blood pressure and age.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Al Hussain SK, Kurdi A, Abutheraa N et al. Validity of Pneumonia Severity Assessment Scores in Africa and South Asia: A Systematic Review and Meta-Analysis. Healthcare 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8467534",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5b1e6a9b62b084ae",
       "topic": "Pneumonia",
       "step": "management",
@@ -22245,6 +23718,19 @@ const EVIDENCE = {
       "source": "Article: Meyer Sauteur PM. Childhood community-acquired pneumonia. European Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10950989",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9efe33b5c1ac2113",
+      "topic": "Pneumonia",
+      "step": "prognosis",
+      "text": "Severity scores such as the pneumonia severity index and CURB-65 help doctors identify patients with community-acquired pneumonia (CAP) who are likely to have poor outcomes, so that they can be placed in intensive care from the start of the admission.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Shaddock EJ. How and when to use common biomarkers in community-acquired pneumonia. Pneumonia 2016",
+      "source_url": "https://europepmc.org/article/PMC/PMC5471704",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -22434,6 +23920,19 @@ const EVIDENCE = {
     }
   ],
   "Polymyalgia rheumatica": [
+    {
+      "id": "open-082ee96d72076f01",
+      "topic": "Polymyalgia rheumatica",
+      "step": "clinical features",
+      "text": "Polymyalgia rheumatica may come before, with or after the start of giant cell arteritis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Petzinna SM, Bauer C, Schäfer VS. Vascular-adhesion protein 1 in giant cell arteritis and polymyalgia rheumatica. Frontiers in Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11349539",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-0c0faa07d42dd12a",
       "topic": "Polymyalgia rheumatica",
@@ -23247,6 +24746,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7d0c44c06d62260d",
+      "topic": "Respiratory failure",
+      "step": "investigations",
+      "text": "In opioid-induced respiratory depression, which may develop after extubation and go unrecognised during intermittent postoperative observation, supplemental oxygen may preserve the oxygen saturation (SpO2) while minute ventilation falls and arterial carbon dioxide rises, because SpO2 reflects haemoglobin saturation, not ventilation, which delays detection of hypoventilation by oximetry.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13760335",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-86ebd0791eec94cd",
       "topic": "Respiratory failure",
       "step": "investigations",
@@ -23264,6 +24776,32 @@ const EVIDENCE = {
       "topic": "Respiratory failure",
       "step": "investigations",
       "text": "Opioid-induced respiratory depression (OIRD) may develop after extubation and remain unrecognised during intermittent postoperative observation; SpO₂ reflects haemoglobin saturation, not alveolar ventilation or CO₂ clearance, so supplemental oxygen may preserve SpO₂ as minute ventilation falls and PaCO₂ rises, delaying rather than preventing oximetric detection of hypoventilation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13760335",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d868e3f804bbc05a",
+      "topic": "Respiratory failure",
+      "step": "management",
+      "text": "Non-invasive ventilation with two levels of positive pressure (BiPAP) is a first-line treatment for selected patients with acute hypercapnic respiratory failure.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ovtcharenko N, Ho E, Alhazzani W et al. High-flow nasal cannula versus non-invasive ventilation for acute hypercapnic respiratory failure in adults: a systematic review and meta-analysis of randomized trials. Critical Care 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9648030",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-15151297d0724bc0",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In opioid-induced respiratory depression, which may develop after extubation and go unrecognised during intermittent postoperative observation, opioids reduce the central response to carbon dioxide, whereas peripheral chemoreceptors may provide compensatory drive.",
       "population": "",
       "numbers": "",
       "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
@@ -23468,6 +25006,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-f68e2754154e5a70",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In a severe asthma attack, raised carbon dioxide comes from mismatch of ventilation and blood flow, and from tired breathing muscles that ventilate the alveoli too little.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6780340",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-f6f7b2093d5f7e99",
       "topic": "Respiratory failure",
       "step": "mechanism",
@@ -23531,9 +25082,35 @@ const EVIDENCE = {
       "checked_on": "2026-11-27",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e8db45daff7fde85",
+      "topic": "Respiratory failure",
+      "step": "pathophysiology",
+      "text": "Acute hypercapnic respiratory failure, a life-threatening condition, is caused by alveolar hypoventilation, mostly from an acute exacerbation of chronic obstructive pulmonary disease or conditions that cause muscle dysfunction.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11546100",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Retinal detachment": [
+    {
+      "id": "open-71dc5122dced72c5",
+      "topic": "Retinal detachment",
+      "step": "cautions",
+      "text": "After retinal surgery that leaves a gas bubble in the eye, people may need to avoid flying.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Detached retina (retinal detachment). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-2dd83b50218014a6",
       "topic": "Retinal detachment",
@@ -23804,6 +25381,32 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-5101c63fe32c4af2",
+      "topic": "Retinal detachment",
+      "step": "prevention",
+      "text": "Laser burns placed around a retinal break seal the tissue to stop a detachment from progressing.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Salzmann S, Wakili P, Al-Nawaiseh S et al. High-Precision Optical Coherence Tomography Navigated Laser Retinopexy for Retinal Breaks. Life 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10221983",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-5a771c1bcf0cbfe0",
+      "topic": "Retinal detachment",
+      "step": "prevention",
+      "text": "Freezing (cryotherapy) is usually preferred over laser when the pupil is small or the eye is cloudy; otherwise laser is the standard.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Salzmann S, Wakili P, Al-Nawaiseh S et al. High-Precision Optical Coherence Tomography Navigated Laser Retinopexy for Retinal Breaks. Life 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10221983",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24425,6 +26028,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2548ffa2ad8050ab",
+      "topic": "Schizophrenia",
+      "step": "clinical features",
+      "text": "Neuroleptic malignant syndrome is a potentially fatal hyperthermic syndrome caused by medicines used for conditions such as schizophrenia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rosenberg H, Pollock N, Schiemann A et al. Malignant hyperthermia: a review. Orphanet Journal of Rare Diseases 2015",
+      "source_url": "https://europepmc.org/article/PMC/PMC4524368",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2c211a3adcc33945",
+      "topic": "Schizophrenia",
+      "step": "clinical features",
+      "text": "Neuroleptic malignant syndrome (NMS) is a rare but potentially life-threatening syndrome that may follow drugs that block dopamine, or suddenly stopping dopaminergic medicines or changing treatment; the diagnosis rests on more than one of high temperature, muscle rigidity, an altered level of consciousness and autonomic instability.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12942336",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5720229a8690661f",
       "topic": "Schizophrenia",
       "step": "clinical features",
@@ -24434,6 +26063,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Overview - Schizophrenia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/schizophrenia/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-661e82544bd310a9",
+      "topic": "Schizophrenia",
+      "step": "clinical features",
+      "text": "In neuroleptic malignant syndrome (NMS), high temperature or muscle rigidity may not be present in every case, and their absence does not exclude the diagnosis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12942336",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24473,6 +26115,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Overview - Schizophrenia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/schizophrenia/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f2670a2bea49fc5d",
+      "topic": "Schizophrenia",
+      "step": "clinical features",
+      "text": "A common hallucination in psychosis is hearing voices.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Overview - Psychosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/psychosis/overview/",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-112608bd78e6df2a",
+      "topic": "Schizophrenia",
+      "step": "investigations",
+      "text": "Psychosis can be caused by a mental health condition, a general medical condition, or alcohol or drug misuse.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Causes - Psychosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/psychosis/causes/",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24542,6 +26210,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-20719ae3187afb81",
+      "topic": "Schizophrenia",
+      "step": "management",
+      "text": "The cornerstone of treating neuroleptic malignant syndrome is stopping the causative drug at once and giving intensive supportive care.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12942336",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4a49ea3d2777b0cc",
+      "topic": "Schizophrenia",
+      "step": "management",
+      "text": "If neuroleptic malignant syndrome does not respond, options include bromocriptine, dantrolene, amantadine and electroconvulsive therapy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12942336",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-4e4bb981beded5fd",
       "topic": "Schizophrenia",
       "step": "management",
@@ -24590,6 +26284,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Overview - Schizophrenia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/schizophrenia/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-95fe501bc39c4a0f",
+      "topic": "Schizophrenia",
+      "step": "management",
+      "text": "A person with a first episode of psychosis may be referred to an early intervention team, set up specifically to work with people who have had their first episode.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Treatment - Psychosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/psychosis/treatment/",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24949,6 +26656,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-bcac96c08a11e231",
+      "topic": "Sepsis",
+      "step": "investigations",
+      "text": "In resource-limited settings, limited access to reliable diagnostic tests such as blood cultures hampers identifying the pathogen and directing focused antibiotics. Point-of-care tests such as lactate monitoring and biomarker assays have limited utility because they are often unavailable or prohibitively expensive.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: La Via L, Sangiorgio G, Stefani S et al. The Global Burden of Sepsis and Septic Shock. Epidemiologia 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11348270",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "LMIC",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-f4f4b035cb7944e3",
       "topic": "Sepsis",
       "step": "investigations",
@@ -25261,6 +26981,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-4480240d8869b046",
+      "topic": "Sepsis",
+      "step": "pathophysiology",
+      "text": "Sepsis is a serious and potentially life-threatening reaction to infection, with rapid development and a need for urgent treatment in hospital.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6c89d3b8c94f5c9a",
       "topic": "Sepsis",
       "step": "pathophysiology",
@@ -25367,6 +27100,19 @@ const EVIDENCE = {
   ],
   "Septic arthritis": [
     {
+      "id": "open-0bc72e0f5d19ee62",
+      "topic": "Septic arthritis",
+      "step": "cautions",
+      "text": "Septic arthritis is an orthopaedic emergency that can end badly if it is not assessed and treated properly.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Khan A, Elsheikh AM, Alansari K. Etiology of septic arthritis in children of Qatar. Journal of the American College of Emergency Physicians Open 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11486801",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-10a25f553c0baa0f",
       "topic": "Septic arthritis",
       "step": "clinical features",
@@ -25419,6 +27165,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-628b8dc3f767c2d6",
+      "topic": "Septic arthritis",
+      "step": "differential",
+      "text": "Irritable hip in a child causes sudden pain in the hip, knee or thigh, sometimes after a viral infection.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Limping in children. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/limp-in-children/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-942ec0861a7b6a33",
+      "topic": "Septic arthritis",
+      "step": "differential",
+      "text": "When reactive arthritis starts, it can hardly be told apart from septic arthritis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9140113",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-e085a837b7ea619d",
       "topic": "Septic arthritis",
       "step": "differential",
@@ -25454,6 +27226,19 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2beae6c8e7742dc2",
+      "topic": "Septic arthritis",
+      "step": "investigations",
+      "text": "In children, ultrasound cannot tell apart septic arthritis and transient synovitis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Khan A, Elsheikh AM, Alansari K. Etiology of septic arthritis in children of Qatar. Journal of the American College of Emergency Physicians Open 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11486801",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25549,6 +27334,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2ae5bc646afca7e6",
+      "topic": "Septic arthritis",
+      "step": "management",
+      "text": "A child should be taken to A&E or have 999 called for them if they have sudden pain in the hip, knee or thigh, cannot put any weight on their leg, or feel generally unwell with a high temperature.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Limping in children. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/limp-in-children/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3889dc5c9d904666",
       "topic": "Septic arthritis",
       "step": "management",
@@ -25627,6 +27425,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-aed245ab75324dec",
+      "topic": "Septic arthritis",
+      "step": "management",
+      "text": "Septic arthritis should always be suspected in a young child with a newly painful joint, especially with local signs of inflammation and raised inflammatory markers.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9140113",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-edff5c20bafd93cb",
       "topic": "Septic arthritis",
       "step": "management",
@@ -25666,6 +27477,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-ec59ae4a6630fcd0",
+      "topic": "Septic arthritis",
+      "step": "risk factors",
+      "text": "Septic arthritis is more common in children than in adults, with a peak in the first few years of life.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9140113",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-eebc5da28676513f",
       "topic": "Septic arthritis",
       "step": "risk factors",
@@ -25690,6 +27514,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Sickle cell disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/sickle-cell-disease/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-42f6e8d96e2fff78",
+      "topic": "Sickle cell disease",
+      "step": "clinical features",
+      "text": "Sickle cell disease is characterised by sickle haemoglobin, haemolytic anaemia, blocked blood vessels and organ damage that builds up.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rai P, Ataga KI. Drug Therapies for the Management of Sickle Cell Disease. F1000Research 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7388199",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25733,6 +27570,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d38a8662f07a4cc2",
+      "topic": "Sickle cell disease",
+      "step": "clinical features",
+      "text": "Acute chest syndrome in children with sickle cell disease is defined by a new pulmonary infiltrate on imaging together with fever, respiratory symptoms, or both.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13204565",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-714f49fd49cc5974",
       "topic": "Sickle cell disease",
       "step": "complications",
@@ -25755,6 +27605,19 @@ const EVIDENCE = {
       "source": "Article: Khan MI, Patel N, Meda RT et al. Sickle Cell Disease and Its Respiratory Complications. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9517690",
       "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-68ba14bcf379df04",
+      "topic": "Sickle cell disease",
+      "step": "investigations",
+      "text": "In a child with sickle cell disease who has respiratory symptoms or signs, particularly with hypoxia, clinicians should suspect acute chest syndrome even when the first chest X-ray is normal; essential first tests include a chest X-ray, full blood count, haemolysis markers, blood cultures and tests for respiratory viruses, including RSV, influenza and COVID-19.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13204565",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25863,6 +27726,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-93de9fe61a456c70",
+      "topic": "Sickle cell disease",
+      "step": "mechanism",
+      "text": "People with sickle cell disease are more susceptible to infection with encapsulated bacteria, including pneumococci, Neisseria meningitidis and Haemophilus influenzae.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7922783",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b4c631b405044607",
+      "topic": "Sickle cell disease",
+      "step": "mechanism",
+      "text": "Without oxygen, sickle haemoglobin tends to polymerise inside red cells, making them stiff and misshapen so that they can block blood vessels and cause a painful crisis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mekontso Dessap A, Dauger S, Khellaf M et al. Guidelines for the management of emergencies and critical illness in pediatric and adult patients with sickle cell disease. Annals of Intensive Care 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12123041",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b9c3fd81a33d27fe",
       "topic": "Sickle cell disease",
       "step": "monitoring",
@@ -25924,6 +27813,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Sickle cell disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/sickle-cell-disease/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-26f4d73ea0f63b9f",
+      "topic": "Sickle cell disease",
+      "step": "risk factors",
+      "text": "Sickle cell disease (SCD) is an autosomal recessive disorder, one of the most common in the world.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7922783",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25995,6 +27897,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-271909952c7c2e7f",
+      "topic": "Stroke",
+      "step": "investigations",
+      "text": "All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9db796ee91e3febd",
       "topic": "Stroke",
       "step": "investigations",
@@ -26016,6 +27931,45 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Recovering from a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stroke/recovery/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1da29af57940add3",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA).",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-26b3e19370a216b4",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "In spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3342069fc6805e92",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -26082,6 +28036,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Causes of a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stroke/causes/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4b9068d5d7546f81",
+      "topic": "Stroke",
+      "step": "prognosis",
+      "text": "A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/",
+      "checked_on": "2026-12-07",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -26214,6 +28181,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Subarachnoid haemorrhage. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a17899c0c2e0d525",
+      "topic": "Subarachnoid haemorrhage",
+      "step": "management",
+      "text": "In most patients with non-traumatic subarachnoid haemorrhage, oral nimodipine is recommended, as clinical trials and meta-analysis have shown that it improves neurological outcomes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
+      "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -26547,6 +28527,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d3fed3734a32162a",
+      "topic": "Tonsillitis",
+      "step": "cautions",
+      "text": "Someone taking carbimazole who gets a sore throat, high temperature, mouth ulcers, severe tiredness or flu-like symptoms should stop taking it and call their doctor or 111 now, as these can be signs of a low white blood cell count.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 081226 (8 December 2026): Side effects of carbimazole. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/carbimazole/side-effects-of-carbimazole/",
+      "checked_on": "2026-12-08",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3854277ebf7cc7a4",
       "topic": "Tonsillitis",
       "step": "clinical features",
@@ -26785,6 +28778,19 @@ const EVIDENCE = {
       "topic": "Tonsillitis",
       "step": "management",
       "text": "In streptococcal tonsillitis, penicillin is the antibiotic of choice, and there is no clear evidence that other antibiotics are more effective.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10597714",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8bae58ccd268a3c4",
+      "topic": "Tonsillitis",
+      "step": "mechanism",
+      "text": "The primary goal of antibiotic treatment in tonsillitis is to shorten the illness rather than to prevent complications.",
       "population": "",
       "numbers": "",
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
@@ -27257,6 +29263,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-5ab20d0265785880",
+      "topic": "Urinary tract infection",
+      "step": "clinical features",
+      "text": "The most common signs and symptoms of pyelonephritis, an infection of the upper urinary tract, are fever, chills, nausea, vomiting and costovertebral angle tenderness.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6aef801c071e4da3",
       "topic": "Urinary tract infection",
       "step": "clinical features",
@@ -27274,6 +29293,19 @@ const EVIDENCE = {
       "topic": "Urinary tract infection",
       "step": "clinical features",
       "text": "Older frail people with memory, learning or concentration difficulties such as dementia, and people with a urinary catheter, may also show agitation or delirium, worse urinary incontinence, or new shivering or shaking with urinary tract infection.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Urinary tract infections (UTIs). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8064f9065e2ae50c",
+      "topic": "Urinary tract infection",
+      "step": "clinical features",
+      "text": "Symptoms of a urinary tract infection may include pain or burning when passing urine (dysuria), passing urine more often than usual, including at night (nocturia), needing to pass urine more suddenly or urgently than usual, cloudy urine, and blood in the urine.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Urinary tract infections (UTIs). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -27322,6 +29354,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d5b9c4c706966714",
+      "topic": "Urinary tract infection",
+      "step": "investigations",
+      "text": "Many older adults, especially those with catheters, may have bacteria in the urine without an infection, which is called colonisation.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Infections of concern in adult social care settings: A–Z",
+      "source_url": "https://www.gov.uk/government/publications/infection-prevention-and-control-ipc-in-adult-social-care-asc/infections-of-concern-in-adult-social-care-settings-a-z",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5e905333f0bd2b68",
       "topic": "Urinary tract infection",
       "step": "management",
@@ -27335,10 +29380,36 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7875253bfd1667cd",
+      "topic": "Urinary tract infection",
+      "step": "management",
+      "text": "Complicated obstructive pyelonephritis needs intravenous antibiotics, because it can rapidly lead to urosepsis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-8637a874813a6638",
       "topic": "Urinary tract infection",
       "step": "management",
       "text": "For acute uncomplicated cystitis, international guidelines recommend three first-line options which are fosfomycin, nitrofurantoin and pivmecillinam.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-87ee535e1f0a2e8d",
+      "topic": "Urinary tract infection",
+      "step": "management",
+      "text": "Outside exceptional cases, such as pregnancy or before a urological procedure, treating bacteria in urine without symptoms is not recommended because it raises the risk of a symptomatic urinary tract infection and of resistant infections later.",
       "population": "",
       "numbers": "",
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
