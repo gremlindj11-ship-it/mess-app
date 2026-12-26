@@ -1,0 +1,231 @@
+{
+  "topic": "Raynaud's phenomenon",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers vessel spasm, primary and secondary forms, medicines and vibration as causes, colour change, warning signs of connective tissue disease, blood tests, capillaroscopy, warmth, nifedipine and iloprost.",
+  "not_covered": "The gaps list how often it occurs, drugs after calcium channel blockers other than iloprost, and capillaroscopy patterns.",
+  "idea": "Cold or stress makes the small vessels clamp shut far too hard. In most people that is all it is, so the job is to spot when something else is behind it.",
+  "idea_rows": [
+    2,
+    4,
+    5
+  ],
+  "predict": {
+    "q": "Which disease can start with Raynaud's years before anything else shows?",
+    "opts": [
+      "Systemic sclerosis",
+      "Osteoarthritis",
+      "Gout"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Almost all patients with systemic sclerosis have Raynaud's, typically as the first sign, and it may come years before other organs are involved.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "How do you decide whether Raynaud's is primary or secondary?",
+    "check": [
+      "Ask about drugs and vibrating tools",
+      "Look for connective tissue disease",
+      "Capillaries at the nail are normal in primary disease and altered in secondary"
+    ],
+    "rows": [
+      9,
+      10,
+      8,
+      21
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "The skin goes white, then blue, then red."
+        },
+        {
+          "row": 14,
+          "short": "Not everyone gets all three colours."
+        },
+        {
+          "row": 15,
+          "short": "It affects fingers and toes, and can bring pain, numbness, and pins and needles."
+        },
+        {
+          "row": 16,
+          "short": "Some get it in the ears, nose, lips or nipples."
+        },
+        {
+          "row": 18,
+          "short": "Chilblains are different: they burn or itch, and get worse on warming."
+        }
+      ]
+    },
+    {
+      "h": "Is something else behind it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Suspicious: one side only, starting later in adult life, or joint pain, a rash or weak muscles."
+        },
+        {
+          "row": 8,
+          "short": "Systemic sclerosis typically starts with Raynaud's, sometimes years ahead."
+        },
+        {
+          "row": 7,
+          "short": "Lupus, Sjögren's syndrome and inflammatory myopathies can cause it too."
+        },
+        {
+          "row": 9,
+          "short": "Drugs: migraine medicines, ciclosporin and non-selective beta-blockers."
+        },
+        {
+          "row": 10,
+          "short": "Long-term work with vibrating tools."
+        },
+        {
+          "row": 11,
+          "short": "Blocked arteries, from atherosclerosis or a clot."
+        },
+        {
+          "row": 28,
+          "short": "Ulcers or gangrene point away from primary disease, which does not usually cause them."
+        }
+      ]
+    },
+    {
+      "h": "Which tests help?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Full blood count, inflammatory markers, thyroid function and ANA."
+        },
+        {
+          "row": 21,
+          "short": "Capillaries at the nail are normal in primary disease, and altered in secondary."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Differential diagnosis of primary and secondary disease is among the most important indications for capillaroscopy."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "First, avoid the triggers: cold, sudden temperature change, stress and cigarette smoke."
+        },
+        {
+          "row": 23,
+          "short": "Then a calcium channel blocker."
+        },
+        {
+          "row": 25,
+          "short": "Adjust the dose to what they tolerate, and take care if the blood pressure is low."
+        },
+        {
+          "row": 26,
+          "short": "Digital ulcers or critical ischaemia: iloprost infusions come first."
+        },
+        {
+          "row": 27,
+          "short": "Secondary disease can cause ulcers and tissue death."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Nifedipine may be offered when symptoms are very bad or getting worse."
+        }
+      ]
+    },
+    {
+      "h": "Why the colours?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The reflex that cuts skin blood flow in the cold is exaggerated."
+        },
+        {
+          "row": 13,
+          "short": "White is no blood, blue is no oxygen, and red is the flow coming back."
+        },
+        {
+          "row": 4,
+          "short": "Primary means no cause is found. Secondary means there is one."
+        },
+        {
+          "row": 6,
+          "short": "Primary disease is most often in young women."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Primary disease is an isolated problem of vessel function."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Raynaud's",
+          "url": "https://www.nhs.uk/conditions/raynauds/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Raynaud's is typically the first sign of systemic sclerosis.",
+    "Capillaries at the nail are normal in primary Raynaud's and altered in secondary.",
+    "Avoid triggers first, then use a calcium channel blocker."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      21
+    ],
+    [
+      22,
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often it occurs"
+    },
+    {
+      "t": "Other drugs after calcium channel blockers"
+    },
+    {
+      "t": "Capillaroscopy patterns"
+    },
+    {
+      "t": "Urgent referral when a finger may be dying"
+    },
+    {
+      "t": "Changing a drug that sets it off"
+    }
+  ],
+  "trim": true
+}

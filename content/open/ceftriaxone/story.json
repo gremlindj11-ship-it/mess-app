@@ -1,0 +1,202 @@
+{
+  "topic": "Ceftriaxone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ceftriaxone works, when it is used, its biliary and bowel side effects, newborn babies, calcium-containing fluids and allergy.",
+  "not_covered": "The gaps list doses, use in pregnancy, and interactions with warfarin.",
+  "idea": "An injected antibiotic for severe infections. It must not meet calcium in a drip.",
+  "idea_rows": [
+    6,
+    24
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks the last step in building the bacterial cell wall."
+        },
+        {
+          "row": 4,
+          "short": "Compared with cefotaxime, it lasts longer and more leaves in bile."
+        },
+        {
+          "row": 29,
+          "short": "Liver and kidneys both clear it, so it can be used when one isn't working well."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Meningitis: it gets into spinal fluid well, even without much inflammation."
+        },
+        {
+          "row": 30,
+          "short": "In children, it or cefotaxime is the usual first choice while you wait for results."
+        },
+        {
+          "row": 8,
+          "short": "It doesn't cover Listeria or enterococci."
+        },
+        {
+          "row": 9,
+          "short": "Gonorrhoea: first line, alone or with azithromycin."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Sickness, diarrhoea, haemolytic anaemia, gallbladder sludge and urinary stones."
+        },
+        {
+          "row": 12,
+          "short": "The gallstones go once it stops."
+        },
+        {
+          "row": 14,
+          "short": "It disturbs gut bacteria, so C. difficile is more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "It can clump with calcium in bile."
+        },
+        {
+          "row": 13,
+          "short": "High doses and long courses make stones more likely."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Antibiotics",
+          "url": "https://www.nhs.uk/medicines/antibiotics/"
+        }
+      ]
+    },
+    {
+      "h": "What about newborns?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Cefotaxime is preferred."
+        },
+        {
+          "row": 20,
+          "short": "Ceftriaxone competes with bilirubin for albumin. In a jaundiced baby, that can damage the brain."
+        },
+        {
+          "row": 28,
+          "short": "Given with calcium into a vein, it has been linked with deaths."
+        },
+        {
+          "row": 19,
+          "short": "Contraindicated in premature babies up to a set age, and in newborns who need calcium or have jaundice, low albumin or acidosis."
+        }
+      ]
+    },
+    {
+      "h": "What must it not touch?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "It must not go in with calcium in a drip, in anyone, even through another line."
+        },
+        {
+          "row": 25,
+          "short": "That includes Hartmann's, Ringer's and some feeds given into a vein."
+        },
+        {
+          "row": 23,
+          "short": "How much a penicillin allergy matters is debated."
+        },
+        {
+          "row": 22,
+          "short": "Very rarely, an antibiotic causes anaphylaxis. It is an emergency."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "After the newborn period, they can go in turn, with the line flushed between them."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "It doesn't cover Listeria.",
+    "Hartmann's and Ringer's contain calcium.",
+    "Gallstones from it go once it stops."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "What to do with a past severe penicillin allergy"
+    },
+    {
+      "t": "The exact ages when it is contraindicated"
+    },
+    {
+      "t": "What to use for Listeria, and who is at risk: see Meningitis"
+    }
+  ],
+  "predict": {
+    "q": "A newborn with jaundice needs a cephalosporin by injection. Ceftriaxone or cefotaxime?",
+    "opts": [
+      "Ceftriaxone",
+      "Either, they are the same",
+      "Cefotaxime"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Ceftriaxone competes with bilirubin for albumin, so in a jaundiced newborn it raises the risk of brain damage from bilirubin. Cefotaxime doesn't have that problem.",
+    "rows": [
+      21,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why is cefotaxime preferred to ceftriaxone in newborns?",
+    "check": [
+      "Ceftriaxone competes with bilirubin for albumin",
+      "Calcium with ceftriaxone is a danger too"
+    ],
+    "rows": [
+      20,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      25
+    ],
+    [
+      12
+    ]
+  ],
+  "trim": true
+}
