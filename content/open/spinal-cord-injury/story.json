@@ -1,0 +1,250 @@
+{
+  "topic": "Spinal cord injury",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary and secondary injury, spinal and neurogenic shock, breathing, immobilisation, CT and MRI, blood pressure, decompression and autonomic dysreflexia.",
+  "not_covered": "The gaps list cord syndromes, who needs imaging, which drugs treat dysreflexia and rehabilitation.",
+  "idea": "Keep the spine still, the lungs working and the blood pressure up. A high injury can weaken the breathing and cut the nerves that hold the pressure up, so both can fail at once.",
+  "idea_rows": [
+    14,
+    11,
+    10
+  ],
+  "predict": {
+    "q": "After a neck injury the blood pressure is low, but the pulse is slow. What does that suggest?",
+    "opts": [
+      "Bleeding",
+      "Neurogenic shock",
+      "A panic attack"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A slow heart rate with low blood pressure should make you suspect neurogenic shock, because vagal activity is left unopposed.",
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "explain": {
+    "q": "Years later, someone with a high cord injury has a sudden, severe headache and is flushed and sweating. What is happening, and what do you look for first?",
+    "check": [
+      "Autonomic dysreflexia, which is life-threatening",
+      "The most common cause is an overfull bladder",
+      "Sit them up, and deal with the trigger and tight clothing"
+    ],
+    "rows": [
+      26,
+      27,
+      28,
+      23
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Airway, breathing, circulation, then consciousness, limbs, the level, and the sacral reflexes."
+        },
+        {
+          "row": 14,
+          "short": "Keep the spine still from the first contact."
+        },
+        {
+          "row": 12,
+          "short": "A high neck injury is likely to stop them breathing. Consider intubating early."
+        },
+        {
+          "row": 11,
+          "short": "The diaphragm may be weak, so breathing and coughing can both fail."
+        },
+        {
+          "row": 19,
+          "short": "Keep the blood volume normal, and start drugs early to hold the pressure up without too much fluid."
+        },
+        {
+          "row": 20,
+          "short": "Noradrenaline is often the first choice."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Hypoperfusion and hypoxaemia worsen secondary injury mechanisms."
+        }
+      ]
+    },
+    {
+      "h": "Is it neurogenic shock or spinal shock?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Neurogenic: a high injury, then low blood pressure with a slow heart."
+        },
+        {
+          "row": 10,
+          "short": "The sympathetic supply is cut, so the vagus takes over."
+        },
+        {
+          "row": 8,
+          "short": "Spinal shock isn't true shock. It is flaccid paralysis with no reflexes."
+        },
+        {
+          "row": 7,
+          "short": "It is temporary."
+        }
+      ]
+    },
+    {
+      "h": "Which scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "CT of the spine quickly, to look for a fracture."
+        },
+        {
+          "row": 16,
+          "short": "Emergency MRI if there is a deficit, to look at the cord, discs and ligaments."
+        },
+        {
+          "row": 17,
+          "short": "A child can have a cord injury with a normal CT."
+        },
+        {
+          "row": 18,
+          "short": "Any feeling or movement at the lowest sacral level means it is incomplete."
+        }
+      ]
+    },
+    {
+      "h": "What helps the cord?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "If a fracture is pressing on the cord, early surgery may help."
+        },
+        {
+          "row": 22,
+          "short": "Steroids are not recommended."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "The primary injury happens at the time of trauma and is usually irreversible; secondary injury follows from cellular and systemic processes."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Autonomic dysreflexia, after a high injury: a sudden severe headache as blood pressure soars, flushed and sweating above, pale and cool below. It is life-threatening."
+        },
+        {
+          "row": 27,
+          "short": "The usual cause is a full bladder."
+        },
+        {
+          "row": 28,
+          "short": "Sit them up, loosen their clothes, and find the trigger."
+        },
+        {
+          "row": 23,
+          "short": "Blood pressure still high after that? Give fast-acting drugs to lower it."
+        },
+        {
+          "row": 29,
+          "short": "Clots and pressure ulcers are both likelier."
+        },
+        {
+          "row": 24,
+          "short": "Start with an indwelling catheter, then change to intermittent ones once stable, to prevent infection."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "In spinal cord injury, a bowel regimen should be started for regular bowel movements timed every day."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Road crashes cause most. In older people it is falls."
+        },
+        {
+          "row": 6,
+          "short": "Most injuries are in the neck."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Spinal cord injury is any damage to the spinal cord that changes motor, sensory or autonomic function, temporarily or permanently."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Paralysis",
+          "url": "https://www.nhs.uk/conditions/paralysis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Low blood pressure with a slow pulse suggests neurogenic shock.",
+    "In autonomic dysreflexia, the most common cause is an overfull bladder.",
+    "Steroids are not recommended for traumatic spinal cord injury."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      27
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which patients need spinal imaging"
+    },
+    {
+      "t": "Central, anterior and hemicord syndromes"
+    },
+    {
+      "t": "Which drugs to use in autonomic dysreflexia"
+    },
+    {
+      "t": "Rehabilitation and emotional support"
+    },
+    {
+      "t": "Ruling out bleeding before you call it neurogenic shock"
+    },
+    {
+      "t": "Preventing clots and pressure ulcers"
+    }
+  ],
+  "trim": true
+}

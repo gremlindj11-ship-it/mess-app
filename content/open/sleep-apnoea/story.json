@@ -1,0 +1,300 @@
+{
+  "topic": "Sleep apnoea",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why the airway closes during sleep, risk factors, symptoms, sleep studies, how central differs from obstructive, CPAP and other treatment, driving rules and long-term risks.",
+  "not_covered": "The gaps list the driving rules for bus and lorry drivers, how central sleep apnoea is treated, and weight-loss medicines.",
+  "idea": "Awake, the throat muscles hold the airway open. Asleep, they let go, and a throat already narrowed by fat can close. The person stops breathing and wakes, again and again.",
+  "idea_rows": [
+    7,
+    6,
+    10
+  ],
+  "predict": {
+    "q": "Someone with confirmed sleep apnoea is very sleepy in the day. What about driving?",
+    "opts": [
+      "They can drive if they feel well that morning",
+      "They must not drive until the sleepiness is under control",
+      "They can drive short distances"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "With confirmed sleep apnoea and excessive sleepiness, they must not drive until the symptoms are under control.",
+    "rows": [
+      34
+    ]
+  },
+  "explain": {
+    "q": "What must someone with sleep apnoea and daytime sleepiness know about driving?",
+    "check": [
+      "Not to drive until the sleepiness is controlled",
+      "To tell the DVLA if it is moderate or severe",
+      "That it raises the chance of a serious accident from tiredness"
+    ],
+    "rows": [
+      34,
+      35,
+      36
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do they, and their partner, notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "At night: breathing that stops and starts, gasping or choking, waking a lot and loud snoring."
+        },
+        {
+          "row": 11,
+          "short": "By day: tiredness, poor concentration, mood swings and a morning headache."
+        },
+        {
+          "row": 12,
+          "short": "They often can't tell, so ask someone who has watched them sleep."
+        },
+        {
+          "row": 4,
+          "short": "Obesity is the major risk factor, and it gets more common with age."
+        },
+        {
+          "row": 5,
+          "short": "A large neck, family history, alcohol, smoking, large tonsils and sleeping on the back are linked too."
+        },
+        {
+          "row": 13,
+          "short": "In children, large tonsils and adenoids and the shape of the jaw are the usual causes."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Sleep apnoea is breathing that stops and starts during sleep. The most common type is obstructive."
+        },
+        {
+          "row": 44,
+          "short": "Obstructive sleep apnoea affects approximately one billion people worldwide."
+        }
+      ]
+    },
+    {
+      "h": "Why does the airway close?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The muscles that hold the airway open work less well in sleep, so it is more likely to collapse."
+        },
+        {
+          "row": 6,
+          "short": "In obesity, fat around the throat narrows it further."
+        },
+        {
+          "row": 3,
+          "short": "The collapse may be partial or complete."
+        },
+        {
+          "row": 9,
+          "short": "Repeated low oxygen tightens the lung arteries, so the right ventricle has to work harder."
+        },
+        {
+          "row": 8,
+          "short": "Waking again and again keeps the sympathetic system switched on, which adds to resistant hypertension."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "The Epworth scale measures daytime sleepiness, but it isn't sensitive for sleep apnoea."
+        },
+        {
+          "row": 16,
+          "short": "Refer to a sleep clinic for overnight monitoring of breathing and heartbeat."
+        },
+        {
+          "row": 17,
+          "short": "It can usually be done at home."
+        },
+        {
+          "row": 18,
+          "short": "The gold standard is polysomnography, with the apnoea-hypopnoea index read alongside the symptoms."
+        },
+        {
+          "row": 19,
+          "short": "That index counts how often breathing stops, and shows how severe it is."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "STOP-Bang has eight yes/no items: snoring, tiredness, observed apnoea, high blood pressure, body mass index, age, neck circumference and male gender."
+        },
+        {
+          "row": 20,
+          "short": "In sleep apnoea, an AHI is graded as mild at 5 to 14, moderate at 15 to 30 and severe over 30."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Losing weight, stopping smoking and drinking less can sometimes be enough."
+        },
+        {
+          "row": 22,
+          "short": "In mild disease, that may be all they need."
+        },
+        {
+          "row": 24,
+          "short": "First-line treatment is CPAP."
+        },
+        {
+          "row": 25,
+          "short": "Used consistently, it splints the airway open and improves sleepiness, thinking and blood pressure."
+        },
+        {
+          "row": 27,
+          "short": "Many people struggle to keep using it, which limits how well it works."
+        },
+        {
+          "row": 30,
+          "short": "A device that holds the jaw forward suits mild to moderate disease, or people who can't tolerate CPAP."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "In obstructive sleep apnoea, weight loss can reduce the collapsibility of the upper airway."
+        },
+        {
+          "row": 26,
+          "short": "A CPAP machine, used to reduce the risk of problems linked to sleep apnoea, such as high blood pressure, gently pumps air into a mask a person wears over their nose, or nose and mouth, while they sleep; using a CPAP machine may feel strange or awkward at first, but they should try to keep using it, as it works best if used every night."
+        },
+        {
+          "row": 28,
+          "short": "CPAP side effects include nasal dripping, rhinitis, nasal discomfort and mucosal drying, which may contribute to poor adherence."
+        },
+        {
+          "row": 29,
+          "short": "Mandibular advancement devices (MADs) are custom-fitted oral appliances designed to advance the mandible during sleep, thereby enlarging and stabilising the upper airway; they are typically indicated for patients with mild to moderate obstructive sleep apnoea (OSA) or for those who are unable to tolerate CPAP therapy."
+        },
+        {
+          "row": 31,
+          "short": "Common short-term side effects of mandibular advancement devices for obstructive sleep apnoea include jaw or tooth discomfort, dry mouth, excessive salivation and temporary jaw joint pain or stiffness."
+        },
+        {
+          "row": 32,
+          "short": "Surgery, such as removing large tonsils, is sometimes used."
+        },
+        {
+          "row": 33,
+          "short": "Hypoglossal nerve stimulation in obstructive sleep apnoea is best suited to moderate to severe disease in people who cannot tolerate CPAP, whose airway collapse pattern responds to tongue protrusion and who are not markedly obese."
+        },
+        {
+          "row": 37,
+          "short": "People with sleep apnoea should not take sleeping pills unless a doctor recommends them, because they can make it worse."
+        },
+        {
+          "row": 38,
+          "short": "People with sleep apnoea should not drink too much alcohol, especially shortly before going to sleep."
+        }
+      ]
+    },
+    {
+      "h": "Can they drive?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Not until the sleepiness is under control, once sleep apnoea is confirmed."
+        },
+        {
+          "row": 35,
+          "short": "If it is moderate or severe with excessive sleepiness, they must tell the DVLA."
+        },
+        {
+          "row": 36,
+          "short": "Untreated, it raises blood pressure and the risk of stroke, diabetes, heart disease and serious accidents."
+        }
+      ]
+    },
+    {
+      "h": "What if the airway isn't the problem?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 40,
+          "short": "In obstructive apnoea, the chest keeps trying but no air moves."
+        },
+        {
+          "row": 39,
+          "short": "In central apnoea, the effort stops too, so the chest and tummy are still."
+        },
+        {
+          "row": 41,
+          "short": "Cheyne-Stokes breathing is the classic pattern, in heart failure."
+        },
+        {
+          "row": 42,
+          "short": "Opioids are the usual drug cause, especially methadone."
+        },
+        {
+          "row": 43,
+          "short": "Obesity with a high carbon dioxide while awake is obesity hypoventilation syndrome, once other causes are excluded."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Sleep apnoea",
+          "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "With confirmed sleep apnoea and excessive sleepiness, they must not drive until it is controlled.",
+    "CPAP is first line for obstructive sleep apnoea.",
+    "In obstructive apnoea with complete collapse, the effort to breathe carries on."
+  ],
+  "remember_rows": [
+    [
+      34
+    ],
+    [
+      24
+    ],
+    [
+      40
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Driving rules for bus, coach and lorry drivers"
+    },
+    {
+      "t": "How central sleep apnoea is treated"
+    },
+    {
+      "t": "Weight-loss medicines for sleep apnoea"
+    },
+    {
+      "t": "How children are treated"
+    }
+  ],
+  "trim": true
+}

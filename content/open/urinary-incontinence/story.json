@@ -1,0 +1,249 @@
+{
+  "topic": "Urinary incontinence",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the types and causes, how to tell stress from urge, first tests, conservative treatment, surgery, medicines and their risks, and overflow.",
+  "not_covered": "The gaps list new incontinence with leg weakness or numbness, incontinence after prostate surgery, and care of long-term catheters.",
+  "idea": "Leaking has more than one mechanism: a weak outlet, an overactive bladder, or one that never empties. Work out which, because each has its own treatment.",
+  "idea_rows": [
+    6,
+    7,
+    5
+  ],
+  "predict": {
+    "q": "Someone leaks because of sudden urges they can't hold. Which treatment comes first?",
+    "opts": [
+      "Bladder training",
+      "An antimuscarinic tablet",
+      "Surgery"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Bladder training is one of the first treatments for urge incontinence. Conservative treatments are tried first, and an antimuscarinic may be prescribed if bladder training is not effective.",
+    "rows": [
+      19,
+      17,
+      22
+    ]
+  },
+  "explain": {
+    "q": "What are the steps in treating urge incontinence?",
+    "check": [
+      "Conservative treatment first, with bladder training",
+      "Then an antimuscarinic such as oxybutynin or tolterodine",
+      "If that is unsuitable or fails, mirabegron"
+    ],
+    "rows": [
+      17,
+      19,
+      22,
+      25
+    ]
+  },
+  "steps": [
+    {
+      "h": "Which kind is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Stress: leaks with a cough, sneeze, laugh, lift or exercise."
+        },
+        {
+          "row": 3,
+          "short": "Urge: a sudden, intense need that can't be put off."
+        },
+        {
+          "row": 4,
+          "short": "Mixed: both."
+        },
+        {
+          "row": 5,
+          "short": "Overflow: small trickles, very often, and the bladder never feels empty."
+        }
+      ]
+    },
+    {
+      "h": "What has gone wrong?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Stress: a weak pelvic floor or urethral sphincter."
+        },
+        {
+          "row": 7,
+          "short": "Urge: an overactive detrusor muscle."
+        },
+        {
+          "row": 8,
+          "short": "Overflow: a blockage such as an enlarged prostate or constipation, or a detrusor that doesn't fully squeeze."
+        },
+        {
+          "row": 9,
+          "short": "Leaking all the time: think of a fistula, a spinal injury or a problem from birth."
+        },
+        {
+          "row": 11,
+          "short": "Check their medicines: ACE inhibitors, diuretics, some antidepressants, HRT and sedatives can cause it."
+        },
+        {
+          "row": 10,
+          "short": "Pregnancy, vaginal birth, obesity and age raise the risk, but it isn't an inevitable part of ageing."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Test the urine if you suspect an infection."
+        },
+        {
+          "row": 13,
+          "short": "In a woman, examine the pelvis: look for a leak on coughing, or a prolapse."
+        },
+        {
+          "row": 15,
+          "short": "If you suspect overflow, scan the bladder after they have passed urine."
+        },
+        {
+          "row": 31,
+          "short": "A diary of their bladder habits gives you as much information as possible."
+        },
+        {
+          "row": 16,
+          "short": "Bladder function tests may be needed if the cause isn't clear, but treatment usually starts first."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "In urinary incontinence, the GP may suggest keeping a diary of bladder habits for at least 3 days, to give them as much information as possible about the condition."
+        }
+      ]
+    },
+    {
+      "h": "What comes first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Lifestyle changes, pelvic floor training and bladder training come before medicines or surgery."
+        },
+        {
+          "row": 18,
+          "short": "Cutting caffeine, adjusting fluids and losing weight may help any type."
+        },
+        {
+          "row": 19,
+          "short": "Bladder training stretches the time between the urge and passing urine."
+        }
+      ]
+    },
+    {
+      "h": "What next for urge?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "If bladder training fails, an antimuscarinic such as oxybutynin or tolterodine may be prescribed."
+        },
+        {
+          "row": 23,
+          "short": "Expect a dry mouth, constipation, blurred vision and tiredness. Rarely, angle closure glaucoma."
+        },
+        {
+          "row": 30,
+          "short": "In older adults, oxybutynin is more likely to affect thinking than solifenacin or trospium."
+        },
+        {
+          "row": 26,
+          "short": "If thinking is a worry, mirabegron is preferred, though it is linked with high blood pressure."
+        },
+        {
+          "row": 28,
+          "short": "It is contraindicated in severe uncontrolled hypertension. Check blood pressure regularly."
+        },
+        {
+          "row": 27,
+          "short": "Botulinum toxin into the bladder can relax it, but may make it hard to empty."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Because muscarinic receptors are abundant in the central nervous system (CNS) and play a role in cognitive functions such as memory, problem solving and vigilance, the use of antimuscarinics may be associated with neurological adverse events, especially in elderly patients and those with neurological conditions."
+        },
+        {
+          "row": 25,
+          "short": "Mirabegron or vibegron may be offered if antimuscarinics are unsuitable, have not helped or have unpleasant side effects."
+        }
+      ]
+    },
+    {
+      "h": "What next for stress or overflow?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Stress: surgery is usually the next step if exercises and lifestyle changes don't help enough."
+        },
+        {
+          "row": 21,
+          "short": "Duloxetine may help if surgery is unsuitable or unwanted."
+        },
+        {
+          "row": 29,
+          "short": "Overflow: clean intermittent catheters, or an indwelling one if that is not enough."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Urinary incontinence",
+          "url": "https://www.nhs.uk/conditions/urinary-incontinence/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Lifestyle changes, pelvic floor training and bladder training come first.",
+    "In older adults, oxybutynin is more likely to affect thinking than other antimuscarinics.",
+    "Mirabegron is contraindicated in severe uncontrolled hypertension."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      30
+    ],
+    [
+      28
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "New incontinence with leg weakness or numbness"
+    },
+    {
+      "t": "Leaking after prostate surgery"
+    },
+    {
+      "t": "Care of a long-term catheter"
+    },
+    {
+      "t": "Vaginal oestrogen after the menopause"
+    }
+  ],
+  "trim": true
+}
