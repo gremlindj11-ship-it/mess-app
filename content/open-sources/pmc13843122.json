@@ -1,0 +1,3682 @@
+{
+ "id": "pmc13843122",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13843122",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13843122/fullTextXML",
+ "doi": "10.1186/s13058-026-02367-9",
+ "title": "Inequalities in routes to diagnosis, time to diagnosis and time to treatment among adults diagnosed with breast cancer in England: a nationwide population-based study of diagnoses between 2009 and 2018",
+ "authors": "Perchyk T, Lemanska A, Mounce LTA et al",
+ "journal": "Breast Cancer Research: BCR",
+ "year": "2026",
+ "updated": "2026-09-15",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are",
+ "credit": "Perchyk T, Lemanska A, Mounce LTA et al. Inequalities in routes to diagnosis, time to diagnosis and time to treatment among adults diagnosed with breast cancer in England: a nationwide population-based study of diagnoses between 2009 and 2018. Breast Cancer Research: BCR. 2026. https://doi.org/10.1186/s13058-026-02367-9. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "9de5c493357dfd214b6aa92368be16faa55ef4aa0df2af6d48b7b2d9ddf7d9aa",
+ "sentences": 565,
+ "set_aside": 1,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "In England, people from marginalised groups are more likely to be diagnosed with, and treated for, late-stage breast cancer.",
+    "Differences in routes to diagnosis, time to diagnosis and time to treatment may be contributing factors."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "Data from the Clinical Practice Research Datalink and the Cancer Registration Tumour and Treatment datasets were assessed for 86,564 adults diagnosed between 01 January 2009 and 31 December 2018.",
+    "Associations between patient characteristics and route to diagnosis, time to diagnosis and time to treatment were examined using logistic regression and accelerated failure time models."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "People of Asian (aOR: 0.87, CI 0.79, 0.97), Black (aOR: 0.71, CI 0.62, 0.82), or Mixed ethnicity (aOR: 0.67, CI 0.51, 0.88), those experiencing deprivation (aOR: 0.89, CI 0.85, 0.95), and those with severe mental illness (aOR: 0.87, CI 0.78, 0.98) were less likely to be diagnosed via screening.",
+    "Conversely, these groups were more likely to be diagnosed via urgent suspected cancer referral and/or emergency presentation.",
+    "Time to diagnosis was longer for people with a learning disability (aTR: 1.18, CI 1.06, 1.32), while time to treatment was longer for people with a learning disability (1.08, CI 1.03, 1.13), people with severe mental illness (aTR: 1.07, CI 1.04, 1.09) and people of Black (aTR: 1.10, CI 1.07, 1.13) or Other ethnicity (aTR: 1.06 CI 1.03, 1.10)."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "This study provides insights into which patient groups experience inequalities in routes to diagnosis, time to diagnosis and time to treatment.",
+    "The findings can be used to target strategies to reduce inequalities in stage at diagnosis and treatment."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: Breast cancer, Inequalities, Routes to diagnosis, Time to diagnosis, Time to treatment, Screening, Emergency presentation, Urgent suspected cancer"
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Breast cancer is a leading cause of cancer-related morbidity and mortality in the United Kingdom (UK) .",
+    "Mortality from breast cancer is higher among people from marginalised groups, such as people from ethnic minority groups, people experiencing deprivation, and people with severe mental illness .",
+    "One partial explanation for this is that people from marginalised groups are more likely to be diagnosed with and treated for breast cancer at a late stage ."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Several factors are suspected to underpin inequalities in late-stage diagnosis and treatment.",
+    "These include inequalities in routes to diagnosis (particularly the proportion diagnosed via screening and urgent suspected cancer referral [both of which are associated with improved chances for survival]) , time-to-diagnosis (defined in the Model of Pathways to Treatment as: “ the length of time between the first presentation of a symptom and diagnosis ”) , and time-to-treatment (defined in the Model of Pathways to Treatment as: “ the time between formal cancer diagnosis and initiation of treatment ”) ."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "To date, research in the UK has focused primarily on cancer inequalities in relation to age, sex, ethnicity and deprivation , with little to no research having been conducted for other marginalised groups, including most outlined in NHS England’s National Framework for Reducing Inequalities (the ‘CORE20Plus5 Framework’) .",
+    "Examples of under-researched groups include people with severe mental illness, people with learning disabilities, and people who are transgender ."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The purpose of this study was to explore the existence of possible inequalities in (1) route to diagnosis, (2) time to diagnosis, and (3) time to treatment, for breast cancer, across a range of marginalised groups, with the wider aim of highlighting potential opportunities for intervention to reduce inequalities in stage at diagnosis and treatment."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Methods > Study design",
+   "kind": "p",
+   "s": [
+    "We performed a cross-sectional analysis of individuals who had a recorded primary breast cancer diagnosis, between 2009 and 2018, and were registered with a General Practice (GP) contributing toward the Clinical Practice Research Datalink (CPRD)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "This study used data from the Cancer Registration Tumour and Treatment dataset and CPRD Aurum."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "CPRD provides a nationwide database of deidentified, routinely collected, primary care data.",
+    "The database is comprised of medical records from individuals registered with participating GPs.",
+    "As of 2017, CPRD included 13% of England’s population, and was reported to be “ broadly representative of the general population, with respect to deprivation, age and gender ” ."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "CPRD data can be linked to additional sources to enable additional information about individuals to be assessed .",
+    "Our CPRD dataset was linked to the Cancer Registration Tumour and Treatment dataset, and the Index of Multiple Deprivation (IMD).",
+    "The Cancer Registry contains a record for each registrable tumour diagnosed or treated in England , with cancers coded using the International Classification of Diseases for Oncology, 3rd Edition (ICD-O-3) .",
+    "Meanwhile, the IMD uses small area-level deprivation data to estimate a person’s socioeconomic status according to their postcode (or their GPs postcode, where an individual’s postcode is unavailable) ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Population",
+   "kind": "p",
+   "s": [
+    "The study population comprised individuals, aged 18 years or older, who had a recorded diagnosis of breast cancer in the Cancer Registry between 1st January 2009 and 31st December 2018 (the ten most recent years for which data linkage between CPRD and the Cancer Registry was possible).",
+    "Only individuals with a diagnosis in the Cancer Registry, who could be linked with CPRD, were included in the study."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "This study had three primary outcome measures: ‘Route to diagnosis’, ‘Time to diagnosis’ and ‘Time to treatment,’ which defined the three study cohorts."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "1.",
+    "Route to diagnosis.",
+    "Route to diagnosis was derived from the Cancer Registry, which assigns the appropriate route for each person based on an internal algorithm using multiple data sources .",
+    "The routes include: death certificate only (DCO), screening, urgent suspected cancer referral (USC [previously referred to as the ‘two-week wait’ pathway]), emergency presentation, primary care elective referral, inpatient elective, other outpatient, and unknown route.",
+    "For the purposes of the analysis, anyone with missing route to diagnosis data were grouped into the ‘unknown’ category.",
+    "Following the methods of Martins et al. , inpatient elective and other outpatient were grouped together into ‘hospital’ route, whereas those with DCO or unknown routes were merged into ‘other’ route.",
+    "Any individuals with an identified route to diagnosis and a breast cancer diagnosis were included in the route to diagnosis cohort."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "2.",
+    "Time to diagnosis.",
+    "Time to diagnosis was computed by calculating the number of days between the date of the index symptom presentation (defined as the date of the first breast-cancer related symptom, documented within CPRD, 12 months preceding diagnosis) and the date of diagnosis (defined as the first recorded date of a breast cancer diagnosis within the Cancer Registry)."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "[set aside: names guidance a model may not read]",
+    "This was achieved by developing a comprehensive list of SNOMED codes, corresponding to each symptom outlined in the guidelines, using the SNOMED CT browser.",
+    "These codes were reviewed by two GPs (BN and IdVH), who removed irrelevant codes and added any missing codes.",
+    "A total of 144 codes were deemed eligible.",
+    "The final codelist is available from https://osf.io/8skze/."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "Individuals had to be registered at the practice for at least 12 months prior to their cancer diagnosis, to ensure any symptom recorded would have been captured in the GP records.",
+    "Any symptoms that were recorded over 12 months prior to diagnosis were deemed unrelated to the cancer diagnosis, and symptoms recorded after the diagnosis date were excluded.",
+    "Individuals with a breast cancer symptom within 12 months prior to diagnosis of breast cancer were included in the time to diagnosis cohort."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "3.",
+    "Time to treatment.",
+    "Time to treatment was computed by calculating the number of days between the first date of diagnosis and the date of the index treatment, within 12 months of diagnosis, using diagnosis and treatment dates available within the Cancer Registry"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Methods > Outcome measures",
+   "kind": "p",
+   "s": [
+    "The Cancer Registry provides a record of each treatment received by the individual with corresponding dates of treatment receipt.",
+    "Similar to route to diagnosis, the treatments received are determined through the collection of data from a wide range of sources, which include data from the National Cancer Registration Dataset (NCRD), the Systemic Anti-Cancer Therapy (SACT) data set, the Radiotherapy Data Set (RTDS), and the Inpatient and outpatient Hospital Episode Statistics (HES) .",
+    "Specific treatments which describe the receipt of surgery, radiotherapy, chemotherapy, chemoradiotherapy, and immunotherapy were included.",
+    "Any treatments which were defined as ‘non-curative or unknown surgery,’ ‘hormone therapy,’ ‘specialist or non-specialist palliative care,’ ‘active monitoring,’ ‘anti-cancer drug regimen,’ ‘other treatment,’ ‘no treatment received,’ ‘imaging,’ ‘all treatment declined,’ or ‘treatment unknown’ were excluded.",
+    "Any individuals with a recorded breast cancer treatment, within 12 months of diagnosis for breast cancer, were included in the time to treatment cohort."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Methods > Exposures",
+   "kind": "p",
+   "s": [
+    "This study included eight exposures, namely: age, ethnicity, deprivation, severe mental illness, learning disability, gender, region of residence, and year of diagnosis.",
+    "These exposures were selected on the basis that they are recognised as groups experiencing health inequalities in the CORE20Plus5 Framework and are associated with inequalities in breast cancer stage and/or survival (apart from year of diagnosis, which was included to control for potential confounding) .",
+    "Other exposures, outlined as inequality groups in the CORE20Plus5 framework, were not included, due to a lack of evidence that they experience inequalities in relation to breast cancer, specifically ."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Methods > Exposures",
+   "kind": "p",
+   "s": [
+    "SNOMED codes were used to determine the exposures for each patient.",
+    "For ethnicity, severe mental illness, learning disability, and gender, we used comprehensive code lists that have previously been developed and verified for these characteristics .",
+    "For age at diagnosis, we computed the number of years between each patient’s birth year and the year of diagnosis.",
+    "For deprivation, we used IMD quintile, derived from the IMD dataset.",
+    "Region was provided for each of the GPs within CPRD and was used as a proxy for patient region.",
+    "We acquired year of diagnosis from the date of breast cancer diagnosis."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Methods > Exposures",
+   "kind": "p",
+   "s": [
+    "Further details for the process of how the variables were defined and organised are presented in Appendix 1."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Methods > Exclusion criteria",
+   "kind": "p",
+   "s": [
+    "Data were excluded for individuals who were: 1) diagnosed with secondary or recurrent breast cancer, 2) diagnosed before the age of 18 years, or 3) diagnosed outside the study period (i.e. before 1st January 2009, or after 31st December 2018)."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Methods > Exclusion criteria",
+   "kind": "p",
+   "s": [
+    "For the route to diagnosis cohort, individuals were excluded if they had been registered with their GP for less than three months.",
+    "For the time to diagnosis cohort, individuals were excluded if they had been registered with their GP for less than 12 months, prior to the index date of their breast cancer diagnosis, or they did not have a symptom recorded in the 12 months before their diagnosis.",
+    "Individuals were excluded from the time to treatment cohort if they did not have any treatments recorded in the Cancer Registry, or if their first treatment occurred over one year after the index diagnosis."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Methods > Missing data",
+   "kind": "p",
+   "s": [
+    "For our three study cohorts, a complete case analysis approach was taken.",
+    "The time to diagnosis cohort only included individuals who had a recorded symptom available, while the time to treatment cohort only included individuals who had a recorded treatment available.",
+    "Between the route to diagnosis, time to diagnosis, and time to treatment cohorts, there were variations between population characteristics, but the proportions within each respective population were similar (see Appendix 2).",
+    "There were no missing data for the other outcome or exposure variables, except for ethnicity.",
+    "Missing data for ethnicity were labelled as ‘unknown’."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "For each of the three cohorts, descriptive statistics were used to report the frequency and proportion of individuals belonging to each marginalised group."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "For the route to diagnosis cohort, descriptive statistics were also used to report the number and proportion of individuals, within each marginalised group, who were diagnosed via each route to diagnosis.",
+    "For the time to diagnosis cohort and the time to treatment cohort, descriptive statistics were used to report the interquartile range and 90th percentile of the time to diagnosis and time to treatment of each marginalised group."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "For the route to diagnosis cohort, univariate binary logistic regression models were used to compute Odds Ratios (OR), 95% Confidence Intervals (CI) and p -values.",
+    "Multivariate models were used to determine adjusted ORs (aOR), 95% CIs and p -values for exposures found to be statistically significant in the univariate models (i.e. p ≤0.05)."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Six separate models were run:"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "USC vs all other routes"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Screening vs all other routes"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Emergency presentation vs all other routes"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Primary care elective vs all other routes"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Hospital vs all other routes"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Other vs all other routes"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "For the time to diagnosis cohort and the time to treatment cohort, univariate accelerated failure time (AFT) models were used to determine crude Time Ratios (TR), 95% CIs and p -values.",
+    "Multivariate AFT models were used to determine adjusted TRs (aTRs), 95% CIs and p -values for exposures found statistically significant in the univariate models (i.e. p ≤0.05)."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Weibull, exponential, lognormal, and log-logistic distributions were run for the data, and the model of best fit was selected using the Akaike Information Criterion.",
+    "The lognormal and the log-logistic distribution were selected for the time to diagnosis and time to treatment AFT models, respectively."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "For all analyses, the 50–70 age group was selected as the reference category.",
+    "This group was used as the reference category on the basis that this population is routinely invited for screening, and thereby experience different diagnostic and treatment pathways to other age categories.",
+    "Ages 40–49 were grouped separately, as they may be offered breast screening earlier due to family history."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Secondary analyses were conducted to test for interaction effects between marginalised groups more or less likely to be diagnosed via each route to diagnosis, or longer time to diagnosis and time to treatment.",
+    "To achieve this, individuals belonging to two groups experiencing inequality (e.g. deprivation AND severe mental illness) were compared with those belonging to one inequality group (e.g. deprivation OR severe mental illness), using binary logistic regression."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Methods > Statistical analysis",
+   "kind": "p",
+   "s": [
+    "Data management and statistical analysis was conducted in R (version 4.3.1) ."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Methods > Sample size and statistical power",
+   "kind": "p",
+   "s": [
+    "To minimise the risk of Type II errors, data spanning a ten-year period (i.e. 2009–2018) were used.",
+    "This was important, as some of the marginalised groups included in this study represent a small proportion of the general population, and are often under-represented in electronic health records.",
+    "For example, national estimates suggest ~1% of the general population have a learning disability, while previous research indicates only 0.5–0.7% are captured in the primary care record .",
+    "Including individuals from 2009, and not earlier, helps ensure that any inequalities detected are likely to be relevant to the current healthcare context, and primarily occur after the incorporation of policies such as the Equality Act 2010."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Methods > Sample size and statistical power",
+   "kind": "p",
+   "s": [
+    "Multiplicity was considered because multiple statistical tests were performed.",
+    "Although a Bonferroni correction was explored , adjustment for multiple comparisons was not applied following consultation with a statistician.",
+    "The analyses were exploratory and involved distinct outcomes and cohorts, with each test addressing a separate research question.",
+    "In this context, applying a Bonferroni correction would likely have been overly conservative, increasing the risk of Type II error and potentially obscuring meaningful associations .",
+    "All analyses excluded any variables with fewer than five individuals, as per common practice."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Methods > Study registration and transparency",
+   "kind": "p",
+   "s": [
+    "The study was registered via CPRD’s Electronic Research Application Portal (study ID: 23_002971).",
+    "The manuscript has been reported in accordance with STROBE guidelines for the reporting of observational studies (see Appendix 3) .",
+    "The codelists and syntax are available from Open Science Framework (https://osf.io/8skze/) and GitHub (https://github.com/tperchyk/BC_inequalities), respectively."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "An initial population of 132,715 individuals diagnosed with breast cancer was identified.",
+    "After applying all the inclusion and exclusion criteria, the total eligible population for the route to diagnosis cohort was 86,564 (see Appendix 4)."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "Most individuals included in the route to diagnosis cohort were aged 50+ years (n=70,842; 81.8%), did not have a learning disability (n=86,053; 99.4%) or severe mental illness (n=84,161; 97.2%), were of White ethnicity (n=79,730; 92.1%) and were cisgender women (n=85,958; 99.3%)."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "From the total population, 49.5% (n=42,810) were diagnosed via USC referral, 33.9% (n=29,311) via screening, 2.92% (n=2,525) via emergency presentation, 8.38% (n=7,258) via primary care elective, 1.93% (n=1,673) via hospital routes, and 3.45% (n=2,987) via other routes (Table 1)."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "caption",
+   "s": [
+    "Table 1 Sample characteristics for the route to diagnosis cohort"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "All Adults | Urgent suspected | Screening | Emergency presentation | Primary care elective | Hospital | Other"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "N (%) | N (%) | N (%) | N (%) | N (%) | N (%) | N (%)"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Total | 86,564 (100.0) | 42,810 (49.5) | 29,311 (33.9) | 2,525 (2.92) | 7,258 (8.38) | 1,673 (1.93) | 2,987 (3.45)"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "18–39 | 3,310 (3.82) | 2,513 (5.87) | <5 (0.01) | 33 (1.31) | 534 (7.36) | 76 (4.54) | 150 (5.02)"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "40–49 | 12,412 (14.3) | 8,353 (19.5) | 1,174 (4.01) | 155 (6.14) | 1,734 (23.9) | 327 (19.5) | 669 (22.4)"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "50–70 | 44,544 (52.5) | 14,306 (33.4) | 24,805 (84.6) | 537 (21.3) | 2,628 (36.2) | 701 (41.9) | 1,567 (52.5)"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "71–84 | 19,117 (22.1) | 12,515 (29.2) | 3,269 (11.2) | 882 (34.9) | 1,652 (22.8) | 410 (24.5) | 389 (13.0)"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "85+ | 7,181 (8.30) | 5,123 (12.0) | 59 (0.20) | 918 (36.4) | 710 (9.78) | 159 (9.50) | 212 (7.10)"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "White | 79,730 (92.1) | 39,370 (92.0) | 27,327 (93.2) | 2,347 (93.0) | 6,473 (89.2) | 1,513 (90.4) | 2,700 (90.4)"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Asian | 2,850 (3.29) | 1,428 (3.34) | 900 (3.07) | 56 (2.22) | 313 (4.31) | 65 (3.89) | 90 (3.01)"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Black | 1,847 (2.13) | 1,036 (2.42) | 445 (1.52) | 58 (2.30) | 225 (3.10) | 41 (2.45) | 42 (1.41)"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Mixed | 437 (0.50) | 244 (0.57) | 113 (0.39) | 6 (0.24) | 54 (0.74) | 8 (0.48) | 12 (0.40)"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Other | 1,074 (1.24) | 507 (1.18) | 352 (1.20) | 26 (1.03) | 119 (1.64) | 37 (2.21) | 33 (1.10)"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Unknown | 624 (0.72) | 225 (0.53) | 174 (0.59) | 32 (1.27) | 74 (1.02) | 9 (0.54) | 110 (3.68)"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 73,905 (85.4) | 35,841 (83.7) | 25,401 (86.7) | 2,039 (80.8) | 6,394 (88.1) | 1,458 (87.1) | 2,772 (92.8)"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "5 (most) | 12,659 (14.6) | 6,969 (16.3) | 3,910 (13.3) | 486 (19.2) | 864 (11.9) | 215 (12.9) | 215 (7.20)"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 84,161 (97.2) | 41,514 (97.0) | 28,609 (97.6) | 2,404 (95.2) | 7,066 (97.4) | 1,626 (97.2) | 2,942 (98.5)"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 2,403 (2.78) | 1,296 (3.03) | 702 (2.40) | 121 (4.79) | 192 (2.65) | 47 (2.81) | 45 (1.51)"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 86,053 (99.4) | 42,552 (99.4) | 29,137 (99.4) | 2,507 (99.3) | 7,205 (99.3) | 1,659 (99.2) | 2,975 (99.6)"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 529 (0.61) | 258 (0.60) | 174 (0.59) | 18 (0.71) | 53 (0.73) | 14 (0.84) | 12 (0.40)"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 85,958 (99.3) | 42,330 (98.9) | 29,309 (100.0) | 2,500 (99.0) | 7,185 (99.0) | 1,657 (99.0) | 2,977 (99.7)"
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 600 (0.69) | 476 (1.11) | <5 (0.00) | 25 (0.99) | 72 (0.99) | 16 (0.96) | 10 (0.33)"
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Transgender men and women | 6 (0.01) | <5 (0.01) | <5 (0.00) | 0 (0.00) | <5 (0.01) | 0 (0.00) | 0 (0.00)"
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North East | 3,032 (3.50) | 1,640 (3.83) | 1,028 (3.51) | 115 (4.55) | 128 (1.76) | 65 (3.89) | 56 (1.87)"
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North West | 16,281 (18.8) | 8,516 (19.9) | 5,487 (18.7) | 537 (21.3) | 1,037 (14.3) | 267 (16.0) | 437 (14.6)"
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 3,236 (3.74) | 1,675 (3.91) | 1,170 (3.99) | 84 (3.33) | 181 (2.49) | 32 (1.91) | 94 (3.15)"
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East Midlands | 2,049 (2.37) | 1,002 (2.34) | 720 (2.46) | 59 (2.34) | 160 (2.20 | 36 (2.15) | 72 (2.41)"
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "West Midlands | 14,858 (17.2) | 7,589 (17.7) | 5,191 (17.7) | 378 (15.0) | 1,090 (15.0) | 257 (15.4) | 353 (11.8)"
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East of England | 4,401 (5.08) | 2,156 (5.04) | 1,375 (4.69) | 104 (4.12) | 414 (5.70) | 81 (4.84) | 271 (9.07)"
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "London | 11,863 (13.7) | 5,690 (13.3) | 3,596 (12.3) | 365 (14.5) | 1,480 (20.4) | 316 (18.9) | 416 (13.9)"
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South East | 19,229 (22.2) | 8,672 (20.3) | 6,704 (22.9) | 506 (20.0) | 1,977 (27.2) | 430 (25.7) | 940 (31.5)"
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South West | 11,615 (13.4) | 5,870 (13.7) | 4,040 (13.8) | 377 (14.9) | 791 (10.9) | 189 (11.3) | 348 (11.7)"
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Year of diagnosis"
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2009 | 7,772 (8.98) | 3,613 (8.44) | 2,449 (8.36) | 234 (9.27) | 985 (13.6) | 202 (12.1) | 289 (9.68)"
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2010 | 8,152 (9.42) | 4,151 (9.70) | 2,604 (8.88) | 247 (9.78) | 725 (10.0) | 154 (9.21) | 271 (9.07)"
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2011 | 8,348 (9.64) | 4,226 (9.87) | 2,873 (9.80) | 248 (9.28) | 655 (9.02) | 133 (7.95) | 213 (7.13)"
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2012 | 8,444 (9.75) | 4,264 (9.96) | 2,852 (9.73) | 257 (10.2) | 722 (9.95) | 126 (7.53) | 223 (7.47)"
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2013 | 8,572 (9.90) | 4,247 (9.92) | 2,817 (9.61) | 256 (10.1) | 740 (10.2) | 190 (11.4) | 322 (10.8)"
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2014 | 8,957 (10.3) | 4,365 (10.2) | 3,039 (10.4) | 261 (10.3) | 737 (10.2) | 170 (10.2) | 385 (12.9)"
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2015 | 9,117 (10.5) | 4,503 (10.5) | 2,995 (10.2) | 267 (10.6) | 758 (10.4) | 159 (9.50) | 435 (14.6)"
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2016 | 8,893 (10.3) | 4,456 (10.4) | 2,961 (10.1) | 241 (9.54) | 686 (9.45) | 213 (12.7) | 336 (11.2)"
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2017 | 9,014 (10.4) | 4,421 (10.3) | 3,221 (11.0) | 253 (10.0) | 667 (9.19) | 173 (10.3) | 279 (9.34)"
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2018 | 9,295 (10.7) | 4,564 (10.7) | 3,500 (11.9) | 261 (10.3) | 583 (8.03) | 153 (9.15) | 234 (7.83)"
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "Results > 1. Route to diagnosis cohort > Sample characteristics",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation"
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "In the adjusted models, differences in route to diagnosis were observed for age and gender (see Table 2).",
+    "The differences observed are consistent with screening eligibility criteria, with men, and women outside the screening age, being significantly more likely to be diagnosed via most routes outside of screening (all p <0.001; see Table 2)."
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "caption",
+   "s": [
+    "Table 2 Route to diagnosis by population group: unadjusted and adjusted analysis using binary logistic regression (n=86,564)"
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Urgent suspected referral vs all others | Screening vs all others | Emergency presentation vs all others"
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "N (%) | Unadjusted OR (95% CI) | a Adjusted OR (95% CI) | N (%) | Unadjusted OR (95% CI) | b Adjusted OR (95% CI) | N (%) | Unadjusted OR (95% CI) | c Adjusted OR (95% CI)"
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "All adults | 42,810 (49.5) | – | – | 29,311 (33.9) | – | – | 2,525 (2.92) | – | –"
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "50–70 | 14,306 (32.1) | – | – | 24,805 (100.0) | – | – | 537 (1.21) | – | –"
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "18–39 | 2,513 (75.9) | 6.66 (6.14–7.24) *** | 6.81 (6.28–7.41) *** | h Excluded | h Excluded | g Excluded | 33 (1.00) | 0.83 (0.57–0.16) | 0.80 (0.55–1.12)"
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "40–49 | 8,353 (67.3) | 4.35 (4.17–4.54) *** | 4.43 (4.24–4.62) *** | h Excluded | h Excluded | h Excluded | 155 (1.25) | 1.04 (0.86–1.24) | 1.03 (0.86–1.23)"
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "71–84 | 12,515 (65.5) | 4.01 (3.87–4.15) *** | 4.04 (3.90–4.19) *** | h Excluded | h Excluded | h Excluded | 882 (4.61) | 4.00 (3.56–4.42) *** | 3.96 (3.56–4.42) ***"
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "85+ | 5,123 (71.3) | 5.26 (4.98–5.56) *** | 5.37 (5.09–5.68) *** | h Excluded | h Excluded | h Excluded | 918 (12.8) | 12.0 (10.8–13.4) *** | 11.9 (10.7–13.3) ***"
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "White | 39,370 (49.4) | – | – | 23,062 (56.5) | – | – | 2,347 (2.94) | – | –"
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Asian | 1,428 (50.1) | 1.03 (0.95–1.12) | 1.11 (1.02–1.20) * | 800 (52.0) | 0.84 (0.75–0.92) *** | 0.87 (0.79–0.97) * | 56 (1.96) | 0.66 (0.50–0.85) ** | 1.02 (0.77–1.34)"
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Black | 1,036 (56.09) | 1.31 (1.19–1.44) *** | 1.30 (1.17–1.44) *** | 394 (46.0) | 0.66 (0.57–0.75) *** | 0.71 (0.62–0.82) *** | 58 (3.14) | 1.07 (0.81–1.38) | 1.39 (1.04–1.83) *"
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Mixed | 244 (55.8) | 1.30 (1.07–1.57) ** | 1.31 (1.07–1.61) ** | 96 (45.5) | 0.64 (0.49–0.84) *** | 0.67 (0.51–0.88) ** | 6 (1.37) | 0.46 (0.18–0.94) | 0.71 (0.28–1.47)"
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Other | 507 (47.2) | 0.92 (0.81–1.03) | 0.96 (0.84–1.10) | 295 (53.4) | 0.88 (0.75–1.05) | 0.93 (0.78 (1.02) | 26 (2.42) | 0.82 (0.54–1.18) | 1.13 (0.74–1.65)"
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Unknown | 225 (36.1) | 0.58 (0.49–0.68)*** | 0.50 (0.42–0.60) *** | 157 (55.3) | 0.95 (0.75–1.21) | 0.95 (0.75–1.20) | 32 (5.13) | 1.78 (1.22–2.51) ** | 1.30 (0.88–1.86)"
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 35,841 (48.5) | – | – | 21,432 (56.4) | – | – | 2,039 (2.76) | – | –"
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "5 (most) | 6969 (55.1) | 1.30 (1.25–1.35) *** | 1.22 (1.17–1.27) *** | 3,372 (53.5) | 0.89 (0.84–0.92) *** | 0.89 (0.85–0.95) *** | 486 (3.84) | 1.41 (1.27–1.55) *** | 1.31 (1.18–1.46) ***"
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b123",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 41,514 (49.3) | – | – | 24,218 (56.1) | – | – | 2,404 (2.86) | – | –"
+   ]
+  },
+  {
+   "at": "b124",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 1,296 (53.9) | 1.20 (1.11–1.30) *** | 1.12 (1.02–1.22) * | 586 (52.0) | 0.85 (0.75–0.95) ** | 0.87 (0.78–0.98) * | 121 (5.04) | 1.80 (1.49–2.16) *** | 1.37 (1.12–1.46) **"
+   ]
+  },
+  {
+   "at": "b125",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b126",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 42,552 (49.5) | – | – | 24,649 (56.1) | – | – | 2,507 (2.91) | – | –"
+   ]
+  },
+  {
+   "at": "b127",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 258 (48.8) | 0.97 (0.82–1.15) | – | 155 (49.8) | 0.78 (0.62–0.97) * | 0.82 (0.65–1.02) | 18 (3.40) | 1.17 (0.71–1.82) | –"
+   ]
+  },
+  {
+   "at": "b128",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b129",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Female | 42,330 (49.2) | – | – | 29,309 (34.1) | – | – | 2,500 (2.91) | – | –"
+   ]
+  },
+  {
+   "at": "b130",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Male | 476 (79.3) | 3.96 (3.26–4.84) *** | 4.18 (3.41–5.15) *** | <5 (0.17) | h Excluded | – | 25 (4.17) | 1.45 (0.95–2.12) *** | 1.13 (0.73–1.66)"
+   ]
+  },
+  {
+   "at": "b131",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Transgender | <5 (66.7) | g Excluded | g Excluded | <5 (16.7) | g Excluded | – | 0 (0.00) | g Excluded | g Excluded"
+   ]
+  },
+  {
+   "at": "b132",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b133",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North East | 1,640 (54.1) | – | – | 902 (57.8) | – | – | 115 (3.79) | – | –"
+   ]
+  },
+  {
+   "at": "b134",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North West | 8,516 (52.3) | 0.93 (0.86–1.01) | 0.93 (0.86–1.02) | 4,695 (55.7) | 0.92 (0.82–1.02) | 0.92 (0.82–1.02) | 537 (3.30) | 0.87 (0.71–1.07) | 0.87 (0.71–1.08)"
+   ]
+  },
+  {
+   "at": "b135",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 1,675 (51.7) | 0.91 (0.82–1.01) | 0.93 (0.83–1.03) | 969 (57.9) | 1.00 (0.87–1.15) | 0.99 (0.86–1.14) | 84 (2.60) | 0.68 (0.51–0.90) ** | 0.70 (0.52–0.93) *"
+   ]
+  },
+  {
+   "at": "b136",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East Midlands | 1,002 (48.9) | 0.81 (0.73–0.91) *** | 0.81 (0.72–0.91) *** | 604 (57.6) | 0.99 (0.85–1.16) | 0.97 (0.83–1.14) | 59 (2.88) | 0.75 (0.54–1.03) | 0.80 (0.57–1.10)"
+   ]
+  },
+  {
+   "at": "b137",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "West Midlands | 7,589 (51.1) | 0.89 (0.82–0.96) ** | 0.89 (0.82–0.97) ** | 4,420 (57.5) | 0.99 (0.88–1.10) | 0.98 (0.88–1.10) | 378 (2.54) | 0.66 (0.54–0.82) *** | 0.67 (0.54–0.84) ***"
+   ]
+  },
+  {
+   "at": "b138",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East of England | 2,156 (49.0) | 0.82 (0.74–0.89) *** | 0.82 (0.74–0.91) *** | 1,139 (51.0) | 0.76 (0.67–0.87) *** | 0.75 (0.65–0.85) *** | 104 (2.36) | 0.61 (0.47–0.80) *** | 0.65 (0.49–0.86) **"
+   ]
+  },
+  {
+   "at": "b139",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "London | 5,690 (48.0) | 0.78 (0.72–0.85) *** | 0.71 (0.65–0.78) *** | 3,105 (52.8) | 0.82 (0.73–0.91) *** | 0.85 (0.76–0.96) ** | 356 (3.08) | 0..81 (0.65–1.00) * | 0.88 (0.70–1.10)"
+   ]
+  },
+  {
+   "at": "b140",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South East | 8,672 (45.1) | 0.70 (0.65–0.75) *** | 0.70 (0.64–0.76) *** | 5,609 (56.8) | 0.96 (0.86–1.07) | 0.94 (0.85–1.05) | 506 (2.63) | 0.69 (0.56–0.85) *** | 0.73 (0.59–0.91) **"
+   ]
+  },
+  {
+   "at": "b141",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South West | 5,870 (50.5) | 0.87 (0.80–0.94) *** | 0.87 (0.80–0.95) ** | 3,361 (57.1) | 0.97 (0.87–1.09) | 0.95 (0.85–1.07) | 377 (3.25) | 0.85 (0.69–1.06) | 0.84 (0.68–1.05)"
+   ]
+  },
+  {
+   "at": "b142",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Year of Diagnosis"
+   ]
+  },
+  {
+   "at": "b143",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2009 | 3,613 (46.5) | – | – | 2,285 (57.7) | – | – | 234 (3.01) | – | –"
+   ]
+  },
+  {
+   "at": "b144",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2010 | 4,151 (50.9) | 1.19 (1.12–1.27) *** | 1.23 (1.15–1.31) *** | 2,387 (57.5) | 0.99 (0.91–1.08) | 0.99 (0.90–1.08) | 247 (3.03) | 1.01 (0.84–1.21) | –"
+   ]
+  },
+  {
+   "at": "b145",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2011 | 4,226 (50.6) | 1.18 (1.11–1.26) *** | 1.22 (1.14–1.31) *** | 2,539 (59.1) | 1.06 (0.97–1.16) | 1.06 (0.97–1.15) | 248 (2.97) | 0.99 (0.82–1.18) | –"
+   ]
+  },
+  {
+   "at": "b146",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2012 | 4,264 (50.5) | 1.17 (1.10–1.25) *** | 1.20 (1.12–1.28) *** | 2,438 (57.0) | 0.97 (0.89–1.06) | 0.97 (0.89–1.06) | 257 (3.04) | 1.01 (0.84–1.21) | –"
+   ]
+  },
+  {
+   "at": "b147",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2013 | 4,247 (49.5) | 1.13 (1.06–1.20) *** | 1.17 (1.09–1.25) *** | 2,434 (55.0) | 0.90 (0.82–0.98) * | 0.90 (0.82–0.98) * | 256 (2.99) | 0.99 (0.83–1.19) | –"
+   ]
+  },
+  {
+   "at": "b148",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2014 | 4,365 (48.7) | 1.09 (1.03–1.16) ** | 1.11 (1.04–1.18) ** | 2,464 (54.3) | 0.87 (0.80–0.95) ** | 0.87 (0.80–0.95) ** | 261 (2.91) | 0.97 (0.81–1.16) | –"
+   ]
+  },
+  {
+   "at": "b149",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2015 | 4,503 (49.4) | 1.12 (1.06–1.19) *** | 1.15 (1.08–1.23) *** | 2,448 (52.9) | 0.82 (0.76–0.90) *** | 0.82 (0.75–0.90) *** | 267 (2.93) | 0.97 (0.81–1.16) | –"
+   ]
+  },
+  {
+   "at": "b150",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2016 | 4,456 (50.1) | 1.16 (1.09–1.23) *** | 1.22 (1.14–1.30) *** | 2,475 (52.9) | 0.82 (0.76–0.90) *** | 0.83 (0.76–0.90) *** | 241 (2.71) | 0.90 (0.75–1.08) | –"
+   ]
+  },
+  {
+   "at": "b151",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2017 | 4,421 (49.0) | 1.11 (1.04–1.18) *** | 1.16 (1.08–1.23) *** | 2,675 (56.6) | 0.96 (0.88–1.04) | 0.96 (0.88–1.05) | 253 (2.81) | 0.93 (0.78–1.11) | –"
+   ]
+  },
+  {
+   "at": "b152",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2018 | 4,564 (49.1) | 1.11 (1.05–1.18) *** | 1.10 (1.03–1.18) ** | 2,659 (58.0) | 1.01 (0.93–1.10) | 1.01 (0.93–1.11) | 261 (2.81) | 0.93 (0.78–1.11) | –"
+   ]
+  },
+  {
+   "at": "b153",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Primary care elective vs all others | Hospital (combined Inpatient and Outpatient) vs all others | Other (combined DCO and unknown) vs all others"
+   ]
+  },
+  {
+   "at": "b154",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "N (%) | Unadjusted OR (95% CI) | d Adjusted OR (95% CI) | N (%) | Unadjusted OR (95% CI) | e Adjusted OR (95% CI) | N (%) | Unadjusted OR (95% CI) | f Adjusted OR (95% CI)"
+   ]
+  },
+  {
+   "at": "b155",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "All adults | 7,258 (8.38) | – | – | 1,673 (1.93) | – | – | 2,987 (3.45) | – | –"
+   ]
+  },
+  {
+   "at": "b156",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b157",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "50–70 | 2,628 (5.90) | – | – | 701 (1.57) | – | – | 1567 (3.52) | – | –"
+   ]
+  },
+  {
+   "at": "b158",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "18–39 | 534 (16.1) | 3.07 (2.77–3.39) *** | 2.92 (2.64–3.23) *** | 76 (2.30) | 1.47 (1.15–1.85) ** | 1.40 (1.09–1.77) ** | 150 (4.53) | 1.30 (1.09–1.54) ** | 1.34 (1.12–1.59) ***"
+   ]
+  },
+  {
+   "at": "b159",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "40–49 | 1,734 (14.0) | 2.59 (2.43–2.76) *** | 2.54 (2.38–2.72) *** | 327 (2.63) | 1.69 (1.48–1.93) *** | 1.67 (1.46–1.90) *** | 669 (5.39) | 1.56 (1.42–1.71) *** | 1.57 (1.43–1.73) ***"
+   ]
+  },
+  {
+   "at": "b160",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "71–84 | 1,652 (8.64) | 1.51 (1.41–1.61) *** | 1.54 (1.44–1.64) *** | 410 (2.14) | 1.37 (1.21–1.55) *** | 1.39 (1.23–1.57) *** | 389 (2.03) | 0.57 (0.51–0.64) *** | 0.57 (1.43–1.73) ***"
+   ]
+  },
+  {
+   "at": "b161",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "85+ | 710 (9.89) | 1.75 (1.60–1.91) *** | 1.77 (1.62–1.93) *** | 159 (2.21) | 1.42 (1.19–1.68) *** | 1.44 (1.21–1.71) *** | 212 (2.95) | 0.83 (0.72–0.96) * | 0.80 (0.69–1.02) **"
+   ]
+  },
+  {
+   "at": "b162",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b163",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "White | 6,473 (8.12) | – | – | 1,513 (1.90) | – | – | 2,700 (3.39) | – | –"
+   ]
+  },
+  {
+   "at": "b164",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Asian | 313 (10.8) | 1.40 (1.24–1.57) *** | 1.11 (0.98–1.26) | 65 (2.28) | 1.21 (0.93–1.54) | 1.05 (0.80–1.34) | 90 (3.16) | 0.93 (0.75–1.14) | 0.83 (0.66–1.02)"
+   ]
+  },
+  {
+   "at": "b165",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Black | 225 (12.2) | 1.57 (1.36–1.80) *** | 1.08 (0.93–1.26) | 41 (2.22) | 1.17 (0.84–1.58) | 0.93 (0.66–1.27) | 42 (2.28) | 0.66 (0.48–0.89) ** | 0.63 (0.45–0.86) **"
+   ]
+  },
+  {
+   "at": "b166",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Mixed | 54 (12.4) | 1.60 (1.19–2.10) ** | 1.35 (0.92–1.66) | 8 (1.83) | 0.96 (0.44–1.81) | 0.84 (0.38–1.58) | 12 (2.75) | 0.81 (0.43–1.37) | 0.68 (036–1.16))"
+   ]
+  },
+  {
+   "at": "b167",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Other | 119 (11.1) | 1.41 (1.16–1.70) *** | 1.08 (0.89–1.32) | 37 (3.45) | 1.84 (1.30–2.53) *** | 1.57 (1.10–2.17) ** | 33 (3.07) | 0.90 (0.63–1.26) | 0.78 (0.53–1.09)"
+   ]
+  },
+  {
+   "at": "b168",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Unknown | 74 (11.9) | 1.52 (1.18–1.93) *** | 1.39 (1.08–1.77) ** | 9 (1.44) | 0.76 (0.36–1.37) | 0.71 (0.34–1.29) | 110 (17.6) | 6.12 (4.93–7.50) *** | 5.55 (4.56–6.85) ***"
+   ]
+  },
+  {
+   "at": "b169",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b170",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 6,394 (8.65) | – | – | 1,458 (1.97) | – | – | 2,772 (3.75) | – | –"
+   ]
+  },
+  {
+   "at": "b171",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "5 (most) | 864 (6.83) | 0.77 (0.72–0.83) *** | 0.84 (0.78–0.91) *** | 215 (1.70) | 0.86 (0.74–0.99) * | 0.89 (0.76–1.03) | 215 (1.70) | 0.44 (0.38–0.51) *** | 0.54 (0.46–0.62) ***"
+   ]
+  },
+  {
+   "at": "b172",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b173",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 7,066 (8.40) | – | – | 1,626 (1.93) | – | – | 2,942 (3.50) | – | –"
+   ]
+  },
+  {
+   "at": "b174",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 192 (7.99) | 0.95 (0.81–1.10) | – | 47 (1.96) | 1.01 (0.75–1.34) | – | 45 (1.87) | 0.53 (0.39–0.70) *** | 0.60 (0.44–0.79) ***"
+   ]
+  },
+  {
+   "at": "b175",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b176",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 7,205 (8.37) | – | – | 1,659 (1.93) | – | – | 2,975 (3.46) | – | –"
+   ]
+  },
+  {
+   "at": "b177",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 53 (10.0) | 1.22 (0.91–1.60) | – | 14 (2.65) | 1.38 (0.77–2.26) | – | 12 (2.27) | 0.65 (0.34–1.10) | –"
+   ]
+  },
+  {
+   "at": "b178",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b179",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 7,185 (8.36) | – | – | 1,657 (1.92) | – | – | 2,977 (3.46) | – | –"
+   ]
+  },
+  {
+   "at": "b180",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 72 (12.0) | 1.50 (1.16–1.90) ** | 1.62 (1.25–2.08) *** | 16 (2.67) | 1.39 (0.81–2.23) | – | 10 (1.67) | 0.47 (0.24–0.83) * | 0.57 (0.28–1.01)"
+   ]
+  },
+  {
+   "at": "b181",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Transgender people | <5 (16.7) | g Excluded | g Excluded | 0 (0.00) | g Excluded | g Excluded | 0 (0.00) | g Excluded | g Excluded"
+   ]
+  },
+  {
+   "at": "b182",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b183",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North East | 128 (4.22) | – | – | 65 (2.14) | – | – | 56 (1.85) | – | –"
+   ]
+  },
+  {
+   "at": "b184",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North West | 1037 (6.37) | 1.54 (1.28–1.87) *** | 1.55 (1.29–1.89) *** | 267 (1.64) | 0.76 (0.58–1.01) | 0.76 (0.58–1.01) | 437 (2.68) | 1.47 (1.12–1.96) ** | 1.45 (1.11–1.95) **"
+   ]
+  },
+  {
+   "at": "b185",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 181 (5.59) | 1.34 (1.07–1.70) * | 1.34 (1.06–1.70) * | 32 (1.00) | 0.46 (0.29–0.69) *** | 0.45 (0.29–0.69) *** | 94 (2.90) | 1.59 (1.14–2.23) ** | 1.48 (1.06–2.08) *"
+   ]
+  },
+  {
+   "at": "b186",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East Midlands | 160 (7.81) | 1.92 (1.51–2.44) *** | 1.86 (1.46–2.37) *** | 36 (1.76) | 0.82 (0.54–1.22) | 0.79 (0.52–1.19) | 72 (3.51) | 1.94 (1.36–2.77) *** | 1.71 (1.20–2.45) **"
+   ]
+  },
+  {
+   "at": "b187",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "West Midlands | 1,090 (7.34) | 1.80 (1.50–2.18) *** | 1.78 (1.48–2.15) *** | 257 (1.73) | 0.80 (0.61–1.07) | 0.79 (0.61–1.05) | 353 (2.38) | 1.29 (0.98–1.74) | 1.21 (0.92–1.63)"
+   ]
+  },
+  {
+   "at": "b188",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East of England | 414 (9.41) | 2.36 (2.70–2.90) *** | 2.25 (1.84–2.77) *** | 81 (1.84) | 0.86 (0.62–1.19) | 0.82 (0.59–1.15) | 271 (6.16) | 3.49 (2.63–4.71) *** | 2.99 (2.25–4.05) ***"
+   ]
+  },
+  {
+   "at": "b189",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "London | 1,480 (12.5) | 3.23 (2.70–3.91) *** | 3.02 (2.51–3.66) *** | 316 (2.66) | 1.25 (0.96–1.65) | 1.20 (0.91–1.59) | 416 (3.51) | 1.93 (1.47–2.59) *** | 1.88 (1.42–2.52) ***"
+   ]
+  },
+  {
+   "at": "b190",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South East | 1,977 (10.3) | 2.60 (2.17–3.14) *** | 2.52 (2.10–3.04) *** | 430 (2.24) | 1.04 (0.81–1.37) | 1.01 (0.78–1.33) | 940 (4.89) | 2.73 (2.10–3.63) *** | 2.",
+    "33 (1,79–3.10) ***"
+   ]
+  },
+  {
+   "at": "b191",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South West | 791 (6.81) | 1.66 (1.37–2.02) *** | 1.63 (1.35–1.98) *** | 189 (1.63) | 0.76 (0.57–1.01) | 0.74 (0.56–0.99) * | 348 (3.00) | 1.64 (1.25–2.20) *** | 1.50 (1.14–2.02) **"
+   ]
+  },
+  {
+   "at": "b192",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Year of Diagnosis"
+   ]
+  },
+  {
+   "at": "b193",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2009 | 985 (12.7) | – | – | 202 (2.60) | – | – | 289 (3.72) | – | –"
+   ]
+  },
+  {
+   "at": "b194",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2010 | 725 (8.89) | 0.67 (0.61–0.74) *** | 0.67 (0.60–0.74) *** | 154 (1.89) | 0.72 (0.58–0.89) ** | 0.72 (0.58–0.89) ** | 271 (3.32) | 0.89 (0.75–1.05) | 0.90 (0.76–1.07)"
+   ]
+  },
+  {
+   "at": "b195",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2011 | 655 (7.85) | 0.59 (0.53–0.65) *** | 0.58 (0.53–0.65) *** | 133 (1.59) | 0.61 (0.49–0.76) *** | 0.61 (0.49–0.76).*** | 213 (2.55) | 0.68 (0.57–0.81) *** | 0.68 (0.57–0.82) ***"
+   ]
+  },
+  {
+   "at": "b196",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2012 | 722 (8.55) | 0.64 (0.58–0.71) *** | 0.64 (0.58–0.71) *** | 126 (1.49) | 0.57 (0.45–0.71) *** | 0.57 (0.45–0.71) *** | 223 (2.64) | 0.70 (0.59–0.84) *** | 0.71 (0.59–0.84) ***"
+   ]
+  },
+  {
+   "at": "b197",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2013 | 740 (8.63) | 0.65 (0.59–0.72) *** | 0.65 (0.59–0.72) *** | 190 (2.22) | 0.85 (0.69–1.04) | 0.85 (0.70–1.04) | 322 (3.76) | 1.01 (0.86–1.19) | 1.02 (0.86–1.20)"
+   ]
+  },
+  {
+   "at": "b198",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2014 | 737 (8.23) | 0.62 (0.56–0.68) *** | 0.61 (0.55–0.68) *** | 170 (1.90) | 0.73 (0.59–0.89) ** | 0.62 (0.59–0.89) ** | 385 (4.30) | 1.16 (1.00–1.36) | 1.19 (1.02–1.39) *"
+   ]
+  },
+  {
+   "at": "b199",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2015 | 758 (8.31) | 0.62 (0.57–0.69) *** | 0.62 (0.56–0.69) *** | 159 (1.74) | 0.67 (0.54–0.82) *** | 0.67 (0.54–0.82) *** | 435 (4.77) | 1.30 (1.12–1.51) *** | 1.30 (1.11–1.51) ***"
+   ]
+  },
+  {
+   "at": "b200",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2016 | 686 (7.71) | 0.58 (0.52–0.64) *** | 0.57 (0.51–0.63) *** | 213 (2.40) | 0.92 (0.76–1.12) | 0.92 (0.76–1.12) | 336 (3.78) | 1.02 (0.87–1.19) | 1.01 (0.86–1.19)"
+   ]
+  },
+  {
+   "at": "b201",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2017 | 667 (7.40) | 0.55 (0.50–0.61) *** | 0.54 (0.49–0.60) *** | 173 (1.92) | 0.73 (0.60–0.90) ** | 0.73 (0.59–0.89) ** | 279 (3.10) | 0.83 (0.70–0.98) * | 0.84 (0.71–1.00) *"
+   ]
+  },
+  {
+   "at": "b202",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2018 | 583 (6.27) | 0.46 (0.41–0.51) *** | 0.45 (0.41–0.51) *** | 153 (1.65) | 0.63 (0.51–0.77) *** | 0.62 (0.50–0.77) *** | 234 (2.53) | 0.67 (0.56–0.80) *** | 0.69 (0.58–0.82) ***"
+   ]
+  },
+  {
+   "at": "b203",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation a Urgent Suspected model adjusted for Age, Ethnicity, IMD, Severe mental illness, Gender, Region and Year of Diagnosis b Screening model adjusted for Ethnicity, IMD, Severe mental illness, Learning disability, Region and Year of Diagnosis c Emergency presentation model adjusted for Age, Ethnicity, IMD, Severe mental illness, Gender and Region d Primary Elective model adjusted for Age, Ethnicity, IMD, Gender, Region and Year of Diagnosis e Hospital model adjusted for Age, Ethnicity, IMD, Region and Year of Diagnosis f Other Route model adjusted for Age, Ethnicity, IMD, Severe mental illness, Gender, Region and Year of Diagnosis g Variable excluded from analyses due to insufficient sample size h Age groups and male gender excluded (populations who are not eligible for screening) * p <0.05; ** p <0.01; *** p <0.001"
+   ]
+  },
+  {
+   "at": "b204",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Differences in routes to diagnosis were also observed for ethnicity, IMD, and severe mental illness status.",
+    "People of, Asian (aOR: 0.87, CI 0.79, 0.97, p <0.05), Black (aOR: 0.71, CI 0.62, 0.82, p <0.001) and Mixed (aOR: 0.67, CI 0.51, 0.88, p <0.01) ethnicity had reduced odds of being diagnosed via screening, compared with people of White ethnicity.",
+    "The opposite was true for these groups with USC, where they were more likely to be diagnosed via USC referral.",
+    "People of Black ethnicity, specifically, had higher odds of being diagnosed via emergency presentation, as compared to people of White ethnicity (aOR: 1.39, CI 1.04, 1.83, p <0.05)."
+   ]
+  },
+  {
+   "at": "b205",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Similar trends were observed for deprivation.",
+    "Living in the most deprived quintile (quintile 5) was associated with decreased odds of being diagnosed through screening (aOR: 0.89, CI 0.85, 0.95, p <0.001), or primary care elective (aOR: 0.84 CI 0.78, 0.91, p <0.001), and increased odds of being diagnosed via USC referral (aOR: 1.22, CI 1.17, 1.27, p <0.001) or emergency presentation (aOR: 1.31, CI 1.18, 1.46, p <0.001), as compared to living in IMD quintiles 1–4."
+   ]
+  },
+  {
+   "at": "b206",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "People with severe mental illness were also found to have lower odds of being diagnosed via screening, compared to people without severe mental illness (aOR: 0.87, CI 0.78, 0.98, p <0.05).",
+    "People with severe mental illness also had an increased odds of being diagnosed via USC referral (aOR: 1.12, CI 1.02, 1.22, p <0.05) or emergency presentation (aOR: 1.37, CI 1.12, 1.46, p <0.01)."
+   ]
+  },
+  {
+   "at": "b207",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Little variation between characteristics was observed in both the primary care elective route and the hospital route.",
+    "For both routes, age groups outside the screening age of 50–70 years saw an increased proportion (all p <0.001).",
+    "People with Unknown ethnicity were more likely to be diagnosed via primary care elective (aOR: 1.39, CI 1.08, 1.77, p <0.01), while people of Other ethnicity were more likely to be diagnosed via hospital routes (aOR: 1.57, CI 1.10, 2.17, p <0.01)."
+   ]
+  },
+  {
+   "at": "b208",
+   "path": "Results > 1. Route to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Differences in route to diagnosis were observed by year of diagnosis and region of residence.",
+    "These variables were included as covariates in all the adjusted models (see Table 2)."
+   ]
+  },
+  {
+   "at": "b209",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "From the initial population of 132,715 adults, a total of 36,190 were eligible for inclusion in the time to diagnosis cohort (see Appendix 5)."
+   ]
+  },
+  {
+   "at": "b210",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "An overview of the individuals included in the time to diagnosis cohort is presented in Table 3.",
+    "The majority were aged 50+ years (n=26,318; 72.8%), did not have a learning disability (n=35,959; 99.4%) or severe mental illness (n=35,115; 97.0%), were of White ethnicity (n=33,179; 91.7%) and were cisgender women (n=35,832; 99.0%)."
+   ]
+  },
+  {
+   "at": "b211",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "caption",
+   "s": [
+    "Table 3 Sample characteristics for the time to diagnosis cohort"
+   ]
+  },
+  {
+   "at": "b212",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Time-to-diagnosis cohort | N (%)"
+   ]
+  },
+  {
+   "at": "b213",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "All adults | 36,190 (100.0)"
+   ]
+  },
+  {
+   "at": "b214",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b215",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "18–39 | 2,264 (6.26)"
+   ]
+  },
+  {
+   "at": "b216",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "40–49 | 7,608 (21.0)"
+   ]
+  },
+  {
+   "at": "b217",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "50–70 | 12,698 (35.1)"
+   ]
+  },
+  {
+   "at": "b218",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "71–84 | 9,756 (27.0)"
+   ]
+  },
+  {
+   "at": "b219",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "85+ | 3,864 (10.7)"
+   ]
+  },
+  {
+   "at": "b220",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b221",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "White | 33,179 (91.7)"
+   ]
+  },
+  {
+   "at": "b222",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Asian | 1,228 (3.39)"
+   ]
+  },
+  {
+   "at": "b223",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Black | 885 (2.45)"
+   ]
+  },
+  {
+   "at": "b224",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Mixed | 224 (0.62)"
+   ]
+  },
+  {
+   "at": "b225",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Other | 444 (1.23)"
+   ]
+  },
+  {
+   "at": "b226",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Unknown | 230 (0.64)"
+   ]
+  },
+  {
+   "at": "b227",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b228",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 30,762 (85.0)"
+   ]
+  },
+  {
+   "at": "b229",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "5 (most) | 5,428 (15.0)"
+   ]
+  },
+  {
+   "at": "b230",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b231",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 35,115 (97.0)"
+   ]
+  },
+  {
+   "at": "b232",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 1,075 (2.97)"
+   ]
+  },
+  {
+   "at": "b233",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b234",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 35,959 (99.4)"
+   ]
+  },
+  {
+   "at": "b235",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 231 (0.64)"
+   ]
+  },
+  {
+   "at": "b236",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b237",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 35,832 (99.0)"
+   ]
+  },
+  {
+   "at": "b238",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 355 (0.98)"
+   ]
+  },
+  {
+   "at": "b239",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Transgender men and women | <5 (0.01)"
+   ]
+  },
+  {
+   "at": "b240",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b241",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North East | 1,216 (3.36)"
+   ]
+  },
+  {
+   "at": "b242",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North West | 7,088 (19.6)"
+   ]
+  },
+  {
+   "at": "b243",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 1,316 (6.64)"
+   ]
+  },
+  {
+   "at": "b244",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East Midlands | 852 (2.35)"
+   ]
+  },
+  {
+   "at": "b245",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "West Midlands | 6,266 (17.3)"
+   ]
+  },
+  {
+   "at": "b246",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East of England | 2,017 (5.57)"
+   ]
+  },
+  {
+   "at": "b247",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "London | 5,037 (13.9)"
+   ]
+  },
+  {
+   "at": "b248",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South East | 7,797 (21.5)"
+   ]
+  },
+  {
+   "at": "b249",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South West | 4,601 (12.7)"
+   ]
+  },
+  {
+   "at": "b250",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Year of diagnosis"
+   ]
+  },
+  {
+   "at": "b251",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2009 | 3,384 (9.35)"
+   ]
+  },
+  {
+   "at": "b252",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2010 | 3,517 (9.72)"
+   ]
+  },
+  {
+   "at": "b253",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2011 | 3,517 (9.72)"
+   ]
+  },
+  {
+   "at": "b254",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2012 | 3,571 (9.87)"
+   ]
+  },
+  {
+   "at": "b255",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2013 | 3,622 (10.0)"
+   ]
+  },
+  {
+   "at": "b256",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2014 | 3,713 (10.3)"
+   ]
+  },
+  {
+   "at": "b257",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2015 | 3,743 (10.3)"
+   ]
+  },
+  {
+   "at": "b258",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2016 | 3,753 (10.4)"
+   ]
+  },
+  {
+   "at": "b259",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2017 | 3,604 (9.96)"
+   ]
+  },
+  {
+   "at": "b260",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2018 | 3,766 (10.4)"
+   ]
+  },
+  {
+   "at": "b261",
+   "path": "Results > 2. Time to diagnosis cohort > Sample characteristics",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation"
+   ]
+  },
+  {
+   "at": "b262",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "In the adjusted model (Table 4), time to diagnosis varied by age.",
+    "Adults aged 18–39 and 40–49 experienced longer time to diagnosis (aTR: 1.11, CI 1.07, 1.15 and aTR: 1.04, CI 1.02, 1.06, p <0.001, respectively), while adults aged 71–84 and 85+ experienced shorter time to diagnosis (aTR: 0.95, CI 0.93, 0.97, p <0.001; aTR: 0.96, CI 0.93, 0.99, p <0.01, respectively), compared with those aged 50–70 years."
+   ]
+  },
+  {
+   "at": "b263",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "caption",
+   "s": [
+    "Table 4 Median time to diagnosis by population group: results for unadjusted and adjusted accelerated failure time model with lognormal distribution (n=36,190)"
+   ]
+  },
+  {
+   "at": "b264",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "25th percentile (days) | 50th percentile (days) | 75th percentile (days) | 90th percentile (days) | Unadjusted CTR (95% CI) | a Adjusted CTR (95% CI)"
+   ]
+  },
+  {
+   "at": "b265",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "All Adults | 9 | 13 | 19 | 144 | – | –"
+   ]
+  },
+  {
+   "at": "b266",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b267",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "50–70 | 9 | 13 | 20 | 190 | – | –"
+   ]
+  },
+  {
+   "at": "b268",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "18–39 | 9 | 14 | 25 | 193 | 1.11 (1.07–1.16) *** | 1.11 (1.07–1.15) ***"
+   ]
+  },
+  {
+   "at": "b269",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "40–49 | 9 | 13 | 21 | 167 | 1.04 (1.02–1.07) *** | 1.04 (1.02–1.06) ***"
+   ]
+  },
+  {
+   "at": "b270",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "71–84 | 9 | 13 | 17 | 77 | 0.95 (0.93–0.97) *** | 0.95 (0.93–0.97) ***"
+   ]
+  },
+  {
+   "at": "b271",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "85+ | 9 | 13 | 17 | 67 | 0.95 (0.93–0.98) ** | 0.96 (0.93–0.99) **"
+   ]
+  },
+  {
+   "at": "b272",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b273",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "White | 9 | 13 | 19 | 141 | – | –"
+   ]
+  },
+  {
+   "at": "b274",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Asian | 9 | 13 | 21 | 162 | 1.07 (1.02–1.12) ** | 1.02 (0.97–1.07)"
+   ]
+  },
+  {
+   "at": "b275",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Black | 9 | 14 | 22 | 145 | 1.10 (1.04–1.16) *** | 1.04 (0.98–1.10)"
+   ]
+  },
+  {
+   "at": "b276",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Mixed | 9 | 13 | 20 | 121 | 1.04 (1.93–1.15) | 0.99 (0.89–1.10)"
+   ]
+  },
+  {
+   "at": "b277",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Other | 9 | 13 | 22 | 146 | 1.07 (0.99–1.15) | 1.01 (0.94–1.09)"
+   ]
+  },
+  {
+   "at": "b278",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Unknown | 9 | 13.5 | 22 | 161 | 1.05 (0.94–1.16) | 1.02 (0.91–1.13)"
+   ]
+  },
+  {
+   "at": "b279",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b280",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 9 | 13 | 19 | 143 | – | –"
+   ]
+  },
+  {
+   "at": "b281",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "5 (most) | 9 | 13 | 19 | 149 | 1.00 (0.97–1.02) | –"
+   ]
+  },
+  {
+   "at": "b282",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b283",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 9 | 13 | 19 | 143 | – | –"
+   ]
+  },
+  {
+   "at": "b284",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 10 | 14 | 21 | 176 | 1.05 (1.00–1.10)"
+   ]
+  },
+  {
+   "at": "b285",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b286",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 9 | 13 | 19 | 143 | – | –"
+   ]
+  },
+  {
+   "at": "b287",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 10 | 14 | 29 | 197.5 | 1.20 (1.08–1.34) *** | 1.18 (1.06–1.32) **"
+   ]
+  },
+  {
+   "at": "b288",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b289",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 9 | 13 | 19 | 145 | – | –"
+   ]
+  },
+  {
+   "at": "b290",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 10 | 14 | 21 | 92 | 1.08 (1.00–1.17) | –"
+   ]
+  },
+  {
+   "at": "b291",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Transgender men and women | 10.5 | 11 | 12.5 | 14 | b Excluded | –"
+   ]
+  },
+  {
+   "at": "b292",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b293",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North East | 8 | 11 | 15 | 83 | – | –"
+   ]
+  },
+  {
+   "at": "b294",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North West | 9 | 13 | 17 | 178 | 1.13 (1.08–1.19) *** | 1.14 (1.08–1.19) ***"
+   ]
+  },
+  {
+   "at": "b295",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 8 | 13 | 16 | 112 | 1.10 (1.03–1.16) ** | 1.10 (1.03–1.17) **"
+   ]
+  },
+  {
+   "at": "b296",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East Midlands | 9 | 13 | 16 | 117 | 1.15 (1.07–1.23) *** | 1.14 (1.07–1.22) ***"
+   ]
+  },
+  {
+   "at": "b297",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "West Midlands | 9 | 13 | 17 | 131 | 1.15 (1.10–1.21) *** | 1.15 (1.10–1.21) ***"
+   ]
+  },
+  {
+   "at": "b298",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East of England | 8 | 12 | 16 | 94 | 1.07 (1.01–1.13) * | 1.08 (1.02–1.14) *"
+   ]
+  },
+  {
+   "at": "b299",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "London | 9 | 13 | 21 | 172 | 1.26 (1.20–1.33) *** | 1.25 (1.19–1.31) ***"
+   ]
+  },
+  {
+   "at": "b300",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South East | 10 | 14 | 22 | 146 | 1.32 (1.26–1.38) *** | 1.32 (1.26–1.38) ***"
+   ]
+  },
+  {
+   "at": "b301",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South West | 9 | 13 | 17 | 133 | 1.15 (1.10–1.21) *** | 1.15 (1.10–1.21) ***"
+   ]
+  },
+  {
+   "at": "b302",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Year of diagnosis"
+   ]
+  },
+  {
+   "at": "b303",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2009 | 9 | 13 | 23 | 162 | – | –"
+   ]
+  },
+  {
+   "at": "b304",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2010 | 8 | 13 | 21 | 149 | 0.96 (0.92–1.00) * | 0.96 (0.92–1.00) *"
+   ]
+  },
+  {
+   "at": "b305",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2011 | 8 | 12 | 18 | 152 | 0.87 (0.84–0.91) *** | 0.87 (0.84–0.91) ***"
+   ]
+  },
+  {
+   "at": "b306",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2012 | 8 | 13 | 18 | 137.5 | 0.92 (0.88–0.95) *** | 0.92 (0.88–0.95) ***"
+   ]
+  },
+  {
+   "at": "b307",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2013 | 9 | 13 | 20 | 151 | 0.99 (0.95–1.03) | 0.99 (0.95–1.03)"
+   ]
+  },
+  {
+   "at": "b308",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2014 | 10 | 14 | 21 | 163 | 1.04 (1.00–1.08) * | 1.04 (1.00–1.08) *"
+   ]
+  },
+  {
+   "at": "b309",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2015 | 10 | 14 | 20 | 168 | 1.02 (0.99–1.06) | 1.03 (0.99–1.07)"
+   ]
+  },
+  {
+   "at": "b310",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2016 | 9 | 13 | 16 | 128 | 0.92 (0.89–0.96) *** | 0.92 (0.89–0.96) ***"
+   ]
+  },
+  {
+   "at": "b311",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2017 | 9 | 13 | 17 | 113 | 0.94 (0.95–0.98) ** | 0.94 (0.91–0.98) **"
+   ]
+  },
+  {
+   "at": "b312",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2018 | 10 | 14 | 18 | 119 | 0.99 (0.95–1.03) | 0.99 (0.95–1.03)"
+   ]
+  },
+  {
+   "at": "b313",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation a Model adjusted for Age, Ethnicity and Learning disability, with Region and Year of Diagnosis included as confounders b Variables excluded due to insufficient sample size * p <0.05; ** p <0.01; *** p <0.001"
+   ]
+  },
+  {
+   "at": "b314",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "People with a learning disability experienced an 18% longer time to diagnosis, compared to people without a learning disability (aTR: 1.18, CI 1.06, 1.32, p <0.01).",
+    "There were no other differences observed in time to diagnosis for ethnicity, IMD, severe mental illness, or gender (see Table 4)."
+   ]
+  },
+  {
+   "at": "b315",
+   "path": "Results > 2. Time to diagnosis cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Compared with the North East, time to diagnosis was longer for most regions, and there were variations in time to diagnosis between years of diagnosis.",
+    "As with the route to diagnosis cohort, region and year of diagnosis were included as covariates in the adjusted model (see Table 4)."
+   ]
+  },
+  {
+   "at": "b316",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "From the initial population of 132,715 individuals, a total of 73,463 were eligible for inclusion in the time to treatment cohort (see Appendix 6)."
+   ]
+  },
+  {
+   "at": "b317",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "p",
+   "s": [
+    "An overview of the individuals included in the time to treatment cohort is presented in Table 5.",
+    "Similar to the time to diagnosis cohort, most individuals included in the time to treatment cohort were aged 50+ years (n=58,804; 80.0%), did not have a learning disability (n=73,037; 99.4%) or severe mental illness (n=71,667; 97.6%), were of White ethnicity (n=67,701; 92.2%) and were cisgender women (n=72,949; 99.3%)."
+   ]
+  },
+  {
+   "at": "b318",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "caption",
+   "s": [
+    "Table 5 Sample characteristics for the time to treatment cohort"
+   ]
+  },
+  {
+   "at": "b319",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Time-to-treatment cohort | N (%)"
+   ]
+  },
+  {
+   "at": "b320",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "All adults | 73,463 (100)"
+   ]
+  },
+  {
+   "at": "b321",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b322",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "18–39 | 3,072 (4.18)"
+   ]
+  },
+  {
+   "at": "b323",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "40–49 | 11,587 (15.8)"
+   ]
+  },
+  {
+   "at": "b324",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "50–70 | 41,433 (56.4)"
+   ]
+  },
+  {
+   "at": "b325",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "71–84 | 14,980 (20.4)"
+   ]
+  },
+  {
+   "at": "b326",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "85+ | 2,391 (3.25)"
+   ]
+  },
+  {
+   "at": "b327",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b328",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "White | 67,701 (92.2)"
+   ]
+  },
+  {
+   "at": "b329",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Asian | 2,480 (3.38)"
+   ]
+  },
+  {
+   "at": "b330",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Black | 1,594 (2.17)"
+   ]
+  },
+  {
+   "at": "b331",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Mixed | 386 (0.53)"
+   ]
+  },
+  {
+   "at": "b332",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Other | 942 (1.28)"
+   ]
+  },
+  {
+   "at": "b333",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Unknown | 360 (0.49)"
+   ]
+  },
+  {
+   "at": "b334",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b335",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "1–4 (least) | 62,948 (85.7)"
+   ]
+  },
+  {
+   "at": "b336",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "5 (most) | 10,515 (14.3)"
+   ]
+  },
+  {
+   "at": "b337",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b338",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 71,667 (97.6)"
+   ]
+  },
+  {
+   "at": "b339",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 1,796 (2.44)"
+   ]
+  },
+  {
+   "at": "b340",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b341",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "No | 73,037 (99.4)"
+   ]
+  },
+  {
+   "at": "b342",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 426 (0.58)"
+   ]
+  },
+  {
+   "at": "b343",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b344",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 72,949 (99.3)"
+   ]
+  },
+  {
+   "at": "b345",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 509 (0.69)"
+   ]
+  },
+  {
+   "at": "b346",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Transgender men and women | 5 (0.01)"
+   ]
+  },
+  {
+   "at": "b347",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b348",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North East | 2,607 (3.55)"
+   ]
+  },
+  {
+   "at": "b349",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "North West | 14,151 (19.3)"
+   ]
+  },
+  {
+   "at": "b350",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 2,698 (3.67)"
+   ]
+  },
+  {
+   "at": "b351",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East Midlands | 1,634 (2.22)"
+   ]
+  },
+  {
+   "at": "b352",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "West Midlands | 12,797 (17.4)"
+   ]
+  },
+  {
+   "at": "b353",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "East of England | 3,855 (5.25)"
+   ]
+  },
+  {
+   "at": "b354",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "London | 9,499 (12.9)"
+   ]
+  },
+  {
+   "at": "b355",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South East | 16,250 (22.1)"
+   ]
+  },
+  {
+   "at": "b356",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "South West | 9,972 (13.6)"
+   ]
+  },
+  {
+   "at": "b357",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "Year of diagnosis"
+   ]
+  },
+  {
+   "at": "b358",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2009 | 6,266 (8.53)"
+   ]
+  },
+  {
+   "at": "b359",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2010 | 6,617 (9.01)"
+   ]
+  },
+  {
+   "at": "b360",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2011 | 7,165 (9.75)"
+   ]
+  },
+  {
+   "at": "b361",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2012 | 7,034 (9.57)"
+   ]
+  },
+  {
+   "at": "b362",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2013 | 7,362 (10.0)"
+   ]
+  },
+  {
+   "at": "b363",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2014 | 7,742 (10.5)"
+   ]
+  },
+  {
+   "at": "b364",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2015 | 7,875 (10.7)"
+   ]
+  },
+  {
+   "at": "b365",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2016 | 7,763 (10.6)"
+   ]
+  },
+  {
+   "at": "b366",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2017 | 7,726 (10.5)"
+   ]
+  },
+  {
+   "at": "b367",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "row",
+   "s": [
+    "2018 | 7,913 (10.8)"
+   ]
+  },
+  {
+   "at": "b368",
+   "path": "Results > 3. Time to treatment cohort > Sample characteristics",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation"
+   ]
+  },
+  {
+   "at": "b369",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Compared to those aged 50–70, younger age experienced a shorter time to treatment (age 18–39 aTR: 0.93, CI 0.91, 0.95, p <0.001; age 40–49 aTR: 0.96 CI 0.95,0.97, p <0.001) and older age experienced a longer time to treatment (age 71–84 aTR: 1.02, CI 1.01, 1.03, p <0.001; age 85+ aTR: 1.13, CI 1.11, 1.16, p <0.001).",
+    "People of Black ethnicity were found to experience a 9% increase in time to treatment, compared to people of White ethnicity (aTR: 1.10, CI 1.07, 1.13, p <0.001), while people of Other ethnicity were found to experience a 6% increase in time to treatment (aTR: 1.06 CI 1.03, 1.10, p <0.01)."
+   ]
+  },
+  {
+   "at": "b370",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Similarly, people with severe mental illness and people with a learning disability were found to experience a 7–8% longer time to treatment than people without severe mental illness and people without a learning disability (aTR: 1.07, CI 1.04, 1.09, p <0.001 and aTR: 1.08, CI 1.03, 1.13, p <0.01).",
+    "Conversely, men were found to experience shorter time to treatment than women (aTR: 0.95, CI 0.91, 1.00, p <0.05)."
+   ]
+  },
+  {
+   "at": "b371",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Compared to the North East, longer time to treatment was observed in all regions.",
+    "The longest time to treatment was in London, where it was 24% longer (aTR: 1.24, CI 1.21, 1.27, p <0.001).",
+    "There was a general trend in more recent years for longer time to treatment, compared to 2009.",
+    "There was no observed difference in the time to treatment for IMD (see Table 6)."
+   ]
+  },
+  {
+   "at": "b372",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "caption",
+   "s": [
+    "Table 6 Median time to treatment by population group: results for unadjusted and adjusted accelerated failure time model with loglogistic distribution (n=81,439)"
+   ]
+  },
+  {
+   "at": "b373",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "25th percentile (days) | 50th percentile (days) | 75th percentile (days) | 95th percentile (days) | Unadjusted CTR (95% CI) | a Adjusted CTR (95% CI)"
+   ]
+  },
+  {
+   "at": "b374",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "All adults | 24 | 33 | 44 | 90 | – | –"
+   ]
+  },
+  {
+   "at": "b375",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Age (years)"
+   ]
+  },
+  {
+   "at": "b376",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "50–70 | 24 | 33 | 43 | 79 | – | –"
+   ]
+  },
+  {
+   "at": "b377",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "18–39 | 22 | 31 | 43 | 82 | 0.95 (0.93–0.97) *** | 0.93 (0.91–0.95) ***"
+   ]
+  },
+  {
+   "at": "b378",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "40–49 | 23 | 32 | 43 | 82 | 0.97 (0.96–0.98) *** | 0.96 (0.95–0.97) ***"
+   ]
+  },
+  {
+   "at": "b379",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "71–84 | 25 | 34 | 45 | 123 | 1.03 (1.02–1.04) *** | 1.02 (1.01–1.03) ***"
+   ]
+  },
+  {
+   "at": "b380",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "85+ | 26 | 36 | 54 | 214 | 1.14 (1.11–1.16) *** | 1.13 (1.11–1.16) ***"
+   ]
+  },
+  {
+   "at": "b381",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Ethnicity"
+   ]
+  },
+  {
+   "at": "b382",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "White | 24 | 33 | 43 | 88 | – | –"
+   ]
+  },
+  {
+   "at": "b383",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Asian | 25 | 35 | 46 | 91 | 1.05 (1.03–1.08) *** | 1.01 (0.99–1.03)"
+   ]
+  },
+  {
+   "at": "b384",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Black | 28 | 38 | 52 | 123 | 1.19 (1.16–1.22) *** | 1.10 (1.07–1.13) ***"
+   ]
+  },
+  {
+   "at": "b385",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Mixed | 25 | 34.5 | 45 | 74.5 | 1.04 (0.99–1.10) | 1.01 (0.96–1.06)"
+   ]
+  },
+  {
+   "at": "b386",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Other | 27 | 37 | 50 | 114 | 1.15 (1.11–1.19) *** | 1.06 (1.03–1.10) ***"
+   ]
+  },
+  {
+   "at": "b387",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Unknown | 22 | 34 | 48 | 140 | 1.02 (0.96–1.08) | 0.98 (0.92–1.03)"
+   ]
+  },
+  {
+   "at": "b388",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "IMD"
+   ]
+  },
+  {
+   "at": "b389",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "24 | 24 | 33 | 44 | 90 | – | –"
+   ]
+  },
+  {
+   "at": "b390",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "24 | 24 | 33 | 43 | 88 | 0.99 (0.98–1.00) | –"
+   ]
+  },
+  {
+   "at": "b391",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Severe mental illness"
+   ]
+  },
+  {
+   "at": "b392",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 24 | 33 | 43 | 89 | – | –"
+   ]
+  },
+  {
+   "at": "b393",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 26 | 35 | 48 | 132 | 1.07 (1.04–1.10) *** | 1.07 (1.04–1.09) ***"
+   ]
+  },
+  {
+   "at": "b394",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Learning disability"
+   ]
+  },
+  {
+   "at": "b395",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "No | 24 | 33 | 44 | 90 | – | –"
+   ]
+  },
+  {
+   "at": "b396",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yes | 27 | 36 | 47 | 102 | 1.08 (1.03–1.14) ** | 1.08 (1.03–1.13) **"
+   ]
+  },
+  {
+   "at": "b397",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b398",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender women | 24 | 33 | 44 | 90 | – | –"
+   ]
+  },
+  {
+   "at": "b399",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Cisgender men | 22 | 32 | 42 | 110 | 0.95 (0.91–1.00) * | 0.94 (0.90–0.99) **"
+   ]
+  },
+  {
+   "at": "b400",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Transgender men and women | 35 | 42 | 48 | 66 | 1.29 (0.85–1.97) | 1.26 (0.85–1.87)"
+   ]
+  },
+  {
+   "at": "b401",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Region"
+   ]
+  },
+  {
+   "at": "b402",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North East | 22 | 29 | 39 | 64 | – | –"
+   ]
+  },
+  {
+   "at": "b403",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "North West | 22 | 30 | 41 | 77 | 1.02 (1.00–1.04) * | 1.02 (0.99–1.04)"
+   ]
+  },
+  {
+   "at": "b404",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Yorkshire and The Humber | 24 | 34 | 45 | 87 | 1.14 (1.11–1.18) *** | 1.14 (1.11–1.17) ***"
+   ]
+  },
+  {
+   "at": "b405",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East Midlands | 23 | 32 | 42 | 91 | 1.08 (1.04–1.11) *** | 1.06 (1.02–1.09) ***"
+   ]
+  },
+  {
+   "at": "b406",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "West Midlands | 23 | 31 | 42 | 78 | 1.06 (1.04–1.09) *** | 1.06 (1.04–1.08) ***"
+   ]
+  },
+  {
+   "at": "b407",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "East of England | 23 | 32 | 42 | 87 | 1.09 (1.06–1.11) *** | 1.08 (1.05–1.11) ***"
+   ]
+  },
+  {
+   "at": "b408",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "London | 27 | 36 | 50 | 114 | 1.27 (1.24–1.30) *** | 1.25 (1.22–1.27) ***"
+   ]
+  },
+  {
+   "at": "b409",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South East | 26 | 35 | 45 | 91 | 1.19 (1.16–1.21) *** | 1.18 (1.16–1.21) ***"
+   ]
+  },
+  {
+   "at": "b410",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "South West | 26 | 34 | 44 | 100 | 1.16 (1.13–1.18) *** | 1.15 (1.13–1.18) ***"
+   ]
+  },
+  {
+   "at": "b411",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "Year of diagnosis"
+   ]
+  },
+  {
+   "at": "b412",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2009 | 20 | 28 | 38 | 78 | – | –"
+   ]
+  },
+  {
+   "at": "b413",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2010 | 21 | 29 | 40 | 83 | 1.04 (1.02–1.06) *** | 1.04 (1.02–1.06) ***"
+   ]
+  },
+  {
+   "at": "b414",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2011 | 22 | 30 | 41 | 80 | 1.11 (1.09–1.13) *** | 1.11 (1.09–1.13) ***"
+   ]
+  },
+  {
+   "at": "b415",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2012 | 23 | 31 | 42 | 87 | 1.13 (1.11–1.15) *** | 1.14 (1.12–1.16) ***"
+   ]
+  },
+  {
+   "at": "b416",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2013 | 23 | 32 | 42 | 88 | 1.16 (1.14–1.18) *** | 1.17 (1.15–1.19) ***"
+   ]
+  },
+  {
+   "at": "b417",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2014 | 25 | 34 | 44 | 93 | 1.22 (1.20–1.24) *** | 1.22 (1.20–1.25) ***"
+   ]
+  },
+  {
+   "at": "b418",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2015 | 26 | 34 | 44 | 98 | 1.24 (1.22–1.26) *** | 1.24 (1.22–1.27) ***"
+   ]
+  },
+  {
+   "at": "b419",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2016 | 27 | 35 | 46 | 92 | 1.27 (1.25–1.29) *** | 1.27 (1.25–1.29) ***"
+   ]
+  },
+  {
+   "at": "b420",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2017 | 27 | 35 | 46 | 87 | 1.28 (1.26–1.31) *** | 1.28 (1.26–1.31) ***"
+   ]
+  },
+  {
+   "at": "b421",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "row",
+   "s": [
+    "2018 | 28 | 37 | 49 | 98 | 1.36 (1.34–1.39) *** | 1.36 (1.34–1.38) ***"
+   ]
+  },
+  {
+   "at": "b422",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "note",
+   "s": [
+    "IMD: Index of Multiple Deprivation a Model adjusted for Age, Ethnicity, Severe mental illness, Learning disability, and Gender, with Region and Year of Diagnosis included as confounders * p <0.05; ** p <0.01; *** p <0.001"
+   ]
+  },
+  {
+   "at": "b423",
+   "path": "Results > 3. Time to treatment cohort > Analysis",
+   "kind": "p",
+   "s": [
+    "Due to low cell counts, it was not possible to accurately assess whether transgender adults experience inequalities for any of the outcomes.",
+    "The median time to treatment, for those we had data for, was 42 days, which was 10 days longer than the median time to treatment for all adults."
+   ]
+  },
+  {
+   "at": "b424",
+   "path": "Results > Secondary analyses: interaction effects/intersectionality",
+   "kind": "p",
+   "s": [
+    "Routes to diagnosis showed evidence of interaction effects between marginalised groups (Appendices 7–11).",
+    "For USC referral, interactions between ethnicity and deprivation were observed.",
+    "People belonging to only one inequality group, (either ethnic minority only, or most deprived quintile only), were less likely to be diagnosed via USC referral than people who belonged to both (ethnic minority only aTR: 0.66, CI 0.58, 0.75, p <0.001; most deprived only aTR: 0.84, CI 0.75, 0.95, p <0.01).",
+    "The opposite was found for screening, with the proportion of people belonging to one inequality group (either ethnic minority only, or most deprived quintile only) having higher odds of diagnosis via screening (see Appendix 7)."
+   ]
+  },
+  {
+   "at": "b425",
+   "path": "Results > Secondary analyses: interaction effects/intersectionality",
+   "kind": "p",
+   "s": [
+    "Interaction effects were also observed for emergency presentation (see Appendix 9).",
+    "People with severe mental illness who are living in the most deprived quintile of areas, and people with severe mental illness of black ethnicity, specifically, were found to be more likely to receive their diagnosis via emergency presentation, compared with people belonging to a single one of these inequality groups (most deprived only aTR: 0.55, CI 0.39, 0.80, p <0.001; black ethnicity only aTR: 0.36, CI 0.17, 0.90, p <0.05)."
+   ]
+  },
+  {
+   "at": "b426",
+   "path": "Discussion > Summary of main findings",
+   "kind": "p",
+   "s": [
+    "The results of this study indicate that inequalities arise differentially across the breast cancer care pathway in England.",
+    "In terms of routes to diagnosis, this study indicates that adults of Asian, Black, or Mixed ethnicity, adults living in the most deprived quintile of areas, and adults with severe mental illness are less likely to be diagnosed via screening, and more likely to be diagnosed via USC referral.",
+    "In addition, the results of this study indicate that adults of Black ethnicity, those living in the most deprived quintile of areas, and those with severe mental illness, specifically, are also more likely to be diagnosed via emergency presentation."
+   ]
+  },
+  {
+   "at": "b427",
+   "path": "Discussion > Summary of main findings",
+   "kind": "p",
+   "s": [
+    "The results of this study also indicate that younger adults (i.e. those aged 18–49 years) and adults with a learning disability experience longer time to diagnosis.",
+    "Longer time to treatment was experienced by screening-aged and older adults, adults with a learning disability, adults with severe mental illness, and adults of Black or Other ethnicity.",
+    "Further, the results indicate that there is significant regional variation, with the North East generally having shorter time to diagnosis and shorter time to treatment."
+   ]
+  },
+  {
+   "at": "b428",
+   "path": "Discussion > Summary of main findings",
+   "kind": "p",
+   "s": [
+    "Finally, the results show that inequalities in routes to diagnosis are exacerbated between the intersections of ethnicity, deprivation and severe mental illness, with people with two of these characteristics being less likely to be diagnosed via screening, and more likely to be diagnosed via USC referral and/or emergency presentation."
+   ]
+  },
+  {
+   "at": "b429",
+   "path": "Discussion > Comparison with previous literature > 1. Routes to diagnosis",
+   "kind": "p",
+   "s": [
+    "The finding that adults of Asian, Black or Mixed ethnicity are less likely to be diagnosed through screening is consistent with previous research by Martins and colleagues, which found similar trends for these ethnic groups .",
+    "Similarly, the finding that adults living in more deprived areas, and adults with severe mental illness, are less likely to be diagnosed via screening is consistent with recent evidence that they are less likely to participate in screening ."
+   ]
+  },
+  {
+   "at": "b430",
+   "path": "Discussion > Comparison with previous literature > 1. Routes to diagnosis",
+   "kind": "p",
+   "s": [
+    "Previous literature suggests adults with a learning disability are less likely to participate in breast screening .",
+    "Our study suggests this translates to reduced odds of being diagnosed via screening, with differences being statistically significant in the univariate model, and odds ratios in the expected direction in the multivariate analysis (although not quite statistically significant)."
+   ]
+  },
+  {
+   "at": "b431",
+   "path": "Discussion > Comparison with previous literature > 1. Routes to diagnosis",
+   "kind": "p",
+   "s": [
+    "Previous literature also suggests that people with a learning disability are no less likely to be diagnosed via urgent suspected cancer referral .",
+    "Our study similarly found no differences in the proportion diagnosed via urgent suspected cancer referral.",
+    "Our study builds on the previous research, which used data from individuals diagnosed between 2000 and 2018, by examining a more recent cohort diagnosed between 2009 and 2018, thereby confirming inequalities have not emerged in recent years."
+   ]
+  },
+  {
+   "at": "b432",
+   "path": "Discussion > Comparison with previous literature > 1. Routes to diagnosis",
+   "kind": "p",
+   "s": [
+    "Collectively, these findings suggest that variation in routes to diagnosis may contribute toward disparities in stage at diagnosis and survival, specifically for adults of Asian, Black or Mixed ethnicity, people living in deprived areas, and people with severe mental illness, all of whom are less likely to be diagnosed via screening, and more likely to be diagnosed via USC and/or emergency presentation, with the former being associated with increased odds of early stage detection, and the latter being associated with increased odds for advanced-stage detection ."
+   ]
+  },
+  {
+   "at": "b433",
+   "path": "Discussion > Comparison with previous literature > 2. Time to diagnosis",
+   "kind": "p",
+   "s": [
+    "The finding that younger adults experience longer time to diagnosis is consistent with a recent study by Herbert et al., which similarly found that time to diagnosis was longer among younger adults .",
+    "Conversely, the lack of ethnic variation contrasts with two studies that found Black adults experiencing longer time to diagnosis than White adults .",
+    "One possible explanation for this is that our model adjusted for region and thereby accounted for geographical variations in time to diagnosis, which disproportionately affect ethnic minority groups who are more densely populated in regions with longer diagnostic intervals (e.g. London)."
+   ]
+  },
+  {
+   "at": "b434",
+   "path": "Discussion > Comparison with previous literature > 2. Time to diagnosis",
+   "kind": "p",
+   "s": [
+    "To our knowledge, no UK studies exploring time to diagnosis among people with a learning disability have been published (a recent review of studies exploring cancer inequalities in the UK found no such studies) .",
+    "As such, the finding that individuals with a learning disability experience longer time to diagnosis is a novel finding.",
+    "A recent study provides several potential explanations, including compounded stigma and dependence on support from others as barriers to timely diagnosis ."
+   ]
+  },
+  {
+   "at": "b435",
+   "path": "Discussion > Comparison with previous literature > 2. Time to diagnosis",
+   "kind": "p",
+   "s": [
+    "As with route to diagnosis, variation in time to diagnosis is strongly associated with stage at diagnosis, with longer time to diagnosis associated with increased odds for advanced stage diagnosis .",
+    "Our findings suggest that variation in time to diagnosis may contribute to regional variation in stage at diagnosis, such as in London, where a greater proportion of patients are diagnosed with advanced stage breast cancer ."
+   ]
+  },
+  {
+   "at": "b436",
+   "path": "Discussion > Comparison with previous literature > 3. Time to treatment",
+   "kind": "p",
+   "s": [
+    "To our knowledge, no UK studies exploring time to treatment among ethnic minority groups, people with severe mental illness or people with a learning disability have been published .",
+    "As such, the finding that these populations experience longer time to treatment is novel .",
+    "The findings are clinically meaningful, as recent research suggests that each day of treatment delay increases the risk of upstaging by 1.5% ."
+   ]
+  },
+  {
+   "at": "b437",
+   "path": "Discussion > Comparison with previous literature > 4. Intersectionality",
+   "kind": "p",
+   "s": [
+    "Finally, we believe this is the first study to look at intersectional differences (interactions between subgroups) in route to diagnosis .",
+    "The finding that inequalities are exacerbated at the intersection of ethnicity, deprivation and severe mental illness is in line with related research exploring variation in patient reported outcomes for breast cancer care (e.g. satisfaction), which similarly found wider disparities between intersections of characteristics ."
+   ]
+  },
+  {
+   "at": "b438",
+   "path": "Discussion > Implications for further research",
+   "kind": "p",
+   "s": [
+    "This study provides novel insights into where inequalities emerge across the breast cancer care pathway, and for whom.",
+    "Qualitative research is now needed to understand how and why these inequalities exist, and how best to address them.",
+    "For example, qualitative research into why younger adults, adults with a learning disability, and adults of Black or Other ethnicity experience longer time to diagnosis, time to treatment, or both.",
+    "Understanding the reasons for these differences will help to develop strategies to make breast cancer care (and in turn outcomes) more equitable.",
+    "Furthermore, our study identified that some groups who may be experiencing inequalities, including people who are transgender, are underrepresented in healthcare data used for research.",
+    "Future work exploring means for identifying these populations in electronic health records, using alternative information from sources such as prescribing (e.g. gender affirming hormone use), could help researchers identify individuals and thereby identify possible inequalities in health."
+   ]
+  },
+  {
+   "at": "b439",
+   "path": "Discussion > Strengths and limitations",
+   "kind": "p",
+   "s": [
+    "This study has several strengths.",
+    "First, it used comprehensive codelists, which have been systematically curated and validated through previous research, minimising the risk of misclassification (e.g. miscategorising adults who have a learning disability as adults who do not have a learning disability) .",
+    "Second, CPRD data is generally representative of the UK population, enhancing the generalisability of the findings.",
+    "Finally, the use of the Cancer Registration Tumour and Treatment data to determine date of diagnosis and date of first treatment improves the overall reliability of the research, with this dataset representing the most accurate data available for these variables."
+   ]
+  },
+  {
+   "at": "b440",
+   "path": "Discussion > Strengths and limitations",
+   "kind": "p",
+   "s": [
+    "This study also has several limitations.",
+    "First, it uses data spanning January 2009–December 2018, and may not capture inequalities in breast cancer care that have emerged since.",
+    "However, a benefit of using data from this time is that it predates the COVID-19 pandemic, which represents a unique period during which cancer diagnosis and treatment were artificially affected (e.g. through the suspension of breast screening services) .",
+    "Second, analyses investigating intersectional variation were exploratory, and may have been underpowered to detect sizable interactions between participant characteristics.",
+    "Notwithstanding, they demonstrate the benefit of taking a wider view of how multiple characteristics can interact to influence a person’s experience of being diagnosed with / treated for cancer (as outlined recently) .",
+    "Finally, small sample sizes for specific populations (e.g. people with a learning disability) mean the study may also have been underpowered to detect clinically relevant differences for some groups.",
+    "Our study confirms such populations are underrepresented in CPRD records, which can be attributed to factors such as reduced capture of formal diagnosis in GP records ."
+   ]
+  },
+  {
+   "at": "b441",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "Inequalities in routes to diagnosis, time to diagnosis and time to treatment are experienced differentially by marginalised groups.",
+    "The findings of this study highlight where these inequalities emerge, providing possible targets for interventions to reduce inequalities.",
+    "To inform the development of targeted interventions, qualitative research is needed to understand how and why these inequalities occur."
+   ]
+  },
+  {
+   "at": "b442",
+   "path": "Declarations > Ethics approval and consent to participate",
+   "kind": "p",
+   "s": [
+    "This study describes secondary analysis of de-identified data.",
+    "As such, ethical approval for the study was not required.",
+    "As per legal requirements, the study was registered with the Clinical Practice Research Datalink registry (reference: 23_002971)."
+   ]
+  }
+ ]
+}
