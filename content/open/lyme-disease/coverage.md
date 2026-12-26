@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 24.**
-- Checklist items: 19. **With an agreed statement: 8.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 19.**
+- Checklist items: 19. **With an agreed statement: 6.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-lyme-signs | 11 | 9 |
+| gov-lyme-signs | 11 | 5 |
 | pmc7390863 | 2 | 1 |
 | nhs-lyme-disease | 9 | 6 |
-| pmc12584707 | 8 | 7 |
+| pmc12584707 | 8 | 6 |
 | pmc8399315 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -19,9 +19,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Spread from skin to other tissues | written, not agreed | 4 |
 | 3 | Risk factors | Where and how people are bitten | agreed | 5 |
 | 4 | Presentation | Erythema migrans | partly | 6, 7, 8 |
-| 5 | Presentation | Early general symptoms | agreed | 9 |
+| 5 | Presentation | Early general symptoms | written, not agreed | 9 |
 | 6 | Presentation | Nerves | partly | 10, 11, 12 |
-| 7 | Presentation | Joints and heart | partly | 13, 14 |
+| 7 | Presentation | Joints and heart | written, not agreed | 13, 14 |
 | 8 | Confused with | Tick bite reaction | agreed | 15 |
 | 9 | Confused with | Bell's palsy of no known cause | agreed | 16, 25 |
 | 10 | Investigations | When no test is needed | agreed | 17 |
@@ -33,4 +33,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Prevention | Avoiding bites | written, not agreed | 30 |
 | 17 | Often missed | No rash or no known bite | partly | 8, 18 |
 | 18 | Often missed | A negative early test | written, not agreed | 20 |
-| 19 | Why | Why antibody tests cannot show cure | agreed | 21 |
+| 19 | Why | Why antibody tests cannot show cure | written, not agreed | 21 |

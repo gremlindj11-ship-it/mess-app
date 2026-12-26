@@ -103,16 +103,9 @@ function resumeNote() {
 }
 // The step is worked out as you scroll (cheap: a handful of steps) and kept in memory straight away, so leaving Topics at once
 // doesn't lose it; only the save waits. Back above the first step counts as step 1; at the very bottom, the last step.
-// The place itself: step k of the open topic, last when it is the story's last step.
-function storyPlace(k, last) {
-  if (last && typeof petDid === 'function') petDid('story'); // read to its last step: kept even if the student then scrolls back up (the place moves, this does not)
-  if (last && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
-  if (!db.storyAt || typeof db.storyAt !== 'object' || Array.isArray(db.storyAt)) db.storyAt = {}; const at = db.storyAt;
-  if (!db.resume || db.resume.n !== ui.topic || k !== db.resume.step || at[ui.topic] !== k) { db.resume = { n: ui.topic, step: k }; at[ui.topic] = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
-}
 // Each story keeps its own place too (db.storyAt), for the "Carry on from step N" link at the top of the story.
 document.addEventListener('scroll', () => {
-  if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic) || document.querySelector('.lps')) return; // one step at a time on a computer: js/home/lpstory.js says which
+  if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic)) return;
   // Your topics → your own things is a jump the app made, not reading. On a phone that block sits under the whole story,
   // so the place stays put until the student scrolls back up into the story (over half a screen); on a computer, until
   // they scroll that far either way.
@@ -121,7 +114,10 @@ document.addEventListener('scroll', () => {
   const all = [...document.querySelectorAll('[id^="sstep"]')].map(el => [+el.id.slice(5), el]).filter(([n]) => !isNaN(n)); if (!all.length) return;
   let k = 0; all.forEach(([n, el]) => { if (el.getBoundingClientRect().top < innerHeight * 0.4) k = Math.max(k, n); });
   if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = Math.max(...all.map(([n]) => n));
-  storyPlace(k, k === Math.max(...all.map(([n]) => n)));
+  if (k === Math.max(...all.map(([n]) => n)) && typeof petDid === 'function') petDid('story'); // read to its last step: kept even if the student then scrolls back up (the place moves, this does not)
+  if (k === Math.max(...all.map(([n]) => n)) && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
+  if (!db.storyAt || typeof db.storyAt !== 'object' || Array.isArray(db.storyAt)) db.storyAt = {}; const at = db.storyAt;
+  if (!db.resume || db.resume.n !== ui.topic || k !== db.resume.step || at[ui.topic] !== k) { db.resume = { n: ui.topic, step: k }; at[ui.topic] = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
 }, { passive: true, capture: true });
 // The exam date as a student would say it. What they typed in words ("written in March") is left as it is.
 const examIso = () => /^\d{4}-\d\d-\d\d$/.test(db.examDate || '');
@@ -155,38 +151,26 @@ function startHere(all) {
 }
 // One task in the plan, and the one Mess adds for the weakest area (Plan here; Today on a phone, phonehome.js).
 const taskRow = (t, i) => { const r = taskRoute(t); return `<div class="task ${t.done ? 'done' : ''}" data-id="${i}"><button class="taskb" data-a="tasktoggle" data-v="${i}" aria-pressed="${t.done}"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">${esc(t.t)}</span>${t.sub ? `<br><small class="m">${esc(t.sub)}</small>` : ''}</span></button>${r && !t.done ? `<button class="taskgo" data-a="taskgo" data-v="${r}" title="Open ${esc(r.replace('/', ': '))}">Go →</button>` : ''}</div>`; };
-const taskLater = (t) => /^\d{8}$/.test(t.day || '') && t.day > todayKey(); // a to-do put on a later day waits for it
 const lowTaskOn = (low) => !!low && db.lowSkip !== todayKey() + low[0] && !db.tasks.some(t => t.t.includes(low[0]));
 const lowTask = (low) => `<div class="task"><button class="taskb" data-a="lowstrike"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">Practise ${esc(low[0])}</span><br><small class="m">Your lowest score: ${low[1]}%</small></span></button><button class="taskgo" data-a="taskgo" data-v="Practice/Questions">Go →</button></div>`;
-// The laptop's Home (js/home/): fetched when a computer first opens Mess, never on a phone. Until it is here Home is a heading; if it can't be
-// fetched, or the student went back to the old Home (db.lh.old), the page below is Home as before.
-let LH_LOAD = null, LH_OFF = false;
-const lhWant = () => !isPhone() && !ui.todayEdit && !LH_OFF && !(db.lh && typeof db.lh === 'object' && db.lh.old === true), lhHere = () => typeof lhHome === 'function';
-function lhLoad() {
-  if (LH_LOAD || !lhWant()) return LH_LOAD; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/home/lhome.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  return LH_LOAD = Promise.all([css, ...['lhgrid', 'lhopts', 'lhline', 'lhnow', 'lhfacts'].map(n => loadScript('js/home/' + n + '.js', () => false))]).then(() => loadScript('js/home/lhome.js', lhHere)).then(() => Promise.all(['lhday', 'lhbox'].map(n => loadScript('js/home/' + n + '.js', () => false)))).then(() => { LH_READY = true; if (ui.page === 'Today') render(); }, () => { l.remove(); LH_OFF = true; if (ui.page === 'Today') render(); setTimeout(() => { LH_LOAD = null; LH_OFF = false; }, 30000); });
-}
-let LH_READY = false;
-document.addEventListener('DOMContentLoaded', lhLoad); addEventListener('resize', lhLoad);
 function today() {
-  if (lhWant()) { if (LH_READY) return lhHome(); lhLoad(); return `<h1 class="s m" style="font:400 15px Geist,sans-serif" role="status">Opening Home…</h1>`; }
   if (db.todayOn.fix === undefined) db.todayOn.fix = true;
   if (db.todayOn.pickup === undefined) db.todayOn.pickup = true;
   if (db.todayOn.play === undefined) db.todayOn.play = true;
-  const on = db.todayOn, low = lowest(), next = db.tasks.find(t => !t.done && !taskLater(t));
+  const on = db.todayOn, low = lowest(), next = db.tasks.find(t => !t.done);
   const nm = (db.profile.name || '').trim(), hr = new Date().getHours(), hello = nm && !phHome() && ui.hello !== 'done' ? `${hr < 5 ? 'Still up' : hr < 12 ? 'Morning' : hr < 18 ? 'Afternoon' : 'Evening'}, ${esc(nm)}${hr < 5 ? '?' : '.'}` : '';
-  if (hello && !ui.hello) { ui.hello = 'on'; setTimeout(() => { ui.hello = 'done'; const h = $('#hhead'); if (!h) return; h.classList.add('helloout'); setTimeout(() => { if ($('#hhead') && !$('#lhome')) render(); }, 320); }, 2600); }
+  if (hello && !ui.hello) { ui.hello = 'on'; setTimeout(() => { ui.hello = 'done'; const h = $('#hhead'); if (!h) return; h.classList.add('helloout'); setTimeout(() => { if ($('#hhead')) render(); }, 320); }, 2600); }
   const allDone = db.tasks.length && db.tasks.every(t => t.done);
   const head = allDone ? `All done${nm ? ', ' + esc(nm) : ''}.` : low ? `${esc(low[0].split(/[ ,]/)[0])} first.` : next ? `Next: ${esc(next.t)}.` : "What's today looking like?";
   const ed = db.examDate ? new Date(db.examDate) : null, edays = ed && !isNaN(ed) ? Math.ceil((ed - Date.now()) / 864e5) : null, when = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).toUpperCase() + (edays > 0 ? ` · ${edays} ${edays === 1 ? 'DAY' : 'DAYS'} TO EXAMS` : examToday() ? ' · EXAM DAY' : '');
   const rem = reminders(), r = rem.length ? rem[new Date().getDate() % rem.length] : null;
   const close = (k) => `<button class="xsec" data-a="secoff" data-v="${k}" aria-label="Remove this section">×</button>`;
-  const custom = ui.todayEdit ? `<section class="custom" aria-label="Customise Home"><div class="chead"><h2>Customise Home</h2><div class="row" style="gap:6px">${ui.mcp ? '<button class="btn sm" data-a="appsopen">Connect apps</button>' : ''}${isPhone() ? '' : '<button class="btn sm" data-a="lhnew">Use the new Home</button>'}<button class="btn sm" data-a="lookgo">Colours</button><button class="btn sm pri" data-a="todayedit">Done</button></div></div>${homeTiles(on)}${typeof gameFavPick === 'function' ? gameFavPick('Favourite games. Star one and it sits on Home.') : ''}${on.day ? `<div class="cview" role="group" aria-label="Show your day as"><span>Your day as</span>${[...(isPhone() ? [['', 'List']] : []), ['bar', 'Bar'], ['tl', 'Timeline']].map(([v, l]) => `<button class="${(db.dayView || (isPhone() ? '' : 'bar')) === v ? 'on' : ''}" aria-pressed="${(db.dayView || (isPhone() ? '' : 'bar')) === v}" data-a="dayview" data-v="${v}">${l}</button>`).join('')}</div>` : ''}</section>` : '';
+  const custom = ui.todayEdit ? `<section class="custom" aria-label="Customise Home"><div class="chead"><h2>Customise Home</h2><div class="row" style="gap:6px">${ui.mcp ? '<button class="btn sm" data-a="appsopen">Connect apps</button>' : ''}<button class="btn sm" data-a="lookgo">Colours</button><button class="btn sm pri" data-a="todayedit">Done</button></div></div>${homeTiles(on)}${typeof gameFavPick === 'function' ? gameFavPick('Favourite games. Star one and it sits on Home.') : ''}${on.day ? `<div class="cview" role="group" aria-label="Show your day as"><span>Your day as</span>${[...(isPhone() ? [['', 'List']] : []), ['bar', 'Bar'], ['tl', 'Timeline']].map(([v, l]) => `<button class="${(db.dayView || (isPhone() ? '' : 'bar')) === v ? 'on' : ''}" aria-pressed="${(db.dayView || (isPhone() ? '' : 'bar')) === v}" data-a="dayview" data-v="${v}">${l}</button>`).join('')}</div>` : ''}</section>` : '';
   const fix = on.fix ? fixBox() : '';
   const main = [
     on.day ? `<section aria-label="Your day" class="tsec">${close('day')}<h2>Your day</h2>${dayBar()}${dayBox()}<details class="dd ddinline" style="margin-top:8px" ${db.dayUsed ? '' : 'open'}><summary class="tlink s">+ Add to your day</summary><div class="row" style="flex-wrap:nowrap;margin-top:8px;max-width:520px"><input class="f grow" id="dayin" aria-label="Add to your day" placeholder="${db.dayUsed ? 'Like 3pm teaching for 2 hours' : 'Try: 3pm teaching for 2 hours'}" data-enter="dayadd"><button class="icob btn" data-a="dayadd" title="Add to your day" aria-label="Add to your day">${PLUS}</button></div></details><p class="s" id="daynote" style="color:var(--onwarm);margin:6px 0 0"></p></section>` : '',
   ].join('');
-  const plan = on.plan ? `<section aria-label="Plan" class="tsec">${close('plan')}<h2>Plan</h2>${db.tasks.map((t, i) => [t, i]).filter(([t]) => !taskLater(t)).sort((a, b) => a[0].done - b[0].done).map(([t, i]) => taskRow(t, i)).join('')}${db.tasks.some(t => t.done) ? `<div class="s m taskfoot">${db.tasks.every(t => t.done) ? "That's everything." : db.tasks.filter(t => t.done).length + ' done'} <button class="lockbtn" style="display:inline;margin:0 0 0 6px;font-weight:500" data-a="taskclear">Clear</button></div>` : ''}${lowTaskOn(low) ? lowTask(low) : ''}<div class="taskaddrow"><span class="dot addot" aria-hidden="true"></span><input id="taskin" aria-label="Add a task" placeholder="Add a task" autocomplete="off" data-enter="taskadd"></div></section>` : '';
+  const plan = on.plan ? `<section aria-label="Plan" class="tsec">${close('plan')}<h2>Plan</h2>${db.tasks.map((t, i) => [t, i]).sort((a, b) => a[0].done - b[0].done).map(([t, i]) => taskRow(t, i)).join('')}${db.tasks.some(t => t.done) ? `<div class="s m taskfoot">${db.tasks.every(t => t.done) ? "That's everything." : db.tasks.filter(t => t.done).length + ' done'} <button class="lockbtn" style="display:inline;margin:0 0 0 6px;font-weight:500" data-a="taskclear">Clear</button></div>` : ''}${lowTaskOn(low) ? lowTask(low) : ''}<div class="taskaddrow"><span class="dot addot" aria-hidden="true"></span><input id="taskin" aria-label="Add a task" placeholder="Add a task" autocomplete="off" data-enter="taskadd"></div></section>` : '';
   const side = [
     on.calendar ? (SAMPLE && !ui.mcp ? sampleCal(close('calendar')) : ui.mcp ? calCard(close('calendar')) : `<div class="card tsec">${close('calendar')}<h2>Your calendar</h2><p class="s m">Add a calendar file from Google, Outlook, Apple or your uni timetable, and today's events go on your day bar.</p>${icsPick('Add a calendar file')}${calMore(false)}<p class="s" id="icsnote" style="color:var(--muted);margin:7px 0 0">${esc(ui.icsNote || '')}</p></div>`) : '',
     on.email ? (SAMPLE && !ui.mcp ? sampleMail(close('email')) : ui.mcp ? mailCard(close('email')) : `<div class="card tsec">${close('email')}<h2>Email shortcut</h2><p class="s m">Opens your inbox in a new tab. Mess doesn't read your email.</p><div class="row"><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="https://mail.google.com/" target="_blank" rel="noopener">Gmail ↗</a><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="https://outlook.office.com/mail/" target="_blank" rel="noopener">Outlook ↗</a></div>${mailMore(true, 2)}</div>`) : '',
@@ -276,7 +260,6 @@ Object.assign(act, {
   remadd: () => { const t = val('remin'); if (!t) return; db.memory.push({ text: t, name: '', folder: 'Mnemonics and teaching points' }); ui.remAdd = false; save(); render(); }
 });
 Object.assign(act, {
-  lhnew: () => { db.lh = Object.assign({}, db.lh, { old: false }); ui.todayEdit = false; save(); render(); },
   todayedit: () => { ui.todayEdit = !ui.todayEdit; render(); }
 });
 

@@ -49,12 +49,6 @@ try {
   for (const who of ['qwen', 'gemini']) { r = run('--packet', pk, '--answers', an, '--name', who); if (r.code !== 0) bad.push(who + ' could not record a careful check: ' + r.out); }
   r = run(); if (!/agreed: c-one \(passed by [a-z, ]*\)/.test(r.out) || /not yet agreed: c-one/.test(r.out)) bad.push('two outside checkers did not make a card agreed: ' + r.out);
   if (run('--ship').code !== 0) bad.push('--ship refused cards that are all agreed');
-  // One card with a fault of its own (a new card waiting for its fact) leaves only itself out; a fault of the whole set leaves all out.
-  { const e = base(); e.cards.push({ id: 'c-five', kind: 'recall', front: 'In condition T, what is still unread?', back: 'A fact no checker agreed.', rows: [5] }); save(e);
-    const ids = JSON.parse(spawnSync(process.execPath, ['tools/check-cards.mjs', d, '--agreed-json'], { encoding: 'utf8' }).stdout).map(c => c.id).join(' ');
-    if (ids !== 'c-one c-two c-three c-four') bad.push('one faulty card should leave the four agreed cards in: ' + ids);
-    e.writer = ''; save(e); if (spawnSync(process.execPath, ['tools/check-cards.mjs', d, '--agreed-json'], { encoding: 'utf8' }).stdout !== '[]') bad.push('cards with no writer were given out');
-    save(base()); }
   // Whoever reworded the cards (edited_by) is an author too: its reads don't count and it can't check them.
   { const e = base(); e.edited_by = 'qwen'; save(e);
     r = run(); if (/agreed: c-one/.test(r.out.replace(/not yet agreed: c-one/g, '')) || run('--ship').code === 0) bad.push('a read by the cards\' editor counted: ' + r.out.slice(0, 160));

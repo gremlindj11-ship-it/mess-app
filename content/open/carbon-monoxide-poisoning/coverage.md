@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 32. **Agreed by two: 26.**
+- Statements written: 33. Checked by at least one checker: 32. **Agreed by two: 21.**
 - Checklist items: 19. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-carbon-monoxide-general | 6 | 4 |
-| pmc11899572 | 17 | 12 |
-| nhs-carbon-monoxide-poisoning | 7 | 7 |
+| gov-carbon-monoxide-general | 6 | 3 |
+| pmc11899572 | 17 | 11 |
+| nhs-carbon-monoxide-poisoning | 7 | 4 |
 | pmc10245497 | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |

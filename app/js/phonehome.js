@@ -6,7 +6,7 @@ const phHome = () => ui.page === 'Today' && isPhone() && !ui.todayEdit;
 // The other pages a phone lays out its own way (js/phonerest.js, fetched once Mess is open; until then, or if it never arrives, the
 // page shows as on a computer). PH_ON: 0 no, 1 only the strip is gone, 2 the buddy is in the page's own header too.
 let PH_ON = 0;
-const phOpen = (page, k) => { if (isPhone()) ui.phs = { p: page, k }; else if (page === 'Profile') ui.meSec = k; };
+const phOpen = (page, k) => { if (isPhone()) ui.phs = { p: page, k }; };
 const PH_IC = {
   tune: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>', plus: '<path d="M12 5v14M5 12h14"/>', find: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   cards: '<rect x="3" y="6" width="14" height="12" rx="1.5"/><path d="M7 3h14v12"/>', time: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', play: '<path d="M8 5v14l11-7z"/>', go: '<path d="m9 5 7 7-7 7"/>', fix: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/>', task: '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.5"/>', miss: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>', wax: '<path d="M12 3c2 2.5 3 4 3 5.5a3 3 0 0 1-6 0C9 7 10 5.5 12 3z"/><path d="M8 13h8v8H8z"/>'
@@ -29,7 +29,7 @@ function phRows(low) {
   // Someone who picked the bar or the timeline for their day keeps it, under Today; everyone else gets rows.
   const day = on.day && !db.dayView ? db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).sort((a, b) => a.start - b.start) : [], ev = (d) => row('time', d.label, d.where || '', 'dayopen', d.i, `<time>${hhmm(d.start)}</time>`);
   day.filter(d => d.end > nm).forEach(d => rows.push(ev(d)));
-  const tasks = on.plan ? db.tasks.map((t, i) => [t, i]).filter(([t]) => !taskLater(t)) : [];
+  const tasks = on.plan ? db.tasks.map((t, i) => [t, i]) : [];
   tasks.filter(([t]) => !t.done).forEach(([t, i]) => rows.push(`<li>${taskRow(t, i)}</li>`));
   if (on.plan && lowTaskOn(low)) rows.push(`<li>${lowTask(low)}</li>`);
   const left = rows.length;
@@ -102,27 +102,13 @@ Object.assign(act, {
 { const open = act.dayopen; act.dayopen = (v) => { if (phHome()) PH_FROM = ['dayopen', String(v)]; return open(v); }; }
 { const base = act.fixgo; act.fixgo = () => { const typed = ['fixin', 'fixright'].some(id => { const n = document.getElementById(id); return n && n.value.trim(); }); base(); /* val() empties a box, so only look */ if (PH_SHEET === 'fix' && typed) phShut(false); }; }
 // After every draw (boot.js): whether this is a phone's Home, and the sheet if one is open.
-function phAfter() { document.body.classList.toggle('phome', phHome() && !ui.tour); document.body.classList.toggle('phpg', PH_ON === 2 && !ui.tour); phDock(); phPaint(); }
-// The buddy in the page's own header takes the place of the floating one. A story is long, so once its header has scrolled away the floating one
-// is there (25 Dec 2026: it used to float from the start, on the first words of 20 of the 67 stories).
-function phDock() {
-  const b = document.querySelector('#app .phask'), on = !!b && !(ui.page === 'Topics' && !PH_ON && b.getBoundingClientRect().bottom < 0), c = document.body.classList; if (c.contains('phdock') === on) return;
-  c.toggle('phdock', on); if (!on && b) try { askDodge(); } catch (e) { }
-}
-addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) phDock(); }, { passive: true });
+function phAfter() { document.body.classList.toggle('phome', phHome() && !ui.tour); document.body.classList.toggle('phpg', PH_ON === 2 && !ui.tour); document.body.classList.toggle('phdock', !!document.querySelector('#app .phask')); phPaint(); }
 let PH_LOAD = null;
 function phLoad() {
   if (PH_LOAD || !isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/phonerest.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
   PH_LOAD = css.then(() => loadScript('js/phonerest.js', () => typeof phSheets === 'function')).then(() => { if (!/^(Today|intro|setup|Practice|Links)$/.test(ui.page) && !(ui.page === 'Topics' && ui.topic)) render(); }).catch(() => { l.remove(); setTimeout(() => { PH_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', phLoad); addEventListener('resize', phLoad);
-// The same for a computer: Topics, Stats and Me, each on one screen (js/home/lpages.js).
-let LP_LOAD = null;
-function lpLoad() {
-  if (LP_LOAD || isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/home/lpages.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  LP_LOAD = css.then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
-}
-document.addEventListener('DOMContentLoaded', lpLoad); addEventListener('resize', lpLoad);
 for (const ev of ['online', 'offline']) addEventListener(ev, () => { const t = document.getElementById('phoff'); if (t) t.hidden = ev === 'online'; });
 document.addEventListener('keydown', (e) => {
   const b = document.getElementById('phsheet'); if (!b) return;

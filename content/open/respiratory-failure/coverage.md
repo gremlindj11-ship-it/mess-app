@@ -2,25 +2,25 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 49. **Agreed by two: 30.**
-- Checklist items: 38. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 8. Nothing found in the sources: 9.
+- Statements written: 53. Checked by at least one checker: 49. **Agreed by two: 25.**
+- Checklist items: 38. **With an agreed statement: 14.** Partly: 5. Written but not agreed: 10. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11486880 | 17 | 6 |
 | pmc6658637 | 7 | 5 |
-| pmc11546100 | 4 | 3 |
+| pmc11546100 | 4 | 2 |
 | pmc6315392 | 1 | 1 |
 | pmc9855693 | 3 | 3 |
 | pmc7203892 | 4 | 2 |
-| pmc13760335 | 4 | 4 |
+| pmc13760335 | 4 | 2 |
 | pmc12092332 | 1 | 1 |
 | pmc11223067 | 3 | 3 |
 | pmc10179263 | 2 | 0 |
 | pmc10505355 | 3 | 0 |
 | pmc4629769 | 1 | 0 |
-| pmc9648030 | 1 | 1 |
-| pmc6780340 | 2 | 1 |
+| pmc9648030 | 1 | 0 |
+| pmc6780340 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 32 | Why | Why oxygen can raise carbon dioxide and how the kidneys compensate | agreed | 31, 37 |
 | 33 | Often missed | A normal oxygen saturation despite failing ventilation | agreed | 33, 35, 38, 42 |
 | 34 | Must know | Oxygen saturation targets | written, not agreed | 45, 46, 47, 54 |
-| 35 | Must know | When to use non-invasive ventilation | agreed | 48, 49, 50 |
+| 35 | Must know | When to use non-invasive ventilation | written, not agreed | 48, 49, 50 |
 | 36 | Presentation | Signs of carbon dioxide build-up | nothing found |  |
 | 37 | Definition | Blood gas cut-off for type 2 respiratory failure | written, not agreed | 51 |
-| 38 | Often missed | Signs that a person is tiring | agreed | 52, 53 |
+| 38 | Often missed | Signs that a person is tiring | written, not agreed | 52, 53 |

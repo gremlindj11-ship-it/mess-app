@@ -5,7 +5,6 @@
 // statements.csv in the station's folder is a copy of the rows it names, made here, so the checkers' tool can read them.
 // A station is ready only when every named row is agreed and two checker families that are not its writer confirmed
 // every line as it stands, with no dispute from any (ai-factcheck --story reads the folder through --items).
-// content/open/lines/<id>/station.json holds loose lines instead (a game round, a reel): {writer, id, title, about, lines: [[where, text, rows]]}.
 // Usage: node tools/build-osce.mjs [content/open/osce/<id> ...]   (default: every station)
 // Ready stations go into app/assets/histories.js (app: partner mode) with checked: true; the rest stay out.
 //        --check: change nothing; exit 1 if a statements.csv copy or histories.js is out of date
@@ -40,14 +39,12 @@ export function build(dir) {
       if (t.status.get(Number(m[2])) !== 'agreed') E(`${where}: row ${r} is not agreed yet`);
       used.set(r, c); claims.push({ claim: sentence(c), guideline_quote: c.source_quote }); }
     const known = new Set(claims.flatMap(c => [...nums(c.claim), ...nums(c.guideline_quote)]));
-    for (const n of nums(text.replace(/\b(?:CO|SpO)2\b/gi, ''))) if (!known.has(n) && n !== '999') E(`${where}: the number ${n} is not in its rows`);
+    for (const n of nums(text)) if (!known.has(n) && n !== '999') E(`${where}: the number ${n} is not in its rows`);
     items.push({ kind, summary: text, claims }); };
   const who = 'an OSCE practice station with a made-up patient';
   for (const [, qs] of st.hx || []) for (const [id, ask, , why, src] of qs) if (why) line(`${who}: why asking "${ask}" matters`, why, src, `history "${id}"`);
   for (const [dx, yes, no, src] of st.ddx || []) line(`${who}: a possible diagnosis. What this patient has or lacks is made up, so judge only whether the features named fit the diagnosis`, `${dx}. For: ${yes}. Against: ${no}.`, src, `differential "${dx}"`);
   for (const [q, as] of st.qs || []) for (const [a, src] of as) line(`${who} (the patient has: ${st.dx}): one point of the answer to "${q}"`, a, src, `answer "${a.slice(0, 40)}"`);
-  // content/open/lines/<id>: short lines from a game or a reel, each with its rows. Read the same way, and never put in the app from here
-  for (const [where, text, src] of st.lines || []) line(`${st.about}: ${where}`, text, src, `line "${text.slice(0, 40)}"`);
   const readers = readdirSync(dir).filter(f => /^storycheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ name: f.split('.')[1], by: new Map(objs(join(dir, f)).map(r => [r.text, r])) })), conf = [], dis = [];
   for (const { name, by } of readers) { const bad = items.filter(x => by.has(x.summary) && by.get(x.summary).verdict !== 'confirmed');
     for (const x of bad) E(`${name} disputes: "${x.summary.slice(0, 90)}" (${by.get(x.summary).notes || ''})`);

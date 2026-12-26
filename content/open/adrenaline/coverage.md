@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 19.**
-- Checklist items: 16. **With an agreed statement: 6.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 16.**
+- Checklist items: 16. **With an agreed statement: 5.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13155647 | 3 | 2 |
-| pmc11264139 | 8 | 7 |
-| pmc8139870 | 12 | 6 |
+| pmc11264139 | 8 | 6 |
+| pmc8139870 | 12 | 5 |
 | mhra-adrenaline-auto-injectors | 4 | 3 |
 | pmc11439239 | 1 | 0 |
 | pmc12328063 | 1 | 0 |
-| pmc3226361 | 1 | 1 |
+| pmc3226361 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,4 +32,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Confused with | Antihistamines and steroids in anaphylaxis | written, not agreed | 13 |
 | 14 | Confused with | Route in anaphylaxis and in cardiac arrest | partly | 7, 18 |
 | 15 | Often missed | Standing up or stopping early after an auto-injector | agreed | 22 |
-| 16 | Why | Why the muscle route is chosen | agreed | 6 |
+| 16 | Why | Why the muscle route is chosen | written, not agreed | 6 |

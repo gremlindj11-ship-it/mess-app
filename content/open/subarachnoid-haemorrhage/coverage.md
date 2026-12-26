@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 27.**
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 25.**
 - Checklist items: 22. **With an agreed statement: 8.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-subarachnoid-haemorrhage | 9 | 7 |
 | pmc7650083 | 16 | 8 |
-| pmc6075496 | 2 | 2 |
+| pmc6075496 | 2 | 1 |
 | pmc13550723 | 8 | 5 |
 | pmc10499704 | 8 | 4 |
-| bihs-2023-hypertensive-crisis | 1 | 1 |
+| bihs-2023-hypertensive-crisis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

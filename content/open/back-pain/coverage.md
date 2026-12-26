@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 65. Checked by at least one checker: 59. **Agreed by two: 47.**
+- Statements written: 65. Checked by at least one checker: 59. **Agreed by two: 37.**
 - Checklist items: 23. **With an agreed statement: 5.** Partly: 15. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-back-pain | 10 | 8 |
-| nhs-sciatica | 7 | 7 |
+| nhs-sciatica | 7 | 6 |
 | nhs-slipped-disc | 3 | 3 |
 | pmc9743914 | 7 | 7 |
 | pmc10159340 | 6 | 5 |
@@ -19,12 +19,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8979902 | 1 | 0 |
 | pmc10919314 | 7 | 6 |
 | pmc11061926 | 2 | 0 |
-| pmc7914482 | 3 | 2 |
-| pmc13409248 | 3 | 3 |
-| pmc13514560 | 1 | 1 |
-| nhs-abdominal-aortic-aneurysm | 2 | 1 |
-| pmc10888666 | 1 | 1 |
-| pmc11278085 | 6 | 1 |
+| pmc7914482 | 3 | 0 |
+| pmc13409248 | 3 | 0 |
+| pmc13514560 | 1 | 0 |
+| nhs-abdominal-aortic-aneurysm | 2 | 0 |
+| pmc10888666 | 1 | 0 |
+| pmc11278085 | 6 | 0 |
 | pmc12840132 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

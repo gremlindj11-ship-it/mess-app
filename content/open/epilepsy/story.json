@@ -3,75 +3,248 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers what epilepsy is, what seizures look like, seizure types, why not every seizure is epilepsy, tests, anti-seizure medicines, pregnancy and valproate, status epilepticus, care plans and driving.",
-  "not_covered": "The gaps list when to call 999 for a seizure, stopping medicine after a seizure-free period and the size of valproate's risks in pregnancy (held by the figures check).",
-  "idea": "Epilepsy is a brain condition that causes seizures; there is currently no cure, though treatment often helps manage it, and anti-seizure medicines are the main epilepsy treatment to prevent seizures.",
-  "idea_rows": [2, 13],
+  "covers": "It covers deciding whether a seizure means epilepsy, seizure types, status epilepticus, choosing a medicine, pregnancy and valproate, and driving.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Epilepsy is a long-term neurological disorder involving a predisposition to epileptic seizures.",
+  "idea_rows": [
+    30
+  ],
+  "predict": {
+    "q": "Someone taking epilepsy medicine finds out they are pregnant. Should they stop it today?",
+    "opts": [
+      "No, keep taking it and contact the specialist team straight away",
+      "Yes, stop it straight away",
+      "No, and mention it at the next routine review"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "A person taking epilepsy medicine who finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "What should someone on epilepsy medicine do when they find out they are pregnant?",
+    "check": [
+      "Continue taking the medicine",
+      "Contact the specialist team straight away for a treatment review",
+      "Some anti-seizure medicines can harm the baby"
+    ],
+    "rows": [
+      15,
+      19
+    ]
+  },
   "steps": [
     {
-      "h": "A brain condition with seizures",
-      "section": "Pathophysiology",
-      "pts": [{ "row": 30 }, { "row": 2 }]
-    },
-    {
-      "h": "What a seizure looks like",
-      "bridge": "A seizure typically stops by itself after seconds or minutes, and the person may or may not be aware of it and remember it afterwards.",
+      "h": "One seizure: is it epilepsy?",
       "section": "Presentation",
       "pts": [
-        { "row": 4 },
-        { "row": 3, "short": "A seizure may involve stiffness or floppiness, falling, jerking or twitching, wetting, staring or not responding, odd sensations or sudden fear, and fidgeting or walking without awareness." },
-        { "row": 12, "short": "Seizure types: tonic-clonic, tonic, atonic, absence (brief loss of awareness), focal (unusual feelings, sensations or movements) and myoclonic (brief jerks)." }
-      ]
-    },
-    {
-      "h": "Not every seizure is epilepsy",
-      "bridge": "A seizure can have causes other than epilepsy.",
-      "section": "Investigations",
-      "pts": [{ "row": 11 }, { "row": 5 }, { "row": 9 }, { "row": 10 }]
-    },
-    {
-      "h": "Anti-seizure medicines",
-      "bridge": "Anti-seizure medicines are the main epilepsy treatment to prevent seizures.",
-      "section": "Management",
-      "pts": [
-        { "row": 13, "short": "Anti-seizure medicines are the main epilepsy treatment; the choice depends on seizure type, age, sex and other conditions, and a person may need to try several." },
-        { "row": 16, "short": "For most people, epilepsy medicines prevent seizures effectively; brain surgery, vagus nerve stimulation or a specialist ketogenic diet are rarely needed." },
-        { "row": 21 },
-        { "row": 22 }
-      ]
-    },
-    {
-      "h": "Pregnancy and valproate",
-      "bridge": "Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception.",
-      "section": "Management",
-      "pts": [
-        { "row": 15, "short": "Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception; contraception or a change of medicine may be needed." },
-        { "row": 19, "short": "A person on epilepsy medicine who is planning pregnancy or is pregnant should keep taking it and contact their specialist team straight away for a review." },
-        { "row": 24, "short": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed." },
-        { "row": 26, "short": "A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant." }
-      ]
-    },
-    {
-      "h": "Emergencies and driving",
-      "bridge": "A prolonged seizure or several seizures without recovery between them are called status epilepticus, which requires urgent treatment to prevent brain damage.",
-      "pts": [
-        { "row": 18 },
-        { "row": 7, "short": "A person with epilepsy having a seizure does not always need hospital care; their care plan can describe emergency medicine and when to call 999." },
-        { "row": 8 },
-        { "row": 17 }
+        {
+          "row": 11
+        },
+        {
+          "row": 9,
+          "short": "After a seizure, specialist review is needed to assess the cause and possible epilepsy. The doctor asks what happened before, during and after; an eyewitness can help."
+        },
+        {
+          "row": 5
+        },
+        {
+          "row": 10
+        }
       ],
-      "read_more": [{ "t": "NHS: Epilepsy", "url": "https://www.nhs.uk/conditions/epilepsy/" }]
+      "more": [
+        {
+          "row": 4
+        }
+      ]
+    },
+    {
+      "h": "Which type was it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "A seizure may involve stiffness or floppiness, falling, jerking, staring or difficulty responding, unusual sensations such as smells, and walking without awareness (more in the full wording)."
+        }
+      ],
+      "table": {
+        "cap": "Major seizure types",
+        "head": [
+          "Type",
+          "What you see"
+        ],
+        "rows": [
+          [
+            "Tonic-clonic",
+            "Unconsciousness, possible falls, stiffness and shaking"
+          ],
+          [
+            "Tonic",
+            "Sudden stiffness, possible falls, then quick recovery"
+          ],
+          [
+            "Atonic",
+            "Sudden loss of muscle tone, possible falls, then quick recovery"
+          ],
+          [
+            "Absence",
+            "Brief loss of awareness"
+          ],
+          [
+            "Focal",
+            "Unusual feelings, sensations or movements"
+          ],
+          [
+            "Myoclonic",
+            "Brief jerks"
+          ]
+        ],
+        "claims": [
+          12
+        ],
+        "rule": "Tonic means sudden stiffness, and atonic means sudden loss of muscle tone."
+      }
+    },
+    {
+      "h": "What if it will not stop?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18
+        },
+        {
+          "row": 7,
+          "short": "Not every seizure in someone with epilepsy needs hospital. Their care plan can describe emergency medicine, for someone trained to give it, and when to call 999."
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 33
+        },
+        {
+          "row": 34
+        },
+        {
+          "row": 35
+        }
+      ]
+    },
+    {
+      "h": "What keeps seizures away?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Anti-seizure medicines are the main treatment. The choice depends on factors including seizure type, age, sex and other conditions, and a person may need to try several before one works."
+        },
+        {
+          "row": 16,
+          "short": "For most people medicines work well. Brain surgery, vagus nerve stimulation by an implanted device, or a specialist ketogenic diet is rarely needed."
+        }
+      ],
+      "more": [
+        {
+          "row": 22
+        }
+      ]
+    },
+    {
+      "h": "What if there is a pregnancy?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Anyone taking epilepsy medicine who is planning a pregnancy or finds out they are pregnant should continue it and contact their specialist team straight away for a treatment review."
+        },
+        {
+          "row": 24,
+          "short": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed (more in the full wording)."
+        },
+        {
+          "row": 15,
+          "short": "Some anti-seizure medicines can harm the baby if taken in pregnancy, or by either partner around conception. If pregnancy is possible, discuss treatment with a specialist (more in the full wording)."
+        },
+        {
+          "row": 26,
+          "short": "A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant."
+        },
+        {
+          "row": 39
+        }
+      ],
+      "more": [
+        {
+          "row": 36,
+          "short": "Valproate must not be started in new patients, male or female, under 55 unless two specialists independently document that nothing else is effective or tolerated, or that there are compelling reasons why the reproductive risks do not apply."
+        },
+        {
+          "row": 37
+        },
+        {
+          "row": 38
+        }
+      ]
+    },
+    {
+      "h": "Can they drive home?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 17
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Epilepsy",
+          "url": "https://www.nhs.uk/conditions/epilepsy/"
+        }
+      ]
     }
   ],
   "remember": [
-    "A seizure can have causes other than epilepsy. Epilepsy is usually diagnosed after more than one seizure or when tests show a risk of further seizures.",
-    "A person taking epilepsy medicine who is planning pregnancy or finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review.",
+    "Epilepsy is usually diagnosed after more than one seizure, or when tests show a risk of further seizures.",
+    "Anyone who finds out they are pregnant on epilepsy medicine should continue it and contact their specialist team straight away.",
     "Anyone who has had any seizure must stop driving and tell the DVLA."
   ],
-  "moves": [{ "move": "cause first", "step": 1 }],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      19
+    ],
+    [
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
   "gaps": [
-    { "t": "When to call 999 for a seizure" },
-    { "t": "Stopping medicine after a seizure-free period" },
-    { "t": "How big valproate's risks in pregnancy are" }
-  ]
+    {
+      "t": "Step-by-step treatment of status epilepticus"
+    },
+    {
+      "t": "Which medicine suits which seizure type"
+    },
+    {
+      "t": "Birth malformation risks by medicine"
+    },
+    {
+      "t": "How long someone must stop driving"
+    },
+    {
+      "t": "Telling a seizure from a faint"
+    },
+    {
+      "t": "First aid during a seizure"
+    }
+  ],
+  "trim": true
 }

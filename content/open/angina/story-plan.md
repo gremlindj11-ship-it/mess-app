@@ -1,15 +1,23 @@
 # Angina: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A symptom pattern that usually involves chest pain or tightness and typically reflects insufficient oxygen supply to the heart muscle (2, 20).
-2. **The one idea.** Angina typically follows activity or physiological stress and reflects a relative shortage of oxygen supply to the heart. Coronary heart disease is the usual cause, and inappropriate tightening of heart vessels can also cause it (12, 20, 21).
-3. **Shape.** Presentation. Start with what the person feels, connect it to blood supply, and use the symptom pattern to move into urgent help, assessment and treatment (3–5, 8–12, 14).
-4. **Mixed up with.** The agreed rows do not say how to reliably distinguish angina from non-cardiac pain or formally define stable and unstable angina. They do identify reversible vasoconstriction and its variable symptom pattern in vasospastic angina (21, 22, 24).
-5. **Often got wrong.** No agreed row has a recorded misconception. The story includes worsening symptoms as a cue to seek help and notes that vasospastic angina can occur with or without atherosclerosis (9, 22).
-6. **Arbitrary lists.** Symptoms and actions are grouped by how they help recognition and response (3, 4, 8, 9). No memory aid is needed.
-7. **Pictures or tables.** Use a flow that shows which symptom patterns call for immediate emergency help, what to do and how the person gets advice (8).
-8. **Not told by the agreed rows.** Criteria for stable and unstable angina, how to tell it apart from gastrointestinal or chest-wall pain, how tests are chosen and interpreted, how to test for ischaemia without obstruction, formal severity grading, and a long-term prescribing or escalation pathway.
-9. **Which teaching moves, and why?** Illness script in step 1 groups location, sensation and typical triggers so the pattern can be recognised (2–5). Mechanism first in step 2 connects insufficient oxygen supply with narrowing or vasoconstriction (12, 20–22). Sequence in step 3 connects recognition of an emergency pattern to calling 999 and following the call-handler's advice (8).
+**The question that runs through it:** Angina comes at night, not on exertion, and turns out to be vasospastic. Is a beta-blocker a good choice? Asked first (predict), answered in step 4 (30, 32) and asked again a week later (explain: 30, 32). Row 30 rules out the first wrong option, and row 42 rules out nitrates with sildenafil. No source shows that students pick the wrong options.
 
-**Statements not used:** Row 19 adds an elective angiography estimate and coronary syndrome classification beyond the mechanism and presentation in the story. Row 23 adds cell-level and focal versus multivessel vasospasm detail. Row 25 adds longer-term mechanisms and prognostic uncertainty specific to vasospastic angina. Row 25 appears only in a card. Three held rows were ineligible.
+1. **What kind of thing is this?** Chest pain from a heart muscle short of blood (12, 20).
+2. **The one idea.** Narrowed, tightened or tiny vessels can all do it, and the cause changes the treatment (12, 30).
+3. **Shape.** Mechanism. Why it hurts, narrowed or spasm, clean arteries, treating the pain, protecting the heart, the emergency.
+4. **Mixed up with.** A heart attack (8), vasospastic and microvascular angina (21, 37).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** None.
+7. **Pictures or tables.** One table: angina of effort beside vasospastic angina.
+8. **Not told by the agreed rows.** How long attacks last (6, 7), risk factor list (13), how common clean arteries are (19), adding a calcium channel blocker (28).
+9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 2.
+
+**Links students may not expect:** an allergic reaction causing coronary spasm (34), and aortic stenosis causing angina with clear arteries (39).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 6, 7, 13, 25, 45. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why does the heart hurt?; 2. What if it comes at night?; 3. The arteries look clear: is it still angina?; 4. Which medicine, and when not?; 5. What protects the heart?; 6. When is it a heart attack?. Where an answer above names a step by number, this list is the one to follow.

@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 50. **Agreed by two: 33.**
-- Checklist items: 26. **With an agreed statement: 12.** Partly: 10. Written but not agreed: 2. Nothing found in the sources: 2.
+- Statements written: 51. Checked by at least one checker: 51. **Agreed by two: 28.**
+- Checklist items: 26. **With an agreed statement: 12.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-anaphylaxis | 8 | 6 |
 | pmc13155647 | 12 | 9 |
-| pmc8139870 | 20 | 12 |
+| pmc8139870 | 18 | 12 |
 | mhra-adrenaline-auto-injectors | 2 | 1 |
-| pmc12328063 | 5 | 4 |
+| pmc12328063 | 5 | 0 |
 | pmc5073094 | 2 | 0 |
-| pmc12581685 | 3 | 1 |
+| pmc12581685 | 3 | 0 |
 | mhra-adrenaline-auto-injectors-2017 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -26,9 +26,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Presentation | Skin and other symptoms | agreed | 3, 18, 48 |
 | 7 | Escalation | Emergency help | agreed | 2, 4, 5, 42 |
 | 8 | Management | Adrenaline auto-injectors | partly | 5, 38 |
-| 9 | Management | Positioning | partly | 5, 42 |
-| 10 | Management | Repeat injection | written, not agreed | 5, 24, 25, 41, 53, 54 |
-| 11 | Management | Hospital care | partly | 6, 28, 40, 42, 43, 53 |
+| 9 | Management | Positioning | written, not agreed | 5, 42 |
+| 10 | Management | Repeat injection | written, not agreed | 5, 24, 25, 41 |
+| 11 | Management | Hospital care | partly | 6, 28, 40, 42, 43 |
 | 12 | Recovery | Observation and discharge | partly | 6, 7, 34, 37, 51 |
 | 13 | Prevention | Avoiding triggers | partly | 8 |
 | 14 | Prevention | Carrying injectors and training | agreed | 7, 8 |
@@ -40,7 +40,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why positioning matters | written, not agreed | 39 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
-| 23 | Management | Adrenaline in hospital: route and next doses | partly | 20, 21, 22, 23, 24, 25, 27, 49, 54 |
+| 23 | Management | Adrenaline in hospital: route and next doses | partly | 20, 21, 22, 23, 24, 25, 27, 49 |
 | 24 | Management | Antihistamines, steroids and bronchodilators | partly | 29, 30, 31, 32 |
 | 25 | Management | Anaphylaxis that does not respond to adrenaline | agreed | 26, 28 |
 | 26 | Investigations | Mast cell tryptase | agreed | 35, 36, 50 |

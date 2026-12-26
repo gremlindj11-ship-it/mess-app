@@ -294,8 +294,8 @@ if (HAND) {
   const d = rs.filter(a => a.verdict === 'disputed'), un = rs.filter(a => a.verdict === 'incomplete'); console.log(`✓ ${out}: ${rs.length - d.length - un.length} confirmed, ${d.length} disputed (read by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong claims)`); tellRows(d, un); process.exit(0);
 }
 // Rows per request. Gemini's free tier counts requests, so a bigger batch checks more rows a day. Default 24 for Gemini (Sofia, 7 Dec 2026; was 12), 12 for the others (Llama's answer is capped at 2,000 tokens). Each batch still carries one planted fault.
-// Groq's free tier allows about 1000 output tokens a minute, so Groq gets small batches, a 950-token answer cap and a pause between batches. Story lines get short answers (about 100 tokens each), so up to 6 fit in one request; the free tier allows 100 requests a day.
-const BATCH = GROQ ? Math.min(STORY ? 6 : 3, Math.max(2, Number(opt('--batch')) || 3)) : Math.min(40, Math.max(4, Number(opt('--batch')) || (OAI || CLAUDE ? 12 : 24)));
+// Groq's free tier allows about 1000 output tokens a minute, so Groq gets small batches, a 950-token answer cap and a pause between batches.
+const BATCH = GROQ ? Math.min(3, Math.max(2, Number(opt('--batch')) || 3)) : Math.min(40, Math.max(4, Number(opt('--batch')) || (OAI || CLAUDE ? 12 : 24)));
 // A model never checks its own writing. Claude is refused where Claude wrote the claims, and skips rows Claude rewrote (both are recorded in extraction-record.md).
 if (CLAUDE && !STORY) { const rec = existsSync(join(dir, 'extraction-record.md')) ? readFileSync(join(dir, 'extraction-record.md'), 'utf8') : '';
   if (!/writer[^\n]{0,20}?(claude|codex|gpt|gemini|copilot)/i.test(rec)) { console.log(`✗ ${dir}: extraction-record.md doesn't say who wrote the claims ("Writer: ..."), so Claude can't be used as a checker here`); process.exit(1); }
@@ -304,9 +304,6 @@ if (CLAUDE && !STORY) { const rec = existsSync(join(dir, 'extraction-record.md')
   const mine = want.filter(x => own.has(x.row)); if (mine.length) { console.log(`Skipping rows Claude rewrote: ${mine.map(x => x.row).join(', ')}`); for (const x of mine) want.splice(want.indexOf(x), 1); }
   if (!want.length) { console.log(`✓ ${dir}: nothing for Claude to check`); process.exit(0); } }
 const list = await models(), got = new Map(), gotBy = new Set(); let model = list.shift(); spareModels = list.length; GROQ_PAUSE = 61000; /* a new model shows its own limit before the pause goes */ let canaries = 0, missed = 0;
-// A free limit that runs out part way keeps the batches already read (each one caught its own planted fault). The run still ends as
-// failed, so it is sent again, and the next run reads only what is left (25 Dec: a story lost 30 good answers with 6 lines to go).
-let cutShort = ''; const leftOver = (n) => { if (cutShort) { console.log(`✗ ${dir}: stopped part way, ${n} not read yet; the batches before that are saved. ${cutShort}`); process.exit(1); } };
 // --changed (story, API reads): only the summaries this reader has not already confirmed as they stand, plus up to 8 confirmed
 // short versions with a number as controls (so a fault can always be planted). Earlier confirmed lines are kept when saving.
 // Stops a re-read after small fixes from re-judging the whole story and raising new nits on lines it already passed.
@@ -363,8 +360,7 @@ for (let bn = 1, i = 0; bn <= batches.length; i += batches[bn - 1].length, bn++)
   if (LOCAL && !STORY) { let why = ''; try { ans = await askSplit(part); } catch (e) { why = e.message; }
     if (!why) { const lost = batches[bn - 1].filter(w => !ans.some(a => Number(a.row) === w.row && a.verdict)); if (lost.length) why = `no answer for rows ${lost.map(w => w.row).join(', ')}`; }
     if (why) { again(why); continue; } }
-  else for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length || (PIN_QUOTA_ONLY && !e.quota)) { if (!e.quota || !canaries || (STORY && !API_CHANGED)) throw e; cutShort = e.message; break; } console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); spareModels = list.length; GROQ_PAUSE = 61000; /* a new model shows its own limit before the pause goes */ PIN_QUOTA_ONLY = false; /* the quota-only rule is for the pin; Flash-Lite models may hand over as before */ } }
-  if (cutShort) break;
+  else for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length || (PIN_QUOTA_ONLY && !e.quota)) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); spareModels = list.length; GROQ_PAUSE = 61000; /* a new model shows its own limit before the pause goes */ PIN_QUOTA_ONLY = false; /* the quota-only rule is for the pin; Flash-Lite models may hand over as before */ } }
   if (i === 0) console.log(`Checking ${want.length} rows of ${dir} with ${model}`);
   if (canary && ON && !ans.length) part.pop(); // every row of this batch was cut off: nothing to trust, nothing saved
   else if (canary) { part.pop(); const cs = ans.filter(a => Number(a.row) === -1); if (!cs.length || cs.some(c => !caught(c))) throw new Error(`${model} did not dispute a planted wrong claim (${planted()}), so its answers can't be trusted`); canaries++; }
@@ -385,8 +381,8 @@ if (STORY) { if (name.replace(/^azure-/, '') === storyWriter) { console.log(`✗
   // a story read with no planted fault in it proves nothing about the reader: nothing is saved (a stand-in could otherwise fill a seat on it)
   if (!canaries) { console.log(`✗ ${dir}: no planted wrong summary could be made for these summaries, so ${name}'s read can't be trusted. Nothing was saved.`); process.exit(1); }
   // One line per summary, with the wording that was judged, so a later change to the story shows up as unread.
-  const rs = (API_CHANGED ? API_ALL : want).map(w => { const a = want.includes(w) ? got.get(w.row) : null, p = apiPrev.get(w.summary) || (lone.has(w.row) && existsSync(out) ? objs(out).find(r => r.text === w.summary && isFull(r, SPEC)) : null); if (!a && p && lone.has(w.row)) return { ...p, row: w.row, text: w.summary }; return a ? { ...a, text: w.summary } : p && (p.verdict === 'confirmed' || cutShort) ? { ...p, row: w.row, text: w.summary } : null; }).filter(Boolean); keepFull(rs, out); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
-  const d = rs.filter(a => a.verdict === 'disputed'); console.log(`✓ ${out}: ${rs.length - d.length - blanks(rs).length} confirmed, ${d.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong summaries)`); tellStory(rs, d); leftOver(want.filter(w => !got.has(w.row)).length); process.exit(0); }
+  const rs = (API_CHANGED ? API_ALL : want).map(w => { const a = want.includes(w) ? got.get(w.row) : null, p = apiPrev.get(w.summary) || (lone.has(w.row) && existsSync(out) ? objs(out).find(r => r.text === w.summary && isFull(r, SPEC)) : null); if (!a && p && lone.has(w.row)) return { ...p, row: w.row, text: w.summary }; return a ? { ...a, text: w.summary } : p && p.verdict === 'confirmed' ? { ...p, row: w.row, text: w.summary } : null; }).filter(Boolean); keepFull(rs, out); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
+  const d = rs.filter(a => a.verdict === 'disputed'); console.log(`✓ ${out}: ${rs.length - d.length - blanks(rs).length} confirmed, ${d.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong summaries)`); tellStory(rs, d); process.exit(0); }
 if (missed) console.log(`${missed} batch(es) had to be read again; ${want.length - got.size} row(s) left unread`);
 // a reader that misses more than one plant in four isn't reading well enough here for any of it to be kept
 if (!got.size || missed > Math.max(2, (canaries + missed) / 4)) { console.log(`✗ ${dir}: too many planted claims missed or rows skipped (${missed}, against ${canaries} caught). Nothing was saved.`); process.exit(1); }
@@ -394,4 +390,4 @@ const old = existsSync(out) ? objs(out) : [], keep = new Map(old.map(r => [Numbe
 const rows = [...keep.values()].filter(r => Number(r.row) <= claims.length + 1).sort((a, b) => a.row - b.row);
 writeFileSync(out, FCOLS.join(',') + '\n' + rows.map(r => FCOLS.map(c => c === 'row' ? r.row : q(r[c] || '')).join(',')).join('\n') + '\n');
 const dis = [...got.values()].filter(a => a.verdict === 'disputed'), un = blanks([...got.values()]);
-console.log(`✓ ${out}: ${got.size - dis.length - un.length} confirmed, ${dis.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong claims)`); tellRows(dis, un); leftOver(want.length - got.size);
+console.log(`✓ ${out}: ${got.size - dis.length - un.length} confirmed, ${dis.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong claims)`); tellRows(dis, un);

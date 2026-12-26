@@ -2,23 +2,23 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 32.**
-- Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 43. Checked by at least one checker: 43. **Agreed by two: 22.**
+- Checklist items: 18. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13764591 | 8 | 6 |
+| pmc13764591 | 8 | 5 |
 | pmc7212735 | 13 | 10 |
-| pmc9580828 | 6 | 5 |
+| pmc9580828 | 6 | 1 |
 | pmc11595908 | 2 | 2 |
 | nhs-vaginitis | 1 | 0 |
 | pmc11593242 | 1 | 1 |
 | pmc13430443 | 1 | 1 |
-| nhs-vaginal-dryness | 3 | 2 |
+| nhs-vaginal-dryness | 3 | 0 |
 | nhs-hrt-types | 3 | 1 |
 | nhs-hrt-benefits-risks | 2 | 1 |
-| pmc4086375 | 2 | 2 |
-| pmc13026044 | 1 | 1 |
+| pmc4086375 | 2 | 0 |
+| pmc13026044 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Pathophysiology | Thin epithelium and higher pH | agreed | 7, 8, 38 |
 | 5 | Presentation | Vaginal and sexual symptoms | agreed | 2, 9, 10, 39, 40, 43 |
 | 6 | Presentation | Urinary symptoms | agreed | 2, 11, 30, 43 |
-| 7 | Presentation | Signs on examination | agreed | 12, 41 |
+| 7 | Presentation | Signs on examination | written, not agreed | 12, 41 |
 | 8 | Confused with | Lichen sclerosus and other skin disease | written, not agreed | 15 |
 | 9 | Confused with | Thrush and sexually transmitted infection | written, not agreed | 16 |
 | 10 | Often missed | Bleeding after the menopause | agreed | 17, 18 |

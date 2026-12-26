@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 27. **Agreed by two: 20.**
-- Checklist items: 18. **With an agreed statement: 9.** Partly: 8. Written but not agreed: 0. Nothing found in the sources: 1.
+- Statements written: 31. Checked by at least one checker: 28. **Agreed by two: 16.**
+- Checklist items: 18. **With an agreed statement: 8.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | govuk-nipe-handbook | 12 | 6 |
 | pmc11050606 | 8 | 7 |
 | pmc10453781 | 6 | 3 |
-| nhs-congenital-heart-disease | 5 | 4 |
+| nhs-congenital-heart-disease | 5 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -26,9 +26,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Confused with | Innocent murmurs and significant murmurs | partly | 18, 19 |
 | 11 | Often missed | Critical disease with no murmur | agreed | 17 |
 | 12 | Investigations | Screening in pregnancy and after birth | partly | 20, 21 |
-| 13 | Investigations | Tests to confirm the diagnosis | partly | 22 |
+| 13 | Investigations | Tests to confirm the diagnosis | written, not agreed | 22 |
 | 14 | Management | Prostaglandin and first steps | partly | 23, 24, 28 |
 | 15 | Management | Catheter procedures and surgery | partly | 25, 26, 27, 32 |
-| 16 | Complications | Later complications | agreed | 29 |
+| 16 | Complications | Later complications | written, not agreed | 29 |
 | 17 | Why | Why a baby worsens when the duct closes | partly | 4, 5, 8 |
 | 18 | Elsewhere in the world | Access to surgery | nothing found |  |
