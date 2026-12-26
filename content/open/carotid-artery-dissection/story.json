@@ -1,0 +1,230 @@
+{
+  "topic": "Carotid artery dissection",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how a dissection forms, its local signs, how it leads to stroke, imaging, and antithrombotic treatment.",
+  "not_covered": "The gaps list how long treatment lasts, driving and sport afterwards, and stenting.",
+  "idea": "Blood gets into the wall of the artery, so it narrows or bulges. What you see depends on what the bulge presses on.",
+  "idea_rows": [
+    2,
+    7,
+    14
+  ],
+  "steps": [
+    {
+      "h": "What do you see first?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Dull, pulling pain in the neck or head, on one side, slowly getting worse. Painkillers don't do much."
+        },
+        {
+          "row": 11,
+          "short": "Horner's syndrome on that side. It can be the only sign."
+        },
+        {
+          "row": 12,
+          "short": "Classic Horner's: a drooping lid, a small pupil and no sweating on that side."
+        },
+        {
+          "row": 13,
+          "short": "A whooshing in the ear in time with the pulse."
+        },
+        {
+          "row": 14,
+          "short": "Trouble with the lower cranial nerves, which run right beside the artery."
+        }
+      ]
+    },
+    {
+      "h": "When it reaches the brain",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Face, arm or speech suddenly wrong: call an ambulance."
+        },
+        {
+          "row": 18,
+          "short": "The same if it goes away. They still need help straight away."
+        },
+        {
+          "row": 16,
+          "short": "The neck pain and Horner's typically come first, so this is the chance to prevent it."
+        },
+        {
+          "row": 3,
+          "short": "It is a leading cause of stroke in young adults."
+        }
+      ]
+    },
+    {
+      "h": "What tore?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Blood collects in the artery wall, by itself or after an injury."
+        },
+        {
+          "row": 4,
+          "short": "Nobody really knows why. A minor knock to the head or neck, or an infection, may set it off."
+        },
+        {
+          "row": 7,
+          "short": "Under the outer layer, the blood makes the artery bulge."
+        },
+        {
+          "row": 6,
+          "short": "Under the inner layer, it narrows or blocks the artery."
+        },
+        {
+          "row": 8,
+          "short": "The stroke usually comes from a clot that travels, less often from the blockage itself."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Genes, migraine and high blood pressure are thought to play a part."
+        }
+      ]
+    },
+    {
+      "h": "Which scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "MRI if you can. Ultrasound can miss it, above all near the base of the skull."
+        },
+        {
+          "row": 21,
+          "short": "Catheter angiography is no longer recommended. It can't show the wall."
+        },
+        {
+          "row": 22,
+          "short": "Migraine with aura can look very similar."
+        },
+        {
+          "row": 23,
+          "short": "A sudden, extremely painful headache that stays: think subarachnoid haemorrhage."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "No MRI: CT angiography with ultrasound."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Stroke? Thrombolysis should not be withheld if they qualify for it."
+        },
+        {
+          "row": 27,
+          "short": "Antiplatelet or anticoagulant: neither clearly wins, so choose for the person."
+        },
+        {
+          "row": 31,
+          "short": "In one analysis, anticoagulants prevented more strokes but caused more major bleeding."
+        },
+        {
+          "row": 29,
+          "short": "Look after blood pressure and the other risk factors."
+        },
+        {
+          "row": 9,
+          "short": "The bulge (aneurysm) it often leaves seems to be harmless."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "In one analysis, anticoagulants prevented more strokes but caused more major bleeding."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stroke",
+          "url": "https://www.nhs.uk/conditions/stroke/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Neck pain and Horner's can come before a stroke.",
+    "MRI if you can get it. Ultrasound can miss it.",
+    "A stroke from it can still have thrombolysis."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long antithrombotic treatment should last"
+    },
+    {
+      "t": "When endovascular treatment or a stent is used"
+    },
+    {
+      "t": "Advice on sport and neck movement afterwards"
+    },
+    {
+      "t": "How to test for a connective tissue disorder"
+    },
+    {
+      "t": "Where to send someone with neck pain and a new Horner's syndrome, and how fast"
+    },
+    {
+      "t": "Whether sweating is always lost in a carotid dissection"
+    }
+  ],
+  "predict": {
+    "q": "Someone has a new dull neck ache. Now one pupil is small and that eyelid droops. What could come next?",
+    "opts": [
+      "A stroke",
+      "Nothing, it is a strained neck",
+      "A migraine"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Neck pain and Horner's syndrome typically come before the stroke. Spot them in time and the stroke can be prevented.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Neck pain and Horner's syndrome. Why act fast?",
+    "check": [
+      "It can be an artery dissection",
+      "These signs typically come before a stroke",
+      "Spotting them in time can prevent it"
+    ],
+    "rows": [
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      19
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

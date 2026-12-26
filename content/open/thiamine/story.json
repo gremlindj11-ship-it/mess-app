@@ -1,0 +1,234 @@
+{
+  "topic": "Thiamine",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what vitamin B1 does, when to give it by mouth or by injection, Wernicke's encephalopathy, low magnesium, and the small risk of anaphylaxis.",
+  "not_covered": "The gaps list doses, how long to continue, how to give glucose safely in low blood sugar, and how the evidence compares between routes.",
+  "idea": "Cells need thiamine to get energy from glucose. In suspected Wernicke's it goes in by injection, because the gut may not absorb enough.",
+  "idea_rows": [
+    3,
+    8,
+    11
+  ],
+  "predict": {
+    "q": "Someone with alcohol dependence is confused, unsteady, and their eyes move oddly. Why not just give thiamine tablets?",
+    "opts": [
+      "Tablets can't treat a deficiency, only prevent one",
+      "Their gut may absorb very little of it",
+      "Tablets cause more anaphylaxis than injections"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "In alcohol dependence the gut may absorb very little oral thiamine, especially with malnutrition. Wernicke's should be treated in hospital by injection.",
+    "rows": [
+      11,
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why is thiamine given by injection in Wernicke's encephalopathy?",
+    "check": [
+      "In alcohol dependence, the gut may absorb very little",
+      "Malnutrition makes that worse",
+      "Wernicke's should be treated in hospital by injection"
+    ],
+    "rows": [
+      11,
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do we need it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Its active form is a helper for enzymes such as pyruvate dehydrogenase. Without it, cells can't get their energy from glucose."
+        },
+        {
+          "row": 2,
+          "short": "It is vitamin B1. The body cannot make it."
+        }
+      ]
+    },
+    {
+      "h": "What happens when it runs out?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Wernicke's encephalopathy: odd eye movements, confusion and ataxia. They are not always all there."
+        },
+        {
+          "row": 22,
+          "short": "Korsakoff's syndrome: severe memory loss and made-up memories. It is largely irreversible, but Wernicke's can get better with treatment."
+        },
+        {
+          "row": 23,
+          "short": "It isn't only alcohol. Think of anorexia nervosa, malnutrition in older people, drip feeding without thiamine, and severe pregnancy sickness."
+        }
+      ]
+    },
+    {
+      "h": "Who should have it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Offer it to everyone who drinks harmfully and dependently, whether or not they plan to withdraw."
+        },
+        {
+          "row": 7,
+          "short": "Prescribe it in medically assisted alcohol withdrawal, to prevent Wernicke's."
+        },
+        {
+          "row": 10,
+          "short": "Refeeding: give it immediately before and during, with a multivitamin."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Thiamine is used to treat and prevent vitamin B1 deficiency."
+        },
+        {
+          "row": 5,
+          "short": "Thiamine is sometimes used by specialists to treat children with rare conditions such as maple syrup urine disease and congenital lactic acidosis."
+        }
+      ]
+    },
+    {
+      "h": "By mouth or by injection?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Suspected Wernicke's is treated in hospital by injection, preferably into a vein. Into muscle is painful."
+        },
+        {
+          "row": 11,
+          "short": "By mouth may not be enough: in alcohol dependence the gut may absorb very little."
+        },
+        {
+          "row": 9,
+          "short": "After the injections, carry on by mouth until a review shows they no longer need it."
+        },
+        {
+          "row": 12,
+          "short": "At risk, but don't want injections? Offer tablets."
+        },
+        {
+          "row": 18,
+          "short": "Not getting better? Low magnesium can stop thiamine working, so correct that too."
+        },
+        {
+          "row": 19,
+          "short": "Giving glucose alone can trigger Wernicke's, by using up the last of the thiamine."
+        },
+        {
+          "row": 29,
+          "short": "But a low blood sugar still needs treating quickly."
+        }
+      ]
+    },
+    {
+      "h": "What about anaphylaxis?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It is a rare, serious side effect."
+        },
+        {
+          "row": 15,
+          "short": "So give it into a vein where staff and equipment can treat anaphylaxis."
+        },
+        {
+          "row": 16,
+          "short": "But don't let that put you off. The risks of leaving thiamine low are significant."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Side effects include tummy pain, diarrhoea, nausea and vomiting."
+        },
+        {
+          "row": 17,
+          "short": "It can usually be taken in pregnancy after getting advice; advice is also needed first when breastfeeding."
+        },
+        {
+          "row": 20,
+          "short": "Thiamine for vitamin B1 deficiency may take a few weeks to make a person feel better, and alcohol is best avoided while taking it."
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 28,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "Too much, with symptoms: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 25,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Thiamine",
+          "url": "https://www.nhs.uk/medicines/thiamine/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Eyes, confusion, unsteadiness: not always all present.",
+    "Suspected Wernicke's: hospital, by injection.",
+    "Not working? Check magnesium."
+  ],
+  "remember_rows": [
+    [
+      24
+    ],
+    [
+      8
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses for prevention and treatment"
+    },
+    {
+      "t": "How long to continue oral thiamine"
+    },
+    {
+      "t": "How to time glucose and thiamine when blood sugar is low"
+    },
+    {
+      "t": "How intravenous and intramuscular routes compare in trials"
+    }
+  ],
+  "trim": true
+}

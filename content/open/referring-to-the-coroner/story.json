@@ -1,0 +1,246 @@
+{
+  "topic": "Referring to the coroner",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "GOV.UK",
+  "covers": "It covers which deaths a doctor in England and Wales must notify, how to do it, and deaths that look as if they count but do not.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The coroner needs to know about a death that nature did not cause on its own, that happened while the state was holding the person, or that nobody can explain.",
+  "idea_rows": [
+    2,
+    14,
+    16
+  ],
+  "predict": {
+    "q": "A retired construction worker dies of mesothelioma, decades after the job ended. Is this one for the coroner?",
+    "opts": [
+      "No, it is a natural disease",
+      "No, it was too long ago",
+      "Yes"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Deaths from work-related disease are notified even if the job ended long ago.",
+    "rows": [
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why does the coroner need to know about a death from mesothelioma?",
+    "check": [
+      "Deaths suspected to be due to disease caused by work should always be notified, even long after the job ended",
+      "A death is considered unnatural if it did not result entirely from a natural disease running its natural course"
+    ],
+    "rows": [
+      2,
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "What counts as unnatural?",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A death is typically considered unnatural if it did not result entirely from a natural disease running its natural course, with nothing else implicated."
+        },
+        {
+          "row": 4,
+          "short": "\"Due to\" sets a low bar: more than minimally, negligibly or trivially caused by it, or contributed to by it."
+        }
+      ]
+    },
+    {
+      "h": "Something was done to them",
+      "bridge": "So look for anything outside the disease that played a part.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Always notify a death if there is reasonable cause to suspect that violence, trauma or injury caused it."
+        },
+        {
+          "row": 6,
+          "short": "Always notify a death suspected to be due to poisoning, a medicine, a controlled drug or a psychoactive substance."
+        },
+        {
+          "row": 8,
+          "short": "Deaths due to a treatment error, or to a recognised complication of a procedure, are notified."
+        },
+        {
+          "row": 10,
+          "short": "Always notify a death suspected to be due to self-harm, neglect or self-neglect."
+        },
+        {
+          "row": 13,
+          "short": "Deaths from work-related disease are notified even if the job ended long ago, such as asbestosis or mesothelioma in a former construction worker."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In England and Wales, deaths due to violence or trauma that are notified to the coroner include injuries from an accident, such as a fall or a road traffic collision."
+        },
+        {
+          "row": 7,
+          "short": "In England and Wales, deaths due to a medicine that are notified to the coroner include an excessive dose given in error, and complications arising from a medicine."
+        },
+        {
+          "row": 12,
+          "short": "In England and Wales, a death suspected to be due to an injury or disease caused by the person's work should always be notified to the coroner."
+        }
+      ]
+    },
+    {
+      "h": "Held by the state, or unknown",
+      "bridge": "Some deaths are notified because of where the person was, or what nobody knows.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Always notify a death in custody or other state detention, whatever its cause."
+        },
+        {
+          "row": 15,
+          "short": "State detention includes being detained in hospital under mental health legislation, even while on formal leave."
+        },
+        {
+          "row": 16,
+          "short": "Always notify if the cause of death or the person's identity is unknown."
+        },
+        {
+          "row": 17,
+          "short": "Always notify if no attending doctor is available within a reasonable time to sign the certificate."
+        }
+      ],
+      "flow": {
+        "cap": "Does the coroner need to know?",
+        "claims": [
+          2,
+          4,
+          14,
+          16,
+          17
+        ],
+        "steps": [
+          {
+            "ask": "Was the person in custody or other state detention?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Notify, whatever the cause"
+              },
+              {
+                "if": "No",
+                "then": "Go on"
+              }
+            ]
+          },
+          {
+            "ask": "Are the cause and identity known, and is an attending doctor available to sign?",
+            "paths": [
+              {
+                "if": "No",
+                "then": "Notify"
+              },
+              {
+                "if": "Yes",
+                "then": "Go on"
+              }
+            ]
+          },
+          {
+            "ask": "Could anything other than natural disease have caused or contributed to it, more than trivially?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Notify"
+              },
+              {
+                "if": "No",
+                "then": "None of these reasons to notify applies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h": "What does not count?",
+      "bridge": "The bar is low, but some deaths that look as if they count do not.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "After a procedure, notify it as a treatment death only if you believe that the procedure caused the death."
+        },
+        {
+          "row": 22,
+          "short": "Acute alcohol poisoning should be notified. A natural long-term condition caused by alcohol or smoking should not."
+        },
+        {
+          "row": 11,
+          "short": "A death hastened by poor intake as an illness such as dementia progresses should not be notified as neglect, unless others neglected the person."
+        }
+      ]
+    },
+    {
+      "h": "How to do it",
+      "bridge": "The duty is on the doctor.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "First take reasonable steps to establish the cause of death, which may include advice from a medical examiner."
+        },
+        {
+          "row": 18,
+          "short": "Once you decide a death should be notified, tell the coroner as soon as is reasonably practicable."
+        },
+        {
+          "row": 19,
+          "short": "Notify in writing. A spoken notification is only for exceptional circumstances, and a written one must follow."
+        },
+        {
+          "row": 21,
+          "short": "If a death may be suspicious, the police should be informed immediately."
+        },
+        {
+          "row": 23,
+          "short": "If you know that someone else has already reported the death, you should still notify it."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Nature did not do it alone: tell the coroner.",
+    "In custody or detained: always.",
+    "Someone else reported it? Still notify."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      14
+    ],
+    [
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "schema",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What happens at an inquest"
+    },
+    {
+      "t": "Deaths of children"
+    },
+    {
+      "t": "Scotland (the Procurator Fiscal) and Northern Ireland"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "topic": "Shock",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what shock is, the four types and their causes, signs of poor perfusion, clues and scan findings that separate the types, first treatment, treating the cause, and organ failure.",
+  "not_covered": "The gaps list neurogenic shock, treating anaphylaxis (in its own topic), tranexamic acid, and shock in children.",
+  "idea": "Shock is a failure of the circulation: oxygen supply no longer matches what the tissues use, and organs start to fail. The type decides whether fluids help or harm.",
+  "idea_rows": [
+    3,
+    41
+  ],
+  "predict": {
+    "q": "An injured young patient has cool hands, a slow capillary refill and a normal blood pressure. Could this be shock?",
+    "opts": [
+      "No, shock needs a low blood pressure",
+      "No, because the lactate has not been checked yet",
+      "Yes, young patients can hold their blood pressure up until late"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Low blood pressure is common in shock but must not be considered necessary. Vasoconstriction can keep it normal, particularly in young patients, despite critically poor perfusion.",
+    "rows": [
+      22,
+      23,
+      21
+    ]
+  },
+  "explain": {
+    "q": "Why can someone be in shock with a normal blood pressure, and what would you look at instead?",
+    "check": [
+      "Vasoconstriction can keep blood pressure normal, particularly in young patients",
+      "Cool peripheries and slow capillary refill are valid signs",
+      "Skin, mental state and urine output show perfusion"
+    ],
+    "rows": [
+      23,
+      21,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is failing?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In haemorrhagic shock, cells get too little oxygen, switch to anaerobic metabolism and make lactate."
+        },
+        {
+          "row": 4,
+          "short": "There are four types: hypovolaemic, cardiogenic, obstructive and distributive."
+        },
+        {
+          "row": 6,
+          "short": "Hypovolaemic: haemorrhage is the most common cause of shock in injured patients."
+        },
+        {
+          "row": 9,
+          "short": "Cardiogenic: the heart itself fails, mostly because of an acute coronary syndrome."
+        },
+        {
+          "row": 12,
+          "short": "Obstructive: something outside the heart muscle blocks output, such as a pulmonary embolism, tension pneumothorax or tamponade."
+        },
+        {
+          "row": 16,
+          "short": "Distributive: resistance in the vessels drops. Loss of vascular tone is a key feature of septic and anaphylactic shock."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Acute coronary syndromes cause most cases of cardiogenic shock."
+        },
+        {
+          "row": 17,
+          "short": "Loss of vascular tone is a key feature of septic and anaphylactic shock, but not of obstructive shock."
+        },
+        {
+          "row": 11,
+          "short": "Cardiogenic shock without an infarction is typically linked with conditions such as slow or fast arrhythmias, severe valve disease, acute decompensated heart failure, myocarditis and Takotsubo syndrome."
+        },
+        {
+          "row": 13,
+          "short": "Tension pneumothorax and pericardial effusion cause obstructive shock by impairing filling of the heart, which reduces preload."
+        },
+        {
+          "row": 14,
+          "short": "Pulmonary embolism can lead to obstructive shock because it raises right ventricular afterload while lowering left ventricular preload."
+        },
+        {
+          "row": 15,
+          "short": "Cardiogenic shock differs from obstructive shock because it is caused by a primary problem with the heart, while obstructive shock is caused by disease outside it, such as cardiac tamponade."
+        }
+      ]
+    },
+    {
+      "h": "How do you spot it early?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Look at three things: the brain (mental state), the kidneys (urine output) and, most importantly, the skin."
+        },
+        {
+          "row": 21,
+          "short": "Cool peripheries, a prolonged capillary refill time and a raised shock index (heart rate divided by systolic blood pressure) are valid indicators."
+        },
+        {
+          "row": 22,
+          "short": "Low blood pressure is common, but must not be considered necessary to call it shock."
+        },
+        {
+          "row": 23,
+          "short": "Vasoconstriction may keep blood pressure normal despite critically poor perfusion, particularly in young patients."
+        },
+        {
+          "row": 8,
+          "short": "In acute blood loss, low blood pressure is a late finding: the reserves are nearly used up."
+        },
+        {
+          "row": 29,
+          "short": "A raised serum lactate is a sensitive but not a specific sign of shock."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Findings include pale skin, low blood pressure, tachycardia, breathlessness, hypoxaemia, impaired mental status including syncope, and reduced urine output."
+        },
+        {
+          "row": 7,
+          "short": "After blood loss, tissues extract more oxygen from the blood, so a patient with compensated haemorrhagic shock may look deceptively stable even after losing a large share of their blood volume."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 39,
+          "short": "Resuscitation should start while you look for the cause."
+        },
+        {
+          "row": 38,
+          "short": "Priorities are a clear airway, adequate ventilation and a central pulse, treating rapidly fatal causes at once."
+        },
+        {
+          "row": 40,
+          "short": "Fluids are first line when it's clear the patient is short of fluid."
+        },
+        {
+          "row": 41,
+          "short": "Fluids can be harmful in some types, such as cardiogenic and obstructive shock."
+        },
+        {
+          "row": 44,
+          "short": "Noradrenaline is the first-line vasopressor for most patients with shock."
+        },
+        {
+          "row": 31,
+          "short": "An ECG should be done whenever acute myocardial ischaemia can't be excluded."
+        }
+      ],
+      "more": [
+        {
+          "row": 45,
+          "short": "In the early stage of most types of shock, a mean arterial pressure of at least 65 mmHg appears to be a suitable target."
+        },
+        {
+          "row": 30,
+          "short": "In the management of shock, a venous blood gas gives point-of-care lactate, haemoglobin and glucose results."
+        },
+        {
+          "row": 46,
+          "short": "In haemorrhagic shock without brain injury, a lower blood pressure target seems more appropriate until the source of bleeding is secured."
+        }
+      ]
+    },
+    {
+      "h": "Which type is it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 33,
+          "short": "In undifferentiated shock, point-of-care ultrasound can rapidly differentiate the type of shock with excellent accuracy."
+        },
+        {
+          "row": 34,
+          "short": "Small, vigorous heart chambers and a collapsible inferior vena cava usually mean hypovolaemic."
+        },
+        {
+          "row": 36,
+          "short": "Dilated, weak chambers point to cardiogenic."
+        },
+        {
+          "row": 24,
+          "short": "Bulging neck veins with a cyanotic complexion should raise suspicion of obstructive, such as pneumothorax or tamponade."
+        },
+        {
+          "row": 35,
+          "short": "A large pericardial effusion with the right ventricle collapsing in diastole means tamponade is likely."
+        },
+        {
+          "row": 27,
+          "short": "Clues: wide pulse pressure for distributive, acute hypoxia or congested neck veins for obstructive, and lower limb oedema for cardiogenic."
+        }
+      ],
+      "bridge": "The type decides whether fluids help or harm.",
+      "more": [
+        {
+          "row": 25,
+          "short": "In suspected obstructive shock, reduced or absent breath sounds on one side of the chest are typical signs of pneumothorax or haemothorax."
+        },
+        {
+          "row": 26,
+          "short": "Focal neurological symptoms together with shock can point towards aortic dissection."
+        },
+        {
+          "row": 37,
+          "short": "A normal cardiac ultrasound does not rule out pulmonary embolism, but shock due to pulmonary embolism typically shows right ventricular dilatation or failure, so without it other causes must be considered."
+        },
+        {
+          "row": 32,
+          "short": "No laboratory test is specific for obstructive shock, so blood tests should not delay diagnosis and treatment."
+        }
+      ]
+    },
+    {
+      "h": "What fixes it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 48,
+          "short": "Obstructive: relieve the blockage, for example by draining fluid or by thrombolysis. It must not be delayed."
+        },
+        {
+          "row": 42,
+          "short": "Fluids alone can't reverse obstructive shock."
+        },
+        {
+          "row": 50,
+          "short": "Haemorrhagic: control the bleeding, transfuse and treat coagulopathy."
+        },
+        {
+          "row": 49,
+          "short": "Septic: early antibiotics, cultures and removing the source."
+        },
+        {
+          "row": 52,
+          "short": "Cardiogenic from a heart attack: percutaneous coronary intervention should be done, with inotropes or vasopressors for support."
+        }
+      ],
+      "more": [
+        {
+          "row": 43,
+          "short": "In obstructive shock with right heart dysfunction, giving volume can worsen right ventricular failure."
+        },
+        {
+          "row": 47,
+          "short": "In obstructive shock, inotropes are often not required and can be harmful, because they can cause vasodilatation and arrhythmias."
+        },
+        {
+          "row": 51,
+          "short": "In haemorrhagic shock, damage control resuscitation includes controlling compressible bleeding, hypotensive resuscitation, avoiding overuse of crystalloids and colloids, preventing or correcting acidosis, hypothermia and hypocalcaemia, and early use of a balanced amount of red cells, plasma and platelets."
+        }
+      ]
+    },
+    {
+      "h": "Is it working?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 53,
+          "short": "Capillary refill time may be more useful than lactate over short periods, because lactate changes slowly."
+        },
+        {
+          "row": 54,
+          "short": "Look for fluid overload: it is still a common problem in some patients, because capillaries leak."
+        },
+        {
+          "row": 55,
+          "short": "Without prompt treatment, cardiogenic shock can progress to failure of several organs and death."
+        }
+      ],
+      "more": [
+        {
+          "row": 56,
+          "short": "The prognosis of obstructive shock depends on appropriate treatment of the cause and how much tissue damage has happened by then."
+        },
+        {
+          "row": 18,
+          "short": "Untreated sepsis can turn into septic shock, which can be fatal."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: First aid",
+          "url": "https://www.nhs.uk/conditions/first-aid/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Low blood pressure must not be considered necessary to define shock.",
+    "Fluids might be harmful in some types of shock, such as cardiogenic and obstructive.",
+    "In obstructive shock, treating the cause is often the only lifesaving measure and must not be delayed."
+  ],
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      41
+    ],
+    [
+      48
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How neurogenic shock is recognised and treated"
+    },
+    {
+      "t": "When tranexamic acid is given"
+    },
+    {
+      "t": "How shock differs in children"
+    },
+    {
+      "t": "Which patients need a balloon pump or other mechanical support"
+    }
+  ],
+  "trim": true
+}

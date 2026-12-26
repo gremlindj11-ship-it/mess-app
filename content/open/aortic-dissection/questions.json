@@ -1,0 +1,698 @@
+{
+ "topic": "Aortic dissection",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "aortic-dissection-01",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "A patient has an acute aortic dissection with an intimal flap.",
+   "task": "Which change produces the flap?",
+   "options": [
+    {
+     "t": "Blood enters the aortic media through a tear",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Blood stays within the original aortic lumen",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The tear allows blood to enter the media."
+    },
+    {
+     "t": "Blood collects entirely outside the aortic wall",
+     "role": "do not",
+     "rows": [
+      2,
+      19
+     ],
+     "why": "The bleeding described in a dissection is within the wall."
+    }
+   ],
+   "idea": "Blood enters the media through an intimal tear, dividing the vessel into true and false lumens."
+  },
+  {
+   "id": "aortic-dissection-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "An intimal tear allows blood to enter the media of the aorta.",
+   "task": "Which anatomical finding follows?",
+   "options": [
+    {
+     "t": "A flap separates two channels",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "The original channel stays undivided",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The intimal flap divides the vessel."
+    },
+    {
+     "t": "The flap unites two channels",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The flap divides the original vessel."
+    }
+   ],
+   "idea": "The intimal flap separates true and false lumens."
+  },
+  {
+   "id": "aortic-dissection-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A clinician classifies an aortic dissection as Stanford type A.",
+   "task": "Which feature determines the classification?",
+   "options": [
+    {
+     "t": "Involvement of the ascending aorta",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Involvement of the descending aorta alone",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The descending distribution is type B."
+    },
+    {
+     "t": "The site where the intimal tear originates",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Tear origin is the basis of DeBakey classification."
+    }
+   ],
+   "idea": "Ascending aortic involvement defines type A."
+  },
+  {
+   "id": "aortic-dissection-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "Imaging shows a dissection of the descending aorta that spares the ascending aorta. The report calls it Stanford type B.",
+   "task": "Which DeBakey type corresponds to this classification?",
+   "options": [
+    {
+     "t": "Type III",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Type II",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "DeBakey type II corresponds to Stanford type A."
+    },
+    {
+     "t": "Type I",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "DeBakey type I corresponds to Stanford type A."
+    }
+   ],
+   "idea": "DeBakey type III (IIIa and IIIb) corresponds to Stanford type B."
+  },
+  {
+   "id": "aortic-dissection-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A pregnant patient is assessed for her risk of acute aortic dissection.",
+   "task": "Which history most strongly increases risk in this setting?",
+   "options": [
+    {
+     "t": "Marfan syndrome",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Arterial hypertension",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Hypertension is common in dissection overall. The statement on pregnancy identifies syndromic heritable disease as most significant."
+    },
+    {
+     "t": "A bicuspid aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Bicuspid aortic valve is an identifiable risk factor in pregnancy, while syndromic heritable disease is the most significant."
+    }
+   ],
+   "idea": "Syndromic heritable thoracic aortic disease is the most significant risk factor for pregnancy-associated acute dissection."
+  },
+  {
+   "id": "aortic-dissection-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient develops abrupt severe tearing pain in the chest.",
+   "task": "Which condition has this classic presentation?",
+   "options": [
+    {
+     "t": "Aortic dissection",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "The agreed comparison includes pulmonary embolism in the context of D-dimer. The classic tearing pattern is described for dissection."
+    },
+    {
+     "t": "Acute coronary syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "The agreed comparison includes acute coronary syndrome as another cause of prominent chest pain. The tearing pattern is described for dissection."
+    }
+   ],
+   "idea": "Aortic dissection classically presents with acute severe tearing pain in the chest or back."
+  },
+  {
+   "id": "aortic-dissection-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient with an aortic dissection has no pain.",
+   "task": "Which presenting feature was most frequent in a reported group of painless cases?",
+   "options": [
+    {
+     "t": "Left-sided neurological deficits",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Bilateral lower-limb neurological deficits",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "These were less frequent than left-sided deficits in that group."
+    },
+    {
+     "t": "Shortness of breath",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Dyspnoea was less frequent than left-sided neurological deficits."
+    }
+   ],
+   "idea": "Left-sided neurological deficits were the most frequent presenting symptom in the reported painless group."
+  },
+  {
+   "id": "aortic-dissection-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A patient with suspected aortic dissection has a normal chest X-ray.",
+   "task": "What is the significance of this result?",
+   "options": [
+    {
+     "t": "Dissection remains possible",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Dissection is ruled out",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "An X-ray can be normal despite dissection."
+    },
+    {
+     "t": "The image confirms dissection",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A normal image does not demonstrate the dissection."
+    }
+   ],
+   "idea": "A normal chest X-ray is compatible with dissection because chest X-ray has low diagnostic accuracy."
+  },
+  {
+   "id": "aortic-dissection-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A clinician reviews how well D-dimer distinguishes patients with and without aortic dissection.",
+   "task": "Which finding helps explain its limited diagnostic role?",
+   "options": [
+    {
+     "t": "Specificity varies widely",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Specificity stays high across studies",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Reported specificity ranged from 40% to 100%."
+    },
+    {
+     "t": "Specificity stays low across studies",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Reported specificity reached 100% at the top of its range."
+    }
+   ],
+   "idea": "Despite high pooled sensitivity, reported specificity ranged from 40% to 100%."
+  },
+  {
+   "id": "ad-sba-type-a",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 62-year-old man with hypertension has sudden, severe, tearing chest pain. CT angiography shows a dissection that begins in the ascending aorta. His pain and blood pressure are being treated.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Emergency open surgical repair",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "Thoracic endovascular aortic repair",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      31
+     ],
+     "why": "This is recommended for complicated type B dissection; his ascending aorta is involved, so this is type A."
+    },
+    {
+     "t": "Optimal medical therapy alone",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      31
+     ],
+     "why": "This is the traditional treatment for uncomplicated type B dissection."
+    },
+    {
+     "t": "Repeat CT angiography the next day",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Type A dissection is life-threatening and requires emergency repair, so waiting for another scan is unsafe."
+    },
+    {
+     "t": "MR angiography before any decision",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      31
+     ],
+     "why": "MR angiography is preferred in subacute and chronic dissection; he needs emergency repair now."
+    }
+   ],
+   "idea": "Type A aortic dissection involves the ascending aorta and requires emergency open surgical repair."
+  },
+  {
+   "id": "ad-sba-type-b-complicated",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 58-year-old woman has sudden, severe back pain. CT angiography shows a dissection of the descending aorta only. Her right leg is cold, painful and pulseless, and the scan shows that the dissection has cut off its blood supply.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Thoracic endovascular aortic repair",
+     "role": "key",
+     "rows": [
+      34,
+      36,
+      35
+     ]
+    },
+    {
+     "t": "Emergency replacement of the ascending aorta",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "This is for type A dissection; her ascending aorta is not involved."
+    },
+    {
+     "t": "Optimal medical therapy alone",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      35,
+      36
+     ],
+     "why": "This is the traditional treatment for uncomplicated type B dissection; limb ischaemia is a high-risk feature."
+    },
+    {
+     "t": "Lifelong surveillance without intervention",
+     "role": "do not",
+     "rows": [
+      41,
+      34
+     ],
+     "why": "Surveillance matters in the long term, but complicated type B dissection needs repair."
+    },
+    {
+     "t": "Genetic counselling and family planning",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      34
+     ],
+     "why": "This matters for patients with genetic defects; it does not restore the blood supply to her leg."
+    }
+   ],
+   "idea": "In complicated type B aortic dissection, thoracic endovascular aortic repair is the recommended treatment."
+  },
+  {
+   "id": "ad-sba-type-b-uncomplicated",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 67-year-old man has a dissection confined to the descending aorta. His pain has settled. He has no signs of rupture, all his pulses are present, and his kidney function and lactate are normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Optimal medical therapy",
+     "role": "key",
+     "rows": [
+      33,
+      35
+     ]
+    },
+    {
+     "t": "Emergency open surgical repair",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "This is for type A dissection, which involves the ascending aorta."
+    },
+    {
+     "t": "No treatment, as his pain has settled",
+     "role": "do not",
+     "rows": [
+      42,
+      33
+     ],
+     "why": "Optimised medical management is the foundation of aortic dissection treatment, even without pain."
+    },
+    {
+     "t": "Replacement of the aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "Correcting aortic regurgitation is one aim of type A repair; his ascending aorta is not involved."
+    },
+    {
+     "t": "Discharge without follow-up",
+     "role": "do not",
+     "rows": [
+      41,
+      33
+     ],
+     "why": "Follow-up and lifelong surveillance are critical after aortic dissection."
+    }
+   ],
+   "idea": "Uncomplicated type B aortic dissection has traditionally been treated with optimal medical therapy."
+  },
+  {
+   "id": "ad-sba-first-drugs",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 60-year-old woman has a confirmed aortic dissection and is waiting for transfer to a surgical centre. Pulse 112/min, blood pressure 188/104 mmHg. Her pain has been controlled with intravenous morphine.",
+   "task": "What is the most appropriate drug treatment now?",
+   "options": [
+    {
+     "t": "A beta-blocker plus an antihypertensive",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "An antihypertensive on its own",
+     "role": "do not",
+     "rows": [
+      38,
+      37
+     ],
+     "why": "Pulse rate control is one of the most important aspects of treatment, along with blood pressure and pain."
+    },
+    {
+     "t": "Further morphine on its own",
+     "role": "do not",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "Pain relief matters, but her blood pressure and pulse also need rapid control."
+    },
+    {
+     "t": "A high-dose oral statin",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      38
+     ],
+     "why": "Statins are part of long-term medical treatment; they do not lower pulse or blood pressure quickly."
+    },
+    {
+     "t": "No drugs until after surgery",
+     "role": "do not",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "Control of blood pressure and pulse is among the most important aspects of treatment and should not wait."
+    }
+   ],
+   "idea": "In aortic dissection, control pain, pulse and blood pressure: an intravenous beta-blocker with antihypertensive therapy lowers both rapidly."
+  },
+  {
+   "id": "ad-sba-collapse",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A 69-year-old man with a type A aortic dissection collapses while waiting for theatre. Blood pressure 74/50 mmHg, pulse 126/min. His neck veins are distended, his heart sounds are muffled and his chest is clear.",
+   "task": "Which complication is most likely?",
+   "options": [
+    {
+     "t": "Cardiac tamponade",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Free rupture into the chest",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "Rupture can also cause hypotension in dissection, but distended neck veins with muffled heart sounds point to fluid around the heart."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      39
+     ],
+     "why": "This is another cause of chest pain with a raised D-dimer; muffled heart sounds in a known dissection point to tamponade."
+    },
+    {
+     "t": "Limb malperfusion",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      39
+     ],
+     "why": "This gives a cold or pulseless limb, not muffled heart sounds with collapse."
+    },
+    {
+     "t": "Acute coronary syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      39
+     ],
+     "why": "This is another cause of prominent chest pain; muffled heart sounds in a known dissection point to tamponade."
+    }
+   ],
+   "idea": "In aortic dissection, hypotension or syncope suggests a complication such as cardiac tamponade or rupture that needs immediate intervention."
+  },
+  {
+   "id": "ad-sba-surveillance-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A 29-year-old woman with Marfan syndrome has a chronic aortic dissection. She is well and needs regular imaging of her aorta for many years.",
+   "task": "Which imaging is most appropriate for her follow-up?",
+   "options": [
+    {
+     "t": "MR angiography",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "CT angiography",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "MR angiography is recommended over CT in chronic dissection because it avoids ionising radiation, especially in young patients."
+    },
+    {
+     "t": "Serial D-dimer instead of imaging",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      41
+     ],
+     "why": "D-dimer is raised in acute dissection; it does not show the aorta, and she needs surveillance."
+    },
+    {
+     "t": "Imaging only if her pain returns",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Follow-up and lifelong surveillance are critical, so imaging should not wait for symptoms."
+    },
+    {
+     "t": "No imaging while she is well",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "The whole aorta can be affected, so lifelong surveillance is needed even when she is well."
+    }
+   ],
+   "idea": "In chronic aortic dissection, MR angiography is preferred over CT, especially in young patients, because it involves less radiation."
+  },
+  {
+   "id": "ad-sba-after-repair",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 55-year-old man is going home after successful open repair of a type A aortic dissection. He asks whether he can now stop his medicines and hospital visits.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue medicines, with lifelong surveillance",
+     "role": "key",
+     "rows": [
+      42,
+      41
+     ]
+    },
+    {
+     "t": "Stop his beta-blocker, as the tear is repaired",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Medicines including beta-blockers are essential to blood pressure control even after successful repair."
+    },
+    {
+     "t": "Continue medicines, but have no more scans",
+     "role": "do not",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "Dissection is a systemic condition of the whole aorta, so lifelong surveillance is critical."
+    },
+    {
+     "t": "Have scans, but stop blood pressure medicines",
+     "role": "do not",
+     "rows": [
+      42,
+      41
+     ],
+     "why": "Optimised medical management remains the foundation of treatment even after repair."
+    },
+    {
+     "t": "Return only if his chest pain comes back",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Follow-up and lifelong surveillance are critical to long-term outcomes."
+    }
+   ],
+   "idea": "After repair of an aortic dissection, blood pressure treatment and surveillance continue for life."
+  }
+ ]
+}
