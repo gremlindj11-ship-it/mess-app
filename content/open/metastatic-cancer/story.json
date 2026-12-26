@@ -1,0 +1,206 @@
+{
+  "topic": "Metastatic cancer",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers where cancer spreads, how bone, liver and spinal cord spread show, and what treatment aims to do.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Cancer spreads most often to a few places, and each has its own clues. Spread that presses on the spinal cord is an emergency.",
+  "idea_rows": [
+    2,
+    4,
+    12,
+    16
+  ],
+  "predict": {
+    "q": "In metastatic spinal cord compression, which symptom usually comes first?",
+    "opts": [
+      "Bowel or bladder problems",
+      "Leg weakness",
+      "Back pain"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Back pain is the earliest and most common symptom; weakness is second and autonomic symptoms come late.",
+    "rows": [
+      12,
+      13,
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why is back pain in someone with cancer taken so seriously?",
+    "check": [
+      "It is the earliest and most common sign of metastatic spinal cord compression",
+      "Bowel and bladder problems come late",
+      "Compression may cause irreversible neurological deficits"
+    ],
+    "rows": [
+      12,
+      14,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where does it go?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In cancer of unknown primary, spread is most common in lymph nodes, bone, liver and lung, and less often in brain, pleura, peritoneum and skin."
+        },
+        {
+          "row": 3,
+          "short": "Brain metastases most commonly come from lung cancer, breast cancer and melanoma."
+        }
+      ]
+    },
+    {
+      "h": "What does it feel like?",
+      "section": "Presentation",
+      "bridge": "The site of the spread shapes the symptoms.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Lung, breast and prostate cancers have a marked tendency to spread to bone."
+        },
+        {
+          "row": 4,
+          "short": "The most common first symptom of bone metastasis is pain."
+        },
+        {
+          "row": 6,
+          "short": "Osteolytic bone metastases cause pathological fractures, compression of the spinal cord and nerves, pain or neurological deficits, and hypercalcaemia."
+        },
+        {
+          "row": 10,
+          "short": "Liver metastases: pain, weight loss, jaundice, nausea and vomiting, loss of appetite and ascites."
+        },
+        {
+          "row": 17,
+          "short": "Pain from a fracture or cord compression can be the first symptom of cancer, in 20% of cases in one series."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Tumour cells in bone cause pain by making substances that irritate nerve fibres, including bradykinin and substance P; small fractures add to it."
+        }
+      ]
+    },
+    {
+      "h": "The one that can't wait",
+      "section": "Presentation",
+      "bridge": "Bone metastases can compress the spinal cord.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Metastatic compression of the spinal cord or cauda equina is an oncological emergency: it may cause irreversible neurological deficits, pain and spinal instability."
+        },
+        {
+          "row": 12,
+          "short": "Back pain is the earliest and most common presentation."
+        },
+        {
+          "row": 13,
+          "short": "Weakness is second, with upper or lower motor neurone signs depending on the level."
+        },
+        {
+          "row": 14,
+          "short": "Autonomic symptoms come late, and bowel and bladder problems without other symptoms are rare."
+        },
+        {
+          "row": 15,
+          "short": "The pain can be at any level of the spine; degenerative disease most commonly affects the lower cervical and lower lumbar regions."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "The tumour blocks spinal blood flow, causing congestion and cord oedema that progress to irreversible ischaemia, haemorrhage and necrosis."
+        }
+      ]
+    },
+    {
+      "h": "Scan and treat the cord",
+      "section": "Management",
+      "bridge": "Irreversible damage is the risk, so the spine has to be seen.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "MRI is the imaging of choice for metastatic spinal cord compression."
+        },
+        {
+          "row": 22,
+          "short": "MRI of the whole spine is the gold standard."
+        },
+        {
+          "row": 23,
+          "short": "Corticosteroids should be given as early as possible, to reduce swelling."
+        },
+        {
+          "row": 19,
+          "short": "Treatment may include surgical decompression and stabilisation, radiotherapy and medical treatment."
+        }
+      ]
+    },
+    {
+      "h": "Treat the spread",
+      "section": "Management",
+      "bridge": "Outside the emergency, radiotherapy with analgesics helps the pain.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Radiotherapy with analgesics is the basic palliative treatment of advanced bone metastases, and is very effective for pain relief."
+        },
+        {
+          "row": 9,
+          "short": "In spinal metastases, denosumab and bisphosphonates reduce skeletal events and pain, and improve quality of life."
+        },
+        {
+          "row": 11,
+          "short": "In one review, the standard treatment of brain metastases combines surgery and radiotherapy."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Bisphosphonates are used in some cancer treatment, particularly for metastatic bone cancer and multiple myeloma."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Back pain is the earliest and most common sign of metastatic spinal cord compression.",
+    "Bowel and bladder problems come late in metastatic spinal cord compression.",
+    "MRI is the imaging of choice."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      14
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 2
+    },
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK referral times and steroid dose for spinal cord compression"
+    }
+  ]
+}
