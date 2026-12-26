@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 68. Checked by at least one checker: 66. **Agreed by two: 40.**
-- Checklist items: 25. **With an agreed statement: 7.** Partly: 13. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 68. Checked by at least one checker: 61. **Agreed by two: 32.**
+- Checklist items: 25. **With an agreed statement: 7.** Partly: 11. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,11 +15,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12149667 | 7 | 1 |
 | pmc10933112 | 7 | 5 |
 | pmc12491073 | 9 | 8 |
-| pmc5765191 | 2 | 1 |
+| pmc5765191 | 2 | 0 |
 | pmc9399785 | 1 | 0 |
-| pmc10707329 | 1 | 1 |
-| pmc6695455 | 2 | 1 |
-| pmc5591930 | 5 | 5 |
+| pmc10707329 | 1 | 0 |
+| pmc6695455 | 2 | 0 |
+| pmc5591930 | 5 | 0 |
 | opioid-medicines-and-the-risk-of-addiction | 2 | 0 |
 | supplying-take-home-naloxone-without-a-prescription | 2 | 0 |
 
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Management | Activated charcoal | agreed | 12, 13, 14, 15 |
 | 6 | Management | Antidotes and their limits | partly | 11, 18 |
 | 7 | Paracetamol | How it injures the liver | agreed | 20, 21, 22, 55, 56 |
-| 8 | Paracetamol | How the illness unfolds | partly | 24, 25, 26, 58 |
+| 8 | Paracetamol | How the illness unfolds | written, not agreed | 24, 25, 26, 58 |
 | 9 | Paracetamol | Timed level and acetylcysteine | written, not agreed | 28, 29, 30, 31, 32 |
 | 10 | Paracetamol | Reactions to acetylcysteine | partly | 34, 35, 36 |
 | 11 | Opioids | Recognition | agreed | 37, 38, 42, 66, 68 |
@@ -42,7 +42,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Antidepressants and benzodiazepines | ECG changes and cautions | partly | 16, 18, 19 |
 | 16 | After treatment | Psychosocial assessment | written, not agreed | 52 |
 | 17 | Prevention | Safer storage at home | partly | 53 |
-| 18 | Complications | Liver failure and respiratory arrest | partly | 26, 27, 54, 58 |
+| 18 | Complications | Liver failure and respiratory arrest | written, not agreed | 26, 27, 54, 58 |
 | 19 | Confused with | Other causes of a reduced conscious level | agreed | 7 |
 | 20 | Confused with | Opioid and stimulant pupils | agreed | 8 |
 | 21 | Often missed | Paracetamol taken with something else | agreed | 51 |

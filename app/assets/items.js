@@ -241,95 +241,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "acs-sba-type2",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Is it always a clot?",
-    "stem": "A 79-year-old woman is admitted with melaena and a haemoglobin of 61 g/L. Two hours later she develops central chest tightness and breathlessness. Her ECG shows new ST depression and serial troponins rise. Coronary angiography after transfusion shows stable narrowing of the coronary arteries with no plaque rupture or thrombus.",
-    "task": "What is the most likely diagnosis?",
-    "options": [
-     {
-      "t": "Chronic myocardial injury",
-      "role": "elsewhere",
-      "rows": [
-       8,
-       23
-      ],
-      "why": "Chronic injury shows stable troponin on serial tests; hers rose."
-     },
-     {
-      "t": "Type 2 myocardial infarction",
-      "role": "key",
-      "rows": [
-       7,
-       9
-      ]
-     },
-     {
-      "t": "Acute non-ischaemic myocardial injury",
-      "role": "elsewhere",
-      "rows": [
-       9
-      ],
-      "why": "With ischaemic symptoms and ischaemic ECG changes, acute myocardial injury counts as infarction."
-     },
-     {
-      "t": "Type 1 myocardial infarction",
-      "role": "elsewhere",
-      "rows": [
-       6
-      ],
-      "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
-     }
-    ],
-    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
-   },
-   {
-    "id": "acs-sba-chronic",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Is a raised troponin enough?",
-    "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
-    "task": "What is the most likely explanation for the raised troponin?",
-    "options": [
-     {
-      "t": "Chronic myocardial injury",
-      "role": "key",
-      "rows": [
-       23,
-       8
-      ]
-     },
-     {
-      "t": "Acute non-ischaemic myocardial injury",
-      "role": "elsewhere",
-      "rows": [
-       8
-      ],
-      "why": "Acute injury shows dynamic troponin changes on serial measurements; his are stable."
-     },
-     {
-      "t": "Type 1 myocardial infarction",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       9
-      ],
-      "why": "Infarction needs acute injury with a dynamic troponin change plus ischaemic symptoms, ECG signs or a new wall-motion abnormality."
-     },
-     {
-      "t": "Type 2 myocardial infarction",
-      "role": "elsewhere",
-      "rows": [
-       7,
-       9
-      ],
-      "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
-     }
-    ],
-    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
-   },
-   {
     "id": "acs-sba-scad",
     "kind": "next step",
     "answer_first": true,
@@ -357,14 +268,6 @@ const ITEMS = {
       "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
      },
      {
-      "t": "Conservative management",
-      "role": "key",
-      "rows": [
-       55,
-       54
-      ]
-     },
-     {
       "t": "Staged stenting of non-culprit lesions",
       "role": "elsewhere",
       "rows": [
@@ -372,6 +275,14 @@ const ITEMS = {
        53
       ],
       "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+     },
+     {
+      "t": "Conservative management",
+      "role": "key",
+      "rows": [
+       55,
+       54
+      ]
      },
      {
       "t": "Calcium-channel blocker and nitrate for spasm",
@@ -457,6 +368,13 @@ const ITEMS = {
       "why": "Clopidogrel is reserved for intolerance or where prasugrel or ticagrelor is unsuitable."
      },
      {
+      "t": "Aspirin and prasugrel",
+      "role": "key",
+      "rows": [
+       64
+      ]
+     },
+     {
       "t": "Aspirin alone",
       "role": "do not",
       "rows": [
@@ -479,13 +397,6 @@ const ITEMS = {
        64
       ],
       "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
-     },
-     {
-      "t": "Aspirin and prasugrel",
-      "role": "key",
-      "rows": [
-       64
-      ]
      }
     ],
     "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
@@ -552,6 +463,14 @@ const ITEMS = {
     "task": "What is the most appropriate plan for his coronary arteries?",
     "options": [
      {
+      "t": "Treat the culprit now and the others before discharge",
+      "role": "key",
+      "rows": [
+       63,
+       62
+      ]
+     },
+     {
       "t": "Treat the culprit now and leave the others untreated",
       "role": "do not",
       "rows": [
@@ -577,14 +496,6 @@ const ITEMS = {
       "why": "The culprit lesion is treated acutely; it is the non-culprit lesions that are staged."
      },
      {
-      "t": "Treat the culprit now and the others before discharge",
-      "role": "key",
-      "rows": [
-       63,
-       62
-      ]
-     },
-     {
       "t": "Treat all three arteries now in a single procedure",
       "role": "do not",
       "rows": [
@@ -604,19 +515,19 @@ const ITEMS = {
     "task": "What is the central part of her treatment?",
     "options": [
      {
-      "t": "Prompt revascularisation",
-      "role": "key",
-      "rows": [
-       76
-      ]
-     },
-     {
       "t": "Revascularisation once shock settles",
       "role": "do not",
       "rows": [
        76
       ],
       "why": "Prompt revascularisation is central in cardiogenic shock due to infarction, so it should not wait."
+     },
+     {
+      "t": "Prompt revascularisation",
+      "role": "key",
+      "rows": [
+       76
+      ]
      },
      {
       "t": "CT coronary angiography",
@@ -666,13 +577,6 @@ const ITEMS = {
       "why": "This checks for heart damage after a heart attack; it does not show whether her arteries are obstructed."
      },
      {
-      "t": "CT coronary angiography",
-      "role": "key",
-      "rows": [
-       60
-      ]
-     },
-     {
       "t": "A single further troponin",
       "role": "elsewhere",
       "rows": [
@@ -680,6 +584,13 @@ const ITEMS = {
        60
       ],
       "why": "Troponin levels cannot accurately tell the causes of myocardial injury apart, and serial tests have already left doubt."
+     },
+     {
+      "t": "CT coronary angiography",
+      "role": "key",
+      "rows": [
+       60
+      ]
      },
      {
       "t": "Invasive coronary angiography",
@@ -825,26 +736,6 @@ const ITEMS = {
     "story_step": "What does it look like?"
    },
    {
-    "id": "acute-coronary-syndrome-09",
-    "kind": "recall",
-    "front": "Which digestive symptoms involving nausea may accompany a heart attack?",
-    "back": "Nausea or vomiting.",
-    "rows": [
-     3
-    ],
-    "story_step": "What does it look like?"
-   },
-   {
-    "id": "acute-coronary-syndrome-10",
-    "kind": "trap",
-    "front": "How can myocardial infarction present with regard to symptoms beyond a typical pattern?",
-    "back": "It may have atypical symptoms or no symptoms at all.",
-    "rows": [
-     10
-    ],
-    "story_step": "What does it look like?"
-   },
-   {
     "id": "acute-coronary-syndrome-14",
     "kind": "recall",
     "front": "Where may pale, blue or grey changes be easier to see on brown or black skin in a possible heart attack?",
@@ -871,16 +762,6 @@ const ITEMS = {
     "back": "Stable or minimally changing troponin concentrations.",
     "rows": [
      8
-    ],
-    "story_step": "Is a raised troponin enough?"
-   },
-   {
-    "id": "acute-coronary-syndrome-19",
-    "kind": "trap",
-    "front": "How reliably do dynamic ST-segment changes distinguish type 1 from type 2 infarction?",
-    "back": "They cannot reliably distinguish the two types.",
-    "rows": [
-     12
     ],
     "story_step": "Is a raised troponin enough?"
    },
@@ -1136,7 +1017,7 @@ const ITEMS = {
     "id": "add-sba-insulin",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Symptoms",
+    "story_step": "Why is it easy to miss?",
     "stem": "A 27-year-old woman with type 1 diabetes has had six hypoglycaemic episodes in a month, although she has cut her insulin dose by a third. She has lost 5 kg, feels tired and is dizzy on standing. Her thyroid function, coeliac serology and renal function are normal. She is not pregnant. Sodium is 130 mmol/L.",
     "task": "What is the most appropriate next investigation?",
     "options": [
@@ -1190,7 +1071,7 @@ const ITEMS = {
     "id": "add-sba-fludro",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Replace the hormones, for life",
+    "story_step": "Adrenal or pituitary?",
     "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
     "task": "Which change to her treatment is most appropriate?",
     "options": [
@@ -1449,42 +1330,6 @@ const ITEMS = {
     "idea": "Angina means a higher risk of heart attack or stroke. A statin is one medicine that may be used to reduce that risk."
    },
    {
-    "id": "angina-procedure-purpose",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What treatment aims to do",
-    "stem": "A specialist discusses procedures with a person with angina. The aim is to increase blood flow to the heart.",
-    "task": "Which procedure has this aim?",
-    "options": [
-     {
-      "t": "Coronary artery bypass",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
-      "t": "Magnetic resonance imaging",
-      "role": "elsewhere",
-      "rows": [
-       11,
-       15
-      ],
-      "why": "MRI is one investigation that may be used for angina. Coronary artery bypass is one procedure that may improve blood flow."
-     },
-     {
-      "t": "A diagnostic angiogram",
-      "role": "elsewhere",
-      "rows": [
-       11,
-       15
-      ],
-      "why": "An angiogram may be used to investigate angina. Coronary artery bypass is one procedure that may improve blood flow."
-     }
-    ],
-    "idea": "Coronary artery bypass or coronary angioplasty may sometimes be recommended to increase blood flow to the heart."
-   },
-   {
     "id": "angina-controlled-activities",
     "kind": "next step",
     "answer_first": true,
@@ -1577,7 +1422,7 @@ const ITEMS = {
     "id": "angina-sba-allergic",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Why blood supply falls short",
+    "story_step": "What if it comes at night?",
     "stem": "A 38-year-old man develops widespread itchy wheals and facial flushing ten minutes after a wasp sting. He then has severe central chest tightness. His ECG shows inferior ST elevation, which resolves as the reaction is treated. Coronary angiography later that day shows normal arteries. He has no previous chest symptoms.",
     "task": "Which mechanism best explains his chest pain?",
     "options": [
@@ -1628,168 +1473,7 @@ const ITEMS = {
     "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
    }
   ],
-  "cards": [
-   {
-    "id": "angina-other-pain-sites",
-    "kind": "recall",
-    "front": "Besides the chest, where can sudden angina pain be felt?",
-    "back": "The neck, shoulders, jaw or arms.",
-    "rows": [
-     3
-    ],
-    "story_step": "How angina feels"
-   },
-   {
-    "id": "angina-pain-quality",
-    "kind": "recall",
-    "front": "What can angina pain feel like?",
-    "back": "Tightness, squeezing, pressure or a dull ache.",
-    "rows": [
-     4
-    ],
-    "story_step": "How angina feels"
-   },
-   {
-    "id": "angina-coronary-disease",
-    "kind": "why",
-    "front": "How does coronary heart disease usually reduce the heart’s blood supply and cause angina?",
-    "back": "Fatty deposits narrow or block the blood vessels that supply the heart.",
-    "rows": [
-     12
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-oxygen-supply",
-    "kind": "why",
-    "front": "What does myocardial ischaemia in angina mean for oxygen supply to the heart muscle?",
-    "back": "The oxygen supply is too low relative to the heart muscle’s needs.",
-    "rows": [
-     20
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-coronary-spasm",
-    "kind": "why",
-    "front": "What change in the coronary vessels causes myocardial ischaemia in vasospastic angina?",
-    "back": "Transient, reversible coronary vasoconstriction.",
-    "rows": [
-     21
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-atherosclerosis",
-    "kind": "trap",
-    "front": "How does the presence or absence of atherosclerosis affect whether vasospastic angina can occur?",
-    "back": "Vasospastic angina can occur with or without atherosclerosis.",
-    "rows": [
-     22
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-vasospasm-timing",
-    "kind": "recall",
-    "front": "When does the non-exertional, nitrate-responsive pain of vasospastic angina tend to occur?",
-    "back": "At night or early in the morning.",
-    "rows": [
-     24
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-silent-ischaemia",
-    "kind": "trap",
-    "front": "Why might the absence of anginal symptoms fail to indicate a benign prognosis in vasospastic angina?",
-    "back": "Many such patients have silent myocardial ischaemia.",
-    "rows": [
-     25
-    ],
-    "story_step": "Why blood supply falls short"
-   },
-   {
-    "id": "angina-persistent-pain",
-    "kind": "recall",
-    "front": "What should someone with diagnosed angina do if chest pain does not stop after a few minutes of rest or angina medicine?",
-    "back": "Call 999 immediately.",
-    "rows": [
-     8
-    ],
-    "story_step": "When chest symptoms need help"
-   },
-   {
-    "id": "angina-referral",
-    "kind": "recall",
-    "front": "Which specialist will a GP refer someone to if they think that person may have angina?",
-    "back": "A cardiologist.",
-    "rows": [
-     10
-    ],
-    "story_step": "How suspected angina is assessed"
-   },
-   {
-    "id": "angina-electrical-activity",
-    "kind": "recall",
-    "front": "In the assessment of suspected angina, which test checks the heart’s electrical activity?",
-    "back": "An ECG.",
-    "rows": [
-     11
-    ],
-    "story_step": "How suspected angina is assessed"
-   },
-   {
-    "id": "angina-scans",
-    "kind": "recall",
-    "front": "Which scans may be used as part of testing for angina?",
-    "back": "An angiogram, MRI or CT.",
-    "rows": [
-     11
-    ],
-    "story_step": "How suspected angina is assessed"
-   },
-   {
-    "id": "angina-attack-treatment",
-    "kind": "recall",
-    "front": "Which medicine may be given specifically to treat an angina attack?",
-    "back": "Glyceryl trinitrate.",
-    "rows": [
-     14
-    ],
-    "story_step": "What treatment aims to do"
-   },
-   {
-    "id": "angina-vascular-risk-medicines",
-    "kind": "recall",
-    "front": "Which medicines may people with angina receive to reduce the risk of a stroke or heart attack?",
-    "back": "Examples are low-dose aspirin and statins.",
-    "rows": [
-     14
-    ],
-    "story_step": "What treatment aims to do"
-   },
-   {
-    "id": "angina-revascularisation",
-    "kind": "recall",
-    "front": "What procedures may sometimes be recommended for angina to increase blood flow to the heart?",
-    "back": "Coronary angioplasty or coronary artery bypass.",
-    "rows": [
-     15
-    ],
-    "story_step": "What treatment aims to do"
-   },
-   {
-    "id": "angina-why-treat",
-    "kind": "why",
-    "front": "Why are both treatment and healthy lifestyle changes important for someone who has angina?",
-    "back": "Angina means a higher risk of a heart attack or stroke. Both measures can help reduce that risk.",
-    "rows": [
-     16
-    ],
-    "story_step": "What treatment aims to do"
-   }
-  ]
+  "cards": []
  },
  "Anxiety": {
   "order": "students",
@@ -2188,16 +1872,6 @@ const ITEMS = {
      10
     ],
     "story_step": "How it can present"
-   },
-   {
-    "id": "aortic-dissection-24",
-    "kind": "recall",
-    "front": "Which disease was the exception to the reported higher D-dimer levels in acute dissection than in other prominent causes of chest pain?",
-    "back": "Acute pulmonary embolism.",
-    "rows": [
-     17
-    ],
-    "story_step": "What tests can miss"
    }
   ]
  },
@@ -2387,6 +2061,42 @@ const ITEMS = {
      }
     ],
     "idea": "Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy. It varies through the cardiac cycle and prevails in mid-to-late systole, with a late velocity peak."
+   },
+   {
+    "id": "as-replacement-procedure",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the procedures differ",
+    "stem": "A patient with calcific aortic stenosis has a stented valve delivered by catheter and expanded within the native valve.",
+    "task": "Which procedure does this describe?",
+    "options": [
+     {
+      "t": "Balloon aortic valvuloplasty",
+      "role": "elsewhere",
+      "rows": [
+       57,
+       65
+      ],
+      "why": "Balloon valvuloplasty inflates a balloon to dilate the native valve opening. The expanded stented valve in this case replaces the native valve."
+     },
+     {
+      "t": "Transcatheter aortic valve replacement",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     },
+     {
+      "t": "Surgical aortic valve replacement",
+      "role": "elsewhere",
+      "rows": [
+       55,
+       57
+      ],
+      "why": "Surgical replacement uses open-heart surgery. The calcified leaflets are removed before the valve is replaced."
+     }
+    ],
+    "idea": "Transcatheter aortic valve replacement delivers a stented valve through a catheter and expands it to replace the calcified native valve and its leaflets."
    },
    {
     "id": "as-bleeding-mechanism",
@@ -2618,7 +2328,7 @@ const ITEMS = {
     "id": "as-sba-rheumatic",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How the procedures differ",
+    "story_step": "What narrows the valve",
     "stem": "A 38-year-old woman who grew up in a region where rheumatic fever is common has increasing breathlessness on exertion. Echocardiography shows severe aortic stenosis with commissural fusion and a triangular systolic orifice. She has little valve calcification and no other medical problems.",
     "task": "What is the most appropriate definitive treatment?",
     "options": [
@@ -2706,16 +2416,6 @@ const ITEMS = {
     "back": "Left ventricular hypertrophy.",
     "rows": [
      19
-    ],
-    "story_step": "What pressure overload does"
-   },
-   {
-    "id": "as-conservative-velocity-risk",
-    "kind": "recall",
-    "front": "How does increasing peak velocity relate to the risk of valve-related death or heart failure hospitalisation in conservatively managed severe aortic stenosis?",
-    "back": "It was associated with an incrementally higher risk of aortic valve-related death or heart failure hospitalisation.",
-    "rows": [
-     74
     ],
     "story_step": "What pressure overload does"
    },
@@ -3046,7 +2746,7 @@ const ITEMS = {
     "id": "asthma-sba-feno",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How asthma is assessed",
+    "story_step": "How symptoms vary",
     "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
     "task": "How should the normal FeNO result be interpreted?",
     "options": [
@@ -3101,7 +2801,7 @@ const ITEMS = {
     "id": "asthma-sba-cough",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How symptoms vary",
+    "story_step": "How do you prove it?",
     "stem": "A 33-year-old woman has had a dry cough for three months. She has no wheeze, breathlessness or sputum. She works in an office and has never smoked. Her chest is clear and spirometry is normal. A bronchial provocation test is positive, and the cough stops when she uses a bronchodilator.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -3155,7 +2855,7 @@ const ITEMS = {
     "id": "asthma-sba-lactate",
     "kind": "why",
     "answer_first": true,
-    "story_step": "When an attack needs emergency help",
+    "story_step": "What do you give, and when to ventilate?",
     "stem": "A 28-year-old woman with acute severe asthma has had repeated high-dose nebulised salbutamol. Her wheeze and work of breathing are improving. She has warm hands, blood pressure 124/76 mmHg and a normal urine output. She has no fever. Blood gas: pH 7.36, PaCO2 normal, lactate 4.6 mmol/L (raised).",
     "task": "What is the most likely cause of the raised lactate?",
     "options": [
@@ -3185,19 +2885,19 @@ const ITEMS = {
       "why": "Ipratropium is given with salbutamol in exacerbations; the lactic acidosis is an effect of high-dose beta-2 agonists."
      },
      {
-      "t": "Metabolic effect of the beta-2 agonist",
-      "role": "key",
-      "rows": [
-       37
-      ]
-     },
-     {
       "t": "Tissue hypoperfusion from shock",
       "role": "elsewhere",
       "rows": [
        37
       ],
       "why": "This must be considered first, but her warm hands, normal blood pressure and urine output make it unlikely."
+     },
+     {
+      "t": "Metabolic effect of the beta-2 agonist",
+      "role": "key",
+      "rows": [
+       37
+      ]
      }
     ],
     "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first."
@@ -3221,16 +2921,6 @@ const ITEMS = {
     "back": "The swelling narrows the airways.",
     "rows": [
      5
-    ],
-    "story_step": "Why the airways narrow"
-   },
-   {
-    "id": "asthma-fixed-obstruction",
-    "kind": "trap",
-    "front": "How can variable airflow limitation change in a subset of people with asthma?",
-    "back": "It can progress to persistent airflow limitation or fixed airway obstruction.",
-    "rows": [
-     4
     ],
     "story_step": "Why the airways narrow"
    },
@@ -3281,16 +2971,6 @@ const ITEMS = {
     "back": "At least yearly.",
     "rows": [
      15
-    ],
-    "story_step": "How daily care is planned"
-   },
-   {
-    "id": "asthma-action-plan",
-    "kind": "recall",
-    "front": "When should people with asthma take their written or digital action plan to an appointment?",
-    "back": "To every asthma appointment.",
-    "rows": [
-     16
     ],
     "story_step": "How daily care is planned"
    },
@@ -4062,16 +3742,6 @@ const ITEMS = {
     "story_step": "How it shows and how the ECG helps"
    },
    {
-    "id": "atrial-flutter-ecg-activity",
-    "kind": "trap",
-    "front": "Which electrical activity should the ECG diagnosis of atrial flutter be based on?",
-    "back": "Atrial activity.",
-    "rows": [
-     22
-    ],
-    "story_step": "How it shows and how the ECG helps"
-   },
-   {
     "id": "atrial-flutter-ventricular-irregularity",
     "kind": "why",
     "front": "Why can the ventricular rate be irregular in atrial flutter?",
@@ -4345,7 +4015,7 @@ const ITEMS = {
     "id": "br-sba-tests",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Like a cold at first",
+    "story_step": "Just a cold?",
     "stem": "A 5-month-old boy has had a runny nose for three days and now has a cough and fast breathing. He is alert, with a temperature of 37.9°C, mild recession and scattered crackles and wheeze on both sides. His oxygen saturation is 96% and he takes most of his feeds.",
     "task": "What is the most appropriate investigation plan?",
     "options": [
@@ -4396,7 +4066,7 @@ const ITEMS = {
     "id": "br-sba-salbutamol",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Like a cold at first",
+    "story_step": "When to get help",
     "stem": "A 7-month-old girl in hospital has bronchiolitis with widespread wheeze and crackles. Her father has asthma. She is alert, with mild recession, an oxygen saturation of 95% and near-normal feeding. She has had a low fever for two days and does not look septic.",
     "task": "What is the most appropriate treatment?",
     "options": [
@@ -4447,7 +4117,7 @@ const ITEMS = {
     "id": "br-sba-apnoea",
     "kind": "why",
     "answer_first": true,
-    "story_step": "A virus, usually RSV",
+    "story_step": "Which babies worry you?",
     "stem": "A 5-week-old boy with bronchiolitis due to respiratory syncytial virus (RSV) has several pauses in breathing. During each pause his chest and abdomen do not move at all, and his airway is clear. Between pauses his breathing is only mildly laboured.",
     "task": "Which mechanism best explains these pauses?",
     "options": [
@@ -4548,7 +4218,7 @@ const ITEMS = {
     "id": "cat-sba-steroid",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "A cloudy lens",
+    "story_step": "Which part of the lens is it?",
     "stem": "A 46-year-old man has taken prednisolone for eight years for a kidney transplant. Over four months, bright light has become very dazzling and both his reading and distance vision have worsened. He does not have diabetes. His eyes are white and painless, and his retinas look normal.",
     "task": "Which type of lens opacity is most likely?",
     "options": [
@@ -4658,7 +4328,7 @@ const ITEMS = {
     "id": "cat-sba-endophthalmitis",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Complications",
+    "story_step": "Red, sore eye after surgery: how urgent?",
     "stem": "A 79-year-old woman had cataract surgery on her right eye four days ago. Her sight was improving, but since last night the eye has become very painful and red. She can now only see hand movements with it. There is a white level of cells at the bottom of the anterior chamber.",
     "task": "What is the most appropriate management?",
     "options": [
@@ -4936,7 +4606,7 @@ const ITEMS = {
     "id": "chl-sba-liver",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "If it is not treated",
+    "story_step": "Where can it spread?",
     "stem": "A 21-year-old woman has had lower abdominal pain and vaginal discharge for two weeks. For two days she has also had sharp pain under her right ribs that is worse when she breathes in. She has a low fever and tenderness when her cervix is moved. Liver blood tests, chest X-ray and gallbladder ultrasound are normal. A pregnancy test is negative. Her chlamydia test is positive.",
     "task": "What best explains the pain under her ribs?",
     "options": [
@@ -4988,7 +4658,7 @@ const ITEMS = {
     "id": "chl-sba-pregnancy",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Test, treat, test again",
+    "story_step": "Which sample, which antibiotic?",
     "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
     "task": "What is the most appropriate treatment for her?",
     "options": [
@@ -5041,7 +4711,7 @@ const ITEMS = {
     "id": "chl-sba-joints",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "If it is not treated",
+    "story_step": "Where can it spread?",
     "stem": "A 27-year-old man has a swollen left knee and right ankle, a swollen second toe and pain in his right heel. These began a week ago. Three weeks ago he had burning on passing urine, which settled, and he had a new sexual partner before that. He has no fever, rash or bowel symptoms. Fluid from his knee contains white cells but no crystals, and culture shows no growth.",
     "task": "Which test is most likely to identify the underlying cause?",
     "options": [
@@ -5252,16 +4922,6 @@ const ITEMS = {
   ],
   "cards": [
    {
-    "id": "chole-pain-site",
-    "kind": "recall",
-    "front": "Where is the main pain of acute cholecystitis?",
-    "back": "The upper right tummy.",
-    "rows": [
-     3
-    ],
-    "story_step": "What it feels like"
-   },
-   {
     "id": "chole-spread",
     "kind": "recall",
     "front": "Where can the pain of acute cholecystitis spread?",
@@ -5417,7 +5077,7 @@ const ITEMS = {
     "id": "ckd-dialysis-purpose",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How care changes with severity",
+    "story_step": "When is dialysis needed?",
     "stem": "A clinician discusses treatment options with a person who has advanced chronic kidney disease.",
     "task": "Which treatment replicates some kidney functions?",
     "options": [
@@ -5451,7 +5111,7 @@ const ITEMS = {
     "id": "ckd-sba-parathyroid",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What else kidney disease affects",
+    "story_step": "What do failing kidneys stop doing?",
     "stem": "A 54-year-old woman with advanced CKD has aching bones. Blood tests show low calcium, high phosphate and raised parathyroid hormone. She takes no supplements. Her neck is normal on examination, and she has had no neck surgery. She eats a varied diet.",
     "task": "What is the main reason for her low calcium?",
     "options": [
@@ -5639,17 +5299,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "How care changes with severity"
-   },
-   {
-    "id": "ckd-treatment-effect",
-    "kind": "trap",
-    "front": "What can treatment achieve in chronic kidney disease?",
-    "back": "It can relieve symptoms and prevent worsening.",
-    "rows": [
-     17
-    ],
-    "story_step": "How care changes with severity"
+    "story_step": "When is dialysis needed?"
    }
   ]
  },
@@ -5887,7 +5537,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why breathing takes more effort"
    },
    {
     "id": "copd-emphysema-elasticity",
@@ -6018,7 +5668,7 @@ const ITEMS = {
     "id": "cush-sba-steroid",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Treat the cause",
+    "story_step": "Too much cortisol",
     "stem": "A 58-year-old woman has taken high-dose prednisolone for an inflammatory condition for two years. Over the past months she has gained fat on her tummy and upper back, her arms and legs look thin, her face is red and round, and she bruises easily. Tests confirm Cushing's syndrome caused by her steroid medicine.",
     "task": "What is the most appropriate treatment?",
     "options": [
@@ -6314,7 +5964,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-08",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How ultrasound looks for a clot",
+    "story_step": "Can a blood test settle it?",
     "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
     "task": "Which length of vein is compressed in this protocol?",
     "options": [
@@ -6475,16 +6125,6 @@ const ITEMS = {
     "story_step": "How it can show"
    },
    {
-    "id": "deep-vein-thrombosis-08",
-    "kind": "recall",
-    "front": "How many legs are usually affected by swelling in leg DVT?",
-    "back": "One leg.",
-    "rows": [
-     5
-    ],
-    "story_step": "How it can show"
-   },
-   {
     "id": "deep-vein-thrombosis-10",
     "kind": "trap",
     "front": "On which skin tones can the colour change of a leg DVT be harder to see?",
@@ -6502,7 +6142,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-12",
@@ -6542,7 +6182,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-18",
@@ -6552,7 +6192,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-19",
@@ -6562,17 +6202,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
-   },
-   {
-    "id": "deep-vein-thrombosis-21",
-    "kind": "recall",
-    "front": "Which form of DVT is far more likely to embolise than DVT confined to the calf veins?",
-    "back": "Proximal DVT.",
-    "rows": [
-     3
-    ],
-    "story_step": "What can follow a DVT"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-22",
@@ -6613,7 +6243,7 @@ const ITEMS = {
     "id": "dep-sba-sodium",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Treatment steps up",
+    "story_step": "What can an SSRI do?",
     "stem": "An 82-year-old woman is confused and unsteady two weeks after starting sertraline for depression. She looks neither dehydrated nor fluid overloaded. Her sodium is 121 mmol/L; it was normal before treatment. Blood osmolality is low, and her urine is concentrated.",
     "task": "What best explains her low sodium?",
     "options": [
@@ -6669,7 +6299,7 @@ const ITEMS = {
     "id": "dep-sba-mirtazapine",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Treatment steps up",
+    "story_step": "Which other tablets need care?",
     "stem": "A 57-year-old man with depression could not tolerate two SSRIs. He is obese and has raised cholesterol and triglycerides that he is working hard to lower. He sleeps heavily and already feels drowsy in the day.",
     "task": "Which antidepressant is most likely to make these problems worse?",
     "options": [
@@ -6748,7 +6378,7 @@ const ITEMS = {
    {
     "id": "t2d-sba-first",
     "kind": "next step",
-    "story_step": "Medicines",
+    "story_step": "Lifestyle changes",
     "stem": "A 55-year-old man was diagnosed with type 2 diabetes six months ago. Despite changes to his diet and more exercise, his blood glucose remains high. He has no other serious health conditions and takes no regular medicines.",
     "task": "What medicine is he usually offered?",
     "options": [
@@ -7013,7 +6643,7 @@ const ITEMS = {
     "id": "div-sba-bleed",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Three names, three stages",
+    "story_step": "Which kind is it?",
     "stem": "A 76-year-old man suddenly passes a large amount of maroon blood from the rectum, three times in two hours. He has no abdominal pain, fever or change in bowel habit. He takes aspirin. His abdomen is soft and not tender. A colonoscopy eight months ago showed many colonic diverticula, no polyps and no inflammation.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -7073,16 +6703,6 @@ const ITEMS = {
      2
     ],
     "story_step": "Pouches in the bowel wall"
-   },
-   {
-    "id": "div-side",
-    "kind": "recall",
-    "front": "On which side is the tummy pain of diverticular disease usually felt?",
-    "back": "The lower left (occasionally the right).",
-    "rows": [
-     4
-    ],
-    "story_step": "Three names, three stages"
    },
    {
     "id": "div-laxative",
@@ -7282,7 +6902,7 @@ const ITEMS = {
     "id": "endo-sba-stage",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What it causes",
+    "story_step": "What would make you think of it?",
     "stem": "A 29-year-old woman has severe pelvic pain that stops her working for several days each month. Laparoscopy shows a few small patches of endometriosis on the pelvic lining, reported as minimal disease. Her ovaries, bowel and bladder look normal. She is upset and says, 'It must all be in my head if there is so little there.'",
     "task": "Which explanation is most appropriate?",
     "options": [
@@ -8665,7 +8285,7 @@ const ITEMS = {
     "id": "hf-what-to-tell-patient",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Treatment",
+    "story_step": "What heart failure means",
     "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -8768,7 +8388,7 @@ const ITEMS = {
     "id": "hf-sba-type",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "What heart failure means",
     "stem": "A 78-year-old woman with obesity and chronic kidney disease has had increasing breathlessness on exertion and ankle swelling for 4 months. Echocardiography shows a normal ejection fraction with diastolic dysfunction.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -8870,16 +8490,6 @@ const ITEMS = {
   ],
   "cards": [
    {
-    "id": "hf-not-stopped",
-    "kind": "recall",
-    "front": "In plain words, what does heart failure mean?",
-    "back": "The heart cannot pump blood properly.",
-    "rows": [
-     2
-    ],
-    "story_step": "What heart failure means"
-   },
-   {
     "id": "hf-ref-dysfunction",
     "kind": "recall",
     "front": "Heart failure with reduced ejection fraction: mainly which kind of dysfunction?",
@@ -8906,16 +8516,6 @@ const ITEMS = {
     "back": "Sympathetic and renin–angiotensin–aldosterone activation.",
     "rows": [
      21
-    ],
-    "story_step": "What heart failure means"
-   },
-   {
-    "id": "hf-type-stage",
-    "kind": "recall",
-    "front": "On the NHS website, what does the stage of heart failure describe?",
-    "back": "How severe the symptoms are.",
-    "rows": [
-     9
     ],
     "story_step": "What heart failure means"
    },
@@ -8980,16 +8580,6 @@ const ITEMS = {
     "story_step": "Treatment"
    },
    {
-    "id": "hf-beta-blocker",
-    "kind": "why",
-    "front": "On the NHS website, beta blockers in heart failure slow the heart so that it needs less of what?",
-    "back": "Oxygen.",
-    "rows": [
-     11
-    ],
-    "story_step": "Treatment"
-   },
-   {
     "id": "hf-devices",
     "kind": "recall",
     "front": "Which devices may be fitted in heart failure to control the rate or correct an irregular beat?",
@@ -9008,16 +8598,6 @@ const ITEMS = {
      13
     ],
     "story_step": "Treatment"
-   },
-   {
-    "id": "hf-rehab",
-    "kind": "recall",
-    "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
-    "back": "Everyone diagnosed with heart failure.",
-    "rows": [
-     14
-    ],
-    "story_step": "Living with it"
    },
    {
     "id": "hf-palliative",
@@ -9208,7 +8788,7 @@ const ITEMS = {
    {
     "id": "hiv-sba-undetectable",
     "kind": "why",
-    "story_step": "Treatment",
+    "story_step": "How HIV spreads",
     "stem": "A 35-year-old man has been taking HIV treatment for two years. His clinic tells him his viral load is now undetectable. He asks whether he can still pass HIV to his partner through sex without a condom.",
     "task": "What is the most accurate answer?",
     "options": [
@@ -9551,7 +9131,7 @@ const ITEMS = {
     "id": "lipids-atorvastatin-grapefruit",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Using statins safely",
+    "story_step": "A statin and what else?",
     "stem": "A patient who takes atorvastatin asks about changing their diet.",
     "task": "Which change can increase the chance of the medicine's side effects?",
     "options": [
@@ -10005,26 +9585,6 @@ const ITEMS = {
     "story_step": "Causes and clues"
    },
    {
-    "id": "lipid-eating-before-test",
-    "kind": "trap",
-    "front": "How much difference does eating beforehand make to the levels measured by a cholesterol test?",
-    "back": "It makes little difference to the measured levels.",
-    "rows": [
-     34
-    ],
-    "story_step": "How to assess risk"
-   },
-   {
-    "id": "lipid-risk-estimate",
-    "kind": "recall",
-    "front": "Which blood levels does a GP use alongside age, blood pressure and health conditions to estimate cardiovascular risk?",
-    "back": "Cholesterol levels.",
-    "rows": [
-     38
-    ],
-    "story_step": "How to assess risk"
-   },
-   {
     "id": "lipid-lifestyle-changes",
     "kind": "recall",
     "front": "Which changes to eating and activity can lower high cholesterol?",
@@ -10254,7 +9814,7 @@ const ITEMS = {
     "id": "hbp-nsaid-resistant",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "When it won't come down",
+    "story_step": "Still high on treatment: why?",
     "stem": "A woman with resistant hypertension takes an anti-inflammatory painkiller most days for an old knee injury that has since settled.",
     "task": "What is the first change to make?",
     "options": [
@@ -10322,58 +9882,6 @@ const ITEMS = {
     "writer": "claude"
    },
    {
-    "id": "htn-sba-severe",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Severe and emergency",
-    "stem": "A 58-year-old man has a clinic blood pressure of 196/118 mmHg on repeated readings. He feels well. Fundoscopy is normal, and there is no evidence of acute end-organ damage on examination, ECG or blood tests.",
-    "task": "What is the most appropriate management?",
-    "options": [
-     {
-      "t": "Intravenous labetalol to lower BP within hours",
-      "role": "do not",
-      "rows": [
-       84
-      ],
-      "why": "Without life-threatening end-organ damage, blood pressure should be lowered over days to weeks with oral, not intravenous, therapy."
-     },
-     {
-      "t": "Admission for a hypertensive emergency",
-      "role": "elsewhere",
-      "rows": [
-       85
-      ],
-      "why": "A hypertensive emergency means progressive life-threatening end-organ damage, which he does not have."
-     },
-     {
-      "t": "Same-day referral for malignant hypertension",
-      "role": "elsewhere",
-      "rows": [
-       49,
-       79
-      ],
-      "why": "Retinal changes are key to diagnosing malignant hypertension, and his fundoscopy is normal."
-     },
-     {
-      "t": "Lifestyle advice alone, with a check in a year",
-      "role": "do not",
-      "rows": [
-       94,
-       84
-      ],
-      "why": "Untreated high blood pressure raises the risk of serious conditions; severe hypertension needs treatment."
-     },
-     {
-      "t": "Oral treatment, lowering BP over days to weeks",
-      "role": "key",
-      "rows": [
-       84
-      ]
-     }
-    ],
-    "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy."
-   },
-   {
     "id": "htn-sba-white-coat",
     "kind": "tell apart",
     "answer_first": true,
@@ -10389,6 +9897,13 @@ const ITEMS = {
        13
       ],
       "why": "A raised clinic reading should be confirmed by home or ambulatory monitoring, and hers is normal."
+     },
+     {
+      "t": "White coat hypertension",
+      "role": "key",
+      "rows": [
+       13
+      ]
      },
      {
       "t": "Malignant hypertension",
@@ -10414,13 +9929,6 @@ const ITEMS = {
        77
       ],
       "why": "Resistant hypertension is blood pressure that stays above target despite treatment; she is not on treatment."
-     },
-     {
-      "t": "White coat hypertension",
-      "role": "key",
-      "rows": [
-       13
-      ]
      }
     ],
     "idea": "White coat hypertension is a high clinic blood pressure with a normal home or ambulatory blood pressure."
@@ -10476,53 +9984,10 @@ const ITEMS = {
     "idea": "Semi-automatic blood pressure devices are unreliable in abnormal heart rhythms such as atrial fibrillation, so blood pressure should be measured manually."
    },
    {
-    "id": "htn-sba-masked",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "When clinic and home disagree",
-    "stem": "A 47-year-old man who smokes and has a body mass index of 32 kg/m2 has had normal blood pressure readings at three GP visits. A workplace health check found a raised reading, so he did a week of home monitoring, which averaged 152/96 mmHg using a validated device.",
-    "task": "What is the most likely diagnosis?",
-    "options": [
-     {
-      "t": "Isolated systolic hypertension",
-      "role": "elsewhere",
-      "rows": [
-       42
-      ],
-      "why": "Both his systolic and diastolic home readings are raised."
-     },
-     {
-      "t": "Pseudo-resistant hypertension",
-      "role": "elsewhere",
-      "rows": [
-       76
-      ],
-      "why": "Pseudo-resistance is apparent treatment failure from inaccurate measurement; he is not on treatment."
-     },
-     {
-      "t": "Masked hypertension",
-      "role": "key",
-      "rows": [
-       14,
-       15
-      ]
-     },
-     {
-      "t": "White coat hypertension",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "White coat hypertension is the reverse: high clinic readings with normal home or ambulatory readings."
-     }
-    ],
-    "idea": "Masked hypertension is normal clinic blood pressure with raised home or ambulatory pressure; it is more common in men, smokers and people with a higher BMI, and treatment follows out-of-office targets."
-   },
-   {
     "id": "htn-sba-coarctation",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Looking for a cause",
+    "story_step": "Is something causing it?",
     "stem": "A 22-year-old man has hypertension confirmed on ambulatory monitoring. He has no symptoms and takes no medicines. On examination there is radio-femoral delay, and his blood pressure is lower in his legs than in his arms. Serum potassium is normal.",
     "task": "What is the most likely underlying cause?",
     "options": [
@@ -10535,13 +10000,6 @@ const ITEMS = {
       "why": "Phaeochromocytoma is suspected with headaches, palpitations and sweating, which he does not have."
      },
      {
-      "t": "Aortic coarctation",
-      "role": "key",
-      "rows": [
-       34
-      ]
-     },
-     {
       "t": "Drug-induced hypertension",
       "role": "elsewhere",
       "rows": [
@@ -10549,6 +10007,13 @@ const ITEMS = {
        37
       ],
       "why": "He takes no medicines or other substances that affect blood pressure."
+     },
+     {
+      "t": "Aortic coarctation",
+      "role": "key",
+      "rows": [
+       34
+      ]
      },
      {
       "t": "Obstructive sleep apnoea",
@@ -10568,92 +10033,6 @@ const ITEMS = {
      }
     ],
     "idea": "Aortic coarctation is usually asymptomatic; signs include radio-femoral delay and lower blood pressure in the legs, and it is investigated with MR angiography or CT of the aorta."
-   },
-   {
-    "id": "htn-sba-pill",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Groups that change the plan",
-    "stem": "A 29-year-old woman has hypertension confirmed on home monitoring. She has taken a combined oral contraceptive pill for six years and wants to keep using hormonal contraception. She has no symptoms and no other medical problems.",
-    "task": "What is the most appropriate change to her contraception?",
-    "options": [
-     {
-      "t": "Switch to a progesterone-only pill",
-      "role": "key",
-      "rows": [
-       39,
-       40
-      ]
-     },
-     {
-      "t": "Keep the combined pill and add amlodipine",
-      "role": "elsewhere",
-      "rows": [
-       36,
-       39
-      ],
-      "why": "The combined pill can cause drug-induced hypertension; changing it deals with the cause."
-     },
-     {
-      "t": "Switch to a higher-oestrogen combined pill",
-      "role": "do not",
-      "rows": [
-       39
-      ],
-      "why": "The link between combined pills and hypertension is dose-dependent with oestrogen strength."
-     },
-     {
-      "t": "Keep the combined pill and refer same day",
-      "role": "elsewhere",
-      "rows": [
-       79
-      ],
-      "why": "Same-day referral is for malignant hypertension, hypertensive crisis or pre-eclampsia with severe hypertension."
-     }
-    ],
-    "idea": "Combined oral contraceptives are associated with hypertension in an oestrogen dose-dependent way; this risk is not seen with progesterone-only pills."
-   },
-   {
-    "id": "htn-sba-oedema",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Starting a drug, and the target",
-    "stem": "A 63-year-old man started amlodipine 10 mg daily for hypertension two months ago. His home blood pressure is now at target, but he has troublesome swelling of both ankles. Heart, kidney and liver tests are normal.",
-    "task": "What is the most appropriate change to his treatment?",
-    "options": [
-     {
-      "t": "Add low-dose hydrochlorothiazide",
-      "role": "elsewhere",
-      "rows": [
-       70
-      ],
-      "why": "His blood pressure is at target; low-dose thiazides also lack trial evidence of outcome benefit."
-     },
-     {
-      "t": "Switch to lercanidipine",
-      "role": "key",
-      "rows": [
-       69
-      ]
-     },
-     {
-      "t": "Add a fourth-line drug",
-      "role": "elsewhere",
-      "rows": [
-       66
-      ],
-      "why": "A fourth-line drug is for blood pressure still raised despite optimal triple therapy."
-     },
-     {
-      "t": "Switch to a short-acting drug",
-      "role": "do not",
-      "rows": [
-       64
-      ],
-      "why": "Long-acting drugs are strongly preferred to limit the effect of a missed dose and variability."
-     }
-    ],
-    "idea": "If ankle oedema stops someone tolerating amlodipine, switching to a more lipophilic agent such as lercanidipine or lacidipine may help."
    }
   ],
   "cards": [
@@ -10718,16 +10097,6 @@ const ITEMS = {
     "story_step": "When clinic and home disagree"
    },
    {
-    "id": "hbp-primary-cause",
-    "kind": "trap",
-    "front": "What distinguishes primary hypertension in terms of a treatable underlying cause?",
-    "back": "Primary hypertension has no specific, identifiable underlying cause that can be treated.",
-    "rows": [
-     19
-    ],
-    "story_step": "Why it happens"
-   },
-   {
     "id": "hbp-apnoea-mechanism",
     "kind": "why",
     "front": "How does obstructive sleep apnoea cause night-time blood pressure spikes and sustained daytime hypertension?",
@@ -10735,7 +10104,7 @@ const ITEMS = {
     "rows": [
      33
     ],
-    "story_step": "Why it happens"
+    "story_step": "Is something causing it?"
    },
    {
     "id": "hbp-coarctation-imaging",
@@ -10745,7 +10114,7 @@ const ITEMS = {
     "rows": [
      34
     ],
-    "story_step": "Looking for a cause"
+    "story_step": "Is something causing it?"
    },
    {
     "id": "hbp-albuminuria-measure",
@@ -10768,16 +10137,6 @@ const ITEMS = {
     "story_step": "What it damages, and looking for it"
    },
    {
-    "id": "hbp-lifestyle",
-    "kind": "recall",
-    "front": "Which people with hypertension should be offered advice on lifestyle changes?",
-    "back": "Lifestyle interventions should be recommended for all people with hypertension.",
-    "rows": [
-     54
-    ],
-    "story_step": "Lifestyle, for everyone"
-   },
-   {
     "id": "hbp-cuff-over-clothing",
     "kind": "trap",
     "front": "How can putting a blood pressure cuff over clothing affect the diagnosis of resistant hypertension?",
@@ -10785,17 +10144,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "When it won't come down"
-   },
-   {
-    "id": "hbp-resistant-refer",
-    "kind": "recall",
-    "front": "What referral should be considered when blood pressure stays above target despite drug and non-drug interventions after confirming resistant hypertension and excluding pseudo-resistance?",
-    "back": "Consider referral to a hypertension specialist.",
-    "rows": [
-     77
-    ],
-    "story_step": "When it won't come down"
+    "story_step": "Is it really high?"
    },
    {
     "id": "hbp-severe-reduction",
@@ -11411,16 +10760,6 @@ const ITEMS = {
     "story_step": "What can go wrong"
    },
    {
-    "id": "endocarditis-recovery-monitoring",
-    "kind": "why",
-    "front": "Why are regular check-ups and blood tests needed during and after recovery from endocarditis?",
-    "back": "To make sure the infection has gone and check for damage that could lead to complications such as heart failure.",
-    "rows": [
-     20
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
     "id": "endocarditis-surgery-proportion",
     "kind": "recall",
     "front": "Roughly what proportion of people with endocarditis need surgery to remove or repair damaged heart tissue or valves?",
@@ -11459,7 +10798,7 @@ const ITEMS = {
     "id": "ibd-sba-rescue",
     "kind": "threshold",
     "answer_first": true,
-    "story_step": "Medicines, then surgery",
+    "story_step": "What if steroids fail?",
     "stem": "A 36-year-old man with ulcerative colitis has had three days of intravenous hydrocortisone for an acute severe attack. He still passes ten bloody stools a day and his C-reactive protein is 68 mg/L. The attack began despite a year of azathioprine at full dose. Abdominal X-ray shows no dilatation. Tuberculosis and viral screens are negative.",
     "task": "What is the most appropriate next treatment?",
     "options": [
@@ -11513,7 +10852,7 @@ const ITEMS = {
     "id": "ibd-sba-scope",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Tests",
+    "story_step": "Severe flare: do steroids wait?",
     "stem": "A 24-year-old man is admitted with ten days of bloody diarrhoea, a pulse of 104 beats a minute and a C-reactive protein of 90 mg/L. Acute severe ulcerative colitis is suspected. Stool samples have been sent and an abdominal X-ray shows no dilatation or free gas.",
     "task": "Which investigation is most appropriate to confirm the diagnosis and assess severity?",
     "options": [
@@ -12046,7 +11385,7 @@ const ITEMS = {
     "id": "mr-limited-activity",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What changes with worsening disease",
+    "story_step": "Would they tell you they are breathless?",
     "stem": "An older man with mitral regurgitation reports no breathlessness. He does much less in his daily life than before.",
     "task": "How should his report be interpreted?",
     "options": [
@@ -12183,49 +11522,6 @@ const ITEMS = {
      }
     ],
     "idea": "Pregnancy can worsen valve symptoms. A safe pregnancy is usually possible, but extra monitoring and treatment may be needed, so seek advice from a heart specialist."
-   },
-   {
-    "id": "mr-sba-cause",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Why the valve leaks",
-    "stem": "A 58-year-old man in the UK has a pansystolic murmur. Transthoracic echocardiography shows primary mitral regurgitation with thickened, redundant, prolapsing leaflets. Left ventricular size and function are normal, and he has no history of rheumatic fever.",
-    "task": "What is the most likely cause?",
-    "options": [
-     {
-      "t": "Atrial functional regurgitation",
-      "role": "elsewhere",
-      "rows": [
-       9
-      ],
-      "why": "Atrial functional regurgitation comes from annular enlargement with marked left atrial dilatation, not prolapsing leaflets."
-     },
-     {
-      "t": "Ventricular functional regurgitation",
-      "role": "elsewhere",
-      "rows": [
-       8
-      ],
-      "why": "Ventricular functional regurgitation comes from left ventricular remodelling and dysfunction, and his ventricle is normal."
-     },
-     {
-      "t": "Rheumatic heart disease",
-      "role": "elsewhere",
-      "rows": [
-       7,
-       6
-      ],
-      "why": "Rheumatic disease remains the main cause in low- and middle-income countries; in high-income countries myxomatous degeneration is commonest."
-     },
-     {
-      "t": "Myxomatous degeneration",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     }
-    ],
-    "idea": "In high-income countries, the commonest cause of primary mitral regurgitation is myxomatous degeneration (fibroelastic deficiency or Barlow's disease)."
    },
    {
     "id": "mr-sba-atrial",
@@ -12388,7 +11684,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "How imaging guides assessment"
+    "story_step": "Would they tell you they are breathless?"
    },
    {
     "id": "mr-main-imaging",
@@ -12408,7 +11704,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How imaging guides assessment"
+    "story_step": "What does the echo decide?"
    },
    {
     "id": "mr-diuretics",
@@ -12561,29 +11857,7 @@ const ITEMS = {
     "idea": "There is no single test for MS; a neurologist uses the history and tests such as examination, blood tests, MRI, lumbar puncture and evoked-response tests."
    }
   ],
-  "cards": [
-   {
-    "id": "ms-pp",
-    "kind": "recall",
-    "front": "Which type of MS worsens slowly with no remissions from the start?",
-    "back": "Primary progressive MS.",
-    "rows": [
-     12
-    ],
-    "story_step": "Symptoms that come and go"
-   },
-   {
-    "id": "ms-test",
-    "kind": "trap",
-    "front": "How does a neurologist diagnose MS, given there is no single test?",
-    "back": "From the symptoms and several tests, such as MRI and lumbar puncture.",
-    "rows": [
-     9,
-     10
-    ],
-    "story_step": "Diagnosis"
-   }
-  ]
+  "cards": []
  },
  "Parkinson's disease": {
   "order": "students",
@@ -12952,16 +12226,6 @@ const ITEMS = {
     "story_step": "What it feels like"
    },
    {
-    "id": "pu-breath",
-    "kind": "recall",
-    "front": "Which breath test may be done for a suspected stomach ulcer?",
-    "back": "A breath test for H pylori.",
-    "rows": [
-     9
-    ],
-    "story_step": "Find the cause, treat the cause"
-   },
-   {
     "id": "pu-gastroscopy",
     "kind": "recall",
     "front": "In a gastroscopy for a suspected stomach ulcer, what is passed into the stomach?",
@@ -13118,7 +12382,7 @@ const ITEMS = {
     "id": "peri-constriction-pressure",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What can recur or complicate the illness",
+    "story_step": "What if it stiffens?",
     "stem": "An echocardiogram suggests constrictive physiology in a person with pericardial disease. Diastolic filling pressure is increased in both sides of the heart.",
     "task": "What pressure pattern with breathing also fits constriction?",
     "options": [
@@ -13278,7 +12542,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What can recur or complicate the illness"
+    "story_step": "What if it stiffens?"
    }
   ]
  },
@@ -13539,7 +12803,7 @@ const ITEMS = {
     "id": "pad-gangrene-complication",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What treatment can involve",
+    "story_step": "Why risks extend beyond leg pain",
     "stem": "A patient with peripheral arterial disease asks which development might mean a leg needs to be amputated.",
     "task": "Which finding can have this consequence?",
     "options": [
@@ -13611,7 +12875,7 @@ const ITEMS = {
     "id": "pad-diabetes-amputation-risk",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Why risks extend beyond leg pain",
+    "story_step": "When do you open the artery?",
     "stem": "A clinician considers UK findings in patients with peripheral arterial disease, comparing people with and without diabetes who have similar histories of smoking, ischaemic heart disease and high cholesterol.",
     "task": "How did amputation risk compare in the group with diabetes?",
     "options": [
@@ -13662,16 +12926,6 @@ const ITEMS = {
      4
     ],
     "story_step": "Why blood flow falls"
-   },
-   {
-    "id": "pad-no-symptoms",
-    "kind": "trap",
-    "front": "What symptom pattern can peripheral arterial disease have in a person without claudication or any other leg symptoms?",
-    "back": "It can be asymptomatic.",
-    "rows": [
-     4
-    ],
-    "story_step": "How leg symptoms differ"
    },
    {
     "id": "pad-claudication-name",
@@ -13771,7 +13025,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "Why risks extend beyond leg pain"
+    "story_step": "When do you open the artery?"
    }
   ]
  },
@@ -13816,7 +13070,7 @@ const ITEMS = {
     "id": "pleural-tb-thoracoscopy-appearance",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What thoracoscopy can add",
+    "story_step": "Cancer or tuberculosis?",
     "stem": "At thoracoscopy, the pleura has diffuse pale micronodules on a hyperaemic background.",
     "task": "Which cause is strongly suggested by this appearance?",
     "options": [
@@ -13887,7 +13141,7 @@ const ITEMS = {
     "id": "pleural-malignant-cells-prognosis",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What affects treatment and outcomes",
+    "story_step": "How malignant effusion shows",
     "stem": "Malignant cells are found in a person's pleural fluid.",
     "task": "What does this indicate about their cancer?",
     "options": [
@@ -13916,50 +13170,6 @@ const ITEMS = {
      }
     ],
     "idea": "Malignant cells in pleural fluid or tissue confirm disseminated or advanced cancer and are associated with a lower life expectancy."
-   },
-   {
-    "id": "pl-sba-ada",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How tuberculous effusion is investigated",
-    "stem": "A 26-year-old man moved to the UK two months ago from a country with a high prevalence of tuberculosis. He has had three weeks of fever, night sweats, a non-productive cough and pleuritic chest pain. A chest X-ray shows a unilateral moderate pleural effusion. Diagnostic aspiration shows a lymphocyte-predominant exudate.",
-    "task": "Which further pleural fluid finding would most strongly support the likely diagnosis?",
-    "options": [
-     {
-      "t": "Raised adenosine deaminase",
-      "role": "key",
-      "rows": [
-       35,
-       37
-      ]
-     },
-     {
-      "t": "Adenocarcinoma cells on immunohistochemistry",
-      "role": "elsewhere",
-      "rows": [
-       15
-      ],
-      "why": "Immunohistochemistry separates reactive mesothelial cells from mesothelioma and adenocarcinoma metastases."
-     },
-     {
-      "t": "Malignant cells on cytology",
-      "role": "elsewhere",
-      "rows": [
-       3,
-       14
-      ],
-      "why": "Malignant cells in the fluid confirm disseminated cancer, not tuberculosis."
-     },
-     {
-      "t": "Fibrinopurulent fluid",
-      "role": "elsewhere",
-      "rows": [
-       23
-      ],
-      "why": "A fibrinopurulent stage belongs to pleural infection, after the simple exudate stage."
-     }
-    ],
-    "idea": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in high-prevalence settings; cultures from pleural fluid have a low yield."
    }
   ],
   "cards": [
@@ -14021,7 +13231,7 @@ const ITEMS = {
     "rows": [
      30
     ],
-    "story_step": "How tuberculous effusion differs"
+    "story_step": "How tuberculous effusion is investigated"
    },
    {
     "id": "pleural-10",
@@ -14051,7 +13261,7 @@ const ITEMS = {
     "rows": [
      34
     ],
-    "story_step": "How tuberculous effusion is investigated"
+    "story_step": "Cancer or tuberculosis?"
    },
    {
     "id": "pleural-14",
@@ -14061,7 +13271,7 @@ const ITEMS = {
     "rows": [
      35
     ],
-    "story_step": "How tuberculous effusion is investigated"
+    "story_step": "Cancer or tuberculosis?"
    },
    {
     "id": "pleural-19",
@@ -14071,7 +13281,7 @@ const ITEMS = {
     "rows": [
      42
     ],
-    "story_step": "What thoracoscopy can add"
+    "story_step": "Cancer or tuberculosis?"
    },
    {
     "id": "pleural-20",
@@ -14081,7 +13291,7 @@ const ITEMS = {
     "rows": [
      43
     ],
-    "story_step": "What thoracoscopy can add"
+    "story_step": "No cancer cells in the fluid: relax?"
    },
    {
     "id": "pleural-21",
@@ -14121,7 +13331,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What affects treatment and outcomes"
+    "story_step": "How malignant effusion shows"
    },
    {
     "id": "pleural-18",
@@ -14131,7 +13341,7 @@ const ITEMS = {
     "rows": [
      41
     ],
-    "story_step": "What thoracoscopy can add"
+    "story_step": "Cancer or tuberculosis?"
    }
   ]
  },
@@ -14141,7 +13351,7 @@ const ITEMS = {
    {
     "id": "pcos-sba-drilling",
     "kind": "next step",
-    "story_step": "Treatment and lifestyle",
+    "story_step": "The main symptoms",
     "stem": "A 31-year-old woman with polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS) has not become pregnant despite weight loss, regular exercise and fertility medicine. Her ovaries still do not release an egg each month.",
     "task": "Which procedure may her doctor suggest?",
     "options": [
@@ -14202,7 +13412,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Treatment and lifestyle"
+    "story_step": "The main symptoms"
    },
    {
     "id": "pcos-clomifene",
@@ -14478,7 +13688,7 @@ const ITEMS = {
     "id": "pe-outpatient-selection",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "How diagnosis and risk assessment fit together",
     "stem": "A patient with pulmonary embolism is classed as low risk using the simplified pulmonary embolism severity index. The team considers outpatient treatment.",
     "task": "Which additional finding supports this plan?",
     "options": [
@@ -14512,46 +13722,10 @@ const ITEMS = {
     "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction."
    },
    {
-    "id": "pe-filter-recurrence",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How risk changes treatment",
-    "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
-    "task": "Which additional option can be considered because of the recurrence?",
-    "options": [
-     {
-      "t": "Place an inferior vena cava filter",
-      "role": "key",
-      "rows": [
-       52
-      ]
-     },
-     {
-      "t": "Give routine systemic thrombolysis",
-      "role": "do not",
-      "rows": [
-       50,
-       52
-      ],
-      "why": "Routine systemic thrombolysis is not recommended for intermediate-risk PE. The option specifically linked to recurrence despite therapeutic anticoagulation is a filter."
-     },
-     {
-      "t": "Arrange outpatient treatment as a low-risk case",
-      "role": "elsewhere",
-      "rows": [
-       52,
-       55
-      ],
-      "why": "Outpatient treatment appears safe only in selected patients identified as low risk who have no right ventricular dysfunction. Recurrence during therapeutic anticoagulation is a reason a filter can be considered."
-     }
-    ],
-    "idea": "Recurrent PE despite therapeutic anticoagulation is one situation in which an inferior vena cava filter can be considered."
-   },
-   {
     "id": "pe-chronic-right-ventricular-ischaemia",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Recovery and prevention",
+    "story_step": "What happens afterwards?",
     "stem": "A patient with chronic thromboembolic pulmonary hypertension after pulmonary embolism develops right ventricular dilatation and wall hypertrophy.",
     "task": "Why can the right ventricular muscle become ischaemic?",
     "options": [
@@ -14592,20 +13766,20 @@ const ITEMS = {
     "task": "What is the most appropriate initial treatment?",
     "options": [
      {
-      "t": "Systemic anticoagulation with LMWH or a DOAC",
-      "role": "key",
-      "rows": [
-       43,
-       47
-      ]
-     },
-     {
       "t": "Routine systemic thrombolysis",
       "role": "do not",
       "rows": [
        50
       ],
       "why": "Routine systemic thrombolysis in intermediate-risk PE is not recommended."
+     },
+     {
+      "t": "Systemic anticoagulation with LMWH or a DOAC",
+      "role": "key",
+      "rows": [
+       43,
+       47
+      ]
      },
      {
       "t": "Outpatient DOAC with clinic follow-up",
@@ -14639,7 +13813,7 @@ const ITEMS = {
     "id": "pe-sba-ivc",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 74-year-old man is diagnosed with an acute pulmonary embolism. He is haemodynamically stable. The same day he has a large haematemesis, and the gastroenterology team advise that anticoagulation is contraindicated.",
     "task": "Which intervention should be considered?",
     "options": [
@@ -14743,7 +13917,7 @@ const ITEMS = {
     "id": "pe-sba-ufh",
     "kind": "why",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 63-year-old man with intermediate-risk pulmonary embolism is becoming more tachycardic and his blood pressure is falling, though he is not yet shocked. The team choose intravenous unfractionated heparin rather than LMWH or a DOAC.",
     "task": "What is the best reason for this choice?",
     "options": [
@@ -14794,7 +13968,7 @@ const ITEMS = {
     "id": "pe-sba-before-scan",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "How diagnosis and risk assessment fit together",
     "stem": "A 59-year-old woman has sudden breathlessness, pleuritic chest pain and a swollen right calf. Her pulse is 108 per minute, blood pressure 128/76 mmHg and oxygen saturation 93% on air. Her pre-test probability of pulmonary embolism is high. CT pulmonary angiography cannot be done for six hours. She has no bleeding risk factors.",
     "task": "What is the most appropriate immediate management?",
     "options": [
@@ -14896,16 +14070,6 @@ const ITEMS = {
     "story_step": "When to suspect pulmonary embolism"
    },
    {
-    "id": "pe-baseline-afterload",
-    "kind": "recall",
-    "front": "What kind of afterload is the right ventricle designed to accommodate?",
-    "back": "A low-resistance afterload.",
-    "rows": [
-     24
-    ],
-    "story_step": "How the right ventricle comes under strain"
-   },
-   {
     "id": "pe-right-ventricular-pressure",
     "kind": "why",
     "front": "What abrupt pressure change raises right ventricular afterload in pulmonary embolism?",
@@ -14973,7 +14137,7 @@ const ITEMS = {
     "rows": [
      38
     ],
-    "story_step": "How diagnosis and risk assessment fit together"
+    "story_step": "How dangerous is this one?"
    },
    {
     "id": "pe-high-risk-reperfusion",
@@ -15023,7 +14187,7 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "Recovery and prevention"
+    "story_step": "What happens afterwards?"
    }
   ]
  },
@@ -15221,16 +14385,6 @@ const ITEMS = {
     "story_step": "What does oxygen treat?"
    },
    {
-    "id": "respiratory-failure-18",
-    "kind": "trap",
-    "front": "How do tidal volumes respond to a switch from conventional oxygen to high-flow nasal oxygen?",
-    "back": "They do not increase.",
-    "rows": [
-     16
-    ],
-    "story_step": "Can breathing support harm the lungs?"
-   },
-   {
     "id": "respiratory-failure-19",
     "kind": "why",
     "front": "What type of effort can still cause lung injury during any non-invasive respiratory support?",
@@ -15367,16 +14521,6 @@ const ITEMS = {
   ],
   "cards": [
    {
-    "id": "rd-what",
-    "kind": "recall",
-    "front": "In retinal detachment, what comes loose?",
-    "back": "The retina, the thin layer at the back of the eye.",
-    "rows": [
-     2
-    ],
-    "story_step": "The retina comes loose"
-   },
-   {
     "id": "rd-usual-cause",
     "kind": "recall",
     "front": "What change in the eye usually leads to retinal detachment?",
@@ -15395,16 +14539,6 @@ const ITEMS = {
      12
     ],
     "story_step": "The retina comes loose"
-   },
-   {
-    "id": "rd-curtain",
-    "kind": "recall",
-    "front": "What moving shadow across vision can a detached retina cause?",
-    "back": "A dark curtain or shadow.",
-    "rows": [
-     3
-    ],
-    "story_step": "Warning signs"
    },
    {
     "id": "rd-anaesthetic",
@@ -15542,7 +14676,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "DMARDs slow the damage"
+    "story_step": "Pain relief, or stop the attack?"
    },
    {
     "id": "ra-mtx-bloods",
@@ -15831,7 +14965,7 @@ const ITEMS = {
     "rows": [
      32
     ],
-    "story_step": "What to watch during treatment"
+    "story_step": "When treatment is needed"
    }
   ]
  },
@@ -15876,7 +15010,7 @@ const ITEMS = {
     "id": "scz-myth",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Two kinds of symptom",
+    "story_step": "A type of psychosis",
     "stem": "A relative of a woman with newly diagnosed schizophrenia asks what the condition means.",
     "task": "Which statement is accurate?",
     "options": [
@@ -15992,7 +15126,7 @@ const ITEMS = {
    {
     "id": "sepsis-sba-treatment",
     "kind": "next step",
-    "story_step": "Cultures or antibiotics first?",
+    "story_step": "Treatment in hospital",
     "stem": "A 68-year-old man is brought to the emergency department with a cough, confusion and fast breathing. He is cold and clammy, his skin is mottled and he has passed very little urine today. The team suspect sepsis from a chest infection. Blood cultures have been taken, but the organism will not be known for some time.",
     "task": "What is the most appropriate treatment now?",
     "options": [
@@ -16045,7 +15179,7 @@ const ITEMS = {
    {
     "id": "sepsis-sba-source",
     "kind": "next step",
-    "story_step": "What else is easy to forget?",
+    "story_step": "Treatment in hospital",
     "stem": "A 54-year-old woman is in hospital with sepsis. She has been started on intravenous antibiotics, oxygen and fluids. A CT scan of her abdomen shows a collection of pus next to her appendix.",
     "task": "What is the most important additional step?",
     "options": [
@@ -16098,7 +15232,7 @@ const ITEMS = {
    {
     "id": "sepsis-sba-definition",
     "kind": "why",
-    "story_step": "How does an infection damage organs?",
+    "story_step": "The body's response to infection goes wrong",
     "stem": "A 45-year-old man with a urinary tract infection becomes confused, and his blood tests show that his kidneys have started to fail. A medical student asks why this is now called sepsis rather than just an infection.",
     "task": "What best explains why this is sepsis?",
     "options": [
@@ -16152,7 +15286,7 @@ const ITEMS = {
    {
     "id": "sepsis-sba-recovery",
     "kind": "next step",
-    "story_step": "What happens after sepsis?",
+    "story_step": "Recovery",
     "stem": "A 39-year-old woman was treated in intensive care for sepsis from pneumonia. Four months later she sees her GP with ongoing tiredness, weakness and low mood. Her infection has fully cleared.",
     "task": "What is the most appropriate management?",
     "options": [
@@ -16207,7 +15341,7 @@ const ITEMS = {
     "id": "sepsis-sba-cultures",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Cultures or antibiotics first?",
+    "story_step": "Treatment in hospital",
     "stem": "A 74-year-old woman is brought to the emergency department with two days of loin pain and shivering. She is newly confused. Temperature 38.9 °C, pulse 118/min, blood pressure 88/50 mmHg. Sepsis from a kidney infection is suspected and intravenous access is in place. The nurse has the first dose of empirical antibiotics ready.",
     "task": "What should be done next?",
     "options": [
@@ -16263,7 +15397,7 @@ const ITEMS = {
     "id": "sepsis-sba-second-pressor",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Which fluid, and what if it is not enough?",
+    "story_step": "Treatment in hospital",
     "stem": "A 58-year-old man is in intensive care with septic shock from a perforated bowel, which has been repaired. He has had enough fluid. Despite an increasing noradrenaline (norepinephrine) infusion, his mean arterial pressure is still too low. His pulse is 124/min.",
     "task": "What is the most appropriate addition to his treatment?",
     "options": [
@@ -16317,7 +15451,7 @@ const ITEMS = {
     "id": "sepsis-sba-narrow",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Cultures or antibiotics first?",
+    "story_step": "Treatment in hospital",
     "stem": "A 49-year-old woman is on day 2 of a broad-spectrum intravenous antibiotic for sepsis from a urinary tract infection. She is improving. Her blood cultures have grown Escherichia coli, which is sensitive to all the antibiotics tested.",
     "task": "What is the most appropriate change to her treatment?",
     "options": [
@@ -16371,7 +15505,7 @@ const ITEMS = {
     "id": "sepsis-sba-rrt",
     "kind": "threshold",
     "answer_first": true,
-    "story_step": "What else is easy to forget?",
+    "story_step": "Treatment in hospital",
     "stem": "A 66-year-old man in intensive care with septic shock has developed acute kidney injury. His creatinine is rising and he is passing little urine. The team discuss whether he needs renal replacement therapy.",
     "task": "Which additional finding would be the strongest reason to start it?",
     "options": [
@@ -16426,7 +15560,7 @@ const ITEMS = {
     "id": "sepsis-sba-leak",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Why does the blood pressure fall?",
+    "story_step": "The body's response to infection goes wrong",
     "stem": "A 63-year-old man with septic shock becomes increasingly oedematous. His heart function is normal on echocardiography. A student asks how sepsis itself makes fluid leave his blood vessels.",
     "task": "Which process best explains this?",
     "options": [
@@ -16486,7 +15620,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How does an infection damage organs?"
+    "story_step": "The body's response to infection goes wrong"
    },
    {
     "id": "sep-cause",
@@ -16496,7 +15630,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "How does an infection damage organs?"
+    "story_step": "The body's response to infection goes wrong"
    },
    {
     "id": "sep-shock",
@@ -16506,7 +15640,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "Would you spot it?"
+    "story_step": "Fast and easy to miss"
    },
    {
     "id": "sep-abx",
@@ -16516,7 +15650,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Cultures or antibiotics first?"
+    "story_step": "Treatment in hospital"
    },
    {
     "id": "sep-source",
@@ -16526,7 +15660,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What else is easy to forget?"
+    "story_step": "Treatment in hospital"
    }
   ]
  },
@@ -16537,7 +15671,7 @@ const ITEMS = {
     "id": "sa-stop-early",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Afterwards",
+    "story_step": "Treatment in hospital",
     "stem": "A woman is home from hospital after septic arthritis of the knee, taking antibiotic tablets. After a week she feels well and wants to stop them.",
     "task": "What is the right advice?",
     "options": [
@@ -16605,7 +15739,7 @@ const ITEMS = {
     "id": "sa-prosthesis",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Treatment in hospital",
+    "story_step": "Afterwards",
     "stem": "A man has septic arthritis in his hip replacement.",
     "task": "What may need to happen to the artificial joint?",
     "options": [
@@ -17201,218 +16335,7 @@ const ITEMS = {
     "idea": "People are at higher risk of another stroke after a stroke or TIA. Lifestyle changes can lower that risk. Keep taking medicines for underlying conditions and discuss any medicine problems with a GP."
    }
   ],
-  "cards": [
-   {
-    "id": "stroke-face",
-    "kind": "recall",
-    "front": "What facial change can be a sudden warning sign of stroke?",
-    "back": "One side of the face can droop, making it hard to smile.",
-    "rows": [
-     3
-    ],
-    "story_step": "How to recognise a stroke"
-   },
-   {
-    "id": "stroke-arms",
-    "kind": "recall",
-    "front": "How can arm weakness or numbness show up during the FAST check for stroke?",
-    "back": "The person may be unable to lift both arms fully and keep them raised.",
-    "rows": [
-     3
-    ],
-    "story_step": "How to recognise a stroke"
-   },
-   {
-    "id": "stroke-speech",
-    "kind": "recall",
-    "front": "How can speech sound in the FAST check for stroke?",
-    "back": "It may sound slurred or confused.",
-    "rows": [
-     3
-    ],
-    "story_step": "How to recognise a stroke"
-   },
-   {
-    "id": "stroke-time-to-call",
-    "kind": "trap",
-    "front": "In the FAST check for stroke, what action does the T prompt?",
-    "back": "Call 999.",
-    "rows": [
-     3
-    ],
-    "story_step": "How to recognise a stroke"
-   },
-   {
-    "id": "stroke-vision",
-    "kind": "recall",
-    "front": "Besides the FAST signs, what changes in vision can occur in stroke?",
-    "back": "Blurred vision or loss of sight in one or both eyes.",
-    "rows": [
-     4
-    ],
-    "story_step": "How to recognise a stroke"
-   },
-   {
-    "id": "stroke-ischaemic-mechanism",
-    "kind": "why",
-    "front": "What interrupts blood flow to the brain in ischaemic stroke?",
-    "back": "A blood clot blocks blood flow to the brain.",
-    "rows": [
-     15
-    ],
-    "story_step": "What interrupts blood flow"
-   },
-   {
-    "id": "stroke-haemorrhagic-mechanism",
-    "kind": "why",
-    "front": "What happens to a blood vessel in haemorrhagic stroke?",
-    "back": "It bursts.",
-    "rows": [
-     16
-    ],
-    "story_step": "What interrupts blood flow"
-   },
-   {
-    "id": "stroke-time-is-brain",
-    "kind": "why",
-    "front": "Why do neurologists use the phrase ‘time is brain’ in acute ischaemic stroke?",
-    "back": "To emphasise saving the penumbra, brain tissue that is ischaemic but still viable.",
-    "rows": [
-     23
-    ],
-    "story_step": "What interrupts blood flow"
-   },
-   {
-    "id": "stroke-sickle-cell-risk",
-    "kind": "trap",
-    "front": "How can sickle cell disease affect stroke risk?",
-    "back": "Stroke risk may increase.",
-    "rows": [
-     7
-    ],
-    "story_step": "Who is at higher risk"
-   },
-   {
-    "id": "stroke-migraine-risk",
-    "kind": "recall",
-    "front": "Which headache condition may increase the risk of stroke?",
-    "back": "Migraine.",
-    "rows": [
-     8
-    ],
-    "story_step": "Who is at higher risk"
-   },
-   {
-    "id": "stroke-pregnancy-risk",
-    "kind": "recall",
-    "front": "Which condition during pregnancy may increase the risk of stroke?",
-    "back": "Pre-eclampsia.",
-    "rows": [
-     9
-    ],
-    "story_step": "Who is at higher risk"
-   },
-   {
-    "id": "stroke-atrial-fibrillation-risk",
-    "kind": "recall",
-    "front": "Which rhythm disorder is among the most frequent cardiovascular causes of ischaemic stroke?",
-    "back": "Atrial fibrillation.",
-    "rows": [
-     11
-    ],
-    "story_step": "Who is at higher risk"
-   },
-   {
-    "id": "stroke-diabetes-risk",
-    "kind": "trap",
-    "front": "How does having diabetes affect the risk of stroke?",
-    "back": "Diabetes increases stroke risk.",
-    "rows": [
-     12
-    ],
-    "story_step": "Who is at higher risk"
-   },
-   {
-    "id": "stroke-tests-purpose",
-    "kind": "recall",
-    "front": "What can hospital tests show when a doctor thinks someone has had a stroke?",
-    "back": "The type of stroke.",
-    "rows": [
-     14
-    ],
-    "story_step": "How the stroke type is assessed"
-   },
-   {
-    "id": "stroke-heart-ecg",
-    "kind": "recall",
-    "front": "Which test is used to check the heart in the assessment of a suspected stroke?",
-    "back": "An ECG.",
-    "rows": [
-     14
-    ],
-    "story_step": "How the stroke type is assessed"
-   },
-   {
-    "id": "stroke-brain-scans",
-    "kind": "recall",
-    "front": "Which scans can be arranged to check in and around the brain after a suspected stroke?",
-    "back": "CT, MRI and ultrasound scans.",
-    "rows": [
-     14
-    ],
-    "story_step": "How the stroke type is assessed"
-   },
-   {
-    "id": "stroke-recurrence-after-tia",
-    "kind": "trap",
-    "front": "How does having a TIA affect the risk of a subsequent stroke?",
-    "back": "The risk is higher.",
-    "rows": [
-     20
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
-    "id": "stroke-medicines-problems",
-    "kind": "recall",
-    "front": "Who should people talk to about problems taking medicines for an underlying condition after a stroke or TIA?",
-    "back": "Their GP.",
-    "rows": [
-     20
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
-    "id": "stroke-home-physiotherapy",
-    "kind": "recall",
-    "front": "What type of therapy can be included in a home recovery plan to help with movement after stroke?",
-    "back": "Physiotherapy.",
-    "rows": [
-     21
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
-    "id": "stroke-home-cbt",
-    "kind": "recall",
-    "front": "Which therapy may be included in home stroke recovery to help with anxiety, depression and tiredness?",
-    "back": "CBT.",
-    "rows": [
-     21
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
-    "id": "stroke-home-cognitive-rehab",
-    "kind": "recall",
-    "front": "Which type of rehabilitation can help with memory, concentration and thinking in a home stroke recovery plan?",
-    "back": "Cognitive rehabilitation.",
-    "rows": [
-     21
-    ],
-    "story_step": "How recovery and prevention fit together"
-   }
-  ]
+  "cards": []
  },
  "Systemic lupus erythematosus": {
   "order": "students",
@@ -17456,7 +16379,7 @@ const ITEMS = {
     "id": "sle-flare-and-remission",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How symptoms and flares vary",
+    "story_step": "What does the sun do?",
     "stem": "A woman's lupus symptoms worsen for several weeks and then settle.",
     "task": "Which course does this describe?",
     "options": [
@@ -17525,7 +16448,7 @@ const ITEMS = {
     "id": "sle-diagnostic-blood-test",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How doctors assess and monitor lupus",
+    "story_step": "How symptoms and flares vary",
     "stem": "A woman has joint pain, extreme tiredness that persists despite rest and a rash over her nose and cheeks after time in the sun. A GP suspects lupus.",
     "task": "Which approach may let the GP make the diagnosis?",
     "options": [
@@ -17736,7 +16659,7 @@ const ITEMS = {
     "id": "sle-sba-severe",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How lupus is managed",
+    "story_step": "How severity differs",
     "stem": "A 27-year-old woman of Caribbean background has had lupus for four years, with joint pain and a facial rash after sun exposure. She is admitted with swollen legs and breathlessness. Tests show inflammation with severe damage to her kidneys and fluid around her heart. Her team agrees her lupus is now severe.",
     "task": "Which additional treatment is most appropriate for her severe lupus?",
     "options": [
@@ -17844,7 +16767,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "How symptoms and flares vary"
+    "story_step": "What does the sun do?"
    },
    {
     "id": "lupus-constant-symptoms",
@@ -17944,17 +16867,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How lupus is managed"
-   },
-   {
-    "id": "lupus-pregnancy-planning",
-    "kind": "recall",
-    "front": "When should a person with lupus who is planning pregnancy see a doctor to discuss risks and review their medicines?",
-    "back": "Before trying to get pregnant.",
-    "rows": [
-     21
-    ],
-    "story_step": "How lupus is managed"
+    "story_step": "How severity differs"
    }
   ]
  },
@@ -18035,7 +16948,7 @@ const ITEMS = {
    {
     "id": "uti-sba-emergency",
     "kind": "safety",
-    "story_step": "Has it reached the kidneys?",
+    "story_step": "When it becomes serious",
     "stem": "A 70-year-old woman has had burning on passing urine and needing to go more often for two days. Her daughter phones because her mother has become drowsy and is struggling to get her words out this afternoon.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -18089,7 +17002,7 @@ const ITEMS = {
    {
     "id": "uti-sba-warfarin",
     "kind": "safety",
-    "story_step": "Why does it keep coming back?",
+    "story_step": "Testing and self-care",
     "stem": "A 58-year-old woman has recurrent cystitis. She takes warfarin for atrial fibrillation. She asks what she could take every day to make infections less likely.",
     "task": "What is the most appropriate option for her?",
     "options": [
@@ -18145,7 +17058,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How do bacteria get in?"
+    "story_step": "Bacteria travel up the urethra"
    },
    {
     "id": "uti-women",
@@ -18155,7 +17068,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "How do bacteria get in?"
+    "story_step": "Bacteria travel up the urethra"
    },
    {
     "id": "uti-ecoli",
@@ -18165,7 +17078,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "How do bacteria get in?"
+    "story_step": "Who is more at risk, and which bacteria"
    },
    {
     "id": "uti-biofilm",
@@ -18175,7 +17088,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "Why does it keep coming back?"
+    "story_step": "Who is more at risk, and which bacteria"
    },
    {
     "id": "uti-warfarin",
@@ -18185,7 +17098,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Why does it keep coming back?"
+    "story_step": "Testing and self-care"
    },
    {
     "id": "uti-kidney",
@@ -18195,7 +17108,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Has it reached the kidneys?"
+    "story_step": "When it becomes serious"
    }
   ]
  },

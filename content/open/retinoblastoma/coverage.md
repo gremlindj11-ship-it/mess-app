@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 21.**
-- Checklist items: 18. **With an agreed statement: 3.** Partly: 11. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 15.**
+- Checklist items: 18. **With an agreed statement: 3.** Partly: 9. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-retinoblastoma | 1 | 0 |
 | pmc9670800 | 4 | 3 |
-| pmc8204763 | 5 | 2 |
+| pmc8204763 | 5 | 1 |
 | pmc8037190 | 3 | 0 |
-| nhs-retinoblastoma-symptoms | 6 | 6 |
+| nhs-retinoblastoma-symptoms | 6 | 4 |
 | nhs-retinoblastoma-tests | 2 | 2 |
-| pmc7465685 | 2 | 2 |
-| nhs-retinoblastoma-treatment | 5 | 5 |
-| nhs-retinoblastoma-causes | 1 | 1 |
+| pmc7465685 | 2 | 1 |
+| nhs-retinoblastoma-treatment | 5 | 4 |
+| nhs-retinoblastoma-causes | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,8 +31,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Laser and freezing for small tumours | partly | 19, 20, 21 |
 | 11 | Management | Chemotherapy and radiotherapy | partly | 22 |
 | 12 | Management | Removing the eye | agreed | 23 |
-| 13 | Complications | Spread and later cancers | partly | 24, 25, 26 |
-| 14 | Prevention | Screening relatives from birth | partly | 27 |
+| 13 | Complications | Spread and later cancers | written, not agreed | 24, 25, 26 |
+| 14 | Prevention | Screening relatives from birth | written, not agreed | 27 |
 | 15 | Confused with | Other causes of a white pupil | partly | 28 |
 | 16 | Often missed | A squint, or a missed red reflex | partly | 14 |
 | 17 | Why | Why both eyes means a gene change in every cell | partly | 6 |

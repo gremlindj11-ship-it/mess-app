@@ -1,121 +1,207 @@
 {
- "topic": "Atrial fibrillation",
- "shape": "presentation",
- "writer": "claude",
- "from": "public sector information under the Open Government Licence v3.0 and four open-access papers",
- "covers": "It covers what atrial fibrillation is, why it happens, how it shows and its patterns, tests, why it matters (clots and stroke), treatment, living with it, when to call 999, and what it looks like where rheumatic heart disease and Chagas disease are common.",
- "not_covered": "The open sources used did not cover how stroke risk is scored and which anticoagulant to choose, how to choose between rate and rhythm control, or the ECG features: they are listed at the end with where to read them.",
- "idea": "Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady, from a problem in the heart's electrical system. It sometimes causes no symptoms, but it raises the risk of complications such as blood clots, stroke and heart failure, so medicines may be given to control the rate and rhythm and to lower the risk of blood clots or stroke.",
- "idea_rows": [2, 12, 4, 16, 8],
- "steps": [
-  {
-   "h": "What it is",
-   "section": "Pathophysiology",
-   "pts": [
-    { "row": 2 },
-    { "row": 12 },
-    { "row": 17, "short": "Electrical and structural remodelling of atrial tissue is proposed to drive it, and fibrosis has been studied thoroughly and confirmed to play a significant role" }
-   ],
-   "more": [ { "row": 18 }, { "row": 19 }, { "row": 22 } ]
-  },
-  {
-   "h": "Why it happens",
-   "section": "Pathophysiology",
-   "bridge": "It can come from another condition, such as high blood pressure, or from a medicine.",
-   "pts": [
-    { "row": 13, "short": "Causes include high blood pressure, heart failure, mitral valve problems, Wolff-Parkinson-White syndrome, heart attack, chronic kidney disease, overactive thyroid, diabetes, sleep apnoea" },
-    { "row": 14, "short": "It may be more likely at 55 or older, in men, with obesity or overweight, in smokers, with some medicines (levothyroxine, lithium, salbutamol) and with endurance sports" },
-    { "row": 10 }
-   ]
-  },
-  {
-   "h": "How it shows",
-   "section": "Presentation",
-   "bridge": "Symptoms may come and go, may be absent, and may not match the heart rhythm.",
-   "pts": [
-    { "row": 3, "short": "Irregular pulse; pounding, racing, fluttering or skipped beats; heart rate over 100 beats per minute; tiredness; trouble exercising; chest pain or tightness; breathlessness, dizziness, faintness" },
-    { "row": 4 },
-    { "row": 5, "short": "Paroxysmal: symptoms may start and stop on their own. Persistent: they stop after treatment. Permanent: over time they may always be present" },
-    { "row": 21 }
-   ],
-   "table": {
-    "cap": "The three patterns",
-    "head": ["Pattern", "Symptoms"],
-    "rows": [
-     ["Paroxysmal", "May start and stop on their own"],
-     ["Persistent", "Stop after treatment"],
-     ["Permanent", "Over time, may always be present"]
+  "topic": "Atrial fibrillation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and four open-access papers",
+  "covers": "It covers how fibrosis keeps atrial fibrillation going, causes to look for, silent episodes, testing, emergency cardioversion, and rate, rhythm and clot treatment.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady. It results from a problem in the electrical system that makes the heart beat.",
+  "idea_rows": [
+    2,
+    12
+  ],
+  "predict": {
+    "q": "The palpitations of intermittent atrial fibrillation have stopped. Is the rhythm back to normal?",
+    "opts": [
+      "Not necessarily, symptoms and rhythm correlate poorly",
+      "Yes, no symptoms means a normal rhythm",
+      "Yes, if the pulse is not fast"
     ],
-    "claims": [5]
-   }
+    "a": 0,
+    "step": 2,
+    "why": "In intermittent atrial fibrillation, symptoms and heart rhythm correlate poorly, because symptoms are not specific and may result from coexisting comorbidities.",
+    "rows": [
+      21
+    ]
   },
-  {
-   "h": "Tests",
-   "section": "Investigations",
-   "bridge": "Tests check the heart rhythm and whether something else could be causing the symptoms.",
-   "pts": [
-    { "row": 6 },
-    { "row": 7, "short": "Tests check the heart rhythm and whether something else is causing the symptoms: they may include an electrocardiogram, echocardiogram, chest X-ray and blood tests" }
-   ]
+  "explain": {
+    "q": "Why can symptoms not tell you the rhythm in intermittent atrial fibrillation?",
+    "check": [
+      "Symptoms and rhythm correlate poorly",
+      "Symptoms are not specific and may come from comorbidities",
+      "Atrial fibrillation sometimes causes no symptoms"
+    ],
+    "rows": [
+      4,
+      21
+    ]
   },
-  {
-   "h": "Why it matters",
-   "section": "Complications",
-   "bridge": "Treatment aims to lower the risk of complications such as blood clots, stroke and heart failure.",
-   "pts": [
-    { "row": 20, "short": "It significantly increases thromboembolic risk, including ischaemic stroke, whatever its pattern: untreated, stroke risk is five-fold, and one in every five strokes is linked to it" },
-    { "row": 16 }
-   ]
-  },
-  {
-   "h": "Treatment",
-   "section": "Management",
-   "bridge": "So treatment does two jobs: settle the heart and prevent clots.",
-   "pts": [
-    { "row": 8 },
-    { "row": 9, "short": "Other treatments: ablation (burning, freezing or electrical pulses destroy a section of heart), electrical cardioversion to reset the rhythm, or a pacemaker or implantable cardioverter defibrillator" },
-    { "row": 11, "short": "People should be able to continue most usual activities, exercise included, but should avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure" }
-   ]
-  },
-  {
-   "h": "When to call 999",
-   "section": "Management",
-   "bridge": "Some symptoms that come with a fast or irregular heartbeat mean calling 999.",
-   "pts": [
-    { "row": 15, "short": "Call 999: fast or irregular heartbeat now with chest pain, breathlessness, fainting, severe headache, one-sided weakness, sight loss, confusion or trouble speaking. Do not drive to A&E" }
-   ]
-  },
-  {
-   "h": "Elsewhere in the world",
-   "bridge": "Where rheumatic heart disease and Chagas disease are common, atrial fibrillation comes with them.",
-   "pts": [
-    { "row": 23, "short": "In low-income regions where surgery is limited, atrial fibrillation is a major cause of illness and death in people with symptomatic rheumatic heart disease" },
-    { "row": 24, "short": "In chronic Chagas cardiomyopathy (Chagas is endemic across continental Latin America), atrial fibrillation, apical aneurysms and hypercoagulability give more embolic events" }
-   ]
-  }
- ],
- "remember": [
-  "Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady.",
-  "There is no cure yet, but treatment should help manage symptoms and lower the risk of blood clots, stroke and heart failure.",
-  "Medicines may be given to control the rate and rhythm of the heart, such as beta blockers, and to lower the risk of blood clots or stroke, using anticoagulants."
- ],
- "remember_rows": [[2], [16], [8]],
- "predict": {
-  "q": "Atrial fibrillation is found at a routine check-up in someone with no symptoms. Does it still matter?",
-  "opts": ["No: without symptoms it needs nothing", "Yes: it increases the risk of ischaemic stroke whatever its pattern", "Only if the heart rate is over 100", "Only if it is permanent"],
-  "a": 1,
-  "step": 4,
-  "why": "Atrial fibrillation sometimes causes no symptoms, but it significantly increases thromboembolic risk, including ischaemic stroke, regardless of its temporal pattern.",
-  "rows": [4, 20]
- },
- "explain": {
-  "q": "Explain why atrial fibrillation is treated even when it causes no symptoms.",
-  "check": ["It sometimes causes no symptoms", "It increases thromboembolic risk, including ischaemic stroke, whatever its pattern", "Untreated, stroke risk is five-fold", "Anticoagulants lower the risk of blood clots or stroke"],
-  "rows": [4, 20, 8]
- },
- "gaps": [
-  { "t": "How stroke risk is scored and which anticoagulant to choose", "url": "https://cks.nice.org.uk/topics/atrial-fibrillation/" },
-  { "t": "Choosing between rate and rhythm control" },
-  { "t": "ECG features of atrial fibrillation" }
- ]
+  "steps": [
+    {
+      "h": "What should you look for behind it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "It can also be caused by high blood pressure, heart failure, mitral valve problems, Wolff-Parkinson-White syndrome, a heart attack, chronic kidney disease, an overactive thyroid, diabetes or sleep apnoea."
+        },
+        {
+          "row": 10
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Atrial fibrillation is a major cause of illness and death in rheumatic heart disease, a burden in low-income regions where surgical options are limited."
+        }
+      ]
+    },
+    {
+      "h": "What keeps it going?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Fibrosis helps maintain atrial fibrillation. Scar tissue is proposed to disrupt muscle bundles and gap junctions, which slows conduction and eventually blocks it in one direction."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Several mechanisms of electrical and structural remodelling of atrial tissue have been proposed. Fibrosis is well studied, and its significant role is confirmed."
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 19,
+          "short": "Accumulating evidence links inflammation to the onset and maintenance of atrial fibrillation. It contributes to the structural and electrical remodelling of the atria behind the disease."
+        }
+      ]
+    },
+    {
+      "h": "No symptoms: is it gone?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 21
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 5,
+          "short": "Symptoms may start and stop on their own (paroxysmal), stop after treatment (persistent), or always be present (permanent)."
+        },
+        {
+          "row": 25,
+          "short": "The main symptoms include an irregular pulse and palpitations: suddenly feeling the heart pound, race, flutter, or skip or miss a beat, for a few seconds up to a few minutes."
+        },
+        {
+          "row": 26
+        }
+      ]
+    },
+    {
+      "h": "What will you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 33
+        },
+        {
+          "row": 7,
+          "short": "Testing checks the rhythm and whether something else could be causing the symptoms. It may include an electrocardiogram, echocardiogram, chest X-ray and blood tests."
+        }
+      ],
+      "more": [
+        {
+          "row": 6
+        }
+      ]
+    },
+    {
+      "h": "Unstable: drug or shock?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36
+        },
+        {
+          "row": 15,
+          "short": "Emergency signs with a fast or irregular heartbeat include chest pain, breathlessness, fainting, or signs of a stroke such as one-sided weakness. Do not drive yourself to A&E (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What is treatment trying to prevent?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8
+        },
+        {
+          "row": 35
+        },
+        {
+          "row": 30,
+          "short": "Oral anticoagulation, preferably a DOAC, is advised for all eligible patients except those at low risk of stroke or thromboembolism. Antiplatelets alone are not indicated for stroke prevention."
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 32,
+          "short": "CHA2DS2-VA: 1 point each for heart failure, hypertension, diabetes, vascular disease and age 65 to 74. 2 points each for age 75 or over, and for a past stroke, TIA or arterial thromboembolism."
+        },
+        {
+          "row": 9,
+          "short": "Other options include ablation, which destroys a section of the heart, electrical cardioversion to reset the rhythm, and a pacemaker or implantable cardioverter defibrillator."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Most usual activities, including exercise, should be fine. But avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure."
+        },
+        {
+          "row": 16
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Atrial fibrillation sometimes causes no symptoms and is found during a routine check-up or tests for something else.",
+    "Shock an unstable patient: emergency electrical cardioversion must be performed.",
+    "In intermittent atrial fibrillation, symptoms and heart rhythm correlate poorly."
+  ],
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      36
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to score stroke risk and who needs an anticoagulant"
+    },
+    {
+      "t": "Anticoagulation around a planned cardioversion"
+    },
+    {
+      "t": "Rate control targets and which drug to choose"
+    }
+  ],
+  "trim": true
 }

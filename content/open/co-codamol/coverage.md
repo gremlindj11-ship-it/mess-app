@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 18.**
-- Checklist items: 16. **With an agreed statement: 7.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 28. **Agreed by two: 14.**
+- Checklist items: 16. **With an agreed statement: 6.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-co-codamol-about | 3 | 3 |
+| nhs-co-codamol-about | 3 | 2 |
 | mhra-codeine-children | 4 | 3 |
-| nhs-co-codamol-side-effects | 6 | 3 |
+| nhs-co-codamol-side-effects | 6 | 2 |
 | nhs-co-codamol-who | 2 | 1 |
 | nhs-co-codamol-interactions | 5 | 4 |
-| mhra-benzo-opioid | 1 | 1 |
-| nhs-co-codamol-how | 4 | 3 |
+| mhra-benzo-opioid | 1 | 0 |
+| nhs-co-codamol-how | 4 | 2 |
 | pmc12149667 | 2 | 0 |
 | pmc5765191 | 1 | 0 |
 | nhs-poisoning-symptoms | 1 | 0 |
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Class | What is in it | agreed | 2, 27, 28, 29, 30 |
 | 2 | Mechanism | Codeine becomes morphine | agreed | 4, 5 |
 | 3 | Mechanism | Why paracetamol harms the liver | written, not agreed | 20, 26 |
-| 4 | Uses | What it is used for | agreed | 3 |
+| 4 | Uses | What it is used for | written, not agreed | 3 |
 | 5 | Side effects | Common ones | agreed | 6 |
 | 6 | Side effects | Serious ones | written, not agreed | 7, 31, 32 |
 | 7 | Side effects | Constipation | written, not agreed | 8 |

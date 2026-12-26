@@ -290,8 +290,8 @@
    "kind": "next step",
    "answer_first": true,
    "story_step": "Who needs the clot cleared fast?",
-   "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
-   "task": "Which additional option can be considered because of the recurrence?",
+   "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation. She has been taking it as prescribed, and changing the anticoagulant has been discussed.",
+   "task": "Which option can also be considered?",
    "options": [
     {
      "t": "Place an inferior vena cava filter",
@@ -361,15 +361,9 @@
    "id": "pe-sba-shock",
    "kind": "next step",
    "answer_first": true,
-<<<<<<< HEAD
    "story_step": "Who needs the clot cleared fast?",
-   "stem": "A 68-year-old man on the orthopaedic ward, 3 days after a hip replacement, suddenly becomes breathless. He is cold and clammy, pulse 128/min, blood pressure 78/50 mmHg despite fluids. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism.",
-   "task": "What is the most appropriate next step in management?",
-=======
-   "story_step": "How risk changes treatment",
    "stem": "A 68-year-old man on a medical ward, recovering from pneumonia, suddenly becomes breathless. He is cold and clammy, with a pulse of 128 beats per minute and a blood pressure of 78/50 mmHg despite fluids and noradrenaline. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism. He has had no surgery, stroke or bleeding.",
    "task": "What is the most appropriate treatment to add to heparin?",
->>>>>>> origin/main
    "options": [
     {
      "t": "Systemic thrombolysis",
@@ -681,7 +675,7 @@
    "id": "pe-sba-risk-group",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How diagnosis and risk assessment fit together",
+   "story_step": "How dangerous is this one?",
    "stem": "A 61-year-old woman has a pulmonary embolism confirmed on CT pulmonary angiography. Her blood pressure is 126/78 mmHg and she is alert. The scan shows that her right ventricle is wider than her left and that the septum is bowed.",
    "task": "Which risk group is she in, and why?",
    "options": [
@@ -733,10 +727,61 @@
    "idea": "Unstable haemodynamics make a pulmonary embolism high risk. In a stable patient, right heart strain makes it intermediate risk, and no strain makes it low risk."
   },
   {
+   "id": "pe-sba-filter-out",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs the clot cleared fast?",
+   "stem": "A 68-year-old man had an inferior vena cava filter placed for a pulmonary embolism, because a bleeding ulcer ruled out anticoagulation. Three months later the ulcer has healed and he now takes apixaban.",
+   "task": "What is the best plan for the filter?",
+   "options": [
+    {
+     "t": "Remove it, as it raises the risk of leg clots",
+     "role": "key",
+     "rows": [
+      53
+     ]
+    },
+    {
+     "t": "Keep it, as it lowers his overall mortality",
+     "role": "do not",
+     "rows": [
+      53
+     ],
+     "why": "Filters reduce the short-term risk of another embolism but have no impact on overall mortality."
+    },
+    {
+     "t": "Keep it, and stop the anticoagulant instead",
+     "role": "do not",
+     "rows": [
+      52,
+      53
+     ],
+     "why": "The filter was for when he could not be anticoagulated. Now he can, and the filter carries long-term risks."
+    },
+    {
+     "t": "Replace it, as old filters stop catching clots",
+     "role": "do not",
+     "rows": [
+      53
+     ],
+     "why": "A filter is retrieved when it is no longer necessary. A new one would carry the same risks."
+    },
+    {
+     "t": "Leave it, as removal is needed only if it fractures",
+     "role": "do not",
+     "rows": [
+      53
+     ],
+     "why": "Fracture is one complication, but a filter should be retrieved at the earliest when it is no longer needed."
+    }
+   ],
+   "idea": "Filters cut the short-term risk of another embolism but increase deep vein thrombosis in the long run, so retrieve them as soon as they are not needed."
+  },
+  {
    "id": "pe-sba-rv-failure",
    "kind": "why",
    "answer_first": true,
-   "story_step": "How the right ventricle comes under strain",
+   "story_step": "Why can the heart fail?",
    "stem": "A 57-year-old man collapses eight days after a hip replacement. His blood pressure is 78/50 mmHg and his neck veins are distended. CT shows large emboli in both pulmonary arteries.",
    "task": "What best explains his low blood pressure?",
    "options": [
@@ -789,7 +834,7 @@
    "id": "pe-sba-cteph",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How the right ventricle comes under strain",
+   "story_step": "What happens afterwards?",
    "stem": "A 64-year-old woman was treated for a large pulmonary embolism nine months ago and still takes an anticoagulant. She has become steadily more breathless since. Echocardiography shows a dilated, thick-walled right ventricle, a fast tricuspid regurgitation jet and a normal left ventricle. She has no leg swelling.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -842,7 +887,7 @@
    "id": "pe-sba-first-step",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How diagnosis and risk assessment fit together",
+   "story_step": "Which test comes first?",
    "stem": "A 34-year-old woman has had mild pleuritic chest pain since yesterday. She takes the combined pill. Her pulse is 84 beats per minute, blood pressure 122/76 mmHg and oxygen saturation 98% on air. Her chest X-ray and ECG are normal, and the doctor is considering a pulmonary embolism.",
    "task": "What should be done first?",
    "options": [

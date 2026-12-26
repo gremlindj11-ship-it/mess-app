@@ -29,14 +29,12 @@ function curTopics(cur) {
   const listFor = (a) => (cur.areas[a] || []).map(([label]) => items.find(x => x.area === a && x.label === label)).filter(it => it && (ui.curAll || curTopicFor(it))).sort((x, y) => rk(x) - rk(y)).map(it => Object.assign(new String(btn(it)), { ready: rk(it) === 0 }));
   return { area, areaNames, st, list, found, picked, listFor, ready: items.filter(it => rk(it) === 0).length };
 }
-// How much of the course Mess has written, with its source. brief: the count alone, for the computer page (lpages.js), whose lists show the rest.
-const covLine = (cur, v, brief) => `<p class="s m ccov">${esc(cur.short)}: Mess has written <b>${v.ready}</b> of ${v.st.all} conditions so far. ${brief ? '' : `${v.st.done + (v.st.part || 0) - v.ready} more have a page you can add your own to while Mess writes them. `}<a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
 // Wrap the Topics page: same header, search and "Yours so far", but the areas and lists come from the curriculum.
 { const base = topics; topics = function () {
   const cur = curNow(); if (!cur || ui.tnew || (ui.topic && TOPICS.has(ui.topic)) || (ui.ptopic && PRACTICE.has(ui.ptopic))) return base();
   if (ui.citem) { const [a, l] = ui.citem.split('\u0001'), it = curItems(cur).find(x => x.area === a && x.label === l); if (it && !curTopicFor(it)) return curItemPage(cur, it); ui.citem = null; }
   const html = base(), v = curTopics(cur), q = (ui.tq || '').trim();
-  const cov = covLine(cur, v);
+  const cov = `<p class="s m ccov">${esc(cur.short)}: Mess has written <b>${v.ready}</b> of ${v.st.all} conditions so far. ${v.st.done + (v.st.part || 0) - v.ready} more have a page you can add your own to while Mess writes them. <a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
   if (q) { if (!v.found.length) return html; const extra = `<div class="row" style="gap:6px;margin-top:10px"><span class="s m">On the ${esc(cur.short)}, not written yet:</span>${v.found.slice(0, 12).map(it => `<button class="tag big cunwritten" data-a="curopen" data-v="${esc(it.area + '\u0001' + it.label)}">${esc(it.label)}</button>`).join('')}</div>`; const i = html.lastIndexOf('</div>'); return i > 0 ? html.slice(0, i) + extra + html.slice(i) : html + extra; }
   // Conditions show the curriculum's own areas, all at once like the base page (topicIndex); Drugs and Beyond conditions are the base page's.
   const at = html.indexOf('<div class="tall'); if (at < 0) return html;

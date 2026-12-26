@@ -158,15 +158,8 @@ function askDodge() {
   const apply = () => { const p = askPos(); b.style.transform = p ? p.match(/transform:([^;"]*)/)[1] : ''; };
   b.style.transition = 'none'; b.style.transform = ''; const r = b.getBoundingClientRect(); apply(); b.offsetWidth; b.style.transition = '';
   if (!r.width) { ui.askD = [0, 0]; ui.askKey = ''; return; } // hidden here (a phone's own pages): the same as none
-  // How bad a spot is: points all over the button, close enough that a thin row can't slip between two of them (24 Dec 2026: with
-  // five points it sat on two topic names at once). Words, a picture or a small button under it count far more than the empty
-  // end of a long row, which can still be read and pressed.
-  // On a computer, words that can't be pressed count too, so it takes empty space before a heading's count (25 Dec 2026).
-  // On a phone the words fill the width, and stepping round them would only make it wander.
-  const wide = innerWidth >= 760, ink = new Map(), inkOf = (q) => { if (!ink.has(q)) { const g = document.createRange(); g.selectNodeContents(q); ink.set(q, q.matches('input, select, textarea') || !q.textContent.trim() ? null : [...g.getClientRects()].filter(c => c.width < q.offsetWidth * .9 || c.height < 30)); } return ink.get(q); };
-  const weigh = (x, y) => { for (const el of document.elementsFromPoint(x, y)) { if (el.closest('.ask, .rail, .bbar, #ftoast')) continue; const q = el.closest('button, a[href], input, select, textarea, summary, [data-a]'); if (!q || q === document.body) { if (wide && [...el.childNodes].some(n => n.nodeType === 3 && n.data.trim()) && inkOf(el).some(c => x > c.left - 2 && x < c.right + 2 && y > c.top && y < c.bottom)) return 45; continue; } const t = inkOf(q); return !t || t.some(c => x > c.left - 5 && x < c.right + 5 && y > c.top - 3 && y < c.bottom + 3) ? 50 : 1; } return 0; };
-  const G = [.5, .05, .95, .27, .73, .16, .84, .39, .61], P = G.flatMap(fx => G.map(fy => [fx, fy])).filter(([fx, fy]) => Math.hypot(fx - .5, fy - .5) <= .52); // the middle and the edges first, so a bad spot is given up on early
-  const covers = (dx, dy, most = 1e6) => { let n = 0; for (const [fx, fy] of P) { const x = r.left - dx + r.width * fx, y = r.top - dy + r.height * fy; if (y < 8 || x < 0) return 1e6; n += weigh(x, y); if (n >= most) return n; } return n; };
+  const pressable = (x, y) => document.elementsFromPoint(x, y).some(el => !el.closest('.ask, .rail, .bbar, #ftoast') && el.closest('button, a[href], input, select, textarea, summary, [data-a]') && el !== document.body);
+  const covers = (dx, dy) => { const pts = [[.5, .5], [.15, .5], [.85, .5], [.5, .12], [.5, .88]]; return pts.some(([fx, fy]) => { const x = r.left - dx + r.width * fx, y = r.top - dy + r.height * fy; return y < 8 || x < 0 || pressable(x, y); }); };
   // up the right-hand side first, then the same on the left (past the side rail on a computer)
   const rail = document.querySelector('.rail'), left = Math.max(0, r.left - ((rail && rail.offsetParent ? rail.getBoundingClientRect().right : 0) + 12));
   // A buddy the student dragged somewhere starts from that spot (its side first, then the other), and only steps off it
@@ -175,12 +168,8 @@ function askDodge() {
   // the same page as last time, and where it sits still covers nothing: it stays put
   const key = ui.page + '|' + (ui.topic || '') + '|' + innerWidth + 'x' + innerHeight + '|' + (spot ? spot.left + ':' + spot.up : '') + '|' + b.className, cur = ui.askD || [0, 0];
   if (ui.askKey !== key) { ui.askKey = key; ui.askNew = Date.now() + 450; } // a page that has just opened is still laying itself out: it may choose again for a moment, then it stays
-  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && covers(cur[0], cur[1]) <= (ui.askN || 0)) { apply(); return; }
-  // The first spot over nothing wins, its own side first. A page that is all list has none: then the first over no words and no
-  // small button (once there is one, the rest are only asked if they are quite empty), and failing that the least bad one.
-  const ks = Array.from({ length: Math.max(13, Math.floor(innerHeight / 52)) }, (x, i) => i * 26); let at = null, least = 1e6;
-  for (const dx of spot && spot.left ? [left, 0] : [0, left]) { for (const k of spot ? [...ks, -26, -52, -78, -104, -130, -156] : ks) { const dy = up0 + k; if (dy < 0) continue; const n = covers(dx, dy, least < 50 ? 1 : least); if (n < least && (!n || least >= 50)) { least = n; at = [dx, dy]; } if (!n) break; } if (!least) break; }
-  ui.askN = at ? least : 0;
+  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && !covers(cur[0], cur[1])) { apply(); return; }
+  let at = null; for (const dx of spot && spot.left ? [left, 0] : [0, left]) { for (const k of spot ? [0, 52, 104, 156, 208, 260, -52, -104, -156] : [0, 52, 104, 156, 208, 260]) { const dy = up0 + k; if (dy >= 0 && !covers(dx, dy)) { at = [dx, dy]; break; } } if (at) break; }
   ui.askD = at || (spot ? [spot.left ? left : 0, up0] : [0, 0]); apply();
 }
 { let t; const later = () => { clearTimeout(t); t = setTimeout(() => { try { askDodge(); } catch (e) { } }, 140); }; addEventListener('resize', later); { const draw2 = render; render = function () { const r = draw2.apply(this, arguments); setTimeout(later, 300); return r; }; } /* once more when a new page has settled */ try { new ResizeObserver(later).observe(document.body); } catch (e) { } } // and when the page grows or shrinks (a summary or picture arriving)

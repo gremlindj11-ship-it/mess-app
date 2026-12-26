@@ -1,15 +1,23 @@
 # Benign prostatic hyperplasia: story plan
 
-Written by Claude on 19 Dec 2026. Claude wrote the story, so Claude cannot check it: Gemini and Qwen read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A non-cancerous enlargement of the prostate (3, 16).
-2. **The one idea.** The enlarged prostate presses on the urethra and causes urinary problems; treatment steps up from lifestyle to medicines to surgery (3, 10).
-3. **Shape.** Presentation. Mechanism, symptoms, checks and red flags, treatment.
-4. **Mixed up with.** Prostate cancer (7, 16).
-5. **Often got wrong.** It is not caused by prostate cancer and does not raise its risk (16).
-6. **Arbitrary lists.** Symptoms (4), tests (9) and medicines (11) stay lists.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Who gets it (2, 15 held), the GP examination and diary (8 held), self-help tips (14 held).
-9. **Which teaching moves, and why?** Sequence in step 4: lifestyle first, medicines if symptoms worsen, then surgery such as TURP (10, 11, 12).
+**The question that runs through it:** A man has an enlarged prostate. Does it make prostate cancer more likely? Asked first (predict), answered in step 2 (7, 16) and asked again a week later (explain: 6, 7, 16). Row 16 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** 2, 8, 14 and 15 (held).
+1. **What kind of thing is this?** A gland pressing on the urethra (3).
+2. **The one idea.** The prostate squeezes the pipe, so the flow suffers first (3, 4).
+3. **Shape.** Mechanism. The squeeze, cancer or not, medicines by job, when to operate.
+4. **Mixed up with.** Prostate cancer (7).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Symptoms (4).
+7. **Pictures or tables.** One table: medicines by job.
+8. **Not told by the agreed rows.** Retention and catheters (17), bladder medicines causing retention (18), PSA on finasteride (21).
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** constipation, coffee and other medicines making a prostate problem worse (14).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 8, 15, 19, 20, 22. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why does the flow slow down?; 2. Could it be cancer?; 3. Which medicine does which job?; 4. When is surgery next?. Where an answer above names a step by number, this list is the one to follow.

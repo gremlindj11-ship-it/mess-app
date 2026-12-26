@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 30. **Agreed by two: 19.**
+- Statements written: 32. Checked by at least one checker: 30. **Agreed by two: 17.**
 - Checklist items: 20. **With an agreed statement: 13.** Partly: 1. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11508259 | 25 | 16 |
-| pmc6947162 | 6 | 2 |
-| nhs-hydrocortisone-questions | 1 | 1 |
+| pmc6947162 | 6 | 1 |
+| nhs-hydrocortisone-questions | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

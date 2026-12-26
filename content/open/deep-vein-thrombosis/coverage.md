@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 33.**
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 32.**
 - Checklist items: 36. **With an agreed statement: 19.** Partly: 7. Written but not agreed: 7. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13081030 | 1 | 0 |
 | nhs-hrt-benefits-risks | 1 | 0 |
 | pmc11433414 | 1 | 0 |
-| pmc12133558 | 1 | 1 |
+| pmc12133558 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 17.**
+- Statements written: 31. Checked by at least one checker: 30. **Agreed by two: 13.**
 - Checklist items: 18. **With an agreed statement: 1.** Partly: 10. Written but not agreed: 5. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9253417 | 1 | 0 |
-| pmc6490003 | 11 | 3 |
+| pmc6490003 | 11 | 0 |
 | nhs-penile-cancer-causes | 5 | 4 |
-| nhs-penile-cancer-symptoms | 6 | 4 |
+| nhs-penile-cancer-symptoms | 6 | 3 |
 | nhs-penile-cancer-tests | 2 | 2 |
 | nhs-penile-cancer-treatment | 6 | 4 |
 

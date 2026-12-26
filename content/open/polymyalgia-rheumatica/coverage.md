@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 50. Checked by at least one checker: 47. **Agreed by two: 31.**
+- Statements written: 50. Checked by at least one checker: 47. **Agreed by two: 28.**
 - Checklist items: 20. **With an agreed statement: 12.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-polymyalgia-rheumatica | 11 | 7 |
 | pmc9785629 | 3 | 3 |
-| pmc11275637 | 6 | 3 |
+| pmc11275637 | 6 | 2 |
 | nhs-polymyalgia-rheumatica-symptoms | 3 | 1 |
 | nhs-polymyalgia-rheumatica-diagnosis | 7 | 6 |
 | nhs-polymyalgia-rheumatica-treatment | 10 | 5 |
 | nhs-giant-cell-arteritis | 4 | 3 |
 | pmc9435397 | 1 | 1 |
-| pmc9927059 | 2 | 1 |
+| pmc9927059 | 2 | 0 |
 | pmc8979902 | 2 | 0 |
-| pmc11349539 | 1 | 1 |
+| pmc11349539 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -1,150 +1,228 @@
 {
- "topic": "Abdominal aortic aneurysm",
- "shape": "presentation",
- "writer": "gpt",
- "from": "the agreed open-source statements",
- "covers": "It covers aortic weakness and swelling, risk, how aneurysms are found, monitoring and rupture.",
- "not_covered": "The gaps list topics outside the agreed statements.",
- "idea": "An abdominal aortic aneurysm develops when the aorta weakens. It often causes no symptoms and is usually found during screening or tests for something else.",
- "idea_rows": [
-  2,
-  4,
-  5
- ],
- "steps": [
-  {
-   "h": "How the artery changes",
-   "section": "Pathophysiology",
-   "pts": [
-    {
-     "row": 2
-    },
-    {
-     "row": 4
-    }
-   ]
-  },
-  {
-   "h": "Who is more likely to have it",
-   "section": "Pathophysiology",
-   "bridge": "Infrarenal aneurysms are more prevalent in men, and smoking history may widen that difference.",
-   "pts": [
-    {
-     "row": 12
-    },
-    {
-     "row": 11,
-     "short": "Higher AAA risk: men 65+, current/former smokers, high BP/cholesterol, affected close relative, coronary/PAD (atherosclerosis), COPD or disorders e.g. Marfan."
-    }
-   ]
-  },
-  {
-   "h": "How it is found",
-   "section": "Investigations",
-   "bridge": "An aneurysm often causes no symptoms and is usually found during screening or another investigation.",
-   "pts": [
-    {
-     "row": 5
-    },
-    {
-     "row": 6
-    },
-    {
-     "row": 8
-    }
-   ]
-  },
-  {
-   "h": "What happens during monitoring",
-   "section": "Management",
-   "bridge": "Regular scans are usually needed to see if the aneurysm is growing.",
-   "pts": [
-    {
-     "row": 16
-    },
-    {
-     "row": 13
-    },
-    {
-     "row": 14
-    },
-    {
-     "row": 18,
-     "short": "Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment."
-    }
-   ]
-  },
-  {
-   "h": "When rupture is suspected",
-   "section": "Management",
-   "bridge": "If an abdominal aortic aneurysm ruptures, emergency surgery is needed.",
-   "pts": [
-    {
-     "row": 17
-    }
-   ],
-   "flow": {
-    "cap": "When to call 999",
-    "claims": [
-     7,
-     17
-    ],
-    "steps": [
-     {
-      "ask": "Sudden severe abdominal or back pain, struggling to breathe or stopped breathing, pale/grey skin, or loss of consciousness?",
-      "paths": [
-       {
-        "if": "Any of these signs",
-        "then": "Call 999. Possible rupture is life-threatening and needs hospital treatment as soon as possible."
-       }
-      ]
-     },
-     {
-      "t": "Pale or grey skin may be easier to see on the palms or soles on brown or black skin."
-     },
-     {
-      "t": "Confirmed rupture requires emergency surgery."
-     }
-    ]
-   }
-  }
- ],
- "remember": [
-  "Ultrasound is the main test for finding out whether an abdominal aortic aneurysm is present.",
-  "Possible rupture is an emergency needing hospital treatment as soon as possible."
- ],
- "remember_rows": [
-  [
-   8
+  "topic": "Abdominal aortic aneurysm",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "the agreed open-source statements",
+  "covers": "It covers why the aorta swells, how an aneurysm is found and watched, rupture, and open beside endovascular repair.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "An abdominal aortic aneurysm (AAA) is a swelling in a weakened aorta. It often causes no symptoms and is usually found at screening or during tests for another condition.",
+  "idea_rows": [
+    2,
+    4,
+    5
   ],
-  [
-   7,
-   17
-  ]
- ],
- "gaps": [
-  {
-   "t": "Diagnostic diameter, size bands and surveillance intervals"
+  "predict": {
+    "q": "A ruptured aortic aneurysm is on its way to theatre. Do you give boluses of crystalloid?",
+    "opts": [
+      "No, avoid them before surgery",
+      "Yes, as much as it takes to get a normal pressure",
+      "Yes, while waiting for an MRI"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Boluses of crystalloid before surgery should be avoided because they are thought to cause or worsen bleeding.",
+    "rows": [
+      27
+    ]
   },
-  {
-   "t": "Screening eligibility and referral pathways"
+  "explain": {
+    "q": "Why are crystalloid boluses avoided before surgery for a ruptured aneurysm?",
+    "check": [
+      "They are thought to cause or worsen bleeding",
+      "Rupture is a surgical emergency",
+      "MRI is not suitable when rupture is suspected"
+    ],
+    "rows": [
+      25,
+      27,
+      28
+    ]
   },
-  {
-   "t": "Elective repair thresholds and choice of repair technique"
-  }
- ],
- "moves": [
-  {
-   "move": "cause first",
-   "step": 1
-  },
-  {
-   "move": "illness script",
-   "step": 3
-  },
-  {
-   "move": "sequence",
-   "step": 5
-  }
- ]
+  "steps": [
+    {
+      "h": "What makes the wall give way?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 35
+        }
+      ]
+    },
+    {
+      "h": "Could you feel it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 36
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 6,
+          "short": "A growing aneurysm may sometimes cause abdominal or back pain, or a pulsing feeling in the abdomen."
+        }
+      ]
+    },
+    {
+      "h": "Why not fix every one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19
+        },
+        {
+          "row": 20,
+          "short": "With a small aneurysm, early elective repair offers no advantage. Surveillance with best medical care and lifestyle change is considered safe and cost-effective."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
+        {
+          "row": 16
+        },
+        {
+          "row": 13
+        }
+      ]
+    },
+    {
+      "h": "It has ruptured: what now?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Strongly suspect rupture in an older person with abdominal or back pain, with or without unstable circulation, syncope, bruising of the flank or umbilicus, or an unexplained fall or loss of consciousness."
+        },
+        {
+          "row": 7,
+          "short": "Call 999 for sudden severe abdominal or back pain, trouble breathing, pale or grey skin, or loss of consciousness. These could be signs of rupture, a life-threatening emergency."
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 26,
+          "short": "Just before repair: permissive hypovolaemia with controlled low blood pressure (e.g. systolic under 90 mmHg), balanced transfusion, active warming, and as little aggressive crystalloid as possible."
+        },
+        {
+          "row": 38,
+          "short": "CT angiography is the gold standard for diagnosing rupture, treatment decisions, treatment planning and assessment after surgery."
+        },
+        {
+          "row": 25
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "The classic triad (abdominal or back pain, shock, a palpable mass) is present in only about 50%. So rupture is often misdiagnosed as a heart attack, ureteric colic or a perforated ulcer."
+        },
+        {
+          "row": 22
+        }
+      ]
+    },
+    {
+      "h": "Stent or open repair?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Rupture with acute bleeding is a surgical emergency. It can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows."
+        },
+        {
+          "row": 33,
+          "short": "Endoleak: blood keeps flowing inside the aneurysm sac after EVAR. Pressure rises, the aneurysm grows again and eventually ruptures. It is the most common complication and often needs another procedure."
+        }
+      ],
+      "table": {
+        "cap": "Two ways to repair it",
+        "head": [
+          "",
+          "Endovascular",
+          "Open"
+        ],
+        "rows": [
+          [
+            "Elective outcomes",
+            "Better short-term outcomes, but lower durability and more reinterventions",
+            "Major surgery with early operative risks, but seen as a definitive repair"
+          ],
+          [
+            "Follow-up",
+            "Lifelong surveillance with regular imaging, because of the risk of late endoleak, stent graft migration or infection",
+            "No routine follow-up needed"
+          ],
+          [
+            "When",
+            "Method of choice in rupture if the anatomy allows",
+            "When the vessels do not meet the requirements of endovascular repair"
+          ]
+        ],
+        "claims": [
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "rule": "Endovascular repair needs lifelong surveillance, while open repair does not need routine follow-up."
+      },
+      "more": [
+        {
+          "row": 34
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Palpation of the abdomen is insensitive for detecting an abdominal aortic aneurysm.",
+    "In ruptured abdominal aortic aneurysm, avoid boluses of crystalloid before surgery because they are thought to cause or worsen bleeding.",
+    "Endovascular repair needs lifelong surveillance with regular imaging."
+  ],
+  "remember_rows": [
+    [
+      36
+    ],
+    [
+      27
+    ],
+    [
+      30
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The sizes used to decide on scans and surgery"
+    },
+    {
+      "t": "Who is screened and when"
+    },
+    {
+      "t": "Blood pressure targets before repair"
+    },
+    {
+      "t": "How rupture is mistaken for other conditions"
+    }
+  ],
+  "trim": true
 }

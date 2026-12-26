@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 21.**
-- Checklist items: 17. **With an agreed statement: 14.** Partly: 2. Written but not agreed: 0. Nothing found in the sources: 1.
+- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 19.**
+- Checklist items: 17. **With an agreed statement: 14.** Partly: 1. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-scarlet-fever-factsheet | 15 | 7 |
 | pmc8717983 | 1 | 1 |
-| gov-schools-a-to-z | 5 | 3 |
+| gov-schools-a-to-z | 5 | 2 |
 | nhs-scarlet-fever | 10 | 7 |
 | gov-measles-factsheet | 1 | 0 |
 | nhs-kawasaki-disease | 1 | 1 |
 | gov-notifiable-diseases | 1 | 1 |
-| pmc5649319 | 2 | 1 |
+| pmc5649319 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Presentation | Strawberry tongue, flushed cheeks and peeling | agreed | 13, 14, 15, 16 |
 | 8 | Investigations | Clinical diagnosis and throat swab | agreed | 17 |
 | 9 | Management | Antibiotics and symptom relief | agreed | 21, 22, 23, 31, 32, 33, 34, 37 |
-| 10 | Management | Staying away from school | partly | 24, 25, 26, 35, 36 |
+| 10 | Management | Staying away from school | written, not agreed | 24, 25, 26, 35, 36 |
 | 11 | Management | Telling public health | agreed | 27 |
 | 12 | Confused with | Measles | agreed | 18, 19 |
 | 13 | Confused with | Kawasaki disease | partly | 20 |

@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 23.**
+- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 18.**
 - Checklist items: 16. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-codeine-about | 12 | 8 |
+| nhs-codeine-about | 12 | 6 |
 | mhra-codeine-children | 11 | 9 |
 | pmc12476432 | 1 | 1 |
 | pmc10144480 | 1 | 1 |
 | mhra-benzo-opioid | 1 | 1 |
-| pmc10933112 | 3 | 2 |
+| pmc10933112 | 3 | 0 |
 | nhs-anaphylaxis | 1 | 0 |
-| nhs-poisoning-symptoms | 1 | 1 |
+| nhs-poisoning-symptoms | 1 | 0 |
 | opioid-medicines-and-the-risk-of-addiction | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |

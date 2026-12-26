@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 73. Checked by at least one checker: 68. **Agreed by two: 26.**
-- Checklist items: 24. **With an agreed statement: 2.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 73. Checked by at least one checker: 71. **Agreed by two: 24.**
+- Checklist items: 24. **With an agreed statement: 2.** Partly: 17. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13318095 | 34 | 20 |
-| pmc7177924 | 21 | 2 |
+| pmc7177924 | 21 | 0 |
 | nhs-confusion | 3 | 3 |
 | pmc8099016 | 3 | 1 |
 | pmc4066613 | 3 | 0 |
@@ -37,7 +37,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Investigations | Collateral history and change from baseline | partly | 27, 62 |
 | 16 | Investigations | Bedside tools: 4AT, CAM and attention tests | partly | 29, 30, 31, 32, 33, 64, 65, 66 |
 | 17 | Investigations | Life-threatening causes to look for first | partly | 25 |
-| 18 | Management | Treat the cause | partly | 34, 35 |
+| 18 | Management | Treat the cause | written, not agreed | 34, 35 |
 | 19 | Management | Environment, orientation and avoiding restraint | partly | 36, 42, 70 |
 | 20 | Management | Medicines for severe agitation | written, not agreed | 37, 38, 39, 40, 67, 68, 74 |
 | 21 | Prevention | Multicomponent prevention | partly | 41, 42, 69, 70 |

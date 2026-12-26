@@ -1,15 +1,23 @@
 # HIV: story plan
 
-Written by Claude on 14 Dec 2026, overnight batch. Claude wrote the story, so Claude cannot check it: Gemini and a second reader (Qwen, or Llama standing in) read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+
+**The question that runs through it:** Someone on effective HIV treatment has an undetectable viral load. Can they pass HIV on through sex? Asked first (predict), answered in step 5 (10) and asked again a week later (explain: 10, 22). Row 10 rules out both wrong options. No source shows that students pick the wrong options.
 
 1. **What kind of thing is this?** A virus that weakens the immune system (2).
-2. **The one idea.** No cure yet, but with treatment most people live a long and healthy life and do not develop AIDS (2, 24).
-3. **Shape.** Presentation. What it is, spread, risk, why it is missed, testing, treatment.
-4. **Mixed up with.** AIDS, which is late-stage HIV (3).
-5. **Often got wrong.** Undetectable means untransmittable (10); not caught from everyday contact (9).
-6. **Arbitrary lists.** Risk groups (11) and ways it spreads (7, 8) stay as lists.
-7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Flu-like illness timing (4), emergency medicine within 72 hours (14), PrEP (15), testing after 72 hours (17), time to undetectable (23): all held by the figures check.
-9. **Which teaching moves, and why?** Cause first in step 1: a weakened immune system explains the serious illnesses of advanced HIV (2, 6).
+2. **The one idea.** It is silent for years, so testing finds it and treatment stops both the illness and the spread (5, 10, 24).
+3. **Shape.** Presentation. The quiet years, how it spreads, testing, treatment, late disease.
+4. **Mixed up with.** Common flu-like illnesses (5) and glandular fever (28).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Who is at higher risk (11, 12).
+7. **Pictures or tables.** One table: how it spreads and how it does not.
+8. **Not told by the agreed rows.** Early illness (26, 28, 31) and mother-to-baby risk (30).
+9. **Which teaching moves, and why?** None.
 
-**Statements not used:** row 12 (too long a list for the story); 4, 14, 15, 17, 23 (held by the figures check).
+**Links students may not expect:** treatment as a way of preventing spread (10).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 4, 17, 23, 24, 27, 29. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+
+**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why do so many people not know?; 2. How does it spread, and how does it not?; 3. Can you trust a negative test?; 4. What if it never gets treated?; 5. What does treatment change for everyone else?. Where an answer above names a step by number, this list is the one to follow.

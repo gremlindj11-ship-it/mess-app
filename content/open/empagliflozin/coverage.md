@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 18.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-sglt2-ketones | 4 | 3 |
 | pmc13627522 | 6 | 5 |
-| nhs-empagliflozin-questions | 17 | 13 |
+| nhs-empagliflozin-questions | 17 | 9 |
 | gov-sglt2-dka | 1 | 0 |
 | gov-sglt2-fournier | 2 | 1 |
 

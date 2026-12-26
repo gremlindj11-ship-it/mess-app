@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Statements written: 34. Checked by at least one checker: 30. **Agreed by two: 14.**
 - Checklist items: 16. **With an agreed statement: 12.** Partly: 3. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9830470 | 4 | 3 |
-| nhs-sumatriptan-about | 17 | 14 |
+| nhs-sumatriptan-about | 17 | 9 |
 | pmc9985459 | 2 | 1 |
 | pmc8567924 | 6 | 1 |
-| pmc10605322 | 1 | 1 |
-| pmc8321897 | 2 | 1 |
-| pmc6166610 | 1 | 1 |
+| pmc10605322 | 1 | 0 |
+| pmc8321897 | 2 | 0 |
+| pmc6166610 | 1 | 0 |
 | nhs-poisoning-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

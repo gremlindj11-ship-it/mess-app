@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 41. **Agreed by two: 22.**
-- Checklist items: 20. **With an agreed statement: 7.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 45. Checked by at least one checker: 43. **Agreed by two: 15.**
+- Checklist items: 20. **With an agreed statement: 6.** Partly: 9. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12640676 | 15 | 10 |
-| gov-flu-antivirals | 14 | 4 |
-| nhs-flu | 9 | 4 |
+| gov-flu-antivirals | 14 | 3 |
+| nhs-flu | 9 | 2 |
 | pmc12148406 | 1 | 0 |
-| pmc12904692 | 1 | 1 |
-| nhs-flu-vaccine | 1 | 1 |
-| pmc6642581 | 3 | 2 |
+| pmc12904692 | 1 | 0 |
+| nhs-flu-vaccine | 1 | 0 |
+| pmc6642581 | 3 | 0 |
 | pmc8225176 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Typical symptoms | partly | 8, 37 |
 | 6 | Presentation | Children | agreed | 9, 38 |
 | 7 | Confused with | The common cold | agreed | 10, 32, 33 |
-| 8 | Confused with | Other illnesses that influenza can look like | agreed | 11, 12 |
+| 8 | Confused with | Other illnesses that influenza can look like | partly | 11, 12 |
 | 9 | Investigations | When and how to test | partly | 13, 14, 15, 39, 40 |
 | 10 | Management | Care of a healthy person | partly | 16, 17, 30 |
 | 11 | Management | Antivirals for people at risk | written, not agreed | 18, 21, 34 |

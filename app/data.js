@@ -7,7 +7,7 @@ const THEMES = {
   midnight: { name: 'Midnight', c: ['#0C1512','#14221C','#26372F','#E9F2ED','#A9BDB3','#6EEDBB','#07241A','#17352A','#FFB596','#2A1109'] },
   wake: { name: 'Bright green', c: ['#C8F560','#B3E549','#94C938','#10240A','#35531F','#0F5B2A','#FFFFFF','#A6DB3F','#10240A','#C8F560'] },
   sunset: { name: 'Sunset red', c: ['#2A0C0C','#3D1414','#5C2420','#FFEDE4','#E0B3A3','#FF7A59','#2A0C0C','#56201A','#FFC56E','#2A1400'] },
-  sunrise: { name: 'Sunrise', c: ['#FFF1E6','#FFE3CF','#F2C6A8','#3A1712','#7A4433','#A63508','#FFFFFF','#FFD5BA','#5B2A86','#FFFFFF'] },
+  sunrise: { name: 'Sunrise', c: ['#FFF1E6','#FFE3CF','#F2C6A8','#3A1712','#7A4433','#B23A0A','#FFFFFF','#FFD5BA','#5B2A86','#FFFFFF'] },
   ocean: { name: 'Ocean blue', c: ['#071A2E','#0E2A45','#1E4263','#EAF4FB','#A8C3D8','#6CC4FF','#04213A','#123A5E','#FFD27A','#2B1D00'] },
   forest: { name: 'Forest', c: ['#F1F4EC','#E3EADA','#C6D2B8','#1C2A1A','#4F6149','#2F6B3A','#FFFFFF','#D3DFC6','#8A4B1F','#FFFFFF'] },
   dusk: { name: 'Dusk', c: ['#1B1430','#281E45','#3D2F63','#F1ECFB','#BDB0DA','#C8A8FF','#1B1030','#35275C','#FF9EC4','#33061A'] },

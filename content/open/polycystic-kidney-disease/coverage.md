@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 19.**
-- Checklist items: 20. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 17.**
+- Checklist items: 20. **With an agreed statement: 11.** Partly: 3. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-adpkd | 7 | 2 |
-| pmc13204410 | 3 | 2 |
-| nhs-adpkd-symptoms | 4 | 3 |
+| pmc13204410 | 3 | 1 |
+| nhs-adpkd-symptoms | 4 | 2 |
 | nhs-adpkd-complications | 3 | 3 |
 | nhs-adpkd-diagnosis | 4 | 2 |
 | nhs-adpkd-treatment | 7 | 7 |
@@ -19,8 +19,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 |---|---|---|---|---|
 | 1 | Definition | What ADPKD is | agreed | 2 |
 | 2 | Causes | Genes and inheritance | written, not agreed | 3, 4 |
-| 3 | Pathophysiology | How cysts damage the kidney | agreed | 6 |
-| 4 | Presentation | When it shows and first symptoms | partly | 7, 8 |
+| 3 | Pathophysiology | How cysts damage the kidney | written, not agreed | 6 |
+| 4 | Presentation | When it shows and first symptoms | written, not agreed | 7, 8 |
 | 5 | Presentation | High blood pressure | agreed | 6, 10 |
 | 6 | Presentation | Pain, stones and infection | partly | 8, 9, 24 |
 | 7 | Presentation | Disease outside the kidneys | partly | 11, 12 |

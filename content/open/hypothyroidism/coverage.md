@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 24. **Agreed by two: 18.**
-- Checklist items: 31. **With an agreed statement: 17.** Partly: 6. Written but not agreed: 5. Nothing found in the sources: 3.
+- Statements written: 27. Checked by at least one checker: 24. **Agreed by two: 17.**
+- Checklist items: 31. **With an agreed statement: 16.** Partly: 6. Written but not agreed: 6. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6367787 | 2 | 2 |
 | pmc8528480 | 1 | 1 |
 | pmc8006441 | 1 | 0 |
-| pmc5680379 | 2 | 1 |
+| pmc5680379 | 2 | 0 |
 | pmc13871086 | 2 | 1 |
 | pmc8600254 | 1 | 0 |
 | pmc11508259 | 3 | 0 |
@@ -44,7 +44,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Elsewhere in the world | Access to diagnosis and replacement | nothing found |  |
 | 25 | Must know | Starting doses in older people and people with heart disease | written, not agreed | 20 |
 | 26 | Audit | How to take levothyroxine | agreed | 21, 22, 23 |
-| 27 | Management | A higher dose in pregnancy | agreed | 24 |
+| 27 | Management | A higher dose in pregnancy | written, not agreed | 24 |
 | 28 | Complications | Too much levothyroxine | written, not agreed | 25 |
 | 29 | Investigations | Pituitary hypothyroidism | written, not agreed | 26 |
 | 30 | Safety | Adrenal insufficiency first | written, not agreed | 27 |

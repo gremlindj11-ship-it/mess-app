@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 19.**
-- Checklist items: 18. **With an agreed statement: 11.** Partly: 2. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Checklist items: 18. **With an agreed statement: 10.** Partly: 2. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11750692 | 15 | 7 |
+| pmc11750692 | 15 | 6 |
 | pmc9759163 | 2 | 2 |
 | nhs-diabetes-insipidus | 2 | 2 |
 | nhs-diabetes-insipidus-causes | 3 | 1 |
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Management | Hypernatraemic dehydration in hospital | agreed | 22, 26, 27 |
 | 13 | Complications | Hyponatraemia from desmopressin | agreed | 28 |
 | 14 | Confused with | Diabetes mellitus | agreed | 3, 12, 13 |
-| 15 | Confused with | Primary polydipsia | agreed | 12, 14, 17 |
+| 15 | Confused with | Primary polydipsia | written, not agreed | 12, 14, 17 |
 | 16 | Often missed | Desmopressin withheld in hospital | agreed | 29 |
 | 17 | Why | Why desmopressin tells the two types apart | partly | 18, 24 |
 | 18 | Elsewhere in the world | Access to desmopressin | nothing found |  |

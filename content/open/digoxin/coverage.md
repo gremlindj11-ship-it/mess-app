@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 38. **Agreed by two: 23.**
+- Statements written: 40. Checked by at least one checker: 39. **Agreed by two: 19.**
 - Checklist items: 16. **With an agreed statement: 6.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-digoxin | 11 | 10 |
+| nhs-digoxin | 11 | 7 |
 | pmc10245077 | 13 | 10 |
 | pmc11508869 | 4 | 2 |
 | pmc11856498 | 3 | 0 |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8830040 | 2 | 0 |
 | pmc10913156 | 1 | 0 |
 | nhs-digoxin-questions | 1 | 0 |
-| nhs-anaphylaxis | 1 | 1 |
+| nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
