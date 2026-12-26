@@ -1,0 +1,219 @@
+{
+  "trim": true,
+  "topic": "Candesartan",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how candesartan works, its use in high blood pressure, heart failure and migraine prevention, potassium and kidney effects, pregnancy, interactions and stopping.",
+  "not_covered": "The gaps list the potassium result that means stopping, how much creatinine may rise, and what to do during an illness with dehydration.",
+  "idea": "It blocks the receptor for angiotensin II. Blood pressure falls, and potassium can climb.",
+  "idea_rows": [
+    2,
+    4,
+    8
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Angiotensin II can't reach its receptor, so blood vessels widen."
+        },
+        {
+          "row": 11,
+          "short": "Unlike an ACE inhibitor, it hardly touches bradykinin."
+        },
+        {
+          "row": 12,
+          "short": "Bradykinin may be behind the ACE inhibitor cough."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "High blood pressure and heart failure."
+        },
+        {
+          "row": 25,
+          "short": "In diabetic kidney disease, this kind of drug or an ACE inhibitor is preferred."
+        },
+        {
+          "row": 5,
+          "short": "It may be used to prevent migraine, though it isn't approved for that."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Potassium can go up, and the kidneys can work less well."
+        },
+        {
+          "row": 7,
+          "short": "Common: headaches, chest infections, tingling, and dizziness from low blood pressure."
+        },
+        {
+          "row": 10,
+          "short": "Rare: anaphylaxis, hepatitis, blood cell and kidney problems."
+        }
+      ]
+    },
+    {
+      "h": "What pushes potassium up?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Spironolactone with it: potassium can go dangerously high, above all with bad kidneys. It should be used with caution."
+        },
+        {
+          "row": 21,
+          "short": "An ACE inhibitor with it is not recommended: high potassium, low blood pressure and kidney harm."
+        },
+        {
+          "row": 20,
+          "short": "Potassium supplements and salt substitutes may not mix well with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Nor may lithium, NSAIDs or heparin."
+        }
+      ]
+    },
+    {
+      "h": "What about pregnancy?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It is not used in pregnancy. It can affect how the baby develops and cause premature birth."
+        },
+        {
+          "row": 16,
+          "short": "Planning a baby? They should be switched first, unless they can't do without it."
+        },
+        {
+          "row": 17,
+          "short": "It is generally not recommended when breastfeeding."
+        },
+        {
+          "row": 13,
+          "short": "Kidney or liver problems, or diabetes? It may not suit them."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Blood pressure, kidneys and liver."
+        },
+        {
+          "row": 24,
+          "short": "They should not stop it without talking to a doctor. The dose comes down gradually."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Candesartan",
+          "url": "https://www.nhs.uk/medicines/candesartan/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 31,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 29,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "It is not used in pregnancy, even for migraine.",
+    "Salt substitutes can contain potassium.",
+    "They should talk to a doctor before stopping it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How soon to check potassium and creatinine after starting"
+    },
+    {
+      "t": "How big a rise in creatinine is acceptable"
+    },
+    {
+      "t": "What to do if they are already pregnant on it: see Losartan"
+    }
+  ],
+  "predict": {
+    "q": "Someone on candesartan wants to try for a baby. What should happen?",
+    "opts": [
+      "Keep going until the test is positive",
+      "Switch to a medicine known to suit pregnancy",
+      "Take a lower dose"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Candesartan can affect how the baby develops and cause premature birth. The switch should come while they are still planning, unless they really can't do without it.",
+    "rows": [
+      16,
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why should someone on candesartan switch before they try for a baby?",
+    "check": [
+      "It can affect how the baby develops",
+      "It can cause premature birth"
+    ],
+    "rows": [
+      14,
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      14,
+      15
+    ],
+    [
+      20
+    ],
+    [
+      24
+    ]
+  ]
+}

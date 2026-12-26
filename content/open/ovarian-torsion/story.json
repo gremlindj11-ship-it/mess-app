@@ -1,0 +1,226 @@
+{
+  "topic": "Ovarian torsion",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the ovary twists, who is at risk, symptoms, what ultrasound and Doppler can and cannot show, look-alikes, and surgery before and after the menopause.",
+  "not_covered": "The gaps list how quickly surgery is needed, treatment in children and pregnancy, and ways to prevent another torsion.",
+  "idea": "The ovary twists on its own ligaments and its blood supply can be cut off. The signs are vague, which delays the diagnosis.",
+  "idea_rows": [
+    2,
+    12
+  ],
+  "predict": {
+    "q": "A Doppler scan shows blood still flowing to the ovary. Does that rule out torsion?",
+    "opts": [
+      "Yes, a twisted ovary has no flow",
+      "No, flow can be normal in torsion",
+      "Yes, as long as the ovary is a normal size"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Doppler flow does not exclude ovarian torsion, as it can be normal, decreased or absent. Torsion can also occur in ovaries of any size.",
+    "rows": [
+      17,
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why can a twisted ovary still have blood flow on Doppler?",
+    "check": [
+      "The veins are blocked before the arteries",
+      "The ovary has two blood supplies",
+      "So flow on Doppler does not exclude torsion"
+    ],
+    "rows": [
+      9,
+      10,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you think of it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Sudden pain, nausea, vomiting and a low fever."
+        },
+        {
+          "row": 12,
+          "short": "The symptoms are usually non-specific, which delays the diagnosis."
+        },
+        {
+          "row": 20,
+          "short": "In a woman of reproductive age with acute abdominal pain, stay suspicious even if imaging is inconclusive."
+        },
+        {
+          "row": 4,
+          "short": "Cysts, ovarian hyperstimulation, pregnancy and long ligaments make it more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "In a series of 28 women, all had lower abdominal pain, associated with tenderness; a mass was palpable in 14 (50%)."
+        }
+      ]
+    },
+    {
+      "h": "Which scan, and can it miss it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Ultrasound is the key test, but it misses some cases."
+        },
+        {
+          "row": 15,
+          "short": "The ovary may look round, enlarged and patchy."
+        },
+        {
+          "row": 16,
+          "short": "The whirlpool sign, twisted vessels, is highly suggestive."
+        },
+        {
+          "row": 17,
+          "short": "Normal Doppler flow does not exclude torsion."
+        },
+        {
+          "row": 18,
+          "short": "MRI can help if the ultrasound is unclear."
+        },
+        {
+          "row": 19,
+          "short": "Laparoscopy is the definitive way to diagnose it and to treat it."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "If the scan and the story suggest torsion, a twisted pedicle should mean an urgent call to gynaecology."
+        },
+        {
+          "row": 22,
+          "short": "Untwisting it is preferred to removing it, whenever possible."
+        },
+        {
+          "row": 23,
+          "short": "Looking dead is not enough reason to remove it: untwisting and keeping it is advocated even then."
+        },
+        {
+          "row": 24,
+          "short": "Before the menopause, removing the tube and ovary is recommended if cancer is suspected or the ovary is not viable."
+        },
+        {
+          "row": 25,
+          "short": "After the menopause, removing the tube and ovary is preferred, whether or not it is viable."
+        },
+        {
+          "row": 26,
+          "short": "It rarely comes back, but may do so more if there was no mass."
+        }
+      ],
+      "more": []
+    },
+    {
+      "h": "What happens inside the ovary?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "The veins are blocked before the arteries."
+        },
+        {
+          "row": 10,
+          "short": "So arterial flow may carry on for a while, helped by the ovary's two blood supplies."
+        },
+        {
+          "row": 8,
+          "short": "The ovary swells, bleeds inside and then infarcts."
+        },
+        {
+          "row": 5,
+          "short": "The most common finding is a dermoid cyst."
+        },
+        {
+          "row": 6,
+          "short": "But it can happen in an ovary of any size, even a normal one."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Ovarian torsion is a gynaecological emergency in which an ovary rotates on its supporting ligaments, which can obstruct its blood flow and, if untreated, lead to necrosis."
+        },
+        {
+          "row": 3,
+          "short": "Ovarian torsion typically occurs when an ovarian cyst or mass enlarges the ovary greater than 5 cm in diameter, causing the ovary to rotate around the infundibulopelvic and utero-ovarian ligaments; these ovarian cysts or masses are usually benign."
+        },
+        {
+          "row": 7,
+          "short": "It can affect females of all ages, but most occurs in the reproductive age."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Bleeding into a corpus luteum cyst can mimic both torsion and an ectopic pregnancy."
+        },
+        {
+          "row": 28,
+          "short": "A fibroid on a stalk can twist too, and look the same on a scan."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ovarian cyst",
+          "url": "https://www.nhs.uk/conditions/ovarian-cyst/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Doppler flow does not exclude ovarian torsion.",
+    "Laparoscopy is the definitive way to diagnose and treat it.",
+    "Untwisting and keeping the ovary is preferred whenever possible."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      19
+    ],
+    [
+      22
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How quickly surgery is needed"
+    },
+    {
+      "t": "Torsion in children and in pregnancy"
+    },
+    {
+      "t": "Ways to prevent another torsion"
+    }
+  ],
+  "trim": true
+}

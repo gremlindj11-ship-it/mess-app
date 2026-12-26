@@ -1,0 +1,306 @@
+{
+  "topic": "Urinary retention",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why the bladder fails to empty, blockages, nerve problems and medicines, acute and chronic retention, catheterisation, kidney damage, post-obstructive diuresis and trial without catheter.",
+  "not_covered": "The gaps list how to pass a catheter, volume cut-offs, retention in children and after childbirth, and long-term self-catheterisation.",
+  "idea": "The bladder has to squeeze while its outlet relaxes. Block the outlet, weaken the squeeze or disturb the nerves, and urine stays behind.",
+  "idea_rows": [
+    4,
+    12,
+    6
+  ],
+  "predict": {
+    "q": "A man leaks urine all day and has new kidney failure, but no pain. Can this be urinary retention?",
+    "opts": [
+      "No, retention is always painful",
+      "Yes, chronic retention can be painless and overflow",
+      "No, someone in retention passes no urine at all"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Chronic retention is not painful and may cause no symptoms for years. Incontinence can appear once volume and pressure in the bladder pass a critical point, and it can first present with renal failure.",
+    "rows": [
+      3,
+      18,
+      19,
+      20
+    ]
+  },
+  "explain": {
+    "q": "How can someone who leaks urine and has no pain still be in retention?",
+    "check": [
+      "Chronic retention is not painful",
+      "Leaking starts once the bladder's volume and pressure pass a critical point",
+      "It can first show itself as kidney failure"
+    ],
+    "rows": [
+      3,
+      20,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "What stops a bladder emptying?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The most common cause of acute retention is an enlarged prostate blocking the urethra."
+        },
+        {
+          "row": 5,
+          "short": "Others include prostate cancer, urethral stricture, clots, constipation and prostatitis."
+        },
+        {
+          "row": 6,
+          "short": "Nerve problems do it too: stroke, spinal cord injury, Parkinson's, multiple sclerosis and diabetic neuropathy."
+        },
+        {
+          "row": 7,
+          "short": "So does lying flat, or having just had an operation."
+        },
+        {
+          "row": 9,
+          "short": "In women, think of a prolapse or surgery for stress incontinence."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Fowler's syndrome describes women with chronic idiopathic urinary retention caused by demonstrable overactivity of the external urethral sphincter."
+        },
+        {
+          "row": 8,
+          "short": "Retention is more common in men than women and tends to increase with age."
+        }
+      ]
+    },
+    {
+      "h": "Which medicines do it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Anticholinergics weaken the squeeze, by blocking acetylcholine."
+        },
+        {
+          "row": 13,
+          "short": "Opioids disturb the signals between the bladder, the urethra and the nervous system."
+        },
+        {
+          "row": 14,
+          "short": "Drugs that stimulate alpha receptors tighten the outlet."
+        }
+      ]
+    },
+    {
+      "h": "Acute or chronic?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Acute: suddenly unable to pass urine, usually with rising pain and distress. It is an emergency."
+        },
+        {
+          "row": 16,
+          "short": "The story and a bladder you can feel or percuss usually make the diagnosis."
+        },
+        {
+          "row": 3,
+          "short": "Chronic: a painless bladder that keeps a high volume after passing urine."
+        },
+        {
+          "row": 18,
+          "short": "It creeps up, and may cause no symptoms for several years."
+        },
+        {
+          "row": 20,
+          "short": "It can show itself as leaking, once the bladder is too full."
+        },
+        {
+          "row": 19,
+          "short": "Or as new high blood pressure, swollen legs and kidney failure."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Acute urinary retention is defined as a generally (but not always) painful bladder that can be felt or percussed in a patient who cannot pass any urine when the bladder is full."
+        },
+        {
+          "row": 17,
+          "short": "An ultrasound scan may confirm acute retention."
+        }
+      ]
+    },
+    {
+      "h": "Could it be the spine?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 21,
+          "short": "With back pain, trouble passing urine, numbness around the genitals or weakness in both legs needs emergency care."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Acute retention is usually managed first with a urethral catheter."
+        },
+        {
+          "row": 24,
+          "short": "If not through the urethra, a catheter can go in through the lower abdomen (suprapubic)."
+        },
+        {
+          "row": 36,
+          "short": "Chronic retention with kidney failure needs a catheter immediately and admission to hospital."
+        },
+        {
+          "row": 22,
+          "short": "If an enlarged prostate is suspected, assessment may include a rectal examination, a urine test and PSA."
+        },
+        {
+          "row": 32,
+          "short": "The main problems caused by urinary catheters are infections in the urethra, bladder or, less commonly, the kidneys; catheters can also sometimes lead to bladder spasms, leakage, blockage and damage to the urethra."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "Indwelling urinary catheters, which stay in the bladder for days or weeks, are more likely to cause problems such as infection than intermittent catheters, which are removed once the bladder is empty."
+        }
+      ]
+    },
+    {
+      "h": "What happens after the bladder drains?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 42,
+          "short": "Most men with kidney failure from chronic retention then pass a lot of urine: post-obstructive diuresis."
+        },
+        {
+          "row": 38,
+          "short": "If it goes too far, it can cause dehydration and upset electrolytes."
+        },
+        {
+          "row": 33,
+          "short": "The kidneys fail because pressure passes back up and stops filtration."
+        },
+        {
+          "row": 41,
+          "short": "Kidney failure that came on fast recovers. If it came on gradually, little recovers."
+        }
+      ],
+      "bridge": "Relieving the pressure can bring its own problem.",
+      "more": [
+        {
+          "row": 39,
+          "short": "The management of men with chronic urinary retention (CUR)-associated renal failure (RF) includes immediate hospitalisation and monitoring of hydration, electrolytes and acid–base status, followed by prostate surgery 6–8 weeks later."
+        },
+        {
+          "row": 40,
+          "short": "Chronic distention often leads to detrusor underactivity and decompensation, after an initial response of hypertrophy and increased contractility."
+        },
+        {
+          "row": 35,
+          "short": "An enlarged prostate is among the things that can cause a blockage to the flow of pee, and so hydronephrosis; if hydronephrosis is not treated or is severe, it can damage your kidneys and may eventually cause kidney failure."
+        },
+        {
+          "row": 37,
+          "short": "After bladder evacuation, most men with chronic retention and renal failure develop post-obstructive diuresis, partly from excreting accumulated sodium and water."
+        }
+      ]
+    },
+    {
+      "h": "When can the catheter come out?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "It usually stays in at first, because retention often comes back if it is removed straight away."
+        },
+        {
+          "row": 43,
+          "short": "With an enlarged prostate, an alpha-blocker before removing it lowers the risk of another episode."
+        },
+        {
+          "row": 44,
+          "short": "The longer it stays, the higher the risk of infection, trauma and strictures."
+        },
+        {
+          "row": 30,
+          "short": "Surgery, most commonly TURP, may be offered if medicines have not helped or symptoms are severe."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "After acute urinary retention, a trial without catheter is recommended after 2 to 7 days, though the best time has not been established."
+        },
+        {
+          "row": 29,
+          "short": "In men catheterised for acute urinary retention, the evidence favours neither an immediate nor a delayed trial without catheter."
+        },
+        {
+          "row": 28,
+          "short": "If benign prostatic hyperplasia is the likely cause, starting an alpha-blocker before the trial without catheter reduces the risk of recurrence."
+        },
+        {
+          "row": 26,
+          "short": "The longer the catheter remains in place, the higher the risk of complications such as infection, trauma, strictures and erosion."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Enlarged prostate",
+          "url": "https://www.nhs.uk/conditions/enlarged-prostate/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Chronic urinary retention may cause no symptoms for several years.",
+    "Anticholinergics can cause retention, because they impair the bladder's contraction.",
+    "Chronic retention with kidney failure: immediate catheter and admission to hospital."
+  ],
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      12
+    ],
+    [
+      36
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to pass a catheter safely"
+    },
+    {
+      "t": "What bladder volume counts as chronic retention"
+    },
+    {
+      "t": "Retention in children and after childbirth"
+    },
+    {
+      "t": "Teaching patients to catheterise themselves"
+    }
+  ],
+  "trim": true
+}
