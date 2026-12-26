@@ -2810,72 +2810,66 @@ const STORIES = {
   // built:Asthma:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Asthma': {
     shape: 'mechanism',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers why airways narrow, testing, inhaler plans, signs of a dangerous attack, trapped air, emergency treatment and ventilation. The gaps list what the agreed statements leave out.',
-    idea: 'Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other irritants. The airways tighten, causing wheeze and shortness of breath.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers airway changes, symptom variability, assessment, action plans, inhaler arrangements and emergency help. The gaps list specific diagnostic, prescribing and attack management details outside the agreed statements.',
+    idea: 'Inflammation and narrowing in asthma can limit airflow, with several airway changes contributing to its variability. Symptoms usually come and go and may be worse at night or early in the morning.',
     steps: [
-      { h: 'What narrows the airway?', section: 'Presentation', rows: [4, 6, 7, 8, 9, 10, 11, 29], pts: [
-        { t: 'Variable airflow limitation comes from bronchoconstriction, airway oedema, mucus secretion, hyper-responsiveness and remodelling together. In some patients it may become persistent or fixed. [Hough 2020]', full: 'In asthma, variable airflow limitation is due to bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling in combination. In a subset of patients it may progress to persistent airflow limitation or fixed airway obstruction' },
+      { h: 'Why the airways narrow', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6], pts: [
+        'Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other environmental irritants, resulting in bronchoconstriction, wheeze and shortness of breath [Hough 2020]',
+        'Airway swelling in asthma narrows the airways and causes breathing problems and asthma symptoms [NHS]',
+        'Variable airflow limitation in people with asthma results from a combination of bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling [Hough 2020]',
+        { t: 'Asthma airflow is variably limited by bronchoconstriction, oedema, mucus, hyper-responsiveness and remodelling. Limitation may persist or become fixed in some. [Hough 2020]', full: 'In asthma, variable airflow limitation is due to bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling in combination. In a subset of patients it may progress to persistent airflow limitation or fixed airway obstruction' }],
+        more: [
+        'Four subgroups of adults with asthma were identified: eosinophilic, neutrophilic, mixed granulocytic with both sputum eosinophils and neutrophils, and paucigranulocytic with neither [Hough 2020]'] },
+      { h: 'How symptoms vary', section: 'Presentation', rows: [7, 8, 9, 10, 11, 23, 25], pts: [
         'The main symptoms of asthma are problems with breathing, such as wheezing, coughing, shortness of breath and chest tightness [NHS]',
-        'In people with asthma, allergies, exercise, smoke, cold air or infections are examples of things that can trigger symptoms [NHS]',
         'Asthma symptoms can range from mild to severe, usually come and go, and may be worse at night and early in the morning [NHS]',
+        'In people with asthma, allergies, exercise, smoke, cold air or infections are examples of things that can trigger symptoms [NHS]',
         'Workplace exposures, such as breathing in certain chemicals, can also cause asthma [NHS]'],
         more: [
-        'In type 2 asthma, interleukin-5 is the key cytokine in the differentiation, maturation and survival of eosinophils [Maniscalco 2023]',
-        'Four subgroups of adults with asthma were identified: eosinophilic, neutrophilic, mixed granulocytic with both sputum eosinophils and neutrophils, and paucigranulocytic with neither [Hough 2020]',
-        { t: 'Asthma may be more likely with allergies such as eczema or hay fever, relatives with asthma or allergies, premature birth, childhood smoke exposure or being overweight (more in the full wording). [NHS]', full: 'Asthma may be more likely in people who have allergies such as eczema, hay fever or food allergies, have relatives with asthma, hay fever, eczema or allergies, were born prematurely or at low birth weight, had childhood exposure to high air pollution or cigarette smoke, had childhood illnesses affecting breathing such as bronchiolitis or croup, or are overweight' }] },
-      { h: 'How do you prove it?', section: 'Investigations', rows: [13, 26, 27, 28], pts: [
-        { t: 'Tests may include a simple breathing test, sometimes a blood test, and a peak flow meter to use at home for a few weeks. [NHS]', full: 'To check for signs of asthma, you may need a simple breathing test and sometimes a blood test. You may also be given a handheld peak flow meter to use at home for a few weeks to check how well your lungs work' },
-        { t: 'FeNO testing has a greater role in confirming than in excluding asthma. Its specificity is higher than its sensitivity, especially early in the disease. [Maniscalco 2023]', full: 'Fractional exhaled nitric oxide (FeNO) testing for asthma suggests a greater role in confirming than in excluding the diagnosis, because specificity is higher than sensitivity, especially early in the disease, when spirometric changes in reversibility have not yet appeared' }],
-        more: [
-        { t: 'FeNO is used with history, spirometry and other biomarkers to support the diagnosis, predict response to inhaled corticosteroids and find the best dose (more in the full wording). [Maniscalco 2023]', full: 'In asthma, FeNO has been used with clinical history, spirometry and other biomarkers to support the diagnosis, as a surrogate marker of airway eosinophilic inflammation, to predict response to inhaled corticosteroids and to establish the optimal dose for asthma control' },
-        { t: 'Cough variant asthma shows as a dry cough without wheeze or breathlessness. Key criteria are a positive bronchial provocation test and bronchodilators preventing the cough. [Maniscalco 2023]', full: 'Cough variant asthma, an atypical asthma phenotype with airway hyperresponsiveness and chronic eosinophilic inflammation, shows itself as a non-productive cough without wheezing or shortness of breath; the most important diagnostic criteria are a positive bronchial provocation test and bronchodilator therapy preventing the cough' }] },
-      { h: 'Which inhaler?', section: 'Management', rows: [15, 16, 17, 18, 23, 24], pts: [
-        { t: 'Options are an anti-inflammatory reliever (AIR) for symptoms only, one maintenance and reliever (MART) inhaler, or a daily preventer plus a blue reliever. A blue reliever should not be given on its own. [NHS]', full: 'Depending on symptom severity, people with asthma may be offered an anti-inflammatory reliever (AIR) inhaler for symptoms only, a maintenance and reliever therapy (MART) inhaler for daily prevention and symptom relief, or two separate inhalers: a daily preventer and a blue reliever for symptoms. A blue reliever should not be given on its own' },
-        'If inhalers fail to stop asthma symptoms, the care team may recommend a stronger inhaler or tablets that make breathing easier, such as montelukast [NHS]',
-        'People with asthma should have check-ups at least yearly to see how well treatment works, including checking inhaler use and whether the asthma action plan is up to date [NHS]',
-        { t: 'The care team explains medicines, monitoring, avoiding triggers and what to do if symptoms worsen. These go in an action plan to take to every appointment. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' }],
-        more: [
         'Asthma is often lifelong, although asthma in young children sometimes goes away by the time they are teenagers or adults [NHS]',
-        { t: 'In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife. [NHS]', full: 'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well' }] },
-      { h: 'Quiet chest, normal gas: better?', section: 'Presentation', rows: [21, 43, 45, 47], pts: [
-        'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]',
-        'In a severe asthma exacerbation (life-threatening, requiring emergency management, or both) a normal or a raised carbon dioxide level is a criterion of severity [Le 2019]',
-        { t: 'Signs of imminent respiratory arrest include paradoxical thoraco-abdominal movement, a silent chest without wheeze, and bradycardia (more in the full wording). [Kostakou 2019]', full: 'In an asthma exacerbation, signs of an imminent respiratory arrest that are crucial to identify include paradoxical thoraco-abdominal movement, a silent chest with absence of wheeze, and bradycardia, while the absence of pulsus paradoxus might imply muscle fatigue' },
-        { t: 'In acute severe asthma, it is imperative to look for pneumothorax, pneumomediastinum and pneumonia, which might worsen the exacerbation and need their own treatment. [Kostakou 2019]', full: 'When examining a patient with acute severe asthma, it is imperative to diagnose any condition that might worsen the exacerbation and needs its own treatment: pneumothorax, pneumomediastinum and pneumonia' }] },
-      { h: 'What do you give, and when to ventilate?', section: 'Management', rows: [32, 33, 37, 38, 39, 40], pts: [
-        'In acute asthma exacerbations, repeated or continuous short-acting beta-2-agonist treatment is considered the cornerstone of therapy [Gayen 2024]',
-        { t: 'In adults with moderate-to-severe exacerbations, ipratropium with a short-acting beta-2-agonist is recommended in the emergency department, and is associated with fewer hospitalisations. [Gayen 2024]', full: 'In adults with moderate-to-severe asthma exacerbations, ipratropium with a short-acting beta-2-agonist in the emergency department is recommended and is associated with fewer hospitalisations' },
-        { t: 'Main indications for invasive ventilation are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis or progressive fatigue. [Gayen 2024]', full: 'The primary indications for invasive mechanical ventilation in severe asthma exacerbations are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis and/or progressive respiratory fatigue' }],
-        more: [
-        { t: 'High-dose beta-2-agonist therapy can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first. [Gayen 2024]', full: 'High-dose beta-2-agonist therapy, used in acute asthma, can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first' },
-        { t: 'Non-invasive ventilation reduces invasive ventilation and mortality in COPD exacerbations with respiratory failure, but similarly robust evidence does not exist for acute asthma. [Gayen 2024]', full: 'Non-invasive ventilation has been shown to reduce invasive ventilation and mortality in respiratory failure from COPD exacerbations, but similarly robust evidence does not exist for acute asthma exacerbations' },
-        'Life-threatening complications of traditional ventilation strategies in asthma exacerbations include systemic hypotension from hyperinflation, air trapping and pneumothoraces [Gayen 2024]'] },
-      { h: 'What does trapped air do?', section: 'Pathophysiology', rows: [30, 31], pts: [
-        { t: 'In an acute exacerbation, limited expiratory flow is thought to compromise alveolar emptying and trap air. This raises end-expiratory lung volume and lowers inspiratory capacity. [Gayen 2024]', full: 'Dynamic hyperinflation in an acute asthma exacerbation is thought to be due to expiratory flow limitation, which compromises alveolar emptying and traps air, raising end-expiratory lung volume and decreasing inspiratory capacity' },
-        { t: 'These large lung volumes can reduce blood flow in thoracic vessels. This can lower cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus (more in the full wording). [Gayen 2024]', full: 'In an acute asthma exacerbation, the large lung volumes of dynamic hyperinflation can reduce blood flow in thoracic vessels, which can lower left ventricular preload and afterload and cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus in unassisted breathing' }] }
+        'Asthma prevalence, severity and mortality vary greatly by geography. Prevalence is higher in high income countries, while most asthma-related mortality occurs in low-middle income countries [Dharmage 2019]'],
+        table: { cap: 'Triggers, likelihood factors and workplace causes', head: ['Relationship to asthma', 'Examples'], rows: [
+          ['Can trigger symptoms in people with asthma', 'Allergies, exercise, smoke, cold air or infections'],
+          ['Asthma may be more likely with', 'Eczema, hay fever or food allergies, or relatives with asthma, hay fever, eczema or allergies'],
+          ['Asthma may be more likely with', 'Prematurity or low birth weight, childhood exposure to high air pollution or cigarette smoke, or childhood illnesses affecting breathing such as bronchiolitis or croup'],
+          ['Asthma may be more likely with', 'Overweight'],
+          ['Can cause asthma', 'Workplace exposures such as breathing in certain chemicals']], src: 'NHS' } },
+      { h: 'How asthma is assessed', section: 'Investigations', rows: [12, 13, 14], pts: [
+        'Asthma can take time to diagnose because symptoms often vary over time and breathing problems have different possible causes [NHS]',
+        'If you or your child have asthma symptoms, a GP or nurse will ask questions and listen to your chest [NHS]',
+        { t: 'Asthma checks may need a simple breathing test and sometimes a blood test. A handheld peak flow meter may be used at home for a few weeks to check lungs. [NHS]', full: 'To check for signs of asthma, you may need a simple breathing test and sometimes a blood test. You may also be given a handheld peak flow meter to use at home for a few weeks to check how well your lungs work' }] },
+      { h: 'How daily care is planned', section: 'Management', rows: [15, 16, 17, 18, 24], pts: [
+        'People with asthma should have check-ups at least yearly to see how well treatment works, including checking inhaler use and whether the asthma action plan is up to date [NHS]',
+        { t: 'Asthma team covers when/how to use meds, monitoring, trigger avoidance, symptom relief and action if worse. Take print and/or digital plan to each asthma visit. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' },
+        'If inhalers fail to stop asthma symptoms, the care team may recommend a stronger inhaler or tablets that make breathing easier, such as montelukast [NHS]',
+        'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well [NHS]'],
+        table: { cap: 'Inhaler options that may be offered depending on symptom severity', head: ['Option', 'When it is used'], rows: [
+          ['Anti-inflammatory reliever (AIR)', 'For symptoms only'],
+          ['Maintenance and reliever therapy (MART)', 'One inhaler for daily prevention and symptom relief'],
+          ['Two separate inhalers', 'A daily preventer and a blue reliever for symptoms (a blue reliever should not be given on its own)']], src: 'NHS', rule: 'AIR is for symptoms only, MART serves both daily prevention and symptom relief, and a blue reliever should not be given on its own.' } },
+      { h: 'When an attack needs emergency help', section: 'Management', rows: [19, 21], pts: [
+        'An asthma attack involves severe symptoms and difficulty breathing and can be life-threatening [NHS]',
+        'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]'] }
     ],
     remember: [
-      'In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.',
-      'A silent chest with absence of wheeze is a sign of imminent respiratory arrest.',
-      'A blue reliever inhaler should not be given on its own for asthma.'
+      'Asthma symptoms usually come and go and may be worse at night or early in the morning.',
+      'A blue reliever should not be given on its own.',
+      'Call 999 during an asthma attack if the person gets worse at any time, does not improve after the maximum reliever dose or has no asthma inhaler.'
     ],
-    predict: { q: 'In a severe asthma attack, the carbon dioxide level comes back normal. Is that reassuring?', opts: ['No, a normal level is a sign of severity', 'Yes, gas exchange is fine', 'Yes, only a raised level matters'], a: 0, step: 3, why: 'In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.', rows: [45] },
-    explain: { q: 'Which findings in an asthma attack look better than they are?', check: ['A normal carbon dioxide level is a criterion of severity', 'A silent chest without wheeze signals imminent respiratory arrest', 'Absent pulsus paradoxus might imply muscle fatigue'], rows: [43, 45] },
+    predict: { q: 'Which feature contributes to variable airflow limitation in asthma?', opts: ['Swelling of the airways', 'Feeling chest tightness'], a: 0, step: 0, why: 'Airway swelling is one of several changes that contributes to variable airflow limitation in asthma.', rows: [3, 5, 7] },
+    explain: { q: 'Explain how AIR and MART differ in when they are used.', check: ['AIR is an anti-inflammatory reliever used for symptoms only', 'MART has a daily prevention role and also gives symptom relief'], rows: [17] },
     sources: [
       { t: 'Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine. 2020. https://doi.org/10.3389/fmed.2020.00191. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2020.00191' },
       { t: 'Asthma, www.nhs.uk (updated 2025-04-07). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/asthma/' },
-      { t: 'Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells. 2023. https://doi.org/10.3390/cells12212518. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/cells12212518' },
-      { t: 'Le Conte P, Terzi N, Mortamet G et al. Management of severe asthma exacerbation: guidelines from the Société Française de Médecine d’Urgence, the Société de Réanimation de Langue Française and the French Group for Pediatric Intensive Care and Emergencies. Annals of Intensive Care. 2019. https://doi.org/10.1186/s13613-019-0584-x. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-019-0584-x' },
-      { t: 'Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8091283. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm8091283' },
-      { t: 'Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13030859. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13030859' }
+      { t: 'Dharmage SC, Perret JL, Custovic A. Epidemiology of Asthma in Children and Adults. Frontiers in Pediatrics. 2019. https://doi.org/10.3389/fped.2019.00246. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fped.2019.00246' }
     ],
     must: ['Grading an attack, including the life-threatening signs', 'Treating an acute attack in hospital'],
     gaps: [
-      { t: 'Peak flow cut-offs for severe and life-threatening attacks' },
-      { t: 'When to give steroids and magnesium in an attack' },
-      { t: 'Inhaler steps and doses' },
-      { t: 'Biologic medicines' },
-      { t: 'Why a reliever should not be used alone' }
+      { t: 'Diagnostic thresholds, spirometry reversibility, peak-flow variability and interpretation of FeNO, blood eosinophils and bronchial challenge' },
+      { t: 'Distinguishing asthma from COPD and inducible laryngeal obstruction and how to interpret normal tests between episodes' },
+      { t: 'A full age-specific prescribing, treatment adjustment and referral pathway' },
+      { t: 'Inhaler doses and immediate treatment instructions during an asthma attack' },
+      { t: 'Diagnosis and follow-up of occupational asthma' }
     ]
   },
   // built:Asthma:end

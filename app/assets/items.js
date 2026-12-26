@@ -2868,7 +2868,7 @@ const ITEMS = {
     "id": "asthma-cold-trigger",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What narrows the airway?",
+    "story_step": "How symptoms vary",
     "stem": "A man with asthma and eczema starts wheezing outside on a cold day. He has relatives with hay fever.",
     "task": "Which detail could trigger this episode?",
     "options": [
@@ -2904,7 +2904,7 @@ const ITEMS = {
     "id": "asthma-annual-review",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Which inhaler?",
+    "story_step": "How daily care is planned",
     "stem": "A patient with asthma attends a routine review.",
     "task": "What should regular asthma check-ups include?",
     "options": [
@@ -2940,7 +2940,7 @@ const ITEMS = {
     "id": "asthma-mart-purpose",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Which inhaler?",
+    "story_step": "How daily care is planned",
     "stem": "A patient with asthma discusses an inhaler to use every day for prevention and again when symptoms occur.",
     "task": "Which option uses the same inhaler for both purposes?",
     "options": [
@@ -2974,7 +2974,7 @@ const ITEMS = {
     "id": "asthma-pregnancy-contact",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Which inhaler?",
+    "story_step": "How daily care is planned",
     "stem": "A woman with asthma finds out she is pregnant and asks about her care.",
     "task": "What should she do about her asthma at this point?",
     "options": [
@@ -3009,7 +3009,7 @@ const ITEMS = {
     "id": "asthma-attack-no-reliever",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Quiet chest, normal gas: better?",
+    "story_step": "When an attack needs emergency help",
     "stem": "A man is having an asthma attack away from home. He has no inhaler with him.",
     "task": "What should happen now?",
     "options": [
@@ -3046,7 +3046,7 @@ const ITEMS = {
     "id": "asthma-sba-feno",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How do you prove it?",
+    "story_step": "How symptoms vary",
     "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
     "task": "How should the normal FeNO result be interpreted?",
     "options": [
@@ -3212,7 +3212,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What narrows the airway?"
+    "story_step": "Why the airways narrow"
    },
    {
     "id": "asthma-swelling",
@@ -3222,7 +3222,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What narrows the airway?"
+    "story_step": "Why the airways narrow"
    },
    {
     "id": "asthma-fixed-obstruction",
@@ -3232,7 +3232,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "What narrows the airway?"
+    "story_step": "Why the airways narrow"
    },
    {
     "id": "asthma-mixed-sputum",
@@ -3242,7 +3242,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "What narrows the airway?"
+    "story_step": "Why the airways narrow"
    },
    {
     "id": "asthma-time-of-day",
@@ -3252,7 +3252,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "What narrows the airway?"
+    "story_step": "How symptoms vary"
    },
    {
     "id": "asthma-childhood-course",
@@ -3262,7 +3262,7 @@ const ITEMS = {
     "rows": [
      23
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How symptoms vary"
    },
    {
     "id": "asthma-peak-flow",
@@ -3272,7 +3272,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "How do you prove it?"
+    "story_step": "How asthma is assessed"
    },
    {
     "id": "asthma-review-frequency",
@@ -3282,7 +3282,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    },
    {
     "id": "asthma-action-plan",
@@ -3292,7 +3292,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    },
    {
     "id": "asthma-air-use",
@@ -3302,7 +3302,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    },
    {
     "id": "asthma-mart-use",
@@ -3312,7 +3312,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    },
    {
     "id": "asthma-blue-alone",
@@ -3322,7 +3322,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    },
    {
     "id": "asthma-montelukast",
@@ -3332,7 +3332,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "Which inhaler?"
+    "story_step": "How daily care is planned"
    }
   ]
  },
@@ -8665,7 +8665,7 @@ const ITEMS = {
     "id": "hf-what-to-tell-patient",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Treatment",
+    "story_step": "What heart failure means",
     "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -8768,7 +8768,7 @@ const ITEMS = {
     "id": "hf-sba-type",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "What heart failure means",
     "stem": "A 78-year-old woman with obesity and chronic kidney disease has had increasing breathlessness on exertion and ankle swelling for 4 months. Echocardiography shows a normal ejection fraction with diastolic dysfunction.",
     "task": "What is the most likely diagnosis?",
     "options": [
