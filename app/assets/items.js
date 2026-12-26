@@ -5149,7 +5149,7 @@ const ITEMS = {
     "id": "chole-999",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "How fast to get help",
+    "story_step": "How would you spot it?",
     "stem": "A 50-year-old woman has sudden severe upper right tummy pain spreading to her right shoulder, and she keeps vomiting.",
     "task": "What should happen now?",
     "options": [
@@ -5184,7 +5184,7 @@ const ITEMS = {
     "id": "chole-cause",
     "kind": "why",
     "answer_first": true,
-    "story_step": "A blocked gallbladder",
+    "story_step": "What does the stone do?",
     "stem": "A student asks what most often causes acute cholecystitis.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -5219,7 +5219,7 @@ const ITEMS = {
     "id": "chole-acalculous",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "A blocked gallbladder",
+    "story_step": "What if it is missed?",
     "stem": "A man has gallbladder inflammation, but his scan shows no gallstones.",
     "task": "Which term fits best?",
     "options": [
@@ -5259,7 +5259,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What it feels like"
+    "story_step": "How would you spot it?"
    },
    {
     "id": "chole-spread",
@@ -5269,7 +5269,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What it feels like"
+    "story_step": "How would you spot it?"
    },
    {
     "id": "chole-jaundice",
@@ -5279,7 +5279,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "What it feels like"
+    "story_step": "How would you spot it?"
    },
    {
     "id": "chole-surgery",
@@ -5289,7 +5289,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Treated in hospital"
+    "story_step": "When does the gallbladder come out?"
    },
    {
     "id": "chole-where",
@@ -5299,7 +5299,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "Treated in hospital"
+    "story_step": "When does the gallbladder come out?"
    }
   ]
  },
@@ -14233,7 +14233,7 @@ const ITEMS = {
     "id": "pe-usual-source",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What blocks the artery",
+    "story_step": "Where does the clot come from?",
     "stem": "A patient has an acute pulmonary embolism. A clot blocks one of his pulmonary arteries.",
     "task": "Where does the obstructing material most often come from?",
     "options": [
@@ -14270,7 +14270,7 @@ const ITEMS = {
     "id": "pe-chest-pain",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "When to suspect pulmonary embolism",
+    "story_step": "Would you spot it?",
     "stem": "A woman with sudden difficulty breathing also reports chest pain. A pulmonary embolism is suspected.",
     "task": "Which pattern of chest pain supports this suspicion?",
     "options": [
@@ -14304,7 +14304,7 @@ const ITEMS = {
     "id": "pe-acute-ventricular-strain",
     "kind": "why",
     "answer_first": true,
-    "story_step": "How the right ventricle comes under strain",
+    "story_step": "Why can the heart fail?",
     "stem": "A patient has an acute pulmonary embolism. His pulmonary artery pressure rises abruptly.",
     "task": "Which pattern follows as right ventricular afterload rises?",
     "options": [
@@ -14338,7 +14338,7 @@ const ITEMS = {
     "id": "pe-diagnostic-sequence",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How diagnosis and risk assessment fit together",
+    "story_step": "Which test comes first?",
     "stem": "A clinician assesses a patient with suspected pulmonary embolism using a sequential diagnostic strategy.",
     "task": "What comes first?",
     "options": [
@@ -14372,7 +14372,7 @@ const ITEMS = {
     "id": "pe-ct-right-ventricular-dysfunction",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How diagnosis and risk assessment fit together",
+    "story_step": "How dangerous is this one?",
     "stem": "A patient with pulmonary embolism has a CT pulmonary angiogram.",
     "task": "Which finding would indicate right ventricular dysfunction?",
     "options": [
@@ -14407,7 +14407,7 @@ const ITEMS = {
     "id": "pe-high-risk-reperfusion",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A patient with acute high-risk pulmonary embolism receives organ support.",
     "task": "Which treatment strategy is used alongside this support?",
     "options": [
@@ -14443,7 +14443,7 @@ const ITEMS = {
     "id": "pe-intermediate-risk-treatment",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A patient is diagnosed with intermediate-risk pulmonary embolism.",
     "task": "Which treatment is the main approach for patients in this risk group?",
     "options": [
@@ -14478,7 +14478,7 @@ const ITEMS = {
     "id": "pe-outpatient-selection",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "How dangerous is this one?",
     "stem": "A patient with pulmonary embolism is classed as low risk using the simplified pulmonary embolism severity index. The team considers outpatient treatment.",
     "task": "Which additional finding supports this plan?",
     "options": [
@@ -14515,7 +14515,7 @@ const ITEMS = {
     "id": "pe-filter-recurrence",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
     "task": "Which additional option can be considered because of the recurrence?",
     "options": [
@@ -14551,7 +14551,7 @@ const ITEMS = {
     "id": "pe-chronic-right-ventricular-ischaemia",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Recovery and prevention",
+    "story_step": "What happens afterwards?",
     "stem": "A patient with chronic thromboembolic pulmonary hypertension after pulmonary embolism develops right ventricular dilatation and wall hypertrophy.",
     "task": "Why can the right ventricular muscle become ischaemic?",
     "options": [
@@ -14587,7 +14587,7 @@ const ITEMS = {
     "id": "pe-sba-intermediate",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 59-year-old woman has pleuritic chest pain and breathlessness. Blood pressure is 132/80 mmHg and pulse 104/min. CT pulmonary angiography shows bilateral pulmonary emboli with a right-to-left ventricular diameter ratio of 1.1, and her troponin is raised. She is alert and stable.",
     "task": "What is the most appropriate initial treatment?",
     "options": [
@@ -14639,7 +14639,7 @@ const ITEMS = {
     "id": "pe-sba-ivc",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 74-year-old man is diagnosed with an acute pulmonary embolism. He is haemodynamically stable. The same day he has a large haematemesis, and the gastroenterology team advise that anticoagulation is contraindicated.",
     "task": "Which intervention should be considered?",
     "options": [
@@ -14691,7 +14691,7 @@ const ITEMS = {
     "id": "pe-sba-outpatient",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 41-year-old woman with no other illnesses has a small segmental pulmonary embolism on CT pulmonary angiography. She is comfortable, with normal observations. Her sPESI score is 0 and there is no right ventricular dysfunction on imaging.",
     "task": "What is the most appropriate plan?",
     "options": [
@@ -14743,7 +14743,7 @@ const ITEMS = {
     "id": "pe-sba-ufh",
     "kind": "why",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Who needs the clot cleared fast?",
     "stem": "A 63-year-old man with intermediate-risk pulmonary embolism is becoming more tachycardic and his blood pressure is falling, though he is not yet shocked. The team choose intravenous unfractionated heparin rather than LMWH or a DOAC.",
     "task": "What is the best reason for this choice?",
     "options": [
@@ -14794,7 +14794,7 @@ const ITEMS = {
     "id": "pe-sba-before-scan",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How risk changes treatment",
+    "story_step": "Which test comes first?",
     "stem": "A 59-year-old woman has sudden breathlessness, pleuritic chest pain and a swollen right calf. Her pulse is 108 per minute, blood pressure 128/76 mmHg and oxygen saturation 93% on air. Her pre-test probability of pulmonary embolism is high. CT pulmonary angiography cannot be done for six hours. She has no bleeding risk factors.",
     "task": "What is the most appropriate immediate management?",
     "options": [
@@ -14853,7 +14853,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What blocks the artery"
+    "story_step": "Where does the clot come from?"
    },
    {
     "id": "pe-usual-source",
@@ -14863,7 +14863,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What blocks the artery"
+    "story_step": "Where does the clot come from?"
    },
    {
     "id": "pe-unprovoked",
@@ -14873,7 +14873,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "What blocks the artery"
+    "story_step": "Where does the clot come from?"
    },
    {
     "id": "pe-pain-on-inspiration",
@@ -14883,7 +14883,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "When to suspect pulmonary embolism"
+    "story_step": "Would you spot it?"
    },
    {
     "id": "pe-calf",
@@ -14893,7 +14893,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "When to suspect pulmonary embolism"
+    "story_step": "Would you spot it?"
    },
    {
     "id": "pe-baseline-afterload",
@@ -14903,7 +14903,7 @@ const ITEMS = {
     "rows": [
      24
     ],
-    "story_step": "How the right ventricle comes under strain"
+    "story_step": "Why can the heart fail?"
    },
    {
     "id": "pe-right-ventricular-pressure",
@@ -14913,7 +14913,7 @@ const ITEMS = {
     "rows": [
      25
     ],
-    "story_step": "How the right ventricle comes under strain"
+    "story_step": "Why can the heart fail?"
    },
    {
     "id": "pe-left-ventricular-filling",
@@ -14923,7 +14923,7 @@ const ITEMS = {
     "rows": [
      25
     ],
-    "story_step": "How the right ventricle comes under strain"
+    "story_step": "Why can the heart fail?"
    },
    {
     "id": "pe-hypoxia",
@@ -14933,7 +14933,7 @@ const ITEMS = {
     "rows": [
      27
     ],
-    "story_step": "How the right ventricle comes under strain"
+    "story_step": "Why can the heart fail?"
    },
    {
     "id": "pe-pre-test-probability",
@@ -14943,7 +14943,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "How diagnosis and risk assessment fit together"
+    "story_step": "Which test comes first?"
    },
    {
     "id": "pe-adverse-imaging-finding",
@@ -14953,7 +14953,7 @@ const ITEMS = {
     "rows": [
      35
     ],
-    "story_step": "How diagnosis and risk assessment fit together"
+    "story_step": "How dangerous is this one?"
    },
    {
     "id": "pe-natriuretic-peptides",
@@ -14963,7 +14963,7 @@ const ITEMS = {
     "rows": [
      39
     ],
-    "story_step": "How diagnosis and risk assessment fit together"
+    "story_step": "How dangerous is this one?"
    },
    {
     "id": "pe-troponin-risk",
@@ -14973,7 +14973,7 @@ const ITEMS = {
     "rows": [
      38
     ],
-    "story_step": "How diagnosis and risk assessment fit together"
+    "story_step": "How dangerous is this one?"
    },
    {
     "id": "pe-high-risk-reperfusion",
@@ -14983,7 +14983,7 @@ const ITEMS = {
     "rows": [
      42
     ],
-    "story_step": "How risk changes treatment"
+    "story_step": "Who needs the clot cleared fast?"
    },
    {
     "id": "pe-intermediate-risk-mainstay",
@@ -14993,7 +14993,7 @@ const ITEMS = {
     "rows": [
      43
     ],
-    "story_step": "How risk changes treatment"
+    "story_step": "Who needs the clot cleared fast?"
    },
    {
     "id": "pe-thrombolysis-trap",
@@ -15003,7 +15003,7 @@ const ITEMS = {
     "rows": [
      50
     ],
-    "story_step": "How risk changes treatment"
+    "story_step": "Who needs the clot cleared fast?"
    },
    {
     "id": "pe-outpatient",
@@ -15013,7 +15013,7 @@ const ITEMS = {
     "rows": [
      55
     ],
-    "story_step": "How risk changes treatment"
+    "story_step": "Who needs the clot cleared fast?"
    },
    {
     "id": "pe-cteph-right-ventricle-oxygen",
@@ -15023,7 +15023,7 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "Recovery and prevention"
+    "story_step": "What happens afterwards?"
    }
   ]
  },

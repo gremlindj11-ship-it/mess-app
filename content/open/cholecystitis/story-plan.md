@@ -11,7 +11,7 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 5. **Often got wrong.** No source says what students get wrong.
 6. **Arbitrary lists.** Complications (9).
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Murphy sign (16), ultrasound findings (18) and timing of surgery (22): waiting for a second checker.
+8. **Not told by the agreed rows.** Ultrasound findings (18) and timing of surgery (22): held for their figures. Murphy sign is told by 33.
 9. **Which teaching moves, and why?** Cause first in step 1: where the stone sits explains the pain and the jaundice.
 
 **Links students may not expect:** cholecystitis without stones after a long stay in intensive care (15), and a stone squashing the next duct (30).
