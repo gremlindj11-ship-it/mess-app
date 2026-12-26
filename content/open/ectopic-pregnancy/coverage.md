@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 47. **Agreed by two: 27.**
-- Checklist items: 22. **With an agreed statement: 10.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 3.
+- Statements written: 49. Checked by at least one checker: 43. **Agreed by two: 24.**
+- Checklist items: 22. **With an agreed statement: 9.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-ectopic-pregnancy | 9 | 5 |
-| nhs-ectopic-pregnancy-symptoms | 2 | 2 |
+| nhs-ectopic-pregnancy-symptoms | 2 | 1 |
 | nhs-ectopic-pregnancy-diagnosis | 4 | 2 |
 | nhs-ectopic-pregnancy-treatment | 6 | 4 |
-| pmc10619208 | 23 | 12 |
+| pmc10619208 | 23 | 10 |
 | pmc13856360 | 5 | 2 |
 
 | # | Area | Item | State | Statement rows |
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Monitoring | Follow-up and future pregnancy | partly | 15, 36, 40, 41, 44 |
 | 15 | Confused with | Miscarriage | partly | 28 |
 | 16 | Confused with | Other causes of pelvic pain | partly | 24, 28 |
-| 17 | Often missed | Unrecognised pregnancy | agreed | 6, 21, 24 |
+| 17 | Often missed | Unrecognised pregnancy | partly | 6, 21, 24 |
 | 18 | Often missed | Shoulder tip pain | agreed | 4, 7, 25 |
 | 19 | Why | Why shoulder tip pain occurs | nothing found |  |
 | 20 | Why | Why rupture causes collapse | nothing found |  |

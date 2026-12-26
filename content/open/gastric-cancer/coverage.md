@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 20.**
-- Checklist items: 18. **With an agreed statement: 16.** Partly: 1. Written but not agreed: 0. Nothing found in the sources: 1.
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 18.**
+- Checklist items: 18. **With an agreed statement: 14.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10611549 | 3 | 2 |
-| pmc11164282 | 14 | 11 |
+| pmc11164282 | 14 | 9 |
 | nhs-stomach-cancer-causes | 2 | 0 |
 | nhs-stomach-cancer-symptoms | 3 | 3 |
 | nhs-stomach-cancer-tests-and-next-steps | 1 | 1 |
@@ -20,9 +20,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Main type and the two patterns under the microscope | agreed | 2, 3, 4, 5 |
-| 2 | Pathophysiology | From gastritis to cancer | agreed | 6 |
+| 2 | Pathophysiology | From gastritis to cancer | written, not agreed | 6 |
 | 3 | Risk factors | Helicobacter pylori and other causes | agreed | 7, 8, 9, 29 |
-| 4 | Risk factors | Cancer near the gastro-oesophageal junction | agreed | 10 |
+| 4 | Risk factors | Cancer near the gastro-oesophageal junction | written, not agreed | 10 |
 | 5 | Presentation | Early symptoms | agreed | 11 |
 | 6 | Presentation | Features of advanced disease | agreed | 12, 13 |
 | 7 | Investigations | Gastroscopy and biopsy | agreed | 15, 16 |

@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 56. Checked by at least one checker: 52. **Agreed by two: 33.**
-- Checklist items: 25. **With an agreed statement: 6.** Partly: 17. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 56. Checked by at least one checker: 53. **Agreed by two: 25.**
+- Checklist items: 25. **With an agreed statement: 5.** Partly: 16. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12740973 | 17 | 11 |
-| pmc6848051 | 14 | 7 |
-| nhs-compartment-syndrome | 5 | 5 |
-| pmc9340208 | 10 | 7 |
+| pmc6848051 | 14 | 4 |
+| nhs-compartment-syndrome | 5 | 4 |
+| pmc9340208 | 10 | 5 |
 | pmc9828535 | 3 | 1 |
-| pmc13542002 | 5 | 2 |
+| pmc13542002 | 5 | 0 |
 | pmc9653962 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -24,12 +24,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Pathophysiology | Rising pressure and falling blood flow | partly | 12, 13, 47 |
 | 6 | Presentation | Pain out of proportion and on stretch | partly | 15, 16, 17, 21, 48 |
 | 7 | Presentation | Late signs | partly | 18, 19, 21 |
-| 8 | Presentation | Groups who cannot report pain | agreed | 22, 49 |
+| 8 | Presentation | Groups who cannot report pain | written, not agreed | 22, 49 |
 | 9 | Investigations | Clinical diagnosis | partly | 14, 27 |
 | 10 | Investigations | Compartment pressure and delta pressure | partly | 24, 25, 26 |
 | 11 | Management | First steps at the bedside | agreed | 28, 29, 43, 44 |
 | 12 | Management | Emergency fasciotomy | partly | 30, 31, 32, 51 |
-| 13 | Management | Care after fasciotomy | partly | 33, 34, 52, 53 |
+| 13 | Management | Care after fasciotomy | written, not agreed | 33, 34, 52, 53 |
 | 14 | Management | Chronic compartment syndrome | partly | 41 |
 | 15 | Complications | Muscle death and contracture | partly | 36, 37, 54 |
 | 16 | Complications | Kidney injury and high potassium | agreed | 38, 55 |

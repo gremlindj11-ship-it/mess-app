@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 64. Checked by at least one checker: 61. **Agreed by two: 40.**
-- Checklist items: 51. **With an agreed statement: 23.** Partly: 9. Written but not agreed: 9. Nothing found in the sources: 10.
+- Statements written: 64. Checked by at least one checker: 58. **Agreed by two: 31.**
+- Checklist items: 51. **With an agreed statement: 21.** Partly: 9. Written but not agreed: 11. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pericarditis | 8 | 7 |
-| pmc12263481 | 19 | 12 |
+| pmc12263481 | 19 | 11 |
 | pmc9683083 | 7 | 7 |
 | pmc11264016 | 5 | 3 |
 | pmc11266805 | 4 | 3 |
 | pmc11270445 | 1 | 0 |
-| pmc13128203 | 11 | 2 |
+| pmc13128203 | 11 | 0 |
 | pmc8580109 | 2 | 0 |
-| pmc13806885 | 3 | 3 |
-| pmc9324403 | 3 | 2 |
-| pmc3970338 | 1 | 1 |
+| pmc13806885 | 3 | 0 |
+| pmc9324403 | 3 | 0 |
+| pmc3970338 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -66,8 +66,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 43 | Elsewhere in the world | Recognising tuberculous pericarditis where advanced tests are hard to access | nothing found |  |
 | 44 | Must know | Bacterial pericarditis: hospital care | written, not agreed | 41 |
 | 45 | Audit | What the ECG shows | agreed | 42, 43 |
-| 46 | Causes | Causes other than a virus | agreed | 45, 46, 47, 48 |
-| 47 | Confused with | Pericarditis and a heart attack | agreed | 49, 50 |
+| 46 | Causes | Causes other than a virus | written, not agreed | 45, 46, 47, 48 |
+| 47 | Confused with | Pericarditis and a heart attack | written, not agreed | 49, 50 |
 | 48 | Must know | Signs of cardiac tamponade | written, not agreed | 51, 52 |
 | 49 | Must know | Who needs to be in hospital | written, not agreed | 53 |
 | 50 | Treatment | Rest and return to sport | written, not agreed | 54 |

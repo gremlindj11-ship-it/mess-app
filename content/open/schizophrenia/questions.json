@@ -7,7 +7,7 @@
    "id": "scz-early",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Getting a diagnosis",
+   "story_step": "What keeps someone safe?",
    "stem": "A 19-year-old's family say he has been hearing voices nobody else hears and has stopped washing or seeing friends.",
    "task": "What is the best advice?",
    "options": [
@@ -41,7 +41,7 @@
    "id": "scz-myth",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Two kinds of symptom",
+   "story_step": "What is added, and what is lost?",
    "stem": "A relative of a woman with newly diagnosed schizophrenia asks what the condition means.",
    "task": "Which statement is accurate?",
    "options": [
@@ -76,7 +76,7 @@
    "id": "scz-treatment",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "Which antipsychotic, and at what cost?",
    "stem": "A man with schizophrenia asks what treatment usually involves.",
    "task": "Which answer is most accurate?",
    "options": [
@@ -111,7 +111,7 @@
    "id": "scz-sba-nms",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "Stiff and confused, no fever: what is it?",
    "stem": "A 28-year-old man was started on haloperidol for schizophrenia five days ago. He is now drowsy and sweating, and all his limbs are stiff. His temperature is 38.6°C, pulse 124, and blood pressure swings between 170/105 and 110/60 mmHg. His creatine kinase is very high.",
    "task": "What is the most appropriate immediate management?",
    "options": [
@@ -167,7 +167,7 @@
    "id": "scz-sba-resistant",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "What if two medicines fail?",
    "stem": "A 33-year-old woman with schizophrenia still hears distressing voices and cannot work. She has taken risperidone and then olanzapine, each at a full dose for three months. Blood levels showed she was taking them. She has had CBT and does not use drugs or alcohol.",
    "task": "Which medicine should be offered next?",
    "options": [
@@ -222,7 +222,7 @@
    "id": "scz-sba-prolactin",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "Which antipsychotic, and at what cost?",
    "stem": "A 29-year-old woman with schizophrenia has been well on risperidone for eight months. Her periods have stopped, she has a milky discharge from both nipples and her libido is low. Her pregnancy test is negative. Her thyroid function is normal, but her prolactin is high.",
    "task": "Blockade of which receptor best explains these symptoms?",
    "options": [
@@ -273,7 +273,7 @@
    "id": "scz-sba-choice",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "Which antipsychotic, and at what cost?",
    "stem": "A 24-year-old woman has a first episode of schizophrenia and has never taken an antipsychotic. Her BMI is 34 and she has prediabetes. She hopes to have a baby in the next few years and is worried about her periods being affected. She does not want a medicine that causes stiffness.",
    "task": "Which antipsychotic best fits her needs?",
    "options": [
@@ -325,7 +325,7 @@
    "id": "scz-sba-ileus",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Treatment and recovery",
+   "story_step": "What if two medicines fail?",
    "stem": "A 47-year-old man has taken clozapine for schizophrenia for two years. His bowels have not opened for seven days. Since this morning he has had abdominal pain and has vomited three times. His abdomen is distended and tympanic, and bowel sounds are absent.",
    "task": "What is the most appropriate action?",
    "options": [
@@ -372,59 +372,6 @@
     }
    ],
    "idea": "Clozapine can cause serious and even life-threatening constipation."
-  },
-  {
-   "id": "scz-sba-nofever",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "Two kinds of symptom",
-   "stem": "A 34-year-old man with schizophrenia had his risperidone dose raised a week ago. Since yesterday he has been confused and very stiff in all four limbs. He is sweating, his pulse is 126 beats per minute and his blood pressure has ranged from 178/104 to 102/60 mmHg. His temperature is 37.2°C. He drinks no alcohol and takes no other medicines.",
-   "task": "Which diagnosis should be considered first?",
-   "options": [
-    {
-     "t": "Neuroleptic malignant syndrome",
-     "role": "key",
-     "rows": [
-      49,
-      50
-     ]
-    },
-    {
-     "t": "Antipsychotic-induced parkinsonism",
-     "role": "elsewhere",
-     "rows": [
-      16,
-      50
-     ],
-     "why": "Antipsychotics often cause stiffness, but this alone does not explain confusion with swings in blood pressure."
-    },
-    {
-     "t": "Relapse of schizophrenia",
-     "role": "elsewhere",
-     "rows": [
-      4,
-      50
-     ],
-     "why": "Muddled thinking can be a symptom of schizophrenia, but limb rigidity and unstable blood pressure are not explained by it."
-    },
-    {
-     "t": "Serotonin syndrome",
-     "role": "elsewhere",
-     "rows": [
-      50
-     ],
-     "why": "He takes no medicine that raises serotonin. Risperidone blocks dopamine, and neuroleptic malignant syndrome may follow drugs that do."
-    },
-    {
-     "t": "Alcohol withdrawal",
-     "role": "elsewhere",
-     "rows": [
-      50
-     ],
-     "why": "He drinks no alcohol. Rigidity, confusion and unstable blood pressure on an antipsychotic fit neuroleptic malignant syndrome."
-    }
-   ],
-   "idea": "Neuroleptic malignant syndrome can occur without a high temperature. A normal temperature does not rule it out in someone taking an antipsychotic."
   }
  ]
 }

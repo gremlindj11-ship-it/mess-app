@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 33. **Agreed by two: 13.**
-- Checklist items: 18. **With an agreed statement: 5.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 0.
+- Statements written: 38. Checked by at least one checker: 36. **Agreed by two: 10.**
+- Checklist items: 18. **With an agreed statement: 5.** Partly: 6. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-trimethoprim-questions | 2 | 1 |
 | pmc9106665 | 2 | 0 |
 | nhs-trimethoprim-about | 3 | 2 |
-| nhs-trimethoprim-side-effects | 9 | 4 |
+| nhs-trimethoprim-side-effects | 9 | 1 |
 | pmc13764195 | 6 | 3 |
 | pmc13207202 | 1 | 1 |
 | pmc12495550 | 1 | 1 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | How it works | How bacteria become resistant | written, not agreed | 4 |
 | 3 | When it is used | Urinary tract infections | partly | 2, 5, 37 |
 | 4 | When it is used | Other infections | agreed | 6 |
-| 5 | Side effects | Common side effects | partly | 7, 8, 31, 32, 35, 36, 38 |
+| 5 | Side effects | Common side effects | written, not agreed | 7, 8, 31, 32, 35, 36, 38 |
 | 6 | Side effects | High potassium | partly | 9, 10, 11, 12, 29 |
 | 7 | Side effects | Low folate and blood disorders | partly | 17, 18 |
 | 8 | Side effects | Serious skin and allergic reactions | written, not agreed | 19 |

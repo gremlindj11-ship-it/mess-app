@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 32. **Agreed by two: 21.**
-- Checklist items: 18. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 35. Checked by at least one checker: 33. **Agreed by two: 13.**
+- Checklist items: 18. **With an agreed statement: 11.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11019339 | 10 | 6 |
-| pmc12942336 | 20 | 12 |
+| pmc12942336 | 20 | 5 |
 | pmc11260690 | 2 | 1 |
-| pmc11145872 | 3 | 2 |
+| pmc11145872 | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Confused with | Serotonin syndrome | agreed | 18, 19, 35 |
 | 8 | Confused with | Malignant hyperthermia and catatonia | agreed | 20, 36 |
 | 9 | Often missed | Cases without fever or rigidity | written, not agreed | 14 |
-| 10 | Investigations | Creatine kinase and other bloods | agreed | 15, 16, 34 |
+| 10 | Investigations | Creatine kinase and other bloods | written, not agreed | 15, 16, 34 |
 | 11 | Investigations | Excluding infection | written, not agreed | 17 |
 | 12 | Management | Stop the drug | agreed | 21 |
 | 13 | Management | Supportive care | agreed | 22, 23 |

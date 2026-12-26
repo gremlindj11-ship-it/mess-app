@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 34. **Agreed by two: 14.**
+- Statements written: 37. Checked by at least one checker: 31. **Agreed by two: 13.**
 - Checklist items: 17. **With an agreed statement: 4.** Partly: 6. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11765550 | 21 | 8 |
 | pmc8577726 | 2 | 1 |
 | nhs-low-blood-pressure | 1 | 0 |
-| pmc7943503 | 2 | 1 |
+| pmc7943503 | 2 | 0 |
 | pmc5533816 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |

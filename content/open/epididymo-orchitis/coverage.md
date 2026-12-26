@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 35. **Agreed by two: 24.**
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 23.**
 - Checklist items: 19. **With an agreed statement: 16.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-epididymitis | 11 | 8 |
+| nhs-epididymitis | 11 | 7 |
 | pmc13134857 | 5 | 5 |
 | pmc12213417 | 13 | 7 |
 | pmc12074864 | 2 | 2 |

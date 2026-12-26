@@ -48,7 +48,6 @@ function cleanItems(d) {
   if (Array.isArray(d.cards)) d.cards.forEach(c => { if (c.kind !== undefined && c.kind !== 'explain') delete c.kind; if (c.kind === 'explain') { c.check = strs(c.check).map(x => x.slice(0, 300)).slice(0, 6); if (!c.check.length) delete c.kind; } });
   if ('missLog' in d) d.missLog = Array.isArray(d.missLog) ? d.missLog.filter(x => O(x) && S(x.text) && S(x.n)).map(x => ({ id: S(x.id) ? x.id : 'm' + Math.random().toString(36).slice(2, 8), d: S(x.d) && !isNaN(new Date(x.d)) ? x.d : new Date().toISOString(), text: x.text.slice(0, 3000), right: S(x.right) ? x.right.slice(0, 400) : '', from: ['q', 'ward', 'teach'].includes(x.from) ? x.from : 'q', n: x.n, k: Number.isInteger(x.k) ? x.k : -1, alts: Array.isArray(x.alts) ? x.alts.filter(Number.isInteger).slice(0, 2) : [], pts: (Array.isArray(x.pts) ? x.pts : []).map(p => S(p) ? { t: p, why: '' } : O(p) && S(p.t) ? { t: p.t, why: S(p.why) ? p.why : '' } : null).filter(Boolean).slice(0, 4), gap: x.gap === true, reason: S(x.reason) ? x.reason : '', card: S(x.card) ? x.card : '' })).slice(0, 200) : [];
   if (!O(d.profile)) d.profile = FRESH().profile;
-  if ('lh' in d) { if (!O(d.lh) || JSON.stringify(d.lh).length > 30000) delete d.lh; } // the laptop's Home: home/lhopts.js reads every part of it strictly
   if (!S(d.examDate)) d.examDate = ''; else d.examDate = d.examDate.slice(0, 80);
   return d;
 }

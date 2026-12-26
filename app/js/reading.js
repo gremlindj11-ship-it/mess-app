@@ -47,7 +47,7 @@ const RDQ_SAY = [[/\[\.\.\.\]|_{3,}/g, ' blank '], [/(\d)\s?[–-]\s?(?=\d)/g, '
 const rdqSay = (t) => rdClean(RDQ_SAY.reduce((s, [re, w]) => s.replace(re, w), String(t || '')));
 // One line a sentence, all marked on the paragraph they came from: long lines get cut off by some phones' voices.
 function rdqLines(root) {
-  const out = [], els = [...root.querySelectorAll('[data-rdl]')], a = els.findIndex(e => /^The answer is/.test(e.dataset.rdl)); if (a > 0) els.unshift(...els.splice(a, 1)); /* first, wherever the page puts it */ els.forEach(el => { const c = el.cloneNode(true); c.querySelectorAll('button, .rdignore').forEach(x => x.remove()); const pre = el.dataset.rdl, t = (el.dataset.rdsay || c.textContent).replace(/\s+/g, ' ').trim(); if (!t) return;
+  const out = []; root.querySelectorAll('[data-rdl]').forEach(el => { const c = el.cloneNode(true); c.querySelectorAll('button, .rdignore').forEach(x => x.remove()); const pre = el.dataset.rdl, t = (el.dataset.rdsay || c.textContent).replace(/\s+/g, ' ').trim(); if (!t) return;
     ((pre ? pre + ' ' : '') + t).replace(/([a-z\d)%]{2}[.?!])\s+(?=[A-Z])/g, '$1\n').split('\n').forEach(s => { const w = rdqSay(s); if (w) out.push({ el, t: w }); }); });
   return out;
 }

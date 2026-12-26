@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 51. **Agreed by two: 38.**
-- Checklist items: 25. **With an agreed statement: 7.** Partly: 14. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 54. Checked by at least one checker: 54. **Agreed by two: 36.**
+- Checklist items: 25. **With an agreed statement: 6.** Partly: 14. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-alcohol-misuse | 9 | 7 |
+| nhs-alcohol-misuse | 9 | 5 |
 | nhs-alcohol-risks | 1 | 0 |
 | pmc11069634 | 3 | 2 |
 | gov-alcohol-16-hospital | 9 | 9 |
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 |---|---|---|---|---|
 | 1 | Definition | What alcohol-use disorder and dependence mean | partly | 2, 3, 55 |
 | 2 | Definition | Low-risk drinking limits | written, not agreed | 5 |
-| 3 | Presentation | Signs of alcohol-use disorder | agreed | 4 |
+| 3 | Presentation | Signs of alcohol-use disorder | written, not agreed | 4 |
 | 4 | Pathophysiology | Why withdrawal happens | partly | 6, 7 |
 | 5 | Presentation | Withdrawal symptoms and timing | partly | 3, 7, 8, 9, 53 |
 | 6 | Emergencies | Danger of stopping suddenly | partly | 10, 11 |

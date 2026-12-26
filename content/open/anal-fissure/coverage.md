@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 29. **Agreed by two: 23.**
-- Checklist items: 19. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 35. Checked by at least one checker: 29. **Agreed by two: 14.**
+- Checklist items: 19. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11242537 | 9 | 5 |
-| pmc8447593 | 16 | 10 |
-| nhs-anal-fissure | 8 | 6 |
-| nhs-bowel-cancer-symptoms | 2 | 2 |
+| pmc11242537 | 9 | 3 |
+| pmc8447593 | 16 | 6 |
+| nhs-anal-fissure | 8 | 5 |
+| nhs-bowel-cancer-symptoms | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What an anal fissure is and where it sits | agreed | 2, 3, 31, 34, 35, 36 |
+| 1 | Definition | What an anal fissure is and where it sits | written, not agreed | 2, 3, 31, 34, 35, 36 |
 | 2 | Definition | Acute and chronic fissures | written, not agreed | 7, 32 |
-| 3 | Pathophysiology | Hard stool, spasm and re-tearing | agreed | 4, 5, 6 |
+| 3 | Pathophysiology | Hard stool, spasm and re-tearing | written, not agreed | 4, 5, 6 |
 | 4 | Risk factors | Who is more likely to get one | agreed | 8 |
 | 5 | Presentation | Pain and bleeding | agreed | 9, 10 |
 | 6 | Investigations | Diagnosis and examination | agreed | 11, 12, 13, 30 |
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Management | Self-care and stool softening | agreed | 17, 18, 19 |
 | 9 | Management | Ointments that relax the sphincter | agreed | 21, 22, 23, 24 |
 | 10 | Management | Botulinum toxin | agreed | 25, 26 |
-| 11 | Management | Surgery and who it is for | agreed | 27, 28 |
+| 11 | Management | Surgery and who it is for | written, not agreed | 27, 28 |
 | 12 | Complications | Harm from sphincter procedures | written, not agreed | 29, 33 |
 | 13 | Confused with | Haemorrhoids | agreed | 16 |
 | 14 | Confused with | Perianal abscess and fistula | agreed | 12, 30 |

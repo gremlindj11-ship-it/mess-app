@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 17.**
-- Checklist items: 16. **With an agreed statement: 11.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 13.**
+- Checklist items: 16. **With an agreed statement: 10.** Partly: 1. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,10 +11,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11070715 | 2 | 0 |
 | pmc10144480 | 1 | 0 |
 | nhs-pregabalin-about | 1 | 1 |
-| nhs-pregabalin-side-effects | 6 | 1 |
+| nhs-pregabalin-side-effects | 6 | 0 |
 | nhs-pregabalin-who | 1 | 1 |
 | mhra-pregabalin-pregnancy | 3 | 3 |
-| nhs-pregabalin-how | 7 | 6 |
+| nhs-pregabalin-how | 7 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Cautions | Dependence and past misuse | agreed | 18 |
 | 9 | Cautions | Pregnancy | agreed | 14, 15, 16 |
 | 10 | Interactions | Opioids and other sedatives | agreed | 12 |
-| 11 | Monitoring | Blood sugar in diabetes | agreed | 17 |
+| 11 | Monitoring | Blood sugar in diabetes | written, not agreed | 17 |
 | 12 | Legal | Controlled drug status | written, not agreed | 19 |
 | 13 | Stopping | Withdrawal and tapering | agreed | 20, 21, 22, 24, 25, 26, 27 |
 | 14 | Confused with | Gabapentin | written, not agreed | 4, 5 |

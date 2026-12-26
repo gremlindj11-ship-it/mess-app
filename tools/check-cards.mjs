@@ -81,10 +81,8 @@ const failed = (c) => reads.filter(r => { const mine = r.rows.filter(x => x.id =
 const agreed = (c) => !!seat(passed(c)) && !blocked(failed(c)).length;
 
 // ---- The by-hand check ----
-// --agreed-json: the agreed cards, for tools/build-items.mjs. A card with a problem of its own is left out, and so is every card if a
-// problem belongs to no single one, as for questions. (25 Dec 2026: one new card waiting for its fact took 24 live stroke cards down with it.)
-const FLAWED = new Set(), ofOne = (f) => { const c = CS.filter(c => c.id && f.startsWith(c.id + ':')); c.forEach(c => FLAWED.add(c.id)); return c.length > 0; }, SETWIDE = fail.filter(f => !ofOne(f));
-if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(SETWIDE.length ? [] : CS.filter(c => !FLAWED.has(c.id) && !heldItems.has(c.id) && agreed(c)))); process.exit(0); }
+// --agreed-json: the agreed cards, for tools/build-items.mjs. None if the flaw check fails.
+if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : CS.filter(c => !heldItems.has(c.id) && agreed(c)))); process.exit(0); }
 const SPEC = { checks: CHECKS, pass: 'agreed', na: false };
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 // --changed-by <name> (orders.md BUILD 8b): leave out of the packet what this checker has already agreed as it stands

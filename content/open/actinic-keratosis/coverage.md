@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 17.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 8. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc6939186 | 17 | 11 |
 | pmc8247342 | 3 | 0 |
-| nhs-actinic-keratoses | 9 | 7 |
+| nhs-actinic-keratoses | 9 | 6 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

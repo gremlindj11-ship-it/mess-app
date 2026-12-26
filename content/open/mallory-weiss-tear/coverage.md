@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 24.**
-- Checklist items: 18. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc5438315 | 2 | 1 |
-| pmc13394684 | 9 | 9 |
+| pmc13394684 | 9 | 8 |
 | pmc10294486 | 7 | 5 |
-| pmc7706278 | 5 | 5 |
+| pmc7706278 | 5 | 4 |
 | pmc12524210 | 1 | 0 |
 | pmc11099229 | 2 | 1 |
 | pmc13366198 | 1 | 1 |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Confused with | Boerhaave syndrome | agreed | 12, 13, 14, 22 |
 | 8 | Confused with | Ulcer and variceal bleeding | written, not agreed | 15 |
 | 9 | Often missed | A tear without a history of vomiting | agreed | 6, 16 |
-| 10 | Often missed | Bowel obstruction as the cause of vomiting | agreed | 17 |
+| 10 | Often missed | Bowel obstruction as the cause of vomiting | written, not agreed | 17 |
 | 11 | Investigations | Endoscopy | agreed | 18, 19, 22 |
 | 12 | Investigations | Risk scores | agreed | 23, 24 |
 | 13 | Management | Resuscitation | agreed | 25, 26 |

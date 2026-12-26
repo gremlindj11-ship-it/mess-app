@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 20.**
-- Checklist items: 16. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 19.**
+- Checklist items: 16. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8224075 | 7 | 5 |
-| nhs-fainting | 6 | 6 |
+| nhs-fainting | 6 | 5 |
 | pmc13879709 | 4 | 3 |
 | pmc7252783 | 12 | 6 |
 
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Pathophysiology | Brief loss of blood flow to the brain | agreed | 2 |
 | 4 | Presentation | Triggers and warning symptoms | agreed | 6, 7, 8 |
 | 5 | Presentation | Features suggesting a cardiac cause | agreed | 10 |
-| 6 | Emergency | When to call for urgent help | agreed | 11 |
+| 6 | Emergency | When to call for urgent help | written, not agreed | 11 |
 | 7 | Investigations | History, standing blood pressure and ECG | agreed | 12, 13 |
 | 8 | Investigations | Echocardiography and tilt testing | agreed | 14, 15, 16 |
 | 9 | Investigations | Monitoring and loop recorders | agreed | 17, 18 |

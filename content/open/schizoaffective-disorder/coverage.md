@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 20.**
 - Checklist items: 20. **With an agreed statement: 15.** Partly: 1. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,10 +12,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8396046 | 11 | 8 |
 | pmc12347526 | 4 | 2 |
 | nhs-psychosis-diagnosis | 1 | 0 |
-| nhs-psychosis-treatment | 3 | 3 |
+| nhs-psychosis-treatment | 3 | 2 |
 | mhra-antipsychotics | 1 | 1 |
 | pmc12859896 | 1 | 0 |
-| nhs-psychosis-overview | 3 | 1 |
+| nhs-psychosis-overview | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

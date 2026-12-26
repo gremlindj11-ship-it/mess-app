@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 28.**
-- Checklist items: 25. **With an agreed statement: 7.** Partly: 11. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 55. Checked by at least one checker: 52. **Agreed by two: 24.**
+- Checklist items: 25. **With an agreed statement: 6.** Partly: 10. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10361445 | 14 | 6 |
-| pmc10380792 | 24 | 13 |
+| pmc10380792 | 24 | 11 |
 | pmc11252534 | 11 | 6 |
-| pmc11780307 | 3 | 2 |
-| pmc5504840 | 3 | 1 |
+| pmc11780307 | 3 | 1 |
+| pmc5504840 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,12 +31,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Management | Biliary drainage and its urgency | partly | 29, 30, 31, 32, 33, 36, 50, 51 |
 | 15 | Management | If ERCP is not possible | agreed | 35, 52 |
 | 16 | Management | Clearing stones and removing the gallbladder | partly | 36, 37, 38 |
-| 17 | Complications | Sepsis and other complications | partly | 9, 39, 40, 44, 53 |
+| 17 | Complications | Sepsis and other complications | written, not agreed | 9, 39, 40, 44, 53 |
 | 18 | Prognosis | What worsens the outlook | partly | 40, 41, 42, 54 |
 | 19 | Confused with | Acute cholecystitis | written, not agreed | 19 |
 | 20 | Confused with | Acute pancreatitis | agreed | 18 |
 | 21 | Often missed | The triad is often incomplete | written, not agreed | 11, 14, 43 |
 | 22 | Often missed | Sepsis without an obvious source | agreed | 15 |
 | 23 | Why | Why blocked bile leads to sepsis | written, not agreed | 8 |
-| 24 | Why | Why antibiotics alone may not be enough | agreed | 9, 44 |
+| 24 | Why | Why antibiotics alone may not be enough | written, not agreed | 9, 44 |
 | 25 | Elsewhere in the world | Parasites and resistant organisms | nothing found |  |
