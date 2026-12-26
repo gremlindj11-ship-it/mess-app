@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 27.**
-- Checklist items: 23. **With an agreed statement: 3.** Partly: 17. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 34.**
+- Checklist items: 23. **With an agreed statement: 4.** Partly: 17. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10140862 | 10 | 6 |
-| pmc8700531 | 11 | 9 |
+| pmc10140862 | 10 | 7 |
+| pmc8700531 | 11 | 10 |
 | nhs-bowel-cancer-screening | 7 | 3 |
 | nhs-bowel-cancer-causes | 2 | 1 |
-| nhs-bowel-cancer-symptoms | 7 | 4 |
-| nhs-bowel-cancer-tests-and-next-steps | 2 | 0 |
+| nhs-bowel-cancer-symptoms | 7 | 7 |
+| nhs-bowel-cancer-tests-and-next-steps | 2 | 2 |
 | nhs-bowel-cancer-treatment | 5 | 4 |
 
 | # | Area | Item | State | Statement rows |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Presentation | Anaemia | agreed | 17 |
 | 10 | Presentation | Right-sided and left-sided disease | partly | 9, 18, 19 |
 | 11 | Investigations | First tests and referral (FIT) | partly | 4, 20, 21, 22 |
-| 12 | Investigations | Colonoscopy and biopsy | written, not agreed | 23, 41 |
+| 12 | Investigations | Colonoscopy and biopsy | agreed | 23, 41 |
 | 13 | Investigations | Staging | partly | 24, 25 |
 | 14 | Investigations | KRAS and MSI testing | partly | 26, 27 |
 | 15 | Management | Surgery and stoma | written, not agreed | 28 |

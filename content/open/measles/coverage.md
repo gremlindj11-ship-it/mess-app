@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 19.**
-- Checklist items: 20. **With an agreed statement: 8.** Partly: 8. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 20.**
+- Checklist items: 20. **With an agreed statement: 9.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | gov-measles-factsheet | 12 | 10 |
-| pmc9147347 | 6 | 4 |
+| pmc9147347 | 6 | 5 |
 | gov-schools-a-to-z | 2 | 1 |
 | gov-notifiable-diseases | 2 | 0 |
 | gov-measles-case-management | 2 | 2 |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What measles is and how it spreads | partly | 2, 3 |
-| 2 | Pathophysiology | How the virus enters and spreads in the body | written, not agreed | 4 |
+| 2 | Pathophysiology | How the virus enters and spreads in the body | agreed | 4 |
 | 3 | Pathophysiology | Immune amnesia | partly | 5 |
 | 4 | Risk factors | Who is at risk of serious illness | written, not agreed | 6 |
 | 5 | Presentation | Early symptoms and Koplik spots | partly | 7, 8 |

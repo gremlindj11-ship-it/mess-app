@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 60. Checked by at least one checker: 60. **Agreed by two: 23.**
+- Statements written: 60. Checked by at least one checker: 59. **Agreed by two: 31.**
 - Checklist items: 22. **With an agreed statement: 10.** Partly: 9. Written but not agreed: 0. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-heartburn-and-acid-reflux | 9 | 6 |
 | pmc11417972 | 20 | 11 |
-| pmc10112961 | 16 | 2 |
-| pmc11278532 | 8 | 4 |
-| pmc9858189 | 4 | 0 |
+| pmc10112961 | 16 | 6 |
+| pmc11278532 | 8 | 6 |
+| pmc9858189 | 4 | 2 |
 | pmc11433396 | 1 | 0 |
 | nhs-heartburn-and-acid-reflux-diagnosis | 1 | 0 |
 | pmc9326664 | 1 | 0 |

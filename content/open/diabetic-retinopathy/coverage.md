@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 36. **Agreed by two: 20.**
+- Statements written: 37. Checked by at least one checker: 35. **Agreed by two: 22.**
 - Checklist items: 20. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,8 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-des-grading | 8 | 1 |
 | gov-des-standards | 2 | 0 |
 | nhs-diabetic-eye-screening | 4 | 2 |
-| pmc11898816 | 4 | 3 |
-| pmc12026614 | 1 | 0 |
+| pmc11898816 | 4 | 4 |
+| pmc12026614 | 1 | 1 |
 | pmc13164244 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

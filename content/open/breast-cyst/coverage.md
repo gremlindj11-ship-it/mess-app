@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 20.**
-- Checklist items: 18. **With an agreed statement: 3.** Partly: 12. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Checklist items: 18. **With an agreed statement: 4.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc6682391 | 13 | 9 |
-| pmc11537988 | 9 | 7 |
+| pmc11537988 | 9 | 9 |
 | nhs-breast-lump | 4 | 2 |
 | pmc10823311 | 2 | 2 |
 | pmc7944494 | 1 | 0 |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Definition | What a breast cyst is | partly | 2, 30 |
 | 2 | Pathophysiology | Fluid, hormones and the menstrual cycle | partly | 3 |
 | 3 | Risk factors | Age, menopause and hormone treatment | partly | 4, 5, 6 |
-| 4 | Presentation | How the lump feels | written, not agreed | 7 |
+| 4 | Presentation | How the lump feels | agreed | 7 |
 | 5 | Presentation | Change through the cycle, pain and discharge | partly | 8, 9 |
 | 6 | Presentation | Found by chance | agreed | 10 |
 | 7 | Investigations | Breast clinic tests | partly | 11, 12, 29 |

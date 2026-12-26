@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 86. Checked by at least one checker: 80. **Agreed by two: 57.**
+- Statements written: 86. Checked by at least one checker: 79. **Agreed by two: 56.**
 - Checklist items: 48. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 9. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-heart-valve-disease | 7 | 6 |
-| pmc8486019 | 33 | 26 |
+| pmc8486019 | 33 | 25 |
 | pmc10417789 | 37 | 22 |
 | pmc8878614 | 3 | 3 |
 | pmc7463596 | 3 | 0 |

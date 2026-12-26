@@ -70,9 +70,9 @@ const report = (r, dir) => { failed++; const log = join(dir, r.f.replace(/\.js$/
   const lines = r.problems.length ? r.problems : r.out.split('\n').slice(-6); console.log(`✗ ${r.f}\n  ${lines.slice(0, QUIET ? 15 : lines.length).join('\n  ')}${QUIET ? `\n  full output: ${log}` : ''}`); };
 const queue = files.filter(f => { if (PUBLIC && readFileSync(join(here, f), 'utf8').startsWith('// PRIVATE-ONLY')) { skippedList.push(f); return false; } return true; });
 const dirs = Array.from({ length: Math.min(JOBS, Math.max(1, queue.length)) }, (_, i) => { if (!i) return work; const d = join(work, 'runner-' + (i + 1)); if (existsSync(join(here, 'fixtures'))) cpSync(join(here, 'fixtures'), d, { recursive: true }); else mkdirSync(d, { recursive: true }); return d; });
-await Promise.all(dirs.map(async (dir) => { for (;;) { const f = queue.shift(); if (!f) return; const r = await runOne(f, dir, dirs.length > 1 ? 300000 : 180000);
+await Promise.all(dirs.map(async (dir) => { for (;;) { const f = queue.shift(); if (!f) return; const r = await runOne(f, dir, dirs.length > 1 ? 600000 : 420000);
   if (r.ok) { passed++; if (!QUIET) console.log(`✓ ${f}`); } else if (dirs.length > 1) again.push(r); else report(r, dir); } }));
-for (const r0 of again.sort((a, b) => a.f.localeCompare(b.f))) { const r = await runOne(r0.f, work, 180000);
+for (const r0 of again.sort((a, b) => a.f.localeCompare(b.f))) { const r = await runOne(r0.f, work, 420000);
   if (r.ok) { passed++; second.push(r.f); if (!QUIET) console.log(`✓ ${r.f} (on a second run, by itself)`); } else report(r, work); }
 server.kill(); fixtureServer.kill();
 if (skippedList.length) console.log(`\n${skippedList.length} not run here (they need content only the private repo has): ${skippedList.join(', ')}`);

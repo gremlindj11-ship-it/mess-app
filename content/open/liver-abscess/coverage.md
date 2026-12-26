@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 13.**
-- Checklist items: 19. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 16.**
+- Checklist items: 19. **With an agreed statement: 14.** Partly: 1. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc6547479 | 14 | 7 |
-| pmc12829308 | 3 | 2 |
-| pmc12341377 | 4 | 1 |
+| pmc6547479 | 14 | 8 |
+| pmc12829308 | 3 | 3 |
+| pmc12341377 | 4 | 2 |
 | pmc6977265 | 6 | 1 |
 | pmc7364546 | 2 | 2 |
 
@@ -21,11 +21,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Pathophysiology | How organisms reach the liver | agreed | 9, 10 |
 | 5 | Pathophysiology | Common bacteria | partly | 5, 7, 8 |
 | 6 | Presentation | Fever and right upper abdominal pain | agreed | 11, 12 |
-| 7 | Presentation | Blood test pattern | written, not agreed | 13 |
+| 7 | Presentation | Blood test pattern | agreed | 13 |
 | 8 | Confused with | Telling amoebic from pyogenic abscess | agreed | 14 |
 | 9 | Confused with | Tumour on imaging | written, not agreed | 15 |
 | 10 | Often missed | Hidden bowel cancer as the source | written, not agreed | 27, 30 |
-| 11 | Often missed | Eye symptoms with Klebsiella | written, not agreed | 28 |
+| 11 | Often missed | Eye symptoms with Klebsiella | agreed | 28 |
 | 12 | Investigations | Ultrasound and CT | written, not agreed | 16, 17 |
 | 13 | Investigations | Aspiration, blood cultures and amoebic serology | agreed | 17, 18, 19, 20 |
 | 14 | Management | Intravenous antibiotics | agreed | 21, 23 |

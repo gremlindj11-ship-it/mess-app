@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 34. **Agreed by two: 20.**
+- Statements written: 35. Checked by at least one checker: 33. **Agreed by two: 26.**
 - Checklist items: 18. **With an agreed statement: 10.** Partly: 7. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-nitrofurantoin-questions | 13 | 7 |
-| pmc13472370 | 4 | 3 |
+| nhs-nitrofurantoin-questions | 13 | 11 |
+| pmc13472370 | 4 | 4 |
 | gov-dsu-nitrofurantoin-egfr | 6 | 3 |
 | gov-dsu-nitrofurantoin-lung-liver | 9 | 7 |
 | pmc13509295 | 2 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 31.**
-- Checklist items: 29. **With an agreed statement: 16.** Partly: 7. Written but not agreed: 1. Nothing found in the sources: 5.
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 35.**
+- Checklist items: 29. **With an agreed statement: 17.** Partly: 7. Written but not agreed: 0. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,12 +11,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-cataract-surgery | 8 | 6 |
 | pmc12193184 | 5 | 5 |
 | pmc6572121 | 2 | 2 |
-| pmc7784951 | 5 | 3 |
+| pmc7784951 | 5 | 5 |
 | pmc13694961 | 2 | 2 |
 | pmc9643356 | 3 | 3 |
 | pmc7465685 | 1 | 1 |
 | nhs-retinoblastoma-symptoms | 1 | 1 |
-| pmc8053629 | 3 | 0 |
+| pmc8053629 | 3 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -48,4 +48,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 26 | Elsewhere in the world | Access to cataract surgery | nothing found |  |
 | 27 | Must know | A white pupil in a child | agreed | 34, 35 |
 | 28 | Must know | Stopping driving when sight falls below the standard | agreed | 36 |
-| 29 | Management | Anaesthetic for children | written, not agreed | 37 |
+| 29 | Management | Anaesthetic for children | agreed | 37 |

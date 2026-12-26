@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 16.**
+- Statements written: 32. Checked by at least one checker: 29. **Agreed by two: 20.**
 - Checklist items: 15. **With an agreed statement: 6.** Partly: 8. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-furosemide | 13 | 9 |
+| nhs-furosemide | 13 | 11 |
 | pmc11313642 | 15 | 6 |
 | pmc9865833 | 1 | 1 |
-| nhs-furosemide-questions | 2 | 0 |
+| nhs-furosemide-questions | 2 | 2 |
 | nhs-anaphylaxis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

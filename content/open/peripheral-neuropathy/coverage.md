@@ -2,30 +2,30 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 12.**
-- Checklist items: 20. **With an agreed statement: 4.** Partly: 10. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 19.**
+- Checklist items: 20. **With an agreed statement: 4.** Partly: 13. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-peripheral-neuropathy | 11 | 8 |
-| pmc9967934 | 9 | 0 |
+| nhs-peripheral-neuropathy | 11 | 10 |
+| pmc9967934 | 9 | 4 |
 | pmc6851213 | 3 | 2 |
 | nhs-guillain-barre-syndrome | 1 | 1 |
-| gov-metformin-b12 | 1 | 0 |
+| gov-metformin-b12 | 1 | 1 |
 | nhs-b12-folate-treatment | 1 | 1 |
 | pmc10970506 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What peripheral neuropathy is | agreed | 2 |
-| 2 | Pathophysiology | How diabetes damages nerves | written, not agreed | 5 |
+| 2 | Pathophysiology | How diabetes damages nerves | partly | 5 |
 | 3 | Risk factors | Diabetes, alcohol, B12 deficiency, medicines and infections | partly | 3, 4, 14, 28 |
 | 4 | Presentation | Numbness, burning pain and weakness starting in the feet | partly | 6, 7 |
 | 5 | Presentation | Autonomic features | partly | 6 |
 | 6 | Presentation | Pattern in alcohol-related neuropathy | partly | 8, 9 |
 | 7 | Red flags | Sudden onset and rapidly spreading weakness | partly | 10, 11 |
-| 8 | Investigations | Clinical examination, monofilament and reflexes | written, not agreed | 12, 13, 14, 28 |
-| 9 | Investigations | Nerve conduction studies and when they are normal | written, not agreed | 15, 16, 17 |
+| 8 | Investigations | Clinical examination, monofilament and reflexes | partly | 12, 13, 14, 28 |
+| 9 | Investigations | Nerve conduction studies and when they are normal | partly | 15, 16, 17 |
 | 10 | Investigations | Vitamin B12 levels, including with metformin | partly | 18, 19 |
 | 11 | Management | Treating the cause | agreed | 20 |
 | 12 | Management | Treating neuropathic pain | partly | 21, 22, 23 |

@@ -7,7 +7,7 @@
    "id": "pu-999",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "It is bleeding: how is it stopped?",
+   "story_step": "Urgent or emergency",
    "stem": "A 66-year-old man who takes ibuprofen most days vomits material that looks like ground coffee.",
    "task": "What should happen now?",
    "options": [
@@ -41,7 +41,7 @@
    "id": "pu-causes",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What makes the hole?",
+   "story_step": "Two main causes",
    "stem": "A woman has a stomach ulcer. Her GP wants to find out what caused it.",
    "task": "Which two causes matter most?",
    "options": [
@@ -75,7 +75,7 @@
    "id": "pu-urgent",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Would you recognise one?",
+   "story_step": "Urgent or emergency",
    "stem": "A man with ulcer-type tummy pain has lost weight without trying and finds swallowing difficult.",
    "task": "What is the most fitting next step?",
    "options": [
@@ -109,7 +109,7 @@
    "id": "pu-sba-ct",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What if it goes right through?",
+   "story_step": "Urgent or emergency",
    "stem": "A 59-year-old woman who takes naproxen for knee pain has had sudden severe upper abdominal pain for four hours. Her pulse is 112 beats a minute and blood pressure 118/74 mmHg. Her abdomen is rigid and tender throughout. An erect chest X-ray shows no free gas. Serum amylase is normal. She has had intravenous fluids, antibiotics and morphine.",
    "task": "What is the most appropriate next investigation?",
    "options": [
@@ -164,7 +164,7 @@
    "id": "pu-sba-perf",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "What if it goes right through?",
+   "story_step": "Urgent or emergency",
    "stem": "A 63-year-old man has had severe abdominal pain for ten hours. He has a rigid abdomen, a temperature of 38.3 °C and a pulse of 118 beats a minute. CT shows a large amount of free gas and fluid, with contrast leaking from the first part of the duodenum. He has had intravenous fluids, antibiotics and a proton pump inhibitor.",
    "task": "What is the most appropriate definitive management?",
    "options": [
@@ -219,7 +219,7 @@
    "id": "pu-sba-rebleed",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "It is bleeding: how is it stopped?",
+   "story_step": "Urgent or emergency",
    "stem": "A 70-year-old man had a bleeding duodenal ulcer treated by endoscopy yesterday. This morning he passes fresh melaena and his haemoglobin has fallen from 96 to 78 g/L. After fluids and one unit of blood his pulse is 88 beats a minute and blood pressure 126/70 mmHg. He is taking a proton pump inhibitor.",
    "task": "What is the most appropriate next step to stop the bleeding?",
    "options": [
@@ -271,7 +271,7 @@
    "id": "pu-sba-embolise",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "It is bleeding: how is it stopped?",
+   "story_step": "Urgent or emergency",
    "stem": "A 78-year-old woman with severe chronic obstructive pulmonary disease has a bleeding duodenal ulcer. Endoscopic treatment has failed to control it on two occasions. She is still passing melaena but, with transfusion, her blood pressure is steady at 122/68 mmHg. The hospital has an interventional radiology team on site.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -325,7 +325,7 @@
    "id": "pu-sba-nsaid",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What makes the hole?",
+   "story_step": "Two main causes",
    "stem": "A 67-year-old woman has taken ibuprofen every day for a year for osteoarthritis. She now has burning upper abdominal pain. Endoscopy shows a shallow ulcer in the gastric antrum. Biopsies show no cancer and no Helicobacter pylori. She does not smoke or drink alcohol.",
    "task": "Which mechanism best explains how her medicine contributed to the ulcer?",
    "options": [
@@ -378,7 +378,7 @@
    "id": "pu-sba-retest",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How do you stop it coming back?",
+   "story_step": "Find the cause, treat the cause",
    "stem": "A 54-year-old man had a bleeding duodenal ulcer two months ago. A Helicobacter pylori test was positive and he finished a course of eradication therapy. He then completed his proton pump inhibitor, which he stopped a month ago. He has never taken NSAIDs or aspirin. He feels well.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -426,63 +426,10 @@
    "idea": "After Helicobacter pylori eradication for a bleeding ulcer, the effect of treatment should be assessed."
   },
   {
-   "id": "pu-sba-sealed",
-   "kind": "safety",
-   "answer_first": true,
-   "story_step": "What if it goes right through?",
-   "stem": "A 46-year-old man has had severe upper abdominal pain for eight hours. CT shows a perforated duodenal ulcer with a small amount of free gas. His pulse is 84 beats per minute, blood pressure 128/76 mmHg and temperature 37.1°C, and his tenderness is limited to the upper abdomen. He is very keen to avoid an operation.",
-   "task": "Which finding would be needed before treatment without surgery could be considered?",
-   "options": [
-    {
-     "t": "Contrast study showing the leak has sealed",
-     "role": "key",
-     "rows": [
-      22
-     ]
-    },
-    {
-     "t": "Pain that settles after intravenous morphine",
-     "role": "do not",
-     "rows": [
-      22
-     ],
-     "why": "Pain relief does not show that the hole has closed. A water-soluble contrast study does."
-    },
-    {
-     "t": "Endoscopic view showing a clip could close it",
-     "role": "do not",
-     "rows": [
-      23,
-      22
-     ],
-     "why": "Clips, glue and stents are suggested to be avoided in perforated peptic ulcer."
-    },
-    {
-     "t": "Positive test for Helicobacter pylori",
-     "role": "elsewhere",
-     "rows": [
-      30,
-      22
-     ],
-     "why": "A positive test guides eradication therapy. It says nothing about whether the hole has closed."
-    },
-    {
-     "t": "Improvement after a day of antibiotics",
-     "role": "elsewhere",
-     "rows": [
-      24,
-      22
-     ],
-     "why": "Broad-spectrum antibiotics are given to people with a perforated ulcer, but feeling better does not show that the leak has sealed."
-    }
-   ],
-   "idea": "In perforated peptic ulcer, treatment without surgery could be considered only in extremely selected cases, when a contrast study confirms that the perforation has sealed."
-  },
-  {
    "id": "pu-sba-nothealing",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Ulcer or cancer?",
+   "story_step": "Find the cause, treat the cause",
    "stem": "A 63-year-old woman had a gastric ulcer found at gastroscopy ten weeks ago. The report describes only its size and position. She was negative for Helicobacter pylori, has never taken NSAIDs, and has taken a proton pump inhibitor every day. Repeat gastroscopy today shows an ulcer of the same size. She has no bleeding, and her haemoglobin is normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -536,7 +483,7 @@
    "id": "pu-sba-stopnsaid",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you stop it coming back?",
+   "story_step": "Two main causes",
    "stem": "A 55-year-old man has taken ibuprofen three times a day for six weeks for a shoulder strain that has nearly settled. He has burning upper abdominal pain at night. Gastroscopy shows a small duodenal ulcer that is not bleeding, and his Helicobacter pylori test is negative. He takes no other medicines.",
    "task": "What is the most appropriate treatment?",
    "options": [
@@ -585,61 +532,10 @@
    "idea": "In a peptic ulcer caused by an NSAID, the treatment is to stop the NSAID and give anti-ulcer medicine."
   },
   {
-   "id": "pu-sba-lastresort",
-   "kind": "next step",
-   "answer_first": true,
-   "story_step": "It is bleeding: how is it stopped?",
-   "stem": "A 74-year-old woman has a bleeding duodenal ulcer. Endoscopic treatment was tried yesterday and again this morning, and embolisation this afternoon did not control the bleeding. Despite eight units of blood, her pulse is 134 beats per minute and blood pressure 76/44 mmHg, and fresh blood is still coming up her nasogastric tube.",
-   "task": "What is the most appropriate next step?",
-   "options": [
-    {
-     "t": "Emergency surgery on the ulcer",
-     "role": "key",
-     "rows": [
-      28
-     ]
-    },
-    {
-     "t": "Third attempt at endoscopic treatment",
-     "role": "elsewhere",
-     "rows": [
-      26,
-      28
-     ],
-     "why": "Endoscopy is first-line for recurrent bleeding, but it has failed twice and she is unstable."
-    },
-    {
-     "t": "Second attempt at embolisation tomorrow",
-     "role": "do not",
-     "rows": [
-      28
-     ],
-     "why": "She is in shock now, and embolisation has already failed to control the bleeding."
-    },
-    {
-     "t": "Higher-dose proton pump inhibitor",
-     "role": "elsewhere",
-     "rows": [
-      28
-     ],
-     "why": "Lowering acid will not control bleeding that endoscopy and embolisation have failed to stop."
-    },
-    {
-     "t": "Transfusion and observation overnight",
-     "role": "do not",
-     "rows": [
-      28
-     ],
-     "why": "Blood replaces losses but does not control the source, and she remains unstable."
-    }
-   ],
-   "idea": "Unstable patients with a bleeding peptic ulcer that does not respond to endoscopy or embolisation are suggested to have immediate surgery."
-  },
-  {
    "id": "pu-sba-hptest",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How do you stop it coming back?",
+   "story_step": "Two main causes",
    "stem": "A 49-year-old man is recovering after endoscopic treatment of a bleeding duodenal ulcer. He had taken naproxen for a sports injury for a month, and this has been stopped. He is on a proton pump inhibitor, his haemoglobin is stable and he is eating. His only tests so far are blood counts and the endoscopy, at which no samples were taken. The team is planning his discharge.",
    "task": "Which investigation does he still need?",
    "options": [

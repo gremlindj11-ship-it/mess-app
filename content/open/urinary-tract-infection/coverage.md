@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 18.**
-- Checklist items: 33. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 10. Nothing found in the sources: 2.
+- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 23.**
+- Checklist items: 33. **With an agreed statement: 16.** Partly: 9. Written but not agreed: 6. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-urinary-tract-infections-utis | 21 | 13 |
-| pmc10145414 | 8 | 4 |
+| nhs-urinary-tract-infections-utis | 21 | 14 |
+| pmc10145414 | 8 | 7 |
 | gov-dsu-nitrofurantoin-egfr | 1 | 1 |
-| gov-ipc-infections-a-z | 2 | 0 |
+| gov-ipc-infections-a-z | 2 | 1 |
 | pmc6360770 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Classification | Lower and upper infection | partly | 2, 18 |
 | 3 | Causes | Organisms and route | agreed | 14, 18 |
 | 4 | Risk factors | Groups and predisposing factors | agreed | 15, 16 |
-| 5 | Presentation | Typical urinary symptoms | partly | 3, 4, 21, 22 |
+| 5 | Presentation | Typical urinary symptoms | agreed | 3, 4, 21, 22 |
 | 6 | Presentation | Systemic or upper tract features | written, not agreed | 3 |
 | 7 | Presentation | Children and older people | partly | 5, 6 |
 | 8 | Assessment | Urgent review and escalation | partly | 7, 9 |
@@ -43,8 +43,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 26 | Must know | Signs of a kidney infection | agreed | 24, 28 |
 | 27 | Must know | Which antibiotic and for how long | agreed | 26 |
 | 28 | Investigations | No dipstick to diagnose over 65 | written, not agreed | 29 |
-| 29 | Investigations | Bacteria without infection | written, not agreed | 30 |
+| 29 | Investigations | Bacteria without infection | agreed | 30 |
 | 30 | Clinical features | Confusion alone does not prove a UTI | written, not agreed | 31 |
-| 31 | Management | Why bacteria without symptoms are left alone | written, not agreed | 32 |
-| 32 | Clinical features | Signs of pyelonephritis | written, not agreed | 33 |
-| 33 | Management | An infected blocked kidney | written, not agreed | 34 |
+| 31 | Management | Why bacteria without symptoms are left alone | agreed | 32 |
+| 32 | Clinical features | Signs of pyelonephritis | agreed | 33 |
+| 33 | Management | An infected blocked kidney | agreed | 34 |

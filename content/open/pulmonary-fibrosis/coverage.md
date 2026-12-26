@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 53. **Agreed by two: 24.**
-- Checklist items: 24. **With an agreed statement: 1.** Partly: 15. Written but not agreed: 8. Nothing found in the sources: 0.
+- Statements written: 55. Checked by at least one checker: 53. **Agreed by two: 29.**
+- Checklist items: 24. **With an agreed statement: 1.** Partly: 16. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12283196 | 8 | 3 |
+| pmc12283196 | 8 | 5 |
 | nhs-idiopathic-pulmonary-fibrosis | 10 | 7 |
-| pmc12839371 | 34 | 11 |
+| pmc12839371 | 34 | 14 |
 | pmc8807692 | 1 | 1 |
 | pmc11856631 | 2 | 2 |
 
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Presentation | Symptoms | partly | 15, 16, 17 |
 | 7 | Presentation | Examination findings | written, not agreed | 18, 19, 55 |
 | 8 | Investigations | Lung function tests | written, not agreed | 20, 21 |
-| 9 | Investigations | Chest X-ray and high-resolution CT | written, not agreed | 22, 23, 24, 25 |
+| 9 | Investigations | Chest X-ray and high-resolution CT | partly | 22, 23, 24, 25 |
 | 10 | Investigations | Blood tests and biopsy | partly | 27, 29 |
 | 11 | Investigations | How the diagnosis is agreed | partly | 28, 30 |
 | 12 | Management | Antifibrotic medicines | partly | 31, 32, 33 |
