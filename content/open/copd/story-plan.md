@@ -1,23 +1,15 @@
 # COPD: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
 
-**The question that runs through it:** Someone with COPD is still breathless. Do they need an inhaled steroid? Asked first (predict), answered in step 4 (26) and asked again a week later (explain: 26, 27). Row 26 rules out both wrong options. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** A condition involving damage to the airways and lungs, with progressive airflow limitation that is not fully reversible (2, 3).
+2. **The one idea.** COPD can damage the air sacs or narrow the airways. Airflow limitation is its hallmark, and progression and dynamic hyperinflation can make it harder to breathe in (4–7).
+3. **Shape.** Mechanism. Begin with distinct kinds of damage, connect them to rising effort with breathing, then follow symptoms through assessment and care (2–7, 9–17, 19).
+4. **Mixed up with.** The agreed rows do not give a reliable rule for distinguishing COPD from asthma or heart failure. They explain the different effects of emphysema and bronchitis on gas exchange and airflow (4, 5).
+5. **Often got wrong.** No agreed row records a misconception. The story includes the documented problem of underdiagnosis and the gradual onset of symptoms (10, 14).
+6. **Arbitrary lists.** Flare-up triggers and other histories that may increase the likelihood of COPD are grouped by exposure or background (8, 11). No memory aid is needed.
+7. **Pictures or tables.** Tables compare the effects of emphysema and bronchitis, group possible triggers and show risk histories. A flow connects progression and dynamic hyperinflation to more air left in the lungs after breathing out and difficulty with inspiration (4, 6, 8, 11).
+8. **Not told by the agreed rows.** Diagnostic thresholds and grading, functional and gas exchange assessment, distinctions from asthma and heart failure, detailed preventive and rehabilitation pathways, inhaler selection and escalation, and hospital treatment for acute exacerbations.
+9. **Which teaching moves, and why?** Tell apart in step 1 contrasts loss of alveoli with airway narrowing from mucus (4). Mechanism first and sequence in step 2 connect structural damage and rising trapped air to harder breathing (5–7). Illness script in step 3 groups gradual breathing symptoms and what can happen during flare-ups (9–11).
 
-1. **What kind of thing is this?** Damaged airways and air sacs, with airflow that does not fully recover (2, 3).
-2. **The one idea.** Air gets trapped, and trapped air explains the breathlessness, the flare and the ventilator (5, 6, 32).
-3. **Shape.** Mechanism. Trapped air, who gets it, proving it, inhalers, oxygen, the bad flare.
-4. **Mixed up with.** Asthma (26, 27).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** None.
-7. **Pictures or tables.** One table: emphysema beside chronic bronchitis.
-8. **Not told by the agreed rows.** Best long-term inhalers (22), oxygen range (33, 34), pneumonia with inhaled steroids (24), pulmonary rehabilitation (35).
-9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 1.
-
-**Links students may not expect:** indoor smoke from biomass causing COPD without cigarettes (20), and hairspray setting off a flare (11).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 12, 17, 18, 19, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why is breathing in so hard?; 2. Never smoked: can it be COPD?; 3. How do you check?; 4. Which inhaler, and who gets a steroid?; 5. Who needs oxygen at home?; 6. A bad flare: mask or ventilator?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** None of the 18 agreed rows. Held row 18 was ineligible.

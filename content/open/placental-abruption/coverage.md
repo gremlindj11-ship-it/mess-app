@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 25.**
-- Checklist items: 18. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 0.
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 33.**
+- Checklist items: 18. **With an agreed statement: 5.** Partly: 13. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8235312 | 5 | 3 |
-| pmc7230772 | 4 | 1 |
-| nhs-placenta-complications | 7 | 4 |
+| pmc8235312 | 5 | 4 |
+| pmc7230772 | 4 | 4 |
+| nhs-placenta-complications | 7 | 5 |
 | pmc7482995 | 12 | 10 |
 | pmc12133109 | 3 | 3 |
 | pmc11151188 | 3 | 1 |
 | nhs-vaginal-bleeding-pregnancy | 1 | 1 |
 | pmc11368019 | 1 | 1 |
 | pmc9689471 | 1 | 1 |
-| pmc13802739 | 2 | 0 |
+| pmc13802739 | 2 | 2 |
 | pmc13155169 | 2 | 0 |
 | pmc4265333 | 1 | 0 |
-| pmc13856360 | 3 | 0 |
+| pmc13856360 | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Often missed | Concealed bleeding | partly | 12, 40 |
 | 10 | Often missed | A normal ultrasound scan | partly | 17, 18, 42, 43 |
 | 11 | Investigations | How the diagnosis is made | partly | 17, 42 |
-| 12 | Investigations | Blood tests and clotting | written, not agreed | 19, 20, 30, 44 |
+| 12 | Investigations | Blood tests and clotting | partly | 19, 20, 30, 44 |
 | 13 | Management | First steps for the mother | partly | 21, 22, 23, 31, 32, 33, 45 |
 | 14 | Management | Watching the baby | partly | 24, 25 |
 | 15 | Management | When the baby is born | partly | 25, 26, 27 |

@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 36. **Agreed by two: 16.**
-- Checklist items: 16. **With an agreed statement: 4.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 40. Checked by at least one checker: 35. **Agreed by two: 25.**
+- Checklist items: 16. **With an agreed statement: 6.** Partly: 9. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | mhra-par-gliclazide | 2 | 2 |
 | pmc12231142 | 4 | 1 |
 | pmc5963053 | 8 | 3 |
-| nhs-gliclazide-questions | 15 | 10 |
-| pmc10606153 | 1 | 0 |
-| nhs-low-blood-sugar-hypoglycaemia | 6 | 0 |
+| nhs-gliclazide-questions | 15 | 15 |
+| pmc10606153 | 1 | 1 |
+| nhs-low-blood-sugar-hypoglycaemia | 6 | 1 |
 | pmc5329087 | 1 | 0 |
 | pmc10676566 | 1 | 0 |
-| pmc10887081 | 1 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| pmc10887081 | 1 | 1 |
+| nhs-poisoning-symptoms | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Interactions | Other glucose-lowering medicines and alcohol | partly | 16, 17 |
 | 11 | Patient advice | Meals, hypos and driving | partly | 18, 19, 20 |
 | 12 | Toxicity | Treating gliclazide toxicity | partly | 21, 23, 30 |
-| 13 | Stopping | Not stopping without advice | written, not agreed | 24 |
-| 14 | Confused with | Insulinoma | written, not agreed | 25 |
+| 13 | Stopping | Not stopping without advice | agreed | 24 |
+| 14 | Confused with | Insulinoma | agreed | 25 |
 | 15 | Often missed | A new antifungal or antibiotic as the cause of hypos | partly | 13, 14 |
 | 16 | Why | Why hypoglycaemia returns after glucose is given | written, not agreed | 22 |

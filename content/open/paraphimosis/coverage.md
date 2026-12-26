@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 38. **Agreed by two: 27.**
+- Statements written: 38. Checked by at least one checker: 38. **Agreed by two: 33.**
 - Checklist items: 19. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc6685455 | 4 | 2 |
+| pmc6685455 | 4 | 4 |
 | pmc10887835 | 3 | 2 |
 | pmc9123397 | 9 | 8 |
-| nhs-phimosis | 9 | 6 |
+| nhs-phimosis | 9 | 9 |
 | pmc12268225 | 5 | 3 |
 | nhs-balanitis | 1 | 1 |
 | pmc12288630 | 2 | 2 |
 | pmc5719994 | 1 | 1 |
 | nhs-circumcision-men | 2 | 1 |
 | pmc9865472 | 1 | 1 |
-| pmc9978401 | 1 | 0 |
+| pmc9978401 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

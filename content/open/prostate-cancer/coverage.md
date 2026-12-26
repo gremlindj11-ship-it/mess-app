@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 30.**
-- Checklist items: 24. **With an agreed statement: 6.** Partly: 15. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 44. Checked by at least one checker: 44. **Agreed by two: 33.**
+- Checklist items: 24. **With an agreed statement: 7.** Partly: 14. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12248846 | 17 | 12 |
-| nhs-prostate-cancer-symptoms | 6 | 5 |
+| nhs-prostate-cancer-symptoms | 6 | 6 |
 | nhs-prostate-cancer-causes | 2 | 1 |
-| pmc7352908 | 7 | 4 |
-| pmc9918161 | 4 | 2 |
+| pmc7352908 | 7 | 5 |
+| pmc9918161 | 4 | 3 |
 | nhs-prostate-cancer-tests-and-next-steps | 1 | 1 |
 | nhs-prostate-cancer-treatment | 6 | 5 |
 | pmc11542590 | 1 | 0 |
@@ -31,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Often missed | Bone pain as the first sign | agreed | 12 |
 | 12 | Often missed | Medicines that lower the PSA | agreed | 19 |
 | 13 | Investigations | PSA test and rectal examination | partly | 13, 14, 15 |
-| 14 | Investigations | MRI before biopsy | partly | 22, 23 |
+| 14 | Investigations | MRI before biopsy | agreed | 22, 23 |
 | 15 | Investigations | Biopsy and Gleason score | partly | 24, 25, 26 |
 | 16 | Investigations | Staging scans | partly | 27, 28, 29 |
 | 17 | Screening | Benefits and harms of PSA testing | partly | 20, 21 |

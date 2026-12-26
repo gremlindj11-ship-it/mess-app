@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 45. **Agreed by two: 14.**
-- Checklist items: 24. **With an agreed statement: 2.** Partly: 10. Written but not agreed: 12. Nothing found in the sources: 0.
+- Statements written: 48. Checked by at least one checker: 48. **Agreed by two: 24.**
+- Checklist items: 24. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8003397 | 21 | 6 |
-| pmc10855537 | 13 | 1 |
+| pmc8003397 | 21 | 11 |
+| pmc10855537 | 13 | 2 |
 | nhs-bladder-cancer-causes | 4 | 3 |
-| nhs-bladder-cancer-symptoms | 4 | 2 |
-| nhs-blood-in-urine | 2 | 1 |
+| nhs-bladder-cancer-symptoms | 4 | 3 |
+| nhs-blood-in-urine | 2 | 2 |
 | nhs-bladder-cancer-tests-and-next-steps | 2 | 1 |
-| nhs-bladder-cancer-treatment | 2 | 0 |
+| nhs-bladder-cancer-treatment | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Presentation | Other urinary and general symptoms | partly | 14, 15 |
 | 9 | Often missed | Diagnosis in women | written, not agreed | 17 |
 | 10 | Often missed | A single or small bleed | written, not agreed | 16 |
-| 11 | Confused with | Urinary infection and kidney stones | written, not agreed | 18 |
+| 11 | Confused with | Urinary infection and kidney stones | agreed | 18 |
 | 12 | Confused with | Red urine that is not blood | agreed | 19 |
 | 13 | Investigations | Cystoscopy | partly | 20, 21 |
 | 14 | Investigations | CT urography | partly | 22, 23, 24 |
@@ -35,9 +35,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Investigations | Staging | partly | 27, 28 |
 | 17 | Management | Non-muscle-invasive disease | partly | 30, 31, 32 |
 | 18 | Management | BCG treatment | written, not agreed | 33, 34, 35, 47, 49 |
-| 19 | Management | Muscle-invasive disease | written, not agreed | 36, 37, 42 |
-| 20 | Management | Bladder-sparing treatment | written, not agreed | 38, 39 |
-| 21 | Complications | Effects of removing the bladder | written, not agreed | 40 |
-| 22 | Prognosis | Recurrence and follow-up | written, not agreed | 41, 43 |
+| 19 | Management | Muscle-invasive disease | partly | 36, 37, 42 |
+| 20 | Management | Bladder-sparing treatment | agreed | 38, 39 |
+| 21 | Complications | Effects of removing the bladder | agreed | 40 |
+| 22 | Prognosis | Recurrence and follow-up | partly | 41, 43 |
 | 23 | Why | Why muscle invasion changes treatment | agreed | 29 |
 | 24 | Elsewhere in the world | Schistosomiasis | written, not agreed | 44 |

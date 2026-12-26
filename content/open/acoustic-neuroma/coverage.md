@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 18.**
-- Checklist items: 19. **With an agreed statement: 11.** Partly: 1. Written but not agreed: 5. Nothing found in the sources: 2.
+- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 21.**
+- Checklist items: 19. **With an agreed statement: 11.** Partly: 2. Written but not agreed: 4. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-acoustic-neuroma | 16 | 9 |
-| pmc7226024 | 5 | 2 |
+| nhs-acoustic-neuroma | 16 | 10 |
+| pmc7226024 | 5 | 3 |
 | pmc8406761 | 1 | 1 |
 | pmc10563065 | 10 | 6 |
-| nhs-labyrinthitis | 1 | 0 |
+| nhs-labyrinthitis | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Complications | Hydrocephalus | agreed | 27, 28, 29 |
 | 14 | Complications | Facial nerve injury | agreed | 19, 27 |
 | 15 | Confused with | Meniere's disease | written, not agreed | 20 |
-| 16 | Confused with | Meningioma | written, not agreed | 8, 9 |
+| 16 | Confused with | Meningioma | partly | 8, 9 |
 | 17 | Often missed | Both sides affected or a young patient | agreed | 6 |
 | 18 | Why | Why hearing is lost first | nothing found |  |
 | 19 | Elsewhere in the world | Limited access to MRI | nothing found |  |

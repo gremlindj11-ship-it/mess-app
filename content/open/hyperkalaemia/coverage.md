@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 23.**
-- Checklist items: 23. **With an agreed statement: 3.** Partly: 13. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 25.**
+- Checklist items: 23. **With an agreed statement: 3.** Partly: 14. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12733500 | 7 | 3 |
-| pmc13858569 | 30 | 15 |
-| gov-hyperkalaemia-spironolactone | 4 | 1 |
+| pmc13858569 | 30 | 16 |
+| gov-hyperkalaemia-spironolactone | 4 | 2 |
 | pmc9137132 | 5 | 4 |
 
 | # | Area | Item | State | Statement rows |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Management | Protecting the heart with calcium | partly | 25, 33, 34, 35, 36 |
 | 12 | Management | Shifting potassium into cells | written, not agreed | 37 |
 | 13 | Management | Removing potassium and dialysis | partly | 42, 43 |
-| 14 | Management | Long-term control and restarting medicines | written, not agreed | 44, 45 |
+| 14 | Management | Long-term control and restarting medicines | partly | 44, 45 |
 | 15 | Complications | Arrhythmia and cardiac arrest | partly | 21, 23, 46 |
 | 16 | Monitoring | Glucose and rebound | written, not agreed | 38, 40, 41, 47 |
 | 17 | Confused with | A falsely raised potassium | partly | 27, 28, 29 |

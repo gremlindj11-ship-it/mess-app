@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 27. **Agreed by two: 15.**
-- Checklist items: 18. **With an agreed statement: 3.** Partly: 9. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 30. Checked by at least one checker: 27. **Agreed by two: 18.**
+- Checklist items: 18. **With an agreed statement: 3.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11765582 | 17 | 11 |
+| pmc11765582 | 17 | 12 |
 | pmc8539430 | 9 | 3 |
-| nhs-birthmarks | 4 | 1 |
+| nhs-birthmarks | 4 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Pathophysiology | Growth, then shrinking | written, not agreed | 3 |
 | 3 | Risk factors | Babies more likely to have one | written, not agreed | 5 |
 | 4 | Presentation | Superficial and deep | partly | 6, 7 |
-| 5 | Presentation | Where it sits and what it blocks | written, not agreed | 8, 9, 10, 30 |
+| 5 | Presentation | Where it sits and what it blocks | partly | 8, 9, 10, 30 |
 | 6 | Presentation | Segmental and multiple haemangiomas | partly | 11, 12 |
 | 7 | Investigations | A clinical diagnosis | agreed | 14 |
 | 8 | Management | Watching the harmless ones | partly | 15, 16 |

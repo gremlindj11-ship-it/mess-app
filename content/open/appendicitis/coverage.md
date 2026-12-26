@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 57. Checked by at least one checker: 54. **Agreed by two: 29.**
+- Statements written: 57. Checked by at least one checker: 52. **Agreed by two: 39.**
 - Checklist items: 22. **With an agreed statement: 14.** Partly: 4. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-appendicitis | 14 | 9 |
+| nhs-appendicitis | 14 | 11 |
 | pmc7358958 | 3 | 2 |
 | pmc13124642 | 17 | 15 |
-| pmc7063712 | 6 | 3 |
-| pmc7386163 | 8 | 0 |
+| pmc7063712 | 6 | 5 |
+| pmc7386163 | 8 | 1 |
 | pmc13641215 | 1 | 0 |
-| pmc11980984 | 7 | 0 |
-| pmc11162065 | 1 | 0 |
+| pmc11980984 | 7 | 4 |
+| pmc11162065 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

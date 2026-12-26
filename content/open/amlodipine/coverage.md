@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 24. **Agreed by two: 16.**
+- Statements written: 24. Checked by at least one checker: 24. **Agreed by two: 21.**
 - Checklist items: 16. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-amlodipine-about | 18 | 14 |
+| nhs-amlodipine-about | 18 | 17 |
 | pmc10722273 | 3 | 1 |
 | pmc11665365 | 1 | 1 |
-| nhs-amlodipine-questions | 1 | 0 |
-| nhs-anaphylaxis | 1 | 0 |
+| nhs-amlodipine-questions | 1 | 1 |
+| nhs-anaphylaxis | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

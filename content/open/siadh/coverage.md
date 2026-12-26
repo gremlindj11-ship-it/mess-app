@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 28.**
-- Checklist items: 24. **With an agreed statement: 2.** Partly: 15. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 53. Checked by at least one checker: 52. **Agreed by two: 34.**
+- Checklist items: 24. **With an agreed statement: 2.** Partly: 16. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11822327 | 20 | 15 |
-| pmc7699475 | 12 | 7 |
-| pmc11721142 | 10 | 2 |
+| pmc7699475 | 12 | 8 |
+| pmc11721142 | 10 | 5 |
 | pmc13858569 | 6 | 4 |
 | pmc12875644 | 1 | 0 |
-| pmc10453099 | 3 | 0 |
-| pmc9865833 | 1 | 0 |
+| pmc10453099 | 3 | 1 |
+| pmc9865833 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Management | Severe symptoms | written, not agreed | 38, 52 |
 | 16 | Complications | Osmotic demyelination | written, not agreed | 40, 41 |
 | 17 | Prognosis | What SIADH means in lung cancer | partly | 42 |
-| 18 | Confused with | Cerebral salt wasting | written, not agreed | 18, 26, 27, 49 |
+| 18 | Confused with | Cerebral salt wasting | partly | 18, 26, 27, 49 |
 | 19 | Confused with | Drinking too much water | written, not agreed | 25 |
 | 20 | Often missed | Adrenal insufficiency from pituitary disease | written, not agreed | 24 |
 | 21 | Often missed | Mild long-standing hyponatraemia | partly | 43, 53 |

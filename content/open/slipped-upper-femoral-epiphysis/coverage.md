@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 37. **Agreed by two: 18.**
+- Statements written: 37. Checked by at least one checker: 36. **Agreed by two: 22.**
 - Checklist items: 19. **With an agreed statement: 12.** Partly: 2. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10189661 | 2 | 1 |
 | pmc12901683 | 13 | 13 |
-| pmc10217581 | 18 | 2 |
+| pmc10217581 | 18 | 5 |
 | nhs-limp-in-children | 2 | 2 |
-| pmc10528030 | 1 | 0 |
+| pmc10528030 | 1 | 1 |
 | pmc5685987 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

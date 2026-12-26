@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 25.**
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 27.**
 - Checklist items: 16. **With an agreed statement: 13.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-tonsillitis | 15 | 12 |
 | pmc7593338 | 2 | 1 |
 | pmc9447300 | 1 | 0 |
-| pmc10597714 | 9 | 5 |
+| pmc10597714 | 9 | 6 |
 | pmc13026346 | 3 | 3 |
 | pmc11642394 | 1 | 1 |
 | nhs-glandular-fever | 3 | 2 |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11980012 | 1 | 1 |
 | nhs-epiglottitis | 1 | 0 |
 | nhs-sore-throat | 1 | 0 |
-| nhs-carbimazole-side-effects-of-carbimazole | 1 | 0 |
+| nhs-carbimazole-side-effects-of-carbimazole | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

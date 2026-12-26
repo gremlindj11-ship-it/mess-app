@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 31. **Agreed by two: 15.**
-- Checklist items: 17. **With an agreed statement: 7.** Partly: 7. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 32. **Agreed by two: 18.**
+- Checklist items: 17. **With an agreed statement: 8.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-tramadol-about | 1 | 1 |
 | pmc12558427 | 1 | 0 |
 | mhra-warfarin-tramadol | 3 | 3 |
-| nhs-tramadol-side-effects | 7 | 2 |
+| nhs-tramadol-side-effects | 7 | 4 |
 | pmc13764195 | 1 | 1 |
 | pmc6262480 | 1 | 0 |
 | nhs-tramadol-who | 1 | 0 |
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-ibuprofen-about | 1 | 0 |
 | pmc13290370 | 1 | 0 |
 | pmc12563744 | 1 | 0 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 1 |
 | opioid-medicines-and-the-risk-of-addiction | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -30,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Class | What kind of medicine it is | agreed | 2, 32 |
 | 2 | Mechanism | Opioid action plus noradrenaline and serotonin | partly | 3, 4, 26 |
 | 3 | Uses | What it is used for | agreed | 2, 32 |
-| 4 | Side effects | Common ones | written, not agreed | 5, 30, 31, 33 |
+| 4 | Side effects | Common ones | agreed | 5, 30, 31, 33 |
 | 5 | Side effects | Seizures and other serious ones | written, not agreed | 6, 9, 34, 35 |
 | 6 | Side effects | Low sodium and low glucose | partly | 7, 8 |
 | 7 | Cautions | Who needs care | partly | 9, 10 |

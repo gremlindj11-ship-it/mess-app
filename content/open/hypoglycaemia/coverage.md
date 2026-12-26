@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 62. Checked by at least one checker: 58. **Agreed by two: 35.**
+- Statements written: 62. Checked by at least one checker: 58. **Agreed by two: 36.**
 - Checklist items: 19. **With an agreed statement: 8.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -14,7 +14,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc5329087 | 1 | 0 |
 | pmc10676566 | 1 | 0 |
 | pmc5963053 | 1 | 0 |
-| gov-diabetes-driving | 2 | 0 |
+| gov-diabetes-driving | 2 | 1 |
 | gov-dvla-diabetes | 2 | 0 |
 | nhs-insulin | 2 | 0 |
 

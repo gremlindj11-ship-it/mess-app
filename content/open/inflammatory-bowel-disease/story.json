@@ -3,43 +3,28 @@
   "shape": "comparison",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers telling Crohn’s disease from ulcerative colitis, symptoms outside the gut, tests, the severe flare, rescue treatment and surgery.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Inflammatory bowel disease is long-term. Ulcerative colitis starts from the rectum and extends continuously. Crohn’s disease inflames part of the gut, such as the mouth, stomach, bowel or anus.",
-  "idea_rows": [
-    2,
-    3,
-    16
-  ],
-  "predict": {
-    "q": "Findings fit acute severe ulcerative colitis, but the stool culture is not back. Do steroids wait?",
-    "opts": [
-      "No, start them promptly",
-      "Yes, infection must be excluded first",
-      "Yes, until a full colonoscopy is done"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Corticosteroids should promptly follow clinical and endoscopic findings consistent with acute severe colitis, regardless of culture or stool assay results, to prevent complications.",
-    "rows": [
-      21
-    ]
-  },
-  "explain": {
-    "q": "Which treatment comes first in acute severe ulcerative colitis, and why not wait?",
-    "check": [
-      "Intravenous corticosteroids are the cornerstone and start promptly",
-      "They are given regardless of culture or stool assay results",
-      "This is to prevent complications"
-    ],
-    "rows": [
-      20,
-      21
-    ]
-  },
+  "covers": "It covers what IBD is, how Crohn's disease and ulcerative colitis compare, flares and remissions, when to get urgent help, tests, medicines, surgery and complications.",
+  "not_covered": "The gaps list the gut-wall depth of each disease, skip lesions, extra-intestinal features by disease, and drug monitoring.",
+  "idea": "Inflammatory bowel disease means long-term conditions, including Crohn's disease and ulcerative colitis, that cause severe abdominal pain and diarrhoea, with flares lasting days to months; Crohn's can affect any part of the gut from mouth to anus, while ulcerative colitis affects the colon and rectum.",
+  "idea_rows": [2, 3, 4, 10, 11],
   "steps": [
     {
-      "h": "Crohn’s or ulcerative colitis?",
+      "h": "Two diseases, one name",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Inflammatory bowel disease is long-term conditions causing severe abdominal pain and diarrhoea. It is not the same as irritable bowel syndrome, though symptoms overlap."
+        },
+        {
+          "row": 9,
+          "short": "Crohn's symptoms come from the immune system attacking part of the gut; risk may be greater with affected relatives, smoking, a recent stomach bug or appendectomy."
+        }
+      ]
+    },
+    {
+      "h": "Crohn's or ulcerative colitis?",
+      "bridge": "Crohn's can affect any part of the gut, from mouth to anus; ulcerative colitis affects the colon and rectum.",
       "section": "Presentation",
       "pts": [
         {
@@ -49,173 +34,110 @@
         {
           "row": 10,
           "short": "Ulcerative colitis is inflammation of the colon and rectum: diarrhoea possibly with blood, mucus or pus, lower left tummy pain, urgent or night-time stools and rectal bleeding."
-        },
-        {
-          "row": 9,
-          "short": "Crohn’s symptoms result from immune attack on part of the gut, for reasons incompletely understood. Risk may be greater with affected relatives, smoking, a recent stomach bug or a recent appendectomy."
         }
       ],
       "table": {
-        "cap": "Two diseases compared",
+        "cap": "Crohn's disease and ulcerative colitis",
         "head": [
           "",
-          "Crohn’s disease",
+          "Crohn's disease",
           "Ulcerative colitis"
         ],
         "rows": [
           [
             "Where",
-            "Part of the gut, such as mouth, stomach, bowel or anus",
-            "The mucosal surface of the colon, starting from the rectum and extending proximally in a continuous fashion"
+            "Any part of the gut, such as mouth, stomach, bowel or anus",
+            "Parts of the colon and rectum"
           ],
           [
-            "What surgery does",
-            "Can reduce symptoms, but they may return in another part of the gut",
-            "Removing the whole colon and rectum is regarded as the curative treatment"
+            "Typical stool",
+            "Diarrhoea, blood or mucus in stool",
+            "Diarrhoea possibly with blood, mucus or pus"
+          ],
+          [
+            "Pain",
+            "Abdominal or anal pain",
+            "Especially lower left abdomen, may ease after a poo"
+          ],
+          [
+            "Surgery",
+            "Can reduce symptoms, but they may return elsewhere in the gut",
+            "Colectomy prevents recurrence"
           ]
         ],
         "claims": [
           3,
           8,
-          16,
-          35
+          10,
+          14
         ],
-        "rule": "Ulcerative colitis starts from the rectum and is continuous, while Crohn’s disease can affect sites from mouth to anus."
+        "rule": "Where it is: Crohn's can be anywhere from mouth to anus, ulcerative colitis stays in the colon and rectum, which is why removing the colon can stop UC coming back."
       }
     },
     {
-      "h": "Why check the eyes and joints?",
+      "h": "Flares and remissions",
+      "bridge": "Both diseases come and go.",
       "section": "Presentation",
       "pts": [
         {
           "row": 4,
-          "short": "Crohn’s symptoms can be mild or severe and usually fluctuate between flares and remissions. Joint pain, sore eyes or rash can occur. Symptoms most often begin in adolescents or younger adults."
+          "short": "Crohn's symptoms usually swing between flares lasting days to months and remissions; joint pain, sore eyes or rash can occur, and it often starts in teenagers or young adults."
         },
         {
           "row": 11,
-          "short": "Ulcerative colitis flares can also bring swollen or painful joints, fever, erythema nodosum (which may be harder to see on black or brown skin), red eyes and mouth ulcers."
+          "short": "Ulcerative colitis swings between quiet spells and flares lasting days to months; flares can bring painful joints, fever, erythema nodosum, red eyes and mouth ulcers."
         },
         {
-          "row": 17
-        }
-      ],
-      "more": [
+          "row": 5
+        },
         {
-          "row": 40,
-          "short": "People with inflammatory bowel disease have a threefold higher risk of venous thromboembolism. It rises even more during flares and hospitalisation with need of steroids."
+          "row": 12,
+          "short": "Get urgent help for very severe or bloody diarrhoea, fever or shivers, a fast heartbeat, or not being able to pass wind or stool; people with ulcerative colitis can also call their care team."
         }
       ]
     },
     {
-      "h": "How is it proved?",
+      "h": "Tests",
+      "bridge": "No single test diagnoses it, so a specialist confirms it.",
       "section": "Investigations",
       "pts": [
         {
           "row": 6,
-          "short": "No single test diagnoses Crohn’s disease. Tests may include blood and stool tests, camera examination through the throat or anus, biopsy, MRI, CT or ultrasound."
+          "short": "Crohn's needs specialist referral: tests may include blood and stool tests, endoscopy or colonoscopy with biopsy, MRI, CT or ultrasound. No single test diagnoses it."
         }
       ]
     },
     {
-      "h": "Severe flare: do steroids wait?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 18,
-          "short": "Ulcerative colitis: admit if bloody diarrhoea is 6 or more a day with any one of pulse over 90/min, temperature over 37.8 °C, haemoglobin under 105 g/L or ESR over 30 mm/h."
-        },
-        {
-          "row": 20,
-          "short": "Intravenous corticosteroids remain the cornerstone of management and should be started promptly, along with general management measures and close monitoring."
-        },
-        {
-          "row": 21
-        },
-        {
-          "row": 22,
-          "short": "Early flexible sigmoidoscopy without bowel preparation can help confirm the diagnosis and assess severity. A complete colonoscopy is not advised, as it raises the risk of perforation."
-        },
-        {
-          "row": 24,
-          "short": "Avoid NSAIDs, which are associated with exacerbation. Withdraw anticholinergic, anti-diarrhoeal and opioid drugs, which can precipitate colonic dilatation."
-        },
-        {
-          "row": 27,
-          "short": "Clot risk is threefold higher, and rises further in flares and in hospital on steroids. So LMWH and compression stockings are advised unless contraindicated. Rectal bleeding does not rule out LMWH."
-        }
-      ],
-      "more": [
-        {
-          "row": 19,
-          "short": "On admission with acute severe colitis, stool cultures and microscopy should be done as early as possible, testing for C. difficile toxin too: it is linked with more illness, death and surgery."
-        },
-        {
-          "row": 25,
-          "short": "Acute severe colitis tends to cause hypokalaemia and hypovolaemia from colonic losses, and hypokalaemia may precipitate colonic dilatation. Early stool tests help tell it from infectious mimics."
-        },
-        {
-          "row": 28
-        }
-      ]
-    },
-    {
-      "h": "What if steroids fail?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 29
-        },
-        {
-          "row": 30,
-          "short": "Infliximab and ciclosporin, the second-line agents suggested, are equally effective, with similar rates of remission, colectomy prevention and serious adverse events."
-        },
-        {
-          "row": 31,
-          "short": "Infliximab is contraindicated in congestive heart failure (NYHA class III or IV), demyelinating disease, active sepsis and latent tuberculosis, so screen before treatment."
-        },
-        {
-          "row": 36,
-          "short": "Reasons for surgery include colitis that does not respond to medical treatment or where salvage medicines are contraindicated, massive bleeding, toxic megacolon and perforation."
-        }
-      ],
-      "more": [
-        {
-          "row": 23,
-          "short": "Toxic megacolon: a colon wider than 5.5 cm with systemic toxicity. It is a life-threatening complication, and the majority of cases require immediate surgery."
-        },
-        {
-          "row": 32
-        },
-        {
-          "row": 33,
-          "short": "Colectomy is required if there is no response within 7 days of rescue therapy. Consider it earlier for deterioration, toxic megacolon, severe haemorrhage or perforation."
-        },
-        {
-          "row": 34
-        }
-      ]
-    },
-    {
-      "h": "What keeps it quiet?",
+      "h": "Medicines, then surgery",
+      "bridge": "Medicines treat and prevent flares; surgery is for disease medicines cannot control or for complications.",
       "section": "Management",
       "pts": [
         {
           "row": 7,
-          "short": "Crohn’s options include steroids, mesalazine or sulfasalazine, immunosuppressants such as azathioprine, and biologics such as infliximab. Enteral liquid nutrition may replace medicines in some, including children."
+          "short": "Crohn's medicines include steroids, mesalazine, immunosuppressants such as azathioprine and biologics such as infliximab; liquid nutrition can replace medicines in some, including children."
         },
         {
           "row": 13,
-          "short": "Ulcerative colitis options include aminosalicylates such as mesalazine, usually short courses of steroids for flares, immunosuppressants, and biologic or targeted medicines."
+          "short": "Ulcerative colitis medicines include aminosalicylates such as mesalazine, short courses of steroids for flares, immunosuppressants and biologic or targeted medicines."
         },
         {
-          "row": 15,
-          "short": "Ulcerative colitis can raise bowel cancer risk, with regular screening offered. Other complications may include anaemia, osteoporosis, and delayed puberty or growth in children (more in the full wording)."
-        }
-      ],
-      "more": [
+          "row": 8,
+          "short": "Crohn's surgery removes damaged bowel for severe symptoms or complications; it can reduce symptoms, but they may return in another part of the gut."
+        },
         {
           "row": 14,
-          "short": "Ulcerative colitis surgery may be recommended for major impact on life, severe bowel damage, recurring symptoms or failed treatment. The new route for stool is an ileostomy or an internal pouch."
+          "short": "Colectomy removes part or all of the large bowel and stops ulcerative colitis coming back, with stool leaving by an ileostomy or an internal ileoanal pouch."
+        }
+      ]
+    },
+    {
+      "h": "Complications",
+      "bridge": "Ulcerative colitis is rarely life-threatening, but it can cause problems beyond the gut.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Ulcerative colitis complications include poor nutrient absorption, delayed growth in children, anaemia, a higher bowel cancer risk (so screening is offered), osteoporosis, depression and anxiety."
         }
       ],
       "read_more": [
@@ -235,44 +157,29 @@
     }
   ],
   "remember": [
-    "Ulcerative colitis starts from the rectum and extends more proximally in a continuous fashion.",
-    "In acute severe ulcerative colitis, start intravenous corticosteroids promptly, regardless of stool culture results.",
-    "If intravenous corticosteroids have not worked by day 3 in acute severe ulcerative colitis, offer rescue therapy."
+    "Crohn's can affect any part of the gut from mouth to anus; ulcerative colitis affects the colon and rectum.",
+    "Both come and go in flares lasting days to months."
   ],
-  "remember_rows": [
-    [
-      16
-    ],
-    [
-      20,
-      21
-    ],
-    [
-      29
-    ]
-  ],
+  "remember_rows": [[2, 3, 4, 10, 11], [2, 3, 4, 10, 11]],
   "moves": [
     {
       "move": "tell apart",
-      "step": 1
+      "step": 2
+    },
+    {
+      "move": "illness script",
+      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "The numbers that define a severe flare"
+      "t": "Gut-wall depth and skip lesions"
     },
     {
-      "t": "Which medicine to use first in Crohn’s disease"
+      "t": "Primary sclerosing cholangitis and other links by disease"
     },
     {
-      "t": "Perianal disease and fistulas"
-    },
-    {
-      "t": "Biopsy differences between the two"
-    },
-    {
-      "t": "What a stool calprotectin test shows"
+      "t": "Monitoring for immunosuppressants and biologics"
     }
-  ],
-  "trim": true
+  ]
 }

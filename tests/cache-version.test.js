@@ -12,7 +12,7 @@ const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !/^GI
 const git = (cwd, ...a) => { const r = spawnSync('git', a, { cwd, encoding: 'buffer', env, maxBuffer: 1 << 28 }); return r.status === 0 ? r.stdout : null; };
 (async () => {
   if (!fs.existsSync(join(root, 'app', 'index.html'))) { console.log('note: no app here (the public copy), nothing to check'); console.log('ERRS', []); return; }
-  const T = await import(join(root, 'tools', 'stamp-cache.mjs'));
+  const T = await import(require('node:url').pathToFileURL(join(root, 'tools', 'stamp-cache.mjs')).href);
   const B = (s) => Buffer.from(s);
   // 1. On made-up trees.
   const base = [['index.html', B('<p>Mess</p>')], ['404.html', B('<p>Mess</p>')], ['sw.js', B("const C='mess-dev';const F=['./'];\n")], ['js/a.js', B('let a=1;')]];
