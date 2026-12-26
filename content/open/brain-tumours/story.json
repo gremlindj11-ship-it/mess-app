@@ -1,0 +1,231 @@
+{
+  "topic": "Brain tumours",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary and secondary tumours, glioblastoma and meningioma, symptoms by site, urgent referral, MRI and biopsy, steroids, driving and the main treatments.",
+  "not_covered": "The gaps list lumbar puncture, tumours in children, treatment of brain metastases and survival figures.",
+  "idea": "What it does depends on where it sits, and on the pressure it adds.",
+  "idea_rows": [
+    9,
+    12
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Headache, seizures, vomiting, drowsiness, a change in personality, or weakness or trouble speaking that gets worse."
+        },
+        {
+          "row": 10,
+          "short": "At first there may be nothing, or it creeps up."
+        },
+        {
+          "row": 13,
+          "short": "The symptoms fit the place: weakness, numbness, sight or speech."
+        },
+        {
+          "row": 12,
+          "short": "The headache often comes from pressure."
+        },
+        {
+          "row": 15,
+          "short": "At the back of the head, it can block the fluid: early-morning headache and swollen optic discs."
+        },
+        {
+          "row": 11,
+          "short": "With a benign tumour, a headache that does not go away is unusual as the only symptom."
+        }
+      ]
+    },
+    {
+      "h": "When do you act?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 17,
+          "short": "A first seizure, or a sudden, extremely painful headache: call an ambulance."
+        },
+        {
+          "row": 30,
+          "short": "Headaches that keep coming, get worse, wake them or are worse in the morning: an urgent GP appointment or NHS 111."
+        }
+      ]
+    },
+    {
+      "h": "What kinds are there?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Meningioma: the most common tumour that starts in or around the brain. Usually benign and slow."
+        },
+        {
+          "row": 4,
+          "short": "Glioblastoma: the most common cancer that starts in the adult brain, and the most deadly."
+        },
+        {
+          "row": 5,
+          "short": "It grows into the brain around it."
+        },
+        {
+          "row": 3,
+          "short": "The grade says how fast it grows and how likely it is to come back."
+        },
+        {
+          "row": 31,
+          "short": "Usually nobody knows why. Older age and some genetic conditions, such as neurofibromatosis, raise the risk."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Usually nobody knows why. Age, past radiotherapy to the head and some genetic conditions raise the risk."
+        },
+        {
+          "row": 2,
+          "short": "Cancer can also spread to the brain from somewhere else."
+        }
+      ]
+    },
+    {
+      "h": "Scan, then tissue",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "A scan first, usually MRI."
+        },
+        {
+          "row": 19,
+          "short": "Glioblastoma often shows as a ring that lights up, with a dead centre and swelling around it."
+        },
+        {
+          "row": 21,
+          "short": "Glioblastoma: only tissue proves it, from a biopsy or the operation itself."
+        },
+        {
+          "row": 22,
+          "short": "Many things can look like a meningioma, including spread from another cancer."
+        }
+      ]
+    },
+    {
+      "h": "Swelling, seizures, driving",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Dexamethasone brings down the swelling, eases the headache and often helps the weakness."
+        },
+        {
+          "row": 24,
+          "short": "Long courses can weaken muscles, thin bones and raise the glucose."
+        },
+        {
+          "row": 25,
+          "short": "Antiepileptics are generally not recommended if they've never had a seizure."
+        },
+        {
+          "row": 29,
+          "short": "They must tell the DVLA, and may not be allowed to drive."
+        }
+      ]
+    },
+    {
+      "h": "Treat the tumour",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Glioblastoma: take out as much as is safe, then radiotherapy with temozolomide."
+        },
+        {
+          "row": 28,
+          "short": "Meningioma: operate if it causes symptoms, is likely to soon, or watching has failed."
+        },
+        {
+          "row": 32,
+          "short": "A small, silent meningioma is commonly watched with MRI scans."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Small and silent: watch it with MRI scans."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Brain tumours",
+          "url": "https://www.nhs.uk/conditions/brain-tumours/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "First seizure or sudden, agonising headache: ambulance.",
+    "Glioblastoma: a scan suggests it, tissue proves it.",
+    "They must tell the DVLA."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Whether lumbar puncture is safe"
+    },
+    {
+      "t": "Brain tumours in children"
+    },
+    {
+      "t": "Treatment of brain metastases"
+    },
+    {
+      "t": "Survival figures"
+    }
+  ],
+  "predict": {
+    "q": "Someone with a glioblastoma has never had a seizure. Start an antiepileptic just in case?",
+    "opts": [
+      "Yes, seizures are common",
+      "No, but watch closely",
+      "Yes, with dexamethasone"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "It is generally not recommended without a history of seizures. But the risk is high, so watch closely.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "Glioblastoma and no seizures so far. Why not give an antiepileptic?",
+    "check": [
+      "Preventive use is generally not recommended",
+      "Watch closely, because the risk rises as it grows"
+    ],
+    "rows": [
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      19,
+      21
+    ],
+    [
+      29
+    ]
+  ],
+  "trim": true
+}

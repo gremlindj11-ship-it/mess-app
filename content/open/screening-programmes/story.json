@@ -1,0 +1,179 @@
+{
+  "topic": "Screening programmes",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "NHS website",
+  "covers": "It covers bowel, cervical and diabetic eye screening, with one line on breast screening.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Screening sorts people who feel well into those who need another test and those who don't. A result is a step on the way, not a diagnosis.",
+  "idea_rows": [
+    6,
+    7
+  ],
+  "predict": {
+    "q": "A person has a clear bowel screening result, then notices worrying symptoms. What should they do?",
+    "opts": [
+      "Wait for the next test, as they are clear",
+      "See a GP",
+      "Ask for another home test"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A clear result does not always mean no cancer, and people should see a GP about symptoms that worry them.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why should someone with a clear bowel screening test still see a GP about symptoms?",
+    "check": [
+      "A result that needs no further tests does not always mean that there is no cancer",
+      "They may still get it later"
+    ],
+    "rows": [
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "Bowel: the test",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Bowel cancer screening is offered to people aged 50 to 74, every 2 years."
+        },
+        {
+          "row": 5,
+          "short": "A home test (FIT) looks for blood in the stool, which could be a sign of bowel cancer."
+        },
+        {
+          "row": 9,
+          "short": "Bowel screening is the person's choice. It does not stop someone getting bowel cancer, but is the best way to find it early."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "The first bowel cancer screening test is sent at age 50, 52 or 54, depending on when the person turned 50."
+        },
+        {
+          "row": 4,
+          "short": "People aged 75 or over can still have bowel cancer screening every 2 years, but need to call the screening helpline and ask for the test."
+        }
+      ]
+    },
+    {
+      "h": "Bowel: what the result means",
+      "bridge": "The home test looks for blood, not for cancer itself.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "If a bowel screening test finds blood, the person sees a specialist nurse and usually needs a colonoscopy."
+        },
+        {
+          "row": 7,
+          "short": "Blood on a bowel screening test does not always mean cancer. An anal fissure or bowel polyps are more common and less serious causes."
+        },
+        {
+          "row": 8,
+          "short": "A bowel screening result that needs no more tests does not always mean no cancer. People should see a GP about symptoms that worry them."
+        }
+      ]
+    },
+    {
+      "h": "Cervical and breast",
+      "bridge": "Bowel screening looks for signs of a cancer. Not every programme starts at that point.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Cervical screening is offered to all women aged 25 to 64 every 5 years, and should be offered to everyone with a cervix."
+        },
+        {
+          "row": 11,
+          "short": "Cervical screening is a test that checks the health of the cervix and helps to prevent cervical cancer."
+        },
+        {
+          "row": 12,
+          "short": "Breast screening uses X-rays (mammograms) to look for cancers too small to see or feel."
+        }
+      ]
+    },
+    {
+      "h": "Diabetic eyes",
+      "bridge": "Screening is not only for cancer.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "People with diabetes aged 12 or over are invited to diabetic eye screening every 1 or 2 years."
+        },
+        {
+          "row": 14,
+          "short": "Diabetic eye screening is usually offered at diagnosis and every year after, or every 2 years if the last 2 tests found no changes."
+        },
+        {
+          "row": 16,
+          "short": "Diabetic eye screening checks for diabetic retinopathy, often before sight changes. Treating it early can prevent or reduce sight loss."
+        },
+        {
+          "row": 18,
+          "short": "Eye damage that could affect sight (referable retinopathy) means referral to a specialist."
+        },
+        {
+          "row": 17,
+          "short": "People whose diabetic eye screening shows background retinopathy are invited to be screened again in 1 year or earlier."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "People with gestational diabetes are not invited to diabetic eye screening."
+        },
+        {
+          "row": 19,
+          "short": "Diabetic eye screening is not the same as a regular eye test with an optician, which is still important to check for other conditions."
+        },
+        {
+          "row": 20,
+          "short": "After diabetic eye screening, people cannot drive because the drops may blur their sight for a few hours."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A clear screening result does not rule cancer out: symptoms still need a GP.",
+    "Blood on a FIT usually leads to a colonoscopy.",
+    "Diabetic eye screening starts at age 12."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      6
+    ],
+    [
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What makes a good screening programme (the criteria)"
+    },
+    {
+      "t": "Who is invited for breast screening, and how often"
+    },
+    {
+      "t": "Abdominal aortic aneurysm screening"
+    },
+    {
+      "t": "Scotland, Wales and Northern Ireland"
+    }
+  ]
+}

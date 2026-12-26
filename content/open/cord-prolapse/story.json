@@ -1,0 +1,214 @@
+{
+  "topic": "Cord prolapse",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the cord slips down, who is at risk, why the baby becomes short of oxygen, signs on the fetal heart trace, relieving pressure on the cord, delivery and outcome.",
+  "not_covered": "The gaps list medicines that relax the womb, target times for delivery, and what to do when it happens at home.",
+  "idea": "The cord slips out ahead of the baby, and the baby then squashes its own oxygen supply.",
+  "idea_rows": [
+    2,
+    11
+  ],
+  "steps": [
+    {
+      "h": "When do you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The baby's heart slows and stays slow after the waters break: check urgently."
+        },
+        {
+          "row": 12,
+          "short": "Or it suddenly slows after a normal trace."
+        },
+        {
+          "row": 13,
+          "short": "But a normal trace doesn't rule it out."
+        },
+        {
+          "row": 15,
+          "short": "Examine. That is how it is diagnosed."
+        },
+        {
+          "row": 16,
+          "short": "Sometimes you just feel a pulsing cord during a routine examination."
+        },
+        {
+          "row": 17,
+          "short": "Think of uterine rupture, abruption, and low blood pressure after an epidural too."
+        }
+      ]
+    },
+    {
+      "h": "Why is it an emergency?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11,
+          "short": "The baby presses on the cord and its arteries clamp down. Oxygen runs out."
+        },
+        {
+          "row": 28,
+          "short": "If it is missed or found late, many babies die."
+        }
+      ]
+    },
+    {
+      "h": "Take the pressure off",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "While you get ready for delivery, push the baby up off the cord with a hand in the vagina."
+        },
+        {
+          "row": 21,
+          "short": "Filling the bladder with saline lifts the baby too."
+        },
+        {
+          "row": 22,
+          "short": "In one hospital's protocol, staff lift the baby without trying to put the cord back."
+        }
+      ]
+    },
+    {
+      "h": "Get the baby born",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Emergency delivery."
+        },
+        {
+          "row": 23,
+          "short": "The same hospital does a caesarean or a vacuum delivery, whichever fits the situation."
+        },
+        {
+          "row": 19,
+          "short": "Fast matters, though nobody agrees on the ideal time."
+        }
+      ]
+    },
+    {
+      "h": "Who is at risk?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It commonly follows the waters breaking."
+        },
+        {
+          "row": 5,
+          "short": "The rush of fluid carries the cord down."
+        },
+        {
+          "row": 7,
+          "short": "More likely if the baby is lying badly or early, there is a lot of fluid, or it isn't a first baby."
+        },
+        {
+          "row": 9,
+          "short": "We can cause it: breaking the waters while the head is high, turning a breech, or a balloon induction."
+        },
+        {
+          "row": 3,
+          "short": "Cord first but waters intact is called cord presentation."
+        }
+      ]
+    },
+    {
+      "h": "Before it happens",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "High risk? Tell them before labour what to do if it happens at home."
+        },
+        {
+          "row": 26,
+          "short": "In hospital most babies do well. Outside, the risk of death is very high."
+        },
+        {
+          "row": 25,
+          "short": "What matters is how squashed the cord is, how fast the birth is, and how well you relieve it."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Waters gone, heart slows: feel for the cord.",
+    "Push the baby up, not the cord.",
+    "Then get the baby born fast."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    },
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Medicines that relax the womb"
+    },
+    {
+      "t": "A target time from decision to delivery"
+    },
+    {
+      "t": "What to do when it happens at home"
+    },
+    {
+      "t": "Calling for help, and who to call"
+    },
+    {
+      "t": "How to position the mother"
+    },
+    {
+      "t": "Handling a cord that is outside the vagina"
+    }
+  ],
+  "predict": {
+    "q": "The waters break and the baby's heart suddenly slows. What do you do first?",
+    "opts": [
+      "Examine for the cord",
+      "Wait for the trace to settle",
+      "Order an ultrasound"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "The cord may have slipped down and be squashed. A sudden slow heart after a normal trace could be cord prolapse.",
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "explain": {
+    "q": "Membranes rupture and the baby's heart rate drops. What could it be, and why is it dangerous?",
+    "check": [
+      "Cord prolapse",
+      "The baby presses on the cord",
+      "The baby can run out of oxygen"
+    ],
+    "rows": [
+      11,
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      12,
+      16
+    ],
+    [
+      22
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}

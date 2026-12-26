@@ -1,0 +1,201 @@
+/* Mess · home/lpages.css · Topics, Stats and Me on a computer (lpages.js): one screen, and each side scrolls by itself. */
+body.lppage .work{height:100dvh;min-height:560px;display:flex;flex-direction:column;overflow:clip}
+body.lppage .work>*{flex:none}
+body.lppage .work>.sheet{flex:1 1 0;min-height:0;padding:clamp(14px,2.4vh,26px) clamp(18px,4vw,72px) 20px;display:flex;flex-direction:column}
+.lpg{flex:1;min-height:0;display:flex;flex-direction:column}
+.lpg *{box-sizing:border-box}
+.lpg h1{margin:0;font-size:36px;line-height:1.1}
+.lpg h2{margin:0;font-size:19px}
+.lphead{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 0 14px;min-height:56px}
+.lphead>div:first-child{min-width:0}
+.lpsub{display:flex;align-items:center;gap:10px;margin-top:4px;color:var(--muted);font-size:14.5px;line-height:1.4}
+.lpsub p{margin:0}
+.lpsub .wiptag[hidden]{display:none}
+.lpacts{display:flex;align-items:center;gap:8px;flex:none}
+.lpacts .lhslot{margin-left:2px}
+.lpacts .ticons2{display:flex;gap:4px}
+.lpacts :is(.icob.btn,summary.btn){width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:none;box-shadow:none;display:grid;place-items:center}
+.lpacts :is(.icob.btn,summary.btn):hover{background:var(--tint)}
+.lpnote{margin:0 0 10px;color:var(--mark);font-size:14.5px}
+.lpnote:empty{height:0;margin:0} /* still there, so toast() writes in it */
+.lpic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lpfind{position:relative;width:clamp(292px,26vw,340px)}
+.lpfind .lpic{position:absolute;left:14px;top:12px;color:var(--muted);pointer-events:none}
+.lpfind input{width:100%;height:44px;padding:0 14px 0 42px;border:0;border-radius:22px;background:var(--bg);color:var(--text);font:inherit;font-size:15.5px}
+.lpfind input::placeholder{color:var(--muted);opacity:1}
+.lpg :focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.lptabs{flex:none;margin:0 0 14px}
+.lptabs .tviews{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.lptabs #tv-y{margin-left:auto}
+.lpfill,.lpone{flex:1;min-height:0;display:flex}
+.lptwo{flex:1;min-width:0;min-height:0;display:grid;grid-template-columns:minmax(230px,29%) 1fr;border-radius:var(--r-sheet);overflow:hidden;background:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.lplist{position:relative;flex-wrap:nowrap;min-height:0;overflow:auto;padding:10px;background:var(--bg);display:flex;flex-direction:column;gap:2px;scrollbar-width:thin}
+.lpi{flex:1 0 38px;max-height:48px;display:flex;align-items:center;gap:10px;width:100%;padding:0 12px;border:0;border-radius:var(--r-ctl);background:none;color:var(--text);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.lpi:not(.on):hover{background:var(--tint)}
+.lpi.on{font-weight:600}
+.lpt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lpi em{font-style:normal;font-weight:400;font-size:13.5px;color:var(--muted);flex:none;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lpi .tct{flex:none;margin:0}
+.lpi.on :is(em,.tct){color:inherit}
+.lppane{position:relative;flex:1;min-width:0;min-height:0;overflow:auto;padding:20px clamp(18px,2.2vw,32px) 26px;scrollbar-width:thin}
+.lpone>.lppane{border-radius:var(--r-sheet);box-shadow:0 0 0 1px var(--line)}
+.lppane>h2,.lppane>.tarea>h2{font:700 26px/1.2 'Bricolage Grotesque',sans-serif;margin:0 0 14px}
+.lppane h2.lph:focus{outline:0}
+.lp-topics .tarea{border:0;padding:0;margin:0}
+.lppane h3{margin:18px 0 8px;font-size:14px;font-weight:600;color:var(--muted)}
+.lppane h3 small{font-weight:400;font-size:13.5px;margin-left:4px}
+.lpready,.lpcards{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:9px}
+.lpg .lpready>button,.lpg .lpcards>button{display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:2px 6px;min-height:56px;margin:0;padding:9px 14px;border:0;border-radius:var(--r-card);background:var(--bg);color:var(--text);font:inherit;font-weight:600;font-size:15px;line-height:1.3;text-align:left;cursor:pointer}
+.lpg .lpready>button:hover,.lpg .lpcards>button:hover{background:var(--tint)}
+.lpready .trdy{display:none}
+.lpready .m{font-weight:400}
+.lpg .lpcards>button{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:center}
+.lpcards small{font-weight:400;font-size:13.5px;color:var(--muted)}
+.lprest{display:block!important;columns:2;column-gap:28px}
+.lpg .lprest>button{display:block;width:100%;break-inside:avoid;margin:0;padding:6px 8px;border:0;border-radius:8px;background:none;color:var(--muted);font:inherit;font-size:14.5px;line-height:1.35;text-align:left;cursor:pointer}
+.lpg .lprest>button:hover{background:var(--tint);color:var(--text)}
+.lpintro{margin-top:18px}
+.lpg .symall{margin:0}
+.lpsub a{white-space:nowrap}
+.lpfoot{flex:none;margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.4}
+.lpfoot .tlink{display:inline;font-size:13px;margin:0 0 0 6px}
+/* Stats */
+.lpcols{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lpcol{position:relative;min-width:0;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:14px;scrollbar-width:thin;border-radius:var(--r-card)}
+.lpbox{flex:none;padding:16px 20px;border-radius:var(--r-card);background:var(--bg)}
+.lpbox small{color:var(--muted);font-size:14px}
+.lpstart{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.lpstart h2{font:700 25px/1.2 'Bricolage Grotesque',sans-serif;margin:1px 0 2px}
+.lpareas{flex:0 1 auto;min-height:180px;display:flex;flex-direction:column}
+.lpscroll{position:relative;flex:1;min-height:0;overflow:auto;margin:8px -8px 0;padding:0 8px;scrollbar-width:thin}
+.lpscroll ul{list-style:none;margin:0;padding:0}
+.lpscroll li button{display:flex;align-items:center;gap:14px;width:100%;min-height:36px;padding:0 8px;border:0;border-radius:var(--r-ctl);background:none;color:var(--text);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.lpscroll li button:not(.on):hover{background:var(--tint)}
+.lpscroll li i{flex:0 0 36%;height:7px;border-radius:4px;background:var(--line);overflow:hidden}
+.lpscroll li i b{display:block;height:100%;border-radius:4px;background:var(--mark)}
+.lpscroll li em{flex:none;width:42px;text-align:right;font-style:normal;font-variant-numeric:tabular-nums}
+.lpscroll .lpnone{columns:2}
+.lpscroll>.tlink{min-height:34px;margin-top:4px}
+.lpbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lpbar>div{min-width:0}
+.lpshut{width:36px;height:36px;display:grid;place-items:center;flex:none;border:0;border-radius:50%;background:none;color:var(--text);cursor:pointer}
+.lpshut:hover{background:var(--tint)}
+.lpseg{display:flex;gap:4px}
+.lpmiss{margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.4}
+.lpbar+.lpmiss{border-top:0}
+.lp1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lpbox .card{margin:0!important;padding:0;border:0;background:none;box-shadow:none}
+.lpchart .statbars{margin-top:10px}
+.lpcol>.card{flex:none;margin:0!important;padding:16px 20px;border:0;box-shadow:none;background:var(--bg)}
+/* Me */
+.lp-me .lppane>:is(section,div):first-of-type{border-top:0!important;padding-top:0!important}
+.lp-me .pfcard{margin:0;padding:0;border:0;background:none;box-shadow:none}
+.lp-me .lppane .btn{white-space:nowrap;flex-shrink:0}
+.lp-me>.damaged,.lp-me>.card{flex:none}
+@media(max-height:760px){
+.lpg h1{font-size:30px}
+.lphead{margin-bottom:10px}
+.lptabs{margin-bottom:10px}
+.lpi{flex-basis:34px;font-size:14.5px}
+.lpbox{padding:12px 18px}
+.lpcol{gap:10px}
+.lpstart h2{font-size:22px}
+}
+@media(max-width:1000px){
+.lprest,.lpscroll .lpnone{columns:1}
+.lpi em{display:none}
+.lpcols{gap:10px}
+}
+.lpbox>.btn{margin-top:12px}
+.lp-me [data-a=tourstart]{display:block}
+.lp-me .lppane p:has(>[data-a=tourstart]){text-align:left!important}
+@media(max-width:1200px){
+.lplist .trbar{display:none}
+.lpi{gap:8px;padding:0 10px}
+.lplist .lpt{font-size:14px}
+.lplist .lpi em{max-width:38%}
+}
+/* A story, one step at a time (lpstory.js) */
+.lsoff{display:none!important}
+.lps .lphead{align-items:flex-end;margin-bottom:12px}
+.lps .pcrumb,.lps [data-a=practiceback]{margin:0;min-height:0}
+.lps .lphead h1{font-size:34px!important;margin:0!important;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.lps .lpsub{margin:2px 0 0!important}
+.lps .srd{display:flex;gap:2px;margin:0;float:none;position:static}
+.lps .srd .ib{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.lps .lplist .lpi{height:auto;flex:0 0 auto;min-height:42px;max-height:none;padding:6px 12px;line-height:1.3}
+.lps .lplist .lpt{white-space:normal;overflow:visible}
+.lps .lplist hr{width:calc(100% - 24px);margin:8px 12px;border:0;border-top:1px solid var(--line)}
+.lsn{flex:none;width:24px;height:24px;margin-left:-2px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
+.lpi.on .lsn{box-shadow:inset 0 0 0 1.5px currentColor}
+.lpi.on .smark{color:inherit}
+.lsright{min-width:0;min-height:0;display:flex;flex-direction:column}
+.lsbar{flex:none;display:flex;align-items:center;gap:8px;min-height:64px;padding:10px 20px 10px clamp(18px,2.2vw,32px);border-top:1px solid var(--line)}
+.lsbar p{flex:1;margin:0;font-size:13.5px}
+.lsbar .btn{display:inline-flex;align-items:center;gap:6px}
+.lsbar .btn .lpic{width:16px;height:16px}
+.lsbar [hidden]{display:none}
+.lsbar .lpshut{width:44px;height:44px}
+.lsbar .lpshut:disabled{visibility:hidden}
+.lps .story{max-width:none}
+.lps .story :is(.sidea,.spred,.askcardbox,.sremember,.smust,.sitems.send,.sfootp){max-width:760px}
+.lps .sstep{border:0;padding:0;background:none;display:flow-root}
+.lps .sstep h2{font-size:24px;margin-bottom:12px}
+.lps .sstep .snum{display:none}
+.lps .sbridge{margin:0 0 6px}
+.lps .sremember{margin-top:0}
+.lsb{float:right;width:43%;margin:0 0 18px 32px}
+.lsb .stable,.lsb .sflow{margin:0 0 16px}
+.lsb h3{margin:0 0 6px;font:600 15px Geist,sans-serif;color:var(--text)}
+.lps :is(.sitems,.squick){overflow:hidden}
+.lps .sfootrow{display:none}
+.lps .sfootp,.lps .sfootp[hidden]{display:block;margin:0 0 18px}
+.lps .sfootp h3{color:var(--text);margin:0 0 4px}
+.lps .sbridge span,.lps .stepnote{display:none}
+.lps .ssnote>:not([hidden],.snotefoot){display:block}
+.lps .ssnote>.snotefoot:not([hidden]){display:flex}
+.lps .tafter .trows{max-height:none}
+.lps .prow{margin:0}
+.lsbar p{text-wrap:balance}
+.lps .tafter{margin:0;max-width:none;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));align-items:start;font-size:15px}
+.lps .tafter .lp{font-size:15px}
+.lps .tafter h3{font-size:15px;color:var(--text)}
+.lps .tafter:not(:has(>:not(.lsoff))){display:none}
+.lps .askcardbox{margin:0;border:0;padding:0;background:none;box-shadow:none}
+@media(max-width:1100px){.lsb{width:40%;margin-left:22px}.lps .lphead h1{font-size:28px!important}}
+/* Printed, a story is all of it, in order */
+@media print{body.lppage .work,body.lppage .work>.sheet,.lpg,.lptwo,.lsright,.lppane{display:block;height:auto;overflow:visible}.lps .lsoff{display:revert!important}.lps .lplist,.lps .lsbar,.lps .lpacts{display:none}}
+/* Practice (lpprac.js) */
+.lplist hr{flex:none;width:calc(100% - 24px);margin:8px 12px;border:0;border-top:1px solid var(--line)}
+.lp-prac .lpi{flex:0 0 44px}
+.lp-prac:not(.lp-q) .lppane h1{font-size:28px!important;line-height:1.2;margin:0 0 12px!important}
+.lp-prac .lppane>*{max-width:900px}
+.lqgo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 24px;padding:20px 24px;border-radius:var(--r-card);background:var(--bg)}
+.lqgo>*{grid-column:1;margin:0!important}
+.lqgo>:is(.bustrip,.bukey){margin-top:10px!important}
+.lqgo>.row:not(.bukey){grid-column:2;grid-row:1/span 5}
+.lqrest h2{margin:20px 0 10px;font:600 15px Geist,sans-serif}
+.lqsubs{display:flex;flex-wrap:wrap;gap:8px}
+.lqsub{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:0;border-radius:var(--r-ctl);background:var(--bg);color:var(--text);font:500 14.5px Geist,sans-serif;cursor:pointer}
+.lqsub:hover{background:var(--tint)}
+.lqsub .tct{margin:0}
+.lqorder{display:flex;align-items:center;gap:14px;margin:18px 0 12px}
+.lqorder h2{margin:0}
+.lqrest p{margin:6px 0 0;max-width:none}
+.lp-prac .lppane>.lqcards{max-width:none;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:28px;align-items:start}
+.lqcards .lqside .card{margin:0 0 14px}
+.lp-q .lphead{min-height:48px;gap:16px;margin-bottom:12px}
+.lp-q .lphead>.lpshut{flex:none;width:44px;height:44px}
+.lp-q .lphead>.lpshut .lpic{width:22px;height:22px}
+.lqmid{flex:1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.lqmid .bustrip{margin:0}
+.lqmid .row{flex:1;justify-content:space-between;gap:10px}
+.lp-prac.lp-q .lppane{padding:0;overflow:hidden;display:flex}
+.lp-prac.lp-q .lppane>.c3{flex:1;max-width:none!important;min-width:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.lql,.lqr{position:relative;min-width:0;min-height:0;overflow:auto;padding:24px clamp(18px,2.4vw,36px);scrollbar-width:thin}
+.lqr{background:var(--bg)}
+.lp-q .lqr .opt:not(.ok,.no,:hover){background:var(--surface)}
+.lp-q .lql h1{margin-top:0!important}
+.lqr>.row{margin-top:14px}
+/* A timed paper: the question on the left, its answers on the right */
+@media(min-width:1000px){#examfull .exin{max-width:1160px}#examfull .exq{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 40px;align-content:start}#examfull .exq>*{grid-column:1}#examfull .exq>[role=radiogroup]{grid-column:2;grid-row:1/span 9}}

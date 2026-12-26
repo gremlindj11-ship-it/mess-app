@@ -1,0 +1,254 @@
+{
+  "topic": "Necrotising enterocolitis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the immature bowel, risk factors, abdominal and sepsis signs, X-ray findings, bowel rest and antibiotics, surgery and prevention.",
+  "not_covered": "The gaps list how long feeds and antibiotics are changed for, exact drug choices, use of probiotics, and ultrasound.",
+  "idea": "A preterm baby's bowel is leaky, slow and easily starved of oxygen. Once the wall is inflamed it can die and burst, so catch it early.",
+  "idea_rows": [
+    4,
+    5,
+    6
+  ],
+  "predict": {
+    "q": "A preterm baby suddenly stops tolerating feeds, the belly swells, and there is blood in the stool. What do you do about the milk?",
+    "opts": [
+      "Stop it and rest the bowel",
+      "Switch to a different formula",
+      "Give smaller feeds more often"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Management is largely bowel rest, stomach decompression, broad-spectrum antibiotics and watching for free gas in the abdomen.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "How do you recognise necrotising enterocolitis, and what do you do?",
+    "check": [
+      "Feeds not tolerated, a swollen belly, bloody stools and signs of sepsis",
+      "Rest the bowel, empty the stomach, give fluids and broad-spectrum antibiotics",
+      "Watch for free gas, which means perforation"
+    ],
+    "rows": [
+      11,
+      19,
+      20,
+      21
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A preterm baby who suddenly doesn't tolerate feeds, with a swollen belly, bloody stools and signs of sepsis."
+        },
+        {
+          "row": 12,
+          "short": "The early signs are vague, so it is hard to diagnose."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Stop the milk to rest the bowel, empty the stomach, start broad-spectrum antibiotics, and watch for free gas."
+        },
+        {
+          "row": 18,
+          "short": "Take blood and urine cultures and a full blood count, then start the antibiotics."
+        },
+        {
+          "row": 20,
+          "short": "A nasogastric tube and intravenous fluids."
+        },
+        {
+          "row": 21,
+          "short": "Free gas in the abdomen means perforation, and is the main reason to operate."
+        },
+        {
+          "row": 22,
+          "short": "The usual operation is a laparotomy to take out dead bowel."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Surgery for necrotising enterocolitis aims to limit contamination and sepsis, remove dead bowel and keep as much bowel as possible."
+        }
+      ]
+    },
+    {
+      "h": "What does the X-ray show?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Gas in the bowel wall is typical, with low platelets and acidosis."
+        },
+        {
+          "row": 15,
+          "short": "Worse still: peritonitis, low blood pressure and free gas."
+        },
+        {
+          "row": 17,
+          "short": "The signs are specific, but a normal X-ray doesn't rule it out."
+        },
+        {
+          "row": 13,
+          "short": "The Bell scale grades how severe it is."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "The characteristic finding on abdominal plain films is pneumatosis intestinalis: gas within the wall of the bowel."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The exact cause isn't known, but being premature is the main one."
+        },
+        {
+          "row": 4,
+          "short": "The preterm bowel moves poorly, leaks, and makes little acid or enzyme."
+        },
+        {
+          "row": 6,
+          "short": "Lack of blood or oxygen, disturbed gut bacteria and formula feeding add to it."
+        },
+        {
+          "row": 5,
+          "short": "The inflamed lining can die and perforate."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Necrotising enterocolitis (NEC) is acute intestinal inflammation that mostly affects preterm infants and can involve several organ systems."
+        },
+        {
+          "row": 7,
+          "short": "It occurs mainly in preterm infants who have received enteral feeding."
+        },
+        {
+          "row": 8,
+          "short": "Preterm birth and low birth weight are major risk factors for necrotising enterocolitis."
+        },
+        {
+          "row": 10,
+          "short": "In preterm infants, acid-suppressing medicines were linked in observational studies with more necrotising enterocolitis."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Human milk, as few antibiotics as possible, and no drugs that upset the gut bacteria."
+        },
+        {
+          "row": 25,
+          "short": "If the mother's own milk isn't possible, donor milk is better than formula."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Long courses of empiric antibiotics (≥ 5 days) may increase the risk."
+        },
+        {
+          "row": 26,
+          "short": "Prenatal corticosteroids reduced the morbidity and mortality of preterm birth and NEC in newborns."
+        }
+      ]
+    },
+    {
+      "h": "What happens afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Survivors are likelier to have developmental and long-term gut problems."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Removing a long length of bowel predisposes to short bowel syndrome, which requires long-term parenteral nutrition."
+        },
+        {
+          "row": 29,
+          "short": "Reports from the United States show a falling incidence of necrotising enterocolitis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "Review: prevention and management of necrotising enterocolitis",
+          "url": "https://europepmc.org/article/PMC/PMC11573344"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Feeds not tolerated, a swollen belly and bloody stools in a preterm baby: think of necrotising enterocolitis.",
+    "Free gas in the abdomen means the bowel has perforated.",
+    "Human milk helps to prevent it."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      21
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long feeds are stopped"
+    },
+    {
+      "t": "Which antibiotics are used and for how long"
+    },
+    {
+      "t": "Whether to give probiotics routinely"
+    },
+    {
+      "t": "When ultrasound helps"
+    },
+    {
+      "t": "Who to call, and how fast"
+    },
+    {
+      "t": "Feeding into a vein while the bowel rests"
+    },
+    {
+      "t": "How long feeds are stopped, and which antibiotics"
+    }
+  ],
+  "trim": true
+}
