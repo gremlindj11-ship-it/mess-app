@@ -3046,7 +3046,7 @@ const ITEMS = {
     "id": "asthma-sba-feno",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How asthma is assessed",
+    "story_step": "How symptoms vary",
     "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
     "task": "How should the normal FeNO result be interpreted?",
     "options": [
@@ -3101,7 +3101,7 @@ const ITEMS = {
     "id": "asthma-sba-cough",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How symptoms vary",
+    "story_step": "How do you prove it?",
     "stem": "A 33-year-old woman has had a dry cough for three months. She has no wheeze, breathlessness or sputum. She works in an office and has never smoked. Her chest is clear and spirometry is normal. A bronchial provocation test is positive, and the cough stops when she uses a bronchodilator.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -3155,7 +3155,7 @@ const ITEMS = {
     "id": "asthma-sba-lactate",
     "kind": "why",
     "answer_first": true,
-    "story_step": "When an attack needs emergency help",
+    "story_step": "What do you give, and when to ventilate?",
     "stem": "A 28-year-old woman with acute severe asthma has had repeated high-dose nebulised salbutamol. Her wheeze and work of breathing are improving. She has warm hands, blood pressure 124/76 mmHg and a normal urine output. She has no fever. Blood gas: pH 7.36, PaCO2 normal, lactate 4.6 mmol/L (raised).",
     "task": "What is the most likely cause of the raised lactate?",
     "options": [
