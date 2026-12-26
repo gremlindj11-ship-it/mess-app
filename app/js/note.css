@@ -1,0 +1,17 @@
+/* The quick note page (js/note.js) and its switch on Placement. Loaded with logs.css. */
+.qn{position:fixed;inset:0;max-width:none;margin:0;height:100dvh;bottom:auto;z-index:5;display:flex;flex-direction:column;background:var(--surface);color:var(--text);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);--gut:max(clamp(16px,4vw,40px),calc(50vw - 480px));--ln:44px}
+.qntop{flex:none;display:flex;align-items:center;gap:2px;padding:12px var(--gut) 8px}.qntop h1{flex:1;min-width:0;margin:0;font-size:24px;line-height:1.1;white-space:nowrap}
+.qn .lsave{min-height:46px;margin-left:6px;padding:0 22px}.qn .lsave[hidden]{display:inline-flex;visibility:hidden}.qn .lsave[aria-disabled=true]{opacity:.55}
+.qnsay{flex:none;margin:0;padding:0 var(--gut) 6px}.qnsay:empty{display:none}
+.qn textarea{flex:1;min-height:90px;width:100%;margin:0;border:0;outline:0;border-radius:0;resize:none;color:var(--text);font-family:inherit;font-size:21px;line-height:var(--ln);padding:0 var(--gut);background:repeating-linear-gradient(transparent 0 calc(var(--ln) - 1px),var(--line) calc(var(--ln) - 1px) var(--ln)) local}
+.qn textarea::placeholder{color:var(--muted);opacity:1}
+.qnwarn{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px var(--gut);border-top:1px solid var(--line);background:var(--warm);color:var(--onwarm)}.qnwarn:empty{display:none}.qnwarn p{margin:0;font-weight:500}.qnwarn .tlink{flex:none;min-height:44px;margin:0;color:inherit;font-weight:600}
+.qnstart{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.qnstart button{min-height:52px;border:0;background:none;color:var(--text);font:inherit;font-weight:600;cursor:pointer}.qnstart button+button{border-left:1px solid var(--line)}.qnstart button:hover{background:var(--tint)}
+.qnlist{flex:none;max-height:36%;overflow:auto;padding:4px var(--gut) 12px;border-top:1px solid var(--line);background:var(--bg)}.qnlist .lsaved{min-height:46px}.qnlist .lsaved .tlink{min-height:44px}
+.qnrow{display:flex;gap:14px;align-items:baseline;width:100%;min-height:48px;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}.qnrow time{flex:none;min-width:42px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}.qnrow span{overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.typing .qnlist{display:none}
+.qnstart button:focus-visible,.qnrow:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+@media(min-width:760px){.qn{--ln:56px}.qntop h1{font-size:32px}.qn textarea{font-size:25px}}
+.qnset{padding:10px 12px 14px;border-bottom:1px solid var(--line)}.qnhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.qnhead .tlink{min-height:40px;margin:0}.qnset p{margin:0 0 8px}.qndays{display:grid;grid-template-columns:repeat(auto-fit,minmax(40px,1fr));gap:6px}.qndays .seg{min-height:44px;min-width:0;padding:0;font-size:14px}
+.lp-place .lbox textarea:focus-visible{outline:0}
+.qnoffer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 0 4px;border-top:1px solid var(--line)}.qnoffer p{flex:1 1 100%;margin:0}.qnoffer .tlink{min-height:40px;margin:0}

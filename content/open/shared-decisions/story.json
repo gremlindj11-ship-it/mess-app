@@ -1,0 +1,159 @@
+{
+  "topic": "Shared decisions",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers the three steps, what helps, and what gets in the way.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The clinician brings the evidence and the patient brings what matters to them. A shared decision needs both.",
+  "idea_rows": [
+    2,
+    6
+  ],
+  "predict": {
+    "q": "In the three-step model, what comes first?",
+    "opts": [
+      "Making sure that the patient knows there are options",
+      "Asking the patient to choose",
+      "Going through each option in detail"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Choice talk, the first of three steps, means making sure that patients know reasonable options are available.",
+    "rows": [
+      3
+    ]
+  },
+  "explain": {
+    "q": "Why shouldn't the clinician hand the whole decision over to the patient?",
+    "check": [
+      "Patients may feel abandoned if all the responsibility is transferred to them",
+      "Shared decision making means sharing the evidence and supporting them to reach informed preferences"
+    ],
+    "rows": [
+      2,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "Three kinds of talk",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Clinicians and patients share the best available evidence, and patients are supported to consider the options and reach informed preferences."
+        },
+        {
+          "row": 3,
+          "short": "Choice talk comes first: make sure that patients know reasonable options are available."
+        },
+        {
+          "row": 4,
+          "short": "Option talk, a step in shared decision making, means giving more detailed information about the options."
+        },
+        {
+          "row": 5,
+          "short": "Decision talk: support the patient to consider their preferences and decide what is best."
+        }
+      ],
+      "flow": {
+        "cap": "The three steps",
+        "claims": [
+          3,
+          4,
+          5
+        ],
+        "steps": [
+          {
+            "t": "Choice talk: reasonable options are available"
+          },
+          {
+            "t": "Option talk: more detail about each option"
+          },
+          {
+            "t": "Decision talk: what is best, given their preferences?"
+          }
+        ]
+      }
+    },
+    {
+      "h": "What the patient needs",
+      "bridge": "The steps only work if the patient has something to decide with.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "In shared decision making, decisions should be influenced by what matters most to the patient, which depends on them having informed preferences."
+        },
+        {
+          "row": 7,
+          "short": "Decision support tools summarise the most up to date evidence about harms and benefits in formats that patients can use."
+        },
+        {
+          "row": 8,
+          "short": "Patients will want time to study new information, and often want to discuss the options with others."
+        }
+      ]
+    },
+    {
+      "h": "What gets in the way?",
+      "bridge": "Being offered a choice is not always welcome at first.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Some patients at first decline responsibility for the decision and are wary of taking part."
+        },
+        {
+          "row": 9,
+          "short": "If all responsibility for a decision is handed to patients, they may feel abandoned."
+        },
+        {
+          "row": 11,
+          "short": "Barriers to sharing decisions include low health literacy and low numeracy. Some patients come from cultures without a tradition of deciding individually."
+        }
+      ]
+    },
+    {
+      "h": "Does it help?",
+      "bridge": "It takes time and effort, so it is fair to ask what it changes.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "In 86 randomised trials it led to more knowledge, confidence and involvement and, in many situations, informed patients choosing more conservative treatment."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Choice talk, option talk, decision talk.",
+    "Informed first, then asked what matters to them.",
+    "Share the decision. Don't hand it all over."
+  ],
+  "remember_rows": [
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6
+    ],
+    [
+      9
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to explain risk in numbers"
+    },
+    {
+      "t": "What to do when you disagree with the patient's choice"
+    }
+  ]
+}
