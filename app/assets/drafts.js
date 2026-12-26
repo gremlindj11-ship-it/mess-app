@@ -99,10 +99,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "In children, methylphenidate is usually only for when other treatments haven't worked.",
-      "src": "NHS"
-     },
-     {
       "t": "It blocks dopamine and noradrenaline from being taken back up, which helps attention and impulse control.",
       "src": "Silczuk 2025"
      },
@@ -157,8 +153,8 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Young S, Adamo N, Ásgeirsdóttir BB et al. Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women. BMC Psychiatry. 2020. https://doi.org/10.1186/s12888-020-02707-9. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Silczuk A, Lewandowska A, Filip M et al. Current insights into the safety and adverse effects of methylphenidate in children, adolescents, and adults - narrative review. Pharmacological Reports. 2025. https://doi.org/10.1007/s43440-025-00763-0. Licensed under CC BY 4.0. Reworded by Mess."
+   "Silczuk A, Lewandowska A, Filip M et al. Current insights into the safety and adverse effects of methylphenidate in children, adolescents, and adults - narrative review. Pharmacological Reports. 2025. https://doi.org/10.1007/s43440-025-00763-0. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Abnormal blood film": {
@@ -750,6 +746,10 @@ const DRAFTS = {
      {
       "t": "So a normal bicarbonate suggests an acute problem, and a raised one a chronic problem.",
       "src": "Habib 2025"
+     },
+     {
+      "t": "If the values fall outside the compensation you expect, think of a mixed disorder.",
+      "src": "Habib 2025"
      }
     ]
    },
@@ -820,6 +820,10 @@ const DRAFTS = {
      {
       "t": "A low bicarbonate on its own? Consider an arterial gas, to tell metabolic acidosis from respiratory alkalosis.",
       "src": "Jung 2019"
+     },
+     {
+      "t": "Metabolic alkalosis from vomiting or diuretics usually responds to sodium chloride.",
+      "src": "Habib 2025"
      },
      {
       "t": "With fluid overload or normal volume it doesn't, and needs potassium chloride for the low potassium.",
@@ -2933,10 +2937,6 @@ const DRAFTS = {
       "src": "GOV.UK"
      },
      {
-      "t": "It usually appears after the first day, in severe dependence.",
-      "src": "GOV.UK"
-     },
-     {
       "t": "It is an emergency: inpatient care, day and night.",
       "src": "GOV.UK"
      },
@@ -3219,10 +3219,6 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Gout attacks may be more likely when someone first starts.",
-      "src": "NHS"
-     },
-     {
-      "t": "Colchicine can cover that time.",
       "src": "NHS"
      },
      {
@@ -3887,7 +3883,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Older people with several illnesses are at high risk of iron deficiency: because of malnutrition, reduced iron absorption and bleeding from the gut.",
+      "t": "Older people with several illnesses are at high risk of iron deficiency: causes include malnutrition, absorbing less iron, and bleeding from the gut.",
       "src": "Girelli 2018"
      }
     ]
@@ -5487,10 +5483,6 @@ const DRAFTS = {
      {
       "t": "Language disorders and learning disability can look similar.",
       "src": "Fan 2026"
-     },
-     {
-      "t": "Trouble falling asleep, staying asleep or waking early is frequent.",
-      "src": "Dauchez 2022"
      }
     ]
    }
@@ -5881,6 +5873,10 @@ const DRAFTS = {
      {
       "t": "Very rarely, it is a fracture, cancer or infection.",
       "src": "NHS"
+     },
+     {
+      "t": "MRI is generally kept for red flags, or symptoms that persist for several weeks.",
+      "src": "Pacella 2026"
      }
     ]
    },
@@ -5976,6 +5972,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Fairag M, Kurdi R, Alkathiry A et al. Risk Factors, Prevention, and Primary and Secondary Management of Sciatica: An Updated Overview. Cureus. 2022. https://doi.org/10.7759/cureus.31405. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Pacella G, Natella R, Bruno F et al. Subacute and Chronic Low-Back Pain: From MRI Phenotype to Imaging-Guided Interventions. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16020240. Licensed under CC BY 4.0. Reworded by Mess.",
    "Werthman AM, Jolley BD, Rivera A et al. Emergency Department Management of Low Back Pain: A Comparative Review of Guidelines and Practices. Cureus. 2024. https://doi.org/10.7759/cureus.53712. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bai J, Grant K, Hussien A et al. Imaging of metastatic epidural spinal cord compression. Frontiers in Radiology. 2022. https://doi.org/10.3389/fradi.2022.962797. Licensed under CC BY 4.0. Reworded by Mess.",
    "Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15166463. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -6927,6 +6924,10 @@ const DRAFTS = {
      {
       "t": "Took more than prescribed? They need help from NHS 111. It can be dangerous.",
       "src": "NHS"
+     },
+     {
+      "t": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up.",
+      "src": "NHS"
      }
     ]
    }
@@ -6988,6 +6989,10 @@ const DRAFTS = {
     "section": "Pathophysiology",
     "pts": [
      {
+      "t": "Smoking and being male raise the risk.",
+      "src": "Wong 2021"
+     },
+     {
       "t": "More likely in men, and with a long-term catheter, past pelvic radiotherapy or a close relative with it.",
       "src": "NHS"
      },
@@ -7014,10 +7019,6 @@ const DRAFTS = {
     "section": "Pathophysiology",
     "pts": [
      {
-      "t": "Early disease bulges into the bladder and stays above the muscle.",
-      "src": "Gill 2024"
-     },
-     {
       "t": "Carcinoma in situ is flat. It hasn't reached the muscle, but it is thought to lead to more aggressive disease.",
       "src": "Gill 2024"
      },
@@ -7034,6 +7035,10 @@ const DRAFTS = {
      {
       "t": "Visible blood: CT urography and cystoscopy.",
       "src": "Wong 2021"
+     },
+     {
+      "t": "Cystoscopy is the main test: a thin camera through the urethra.",
+      "src": "NHS"
      },
      {
       "t": "Then resect the tumour through the urethra (TURBT). That confirms it, shows the depth and aims to remove all you can see.",
@@ -7063,10 +7068,6 @@ const DRAFTS = {
      },
      {
       "t": "A second resection is often advised, because it may be deeper than it looked.",
-      "src": "Wong 2021"
-     },
-     {
-      "t": "BCG into the bladder is for high-risk disease.",
       "src": "Wong 2021"
      },
      {
@@ -7127,8 +7128,9 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Gill E, Perks CM. Mini-Review: Current Bladder Cancer Treatment—The Need for Improvement. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25031557. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Wong VK, Ganeshan D, Jensen CT et al. Imaging and Management of Bladder Cancer. Cancers. 2021. https://doi.org/10.3390/cancers13061396. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -8134,10 +8136,6 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
-      "t": "Refer urgently from primary care if they meet any of the criteria.",
-      "src": "Ramzi 2020"
-     },
-     {
       "t": "The three parts are clinical examination, imaging and histopathology.",
       "src": "Unuofin 2026"
      },
@@ -8265,7 +8263,6 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Ramzi S, Cant PJ. Comparison of the urgent referral for suspected breast cancer process with patient age and a predictive multivariable model. BJS Open. 2020. https://doi.org/10.1093/bjsopen/zraa023. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Bhushan A, Gonsalves A, Menon JU. Current State of Breast Cancer Diagnosis, Treatment, and Theranostics. Pharmaceutics. 2021. https://doi.org/10.3390/pharmaceutics13050723. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -9110,10 +9107,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "High temperature, can't move the joint, or very severe, sharp or shooting pain? They should see a GP.",
-      "src": "NHS"
-     },
-     {
       "t": "Septic bursitis: moving the joint for them typically doesn't hurt.",
       "src": "Herring 2018"
      },
@@ -9295,10 +9288,6 @@ const DRAFTS = {
      },
      {
       "t": "If it is severe, tocilizumab blocks the receptor for one of the main inflammatory signals.",
-      "src": "El Zawily 2025"
-     },
-     {
-      "t": "Watch for clots in the veins, and for DIC.",
       "src": "El Zawily 2025"
      }
     ]
@@ -10651,10 +10640,6 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "In children, it or cefotaxime is the usual first choice while you wait for results.",
-      "src": "Zainel 2021"
-     },
-     {
       "t": "It doesn't cover Listeria or enterococci.",
       "src": "Yaseen 2025"
      },
@@ -10741,7 +10726,6 @@ const DRAFTS = {
   "sources": [
    "Sharma B, Chalikwar R, Bhalerao S et al. Cefotaxime Versus Ceftriaxone: A Comprehensive Comparative Review. Cureus. 2024. https://doi.org/10.7759/cureus.69146. Licensed under CC BY 4.0. Reworded by Mess.",
    "Angeles-Solano M, Tabashsum Z, Chen L et al. Klebsiella pneumoniae liver abscesses: pathogenesis, treatment, and ongoing challenges. Infection and Immunity. 2025. https://doi.org/10.1128/iai.00508-24. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Zainel A, Mitchell H, Sadarangani M. Bacterial Meningitis in Children: Neurological Complications, Associated Risk Factors, and Prevention. Microorganisms. 2021. https://doi.org/10.3390/microorganisms9030535. Licensed under CC BY 4.0. Reworded by Mess.",
    "Yaseen T, Alam K, Zawiah M et al. Ceftriaxone-induced cholelithiasis in pediatrics: pooled frequency, symptoms, and associated factors — systematic review and meta-analysis. Italian Journal of Pediatrics. 2025. https://doi.org/10.1186/s13052-025-02057-w. Licensed under CC BY 4.0. Reworded by Mess.",
    "Colón Pérez J, Villarino Fernández R, Domínguez Lago A et al. Addressing Sexually Transmitted Infections Due to Neisseria gonorrhoeae in the Present and Future. Microorganisms. 2024. https://doi.org/10.3390/microorganisms12050884. Licensed under CC BY 4.0. Reworded by Mess.",
    "Castellazzi ML, Agostoni CV, Palella J et al. Ceftriaxone-induced cholestatic hepatitis in a child: A case report and a review of the literature. Frontiers in Pediatrics. 2022. https://doi.org/10.3389/fped.2022.1051887. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -11070,10 +11054,6 @@ const DRAFTS = {
     "section": "Presentation",
     "pts": [
      {
-      "t": "Sudden, extremely painful headache that won't go, a weak face or arm, or trouble speaking: call 999.",
-      "src": "NHS"
-     },
-     {
       "t": "Headache, double vision, swollen optic discs, confusion.",
       "src": "Sadik 2022"
      },
@@ -11177,7 +11157,6 @@ const DRAFTS = {
    "Whether to stop a pill with oestrogen, and what to use instead"
   ],
   "sources": [
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Sadik J, Jianu DC, Sadik R et al. Imaging of Cerebral Venous Thrombosis. Life. 2022. https://doi.org/10.3390/life12081215. Licensed under CC BY 4.0. Reworded by Mess.",
    "Paccagnella M, Pizzo A, Calabrò V et al. Association Between Thyrotoxicosis and Cerebral Venous Thrombosis. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13216547. Licensed under CC BY 4.0. Reworded by Mess.",
    "Moraes AAdA, Conforto AB. Cerebral venous thrombosis. Arquivos de Neuro-Psiquiatria. 2022. https://doi.org/10.1590/0004-282X-ANP-2022-S108. Licensed under CC BY 4.0. Reworded by Mess."
@@ -11424,10 +11403,6 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "Locally advanced: radiotherapy with cisplatin-based chemotherapy, then brachytherapy.",
-      "src": "Faye 2022"
-     },
-     {
       "t": "Advanced or returned: targeted medicines or immunotherapy may make it smaller or stop it growing, not cure it.",
       "src": "NHS"
      },
@@ -11464,8 +11439,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Zhou Y, Rassy E, Coutte A et al. Current Standards in the Management of Early and Locally Advanced Cervical Cancer: Update on the Benefit of Neoadjuvant/Adjuvant Strategies. Cancers. 2022. https://doi.org/10.3390/cancers14102449. Licensed under CC BY 4.0. Reworded by Mess.",
    "Habib N, Idoubba S, Futcher F et al. Cervical Cancer Treatment and Fertility: What We Know and What We Do. Cancers. 2025. https://doi.org/10.3390/cancers17183057. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Faye MD, Alfieri J. Advances in Radiation Oncology for the Treatment of Cervical Cancer. Current Oncology. 2022. https://doi.org/10.3390/curroncol29020079. Licensed under CC BY 4.0. Reworded by Mess."
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Cervical ectropion": {
@@ -11538,10 +11512,6 @@ const DRAFTS = {
      {
       "t": "Missed a period, unusual bleeding and tummy pain: an urgent GP appointment or NHS 111. It could be an ectopic pregnancy.",
       "src": "NHS"
-     },
-     {
-      "t": "The cervix looks like cancer? They must be referred urgently, and no sample taken.",
-      "src": "GOV.UK"
      },
      {
       "t": "Bleeding after sex can also be polyps, dryness or an infection such as chlamydia.",
@@ -12650,6 +12620,10 @@ const DRAFTS = {
      {
       "t": "Glucose can go wrong at any time. Diabetes that needs insulin usually comes late.",
       "src": "Ashraf 2021"
+     },
+     {
+      "t": "Sudden, severe tummy pain could be acute pancreatitis: urgent GP appointment.",
+      "src": "NHS"
      }
     ]
    },
@@ -14576,10 +14550,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Symptoms that could be bowel cancer may need an urgent referral.",
-      "src": "NHS"
-     },
-     {
       "t": "Colonoscopy is the main test, and a biopsy can be taken during it.",
       "src": "NHS"
      },
@@ -15411,10 +15381,6 @@ const DRAFTS = {
      },
      {
       "t": "Cellulitis, uveitis, endophthalmitis and acute glaucoma can look similar and are more serious.",
-      "src": "Mahoney 2023"
-     },
-     {
-      "t": "Contact lenses: stop wearing them, treat as bacterial, and get a slit lamp exam for a corneal ulcer.",
       "src": "Mahoney 2023"
      },
      {
@@ -16345,10 +16311,6 @@ const DRAFTS = {
      {
       "t": "In contact lens users, bacteria, most commonly Pseudomonas aeruginosa, can invade through tiny abrasions.",
       "src": "Cooper 2026"
-     },
-     {
-      "t": "A contact lens wearer with a red eye should stop wearing them, be treated, and be sent for a slit lamp check for an ulcer.",
-      "src": "Mahoney 2023"
      }
     ]
    }
@@ -16367,8 +16329,7 @@ const DRAFTS = {
    "Cooper CM, Berg E, Ashurst J et al. Scratching the Surface: Re-evaluating the Management of Corneal Abrasions. Cureus. 2026. https://doi.org/10.7759/cureus.103351. Licensed under CC BY 4.0. Reworded by Mess.",
    "Fusco N, Stead TG, Lebowitz D et al. Traumatic Corneal Abrasion. Cureus. 2019. https://doi.org/10.7759/cureus.4396. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Sharifi A, Naisiri N, Shams M et al. Adverse Reactions from Topical Ophthalmic Anesthetic Abuse. Journal of Ophthalmic & Vision Research. 2022. https://doi.org/10.18502/jovr.v17i4.12297. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Mahoney MJ, Bekibele R, Notermann SL et al. Pediatric Conjunctivitis: A Review of Clinical Manifestations, Diagnosis, and Management. Children. 2023. https://doi.org/10.3390/children10050808. Licensed under CC BY 4.0. Reworded by Mess."
+   "Sharifi A, Naisiri N, Shams M et al. Adverse Reactions from Topical Ophthalmic Anesthetic Abuse. Journal of Ophthalmic & Vision Research. 2022. https://doi.org/10.18502/jovr.v17i4.12297. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Cow's milk allergy": {
@@ -16806,10 +16767,6 @@ const DRAFTS = {
     "section": "Pathophysiology",
     "pts": [
      {
-      "t": "The fault is in the CFTR gene. It makes a channel that controls chloride and bicarbonate in many organs.",
-      "src": "Ke 2026"
-     },
-     {
       "t": "Chloride moves poorly, so mucus builds up and infections and blockages follow.",
       "src": "Sreenivasulu 2023"
      },
@@ -16962,8 +16919,8 @@ const DRAFTS = {
    "When to start screening for diabetes"
   ],
   "sources": [
-   "Ke L, Guan L, Bao Y et al. Cystic Fibrosis: Modern Diagnostic and Therapeutic Advances from Molecular Pathogenesis to Multidisciplinary Management. Genes. 2026. https://doi.org/10.3390/genes17070743. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sreenivasulu H, Muppalla Sk, Vuppalapati S et al. Hope in Every Breath: Navigating the Therapeutic Landscape of Cystic Fibrosis. Cureus. 2023. https://doi.org/10.7759/cureus.43603. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ke L, Guan L, Bao Y et al. Cystic Fibrosis: Modern Diagnostic and Therapeutic Advances from Molecular Pathogenesis to Multidisciplinary Management. Genes. 2026. https://doi.org/10.3390/genes17070743. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Anton-Păduraru D, Azoicăi AN, Trofin F et al. Diagnosing Cystic Fibrosis in the 21st Century—A Complex and Challenging Task. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14070763. Licensed under CC BY 4.0. Reworded by Mess."
@@ -17159,10 +17116,6 @@ const DRAFTS = {
      {
       "t": "They may not think or speak clearly, know where they are or remember things. Some have hallucinations.",
       "src": "NHS"
-     },
-     {
-      "t": "Falls, sudden incontinence or a rapid change in behaviour can be the only sign.",
-      "src": "Lauretani 2020"
      }
     ]
    },
@@ -17255,10 +17208,6 @@ const DRAFTS = {
      {
       "t": "Sudden confusion needs assessing and treating as soon as possible, because it may be life-threatening.",
       "src": "NHS"
-     },
-     {
-      "t": "Avoid physical restraint: it can increase agitation and injury.",
-      "src": "Lauretani 2020"
      },
      {
       "t": "Simple things help prevent it: daylight, quiet nights, and a clock and calendar they can see.",
@@ -18376,6 +18325,10 @@ const DRAFTS = {
       "src": "Elendu 2023"
      },
      {
+      "t": "Fluid for the first hour, before insulin, gives time to get the potassium result.",
+      "src": "Elendu 2023"
+     },
+     {
       "t": "Then insulin, best as a continuous intravenous infusion.",
       "src": "Elendu 2023"
      },
@@ -18403,6 +18356,10 @@ const DRAFTS = {
      },
      {
       "t": "Monitor potassium carefully and add replacement to the fluids.",
+      "src": "Umpierrez 2024"
+     },
+     {
+      "t": "If potassium is low on admission, replace it and hold insulin until it has come up. Low potassium risks arrhythmias and weak breathing muscles.",
       "src": "Umpierrez 2024"
      },
      {
@@ -19742,10 +19699,6 @@ const DRAFTS = {
      {
       "t": "On warfarin: watch closely for bleeding.",
       "src": "Fenn 2026"
-     },
-     {
-      "t": "With a retinoid such as isotretinoin, pressure in the head is more of a risk.",
-      "src": "Fenn 2026"
      }
     ]
    },
@@ -20317,10 +20270,6 @@ const DRAFTS = {
      },
      {
       "t": "It is still mostly found after something has torn.",
-      "src": "Bowen 2023"
-     },
-     {
-      "t": "Things can go wrong suddenly, and A&E staff may not know the condition. So they are given an emergency card to carry.",
       "src": "Bowen 2023"
      }
     ]
@@ -21853,10 +21802,6 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "A&E: very heavy, after a blow to the head, trouble breathing, weak or dizzy, or vomiting from swallowed blood.",
-      "src": "NHS"
-     },
-     {
       "t": "In shock: pack the back straight away while you resuscitate. They may need blood urgently.",
       "src": "Koskinas 2023"
      },
@@ -23233,10 +23178,6 @@ const DRAFTS = {
       "src": "Pandit 2023"
      },
      {
-      "t": "In one study in Nigeria it was most common in the teens and twenties, then fell sharply.",
-      "src": "Uwaezuoke 2014"
-     },
-     {
       "t": "They are rare after the menopause and exceedingly uncommon in men.",
       "src": "Pandit 2023"
      }
@@ -23348,7 +23289,6 @@ const DRAFTS = {
   "sources": [
    "Eleftheriades A, Tsarna E, Toutoudaki K et al. Giant Juvenile Fibroadenoma: Case Report and Review of the Literature. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12051855. Licensed under CC BY 4.0. Reworded by Mess.",
    "Pandit P, Murkey SP, Agarwal A et al. Understanding Fibroadenoma of the Breast: A Comprehensive Review of Pre-operative and Post-operative Clinicopathological Correlations. Cureus. 2023. https://doi.org/10.7759/cureus.51329. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Uwaezuoke SC, Udoye EP. Benign breast lesions in Bayelsa State, Niger Delta Nigeria: a 5 year multicentre histopathological audit. The Pan African Medical Journal. 2014. https://doi.org/10.11604/pamj.2014.19.394.5717. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Rayzah M. Phyllodes Tumors of the Breast: A Literature Review. Cureus. 2020. https://doi.org/10.7759/cureus.10288. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sosnowska-Sienkiewicz P, Januszkiewicz-Lewandowska D, Mańkowski P. Benign and malignant breast lesions in children and adolescents - diagnostic and therapeutic approach. Frontiers in Pediatrics. 2024. https://doi.org/10.3389/fped.2024.1417050. Licensed under CC BY 4.0. Reworded by Mess."
@@ -24802,7 +24742,6 @@ const DRAFTS = {
   ],
   "sources": [
    "Manfredi R, Verdoia M, Compagnucci P et al. Angina in 2022: Current Perspectives. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11236891. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -28024,10 +27963,6 @@ const DRAFTS = {
     "section": "Presentation",
     "pts": [
      {
-      "t": "Vomiting blood or something like ground coffee, or black, sticky poo: 999 or A&E.",
-      "src": "NHS"
-     },
-     {
       "t": "A stomach ulcer. This and NSAIDs are the main causes.",
       "src": "NHS"
      },
@@ -28918,10 +28853,6 @@ const DRAFTS = {
     "section": "Presentation",
     "pts": [
      {
-      "t": "At home, diarrhoea during or after antibiotics, or bloody diarrhoea: an urgent GP appointment or NHS 111.",
-      "src": "NHS"
-     },
-     {
       "t": "C. difficile: diarrhoea, fever, tummy ache, feeling sick and off food.",
       "src": "NHS"
      },
@@ -28947,10 +28878,6 @@ const DRAFTS = {
     "h": "Is it MRSA?",
     "section": "Presentation",
     "pts": [
-     {
-      "t": "Possible MRSA with confusion, slurred speech, trouble breathing, blue or blotchy skin, or a rash that stays under a glass: 999 or A&E.",
-      "src": "NHS"
-     },
      {
       "t": "Most people with it on their skin do not have symptoms. Inside the body, it needs immediate antibiotics.",
       "src": "NHS"
@@ -32011,16 +31938,6 @@ const DRAFTS = {
     ]
    },
    {
-    "h": "What is the danger?",
-    "section": "Complications",
-    "pts": [
-     {
-      "t": "Look for high fever, chills, muscle pain, headache, vomiting and tummy pain.",
-      "src": "Attina’ 2021"
-     }
-    ]
-   },
-   {
     "h": "They have a fever. What do you do?",
     "section": "Management",
     "pts": [
@@ -33189,6 +33106,10 @@ const DRAFTS = {
      {
       "t": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111.",
       "src": "NHS"
+     },
+     {
+      "t": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up.",
+      "src": "NHS"
      }
     ]
    }
@@ -33710,10 +33631,6 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Too much: a hypo. If severe, confusion, a seizure or loss of consciousness.",
-      "src": "NHS"
-     },
-     {
-      "t": "A severe hypo: call an ambulance.",
       "src": "NHS"
      },
      {
@@ -34827,10 +34744,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Blood in the urine, a lump, or lasting pain under the ribs: urgent GP appointment.",
-      "src": "NHS"
-     },
-     {
       "t": "The classic triad is blood in the urine, flank pain and a mass you can feel.",
       "src": "Subedi 2025"
      },
@@ -35274,6 +35187,10 @@ const DRAFTS = {
      {
       "t": "Check speech, strength, coordination and walking.",
       "src": "Koukoulithras 2022"
+     },
+     {
+      "t": "Can hardly stand? That is a key sign of a brain cause, and it often gets missed.",
+      "src": "Kaski 2025"
      },
      {
       "t": "HINTS, a bedside eye test, helps tell the ear from the brain.",
@@ -37040,10 +36957,6 @@ const DRAFTS = {
      {
       "t": "Suspect amoebae? Send blood for amoebic serology.",
       "src": "Neill 2019"
-     },
-     {
-      "t": "Bacterial, and no obvious cause? Colonoscopy or bowel imaging should be seriously considered. Bowel cancer is easily missed.",
-      "src": "Neill 2019"
      }
     ]
    },
@@ -37523,10 +37436,6 @@ const DRAFTS = {
     "h": "What if something goes wrong?",
     "section": "Management",
     "pts": [
-     {
-      "t": "Thoughts of harming themselves: call NHS 111.",
-      "src": "NHS"
-     },
      {
       "t": "Missed a dose: they should not double up.",
       "src": "NHS"
@@ -39433,6 +39342,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "That includes sudden, severe pain in the tummy or back. It could be an aneurysm bursting.",
+      "src": "NHS"
+     },
+     {
       "t": "A leaking aortic valve gradually enlarges the left ventricle. The mitral or tricuspid valve may leak too.",
       "src": "NHS"
      },
@@ -39526,6 +39439,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Marelli S, Micaglio E, Taurino J et al. Marfan Syndrome: Enhanced Diagnostic Tools and Follow-up Management Strategies. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13132284. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -40652,6 +40566,10 @@ const DRAFTS = {
      },
      {
       "t": "You must consider, so far as you reasonably can, their past and present wishes and feelings, and the beliefs and values likely to influence them.",
+      "src": "Mental Capacity Act 2005, section 4"
+     },
+     {
+      "t": "If practicable and appropriate, you must take into account the views of anyone they named, carers, those interested in their welfare, and any attorney or deputy.",
       "src": "Mental Capacity Act 2005, section 4"
      },
      {
@@ -42174,6 +42092,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "It cannot be stopped once it has started. The options depend on her symptoms and how far along she is.",
+      "src": "NHS"
+     },
+     {
+      "t": "If her blood type is D-negative, she may be offered anti-D, depending on how far along she was.",
       "src": "NHS"
      }
     ]
@@ -46344,6 +46266,10 @@ const DRAFTS = {
      },
      {
       "t": "Chest pain, trouble breathing, weakness on one side, trouble speaking or blurred eyesight: 999 or A&E. It can be a clot or a stroke.",
+      "src": "NHS"
+     },
+     {
+      "t": "A painful erection that lasts for hours: 999 or A&E.",
       "src": "NHS"
      },
      {
@@ -53709,6 +53635,10 @@ const DRAFTS = {
      {
       "t": "Bleeding into the ventricles is the most common brain complication, because the capillaries there are immature.",
       "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Late sepsis: coagulase-negative staphylococcus is the most common cause.",
+      "src": "Zivaljevic 2024"
      }
     ]
    },
@@ -54355,10 +54285,6 @@ const DRAFTS = {
     "pts": [
      {
       "t": "A slow heart, breathing problems, dizziness, a seizure or chest pain after too much: 999 or A&E.",
-      "src": "NHS"
-     },
-     {
-      "t": "Swollen lips, mouth, throat or tongue, struggling to breathe or swallow, turning blue, grey or pale, suddenly very confused, drowsy or dizzy, or passed out: call 999. It can be anaphylaxis.",
       "src": "NHS"
      },
      {
@@ -55645,6 +55571,10 @@ const DRAFTS = {
       "src": "Altoum 2023"
      },
      {
+      "t": "Sudden swelling of the lips, mouth, throat or tongue: call 999. They should not drive themselves.",
+      "src": "NHS"
+     },
+     {
       "t": "Kidney function can fall and potassium can rise.",
       "src": "GOV.UK"
      },
@@ -55706,6 +55636,10 @@ const DRAFTS = {
     "h": "What if something goes wrong?",
     "section": "Management",
     "pts": [
+     {
+      "t": "Sudden swelling of the lips, mouth, throat or tongue: call 999. They should not drive themselves.",
+      "src": "NHS"
+     },
      {
       "t": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E.",
       "src": "NHS"
@@ -57988,10 +57922,6 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Severe symptoms that may put them at risk: take them to A&E if they agree, call their GP, or call 999.",
-      "src": "NHS"
-     },
-     {
-      "t": "Feeling suicidal: they can go to the nearest A&E and tell the staff, or contact NHS 111.",
       "src": "NHS"
      },
      {
@@ -64071,6 +64001,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "In the history: fast growth, radiotherapy to the head and neck (especially in childhood), whole-body irradiation, or a family history of thyroid cancer.",
+      "src": "Giovanella 2024"
+     },
+     {
+      "t": "On examination: a fixed, firm or large nodule, enlarged neck nodes, obstructive symptoms, a changed voice or vocal cord paralysis.",
       "src": "Giovanella 2024"
      }
     ]

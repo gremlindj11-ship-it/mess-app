@@ -3,27 +3,7 @@
 // All files share one global scope (plain scripts, no build step).
 
 // ---------- colours
-// How far apart two colours are to the eye (WCAG): words need 4.5, a symbol 3. Takes [r, g, b].
-const colLum = (c) => { const [r, g, b] = c.map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
-const colGap = (a, b) => { const x = colLum(a), y = colLum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
-// Any colour a look can be written in (#hex or hsl) as [r, g, b].
-function colRgb(s) {
-  const n = /^#([0-9a-f]{6})/i.exec(s); if (n) return [0, 2, 4].map(i => parseInt(n[1].slice(i, i + 2), 16));
-  const h = /^hsl\(([\d.]+),\s*([\d.]+)%,\s*([\d.]+)%\)/.exec(s); if (!h) return null;
-  const l = h[3] / 100, a = h[2] / 100 * Math.min(l, 1 - l); return [0, 8, 4].map(k => { k = (k + h[1] / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))); });
-}
-// Words on the main colour: white or near black, whichever is easier to read (black where neither quite is).
-const onOf = (hex) => { const c = colRgb(hex), w = colGap(c, [255, 255, 255]), d = colGap(c, [17, 17, 17]); return w >= 4.5 ? '#FFFFFF' : d >= 4.5 ? '#111111' : '#000000'; };
-// The main colour as words, symbols and lines on the page. A pale one (yellow, pink) is mixed with the text colour until it can be read there.
-function markOf(c) {
-  const [bg, sf, text, acc] = [c[0], c[1], c[3], c[5]].map(colRgb); if (!bg || !sf || !text || !acc) return c[5];
-  const mix = (a, b, k) => a.map((v, i) => Math.round(v + (b[i] - v) * k)), on = [bg, sf, mix(sf, acc, .16), mix(bg, acc, .16)];
-  for (let k = 0; k < 1; k += .1) { const m = mix(acc, text, k); if (on.every(b => colGap(m, b) >= 4.5)) return k ? `rgb(${m.join()})` : c[5]; }
-  return c[3];
-}
-// The highlight sits behind words, so a dark one is lightened until the quiet ones (hue h, 16% strong, 34% light) read on it.
-function readHi(hi, h) { const f = (n) => { const k = (n + h / 30) % 12; return 255 * (.34 - .0544 * Math.max(-1, Math.min(k - 3, 9 - k, 1))); }, q = [f(0), f(8), f(4)]; let c = colRgb(hi); if (colGap(c, q) >= 4.5 && colLum(c) > colLum(q)) return hi; for (let i = 0; i < 40 && (colGap(c, q) < 4.6 || colLum(c) < colLum(q)); i++) c = c.map(x => x + (255 - x) * .08); return '#' + c.map(x => Math.round(x).toString(16).padStart(2, '0')).join(''); }
-function genTheme(hex, hi) { const n = parseInt(hex.slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min; let h = 0; if (d) h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4; h = Math.round(h * 60 + 360) % 360; return ['hsl(' + h + ',30%,96%)', '#FFFFFF', 'hsl(' + h + ',25%,86%)', 'hsl(' + h + ',45%,12%)', 'hsl(' + h + ',16%,34%)', hex, onOf(hex), hi ? readHi(hi, h) : 'hsl(' + h + ',85%,86%)', '#FFC9B8', '#7A1405']; }
+function genTheme(hex, hi) { const n = parseInt(hex.slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min; let h = 0; if (d) h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4; h = Math.round(h * 60 + 360) % 360; const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b; return ['hsl(' + h + ',30%,96%)', '#FFFFFF', 'hsl(' + h + ',25%,86%)', 'hsl(' + h + ',45%,12%)', 'hsl(' + h + ',16%,34%)', hex, lum > 0.5 ? '#111111' : '#FFFFFF', hi || 'hsl(' + h + ',85%,86%)', '#FFC9B8', '#7A1405']; }
 function colourFrom(text) { const extra = { mauve: '#915F6D', sage: '#7D9A7E', mustard: '#C99A1B', burgundy: '#6D1A36', rust: '#A9471D', terracotta: '#B85C38', emerald: '#0B7A55', lilac: '#A583C9', peach: '#E79B72', blush: '#C9788A', mint: '#2FA67F', sky: '#3D9BDA' }; const words = text.toLowerCase().trim(); const tries = [words.replace(/\s+/g, ''), ...words.split(/\s+/).reverse()]; const cv = document.createElement('canvas').getContext('2d'); for (const w of tries) { if (extra[w]) return extra[w]; if (typeof CSS !== 'undefined' && CSS.supports('color', w) && !/^(inherit|initial|unset|currentcolor|transparent|revert)$/.test(w)) { cv.fillStyle = '#000'; cv.fillStyle = w; const v = cv.fillStyle; if (/^#/.test(v)) return v; } } return null; }
 const profileCard = () => pfCard() + buddyRow();
 function pfCard() {
@@ -49,7 +29,7 @@ function pfBits() {
 }
 function profile() {
   const B = pfBits();
-  return `<h1 style="font-size:clamp(40px,6vw,72px)">Make it yours</h1><p class="m" style="font-size:18px">Set Mess up your way. Type in a box and press Save.</p><p id="note" style="color:var(--mark);min-height:22px">${esc(ui.note)}</p>
+  return `<h1 style="font-size:clamp(40px,6vw,72px)">Make it yours</h1><p class="m" style="font-size:18px">Set Mess up your way. Type in a box and press Save.</p><p id="note" style="color:var(--acc);min-height:22px">${esc(ui.note)}</p>
   ${damagedRow()}${profileCard()}
   ${lookRow()}
   ${typeof rdRow === 'function' ? rdRow() : ''}
@@ -119,13 +99,13 @@ const THEME_ORDER = ['clean', 'electric', 'bubblegum', 'tangerine', 'grape', 'la
 // A tiny picture of the app in each look: the sidebar in its main colour, a page, a highlighted line and a button.
 const lookMini = (c) => `<span class="lmini" aria-hidden="true" style="background:${c[0]}"><i style="background:${db.railPlain ? c[1] : c[5]};border-right:1px solid ${c[2]}"><b style="background:${c[7]}"></b></i><em><u style="background:${c[7]}"></u><s style="background:${c[2]}"></s><s style="background:${c[2]};width:60%"></s><small style="background:${c[5]}"></small></em></span>`;
 function lookRow() {
-  const [m, a] = lookNow(), own = (list, cur) => db.theme === 'custom' && /^#[0-9a-f]{6}$/i.test(cur) && !list.some(([c]) => c.toLowerCase() === cur.toLowerCase()), sw = (list, cur, k) => list.map(([c, n]) => `<button class="lsw ${cur.toLowerCase() === c.toLowerCase() ? 'on' : ''}" style="--c:${c}" data-a="lookset" data-v="${k}|${c}" aria-label="${n}" aria-pressed="${cur.toLowerCase() === c.toLowerCase()}" title="${n}"></button>`).join('') + `<label class="lsw lpick${own(list, cur) ? ' on' : ''}"${own(list, cur) ? ` style="background:${cur};${k === 'a' ? 'color:#0E1B33;text-shadow:none' : ''}"` : ''} title="${own(list, cur) ? 'Your colour. Tap to change it' : 'Any colour'}" aria-label="${own(list, cur) ? 'Your own colour, ' + cur + '. Change it' : 'Pick any colour'}"><input type="color" value="${/^#[0-9a-f]{6}$/i.test(cur) ? cur : '#888888'}" data-lookpick="${k}">+</label>`;
+  const [m, a] = lookNow(), sw = (list, cur, k) => list.map(([c, n]) => `<button class="lsw ${cur.toLowerCase() === c.toLowerCase() ? 'on' : ''}" style="--c:${c}" data-a="lookset" data-v="${k}|${c}" aria-label="${n}" aria-pressed="${cur.toLowerCase() === c.toLowerCase()}" title="${n}"></button>`).join('') + `<label class="lsw lpick" title="Any colour" aria-label="Pick any colour"><input type="color" value="${/^#[0-9a-f]{6}$/i.test(cur) ? cur : '#888888'}" data-lookpick="${k}">+</label>`;
   const tiles = THEME_ORDER.filter(k => THEMES[k]).map(k => { const t = THEMES[k], on = db.theme === k; return `<button class="ltile ${on ? 'on' : ''}" data-a="lookpreset" data-v="${k}" aria-pressed="${on}">${lookMini(t.c)}<span>${esc(t.name)}</span></button>`; }).join('');
   const plain = !!db.railPlain;
   return `<section class="prow look" id="look"><h2 style="margin:0">Colours</h2><p class="s m" style="margin:4px 0 14px">${db.theme === 'custom' ? 'Your own mix. Pick a look to go back to one.' : 'Pick a look. It changes straight away, and you can change it back any time.'}</p>
   <div class="ltiles">${tiles}</div>
   <div class="lkrow"><span>Sidebar</span><div class="seg2" role="group" aria-label="Sidebar"><button class="seg ${plain ? '' : 'on'}" aria-pressed="${!plain}" data-a="railstyle" data-v="colour">In colour</button><button class="seg ${plain ? 'on' : ''}" aria-pressed="${plain}" data-a="railstyle" data-v="plain">Plain</button></div></div>
-  <details class="lmix" ${db.theme === 'custom' ? 'open' : ''}><summary class="tlink s">Mix your own</summary><p class="s m" style="margin:0 0 10px">Main colour is ${plain ? 'the buttons' : 'the sidebar and buttons'}. Highlight marks whatever you've picked.</p><div class="lkrow"><span>Main colour</span><div>${sw(MAINS, m, 'm')}</div></div><div class="lkrow"><span>Highlight</span><div>${sw(ACCENTS, a, 'a')}</div></div></details></section>`;
+  <details class="lmix" ${db.theme === 'custom' ? 'open' : ''}><summary class="tlink s">Mix your own</summary><div class="lkrow"><span>Main colour</span><div>${sw(MAINS, m, 'm')}</div></div><div class="lkrow"><span>Accent</span><div>${sw(ACCENTS, a, 'a')}</div></div></details></section>`;
 }
 function lookApply(k, c) { const [m, a] = lookNow(); db.theme = 'custom'; db.customColour = k === 'm' ? c : m; db.customHi = k === 'a' ? c : a; save(); theme(); render(); }
 

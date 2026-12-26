@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 31.**
-- Checklist items: 25. **With an agreed statement: 2.** Partly: 20. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 25.**
+- Checklist items: 25. **With an agreed statement: 2.** Partly: 17. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13727186 | 8 | 7 |
-| pmc13467174 | 20 | 15 |
+| pmc13727186 | 8 | 6 |
+| pmc13467174 | 20 | 12 |
 | pmc13476179 | 4 | 2 |
-| pmc10808690 | 2 | 2 |
+| pmc10808690 | 2 | 1 |
 | nhs-glaucoma | 3 | 2 |
 | nhs-red-eye | 2 | 1 |
-| nhs-uveitis | 1 | 1 |
+| nhs-uveitis | 1 | 0 |
 | nhs-conjunctivitis | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What acute angle closure is and the change of name | partly | 2, 3 |
-| 2 | Risk factors | Who is anatomically at risk | partly | 4, 5 |
+| 2 | Risk factors | Who is anatomically at risk | written, not agreed | 4, 5 |
 | 3 | Risk factors | Medicines that can trigger it | partly | 10, 11 |
 | 4 | Pathophysiology | Pupillary block | partly | 6, 7, 8 |
 | 5 | Pathophysiology | How the angle closes without pupillary block | partly | 12, 14 |
@@ -35,10 +35,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Management | Medicine-induced angle closure | partly | 29, 30 |
 | 16 | Complications | Damage from delayed treatment | partly | 31, 32, 33 |
 | 17 | Prevention | Counselling and who needs referral | partly | 34, 35 |
-| 18 | Confused with | Uveitis | partly | 38 |
+| 18 | Confused with | Uveitis | written, not agreed | 38 |
 | 19 | Confused with | Conjunctivitis and other causes of a red eye | partly | 18, 21, 39 |
 | 20 | Confused with | Open-angle glaucoma | partly | 36, 37 |
-| 21 | Often missed | Migraine and vomiting illness | partly | 40 |
+| 21 | Often missed | Migraine and vomiting illness | written, not agreed | 40 |
 | 22 | Often missed | Open-angle glaucoma is not a reason to withhold these medicines | agreed | 36 |
 | 23 | Why | Why a half-dilated pupil is the risk | written, not agreed | 9 |
 | 24 | Why | Why pilocarpine and laser fail in the topiramate type | written, not agreed | 29 |

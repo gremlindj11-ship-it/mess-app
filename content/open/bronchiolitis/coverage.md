@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 30.**
-- Checklist items: 21. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 28.**
+- Checklist items: 21. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-bronchiolitis | 16 | 12 |
 | pmc7909574 | 4 | 4 |
-| pmc9912214 | 14 | 14 |
+| pmc9912214 | 14 | 12 |
 | gov-immunisation-schedule | 1 | 0 |
 | pmc11679680 | 1 | 0 |
 
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Management | Feeding and fluids | agreed | 29 |
 | 16 | Management | High-flow oxygen and intensive care | agreed | 30, 31 |
 | 17 | Audit | No antibiotics for bronchiolitis | agreed | 33 |
-| 18 | Risk factors | Who is at most risk | agreed | 34 |
-| 19 | Management | Nebulised adrenaline too | agreed | 35 |
+| 18 | Risk factors | Who is at most risk | written, not agreed | 34 |
+| 19 | Management | Nebulised adrenaline too | written, not agreed | 35 |
 | 20 | Prevention | When the vaccine is given | written, not agreed | 36 |
 | 21 | Prevention | How the vaccine protects the baby | written, not agreed | 37 |

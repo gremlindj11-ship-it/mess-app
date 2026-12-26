@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 35. **Agreed by two: 22.**
-- Checklist items: 18. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 17.**
+- Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12248805 | 5 | 2 |
-| pmc7823340 | 4 | 3 |
+| pmc7823340 | 4 | 1 |
 | pmc12027958 | 2 | 2 |
 | pmc9697801 | 2 | 1 |
 | pmc7942519 | 1 | 0 |
 | pmc13005168 | 12 | 9 |
 | pmc13353073 | 5 | 2 |
-| pmc11849802 | 2 | 1 |
-| nhs-stroke-symptoms | 1 | 1 |
+| pmc11849802 | 2 | 0 |
+| nhs-stroke-symptoms | 1 | 0 |
 | nhs-back-pain | 1 | 0 |
-| pmc7186242 | 1 | 1 |
+| pmc7186242 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Investigations | Nerve conduction studies and their timing | agreed | 22, 23, 32, 33 |
 | 12 | Investigations | Ultrasound and MRI | agreed | 24 |
 | 13 | Management | Reducing a dislocation and urgent referral | agreed | 25, 26, 34 |
-| 14 | Management | Closed and open injuries | agreed | 27, 28 |
+| 14 | Management | Closed and open injuries | written, not agreed | 27, 28 |
 | 15 | Management | Splints and rehabilitation | written, not agreed | 29 |
 | 16 | Complications | Prognosis, muscle wasting and neuroma | agreed | 7 |
 | 17 | Why | Why early nerve tests can look normal | written, not agreed | 23, 33 |

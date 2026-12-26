@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 34.**
+- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 33.**
 - Checklist items: 17. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-chlamydia | 17 | 17 |
-| pmc10221348 | 13 | 11 |
+| pmc10221348 | 13 | 10 |
 | pmc8922931 | 2 | 1 |
 | pmc9686482 | 3 | 3 |
 | nhs-testicle-pain | 1 | 1 |

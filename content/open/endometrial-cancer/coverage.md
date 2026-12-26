@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 51. Checked by at least one checker: 51. **Agreed by two: 42.**
+- Statements written: 51. Checked by at least one checker: 50. **Agreed by two: 41.**
 - Checklist items: 25. **With an agreed statement: 4.** Partly: 20. Written but not agreed: 0. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-womb-cancer | 1 | 1 |
-| pmc11856752 | 11 | 10 |
+| pmc11856752 | 11 | 9 |
 | pmc9349105 | 7 | 6 |
 | pmc11593242 | 5 | 5 |
 | nhs-womb-cancer-causes | 4 | 3 |

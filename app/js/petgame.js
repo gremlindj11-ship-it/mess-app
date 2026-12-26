@@ -6,7 +6,6 @@
 // - It stops when the student leaves: Close, Escape, Back, another tab. When the wait is over it says so and offers the way back.
 // - Drawn on a small offscreen canvas and copied up at a whole-number scale times the device pixels, smoothing off, so it stays
 //   crisp. No canvas text: the count is pixel digits. Holding still: still offered (the student starts it), per the brief.
-// - Fetched by petGameLoad (pets.js) once the first screen is up.
 // Test hooks: PG (the state), pgStep(ms) advances one frame, MESS_PET_WAIT scales the offer time with the tumble.
 const PG_W = 150, PG_H = 96, PG_BASE = 86, PG_X = 6;
 const PG_DIG = ['111101101101111', '010110010010111', '111001111100111', '111001111001111', '101101111001001', '111100111001111', '111100111101111', '111001010010010', '111101111101111', '111101111001111'];
@@ -80,5 +79,5 @@ document.addEventListener('keydown', (e) => {
 }, true);
 document.addEventListener('visibilitychange', () => { if (document.hidden) petGameClose(); });
 addEventListener('popstate', petGameClose); addEventListener('pagehide', petGameClose);
-Object.assign(act, { petgameclose: () => petGameClose() });
+Object.assign(act, { petgame: (v) => petGameOpen(v), petgameclose: () => petGameClose() });
 if (typeof addEventListener === 'function') addEventListener('resize', () => { if (PG) pgDraw(); }); // the box changed size (a turned phone, a narrowed window): fit the picture again, without starting a run

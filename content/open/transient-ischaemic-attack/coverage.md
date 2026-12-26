@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 49. **Agreed by two: 30.**
+- Statements written: 54. Checked by at least one checker: 51. **Agreed by two: 29.**
 - Checklist items: 22. **With an agreed statement: 11.** Partly: 8. Written but not agreed: 1. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -19,7 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10889184 | 2 | 1 |
 | gov-tia-driving | 3 | 0 |
 | gov-dvla-neurological | 2 | 0 |
-| nhs-low-dose-aspirin-who | 2 | 1 |
+| nhs-low-dose-aspirin-who | 2 | 0 |
 | pmc11091392 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |

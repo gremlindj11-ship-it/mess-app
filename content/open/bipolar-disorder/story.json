@@ -3,85 +3,161 @@
   "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what bipolar disorder is, high and low moods, diagnosis, treatment, staying safe and what raises the chance of it.",
-  "not_covered": "The gaps list bipolar I and II, lithium and its monitoring, and rapid cycling.",
-  "idea": "Bipolar disorder is a mental health condition with extreme changes in mood, which medicines and talking therapy can help manage.",
+  "covers": "It covers high and low moods, risk factors and triggers, why lithium comes first, lithium intoxication and drug interactions, lithium and the kidney, and the traps with antidepressants and valproate.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Bipolar disorder brings extreme changes in mood: high mood, called mania when severe and hypomania when mild, or low mood (depression).",
   "idea_rows": [
-    2
+    2,
+    3,
+    5
   ],
+  "predict": {
+    "q": "Someone on lithium takes ibuprofen for a sore knee. Days later they are confused, with a coarse tremor. Why?",
+    "opts": [
+      "Ibuprofen reduced the clearance of lithium",
+      "It is the usual fine tremor of lithium",
+      "Their mood is becoming high"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "NSAIDs decrease lithium clearance, because lithium is reabsorbed in the distal nephron. Confusion and gross tremor are features of lithium intoxication, unlike the fine tremor seen at therapeutic levels.",
+    "rows": [
+      24,
+      26
+    ]
+  },
+  "explain": {
+    "q": "How can ibuprofen lead to lithium intoxication, and how would you spot it?",
+    "check": [
+      "NSAIDs decrease lithium clearance by increasing its reabsorption in the distal nephron",
+      "Gross tremor, confusion, ataxia, falls, convulsions, vomiting and diarrhoea",
+      "Aspirin does not have this effect"
+    ],
+    "rows": [
+      24,
+      26
+    ]
+  },
   "steps": [
     {
-      "h": "Highs, lows and stable times",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 2
-        },
-        {
-          "row": 3,
-          "short": "The main symptom is extreme mood change: times of high mood (mania or hypomania), feeling very happy or energetic, or low mood (depression), feeling sad, tired or hopeless."
-        },
-        {
-          "row": 4
-        }
-      ]
-    },
-    {
-      "h": "High mood",
-      "bridge": "High mood is called mania when severe and hypomania when mild.",
+      "h": "How high is too high?",
       "section": "Presentation",
       "pts": [
         {
           "row": 5
         },
         {
-          "row": 6,
-          "short": "High mood can bring feeling very happy or very irritable, lots of energy, little need for sleep, racing thoughts, fast speech and a high sex drive."
+          "row": 4
         },
-        {
-          "row": 7,
-          "short": "It can also bring overconfidence, impulsive spending, rude or unusual behaviour, and hallucinations, delusions or paranoia."
-        }
-      ]
-    },
-    {
-      "h": "Low mood",
-      "bridge": "Symptoms of low mood in bipolar disorder include feeling sad or upset.",
-      "section": "Presentation",
-      "pts": [
         {
           "row": 8,
           "short": "Low mood can bring sadness, loss of interest, low energy, sleeping badly or a lot, eating too much or too little, and low confidence."
         },
         {
           "row": 9,
-          "short": "It can also bring feeling worthless or hopeless, poor concentration, avoiding people, and suicidal thoughts or thoughts of self-harm."
+          "short": "Low mood can also bring feelings of worthlessness or hopelessness, poor concentration, avoiding other people, and suicidal thoughts or thoughts of self-harm."
+        }
+      ],
+      "table": {
+        "cap": "Two sides of the same condition",
+        "head": [
+          "",
+          "High mood",
+          "Low mood"
+        ],
+        "rows": [
+          [
+            "Feeling",
+            "Very happy and excited, or very irritable or aggressive",
+            "Sad or upset, with loss of interest"
+          ],
+          [
+            "Sleep",
+            "Little need for sleep",
+            "Sleeping badly or a lot"
+          ],
+          [
+            "Confidence",
+            "Overconfident or adventurous",
+            "Low confidence"
+          ],
+          [
+            "At worst",
+            "Hallucinations, delusions or paranoia",
+            "Suicidal thoughts or thoughts of self-harm"
+          ]
+        ],
+        "claims": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "rule": "High mood is mania or hypomania, and low mood is depression."
+      },
+      "more": [
+        {
+          "row": 6,
+          "short": "High mood: very happy and excited or very irritable, lots of energy, little need for sleep, racing thoughts, fast or excessive speech and a high sex drive (more in the full wording)."
+        },
+        {
+          "row": 41
         }
       ]
     },
     {
-      "h": "Getting a diagnosis",
-      "bridge": "Bipolar disorder can take time to diagnose.",
-      "section": "Investigations",
+      "h": "What sets it off?",
+      "section": "Presentation",
       "pts": [
         {
-          "row": 10,
-          "short": "See a GP if extreme mood changes last a long time or affect everyday life, or if treatment for diagnosed bipolar disorder is not helping."
+          "row": 20
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 21,
+          "short": "Childhood trauma or abuse, a stressful event, and recreational drugs such as cannabis or cocaine can raise the chance (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 12
         },
         {
           "row": 11,
-          "short": "A GP who thinks it may be bipolar disorder refers to a psychiatrist, who asks about moods, behaviour, health and family history."
+          "short": "If a GP suspects bipolar disorder or another mental health condition, they refer to a psychiatrist, who asks about moods, behaviour, health and family history."
         },
         {
-          "row": 12
+          "row": 10,
+          "short": "See a GP for extreme mood changes that last a long time or affect everyday life, or if treatments for diagnosed bipolar disorder are not helping (more in the full wording)."
         }
       ]
     },
     {
-      "h": "Treatment and staying well",
-      "bridge": "Bipolar disorder cannot be cured, but a mental health specialist will agree a treatment plan, which may include mood-stabilising medicines and talking therapy such as CBT.",
+      "h": "Why start with lithium?",
       "section": "Management",
       "pts": [
+        {
+          "row": 22
+        },
+        {
+          "row": 36
+        },
+        {
+          "row": 49,
+          "short": "The exception is suspected lithium toxicity: stop it straight away and get medical help."
+        },
+        {
+          "row": 50,
+          "short": "On lithium with diarrhoea and feeling sick, blurred vision, drowsiness, confusion or blackouts, shaking, muscle twitches or jerks, or trouble speaking: 999 or A&E now."
+        },
+        {
+          "row": 15,
+          "short": "When doctors are worried about a risk of self-harm, suicide or harm to someone else, the person may need a hospital stay or support at home from a crisis team."
+        }
+      ],
+      "more": [
         {
           "row": 13
         },
@@ -89,37 +165,77 @@
           "row": 14
         },
         {
-          "row": 15,
-          "short": "If doctors worry a person is at risk of self-harm, suicide or harming someone else, they may need a hospital stay or home support from a crisis team."
+          "row": 19,
+          "short": "To keep moods stable, people are advised to avoid recreational drugs, smoking, too much alcohol or caffeine, and, where they can, shift work, very long hours and night flights (more in the full wording)."
+        },
+        {
+          "row": 38,
+          "short": "Consider lithium as a first-line treatment for manic episodes. Long-term preventive treatment is almost always needed afterwards, and lithium is the first choice for that."
         },
         {
           "row": 16
-        },
-        {
-          "row": 17
-        },
-        {
-          "row": 19,
-          "short": "To keep moods stable, avoid recreational drugs, smoking, too much alcohol or caffeine, shift work or very long hours, and night flights or crossing time zones if possible."
-        }
-      ],
-      "more": [
-        {
-          "row": 18
         }
       ]
     },
     {
-      "h": "What raises the chance",
-      "bridge": "The exact cause of bipolar disorder is not known.",
-      "section": "Pathophysiology",
+      "h": "Shaky and confused on lithium: why?",
+      "section": "Complications",
       "pts": [
         {
-          "row": 20
+          "row": 24,
+          "short": "Lithium intoxication brings confusion, gross tremor (unlike the usual fine tremor), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea."
         },
         {
-          "row": 21,
-          "short": "Things that can raise the chance include childhood trauma or abuse, stressful events, drugs such as cannabis or cocaine, and the parasite Toxoplasma gondii."
+          "row": 26
+        },
+        {
+          "row": 25
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 42
+        }
+      ]
+    },
+    {
+      "h": "Always thirsty on lithium: why?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Lithium reduces the kidney’s ability to concentrate urine by its effect on the collecting tubules. This causes polyuria with polydipsia and, at its most extreme, diabetes insipidus."
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 32,
+          "short": "Long-term lithium can cause chronic tubulo-interstitial nephritis. The glomerular filtration rate falls, and this may lead to chronic kidney disease."
+        },
+        {
+          "row": 34
+        }
+      ]
+    },
+    {
+      "h": "Which other medicines are traps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 37,
+          "short": "Antidepressants may worsen bipolar disorder in patients with mixed symptoms or rapid cycling, by increasing the risk of switching mood (more in the full wording)."
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 40,
+          "short": "Valproate must not be started in new patients, male or female, under 55 unless two specialists independently document that nothing else is effective or tolerated, or that there are compelling reasons why the reproductive risks do not apply."
         }
       ],
       "read_more": [
@@ -131,22 +247,41 @@
     }
   ],
   "remember": [
-    "A high mood is mania when severe and hypomania when mild.",
-    "Do not stop medicine without a doctor, even when feeling better."
+    "Lithium should never be stopped abruptly, except in suspected toxicity, when it is stopped straight away and medical help is needed.",
+    "NSAIDs decrease lithium clearance, but aspirin does not have this effect.",
+    "Gross tremor, confusion, ataxia, vomiting and diarrhoea on lithium suggest intoxication."
   ],
-  "remember_rows": [[5], [16]],
+  "remember_rows": [
+    [
+      22,
+      36
+    ],
+    [
+      26
+    ],
+    [
+      24
+    ]
+  ],
   "moves": [
     {
-      "move": "illness script",
-      "step": 2
+      "move": "tell apart",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "Bipolar I and II"
+      "t": "Which medicine to use first for a severe manic episode"
     },
     {
-      "t": "Lithium and its monitoring"
+      "t": "Lithium levels and how often to check them"
+    },
+    {
+      "t": "Thyroid and calcium checks"
+    },
+    {
+      "t": "How bipolar type 1 and type 2 differ"
     }
-  ]
+  ],
+  "trim": true
 }

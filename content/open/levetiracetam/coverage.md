@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 30. **Agreed by two: 22.**
+- Statements written: 33. Checked by at least one checker: 31. **Agreed by two: 15.**
 - Checklist items: 15. **With an agreed statement: 8.** Partly: 6. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13046808 | 3 | 2 |
 | pmc12174947 | 1 | 1 |
-| nhs-levetiracetam | 15 | 13 |
+| nhs-levetiracetam | 15 | 7 |
 | pmc9491413 | 3 | 1 |
-| mhra-antiepileptics-pregnancy | 5 | 4 |
+| mhra-antiepileptics-pregnancy | 5 | 3 |
 | mhra-valproate-reproductive-risks | 1 | 1 |
 | gov-dvla-neurological | 2 | 0 |
 | pmc13697252 | 1 | 0 |

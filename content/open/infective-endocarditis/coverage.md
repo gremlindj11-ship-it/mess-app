@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 40. **Agreed by two: 20.**
-- Checklist items: 49. **With an agreed statement: 16.** Partly: 10. Written but not agreed: 16. Nothing found in the sources: 7.
+- Statements written: 54. Checked by at least one checker: 31. **Agreed by two: 17.**
+- Checklist items: 49. **With an agreed statement: 14.** Partly: 10. Written but not agreed: 18. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7937698 | 26 | 3 |
 | nhs-endocarditis | 13 | 12 |
 | pmc9329978 | 4 | 2 |
-| pmc12702090 | 2 | 2 |
-| pmc13514560 | 4 | 1 |
+| pmc12702090 | 2 | 0 |
+| pmc13514560 | 4 | 0 |
 | pmc11597800 | 2 | 0 |
 | pmc11595154 | 1 | 0 |
 | pmc11672591 | 2 | 0 |
@@ -61,9 +61,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | How endocarditis can cause glomerulonephritis | nothing found |  |
 | 42 | Elsewhere in the world | Rheumatic valve disease as a substrate for endocarditis in endemic settings | agreed | 26 |
 | 43 | Elsewhere in the world | Recognising endocarditis where blood cultures or echocardiography are hard to access | nothing found |  |
-| 44 | Must know | Stroke in endocarditis: what is different | agreed | 27, 28, 53, 54, 55 |
+| 44 | Must know | Stroke in endocarditis: what is different | written, not agreed | 27, 28, 53, 54, 55 |
 | 45 | Audit | Blood cultures before antibiotics | written, not agreed | 29, 32 |
-| 46 | Audit | When endocarditis needs surgery | agreed | 30, 31 |
+| 46 | Audit | When endocarditis needs surgery | written, not agreed | 30, 31 |
 | 47 | Clinical features | Infected clots in the lungs | written, not agreed | 50 |
 | 48 | Clinical features | What a septic embolus does | written, not agreed | 51 |
 | 49 | Epidemiology | The pattern in high-income countries | written, not agreed | 52 |

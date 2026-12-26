@@ -110,7 +110,7 @@ const PLACES = () => { const has = (id) => gameList().some(g => g[0] === id), se
 const placeFind = (q) => { q = String(q || '').trim().toLowerCase().replace(/\s+/g, ' '); return q.length < 3 ? [] : PLACES().filter(p => (' ' + p[3]).includes(' ' + q)).slice(0, 6); };
 const placeRows = (q) => placeFind(q).map(p => `<button class="hfindhit" data-a="placego" data-v="${p[2]}"><b style="white-space:nowrap">${p[0]}</b><span class="s m">${p[1]}</span></button>`).join('');
 Object.assign(act, { placego: (v) => { ui.hfindQ = ''; ui.tq = ''; if (v === 'Tools') act.tools(); else goTo(v); } });
-Object.assign(act, { gamefav: (id) => { if (!gameList().some(g => g[0] === id)) return; const f = gameFavs(); db.favGames = f.includes(id) ? f.filter(k => k !== id) : [...f, id]; if (!f.includes(id)) db.todayOn.play = true; /* a new star always shows, even if the band was closed with its x */ if (typeof lhStar === 'function' && !isPhone() && !lhDb().old) lhStar(!f.includes(id)); /* the laptop's own Home */ save(); render(); const b = document.querySelector(`[data-a="gamefav"][data-v="${id}"]`); if (b) b.focus(); } });
+Object.assign(act, { gamefav: (id) => { if (!gameList().some(g => g[0] === id)) return; const f = gameFavs(); db.favGames = f.includes(id) ? f.filter(k => k !== id) : [...f, id]; if (!f.includes(id)) db.todayOn.play = true; /* a new star always shows, even if the band was closed with its x */ save(); render(); const b = document.querySelector(`[data-a="gamefav"][data-v="${id}"]`); if (b) b.focus(); } });
 
 function more() {
   const tile = (a, v, ic, l) => `<button class="mtile" data-a="${a}"${v ? ` data-v="${v}"` : ''}><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></span><span class="hl2">${l}</span></button>`;

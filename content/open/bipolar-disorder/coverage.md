@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 47. **Agreed by two: 39.**
-- Checklist items: 16. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 49. Checked by at least one checker: 44. **Agreed by two: 34.**
+- Checklist items: 16. **With an agreed statement: 10.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,9 +13,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | mhra-valproate-reproductive-risks | 1 | 1 |
 | mhra-valproate-two-specialists | 1 | 0 |
 | pmc13051542 | 2 | 0 |
-| pmc11189790 | 3 | 2 |
-| pmc9054678 | 1 | 1 |
-| nhs-lithium-questions | 2 | 2 |
+| pmc11189790 | 3 | 0 |
+| pmc9054678 | 1 | 0 |
+| nhs-lithium-questions | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Causes | Family history and triggers | agreed | 20, 21 |
 | 10 | Must know | Valproate and pregnancy | agreed | 39, 40 |
 | 11 | Audit | Bipolar I and bipolar II | written, not agreed | 41 |
-| 12 | Definition | Bipolar I and II | agreed | 44 |
-| 13 | Management | Medicines that work in mania | agreed | 45 |
-| 14 | Management | Antipsychotics in acute mania | agreed | 46 |
+| 12 | Definition | Bipolar I and II | written, not agreed | 44 |
+| 13 | Management | Medicines that work in mania | written, not agreed | 45 |
+| 14 | Management | Antipsychotics in acute mania | written, not agreed | 46 |
 | 15 | Clinical features | How long depression lasts | written, not agreed | 47 |
 | 16 | Clinical features | Rapid cycling | written, not agreed | 48 |

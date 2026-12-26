@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 11.**
+- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 9.**
 - Checklist items: 23. **With an agreed statement: 10.** Partly: 1. Written but not agreed: 12. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9951172 | 15 | 1 |
-| nhs-hand-foot-mouth-disease | 19 | 9 |
+| nhs-hand-foot-mouth-disease | 19 | 7 |
 | pmc12101662 | 1 | 0 |
 | nhs-chickenpox | 1 | 1 |
 

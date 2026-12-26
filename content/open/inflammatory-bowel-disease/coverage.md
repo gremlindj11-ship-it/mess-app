@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 46. Checked by at least one checker: 44. **Agreed by two: 33.**
-- Checklist items: 30. **With an agreed statement: 21.** Partly: 2. Written but not agreed: 5. Nothing found in the sources: 2.
+- Statements written: 46. Checked by at least one checker: 45. **Agreed by two: 29.**
+- Checklist items: 30. **With an agreed statement: 18.** Partly: 2. Written but not agreed: 8. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-inflammatory-bowel-disease | 1 | 1 |
 | nhs-crohns-disease | 7 | 7 |
 | nhs-ulcerative-colitis | 6 | 6 |
-| pmc8354863 | 18 | 12 |
+| pmc8354863 | 18 | 11 |
 | pmc12458075 | 7 | 4 |
-| pmc9862261 | 1 | 1 |
+| pmc9862261 | 1 | 0 |
 | nhs-crohns-disease-causes | 2 | 0 |
-| pmc11355176 | 2 | 2 |
+| pmc11355176 | 2 | 0 |
 | pmc5704116 | 1 | 0 |
 | pmc11678293 | 1 | 0 |
 
@@ -43,10 +43,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
 | 23 | Audit | Surgery that removes ulcerative colitis | agreed | 35, 36 |
-| 24 | Look-alikes | Crohn's against ulcerative colitis: Crohn's | agreed | 41 |
+| 24 | Look-alikes | Crohn's against ulcerative colitis: Crohn's | written, not agreed | 41 |
 | 25 | Complications | What Crohn's leads to | written, not agreed | 42 |
 | 26 | Management | Smoking and Crohn's | written, not agreed | 43 |
-| 27 | Management | Rectal mesalazine | agreed | 44 |
+| 27 | Management | Rectal mesalazine | written, not agreed | 44 |
 | 28 | Investigations | Faecal calprotectin | written, not agreed | 45 |
 | 29 | Management | Steroids do not keep colitis away | written, not agreed | 46 |
-| 30 | Clinical features | Pain in ulcerative colitis | agreed | 47 |
+| 30 | Clinical features | Pain in ulcerative colitis | written, not agreed | 47 |

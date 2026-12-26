@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 20.**
+- Statements written: 32. Checked by at least one checker: 31. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,8 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9580646 | 2 | 0 |
 | pmc13134857 | 15 | 8 |
 | nhs-epididymitis | 1 | 1 |
-| nhs-testicle-lumps-and-swellings | 5 | 5 |
-| nhs-testicle-pain | 1 | 1 |
+| nhs-testicle-lumps-and-swellings | 5 | 4 |
+| nhs-testicle-pain | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

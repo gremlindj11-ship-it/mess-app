@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 23.**
+- Statements written: 31. Checked by at least one checker: 28. **Agreed by two: 22.**
 - Checklist items: 20. **With an agreed statement: 5.** Partly: 12. Written but not agreed: 1. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-brain-tumours | 6 | 3 |
 | pmc11719842 | 10 | 10 |
 | pmc8004084 | 9 | 5 |
-| nhs-benign-brain-tumour | 6 | 5 |
+| nhs-benign-brain-tumour | 6 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

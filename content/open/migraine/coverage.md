@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 33.**
-- Checklist items: 24. **With an agreed statement: 11.** Partly: 7. Written but not agreed: 3. Nothing found in the sources: 3.
+- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 30.**
+- Checklist items: 24. **With an agreed statement: 11.** Partly: 6. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-migraine | 12 | 9 |
-| pmc8321897 | 32 | 20 |
+| pmc8321897 | 32 | 17 |
 | pmc9985459 | 3 | 2 |
 | pmc8567924 | 2 | 0 |
 | mhra-topiramate-pregnancy | 2 | 2 |
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Presentation | Associated symptoms | agreed | 3, 15 |
 | 7 | Presentation | Aura symptoms | partly | 4, 18, 45 |
 | 8 | Presentation | Attack duration and stages | partly | 4, 5, 17 |
-| 9 | Assessment | Clinical diagnosis | partly | 24, 25 |
+| 9 | Assessment | Clinical diagnosis | written, not agreed | 24, 25 |
 | 10 | Assessment | When to seek urgent help | written, not agreed | 7 |
 | 11 | Assessment | Emergency headache features | agreed | 8, 26, 27, 28 |
 | 12 | Treatment | Acute treatments | agreed | 9, 31, 32, 33, 34, 35, 36, 37, 44, 49, 50, 51 |
