@@ -1,0 +1,165 @@
+{
+  "topic": "Blood transfusion",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "open-access articles and NHS website",
+  "covers": "It covers why blood is given, the checks before and during it, and what to look for afterwards.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Blood is matched to one patient, so the right patient and the right sample matter from the start. Watching then carries on all the way through.",
+  "idea_rows": [
+    4,
+    6,
+    16
+  ],
+  "predict": {
+    "q": "A patient went home well after a transfusion. Can a complication still appear?",
+    "opts": [
+      "No, only during the transfusion",
+      "Only in the first hour",
+      "Yes, even weeks later"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Complications can happen a few hours, days or even weeks afterwards.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why are patients told what to look for once they are home?",
+    "check": [
+      "Complications can happen hours, days or even weeks later",
+      "Warning signs include a high temperature, very dark pee, yellow eyes or skin, and lower back pain"
+    ],
+    "rows": [
+      8,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why give it?",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Red cells may be needed for anaemia from blood loss, from a condition such as sickle cell disease or thalassaemia, or from treatment such as chemotherapy."
+        },
+        {
+          "row": 3,
+          "short": "In blood transfusion, red cells are given to help with anaemia, while platelets and plasma are given to help the blood clot."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "A restrictive transfusion threshold most commonly uses a haemoglobin of 70 to 80 g/L (7.0 to 8.0 g/dL)."
+        },
+        {
+          "row": 14,
+          "short": "In a heart attack, chronic cardiovascular disease, brain injury, stroke and cancer, evidence on transfusion thresholds is unclear, so clinical judgement is needed."
+        },
+        {
+          "row": 15,
+          "short": "The best way to prevent complications of transfusion is to avoid unnecessary transfusions by respecting the thresholds."
+        }
+      ]
+    },
+    {
+      "h": "Before it starts",
+      "bridge": "Deciding to give blood is one thing. Giving the right blood is another.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "A blood sample is taken first, to check that the donor blood is the right group for the patient."
+        },
+        {
+          "row": 16,
+          "short": "Incompatible blood causing a haemolytic reaction is generally due to misidentifying the patient or the blood sample."
+        },
+        {
+          "row": 5,
+          "short": "Patients are usually asked to sign a consent form. In an emergency, it might not be possible to get consent."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "At a hospital in Taiwan, the paper-based process had two people check aloud the patient's identity, the blood bag and the prescription at the bedside."
+        }
+      ]
+    },
+    {
+      "h": "While it runs",
+      "bridge": "Even the right blood needs watching.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Pulse, temperature and blood pressure are checked before, during and after a blood transfusion."
+        },
+        {
+          "row": 7,
+          "short": "A blood transfusion usually takes up to 4 hours, but can take longer depending on how much blood is needed."
+        }
+      ]
+    },
+    {
+      "h": "Afterwards",
+      "bridge": "The bag is empty, but the patient still needs to know what to watch for.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Complications of a blood transfusion can happen a few hours, days or even weeks afterwards."
+        },
+        {
+          "row": 9,
+          "short": "After a transfusion, NHS advice is an urgent GP appointment or 111 for a high temperature, very dark pee, yellow eyes or skin, or lower back pain (full list in the full wording)."
+        },
+        {
+          "row": 10,
+          "short": "Infection from a blood transfusion is very unlikely, because donor blood is tested for a range of infections."
+        },
+        {
+          "row": 11,
+          "short": "People who have lots of blood transfusions have a small chance of having too much iron in their blood."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Anyone who has had a blood transfusion since 1980 cannot give blood, as a precaution against variant Creutzfeldt-Jakob disease (vCJD)."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Incompatible blood is generally down to a mix-up of the patient or the sample.",
+    "Check pulse, temperature and blood pressure before, during and after.",
+    "Complications can appear days or even weeks later."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      6
+    ],
+    [
+      8
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The UK bedside identity check"
+    },
+    {
+      "t": "What to do if a patient reacts during a transfusion: see the topic Transfusion reactions"
+    }
+  ]
+}
