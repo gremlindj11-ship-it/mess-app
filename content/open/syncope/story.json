@@ -1,0 +1,252 @@
+{
+  "topic": "Syncope",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the main causes, warning symptoms, cardiac red flags, first tests, further monitoring, tests to avoid, vasovagal and orthostatic treatment, and driving.",
+  "not_covered": "The gaps list risk scores, timing features that separate faints from seizures, and causes in children.",
+  "idea": "In syncope the whole brain briefly loses blood flow, then the person fully recovers. Most of the work is telling a harmless faint from one caused by the heart.",
+  "idea_rows": [
+    2,
+    21,
+    20
+  ],
+  "predict": {
+    "q": "Which of these makes you most worried that a faint came from the heart?",
+    "opts": [
+      "They felt sweaty, sick and warm beforehand",
+      "It happened with no warning, during exertion",
+      "A few jerks while they were unconscious"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "No warning symptoms and syncope during exertion independently predict cardiac syncope. Sweating, nausea and warmth predict vasovagal syncope, and brief jerks are common in any syncope.",
+    "rows": [
+      10,
+      8,
+      9
+    ]
+  },
+  "explain": {
+    "q": "How do you tell a vasovagal faint from one caused by the heart?",
+    "check": [
+      "Vasovagal: sweating, nausea and warmth before it, and often standing",
+      "Cardiac: older age, no warning, during exertion, a murmur or atrial fibrillation",
+      "Brief jerks can happen in syncope and don't settle it"
+    ],
+    "rows": [
+      8,
+      10,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is a faint?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Blood flow to the whole brain drops. They collapse, are briefly unresponsive, then recover fully with no focal signs."
+        },
+        {
+          "row": 9,
+          "short": "Brief jerks are common, so a faint can be mistaken for a seizure."
+        },
+        {
+          "row": 3,
+          "short": "Vasovagal syncope is the most common cause at every age, and most common in the young."
+        },
+        {
+          "row": 4,
+          "short": "Orthostatic hypotension is another common and benign cause."
+        },
+        {
+          "row": 5,
+          "short": "Older people have more cardiac syncope, usually from a treatable arrhythmia or aortic stenosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Triggers can include standing quickly, heat, pain, strong emotion and too little food or drink."
+        }
+      ]
+    },
+    {
+      "h": "Harmless, or the heart?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Nausea, sweating, warmth, a long warning and fainting while upright point to vasovagal."
+        },
+        {
+          "row": 10,
+          "short": "Older age, no warning, angina first, an unexplained murmur, atrial fibrillation or exertion point to the heart."
+        },
+        {
+          "row": 11,
+          "short": "Chest pain or palpitations, or a faint during exercise or lying down, needs emergency help."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Fainting usually happens suddenly; symptoms can include dizziness, sweating, feeling warm, nausea and changes in vision."
+        }
+      ]
+    },
+    {
+      "h": "What does everyone need?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Start with the history, an examination with lying and standing blood pressure, and an ECG."
+        },
+        {
+          "row": 13,
+          "short": "The ECG, with the history and examination, is crucial in excluding serious cardiac risk factors."
+        },
+        {
+          "row": 19,
+          "short": "Don't send everyone for a CT head, EEG, Holter and carotid Doppler. American and European guidelines advise against untargeted tests."
+        }
+      ]
+    },
+    {
+      "h": "Who needs more tests?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "If you suspect structural heart disease, American and European guidelines support an echocardiogram."
+        },
+        {
+          "row": 16,
+          "short": "Exercise testing is only for syncope during or shortly after exertion."
+        },
+        {
+          "row": 15,
+          "short": "Tilt-table testing is supported when reflex syncope is suspected."
+        },
+        {
+          "row": 18,
+          "short": "If it keeps happening, the cause is unclear and there are no high-risk features, European guidelines recommend an early implantable loop recorder."
+        }
+      ]
+    },
+    {
+      "h": "Who stays, and who goes home?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "A likely cardiac cause needs further evaluation immediately, and specialist treatment if indicated."
+        },
+        {
+          "row": 17,
+          "short": "If you suspect the heart, continuous monitoring in hospital is recommended."
+        },
+        {
+          "row": 20,
+          "short": "Reflex syncope or orthostatic hypotension can safely go home, with education and lifestyle advice."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop the next one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Explain the diagnosis, reassure, talk through triggers and review medicines that may be responsible."
+        },
+        {
+          "row": 24,
+          "short": "When a faint feels close, lie down with legs raised, or cross the legs or clench the fists."
+        },
+        {
+          "row": 27,
+          "short": "Compression garments are suggested for orthostatic hypotension."
+        },
+        {
+          "row": 25,
+          "short": "Midodrine may help vasovagal syncope that keeps coming back despite avoiding triggers."
+        },
+        {
+          "row": 26,
+          "short": "Pacing is not recommended in vasovagal syncope unless a cardioinhibitory reflex has been documented."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "In vasovagal syncope (VVS), a conservative approach is warranted, including additional salt and fluid intake, withdrawing or reducing medications that may cause hypotension, and even considering selective serotonin reuptake inhibitors or dual-chamber pacing with recurrent VVS and prolonged spontaneous pauses."
+        },
+        {
+          "row": 23,
+          "short": "Physical countermeasures have a class IIa recommendation when the prodromal period is sufficiently long."
+        }
+      ]
+    },
+    {
+      "h": "Can they drive?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Not while they are waiting for a specialist to assess them after a GP referral."
+        },
+        {
+          "row": 28,
+          "short": "People who faint regularly must tell the DVLA."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Fainting",
+          "url": "https://www.nhs.uk/conditions/fainting/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "No warning, or fainting during exertion, points to the heart.",
+    "Brief jerks are common in syncope, so they do not prove a seizure.",
+    "Anyone waiting for a specialist assessment after a faint must not drive."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      9
+    ],
+    [
+      29
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Risk scores and who to admit by score"
+    },
+    {
+      "t": "Timing features that separate a faint from a seizure"
+    },
+    {
+      "t": "Causes in children"
+    },
+    {
+      "t": "Carotid sinus syndrome"
+    }
+  ],
+  "trim": true
+}

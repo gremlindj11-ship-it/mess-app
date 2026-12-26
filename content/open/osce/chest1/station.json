@@ -1,0 +1,379 @@
+{
+ "writer": "claude",
+ "id": "chest1",
+ "title": "Chest pain",
+ "n": 0,
+ "who": {
+  "name": "Gareth Hall",
+  "dob": "14 October 1968",
+  "age": 58,
+  "job": "bus driver"
+ },
+ "door": "You are a foundation doctor in A&E. Gareth Hall, 58, has come in with chest pain.",
+ "first": "I've had this pain in my chest for two days. My wife made me come in.",
+ "hold": "Don't mention the flu, your dad's heart attack or the leaning forward unless they ask.",
+ "hx": [
+  [
+   "The pain",
+   [
+    [
+     "site",
+     "Where is it?",
+     "In the middle of my chest, a bit to the left."
+    ],
+    [
+     "when",
+     "When did it start? What were you doing?",
+     "Two days ago. It came on over a few hours while I was watching telly."
+    ],
+    [
+     "char",
+     "What is it like?",
+     "Sharp, like being stabbed. It isn't tight or heavy.",
+     "Pericarditis pain is usually sharp or stabbing. Heart attack pain may be crushing or squeezing.",
+     "pericarditis 6; acute-coronary-syndrome 3"
+    ],
+    [
+     "score",
+     "How bad is it?",
+     "6 out of 10. 8 if I lie flat."
+    ],
+    [
+     "rad",
+     "Does it go anywhere?",
+     "Up to the top of my left shoulder. Not down my arm, or to my jaw or back.",
+     "Pericarditis pain can spread to the shoulders and arms, and heart attack pain can spread to the arm, so this can't settle it alone.",
+     "pericarditis 6; acute-coronary-syndrome 3"
+    ],
+    [
+     "pat",
+     "Is it there all the time?",
+     "Yes, it never goes completely. It's worse at some times than others."
+    ],
+    [
+     "worse",
+     "What makes it worse?",
+     "Lying flat, and breathing in deeply. Swallowing hurts a bit too.",
+     "Pain that is worse on breathing in, swallowing or lying down points to pericarditis.",
+     "pericarditis 6"
+    ],
+    [
+     "better",
+     "What makes it better?",
+     "Sitting up and leaning forward. I slept in the armchair last night.",
+     "Pericarditis pain gets better on leaning forward.",
+     "pericarditis 6"
+    ],
+    [
+     "ex",
+     "Is it worse when you walk or climb stairs?",
+     "No. Walking makes no difference."
+    ],
+    [
+     "bef",
+     "Had anything like it before?",
+     "Never."
+    ]
+   ]
+  ],
+  [
+   "Symptoms with it",
+   [
+    [
+     "sob",
+     "Any breathlessness?",
+     "No, but I'm taking small breaths because big ones hurt."
+    ],
+    [
+     "sweat",
+     "Sweating, or feeling sick?",
+     "No, neither.",
+     "Sweating, feeling sick and breathlessness can come with a heart attack.",
+     "acute-coronary-syndrome 3"
+    ],
+    [
+     "palp",
+     "Heart racing or fluttering?",
+     "No."
+    ],
+    [
+     "syn",
+     "Dizzy, or passed out?",
+     "No.",
+     "Fluid around the heart can cause shock.",
+     "pericarditis 36"
+    ],
+    [
+     "leg",
+     "Leg swelling or pain? Coughing up blood?",
+     "No, none of that.",
+     "A clot in the lung can also cause chest pain that is worse on breathing in.",
+     "pulmonary-embolism 6; pulmonary-embolism 7"
+    ]
+   ]
+  ],
+  [
+   "Feeling unwell",
+   [
+    [
+     "flu",
+     "Been ill recently?",
+     "I had flu last week. I was in bed for three days, and it had nearly gone.",
+     "Pericarditis is usually caused by a viral infection such as a cold or flu.",
+     "pericarditis 4"
+    ],
+    [
+     "fever",
+     "Any fever or shivering?",
+     "I felt hot and cold with the flu, and a bit again last night.",
+     "People with pericarditis may have a high temperature.",
+     "pericarditis 8"
+    ],
+    [
+     "cough",
+     "Any cough or phlegm?",
+     "A dry cough. No phlegm."
+    ],
+    [
+     "jt",
+     "Sore joints, or a rash?",
+     "No. I ached all over with the flu, but that has gone.",
+     "Autoimmune conditions such as lupus can involve the pericardium.",
+     "pericarditis 3"
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "heart",
+     "Any heart problems or operations?",
+     "No, never."
+    ],
+    [
+     "risk",
+     "High blood pressure, cholesterol or diabetes?",
+     "My blood pressure was fine at my work medical. I have never had my cholesterol checked. No diabetes.",
+     "All three make a heart attack more likely.",
+     "acute-coronary-syndrome 21"
+    ],
+    [
+     "clot",
+     "Any clots, or long journeys lately?",
+     "No."
+    ],
+    [
+     "ulc",
+     "Stomach ulcers, bleeding or kidney problems?",
+     "No, none of those.",
+     "He may be offered an anti-inflammatory such as ibuprofen. Regular use is a main cause of stomach ulcers, and long-term use can harm the kidneys.",
+     "pericarditis 13; peptic-ulcer 3; acute-kidney-injury 3"
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines?",
+     "None."
+    ],
+    [
+     "otc",
+     "Taken anything for it?",
+     "Paracetamol, two tablets, three times yesterday. It helped a bit."
+    ],
+    [
+     "all",
+     "Allergies?",
+     "None that I know of."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Any heart disease in the family?",
+     "My dad had a heart attack at 58. He died from it.",
+     "A close relative who has had a heart attack makes one more likely.",
+     "acute-coronary-syndrome 21"
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "smoke",
+     "Smoking?",
+     "Never."
+    ],
+    [
+     "etoh",
+     "Alcohol and drugs?",
+     "Four or five pints a week. No drugs, ever."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live with my wife, Ann. I drive buses and I'm meant to be on the early shift tomorrow."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I thought it might be my heart."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "That it's what my dad had. I'm the same age he was."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "A proper heart test today."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Is this a heart attack, like my dad had?",
+ "dx": "Acute pericarditis after a flu-like illness",
+ "present": "Gareth is a 58-year-old bus driver with two days of constant, sharp central chest pain. It spreads to his left shoulder, is worse lying flat, breathing in and swallowing, and is better leaning forward. He had flu last week and has felt hot and cold again. He has no breathlessness, sweating, palpitations or fainting, and the pain does not come on with exertion. He has no known heart disease, takes no regular medicines and has never smoked. His father died of a heart attack at 58, which is his main worry. I think this is acute pericarditis, but he needs an ECG and troponin now to look for a heart attack.",
+ "ddx": [
+  [
+   "Acute pericarditis",
+   "Sharp pain, worse lying flat, breathing in and swallowing, better leaning forward, after flu",
+   "Nothing here rules it out. It still needs an examination, an ECG and blood tests",
+   "pericarditis 4; pericarditis 6; pericarditis 10; pericarditis 23"
+  ],
+  [
+   "Heart attack",
+   "Chest pain in a middle-aged man whose father had a heart attack",
+   "Sharp pain that changes with position, with no sweating or sickness. The story alone does not rule it out",
+   "acute-coronary-syndrome 3; acute-coronary-syndrome 10; acute-coronary-syndrome 14; acute-coronary-syndrome 21"
+  ],
+  [
+   "Pulmonary embolism",
+   "Chest pain that is worse on breathing in",
+   "No sudden breathlessness, no coughing up blood and no leg swelling",
+   "pulmonary-embolism 6; pulmonary-embolism 7"
+  ],
+  [
+   "Pneumonia",
+   "Recent flu-like illness, cough, feeling hot and cold, chest pain",
+   "The cough is dry, he is not breathless, and it would not explain the relief on leaning forward",
+   "pneumonia 7; pericarditis 6"
+  ],
+  [
+   "Aortic dissection",
+   "Chest pain",
+   "It built up over hours. The classic pain is severe, tearing and sudden",
+   "aortic-dissection 9"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Do a full set of observations and examine him, listening for a pericardial rub.",
+     "pericarditis 23"
+    ],
+    [
+     "Do an ECG and send blood tests including troponin, because this could still be a heart attack.",
+     "acute-coronary-syndrome 14; acute-coronary-syndrome 47"
+    ],
+    [
+     "A raised troponin does not settle it. Inflammation of the heart muscle can raise it too. Get senior help either way, because it could be a heart attack.",
+     "myocarditis 13; acute-coronary-syndrome 47"
+    ],
+    [
+     "Send CRP and ESR. They are usually raised in pericarditis.",
+     "pericarditis 10"
+    ],
+    [
+     "Ask for an echocardiogram. It is the first scan for pericardial disease, and shows whether fluid has collected.",
+     "pericarditis 11"
+    ]
+   ]
+  ],
+  [
+   "How is acute pericarditis diagnosed?",
+   [
+    [
+     "With at least two of these: chest pain, a pericardial rub, ECG changes, or a new or worsening pericardial effusion.",
+     "pericarditis 23"
+    ],
+    [
+     "The ECG may show ST elevation across many leads (diffuse), with PR segment depression.",
+     "pericarditis 43"
+    ]
+   ]
+  ],
+  [
+   "How is it treated?",
+   [
+    [
+     "Check for ulcers, bleeding and kidney problems first, because anti-inflammatories can cause stomach ulcers and harm the kidneys.",
+     "peptic-ulcer 3; acute-kidney-injury 3"
+    ],
+    [
+     "Then an anti-inflammatory such as ibuprofen or aspirin, combined with colchicine.",
+     "pericarditis 29"
+    ],
+    [
+     "Steroids are traditionally the second choice, if symptoms persist or come back.",
+     "pericarditis 30"
+    ],
+    [
+     "Treat the cause if there is one, such as antibiotics for a bacterial infection.",
+     "pericarditis 13; pericarditis 14"
+    ]
+   ]
+  ],
+  [
+   "He becomes shocked with bulging neck veins. What are you worried about?",
+   [
+    [
+     "Cardiac tamponade. Fluid around the heart stops it filling, so less blood goes round.",
+     "pericarditis 36; pericarditis 38"
+    ],
+    [
+     "He needs senior help at once, and the fluid drained (pericardiocentesis).",
+     "pericarditis 39"
+    ]
+   ]
+  ],
+  [
+   "What would you say about his dad?",
+   [
+    [
+     "Say it back to him: he is the same age his dad was, so it makes sense that he is frightened.",
+     "not clinical"
+    ],
+    [
+     "Tell him the pain fits inflammation of the lining around the heart, that this isn't usually serious, and that you are still testing for a heart attack.",
+     "acute-coronary-syndrome 39; acute-coronary-syndrome 14"
+    ],
+    [
+     "Tell him not to plan on tomorrow's shift until the tests are back.",
+     "not clinical"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "He is only here because his wife made him come.",
+  "He keeps checking the time. He is on the early shift.",
+  "If they ask you to lie back, say you would rather not. Only say why if they ask."
+ ]
+}
