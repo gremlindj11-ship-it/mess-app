@@ -1,0 +1,225 @@
+{
+  "topic": "Lichen planus",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the immune cause, linked medicines, skin and mouth signs, look-alikes, biopsy, treatment, outlook and oral cancer risk.",
+  "not_covered": "The gaps list steroid strength, who needs a hepatitis C test, how often the mouth should be checked, and scarring hair loss.",
+  "idea": "Immune cells seem to attack the lining of the mouth. It can turn into cancer there.",
+  "idea_rows": [
+    3,
+    28
+  ],
+  "steps": [
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The leading idea: T cells kill the cells lining the mouth."
+        },
+        {
+          "row": 4,
+          "short": "Stress is linked to flare-ups."
+        },
+        {
+          "row": 6,
+          "short": "Medicines can set it off: beta blockers, ACE inhibitors, NSAIDs, hydroxychloroquine and some antibiotics."
+        },
+        {
+          "row": 5,
+          "short": "So can metal fillings and viruses such as hepatitis C."
+        }
+      ]
+    },
+    {
+      "h": "What do you see on the skin?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Shiny, raised, purple-red patches, sometimes with fine white lines. Harder to see on black or brown skin."
+        },
+        {
+          "row": 10,
+          "short": "It can be very itchy, but not always."
+        },
+        {
+          "row": 15,
+          "short": "Also bald patches, ridged thin nails, or patches on the vulva or penis."
+        },
+        {
+          "row": 18,
+          "short": "Red, flaky and crusty on elbows or knees: more like psoriasis."
+        },
+        {
+          "row": 19,
+          "short": "White, itchy patches on the vulva: more like lichen sclerosus."
+        },
+        {
+          "row": 30,
+          "short": "Think they have it? They should see a GP."
+        }
+      ]
+    },
+    {
+      "h": "What do you see in the mouth?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Fine white lines like a web (Wickham's striae)."
+        },
+        {
+          "row": 13,
+          "short": "The lacy white type is the most common, usually inside both cheeks."
+        },
+        {
+          "row": 14,
+          "short": "The erosive type is sore: ulcers and red areas."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Often by looking. A biopsy is recommended, above all if it isn't typical."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Under the microscope, the skin has a saw-tooth edge."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "If a medicine did it, finding and stopping it can help it clear."
+        },
+        {
+          "row": 21,
+          "short": "Steroids are the main treatment."
+        },
+        {
+          "row": 20,
+          "short": "On the skin: creams and ointments for the rash and itch."
+        },
+        {
+          "row": 23,
+          "short": "In the mouth: mouthwashes and sprays."
+        },
+        {
+          "row": 22,
+          "short": "Severe, or creams do not work: steroid tablets or light therapy."
+        },
+        {
+          "row": 25,
+          "short": "Steroids in the mouth for a long time can thin the lining and let thrush in."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "They should avoid salty, spicy or acidic food and alcohol if it makes the mouth sore."
+        }
+      ]
+    },
+    {
+      "h": "What happens next?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "They can't pass it on. Once it clears, it does not usually come back."
+        },
+        {
+          "row": 28,
+          "short": "In the mouth, it can turn into squamous cell carcinoma."
+        },
+        {
+          "row": 29,
+          "short": "Smoking makes that more likely."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lichen planus",
+          "url": "https://www.nhs.uk/conditions/lichen-planus/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check their medicines.",
+    "In the mouth, it can turn into cancer.",
+    "Not typical? Take a biopsy."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long it lasts"
+    },
+    {
+      "t": "How often to check the mouth for cancer"
+    },
+    {
+      "t": "Whether everyone needs a hepatitis C test"
+    },
+    {
+      "t": "How to stop or swap the medicine safely, such as a beta blocker"
+    }
+  ],
+  "predict": {
+    "q": "Sore patches appear in someone's mouth. Could a blood pressure tablet do that?",
+    "opts": [
+      "No, tablets only affect the skin",
+      "Yes, beta blockers and ACE inhibitors can",
+      "Only if they are allergic to it"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Beta blockers, ACE inhibitors and NSAIDs are commonly linked with a reaction like lichen planus. Stopping the culprit can clear it.",
+    "rows": [
+      6,
+      7
+    ]
+  },
+  "explain": {
+    "q": "Which medicines can set off lichen planus in the mouth?",
+    "check": [
+      "Beta blockers and ACE inhibitors",
+      "NSAIDs",
+      "Hydroxychloroquine"
+    ],
+    "rows": [
+      6
+    ]
+  },
+  "remember_rows": [
+    [
+      6,
+      7
+    ],
+    [
+      28
+    ],
+    [
+      16
+    ]
+  ],
+  "trim": true
+}
