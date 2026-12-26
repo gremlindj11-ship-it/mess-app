@@ -1,0 +1,274 @@
+{
+ "topic": "Corneal abrasion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cornab-sba-lens",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 22-year-old woman has had a painful, watery left eye since removing a contact lens this morning. Acuity is at her baseline. The pupil is round and reactive. Fluorescein shows a small peripheral epithelial defect with no infiltrate, and nothing is found under the lids. She has no allergies.",
+   "task": "What is the most appropriate treatment, besides oral pain relief?",
+   "options": [
+    {
+     "t": "Fluoroquinolone eye drops",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "No topical treatment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Evidence for routine antibiotics is limited in uncomplicated abrasions, but contact lens use is a risk factor for infection."
+    },
+    {
+     "t": "Bandage contact lens",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Bandage lenses are typically avoided in contact lens-related abrasions."
+    },
+    {
+     "t": "Anaesthetic drops to use at home",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Anaesthetic drops are for examining the eye; unsupervised use has been linked with permanent corneal damage."
+    },
+    {
+     "t": "Firm eye patch until healed",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "No clear benefit has been shown from patching, and it gives no cover against Pseudomonas."
+    }
+   ],
+   "idea": "For contact lens-associated corneal abrasions, fluoroquinolones are preferred, to cover Pseudomonas."
+  },
+  {
+   "id": "cornab-sba-evert",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Examining the eye",
+   "stem": "A 38-year-old man felt something blow into his right eye while gardening. The eye is watery and feels worse with each blink. Acuity is normal and the pupil is round. Fluorescein shows several fine vertical linear scratches on the upper cornea.",
+   "task": "What is the most appropriate next step in the examination?",
+   "options": [
+    {
+     "t": "Evert the upper eyelid",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Discharge with an eye patch",
+     "role": "do not",
+     "rows": [
+      26,
+      19
+     ],
+     "why": "Patching has no clear benefit, and a foreign body has not been looked for."
+    },
+    {
+     "t": "Send a swab for viral testing",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Branching staining raises concern for herpetic disease; his staining is linear."
+    },
+    {
+     "t": "Repeat the staining with a Wood's lamp",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "A Wood's lamp can miss small defects; it would add nothing to what has been seen."
+    },
+    {
+     "t": "Fit a bandage contact lens",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "This is for large, painful, non-infected defects, and a hidden foreign body must be excluded first."
+    }
+   ],
+   "idea": "Turning the eyelid inside out is essential to find hidden foreign material."
+  },
+  {
+   "id": "cornab-sba-penetrate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is more than an abrasion",
+   "stem": "A 45-year-old man was hammering metal without goggles when something struck his left eye. Acuity in that eye has fallen from normal to counting fingers. The pupil is peaked towards a small mark on the cornea.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Urgent ophthalmology assessment",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Eyelid eversion and foreign body removal",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      12
+     ],
+     "why": "Eversion helps find foreign material in a simple abrasion; a peaked pupil raises concern for penetrating injury."
+    },
+    {
+     "t": "Antibiotic drops and review the next day",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "Prophylaxis suits an abrasion with risk factors for infection; these signs need urgent specialist advice."
+    },
+    {
+     "t": "Prolonged washing of the eye with water",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Rinsing is for a chemical in the eye; he has signs of a penetrating injury."
+    },
+    {
+     "t": "Topical anti-inflammatory drops and discharge",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      12
+     ],
+     "why": "These are an option for an uncomplicated abrasion, where the pupil is typically round and reactive."
+    }
+   ],
+   "idea": "An irregular or peaked pupil or marked vision loss raises concern for penetrating injury and needs urgent ophthalmology advice."
+  },
+  {
+   "id": "cornab-sba-rce",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 36-year-old woman has woken three times this month with sudden, sharp pain and watering in her right eye that settles over the morning. A fingernail scratched that eye last year. She does not wear contact lenses and has had no new injury. Fluorescein shows a small, irregular, non-branching defect with no infiltrate.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Recurrent corneal erosion",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "New traumatic corneal abrasion",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      9
+     ],
+     "why": "This follows superficial trauma; she has had no new injury and the pain comes on waking."
+    },
+    {
+     "t": "Infectious keratitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      29
+     ],
+     "why": "This can complicate an abrasion, but there is no corneal infiltrate."
+    },
+    {
+     "t": "Herpetic corneal disease",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Branching staining would raise concern for this; her defect does not branch."
+    },
+    {
+     "t": "Retained foreign body under the lid",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This may give linear or punctate staining; it does not explain repeated episodes on waking."
+    }
+   ],
+   "idea": "Recurrent corneal erosion typically presents with sudden eye pain, often on waking, without a clear history of trauma."
+  },
+  {
+   "id": "cornab-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 30-year-old man has an uncomplicated corneal abrasion from a tree branch tip brushed against his eye. The pain vanished after one drop of anaesthetic for the examination, and he asks for the bottle to take home. He has no other illnesses, takes no medicines and has no allergies.",
+   "task": "What is the most appropriate plan for his pain?",
+   "options": [
+    {
+     "t": "Oral paracetamol and ibuprofen",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Anaesthetic drops for use at home",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Unsupervised use has been linked with delayed healing, toxic keratopathy and permanent corneal damage."
+    },
+    {
+     "t": "Eye patch worn day and night",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "A systematic review found no clear evidence that patching helps."
+    },
+    {
+     "t": "Bandage contact lens fitted today",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "Bandage lenses are generally reserved for large, painful, non-infected defects."
+    },
+    {
+     "t": "Fluoroquinolone drops for pain relief",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "These cover Pseudomonas in contact lens-associated abrasions; they are not analgesics."
+    }
+   ],
+   "idea": "Oral analgesics such as paracetamol and non-steroidal anti-inflammatory drugs are often sufficient for the pain of a corneal abrasion."
+  }
+ ]
+}

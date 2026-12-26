@@ -1,0 +1,163 @@
+{
+ "topic": "HIV",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hiv-sba-undetectable",
+   "kind": "why",
+   "story_step": "Treatment",
+   "stem": "A 35-year-old man has been taking HIV treatment for two years. His clinic tells him his viral load is now undetectable. He asks whether he can still pass HIV to his partner through sex without a condom.",
+   "task": "What is the most accurate answer?",
+   "options": [
+    {
+     "t": "He cannot pass HIV on while his viral load stays undetectable",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "He can still pass HIV on because there is no cure",
+     "role": "do not",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "There is no cure, but someone on effective treatment with an undetectable viral load cannot pass HIV on."
+    },
+    {
+     "t": "He can pass HIV on only through kissing",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "HIV is not caught from kissing."
+    },
+    {
+     "t": "He can pass HIV on unless he has AIDS",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "AIDS is a collection of serious illnesses from HIV; with an undetectable viral load he cannot pass HIV on."
+    },
+    {
+     "t": "He can pass HIV on until a home test is negative",
+     "role": "do not",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "A home test does not measure viral load; an undetectable viral load means he cannot pass HIV on."
+    }
+   ],
+   "idea": "Someone on effective HIV treatment with an undetectable viral load cannot pass HIV on to anyone else."
+  },
+  {
+   "id": "hiv-sba-window",
+   "kind": "next step",
+   "story_step": "Testing",
+   "stem": "A 27-year-old woman had sex without a condom with a new partner two weeks ago and later learned he has HIV. She does a good-quality home HIV test today, which is negative. She feels well.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have another test in a few weeks",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "No further testing is needed",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "After a possible exposure in the last few weeks, another test a few weeks later may be advised."
+    },
+    {
+     "t": "Go straight to an HIV clinic for treatment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Referral to an HIV clinic follows a confirmed positive result; her test is negative."
+    },
+    {
+     "t": "Have a clinic blood test to confirm HIV",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "A clinic blood test follows a positive test, not a negative one."
+    },
+    {
+     "t": "Wait for symptoms before testing again",
+     "role": "do not",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "There may be no symptoms for years, so she should not wait for symptoms."
+    }
+   ],
+   "idea": "A negative HIV test means no signs of infection were found, but another test a few weeks later may be advised after a possible recent exposure."
+  },
+  {
+   "id": "hiv-sba-positive",
+   "kind": "next step",
+   "story_step": "Testing",
+   "stem": "A 44-year-old man uses a home HIV kit after a friend's advice, and the result is positive. He has no symptoms and phones his GP practice, very anxious, asking what happens next.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "A clinic blood test to confirm the result",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Repeat the home test in a few weeks",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Retesting in a few weeks follows a negative test after possible exposure; a positive test needs a clinic blood test."
+    },
+    {
+     "t": "Start treatment from the GP today",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Treatment options are discussed at a specialist HIV clinic after a positive clinic blood test."
+    },
+    {
+     "t": "Accept the home result as a diagnosis",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A positive test means he could have HIV and needs a clinic blood test."
+    },
+    {
+     "t": "Wait until symptoms appear",
+     "role": "do not",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "There may be no symptoms for years; a positive test needs a clinic blood test."
+    }
+   ],
+   "idea": "A positive HIV test means the person could have HIV and needs a clinic blood test; if that is also positive, they are referred to an HIV clinic."
+  }
+ ]
+}

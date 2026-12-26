@@ -1,0 +1,173 @@
+{
+  "topic": "Iron deficiency anaemia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers where the iron goes, symptoms, why a normal ferritin can mislead, finding the cause and treating it with iron.",
+  "not_covered": "The gaps list topics outside the agreed statements.",
+  "idea": "Iron deficiency anaemia results from too little iron, often due to blood loss or pregnancy.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "You suspect iron deficiency. The patient also has an infection, and their ferritin is normal. Does that rule it out?",
+    "opts": [
+      "No, infection can make ferritin look normal",
+      "Yes, ferritin always shows the iron stores",
+      "Yes, infection only ever lowers ferritin"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Ferritin is usually the reference test for iron stores, but inflammation or infection typically produces misleadingly normal or high levels.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Why can a normal ferritin miss iron deficiency?",
+    "check": [
+      "Ferritin reflects reduced iron stores in iron deficiency",
+      "Inflammation or infection typically produces misleadingly normal or high ferritin levels",
+      "Transferrin saturation is less affected by inflammation"
+    ],
+    "rows": [
+      16,
+      17,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where has the iron gone?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 13,
+          "short": "Heavy periods and pregnancy are very common causes of iron deficiency anaemia; in pregnancy it most often results from insufficient dietary iron."
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "Iron deficiency anaemia can cause fatigue and low energy, breathlessness and skin paler than usual.",
+      "pts": [
+        {
+          "row": 3
+        },
+        {
+          "row": 4,
+          "short": "Less common: tinnitus, altered taste, itching, sore tongue, hair shedding, pica (e.g. paper or ice), dysphagia, mouth-corner ulcers, spoon-shaped nails and restless legs."
+        }
+      ]
+    },
+    {
+      "h": "Can you trust the ferritin?",
+      "section": "Investigations",
+      "bridge": "A GP investigating possible iron deficiency anaemia usually requests a full blood count. Ferritin is usually used as the reference test for iron stores.",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 17,
+          "short": "Transferrin saturation is less affected by inflammation, so it may be more accurate and reliable than ferritin, particularly with heightened inflammation."
+        },
+        {
+          "row": 20,
+          "short": "Soluble transferrin receptor rises in iron deficiency. Ferritin is low in iron deficiency but normal or high in anaemia of chronic disease."
+        }
+      ]
+    },
+    {
+      "h": "What is causing it?",
+      "section": "Investigations",
+      "bridge": "If the reason for anaemia is unclear, a GP may arrange other tests for the cause of symptoms.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "If the reason for anaemia is unclear, a GP may arrange tests for the cause, such as a faecal immunochemical test for blood in stool, or refer to a specialist."
+        },
+        {
+          "row": 14,
+          "short": "Gut bleeding is another common cause: NSAIDs, gastric ulcers, bowel or oesophageal inflammation, haemorrhoids and, less commonly, bowel or gastric cancer."
+        }
+      ]
+    },
+    {
+      "h": "How do you put it back?",
+      "section": "Management",
+      "bridge": "Untreated iron deficiency anaemia can increase risk of illness or infection because iron deficiency affects the immune system.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Untreated iron deficiency anaemia raises the risk of infection, heart or lung complications such as tachycardia or heart failure, and complications in pregnancy and birth."
+        },
+        {
+          "row": 8,
+          "short": "Iron tablets can cause constipation or diarrhoea, abdominal pain, heartburn, nausea or darker stools; taking them with or soon after food can reduce this."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "If diet contributes, eat more iron-rich foods: dark-green leafy vegetables, iron-fortified bread or cereals, meat, dried fruits and pulses; a dietitian may help."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Iron deficiency anaemia",
+          "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Inflammation or infection typically produces misleadingly normal or high ferritin levels.",
+    "If the reason for anaemia is unclear, other tests may look for the cause, including blood in a stool sample.",
+    "Iron tablets should be kept away from children because an overdose can kill a young child."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      6
+    ],
+    [
+      10
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Iron dose and how long iron tablets are taken"
+    },
+    {
+      "t": "Ferritin cut-offs"
+    },
+    {
+      "t": "When to refer urgently for possible cancer"
+    },
+    {
+      "t": "How common it is in children"
+    }
+  ]
+}
