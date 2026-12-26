@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 38. **Agreed by two: 20.**
-- Checklist items: 18. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 41. Checked by at least one checker: 38. **Agreed by two: 25.**
+- Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc4233104 | 1 | 1 |
-| pmc11856498 | 8 | 3 |
+| pmc11856498 | 8 | 5 |
 | pmc7598938 | 2 | 2 |
-| pmc11390567 | 6 | 4 |
+| pmc11390567 | 6 | 6 |
 | pmc10027572 | 1 | 0 |
 | nhs-heart-block | 5 | 4 |
 | pmc11095058 | 3 | 3 |
 | pmc13806885 | 1 | 1 |
-| pmc10744284 | 6 | 1 |
+| pmc10744284 | 6 | 2 |
 | pmc9662156 | 2 | 1 |
 | pmc13886541 | 1 | 0 |
 | nhs-pacemaker | 2 | 0 |
@@ -40,5 +40,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Drug safety | Digoxin with a beta-blocker | agreed | 27, 28 |
 | 15 | Drug safety | Atropine in block below the node | agreed | 23 |
 | 16 | Often missed | Lyme disease | agreed | 15 |
-| 17 | Complications | Progression to complete block | written, not agreed | 8, 38 |
+| 17 | Complications | Progression to complete block | agreed | 8, 38 |
 | 18 | Law and driving | Telling the DVLA about a pacemaker | written, not agreed | 29, 33, 34, 35, 36 |

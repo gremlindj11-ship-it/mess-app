@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 33.**
+- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 35.**
 - Checklist items: 22. **With an agreed statement: 7.** Partly: 11. Written but not agreed: 1. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -10,11 +10,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-osteoarthritis | 10 | 7 |
 | nhs-osteoarthritis-symptoms | 5 | 4 |
 | nhs-osteoarthritis-treatment | 14 | 12 |
-| pmc13322087 | 9 | 6 |
+| pmc13322087 | 9 | 7 |
 | pmc7464436 | 2 | 2 |
 | nhs-rheumatoid-arthritis-symptoms | 1 | 0 |
 | nhs-septic-arthritis | 2 | 2 |
-| pmc10457775 | 1 | 0 |
+| pmc10457775 | 1 | 1 |
 | nhs-ibuprofen-about | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

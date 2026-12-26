@@ -7,7 +7,7 @@
    "id": "pleural-malignant-breathlessness",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "How malignant effusion shows",
    "stem": "Two people have malignant pleural effusions of similar size, but one is much more breathless.",
    "task": "Which other factors can help explain the difference?",
    "options": [
@@ -43,7 +43,7 @@
    "id": "pleural-tb-laterality",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "How tuberculous effusion differs",
    "stem": "A patient with tuberculous pleural effusion has a chest scan.",
    "task": "Which pattern best describes this type of effusion?",
    "options": [
@@ -77,7 +77,7 @@
    "id": "pleural-negative-ct",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "A person has a pleural effusion that is suspected to be malignant. The CT scan is negative for evidence of malignancy.",
    "task": "What does this result mean in this situation?",
    "options": [
@@ -112,7 +112,7 @@
    "id": "pleural-first-malignancy-test",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "A clinician investigates a pleural effusion suspected to be malignant.",
    "task": "Which test is used to look for malignant cells in the initial fluid sample?",
    "options": [
@@ -148,7 +148,7 @@
    "id": "pleural-cytology-yield",
    "kind": "why",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "A patient with suspected mesothelioma has no malignant cells seen on pleural fluid cytology.",
    "task": "Which explanation can account for a low yield from the fluid?",
    "options": [
@@ -185,7 +185,7 @@
    "id": "pleural-tb-low-culture-yield",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "How tuberculous effusion is investigated",
    "stem": "A patient with suspected tuberculous pleural effusion has negative pleural fluid microscopy and culture.",
    "task": "What can explain these findings?",
    "options": [
@@ -223,7 +223,7 @@
    "id": "pleural-ada-high-prevalence",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "How tuberculous effusion is investigated",
    "stem": "A patient in a region with a high prevalence of tuberculosis has a lymphocyte-predominant pleural exudate and raised adenosine deaminase.",
    "task": "How should these findings be interpreted?",
    "options": [
@@ -258,7 +258,7 @@
    "id": "pleural-tb-thoracoscopy-appearance",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "What thoracoscopy can add",
    "stem": "At thoracoscopy, the pleura has diffuse pale micronodules on a hyperaemic background.",
    "task": "Which cause is strongly suggested by this appearance?",
    "options": [
@@ -294,7 +294,7 @@
    "id": "pleural-lung-trapping",
    "kind": "why",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "What affects treatment and outcomes",
    "stem": "Pleurodesis is considered for a patient whose trapped lung fails to re-expand to its normal position.",
    "task": "Why can pleurodesis fail in this situation?",
    "options": [
@@ -329,7 +329,7 @@
    "id": "pleural-malignant-cells-prognosis",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "What affects treatment and outcomes",
    "stem": "Malignant cells are found in a person's pleural fluid.",
    "task": "What does this indicate about their cancer?",
    "options": [
@@ -363,7 +363,7 @@
    "id": "pl-sba-ada",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "How tuberculous effusion is investigated",
    "stem": "A 26-year-old man moved to the UK two months ago from a country with a high prevalence of tuberculosis. He has had three weeks of fever, night sweats, a non-productive cough and pleuritic chest pain. A chest X-ray shows a unilateral moderate pleural effusion. Diagnostic aspiration shows a lymphocyte-predominant exudate.",
    "task": "Which further pleural fluid finding would most strongly support the likely diagnosis?",
    "options": [
@@ -379,17 +379,18 @@
      "t": "Malignant cells on cytology",
      "role": "elsewhere",
      "rows": [
-      3
+      3,
+      14
      ],
-     "why": "Malignant cells in the fluid confirm disseminated or advanced cancer, not tuberculosis."
+     "why": "Malignant cells in the fluid confirm disseminated cancer, not tuberculosis."
     },
     {
-     "t": "Metastatic cells on immunohistochemistry",
+     "t": "Adenocarcinoma cells on immunohistochemistry",
      "role": "elsewhere",
      "rows": [
       15
      ],
-     "why": "This helps to tell reactive mesothelial cells from mesothelioma and adenocarcinoma metastases."
+     "why": "Immunohistochemistry separates reactive mesothelial cells from mesothelioma and adenocarcinoma metastases."
     },
     {
      "t": "Fibrinopurulent fluid",
@@ -397,24 +398,16 @@
      "rows": [
       23
      ],
-     "why": "This stage belongs to pleural infection, and follows the simple exudate stage."
-    },
-    {
-     "t": "Raised lactate dehydrogenase",
-     "role": "elsewhere",
-     "rows": [
-      19
-     ],
-     "why": "This is one part of a score that estimates survival in malignant effusion."
+     "why": "A fibrinopurulent stage belongs to pleural infection, after the simple exudate stage."
     }
    ],
-   "idea": "A lymphocyte-predominant exudate with raised adenosine deaminase is highly suggestive of tuberculosis in high-prevalence settings."
+   "idea": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in high-prevalence settings; cultures from pleural fluid have a low yield."
   },
   {
    "id": "pl-sba-next-step",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "What thoracoscopy can add",
    "stem": "A 68-year-old man who worked for many years as a shipyard fitter with asbestos exposure has a unilateral pleural effusion. He has lived in the UK all his life. Aspiration shows an exudate without lymphocyte predominance, adenosine deaminase is not raised and cytology shows no malignant cells. Contrast CT shows pleural thickening but gives no diagnosis. He is being seen in a well-resourced UK hospital.",
    "task": "What is the most appropriate next step to reach a diagnosis?",
    "options": [
@@ -458,7 +451,7 @@
    "id": "pl-sba-thoracoscopy",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Cancer or tuberculosis?",
+   "story_step": "What thoracoscopy can add",
    "stem": "A 31-year-old woman from a region with a high prevalence of tuberculosis has a unilateral exudative pleural effusion. At medical thoracoscopy the pleura shows diffuse pale micronodules on a hyperaemic background, with nodules resembling sago pearls.",
    "task": "What is the most likely cause of the effusion?",
    "options": [
@@ -503,7 +496,7 @@
    "id": "pl-sba-pseudoexudate",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Does every effusion need a needle?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "A 77-year-old man with heart failure has taken furosemide for two weeks for ankle swelling and breathlessness. A right pleural effusion is sampled. By Light's criteria the fluid is only just an exudate. The difference between serum and pleural fluid albumin is large. Cytology and culture are negative, and CT shows no mass or consolidation.",
    "task": "What is the most likely explanation for the effusion?",
    "options": [
@@ -560,7 +553,7 @@
    "id": "pl-sba-nosample",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Does every effusion need a needle?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "An 82-year-old woman with known heart failure has had two weeks of worsening breathlessness, orthopnoea and leg swelling after stopping her tablets. She has no fever, weight loss or chest pain. Chest X-ray shows a large heart, upper lobe diversion and moderate effusions of similar size on both sides.",
    "task": "What is the most appropriate plan for investigating the effusions?",
    "options": [
@@ -613,7 +606,7 @@
    "id": "pl-sba-complicated",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Pneumonia is not getting better: why?",
+   "story_step": "How tuberculous effusion differs",
    "stem": "A 58-year-old man has had pneumonia for a week and still has fever and right-sided pleuritic chest pain despite antibiotics. A right pleural effusion is sampled, with no air or local anaesthetic in the syringe. The fluid is cloudy and rich in neutrophils, with a very low pH and low glucose. Gram stain is negative.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -667,7 +660,7 @@
    "id": "pl-sba-embolism",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Pressure or a leaky membrane?",
+   "story_step": "How malignant effusion shows",
    "stem": "A 44-year-old woman has had sudden right-sided pleuritic chest pain and breathlessness since yesterday. She had a knee operation ten days ago and her right calf is swollen. She has no fever or cough. Chest X-ray shows clear lungs and a small right effusion, and the fluid is a neutrophil-predominant exudate with normal pH and glucose.",
    "task": "What is the most likely cause of the effusion?",
    "options": [
@@ -722,7 +715,7 @@
    "id": "pl-sba-permeability",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Pressure or a leaky membrane?",
+   "story_step": "How tuberculous effusion differs",
    "stem": "A 36-year-old woman with right lower lobe pneumonia develops a right pleural effusion. Her heart, liver and kidneys are normal. The fluid has a high protein and many neutrophils.",
    "task": "Which mechanism best explains why the fluid collected?",
    "options": [
@@ -774,7 +767,7 @@
    "id": "pl-sba-trapped",
    "kind": "why",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "What affects treatment and outcomes",
    "stem": "A 71-year-old woman has a malignant pleural effusion from breast cancer. All the fluid is drained through a chest tube, but the X-ray shows that her lung has not expanded back to the chest wall. The team decides against pleurodesis.",
    "task": "What is the main reason why pleurodesis is likely to fail?",
    "options": [
@@ -824,7 +817,7 @@
    "id": "pl-sba-negative-cytology",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "No cancer cells in the fluid: relax?",
+   "story_step": "How malignant effusion is investigated",
    "stem": "A 69-year-old retired shipyard worker has a large effusion around his right lung, weight loss and a dull chest ache. The fluid is an exudate. Cytology shows no malignant cells, and adenosine deaminase is low. His lung re-expands after drainage, and he is fit for procedures.",
    "task": "What is the most appropriate next step?",
    "options": [

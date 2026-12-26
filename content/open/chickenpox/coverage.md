@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 9.**
-- Checklist items: 20. **With an agreed statement: 3.** Partly: 5. Written but not agreed: 12. Nothing found in the sources: 0.
+- Statements written: 35. Checked by at least one checker: 33. **Agreed by two: 10.**
+- Checklist items: 20. **With an agreed statement: 3.** Partly: 6. Written but not agreed: 11. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11857854 | 5 | 1 |
-| gov-varicella-pep | 14 | 3 |
+| gov-varicella-pep | 14 | 4 |
 | nhs-shingles | 1 | 1 |
 | gov-schools-a-to-z | 2 | 2 |
 | nhs-chickenpox | 10 | 2 |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Checking immunity after contact | partly | 18, 19, 20 |
 | 9 | Management | Care of a well child | agreed | 14, 15 |
 | 10 | Management | Medicines to avoid | partly | 16, 17, 32, 33, 34, 35 |
-| 11 | Management | Contact in pregnancy or weakened immunity | written, not agreed | 21, 22, 23, 36 |
+| 11 | Management | Contact in pregnancy or weakened immunity | partly | 21, 22, 23, 36 |
 | 12 | Management | Chickenpox in pregnancy | written, not agreed | 24, 25, 31 |
 | 13 | Management | Newborn babies | written, not agreed | 28, 29 |
 | 14 | Complications | Skin infection and sepsis | written, not agreed | 12, 13 |

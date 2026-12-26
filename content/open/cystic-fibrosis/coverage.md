@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 37. **Agreed by two: 22.**
-- Checklist items: 24. **With an agreed statement: 19.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 37. Checked by at least one checker: 36. **Agreed by two: 31.**
+- Checklist items: 24. **With an agreed statement: 23.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13408614 | 13 | 9 |
+| pmc13408614 | 13 | 12 |
 | pmc10504422 | 3 | 2 |
-| nhs-cystic-fibrosis | 16 | 11 |
+| nhs-cystic-fibrosis | 16 | 14 |
 | govuk-cf-suspected | 1 | 0 |
-| pmc11012009 | 2 | 0 |
-| pmc7830672 | 1 | 0 |
-| pmc12148406 | 1 | 0 |
+| pmc11012009 | 2 | 1 |
+| pmc7830672 | 1 | 1 |
+| pmc12148406 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,12 +32,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Management | Pancreatic enzymes and nutrition | agreed | 25, 26 |
 | 14 | Management | CFTR modulators | agreed | 27, 28 |
 | 15 | Complications | Diabetes, liver, bone and fertility | agreed | 29 |
-| 16 | Complications | Bowel obstruction and severe lung disease | written, not agreed | 30, 31 |
+| 16 | Complications | Bowel obstruction and severe lung disease | agreed | 30, 31 |
 | 17 | Prognosis | Longer lives with treatment | agreed | 33 |
-| 18 | Confused with | Asthma and bronchiolitis | written, not agreed | 19 |
+| 18 | Confused with | Asthma and bronchiolitis | agreed | 19 |
 | 19 | Confused with | Other causes of a positive sweat test | written, not agreed | 18 |
 | 20 | Often missed | Diagnosis in teenagers and adults | agreed | 8, 13, 14 |
-| 21 | Often missed | Damage that remains after symptoms improve | written, not agreed | 28 |
+| 21 | Often missed | Damage that remains after symptoms improve | agreed | 28 |
 | 22 | Why | Why food is not absorbed | agreed | 24 |
-| 23 | Why | Why men are often infertile | written, not agreed | 32 |
+| 23 | Why | Why men are often infertile | agreed | 32 |
 | 24 | Elsewhere in the world | Fewer diagnoses in parts of Asia | agreed | 34 |

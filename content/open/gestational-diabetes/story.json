@@ -3,152 +3,73 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers why pregnancy raises blood sugar, who is at risk, why it is silent, effects on the baby, treatment, and the risk of type 2 diabetes afterwards.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Gestational diabetes is high blood sugar that develops in pregnancy and usually disappears after birth. It happens when the body cannot make enough insulin to meet the extra needs of pregnancy.",
-  "idea_rows": [
-    2,
-    3
-  ],
-  "predict": {
-    "q": "Blood sugar goes back to normal after the birth. Is it over?",
-    "opts": [
-      "No, the future risk of type 2 diabetes is raised",
-      "Yes, it only matters in pregnancy",
-      "Yes, unless insulin was needed"
-    ],
-    "a": 0,
-    "step": 4,
-    "why": "Gestational diabetes normally goes away after birth, but women who had it are more likely to get it in future pregnancies and to develop type 2 diabetes.",
-    "rows": [
-      18
-    ]
-  },
-  "explain": {
-    "q": "What should a woman know after gestational diabetes has gone?",
-    "check": [
-      "She is more likely to get it in future pregnancies",
-      "She is more likely to develop type 2 diabetes",
-      "She should see the GP if symptoms of high blood sugar appear, and be checked before another pregnancy"
-    ],
-    "rows": [
-      18,
-      20,
-      21
-    ]
-  },
+  "covers": "It covers why blood sugar rises in pregnancy, who is at higher risk, why most cases have no symptoms, what it can do to mother and baby, lowering blood sugar, and what happens after birth.",
+  "not_covered": "The gaps list the main risk factors, screening and the glucose tolerance test, effects on the pregnancy and birth, timing of birth and testing after birth (held by the figures check).",
+  "idea": "Gestational diabetes is high blood sugar that develops in pregnancy because the body cannot make enough insulin to meet the extra needs of pregnancy, and it usually disappears after birth.",
+  "idea_rows": [2, 3],
   "steps": [
     {
-      "h": "Why in pregnancy?",
+      "h": "Not enough insulin for two",
       "section": "Pathophysiology",
+      "pts": [{ "row": 3 }, { "row": 2 }]
+    },
+    {
+      "h": "Who is at higher risk",
+      "bridge": "Other risk factors for gestational diabetes include a parent or sibling with diabetes.",
       "pts": [
-        {
-          "row": 3
-        },
-        {
-          "row": 6,
-          "short": "Risk factors include a parent or sibling with diabetes, south Asian, Black, African-Caribbean or Middle Eastern origin, and previous weight-loss surgery."
-        }
+        { "row": 6, "short": "Gestational diabetes risk factors also include a parent or sibling with diabetes, south Asian, Black, African-Caribbean or Middle Eastern origin, and weight-loss surgery." }
       ]
     },
     {
-      "h": "She feels fine: how is it found?",
+      "h": "Usually no symptoms",
+      "bridge": "Gestational diabetes usually causes no symptoms, and most cases are only found when blood sugar is tested at screening.",
       "section": "Presentation",
       "pts": [
-        {
-          "row": 7
-        },
-        {
-          "row": 8,
-          "short": "When blood sugar gets too high, some women may get thirst, passing urine more often, a dry mouth, tiredness, blurred vision or thrush, though some of these are common in pregnancy anyway."
-        }
+        { "row": 7 },
+        { "row": 8, "short": "When blood sugar gets too high, some women get thirst, passing urine more often, a dry mouth, tiredness, blurred vision or genital itching or thrush, often common in pregnancy anyway." }
       ]
     },
     {
-      "h": "What can it do to the baby?",
+      "h": "What it can do",
+      "bridge": "Gestational diabetes can cause problems for mother and baby in pregnancy and after birth, but early detection and good management can lower the risks.",
       "section": "Complications",
       "pts": [
-        {
-          "row": 11,
-          "short": "It can lead to low blood sugar or jaundice in the newborn, sometimes needing hospital treatment, and rarely stillbirth. It also raises the mother’s future risk of type 2 diabetes."
-        },
-        {
-          "row": 9
-        }
+        { "row": 4 },
+        { "row": 11, "short": "Gestational diabetes can lead to low blood sugar or jaundice in the newborn, rarely stillbirth, and raises the mother's future risk of type 2 diabetes." },
+        { "row": 9 }
       ]
     },
     {
-      "h": "How do you bring it down?",
+      "h": "Lowering blood sugar",
+      "bridge": "In gestational diabetes, controlling blood sugar lowers the chance of pregnancy problems.",
       "section": "Management",
       "pts": [
-        {
-          "row": 16,
-          "short": "Blood sugar may be lowered by diet changes and more activity, with tablets or insulin injections if these are not enough (more in the full wording)."
-        },
-        {
-          "row": 15
-        }
+        { "row": 15 },
+        { "row": 16, "short": "Diet changes and more activity (walking, swimming, prenatal yoga, after telling the midwife or doctor) may lower blood sugar, with tablets or insulin if not enough." }
       ]
     },
     {
-      "h": "Back to normal after birth: is it over?",
-      "section": "Management",
+      "h": "After the birth",
+      "bridge": "Gestational diabetes normally goes away after birth.",
       "pts": [
-        {
-          "row": 18
-        },
-        {
-          "row": 20,
-          "short": "Symptoms of high blood sugar, such as thirst, passing urine more often and a dry mouth, should be checked by a GP without waiting for the next test."
-        },
-        {
-          "row": 21,
-          "short": "Before another pregnancy, women should get checked for diabetes. Anyone found to have it should be referred to a diabetes pre-conception clinic."
-        }
+        { "row": 18 },
+        { "row": 20, "short": "After gestational diabetes, see a GP without waiting for the next test if symptoms of high blood sugar appear, such as thirst, passing urine more often and a dry mouth." },
+        { "row": 21, "short": "Before another pregnancy, women who had gestational diabetes should be checked for diabetes; anyone with diabetes is referred to a pre-conception clinic." }
       ],
-      "read_more": [
-        {
-          "t": "NHS: Gestational diabetes",
-          "url": "https://www.nhs.uk/conditions/gestational-diabetes/"
-        }
-      ]
+      "read_more": [{ "t": "NHS: Gestational diabetes", "url": "https://www.nhs.uk/conditions/gestational-diabetes/" }]
     }
   ],
   "remember": [
-    "Women who had gestational diabetes are more likely to develop type 2 diabetes.",
-    "Gestational diabetes usually causes no symptoms, and most cases are only found at screening.",
-    "Gestational diabetes can lead to low blood sugar in the newborn."
+    "Gestational diabetes happens when the body cannot make enough insulin to meet the extra needs of pregnancy.",
+    "Gestational diabetes usually causes no symptoms, and most cases are only found when blood sugar is tested at screening.",
+    "Gestational diabetes normally goes away after birth, but women who had it are more likely to get it in future pregnancies and to develop type 2 diabetes."
   ],
-  "remember_rows": [
-    [
-      18
-    ],
-    [
-      7
-    ],
-    [
-      11
-    ]
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 1
-    }
-  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
   "gaps": [
-    {
-      "t": "The glucose tolerance test and its timing"
-    },
-    {
-      "t": "Large babies, extra fluid and pre-eclampsia"
-    },
-    {
-      "t": "When to give birth"
-    },
-    {
-      "t": "The follow-up blood test after birth"
-    }
-  ],
-  "trim": true
+    { "t": "The main risk factors" },
+    { "t": "Screening and the glucose tolerance test" },
+    { "t": "Effects on the pregnancy and birth" },
+    { "t": "When the baby should be born" },
+    { "t": "Testing for diabetes after birth" }
+  ]
 }

@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 22. **Agreed by two: 15.**
-- Checklist items: 16. **With an agreed statement: 7.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 27. Checked by at least one checker: 25. **Agreed by two: 18.**
+- Checklist items: 16. **With an agreed statement: 8.** Partly: 7. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9962022 | 2 | 1 |
-| pmc10722273 | 1 | 0 |
+| pmc10722273 | 1 | 1 |
 | pmc10517705 | 6 | 4 |
-| pmc11881908 | 6 | 3 |
+| pmc11881908 | 6 | 5 |
 | pmc13634295 | 1 | 1 |
 | nhs-beta-blockers | 3 | 3 |
 | pmc11665365 | 1 | 1 |
@@ -35,6 +35,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Interactions | Calcium channel blockers, digoxin and other medicines | partly | 11, 21, 23 |
 | 12 | Monitoring | Checking the newborn baby | agreed | 18 |
 | 13 | Management | When it fails or is not tolerated | agreed | 20 |
-| 14 | Confused with | Propranolol and other non-vasodilating beta blockers | written, not agreed | 3, 28 |
+| 14 | Confused with | Propranolol and other non-vasodilating beta blockers | agreed | 3, 28 |
 | 15 | Often missed | ACE inhibitors and ARBs in pregnancy | agreed | 22 |
 | 16 | Why | Why the baby's glucose can fall | agreed | 17, 25, 26 |

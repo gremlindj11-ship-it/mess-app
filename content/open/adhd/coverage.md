@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 36. **Agreed by two: 25.**
-- Checklist items: 19. **With an agreed statement: 7.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 28.**
+- Checklist items: 19. **With an agreed statement: 8.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10733572 | 2 | 1 |
 | nhs-adhd-children | 8 | 5 |
 | nhs-adhd-adults | 12 | 9 |
-| pmc12443935 | 4 | 3 |
-| pmc7422602 | 5 | 3 |
+| pmc12443935 | 4 | 4 |
+| pmc7422602 | 5 | 5 |
 | nhs-methylphenidate-children-side | 5 | 4 |
 
 | # | Area | Item | State | Statement rows |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Management | Support at home and school | partly | 20, 21 |
 | 10 | Management | Medicines and who starts them | agreed | 22, 23, 24, 25, 27, 36, 37 |
 | 11 | Management | Checks before and during a stimulant | agreed | 28, 29, 31 |
-| 12 | Management | Non-stimulants | written, not agreed | 26 |
+| 12 | Management | Non-stimulants | agreed | 26 |
 | 13 | Side effects | Appetite, sleep, heart and mental state | partly | 29, 30, 31, 32 |
 | 14 | Complications | Other mental health conditions, suicide risk and driving | partly | 33, 35 |
 | 15 | Confused with | Autism, Tourette's and anxiety | written, not agreed | 16 |

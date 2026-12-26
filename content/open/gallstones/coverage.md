@@ -2,28 +2,28 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 18.**
-- Checklist items: 22. **With an agreed statement: 7.** Partly: 9. Written but not agreed: 4. Nothing found in the sources: 2.
+- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 26.**
+- Checklist items: 22. **With an agreed statement: 7.** Partly: 11. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gallstones | 10 | 7 |
-| pmc9026518 | 4 | 0 |
+| pmc9026518 | 4 | 2 |
 | pmc11252534 | 8 | 4 |
-| pmc11084823 | 16 | 5 |
-| nhs-acute-cholecystitis | 2 | 1 |
+| pmc11084823 | 16 | 8 |
+| nhs-acute-cholecystitis | 2 | 2 |
 | pmc10380792 | 1 | 1 |
-| pmc7643471 | 2 | 0 |
+| pmc7643471 | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What gallstones are | agreed | 2 |
-| 2 | Causes | How stones form | written, not agreed | 11, 12, 13, 14 |
+| 2 | Causes | How stones form | partly | 11, 12, 13, 14 |
 | 3 | Risk | Predisposing factors | partly | 10, 14, 15, 16 |
 | 4 | Presentation | Asymptomatic stones | agreed | 2, 5 |
 | 5 | Presentation | Biliary colic | partly | 3, 38 |
 | 6 | Presentation | Signs of complications | partly | 4, 18, 19 |
-| 7 | Escalation | Urgent assessment | written, not agreed | 4, 21 |
+| 7 | Escalation | Urgent assessment | partly | 4, 21 |
 | 8 | Investigations | Ultrasound and blood tests | agreed | 5, 22, 23, 25, 39, 40 |
 | 9 | Investigations | Duct imaging | partly | 26, 27, 28, 41, 42 |
 | 10 | Management | Conservative care | agreed | 6, 8, 32 |

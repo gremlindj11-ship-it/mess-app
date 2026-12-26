@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 17.**
-- Checklist items: 19. **With an agreed statement: 4.** Partly: 7. Written but not agreed: 7. Nothing found in the sources: 1.
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 19.**
+- Checklist items: 19. **With an agreed statement: 5.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8306401 | 7 | 4 |
+| pmc8306401 | 7 | 5 |
 | pmc7866190 | 4 | 2 |
 | pmc6513508 | 1 | 1 |
-| pmc7692731 | 8 | 6 |
+| pmc7692731 | 8 | 7 |
 | pmc9240302 | 5 | 2 |
 | nhs-vision-loss | 1 | 0 |
 | pmc6525954 | 2 | 2 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Presentation | Ischaemic and non-ischaemic types | written, not agreed | 14, 15 |
 | 9 | Red flags | Sudden loss of vision | written, not agreed | 16 |
 | 10 | Investigations | Tests for everyone | agreed | 17 |
-| 11 | Investigations | When to test for thrombophilia | written, not agreed | 18 |
+| 11 | Investigations | When to test for thrombophilia | agreed | 18 |
 | 12 | Management | Injections for macular oedema | partly | 19, 20, 21, 22, 23 |
 | 13 | Management | Laser for new vessels | partly | 24, 25 |
 | 14 | Management | Vascular risk | written, not agreed | 30 |

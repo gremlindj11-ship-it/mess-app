@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 47. Checked by at least one checker: 47. **Agreed by two: 24.**
-- Checklist items: 38. **With an agreed statement: 8.** Partly: 13. Written but not agreed: 13. Nothing found in the sources: 4.
+- Statements written: 47. Checked by at least one checker: 46. **Agreed by two: 28.**
+- Checklist items: 38. **With an agreed statement: 10.** Partly: 13. Written but not agreed: 11. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-abdominal-aortic-aneurysm | 15 | 10 |
 | pmc9506302 | 2 | 1 |
-| pmc10749949 | 8 | 2 |
-| pmc8773452 | 15 | 11 |
-| nhs-abdominal-aortic-aneurysm-screening | 5 | 0 |
+| pmc10749949 | 8 | 3 |
+| pmc8773452 | 15 | 13 |
+| nhs-abdominal-aortic-aneurysm-screening | 5 | 1 |
 | pmc12057473 | 1 | 0 |
 | pmc9979919 | 1 | 0 |
 
@@ -51,7 +51,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 32 | Elsewhere in the world | Screening and access to repair where resources are short | nothing found |  |
 | 33 | Must know | New pain in someone with a known aneurysm | written, not agreed | 37 |
 | 34 | Must know | How often a small or medium aneurysm is scanned, and when a surgeon is seen | written, not agreed | 40, 41, 42 |
-| 35 | Must know | Who is not invited to screening, and what a person at higher risk can do | written, not agreed | 43, 44 |
+| 35 | Must know | Who is not invited to screening, and what a person at higher risk can do | agreed | 43, 44 |
 | 36 | Confused with | Kidney stone pain and an aneurysm | written, not agreed | 45, 46 |
-| 37 | Treatment | What medicines can and cannot do for an aneurysm | written, not agreed | 47 |
+| 37 | Treatment | What medicines can and cannot do for an aneurysm | agreed | 47 |
 | 38 | Risk | Family history and other aneurysms | written, not agreed | 48 |

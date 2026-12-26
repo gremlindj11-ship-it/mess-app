@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 14.**
+- Statements written: 29. Checked by at least one checker: 26. **Agreed by two: 18.**
 - Checklist items: 16. **With an agreed statement: 6.** Partly: 7. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8983962 | 5 | 2 |
-| nhs-clopidogrel | 12 | 5 |
+| nhs-clopidogrel | 12 | 7 |
 | nhs-clopidogrel-questions | 4 | 3 |
 | pmc7408729 | 2 | 2 |
-| pmc10889184 | 1 | 0 |
+| pmc10889184 | 1 | 1 |
 | mhra-clopidogrel-ppi | 4 | 2 |
-| nhs-poisoning-symptoms | 1 | 0 |
+| nhs-poisoning-symptoms | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -3,153 +3,87 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
-  "covers": "It covers causes, slow symptoms, reading TSH and T4, what stops levothyroxine working, pregnancy, and the harm of untreated disease.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Hypothyroidism is a common condition in which the thyroid gland in the neck produces insufficient hormones. It can cause tiredness and weight gain.",
+  "covers": "It covers what an underactive thyroid is, its causes, how TSH and T4 show it, treatment with levothyroxine, pregnancy and complications.",
+  "not_covered": "The gaps list the symptoms (not yet agreed), who gets Hashimoto disease (held by the figures check), and thyroid antibodies.",
+  "idea": "In hypothyroidism the thyroid gland produces insufficient hormones; Hashimoto disease is the main UK cause, and treatment replaces the missing hormone with levothyroxine tablets.",
   "idea_rows": [
-    2
+    2,
+    9,
+    7
   ],
-  "predict": {
-    "q": "Same levothyroxine dose, but the TSH has gone up. What could explain it besides worse disease?",
-    "opts": [
-      "New calcium or iron supplements",
-      "Too much levothyroxine",
-      "A recent increase in T4"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "Calcium and iron supplements may lower the amount of levothyroxine absorbed by binding it in the gut, which causes a reversible rise in TSH.",
-    "rows": [
-      23
-    ]
-  },
-  "explain": {
-    "q": "Why can TSH rise when the levothyroxine dose has not changed?",
-    "check": [
-      "Calcium and iron supplements may bind levothyroxine in the gut",
-      "Less is absorbed, so TSH rises through negative feedback",
-      "The rise is reversible"
-    ],
-    "rows": [
-      15,
-      23
-    ]
-  },
   "steps": [
     {
-      "h": "Why does the thyroid stop?",
+      "h": "A gland that makes too little",
       "section": "Pathophysiology",
       "pts": [
+        {
+          "row": 2
+        },
         {
           "row": 9
         },
         {
           "row": 11,
-          "short": "Other causes include thyroiditis, surgery or radiotherapy around the neck, treatment of hyperthyroidism, certain medicines, and too little dietary iodine (rare in the UK)."
+          "short": "Other causes include thyroiditis, neck surgery or radiotherapy, treatment of an overactive thyroid, too little iodine in the diet (rare in the UK) and some medicines."
         }
       ]
     },
     {
-      "h": "Why is it easy to miss?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 19
-        },
-        {
-          "row": 3,
-          "short": "Common symptoms include extreme tiredness, feeling cold, weight gain, constipation, low mood, dry skin, hoarseness and irregular or heavy periods (more in the full wording)."
-        },
-        {
-          "row": 5
-        }
-      ]
-    },
-    {
-      "h": "How do you read the TSH?",
+      "h": "Reading the blood tests",
+      "bridge": "A person being assessed for hypothyroidism may have blood tests for thyroid-stimulating hormone and thyroxine, and may be referred to a specialist.",
       "section": "Investigations",
       "pts": [
         {
+          "row": 4
+        },
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        },
+        {
           "row": 15,
-          "short": "TSH has a complex inverse relationship with T4 and T3 through negative feedback, making it the most sensitive marker of thyroid status."
+          "short": "TSH rises as T4 falls (negative feedback). Overt hypothyroidism: high TSH, low free T4. Subclinical: high TSH, normal free T4."
         },
         {
           "row": 16
         }
-      ],
-      "table": {
-        "cap": "Overt or subclinical",
-        "head": [
-          "",
-          "TSH",
-          "Free T4"
-        ],
-        "rows": [
-          [
-            "Overt hypothyroidism",
-            "Above the reference range",
-            "Low"
-          ],
-          [
-            "Subclinical hypothyroidism",
-            "High",
-            "Normal"
-          ]
-        ],
-        "claims": [
-          15
-        ],
-        "rule": "Free T4 separates them: low in overt disease, normal in subclinical."
-      },
-      "more": [
-        {
-          "row": 6
-        }
       ]
     },
     {
-      "h": "Same dose, higher TSH: why?",
+      "h": "Replacing the hormone",
+      "bridge": "Hypothyroidism is usually treated by replacing the missing thyroid hormone with levothyroxine tablets.",
       "section": "Management",
       "pts": [
         {
           "row": 7,
-          "short": "Treatment is usually levothyroxine tablets to replace the missing hormone, generally lifelong to prevent symptoms returning."
+          "short": "It is usually treated by replacing the missing hormone with levothyroxine tablets, generally for life; people should be able to live a normal life."
         },
-        {
-          "row": 23
-        },
-        {
-          "row": 20,
-          "short": "In older people, levothyroxine's usual starting dose and speed of increase are limited by the higher risk of worsening cardiac ischaemia and heart function. The maintenance dose may also be lower."
-        }
-      ],
-      "more": [
         {
           "row": 8,
-          "short": "Regular blood tests check the dose. An incorrect dose can cause nausea, vomiting, diarrhoea, headache or sleep problems (more in the full wording)."
-        }
-      ]
-    },
-    {
-      "h": "What changes in pregnancy?",
-      "section": "Management",
-      "pts": [
+          "short": "People on levothyroxine have regular blood tests to check the dose; the wrong dose can cause nausea, diarrhoea, headache or sleep problems."
+        },
         {
-          "row": 14,
-          "short": "In pregnancy the levothyroxine dose will likely change, so tell the GP if pregnant or planning it. Untreated disease can increase risks such as pre-eclampsia and miscarriage (more in the full wording)."
+          "row": 17
         }
       ]
     },
     {
-      "h": "What if nobody treats it?",
+      "h": "Pregnancy and complications",
+      "bridge": "Properly treated hypothyroidism is usually not serious; no treatment or an incorrect dose may raise the risk of heart and bone problems.",
       "section": "Complications",
       "pts": [
         {
-          "row": 13
+          "row": 14,
+          "short": "People who are pregnant or planning pregnancy should tell their GP; the levothyroxine dose will likely change, and untreated disease can increase risks such as pre-eclampsia, premature birth and miscarriage."
         },
         {
           "row": 12,
-          "short": "Lack of treatment or an incorrect dose may increase the risk of heart problems, including coronary heart disease and heart failure, and bone problems, including osteoporosis."
+          "short": "Properly treated, it is usually not serious; no treatment or the wrong dose may raise the risk of heart problems and osteoporosis."
+        },
+        {
+          "row": 13
         }
       ],
       "read_more": [
@@ -161,47 +95,25 @@
     }
   ],
   "remember": [
-    "Overt hypothyroidism has a high TSH and low free T4, and subclinical disease has a high TSH and normal free T4.",
-    "Calcium and iron supplements may lower levothyroxine absorption and cause a reversible rise in TSH.",
-    "Severe hypothyroidism can very rarely lead to life-threatening myxoedema coma, which needs emergency hospital treatment."
-  ],
-  "remember_rows": [
-    [
-      15
-    ],
-    [
-      23
-    ],
-    [
-      13
-    ]
+    "Hashimoto disease is the main UK cause of hypothyroidism.",
+    "TSH is the most sensitive marker: high TSH with low free T4 is overt hypothyroidism.",
+    "Treatment is levothyroxine, generally for life, with blood tests to check the dose."
   ],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
-    },
-    {
-      "move": "tell apart",
-      "step": 3
+      "move": "mechanism first",
+      "step": 2
     }
   ],
   "gaps": [
     {
-      "t": "Starting doses of levothyroxine"
+      "t": "Symptoms of an underactive thyroid"
     },
     {
-      "t": "When to treat subclinical disease"
+      "t": "Who gets Hashimoto disease"
     },
     {
-      "t": "When to take levothyroxine during the day"
-    },
-    {
-      "t": "Treating myxoedema coma"
-    },
-    {
-      "t": "What too much levothyroxine does"
+      "t": "Thyroid antibodies"
     }
-  ],
-  "trim": true
+  ]
 }
