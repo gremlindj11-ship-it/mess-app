@@ -1,10 +1,12 @@
 {
  "topic": "Deep vein thrombosis",
- "wait_rows": [14],
+ "wait_rows": [
+  14
+ ],
  "shape": "presentation",
  "writer": "gpt",
  "from": "the agreed open-source statements",
- "covers": "It covers aetiology, symptoms, help-seeking, ultrasound and complications.",
+ "covers": "It covers aetiology, symptoms, help-seeking, ultrasound, treatment and complications.",
  "not_covered": "The gaps list topics outside the agreed statements.",
  "idea": "A deep vein thrombosis is a clot in a vein, usually in the leg. Proximal clots are far more likely to embolise than clots confined to distal calf veins.",
  "idea_rows": [
@@ -95,6 +97,28 @@
    ]
   },
   {
+   "h": "Treatment",
+   "section": "Management",
+   "pts": [
+    {
+     "row": 45
+    },
+    {
+     "row": 31
+    }
+   ]
+  },
+  {
+   "h": "Treating a DVT in pregnancy",
+   "section": "Management",
+   "pts": [
+    {
+     "row": 41,
+     "short": "Low-molecular-weight heparin is the anticoagulant of choice, except with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta."
+    }
+   ]
+  },
+  {
    "h": "What can follow a DVT",
    "section": "Complications",
    "bridge": "A DVT can be serious because a clot can travel to the lungs.",
@@ -129,7 +153,7 @@
    "t": "Clinical probability scoring, D-dimer thresholds and repeat ultrasound pathways"
   },
   {
-   "t": "Anticoagulant choice, dose and duration"
+   "t": "Anticoagulant dose and duration"
   },
   {
    "t": "Prevention and management of post-thrombotic syndrome"
@@ -146,7 +170,7 @@
   },
   {
    "move": "cause first",
-   "step": 5
+   "step": 7
   }
  ]
 }

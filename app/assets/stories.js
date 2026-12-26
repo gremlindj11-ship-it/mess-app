@@ -106,7 +106,7 @@ const STORIES = {
   // built:Depression:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Depression': {
     shape: 'presentation',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers depression in adults: what it is, psychological, physical and social symptoms, who is at risk, how severity is judged, how it differs from grief and bipolar disorder, and stepped treatment. The gaps list watchful waiting, when antidepressants are used, stopping antidepressants, and suicide risk assessment.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers depression in adults: what it is, psychological, physical and social symptoms, who is at risk, how severity is judged, how it differs from grief and bipolar disorder, and stepped treatment. The gaps list watchful waiting, when antidepressants are used, and suicide risk assessment.',
     idea: 'Depression is low mood that lasts for weeks or months and affects daily life; doctors judge it as less severe or more severe, and treatment steps up from talking therapy to a specialist mental health team.',
     steps: [
       { h: 'More than a bad week', section: 'Presentation', rows: [2, 4], pts: [
@@ -126,9 +126,12 @@ const STORIES = {
           ['Bipolar disorder', 'Episodes of depression and episodes of excessively high mood (mania).']], src: 'NHS', rule: 'Episodes of excessively high mood (mania) point to bipolar disorder; grief is a natural response to loss that usually improves with time.' } },
       { h: 'Judging severity', section: 'Investigations', rows: [7], pts: [
         { t: 'Doctors classify depression as less severe (mild) or more severe (moderate or severe), based on the symptoms, how long it lasts and its effect on daily life. [NHS]', full: 'Doctors assessing depression in adults classify it as less severe (mild) or more severe (moderate or severe), based on the symptoms and their frequency and intensity, duration of depression and effect on daily life' }] },
-      { h: 'Treatment steps up', section: 'Management', rows: [12, 14], bridge: 'Treatment depends on how severe the depression is.', pts: [
+      { h: 'Treatment steps up', section: 'Management', rows: [12, 14, 15, 16, 42], bridge: 'Treatment depends on how severe the depression is.', pts: [
         'Someone with mild depression that is not improving may find a talking therapy helpful, with options including CBT and counselling [NHS]',
-        { t: 'Someone with severe depression may be referred to a mental health team, which often gives intensive talking treatments as well as medicine. [NHS]', full: 'Someone with severe depression may be referred to a mental health team including psychologists, psychiatrists, specialist nurses and occupational therapists, which often provides intensive specialist talking treatments as well as prescribed medicine' }],
+        { t: 'Someone with severe depression may be referred to a mental health team, which often gives intensive talking treatments as well as medicine. [NHS]', full: 'Someone with severe depression may be referred to a mental health team including psychologists, psychiatrists, specialist nurses and occupational therapists, which often provides intensive specialist talking treatments as well as prescribed medicine' },
+        'SSRIs are the first-line medicine for most patients with depression, because they are effective and generally better tolerated than other antidepressants [Edinoff 2021]',
+        'People starting an antidepressant should be advised to get urgent medical attention if they have new or worsening suicidal feelings, especially early in treatment or after a dose change [GOV.UK]',
+        'Someone stopping antidepressants will be advised to reduce their dose gradually to help avoid withdrawal symptoms [NHS]'],
         read_more: [{ t: 'NHS: Depression in adults', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/' }] }
     ],
     remember: [
@@ -140,12 +143,14 @@ const STORIES = {
       { t: 'Depression in adults, www.nhs.uk (updated ). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/' },
       { t: 'Symptoms - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/' },
       { t: 'Causes - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/causes/' },
-      { t: 'Treatment - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/' }
+      { t: 'Treatment - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/' },
+      { t: 'Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International. 2021. https://doi.org/10.3390/neurolint13030038. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/neurolint13030038' },
+      { t: 'Antidepressants: new safety measures for all patients to improve communication of the risk of suicidal thoughts and behaviours and persistent sexual dysfunction, www.gov.uk (updated 2026-10-15). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction' }
     ],
     must: ['Asking about suicide, and what to do about risk'],
     gaps: [
       { t: 'Watchful waiting for mild depression' },
-      { t: 'When antidepressants are used, and stopping them' },
+      { t: 'When antidepressants are used' },
       { t: 'Asking about suicide and self-harm' }
     ]
   },
@@ -256,7 +261,9 @@ const STORIES = {
           ['Cardiac MRI', 'A comprehensive second-line test of increasing value in diagnosis and management.'],
           ['Cardiac MRI in the acute phase', 'T2-STIR signal and late gadolinium enhancement are typically increased.'],
           ['Cardiac MRI in the chronic phase', 'Increased T2-STIR signal disappears. Late gadolinium enhancement correlates with severity and outcomes.']], src: 'Wassif 2025', rule: 'Transthoracic echo is first-line for pericardial disease. Cardiac MRI is a comprehensive second-line test with findings that can vary between acute and chronic phases.' } },
-      { h: 'How treatment changes with the cause and response', section: 'Management', rows: [13], pts: [
+      { h: 'How treatment changes with the cause and response', section: 'Management', rows: [13, 29, 30], pts: [
+        'First-line treatment for acute pericarditis includes a non-steroidal anti-inflammatory drug, such as ibuprofen or aspirin, combined with colchicine [Wassif 2025]',
+        'Corticosteroids are traditionally the second-line treatment for pericarditis, used if symptoms persist or recur on the first-line medicines [Wassif 2025]',
         'Treatment for pericarditis depends on the cause. Anti-inflammatory painkillers such as ibuprofen may be given to ease symptoms such as pain [NHS]'] }
     ],
     remember: [
@@ -271,7 +278,7 @@ const STORIES = {
       { t: 'Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports. 2025. https://doi.org/10.1007/s11886-025-02248-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11886-025-02248-1' },
       { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' }
     ],
-    must: ['The first tests, and ruling out a heart attack', 'First-line treatment, including colchicine', 'Tamponade: the signs', 'Bacterial pericarditis: hospital care'],
+    must: ['The first tests, and ruling out a heart attack', 'Tamponade: the signs', 'Bacterial pericarditis: hospital care'],
     gaps: [
       { t: 'When and how to get urgent help for chest pain (held until its 999 advice clears the numbers check)' },
       { t: 'Complete diagnostic criteria, examination findings, specific ECG patterns and troponin interpretation' },
@@ -345,10 +352,11 @@ const STORIES = {
         { t: 'It is usually treated by replacing the missing hormone with levothyroxine tablets, generally for life; people should be able to live a normal life. [NHS]', full: 'Hypothyroidism is usually treated by replacing the missing thyroid hormone with levothyroxine tablets, generally lifelong to prevent symptoms returning. People should be able to live a normal life' },
         { t: 'People on levothyroxine have regular blood tests to check the dose; the wrong dose can cause nausea, diarrhoea, headache or sleep problems. [NHS]', full: 'People taking levothyroxine have regular blood tests to check the dose. An incorrect dose can cause nausea, vomiting, diarrhoea, headache or sleep problems; side effects should be discussed with a GP or pharmacist' },
         'Calcium carbonate supplementation is associated with lower total T4 and higher TSH than at baseline. Levothyroxine can bind calcium carbonate, potentially lowering its bioavailability [Caron 2021]'] },
-      { h: 'Pregnancy and complications', section: 'Complications', rows: [12, 13, 14], bridge: 'Properly treated hypothyroidism is usually not serious; no treatment or an incorrect dose may raise the risk of heart and bone problems.', pts: [
+      { h: 'Pregnancy and complications', section: 'Complications', rows: [12, 13, 14, 24], bridge: 'Properly treated hypothyroidism is usually not serious; no treatment or an incorrect dose may raise the risk of heart and bone problems.', pts: [
         { t: 'People who are pregnant or planning pregnancy should tell their GP; the levothyroxine dose will likely change, and untreated disease can increase risks such as pre-eclampsia, premature birth and miscarriage. [NHS]', full: 'People with hypothyroidism who are pregnant or planning pregnancy should tell their GP. Further tests are needed and levothyroxine dosage will likely change during pregnancy. Untreated disease can increase risks such as pre-eclampsia, birth defects, premature birth and miscarriage; treatment usually helps prevent these and the GP discusses the risks' },
         { t: 'Properly treated, it is usually not serious; no treatment or the wrong dose may raise the risk of heart problems and osteoporosis. [NHS]', full: 'Properly treated hypothyroidism is usually not serious; lack of treatment or an incorrect medicine dose may increase the risk of cardiac problems including coronary heart disease and heart failure, and bone problems including osteoporosis' },
-        'Severe hypothyroidism can very rarely lead to life-threatening myxoedema coma, which is more common in older people and needs emergency hospital treatment [NHS]'],
+        'Severe hypothyroidism can very rarely lead to life-threatening myxoedema coma, which is more common in older people and needs emergency hospital treatment [NHS]',
+        'Women with treated hypothyroidism may need to increase their levothyroxine dose in pregnancy, to prevent hypothyroidism and the harm it can do to the pregnancy [Centanni 2017]'],
         read_more: [{ t: 'NHS: Underactive thyroid', url: 'https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/' }] }
     ],
     remember: [
@@ -359,7 +367,8 @@ const STORIES = {
     sources: [
       { t: 'Underactive thyroid (hypothyroidism), www.nhs.uk (updated 2025-04-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/' },
       { t: 'Leng O, Razvi S. Hypothyroidism in the older population. Thyroid Research. 2019. https://doi.org/10.1186/s13044-019-0063-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13044-019-0063-3' },
-      { t: 'Caron P, Grunenwald S, Persani L et al. Factors influencing the levothyroxine dose in the hormone replacement therapy of primary hypothyroidism in adults. Reviews in Endocrine & Metabolic Disorders. 2021. https://doi.org/10.1007/s11154-021-09691-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11154-021-09691-9' }
+      { t: 'Caron P, Grunenwald S, Persani L et al. Factors influencing the levothyroxine dose in the hormone replacement therapy of primary hypothyroidism in adults. Reviews in Endocrine & Metabolic Disorders. 2021. https://doi.org/10.1007/s11154-021-09691-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11154-021-09691-9' },
+      { t: 'Centanni M, Benvenga S, Sachmechi I. Diagnosis and management of treatment-refractory hypothyroidism: an expert consensus report. Journal of Endocrinological Investigation. 2017. https://doi.org/10.1007/s40618-017-0706-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s40618-017-0706-y' }
     ],
     must: ['Starting doses in older people and people with heart disease'],
     gaps: [
@@ -831,7 +840,8 @@ const STORIES = {
         { t: 'HIV tests use saliva or a finger-prick blood sample; clinic results usually take a few days, and home kit results are often ready within minutes. [NHS]', full: 'HIV tests use saliva or a finger-prick blood sample; clinic results usually take a few days, while home kit results are often ready within minutes, so kits should be good quality from a reliable source' },
         'A negative HIV test means no signs of HIV infection were found, but another test a few weeks later may be advised, especially after a possible exposure in the last few weeks [NHS]',
         'A positive HIV test means the person could have HIV and needs a clinic blood test; if that is also positive, they are referred to an HIV clinic for more tests and to discuss treatment [NHS]'] },
-      { h: 'Treatment', section: 'Management', rows: [22, 24, 25], pts: [
+      { h: 'Treatment', section: 'Management', rows: [22, 24, 25, 32], pts: [
+        'Antiretroviral treatment should be started as soon as possible in everyone with HIV, whatever their CD4 count [Workowski 2021]',
         'HIV has no cure, but treatments reduce the amount of HIV in the blood, and treatment options are discussed at a specialist HIV clinic [NHS]',
         'With the correct treatment, most people with HIV do not develop AIDS and can live a long and healthy life, although the diagnosis of a lifelong condition can be very worrying [NHS]',
         'People diagnosed with HIV are offered counselling, and need to tell their partner and any recent sexual partners who may have been exposed [NHS]'],
@@ -843,7 +853,8 @@ const STORIES = {
       'HIV is not caught from kissing, hugging, shaking hands, toilet seats, food, drinks, or everyday household items such as cups and cutlery.'
     ],
     sources: [
-      { t: 'HIV and AIDS, www.nhs.uk (updated 2025-07-09). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hiv-and-aids/' }
+      { t: 'HIV and AIDS, www.nhs.uk (updated 2025-07-09). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hiv-and-aids/' },
+      { t: 'Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports. 2021. https://doi.org/10.15585/mmwr.rr7004a1. Licensed under CC0. Reworded by Mess.', url: 'https://doi.org/10.15585/mmwr.rr7004a1' }
     ],
     must: ['What to do straight after a needlestick or other exposure (PEP)', 'Breastfeeding with HIV'],
     gaps: [
@@ -1033,8 +1044,9 @@ const STORIES = {
         { t: 'Strong Th1-cell infiltration in tuberculous effusion localises immunity, explaining low bacterial load and low mycobacterial culture yield from fluid. [Inchingolo 2025]', full: 'In tuberculous pleural effusion, strong infiltration of Th1-type T cells creates a localised immune microenvironment (compartmentalisation), which explains both the low bacterial load and the low yield of mycobacterial cultures from pleural fluid' }] },
       { h: 'What thoracoscopy can add', section: 'Investigations', rows: [24], bridge: 'Local anaesthetic thoracoscopy is used mainly to establish whether a malignant process is present in the pleural space.', pts: [
         { t: 'Before LAT, select patients carefully. A detailed disease history is important, including prior occupational exposure (e.g. asbestos) and cancer. [Li 2022]', full: 'Before local anaesthetic thoracoscopy, careful patient selection is required, and a detailed history of the disease process, including previous occupational exposure (such as asbestos) and previous malignant disease, is important' }] },
-      { h: 'What affects treatment and outcomes', section: 'Management', rows: [18, 19, 23], bridge: 'If a lung stays trapped, the two pleural layers cannot come together enough for pleurodesis to work reliably.', pts: [
-        { t: 'A trapped lung fails to re-expand normally and has raised pleural elastance. It is linked to failed pleurodesis because the pleural layers cannot meet enough. [Ferreiro 2020]', full: 'A trapped lung (one that does not re-expand to its normal position, with raised pleural elastance) is related to the failure of pleurodesis, because the two layers of the pleura cannot come together enough' }],
+      { h: 'What affects treatment and outcomes', section: 'Management', rows: [18, 19, 23, 58], bridge: 'If a lung stays trapped, the two pleural layers cannot come together enough for pleurodesis to work reliably.', pts: [
+        { t: 'A trapped lung fails to re-expand normally and has raised pleural elastance. It is linked to failed pleurodesis because the pleural layers cannot meet enough. [Ferreiro 2020]', full: 'A trapped lung (one that does not re-expand to its normal position, with raised pleural elastance) is related to the failure of pleurodesis, because the two layers of the pleura cannot come together enough' },
+        'In pleural infection, the mainstay of treatment is early appropriate antibiotics alongside timely and effective drainage of the infected fluid [Pearce 2025]'],
         table: { cap: 'Estimating prognosis in malignant pleural effusion to help choose treatment', head: ['Tool', 'What it uses and why'], rows: [
           ['LENT score', 'Pleural fluid lactate dehydrogenase, ECOG performance score, neutrophil-to-lymphocyte ratio and tumour type. It has been developed and validated to estimate mortality risk from the score.']], src: 'Ferreiro 2020' },
         flow: { cap: 'Stages of pleural infection', steps: [
@@ -1052,7 +1064,8 @@ const STORIES = {
     sources: [
       { t: 'Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal. 2020. https://doi.org/10.1155/2020/2950751. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2020/2950751' },
       { t: 'Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound. 2025. https://doi.org/10.1007/s40477-025-01094-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s40477-025-01094-9' },
-      { t: 'Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare. 2022. https://doi.org/10.3390/healthcare10101978. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare10101978' }
+      { t: 'Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare. 2022. https://doi.org/10.3390/healthcare10101978. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare10101978' },
+      { t: 'Pearce C, Crapnell A, Bedawi EO et al. Pleural Infection: Diagnosis, Management, and Future Directions. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14051685. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14051685' }
     ],
     must: ['Suspected pleural infection: antibiotics and when to drain'],
     gaps: [
@@ -1095,10 +1108,11 @@ const STORIES = {
         'The ECG diagnosis of atrial flutter should be based on atrial rather than ventricular activity, because different degrees of atrioventricular block can produce irregular ventricular rates [Abdala-Lizarraga 2024]',
         { t: 'Prior surgery or ablation, class IC antiarrhythmics or structural heart disease can give atypical ECG findings. Some left atrial flutters mimic typical ECGs. [Abdala-Lizarraga 2024]', full: 'In atrial flutter, previous surgery or ablation, class IC antiarrhythmic drugs or structural heart disease can cause atypical findings, while some left atrial flutters can mimic the ECG morphology of typical flutter' },
         { t: 'Atypical flutter shows no P waves and uniform F waves. Marked conduction delay may give an isoelectric line. Some have matching inferior/V1 F-wave polarity. [Abdala-Lizarraga 2024]', full: 'The ECG of atypical atrial flutter shows absent P waves and uniform flutter waves; unlike typical flutter, an isoelectric line may appear if conduction is significantly delayed, and some patients have concordant F-wave polarity in the inferior leads and V1' }] },
-      { h: 'What can follow atrial flutter', section: 'Complications', rows: [3, 4, 5, 23], bridge: 'Atrial flutter is associated with higher risks of heart failure, stroke and all-cause mortality.', pts: [
+      { h: 'What can follow atrial flutter', section: 'Complications', rows: [3, 4, 5, 23, 38], bridge: 'Atrial flutter is associated with higher risks of heart failure, stroke and all-cause mortality.', pts: [
         'People with atrial flutter have an increased risk of heart failure, stroke and all-cause mortality [Abdala-Lizarraga 2024]',
         'People with atrial flutter may develop serious secondary complications such as heart failure, myocardial ischaemia, tachycardia-induced cardiomyopathy, stroke or systemic embolism [Abdala-Lizarraga 2024]',
-        { t: 'Earlier studies found lower adverse-event rates in atrial flutter than in atrial fibrillation, and higher rates than in healthy people without arrhythmias. [Abdala-Lizarraga 2024]', full: 'Prognosis differs between atrial flutter and atrial fibrillation: previous studies found adverse-event rates in atrial flutter to be lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias' }],
+        { t: 'Earlier studies found lower adverse-event rates in atrial flutter than in atrial fibrillation, and higher rates than in healthy people without arrhythmias. [Abdala-Lizarraga 2024]', full: 'Prognosis differs between atrial flutter and atrial fibrillation: previous studies found adverse-event rates in atrial flutter to be lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias' },
+        'Because many people with atrial flutter also have intermittent atrial fibrillation, the measures used to prevent thromboembolism are the same as for people with atrial fibrillation [Abdala-Lizarraga 2024]'],
         more: [
         'The epidemiology of atrial flutter is uncertain because atrial flutter and atrial fibrillation can coexist [Abdala-Lizarraga 2024]'] }
     ],
@@ -1145,12 +1159,17 @@ const STORIES = {
           ['Chronic limb-threatening ischaemia', 'The newer term replacing critical limb ischaemia, which described rest pain, ulceration or necrosis.']], src: 'Jansen-Chaparro 2021; NHS; Kavurma 2023', rule: 'In PAD, the groups distinguish absence of symptoms, exercise pain that eases with rest, and rest pain, ulceration or necrosis.' } },
       { h: 'How PAD is assessed', section: 'Investigations', rows: [8], bridge: 'When PAD is suspected, a GP examines the legs and may arrange an ankle brachial pressure index (ABPI) test.', pts: [
         { t: 'GPs examine legs in suspected PAD. They may ask about symptoms/family history and may order blood tests or ABPI for pressure/flow in the arms and ankles. [NHS]', full: 'If a GP thinks you might have peripheral arterial disease (PAD), they will examine your legs and may ask about symptoms and family history. They may also arrange tests such as blood tests and an ankle brachial pressure index (ABPI) test to measure blood pressure and blood flow in the arms and ankles' }] },
-      { h: 'What treatment can involve', section: 'Management', rows: [11, 12, 13, 14], pts: [
+      { h: 'What treatment can involve', section: 'Management', rows: [11, 12, 13, 14, 22, 24, 25], pts: [
         'People diagnosed with peripheral arterial disease should avoid smoking because it can worsen their symptoms [NHS]',
         'Treatment for peripheral arterial disease may include an exercise programme with the help of a healthcare professional, or you may be able to do it on your own [NHS]',
         'Treatment for peripheral arterial disease may include surgery that widens or unblocks the arteries and improves blood flow to the legs [NHS]',
-        'If pain from peripheral arterial disease is severe and other treatments have not helped, the affected leg may need to be amputated [NHS]'] },
-      { h: 'Why risks extend beyond leg pain', section: 'Complications', rows: [15, 16, 17], bridge: 'In addition to complications in the affected leg, people with PAD have a higher risk of heart attack and stroke.', pts: [
+        'If pain from peripheral arterial disease is severe and other treatments have not helped, the affected leg may need to be amputated [NHS]',
+        'Statins are recommended for everyone with peripheral artery disease, to prevent cardiovascular events [Houghton 2024]',
+        'Single-agent clopidogrel is still recommended as first-line antithrombotic treatment in symptomatic peripheral artery disease [Houghton 2024]'],
+        more: [
+        'Exercise, in addition to lifestyle change and best medical treatment, is effective at improving walking distance and quality of life in people with intermittent claudication [Houghton 2024]'] },
+      { h: 'Why risks extend beyond leg pain', section: 'Complications', rows: [15, 16, 17, 32], bridge: 'In addition to complications in the affected leg, people with PAD have a higher risk of heart attack and stroke.', pts: [
+        'Acute limb ischaemia is a rapid decrease in blood flow to the legs that needs immediate management to avoid losing the limb [Enea 2023]',
         'Complications of peripheral arterial disease include ulceration and gangrene in the affected leg, which may mean it needs to be amputated [NHS]',
         'People with peripheral arterial disease are at higher risk of vascular dementia, heart attack and stroke [NHS]',
         { t: 'PAD, even without symptoms, raises risk of local ischaemic events from leg-vessel atherothrombosis, systemic complications (MI/stroke) and mortality. [Jansen-Chaparro 2021]', full: 'People with peripheral arterial disease, including asymptomatic patients, have increased risk of local ischaemic events from atherothrombotic complications in the leg vessels, as well as systemic complications (myocardial infarction and stroke) and increased mortality' }] }
@@ -1166,14 +1185,16 @@ const STORIES = {
       { t: 'Peripheral arterial disease (PAD), www.nhs.uk (updated 2026-10-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/' },
       { t: 'Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.777016. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2021.777016' },
       { t: 'Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life. 2022. https://doi.org/10.3390/life12071041. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/life12071041' },
-      { t: 'Kavurma MM, Boccanfuso L, Cutmore C et al. A hidden problem: peripheral artery disease in women. European Heart Journal. Quality of Care & Clinical Outcomes. 2023. https://doi.org/10.1093/ehjqcco/qcad011. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ehjqcco/qcad011' }
+      { t: 'Kavurma MM, Boccanfuso L, Cutmore C et al. A hidden problem: peripheral artery disease in women. European Heart Journal. Quality of Care & Clinical Outcomes. 2023. https://doi.org/10.1093/ehjqcco/qcad011. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ehjqcco/qcad011' },
+      { t: 'Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing. 2024. https://doi.org/10.1093/ageing/afae114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ageing/afae114' },
+      { t: 'Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113652. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12113652' }
     ],
     must: ['A suddenly cold, painful leg (acute limb ischaemia)'],
     gaps: [
       { t: 'Pulse examination, how to perform and interpret ankle brachial pressure measurements, toe pressures and duplex ultrasound' },
       { t: 'Distinguishing PAD from neurogenic claudication and venous or musculoskeletal pain' },
       { t: 'Acute limb ischaemia recognition and emergency referral, and detailed referral criteria for chronic limb-threatening ischaemia' },
-      { t: 'Foot care, antiplatelet and lipid-lowering treatment and individualised management in chronic kidney disease' },
+      { t: 'Foot care and individualised management in chronic kidney disease' },
       { t: 'Detailed revascularisation options and indications, and the effects of arterial calcification on pressure measurements' },
       { t: 'Detection and management where resources are limited' }
     ]
@@ -1193,10 +1214,12 @@ const STORIES = {
       { h: 'Like a cold at first', section: 'Presentation', rows: [6, 7], pts: [
         'At first, bronchiolitis looks like a cold, with sneezing, a runny or blocked nose and a slightly high temperature [NHS]',
         'A child with bronchiolitis may then develop a cough, faster breathing, difficulty feeding or eating, noisy breathing (wheezing or crackling) and irritability [NHS]'] },
-      { h: 'When to get help', section: 'Management', rows: [8, 9, 11], pts: [
+      { h: 'When to get help', section: 'Management', rows: [8, 9, 11, 25, 33], pts: [
         { t: 'Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake. [NHS]', full: 'Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake' },
         { t: 'Parents should ask for an urgent GP appointment or call 111 if a child\'s cold is getting worse, they are feeding or eating much less than normal, are very tired or irritable or not themselves, or the parent is worried. [NHS]', full: 'Parents should ask for an urgent GP appointment or call 111 if a child has a cold that is getting worse, is feeding or eating much less than normal, is very tired or irritable or not themselves, or the parent is worried' },
-        'Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment [NHS]'] },
+        'Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment [NHS]',
+        'Salbutamol should not be given to infants with bronchiolitis: it does not improve oxygen saturation, duration of symptoms or length of hospital stay, and may cause harm [Manti 2023]',
+        'Antibiotics for bronchiolitis are not recommended unless there is strong suspicion or clear evidence of a secondary bacterial infection [Manti 2023]'] },
       { h: 'Prevention', rows: [13, 14, 15, 16], bridge: 'The chance of a child getting or spreading bronchiolitis can be lowered.', pts: [
         { t: 'To lower the chance of bronchiolitis: wash hands often, clean toys and surfaces, avoid sharing cutlery and cups, bin tissues straight away, and keep newborns away from anyone with a cold or flu, especially if premature or seriously unwell. [NHS]', full: 'The chance of a child getting or spreading bronchiolitis can be lowered by washing their own and the child\'s hands often, cleaning toys and surfaces, not sharing cutlery and cups, using disposable tissues and binning them straight away, and keeping newborn babies away from anyone with a cold or flu, especially if born prematurely or seriously unwell' },
         'Children who breathe in cigarette smoke have a higher risk of severe bronchiolitis, so no one should smoke around a child [NHS]',
@@ -1210,7 +1233,8 @@ const STORIES = {
       'Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment.'
     ],
     sources: [
-      { t: 'Bronchiolitis, www.nhs.uk (updated 2026-02-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bronchiolitis/' }
+      { t: 'Bronchiolitis, www.nhs.uk (updated 2026-02-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bronchiolitis/' },
+      { t: 'Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics. 2023. https://doi.org/10.1186/s13052-022-01392-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13052-022-01392-6' }
     ],
     must: ['Who needs to be admitted, and supportive care in hospital'],
     gaps: [
@@ -1234,10 +1258,11 @@ const STORIES = {
         'More severe symptoms of tonsillitis can include swollen painful neck glands (felt as a lump on the side of the neck), pus-filled spots or white patches on the tonsils, and bad breath [NHS]'] },
       { h: 'Diagnosis', section: 'Investigations', rows: [12], pts: [
         { t: 'A doctor can usually diagnose tonsillitis from symptoms and a throat look, and may take a throat swab for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away. [NHS]', full: 'A doctor can usually diagnose tonsillitis from the symptoms and a look in the throat, and may also take a throat swab to check for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away' }] },
-      { h: 'Treatment', section: 'Management', rows: [9, 11, 14], bridge: 'Most tonsillitis is viral and clears up on its own.', pts: [
+      { h: 'Treatment', section: 'Management', rows: [9, 11, 14, 23], bridge: 'Most tonsillitis is viral and clears up on its own.', pts: [
         { t: 'A pharmacist can suggest for tonsillitis lozenges (local anaesthetic, antiseptic or anti-inflammatory), throat sprays (little proof they help) or antiseptic solutions. [NHS]', full: 'A pharmacist can advise on tonsillitis and suggest lozenges with a local anaesthetic, antiseptic or anti-inflammatory medicine, throat sprays (though there is little proof they help), or antiseptic solutions' },
         'Removal of the tonsils is very rarely needed, and is usually only done for severe tonsillitis that keeps coming back [NHS]',
-        'A person should get help from NHS 111 now if they have pus-filled spots on the tonsils or a sore throat so painful that eating or drinking is difficult [NHS]'] },
+        'A person should get help from NHS 111 now if they have pus-filled spots on the tonsils or a sore throat so painful that eating or drinking is difficult [NHS]',
+        'In streptococcal tonsillitis, penicillin is the antibiotic of choice, and there is no clear evidence that other antibiotics are more effective [Guntinas-Lichius 2023]'] },
       { h: 'Stopping the spread', rows: [7], bridge: 'Tonsillitis itself is not contagious, but most infections that cause it, such as colds and flu, are.', pts: [
         { t: 'Tonsillitis itself is not contagious, but most of its causes are: with a high temperature or too unwell for usual activities, stay home; bin used tissues and wash hands after coughs or sneezes. [NHS]', full: 'Tonsillitis itself is not contagious, but most infections that cause it, such as colds and flu, are, so a person or child with a high temperature or too unwell for usual activities should try to stay at home and avoid others until they feel better, use tissues when coughing or sneezing and throw them away, and wash hands after coughing or sneezing' }] },
       { h: 'Quinsy', section: 'Complications', rows: [15, 16], pts: [
@@ -1250,7 +1275,8 @@ const STORIES = {
       'Complications of tonsillitis are very rare, but sometimes an abscess called quinsy forms between a tonsil and the throat wall.'
     ],
     sources: [
-      { t: 'Tonsillitis, www.nhs.uk (updated 2024-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/tonsillitis/' }
+      { t: 'Tonsillitis, www.nhs.uk (updated 2024-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/tonsillitis/' },
+      { t: 'Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery. 2023. https://doi.org/10.3389/fsurg.2023.1221932. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fsurg.2023.1221932' }
     ],
     must: ['Who needs antibiotics', 'A sore throat in someone whose white cells may be low'],
     gaps: [
@@ -1273,9 +1299,11 @@ const STORIES = {
       { h: 'A hot, painful joint', section: 'Presentation', rows: [3, 4], pts: [
         { t: 'Septic arthritis: sudden severe joint pain, being unable to move or bear weight on it, hot, swollen or red skin over it, and a high temperature, though not everyone has one. [NHS]', full: 'The main symptoms of septic arthritis are sudden severe joint pain, being unable to move or bear weight on the joint, hot, swollen or red skin over it (redness may be harder to see on black or brown skin), and a high temperature, though not everyone has one' },
         'Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away [NHS]'] },
-      { h: 'Treatment in hospital', section: 'Management', rows: [6, 8], pts: [
+      { h: 'Treatment in hospital', section: 'Management', rows: [6, 8, 30, 42], pts: [
+        'Septic arthritis is an orthopaedic emergency that can end badly if it is not assessed and treated properly [Khan 2024]',
         { t: 'People with septic arthritis are usually admitted to hospital; treatment may include antibiotics into a vein, joint fluid drainage, and antibiotic tablets for several weeks after discharge. [NHS]', full: 'People with septic arthritis are usually admitted to hospital for treatment that may include antibiotics into a vein, drainage of fluid from the joint, and antibiotic tablets for several weeks after discharge' },
-        'Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back [NHS]'] },
+        'Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back [NHS]',
+        'Changing to antibiotics by mouth in septic arthritis of a native joint (SANJO) needs a good clinical response and a falling CRP first [Ravn 2023]'] },
       { h: 'Afterwards', rows: [9, 10], pts: [
         'After septic arthritis, a person may be referred to a physiotherapist to get the joint moving again and help prevent long-term stiffness [NHS]',
         'When septic arthritis affects an artificial joint, such as a knee or hip replacement, the joint may need removing, and may be replaced with a new one once the infection has been treated [NHS]'],
@@ -1287,7 +1315,9 @@ const STORIES = {
       'Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back.'
     ],
     sources: [
-      { t: 'Septic arthritis, www.nhs.uk (updated 2026-09-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/septic-arthritis/' }
+      { t: 'Septic arthritis, www.nhs.uk (updated 2026-09-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/septic-arthritis/' },
+      { t: 'Khan A, Elsheikh AM, Alansari K. Etiology of septic arthritis in children of Qatar. Journal of the American College of Emergency Physicians Open. 2024. https://doi.org/10.1002/emp2.13313. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1002/emp2.13313' },
+      { t: 'Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection. 2023. https://doi.org/10.5194/jbji-8-29-2023. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.5194/jbji-8-29-2023' }
     ],
     must: ['Taking fluid from the joint'],
     gaps: [
@@ -1315,9 +1345,10 @@ const STORIES = {
       { h: 'The operation and after', section: 'Management', rows: [7, 14], pts: [
         'Cataract surgery uses local anaesthesia so the patient is awake and feels no pain. An artificial lens replaces the cloudy one and the patient should go home the same day [NHS]',
         { t: 'After cataract surgery there may be blurred vision for a few hours, eye pain for a few days, a night shield while healing, days before vision improves, and tiredness; distance or reading glasses may still be needed. [NHS]', full: 'After cataract surgery, patients may have a few hours of blurred vision from dilating drops, eye pain for a few days, a need for a night shield while healing, and several days before improved vision. They may feel more tired but start to feel normal after a few days, and may still need distance or reading glasses with a changed prescription' }] },
-      { h: 'Complications', section: 'Complications', rows: [15, 16], bridge: 'Cataract surgery is usually successful and serious complications are rare.', pts: [
+      { h: 'Complications', section: 'Complications', rows: [15, 16, 29], bridge: 'Cataract surgery is usually successful and serious complications are rare.', pts: [
         { t: 'Serious cataract surgery complications are rare but can include cloudy or blurred sight, dark shadows or light areas, retinal detachment, infection, bleeding, inflammation or a displaced lens. [NHS]', full: 'Cataract surgery is usually successful and serious complications are rare, but complications can occur during or after surgery and some need further surgery. The surgeon discusses them beforehand. They can include cloudy or blurred sight, dark shadows or light areas, retinal detachment, infection, bleeding, inflammation or displacement of the new lens' },
-        'Most cataract surgery complications are likely to occur immediately after surgery, but vision sometimes clouds months or years later due to possible posterior capsule opacification [NHS]'] },
+        'Most cataract surgery complications are likely to occur immediately after surgery, but vision sometimes clouds months or years later due to possible posterior capsule opacification [NHS]',
+        'Nd:YAG laser remains the main treatment for opacification of the anterior or posterior lens capsule after cataract surgery [Luo 2026]'] },
       { h: 'Driving', rows: [9], pts: [
         'People with cataracts may still drive if vision is good enough, but must tell the DVLA if it fails the minimum driving standards. Ask an optician if uncertain [NHS]'],
         read_more: [{ t: 'NHS: Cataracts', url: 'https://www.nhs.uk/conditions/cataracts/' }] }
@@ -1329,7 +1360,8 @@ const STORIES = {
     ],
     sources: [
       { t: 'Cataracts in adults, www.nhs.uk (updated 2025-03-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cataracts/' },
-      { t: 'Cataract surgery, www.nhs.uk (updated 2025-03-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cataract-surgery/' }
+      { t: 'Cataract surgery, www.nhs.uk (updated 2025-03-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cataract-surgery/' },
+      { t: 'Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research. 2026. https://doi.org/10.1016/j.aopr.2026.05.002. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.aopr.2026.05.002' }
     ],
     must: ['Stopping driving when sight falls below the standard', 'Warning signs after surgery', 'A white pupil in a child'],
     gaps: [
@@ -1359,15 +1391,18 @@ const STORIES = {
       { h: 'Getting a diagnosis', section: 'Investigations', rows: [11, 12], pts: [
         { t: 'A GP who thinks it may be bipolar disorder refers to a psychiatrist, who asks about moods, behaviour, health and family history. [NHS]', full: 'A person a GP thinks may have bipolar disorder or another mental health condition will be referred to a mental health specialist (psychiatrist), who will ask about things like their moods, behaviour, health and family history' },
         'Bipolar disorder can take time to diagnose, because it affects everyone differently and its symptoms are similar to other mental health conditions [NHS]'] },
-      { h: 'Treatment and staying well', section: 'Management', rows: [13, 14, 15, 16, 17, 18, 19], pts: [
+      { h: 'Treatment and staying well', section: 'Management', rows: [13, 14, 15, 16, 17, 18, 19, 22, 45, 49], pts: [
+        'Lithium remains the first-choice medicine for preventing recurrences of manic and depressive episodes in bipolar disorder [Ferensztajn-Rochowiak 2023]',
+        'In suspected lithium toxicity, lithium should be stopped straight away and medical help sought [NHS]',
         'Bipolar disorder cannot be cured, but a mental health specialist will agree a treatment plan, which may include mood-stabilising medicines and talking therapy such as CBT [NHS]',
-        'Some medicines for bipolar disorder need to be taken all the time while others are taken only when symptoms worsen, and side effects vary with the medicine and the person [NHS]',
         { t: 'If doctors worry a person is at risk of self-harm, suicide or harming someone else, they may need a hospital stay or home support from a crisis team. [NHS]', full: 'When doctors are worried that a person with bipolar disorder is at risk of self-harm, suicide or harming someone else, the person may need a hospital stay or support at home from a crisis team' },
         'People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better [NHS]',
-        'Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor [NHS]',
-        { t: 'To keep moods stable, avoid recreational drugs, smoking, too much alcohol or caffeine, shift work or very long hours, and night flights or crossing time zones if possible. [NHS]', full: 'To help keep moods stable, people with bipolar disorder are advised not to take recreational drugs, smoke, drink too much alcohol or drink lots of caffeinated drinks such as coffee, tea or cola; not to do shift work or work very long hours if they can avoid it; and not to fly at night or across time zones if they can avoid it' }],
+        'Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor [NHS]'],
         more: [
-        'People with bipolar disorder benefit from knowing what triggers their high and low moods, such as stress, too little sleep or being too busy [NHS]'] },
+        'Some medicines for bipolar disorder need to be taken all the time while others are taken only when symptoms worsen, and side effects vary with the medicine and the person [NHS]',
+        { t: 'To keep moods stable, avoid recreational drugs, smoking, too much alcohol or caffeine, shift work or very long hours, and night flights or crossing time zones if possible. [NHS]', full: 'To help keep moods stable, people with bipolar disorder are advised not to take recreational drugs, smoke, drink too much alcohol or drink lots of caffeinated drinks such as coffee, tea or cola; not to do shift work or work very long hours if they can avoid it; and not to fly at night or across time zones if they can avoid it' },
+        'People with bipolar disorder benefit from knowing what triggers their high and low moods, such as stress, too little sleep or being too busy [NHS]',
+        'In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective [KATO 2021]'] },
       { h: 'What raises the chance', section: 'Pathophysiology', rows: [20, 21], pts: [
         'The exact cause of bipolar disorder is not known, but it is more likely in someone whose parent, brother or sister has it [NHS]',
         { t: 'Things that can raise the chance include childhood trauma or abuse, stressful events, drugs such as cannabis or cocaine, and the parasite Toxoplasma gondii. [NHS]', full: 'Things that can raise the chance of bipolar disorder include childhood trauma or abuse, a stressful event such as relationship problems, abuse, the death of someone close or money problems, recreational drugs such as cannabis or cocaine, and the parasite Toxoplasma gondii' }],
@@ -1378,7 +1413,10 @@ const STORIES = {
       'Do not stop medicine without a doctor, even when feeling better.'
     ],
     sources: [
-      { t: 'Bipolar disorder, www.nhs.uk (updated 2024-10-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bipolar-disorder/' }
+      { t: 'Bipolar disorder, www.nhs.uk (updated 2024-10-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bipolar-disorder/' },
+      { t: 'Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals. 2023. https://doi.org/10.3390/ph16010074. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph16010074' },
+      { t: 'Common questions about lithium - Brand names: Priadel, Camcolit, Liskonum, Li-Liquid, www.nhs.uk (updated 2023-08-09). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/' },
+      { t: 'KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal. 2021. https://doi.org/10.14789/jmj.JMJ21-0026-R. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.14789/jmj.JMJ21-0026-R' }
     ],
     must: ['Mania and risk to self or others: urgent assessment', 'Lithium and its toxicity', 'Valproate and pregnancy', 'Antidepressants in bipolar disorder'],
     gaps: [
@@ -1401,8 +1439,9 @@ const STORIES = {
       { h: 'The pain', section: 'Presentation', rows: [4, 6], bridge: 'Kidney stone pain usually starts in the side of the abdomen or lower back.', pts: [
         { t: 'The pain usually starts in the side or lower back, may spread to the groin, testicles or around the vaginal opening, and may come and go. [NHS]', full: 'Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, testicles or area around the vaginal opening, and may fluctuate between severe and milder pain or no pain' },
         'A person with symptomatic kidney stones should seek urgent medical help [NHS]'] },
-      { h: 'Treatment', section: 'Management', rows: [10], pts: [
-        'Larger kidney stones may require a hospital procedure or surgery to break them up or remove them [NHS]'] },
+      { h: 'Treatment', section: 'Management', rows: [10, 26], pts: [
+        'Larger kidney stones may require a hospital procedure or surgery to break them up or remove them [NHS]',
+        'Percutaneous nephrolithotomy is the first-line procedure for most large kidney stones [Akram 2024]'] },
       { h: 'Coming back', section: 'Complications', rows: [13], bridge: 'Stones can recur.', pts: [
         { t: 'Stones can recur, especially with a high-protein, low-fibre diet, being inactive, frequent urine infections, a close relative with stones, or previous stones. [NHS]', full: 'Kidney stones can recur and are more likely to keep recurring in people who eat a high-protein, low-fibre diet, are inactive or bed-bound, often have kidney or urine infections, have a close relative who gets them, or have had them before' }],
         read_more: [{ t: 'NHS: Kidney stones', url: 'https://www.nhs.uk/conditions/kidney-stones/' }] }
@@ -1413,7 +1452,8 @@ const STORIES = {
       'Larger stones may need a hospital procedure to break them up or remove them.'
     ],
     sources: [
-      { t: 'Kidney stones, www.nhs.uk (updated 2026-09-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-stones/' }
+      { t: 'Kidney stones, www.nhs.uk (updated 2026-09-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-stones/' },
+      { t: 'Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041114' }
     ],
     must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm'],
     gaps: [
@@ -1442,9 +1482,10 @@ const STORIES = {
         'A doctor suspecting acute kidney injury may ask for a urine sample and how often the person is urinating, and may check pulse and blood pressure [NHS]',
         'Other tests for possible acute kidney injury may include an ECG (electrocardiogram) and imaging such as an X-ray, CT or ultrasound, depending on the suspected cause of the symptoms [NHS]',
         'A person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital [NHS]'] },
-      { h: 'Treat the cause', section: 'Management', rows: [12, 13], bridge: 'Treatment depends on how severe it is and what caused it.', pts: [
+      { h: 'Treat the cause', section: 'Management', rows: [12, 13, 50], bridge: 'Treatment depends on how severe it is and what caused it.', pts: [
         { t: 'Treatment depends on severity and cause: medicines for infection or blood pressure, stopping a harmful medicine, IV fluids, a catheter, or surgery to remove an obstruction. [NHS]', full: 'Acute kidney injury treatment depends on severity and cause and may require hospital care, medicines to treat infection, raise blood pressure, reduce swelling or calm the immune system, changing or stopping a potentially harmful medicine, intravenous fluids, a flexible bladder catheter to drain urine, or surgery to remove a kidney or bladder obstruction' },
-        'Severe acute kidney injury may require dialysis to help clean the blood, usually for just days or weeks until the kidneys recover [NHS]'] },
+        'Severe acute kidney injury may require dialysis to help clean the blood, usually for just days or weeks until the kidneys recover [NHS]',
+        'In acute kidney injury, nephrotoxic medicines such as NSAIDs and aminoglycosides should be avoided as far as possible, more to limit harm than for any unique benefit [Tamargo 2024]'] },
       { h: 'Recovery and prevention', section: 'Complications', rows: [14, 15, 16, 17, 18], bridge: 'Many people recover fully, but not all.', pts: [
         { t: 'It can be life-threatening without treatment, but many people recover fully within weeks; serious cases take months, with blood tests and check-ups afterwards. [NHS]', full: 'Acute kidney injury can be life-threatening without treatment, but many people recover fully within weeks without long-term effects. More serious cases can take months to recover; regular blood tests and check-ups after recovery assess kidney function' },
         'Some people with acute kidney injury develop permanent kidney damage causing chronic kidney disease, more likely after severe injury or in people with other long-term health problems [NHS]',
@@ -1462,6 +1503,7 @@ const STORIES = {
     sources: [
       { t: 'Acute kidney injury (AKI), www.nhs.uk (updated 2026-03-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/acute-kidney-injury/' },
       { t: 'Chang Y, Chou Y, Kan W et al. Sepsis and Acute Kidney Injury: A Review Focusing on the Bidirectional Interplay. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms23169159. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms23169159' },
+      { t: 'Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13092455. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13092455' },
       { t: 'Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care. 2019. https://doi.org/10.1186/s13054-019-2314-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13054-019-2314-z' }
     ],
     must: ['High potassium: spotting it and treating it', 'Judging fluid balance before giving fluids'],
@@ -1588,10 +1630,12 @@ const STORIES = {
         'The NHS advises urgent GP or NHS 111 help for black or dark red stool or bloody diarrhoea in its Crohn\'s disease advice [NHS]'] },
       { h: 'Tests', section: 'Investigations', rows: [6], pts: [
         { t: 'Crohn\'s needs specialist referral: tests may include blood and stool tests, endoscopy or colonoscopy with biopsy, MRI, CT or ultrasound. No single test diagnoses it. [NHS]', full: 'Suspected Crohn\'s disease may prompt GP blood and stool tests and requires specialist hospital referral for confirmation and treatment. Tests may include camera examination via the throat or anus, such as endoscopy, gastroscopy or colonoscopy, biopsy, MRI, CT or ultrasound. No single test diagnoses it, and diagnosis often takes time because symptoms vary and overlap with other conditions' }] },
-      { h: 'Medicines, then surgery', section: 'Management', rows: [7, 8, 13], bridge: 'Medicines treat and prevent flares; surgery is for disease medicines cannot control or for complications.', pts: [
+      { h: 'Medicines, then surgery', section: 'Management', rows: [7, 8, 13, 29, 44], bridge: 'Medicines treat and prevent flares; surgery is for disease medicines cannot control or for complications.', pts: [
         { t: 'Crohn\'s medicines include steroids, mesalazine, immunosuppressants such as azathioprine and biologics such as infliximab; liquid nutrition can replace medicines in some, including children. [NHS]', full: 'For Crohn\'s flare treatment or prevention, options include anti-inflammatory medicines such as steroids, mesalazine or sulfasalazine, immunosuppressants such as azathioprine or mercaptopurine, biologics such as adalimumab or infliximab, and symptom medicines such as painkillers, laxatives or antidiarrhoeals. Enteral liquid nutrition may replace medicines in some, including children or people unable to take steroids' },
         { t: 'Ulcerative colitis medicines include aminosalicylates such as mesalazine, short courses of steroids for flares, immunosuppressants and biologic or targeted medicines. [NHS]', full: 'Ulcerative colitis care aims to ease flares and prevent recurrence, depending on symptoms and affected bowel extent. Anti-inflammatory options include aminosalicylates such as mesalazine or sulfasalazine, usually short courses of steroids such as prednisolone for flares, immunosuppressants and biologic or targeted medicines blocking specific proteins, alone or in combination' },
-        { t: 'Crohn\'s surgery removes damaged bowel for severe symptoms or complications; it can reduce symptoms, but they may return in another part of the gut. [NHS]', full: 'Crohn\'s surgery may be offered for localised symptoms or severe symptoms that do not respond to medicines, or may be needed for complications. It can involve removing damaged bowel and joining healthy ends or creating an ileostomy or colostomy. Surgery can reduce symptoms, but symptoms may return in another part of the gut' }] },
+        { t: 'Crohn\'s surgery removes damaged bowel for severe symptoms or complications; it can reduce symptoms, but they may return in another part of the gut. [NHS]', full: 'Crohn\'s surgery may be offered for localised symptoms or severe symptoms that do not respond to medicines, or may be needed for complications. It can involve removing damaged bowel and joining healthy ends or creating an ileostomy or colostomy. Surgery can reduce symptoms, but symptoms may return in another part of the gut' },
+        'In left-sided ulcerative colitis and ulcerative proctitis, topical (rectal) 5-ASA works better than oral 5-ASA or topical steroids [Gisbert 2024]',
+        'Patients with acute severe ulcerative colitis who are assessed with a suitable scoring system and fail to respond to intravenous corticosteroids by day 3 should be offered rescue therapy [Rosiou 2021]'] },
       { h: 'Complications', section: 'Complications', rows: [15], bridge: 'Ulcerative colitis is rarely life-threatening, but it can cause problems beyond the gut.', pts: [
         { t: 'Ulcerative colitis complications include poor nutrient absorption, delayed growth in children, anaemia, a higher bowel cancer risk (so screening is offered), osteoporosis, depression and anxiety. [NHS]', full: 'Ulcerative colitis is rarely life-threatening but severe flares may need emergency hospital treatment. Serious complications may include nutrient deficiency due to impaired digestion, delayed puberty or growth in children, anaemia, increased bowel cancer risk with regular screening offered, osteoporosis, depression and anxiety' }],
         read_more: [{ t: 'NHS: Inflammatory bowel disease', url: 'https://www.nhs.uk/conditions/inflammatory-bowel-disease/' }, { t: 'NHS: Crohn\'s disease', url: 'https://www.nhs.uk/conditions/crohns-disease/' }, { t: 'NHS: Ulcerative colitis', url: 'https://www.nhs.uk/conditions/ulcerative-colitis/' }] }
@@ -1603,7 +1647,9 @@ const STORIES = {
     sources: [
       { t: 'Inflammatory bowel disease (IBD), www.nhs.uk (updated 2026-09-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/inflammatory-bowel-disease/' },
       { t: 'Crohn\'s disease, www.nhs.uk (updated 2025-04-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/crohns-disease/' },
-      { t: 'Ulcerative colitis, www.nhs.uk (updated 2026-08-20). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/ulcerative-colitis/' }
+      { t: 'Ulcerative colitis, www.nhs.uk (updated 2026-08-20). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/ulcerative-colitis/' },
+      { t: 'Gisbert JP, Chaparro M. Common Mistakes in Managing Patients with Inflammatory Bowel Disease. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13164795. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13164795' },
+      { t: 'Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine. 2021. https://doi.org/10.1007/s11739-021-02704-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11739-021-02704-0' }
     ],
     must: ['Acute severe colitis and toxic megacolon', 'Medicines to avoid in a severe flare'],
     gaps: [
@@ -1772,8 +1818,9 @@ const STORIES = {
         'A stomach ulcer may also cause indigestion, heartburn, bloating, and feeling or being sick [NHS]',
         'Tests for a suspected stomach ulcer may include a breath test for H pylori, a stool sample test and a blood test [NHS]',
         { t: 'Suspected stomach ulcers may be tested for a cause and referred for a gastroscopy. [NHS]', full: 'A person whose GP thinks they may have a stomach ulcer may have tests arranged to find the cause, and may be referred for a gastroscopy, in which a thin flexible camera tube is passed through the mouth into the stomach' }] },
-      { h: 'It is bleeding: how is it stopped?', section: 'Management', rows: [8, 25, 26, 28], pts: [
+      { h: 'It is bleeding: how is it stopped?', section: 'Management', rows: [8, 25, 26, 28, 38], pts: [
         { t: 'Call 999 or go to A&E for vomiting bright red or coffee-ground blood, bloody or black, sticky stools, severe abdominal pain or tenderness, or sudden chest pain. [NHS]', full: 'Anyone should call 999 or go to A&E if they vomit bright red blood or vomit that looks like ground coffee, pass bloody or black, sticky, very smelly stools, have severe tummy pain or a tummy that hurts to touch, or have sudden chest pain' },
+        'In upper gastrointestinal bleeding, a common medical emergency, thorough initial assessment and appropriate resuscitation are essential to stabilise the patient [Orpen-Palmer 2023]',
         'In suspected bleeding peptic ulcer, endoscopy should be performed as soon as possible, especially in high-risk patients [Tarasconi 2020]',
         'In recurrent bleeding from a peptic ulcer, endoscopy is recommended as the first-line treatment [Tarasconi 2020]',
         'Unstable patients with a bleeding peptic ulcer that does not respond to endoscopy or embolisation are suggested to have immediate surgery [Tarasconi 2020]'] },
@@ -1785,7 +1832,8 @@ const STORIES = {
         more: [
         'A doctor treating a stomach ulcer may also recommend stopping smoking, stopping or changing medicines that worsen symptoms, and help with stress, anxiety and depression [NHS]',
         'After seeing a GP, people with a stomach ulcer should not take anti-inflammatory painkillers such as ibuprofen without asking a doctor, smoke, or drink too much alcohol [NHS]'] },
-      { h: 'What if it goes right through?', section: 'Complications', rows: [18, 19, 20, 22, 23, 24], pts: [
+      { h: 'What if it goes right through?', section: 'Complications', rows: [18, 19, 20, 22, 23, 24, 43], pts: [
+        'A perforated stomach or duodenal ulcer usually starts with sudden abdominal pain [Tarasconi 2020]',
         'In patients with acute abdomen from suspected perforated peptic ulcer, CT scan imaging is recommended (strong recommendation based on low-quality evidence, 1C) [Tarasconi 2020]',
         { t: 'A perforated ulcer with significant free gas, leaking contrast or signs of peritonitis: an operation is recommended. [Tarasconi 2020]', full: 'In patients with perforated peptic ulcer with significant pneumoperitoneum or extraluminal contrast extravasation or signs of peritonitis, operative treatment is recommended (strong recommendation based on low-quality evidence, 1C)' },
         'Patients with a perforated peptic ulcer should be given broad-spectrum antibiotics [Tarasconi 2020]',
@@ -1810,6 +1858,7 @@ const STORIES = {
       { t: 'Stomach ulcer, www.nhs.uk (updated 2025-08-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stomach-ulcer/' },
       { t: 'Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES. 2020. https://doi.org/10.1186/s13017-019-0283-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13017-019-0283-9' },
       { t: 'Amalia R, Vidyani A, I’tishom R et al. The Prevalence, Etiology and Treatment of Gastroduodenal Ulcers and Perforation: A Systematic Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041063. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041063' },
+      { t: 'Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113678. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12113678' },
       { t: 'Kamada T, Satoh K, Itoh T et al. Evidence-based clinical practice guidelines for peptic ulcer disease 2020. Journal of Gastroenterology. 2021. https://doi.org/10.1007/s00535-021-01769-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00535-021-01769-0' },
       { t: 'Steyn PF, Karusseit O. Gastric perforation biopsy: is it obsolete?. Langenbeck\'s Archives of Surgery. 2024. https://doi.org/10.1007/s00423-024-03325-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00423-024-03325-9' }
     ],
@@ -1819,7 +1868,6 @@ const STORIES = {
       { t: 'How long before a breath test to stop a proton pump inhibitor' },
       { t: 'Eradication drug choices and doses' },
       { t: 'Scoring how severe a bleed is' },
-      { t: 'Resuscitation before endoscopy' },
       { t: 'What a perforation looks like' },
       { t: 'How long to take a proton pump inhibitor after a bleed' }
     ]
@@ -1842,11 +1890,13 @@ const STORIES = {
       { h: 'Getting a diagnosis', section: 'Investigations', rows: [7, 8], bridge: 'There is no single test, so the earlier someone is seen, the better.', pts: [
         'Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better [NHS]',
         'Schizophrenia has no single test and is usually diagnosed after an assessment by a mental health professional such as a psychiatrist [NHS]'] },
-      { h: 'Treatment and recovery', section: 'Management', rows: [10, 11, 12, 13], pts: [
+      { h: 'Treatment and recovery', section: 'Management', rows: [10, 11, 12, 13, 18, 52], pts: [
         'Schizophrenia is usually treated with a combination of medicine and therapy tailored to the person, in most cases antipsychotic medicines and cognitive behavioural therapy (CBT) [NHS]',
         'People with schizophrenia usually get help from a community mental health team, which can offer day-to-day support and treatment depending on each person\'s needs [NHS]',
         'Many people with schizophrenia recover, though symptoms may return at times (relapses), and support and treatment can reduce its impact on daily life [NHS]',
-        { t: 'Recognising the signs of an acute episode, taking medicine as prescribed and talking to others about it can lower the chance of severe relapses. [NHS]', full: 'Managing schizophrenia well can lower the chance of severe relapses, for example by recognising the signs of an acute episode, taking medicine as prescribed, and talking to others about the condition' }],
+        { t: 'Recognising the signs of an acute episode, taking medicine as prescribed and talking to others about it can lower the chance of severe relapses. [NHS]', full: 'Managing schizophrenia well can lower the chance of severe relapses, for example by recognising the signs of an acute episode, taking medicine as prescribed, and talking to others about the condition' },
+        'The gold-standard medicine when schizophrenia resists treatment is clozapine [Skokou 2022]',
+        'The cornerstone of treating neuroleptic malignant syndrome is stopping the causative drug at once and giving intensive supportive care [Özdemir 2026]'],
         read_more: [{ t: 'NHS: Schizophrenia', url: 'https://www.nhs.uk/conditions/schizophrenia/' }] }
     ],
     remember: [
@@ -1855,7 +1905,9 @@ const STORIES = {
       'Treatment is usually antipsychotic medicines and CBT, and many people recover.'
     ],
     sources: [
-      { t: 'Overview - Schizophrenia, www.nhs.uk (updated 2023-04-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/schizophrenia/' }
+      { t: 'Overview - Schizophrenia, www.nhs.uk (updated 2023-04-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/schizophrenia/' },
+      { t: 'Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals. 2022. https://doi.org/10.3390/ph15070817. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph15070817' },
+      { t: 'Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina. 2026. https://doi.org/10.3390/medicina62020378. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina62020378' }
     ],
     must: ['Suicide risk, and when someone is in danger', 'Side effects and monitoring of antipsychotics'],
     gaps: [
@@ -1963,7 +2015,7 @@ const STORIES = {
   // built:Chlamydia:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Chlamydia': {
     shape: 'presentation',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers how chlamydia spreads, symptoms by body site, testing, treatment, partners, complications and prevention. The gaps list which antibiotics are used, screening programmes and lymphogranuloma venereum.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers how chlamydia spreads, symptoms by body site, testing, treatment, partners, complications and prevention. The gaps list screening programmes and lymphogranuloma venereum.',
     idea: 'Chlamydia is a sexually transmitted infection that most people with it have no symptoms of, so testing matters; it is treated with antibiotics, and untreated it can cause pelvic inflammatory disease, infertility or ectopic pregnancy.',
     steps: [
       { h: 'A silent STI', section: 'Pathophysiology', rows: [2, 3, 4, 5], pts: [
@@ -1971,16 +2023,20 @@ const STORIES = {
         'Chlamydia spreads through vaginal fluid and semen, during vaginal, oral or anal sex without a condom, or on sex toys and hands [NHS]',
         'Chlamydia in pregnancy can pass to the baby during birth [NHS]',
         'Most people with chlamydia have no symptoms [NHS]'] },
-      { h: 'Symptoms when there are any', section: 'Presentation', rows: [6, 7, 8], bridge: 'When chlamydia does cause symptoms, they depend on where the infection is.', pts: [
+      { h: 'Symptoms when there are any', section: 'Presentation', rows: [6, 7, 8, 38], bridge: 'When chlamydia does cause symptoms, they depend on where the infection is.', pts: [
         'In anyone with a vagina, chlamydia may cause unusual vaginal discharge, bleeding after sex or between periods, burning on passing urine and lower tummy pain [NHS]',
         { t: 'In anyone with a penis it may cause white, cloudy or watery discharge, burning and itching around the penis and testicles, testicular pain and swelling, and burning on passing urine. [NHS]', full: 'In anyone with a penis, chlamydia may cause white, cloudy or watery discharge from the penis, burning and itching around the testicles and penis, testicular pain and swelling, and burning on passing urine' },
-        'Chlamydia in other areas exposed to semen or vaginal fluid can cause pain, bleeding and discharge from the bottom, a sore throat, or red, painful eyes with discharge [NHS]'] },
-      { h: 'Test, treat, test again', section: 'Management', rows: [9, 10, 11, 12, 13], pts: [
+        'Chlamydia in other areas exposed to semen or vaginal fluid can cause pain, bleeding and discharge from the bottom, a sore throat, or red, painful eyes with discharge [NHS]',
+        'If testicular torsion is suspected, patients should be referred to a urologist immediately for urgent treatment, while waiting for imaging results [Bao 2025]'] },
+      { h: 'Test, treat, test again', section: 'Management', rows: [9, 10, 11, 12, 13, 34, 35], pts: [
         'Testing for chlamydia may use a urine sample or a swab from the penis or vagina (which may be self-taken), and swabs from the anus, throat or eyes if affected [NHS]',
         'People without symptoms can still be tested for chlamydia, including with a home self-test kit sent to a lab, and may be offered tests for other STIs [NHS]',
         'Chlamydia is treated with antibiotics, sometimes started before the test results are back [NHS]',
         'After treatment for chlamydia, a person may need a repeat test to check the infection has gone [NHS]',
-        'Current and recent sexual partners of someone with chlamydia need testing, and a sexual health clinic can help the patient contact them or contact them itself [NHS]'] },
+        'Current and recent sexual partners of someone with chlamydia need testing, and a sexual health clinic can help the patient contact them or contact them itself [NHS]',
+        'Doxycycline is the first-line treatment for uncomplicated genital chlamydia, with other medicines as alternatives, for example when it is contraindicated [Rodrigues 2022]'],
+        more: [
+        'In pregnant women with chlamydia, doxycycline and levofloxacin are contraindicated, and azithromycin is suggested over erythromycin or amoxicillin [Rodrigues 2022]'] },
       { h: 'If it is not treated', section: 'Complications', rows: [15, 16, 17, 18], bridge: 'Untreated chlamydia can spread and cause lasting harm.', pts: [
         'Untreated chlamydia can lead to pelvic inflammatory disease (infection of the womb, fallopian tubes and ovaries), which can cause infertility or ectopic pregnancy [NHS]',
         'Untreated chlamydia can also cause infection in the testicles and reactive arthritis (joint pain), which usually gets better after a few months [NHS]',
@@ -1994,11 +2050,12 @@ const STORIES = {
       'Untreated, it can cause pelvic inflammatory disease, infertility or ectopic pregnancy.'
     ],
     sources: [
-      { t: 'Chlamydia, www.nhs.uk (updated 2024-10-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chlamydia/' }
+      { t: 'Chlamydia, www.nhs.uk (updated 2024-10-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chlamydia/' },
+      { t: 'Bao B, Wen H, Wang F et al. Inflammation of the male reproductive system: clinical aspects and mechanisms. Frontiers in Endocrinology. 2025. https://doi.org/10.3389/fendo.2025.1547020. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2025.1547020' },
+      { t: 'Rodrigues R, Marques L, Vieira-Baptista P et al. Therapeutic Options for Chlamydia trachomatis Infection: Present and Future. Antibiotics. 2022. https://doi.org/10.3390/antibiotics11111634. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/antibiotics11111634' }
     ],
     must: ['Sudden testicular pain: ruling out torsion', 'How long to wait before sex after treatment'],
     gaps: [
-      { t: 'Which antibiotics are used' },
       { t: 'Screening programmes' }
     ]
   },
@@ -2439,6 +2496,10 @@ const STORIES = {
       { h: 'How the stroke type is assessed', section: 'Investigations', rows: [14, 24], bridge: 'Tests after a suspected stroke can show what type of stroke it was.', pts: [
         { t: 'Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type. [NHS]', full: 'If a doctor thinks someone has had a stroke, they will arrange tests such as blood tests; CT, MRI and ultrasound scans to check in and around the brain; and an ECG to check the heart, with these tests able to show the stroke type' },
         { t: 'A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation. [Mead 2023]', full: 'Among the multiple stroke guidelines globally, in a review summary most recommendations came from high-income countries, and most did not consider comorbidity, resource implications or implementation' }] },
+      { h: 'Treatment in hospital', section: 'Management', rows: [27, 29, 36], pts: [
+        'In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered [Mead 2023]',
+        'In spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible [Mead 2023]',
+        'Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA) [NHS]'] },
       { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21], bridge: 'Some stroke medicines are given long term.', pts: [
         { t: 'After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke. [NHS]', full: 'After a stroke or TIA (mini-stroke), people are at higher risk of another stroke but can lower their risk by quitting smoking, eating a balanced diet, exercising and cutting down alcohol; they should not forget medicines for underlying conditions such as high blood pressure or diabetes and should talk to a GP about any medicine problems' }],
         table: { cap: 'What a home recovery plan after discharge may include', head: ['Area', 'Support'], rows: [
@@ -2462,6 +2523,7 @@ const STORIES = {
       { t: 'Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal. 2022. https://doi.org/10.1093/eurheartj/ehac684. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehac684' },
       { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
       { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
+      { t: 'Treatment - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/' },
       { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
     ],
     must: ['Emergency treatment, including clot-busting and clot removal', 'Preventing another stroke: which medicine and why', 'Symptoms that go away (TIA)'],
@@ -2561,11 +2623,12 @@ const STORIES = {
       { h: 'Is a normal saturation enough?', section: 'Investigations', rows: [35, 38], pts: [
         'The diagnosis of obesity hypoventilation syndrome is often delayed because pulse oximetry is used alone, which neglects possible hypercapnia at onset, even without hypoxaemia [Orozco 2024]',
         { t: 'In Guillain-Barré syndrome, respiratory muscle weakness can lead to respiratory failure. Pulse oximetry is rarely useful, because desaturation typically occurs late. Head lift and forced vital capacity are commonly used to assess patients. [Weiss 2025]', full: 'In Guillain-Barré syndrome, where respiratory muscle weakness can lead to respiratory failure, pulse oximetry is rarely useful, because desaturation typically occurs late; the ability to lift the head and forced vital capacity are commonly used to assess patients' }] },
-      { h: 'What does oxygen treat?', section: 'Management', rows: [13, 28, 30, 31], pts: [
+      { h: 'What does oxygen treat?', section: 'Management', rows: [13, 28, 30, 31, 49], pts: [
         'Oxygen is a treatment for hypoxaemia, not breathlessness, and supplemental oxygen does not improve dyspnoea and breathlessness in patients who are not hypoxaemic [Thille 2024]',
         'High-concentration oxygen therapy increases arterial carbon dioxide in patients with COPD, asthma, pneumonia, obesity and acute lung injury [Pilcher 2020]',
         { t: 'Low oxygen in the alveoli or mixed venous blood normally triggers hypoxic pulmonary vasoconstriction. This redirects blood towards ventilated lung and reduces shunting. The response is impaired in lung injury. [Slobod 2022]', full: 'Low oxygen in the alveoli or mixed venous blood normally triggers hypoxic pulmonary vasoconstriction, which redirects blood towards ventilated lung and reduces shunting; this response is impaired in lung injury' },
-        { t: 'Two proposed mechanisms for that rise in carbon dioxide: less hypoxic drive to breathe, which decreases ventilation; and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space. [Pilcher 2020]', full: 'The proposed mechanisms by which oxygen therapy raises arterial carbon dioxide include less hypoxic drive to breathe, which decreases ventilation, and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space' }] },
+        { t: 'Two proposed mechanisms for that rise in carbon dioxide: less hypoxic drive to breathe, which decreases ventilation; and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space. [Pilcher 2020]', full: 'The proposed mechanisms by which oxygen therapy raises arterial carbon dioxide include less hypoxic drive to breathe, which decreases ventilation, and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space' },
+        'Non-invasive ventilation with two levels of positive pressure (BiPAP) is a first-line treatment for selected patients with acute hypercapnic respiratory failure [Ovtcharenko 2022]'] },
       { h: 'Can breathing support harm the lungs?', section: 'Complications', rows: [15, 16, 29], pts: [
         { t: 'Tidal volumes do not increase when switching from conventional oxygen to high-flow nasal oxygen. Patients with strong inspiratory efforts could still develop lung injury, whatever the type of non-invasive support. [Thille 2024]', full: 'Although tidal volumes do not increase when switching from conventional oxygen to high-flow nasal oxygen, patients with strong inspiratory efforts could still develop lung injury, whatever the type of non-invasive respiratory support' },
         'In ARDS, ventilation with a high inspired oxygen fraction can worsen shunt by washing out alveolar nitrogen and promoting atelectasis [Slobod 2022]'],
@@ -2588,7 +2651,8 @@ const STORIES = {
       { t: 'Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare. 2018. https://doi.org/10.3390/healthcare6040145. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare6040145' },
       { t: 'Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society. 2024. https://doi.org/10.1093/sleepadvances/zpae033. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/sleepadvances/zpae033' },
       { t: 'Weiss N, Marois C, Le Guennec L et al. Critical insights for intensivists on Guillain-Barré syndrome. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01464-w. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01464-w' },
-      { t: 'Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine. 2020. https://doi.org/10.1186/s12890-020-1132-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12890-020-1132-z' }
+      { t: 'Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine. 2020. https://doi.org/10.1186/s12890-020-1132-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12890-020-1132-z' },
+      { t: 'Ovtcharenko N, Ho E, Alhazzani W et al. High-flow nasal cannula versus non-invasive ventilation for acute hypercapnic respiratory failure in adults: a systematic review and meta-analysis of randomized trials. Critical Care. 2022. https://doi.org/10.1186/s13054-022-04218-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13054-022-04218-3' }
     ],
     must: ['Oxygen targets, including people who retain carbon dioxide', 'Blood gases, non-invasive ventilation and when to escalate', 'Common causes, including pulmonary oedema and COPD'],
     gaps: [
@@ -2810,66 +2874,78 @@ const STORIES = {
   // built:Asthma:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Asthma': {
     shape: 'mechanism',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers airway changes, symptom variability, assessment, action plans, inhaler arrangements and emergency help. The gaps list specific diagnostic, prescribing and attack management details outside the agreed statements.',
-    idea: 'Inflammation and narrowing in asthma can limit airflow, with several airway changes contributing to its variability. Symptoms usually come and go and may be worse at night or early in the morning.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers why airways narrow, testing, inhaler plans, signs of a dangerous attack, trapped air, emergency treatment and ventilation. The gaps list what the agreed statements leave out.',
+    idea: 'Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other irritants. The airways tighten, causing wheeze and shortness of breath.',
     steps: [
-      { h: 'Why the airways narrow', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6], pts: [
-        'Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other environmental irritants, resulting in bronchoconstriction, wheeze and shortness of breath [Hough 2020]',
-        'Airway swelling in asthma narrows the airways and causes breathing problems and asthma symptoms [NHS]',
-        'Variable airflow limitation in people with asthma results from a combination of bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling [Hough 2020]',
-        { t: 'Asthma airflow is variably limited by bronchoconstriction, oedema, mucus, hyper-responsiveness and remodelling. Limitation may persist or become fixed in some. [Hough 2020]', full: 'In asthma, variable airflow limitation is due to bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling in combination. In a subset of patients it may progress to persistent airflow limitation or fixed airway obstruction' }],
-        more: [
-        'Four subgroups of adults with asthma were identified: eosinophilic, neutrophilic, mixed granulocytic with both sputum eosinophils and neutrophils, and paucigranulocytic with neither [Hough 2020]'] },
-      { h: 'How symptoms vary', section: 'Presentation', rows: [7, 8, 9, 10, 11, 23, 25], pts: [
+      { h: 'What narrows the airway?', section: 'Presentation', rows: [4, 6, 7, 8, 9, 10, 11, 29], pts: [
+        { t: 'Variable airflow limitation comes from bronchoconstriction, airway oedema, mucus secretion, hyper-responsiveness and remodelling together. In some patients it may become persistent or fixed. [Hough 2020]', full: 'In asthma, variable airflow limitation is due to bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling in combination. In a subset of patients it may progress to persistent airflow limitation or fixed airway obstruction' },
         'The main symptoms of asthma are problems with breathing, such as wheezing, coughing, shortness of breath and chest tightness [NHS]',
-        'Asthma symptoms can range from mild to severe, usually come and go, and may be worse at night and early in the morning [NHS]',
         'In people with asthma, allergies, exercise, smoke, cold air or infections are examples of things that can trigger symptoms [NHS]',
+        'Asthma symptoms can range from mild to severe, usually come and go, and may be worse at night and early in the morning [NHS]',
         'Workplace exposures, such as breathing in certain chemicals, can also cause asthma [NHS]'],
         more: [
-        'Asthma is often lifelong, although asthma in young children sometimes goes away by the time they are teenagers or adults [NHS]',
-        'Asthma prevalence, severity and mortality vary greatly by geography. Prevalence is higher in high income countries, while most asthma-related mortality occurs in low-middle income countries [Dharmage 2019]'],
-        table: { cap: 'Triggers, likelihood factors and workplace causes', head: ['Relationship to asthma', 'Examples'], rows: [
-          ['Can trigger symptoms in people with asthma', 'Allergies, exercise, smoke, cold air or infections'],
-          ['Asthma may be more likely with', 'Eczema, hay fever or food allergies, or relatives with asthma, hay fever, eczema or allergies'],
-          ['Asthma may be more likely with', 'Prematurity or low birth weight, childhood exposure to high air pollution or cigarette smoke, or childhood illnesses affecting breathing such as bronchiolitis or croup'],
-          ['Asthma may be more likely with', 'Overweight'],
-          ['Can cause asthma', 'Workplace exposures such as breathing in certain chemicals']], src: 'NHS' } },
-      { h: 'How asthma is assessed', section: 'Investigations', rows: [12, 13, 14], pts: [
-        'Asthma can take time to diagnose because symptoms often vary over time and breathing problems have different possible causes [NHS]',
-        'If you or your child have asthma symptoms, a GP or nurse will ask questions and listen to your chest [NHS]',
-        { t: 'Asthma checks may need a simple breathing test and sometimes a blood test. A handheld peak flow meter may be used at home for a few weeks to check lungs. [NHS]', full: 'To check for signs of asthma, you may need a simple breathing test and sometimes a blood test. You may also be given a handheld peak flow meter to use at home for a few weeks to check how well your lungs work' }] },
-      { h: 'How daily care is planned', section: 'Management', rows: [15, 16, 17, 18, 24], pts: [
-        'People with asthma should have check-ups at least yearly to see how well treatment works, including checking inhaler use and whether the asthma action plan is up to date [NHS]',
-        { t: 'Asthma team covers when/how to use meds, monitoring, trigger avoidance, symptom relief and action if worse. Take print and/or digital plan to each asthma visit. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' },
+        'In type 2 asthma, interleukin-5 is the key cytokine in the differentiation, maturation and survival of eosinophils [Maniscalco 2023]',
+        'Four subgroups of adults with asthma were identified: eosinophilic, neutrophilic, mixed granulocytic with both sputum eosinophils and neutrophils, and paucigranulocytic with neither [Hough 2020]',
+        { t: 'Asthma may be more likely with allergies such as eczema or hay fever, relatives with asthma or allergies, premature birth, childhood smoke exposure or being overweight (more in the full wording). [NHS]', full: 'Asthma may be more likely in people who have allergies such as eczema, hay fever or food allergies, have relatives with asthma, hay fever, eczema or allergies, were born prematurely or at low birth weight, had childhood exposure to high air pollution or cigarette smoke, had childhood illnesses affecting breathing such as bronchiolitis or croup, or are overweight' }] },
+      { h: 'How do you prove it?', section: 'Investigations', rows: [13, 26, 27, 28], pts: [
+        { t: 'Tests may include a simple breathing test, sometimes a blood test, and a peak flow meter to use at home for a few weeks. [NHS]', full: 'To check for signs of asthma, you may need a simple breathing test and sometimes a blood test. You may also be given a handheld peak flow meter to use at home for a few weeks to check how well your lungs work' },
+        { t: 'FeNO testing has a greater role in confirming than in excluding asthma. Its specificity is higher than its sensitivity, especially early in the disease. [Maniscalco 2023]', full: 'Fractional exhaled nitric oxide (FeNO) testing for asthma suggests a greater role in confirming than in excluding the diagnosis, because specificity is higher than sensitivity, especially early in the disease, when spirometric changes in reversibility have not yet appeared' }],
+        more: [
+        { t: 'FeNO is used with history, spirometry and other biomarkers to support the diagnosis, predict response to inhaled corticosteroids and find the best dose (more in the full wording). [Maniscalco 2023]', full: 'In asthma, FeNO has been used with clinical history, spirometry and other biomarkers to support the diagnosis, as a surrogate marker of airway eosinophilic inflammation, to predict response to inhaled corticosteroids and to establish the optimal dose for asthma control' },
+        { t: 'Cough variant asthma shows as a dry cough without wheeze or breathlessness. Key criteria are a positive bronchial provocation test and bronchodilators preventing the cough. [Maniscalco 2023]', full: 'Cough variant asthma, an atypical asthma phenotype with airway hyperresponsiveness and chronic eosinophilic inflammation, shows itself as a non-productive cough without wheezing or shortness of breath; the most important diagnostic criteria are a positive bronchial provocation test and bronchodilator therapy preventing the cough' }] },
+      { h: 'Which inhaler?', section: 'Management', rows: [15, 16, 17, 18, 23, 24, 49, 50, 52], pts: [
+        { t: 'Options are an anti-inflammatory reliever (AIR) for symptoms only, one maintenance and reliever (MART) inhaler, or a daily preventer plus a blue reliever. A blue reliever should not be given on its own. [NHS]', full: 'Depending on symptom severity, people with asthma may be offered an anti-inflammatory reliever (AIR) inhaler for symptoms only, a maintenance and reliever therapy (MART) inhaler for daily prevention and symptom relief, or two separate inhalers: a daily preventer and a blue reliever for symptoms. A blue reliever should not be given on its own' },
+        'Inhaled corticosteroids are the mainstay of asthma medicines: they suppress eosinophilic inflammation, with fewer symptoms, attacks and asthma deaths [Couillard 2020]',
         'If inhalers fail to stop asthma symptoms, the care team may recommend a stronger inhaler or tablets that make breathing easier, such as montelukast [NHS]',
-        'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well [NHS]'],
-        table: { cap: 'Inhaler options that may be offered depending on symptom severity', head: ['Option', 'When it is used'], rows: [
-          ['Anti-inflammatory reliever (AIR)', 'For symptoms only'],
-          ['Maintenance and reliever therapy (MART)', 'One inhaler for daily prevention and symptom relief'],
-          ['Two separate inhalers', 'A daily preventer and a blue reliever for symptoms (a blue reliever should not be given on its own)']], src: 'NHS', rule: 'AIR is for symptoms only, MART serves both daily prevention and symptom relief, and a blue reliever should not be given on its own.' } },
-      { h: 'When an attack needs emergency help', section: 'Management', rows: [19, 21], pts: [
-        'An asthma attack involves severe symptoms and difficulty breathing and can be life-threatening [NHS]',
-        'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]'] }
+        'Montelukast can cause neuropsychiatric effects, including irritability, agitation, nightmares, depression, anxiety, hallucinations, sleep problems, and suicidal thoughts and attempts [Altaş 2023]',
+        'People with asthma should have check-ups at least yearly to see how well treatment works, including checking inhaler use and whether the asthma action plan is up to date [NHS]',
+        { t: 'The care team explains medicines, monitoring, avoiding triggers and what to do if symptoms worsen. These go in an action plan to take to every appointment. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' }],
+        more: [
+        'Asthma is often lifelong, although asthma in young children sometimes goes away by the time they are teenagers or adults [NHS]',
+        { t: 'In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife. [NHS]', full: 'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well' },
+        'In asthma, short-acting beta-2 agonists such as salbutamol can still be used for relief, but always in combination with a regular inhaled corticosteroid [Couillard 2020]'] },
+      { h: 'Quiet chest, normal gas: better?', section: 'Presentation', rows: [21, 43, 45, 47], pts: [
+        'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]',
+        'In a severe asthma exacerbation (life-threatening, requiring emergency management, or both) a normal or a raised carbon dioxide level is a criterion of severity [Le 2019]',
+        { t: 'Signs of imminent respiratory arrest include paradoxical thoraco-abdominal movement, a silent chest without wheeze, and bradycardia (more in the full wording). [Kostakou 2019]', full: 'In an asthma exacerbation, signs of an imminent respiratory arrest that are crucial to identify include paradoxical thoraco-abdominal movement, a silent chest with absence of wheeze, and bradycardia, while the absence of pulsus paradoxus might imply muscle fatigue' },
+        { t: 'In acute severe asthma, it is imperative to look for pneumothorax, pneumomediastinum and pneumonia, which might worsen the exacerbation and need their own treatment. [Kostakou 2019]', full: 'When examining a patient with acute severe asthma, it is imperative to diagnose any condition that might worsen the exacerbation and needs its own treatment: pneumothorax, pneumomediastinum and pneumonia' }] },
+      { h: 'What do you give, and when to ventilate?', section: 'Management', rows: [32, 33, 35, 37, 38, 39, 40], pts: [
+        'In acute asthma exacerbations, repeated or continuous short-acting beta-2-agonist treatment is considered the cornerstone of therapy [Gayen 2024]',
+        { t: 'In adults with moderate-to-severe exacerbations, ipratropium with a short-acting beta-2-agonist is recommended in the emergency department, and is associated with fewer hospitalisations. [Gayen 2024]', full: 'In adults with moderate-to-severe asthma exacerbations, ipratropium with a short-acting beta-2-agonist in the emergency department is recommended and is associated with fewer hospitalisations' },
+        { t: 'Systemic corticosteroids are essential when an exacerbation is refractory to intensive bronchodilators, as persistent obstruction is likely due to airway inflammation. The best dose in severe attacks is unclear. [Gayen 2024]', full: 'Systemic corticosteroid therapy is essential for the resolution of asthma exacerbations that are refractory to intensive bronchodilator therapy because persistent airflow obstruction is likely due to airway inflammation, but optimal corticosteroid dosing in severe asthma exacerbations is unclear' },
+        { t: 'Main indications for invasive ventilation are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis or progressive fatigue. [Gayen 2024]', full: 'The primary indications for invasive mechanical ventilation in severe asthma exacerbations are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis and/or progressive respiratory fatigue' }],
+        more: [
+        { t: 'High-dose beta-2-agonist therapy can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first. [Gayen 2024]', full: 'High-dose beta-2-agonist therapy, used in acute asthma, can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first' },
+        { t: 'Non-invasive ventilation reduces invasive ventilation and mortality in COPD exacerbations with respiratory failure, but similarly robust evidence does not exist for acute asthma. [Gayen 2024]', full: 'Non-invasive ventilation has been shown to reduce invasive ventilation and mortality in respiratory failure from COPD exacerbations, but similarly robust evidence does not exist for acute asthma exacerbations' },
+        'Life-threatening complications of traditional ventilation strategies in asthma exacerbations include systemic hypotension from hyperinflation, air trapping and pneumothoraces [Gayen 2024]'] },
+      { h: 'What does trapped air do?', section: 'Pathophysiology', rows: [30, 31], pts: [
+        { t: 'In an acute exacerbation, limited expiratory flow is thought to compromise alveolar emptying and trap air. This raises end-expiratory lung volume and lowers inspiratory capacity. [Gayen 2024]', full: 'Dynamic hyperinflation in an acute asthma exacerbation is thought to be due to expiratory flow limitation, which compromises alveolar emptying and traps air, raising end-expiratory lung volume and decreasing inspiratory capacity' },
+        { t: 'These large lung volumes can reduce blood flow in thoracic vessels. This can lower cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus (more in the full wording). [Gayen 2024]', full: 'In an acute asthma exacerbation, the large lung volumes of dynamic hyperinflation can reduce blood flow in thoracic vessels, which can lower left ventricular preload and afterload and cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus in unassisted breathing' }] }
     ],
     remember: [
-      'Asthma symptoms usually come and go and may be worse at night or early in the morning.',
-      'A blue reliever should not be given on its own.',
-      'Call 999 during an asthma attack if the person gets worse at any time, does not improve after the maximum reliever dose or has no asthma inhaler.'
+      'In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.',
+      'A silent chest with absence of wheeze is a sign of imminent respiratory arrest.',
+      'A blue reliever inhaler should not be given on its own for asthma.'
     ],
-    predict: { q: 'Which feature contributes to variable airflow limitation in asthma?', opts: ['Swelling of the airways', 'Feeling chest tightness'], a: 0, step: 0, why: 'Airway swelling is one of several changes that contributes to variable airflow limitation in asthma.', rows: [3, 5, 7] },
-    explain: { q: 'Explain how AIR and MART differ in when they are used.', check: ['AIR is an anti-inflammatory reliever used for symptoms only', 'MART has a daily prevention role and also gives symptom relief'], rows: [17] },
+    predict: { q: 'In a severe asthma attack, the carbon dioxide level comes back normal. Is that reassuring?', opts: ['No, a normal level is a sign of severity', 'Yes, gas exchange is fine', 'Yes, only a raised level matters'], a: 0, step: 3, why: 'In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.', rows: [45] },
+    explain: { q: 'Which findings in an asthma attack look better than they are?', check: ['A normal carbon dioxide level is a criterion of severity', 'A silent chest without wheeze signals imminent respiratory arrest', 'Absent pulsus paradoxus might imply muscle fatigue'], rows: [43, 45] },
     sources: [
       { t: 'Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine. 2020. https://doi.org/10.3389/fmed.2020.00191. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2020.00191' },
       { t: 'Asthma, www.nhs.uk (updated 2025-04-07). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/asthma/' },
-      { t: 'Dharmage SC, Perret JL, Custovic A. Epidemiology of Asthma in Children and Adults. Frontiers in Pediatrics. 2019. https://doi.org/10.3389/fped.2019.00246. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fped.2019.00246' }
+      { t: 'Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells. 2023. https://doi.org/10.3390/cells12212518. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/cells12212518' },
+      { t: 'Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine. 2020. https://doi.org/10.1177/1753495X20965072. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/1753495X20965072' },
+      { t: 'Altaş U, Altaş ZM, Öz F et al. Evaluation of Neuropsychiatric Effects of Montelukast–Levocetirizine Combination Therapy in Children with Asthma and Allergic Rhinitis. Children. 2023. https://doi.org/10.3390/children10081301. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children10081301' },
+      { t: 'Le Conte P, Terzi N, Mortamet G et al. Management of severe asthma exacerbation: guidelines from the Société Française de Médecine d’Urgence, the Société de Réanimation de Langue Française and the French Group for Pediatric Intensive Care and Emergencies. Annals of Intensive Care. 2019. https://doi.org/10.1186/s13613-019-0584-x. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-019-0584-x' },
+      { t: 'Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8091283. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm8091283' },
+      { t: 'Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13030859. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13030859' }
     ],
     must: ['Grading an attack, including the life-threatening signs', 'Treating an acute attack in hospital'],
     gaps: [
-      { t: 'Diagnostic thresholds, spirometry reversibility, peak-flow variability and interpretation of FeNO, blood eosinophils and bronchial challenge' },
-      { t: 'Distinguishing asthma from COPD and inducible laryngeal obstruction and how to interpret normal tests between episodes' },
-      { t: 'A full age-specific prescribing, treatment adjustment and referral pathway' },
-      { t: 'Inhaler doses and immediate treatment instructions during an asthma attack' },
-      { t: 'Diagnosis and follow-up of occupational asthma' }
+      { t: 'Peak flow cut-offs for severe and life-threatening attacks' },
+      { t: 'When to give steroids and magnesium in an attack' },
+      { t: 'Inhaler steps and doses' },
+      { t: 'Biologic medicines' },
+      { t: 'Why a reliever should not be used alone' }
     ]
   },
   // built:Asthma:end
@@ -3109,11 +3185,12 @@ const STORIES = {
       { h: 'How it is found', section: 'Investigations', rows: [5, 8], bridge: 'An aneurysm often causes no symptoms and is usually found during screening or another investigation.', pts: [
         'Abdominal aortic aneurysms often cause no symptoms and are usually found at screening or during tests for another condition [NHS]',
         'An abdominal ultrasound scan is the main test for finding out whether you have an abdominal aortic aneurysm [NHS]'] },
-      { h: 'What happens during monitoring', section: 'Management', rows: [13, 14, 16, 18], bridge: 'Regular scans are usually needed to see if the aneurysm is growing.', pts: [
+      { h: 'What happens during monitoring', section: 'Management', rows: [13, 14, 16, 18, 19], bridge: 'Regular scans are usually needed to see if the aneurysm is growing.', pts: [
         'Abdominal aortic aneurysms often enlarge over time, and regular scans are usually needed to see whether the aneurysm is growing [NHS]',
         'If the abdominal aortic aneurysm is small, lifestyle changes such as stopping smoking and eating healthily may be recommended to help stop it growing [NHS]',
         'Medicines to lower blood pressure and cholesterol may sometimes be needed in treating an abdominal aortic aneurysm and may help stop it getting bigger [NHS]',
-        { t: 'Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment. [Scali 2023]', full: 'Despite other biological factors implicated in abdominal aortic aneurysm morbidity, diameter remains the single most important predictor used in perioperative assessments of rupture risk' }] },
+        { t: 'Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment. [Scali 2023]', full: 'Despite other biological factors implicated in abdominal aortic aneurysm morbidity, diameter remains the single most important predictor used in perioperative assessments of rupture risk' },
+        'In abdominal aortic aneurysm, watchful waiting with best medical care is indicated for as long as the risk of elective surgical repair exceeds the risk of rupture [Kessler 2022]'] },
       { h: 'When rupture is suspected', section: 'Management', rows: [7, 17], pts: [
         'Emergency surgery is needed if an abdominal aortic aneurysm ruptures [NHS]'],
         flow: { cap: 'When to call 999', steps: [
@@ -3127,7 +3204,8 @@ const STORIES = {
     ],
     sources: [
       { t: 'Abdominal aortic aneurysm, www.nhs.uk (updated 2023-06-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/' },
-      { t: 'Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1323465. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1323465' }
+      { t: 'Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1323465. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1323465' },
+      { t: 'Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines. 2022. https://doi.org/10.3390/biomedicines10010094. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/biomedicines10010094' }
     ],
     must: ['What the hospital does for a suspected rupture', 'New pain in someone with a known aneurysm'],
     gaps: [
@@ -3233,7 +3311,11 @@ const STORIES = {
         table: { cap: 'CKD-mineral bone disorder is a systemic disorder caused by CKD. It can involve one or a combination of these abnormalities.', head: ['Area', 'Possible changes'], rows: [
           ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
           ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
-          ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } }
+          ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } },
+      { h: 'Treatment', section: 'Management', rows: [26, 29, 43], pts: [
+        'Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence [Borg 2023]',
+        'Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is a guideline-recommended addition for people who have both type 2 diabetes and CKD [Borg 2023]',
+        'Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis [Jourdain 2025]'] }
     ],
     remember: [
       'Early kidney disease usually causes no symptoms. It may be diagnosed after blood or urine tests for another reason.',
@@ -3243,7 +3325,9 @@ const STORIES = {
     sources: [
       { t: 'Overview - Chronic kidney disease, www.nhs.uk (updated 2023-03-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-disease/' },
       { t: 'Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology. 2024. https://doi.org/10.3390/pathophysiology31040052. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathophysiology31040052' },
-      { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' }
+      { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
+      { t: 'Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology. 2023. https://doi.org/10.1155/2023/9609266. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2023/9609266' },
+      { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' }
     ],
     must: ['Slowing progression, medicines to stop, and when dialysis is urgent', 'Blood in the urine: ruling out other causes'],
     gaps: [
@@ -3258,7 +3342,7 @@ const STORIES = {
   // built:Deep vein thrombosis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Deep vein thrombosis': {
     shape: 'presentation',
-    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers aetiology, symptoms, help-seeking, ultrasound and complications. The gaps list topics outside the agreed statements.',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers aetiology, symptoms, help-seeking, ultrasound, treatment and complications. The gaps list topics outside the agreed statements.',
     idea: 'A deep vein thrombosis is a clot in a vein, usually in the leg. Proximal clots are far more likely to embolise than clots confined to distal calf veins.',
     steps: [
       { h: 'How a clot can form', section: 'Pathophysiology', rows: [2, 4, 12], pts: [
@@ -3276,6 +3360,9 @@ const STORIES = {
         table: { cap: 'When to seek help', head: ['Situation', 'Action'], rows: [
           ['Suspected DVT', 'Urgent GP appointment or NHS 111'],
           ['DVT symptoms with chest pain or shortness of breath', 'Call 999 or go to A&E']], src: 'NHS', rule: 'Chest pain or shortness of breath with DVT symptoms calls for emergency help.' } },
+      { h: 'Treatment', section: 'Management', rows: [31, 45], pts: [
+        'Anticoagulation is the cornerstone of deep vein thrombosis (DVT) treatment; if it is contraindicated, an inferior vena cava filter is an option, preferably a retrievable one [Zhang 2025]',
+        'For venous thromboembolism, which includes DVT, direct oral anticoagulants are considered the first-line treatment for most patients [Bedrouni 2025]'] },
       { h: 'What can follow a DVT', section: 'Complications', rows: [3, 13, 22], pts: [
         'DVT can be very serious because blood clots can travel to the lungs, which is called a pulmonary embolism [NHS]',
         { t: 'Popliteal/femoral/iliac DVT embolises far more often than isolated below-knee calf DVT (peroneal, posterior/anterior tibial and muscular veins). [Kabashneh 2020]', full: 'A proximal DVT in the popliteal, femoral or iliac veins is far more likely to embolise than a distal DVT below the knee confined to the calf veins (peroneal, posterior, anterior tibial and muscular veins) without a proximal component' },
@@ -3289,12 +3376,14 @@ const STORIES = {
       { t: 'DVT (deep vein thrombosis), www.nhs.uk (updated 2026-04-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/' },
       { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
       { t: 'Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal. 2023. https://doi.org/10.1186/s12959-023-00550-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12959-023-00550-y' },
+      { t: 'Zhang Y, Guo S, Xu J. Multifunctional applications and research advances of low-molecular-weight heparin. Frontiers in Pharmacology. 2025. https://doi.org/10.3389/fphar.2025.1585762. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fphar.2025.1585762' },
+      { t: 'Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14217668. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14217668' },
       { t: 'Kabashneh S, Singh V, Alkassis S. A Comprehensive Literature Review on the Management of Distal Deep Vein Thrombosis. Cureus. 2020. https://doi.org/10.7759/cureus.8048. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.8048' }
     ],
     must: ['Treatment: which anticoagulant and for how long'],
     gaps: [
       { t: 'Clinical probability scoring, D-dimer thresholds and repeat ultrasound pathways' },
-      { t: 'Anticoagulant choice, dose and duration' },
+      { t: 'Anticoagulant dose and duration' },
       { t: 'Prevention and management of post-thrombotic syndrome' }
     ]
   },
@@ -3378,10 +3467,11 @@ const STORIES = {
         { t: 'Tests check the heart rhythm and whether something else is causing the symptoms: they may include an electrocardiogram, echocardiogram, chest X-ray and blood tests [NHS]', full: 'Testing for atrial fibrillation will check the heart rhythm and whether something else could be causing the symptoms; tests may include an electrocardiogram, echocardiogram, chest X-ray and blood tests' }] },
       { h: 'Why it matters', section: 'Complications', rows: [16], pts: [
         'Atrial fibrillation currently has no cure, but treatment should help manage symptoms and lower the risk of complications such as blood clots, stroke and heart failure [NHS]'] },
-      { h: 'Treatment', section: 'Management', rows: [8, 9, 11], bridge: 'So treatment does two jobs: settle the heart and prevent clots.', pts: [
+      { h: 'Treatment', section: 'Management', rows: [8, 9, 11, 36], bridge: 'So treatment does two jobs: settle the heart and prevent clots.', pts: [
         'For atrial fibrillation, medicines may be given to control the rate and rhythm of the heart, such as beta blockers, and to lower the risk of blood clots or stroke, using anticoagulants [NHS]',
         { t: 'Other treatments: ablation (burning, freezing or electrical pulses destroy a section of heart), electrical cardioversion to reset the rhythm, or a pacemaker or implantable cardioverter defibrillator [NHS]', full: 'Other possible treatments for atrial fibrillation include ablation, using burning, freezing or high-energy electrical pulses to destroy a section of the heart; electrical cardioversion to reset the heart rhythm; and fitting a pacemaker or implantable cardioverter defibrillator' },
-        { t: 'People should be able to continue most usual activities, exercise included, but should avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure [NHS]', full: 'People with atrial fibrillation should be able to continue most usual activities, including exercise, but should avoid intense exercise, try not to exercise while having atrial fibrillation symptoms and check with their doctor if unsure what exercise they can do' }] },
+        { t: 'People should be able to continue most usual activities, exercise included, but should avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure [NHS]', full: 'People with atrial fibrillation should be able to continue most usual activities, including exercise, but should avoid intense exercise, try not to exercise while having atrial fibrillation symptoms and check with their doctor if unsure what exercise they can do' },
+        'In haemodynamically unstable patients with atrial fibrillation, emergency electrical cardioversion must be performed [Lucà 2021]'] },
       { h: 'When to call 999', section: 'Management', rows: [15], bridge: 'Some symptoms that come with a fast or irregular heartbeat mean calling 999.', pts: [
         { t: 'Call 999: fast or irregular heartbeat now with chest pain, breathlessness, fainting, severe headache, one-sided weakness, sight loss, confusion or trouble speaking. Do not drive to A&E [NHS]', full: 'The emergency advice on the NHS atrial fibrillation page is to call 999 if you currently have a fast or irregular heartbeat with chest pain, shortness of breath, sweating, feeling or being sick, fainting or dizziness or falling over, a severe headache, one-sided facial or body weakness or numbness, blurred vision or loss of sight, or confusion or difficulty speaking; do not drive yourself to A&E, and the person answering 999 will advise what to do' }] },
       { h: 'Elsewhere in the world', rows: [23, 24], bridge: 'Where rheumatic heart disease and Chagas disease are common, atrial fibrillation comes with them.', pts: [
@@ -3397,10 +3487,11 @@ const STORIES = {
       { t: 'Atrial fibrillation, www.nhs.uk (updated 2025-01-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/atrial-fibrillation/' },
       { t: 'Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences. 2021. https://doi.org/10.3390/ijms23010006. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms23010006' },
       { t: 'Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace. 2024. https://doi.org/10.1093/europace/euae298. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/europace/euae298' },
+      { t: 'Lucà F, Giubilato S, Di Fusco SA et al. Anticoagulation in Atrial Fibrillation Cardioversion: What Is Crucial to Take into Account. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10153212. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm10153212' },
       { t: 'Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens. 2022. https://doi.org/10.3390/pathogens11020179. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens11020179' },
       { t: 'Echeverría LE, Marcus R, Novick G et al. WHF IASC Roadmap on Chagas Disease. Global Heart. 2020. https://doi.org/10.5334/gh.484. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.5334/gh.484' }
     ],
-    must: ['Who is offered an anticoagulant', 'What to do when someone is unstable', 'Anticoagulation before cardioversion'],
+    must: ['Who is offered an anticoagulant', 'Anticoagulation before cardioversion'],
     gaps: [
       { t: 'How stroke risk is scored and which anticoagulant to choose', url: 'https://cks.nice.org.uk/topics/atrial-fibrillation/' },
       { t: 'Choosing between rate and rhythm control' },
