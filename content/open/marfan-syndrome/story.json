@@ -1,0 +1,240 @@
+{
+  "topic": "Marfan syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the fibrillin gene, inheritance, skeletal, eye and aortic signs, the Ghent criteria, similar syndromes, drugs, surgery, sport and pregnancy.",
+  "not_covered": "The gaps list aortic diameters for surgery, scan intervals and drug doses.",
+  "idea": "Weak fibrillin lets tissue stretch. In the skeleton that makes someone tall and bendy; in a big blood vessel it can kill them.",
+  "idea_rows": [
+    4,
+    7,
+    11
+  ],
+  "predict": {
+    "q": "Someone is tall with long fingers and very flexible joints. Which organ do you worry about most?",
+    "opts": [
+      "The lungs",
+      "The aorta",
+      "The kidneys"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "In Marfan syndrome, the greatest threat to life is dissection of an aortic aneurysm.",
+    "rows": [
+      11
+    ]
+  },
+  "explain": {
+    "q": "Why do people with Marfan syndrome need regular echocardiograms?",
+    "check": [
+      "Weak fibrillin lets the aorta stretch",
+      "The greatest threat to life is dissection of an aneurysm",
+      "Surgery must come before the aorta gets too big"
+    ],
+    "rows": [
+      11,
+      26
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is the fault?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "A change in a single copy of the gene for fibrillin, a protein in the matrix around cells."
+        },
+        {
+          "row": 4,
+          "short": "With less fibrillin, tissue stretches abnormally under stress, and some bones grow too long."
+        },
+        {
+          "row": 5,
+          "short": "It is autosomal dominant, so one affected parent is enough."
+        },
+        {
+          "row": 6,
+          "short": "Sometimes neither parent has it, because the gene changed for the first time in the egg or sperm."
+        }
+      ]
+    },
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Tall and slim, with long, thin arms and legs, and loose joints."
+        },
+        {
+          "row": 8,
+          "short": "A high, arched palate, flat feet, scoliosis, and a breastbone that sticks out or dips in."
+        },
+        {
+          "row": 9,
+          "short": "The lens often slips out of place. Many people have a vision problem."
+        },
+        {
+          "row": 10,
+          "short": "Short sight, glaucoma, cataracts and retinal detachment can happen too."
+        },
+        {
+          "row": 13,
+          "short": "Backache, headache, or numb, painful legs can be dural ectasia."
+        },
+        {
+          "row": 18,
+          "short": "Tall and slim on its own is not Marfan. There are usually several other signs."
+        }
+      ]
+    },
+    {
+      "h": "What is the danger?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 11,
+          "short": "The aortic root widens, and valves prolapse. The greatest threat to life is dissection of an aortic aneurysm."
+        },
+        {
+          "row": 30,
+          "short": "Sudden, severe pain anywhere in the body: 999 or A&E."
+        },
+        {
+          "row": 31,
+          "short": "That includes sudden, severe pain in the tummy or back. It could be an aneurysm bursting."
+        },
+        {
+          "row": 12,
+          "short": "A leaking aortic valve gradually enlarges the left ventricle. The mitral or tricuspid valve may leak too."
+        },
+        {
+          "row": 28,
+          "short": "Pregnancy raises the risk of dissection, and it is especially high straight after the birth."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20,
+          "short": "An affected aortic root together with a slipped lens gives a definite diagnosis."
+        },
+        {
+          "row": 21,
+          "short": "So does a widened or dissected aortic root with a fault in the fibrillin gene."
+        },
+        {
+          "row": 22,
+          "short": "A transthoracic echo looks at the aortic root, now and at each follow-up."
+        },
+        {
+          "row": 23,
+          "short": "An eye specialist may check the lens."
+        },
+        {
+          "row": 19,
+          "short": "Children are harder: most signs don't appear until later childhood or the teens."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "In the revised Ghent criteria for Marfan syndrome, skin striae, spontaneous pneumothorax, mitral valve prolapse and dural ectasia count towards the systemic score, with skeletal features and myopia."
+        }
+      ]
+    },
+    {
+      "h": "What looks similar?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Loeys-Dietz also widens the aortic root, but the lens never slips. Look for a split uvula, a cleft palate or widely spaced eyes."
+        },
+        {
+          "row": 16,
+          "short": "Homocystinuria slips the lens too, but it also causes clots and sometimes intellectual disability."
+        },
+        {
+          "row": 17,
+          "short": "Ehlers-Danlos can be hard to tell apart."
+        }
+      ]
+    },
+    {
+      "h": "How do you protect the aorta?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Beta blockers slow and soften the heartbeat, which helps to slow the widening."
+        },
+        {
+          "row": 25,
+          "short": "If they can't take one, an ARB such as losartan or irbesartan."
+        },
+        {
+          "row": 26,
+          "short": "Regular echoes, because surgery must be done before the aorta gets too big."
+        },
+        {
+          "row": 27,
+          "short": "They may be told to avoid sports such as heavy weightlifting, which may raise the risk of a tear."
+        },
+        {
+          "row": 29,
+          "short": "Planning a pregnancy: get advice first. ACE inhibitors and ARBs should not be used in pregnancy. Beta blockers replace ARBs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Marfan syndrome",
+          "url": "https://www.nhs.uk/conditions/marfan-syndrome/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "The aorta is what kills.",
+    "Slipped lens plus aortic root: it is Marfan.",
+    "Beta blocker, regular echo, surgery in time."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      20
+    ],
+    [
+      24,
+      26
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The aortic diameter at which surgery is offered"
+    },
+    {
+      "t": "How often to repeat scans"
+    },
+    {
+      "t": "Drug doses"
+    },
+    {
+      "t": "How to manage acute aortic dissection (see its own topic)"
+    }
+  ],
+  "trim": true
+}

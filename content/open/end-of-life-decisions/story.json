@@ -1,0 +1,211 @@
+{
+  "topic": "End of life decisions",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers when CPR may not be right, who must be consulted, what a DNACPR form does, and how an advance refusal differs.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "A DNACPR form records a judgement and guides whoever arrives, while an advance refusal is the person's own decision. The law treats the two differently.",
+  "idea_rows": [
+    11,
+    16
+  ],
+  "predict": {
+    "q": "You think that talking about DNACPR will upset your patient. Can you decide without telling them?",
+    "opts": [
+      "Yes, if it would upset them",
+      "No, distress alone is rarely a good enough reason",
+      "Yes, if the family knows"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Doctors should be wary of being too ready to leave patients out because involvement is likely to distress them.",
+    "rows": [
+      7
+    ]
+  },
+  "explain": {
+    "q": "Why isn't likely distress enough of a reason to leave a patient out of a DNACPR decision?",
+    "check": [
+      "There is a duty in case law to consult the patient",
+      "There should be a presumption in favour of involving them, with convincing reasons needed not to",
+      "The only example that the judge gave of a convincing reason was psychological harm"
+    ],
+    "rows": [
+      4,
+      6,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "Is CPR right for this person?",
+      "pts": [
+        {
+          "row": 3,
+          "short": "CPR might not be indicated if there is no realistic chance that it will work, its risks outweigh its benefits, or the person does not want it."
+        },
+        {
+          "row": 2,
+          "short": "CPR succeeds in 15% to 20% of attempts in hospital and 5% to 10% elsewhere, and can cause punctured lungs, broken ribs and bruising."
+        },
+        {
+          "row": 19,
+          "short": "A person cannot require professionals to give treatment, such as CPR, that they do not regard as clinically indicated."
+        }
+      ]
+    },
+    {
+      "h": "Talk about it",
+      "bridge": "A clinical judgement about CPR is still a decision about someone's life, so they need to be part of it.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "In England there is a duty in case law to consult the patient before a DNACPR (do not attempt CPR) decision goes on their record."
+        },
+        {
+          "row": 6,
+          "short": "For a DNACPR decision, there should be a presumption in favour of involving the patient, and there need to be convincing reasons not to."
+        },
+        {
+          "row": 7,
+          "short": "Doctors should be wary of leaving patients out because it is likely to distress them. The judge's only example of a convincing reason was psychological harm."
+        },
+        {
+          "row": 8,
+          "short": "If the patient cannot take part in the DNACPR consultation, they have a right to have family members consulted, where practical and appropriate."
+        },
+        {
+          "row": 9,
+          "short": "Relatives are consulted to work out the patient's best interests, not to protect their own."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In the Tracey case, the Court of Appeal held that recording a DNACPR decision without consulting the patient breached their right to respect for private life."
+        },
+        {
+          "row": 10,
+          "short": "Blanket DNACPR policies based on age or intellectual ability, or using either as the only factor in one patient's decision, would be readily open to legal challenge."
+        }
+      ]
+    },
+    {
+      "h": "What does the form do?",
+      "bridge": "The conversation has been had and written down. Someone else may be the one who reads it.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "A DNACPR form is not binding. It records an assessment of the person's best interests at one point in time, and guides whoever has to decide."
+        },
+        {
+          "row": 18,
+          "short": "A DNACPR decision applies narrowly and specifically to withholding CPR."
+        },
+        {
+          "row": 12,
+          "short": "The person attending a cardiac arrest should take the DNACPR form into account, but still has to form their own clinical judgement."
+        },
+        {
+          "row": 13,
+          "short": "At a cardiac arrest, they should consider whether it was foreseen or a reversible event, and whether the prognosis has changed since the decision."
+        }
+      ]
+    },
+    {
+      "h": "What does bind you?",
+      "bridge": "If the form is only guidance, it matters to know which document is not.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "An advance decision not to have CPR is binding only when someone refuses it in an advance directive. Giving CPR would then amount to a battery."
+        },
+        {
+          "row": 15,
+          "short": "To refuse life-sustaining treatment it must be in writing, signed and witnessed, and state that it applies even if life is at risk."
+        },
+        {
+          "row": 16,
+          "short": "An advance refusal of treatment is made by the person whose treatment it governs, and requires capacity."
+        }
+      ],
+      "table": {
+        "cap": "Two documents about CPR",
+        "head": [
+          "",
+          "DNACPR form",
+          "Advance decision to refuse CPR"
+        ],
+        "rows": [
+          [
+            "What is it?",
+            "A recorded assessment of best interests",
+            "A refusal made by the person, with capacity"
+          ],
+          [
+            "Is it binding?",
+            "No: it guides",
+            "Yes"
+          ]
+        ],
+        "claims": [
+          11,
+          12,
+          14,
+          16
+        ],
+        "rule": "One is an assessment that guides. The other is the person's own refusal, and binds."
+      }
+    },
+    {
+      "h": "If they lack capacity",
+      "bridge": "Not everyone has left a decision behind.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Ask whether giving the treatment is in the patient's best interests, not whether withholding it is. If it is not, withholding or withdrawing is lawful."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Involve the patient. Likely distress alone is rarely enough to leave them out.",
+    "A DNACPR form guides. A valid advance refusal binds.",
+    "DNACPR is about CPR, not about other treatment."
+  ],
+  "remember_rows": [
+    [
+      6,
+      7
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Advance statements and lasting power of attorney"
+    },
+    {
+      "t": "ReSPECT forms"
+    },
+    {
+      "t": "Clinically assisted nutrition and hydration"
+    },
+    {
+      "t": "The law outside England and Wales"
+    }
+  ]
+}

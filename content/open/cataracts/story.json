@@ -1,0 +1,59 @@
+{
+  "topic": "Cataracts",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers what a cataract is, symptoms, seeing an optician, deciding on surgery, the operation, recovery, complications and driving.",
+  "not_covered": "The gaps list risk factors, how long the operation takes and eye drops afterwards (held by the figures check), and warning signs after surgery (not yet agreed).",
+  "idea": "Cataract is clouding of the eye's lens that causes blurred vision and sight loss; only surgery removes cataracts, and surgery improves vision in most people.",
+  "idea_rows": [2, 10, 8],
+  "steps": [
+    {
+      "h": "A cloudy lens",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 2 }, { "row": 3, "short": "Cataract symptoms usually develop slowly, often in both eyes: blurry sight, poor night vision, difficulty reading or watching TV, light or glare sensitivity, double images, halos around lights, faded colours, and possibly more frequent glasses changes." }]
+    },
+    {
+      "h": "Seeing an optician",
+      "bridge": "People who have cataract symptoms should see an optician.",
+      "section": "Investigations",
+      "pts": [{ "row": 4 }, { "row": 11 }]
+    },
+    {
+      "h": "Deciding on surgery",
+      "bridge": "Cataracts usually need no immediate treatment but worsen over time.",
+      "section": "Management",
+      "pts": [{ "row": 6, "short": "Cataracts usually need no immediate treatment but worsen over time; surgery is needed if the patient wants better vision, and the choice may depend on the impact on daily life and whether one or both eyes are affected." }, { "row": 10, "short": "Only surgery removes cataracts. Children usually have surgery as soon as possible; adults may not need it immediately, but it may be recommended when daily life is affected." }, { "row": 8, "short": "Cataracts eventually cause sight loss without treatment; stronger spectacles and brighter reading light may help for a while, and surgery improves vision in most people." }]
+    },
+    {
+      "h": "The operation and after",
+      "bridge": "Cataract surgery uses local anaesthesia, and an artificial lens replaces the cloudy one.",
+      "section": "Management",
+      "pts": [{ "row": 7 }, { "row": 14, "short": "After cataract surgery there may be blurred vision for a few hours, eye pain for a few days, a night shield while healing, days before vision improves, and tiredness; distance or reading glasses may still be needed." }]
+    },
+    {
+      "h": "Complications",
+      "bridge": "Cataract surgery is usually successful and serious complications are rare.",
+      "section": "Complications",
+      "pts": [{ "row": 15, "short": "Serious cataract surgery complications are rare but can include cloudy or blurred sight, dark shadows or light areas, retinal detachment, infection, bleeding, inflammation or a displaced lens." }, { "row": 16 }]
+    },
+    {
+      "h": "Driving",
+      "bridge": "People with cataracts may still drive if vision is good enough.",
+      "pts": [{ "row": 9 }],
+      "read_more": [{ "t": "NHS: Cataracts", "url": "https://www.nhs.uk/conditions/cataracts/" }]
+    }
+  ],
+  "remember": [
+    "Cataract is clouding of the eye's lens that causes blurred vision and sight loss.",
+    "Only surgery removes cataracts.",
+    "People with cataracts must tell the DVLA if their vision fails the minimum driving standards."
+  ],
+  "moves": [{ "move": "mechanism first", "step": 1 }],
+  "gaps": [
+    { "t": "Risk factors" },
+    { "t": "How long the operation takes" },
+    { "t": "Eye drops after surgery" },
+    { "t": "Warning signs after surgery" }
+  ]
+}
