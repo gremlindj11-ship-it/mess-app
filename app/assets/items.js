@@ -12831,7 +12831,7 @@ const ITEMS = {
     "id": "pu-999",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Urgent or emergency",
+    "story_step": "It is bleeding: how is it stopped?",
     "stem": "A 66-year-old man who takes ibuprofen most days vomits material that looks like ground coffee.",
     "task": "What should happen now?",
     "options": [
@@ -12865,7 +12865,7 @@ const ITEMS = {
     "id": "pu-causes",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Two main causes",
+    "story_step": "What makes the hole?",
     "stem": "A woman has a stomach ulcer. Her GP wants to find out what caused it.",
     "task": "Which two causes matter most?",
     "options": [
@@ -12899,7 +12899,7 @@ const ITEMS = {
     "id": "pu-urgent",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Urgent or emergency",
+    "story_step": "Would you recognise one?",
     "stem": "A man with ulcer-type tummy pain has lost weight without trying and finds swallowing difficult.",
     "task": "What is the most fitting next step?",
     "options": [
@@ -12939,7 +12939,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "Two main causes"
+    "story_step": "What makes the hole?"
    },
    {
     "id": "pu-pain",
@@ -12949,7 +12949,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What it feels like"
+    "story_step": "Would you recognise one?"
    },
    {
     "id": "pu-breath",
@@ -12959,7 +12959,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "Find the cause, treat the cause"
+    "story_step": "Would you recognise one?"
    },
    {
     "id": "pu-gastroscopy",
@@ -12969,7 +12969,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "Find the cause, treat the cause"
+    "story_step": "Would you recognise one?"
    }
   ]
  },

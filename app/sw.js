@@ -40,7 +40,7 @@ const F=[
 'js/home/lhome.css',
 'js/home/lpages.js',
 'js/home/lpstory.js',
-'js/home/lpprac.js','js/home/lpplace.js',
+'js/home/lpprac.js','js/home/lpplace.js','js/home/lpmore.js',
 'js/home/lpages.css',
 'js/offline.js',
 'js/install.js',

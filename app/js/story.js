@@ -20,10 +20,12 @@ const rewriting = (n) => REWRITING.includes(n) && !storyHas(n); // a story back 
 const storyOn = (n) => storyHas(n) && (db.topicView !== 'ref' || !(typeof secOpen === 'function' && secOpen(n)) || !!(ui.fixAt && ui.fixAt.n === n));
 // Topic and drug names in a story become links, the first time each one appears. A name inside a
 // different term isn't linked: "pulmonary hypertension" is not Hypertension.
+// Nor is a topic whose name is also an everyday verb: "blood pressure falls" is not Falls, "it burns" is not Burns.
+const LINK_NOT = ['Falls', 'Burns'];
 let STORY_RE = null;
 function storyLinkRe() {
   if (STORY_RE) return STORY_RE;
-  const names = [...TOPICS.keys()].filter(x => x.length > 2).sort((a, b) => b.length - a.length).map(x => esc(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const names = [...TOPICS.keys()].filter(x => x.length > 2 && !LINK_NOT.includes(x)).sort((a, b) => b.length - a.length).map(x => esc(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   STORY_RE = names.length ? new RegExp('(^|[^A-Za-z0-9&#])(' + names.join('|') + ')(?![A-Za-z0-9])', 'gi') : /$^/;
   return STORY_RE;
 }

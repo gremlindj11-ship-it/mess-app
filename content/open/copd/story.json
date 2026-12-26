@@ -1,130 +1,266 @@
 {
- "topic": "COPD",
- "shape": "mechanism",
- "writer": "gpt",
- "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
- "covers": "It covers airway and lung damage, breathlessness, symptoms and flare-ups, assessment, and treatments and urgent help.",
- "not_covered": "The gaps list diagnostic thresholds, rehabilitation and management details outside the agreed statements.",
- "idea": "Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation leaves more air in the lungs after each breath out, which can make breathing in harder.",
- "idea_rows": [2, 3, 6],
- "steps": [
-  {
-   "h": "How the airways and lungs change",
-   "section": "Pathophysiology",
-   "pts": [
-    { "row": 2, "short": "COPD is caused by airway and lung damage, which can include inflamed main breathing tubes (chronic bronchitis) or damage to tiny lung air sacs (emphysema)." },
-    { "row": 3 }
-   ],
-   "table": {
-    "cap": "Two changes that lungs with COPD can show",
-    "head": ["Change", "Effect"],
-    "rows": [
-     ["Emphysema", "Alveoli are destroyed and lung function is reduced."],
-     ["Bronchitis", "Mucus production increases, narrowing the airways and reducing airflow."]
+  "topic": "COPD",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
+  "covers": "It covers how air gets trapped, who gets COPD, testing, which inhaler suits whom, long-term oxygen, and flare-ups that need ventilation.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "COPD brings progressive airflow limitation that is not fully reversible. It is caused by damage to the airways and lungs.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Someone with COPD is still breathless. Do they need an inhaled steroid?",
+    "opts": [
+      "Only with eosinophilic COPD or asthma as well",
+      "Yes, everyone with COPD does",
+      "No, never in COPD"
     ],
-    "claims": [4],
-    "rule": "Emphysema reduces lung function through alveolar destruction. Bronchitis reduces airflow through mucus-related airway narrowing."
-   }
-  },
-  {
-   "h": "Why breathing takes more effort",
-   "section": "Pathophysiology",
-   "bridge": "Damage to alveolar walls reduces gas exchange and can limit airflow when breathing out.",
-   "pts": [
-    { "row": 5 },
-    { "row": 7 }
-   ],
-   "flow": {
-    "cap": "Why inspiration becomes harder",
-    "claims": [6],
-    "steps": [
-     { "t": "Airflow limitation is the hallmark of COPD. Breathlessness is the main symptom and relates to increased resistive work." },
-     { "t": "Disease progression and dynamic lung hyperinflation progressively increase the air left in the lungs after breathing out." },
-     { "t": "The extra trapped air makes inspiration harder." }
+    "a": 0,
+    "step": 3,
+    "why": "In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.",
+    "rows": [
+      26
     ]
-   }
   },
-  {
-   "h": "How symptoms and flare-ups show",
-   "section": "Presentation",
-   "bridge": "Symptoms usually develop gradually and get worse over time.",
-   "pts": [
-    { "row": 9 },
-    { "row": 10 }
-   ],
-   "table": {
-    "cap": "What can trigger flare-ups, when COPD symptoms may worsen",
-    "head": ["Source", "Examples"],
-    "rows": [
-     ["Infection", "Chest infections"],
-     ["Things breathed in", "Smoke or strong smells such as cleaning products, hairspray or perfume"],
-     ["Weather and airborne triggers", "Very hot, cold or windy weather, high pollen or high humidity"]
+  "explain": {
+    "q": "Who with COPD should have an inhaled corticosteroid?",
+    "check": [
+      "People with eosinophilic COPD",
+      "People who also have asthma",
+      "Not everyone with COPD"
     ],
-    "claims": [11]
-   }
-  },
-  {
-   "h": "How COPD is assessed",
-   "section": "Investigations",
-   "bridge": "When a GP thinks someone may have COPD, they will ask about smoking and what sort of job the person has.",
-   "pts": [
-    { "row": 12 },
-    { "row": 13 },
-    { "row": 14, "short": "COPD is underdiagnosed. Official estimates are often low. Weak diagnostic standards, variable lung tests, inconsistent terms and limited government funding contribute." }
-   ],
-   "more": [ { "row": 20 } ],
-   "table": {
-    "cap": "COPD may be more likely in people with these exposures or histories",
-    "head": ["Area", "Examples"],
     "rows": [
-     ["Smoking", "Current or past smoking, or regularly breathing other people's cigarette smoke"],
-     ["Work", "A job where someone might breathe dust, fumes, chemicals or other pollution"],
-     ["Childhood lung conditions", "A condition such as asthma as a child"]
-    ],
-    "claims": [8]
-   }
+      26,
+      27
+    ]
   },
-  {
-   "h": "What treatment can involve",
-   "section": "Management",
-   "bridge": "COPD is characterised by progressive airflow limitation that is not fully reversible.",
-   "pts": [
-    { "row": 15 },
-    { "row": 16 },
-    { "row": 17 },
-    { "row": 19 }
-   ]
-  }
- ],
- "remember": [
-  "COPD is characterised by progressive airflow limitation that is not fully reversible.",
-  "Symptoms include breathlessness during or after previously easy activities, a persistent cough with mucus and frequent chest infections."
- ],
- "remember_rows": [[3], [9]],
- "predict": {
-  "q": "What happens to the air left in the lungs after breathing out as COPD progresses and dynamic hyperinflation increases?",
-  "opts": ["More air remains after breathing out", "Less air remains after breathing out", "The same amount remains after breathing out"],
-  "a": 0,
-  "step": 1,
-  "why": "Progression and dynamic hyperinflation increase the air left in the lungs after breathing out, which makes inspiration harder.",
-  "rows": [6]
- },
- "explain": {
-  "q": "How do emphysema and bronchitis affect the lungs in COPD?",
-  "check": ["Emphysema destroys alveoli and reduces lung function", "Bronchitis increases mucus production, narrows the airways and reduces airflow"],
-  "rows": [4]
- },
- "gaps": [
-  { "t": "Post-bronchodilator spirometry thresholds, grading airflow obstruction and assessing function or gas exchange" },
-  { "t": "Distinguishing COPD from asthma and heart failure, and testing for causes such as alpha-1 antitrypsin deficiency" },
-  { "t": "Smoking cessation support, vaccination and pulmonary rehabilitation pathways" },
-  { "t": "Selecting, using and stepping up inhalers or assessing eligibility for long-term oxygen" },
-  { "t": "Hospital exacerbation management, including controlled oxygen and non-invasive ventilation, and recognition of respiratory failure" }
- ],
- "moves": [
-  { "move": "tell apart", "step": 1 },
-  { "move": "mechanism first", "step": 2 },
-  { "move": "sequence", "step": 2 },
-  { "move": "illness script", "step": 3 }
- ]
+  "steps": [
+    {
+      "h": "Why is breathing in so hard?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Airflow limitation is the hallmark, but breathlessness is the main symptom. Dynamic hyperinflation progressively raises the volume left after breathing out, making it harder to breathe in."
+        },
+        {
+          "row": 5
+        },
+        {
+          "row": 7
+        }
+      ],
+      "table": {
+        "cap": "Two processes in the lungs",
+        "head": [
+          "",
+          "Emphysema",
+          "Bronchitis"
+        ],
+        "rows": [
+          [
+            "What happens",
+            "Destroys alveoli",
+            "Increases mucus production"
+          ],
+          [
+            "What it does",
+            "Reduces lung function",
+            "Narrows the airways and reduces airflow"
+          ]
+        ],
+        "claims": [
+          4
+        ],
+        "rule": "Emphysema destroys alveoli, and bronchitis increases mucus."
+      }
+    },
+    {
+      "h": "Never smoked: can it be COPD?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Yes. In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking."
+        },
+        {
+          "row": 8,
+          "short": "COPD may be more likely in smokers and former smokers, with dust, fumes or chemicals at work, after childhood asthma, or with regular exposure to other people’s cigarette smoke."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10,
+          "short": "Symptoms usually start gradually and get worse over time. In advanced COPD, breathlessness may be constant."
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "How do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Tests may include spirometry, a chest X-ray and blood tests."
+        },
+        {
+          "row": 21,
+          "short": "Assess breathlessness (MRC scale), symptom burden (CAT), walking distance, oxygen saturation, and past admissions and exacerbations. Also check for comorbidities and alpha-1 antitrypsin deficiency."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "COPD is underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests and inconsistent terminology (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Which inhaler, and who gets a steroid?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms."
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 22,
+          "short": "Severe COPD should be managed by a multidisciplinary team, with a holistic assessment. When stable, a long-acting beta-agonist with a long-acting muscarinic antagonist, and pulmonary rehabilitation, are recommended."
+        },
+        {
+          "row": 24,
+          "short": "Regimens with an inhaled corticosteroid carry a higher risk of pneumonia than long-acting bronchodilators alone, and more oral thrush, mycobacterial and upper respiratory tract infections."
+        }
+      ],
+      "more": [
+        {
+          "row": 16
+        },
+        {
+          "row": 25,
+          "short": "COPD inflammation is mostly neutrophilic, so steroids work poorly in the majority of patients. Asthma's is eosinophilic in most people, and low-dose inhaled corticosteroids are highly effective."
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 35,
+          "short": "In severe COPD, pulmonary rehabilitation helps breathlessness, fatigue, mood, symptom mastery and quality of life, and reduces readmissions. It does not improve mortality, and results vary."
+        },
+        {
+          "row": 36
+        }
+      ]
+    },
+    {
+      "h": "Who needs oxygen at home?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29
+        },
+        {
+          "row": 38
+        }
+      ]
+    },
+    {
+      "h": "A bad flare: mask or ventilator?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "In a flare, airway inflammation may increase hyperinflation. This flattens and weakens the diaphragm, causing alveolar hypoventilation, impaired gas exchange and breathlessness."
+        },
+        {
+          "row": 28,
+          "short": "In severe COPD, systemic corticosteroids are recommended for acute exacerbations. They improve symptoms and lung function and cut treatment failure, relapse and hospital stay, but raise the risk of hyperglycaemia."
+        },
+        {
+          "row": 34
+        },
+        {
+          "row": 33
+        },
+        {
+          "row": 31,
+          "short": "With hypercapnia and acidosis, non-invasive ventilation is strongly recommended first. If not contraindicated, prefer it to high-flow nasal oxygen, which failed more often first line."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Flare-ups are periods when symptoms may worsen. Triggers can include chest infections, smoke, strong smells such as cleaning products, extreme weather and high pollen (more in the full wording)."
+        },
+        {
+          "row": 30
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Airflow limitation is the hallmark of COPD, but the main symptom is breathlessness.",
+    "In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.",
+    "In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is strongly recommended as the first-line intervention."
+  ],
+  "remember_rows": [
+    [
+      6
+    ],
+    [
+      26
+    ],
+    [
+      31
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The oxygen saturation target in a flare"
+    },
+    {
+      "t": "The oxygen level that qualifies for oxygen at home"
+    },
+    {
+      "t": "Which long-acting inhalers to start with"
+    },
+    {
+      "t": "Pulmonary rehabilitation"
+    },
+    {
+      "t": "Spirometry values used for diagnosis"
+    },
+    {
+      "t": "Stopping smoking"
+    },
+    {
+      "t": "The spirometry pattern that shows airflow obstruction"
+    },
+    {
+      "t": "Bronchodilators and antibiotics in a flare"
+    }
+  ],
+  "trim": true
 }

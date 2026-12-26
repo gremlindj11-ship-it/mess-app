@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', phLoad); addEventListener('resize'
 let LP_LOAD = null;
 function lpLoad() {
   if (LP_LOAD || isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/home/lpages.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  LP_LOAD = css.then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
+  LP_LOAD = css.then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => loadScript('js/home/lpmore.js', () => typeof lmCalcs === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement|Links|More)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', lpLoad); addEventListener('resize', lpLoad);
 for (const ev of ['online', 'offline']) addEventListener(ev, () => { const t = document.getElementById('phoff'); if (t) t.hidden = ev === 'online'; });

@@ -256,3 +256,37 @@ body.lppage .work>.sheet{flex:1 1 0;min-height:0;padding:clamp(14px,2.4vh,26px) 
 .lp-place .fmenu{max-width:100%}
 .lp-place .fpop{max-width:min(420px,60vw);overflow-wrap:anywhere}
 .lp-place .noteed:empty::before{opacity:1}
+/* Links and More (lpmore.js) */
+.lkgrid{flex:1;min-height:0;overflow:auto;list-style:none;margin:0;padding:2px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(104px,min(24vh,170px));align-content:start;gap:14px;scrollbar-width:thin}
+.lkgrid li{position:relative;border-radius:var(--r-sheet);background:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.lkgrid li:hover{background:var(--bg)}
+.lkgrid a{height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px 60px 16px 22px;border-radius:inherit;color:var(--text);text-decoration:none}
+.lkgrid b{font-size:18px;font-weight:600;line-height:1.3}
+.lkgrid b span{color:var(--muted);font-weight:400}
+.lkgrid a>span{color:var(--muted);font-size:14.5px;line-height:1.4}
+.lkgrid .ib{position:absolute;top:10px;right:10px;width:44px;height:44px;min-height:0;border-radius:50%;display:grid;place-items:center}
+.lmtwo{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:16px}
+.lmtwo.lmone{display:block;overflow:auto}
+.lmcalc{min-height:0;overflow:auto;padding:16px 20px;border-radius:var(--r-sheet);background:var(--surface);box-shadow:0 0 0 1px var(--line);scrollbar-width:thin}
+.lmtop{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 12px}
+.lmtop .lpfind{width:min(260px,60%)}
+.lmcalc .toolgr{grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:7px}
+.lmcalc .calcchip{min-height:40px;padding:4px 13px;font-size:14.5px;font-weight:500;line-height:1.25}
+.lmcalc p{margin:12px 0 0}
+.lmside{min-height:0;overflow:auto;padding:1px;display:flex;flex-direction:column;gap:12px;scrollbar-width:thin}
+.lp-more .mcard{flex:none;margin:0;padding:12px 18px;box-shadow:0 0 0 1px var(--line)!important}
+.lp-more .mcard h2{font-size:17px;margin:0 0 8px}
+.lp-more .mcandle{width:76px;height:92px}
+.lp-more .mfocus .pills{margin:6px 0 8px}
+.lp-more .mrow{padding:8px 0}
+.lp-more .mrow b{font-size:15px}
+.lp-more .mfocus>div{flex:1;min-width:0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px}
+.lp-more .mfocus .pills{grid-column:1/-1;margin:0}
+.lp-more .mfocus .btn{grid-column:2;grid-row:1;margin:0}
+.lp-more .mtiles{gap:8px}
+.lp-more .mtile{flex-direction:row;width:auto;gap:10px;padding:4px 14px 4px 4px;border-radius:var(--r-ctl);font-size:15px}
+.lp-more .mtile:hover,.lp-more .mrow:hover{background:var(--bg)}
+.lp-more .mtile .hl2{font-size:15px;font-weight:600}
+.lp-more :is(.mtile,.mrow) .hic{width:40px;height:40px;border-radius:12px}
+.lp-more .waxd{margin-top:8px}
+.lmtop h2 small{margin-left:4px;font-size:14px;font-weight:400;color:var(--muted)}

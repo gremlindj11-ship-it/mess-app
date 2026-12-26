@@ -1758,45 +1758,70 @@ const STORIES = {
   // built:Diverticulitis:end
   // built:Peptic ulcer:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Peptic ulcer': {
-    shape: 'presentation',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what a stomach ulcer is, its two main causes, symptoms, when to get urgent help, tests and treatment. The gaps list how NSAIDs and H. pylori damage the lining, perforation and its signs, and how long treatment lasts.',
-    idea: 'Stomach ulcers are sores in the stomach, mostly caused by H. pylori infection or anti-inflammatory painkillers (NSAIDs), so treatment depends on the cause: antibiotics for H. pylori and acid-reducing medicines such as PPIs.',
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers the two main causes, how an ulcer shows, bleeding, stopping it coming back, perforation, and when to biopsy. The gaps list what the agreed statements leave out.',
+    idea: 'Peptic ulcers are sores in the stomach or duodenum. The main causes of stomach ulcers are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen.',
     steps: [
-      { h: 'Two main causes', section: 'Pathophysiology', rows: [2, 3, 4], pts: [
-        { t: 'Stomach ulcers are sores in the stomach; sores in the intestine are called duodenal ulcers. They can be serious, but most people recover with treatment. [NHS]', full: 'Stomach ulcers, also called peptic or gastric ulcers, are sores in the stomach; they can be serious, but most people recover with treatment, and sores in the intestine are called duodenal ulcers' },
+      { h: 'What makes the hole?', section: 'Pathophysiology', rows: [3, 4, 15, 16], pts: [
         'The main causes of stomach ulcers are Helicobacter pylori infection and regular use of anti-inflammatory painkillers (NSAIDs) such as ibuprofen [NHS]',
+        'Acid and pepsin cause peptic ulcers by damaging the lining of the stomach and duodenum: the mucosa erodes, and the tissue beneath is exposed to the digestive action of the secretions [Tarasconi 2020]',
+        { t: 'Ibuprofen, naproxen and diclofenac suppress both COX-1 and COX-2. This can interfere with the protective action of COX-1 in the stomach lining, raising the risk of perforation and ulcers. [Amalia 2024]', full: 'Ibuprofen, naproxen, and diclofenac, which suppress both COX-1 and COX-2, can interfere with COX-1\'s protective mechanisms in the stomach lining, increasing the risk of perforation and ulcers' },
         'Stomach ulcers are more common in people who smoke, and the risk rises with age [NHS]'] },
-      { h: 'What it feels like', section: 'Presentation', rows: [5, 6], pts: [
-        'The main symptom of a stomach ulcer is tummy pain, usually in the upper tummy, which may burn and is often worse at night [NHS]',
-        'A stomach ulcer may also cause indigestion, heartburn, bloating, and feeling or being sick [NHS]'] },
-      { h: 'Urgent or emergency', section: 'Complications', rows: [7, 8], bridge: 'Some symptoms need help fast.', pts: [
-        { t: 'Get an urgent GP appointment or NHS 111 help for loss of appetite, feeling full quickly, weight loss without trying, a tummy lump, painful swallowing or repeated vomiting. [NHS]', full: 'Someone with stomach ulcer symptoms needs an urgent GP appointment or NHS 111 if they have lost their appetite, feel full after very little food, lose weight without trying, feel a lump in the tummy, find swallowing painful or difficult, or keep vomiting' },
-        { t: 'Call 999 or go to A&E for vomiting blood or coffee-ground vomit, bloody or black sticky stools, severe tummy pain or sudden chest pain. [NHS]', full: 'Anyone should call 999 or go to A&E if they vomit bright red blood or vomit that looks like ground coffee, pass bloody or black, sticky, very smelly stools, have severe tummy pain or a tummy that hurts to touch, or have sudden chest pain' }],
-        table: { cap: 'How fast to get help', head: ['Signs', 'Where to go'], rows: [
-          ['Losing appetite, feeling full quickly, weight loss without trying, a lump in the tummy, painful or difficult swallowing, repeated vomiting', 'Urgent GP appointment or NHS 111'],
-          ['Vomiting bright red blood or "coffee grounds", bloody or black sticky stools, severe tummy pain, sudden chest pain', '999 or A&E']], src: 'NHS' } },
-      { h: 'Find the cause, treat the cause', section: 'Management', rows: [9, 10, 11, 12, 13, 14], bridge: 'Treatment depends on the cause, and tests may include a breath test for H pylori.', pts: [
+      { h: 'Would you recognise one?', section: 'Presentation', rows: [5, 6, 9, 10], pts: [
+        { t: 'The main symptom of a stomach ulcer is abdominal pain, usually in the upper abdomen, which may burn and is often worse at night. [NHS]', full: 'The main symptom of a stomach ulcer is tummy pain, usually in the upper tummy, which may burn and is often worse at night' },
+        'A stomach ulcer may also cause indigestion, heartburn, bloating, and feeling or being sick [NHS]',
         'Tests for a suspected stomach ulcer may include a breath test for H pylori, a stool sample test and a blood test [NHS]',
-        { t: 'The GP may arrange tests to find the cause and refer for a gastroscopy, a thin flexible camera tube passed through the mouth into the stomach. [NHS]', full: 'A person whose GP thinks they may have a stomach ulcer may have tests arranged to find the cause, and may be referred for a gastroscopy, in which a thin flexible camera tube is passed through the mouth into the stomach' },
+        { t: 'Suspected stomach ulcers may be tested for a cause and referred for a gastroscopy. [NHS]', full: 'A person whose GP thinks they may have a stomach ulcer may have tests arranged to find the cause, and may be referred for a gastroscopy, in which a thin flexible camera tube is passed through the mouth into the stomach' }] },
+      { h: 'It is bleeding: how is it stopped?', section: 'Management', rows: [8, 25, 26, 28], pts: [
+        { t: 'Call 999 or go to A&E for vomiting bright red or coffee-ground blood, bloody or black, sticky stools, severe abdominal pain or tenderness, or sudden chest pain. [NHS]', full: 'Anyone should call 999 or go to A&E if they vomit bright red blood or vomit that looks like ground coffee, pass bloody or black, sticky, very smelly stools, have severe tummy pain or a tummy that hurts to touch, or have sudden chest pain' },
+        'In suspected bleeding peptic ulcer, endoscopy should be performed as soon as possible, especially in high-risk patients [Tarasconi 2020]',
+        'In recurrent bleeding from a peptic ulcer, endoscopy is recommended as the first-line treatment [Tarasconi 2020]',
+        'Unstable patients with a bleeding peptic ulcer that does not respond to endoscopy or embolisation are suggested to have immediate surgery [Tarasconi 2020]'] },
+      { h: 'How do you stop it coming back?', section: 'Management', rows: [11, 13, 14, 29, 30, 33], pts: [
         'Treatment of a stomach ulcer depends on its cause and may include antibiotics for H pylori infection and acid-reducing medicines such as proton pump inhibitors [NHS]',
-        'After stomach ulcer treatment, a person may need tests to check it has worked; if symptoms return they should speak to a GP, and may need a different medicine or a longer course [NHS]',
+        'All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori [Tarasconi 2020]',
+        { t: 'In a bleeding ulcer, a positive Helicobacter pylori test should lead to eradication therapy to avoid recurrent bleeding, then a check that it worked, and renewed treatment if it failed. [Tarasconi 2020]', full: 'In bleeding peptic ulcer, a positive Helicobacter pylori test should lead to eradication therapy to avoid recurrent bleeding, then assessment of whether it worked, and renewed treatment if eradication has failed' },
+        'In a peptic ulcer caused by an NSAID, the treatment is to stop the NSAID and give anti-ulcer medicine; if the NSAID cannot be stopped, the ulcer is treated with a proton pump inhibitor [Kamada 2021]'],
+        more: [
         'A doctor treating a stomach ulcer may also recommend stopping smoking, stopping or changing medicines that worsen symptoms, and help with stress, anxiety and depression [NHS]',
-        'After seeing a GP, people with a stomach ulcer should not take anti-inflammatory painkillers such as ibuprofen without asking a doctor, smoke, or drink too much alcohol [NHS]'],
+        'After seeing a GP, people with a stomach ulcer should not take anti-inflammatory painkillers such as ibuprofen without asking a doctor, smoke, or drink too much alcohol [NHS]'] },
+      { h: 'What if it goes right through?', section: 'Complications', rows: [18, 19, 20, 22, 23, 24], pts: [
+        'In patients with acute abdomen from suspected perforated peptic ulcer, CT scan imaging is recommended (strong recommendation based on low-quality evidence, 1C) [Tarasconi 2020]',
+        { t: 'A perforated ulcer with significant free gas, leaking contrast or signs of peritonitis: an operation is recommended. [Tarasconi 2020]', full: 'In patients with perforated peptic ulcer with significant pneumoperitoneum or extraluminal contrast extravasation or signs of peritonitis, operative treatment is recommended (strong recommendation based on low-quality evidence, 1C)' },
+        'Patients with a perforated peptic ulcer should be given broad-spectrum antibiotics [Tarasconi 2020]',
+        { t: 'Non-operative management of a perforated ulcer is not suggested as a routine. It could be considered only in extremely selected cases where a water-soluble contrast study confirms the perforation has sealed. [Tarasconi 2020]', full: 'Non-operative management of a perforated peptic ulcer is not suggested as a routine, and could be considered only in extremely selected cases where a water-soluble contrast study confirms that the perforation has sealed' }],
+        more: [
+        { t: 'If CT isn\'t promptly available for a suspected perforated ulcer, a chest or abdominal X-ray is recommended as the first test. [Tarasconi 2020]', full: 'In patients with acute abdomen from suspected perforated peptic ulcer, chest/abdominal X-ray is recommended as the initial routine diagnostic assessment in case a CT scan is not promptly available (strong recommendation based on low-quality evidence, 1C)' },
+        'In perforated peptic ulcer, endoscopic treatment such as clips, glue or stents is suggested to be avoided [Tarasconi 2020]'] },
+      { h: 'Ulcer or cancer?', section: 'Investigations', rows: [7, 32, 34], pts: [
+        { t: 'Urgent GP appointment or NHS 111 for loss of appetite, feeling full after very little food, unintentional weight loss, an abdominal lump, painful or difficult swallowing, or repeated vomiting. [NHS]', full: 'Someone with stomach ulcer symptoms needs an urgent GP appointment or NHS 111 if they have lost their appetite, feel full after very little food, lose weight without trying, feel a lump in the tummy, find swallowing painful or difficult, or keep vomiting' },
+        'There are strong recommendations to biopsy all gastric ulcers to rule out cancer, especially when an ulcer is not healing [Steyn 2024]',
+        'Bleeding gastric ulcers treated surgically should be resected or at least biopsied because of possible cancer [Tarasconi 2020]'],
         read_more: [{ t: 'NHS: Stomach ulcer', url: 'https://www.nhs.uk/conditions/stomach-ulcer/' }] }
     ],
     remember: [
-      'The two main causes are H. pylori infection and anti-inflammatory painkillers (NSAIDs).',
-      'Vomiting blood or coffee-ground vomit, or black sticky stools, means 999 or A&E.',
-      'Treatment depends on the cause: antibiotics for H. pylori and acid-reducing medicines such as PPIs.'
+      'All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori.',
+      'In a peptic ulcer caused by an NSAID, stop the NSAID and give anti-ulcer medicine.',
+      'There are strong recommendations to biopsy all gastric ulcers to rule out cancer.'
     ],
+    predict: { q: 'Endoscopy has stopped an ulcer bleeding. What still needs doing to stop it bleeding again?', opts: ['Test for Helicobacter pylori and eradicate it if positive', 'Nothing, once the bleeding has stopped', 'Start ibuprofen for the pain'], a: 0, step: 3, why: 'All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori. A positive test should lead to eradication therapy to avoid recurrent bleeding.', rows: [29, 30] },
+    explain: { q: 'What stops a bleeding ulcer from bleeding again?', check: ['Testing everyone for Helicobacter pylori', 'Eradicating it if positive, then checking that it worked', 'Stopping the NSAID if that caused it'], rows: [29, 30, 33] },
     sources: [
-      { t: 'Stomach ulcer, www.nhs.uk (updated 2025-08-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stomach-ulcer/' }
+      { t: 'Stomach ulcer, www.nhs.uk (updated 2025-08-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stomach-ulcer/' },
+      { t: 'Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES. 2020. https://doi.org/10.1186/s13017-019-0283-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13017-019-0283-9' },
+      { t: 'Amalia R, Vidyani A, I’tishom R et al. The Prevalence, Etiology and Treatment of Gastroduodenal Ulcers and Perforation: A Systematic Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041063. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041063' },
+      { t: 'Kamada T, Satoh K, Itoh T et al. Evidence-based clinical practice guidelines for peptic ulcer disease 2020. Journal of Gastroenterology. 2021. https://doi.org/10.1007/s00535-021-01769-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00535-021-01769-0' },
+      { t: 'Steyn PF, Karusseit O. Gastric perforation biopsy: is it obsolete?. Langenbeck\'s Archives of Surgery. 2024. https://doi.org/10.1007/s00423-024-03325-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00423-024-03325-9' }
     ],
-    must: ['Hospital care of a bleeding or perforated ulcer', 'Repeat endoscopy for a stomach ulcer', 'Stopping NSAIDs'],
+    must: ['Repeat endoscopy for a stomach ulcer'],
     gaps: [
-      { t: 'How H. pylori and NSAIDs damage the stomach lining' },
-      { t: 'Perforation and its signs' },
-      { t: 'H. pylori eradication regimens by name' }
+      { t: 'How soon to operate on a perforated ulcer' },
+      { t: 'How long before a breath test to stop a proton pump inhibitor' },
+      { t: 'Eradication drug choices and doses' },
+      { t: 'Scoring how severe a bleed is' },
+      { t: 'Resuscitation before endoscopy' },
+      { t: 'What a perforation looks like' },
+      { t: 'How long to take a proton pump inhibitor after a bleed' }
     ]
   },
   // built:Peptic ulcer:end
