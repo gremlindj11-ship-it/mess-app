@@ -1,0 +1,222 @@
+{
+  "topic": "Acromegaly",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers pituitary adenoma, IGF-I, changes in appearance, pressure effects, blood tests, MRI, transsphenoidal surgery, medicines, radiotherapy, diabetes, sleep apnoea and colonoscopy.",
+  "not_covered": "The gaps list hormone cut-offs, colonoscopy intervals, the pattern of visual field loss and pasireotide.",
+  "idea": "A non-cancerous pituitary tumour makes too much growth hormone, which pushes up IGF-I. It causes trouble twice: through the hormone, and by pressing on what is nearby.",
+  "idea_rows": [
+    3,
+    4,
+    6
+  ],
+  "steps": [
+    {
+      "h": "What changes?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "It comes on slowly, so the diagnosis is often much delayed."
+        },
+        {
+          "row": 7,
+          "short": "Bigger hands, feet, tongue and features, sweating, joint pain, oily skin, a deeper voice and numb hands."
+        },
+        {
+          "row": 12,
+          "short": "Ask to see old photographs."
+        },
+        {
+          "row": 9,
+          "short": "The tumour itself can cause headache and loss of vision."
+        },
+        {
+          "row": 10,
+          "short": "In children and teenagers it makes them very tall (gigantism)."
+        }
+      ]
+    },
+    {
+      "h": "What drives it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Usually a non-cancerous pituitary tumour, making too much growth hormone."
+        },
+        {
+          "row": 4,
+          "short": "Growth hormone raises IGF-I."
+        },
+        {
+          "row": 5,
+          "short": "It does not usually run in families."
+        }
+      ]
+    },
+    {
+      "h": "Which test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Typical features and a clearly raised IGF-I confirm it."
+        },
+        {
+          "row": 14,
+          "short": "A random growth hormone is not needed for the diagnosis."
+        },
+        {
+          "row": 15,
+          "short": "If IGF-I is borderline, repeat it. A glucose tolerance test may help."
+        },
+        {
+          "row": 32,
+          "short": "Then everyone should have an MRI of the pituitary with contrast."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In the glucose test, growth hormone should fall below 1 µg/L. In acromegaly it doesn't."
+        }
+      ]
+    },
+    {
+      "h": "Take it out, or hold it back",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Surgery comes first if they can have it."
+        },
+        {
+          "row": 19,
+          "short": "It is usually done through the nose."
+        },
+        {
+          "row": 20,
+          "short": "Medicines: octreotide or lanreotide first."
+        },
+        {
+          "row": 21,
+          "short": "Pegvisomant blocks the growth hormone receptor. These medicines can bring IGF-I to normal in most people."
+        },
+        {
+          "row": 22,
+          "short": "Radiotherapy can target the tumour and lower growth hormone."
+        },
+        {
+          "row": 23,
+          "short": "Take care with it, to avoid an underactive pituitary."
+        }
+      ]
+    },
+    {
+      "h": "What else does it damage?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Look for diabetes, high blood pressure, heart disease and bowel polyps."
+        },
+        {
+          "row": 28,
+          "short": "They have regular health checks, including colonoscopy for polyps."
+        },
+        {
+          "row": 26,
+          "short": "Sleep apnoea is common."
+        },
+        {
+          "row": 27,
+          "short": "Changes to the face and jaw often make intubation harder."
+        },
+        {
+          "row": 29,
+          "short": "Control the hormone, and these risks fall."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Up to 55% get diabetes, because insulin stops working well."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acromegaly",
+          "url": "https://www.nhs.uk/conditions/acromegaly/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "It comes on slowly, so it is often diagnosed late.",
+    "Headache or lost vision: the tumour is pressing.",
+    "Look for diabetes, high blood pressure, heart disease, polyps and sleep apnoea."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Hormone cut-offs for diagnosis and remission"
+    },
+    {
+      "t": "When to start and repeat colonoscopy"
+    },
+    {
+      "t": "The pattern of visual field loss"
+    },
+    {
+      "t": "Newer medicines such as pasireotide"
+    }
+  ],
+  "predict": {
+    "q": "Someone's rings and shoes no longer fit, and they've gone off how they look in photos. How could old photos help you?",
+    "opts": [
+      "They show the tumour",
+      "They show slow changes nobody noticed",
+      "They replace the blood test"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Symptoms develop slowly. A GP may ask for photographs from the past couple of years to check for changes.",
+    "rows": [
+      7,
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why is acromegaly often diagnosed late, and what can help you spot it?",
+    "check": [
+      "Its features come on slowly",
+      "Compare with photographs from past years",
+      "Hands, feet, face and voice change"
+    ],
+    "rows": [
+      7,
+      11,
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      9
+    ],
+    [
+      24,
+      26
+    ]
+  ],
+  "trim": true
+}
