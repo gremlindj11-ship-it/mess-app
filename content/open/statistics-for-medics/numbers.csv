@@ -1,0 +1,8 @@
+row,figures,kinds,result,found,missing,statement
+3,0.05; 5%,other; other,held,,0.05 [other]; 5% [other],"A P value of 0.05 means that if the null hypothesis is true, there would be a 5% chance of seeing these data, or more extreme results, purely by chance."
+5,0.05,threshold,held,,0.05 [threshold],"A P value above 0.05 does not conclusively show that there is no effect; a small effect, very variable data or a small sample can all produce one."
+6,95%,other,found,95% (pmc13677108 b56.s3),,"If many samples were drawn from the same population and a 95% confidence interval calculated for each, we would expect 95% of those intervals to contain the true population value."
+7,95%,other,held,,95% [other],"A narrower 95% confidence interval suggests a more precise estimate, and may come from a larger sample or less variable data."
+8,95%; 0; 1,other; other; other,held,95% (pmc13677108 b56.s3); 1 (pmc13677108 b32.s4),0 [other],"A 95% confidence interval that does not include 0 for a mean difference, or 1 for a risk ratio, odds ratio or hazard ratio, indicates statistical significance, but not necessarily practical importance."
+10,1; 80%; 0.05,other; other; threshold,held,1 (pmc13677108 b19.s4),80% [other]; 0.05 [threshold],"The power of a study is what is left when the beta error is taken from 1; a power of 80% means that, if there is a true difference between the arms in the target population, the study has an 80% chance of finding it with an alpha error of 0.05 or less."
+19,100; 19.7%; 5,other; threshold; other,held,,100 [other]; 19.7% [threshold]; 5 [other],The number needed to treat is worked out as 100 divided by the absolute risk reduction in per cent: an absolute risk reduction of 19.7% gives a number needed to treat of about 5.

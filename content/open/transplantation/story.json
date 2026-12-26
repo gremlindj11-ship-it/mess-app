@@ -1,0 +1,209 @@
+{
+  "topic": "Transplantation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers why a kidney transplant is done, the two types of rejection, treatment, and the infections and cancers that follow immunosuppression. Most of it is about kidney transplants.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The immune system can reject a transplant, so drugs hold it back. Weaker immune defences then let in infection and cancer.",
+  "idea_rows": [
+    3,
+    7,
+    13,
+    15
+  ],
+  "predict": {
+    "q": "When are opportunistic infections most expected after a kidney transplant?",
+    "opts": [
+      "In the first month",
+      "Only after many years",
+      "One to six months after"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "From one to six months, immunosuppression is often at its highest and opportunistic infections often happen.",
+    "rows": [
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why do opportunistic infections often come one to six months after a kidney transplant?",
+    "check": [
+      "Immunosuppression is often at its highest then",
+      "First-month infections come from the surgery or hospital stay, or were already in the donor or recipient"
+    ],
+    "rows": [
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 2,
+          "short": "For end-stage kidney disease, a kidney transplant is considered the best treatment."
+        }
+      ]
+    },
+    {
+      "h": "How is it rejected?",
+      "section": "Pathophysiology",
+      "bridge": "The new kidney can be rejected in two ways, which often happen together.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Kidney rejection is divided into T-cell-mediated and antibody-mediated types, which often happen together."
+        },
+        {
+          "row": 4,
+          "short": "In the antibody-mediated type, antibodies attach to the cells lining the graft's blood vessels."
+        },
+        {
+          "row": 6,
+          "short": "The T-cell-mediated type is diagnosed by a biopsy showing mononuclear cells moving into the graft."
+        },
+        {
+          "row": 5,
+          "short": "Antibodies against the donor's HLA that are present before a transplant significantly predispose to hyperacute or acute antibody-mediated rejection, particularly if the cross-match is positive."
+        },
+        {
+          "row": 17,
+          "short": "Cross-matching before a solid organ transplant, to look for antibodies against the donor's HLA, is universal practice and has reduced hyperacute rejection."
+        }
+      ]
+    },
+    {
+      "h": "Hold the immune system back",
+      "section": "Management",
+      "bridge": "T cells and antibodies need different treatment.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "T-cell-mediated kidney rejection: corticosteroids are the main treatment; severe or steroid-resistant cases may need drugs that deplete T cells."
+        },
+        {
+          "row": 9,
+          "short": "Antibody-mediated kidney rejection: plasma exchange is the commonest treatment, but how well it works is still debated."
+        },
+        {
+          "row": 10,
+          "short": "In both types, it is crucial to get immunosuppression right and tackle missed doses."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "In one study of heart transplants, most patients had basiliximab first, then a calcineurin inhibitor, mycophenolate mofetil and steroids."
+        }
+      ]
+    },
+    {
+      "h": "The drug to know: tacrolimus",
+      "section": "Management",
+      "bridge": "In both types of rejection, it is crucial to get immunosuppression right.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Blood level monitoring is essential: too little drug raises the risk of rejection, and too much raises the risk of adverse effects."
+        },
+        {
+          "row": 19,
+          "short": "Adverse effects include kidney damage, infection, diabetes after the transplant, nervous system effects, high blood pressure and cancer."
+        },
+        {
+          "row": 20,
+          "short": "It harms the kidney directly, acutely and over time, by narrowing blood vessels and through toxicity."
+        },
+        {
+          "row": 22,
+          "short": "People taking it who have diarrhoea show raised blood levels."
+        },
+        {
+          "row": 21,
+          "short": "Grapefruit juice can affect how it is broken down, by inhibiting CYP3A4."
+        }
+      ]
+    },
+    {
+      "h": "The price: infection",
+      "section": "Complications",
+      "bridge": "Getting immunosuppression right is crucial, and infections are common after a kidney transplant.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "After a kidney transplant, infections are common and cause 13% of deaths."
+        },
+        {
+          "row": 12,
+          "short": "First month: infections come from the surgery or hospital stay, or were already in the donor or recipient."
+        },
+        {
+          "row": 13,
+          "short": "One to six months: immunosuppression is often at its highest, opportunistic infections such as Pneumocystis and CMV often happen, and preventive treatment is warranted."
+        }
+      ]
+    },
+    {
+      "h": "The price: cancer",
+      "section": "Complications",
+      "bridge": "Weaker immune surveillance lets more than infections through.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Recipients have a higher risk of cancer, because immune surveillance is weaker and cancer-causing viruses infect more easily."
+        },
+        {
+          "row": 14,
+          "short": "Azathioprine raises the risk of squamous cell skin cancer, but not other skin cancers."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In the first year after a kidney transplant, the risk of systemic lymphoma is estimated at 20 times that of the general population."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Kidney rejection can be T-cell-mediated or antibody-mediated, and the two often happen together.",
+    "In rejection, tackle missed doses of immunosuppression.",
+    "Transplant recipients have a higher risk of cancer, because immune surveillance is weaker."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      10
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    },
+    {
+      "move": "mechanism first",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Graft against host disease"
+    },
+    {
+      "t": "Telling rejection from infection or drug harm"
+    },
+    {
+      "t": "Prescribing tacrolimus by brand, and live vaccines after a transplant"
+    }
+  ]
+}
