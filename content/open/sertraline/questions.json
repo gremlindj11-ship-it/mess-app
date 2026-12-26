@@ -1,0 +1,214 @@
+{
+ "topic": "Sertraline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sert-sba-confusion",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What are the serious problems?",
+   "stem": "An 82-year-old woman started sertraline for depression two weeks ago. Her daughter says she has become confused, tired and unsteady. Temperature, heart rate and blood pressure are normal. She has no tremor, clonus or rigidity. Urine dipstick is normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "A low sodium level",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This causes neuromuscular irritability and autonomic instability, which she does not have."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This follows dopamine blockade and causes rigidity."
+    },
+    {
+     "t": "Mania caused by sertraline",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This would not present with tiredness and unsteadiness."
+    },
+    {
+     "t": "Withdrawal symptoms",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "These follow sudden stopping, and she is still taking it."
+    }
+   ],
+   "idea": "SSRIs carry the highest risk of low sodium of all antidepressants, mostly in older people and early in treatment."
+  },
+  {
+   "id": "sert-sba-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What are the serious problems?",
+   "stem": "A 71-year-old man takes naproxen for ankylosing spondylitis and cannot manage without it. He is about to start sertraline for depression. He has no history of ulcers.",
+   "task": "What should be considered to reduce the main added risk?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "St John's wort in place of naproxen",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "St John's wort should not be used with sertraline and does not treat arthritis."
+    },
+    {
+     "t": "A monoamine oxidase inhibitor in place of sertraline",
+     "role": "do not",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "This does not address the bleeding risk, and an MAOI near an SSRI can cause severe serotonin syndrome."
+    },
+    {
+     "t": "A benzodiazepine at night",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is used for sedation in serotonin syndrome, not to prevent bleeding."
+    },
+    {
+     "t": "Extra salt in his diet",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Low sodium is a separate risk, and salt does not prevent bleeding."
+    }
+   ],
+   "idea": "An SSRI with an NSAID increases the risk of upper gastrointestinal bleeding, so a proton pump inhibitor should be considered."
+  },
+  {
+   "id": "sert-sba-tox",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Could it be serotonin syndrome?",
+   "stem": "A 28-year-old man started sertraline for depression three weeks ago. For five days he has slept two hours a night but feels full of energy. He talks fast, has spent his savings and says that he has a special mission. His temperature, pulse and reflexes are normal, he has no tremor, and a drug screen is negative.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Mania linked to sertraline",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      20
+     ],
+     "why": "This causes changes in muscles and vital signs, which are normal here."
+    },
+    {
+     "t": "Normal recovery from depression",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Overspending, little sleep and grand beliefs are not normal recovery."
+    },
+    {
+     "t": "Low sodium from sertraline",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "High energy, fast talking and little sleep fit mania."
+    },
+    {
+     "t": "Sertraline withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "He is still taking it."
+    }
+   ],
+   "idea": "Mania is a possible serious side effect of sertraline."
+  },
+  {
+   "id": "sert-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you say when you start it?",
+   "stem": "A 23-year-old man with moderate depression starts sertraline. He takes no other medicines, has no stomach problems and has never had mania. His GP arranges to see him again soon after he starts.",
+   "task": "Which risk is the main reason for an early review?",
+   "options": [
+    {
+     "t": "New or worse suicidal thoughts",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Low sodium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is seen mostly in older people."
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Most severe cases involve two or more medicines that raise serotonin."
+    },
+    {
+     "t": "Bleeding from the stomach",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This risk rises mainly when an NSAID is taken too."
+    },
+    {
+     "t": "Withdrawal symptoms",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "These follow sudden stopping, not starting."
+    }
+   ],
+   "idea": "People starting an antidepressant should be told about the risk of suicidal thoughts and to seek urgent help."
+  }
+ ]
+}
