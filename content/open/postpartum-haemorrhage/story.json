@@ -1,0 +1,294 @@
+{
+  "topic": "Postpartum haemorrhage",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the Four Ts, risk factors and prevention, early signs, measuring blood loss, finding the cause, uterotonics and tranexamic acid, transfusion, and surgical steps.",
+  "not_covered": "The gaps list blood loss thresholds, drug doses, how contraction stops bleeding and the details of secondary haemorrhage.",
+  "idea": "Most postpartum haemorrhage happens because the uterus does not contract. Treatment is started all together, rather than waiting for each step to fail.",
+  "idea_rows": [
+    8,
+    32
+  ],
+  "predict": {
+    "q": "After a birth, the blood loss doesn't look like much and the woman's blood pressure is normal. Are you reassured?",
+    "opts": [
+      "No, both can hide a serious bleed",
+      "Yes, a normal blood pressure means the loss is small",
+      "Yes, a careful look at the pads is accurate enough"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Young, healthy women compensate well for blood loss, and judging it by eye typically underestimates it.",
+    "rows": [
+      17,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why can a serious bleed after birth look mild?",
+    "check": [
+      "Young, healthy women compensate well",
+      "Judging blood loss by eye typically underestimates it"
+    ],
+    "rows": [
+      17,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why is she bleeding?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Think of the Four Ts: tone (atony), trauma, tissue (retained placenta) and thrombin (clotting problems)."
+        },
+        {
+          "row": 8,
+          "short": "Uterine atony is the primary cause of postpartum haemorrhage."
+        },
+        {
+          "row": 43,
+          "short": "Unexplained severe bleeding is often the first sign of an inherited bleeding disorder, and standard clotting tests can be normal."
+        },
+        {
+          "row": 2,
+          "short": "Postpartum haemorrhage is classified as primary, the early form after delivery, or secondary, the later form in the weeks after birth."
+        }
+      ]
+    },
+    {
+      "h": "Could you have seen it coming?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Look for twins, a large baby, polyhydramnios, a previous haemorrhage, or a long induced labour with a lot of oxytocin."
+        },
+        {
+          "row": 11,
+          "short": "Many severe bleeds happen with no known risk factor, so preventive care is standard at every birth."
+        },
+        {
+          "row": 12,
+          "short": "Oxytocin is given as part of active management of the third stage of labour."
+        },
+        {
+          "row": 13,
+          "short": "Anaemia in pregnancy should be corrected with iron and folate."
+        },
+        {
+          "row": 14,
+          "short": "Ultrasound is advised to identify placenta praevia or placenta accreta spectrum, because these need a planned delivery with specialised resources."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Others include previous caesarean, older maternal age, placenta praevia, assisted reproduction, smoking, pre-eclampsia, intra-amniotic infection and blood disorders."
+        }
+      ]
+    },
+    {
+      "h": "How bad is it really?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Visual estimation of blood loss typically underestimates the volume actually lost."
+        },
+        {
+          "row": 21,
+          "short": "Calibrated drapes or collector bags should be used, and pads and sheets weighed."
+        },
+        {
+          "row": 17,
+          "short": "Young, healthy women compensate well, so early warning signs are easy to miss until severe shock."
+        },
+        {
+          "row": 18,
+          "short": "The initial signs of hypovolaemia include tachycardia."
+        },
+        {
+          "row": 19,
+          "short": "Later come agitation, cold sweats, marked pallor, fast breathing and a low urine output."
+        },
+        {
+          "row": 5,
+          "short": "Clinical deterioration may occur before visual estimates or laboratory changes fully reflect how severe the loss is."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Primary postpartum haemorrhage occurs within 24 hours of delivery, and secondary postpartum haemorrhage occurs between 24 hours and 6 weeks after birth."
+        },
+        {
+          "row": 4,
+          "short": "Postpartum haemorrhage has traditionally been defined as blood loss of more than 500 mL after a vaginal birth or 1000 mL after a caesarean."
+        }
+      ]
+    },
+    {
+      "h": "What do you do in the first minutes?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Feel whether the uterus is contracting, empty the bladder with a catheter, and check the placenta is complete."
+        },
+        {
+          "row": 32,
+          "short": "Start these together: uterotonics, tranexamic acid, intravenous access, fluids and looking for the cause."
+        },
+        {
+          "row": 26,
+          "short": "For atony: bimanual massage of the uterus and uterotonics, typically starting with an oxytocin infusion."
+        },
+        {
+          "row": 30,
+          "short": "Tranexamic acid should be given as early as possible."
+        },
+        {
+          "row": 27,
+          "short": "Methylergometrine is contraindicated in hypertension."
+        },
+        {
+          "row": 28,
+          "short": "Carboprost is contraindicated in asthma."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Tranexamic acid is given alongside uterotonics to reduce deaths from bleeding."
+        },
+        {
+          "row": 31,
+          "short": "Tranexamic acid in obstetric haemorrhage should be given within 3 hours of birth."
+        }
+      ]
+    },
+    {
+      "h": "What if the uterus isn't the problem?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Trauma: inspect the cervix, vagina and uterus, repair tears, evacuate haematomas and correct an inversion promptly."
+        },
+        {
+          "row": 34,
+          "short": "Retained placental tissue: the uterine cavity is explored manually, with curettage if necessary."
+        },
+        {
+          "row": 24,
+          "short": "Pelvic ultrasound is vital for checking for blood or clots pooling in the uterus and excluding retained products of conception."
+        },
+        {
+          "row": 22,
+          "short": "A low or falling fibrinogen warns that disseminated intravascular coagulation is developing."
+        },
+        {
+          "row": 37,
+          "short": "Transfusion should be guided mainly by how the patient is, the ongoing loss and tissue perfusion, not haemoglobin alone."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Standard tests are a full blood count, to look for severe anaemia or thrombocytopenia, and a coagulation profile."
+        },
+        {
+          "row": 36,
+          "short": "Transfusion should be considered earlier with ongoing bleeding, tachycardia, hypotension, symptomatic anaemia, poor tissue perfusion or limited physiological reserve."
+        },
+        {
+          "row": 35,
+          "short": "Retained placenta, when part of the placenta or membranes stays in the womb, can cause life-threatening bleeding if untreated."
+        }
+      ]
+    },
+    {
+      "h": "And if it won't stop?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 38,
+          "short": "An intrauterine balloon should be used if initial compression fails."
+        },
+        {
+          "row": 39,
+          "short": "The B-Lynch suture compresses the front and back walls of the uterus, like a pair of braces."
+        },
+        {
+          "row": 40,
+          "short": "Uterine artery embolisation is an alternative to hysterectomy that preserves fertility, with shorter hospital stays and less red cell transfusion."
+        },
+        {
+          "row": 41,
+          "short": "Hysterectomy is the definitive treatment when conservative measures fail, bleeding is uncontrolled or she becomes unstable."
+        },
+        {
+          "row": 42,
+          "short": "Complications around a hysterectomy at the time of birth include anaemia, shock, disseminated intravascular coagulation, organ injury, Sheehan syndrome and infertility."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Placenta accreta spectrum is the most frequently reported primary indication for hysterectomy around the time of birth."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Complications with the placenta",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/placenta-complications/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Judging blood loss by eye typically underestimates it.",
+    "Start uterotonics, tranexamic acid, access, fluids and the search for a cause together.",
+    "Methylergometrine is contraindicated in hypertension, and carboprost in asthma."
+  ],
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      32
+    ],
+    [
+      27,
+      28
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The volumes of blood loss that define it"
+    },
+    {
+      "t": "Doses of uterotonics and tranexamic acid"
+    },
+    {
+      "t": "How contraction of the uterus stops bleeding"
+    },
+    {
+      "t": "How secondary postpartum haemorrhage is managed"
+    },
+    {
+      "t": "Ergometrine, and the order in which drugs are used in the UK"
+    }
+  ],
+  "trim": true
+}
