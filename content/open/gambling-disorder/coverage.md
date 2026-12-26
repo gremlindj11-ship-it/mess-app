@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 29. **Agreed by two: 20.**
-- Checklist items: 19. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 21.**
+- Checklist items: 19. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,11 +14,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-gambling-addiction | 6 | 3 |
 | nhs-bipolar-disorder | 1 | 1 |
 | nhs-psychosis-overview | 1 | 0 |
-| nhs-co-beneldopa-how | 1 | 0 |
+| nhs-co-beneldopa-how | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What gambling disorder is | written, not agreed | 2, 30, 31 |
+| 1 | Definition | What gambling disorder is | agreed | 2, 30, 31 |
 | 2 | Pathophysiology | Why it is classed as an addiction | agreed | 3, 4, 5 |
 | 3 | Risk factors | Who is most at risk | agreed | 6, 7 |
 | 4 | Risk factors | Medicines that can cause it | agreed | 8, 9, 10 |

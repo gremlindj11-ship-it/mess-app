@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 30. **Agreed by two: 20.**
+- Statements written: 32. Checked by at least one checker: 30. **Agreed by two: 24.**
 - Checklist items: 18. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-buprenorphine-about | 13 | 9 |
-| pmc13304529 | 13 | 10 |
+| nhs-buprenorphine-about | 13 | 11 |
+| pmc13304529 | 13 | 12 |
 | pmc10144480 | 1 | 1 |
 | pmc6017304 | 2 | 0 |
 | nhs-poisoning-symptoms | 1 | 0 |

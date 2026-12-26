@@ -1,207 +1,71 @@
 {
   "topic": "Multiple sclerosis",
-  "shape": "mechanism",
+  "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers the immune attack, how symptoms scatter, relapses and progression, how the diagnosis is built, treatment, and life with MS.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Multiple sclerosis (MS) is a condition of the brain and spinal cord. It cannot yet be cured, though treatment can often help manage it.",
-  "idea_rows": [
-    2
-  ],
-  "predict": {
-    "q": "Which single test proves multiple sclerosis?",
-    "opts": [
-      "None, there is no single test",
-      "An MRI scan",
-      "A lumbar puncture"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "There is no single test for MS. Tests may include an MRI scan for nerve damage, a lumbar puncture, blood tests and tests of how fast messages travel to the brain.",
-    "rows": [
-      9,
-      10
-    ]
-  },
-  "explain": {
-    "q": "How is multiple sclerosis diagnosed without a single test?",
-    "check": [
-      "A neurologist asks about symptoms",
-      "MRI looks for nerve damage in the brain or spinal cord",
-      "Lumbar puncture, blood tests and nerve message tests may add to the picture"
-    ],
-    "rows": [
-      9,
-      10
-    ]
-  },
+  "covers": "It covers what MS is and why it happens, common symptoms, relapses and the progressive types, diagnosis by a neurologist, medicines, support and what the future looks like.",
+  "not_covered": "The gaps list relapsing remitting MS, stroke signs that need 999 and who is more likely to get MS (held by the figures check).",
+  "idea": "Multiple sclerosis happens when the immune system attacks the brain and nerves; it cannot yet be cured, but treatments can slow its progression and ease symptoms.",
+  "idea_rows": [3, 2, 13],
   "steps": [
     {
-      "h": "What is being attacked?",
+      "h": "The immune system attacks the nerves",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 2 }, { "row": 3 }]
+    },
+    {
+      "h": "Symptoms that come and go",
+      "bridge": "Symptoms of MS may come in flare-ups (relapses) and go (remissions), and may worsen over time.",
       "section": "Presentation",
       "pts": [
-        {
-          "row": 3
-        },
-        {
-          "row": 4,
-          "short": "Common MS symptoms: extreme tiredness (fatigue), vision problems such as blurring or eye pain, numbness or tingling, and feeling off balance, dizzy or clumsy."
-        },
-        {
-          "row": 5,
-          "short": "Others include muscle cramps, spasms and stiffness, needing to pass urine more often or bladder control problems, memory or concentration problems, and sexual problems."
-        },
-        {
-          "row": 26
-        }
+        { "row": 6 },
+        { "row": 4, "short": "Common MS symptoms: extreme tiredness (fatigue), vision problems such as blurring or eye pain, numbness or tingling, and feeling off balance, dizzy or clumsy." },
+        { "row": 5, "short": "Other common MS symptoms: muscle cramps, spasms and stiffness, bladder problems, memory or concentration problems, and sexual problems." },
+        { "row": 12, "short": "Secondary progressive MS slowly worsens, often after relapsing remitting MS; primary progressive MS, which is less common, worsens slowly with no remissions." }
       ]
     },
     {
-      "h": "Better now: has it gone?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 6
-        },
-        {
-          "row": 12,
-          "short": "In secondary progressive MS, symptoms are there all the time and slowly worsen, often after relapsing remitting MS. Primary progressive MS is less common and worsens slowly with no remissions."
-        }
-      ]
-    },
-    {
-      "h": "Which test proves it?",
+      "h": "Diagnosis",
+      "bridge": "A person whose GP thinks they could have MS is referred to a neurologist; there is no single test for MS.",
       "section": "Investigations",
       "pts": [
-        {
-          "row": 9
-        },
-        {
-          "row": 10,
-          "short": "Tests may include checks of movement, vision, balance and reflexes, blood tests, an MRI scan, a lumbar puncture, and sensor tests of how fast messages travel from the eyes or ears to the brain."
-        },
-        {
-          "row": 24
-        },
-        {
-          "row": 25
-        }
+        { "row": 7 },
+        { "row": 9 },
+        { "row": 10, "short": "MS tests may include movement, coordination, vision, balance and reflex checks, blood tests, an MRI scan, a lumbar puncture, and tests of messages from eyes or ears to the brain." }
       ]
     },
     {
-      "h": "What can each medicine do?",
+      "h": "Medicines",
+      "bridge": "MS has no cure, but treatments can slow its progression and ease symptoms.",
       "section": "Management",
       "pts": [
-        {
-          "row": 13
-        },
-        {
-          "row": 15
-        },
-        {
-          "row": 23
-        },
-        {
-          "row": 21
-        }
-      ],
-      "table": {
-        "cap": "Two main jobs",
-        "head": [
-          "Medicine",
-          "What it is for"
-        ],
-        "rows": [
-          [
-            "Steroids",
-            "Reduce swelling and help nerves work better"
-          ],
-          [
-            "Disease-modifying therapies (biological medicines have the same purpose)",
-            "Reduce how many relapses there are and how serious they are"
-          ]
-        ],
-        "claims": [
-          14
-        ],
-        "rule": "Steroids help nerves work better, and disease-modifying therapies reduce relapses."
-      },
-      "more": [
-        {
-          "row": 22,
-          "short": "An Italian expert consensus supported starting high-efficacy treatment when prognostic features are poor. Reasons to escalate: MRI activity, neurodegeneration markers and a suboptimal clinical response."
-        },
-        {
-          "row": 17,
-          "short": "Support may include managing fatigue, physiotherapy, mobility equipment and home adaptations, and CBT for anxiety, depression and fatigue."
-        },
-        {
-          "row": 16
-        }
+        { "row": 13 },
+        { "row": 14, "short": "MS medicines may include steroids, disease-modifying therapies to reduce how many relapses there are and how serious, and biological medicines if those have not worked." },
+        { "row": 15 }
       ]
     },
     {
-      "h": "What do you tell them about the future?",
-      "section": "Complications",
+      "h": "Support and the future",
+      "bridge": "Most people with MS live into old age, and no one can predict how much MS will affect any one person.",
       "pts": [
-        {
-          "row": 18
-        },
-        {
-          "row": 19,
-          "short": "The impact varies from small, letting people keep working and doing usual activities, to much bigger with more severe symptoms (more in the full wording)."
-        }
+        { "row": 16 },
+        { "row": 17, "short": "MS support may include fatigue advice, physiotherapy and exercises, mobility equipment and home adaptations, and CBT for anxiety, depression and fatigue." },
+        { "row": 18 },
+        { "row": 19, "short": "The impact of MS varies from small to much bigger, and improving treatments mean a better quality of life than was possible before." }
       ],
-      "read_more": [
-        {
-          "t": "NHS: Multiple sclerosis",
-          "url": "https://www.nhs.uk/conditions/multiple-sclerosis/"
-        }
-      ]
+      "read_more": [{ "t": "NHS: Multiple sclerosis", "url": "https://www.nhs.uk/conditions/multiple-sclerosis/" }]
     }
   ],
   "remember": [
-    "There is no single test for MS.",
-    "Disease-modifying therapies reduce how many relapses there are and how serious they are.",
-    "Primary progressive MS is less common and worsens slowly, with no remissions."
+    "Multiple sclerosis happens when the immune system attacks the brain and nerves, for reasons that are not clear.",
+    "Symptoms of MS may come in flare-ups (relapses) and go (remissions), and may worsen over time.",
+    "A person whose GP thinks they could have MS is referred to a neurologist, who asks about symptoms; there is no single test for MS."
   ],
-  "remember_rows": [
-    [
-      9
-    ],
-    [
-      14
-    ],
-    [
-      12
-    ]
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 1
-    }
-  ],
+  "remember_rows": [[3], [6], [9]],
+  "moves": [{ "move": "cause first", "step": 1 }],
   "gaps": [
-    {
-      "t": "Where damage has to be for the diagnosis"
-    },
-    {
-      "t": "Optic neuritis"
-    },
-    {
-      "t": "When to start stronger treatment"
-    },
-    {
-      "t": "Relapse treatment doses"
-    },
-    {
-      "t": "Examination signs in the arms and legs"
-    },
-    {
-      "t": "That steroids are for relapses"
-    }
-  ],
-  "trim": true
+    { "t": "Relapsing remitting MS" },
+    { "t": "Stroke signs that need 999" },
+    { "t": "Who is more likely to get MS" }
+  ]
 }

@@ -19,5 +19,3 @@ Rewritten by Claude on 23 Dec 2026 in the style of the giant cell arteritis pilo
 **No hook or memory aid.** A link from row 7 to iron deficiency anaemia was tried and cut: the anaemia is already named in the point.
 
 **Links students may not expect:** anaemia as a cause of type 2 infarction (7), and coronary dissection in younger women around birth (54).
-
-**Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.

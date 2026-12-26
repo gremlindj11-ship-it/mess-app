@@ -1,55 +1,32 @@
 {
   "topic": "Diverticulitis",
-  "shape": "mechanism",
+  "shape": "comparison",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers how diverticula form trouble, telling the forms apart, imaging, who needs antibiotics, complications, and colonoscopy afterwards.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "Diverticula are small bulges or pouches in the bowel wall. Most people get some with age, and most never get symptoms. Diverticulitis is infection or inflammation of the bowel around them.",
+  "covers": "It covers diverticulosis, diverticular disease and diverticulitis, their symptoms, tests, treatment, medicines to avoid, complications and emergency signs.",
+  "not_covered": "The gaps list why diverticula form, fibre advice and when a CT is needed.",
+  "idea": "Diverticula are small pouches in the bowel wall: having them without symptoms is diverticulosis, symptoms make it diverticular disease, and infection or inflammation of them is diverticulitis.",
   "idea_rows": [
     2,
     3,
     5
   ],
-  "predict": {
-    "q": "Uncomplicated diverticulitis, normal immunity, no signs of systemic inflammation. Antibiotics?",
-    "opts": [
-      "No, they should not be prescribed",
-      "Yes, always, because it is an infection",
-      "Yes, unless the pain has gone"
-    ],
-    "a": 0,
-    "step": 3,
-    "why": "People with normal immunity who have uncomplicated diverticulitis without signs of systemic inflammation should not be prescribed antibiotics.",
-    "rows": [
-      23
-    ]
-  },
-  "explain": {
-    "q": "Who with uncomplicated diverticulitis needs antibiotics, and who does not?",
-    "check": [
-      "Not people with normal immunity and no signs of systemic inflammation",
-      "They are suggested with systemic signs of infection",
-      "They are also suggested in high-risk patients, such as immunocompromised or elderly people"
-    ],
-    "rows": [
-      23,
-      24
-    ]
-  },
   "steps": [
     {
-      "h": "Why does a pouch get inflamed?",
+      "h": "Pouches in the bowel wall",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 15,
-          "short": "Acute diverticulitis was traditionally blamed on hardened stool or food blocking the neck of a diverticulum, with raised pressure, bacterial growth and inflammation. Current evidence suggests several factors interact."
+          "row": 2
+        },
+        {
+          "row": 3
         }
       ]
     },
     {
-      "h": "Which kind is it?",
+      "h": "Three names, three stages",
+      "bridge": "Diverticular disease causes symptoms, and diverticulitis adds infection or inflammation.",
       "section": "Presentation",
       "pts": [
         {
@@ -57,18 +34,17 @@
           "short": "Diverticular disease causes lower left tummy pain that worsens after eating and eases after a poo or passing wind, constipation, diarrhoea, blood in the stool and bloating."
         },
         {
-          "row": 17
+          "row": 5
         },
         {
-          "row": 10,
-          "short": "People with diverticular disease should not take NSAIDs or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of bowel perforation."
+          "row": 6
         }
       ],
       "table": {
-        "cap": "The same pouches, different problems",
+        "cap": "Diverticulosis, diverticular disease and diverticulitis",
         "head": [
           "Name",
-          "What it is like"
+          "What it means"
         ],
         "rows": [
           [
@@ -77,122 +53,60 @@
           ],
           [
             "Diverticular disease",
-            "Lower left abdominal pain (occasionally right-sided) that worsens after eating and eases after opening the bowels or passing wind"
+            "Diverticula causing symptoms such as lower left tummy pain"
           ],
           [
-            "Acute diverticulitis",
-            "Left lower quadrant pain, often with a low-grade fever and a change in bowel habit"
-          ],
-          [
-            "Diverticular bleeding",
-            "Painless, large-volume, maroon to red rectal bleeding"
+            "Diverticulitis",
+            "Infection or inflammation of the bowel with diverticula: severe constant pain, high temperature"
           ]
         ],
         "claims": [
           3,
           4,
-          16,
-          19
+          5
         ],
-        "rule": "Diverticulosis has no symptoms, and diverticular bleeding is painless."
-      },
-      "more": [
-        {
-          "row": 18
-        },
-        {
-          "row": 6
-        }
-      ]
+        "rule": "Symptoms turn diverticulosis into diverticular disease; infection or inflammation makes it diverticulitis."
+      }
     },
     {
-      "h": "Can you tell by examining?",
-      "section": "Investigations",
-      "pts": [
-        {
-          "row": 20
-        },
-        {
-          "row": 21
-        },
-        {
-          "row": 33
-        },
-        {
-          "row": 22
-        }
-      ]
-    },
-    {
-      "h": "Does everyone need antibiotics?",
+      "h": "Tests and treatment",
+      "bridge": "Because symptoms can look like other conditions, tests help.",
       "section": "Management",
       "pts": [
         {
-          "row": 23
-        },
-        {
-          "row": 24,
-          "short": "Antibiotics covering Gram-negative bacilli and anaerobes are suggested with systemic signs of infection, or in high-risk patients such as immunocompromised or elderly people or those with other illnesses."
-        }
-      ],
-      "more": [
-        {
-          "row": 26,
-          "short": "Uncomplicated left-sided diverticulitis with no other illnesses: outpatient care is suggested, with a planned review within 7 days, or earlier if they deteriorate."
+          "row": 7
         },
         {
           "row": 8
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10,
+          "short": "People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of perforation."
         }
       ]
     },
     {
-      "h": "What if it perforates?",
+      "h": "Complications and emergencies",
+      "bridge": "Serious complications are rare.",
       "section": "Complications",
       "pts": [
         {
-          "row": 11
+          "row": 11,
+          "short": "Rare serious complications include an abscess, bowel blockage, a fistula to another organ such as the bladder, and perforation, which can cause peritonitis."
         },
         {
-          "row": 28,
-          "short": "Large abscesses are suggested to have percutaneous drainage plus antibiotics. If that is not feasible, antibiotics alone when the condition permits, or an operation. This rests only on observational studies."
+          "row": 12,
+          "short": "Complications may be treated with antibiotics or surgery, such as draining an abscess or removing an infected part of bowel; some people need a colostomy."
         },
         {
-          "row": 25
+          "row": 13,
+          "short": "Call 999 or go to A&E for severe tummy pain with vomiting, a swollen tummy, not being able to poo or pass wind, or heavy bleeding from the bottom."
         },
         {
           "row": 14
-        }
-      ],
-      "more": [
-        {
-          "row": 27
-        },
-        {
-          "row": 29,
-          "short": "For diffuse peritonitis, Hartmann's procedure is recommended in critically ill patients and selected patients with multiple comorbidities. It remains a safe technique for emergency colectomy."
-        },
-        {
-          "row": 30,
-          "short": "Diffuse peritonitis but clinically stable with no comorbidities: primary resection with anastomosis is suggested, with or without a diverting stoma (weak recommendation, low-quality evidence)."
-        },
-        {
-          "row": 31
-        },
-        {
-          "row": 13
-        }
-      ]
-    },
-    {
-      "h": "Could it be cancer underneath?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 35,
-          "short": "After diverticulitis, evidence supports colonoscopy only for complicated disease, persistent alarm symptoms or imaging that suggests cancer. It is not justified as routine in uncomplicated cases (alarm symptoms in the full wording)."
-        },
-        {
-          "row": 32
         }
       ],
       "read_more": [
@@ -204,26 +118,12 @@
     }
   ],
   "remember": [
-    "People with normal immunity who have uncomplicated diverticulitis without signs of systemic inflammation should not be prescribed antibiotics.",
-    "Contrast-enhanced CT of the abdomen is suggested as the first-choice imaging in suspected acute left-sided colonic diverticulitis.",
-    "In suspected acute diverticulitis, avoid colonoscopy because air inflation and instruments risk perforating the bowel."
+    "Diverticula are small pouches in the large bowel wall.",
+    "No symptoms is diverticulosis; symptoms make it diverticular disease; infection or inflammation is diverticulitis.",
+    "Avoid NSAIDs and opioids such as codeine with diverticular disease."
   ],
-  "remember_rows": [
-    [
-      23
-    ],
-    [
-      21
-    ],
-    [
-      33
-    ]
-  ],
+  "remember_rows": [[2], [3, 4, 5], [10]],
   "moves": [
-    {
-      "move": "cause first",
-      "step": 1
-    },
     {
       "move": "tell apart",
       "step": 2
@@ -231,17 +131,10 @@
   ],
   "gaps": [
     {
-      "t": "When to repeat imaging or offer colonoscopy, in weeks"
+      "t": "Why diverticula form, and fibre advice"
     },
     {
-      "t": "Who can be treated at home"
-    },
-    {
-      "t": "The size of abscess that needs draining"
-    },
-    {
-      "t": "Which operation suits which patient"
+      "t": "When a CT scan is needed"
     }
-  ],
-  "trim": true
+  ]
 }

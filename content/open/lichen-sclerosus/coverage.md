@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 29.**
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 31.**
 - Checklist items: 19. **With an agreed statement: 17.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc7233179 | 7 | 6 |
-| nhs-lichen-sclerosus | 9 | 7 |
+| pmc7233179 | 7 | 7 |
+| nhs-lichen-sclerosus | 9 | 8 |
 | pmc9978401 | 15 | 10 |
 | pmc8394941 | 6 | 6 |
 | pmc8297112 | 2 | 0 |

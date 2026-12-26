@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 59. Checked by at least one checker: 59. **Agreed by two: 39.**
-- Checklist items: 28. **With an agreed statement: 13.** Partly: 4. Written but not agreed: 7. Nothing found in the sources: 4.
+- Statements written: 59. Checked by at least one checker: 58. **Agreed by two: 41.**
+- Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 6. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-sepsis | 19 | 12 |
+| nhs-sepsis | 19 | 13 |
 | pmc10179263 | 32 | 26 |
-| pmc11348270 | 4 | 1 |
+| pmc11348270 | 4 | 2 |
 | pmc10380792 | 2 | 0 |
 | pmc13361782 | 1 | 0 |
 | pmc12011779 | 1 | 0 |
@@ -40,7 +40,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Why | Why sepsis damages organs | agreed | 3, 16, 37, 38 |
 | 23 | Why | Why lactate can rise | partly | 33 |
 | 24 | Elsewhere in the world | Global burden and mortality | written, not agreed | 21 |
-| 25 | Elsewhere in the world | Regional variation | written, not agreed | 19 |
+| 25 | Elsewhere in the world | Regional variation | partly | 19 |
 | 26 | Must know | What the team does in the first hour | written, not agreed | 56, 59 |
 | 27 | Audit | What makes it septic shock | written, not agreed | 57 |
 | 28 | Complications | What post-sepsis syndrome is | written, not agreed | 60 |

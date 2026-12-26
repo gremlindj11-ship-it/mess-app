@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 18.**
+- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 22.**
 - Checklist items: 16. **With an agreed statement: 8.** Partly: 7. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12898709 | 3 | 3 |
 | pmc10805424 | 3 | 2 |
-| gov-alcohol-10-medicines | 12 | 9 |
-| gov-alcohol-16-hospital | 6 | 3 |
+| gov-alcohol-10-medicines | 12 | 10 |
+| gov-alcohol-16-hospital | 6 | 6 |
 | mhra-benzodiazepines-opioids | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |

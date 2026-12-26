@@ -1,23 +1,15 @@
 # Hyperlipidaemia: story plan
 
-Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 
-**The question that runs through it:** Someone on a statin is prescribed clarithromycin for a chest infection. Is that a problem? Asked first (predict), answered in step 5 (60, 64) and asked again a week later (explain: 64). Row 64 rules out both wrong options. No source shows that students pick the wrong options.
+1. **What kind of thing is this?** A lipid disorder that often lacks obvious symptoms. The story connects the blood result to cardiovascular risk and the actions that can lower that risk (2, 3, 11, 27, 38, 43, 52).
+2. **The one idea.** How high LDL cholesterol is and how long someone is exposed to it both have a causal link to atherosclerotic cardiovascular risk. Cholesterol levels are considered alongside other risk factors when estimating cardiovascular risk (11, 38).
+3. **Shape.** Mechanism. Begin with what is measured and follow LDL exposure to arterial disease. Then show how causes, risk and the way treatments work inform the assessment (4, 8–11, 19, 38, 47, 48, 67, 70, 74).
+4. **Mixed up with.** Primary and secondary dyslipidaemias differ by cause. Primary forms arise from genetic defects and secondary forms are linked to other conditions or lifestyle (19, 24).
+5. **Often got wrong.** The agreed rows have no recorded misconception. They do describe why a symptom history can miss high cholesterol and why a possible medicine side effect needs assessment (27, 59).
+6. **Arbitrary lists.** Examples of causes and common side effects stay in their own steps. Neither gets a memory aid (16, 19, 58).
+7. **Pictures or tables.** Compare the causes of primary and secondary dyslipidaemia side by side (19, 24).
+8. **Not told by the agreed rows.** UK numerical risk cut-offs and treatment targets, follow-up blood tests after starting treatment, referral criteria and cascade testing for familial hypercholesterolaemia, management in children, a structured statin muscle-symptom workup, and a treatment pathway for very high triglycerides and pancreatitis prevention.
+9. **Which teaching moves, and why?** Cause first in step 2 links LDL exposure to atherosclerotic risk (11). Sequence in step 2 follows LDL through the vessel lining, foam cell formation and what plaque formation can lead to (8–10). Tell apart in step 3 sorts dyslipidaemia by cause (19, 24). Mechanism first in step 7 shows where different treatments act on cholesterol (67, 70, 74).
 
-1. **What kind of thing is this?** Too much cholesterol, or other lipid changes, in the blood (2, 3).
-2. **The one idea.** LDL damages arteries silently for years, so treat the risk and not a feeling (8, 9, 11, 27).
-3. **Shape.** Mechanism. The plaque, clues, who to treat, statins, interactions, then the next medicine.
-4. **Mixed up with.** Primary beside secondary causes (19).
-5. **Often got wrong.** No source says what students get wrong.
-6. **Arbitrary lists.** Side effects (58).
-7. **Pictures or tables.** One table: where each medicine works.
-8. **Not told by the agreed rows.** Muscle symptoms (92, 94, 95), simvastatin with antibiotics (93), pancreatitis with high triglycerides (96).
-9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 6.
-
-**Links students may not expect:** depression and psoriasis linked with abnormal lipids (21), and statins raising the chance of diabetes (61).
-
-**No hook, memory aid or linking line.** None would add something the steps do not already say.
-
-**Statements not used:** 3, 5, 7, 12, 13, 14, 17, 18, 22, 23, 25, 26, 28, 31, 32, 33, 35, 36, 37, 39, 41, 42, 44, 45, 46, 49, 51, 54, 56, 59, 63, 66, 68, 69, 72, 75, 78, 79, 80, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
-
-**Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. How does LDL become a plaque?; 2. What could be raising it?; 3. Treat the number or the person?; 4. Who should not take a statin?; 5. A statin and what else?; 6. Aching on a statin: what next?. Where an answer above names a step by number, this list is the one to follow.
+**Statements not used:** Rows 12, 14, 18 and 79 overlap the core disease and risk points. Rows 20, 21, 25, 26, 80 and 82 add further causes or classification details. Rows 49, 54, 61, 62, 64 and 83 add dose schedule, medicine examples, side-effect and interaction detail, or adherence context. Rows 71 and 77 give an additional drug mechanism or a developing treatment target. Rows 86–88 add global trends and burden estimates. Rows 54 and 71 appear in the questions only. The 13 held rows were ineligible.

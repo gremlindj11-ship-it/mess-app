@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 18.**
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 20.**
 - Checklist items: 18. **With an agreed statement: 12.** Partly: 6. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13544898 | 8 | 4 |
-| nhs-doxycycline-questions | 17 | 10 |
+| nhs-doxycycline-questions | 17 | 12 |
 | pmc9224192 | 4 | 4 |
 | nhs-anaphylaxis | 1 | 0 |
 

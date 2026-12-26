@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 33.**
-- Checklist items: 46. **With an agreed statement: 9.** Partly: 17. Written but not agreed: 8. Nothing found in the sources: 12.
+- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 36.**
+- Checklist items: 46. **With an agreed statement: 12.** Partly: 17. Written but not agreed: 5. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-kidney-disease | 14 | 13 |
 | pmc10478756 | 8 | 7 |
-| pmc11677577 | 3 | 1 |
+| pmc11677577 | 3 | 2 |
 | pmc9995188 | 8 | 5 |
 | pmc12733500 | 4 | 2 |
 | pmc11200696 | 2 | 1 |
 | nhs-blood-in-urine | 1 | 1 |
 | nhs-bladder-cancer-symptoms | 1 | 1 |
 | pmc12267776 | 3 | 2 |
-| pmc13207202 | 3 | 0 |
+| pmc13207202 | 3 | 2 |
 | pmc11504437 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -64,6 +64,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Must know | Slowing progression, medicines to stop, and when dialysis is urgent | agreed | 42, 43, 44 |
 | 42 | Audit | What counts as chronic kidney disease | written, not agreed | 45 |
 | 43 | Risk factors | The main cause | written, not agreed | 46 |
-| 44 | Investigations | How CKD is staged | written, not agreed | 47 |
-| 45 | Investigations | Why the urine albumin matters | written, not agreed | 48 |
-| 46 | Risk factors | CKD of unknown cause | written, not agreed | 49 |
+| 44 | Investigations | How CKD is staged | agreed | 47 |
+| 45 | Investigations | Why the urine albumin matters | agreed | 48 |
+| 46 | Risk factors | CKD of unknown cause | agreed | 49 |

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 58. Checked by at least one checker: 56. **Agreed by two: 28.**
-- Checklist items: 22. **With an agreed statement: 7.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 2.
+- Statements written: 58. Checked by at least one checker: 56. **Agreed by two: 32.**
+- Checklist items: 22. **With an agreed statement: 8.** Partly: 8. Written but not agreed: 4. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-osteoporosis | 13 | 7 |
-| pmc8979902 | 45 | 21 |
+| pmc8979902 | 45 | 25 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Management | Drug treatment | partly | 9, 10, 33, 34, 35, 36, 37, 38, 42, 52, 54, 55, 56, 58 |
 | 9 | Management | Exercise | written, not agreed | 45 |
 | 10 | Management | Calcium and vitamin D | written, not agreed | 44 |
-| 11 | Prevention | Falls | written, not agreed | 47, 48 |
+| 11 | Prevention | Falls | agreed | 47, 48 |
 | 12 | Prevention | Lifestyle | written, not agreed | 11, 53 |
 | 13 | Management | Fracture care | partly | 35, 43, 49 |
 | 14 | Monitoring | Follow-up | partly | 39, 40, 41, 42, 50, 51, 56, 59 |

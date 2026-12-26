@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 52. Checked by at least one checker: 49. **Agreed by two: 19.**
+- Statements written: 52. Checked by at least one checker: 48. **Agreed by two: 26.**
 - Checklist items: 22. **With an agreed statement: 10.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,17 +12,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-overactive-thyroid-hyperthyroidism-diagnosis | 2 | 2 |
 | nhs-overactive-thyroid-hyperthyroidism-treatment | 7 | 4 |
 | nhs-carbimazole-side-effects-of-carbimazole | 1 | 1 |
-| pmc11943693 | 10 | 2 |
+| pmc11943693 | 10 | 3 |
 | pmc13530974 | 5 | 1 |
-| nhs-overactive-thyroid-hyperthyroidism-symptoms | 1 | 0 |
+| nhs-overactive-thyroid-hyperthyroidism-symptoms | 1 | 1 |
 | pmc10188272 | 8 | 3 |
 | gov-carbimazole-contraception | 2 | 1 |
 | gov-carbimazole-pancreatitis | 1 | 1 |
 | pmc8600254 | 2 | 0 |
 | pmc8006441 | 1 | 0 |
-| pmc12005956 | 2 | 0 |
-| pmc11508869 | 1 | 0 |
-| pmc8682089 | 3 | 0 |
+| pmc12005956 | 2 | 1 |
+| pmc11508869 | 1 | 1 |
+| pmc8682089 | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -2,27 +2,27 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 10.**
-- Checklist items: 17. **With an agreed statement: 6.** Partly: 3. Written but not agreed: 8. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 16.**
+- Checklist items: 17. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7306661 | 3 | 0 |
-| nhs-hydronephrosis | 10 | 2 |
+| nhs-hydronephrosis | 10 | 5 |
 | pmc13135147 | 7 | 3 |
-| pmc13703377 | 5 | 2 |
+| pmc13703377 | 5 | 4 |
 | pmc11465005 | 5 | 3 |
-| pmc8337163 | 1 | 0 |
+| pmc8337163 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What it is | written, not agreed | 2, 4, 30, 32 |
-| 2 | Pathophysiology | How obstruction harms the kidney | written, not agreed | 3, 31 |
+| 1 | Definition | What it is | agreed | 2, 4, 30, 32 |
+| 2 | Pathophysiology | How obstruction harms the kidney | partly | 3, 31 |
 | 3 | Risk factors | Causes of blockage | written, not agreed | 5 |
 | 4 | Risk factors | Pregnancy and unborn babies | written, not agreed | 6, 7, 8 |
 | 5 | Presentation | Pain and urinary symptoms | written, not agreed | 9 |
-| 6 | Presentation | The infected, obstructed kidney | written, not agreed | 10, 11, 12 |
-| 7 | Investigations | Finding the cause | written, not agreed | 13 |
+| 6 | Presentation | The infected, obstructed kidney | partly | 10, 11, 12 |
+| 7 | Investigations | Finding the cause | agreed | 13 |
 | 8 | Investigations | Ultrasound and CT | partly | 14, 15, 16 |
 | 9 | Management | Relieving the obstruction | partly | 20, 21, 22 |
 | 10 | Management | Urgent drainage | agreed | 23 |

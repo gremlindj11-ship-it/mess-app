@@ -1,54 +1,38 @@
 {
   "topic": "Benign prostatic hyperplasia",
-  "shape": "mechanism",
+  "shape": "presentation",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers how the prostate squeezes the urethra, cancer and what needs urgent help, tests, medicines by job, surgery and self-help.",
-  "not_covered": "The gaps list what the agreed statements leave out.",
-  "idea": "An enlarged prostate can press on the urethra, the tube carrying urine from the bladder, causing problems passing urine.",
+  "covers": "It covers an enlarged prostate: why it causes urinary problems, the symptoms, red flags, tests, and treatment from lifestyle changes to medicines and surgery.",
+  "not_covered": "The gaps list who gets it and why, the GP examination and bladder diary, and self-help tips.",
+  "idea": "An enlarged prostate can press on the urethra and cause problems passing urine; it is not caused by prostate cancer, and treatment steps up from lifestyle changes to medicines and surgery.",
   "idea_rows": [
-    3
+    3,
+    10,
+    16
   ],
-  "predict": {
-    "q": "A man has an enlarged prostate. Does it make prostate cancer more likely?",
-    "opts": [
-      "No, it does not raise the risk",
-      "Yes, it can turn into cancer",
-      "Yes, if symptoms are severe"
-    ],
-    "a": 0,
-    "step": 1,
-    "why": "An enlarged prostate is not caused by prostate cancer and does not raise the risk of getting it. Symptoms are still checked, because cancer sometimes causes similar ones.",
-    "rows": [
-      7,
-      16
-    ]
-  },
-  "explain": {
-    "q": "If an enlarged prostate does not raise cancer risk, why check the symptoms?",
-    "check": [
-      "Similar symptoms are sometimes caused by prostate cancer",
-      "Cancer may be easier to treat if found early",
-      "Blood in the urine needs urgent help"
-    ],
-    "rows": [
-      6,
-      7,
-      16
-    ]
-  },
   "steps": [
     {
-      "h": "Why does the flow slow down?",
-      "section": "Presentation",
+      "h": "A gland that squeezes the urethra",
+      "section": "Pathophysiology",
       "pts": [
         {
           "row": 3,
-          "short": "An enlarged prostate can press on the urethra, the tube carrying urine from the bladder, causing problems passing urine."
+          "short": "The prostate is a small gland below the bladder; when enlarged it can press on the urethra and cause problems passing urine."
         },
         {
+          "row": 16
+        }
+      ]
+    },
+    {
+      "h": "Weak flow, going more often",
+      "bridge": "The main symptoms of an enlarged prostate are urinary problems.",
+      "section": "Presentation",
+      "pts": [
+        {
           "row": 4,
-          "short": "The main symptoms are difficulty starting or straining, a weak or stop-start flow, feeling the bladder has not emptied, dribbling, and needing to go more often or urgently, including at night."
+          "short": "Symptoms include difficulty starting, a weak or stop-start flow, feeling the bladder has not emptied, dribbling, and needing to go more often or urgently."
         },
         {
           "row": 5
@@ -56,85 +40,42 @@
       ]
     },
     {
-      "h": "Could it be cancer?",
-      "section": "Presentation",
+      "h": "Get it checked",
+      "bridge": "Symptoms like these should be checked by a GP.",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 16
-        },
-        {
           "row": 7,
-          "short": "Symptoms like these should be checked by a GP, because they are sometimes caused by more serious conditions such as prostate cancer, which may be easier to treat if found early."
+          "short": "Symptoms like these should be checked by a GP because they are sometimes caused by more serious conditions such as prostate cancer."
         },
         {
           "row": 6,
-          "short": "Get an urgent GP appointment or NHS 111 help for blood in the urine, pain when passing urine, or being unable to pass urine at all."
+          "short": "Ask for an urgent GP appointment or NHS 111 for blood in the urine, pain when passing urine, or being unable to pass urine."
         },
         {
           "row": 9
-        },
-        {
-          "row": 21
         }
       ]
     },
     {
-      "h": "Which medicine does which job?",
+      "h": "Treatment steps up",
+      "bridge": "An enlarged prostate does not always need treatment.",
       "section": "Management",
       "pts": [
         {
           "row": 10
         },
         {
-          "row": 18
-        }
-      ],
-      "table": {
-        "cap": "Medicines for moderate or severe symptoms",
-        "head": [
-          "Job",
-          "Examples"
-        ],
-        "rows": [
-          [
-            "Help a person pass urine",
-            "Tamsulosin, doxazosin or alfuzosin"
-          ],
-          [
-            "Help with going too often or urgently",
-            "Oxybutynin or tolterodine"
-          ],
-          [
-            "Help stop the prostate growing by reducing hormone levels, for those at high risk of getting worse",
-            "Finasteride or dutasteride"
-          ]
-        ],
-        "claims": [
-          11
-        ],
-        "rule": "Finasteride and dutasteride help stop growth, and tamsulosin helps the person pass urine."
-      }
-    },
-    {
-      "h": "When is surgery next?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 12,
-          "short": "When medicines have not helped or symptoms are severe, the most common surgery is transurethral resection of the prostate (TURP), removing part of the prostate through a thin tube."
+          "row": 11,
+          "short": "Tamsulosin helps a person pee and oxybutynin helps urgency; for those at high risk of getting worse, finasteride helps stop the prostate growing."
         },
         {
-          "row": 17
-        }
-      ],
-      "more": [
-        {
-          "row": 14,
-          "short": "It may help to cut down on alcohol and caffeine, drink less before bed, eat enough fibre, and check whether other medicines are making symptoms worse (more in the full wording)."
+          "row": 12,
+          "short": "When medicines have not helped or symptoms are severe, the most common surgery is transurethral resection of the prostate (TURP)."
         },
         {
           "row": 13,
-          "short": "Support can include pads, pants or sheaths for leaks, a urinary catheter if the bladder cannot be emptied, bladder training and pelvic floor muscle training."
+          "short": "Support can include pads or sheaths for leaks, a catheter if the bladder cannot be emptied, and bladder or pelvic floor training."
         }
       ],
       "read_more": [
@@ -147,42 +88,25 @@
   ],
   "remember": [
     "An enlarged prostate is not caused by prostate cancer and does not raise the risk of getting it.",
-    "Blood in the urine or being unable to pass urine at all needs urgent help.",
-    "For those at high risk of getting worse, finasteride or dutasteride helps stop the prostate growing by reducing hormone levels."
+    "Symptoms usually develop slowly and may gradually worsen with age.",
+    "The most common surgery is transurethral resection of the prostate (TURP)."
   ],
-  "remember_rows": [
-    [
-      16
-    ],
-    [
-      6
-    ],
-    [
-      11
-    ]
-  ],
+  "remember_rows": [[16], [5], [12]],
   "moves": [
     {
-      "move": "cause first",
-      "step": 1
+      "move": "sequence",
+      "step": 4
     }
   ],
   "gaps": [
     {
-      "t": "Acute urinary retention"
+      "t": "Who gets an enlarged prostate, and why"
     },
     {
-      "t": "How finasteride changes the PSA result"
+      "t": "The GP examination and bladder diary"
     },
     {
-      "t": "Side effects of each medicine"
-    },
-    {
-      "t": "Symptom scores"
-    },
-    {
-      "t": "What the prostate feels like on examination"
+      "t": "Self-help tips such as cutting down caffeine"
     }
-  ],
-  "trim": true
+  ]
 }
