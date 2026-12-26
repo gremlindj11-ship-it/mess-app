@@ -5660,7 +5660,7 @@ const ITEMS = {
     "id": "copd-bronchitis-emphysema",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How the airways and lungs change",
+    "story_step": "Why is breathing in so hard?",
     "stem": "In one person with COPD, mucus production narrows the airways. In another, the walls of the tiny air sacs are destroyed.",
     "task": "Which pair of changes does this describe?",
     "options": [
@@ -5700,7 +5700,7 @@ const ITEMS = {
     "id": "copd-hyperinflation-diaphragm",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Why breathing takes more effort",
+    "story_step": "Why is breathing in so hard?",
     "stem": "A patient with COPD has dynamic hyperinflation and increasing difficulty breathing in.",
     "task": "Which effect of hyperinflation on the diaphragm can contribute?",
     "options": [
@@ -5735,7 +5735,7 @@ const ITEMS = {
     "id": "copd-biomass-exposure",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How COPD is assessed",
+    "story_step": "Never smoked: can it be COPD?",
     "stem": "A clinician sees a person with COPD in a developing country. The person has no smoking history but has been exposed to biomass.",
     "task": "How should that exposure be interpreted?",
     "options": [
@@ -5770,7 +5770,7 @@ const ITEMS = {
     "id": "copd-symptom-course",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How symptoms and flare-ups show",
+    "story_step": "Never smoked: can it be COPD?",
     "stem": "A person with persistent phlegmy cough and breathlessness on hills is being assessed for COPD.",
     "task": "Which usual course would fit this condition?",
     "options": [
@@ -5805,7 +5805,7 @@ const ITEMS = {
     "id": "copd-infection-flare",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How symptoms and flare-ups show",
+    "story_step": "A bad flare: mask or ventilator?",
     "stem": "A man with COPD develops a chest infection. During the infection his breathing symptoms become worse than usual.",
     "task": "How does this change fit COPD?",
     "options": [
@@ -5847,7 +5847,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-emphysema-site",
@@ -5857,7 +5857,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-airflow-reversibility",
@@ -5867,7 +5867,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-mucus-airflow",
@@ -5877,7 +5877,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-alveolar-wall-gas-exchange",
@@ -5887,7 +5887,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "How the airways and lungs change"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-emphysema-elasticity",
@@ -5897,7 +5897,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "Why breathing takes more effort"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-diaphragm",
@@ -5907,7 +5907,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "Why breathing takes more effort"
+    "story_step": "Why is breathing in so hard?"
    },
    {
     "id": "copd-cough",
@@ -5917,7 +5917,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "How symptoms and flare-ups show"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-symptom-time-course",
@@ -5927,7 +5927,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "How symptoms and flare-ups show"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-advanced-breathlessness",
@@ -5937,7 +5937,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "How symptoms and flare-ups show"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-strong-smell-trigger",
@@ -5947,7 +5947,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "How symptoms and flare-ups show"
+    "story_step": "A bad flare: mask or ventilator?"
    },
    {
     "id": "copd-childhood-risk",
@@ -5957,7 +5957,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "How COPD is assessed"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-biomass-risk",
@@ -5967,7 +5967,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How COPD is assessed"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-history",
@@ -5977,7 +5977,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How COPD is assessed"
+    "story_step": "Never smoked: can it be COPD?"
    },
    {
     "id": "copd-other-tests",
@@ -5987,7 +5987,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "How COPD is assessed"
+    "story_step": "How do you check?"
    },
    {
     "id": "copd-bronchodilators",
@@ -5997,7 +5997,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What treatment can involve"
+    "story_step": "Which inhaler, and who gets a steroid?"
    },
    {
     "id": "copd-rescue-pack",
@@ -6007,7 +6007,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "What treatment can involve"
+    "story_step": "Which inhaler, and who gets a steroid?"
    }
   ]
  },

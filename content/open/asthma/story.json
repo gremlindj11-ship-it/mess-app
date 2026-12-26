@@ -1,134 +1,252 @@
 {
- "topic": "Asthma",
- "shape": "mechanism",
- "writer": "gpt",
- "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
- "covers": "It covers airway changes, symptom variability, assessment, action plans, inhaler arrangements and emergency help.",
- "not_covered": "The gaps list specific diagnostic, prescribing and attack management details outside the agreed statements.",
- "idea": "Inflammation and narrowing in asthma can limit airflow, with several airway changes contributing to its variability. Symptoms usually come and go and may be worse at night or early in the morning.",
- "idea_rows": [2, 3, 8],
- "steps": [
-  {
-   "h": "Why the airways narrow",
-   "section": "Pathophysiology",
-   "pts": [
-    { "row": 2 },
-    { "row": 5 },
-    { "row": 3 },
-    { "row": 4, "short": "Asthma airflow is variably limited by bronchoconstriction, oedema, mucus, hyper-responsiveness and remodelling. Limitation may persist or become fixed in some." }
-   ],
-   "more": [ { "row": 6 } ]
-  },
-  {
-   "h": "How symptoms vary",
-   "section": "Presentation",
-   "bridge": "Breathing symptoms usually come and go and may be worse at night or early in the morning.",
-   "pts": [
-    { "row": 7 },
-    { "row": 8 },
-    { "row": 9 },
-    { "row": 11 }
-   ],
-   "more": [ { "row": 23 }, { "row": 25 } ],
-   "table": {
-    "cap": "Triggers, likelihood factors and workplace causes",
-    "head": ["Relationship to asthma", "Examples"],
-    "rows": [
-     ["Can trigger symptoms in people with asthma", "Allergies, exercise, smoke, cold air or infections"],
-     ["Asthma may be more likely with", "Eczema, hay fever or food allergies, or relatives with asthma, hay fever, eczema or allergies"],
-     ["Asthma may be more likely with", "Prematurity or low birth weight, childhood exposure to high air pollution or cigarette smoke, or childhood illnesses affecting breathing such as bronchiolitis or croup"],
-     ["Asthma may be more likely with", "Overweight"],
-     ["Can cause asthma", "Workplace exposures such as breathing in certain chemicals"]
+  "topic": "Asthma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why airways narrow, testing, inhaler plans, signs of a dangerous attack, trapped air, emergency treatment and ventilation.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other irritants. The airways tighten, causing wheeze and shortness of breath.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "In a severe asthma attack, the carbon dioxide level comes back normal. Is that reassuring?",
+    "opts": [
+      "No, a normal level is a sign of severity",
+      "Yes, gas exchange is fine",
+      "Yes, only a raised level matters"
     ],
-    "claims": [9, 10, 11]
-   }
-  },
-  {
-   "h": "How asthma is assessed",
-   "section": "Investigations",
-   "bridge": "Symptoms often vary over time and breathing problems have different possible causes, so diagnosis can take time.",
-   "pts": [
-    { "row": 14 },
-    { "row": 12 },
-    { "row": 13, "short": "Asthma checks may need a simple breathing test and sometimes a blood test. A handheld peak flow meter may be used at home for a few weeks to check lungs." }
-   ]
-  },
-  {
-   "h": "How daily care is planned",
-   "section": "Management",
-   "bridge": "People with asthma should have check-ups at least yearly to see how well treatment works, including inhaler use and whether the action plan is up to date.",
-   "pts": [
-    { "row": 15 },
-    { "row": 16, "short": "Asthma team covers when/how to use meds, monitoring, trigger avoidance, symptom relief and action if worse. Take print and/or digital plan to each asthma visit." },
-    { "row": 18 },
-    { "row": 24 }
-   ],
-   "table": {
-    "cap": "Inhaler options that may be offered depending on symptom severity",
-    "head": ["Option", "When it is used"],
+    "a": 0,
+    "step": 3,
+    "why": "In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.",
     "rows": [
-     ["Anti-inflammatory reliever (AIR)", "For symptoms only"],
-     ["Maintenance and reliever therapy (MART)", "One inhaler for daily prevention and symptom relief"],
-     ["Two separate inhalers", "A daily preventer and a blue reliever for symptoms (a blue reliever should not be given on its own)"]
-    ],
-    "claims": [17],
-    "rule": "AIR is for symptoms only, MART serves both daily prevention and symptom relief, and a blue reliever should not be given on its own."
-   }
-  },
-  {
-   "h": "When an attack needs emergency help",
-   "section": "Management",
-   "bridge": "A severe attack with breathing difficulty can be life-threatening.",
-   "pts": [
-    { "row": 19 },
-    { "row": 21 },
-    { "row": 22 }
-   ],
-   "flow": {
-    "cap": "When to call 999 during an asthma attack",
-    "claims": [19, 21, 22],
-    "steps": [
-     { "t": "An asthma attack involves severe symptoms and difficulty breathing." },
-     { "ask": "Does any of this apply during the attack?", "paths": [
-      { "if": "The person starts to feel worse at any time", "then": "Call 999" },
-      { "if": "The person does not feel better after the maximum reliever dose", "then": "Call 999" },
-      { "if": "The person has no asthma inhaler", "then": "Call 999" }
-     ] },
-     { "t": "A severe attack that does not get better may need hospital treatment." }
+      45
     ]
-   }
-  }
- ],
- "remember": [
-  "Asthma symptoms usually come and go and may be worse at night or early in the morning.",
-  "A blue reliever should not be given on its own.",
-  "Call 999 during an asthma attack if the person gets worse at any time, does not improve after the maximum reliever dose or has no asthma inhaler."
- ],
- "remember_rows": [[8], [17], [21]],
- "predict": {
-  "q": "Which feature contributes to variable airflow limitation in asthma?",
-  "opts": ["Swelling of the airways", "Feeling chest tightness"],
-  "a": 0,
-  "step": 0,
-  "why": "Airway swelling is one of several changes that contributes to variable airflow limitation in asthma.",
-  "rows": [3, 5, 7]
- },
- "explain": {
-  "q": "Explain how AIR and MART differ in when they are used.",
-  "check": ["AIR is an anti-inflammatory reliever used for symptoms only", "MART has a daily prevention role and also gives symptom relief"],
-  "rows": [17]
- },
- "gaps": [
-  { "t": "Diagnostic thresholds, spirometry reversibility, peak-flow variability and interpretation of FeNO, blood eosinophils and bronchial challenge" },
-  { "t": "Distinguishing asthma from COPD and inducible laryngeal obstruction and how to interpret normal tests between episodes" },
-  { "t": "A full age-specific prescribing, treatment adjustment and referral pathway" },
-  { "t": "Inhaler doses and immediate treatment instructions during an asthma attack" },
-  { "t": "Diagnosis and follow-up of occupational asthma" }
- ],
- "moves": [
-  { "move": "mechanism first", "step": 1 },
-  { "move": "illness script", "step": 2 },
-  { "move": "tell apart", "step": 4 },
-  { "move": "sequence", "step": 5 }
- ]
+  },
+  "explain": {
+    "q": "Which findings in an asthma attack look better than they are?",
+    "check": [
+      "A normal carbon dioxide level is a criterion of severity",
+      "A silent chest without wheeze signals imminent respiratory arrest",
+      "Absent pulsus paradoxus might imply muscle fatigue"
+    ],
+    "rows": [
+      43,
+      45
+    ]
+  },
+  "steps": [
+    {
+      "h": "What narrows the airway?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Variable airflow limitation comes from bronchoconstriction, airway oedema, mucus secretion, hyper-responsiveness and remodelling together. In some patients it may become persistent or fixed."
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 11
+        },
+        {
+          "row": 41
+        }
+      ],
+      "more": [
+        {
+          "row": 29
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 10,
+          "short": "Asthma may be more likely with allergies such as eczema or hay fever, relatives with asthma or allergies, premature birth, childhood smoke exposure or being overweight (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Tests may include a simple breathing test, sometimes a blood test, and a peak flow meter to use at home for a few weeks."
+        },
+        {
+          "row": 26,
+          "short": "FeNO testing has a greater role in confirming than in excluding asthma. Its specificity is higher than its sensitivity, especially early in the disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "FeNO is used with history, spirometry and other biomarkers to support the diagnosis, predict response to inhaled corticosteroids and find the best dose (more in the full wording)."
+        },
+        {
+          "row": 28,
+          "short": "Cough variant asthma shows as a dry cough without wheeze or breathlessness. Key criteria are a positive bronchial provocation test and bronchodilators preventing the cough."
+        }
+      ]
+    },
+    {
+      "h": "Which inhaler?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Options are an anti-inflammatory reliever (AIR) for symptoms only, one maintenance and reliever (MART) inhaler, or a daily preventer plus a blue reliever. A blue reliever should not be given on its own."
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 15
+        },
+        {
+          "row": 16,
+          "short": "The care team explains medicines, monitoring, avoiding triggers and what to do if symptoms worsen. These go in an action plan to take to every appointment."
+        }
+      ],
+      "more": [
+        {
+          "row": 23
+        },
+        {
+          "row": 24,
+          "short": "In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife."
+        }
+      ]
+    },
+    {
+      "h": "Quiet chest, normal gas: better?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 21
+        },
+        {
+          "row": 45
+        },
+        {
+          "row": 43,
+          "short": "Signs of imminent respiratory arrest include paradoxical thoraco-abdominal movement, a silent chest without wheeze, and bradycardia (more in the full wording)."
+        },
+        {
+          "row": 42
+        },
+        {
+          "row": 47,
+          "short": "In acute severe asthma, it is imperative to look for pneumothorax, pneumomediastinum and pneumonia, which might worsen the exacerbation and need their own treatment."
+        }
+      ]
+    },
+    {
+      "h": "What do you give, and when to ventilate?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "A severe attack that does not get better may need hospital treatment: oxygen through a mask, high-dose nebulised medicine, or steroid tablets or injections."
+        },
+        {
+          "row": 46
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 33,
+          "short": "In adults with moderate-to-severe exacerbations, ipratropium with a short-acting beta-2-agonist is recommended in the emergency department, and is associated with fewer hospitalisations."
+        },
+        {
+          "row": 34,
+          "short": "IV magnesium sulphate can be beneficial in adults with acute severe asthma, with minimal side effects (dose in the full wording)."
+        },
+        {
+          "row": 38,
+          "short": "Main indications for invasive ventilation are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis or progressive fatigue."
+        }
+      ],
+      "more": [
+        {
+          "row": 37,
+          "short": "High-dose beta-2-agonist therapy can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first."
+        },
+        {
+          "row": 39,
+          "short": "Non-invasive ventilation reduces invasive ventilation and mortality in COPD exacerbations with respiratory failure, but similarly robust evidence does not exist for acute asthma."
+        },
+        {
+          "row": 40
+        },
+        {
+          "row": 36,
+          "short": "In acute attacks, oral and IV corticosteroids work equally well. The equivalent of prednisone 40 to 60 mg daily is standard; 60 to 80 mg every 6 to 8 hours is often given in severe ones."
+        }
+      ]
+    },
+    {
+      "h": "What does trapped air do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 30,
+          "short": "In an acute exacerbation, limited expiratory flow is thought to compromise alveolar emptying and trap air. This raises end-expiratory lung volume and lowers inspiratory capacity."
+        },
+        {
+          "row": 31,
+          "short": "These large lung volumes can reduce blood flow in thoracic vessels. This can lower cardiac output, raise pulmonary vascular resistance and even cause pulsus paradoxus (more in the full wording)."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In a severe asthma exacerbation, a normal or a raised carbon dioxide level is a criterion of severity.",
+    "A silent chest with absence of wheeze is a sign of imminent respiratory arrest.",
+    "A blue reliever inhaler should not be given on its own for asthma."
+  ],
+  "remember_rows": [
+    [
+      45
+    ],
+    [
+      43
+    ],
+    [
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Peak flow cut-offs for severe and life-threatening attacks"
+    },
+    {
+      "t": "When to give steroids and magnesium in an attack"
+    },
+    {
+      "t": "Inhaler steps and doses"
+    },
+    {
+      "t": "Biologic medicines"
+    },
+    {
+      "t": "Why a reliever should not be used alone"
+    }
+  ],
+  "trim": true
 }

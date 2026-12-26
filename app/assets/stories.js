@@ -2743,60 +2743,67 @@ const STORIES = {
   // built:COPD:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'COPD': {
     shape: 'mechanism',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and an open-access review paper. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers airway and lung damage, breathlessness, symptoms and flare-ups, assessment, and treatments and urgent help. The gaps list diagnostic thresholds, rehabilitation and management details outside the agreed statements.',
-    idea: 'Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation leaves more air in the lungs after each breath out, which can make breathing in harder.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and an open-access review paper. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers how air gets trapped, who gets COPD, testing, which inhaler suits whom, long-term oxygen, and flare-ups that need ventilation. The gaps list what the agreed statements leave out.',
+    idea: 'COPD brings progressive airflow limitation that is not fully reversible. It is caused by damage to the airways and lungs.',
     steps: [
-      { h: 'How the airways and lungs change', section: 'Pathophysiology', rows: [2, 3, 4], pts: [
-        { t: 'COPD is caused by airway and lung damage, which can include inflamed main breathing tubes (chronic bronchitis) or damage to tiny lung air sacs (emphysema). [NHS]', full: 'Chronic obstructive pulmonary disease (COPD) is caused by damage to the airways and lungs, which can include inflammation of the main breathing tubes (chronic bronchitis) or damage to the tiny air sacs in the lungs (emphysema)' },
-        'COPD is characterised by progressive airflow limitation that is not fully reversible, associated with an abnormal inflammatory response of the lungs to noxious particles or gases [Rodrigues 2021]'],
-        table: { cap: 'Two changes that lungs with COPD can show', head: ['Change', 'Effect'], rows: [
-          ['Emphysema', 'Alveoli are destroyed and lung function is reduced.'],
-          ['Bronchitis', 'Mucus production increases, narrowing the airways and reducing airflow.']], src: 'Rodrigues 2021', rule: 'Emphysema reduces lung function through alveolar destruction. Bronchitis reduces airflow through mucus-related airway narrowing.' } },
-      { h: 'Why breathing takes more effort', section: 'Pathophysiology', rows: [5, 6, 7], bridge: 'Damage to alveolar walls reduces gas exchange and can limit airflow when breathing out.', pts: [
+      { h: 'Why is breathing in so hard?', section: 'Pathophysiology', rows: [4, 5, 6, 7], pts: [
+        { t: 'Airflow limitation is the hallmark, but breathlessness is the main symptom. Dynamic hyperinflation progressively raises the volume left after breathing out, making it harder to breathe in. [Rodrigues 2021]', full: 'In COPD, airflow limitation is the hallmark but the main symptom is breathlessness, which is related to increased resistive work; disease progression and dynamic lung hyperinflation progressively increase residual volume after expiration, making inspiration more difficult' },
         'Destruction of alveolar walls in emphysema leads to reduced gas exchange, permanent airspace enlargement, loss of elastic recoil, hyperinflation and expiratory flow limitation [Rodrigues 2021]',
         'Dynamic hyperinflation in COPD puts the diaphragm at a mechanical disadvantage, leading to diaphragm dysfunction [Rodrigues 2021]'],
-        flow: { cap: 'Why inspiration becomes harder', steps: [
-          { t: 'Airflow limitation is the hallmark of COPD. Breathlessness is the main symptom and relates to increased resistive work.' },
-          { t: 'Disease progression and dynamic lung hyperinflation progressively increase the air left in the lungs after breathing out.' },
-          { t: 'The extra trapped air makes inspiration harder.' }], src: 'Rodrigues 2021' } },
-      { h: 'How symptoms and flare-ups show', section: 'Presentation', rows: [9, 10, 11], pts: [
+        table: { cap: 'Two processes in the lungs', head: ['', 'Emphysema', 'Bronchitis'], rows: [
+          ['What happens', 'Destroys alveoli', 'Increases mucus production'],
+          ['What it does', 'Reduces lung function', 'Narrows the airways and reduces airflow']], src: 'Rodrigues 2021', rule: 'Emphysema destroys alveoli, and bronchitis increases mucus.' } },
+      { h: 'Never smoked: can it be COPD?', section: 'Presentation', rows: [8, 9, 10, 20], pts: [
+        { t: 'Yes. In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking. [Rodrigues 2021]', full: 'In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking, affecting prevention and treatment strategies' },
+        { t: 'COPD may be more likely in smokers and former smokers, with dust, fumes or chemicals at work, after childhood asthma, or with regular exposure to other people’s cigarette smoke. [NHS]', full: 'COPD may be more likely in people who smoke or used to smoke, have a job where they might breathe in dust, fumes, chemicals or other pollution, had a lung condition such as asthma as a child, or regularly breathed in other people\'s cigarette smoke' },
         'Symptoms of COPD include shortness of breath during or after activities that used to be easy, such as walking uphill, a persistent cough with mucus (phlegm), and frequent chest infections [NHS]',
-        'COPD symptoms usually start gradually and get worse over time. For example, in advanced COPD you may be short of breath all the time [NHS]'],
-        table: { cap: 'What can trigger flare-ups, when COPD symptoms may worsen', head: ['Source', 'Examples'], rows: [
-          ['Infection', 'Chest infections'],
-          ['Things breathed in', 'Smoke or strong smells such as cleaning products, hairspray or perfume'],
-          ['Weather and airborne triggers', 'Very hot, cold or windy weather, high pollen or high humidity']], src: 'NHS' } },
-      { h: 'How COPD is assessed', section: 'Investigations', rows: [8, 12, 13, 14, 20], bridge: 'When a GP thinks someone may have COPD, they will ask about smoking and what sort of job the person has.', pts: [
-        'When a GP suspects COPD, they will ask about smoking and what sort of job you have [NHS]',
-        'Tests for COPD may include spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems [NHS]',
-        { t: 'COPD is underdiagnosed. Official estimates are often low. Weak diagnostic standards, variable lung tests, inconsistent terms and limited government funding contribute. [Rodrigues 2021]', full: 'COPD prevalence is generally higher than estimated by health authorities, making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding' }],
+        { t: 'Symptoms usually start gradually and get worse over time. In advanced COPD, breathlessness may be constant. [NHS]', full: 'COPD symptoms usually start gradually and get worse over time. For example, in advanced COPD you may be short of breath all the time' }] },
+      { h: 'How do you check?', section: 'Investigations', rows: [13, 14], pts: [
+        { t: 'Tests may include spirometry, a chest X-ray and blood tests. [NHS]', full: 'Tests for COPD may include spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems' }],
         more: [
-        'In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking, affecting prevention and treatment strategies [Rodrigues 2021]'],
-        table: { cap: 'COPD may be more likely in people with these exposures or histories', head: ['Area', 'Examples'], rows: [
-          ['Smoking', 'Current or past smoking, or regularly breathing other people\'s cigarette smoke'],
-          ['Work', 'A job where someone might breathe dust, fumes, chemicals or other pollution'],
-          ['Childhood lung conditions', 'A condition such as asthma as a child']], src: 'NHS' } },
-      { h: 'What treatment can involve', section: 'Management', rows: [15, 16], bridge: 'COPD is characterised by progressive airflow limitation that is not fully reversible.', pts: [
-        'Medicines offered for COPD symptoms may include inhalers containing medicines that help widen the airways (bronchodilators) [NHS]',
-        'People with COPD may be given a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection [NHS]'] }
+        { t: 'COPD is underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests and inconsistent terminology (more in the full wording). [Rodrigues 2021]', full: 'COPD prevalence is generally higher than estimated by health authorities, making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding' }] },
+      { h: 'Which inhaler, and who gets a steroid?', section: 'Management', rows: [15, 16, 22, 26, 27, 36], pts: [
+        { t: 'Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms. [NHS]', full: 'Medicines offered for COPD symptoms may include inhalers containing medicines that help widen the airways (bronchodilators)' },
+        'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma [Quint 2023]',
+        'When COPD and asthma are confirmed to coexist, drug treatment should predominantly follow asthma guidelines, that is, an inhaled corticosteroid should be prescribed [Quint 2023]',
+        { t: 'Severe COPD should be managed by a multidisciplinary team, with a holistic assessment. When stable, a long-acting beta-agonist with a long-acting muscarinic antagonist, and pulmonary rehabilitation, are recommended. [Fu 2022]', full: 'Severe COPD should be managed using a multidisciplinary approach with a holistic assessment; for stable patients, long-acting beta-agonist/long-acting muscarinic antagonist and pulmonary rehabilitation are recommended' }],
+        more: [
+        'People with COPD may be given a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection [NHS]',
+        'In severe COPD, short-acting anticholinergic inhalers, nebulised opioids, oral theophylline or telehealth are not recommended [Fu 2022]'] },
+      { h: 'Who needs oxygen at home?', section: 'Management', rows: [29], pts: [
+        'In severe COPD, long-term oxygen therapy is only recommended for patients with chronic severe hypoxaemia [Fu 2022]'] },
+      { h: 'A bad flare: mask or ventilator?', section: 'Management', rows: [11, 30, 31, 32], pts: [
+        { t: 'In a flare, airway inflammation may increase hyperinflation. This flattens and weakens the diaphragm, causing alveolar hypoventilation, impaired gas exchange and breathlessness. [Pintaudi 2024]', full: 'In an acute exacerbation of COPD, airway inflammation may increase expiratory flow resistance and dynamic hyperinflation, which flattens the diaphragm and reduces its strength, causing alveolar hypoventilation, impaired gas exchange and breathlessness' },
+        { t: 'With hypercapnia and acidosis, non-invasive ventilation is strongly recommended first. If not contraindicated, prefer it to high-flow nasal oxygen, which failed more often first line. [Pintaudi 2024]', full: 'In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is strongly recommended as the first-line intervention; if not contraindicated it should be preferred to high-flow nasal oxygen, which had a higher rate of failure as a first-line intervention' }],
+        more: [
+        { t: 'Flare-ups are periods when symptoms may worsen. Triggers can include chest infections, smoke, strong smells such as cleaning products, extreme weather and high pollen (more in the full wording). [NHS]', full: 'COPD flare-ups are periods when symptoms may worsen. Triggers can include chest infections, breathing in smoke or a strong smell such as cleaning products, hairspray or perfume, very hot, cold or windy weather, high pollen or high humidity' },
+        'Non-invasive ventilation added to standard care for acute hypercapnic respiratory failure in a COPD exacerbation is associated with a 46% reduction in mortality and a 65% reduction in the need for intubation [Trethewey 2018]'] }
     ],
     remember: [
-      'COPD is characterised by progressive airflow limitation that is not fully reversible.',
-      'Symptoms include breathlessness during or after previously easy activities, a persistent cough with mucus and frequent chest infections.'
+      'Airflow limitation is the hallmark of COPD, but the main symptom is breathlessness.',
+      'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.',
+      'In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is strongly recommended as the first-line intervention.'
     ],
-    predict: { q: 'What happens to the air left in the lungs after breathing out as COPD progresses and dynamic hyperinflation increases?', opts: ['More air remains after breathing out', 'Less air remains after breathing out', 'The same amount remains after breathing out'], a: 0, step: 1, why: 'Progression and dynamic hyperinflation increase the air left in the lungs after breathing out, which makes inspiration harder.', rows: [6] },
-    explain: { q: 'How do emphysema and bronchitis affect the lungs in COPD?', check: ['Emphysema destroys alveoli and reduces lung function', 'Bronchitis increases mucus production, narrows the airways and reduces airflow'], rows: [4] },
+    predict: { q: 'Someone with COPD is still breathless. Do they need an inhaled steroid?', opts: ['Only with eosinophilic COPD or asthma as well', 'Yes, everyone with COPD does', 'No, never in COPD'], a: 0, step: 3, why: 'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.', rows: [26] },
+    explain: { q: 'Who with COPD should have an inhaled corticosteroid?', check: ['People with eosinophilic COPD', 'People who also have asthma', 'Not everyone with COPD'], rows: [26, 27] },
     sources: [
+      { t: 'Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14100979. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph14100979' },
       { t: 'Chronic obstructive pulmonary disease (COPD), www.nhs.uk (updated 2026-11-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/' },
-      { t: 'Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14100979. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph14100979' }
+      { t: 'Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine. 2023. https://doi.org/10.1038/s41533-023-00347-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41533-023-00347-6' },
+      { t: 'Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine. 2022. https://doi.org/10.1177/02692163221079697. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/02692163221079697' },
+      { t: 'Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13216350. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13216350' },
+      { t: 'Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare. 2018. https://doi.org/10.3390/healthcare6040145. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare6040145' }
     ],
-    must: ['Treating a flare-up in hospital, including oxygen targets', 'Who needs home oxygen'],
+    must: ['Treating a flare-up in hospital, including oxygen targets'],
     gaps: [
-      { t: 'Post-bronchodilator spirometry thresholds, grading airflow obstruction and assessing function or gas exchange' },
-      { t: 'Distinguishing COPD from asthma and heart failure, and testing for causes such as alpha-1 antitrypsin deficiency' },
-      { t: 'Smoking cessation support, vaccination and pulmonary rehabilitation pathways' },
-      { t: 'Selecting, using and stepping up inhalers or assessing eligibility for long-term oxygen' },
-      { t: 'Hospital exacerbation management, including controlled oxygen and non-invasive ventilation, and recognition of respiratory failure' }
+      { t: 'The oxygen saturation target in a flare' },
+      { t: 'The oxygen level that qualifies for oxygen at home' },
+      { t: 'Which long-acting inhalers to start with' },
+      { t: 'Pulmonary rehabilitation' },
+      { t: 'Spirometry values used for diagnosis' },
+      { t: 'Stopping smoking' },
+      { t: 'The spirometry pattern that shows airflow obstruction' },
+      { t: 'Bronchodilators and antibiotics in a flare' }
     ]
   },
   // built:COPD:end
