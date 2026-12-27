@@ -1,0 +1,23 @@
+# PSA prescription-writing round: facts, case answers and wrong-answer reasons, each set beside its quote. Writer: Claude (PSA chat, 26 Dec 2026); put in this form by Claude (BUILD). Unchecked.
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-flu-antivirals, gov-zoledronic-renal, mhra-nsaid-pregnancy, mhra-valproate-two-specialists, nhs-alendronic-acid-about, nhs-alendronic-acid-how, nhs-alendronic-acid-who, nhs-carbimazole-about, nhs-carbimazole-how, nhs-paracetamol-about, nhs-propranolol-about, nhs-propranolol-how, nhs-trimethoprim-how, pmc10499738.
+# The patients are invented; the checkers judge whether the line follows from the quote. Ids rx001 on are in psa-ids.csv, by row.
+1 | management | always | core | nhs-alendronic-acid-about | b1.s1 | Prescription round, used for | : | Alendronic acid treats osteoporosis.
+2 | management | always | core | nhs-carbimazole-about | b1.s1 | Prescription round, used for | : | Carbimazole treats an overactive thyroid.
+3 | management | always | core | nhs-propranolol-about | b1.s2 | Prescription round, used for | : | Propranolol can prevent migraines.
+4 | cautions | always | core | nhs-trimethoprim-how | b2.s1+b3.s1 | Prescription round, Bea Halloran, 34, urine infection, trimethoprim works in the lab, eGFR over 90, not pregnant | : | Trimethoprim 200 mg tablet, twice a day.
+5 | management | always | core | nhs-alendronic-acid-how | b2.s1+b3.s1 | Prescription round, Walter Quill, 78, osteoporosis, no drip, forgets daily tablets, swallows well | : | Alendronic acid 70 mg by mouth, once a week.
+6 | management | always | core | nhs-alendronic-acid-how | b2.s1 | Prescription round, Walter Quill, if 70 mg every day is written | : | 70 mg is taken once a week, not every day.
+7 | cautions | always | core | nhs-paracetamol-about | b72.s1 | Prescription round, Nadia Osei, 31 weeks pregnant, back pain, 74 kg, normal kidneys and liver | : | Paracetamol: usually the best painkiller in pregnancy.
+8 | management | always | core | nhs-paracetamol-about | b18.s1+b25.s1+b26.s1 | Prescription round, Nadia Osei, dose | : | 1 g by mouth, no more than 4 times in 24 hours.
+9 | management | always | core | nhs-paracetamol-about | b18.s1+b20.s1+b21.s1+b22.s1+b23.s1 | Prescription round, Nadia Osei, dose | : | 500 mg to 1 g by mouth is one dose, with no more than 4 g in 24 hours.
+10 | management | always | core | mhra-nsaid-pregnancy | b3.s1+b27.s2 | Prescription round, Nadia Osei, if ibuprofen is written | : | Nadia is 31 weeks pregnant. After 28 weeks, ibuprofen by mouth can harm the baby's heart vessel and kidneys, and affect labour, so it's contraindicated.
+11 | management | always | core | nhs-propranolol-how | b6.s1+b10.s1 | Prescription round, Juno Pike, 27, preventing migraine, no asthma, pulse 78 | : | Propranolol 40 mg by mouth, two or three times a day.
+12 | management | always | core | mhra-valproate-two-specialists | b8.s1 | Prescription round, Juno Pike, 27, hopes for a baby, if valproate is written | : | Under 55, two specialists have to agree that nothing else works or is tolerated, or that there's a compelling reason the reproductive risks don't apply.
+13 | management | always | core | nhs-carbimazole-how | b2.s1+b4.s1+b5.s1 | Prescription round, Cyril Vane, 46, new overactive thyroid | : | Carbimazole 20 to 60 mg a day by mouth, taken as two or three doses.
+14 | management | always | core | pmc10499738 | b1.s1+b14.s7 | Prescription round, Marta Lindgren, 52, subarachnoid bleed yesterday, swallows safely | : | Nimodipine 60 mg by mouth, six times a day (from one study).
+15 | management | always | core | gov-flu-antivirals | b88.s1+b129.s1 | Prescription round, Theo Barrow, 44, severe flu, can't use an inhaler, normal kidneys | : | Zanamivir 600 mg into a vein, twice a day.
+16 | management | always | core | gov-flu-antivirals | b139.s1 | Prescription round, Theo Barrow, 72 kg, if the dose is worked out by weight | : | Theo is an adult over 50 kg, so weight doesn't change it.
+17 | management | always | core | gov-zoledronic-renal | b2.s1 | Prescription round, Edie Flint, 72, osteoporosis, trouble swallowing, creatinine clearance 64 | : | Zoledronic acid 5 mg into a vein. One dose now, as it's given once a year for osteoporosis.
+18 | management | always | core | gov-zoledronic-renal | b10.s1 | Prescription round, Edie Flint, how long to give it over | : | Over at least 15 minutes.
+19 | management | always | core | nhs-alendronic-acid-who | b4.s1 | Prescription round, Edie Flint, if alendronic acid is written | : | Edie has trouble swallowing. The alendronic acid page warns about exactly that.
