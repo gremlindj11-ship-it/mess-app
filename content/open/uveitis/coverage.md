@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 23.**
-- Checklist items: 19. **With an agreed statement: 17.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 24.**
+- Checklist items: 19. **With an agreed statement: 17.** Partly: 1. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,7 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7813675 | 7 | 5 |
 | nhs-red-eye | 1 | 1 |
 | pmc10544533 | 1 | 0 |
-| pmc7187156 | 1 | 0 |
+| pmc7187156 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Management | Infectious uveitis | agreed | 25 |
 | 14 | Complications | Cataract, glaucoma and macular oedema | agreed | 9 |
 | 15 | Confused with | Conjunctivitis, acute glaucoma, keratitis and scleritis | agreed | 28, 29 |
-| 16 | Often missed | Harm from steroid drops | written, not agreed | 27, 32 |
+| 16 | Often missed | Harm from steroid drops | partly | 27, 32 |
 | 17 | Often missed | Excluding infection before immunosuppression | agreed | 26 |
 | 18 | Why | Why cycloplegic drops are added | agreed | 22 |
 | 19 | Elsewhere in the world | Behçet's disease | written, not agreed | 30 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 49. Checked by at least one checker: 48. **Agreed by two: 21.**
+- Statements written: 49. Checked by at least one checker: 48. **Agreed by two: 23.**
 - Checklist items: 9. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,8 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13025219 | 1 | 1 |
 | pmc10380966 | 12 | 7 |
 | pmc11337146 | 5 | 1 |
-| nhs-vaginal-bleeding-pregnancy | 1 | 0 |
-| pmc13856360 | 2 | 0 |
+| nhs-vaginal-bleeding-pregnancy | 1 | 1 |
+| pmc13856360 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

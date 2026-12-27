@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 56. Checked by at least one checker: 53. **Agreed by two: 25.**
+- Statements written: 56. Checked by at least one checker: 53. **Agreed by two: 30.**
 - Checklist items: 22. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -13,9 +13,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8955876 | 5 | 1 |
 | pmc11259524 | 5 | 4 |
 | gov-tb-notify | 1 | 1 |
-| gov-tb-migrant | 5 | 0 |
+| gov-tb-migrant | 5 | 4 |
 | pmc5104815 | 1 | 0 |
-| gov-tb-secure-settings | 3 | 0 |
+| gov-tb-secure-settings | 3 | 1 |
 | pmc7569747 | 1 | 0 |
 | pmc13108057 | 1 | 0 |
 

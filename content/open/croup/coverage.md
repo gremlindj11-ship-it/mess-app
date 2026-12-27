@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 41. **Agreed by two: 19.**
-- Checklist items: 21. **With an agreed statement: 7.** Partly: 8. Written but not agreed: 5. Nothing found in the sources: 1.
+- Statements written: 44. Checked by at least one checker: 41. **Agreed by two: 21.**
+- Checklist items: 21. **With an agreed statement: 8.** Partly: 8. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-croup | 10 | 7 |
 | pmc11601064 | 16 | 9 |
 | pmc12798900 | 6 | 1 |
-| pmc11508929 | 6 | 1 |
+| pmc11508929 | 6 | 3 |
 | pmc9106533 | 3 | 1 |
 | pmc11166228 | 2 | 0 |
 | pmc10358870 | 1 | 0 |
@@ -31,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Assessment | Signs used to judge severity | agreed | 22 |
 | 13 | Management | Corticosteroids | partly | 23, 24, 25, 26 |
 | 14 | Management | Nebulised adrenaline | partly | 26, 27, 28 |
-| 15 | Management | Antibiotics | written, not agreed | 29 |
+| 15 | Management | Antibiotics | agreed | 29 |
 | 16 | Confused with | Epiglottitis | partly | 31, 32, 33, 34, 39, 42 |
 | 17 | Confused with | Foreign body, deep neck infection and other causes | partly | 35, 36, 37, 43, 44 |
 | 18 | Often missed | Features that do not fit croup | partly | 35, 37, 43 |

@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 7.**
+- Statements written: 36. Checked by at least one checker: 34. **Agreed by two: 12.**
 - Checklist items: 20. **With an agreed statement: 5.** Partly: 0. Written but not agreed: 14. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-myositis | 4 | 2 |
+| nhs-myositis | 4 | 4 |
 | pmc12285909 | 10 | 5 |
 | pmc9398208 | 13 | 0 |
 | pmc13548042 | 1 | 0 |
-| pmc11988160 | 7 | 0 |
-| pmc11818922 | 1 | 0 |
+| pmc11988160 | 7 | 2 |
+| pmc11818922 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

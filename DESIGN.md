@@ -40,7 +40,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 ## Map and names (30 Nov 2026; Mess moves to this in stages)
 - **The condition is the unit.** Everything about a condition hangs off its topic: Story, Notes, Cards, Questions, Cases, Sources. Systems (Cardiovascular, Respiratory, …, My topics) group topics. "Folder" means a topic or a system, nothing else.
 - **Topics is where things live; Practice is how you study them.** Anything a student makes is filed in a topic (or Unsorted, with a suggestion). Any session can start from Home, Practice or a topic.
-- **Four tabs (1 Dec 2026):** Home, Study, Placement, Me. Study holds Topics, Practice, Stats and Links, switched by a row of `seg` buttons at the top (`studyNav()` in flow.js); the Study tab goes back to the last of them used. A question set or OSCE station under way shows a small pill at the top of every other page (`sessBar()`): a progress ring, what it is and how far ("Questions 3 of 5"), a quiet End and a filled Resume. On a computer it is a pill at the left of the page, not a full-width strip, and the rest of the row stays empty; on a phone it spans the row. Its fully rounded ends are the one exception to the 4–8 px corners, like tags; no shadow. Names may change after the card sort. An exam (AKT, CPSA) is a filter, never a place.
+- **Four places and three things that never move (26 Dec 2026, Sofia: "The whole simpler map"):** Home, Learn, Practise, Placement. At the top of every page, in the same spot: Find anything, the Toolbox (a sheet over whatever you are doing: calculators, links, bringing work in, the candle) and You. The sliders symbol always means Make it yours: what shows. How it's going and Games are inside Practise. A question set or OSCE station under way shows a small pill at the top of every other page (`sessBar()`): a progress ring, what it is and how far ("Questions 3 of 5"), a quiet End and a filled Resume. On a computer it is a pill at the left of the page, not a full-width strip, and the rest of the row stays empty; on a phone it spans the row. Its fully rounded ends are the one exception to the 4–8 px corners, like tags; no shadow. Names may change after the card sort. An exam (AKT, CPSA) is a filter, never a place.
 - **Same names everywhere:** Cards (not Flashcards), Questions, Story, Notes, Cases, Sources, Related, Unsorted.
 - **Nothing pops up by itself.** No pop-up, sheet or nudge opens on load; nudges sit in the page and can be dismissed.
 
@@ -74,7 +74,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 - **Capital letters** at the start of labels; no full stops on button labels.
 
 ## Phones (under 760 px)
-- **Navigation:** a bottom bar (Home, Study, Placement, Me, and More for Tools and installing); no side rail.
+- **Navigation:** a bottom bar (Home, Learn, Practise, Placement); no side rail.
 - **Tap targets** are at least 34 px. ✓ (anything under 32 px is flagged)
 - **No sideways scrolling,** neither of the page nor of boxes inside it. ✓ Use a dropdown or a vertical layout instead (e.g. the day timeline goes vertical on phones).
 - **No small scroll boxes inside the page** unless they're meant to scroll (chat, menus). ✓ (flagged to look at)

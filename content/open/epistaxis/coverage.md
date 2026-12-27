@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 10.**
-- Checklist items: 18. **With an agreed statement: 5.** Partly: 1. Written but not agreed: 11. Nothing found in the sources: 1.
+- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 15.**
+- Checklist items: 18. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 9. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-nosebleed | 15 | 5 |
-| pmc12467489 | 8 | 3 |
-| pmc10943169 | 10 | 2 |
-| pmc13804505 | 1 | 0 |
+| nhs-nosebleed | 15 | 7 |
+| pmc12467489 | 8 | 4 |
+| pmc10943169 | 10 | 3 |
+| pmc13804505 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,10 +23,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Management | First aid | written, not agreed | 14, 15, 34 |
 | 8 | Emergency | When hospital is needed | written, not agreed | 16, 17, 33 |
 | 9 | Emergency | Airway, breathing and circulation | written, not agreed | 19, 20 |
-| 10 | Management | Cautery and packing | partly | 21, 22, 23, 24, 26 |
+| 10 | Management | Cautery and packing | agreed | 21, 22, 23, 24, 26 |
 | 11 | Management | Surgery and embolisation | written, not agreed | 25 |
-| 12 | Management | People taking antithrombotics | written, not agreed | 27, 28, 29 |
-| 13 | Prevention | After the bleeding stops | written, not agreed | 30, 31, 32 |
+| 12 | Management | People taking antithrombotics | agreed | 27, 28, 29 |
+| 13 | Prevention | After the bleeding stops | partly | 30, 31, 32 |
 | 14 | Confused with | Coughed or vomited blood | written, not agreed | 13 |
 | 15 | Confused with | A tumour in the nose | agreed | 11 |
 | 16 | Often missed | Hereditary haemorrhagic telangiectasia | written, not agreed | 12 |

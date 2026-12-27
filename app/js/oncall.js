@@ -8,7 +8,7 @@
 // - The buddy is in the corridor and at handover only, says personality lines only, and never reacts to an answer.
 // - One record: answers go through itemLogged() (steps.js), so a miss marks that step in its topic.
 // - On the device. db.oncall keeps only the last shift size and topics picked. The shift itself lives in memory (ui.oc).
-// - Shown only when there is checked content: no topic with agreed questions, no On call in Practice.
+// - Shown only when there is checked content: no topic with agreed questions, no On call in Practise.
 
 const OC_SIZES = [['quick', 'Quick', 2, '2 beds'], ['steady', 'Steady', 3, '3 beds'], ['night', 'Night', 4, '4 beds, lights low']];
 const OC_STATE = { new: 'Waiting', back: 'Back: another look', away: 'Settled for now', done: 'Done' };

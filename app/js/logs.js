@@ -59,7 +59,7 @@ function logSug() {
 }
 const LSUG = { l: [], on: false, hide: false, tab: false, gap: -1 };
 const sugPaint = () => { const s = $('#logsug'); if (s) { s.innerHTML = logSug(); s.hidden = !!MIC || !LSUG.on && !LOGD.t; } const h = $('#loghint'); if (h) h.hidden = !!LOGD.t.trim(); };
-const logPaint = () => { sugPaint(); const m = $('#logmore'); if (m) m.innerHTML = logMore(); const s = $('.lsave'); if (s) s.hidden = !LOGD.t.trim(); if (typeof askDodge === 'function') try { askDodge(); } catch (e) {} };
+const logPaint = () => { sugPaint(); const m = $('#logmore'); if (m) m.innerHTML = logMore(); const s = $('.lsave'); if (s) s.hidden = !LOGD.t.trim(); if (typeof notePaint === 'function') notePaint(); if (typeof askDodge === 'function') try { askDodge(); } catch (e) {} };
 
 // ---------- speaking
 // The browser's own speech-to-text. Where there is none, or it is blocked, the box is focused and the keyboard's own mic is pointed at.
@@ -78,7 +78,7 @@ function micStart() {
   const end = (say, keys) => { clearTimeout(me.wait); if (MIC === me) MIC = null; if (me.over) return; me.over = true; if (keys) micKeys(say); else micSay(say); logPaint(); };
   r.onstart = () => { clearTimeout(me.wait); if (MIC === me) micSay('Listening…'); };
   r.onresult = (e) => {
-    if (me.over) return; if (ui.page !== 'Placement') return micDrop(); let t = ''; for (const x of e.results) t += x[0].transcript; t = t.trim(); if (!t) return; me.heard = true;
+    if (me.over) return; if (ui.page !== 'Placement' && ui.page !== 'Note') return micDrop(); let t = ''; for (const x of e.results) t += x[0].transcript; t = t.trim(); if (!t) return; me.heard = true;
     if (!me.from) t = t[0].toUpperCase() + t.slice(1); LOGD.t = me.from ? me.from + (/[.!?,]$/.test(me.from) ? ' ' : ', ') + t : t; logKeep(); ui.logDone = null; document.querySelectorAll('.ldone').forEach(x => x.remove());
     const b = $('#logt'); if (b) { b.value = LOGD.t; b.scrollTop = b.scrollHeight; } logPaint();
   };
@@ -94,7 +94,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) micSt
 function logDone() {
   const c = db.cases.find(x => x.id === ui.logDone); if (!c) return '';
   const tp = caseTags(c), read = tp.filter(topicReady).slice(0, 1), qs = tp.map(n => [n, qsFor(n).length]).filter(x => x[1]).slice(0, 1), row = (a, v, t) => `<button class="lnext" data-a="${a}" data-v="${esc(v)}">${esc(t)}<span aria-hidden="true">›</span></button>`;
-  return `<div class="ldone" role="status"><div class="lsaved"><b>Saved${c.folder ? ' to ' + esc(c.folder) : ''}</b>${typeof ui.logUndo === 'function' ? '<button class="tlink" data-a="logundo">Undo</button>' : ''}</div>${read.map(n => row('topicopen', n, 'Read ' + n)).join('')}${qs.map(([n, k]) => row('logqs', n, `${k} question${k > 1 ? 's' : ''} on ${n}`)).join('')}</div>`;
+  return `<div class="ldone" role="status"><div class="lsaved"><b>Saved${c.folder ? ' to ' + esc(c.folder) : ''}</b>${typeof ui.logUndo === 'function' ? '<button class="tlink" data-a="logundo">Undo</button>' : ''}</div>${read.map(n => row('topicopen', n, 'Read ' + n)).join('')}${qs.map(([n, k]) => row('logqs', n, `${k} question${k > 1 ? 's' : ''} on ${n}`)).join('')}${typeof noteOffer === 'function' ? noteOffer() : ''}</div>`;
 }
 function logBox() {
   const has = !!LOGD.t.trim();
@@ -110,13 +110,13 @@ function logFilters(sel) {
   const l = inFolder(sel), fold = db.folders.includes(sel), g = fold ? goalsOf(sel) : {}, n = (k) => l.filter(c => kindsOf(c).includes(k)).length, sign = l.filter(c => c.sign).length;
   const ks = Object.keys(KINDS).filter(k => n(k)); if (ui.logK && ui.logK !== 'sign' && !ks.includes(ui.logK) || ui.logK === 'sign' && !sign) ui.logK = '';
   const got = Object.keys(KINDS).filter(k => goalN(g, k)), all = `${l.length} ${l.length === 1 ? 'log' : 'logs'}`;
-  ui.logHead = ui.logK ? `<b>${esc(ui.logK === 'sign' ? 'To get signed' : KINDS[ui.logK][1])}</b><button class="tlink" data-a="logfilt" data-v="${ui.logK}">Show all</button>` : `<b>${all}</b>${sign ? `<button class="tlink" data-a="logfilt" data-v="sign">${sign} to get signed</button>` : ''}`;
+  ui.logHead = ui.logK ? `<b>${esc(ui.logK === 'sign' ? 'To get signed' : KINDS[ui.logK][1])}</b><button class="tlink" data-a="logfilt" data-v="${ui.logK}">Show all</button>` : `<b>${all}</b>${sign ? `<button class="tlink" data-a="logfilt" data-v="sign">${sign} to get signed</button>` : ''}${sel === 'All cases' ? lookLink() : ''}`;
   ui.logKinds = ks.length > 1 ? `<label class="lopt"><span class="s m">Show</span><select class="f" data-logshow><option value="">Everything</option>${opts(ks.map(k => [k, `${KINDS[k][1]} (${n(k)})`]), ui.logK)}</select></label>` : '';
   const bars = got.length ? `<ul class="lprog" aria-label="Targets for ${esc(sel)}">${got.map(k => { const t = goalN(g, k), c = n(k); return `<li><span>${KINDS[k][1]}</span><b>${c} of ${t}${c >= t ? ' ✓' : ''}</b><i style="--p:${Math.min(1, c / t)}"></i></li>`; }).join('')}</ul>` : '';
   const goals = fold && ui.logGoals ? `<div class="lgoals"><div class="lsaved"><b>Targets for ${esc(sel)}</b><button class="tlink" data-a="loggoals">Done</button></div><p class="s m">How many you need by the end. Leave a box empty for no target.</p><div class="lgrid">${Object.entries(KINDS).filter(([k]) => k !== 'note').map(([k, [, many]]) => `<label>${many}<input class="f" type="number" inputmode="numeric" min="0" max="999" data-loggoal="${k}" value="${goalN(g, k) || ''}"></label>`).join('')}</div></div>` : '';
   return goals || bars;
 }
-const logMenu = () => { const fold = db.folders.includes(ui.folder), any = db.cases.length; return pMenu('this list', [{ t: 'Write up a full case', s: 'History, examination and plan, your own layout', a: 'casenew' }, fold && { t: 'Targets', s: 'How many you need in this folder', a: 'loggoals' }, any && { t: 'Copy this list', s: 'Everything showing, ready to paste', a: 'logcopy' }, any && { t: 'Download as a spreadsheet', s: 'One row each, for your own records', a: 'logcsv' }]); };
+const logMenu = () => { const fold = db.folders.includes(ui.folder), any = db.cases.length; return pMenu('this list', [typeof noteSays === 'function' && { t: 'Quick note', s: 'A blank page to write on', a: 'go', v: 'Note' }, typeof noteSays === 'function' && { t: 'Open Mess on a note', s: noteSays(), a: 'noteset' }, { t: 'Write up a full case', s: 'History, examination and plan, your own layout', a: 'casenew' }, fold && { t: 'Targets', s: 'How many you need in this folder', a: 'loggoals' }, any && { t: 'Copy this list', s: 'Everything showing, ready to paste', a: 'logcopy' }, any && { t: 'Download as a spreadsheet', s: 'One row each, for your own records', a: 'logcsv' }]); };
 const logListed = () => { const q = ui.search.toLowerCase(); return q ? db.cases.filter(c => caseText(c).toLowerCase().includes(q) || (c.folder || '').toLowerCase().includes(q)) : inFolder(ui.folder || 'All cases').filter(logShow); };
 const logText = (c) => [c.title, [...logLine(c), c.folder].filter(Boolean).join(', '), ...secsOf(c).map(([k, l]) => c[k] ? l + '\n' + c[k] : '')].filter(Boolean).join('\n');
 // A cell that starts like a formula would run in a spreadsheet, so it is made plain text.
@@ -156,9 +156,9 @@ Object.assign(act, {
   logsave: () => {
     micDrop(); MIC_SAY = ''; const t = LOGD.t.trim(); if (!t) { needText('logt', 'Type or say what you did first'); return; }
     const ks = logKinds(), k = ks[0], title = logTitle(t), f = logFolder(), id = 'c' + Date.now(), secs = logSort(t, LOGD.moves, title);
-    const c = { id, kind: k, ...(ks.length > 1 ? { also: ks.slice(1) } : {}), title, folder: f, on: isDay(LOGD.on) ? LOGD.on : dayBack(0), ...(title === t.replace(/\.$/, '') ? {} : secs || { note: t }), ...(ks.includes('skill') ? { did: LOGD.did } : {}), ...(LOGD.sign ? { sign: true } : {}), ...(ui.folder === 'Portfolio' ? { portfolio: true } : {}) };
+    const c = { id, kind: k, ...(ks.length > 1 ? { also: ks.slice(1) } : {}), title, folder: f, on: isDay(LOGD.on) ? LOGD.on : dayBack(0), ...(title === t.replace(/\.$/, '') ? (secs && secs.s_look ? { s_look: secs.s_look } : {}) /* one short line is all title, but something to look up must still reach Home */ : secs || { note: t }), ...(ks.includes('skill') ? { did: LOGD.did } : {}), ...(LOGD.sign ? { sign: true } : {}), ...(ui.folder === 'Portfolio' ? { portfolio: true } : {}) };
     const was = { ...LOGD }; db.cases.unshift(c); db.logFolder = f; ui.logDone = id; ui.logOpts = ui.logCal = false; LSUG.on = false; ui.logK = ''; ui.search = ''; LOGD = LOG0(); logKeep();
-    const a = document.activeElement; if (a && a.blur) a.blur(); ui.logUndo = () => { db.cases = db.cases.filter(x => x.id !== id); LOGD = was; logKeep(); ui.logDone = null; };
+    const a = document.activeElement; if (a && a.blur) a.blur(); ui.logUndo = () => { db.cases = db.cases.filter(x => x.id !== id); if (db.cards) db.cards = db.cards.filter(k => !(k.from && k.from.id === id)); LOGD = was; logKeep(); ui.logDone = null; };
     save(); const box = $('#logt'); if (box) box.value = ''; render();
   },
   logput: (v) => { const x = LSUG.l[+v]; if (x && x.role) act.logadd(x.role); else if (x) logPut(x); },
@@ -203,4 +203,4 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && LSUG.l.length) { LSUG.hide = true; sugPaint(); }
   if (e.key === 'Tab' && !e.shiftKey && !e.ctrlKey && !e.altKey && LSUG.l[0] && LSUG.l[0].cut && !LSUG.hide) { e.preventDefault(); LSUG.tab = true; logPut(LSUG.l[0]); }
 });
-document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && e.target.id === 'logt') { e.preventDefault(); act.logsave(); } });
+document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && e.target.id === 'logt') { e.preventDefault(); act[ui.page === 'Note' ? 'notesave' : 'logsave'](); } });

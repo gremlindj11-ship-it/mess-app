@@ -132,7 +132,7 @@ function symHits(q) {
 }
 function symPage(s) {
   const f = symFind(s.re), g = symGaps().filter(n => !f.shows.some(x => x.n === n));
-  return `<section class="tpage sympage">${pCrumb([{ t: 'Topics', a: 'topicsall', v: '' }, { t: 'Symptoms', a: 'symback', v: '' }, { t: s.n }])}<h1>${esc(s.n)}</h1><p class="s m symal">Also: ${esc(s.al.join(', '))}</p>${symNote()}${f.shows.length || f.also.length ? symLists(s.re) : '<p>No Mess story mentions this yet.</p>'}
+  return `<section class="tpage sympage">${pCrumb([{ t: 'Learn', a: 'topicsall', v: '' }, { t: 'Symptoms', a: 'symback', v: '' }, { t: s.n }])}<h1>${esc(s.n)}</h1><p class="s m symal">Also: ${esc(s.al.join(', '))}</p>${symNote()}${f.shows.length || f.also.length ? symLists(s.re) : '<p>No Mess story mentions this yet.</p>'}
   ${g.length ? `<div class="symgap"><h2>Could be missing from this list</h2><p class="s m">These stories don't list their main symptoms yet.</p><p class="symmiss">${g.map(n => `<button class="tlink" data-a="topicopen" data-v="${esc(n)}">${esc(n)}</button>`).join(' ')}</p></div>` : ''}</section>`;
 }
 const symIndex = () => `<p class="s m" style="margin:0 0 10px">Pick a symptom to see which stories mention it.</p><div class="symall">${symHave().map(({ s, c }) => `<button data-a="symopen" data-v="${esc(s.n)}">${esc(s.n)} <span class="tct">${c}</span></button>`).join('')}</div>`;

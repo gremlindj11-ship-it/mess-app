@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 29. **Agreed by two: 17.**
-- Checklist items: 18. **With an agreed statement: 2.** Partly: 12. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 32. Checked by at least one checker: 29. **Agreed by two: 19.**
+- Checklist items: 18. **With an agreed statement: 3.** Partly: 12. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12745876 | 3 | 1 |
 | pmc10916794 | 4 | 3 |
 | pmc8979902 | 7 | 2 |
-| gov-zoledronic-renal | 7 | 4 |
+| gov-zoledronic-renal | 7 | 5 |
 | pmc10073684 | 3 | 1 |
-| gov-bisphosphonates-safety | 6 | 5 |
+| gov-bisphosphonates-safety | 6 | 6 |
 | gov-bisphosphonates-ear | 1 | 1 |
 | gov-bisphosphonates-femur | 1 | 0 |
 
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Side effects | Kidney damage | partly | 18, 23 |
 | 8 | Side effects | Osteonecrosis of the jaw and ear canal | partly | 24, 25, 28 |
 | 9 | Side effects | Atypical thigh bone fracture | agreed | 27 |
-| 10 | Side effects | Atrial fibrillation | written, not agreed | 29 |
+| 10 | Side effects | Atrial fibrillation | agreed | 29 |
 | 11 | Cautions | Pregnancy, breastfeeding and low calcium | partly | 16, 17, 31 |
 | 12 | Interactions | Diuretics and nephrotoxic drugs | partly | 21, 22 |
 | 13 | Monitoring | Kidney function and hydration before each infusion | partly | 19, 20, 21 |

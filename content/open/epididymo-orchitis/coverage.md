@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 35. **Agreed by two: 24.**
+- Statements written: 36. Checked by at least one checker: 35. **Agreed by two: 25.**
 - Checklist items: 19. **With an agreed statement: 16.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8224017 | 1 | 0 |
 | nhs-antibiotics | 1 | 1 |
 | pmc8344968 | 1 | 0 |
-| pmc12468943 | 1 | 0 |
+| pmc12468943 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

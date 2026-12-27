@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 26. **Agreed by two: 16.**
-- Checklist items: 18. **With an agreed statement: 8.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 26. **Agreed by two: 18.**
+- Checklist items: 18. **With an agreed statement: 9.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| gov-tetanus | 23 | 10 |
+| gov-tetanus | 23 | 12 |
 | pmc12845932 | 2 | 2 |
 | nhs-tetanus | 4 | 4 |
 
@@ -29,5 +29,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Confused with | Botulism | agreed | 5, 6 |
 | 15 | Often missed | Negative tests do not exclude it | written, not agreed | 16, 18 |
 | 16 | Often missed | Localised tetanus treated as a simple wound | agreed | 14 |
-| 17 | Why | Why vaccination is still needed after recovery | written, not agreed | 23 |
+| 17 | Why | Why vaccination is still needed after recovery | agreed | 23 |
 | 18 | Prevention | Routine vaccination | agreed | 28 |

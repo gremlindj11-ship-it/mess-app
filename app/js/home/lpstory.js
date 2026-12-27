@@ -20,7 +20,7 @@ function lsLay() {
   if (!lsOn()) { if (srd) srd.insertAdjacentHTML('afterbegin', one('Show one step at a time', true, 'go')); return; }
   const focus = document.activeElement, grid = story.closest('.sgrid'), side = grid.querySelector('.sside'), col = story.parentElement, steps = [...story.querySelectorAll('.ssteps>.sstep')], mark = (e, p) => { if (e) e.dataset.lsp = p; };
   // ---- the story's own parts
-  for (const e of [...story.children]) if (e !== srd && !e.matches('.ssteps')) mark(e, e.matches('.sfoot') ? 'src' : e.matches('.askcardbox,#aifold') ? 'ask' : e.matches('.sremember,.sitems,.smust,.row') ? 'end' : e.compareDocumentPosition(steps[0]) & 4 ? 'idea' : 'src');
+  for (const e of [...story.children]) if (e !== srd && !e.matches('.ssteps')) mark(e, e.matches('.sfoot') ? 'src' : e.matches('.askcardbox,#aifold') ? 'ask' : e.matches('.sremember,.sitems,.sfelt,.smust,.row') ? 'end' : e.compareDocumentPosition(steps[0]) & 4 ? 'idea' : 'src');
   let k = -1; for (const e of [...story.querySelector('.ssteps').children]) { if (e.matches('.sstep')) k++; mark(e, e.matches('.sbridge') ? k + 1 : k); }
   for (const p of story.querySelectorAll('.sfootp')) p.insertAdjacentHTML('afterbegin', `<h3>${esc(p.getAttribute('aria-label').replace(/ \(\d+\)$/, ''))}</h3>`);
   // ---- what follows it, and what sits above it

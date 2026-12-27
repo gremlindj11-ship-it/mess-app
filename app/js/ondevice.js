@@ -5,7 +5,7 @@
 // Same rules as every AI answer: the "AI answer · not checked" label, Mess's exact-quote check (grounding.js), and an
 // 18+ / no-patient-details tick. Each device has its own download and its own pick (a phone and a laptop differ):
 // localStorage 'mess-od' holds the model on THIS device; db.odOn (synced with backups) only says "use it where it's there".
-// The chooser in Me > AI is pixel art: Pocket (Qwen3 0.6B, ~350 MB) and Desk (Qwen3 1.7B, ~1 GB); the right one for
+// The chooser in You > AI is pixel art: Pocket (Qwen3 0.6B, ~350 MB) and Desk (Qwen3 1.7B, ~1 GB); the right one for
 // this device is marked. Needs WebGPU (Safari has it from iOS 26).
 const OD_MODELS = { pocket: { name: 'Pocket', size: '350 MB', id16: 'Qwen3-0.6B-q4f16_1-MLC', id32: 'Qwen3-0.6B-q4f32_1-MLC', what: 'Quick and light. Best on phones.' }, desk: { name: 'Desk', size: '1 GB', id16: 'Qwen3-1.7B-q4f16_1-MLC', id32: 'Qwen3-1.7B-q4f32_1-MLC', what: 'Better answers. Best on laptops and newer phones.' } };
 const OD_JOBS = ['simple', 'why', 'wrong', 'case'];

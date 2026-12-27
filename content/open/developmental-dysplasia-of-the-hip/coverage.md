@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 18.**
-- Checklist items: 20. **With an agreed statement: 6.** Partly: 7. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 21.**
+- Checklist items: 20. **With an agreed statement: 7.** Partly: 7. Written but not agreed: 5. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,8 +11,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | govuk-nipe-handbook | 9 | 4 |
 | pmc12901683 | 1 | 0 |
 | nhs-developmental-dysplasia-of-the-hip | 8 | 8 |
-| pmc13322087 | 1 | 0 |
-| pmc10814691 | 3 | 0 |
+| pmc13322087 | 1 | 1 |
+| pmc10814691 | 3 | 2 |
 | pmc7230892 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 1 | Definition | What DDH is and its range | agreed | 2 |
 | 2 | Pathophysiology | Why the socket fails to form | agreed | 3 |
 | 3 | Risk factors | National hip risk factors | written, not agreed | 4, 5 |
-| 4 | Risk factors | Other linked factors | written, not agreed | 6, 32 |
+| 4 | Risk factors | Other linked factors | agreed | 6, 32 |
 | 5 | Presentation | Signs in a baby | written, not agreed | 8, 29 |
 | 6 | Presentation | Signs once walking and later in life | partly | 9, 10 |
 | 7 | Investigations | Barlow and Ortolani tests | partly | 11, 12 |

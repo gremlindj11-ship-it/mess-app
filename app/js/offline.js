@@ -4,7 +4,7 @@ const OFFLINE_WORKS = [
   'Topics, stories, notes and diagrams in Mess',
   'Questions and cards, with your answers and scores',
   'Everything you have made: notes, cards, questions, cases and your plan',
-  'Home, Stats, Placement, and downloading a backup'
+  'Home, How it’s going, Placement, and downloading a backup'
 ];
 const OFFLINE_NEEDS = [
   'Answers from an online AI: in the ?, Teach me, the OSCE patient, the consultant and explanations (an AI running on your own computer still works)',

@@ -27,6 +27,6 @@
   "vars": { "LOCKER": "off" },
   "previews": {},
   "build": {
-    "command": "node tools/stamp-cache.mjs"
+    "command": "node tools/stamp-cache.mjs && node worker/stories-page.mjs"
   }
 }

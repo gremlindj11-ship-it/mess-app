@@ -1,28 +1,23 @@
-// Mess · home/lpprac.js · Practice on a computer: the ways to practise in a list on the left, the open one on the right, one screen. A
+// Mess · home/lpprac.js · Practice on a computer: the ways to practise you have on (js/ways.js) in a list on the left, the open one on the right, one screen. A
 // question has the whole page: what it asks, and why, on the left; its answers and Next on the right, with keys A to E (or 1 to 5) and
 // the right arrow. Sofia, 24 Dec 2026: "thinking how make laptop look better too?"; 25 Dec on the mock: "Laptop much better". Like
 // lpstory.js it lays out the page practice.js and buildup.js drew, so every button is the same one. The game rooms keep their own page,
 // and a timed paper its full screen (two columns from lpages.css). Fetched with lpages.js. Tests: tests/laptop-practice.test.js.
-Object.assign(LP_IC, {
-  Questions: '<circle cx="12" cy="12" r="9"/><path d="M9.600 9.500a2.500 2.500 0 1 1 3.600 2.300c-.8.4-1.200.9-1.200 1.700M12 16.800v.2"/>', Flashcards: '<rect x="3" y="8" width="14" height="11" rx="2"/><path d="M7 8V6.500A1.500 1.500 0 0 1 8.500 5h11A1.500 1.500 0 0 1 21 6.500v8a1.500 1.500 0 0 1-1.500 1.500H17"/>',
-  Exam: '<path d="M7 3h10M7 21h10M8 3v3.500L12 12l4-5.500V3M8 21v-3.500L12 12l4 5.500V21"/>', OSCE: '<path d="M6 4H4.500v5a4.500 4.500 0 0 0 9 0V4H12M9 13.500V16a4.500 4.500 0 0 0 9 0v-2"/><circle cx="18" cy="12" r="2"/>', Prescribing: '<rect x="2.500" y="8.500" width="19" height="7" rx="3.500" transform="rotate(40 12 12)"/><path d="m9.800 14.700 4.500-5.400"/>',
-  Consultant: '<path d="M4 5h16v11H9l-5 4z"/>', Games: '<path d="M5 21V4h11v17M3 21h18M16 8h3v13M12.500 12.500v.2"/>'
-});
-const LQ = [['Questions', 'Questions', () => qHave('All')], ['Flashcards', 'Flashcards', () => cardsDue().length, ' due'], ['Exam', 'Timed paper', () => examLive() ? 'under way' : 0], ['OSCE', 'OSCE stations', () => allStations().length], ['Prescribing', 'Prescribing sums', () => 0], ['Consultant', 'Consultant', () => aiReady() ? 0 : 'needs the AI']];
+Object.assign(LP_IC, WAY_IC);
 const lqGame = () => /^(On call|Pharmacy|Bedside)$/.test(ui.mode);
 const lqAsk = () => ui.page === 'Practice' && ui.mode === 'Questions' && ui.q.stage === 'session' && !!pool()[ui.q.i];
 // The list of subjects, as practice.js writes it for its own "What topic?" screen.
 function lqSubjects() { const was = ui.q.stage; ui.q.stage = 'topic'; const d = document.createElement('div'); try { d.innerHTML = questions(); } finally { ui.q.stage = was; } return d; }
 function lqLay() {
   const old = document.querySelector('#app .panes'), pane = old && old.querySelector(':scope>.pane3'); if (!pane || ui.page !== 'Practice' || isPhone() || lqGame()) return;
-  const focus = document.activeElement, pg = document.createElement('div'), ask = lqAsk(); pg.className = 'lpg lp-prac' + (ask ? ' lp-q' : ''); pane.classList.add('lppane'); pane.removeAttribute('style');
-  pane.dataset.keep = 'lq' + ui.mode + (ui.mode === 'Questions' ? ui.q.stage + ui.q.i : ui.mode === 'OSCE' ? ui.o.stage : '');
+  if (lqAsk()) ui.ways = false; const focus = document.activeElement, pg = document.createElement('div'), ask = lqAsk(); pg.className = 'lpg lp-prac' + (ask ? ' lp-q' : ''); pane.classList.add('lppane'); pane.removeAttribute('style');
+  pane.dataset.keep = 'lq' + (ui.ways ? 'ways' : ui.mode) + (ui.mode === 'Questions' ? ui.q.stage + ui.q.i : ui.mode === 'OSCE' ? ui.o.stage : '');
   if (ask) lqOne(pg, pane); else {
     if (ui.mode === 'Questions' && ui.q.stage === 'start') lqStart(pane); if (ui.mode === 'Flashcards') lqCards(pane);
-    const has = new Set([...old.querySelectorAll('.pane1 [data-a="mode"]')].map(b => b.dataset.v)), games = !!old.querySelector('.pane1 [data-a="go"][data-v="Games"]');
-    const items = LQ.filter(m => has.has(m[0])).map(([k, t, n, w]) => { const c = n(); return { k, t, ic: k, on: ui.mode === k, html: c ? typeof c === 'string' ? `<em>${c}</em>` : `<span class="tct">${c}${w || ''}</span>` : '' }; });
-    pg.innerHTML = lpHead('Practice', { Questions: 'Exam-style, on what Mess has written', Flashcards: 'Your cards, when they are due', Exam: 'The answers come at the end', OSCE: 'Patients and stations', Prescribing: 'Sums on a made-up label', Consultant: 'Talk something through' }[ui.mode] || '') + `<div class="lptwo">${lpList('Ways to practise', 'mode', items)}</div>`;
-    pg.querySelector('.lplist').insertAdjacentHTML('beforeend', games ? `<hr><button class="lpi" data-a="go" data-v="Games">${lpIc('Games')}<span class="lpt">Games</span></button>` : ''); pg.querySelector('.lptwo').append(pane);
+    if (ui.ways) pane.innerHTML = `<h2 id="wayh" tabindex="-1">Ways to practise</h2>${waySheet()}`;
+    const on = wayNow(), off = wayOff(), items = on.filter(w => w[0] !== 'Games').map(([k, t, s, n, w]) => { const c = n(); return { k, t, ic: k, on: !ui.ways && ui.mode === k, html: c ? typeof c === 'string' ? `<em>${c}</em>` : `<span class="tct">${c}${w || ''}</span>` : '' }; });
+    pg.innerHTML = lpHead('Practise', ui.ways ? WAY_SAY : (WAYS.find(w => w[0] === ui.mode) || [])[2] || '') + `<div class="lptwo">${lpList('Ways to practise', 'mode', items)}</div>`;
+    pg.querySelector('.lplist').insertAdjacentHTML('beforeend', `${on.some(w => w[0] === 'Games') ? `<hr><button class="lpi" data-a="go" data-v="Games">${lpIc('Games')}<span class="lpt">Games</span></button>` : ''}${db.pages.Gaps !== false ? `<hr><button class="lpi" data-a="go" data-v="Gaps">${lpIc('bars')}<span class="lpt">How it’s going</span></button>` : ''}<button class="lpi ${ui.ways ? 'on' : 'wayplus'}" data-a="ways"${ui.ways ? ' aria-current="true"' : ''}>${lpIc(off ? 'ways' : 'waysset')}<span class="lpt">${off ? 'More ways to practise' : 'Ways to practise'}</span><em>${off ? off + ' tucked away' : 'all on'}</em></button>`); pg.querySelector('.lptwo').append(pane);
     const notes = pane.querySelectorAll('#note'); if (notes.length) pg.querySelector('.lpnote').remove(); // the page's own line is nearer to what was pressed
   }
   { const bar = document.querySelector('#app .panebar'); if (bar) bar.remove(); } old.replaceWith(pg); if (focus && focus !== document.body && focus.isConnected && document.activeElement !== focus) try { focus.focus({ preventScroll: true }); } catch (e) { }

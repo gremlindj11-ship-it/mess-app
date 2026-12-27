@@ -2,8 +2,8 @@
 // Design: claude/pets-teardown.md section 8 and claude/pets-brief.md (Sofia, 6 Dec). Lines are personality only, never what an organ or
 // drug does (that would be a clinical statement). No sad states: the moods are idle, hello, ask, cheer and sleep, and nothing else.
 
-const PET_ORDER = ['lub', 'zip', 'nox', 'vee', 'mito', 'pip']; // 7 Dec 17:42, pets teardown 8.21: Sofia's three to pick are Lub, Zip and Nox; Vee, Mito and Rollo are found later and show only as grey ? shapes in Me
-const PET_FIRST = 3; // the three to pick from. The other three are found (below) and show as grey ? shapes in Me until then.
+const PET_ORDER = ['lub', 'zip', 'nox', 'vee', 'mito', 'pip']; // 7 Dec 17:42, pets teardown 8.21: Sofia's three to pick are Lub, Zip and Nox; Vee, Mito and Rollo are found later and show only as grey ? shapes in You
+const PET_FIRST = 3; // the three to pick from. The other three are found (below) and show as grey ? shapes in You until then.
 // Found pets (teardown 8.17): each turns up after a thing is finished, never for days in a row, time spent or a score, and is never
 // lost. How is never said anywhere. Vee: a story read to its last step. Mito: fifty card reviews. Rollo (pip): a question set finished.
 const PET_FIND = {
@@ -267,12 +267,12 @@ function petStoriesDone() {
 }
 function petGradCheck() {
   if (!petOn() || petHatsFound().includes('grad')) return ''; let ok = false; try { ok = petStoriesDone(); } catch (e) { return ''; } if (!ok) return '';
-  db.pet.hats = [...petHatsFound(), 'grad']; save(); return petName() + ' found a graduation cap. Every story in Mess, start to finish. It is in Me.';
+  db.pet.hats = [...petHatsFound(), 'grad']; save(); return petName() + ' found a graduation cap. Every story in Mess, start to finish. It is on the You page.';
 }
 // Found hats. The party hat turns up once the exam date the buddy knows has passed. Said once, kept for good.
 function petHatCheck() {
   if (!petOn() || typeof petExamDay !== 'function') return; const d = petExamDay(); if (!d || d - Date.now() > 0 || petHatsFound().includes('party')) return;
-  db.pet.hats = [...petHatsFound(), 'party']; save(); toast(petName() + ' found a party hat. Exams are over; it seemed right. It is in Me.');
+  db.pet.hats = [...petHatsFound(), 'party']; save(); toast(petName() + ' found a party hat. Exams are over; it seemed right. It is on the You page.');
   setTimeout(() => { const w = document.getElementById('bwearwrap'); if (w && petOn() && !w.querySelector('[data-v="party"]')) { const d = document.createElement('div'); d.innerHTML = petWearRow(); const add = d.querySelector('[data-v="party"]'), row = w.querySelector('.bwear'); if (add && row) row.appendChild(add); } }, 400); // Me is open: add the hat's button to the list, touching nothing else on the page
 }
 // A pet picture. scale is a whole number (pixel art only scales cleanly that way); the picture is 42×47 at 1×.
@@ -356,7 +356,7 @@ function petTap() {
   const now = Date.now(); if (petTrickOn()) return;
   ui.petTaps = [...(ui.petTaps || []).filter(t => now - t < PET_TRICK_IN), now]; if (ui.petTaps.length < PET_TRICK_TAPS) return;
   ui.petTaps = []; ui.petTrick = now + PET_TRICK_MS; render(); petTrickFocus();
-  ui.petTrickT = setTimeout(() => { ui.petTrick = 0; if (ui.page !== 'Profile') return; const im = document.querySelector('.sbpets .sbpet[aria-pressed="true"] img.pet'), ln = document.getElementById('pettrick'); if (im && petOn()) im.outerHTML = petImg(db.pet.kind, 'hello', 1); if (ln) ln.remove(); /* only the picture and the line change back: nothing else in Me is redrawn, so an open fold or a field being typed in is left alone */ }, PET_TRICK_MS);
+  ui.petTrickT = setTimeout(() => { ui.petTrick = 0; if (ui.page !== 'Profile') return; const im = document.querySelector('.sbpets .sbpet[aria-pressed="true"] img.pet'), ln = document.getElementById('pettrick'); if (im && petOn()) im.outerHTML = petImg(db.pet.kind, 'hello', 1); if (ln) ln.remove(); /* only the picture and the line change back: nothing else in You is redrawn, so an open fold or a field being typed in is left alone */ }, PET_TRICK_MS);
 }
 const petTrickFocus = () => { const b = document.querySelector('.sbpets .sbpet[aria-pressed="true"]'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } };
 // 9 Dec 2026 (Sofia: "just show the item maybe like thats a fun part why ugly boxes"): no boxes and no word buttons. Each choice
@@ -374,7 +374,7 @@ function petWearRow() {
 function buddyRow() {
   petFindCheck();
   const on = petOn(), k = on ? db.pet.kind : null;
-  return `<section class="pfbuddy" aria-labelledby="buddyh" style="padding:18px 0;border-top:1px solid var(--line)"><h2 id="buddyh" style="margin:0 0 4px">Your buddy</h2><p class="s m" style="margin:0 0 10px">${on ? `${PETS[k].name}, ${PETS[k].what}, sits where the ? was. Tap it to find things, see the tour again, or get help with a page.` : 'No buddy. The ? in the corner does the same things.'}</p><div class="row sbpets" role="group" aria-label="Pick a buddy">${petMine().map(q => `<button class="sbpet sm" data-a="petpick" data-v="${q}" aria-pressed="${k === q}" aria-label="${PETS[q].name}, ${PETS[q].what}">${k === q && petTrickOn() ? petImg(q, 'cheer', 1, 'trick trick-' + q) : petImg(q, k === q ? 'hello' : 'idle', 1)}<b>${PETS[q].name}</b></button>`).join('')}${PET_ORDER.filter(q => !petMine().includes(q)).map(q => `<span class="sbpet sm sbq3" aria-hidden="true">${petImg(q, 'idle', 1, 'shadow')}<b>?</b></span>`).join('')}</div>${on && petTrickOn() ? `<p class="s pettrick" id="pettrick" role="status">${esc(PET_TRICK[k] || '')}</p>` : ''}${on ? petWearRow() : ''}${on ? `<div class="row" style="margin-top:10px;gap:8px"><button class="btn sm" data-a="petstill" aria-pressed="${!!db.pet.still}">${db.pet.still ? `Let ${PETS[k].name} move` : `Hold ${PETS[k].name} still`}</button><button class="btn sm" data-a="petoff">Turn ${PETS[k].name} off</button></div>` : ''}${typeof petKnowRow === 'function' ? petKnowRow() : ''}${typeof prRow === 'function' ? prRow() : ''}${!petStill() ? '<p class="s m" style="margin:12px 0 0"><button class="tlink" data-a="messintro">Watch the intro again</button></p>' : ''}</section>`;
+  return `<section class="pfbuddy" aria-labelledby="buddyh" style="padding:18px 0;border-top:1px solid var(--line)"><h2 id="buddyh" style="margin:0 0 4px">Your buddy</h2><p class="s m" style="margin:0 0 10px">${on ? `${PETS[k].name}, ${PETS[k].what}, sits where the ? was. Tap it to find things, see the tour again, or get help with a page.` : 'No buddy. The ? in the corner does the same things.'}</p><div class="row sbpets" role="group" aria-label="Pick a buddy">${petMine().map(q => `<button class="sbpet sm" data-a="petpick" data-v="${q}" aria-pressed="${k === q}" aria-label="${PETS[q].name}, ${PETS[q].what}">${k === q && petTrickOn() ? petImg(q, 'cheer', 1, 'trick trick-' + q) : petImg(q, k === q ? 'hello' : 'idle', 1)}<b>${PETS[q].name}</b></button>`).join('')}${PET_ORDER.filter(q => !petMine().includes(q)).map(q => `<span class="sbpet sm sbq3" aria-hidden="true">${petImg(q, 'idle', 1, 'shadow')}<b>?</b></span>`).join('')}</div>${on && petTrickOn() ? `<p class="s pettrick" id="pettrick" role="status">${esc(PET_TRICK[k] || '')}</p>` : ''}${on ? petWearRow() : ''}${on ? `<div class="row" style="margin-top:10px;gap:8px"><button class="btn sm" data-a="petstill" aria-pressed="${!!db.pet.still}">${db.pet.still ? `Let ${PETS[k].name} move` : `Hold ${PETS[k].name} still`}</button><button class="btn sm" data-a="petoff">Turn ${PETS[k].name} off</button></div>` : ''}${typeof petKnowRow === 'function' ? petKnowRow() : ''}${typeof prRow === 'function' ? prRow() : ''}</section>`;
 }
 
 // ---------- the loading pet (pets brief 11a, teardown 8.13): on a wait that can pass a second the buddy walks a thin line

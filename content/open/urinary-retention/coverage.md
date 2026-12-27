@@ -2,19 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 39. **Agreed by two: 27.**
-- Checklist items: 25. **With an agreed statement: 3.** Partly: 17. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 43. Checked by at least one checker: 39. **Agreed by two: 30.**
+- Checklist items: 25. **With an agreed statement: 3.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13325401 | 4 | 4 |
 | pmc11327489 | 13 | 7 |
 | pmc10383968 | 8 | 8 |
-| pmc13764432 | 11 | 4 |
+| pmc13764432 | 11 | 6 |
 | nhs-back-pain | 1 | 0 |
 | nhs-enlarged-prostate | 2 | 2 |
 | nhs-urinary-catheters | 3 | 2 |
-| nhs-hydronephrosis | 1 | 0 |
+| nhs-hydronephrosis | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -40,6 +40,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Confused with | Painless swelling or kidney failure without urinary complaints | partly | 18, 19 |
 | 21 | Often missed | A medicine as the cause | partly | 5 |
 | 22 | Often missed | Chronic retention found late | partly | 18, 19 |
-| 23 | Why | Why high bladder pressure harms the kidneys | written, not agreed | 33 |
+| 23 | Why | Why high bladder pressure harms the kidneys | partly | 33 |
 | 24 | Why | Why anticholinergics cause retention | agreed | 12 |
 | 25 | Elsewhere in the world | Causes and access to catheters | nothing found |  |

@@ -12,6 +12,7 @@ LP_IC.sort = '<path d="M4 7h16M7 12h10M10 17h4"/>';
   return h;
 }; }
 let LC_AT = '';
+const LC_THIN = matchMedia('(max-width:1000px)'); LC_THIN.addEventListener('change', () => { if (ui.page === 'Placement') render(); });
 function lcLay() {
   const old = document.querySelector('#app .panes'); if (!old || ui.page !== 'Placement' || isPhone()) return;
   const [p1, p2, p3] = ['.pane1', '.pane2', '.pane3'].map(s => old.querySelector(':scope>' + s)); if (!p1 || !p2 || !p3) return;
@@ -32,7 +33,8 @@ function lcLay() {
   if (row) { row.className = 'skrow lpi' + (sk ? ' on' : ''); const v = row.querySelector('svg'); if (v) v.remove(); }
   side.append(...p2.childNodes); p3.removeAttribute('style'); p3.classList.add('lppane'); p3.dataset.keep = sk ? 'skills' : 'log' + ui.curId;
   if (sk) { const n = side.querySelector('.case.on'); if (n) n.classList.remove('on'); const h = document.createElement('h2'); h.textContent = 'Practical skills'; p3.replaceChildren(h, sk); } else if (c) lcOne(p3); else { const e = p3.querySelector('.empty'); if (e) e.textContent = db.cases.length ? 'Nothing here to open yet.' : 'Your first log opens here.'; }
-  pg.querySelector('.lptwo').append(side, p3); if (p3.querySelector('#note')) pg.querySelector('.lpnote').remove();
+  pg.querySelector('.lptwo').append(side, p3); if (LC_THIN.matches) { const b = side.querySelector('.logbox'); if (b) pg.querySelector('.lptwo').before(b); } // an iPad held upright: writing gets the whole width
+  if (p3.querySelector('#note')) pg.querySelector('.lpnote').remove();
   { const b = document.querySelector('#app .panebar'); if (b) b.remove(); } old.replaceWith(pg);
   if (f && f !== document.body && f.isConnected && document.activeElement !== f) try { f.focus({ preventScroll: true }); } catch (e) { }
   if (LC_AT !== ui.curId) { LC_AT = ui.curId; const on = side.querySelector('.case.on'); if (on && !ui.curAuto) requestAnimationFrame(() => { if (on.isConnected) on.scrollIntoView({ block: 'nearest' }); }); }

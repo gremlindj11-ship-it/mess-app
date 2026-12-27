@@ -2,27 +2,27 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 42. **Agreed by two: 18.**
-- Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 44. Checked by at least one checker: 42. **Agreed by two: 27.**
+- Checklist items: 18. **With an agreed statement: 15.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-nafld | 13 | 5 |
+| nhs-nafld | 13 | 8 |
 | pmc12306519 | 13 | 9 |
 | pmc11353634 | 6 | 4 |
 | pmc6801530 | 2 | 0 |
-| pmc11445387 | 2 | 0 |
-| pmc11943963 | 1 | 0 |
-| pmc10805424 | 2 | 0 |
-| pmc11843904 | 1 | 0 |
+| pmc11445387 | 2 | 1 |
+| pmc11943963 | 1 | 1 |
+| pmc10805424 | 2 | 2 |
+| pmc11843904 | 1 | 1 |
 | nhs-cirrhosis | 2 | 0 |
-| pmc12922148 | 2 | 0 |
+| pmc12922148 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What it is and what the names mean | agreed | 2, 41, 42, 43 |
 | 2 | Pathophysiology | Insulin resistance and steatohepatitis | agreed | 5, 6, 32, 33 |
-| 3 | Pathophysiology | Stages from fat to cirrhosis | written, not agreed | 3, 4, 31 |
+| 3 | Pathophysiology | Stages from fat to cirrhosis | agreed | 3, 4, 31 |
 | 4 | Risk factors | Obesity, type 2 diabetes and others | agreed | 7, 8 |
 | 5 | Presentation | Usually silent | agreed | 9, 10 |
 | 6 | Investigations | Confirming fat and ruling out other causes | agreed | 11, 12 |

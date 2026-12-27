@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 17.**
+- Statements written: 43. Checked by at least one checker: 42. **Agreed by two: 23.**
 - Checklist items: 18. **With an agreed statement: 7.** Partly: 7. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-newborn-jaundice | 13 | 6 |
+| nhs-newborn-jaundice | 13 | 8 |
 | pmc10995653 | 3 | 3 |
 | pmc12433269 | 11 | 2 |
 | pmc8418802 | 3 | 3 |
 | pmc12996779 | 3 | 3 |
-| pmc11354725 | 6 | 0 |
+| pmc11354725 | 6 | 1 |
 | pmc10583489 | 1 | 0 |
-| pmc13114378 | 1 | 0 |
-| pmc10913041 | 2 | 0 |
+| pmc13114378 | 1 | 1 |
+| pmc10913041 | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

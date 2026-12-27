@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 27.**
-- Checklist items: 42. **With an agreed statement: 12.** Partly: 14. Written but not agreed: 8. Nothing found in the sources: 8.
+- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 28.**
+- Checklist items: 42. **With an agreed statement: 13.** Partly: 14. Written but not agreed: 7. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10179263 | 1 | 0 |
 | pmc11816589 | 1 | 0 |
 | pmc10505355 | 2 | 0 |
-| nhs-lung-cancer-symptoms | 1 | 0 |
+| nhs-lung-cancer-symptoms | 1 | 1 |
 | pmc11376567 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -61,5 +61,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Must know | Who needs home oxygen | written, not agreed | 38 |
 | 39 | Risk factors | Smoking as the main risk factor | written, not agreed | 39 |
 | 40 | Management | Stopping smoking | written, not agreed | 40 |
-| 41 | Differential | Signs that point to lung cancer | written, not agreed | 41 |
+| 41 | Differential | Signs that point to lung cancer | agreed | 41 |
 | 42 | Investigations | Confirming COPD on spirometry | written, not agreed | 42 |

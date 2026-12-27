@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 14.**
-- Checklist items: 28. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 8. Nothing found in the sources: 2.
+- Statements written: 27. Checked by at least one checker: 27. **Agreed by two: 15.**
+- Checklist items: 28. **With an agreed statement: 9.** Partly: 10. Written but not agreed: 7. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-febrile-seizures | 13 | 11 |
 | pmc6352402 | 3 | 3 |
-| pmc8793886 | 5 | 0 |
+| pmc8793886 | 5 | 1 |
 | pmc11089695 | 6 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -40,5 +40,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Elsewhere in the world | Access to emergency assessment | nothing found |  |
 | 25 | Clinical features | What makes it simple | written, not agreed | 18 |
 | 26 | Clinical features | What makes it complex | written, not agreed | 19 |
-| 27 | Prognosis | The chance of another one | written, not agreed | 20 |
+| 27 | Prognosis | The chance of another one | agreed | 20 |
 | 28 | Investigations | When a brain scan is needed | written, not agreed | 21 |

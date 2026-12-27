@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 18.**
-- Checklist items: 18. **With an agreed statement: 2.** Partly: 13. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 25.**
+- Checklist items: 18. **With an agreed statement: 2.** Partly: 14. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9454625 | 14 | 7 |
-| nhs-vulval-cancer-causes | 6 | 4 |
+| pmc9454625 | 14 | 11 |
+| nhs-vulval-cancer-causes | 6 | 5 |
 | nhs-vulval-cancer-symptoms | 3 | 3 |
 | nhs-vulval-cancer-tests | 2 | 2 |
-| nhs-vulval-cancer-treatment | 4 | 2 |
+| nhs-vulval-cancer-treatment | 4 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Surgery for the vulva | partly | 21, 22 |
 | 11 | Management | Groin lymph nodes | partly | 23, 24 |
 | 12 | Management | Radiotherapy and chemotherapy | partly | 25, 26 |
-| 13 | Management | Advanced cancer | written, not agreed | 27 |
+| 13 | Management | Advanced cancer | partly | 27 |
 | 14 | Prevention | HPV vaccine, condoms and stopping smoking | partly | 28, 29 |
 | 15 | Confused with | Inflammatory skin conditions | partly | 17, 18 |
 | 16 | Often missed | Delay in diagnosis | written, not agreed | 19, 30 |

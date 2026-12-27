@@ -5,6 +5,7 @@
 //   story    { n, step, of } part-read         cards   how many are due                 only    kinds the student wants suggested (all if missing)
 //   weak     { n, pct }                        missed  questions got wrong, not redone  skip    ids put aside today, oldest first
 //   tasks    [{ i, t, due: days from today }]  go      text => where it leads (lhGo)    learned what lhLearn has counted
+//   back     how many of those were missed before today, ten at most          first   { n, steps } the story to start a new student on
 //   look     { t, from, id } to look up        logged  has anything been logged today   live    { a, v, t, sub } a set, paper or station left part-way
 const LH_KINDS = ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read'], LH_BANDS = ['morning', 'afternoon', 'evening'];
 const lhBand = (m) => m < 720 ? 'morning' : m < 1020 ? 'afternoon' : 'evening', LH_CLIN = /\b(?:ward|clinic|theatre|placement|bedside|on[- ]call|take|clerking|night shift|gp surgery)\b/i;
@@ -20,10 +21,11 @@ function lhNow(f) {
   if (f.cards) add('cards', 'Cards', !sm ? 90 : on === 'Cards' ? 120 : late ? 88 : gap && gap.m < 25 ? 84 : 62, { t: `Go over ${few(f.cards, 'card')}`, s: 'Due today', y: on === 'Cards' ? plan : late && sm ? 'A quick one to end the day' : gap && gap.m < 25 && sm ? `${free}, and cards fit a short gap` : 'They came up for review today', ic: 'cards', a: 'goto', v: 'Practice/Flashcards', mins: Math.max(3, Math.min(30, Math.round(f.cards / 2))) });
   if (on === 'Questions') add('plan', 'Questions', 120, { t: cur.t, s: 'Until ' + lhAt(cur.e), y: plan, ic: 'help', a: 'goto', v: 'Practice/Questions', mins: cur.e - now });
   if (f.weak) add('weak', 'Questions', !sm ? 80 : late ? 50 : 66, { t: 'Practise ' + f.weak.n, s: f.weak.pct + '% so far', y: 'Your lowest', ic: 'help', a: 'qgo2', v: f.weak.n, mins: 12 });
-  if (f.missed) add('wrong', 'Try again', !sm ? 70 : 55, { t: 'Try the ones you missed', s: few(f.missed, 'question'), y: 'You haven’t gone back to ' + (f.missed === 1 ? 'it' : 'them') + ' yet', ic: 'undo', a: 'lhmissed', v: '', mins: Math.min(20, 2 + f.missed) });
+  if (f.back) add('wrong', 'Try again', !sm ? 70 : 82, { t: 'Try the ones you missed', s: few(f.back, 'question'), y: 'You got ' + (f.back === 1 ? 'it' : 'them') + ' wrong last time', ic: 'undo', a: 'missedback', v: '', mins: Math.min(20, 2 + f.back) }); // from the next day, ahead of a part-read story
+  else if (f.missed) add('wrong', 'Try again', !sm ? 70 : 55, { t: 'Try the ones you missed', s: few(f.missed, 'question'), y: 'You haven’t gone back to ' + (f.missed === 1 ? 'it' : 'them') + ' yet', ic: 'undo', a: 'lhmissed', v: '', mins: Math.min(20, 2 + f.missed) });
   { const os = all.find(e => /\bosce/i.test(e.t) && e.e > now); if (os) add('osce', 'Station', !sm ? 60 : on === 'Station' ? 120 : os.s - now <= 75 ? 90 : 35, { t: 'Pick a station', s: os.t, y: os.s <= now ? plan : `Yours is at ${lhAt(os.s)}`, ic: 'osce', a: 'goto', v: 'Practice/OSCE', mins: 10 }); }
   if (sm) {
-    const log = { ic: 'case', a: 'goto', v: 'Placement', mins: 2 }, past = all.filter(e => e.e <= now && now - e.e <= 120 && LH_CLIN.test(e.t)).pop(), look = (y) => f.look && add('look', 'Placement', 95, { t: f.look.t, s: 'You wanted to look this up, from ' + f.look.from, y, ic: 'case', a: 'caseopen', v: f.look.id, mins: 5 });
+    const log = { ic: 'case', a: 'goto', v: 'Placement', mins: 2 }, past = all.filter(e => e.e <= now && now - e.e <= 120 && LH_CLIN.test(e.t)).pop(), look = (y) => f.look && add('look', 'Placement', 95, { t: f.look.t, s: 'You wanted to look this up, from ' + f.look.from, y, ic: 'case', a: 'lookopen', v: f.look.id, mins: 5 });
     if (on === 'Placement') { look('For a quiet minute, or ask someone there'); if (!f.logged && !f.logs) add('log', 'Placement', 110, { t: 'What have you seen so far?', s: `${cur.t}, until ${lhAt(cur.e)}`, y: 'One line now is easier than remembering later', form: true, ...log }); }
     else if (past && !f.logged && !f.logs) add('log', 'Placement', 72, { t: 'Log your ' + lhLow(past.t), s: 'It finished at ' + lhAt(past.e), y: 'One line while you remember it', ...log });
     if (!cur && nx && LH_CLIN.test(nx.t) && nx.s - now <= 90) look(`${nx.t} is at ${lhAt(nx.s)}, so someone may ask`);
@@ -36,6 +38,7 @@ function lhNow(f) {
     if (f.learn !== false && f.learned) { const L = lhLearned(f.learned), b = lhBand(now); for (const x of out) { const k = L[x.kind + ':' + b]; if (!k || x.n >= 100) continue; /* what was planned, or left part-way, is never moved */ x.n += Math.min(18, k.go * 6) - Math.min(36, k.no * 12); if (k.go >= 2 && k.go > k.no) x.y += `. You often do this in the ${b}`; } }
   }
   const sk = f.skip || []; out.sort((a, b) => sk.indexOf(a.id) - sk.indexOf(b.id) || b.n - a.n); // put aside: after everything else, the one skipped first comes back first
+  if (!out.length && f.fresh && f.first) return [{ id: 'none', kind: '', n: 0, t: f.first.n, s: 'Your first story', y: `${f.first.steps} short steps, then questions on it`, ic: 'book', a: 'topicopen', v: f.first.n, mins: 20 }, { id: 'pick', kind: '', n: 0, t: 'Or pick your own', s: 'Every topic', y: '', ic: 'find', a: 'go', v: 'Topics', mins: 20 }];
   return out.length ? out : [{ id: 'none', kind: '', n: 0, t: f.fresh ? 'Your first topic' : 'Nothing needs you right now', s: f.fresh ? 'A story to read, then cards and questions on it' : 'Pick any topic, or stop here', y: '', ic: 'book', a: 'go', v: 'Topics', mins: 20 }];
 }
 // What it learns: how often each kind was started or skipped, by time of day. Only counts, on this device. A saved copy can hold anything, so only

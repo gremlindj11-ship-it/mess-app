@@ -1,7 +1,7 @@
 // Mess · builtin.js · Mess's built-in AI for students with no key of their own (Sofia, 9 Dec 2026; server: worker/ask.js).
 // - Used only by Ask (the topic answer card and the chat), and only when no key is connected: a student's own key always wins.
 // - Before the first answer the student ticks "I'm 18 or over" once (kept on this device, db.builtin). "Not now" leaves
-//   the question as a prompt for their own AI, as before; it can be turned on later in Me › AI.
+//   the question as a prompt for their own AI, as before; it can be turned on later in You › AI.
 // - A person, not a script: Cloudflare Turnstile makes a token the first time each day; the server then hands back a pass.
 // - A few answers a day each. When they run out, or the server can't answer, the question is offered as a prompt for the
 //   student's own AI, with "Use my own key". No guilt, no countdown.

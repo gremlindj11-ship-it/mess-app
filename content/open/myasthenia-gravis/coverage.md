@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 25.**
+- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 27.**
 - Checklist items: 6. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,8 +10,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-myasthenia-gravis | 12 | 10 |
 | pmc8196750 | 6 | 6 |
 | pmc7358547 | 14 | 8 |
-| pmc8073361 | 3 | 0 |
-| pmc12566925 | 1 | 0 |
+| pmc8073361 | 3 | 1 |
+| pmc12566925 | 1 | 1 |
 | pmc10767470 | 1 | 1 |
 | gov-dsu-statins-myasthenia | 1 | 0 |
 

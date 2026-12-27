@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 50. **Agreed by two: 33.**
+- Statements written: 53. Checked by at least one checker: 51. **Agreed by two: 35.**
 - Checklist items: 26. **With an agreed statement: 12.** Partly: 10. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-anaphylaxis | 8 | 6 |
-| pmc13155647 | 12 | 9 |
-| pmc8139870 | 20 | 12 |
+| pmc13155647 | 12 | 10 |
+| pmc8139870 | 20 | 13 |
 | mhra-adrenaline-auto-injectors | 2 | 1 |
 | pmc12328063 | 5 | 4 |
 | pmc5073094 | 2 | 0 |

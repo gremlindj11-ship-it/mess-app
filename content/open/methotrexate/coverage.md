@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 22.**
-- Checklist items: 16. **With an agreed statement: 4.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 38. Checked by at least one checker: 37. **Agreed by two: 29.**
+- Checklist items: 16. **With an agreed statement: 5.** Partly: 9. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-methotrexate-questions | 20 | 14 |
+| nhs-methotrexate-questions | 20 | 16 |
 | pmc12828435 | 4 | 2 |
-| pmc6518419 | 5 | 2 |
-| mhra-methotrexate-weekly | 4 | 2 |
+| pmc6518419 | 5 | 4 |
+| mhra-methotrexate-weekly | 4 | 3 |
 | mhra-methotrexate-sun | 1 | 1 |
 | nhs-ectopic-pregnancy-treatment | 1 | 0 |
-| pmc12497682 | 1 | 0 |
+| pmc12497682 | 1 | 1 |
 | nhs-poisoning-symptoms | 1 | 1 |
-| pmc11446969 | 1 | 0 |
+| pmc11446969 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | How it is taken | Weekly dosing and folic acid | partly | 6, 7, 8, 9 |
 | 4 | Side effects | Common side effects and sun sensitivity | partly | 10, 11 |
 | 5 | Side effects | Bone marrow, mouth and gut toxicity | partly | 12, 13 |
-| 6 | Side effects | Liver problems | written, not agreed | 14 |
+| 6 | Side effects | Liver problems | agreed | 14 |
 | 7 | Cautions | Liver, kidney and blood problems, ulcers and live vaccines | agreed | 15 |
 | 8 | Cautions | Pregnancy, contraception, fertility and breastfeeding | partly | 17, 18, 19, 29, 30 |
 | 9 | Interactions | Trimethoprim and co-trimoxazole | written, not agreed | 20, 31 |

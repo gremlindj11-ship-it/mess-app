@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 15.**
-- Checklist items: 17. **With an agreed statement: 8.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Checklist items: 17. **With an agreed statement: 10.** Partly: 5. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| govuk-nipe-handbook | 15 | 7 |
+| govuk-nipe-handbook | 15 | 8 |
 | pmc10963523 | 4 | 2 |
 | nhs-undescended-testicles | 7 | 3 |
-| pmc10940471 | 3 | 2 |
-| pmc7837403 | 2 | 1 |
+| pmc10940471 | 3 | 3 |
+| pmc7837403 | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,10 +25,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Management | Findings that need urgent review | partly | 16, 17, 18, 19 |
 | 9 | Management | Watching for descent and when to refer | partly | 20, 21, 22, 23 |
 | 10 | Management | Orchidopexy, and why not hormones | agreed | 24, 25, 26, 27, 32 |
-| 11 | Complications | Testicular cancer, fertility and what early surgery changes | written, not agreed | 28, 29 |
+| 11 | Complications | Testicular cancer, fertility and what early surgery changes | agreed | 28, 29 |
 | 12 | Confused with | Disorders of sex development and congenital adrenal hyperplasia | agreed | 16 |
 | 13 | Confused with | A wrongly assigned sex at birth | agreed | 18 |
 | 14 | Why | Why a testis fails to descend | agreed | 8 |
-| 15 | Often missed | Torsion of an undescended testis | partly | 30, 31 |
+| 15 | Often missed | Torsion of an undescended testis | agreed | 30, 31 |
 | 16 | Often missed | A testis that ascends later in childhood | partly | 5 |
 | 17 | Elsewhere in the world | Age at surgery where screening is limited | nothing found |  |

@@ -2,7 +2,7 @@
 // Plan: claude/fable-review-4.md (verdict 4, the smallest version) and claude/topics-practice-intertwined.md (words in 3.6).
 // The items come from app/assets/items.js (const ITEMS, written by BUILD's tool from content/open/<topic>/questions.json and
 // cards.json, agreed items only). Each item names its story step by title (story_step); an item whose step isn't in the
-// story is left off the steps but still works in Practice. No items, nothing shown: never "0 cards".
+// story is left off the steps but still works in Practise. No items, nothing shown: never "0 cards".
 // Options must arrive in the order students see, set by tools/check-questions.mjs (the key is stored first in questions.json):
 // the topic says so with order: "students". Without it the topic's questions are left out, so the key never sits at A every time.
 // A step is "Needs review" while the latest answer to any of its items is wrong. Answers are kept on this device (db.itemLog).
@@ -68,6 +68,12 @@ const itemRec = (n, id) => { const L = itemLog(), l = L[itemKey(n, id)]; if (Arr
   return qs.some(q => q && q.id === raw) || !Array.isArray(old) ? null : old; };
 function itemLogged(n, id, ok) { const L = itemLog(), k = itemKey(n, id); L[k] = [...(itemRec(n, id) || []), { d: new Date().toISOString().slice(0, 10), ok: !!ok }].slice(-5); save(); }
 const itemLast = (n, id) => { const l = itemRec(n, id); return Array.isArray(l) && l.length ? l[l.length - 1] : null; };
+// Questions whose latest answer was wrong. Home offers the ones missed before today (missedBack), ten at most and the longest-waiting first;
+// one missed again today waits until tomorrow. This only offers them sooner: buildup.js still brings the step back at 3 and 7 days.
+const missedQs = () => Object.keys(itemLog()).length ? allQs().filter(q => { const l = q.item && itemLast(q.item.n, q.item.id); return !!l && !l.ok; }) : [];
+const missedBack = () => { const day = new Date().toISOString().slice(0, 10), at = (q) => String(itemLast(q.item.n, q.item.id).d || ''); return missedQs().filter(q => at(q) < day).sort((a, b) => at(a).localeCompare(at(b))).slice(0, 10); };
+function missedStart(l) { if (!l.length) return; Object.assign(ui.q, { only: l, extra: [], topic: 'All', kind: 'All', i: 0, pick: null, score: 0, stage: 'session' }); ui.mode = 'Questions'; go('Practice'); }
+Object.assign(act, { missedback: () => missedStart(missedBack()) });
 function stepWrong(n, k) { const { qs, cards } = stepItems(n, k); return [...cards, ...qs].filter(x => { const l = itemLast(n, x.id); return l && !l.ok; }); }
 
 // ---------- on the story: one quiet line per step, and the test in place
@@ -123,7 +129,7 @@ Object.assign(act, {
   sitnext: () => { const t = ui.sit; if (!t) return; if (t.i >= t.list.length - 1) { t.done = true; if (t.k === 'end' && typeof petDid === 'function') petDid('set'); /* the whole-story set is a question set finished */ } else { t.i++; stStep(t); } render(); stFocus(); }
 });
 
-// ---------- in Practice: the same questions, and "Open in topic" over the question
+// ---------- in Practise: the same questions, and "Open in topic" over the question
 function itemQs() {
   return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, ...qxMore(x), item: { n, id: x.id, step: x.step } })));
 }

@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 19.**
-- Checklist items: 18. **With an agreed statement: 14.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 22.**
+- Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13454957 | 3 | 1 |
+| pmc13454957 | 3 | 2 |
 | pmc13455772 | 2 | 0 |
-| pmc13804544 | 17 | 12 |
+| pmc13804544 | 17 | 14 |
 | pmc13806885 | 7 | 6 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | Inflammation of the heart muscle | written, not agreed | 2 |
 | 2 | Causes | Viral, drug, vaccine and immune triggers | agreed | 3, 4, 30 |
-| 3 | Pathophysiology | Injury, then recovery or scarring | written, not agreed | 5, 6 |
-| 4 | Presentation | Chest pain, heart failure and shock | written, not agreed | 7, 8 |
+| 3 | Pathophysiology | Injury, then recovery or scarring | agreed | 5, 6 |
+| 4 | Presentation | Chest pain, heart failure and shock | agreed | 7, 8 |
 | 5 | Emergency | Fulminant myocarditis | agreed | 9 |
 | 6 | Confused with | Acute coronary syndrome | agreed | 10 |
 | 7 | Investigations | ECG and troponin | agreed | 11, 12, 13 |

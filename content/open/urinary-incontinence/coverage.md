@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 23.**
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 24.**
 - Checklist items: 22. **With an agreed statement: 18.** Partly: 2. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-urinary-incontinence | 4 | 4 |
 | nhs-urinary-incontinence-causes | 2 | 2 |
 | nhs-urinary-incontinence-diagnosis | 6 | 4 |
-| nhs-urinary-incontinence-treatment | 8 | 6 |
+| nhs-urinary-incontinence-treatment | 8 | 7 |
 | pmc8486454 | 3 | 2 |
 | pmc13226424 | 1 | 0 |
 | nhs-urinary-incontinence-surgery | 2 | 1 |

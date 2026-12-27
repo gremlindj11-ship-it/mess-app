@@ -35,7 +35,7 @@ function pfRelen(l) {
   PF.len = l; PF.up = l === 0; PF.total = l * 60 || 3600; PF.sec = l ? PF.total - done : done;
   return l ? 'Now a ' + l + ' minute candle. What you have done still counts.' : 'Now an open candle. It counts up until you blow it out.';
 }
-// The wax pile on More (tools.js): minutes, candles and the longest candle per day, for the last two weeks. Breaks don't count.
+// The wax pile in the Toolbox (tools.js): minutes, candles and the longest candle per day, for the last two weeks. Breaks don't count.
 function pfWax(f) { if (!f || f.brk) return; const m = Math.round((f.up ? f.sec : f.len * 60 - Math.max(0, f.sec)) / 60); if (m < 1) return; const log = Object.assign({}, pfSet0().log), k = todayKey(), d = log[k] || [0, 0, 0]; log[k] = [d[0] + m, d[1] + 1, Math.max(d[2], m)]; const keep = Object.keys(log).sort().slice(-14); pfSave({ log: Object.fromEntries(keep.map(x => [x, log[x]])) }); }
 function pfTick() {
   if (!PF) return; const now = Date.now(), dt = (now - PF.last) / 1000 * (Number(window.MESS_FOCUS_SPEED) || 1); PF.last = now; pfFl ^= 1;
@@ -83,7 +83,7 @@ function pfRoom() {
 }
 function pfRoomTick() { if (!document.getElementById('pfcanvas')) { clearInterval(pfRoomT); pfRoomT = 0; return; } if (document.hidden || petStill()) return; pfStep++; pfRoom(); }
 let pfOutH = 0;
-// The little picture on More: the same candle, cut out of the same room.
+// The little picture in the Toolbox: the same candle, cut out of the same room.
 function pfMore() {
   const c = document.getElementById('pfmore'); if (!c || typeof candleScene !== 'function') return; const off = Object.assign(document.createElement('canvas'), { width: CS_W, height: CS_H });
   candleScene(off.getContext('2d'), { h: 24, lit: true, still: true, t: 0, pet: null }); c.width = 192; c.height = 232; const o = c.getContext('2d'); o.imageSmoothingEnabled = false; o.drawImage(off, 76, 30, 48, 58, 0, 0, 192, 232);

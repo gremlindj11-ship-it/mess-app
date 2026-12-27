@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 20.**
-- Checklist items: 16. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 27.**
+- Checklist items: 16. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8224075 | 7 | 5 |
+| pmc8224075 | 7 | 7 |
 | nhs-fainting | 6 | 6 |
 | pmc13879709 | 4 | 3 |
-| pmc7252783 | 12 | 6 |
+| pmc7252783 | 12 | 11 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,10 +23,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | History, standing blood pressure and ECG | agreed | 12, 13 |
 | 8 | Investigations | Echocardiography and tilt testing | agreed | 14, 15, 16 |
 | 9 | Investigations | Monitoring and loop recorders | agreed | 17, 18 |
-| 10 | Often missed | Tests that should not be routine | written, not agreed | 19 |
+| 10 | Often missed | Tests that should not be routine | agreed | 19 |
 | 11 | Management | Vasovagal syncope | agreed | 20, 22, 23, 24, 25, 26, 30 |
-| 12 | Management | Orthostatic hypotension | written, not agreed | 27 |
+| 12 | Management | Orthostatic hypotension | agreed | 27 |
 | 13 | Management | Cardiac syncope | agreed | 21 |
 | 14 | Confused with | Epileptic seizure | agreed | 9 |
-| 15 | Drug safety | Drugs that lower blood pressure | written, not agreed | 22, 30 |
+| 15 | Drug safety | Drugs that lower blood pressure | agreed | 22, 30 |
 | 16 | Law and driving | Telling the DVLA | agreed | 28, 29 |

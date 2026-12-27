@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 15.**
-- Checklist items: 18. **With an agreed statement: 4.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 31. Checked by at least one checker: 29. **Agreed by two: 18.**
+- Checklist items: 18. **With an agreed statement: 5.** Partly: 10. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10891855 | 9 | 2 |
-| nhs-trichomoniasis | 17 | 12 |
-| pmc6758837 | 5 | 1 |
+| nhs-trichomoniasis | 17 | 14 |
+| pmc6758837 | 5 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,4 +30,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Confused with | Vaginal thrush | written, not agreed | 28 |
 | 16 | Often missed | Infection without symptoms | partly | 8, 9, 30 |
 | 17 | Why | Why partners must be treated | partly | 19, 22, 23 |
-| 18 | Prevention | Condoms and sex toys | written, not agreed | 29 |
+| 18 | Prevention | Condoms and sex toys | agreed | 29 |

@@ -2,28 +2,28 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 57. Checked by at least one checker: 53. **Agreed by two: 37.**
-- Checklist items: 24. **With an agreed statement: 4.** Partly: 17. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 57. Checked by at least one checker: 53. **Agreed by two: 46.**
+- Checklist items: 24. **With an agreed statement: 4.** Partly: 18. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc12496464 | 14 | 14 |
 | nhs-falls | 5 | 4 |
-| pmc10447263 | 4 | 3 |
-| pmc10809055 | 5 | 4 |
+| pmc10447263 | 4 | 4 |
+| pmc10809055 | 5 | 5 |
 | pmc11665365 | 6 | 4 |
 | nhs-low-blood-pressure | 2 | 2 |
 | nhs-fainting | 1 | 1 |
 | nhs-hip-fracture | 2 | 2 |
 | nhs-subdural-haematoma-symptoms | 2 | 2 |
-| pmc9284880 | 6 | 0 |
-| pmc11641686 | 2 | 1 |
+| pmc9284880 | 6 | 1 |
+| pmc11641686 | 2 | 2 |
 | pmc8577726 | 2 | 0 |
-| pmc13280687 | 1 | 0 |
-| pmc10093959 | 1 | 0 |
-| nhs-bisoprolol-about | 1 | 0 |
-| pmc12609822 | 1 | 0 |
-| pmc8979902 | 1 | 0 |
+| pmc13280687 | 1 | 1 |
+| pmc10093959 | 1 | 1 |
+| nhs-bisoprolol-about | 1 | 1 |
+| pmc12609822 | 1 | 1 |
+| pmc8979902 | 1 | 1 |
 | pmc9618649 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -49,6 +49,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Management | Medicine review | partly | 35, 46, 47, 48, 57 |
 | 20 | Management | Strength and balance training and the home | partly | 34, 36, 56 |
 | 21 | Management | Treating postural hypotension | partly | 38, 39 |
-| 22 | Complications | Long lie | written, not agreed | 40, 41, 42, 49, 50, 51 |
+| 22 | Complications | Long lie | partly | 40, 41, 42, 49, 50, 51 |
 | 23 | Complications | Fractures, fear and loss of independence | partly | 37, 43 |
 | 24 | Elsewhere in the world | Falls care where services and equipment are scarce | nothing found |  |

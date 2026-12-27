@@ -16,9 +16,10 @@ Object.assign(PH_IC, {
 // ---------- the pieces
 const phBuddy = () => ui.tour ? '' : !petOn() ? `<button class="phask phi" data-a="ask" aria-label="Ask">${phIc('help')}</button>` : `<button class="phask" data-a="ask" aria-label="${petAskLabel(ui.petTucked || ui.petAway)}">${petImg(db.pet.kind, ui.petTucked || ui.petAway ? 'sleep' : 'idle', 1)}</button>`;
 const phOff = () => `<p class="phoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}><span class="wiptag wipoff">Offline</span> Your work is saved here; online AI and other sites need a signal.</p>`;
+const PH_UP = '<button class="phback" data-a="go" data-v="Practice">‹ Practise</button>'; // How it's going, and Games, are inside Practise
 const phSay = () => ui.phs ? '' : `<p class="phsay" id="note" role="status">${esc(ui.note)}</p>`; // with a sheet open the note is said there
 const phBtn = (ic, label, a, v = '') => `<button class="phi" data-a="${a}" data-v="${v}" aria-label="${label}">${phIc(ic)}</button>`;
-const phHead = (t, acts = '') => `${phOff()}<div class="pgh"><h1>${t}</h1>${acts}${phBuddy()}</div>`;
+const phHead = (t, acts = '') => `${phOff()}<div class="pgh"><h1>${t}</h1>${acts}${t === 'You' ? '' : phBtn('tune', 'Make it yours', 'toolbox', 'yours')}</div>`;
 const phLi = (ic, t, val, a, v = '') => `<li><button class="phr" data-a="${a}" data-v="${esc(String(v))}">${phIc(ic)}<span>${esc(t)}</span>${val || val === 0 ? `<em>${esc(String(val))}</em>` : ''}${phIc('go', 'phgoes')}</button></li>`;
 const phRow = (ic, t, val, k) => phLi(ic, t, val, 'phs', k);
 const phUl = (rows) => { const l = rows.filter(Boolean); return l.length ? `<ul class="phl">${l.join('')}</ul>` : ''; };
@@ -28,7 +29,7 @@ const PH_ME = {
   about: ['About you', () => pfCard().replace(/data-a="pfedit" data-v="(\w+)">Edit</g, (m, k) => `data-a="pfedit" data-v="${k}" aria-label="Edit ${k === 'curriculum' ? 'course' : k}">${phIc('fix')}<`)], pet: ['Your buddy', () => buddyRow()], look: ['Colours', () => lookRow()],
   read: ['Reading and sound', () => rdRow()], ai: ['AI', () => { const B = pfBits(); return B.ai() + B.course() + B.inst(); }], write: ['Case write-ups', () => pfBits().write()],
   pages: ['Pages', () => { const was = ui.pagesOpen; ui.pagesOpen = true; const h = pfBits().pages(); ui.pagesOpen = was; return h.replace(/<h2[^>]*>Your app<\/h2>/, '').replace(/<details[^>]*><summary[\s\S]*?<\/summary>/, '<div>').replace('</details>', '</div>'); }], apps: ['Your apps', () => pfBits().apps()],
-  save: ['Backup', () => pfBits().save('').replace('to your computer', 'to your phone') + (typeof lockerRow === 'function' ? lockerRow() : '')], install: ['Install Mess', () => profileInstall() + offlineLine()], help: ['Help', () => pfBits().help() + pfBits().tour]
+  save: ['Backup', () => pfBits().save('').replace('to your computer', 'to your phone') + (typeof lockerRow === 'function' ? lockerRow() : '')], install: ['Install Mess', () => profileInstall() + offlineLine()], help: ['Help', () => pfBits().help()]
 };
 const phAi = () => ui.sample || aiReady() ? 'On' : PROVIDERS[db.ai] ? 'Needs your key' : db.builtin && db.builtin.ok === false ? (db.ai === 'own' ? 'Your own AI' : 'Off') : 'Free AI on';
 function phMe() {
@@ -36,27 +37,15 @@ function phMe() {
   const saved = db.lastBackup ? new Date(db.lastBackup).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
   return `${phHead('You')}${phSay()}${damagedRow()}${spaceRow()}
 <button class="mewho mcard" data-a="phs" data-v="about"><i aria-hidden="true">${nm ? esc(nm[0].toUpperCase()) : '?'}</i><span><b>${esc(nm || 'About you')}</b><small>${esc([p.year, p.uni].filter(Boolean).join(' · ') || 'Your name, year and uni')}</small></span>${phIc('go', 'phgoes')}</button>
-${phUl([phRow('pet', 'Your buddy', petOn() ? petName() : 'Off', 'pet'), phRow('look', 'Colours', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'look'), typeof rdRow === 'function' && phRow('read', 'Reading and sound', kind === 'rec' ? 'Mess voice' : kind === 'natural' ? 'Natural voice' : 'Device voice', 'read'), phRow('ai', 'AI', phAi(), 'ai'), phRow('fix', 'Case write-ups', db.layout.length + (db.layout.length === 1 ? ' section' : ' sections'), 'write'), phRow('pages', 'Pages', on + ' on', 'pages'), ui.mcp && phRow('link', 'Your apps', '', 'apps'), phRow('save', 'Backup', saved && 'Saved ' + saved, 'save'), !inClaude() && phRow('install', 'Install Mess', installedApp() ? 'Installed' : '', 'install'), phRow('help', 'Help', '', 'help')])}`;
-}
-
-// ---------- More
-const PH_MORE = {
-  wax: ['Your wax this week', () => (moreFocus().match(/<div class="waxrow">[\s\S]*?(?=<\/details>)/) || [''])[0]],
-  calc: ['Calculators', () => toolBody()],
-  pins: ['Pinned links', () => { const l = LINKS.filter(x => db.pins[x.name]); return (l.length ? `<ul class="phl">${l.map(x => `<li><a class="phr" href="${x.url}" target="_blank" rel="noopener"><span>${esc(x.name)}</span><em aria-hidden="true">↗</em></a></li>`).join('')}</ul>` : '<p class="s m">Nothing pinned yet.</p>') + (db.pages.Links !== false ? '<button class="btn" data-a="go" data-v="Links">+ Pin a link</button>' : ''); }]
-};
-function phMore() {
-  const tools = db.pages.Tools !== false, pins = LINKS.filter(l => db.pins[l.name]).length, len = petOn() ? pfSet().len : 0, week = petOn() ? waxWeek().reduce((a, d) => a + d[1][0], 0) : 0;
-  return `<div class="more">${phHead('More')}${phSay()}
-${phUl([petOn() && phLi('wax', 'Focus candle', typeof PF !== 'undefined' && PF ? 'Lit' : len ? len + ' min' : 'Open', 'petfocus'), gameList().length && phLi('door', 'Games', '', 'go', 'Games'), tools && phRow('calc', 'Calculators', CALCS.length, 'calc'), phLi('cards', 'Bring your work in', '', 'lecopen'), tools && (pins || db.pages.Links !== false) && phRow('link', 'Pinned links', pins || '', 'pins'), week && phRow('bars', 'Your wax this week', waxFmt(week).trim(), 'wax')])}</div>`;
+${phUl([phRow('pet', 'Your buddy', petOn() ? petName() : 'Off', 'pet'), phRow('look', 'Colours', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'look'), typeof rdRow === 'function' && phRow('read', 'Reading and sound', kind === 'rec' ? 'Mess voice' : kind === 'natural' ? 'Natural voice' : 'Device voice', 'read'), phRow('ai', 'AI', phAi(), 'ai'), phRow('fix', 'Case write-ups', db.layout.length + (db.layout.length === 1 ? ' section' : ' sections'), 'write'), phRow('pages', 'Pages', on + ' on', 'pages'), ui.mcp && phRow('link', 'Your apps', '', 'apps'), phRow('save', 'Backup', saved && 'Saved ' + saved, 'save'), !inClaude() && phRow('install', 'Install Mess', installedApp() ? 'Installed' : '', 'install'), phRow('help', 'Help', '', 'help')])}${pfBits().tour}`;
 }
 
 // ---------- Games
 const PH_GAMES = { favs: ['Games on Home', () => gameFavPick('Starred games sit on Home for quick access.')] };
 function phGames() {
   const H = hospCorr(), any = gameList().length;
-  return `<div class="more gamespage">${phOff()}<button class="phback" data-a="go" data-v="More">‹ More</button><div class="pgh"><h1>Games</h1>${any ? phBtn('star', 'Games on Home', 'phs', 'favs') : ''}${phBuddy()}</div>${phSay()}
-${any ? '' : '<div class="empty">No games are switched on. You can turn them back on in Me.</div>'}${H ? `<section class="hosp" aria-label="The hospital"><h2>The hospital${H.total ? ` <small id="hospn">${H.done === H.total ? 'All fixed' : `${H.done} of ${H.total} fixed`}</small>` : ''}</h2>${H.doors}</section>` : ''}
+  return `<div class="more gamespage">${phOff()}${PH_UP}<div class="pgh"><h1>Games</h1>${any ? phBtn('star', 'Games on Home', 'phs', 'favs') : ''}</div>${phSay()}
+${any ? '' : '<div class="empty">No games are switched on. You can turn them back on in You.</div>'}${H ? `<section class="hosp" aria-label="The hospital"><h2>The hospital${H.total ? ` <small id="hospn">${H.done === H.total ? 'All fixed' : `${H.done} of ${H.total} fixed`}</small>` : ''}</h2>${H.doors}</section>` : ''}
 ${phUl([petOn() && phLi('beat', 'Beat runner', '', 'petgame', 'more')])}</div>`;
 }
 
@@ -77,7 +66,7 @@ function phStats() {
   const range = ui.sr || '30', cut = range === 'all' ? '' : new Date(Date.now() - (+range - 1) * 864e5).toISOString().slice(0, 10), hr = db.history.filter(x => x.d >= cut), right = hr.filter(x => x.ok).length;
   const { scored, none } = phScores(), top = scored[0], rest = scored.slice(1), all = ui.phStatAll, an = Object.entries(db.ankiStats || {}).filter(e => e[1].lapses).sort((a, b) => b[1].lapses - a[1].lapses)[0], play = db.pages.Practice !== false && db.sections.Questions !== false;
   const other = db.other.length ? phPart('section.card', 'Where should these go?') : '';
-  return `${phHead('Stats', phBtn('plus', 'Add results', 'phs', 'add'))}${phSay()}
+  return `${db.pages.Practice !== false ? PH_UP : ''}${phHead('How it’s going', phBtn('plus', 'Add results', 'phs', 'add'))}${phSay()}
 ${db.history.length ? `<p class="pgsub">${hr.length ? `${hr.length} question${hr.length === 1 ? '' : 's'}, ${Math.round(right / hr.length * 100)}% correct.` : 'No questions.'} <button class="tlink" data-a="phs" data-v="range">${PH_RANGE.find(r => r[0] === range)[1]}</button></p>` : top ? '' : '<p class="pgsub">Nothing here yet. Questions you do in Mess count by themselves.</p>'}${other}
 ${top ? `<section class="phmain phgo1 mcard" aria-label="Start with"><button class="phtop1" data-a="statarea" data-v="${esc(top[0])}"><span><b>${esc(top[0])}</b><small>${rest.length ? 'Your weakest area, ' : ''}${top[1]}%</small></span></button>${phPlay('qgo2', top[0], 'Practise ' + top[0])}</section>` : `<section class="phmain mcard" aria-label="Start"><div><span><b>${db.history.length ? 'No scores yet' : 'See your weak spots'}</b><small>${db.history.length ? 'Do a few more, or add results from a question bank' : 'Do a few questions, or add results from a question bank'}</small></span></div>${play ? '<button class="btn pri" data-a="goto" data-v="Practice/Questions">Do some questions</button>' : '<button class="btn pri" data-a="phs" data-v="add">Add results</button>'}</section>`}
 ${rest.length ? `<div class="phh"><h2>Next weakest</h2></div><ul class="phl">${(all ? rest : rest.slice(0, 3)).map(([a, v]) => `<li><button class="pharea" data-a="statarea" data-v="${esc(a)}"><span>${esc(a)}</span><i aria-hidden="true"><b style="width:${Math.max(0, Math.min(100, v))}%"></b></i><em>${v}%</em></button></li>`).join('')}</ul>${rest.length > 3 ? `<button class="phmore" data-a="phstatall" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${rest.length - 3} more ▾`}</button>` : ''}` : ''}
@@ -94,24 +83,42 @@ function phTopics(html) {
   const at = html.search(/<div class="t(views|found)/); if (at < 0) return html; PH_BASE = html;
   const q = ui.tq || '', cur = typeof curNow === 'function' && curNow(), conds = cur ? 0 : [...TOPICS.values()].filter(t => t.kind === 'c' && !t.mine), v = cur && curTopics(cur), n = v ? v.ready : conds.filter(t => topicReady(t.name)).length, of = v ? v.st.all : conds.length, mine = q ? 0 : yourTopics().size;
   const end = html.indexOf('</div>', at) + 6, tabs = html.startsWith('<div class="tviews', at);
-  return `${phHead('Topics', phBtn('plus', 'Add notes or cards', 'lecopen') + phBtn('dots', 'More for topics', 'phs', 'more'))}${phSay()}
+  return `${phHead('Learn', phBtn('plus', 'Add notes or cards', 'lecopen') + phBtn('dots', 'More for topics', 'phs', 'more'))}${phSay()}
 <p class="pgsub">${n} of ${of} conditions written so far.</p>
-<div class="phfind"><label class="phsr" for="tq">Find a condition, drug or symptom</label>${phIc('find')}<input id="tq" data-tq type="search" autocomplete="off" placeholder="Find a condition, drug or symptom" value="${esc(q)}"></div>${tabs ? html.slice(at, end).replace('Beyond conditions <', 'Beyond<span class="phsr"> conditions</span> <') + phUl([mine && phRow('mine', 'Your topics', mine, 'mine')]) + html.slice(end) : html.slice(at)}`;
+${tabs ? html.slice(at, end).replace('Beyond conditions <', 'Beyond<span class="phsr"> conditions</span> <') + phUl([mine && phRow('mine', 'Your topics', mine, 'mine')]) + html.slice(end) : html.slice(at)}`;
 }
 
+// ---------- Practice: what is up next, then a row for each way you have on, and the rest one tap away (ways.js). A way is the usual page with a way back.
+const PH_PRAC = { ways: ['Ways to practise', () => waySheet()] };
+for (const k in WAY_IC) PH_IC[k] = WAY_IC[k];
+function phNext() {
+  const q = ui.q, card = (small, t, s, a, v) => `<section class="phmain phgo1 mcard" aria-label="${small}"><div><span><small>${small}</small><b>${esc(t)}</b><small>${esc(s)}</small></span></div>${phPlay(a, v, small + ': ' + t)}</section>`;
+  if (q.stage === 'session' && pool()[q.i]) return card('Carry on', 'Your questions', `${q.i + 1} of ${pool().length}`, 'sessgo', 'Questions'); if (ui.o.stage === 'live' && ui.o.st) return card('Carry on', 'Your OSCE station', ui.o.st.label || '', 'sessgo', 'OSCE');
+  if (examLive()) return card('Carry on', 'Your timed paper', '', 'examback', ''); if (!wayOn('Questions')) return ''; const s = buBuild('All', buMode()); if (!s.length) return '';
+  const m = Math.max(1, Math.round(s.length * 1.2)); return card('Up next', `${s.length} question${s.length === 1 ? '' : 's'}`, `About ${m} minute${m === 1 ? '' : 's'}. ${buOnLine(s)}`, 'waynext', '');
+}
+function phPrac() {
+  const off = wayOff();
+  return `${phHead('Practise')}${phSay()}${phNext()}
+${phUl(wayNow().map(([k, t, s, n, w]) => { const c = n(); return phLi(k, t, c ? c + (w || '') : '', k === 'Games' ? 'go' : 'goto', k === 'Games' ? k : 'Practice/' + k); }))}
+${db.pages.Gaps !== false ? phUl([phLi('bars', 'How it’s going', '', 'go', 'Gaps')]) : ''}
+<button class="phr wayplus" data-a="phs" data-v="ways">${phIc(off ? 'ways' : 'waysset')}<span>${off ? 'More ways to practise' : 'Ways to practise'}</span><em>${off ? off + ' tucked away' : 'all on'}</em></button>`;
+}
+act.waynext = () => { ui.prHome = false; ui.mode = 'Questions'; act.qgo('All'); window.scrollTo(0, 0); };
+
 // ---------- the pages, each around its usual function
-const PH_SHEETS = { Profile: PH_ME, More: PH_MORE, Games: PH_GAMES, Gaps: PH_STATS, Topics: PH_TOPICS };
+const PH_SHEETS = { Practice: PH_PRAC, Profile: PH_ME, Games: PH_GAMES, Gaps: PH_STATS, Topics: PH_TOPICS };
 const statsPage = gaps;
+{ const m = practice; practice = function () {
+  if (!isPhone()) return m(); if (ui.prHome) { PH_ON = 2; return phPrac(); } const h = m(), room = /^(On call|Pharmacy|Bedside)$/.test(ui.mode), asking = ui.mode === 'Questions' && ui.q.stage === 'session';
+  return h.replace(/^<div class="panebar">[\s\S]*?<\/div>/, asking ? '' : `<div class="phprac"><button class="phback" data-a="go" data-v="${room ? 'Games' : 'Practice'}">‹ ${room ? 'Games' : 'Practise'}</button></div>`);
+}; }
 { const m = profile; profile = function () { if (!isPhone()) return m(); PH_ON = 2; return phMe(); }; }
-{ const m = more; more = function () { if (!isPhone()) return m(); PH_ON = 2; return phMore(); }; }
 { const m = games; games = function () { if (!isPhone()) return m(); PH_ON = 2; return phGames(); }; }
 { const m = gaps; gaps = function () { if (!isPhone()) return m(); PH_ON = 2; return phStats(); }; }
-{ const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Topics')) return h; PH_ON = 2; return phTopics(h); }; }
-// Placement: the strip goes, and the buddy sits at the top instead of over the list or an open case.
-{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; PH_ON = db.cases.some(c => c.id === ui.curId) ? 1 : 2; return phOff() + `<div class="phplace">${phBuddy()}</div>` + h; }; }
-// The Toolbox is the same list as More's Calculators, so on a phone it is that sheet and not a second, floating one.
-{ const m = act.tools; act.tools = function (v) { if (!isPhone() || ui.toolsOpen) return m(v); ui.bmore = false; go('More'); phOpen('More', 'calc'); render(); }; }
-
+{ const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Learn')) return h; PH_ON = 2; return phTopics(h); }; }
+// Placement: the strip goes.
+{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; PH_ON = db.cases.some(c => c.id === ui.curId) ? 1 : 2; return phOff() + h; }; }
 // ---------- the sheet. It is drawn with the page (flow.js, shell), so every control in it works and redraws as it does on a computer.
 // ui.phs: { p: the page it belongs to, k: which one }.
 const phTidy = (t, h) => h.replace(new RegExp('<h2[^>]*>\\s*' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*</h2>'), ''); // the sheet's own bar already says it

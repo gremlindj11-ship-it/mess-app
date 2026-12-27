@@ -4270,6 +4270,10 @@ const DRAFTS = {
       "src": "Dodd 2021"
      },
      {
+      "t": "Salbutamol may help lower airway symptoms after adrenaline, but not instead of more adrenaline.",
+      "src": "Dodd 2021"
+     },
+     {
       "t": "Some cases were first mistaken for severe asthma. They did not respond to injected bronchodilators but did respond to adrenaline.",
       "src": "Dodd 2021"
      }
@@ -10102,10 +10106,6 @@ const DRAFTS = {
     "section": "Presentation",
     "pts": [
      {
-      "t": "Cardiac arrest is often missed, particularly while there is still agonal breathing.",
-      "src": "Breckwoldt 2026"
-     },
-     {
       "t": "Recognising it sooner, calling the ambulance service at once, early CPR by bystanders and a public defibrillator all help survival.",
       "src": "Kane 2022"
      },
@@ -10288,7 +10288,6 @@ const DRAFTS = {
    "How long to continue CPR"
   ],
   "sources": [
-   "Breckwoldt J, Mansfeld T, Böttiger BW. The recovery position may kill – in out-of-hospital cardiac arrest: layperson CPR courses need to highlight the context when applying the recovery position. International Journal of Emergency Medicine. 2026. https://doi.org/10.1186/s12245-026-01458-w. Licensed under CC BY 4.0. Reworded by Mess.",
    "Kane A, Nolan J. Changes to the European Resuscitation Council guidelines for adult resuscitation. BJA Education. 2022. https://doi.org/10.1016/j.bjae.2022.02.004. Licensed under CC BY 4.0. Reworded by Mess.",
    "Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina. 2025. https://doi.org/10.3390/medicina61061053. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sabery M, Batooli Z, Sabbarifard E et al. Simulation-based feedback systems in cardiopulmonary resuscitation training: a scoping review. BMC Emergency Medicine. 2026. https://doi.org/10.1186/s12873-026-01553-4. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -21815,10 +21814,6 @@ const DRAFTS = {
      {
       "t": "Those usually come from an artery, the sphenopalatine. If packing fails, they need surgery.",
       "src": "Pulpă 2025"
-     },
-     {
-      "t": "Other clues: both nostrils bleeding, blood in the throat, feeling sick, or coughing or vomiting blood.",
-      "src": "Koskinas 2023"
      }
     ]
    },
@@ -21874,10 +21869,6 @@ const DRAFTS = {
     "h": "They take a blood thinner",
     "section": "Management",
     "pts": [
-     {
-      "t": "Anyone on one, or whose blood can't clot properly, should see a GP about nosebleeds.",
-      "src": "NHS"
-     },
      {
       "t": "If simple measures work, they usually carry on with it.",
       "src": "Mukanova 2026"
@@ -31510,10 +31501,6 @@ const DRAFTS = {
      {
       "t": "Severe episodes become more likely, and they lead to accidents and injuries.",
       "src": "Hölzen 2024"
-     },
-     {
-      "t": "Strictly avoiding hypos can bring awareness back.",
-      "src": "Berry 2025"
      },
      {
       "t": "It is diagnosed clinically, with questionnaires such as the Gold and Clarke scores.",
@@ -41638,10 +41625,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Co-trimoxazole: together they raise the risk of bone marrow suppression.",
-      "src": "Taylor 2019"
-     },
-     {
       "t": "NSAIDs, diuretics, some antibiotics and acid-lowering medicines may not mix well with it either.",
       "src": "NHS"
      },
@@ -43260,10 +43243,6 @@ const DRAFTS = {
       "src": "Rousseff 2021"
      },
      {
-      "t": "If the antibodies are negative, nerve stimulation studies come next.",
-      "src": "Rousseff 2021"
-     },
-     {
       "t": "In purely ocular disease the antibodies may not be detectable, and single-fibre EMG can support the diagnosis.",
       "src": "Farrugia 2020"
      },
@@ -43287,10 +43266,6 @@ const DRAFTS = {
      },
      {
       "t": "Expect cholinergic side effects: cramps, diarrhoea, sweating, salivation and a slow heart.",
-      "src": "Farrugia 2020"
-     },
-     {
-      "t": "Too much can cause a cholinergic crisis, where weakness gets worse alongside those effects.",
       "src": "Farrugia 2020"
      }
     ]
@@ -43654,10 +43629,6 @@ const DRAFTS = {
      {
       "t": "Myositis autoantibodies help with diagnosis and outlook. They don't track activity.",
       "src": "Oldroyd 2022"
-     },
-     {
-      "t": "MRI is non-invasive, and helps to show the inflammation.",
-      "src": "Rościszewska 2025"
      },
      {
       "t": "A muscle biopsy often confirms it. A skin biopsy can look like lupus.",
@@ -62842,10 +62813,6 @@ const DRAFTS = {
      {
       "t": "So screening is offered in pregnancy.",
       "src": "NHS"
-     },
-     {
-      "t": "Penicillin is the only recommended treatment in pregnancy.",
-      "src": "Villarreal 2025"
      }
     ]
    },
@@ -62878,10 +62845,6 @@ const DRAFTS = {
      {
       "t": "Mostly through sex without a condom.",
       "src": "NHS"
-     },
-     {
-      "t": "The bacteria enter through mucosa or broken skin, multiply there, then spread.",
-      "src": "Ciccarese 2024"
      }
     ]
    }
@@ -65084,10 +65047,6 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "TACO is managed much like acute heart failure: diuresis, oxygen, and ventilation if needed.",
-      "src": "Ackfeld 2022"
-     },
-     {
       "t": "TRALI: oxygen or ventilation. Avoid diuretics, as they may cause low blood pressure.",
       "src": "Ackfeld 2022"
      }
@@ -66064,10 +66023,6 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E.",
-      "src": "NHS"
-     },
-     {
       "t": "A headache with a fever, a stiff neck and eyes that hate bright light: 999 or A&E now. It can be meningitis, which is very rare.",
       "src": "NHS"
      },
@@ -66103,7 +66058,6 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences. 2026. https://doi.org/10.3390/ijms27104272. Licensed under CC BY 4.0. Reworded by Mess.",
    "Gerçek ÖZ, Alaycı B, Borlu F. When Trimethoprim-Sulfamethoxazole Turns Pernicious: Type 4 Renal Tubular Acidosis in a Diabetic Patient With Sjögren’s Syndrome. Cureus. 2025. https://doi.org/10.7759/cureus.91588. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -66929,10 +66883,6 @@ const DRAFTS = {
      {
       "t": "In epiglottitis with severe respiratory distress, securing the airway comes first.",
       "src": "Tan 2022"
-     },
-     {
-      "t": "Quinsy: a bulge on one side, the uvula pushed over, and a jaw that won't open.",
-      "src": "Galluzzi 2024"
      }
     ]
    },
@@ -67033,7 +66983,6 @@ const DRAFTS = {
    "Ferreira M, Condessa L, Roquette M et al. Haemophilus influenzae Epiglottitis: A Rare Disease Not to Be Forgotten. Cureus. 2026. https://doi.org/10.7759/cureus.101680. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Tan S, Dornhofer K, Yang A et al. A Case Report of Epiglottitis in an Adult Patient. Journal of Education & Teaching in Emergency Medicine. 2022. https://doi.org/10.21980/J8QM09. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Galluzzi F, Garavello W. Treatment of Peritonsillar Abscess in Children: A Systematic Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13237361. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology. 2025. https://doi.org/10.1016/j.bjorl.2025.101595. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -68500,10 +68449,6 @@ const DRAFTS = {
      {
       "t": "Nose and ears: rhinitis, sinusitis, nosebleeds or deafness.",
       "src": "Almaani 2021"
-     },
-     {
-      "t": "Nerves and skin: mononeuritis multiplex, hearing loss, and a rash that is often purpuric.",
-      "src": "Almaani 2021"
      }
     ]
    },
@@ -68526,10 +68471,6 @@ const DRAFTS = {
      {
       "t": "Asthma with raised eosinophils points to the eosinophilic type.",
       "src": "Shumnalieva 2024"
-     },
-     {
-      "t": "Takayasu: pulses or blood pressure that differ between limbs, bruits and high blood pressure.",
-      "src": "Russo 2018"
      }
     ]
    },
@@ -68608,7 +68549,6 @@ const DRAFTS = {
    "Almaani S, Fussner LA, Brodsky S et al. ANCA-Associated Vasculitis: An Update. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10071446. Licensed under CC BY 4.0. Reworded by Mess.",
    "Schäfer VS, Jin L, Schmidt WA. Imaging for Diagnosis, Monitoring, and Outcome Prediction of Large Vessel Vasculitides. Current Rheumatology Reports. 2020. https://doi.org/10.1007/s11926-020-00955-y. Licensed under CC BY 4.0. Reworded by Mess.",
    "Shumnalieva R, Mileva N, Padjen I et al. Management of Coronary Artery Diseases in Systemic Vasculitides: Complications and Strategies. Medicina. 2024. https://doi.org/10.3390/medicina60101574. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Russo RAG, Katsicas MM. Takayasu Arteritis. Frontiers in Pediatrics. 2018. https://doi.org/10.3389/fped.2018.00265. Licensed under CC BY 4.0. Reworded by Mess.",
    "Da Silva RC, Adhikari P. Granulomatosis With Polyangiitis Presenting With Diffuse Alveolar Hemorrhage: A Systematic Review. Cureus. 2022. https://doi.org/10.7759/cureus.29909. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
@@ -68776,10 +68716,6 @@ const DRAFTS = {
     "pts": [
      {
       "t": "An inhaled short-acting beta-2 agonist, such as salbutamol, comes first.",
-      "src": "Fainardi 2022"
-     },
-     {
-      "t": "Use an inhaler with a spacer if it is mild to moderate.",
       "src": "Fainardi 2022"
      },
      {

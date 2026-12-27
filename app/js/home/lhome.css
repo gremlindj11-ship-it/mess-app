@@ -18,6 +18,7 @@
 :where(.lhpage) .lfind>.ic{position:absolute;left:14px;top:11px;color:var(--muted);pointer-events:none}
 :where(.lhpage) .lfind input{width:100%;height:44px;padding:0 14px 0 44px;border:0;border-radius:22px;background:var(--bg);color:var(--text);font:inherit;font-size:16px}
 :where(.lhpage) .lfind input::placeholder{color:var(--muted);opacity:1}
+.lhpage .hfindout .hfindhit{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 :is(.lhome,.lhsheet) .hits:not(:empty){position:absolute;z-index:20;top:50px;left:0;right:0;padding:6px;border-radius:16px;background:var(--surface);box-shadow:0 14px 40px #2a204030}
 :where(.lhpage) .hits li{padding:8px 10px;color:var(--muted)}
 :where(.lhpage) .hits li:has(button){padding:0}
@@ -700,8 +701,9 @@ body.lhdark .wrd{background:var(--surface)}
 :where(.lhpage) .wsum.two{flex-direction:row;gap:26px;align-items:center}
 :where(.lhpage) .wsum.two>div{flex:1;min-width:0}
 :where(.lhpage) .wsumf{display:flex;align-items:center;gap:8px;margin-top:8px}
-:where(.lhpage) .wsumf input{width:84px;height:44px;padding:0 12px;border:0;border-radius:12px;background:var(--surface);color:var(--text);font:600 17px Geist,sans-serif}
-:where(.lhpage) .wsumf span{color:var(--muted);font-size:15px;margin-right:auto}
+:where(.lhpage) .wsumf input{flex:0 1 84px;width:84px;min-width:48px;height:44px;padding:0 12px;border:0;border-radius:12px;background:var(--surface);color:var(--text);font:600 17px Geist,sans-serif}
+:where(.lhpage) .wsumf span{color:var(--muted);font-size:15px;line-height:1.2;margin-right:auto;min-width:0} /* a long unit (micrograms/kg/min) wraps: it used to push Check out of the box */
+:where(.lhpage) .wsumf .btn{flex:none}
 :where(.lhpage) .wsum .wwhy{margin-top:6px;font-size:14px;line-height:1.4;min-height:0}
 :where(.lhpage) [data-shape=small] .wsum .wq{font-size:14.5px}
 :where(.lhpage) [data-shape=small] .wsum .lk{display:none}
@@ -776,7 +778,7 @@ body.lhdark .wrd{background:var(--surface)}
 :where(.lhpage) .wtop2 [data-auto]{grid-column:1/-1}
 :where(.lhpage) .wts:not(.flat) .wblk .wnow{background:none!important}
 :where(.lhpage) .wdg[data-shape=mini] .wshort span,:where(.lhpage) .wdg[data-shape=strip] .wshort span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}/* the page in the app's own frame: one screen, nothing scrolls */
-.lhpage .sheet{padding:18px clamp(20px,3vw,44px) 14px;min-height:100vh;box-sizing:border-box}
+.lhpage .sheet{padding:18px clamp(20px,3vw,44px) 14px;min-height:100vh;box-sizing:border-box}@media (max-width:999px){.lhpage .sheet{min-height:calc(100vh - 72px)}} /* the bar at the top has its own row there */
 body.lharr .ask{display:none}
 .lhslot.lhdrop{border-radius:18px;box-shadow:inset 0 0 0 2px var(--ring);background:var(--soft)}
 .lhome{max-width:1500px;margin:0 auto}.lhome .lhead{margin:0 0 14px;min-height:62px}.lhhi{min-width:0}.lhome h1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lhhi .ldate{white-space:nowrap}.lhead [hidden],.lhome [hidden]{display:none!important}

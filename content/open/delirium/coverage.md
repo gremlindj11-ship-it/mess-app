@@ -2,21 +2,21 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 73. Checked by at least one checker: 68. **Agreed by two: 26.**
-- Checklist items: 24. **With an agreed statement: 2.** Partly: 18. Written but not agreed: 3. Nothing found in the sources: 1.
+- Statements written: 73. Checked by at least one checker: 68. **Agreed by two: 41.**
+- Checklist items: 24. **With an agreed statement: 2.** Partly: 19. Written but not agreed: 2. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc13318095 | 34 | 20 |
-| pmc7177924 | 21 | 2 |
+| pmc7177924 | 21 | 11 |
 | nhs-confusion | 3 | 3 |
 | pmc8099016 | 3 | 1 |
-| pmc4066613 | 3 | 0 |
-| pmc13125454 | 1 | 0 |
-| pmc8321971 | 3 | 0 |
-| pmc8335457 | 3 | 0 |
+| pmc4066613 | 3 | 2 |
+| pmc13125454 | 1 | 1 |
+| pmc8321971 | 3 | 1 |
+| pmc8335457 | 3 | 1 |
 | pmc6360770 | 1 | 0 |
-| mhra-antipsychotics | 1 | 0 |
+| mhra-antipsychotics | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 17 | Investigations | Life-threatening causes to look for first | partly | 25 |
 | 18 | Management | Treat the cause | partly | 34, 35 |
 | 19 | Management | Environment, orientation and avoiding restraint | partly | 36, 42, 70 |
-| 20 | Management | Medicines for severe agitation | written, not agreed | 37, 38, 39, 40, 67, 68, 74 |
+| 20 | Management | Medicines for severe agitation | partly | 37, 38, 39, 40, 67, 68, 74 |
 | 21 | Prevention | Multicomponent prevention | partly | 41, 42, 69, 70 |
 | 22 | Complications | In hospital | written, not agreed | 43, 71 |
 | 23 | Prognosis | Recovery, dementia and death | partly | 44, 45, 72, 73 |

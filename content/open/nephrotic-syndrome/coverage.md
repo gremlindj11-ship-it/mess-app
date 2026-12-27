@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 34.**
-- Checklist items: 27. **With an agreed statement: 11.** Partly: 15. Written but not agreed: 1. Nothing found in the sources: 0.
+- Statements written: 45. Checked by at least one checker: 45. **Agreed by two: 36.**
+- Checklist items: 27. **With an agreed statement: 12.** Partly: 15. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc12919384 | 7 | 6 |
+| pmc12919384 | 7 | 7 |
 | pmc11504437 | 4 | 3 |
-| pmc12991771 | 13 | 9 |
+| pmc12991771 | 13 | 10 |
 | nhs-nephrotic-syndrome | 13 | 11 |
 | pmc13548861 | 8 | 5 |
 
@@ -38,7 +38,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 21 | Confused with | Nephritic syndrome | partly | 17, 18 |
 | 22 | Confused with | Other causes of new oedema | agreed | 16 |
 | 23 | Often missed | Over-diuresis | agreed | 33 |
-| 24 | Often missed | A clot behind a sudden change | written, not agreed | 38 |
+| 24 | Often missed | A clot behind a sudden change | agreed | 38 |
 | 25 | Why | Why proteins lost in urine cause clots | agreed | 36 |
 | 26 | Why | Why infection risk rises | agreed | 39 |
 | 27 | Elsewhere in the world | Infections as a cause | agreed | 45 |

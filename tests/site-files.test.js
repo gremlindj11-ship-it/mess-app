@@ -8,8 +8,8 @@ if (!/^User-agent: \*/m.test(robots)) errs.push('robots.txt is missing or has no
 if (!/^Sitemap: https:\/\/messmed\.co\.uk\/sitemap\.xml$/m.test(robots)) errs.push('robots.txt must point to https://messmed.co.uk/sitemap.xml');
 if (/^Disallow: \/\s*$/m.test(robots)) errs.push('robots.txt must not shut out the whole website');
 const map = fs.existsSync(R('sitemap.xml')) ? fs.readFileSync(R('sitemap.xml'), 'utf8') : '';
-for (const u of ['https://messmed.co.uk/', 'https://messmed.co.uk/help.html']) if (!map.includes('<loc>' + u + '</loc>')) errs.push('sitemap.xml must list ' + u);
-for (const m of map.matchAll(/<loc>https:\/\/messmed\.co\.uk\/([^<]*)<\/loc>/g)) if (m[1] && !fs.existsSync(R(m[1]))) errs.push('sitemap.xml lists a page with no file: ' + m[1]);
+for (const u of ['https://messmed.co.uk/', 'https://messmed.co.uk/help', 'https://messmed.co.uk/stories'] /* Cloudflare sends /help.html on to /help, so the map says /help */) if (!map.includes('<loc>' + u + '</loc>')) errs.push('sitemap.xml must list ' + u);
+for (const m of map.matchAll(/<loc>https:\/\/messmed\.co\.uk\/([^<]*)<\/loc>/g)) if (m[1] && !fs.existsSync(R(m[1])) && !fs.existsSync(R(m[1] + '.html'))) errs.push('sitemap.xml lists a page with no file: ' + m[1]);
 const ico = fs.existsSync(R('favicon.ico')) ? fs.readFileSync(R('favicon.ico')) : Buffer.alloc(0);
 if (ico.length < 6 || ico.readUInt16LE(0) !== 0 || ico.readUInt16LE(2) !== 1) errs.push('favicon.ico is missing or is not an icon file');
 const nf = fs.existsSync(R('404.html')) ? fs.readFileSync(R('404.html'), 'utf8') : '';

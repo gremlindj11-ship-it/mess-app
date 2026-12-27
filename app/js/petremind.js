@@ -32,7 +32,7 @@ function prDue() {
   if (!r.days.includes(PR_JS[now.getDay()]) || now.getHours() * 60 + now.getMinutes() < prMins(r.time)) return [];
   const out = [], due = typeof petDue === 'function' ? petDue().length : 0;
   if (r.what.cards && due) out.push([due + (due === 1 ? ' card due' : ' cards due'), 'prdo', 'cards']);
-  if (r.what.study) out.push(['Study: open Topics', 'prdo', 'study']);
+  if (r.what.study) out.push(['Study: open Learn', 'prdo', 'study']);
   if (r.what.backup) out.push(['Save a copy of my work', 'prdo', 'backup']);
   return out;
 }

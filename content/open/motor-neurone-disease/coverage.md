@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 34.**
-- Checklist items: 24. **With an agreed statement: 0.** Partly: 21. Written but not agreed: 2. Nothing found in the sources: 1.
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 36.**
+- Checklist items: 24. **With an agreed statement: 0.** Partly: 22. Written but not agreed: 1. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-motor-neurone-disease | 12 | 11 |
-| pmc7913557 | 12 | 9 |
+| pmc7913557 | 12 | 10 |
 | pmc11432652 | 14 | 8 |
-| pmc7774097 | 7 | 6 |
+| pmc7774097 | 7 | 7 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Presentation | What is spared: sensation, eye movements and sphincters | partly | 3, 22 |
 | 11 | Presentation | Cognitive and behavioural change | partly | 12, 23, 24 |
 | 12 | Presentation | Breathing symptoms, especially at night | partly | 25, 26 |
-| 13 | Confused with | Cervical myelopathy | written, not agreed | 28 |
+| 13 | Confused with | Cervical myelopathy | partly | 28 |
 | 14 | Confused with | Myasthenia gravis and multifocal motor neuropathy | partly | 29, 30 |
 | 15 | Often missed | Early painless hand weakness or foot drop | partly | 17, 18, 32 |
 | 16 | Often missed | Night-time hypoventilation without breathlessness | partly | 26, 27 |

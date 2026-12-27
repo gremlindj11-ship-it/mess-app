@@ -14,7 +14,7 @@ for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
 }
 // The floating boxes share the sheet's corner, shadow and header band.
 const rule = (sel) => [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(m => m[1].trim().split(',').includes(sel)).map(m => m[2]).join(';');
-for (const s of ['.panel', '.toolpop', '.twin', '.tourbub']) if (!/--r-sheet/.test(rule(s)) || !/--float/.test(rule(s))) errs.push(s + ' should have the sheet corner and shadow.');
+for (const s of ['.panel', '.twin', '.tourbub']) if (!/--r-sheet/.test(rule(s)) || !/--float/.test(rule(s))) errs.push(s + ' should have the sheet corner and shadow.');
 for (const s of ['.mbox>.ihead', '.panelhd', '.toolhead2', '.twhead']) if (!/radial-gradient/.test(rule(s))) errs.push(s + ' should have the shared header band.');
 if (errs.length) { console.log('box-corners FAIL\n' + errs.join('\n')); process.exit(1); }
 console.log('box-corners: every box in styles.css is on the kit');

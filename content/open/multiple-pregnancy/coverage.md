@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 9.**
-- Checklist items: 18. **With an agreed statement: 6.** Partly: 1. Written but not agreed: 10. Nothing found in the sources: 1.
+- Statements written: 30. Checked by at least one checker: 28. **Agreed by two: 13.**
+- Checklist items: 18. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 9. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pregnant-with-twins | 7 | 2 |
-| pmc11642260 | 13 | 3 |
-| pmc11451219 | 4 | 2 |
+| pmc11642260 | 13 | 4 |
+| pmc11451219 | 4 | 4 |
 | nhs-pre-eclampsia-causes | 2 | 0 |
-| nhs-birth-twins | 4 | 2 |
+| nhs-birth-twins | 4 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Investigations | Ultrasound surveillance | agreed | 11, 12, 30 |
 | 7 | Pathophysiology | Twin-twin transfusion syndrome | agreed | 13 |
 | 8 | Investigations | Fluid difference on ultrasound | written, not agreed | 14 |
-| 9 | Management | Laser or close watch | written, not agreed | 15, 16 |
+| 9 | Management | Laser or close watch | agreed | 15, 16 |
 | 10 | Complications | Death of one twin | written, not agreed | 19 |
 | 11 | Complications | Risks to the mother before birth | agreed | 20, 21, 22, 31 |
 | 12 | Complications | Postpartum haemorrhage | agreed | 23, 24 |

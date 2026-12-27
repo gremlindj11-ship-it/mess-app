@@ -127,7 +127,7 @@ function buSession(area, mode, cap) {
   return out;
 }
 
-// ---------- in Practice
+// ---------- in Practise
 // The set is fixed when it starts (like qOrder), so "question 3 of 10" never moves; a miss only adds one item 3 places on.
 // The whole Mess set for "All" is 10 long. An area you pick is all of it, in build-up order. Questions that aren't from a Mess story
 // (your own, a pack's, the older built-in ones) still come: all of them for an area, the two most in need for "All".

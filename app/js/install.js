@@ -1,5 +1,5 @@
 // install.js: installing Mess (teardown: Claude project doc open-and-install.md, Sofia's decisions 30 Nov).
-// - "Install" in the side rail, and in More on a phone, whenever this browser can install and Mess isn't installed.
+// - "Install" in the side rail, and in the Toolbox on a phone, whenever this browser can install and Mess isn't installed.
 // - From the second day Mess is opened, one quiet card on Today; "Not now" hides it for 30 days.
 // - Chrome, Edge and Android get the browser's own install; iPhone and iPad get the steps (Safari has no install button for sites).
 // - Nothing pops up by itself, and nothing about installing leaves the device.
@@ -65,7 +65,7 @@ Object.assign(act, {
     const w = installWay();
     // The browser's own dialog. Its event works once, so it's cleared first; saying no counts as Not now.
     if (w === 'prompt') { const e = ui.installEvt; ui.installEvt = null; let r = null; try { e.prompt(); r = await e.userChoice; } catch (err) { } if (r && r.outcome === 'accepted') toast('Installing Mess'); else db.installLater = localDay(); save(); render(); return; }
-    if (w === 'ios') { ui.instFrom = document.activeElement; if (ui.bmore) { ui.bmore = false; render(); } ui.instOpen = true; instPaint(); }
+    if (w === 'ios') { ui.instFrom = document.activeElement; ui.instOpen = true; instPaint(); }
   },
   instshut: () => { ui.instOpen = false; instPaint(); const f = ui.instFrom; ui.instFrom = null; const to = f && f.isConnected && f.dataset && f.dataset.a === 'install' ? f : [...document.querySelectorAll('[data-a="install"], [data-a="bmore"]')].find(x => x.offsetParent !== null) || document.querySelector('#app h1'); if (to) { if (to.tagName === 'H1') to.tabIndex = -1; to.focus(); } },
   installlater: () => { db.installLater = localDay(); save(); render(); }

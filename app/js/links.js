@@ -29,6 +29,23 @@ const LOG_SECS = [['s_hx', 'History'], ['s_ex', 'Exam and tests'], ['s_ice', 'Co
 const fullCase = (c) => !c.kind || c.kind === 'case' || Array.isArray(c.also) && c.also.includes('case');
 const secsOf = (c) => { const full = fullCase(c), own = LOG_SECS.filter(([k]) => c[k]), rest = full ? db.layout : db.layout.filter(([k]) => c[k]); return [...(c.note || !full ? [['note', 'Notes', 'What happened, what you want to remember']] : []), ...rest, ...own]; };
 const caseText = (c) => [c.title, ...secsOf(c).map(([k]) => c[k] || '')].join(' ');
+// What a log says to look up, one line each: [] when unsure (26 Dec 2026, knowledge/claude/notes-come-back-brief.md). s_look is where logsmart.js
+// put it; a one-line log saved before that existed has only its title and note, so there it takes the plain words "look up" or "find out".
+const LOOK_S = /\b(?:look(?:ing)? (?:(?:this|it|that) )?up|read (?:up )?(?:on|about)|find out(?: about)?)\b(?! (?:at|and|to|or)\b)[:\s,]*/i, LOOK_T = /\b(?:look (?:(?:this|it|that) )?up|find out)\b(?! (?:at|and|to|or)\b)[:\s,]*/i;
+function lookUps(c) {
+  if (!c || typeof c !== 'object') return []; const own = typeof c.s_look === 'string' && !!c.s_look.trim(), out = [];
+  const t = own ? c.s_look : [c.title, c.note].filter(x => typeof x === 'string' && !/…$/.test(x)).join('\n');
+  for (const s of t.split(/\n|(?<=[.?!;])\s+/)) {
+    const m = (own ? LOOK_S : LOOK_T).exec(s); if (!m && !own) continue; const trim = (x) => x.replace(/^[\s\-•*:,.;]+|[\s.;,]+$/g, '');
+    let q = trim(m ? s.slice(m.index + m[0].length) : s); if (!q && m && own) q = trim(s.slice(0, m.index)).replace(/[\s,]*(?:\b(?:i|need|needs|want|must|should|will|to|so|and|then|go)\b\s*)+$/i, ''); // "Didn't know the Wells score, look it up"
+    if (!/[a-z]{2}/i.test(q)) continue; if (/^[a-z](?![A-Z])/.test(q)) q = q[0].toUpperCase() + q.slice(1); if (/^(why|what|how|when|which|who)\b/i.test(q) && !/\?$/.test(q)) q += '?';
+    q = q.slice(0, 300); if (!out.includes(q)) out.push(q); if (out.length > 9) break;
+  }
+  return out;
+}
+// Still to answer, newest first: [{ id, on, q }]. Answered ones are in the log's `looked`, ones they left in its `lookSkip`, both by their first words.
+const lookDid = (c, q) => Array.isArray(c.looked) && c.looked.some(e => e && e.was === q) || Array.isArray(c.lookSkip) && c.lookSkip.includes(q);
+const lookTodo = () => db.cases.flatMap(c => lookUps(c).filter(q => !lookDid(c, q)).map(q => ({ id: c.id, on: /^\d{4}-\d\d-\d\d$/.test(c.on || '') ? c.on : '', q }))).sort((a, b) => a.on < b.on ? 1 : a.on > b.on ? -1 : 0);
 const casesFor = (n) => db.cases.filter(c => caseTopics(c).includes(n));
 const cardsFor = (n) => (db.cards || []).filter(c => topicsIn(c.f + ' ' + c.b + ' ' + (c.topic || '')).includes(n));
 // A topic's questions are its own: a Mess question (tp set, from assets/items.js) belongs to the topic it was written for,
@@ -42,11 +59,7 @@ const neighbours = (t) => [...new Set([...t.rel, ...t.drugs, ...[...TOPICS.value
 // and drug to drug still show, marked not checked. A student's own topic shows everything they linked.
 const checkedNear = (t) => neighbours(t).filter(n => ownTopic(t) || (TOPICS.get(n).kind === 'd') === (t.kind === 'd'));
 function topicWeb(t) { const ns = checkedNear(t).slice(0, 12), W = 680, H = 330, cx = W / 2, cy = H / 2, pts = ns.map((n, i) => { const a = i / Math.max(ns.length, 1) * Math.PI * 2 - Math.PI / 2; return [n, cx + Math.cos(a) * 255, cy + Math.sin(a) * 125]; }); return `<svg class="tweb" viewBox="0 0 ${W} ${H}" role="group" aria-label="Related topics${ownTopic(t) ? '' : ' (list not checked yet)'}">${pts.map(([, x, y]) => `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`).join('')}${pts.map(([n, x, y]) => { const d = TOPICS.get(n).kind === 'd', w = Math.min(170, n.length * 7 + 18); return `<g class="tn ${d ? 'dr' : ''}" data-a="topicopen" data-v="${esc(n)}" tabindex="0"><rect x="${x - w / 2}" y="${y - 14}" width="${w}" height="28" rx="14"/><text x="${x}" y="${y + 4}" text-anchor="middle">${esc(n.length > 23 ? n.slice(0, 22) + '…' : n)}</text></g>`; }).join('')}<g class="tn me"><rect x="${cx - Math.min(110, t.name.length * 4.5 + 20)}" y="${cy - 17}" width="${Math.min(220, t.name.length * 9 + 40)}" height="34" rx="17"/><text x="${cx}" y="${cy + 5}" text-anchor="middle">${esc(t.name.length > 28 ? t.name.slice(0, 27) + '…' : t.name)}</text></g></svg>`; }
-function links() {
-  const rank = (l) => (db.pins[l.name] ? 1000 : 0) + (db.opens[l.name] || 0), cats = ['All', ...new Set(LINKS.map(l => l.cat))]; ui.linkCat = ui.linkCat || 'All';
-  return `${panesTop(ui.linkCat === 'All' ? 'All links' : ui.linkCat, 'Categories')}<aside class="pane1">${hideP1()}<h2 class="panehead">Links</h2>${cats.map(c => `<button class="paneitem ${ui.linkCat === c ? 'on' : ''}" data-a="linkcat" data-v="${esc(c)}"><span>${esc(c)}</span><span class="count">${c === 'All' ? LINKS.length : LINKS.filter(l => l.cat === c).length}</span></button>`).join('')}</aside><section class="pane3"><h1 style="font-size:clamp(28px,4vw,38px)">${esc(ui.linkCat === 'All' ? 'All links' : ui.linkCat)}</h1><p class="m">The best resources elsewhere, for what this app doesn't do. Pinned and most-used come first.</p>${LINKS.filter(l => ui.linkCat === 'All' || l.cat === ui.linkCat).sort((a, b) => rank(b) - rank(a)).map(l => `<div class="row" style="flex-wrap:nowrap;padding:11px 0;border-top:1px solid var(--line)"><a class="grow" style="text-decoration:none" href="${l.url}" target="_blank" rel="noopener" data-open="${esc(l.name)}"><b style="display:block;font-weight:600">${esc(l.name)} ↗</b><span class="s m">${esc(l.why)}</span></a><button class="seg ${db.pins[l.name] ? 'on' : ''}" data-a="pin" data-v="${esc(l.name)}" aria-pressed="${!!db.pins[l.name]}">${db.pins[l.name] ? 'Pinned' : 'Pin'}</button></div>`).join('')}</section></div>`;
-}
+
 Object.assign(act, {
-  linkcat: (v) => { ui.linkCat = v; render(); },
   pin: (v) => { db.pins[v] = !db.pins[v]; save(); render(); }
 });

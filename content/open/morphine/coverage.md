@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 34. **Agreed by two: 20.**
+- Statements written: 34. Checked by at least one checker: 34. **Agreed by two: 23.**
 - Checklist items: 16. **With an agreed statement: 10.** Partly: 5. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-morphine-about | 7 | 4 |
-| pmc10933112 | 6 | 4 |
+| nhs-morphine-about | 7 | 5 |
+| pmc10933112 | 6 | 5 |
 | pmc12476432 | 5 | 5 |
 | pmc10144480 | 1 | 1 |
 | mhra-opioid-dependence | 5 | 4 |
 | mhra-benzo-opioid | 2 | 2 |
-| pmc7187523 | 1 | 0 |
+| pmc7187523 | 1 | 1 |
 | pmc12563744 | 2 | 0 |
 | nhs-poisoning-symptoms | 1 | 0 |
 | opioid-medicines-and-the-risk-of-addiction | 2 | 0 |

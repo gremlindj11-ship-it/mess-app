@@ -2274,6 +2274,32 @@ const EVIDENCE = {
   ],
   "Anaphylaxis": [
     {
+      "id": "open-d73769188c0f63be",
+      "topic": "Anaphylaxis",
+      "step": "cautions",
+      "text": "A normal tryptase result does not exclude anaphylaxis, and treatment should not wait for laboratory confirmation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mehdi SS, Khanum M. Anaphylaxis Management in Acute Care Settings: A Review Based on UK Guidelines. Cureus 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13155647",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1984fb247cc36f20",
+      "topic": "Anaphylaxis",
+      "step": "management",
+      "text": "Beta-2 agonists such as salbutamol may be useful as an adjunct for lower respiratory symptoms of anaphylaxis after initial intramuscular adrenaline, but if respiratory symptoms persist they should not be used, inhaled or parenteral, as an alternative to further parenteral adrenaline.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dodd A, Hughes A, Sargant N et al. Evidence update for the treatment of anaphylaxis. Resuscitation 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8139870",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b6ee5a8879038c21",
       "topic": "Anaphylaxis",
       "step": "management",
@@ -6471,6 +6497,86 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
+  "Cardiac arrest": [
+    {
+      "id": "open-eb8ed2db4e3cd3cf",
+      "topic": "Cardiac arrest",
+      "step": "indications",
+      "text": "Calcium is no longer recommended during CPR outside of special circumstances such as hypocalcaemia and hyperkalaemia, and may be considered in beta-blocker or calcium channel blocker overdose.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jaeger D, Marquez AM, Kosmopoulos M et al. A Narrative Review of Drug Therapy in Adult and Pediatric Cardiac Arrest. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11264139",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-930b93398d9beefe",
+      "topic": "Cardiac arrest",
+      "step": "management",
+      "text": "Rapid recognition of cardiac arrest and prompt high-quality chest compressions remain the mainstay of management.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12194942",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bf8ae8df713ea1f1",
+      "topic": "Cardiac arrest",
+      "step": "management",
+      "text": "In shockable rhythms, use of adrenaline (epinephrine) should not delay defibrillation, and it should be given after the second shock.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jaeger D, Marquez AM, Kosmopoulos M et al. A Narrative Review of Drug Therapy in Adult and Pediatric Cardiac Arrest. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11264139",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-614e97c2d58d12b6",
+      "topic": "Cardiac arrest",
+      "step": "pathophysiology",
+      "text": "Two of the four cardiac arrest rhythms, pulseless ventricular tachycardia and ventricular fibrillation, are shockable and have a higher survival, because early defibrillation can be curative.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12194942",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c24d452ba13b9261",
+      "topic": "Cardiac arrest",
+      "step": "pathophysiology",
+      "text": "Two of the four cardiac arrest rhythms, asystole and pulseless electrical activity, are non-shockable and have a poorer prognosis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12194942",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-cb2fe9740c3b7e2b",
+      "topic": "Cardiac arrest",
+      "step": "prognosis",
+      "text": "Bystander CPR increases survival after out-of-hospital cardiac arrest.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kane A, Nolan J. Changes to the European Resuscitation Council guidelines for adult resuscitation. BJA Education 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9214439",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
   "Cataracts": [
     {
       "id": "open-48faf5db7876fc50",
@@ -7636,6 +7742,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-dc6fe072c2e54dc3",
+      "topic": "Cholecystitis",
+      "step": "investigations",
+      "text": "Ultrasound is the most used imaging technique for the initial diagnosis of acute cholecystitis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11084823",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1d6d03dc195d3c9b",
       "topic": "Cholecystitis",
       "step": "management",
@@ -8541,6 +8660,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7b4a81510956ba85",
+      "topic": "COPD",
+      "step": "differential",
+      "text": "Common symptoms of lung cancer may include a cough that does not go away, coughing up blood, and finger clubbing.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Symptoms of lung cancer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/lung-cancer/symptoms/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-122308d5bb7763bd",
       "topic": "COPD",
       "step": "investigations",
@@ -9379,6 +9511,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7877fd588bce499d",
+      "topic": "Deep vein thrombosis",
+      "step": "management",
+      "text": "In pregnancy, if suspected pulmonary embolism has a high or intermediate pre-test probability, therapeutic anticoagulation should be started before waiting for the diagnosis to be confirmed or ruled out.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-7ab66c0bb8adaf8c",
       "topic": "Deep vein thrombosis",
       "step": "management",
@@ -9496,6 +9641,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7afcf12c09987f9e",
+      "topic": "Deep vein thrombosis",
+      "step": "risk factors",
+      "text": "HRT tablets can raise the risk of blood clots, though the risk is still very low, whereas HRT patches, sprays and gels do not increase the risk of blood clots.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Benefits and risks of hormone replacement therapy (HRT). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/benefits-and-risks-of-hormone-replacement-therapy-hrt/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-94d4aad8bc15a4a0",
       "topic": "Deep vein thrombosis",
       "step": "risk factors",
@@ -9510,6 +9668,19 @@ const EVIDENCE = {
     }
   ],
   "Delirium": [
+    {
+      "id": "open-38bc741e04354d91",
+      "topic": "Delirium",
+      "step": "management",
+      "text": "For the treatment of delirium, it is imperative to remove the potential causes of delirium before prescribing drugs.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7177924",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-910b600ea9042484",
       "topic": "Delirium",
@@ -11083,6 +11254,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-51aea267877a6ef1",
+      "topic": "Diverticulitis",
+      "step": "clinical features",
+      "text": "Complicated diverticulitis, with an abscess, perforation, fistula or obstruction, often shows signs of peritonitis and more marked blood test changes than uncomplicated disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13073761",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5a6faef6aef9eb0c",
       "topic": "Diverticulitis",
       "step": "clinical features",
@@ -11265,6 +11449,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2ed8cc9cfe2e85e2",
+      "topic": "Diverticulitis",
+      "step": "management",
+      "text": "In acute diverticulitis, for clinically stable patients with no comorbidities, primary resection with anastomosis, with or without a diverting stoma, is suggested (weak recommendation based on low-quality evidence, 2B); in recent years, some authors have reported the role of this procedure in the treatment of acute diverticulitis, even in the presence of diffuse peritonitis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7206757",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-448434c026fae02d",
       "topic": "Diverticulitis",
       "step": "management",
@@ -11274,6 +11471,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Diverticular disease and diverticulitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-486edf098a5498be",
+      "topic": "Diverticulitis",
+      "step": "management",
+      "text": "In diverticular peritonitis, Hartmann's procedure (HP) is recommended for managing diffuse peritonitis in critically ill patients and in selected patients with multiple comorbidities; it has been considered the procedure of choice in patients with generalised peritonitis and remains a safe technique for emergency colectomy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7206757",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -13197,6 +13407,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Febrile seizures. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/febrile-seizures/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8a367226294910b0",
+      "topic": "Febrile seizure",
+      "step": "prognosis",
+      "text": "After a first febrile seizure, another one happens in 30 to 50% of children.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sawires R, Buttery J, Fahey M. A Review of Febrile Seizures: Recent Advances in Understanding of Febrile Seizure Pathophysiology and Commonly Implicated Viral Triggers. Frontiers in Pediatrics 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC8793886",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -28508,6 +28731,47 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Lupus. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/lupus/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
+  "Testicular torsion": [
+    {
+      "id": "open-fe3ae10a4e3d3f2b",
+      "topic": "Testicular torsion",
+      "step": "cautions",
+      "text": "When testicular torsion is strongly suspected, Doppler ultrasound of the scrotum can be unhelpful, because any delay caused by imaging could be critical and prompt surgery is essential for the best outcome.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12468943",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-61369fd4fa9f309c",
+      "topic": "Testicular torsion",
+      "step": "investigations",
+      "text": "The TWIST score, used to assess suspected testicular torsion, gives points for testicular swelling (2), a firm testis (2), nausea or vomiting (1), an absent cremasteric reflex (1) and a high-riding testis (1).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12468943",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8dd76ba1c90035c4",
+      "topic": "Testicular torsion",
+      "step": "investigations",
+      "text": "In suspected testicular torsion scored with the TWIST score, high-risk patients should have immediate surgical exploration, low-risk scores can safely exclude torsion, and those at intermediate risk may benefit from a scrotal ultrasound.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12468943",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     }

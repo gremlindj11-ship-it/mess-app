@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 18.**
-- Checklist items: 24. **With an agreed statement: 12.** Partly: 6. Written but not agreed: 1. Nothing found in the sources: 5.
+- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 24.**
+- Checklist items: 24. **With an agreed statement: 12.** Partly: 7. Written but not agreed: 0. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-meningitis | 16 | 9 |
 | pmc8145552 | 2 | 0 |
-| pmc8001510 | 14 | 5 |
-| pmc6862235 | 1 | 0 |
-| pmc8151301 | 5 | 2 |
+| pmc8001510 | 14 | 9 |
+| pmc6862235 | 1 | 1 |
+| pmc8151301 | 5 | 3 |
 | nhs-listeriosis | 1 | 1 |
 | pmc9315913 | 2 | 1 |
 
@@ -26,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Assessment | Emergency action | agreed | 6, 7, 8, 36, 37 |
 | 8 | Assessment | Assessing rash and other signs | partly | 3, 34 |
 | 9 | Investigations | Blood tests and lumbar puncture | partly | 12, 20, 21, 22, 23, 42 |
-| 10 | Investigations | Imaging and timing | written, not agreed | 23 |
+| 10 | Investigations | Imaging and timing | partly | 23 |
 | 11 | Management | Hospital care | partly | 12, 24, 25, 26, 35, 40 |
 | 12 | Management | Supportive treatment | partly | 12, 27, 35, 39 |
 | 13 | Prevention | Vaccination | agreed | 11 |

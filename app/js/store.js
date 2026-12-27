@@ -11,11 +11,11 @@ let SAMPLE = false;
  try { SAMPLE = localStorage.getItem('mso.sample') === '1'; } catch (e) {}
 let KEY = SAMPLE ? SAMPLE_KEY : REAL_KEY;
 const FRESH = () => ({
-  v: 1, setupDone: false, pet: { on: false, kind: null }, toured: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
+  v: 1, setupDone: false, pet: { on: false, kind: null }, toured: false, mapSeen: true, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
   tasks: [], day: [], scores: [], other: [], history: [], missed: [],
   folders: [], cases: [], layout: LAYOUTS.clerking.sections, memory: [], reports: [],
   pins: {}, opens: {}, cStyle: 'Kind', instructions: '', ai: 'none',
-  todayOn: { plan: true, day: true }, customColour: '', customHi: '', railPlain: false, pages: { Practice: true, Gaps: true, Placement: true, Links: true, Tools: true }, sections: { OSCE: true, Questions: true, Prescribing: true, Consultant: true }
+  todayOn: { plan: true, day: true }, customColour: '', customHi: '', railPlain: false, pages: { Practice: true, Gaps: true, Placement: true, Links: true, Tools: true }, sections: { OSCE: null, Exam: null, Prescribing: null, Consultant: null, Games: null } // null: tucked away. A new student's Practice starts with Questions and Flashcards (js/ways.js)
 });
 let db = FRESH();
 // 15 Dec 2026 (code-health 20a): saved data that cannot be read used to be dropped without a word, and the next save()
@@ -26,15 +26,16 @@ function damagedKeep(raw) { try { if (!localStorage.getItem(KEY + '.damaged')) l
 // adds one to v above: MOVES[1] takes a version 1 save to version 2, and so on. A save from before 21 Dec 2026 has no number and counts as 1.
 const MOVES = {};
 function upToDate(o, now = FRESH().v) { let v = Number.isInteger(o.v) && o.v > 0 ? o.v : 1; for (; v < now; v++) if (MOVES[v]) o = MOVES[v](o) || o; return { ...o, v: Math.max(v, now) }; }
+const allWays = (o) => ({ mapSeen: false /* someone who knew the old tabs: Home says once what moved (movedLine, today.js) */, ...o, sections: o.sections && typeof o.sections === 'object' && !Array.isArray(o.sections) ? o.sections : {} }); // a save with no list of its own had every way to practise on
 const damagedGet = () => { try { return localStorage.getItem(KEY + '.damaged') || ''; } catch (e) { return ''; } };
 { let raw = ''; try { raw = localStorage.getItem(KEY) || ''; } catch (e) { }
-  if (raw) { try { const o = JSON.parse(raw); if (o && typeof o === 'object' && !Array.isArray(o)) db = { ...db, ...upToDate(o) }; else damagedKeep(raw); } catch (e) { damagedKeep(raw); } } }
+  if (raw) { try { const o = JSON.parse(raw); if (o && typeof o === 'object' && !Array.isArray(o)) db = { ...db, ...allWays(upToDate(o)) }; else damagedKeep(raw); } catch (e) { damagedKeep(raw); } } }
 // Sample data saved before 28 Nov carried built-in clinical flashcards with no checked source; drop them.
 if (SAMPLE && Array.isArray(db.cards)) db.cards = db.cards.filter(c => !(c && /^(ks\d+|ka[12]|ke1)$/.test(c.id)));
 // The reference ranges box was removed on 30 Nov (it came from a revision site); forget it if it was left open.
 if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges'));
 syncMyTopics(db.myTopics);
-const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'Questions', toolsOpen: false, calc: 'Basic', basic: { disp: '0', acc: null, op: null, fresh: true },
+const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'Questions', calc: 'Basic', basic: { disp: '0', acc: null, op: null, fresh: true },
   askOpen: false, askLog: [], report: false, curId: null, open: {}, folderOpen: {}, search: '', filter: 'All',
   o: { stage: 'mode', who: 'solo', st: null, log: [], talk: false }, q: { stage: 'start', topic: 'All', kind: 'All', i: 0, pick: null, score: 0, extra: [] },
   rx: { kind: 'Prescribe', drug: '', dose: '', route: '', freq: '', checked: false, calc: '', calcMsg: '', pick: null }, chat: [], note: '', teach: {} };
@@ -66,7 +67,7 @@ const idb = () => new Promise((ok, no) => { const r = indexedDB.open('mess', 1);
 async function libSave() { try { const d = await idb(); d.transaction('kv', 'readwrite').objectStore('kv').put(LIB.cards, 'lib'); } catch (e) {} }
 async function libLoad() { try { const d = await idb(), q = d.transaction('kv').objectStore('kv').get('lib'); q.onsuccess = () => { if (Array.isArray(q.result)) { LIB.cards = q.result; render(); } }; } catch (e) {} }
 function sampleDB() {
-  const d = Object.assign(FRESH(), { startDone: true, openedTopic: true }), now = new Date(), day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10), k = todayKey(), has = (n) => TOPICS.has(n);
+  const d = Object.assign(FRESH(), { startDone: true, openedTopic: true, sections: {} }), now = new Date(), day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10), k = todayKey(), has = (n) => TOPICS.has(n);
   let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
   const plan = [['Cardiovascular', ['Atrial fibrillation', 'Heart failure', 'Acute coronary syndrome', 'Hypertension'], .74], ['Respiratory', ['Asthma', 'COPD', 'Pneumonia', 'Pulmonary embolism'], .63], ['Neurosciences', ['Stroke', 'Epilepsy', 'Migraine'], .52], ['Renal and urology', ['Acute kidney injury', 'Hyperkalaemia'], .81], ['Gastrointestinal (GI)', ['Upper GI bleed', 'Inflammatory bowel disease', 'Appendicitis'], .68], ['Endocrine, diabetes and metabolic', ['Diabetic ketoacidosis', 'Hyperthyroidism'], .77], ['Mental health', ['Depression'], .85], ['Acute and emergency', ['Sepsis'], .7]];
   const hist = []; for (let i = 0; i < 210; i++) { const [area, ts, acc] = plan[Math.floor(rnd() * plan.length)], t = ts.filter(has)[Math.floor(rnd() * ts.filter(has).length)]; if (!t) continue; hist.push({ d: day(Math.floor(rnd() * 45)), ok: rnd() < acc, topic: area, ts: [t] }); }
@@ -99,4 +100,4 @@ function sampleDB() {
   return d;
 }
 function sampleOn() { try { localStorage.setItem('mso.sample', '1'); } catch (e) {} SAMPLE = true; KEY = SAMPLE_KEY; db = sampleDB(); syncMyTopics(db.myTopics); save(); theme(); ui.page = 'Today'; window.scrollTo(0, 0); render(); }
-function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { db = { ...db, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {} if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges')); syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }
+function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { const raw = localStorage.getItem(KEY); if (raw) db = { ...db, ...allWays(upToDate(JSON.parse(raw))) }; } catch (e) {} if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges')); syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }

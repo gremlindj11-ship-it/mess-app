@@ -113,7 +113,7 @@ function rdSpeak(t, rate, done, again) {
   S.cancel(); const say = () => { if (!mine() || over) return; S.speak(u); wait(); };
   if (busy) setTimeout(say, 60); else say(); // some browsers drop a line spoken in the same moment as a cancel
 }
-function rdDumb() { rdStop(); toast("This device's voice didn't start, so Mess can't read this part. Check the sound, or pick another voice in Me › Read aloud."); }
+function rdDumb() { rdStop(); toast("This device's voice didn't start, so Mess can't read this part. Check the sound, or pick another voice in You › Read aloud."); }
 async function rdKKMake(t, rate) { const tts = await kkLoad(); const a = await tts.generate(t, { voice: db.rdKKVoice || 'bf_emma', speed: rate }); return a; }
 async function rdKK(t, rate, g) {
   const a = rd.next && rd.next.t === t ? await rd.next.p : await rdKKMake(t, rate); if (!rd || rd.gen !== g) return;

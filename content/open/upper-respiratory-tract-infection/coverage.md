@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 18.**
-- Checklist items: 20. **With an agreed statement: 11.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 21.**
+- Checklist items: 20. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,13 +14,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12906715 | 2 | 1 |
 | pmc9447300 | 4 | 0 |
 | mhra-roundup-may-2026 | 1 | 0 |
-| nhs-tonsillitis | 2 | 0 |
+| nhs-tonsillitis | 2 | 1 |
 | pmc10597714 | 1 | 0 |
 | pmc11640177 | 1 | 0 |
-| nhs-epiglottitis | 1 | 0 |
+| nhs-epiglottitis | 1 | 1 |
 | pmc11642394 | 1 | 0 |
 | pmc13026346 | 1 | 0 |
-| pmc10358870 | 2 | 0 |
+| pmc10358870 | 2 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Management | Decongestants | written, not agreed | 24, 25 |
 | 15 | Management | Antibiotics | agreed | 12, 26, 27, 34, 39 |
 | 16 | Management | When to be seen again | partly | 16 |
-| 17 | Complications | Sinusitis, otitis media and quinsy | written, not agreed | 28, 35, 36, 37 |
+| 17 | Complications | Sinusitis, otitis media and quinsy | agreed | 28, 35, 36, 37 |
 | 18 | Prevention | Handwashing and vaccines | agreed | 29 |
 | 19 | Why | Why antibiotics do not help a cold | agreed | 26 |
 | 20 | Elsewhere in the world | Different antibiotic habits | nothing found |  |

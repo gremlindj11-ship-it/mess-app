@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 24.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 26.**
 - Checklist items: 19. **With an agreed statement: 9.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-necrotising-fasciitis | 7 | 5 |
 | pmc8016375 | 5 | 5 |
-| pmc8761341 | 17 | 14 |
+| pmc8761341 | 17 | 16 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

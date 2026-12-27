@@ -5,14 +5,14 @@
 //   Normal: once per visit. Chatty: whenever it has something. Quiet: only when tapped. Ten ×'s in a row moves it down.
 // - It never mentions how long you were away, never shows a sad face, never takes anything away, and its lines carry
 //   no clinical facts and no name prefix.
-// Year is not on the list: the buddy never uses it (Ask does, from Me).
+// Year is not on the list: the buddy never uses it (Ask does, from You).
 // Not built here: friendship hearts (they unlock tricks and outfits, which do not exist yet), in-jokes, letters.
 
 const PET_AWAY_MS = 3 * 864e5;
 const PET_CHAT = [['chatty', 'Chatty', 'Speaks up whenever it has something useful'], ['normal', 'Normal', 'Speaks first once per visit'], ['quiet', 'Quiet', 'Only when you tap it']];
 function petMem() { let m = db.petMem; if (!m || typeof m !== 'object' || Array.isArray(m)) m = db.petMem = {}; if (!m.forgot || typeof m.forgot !== 'object') m.forgot = {}; if (!PET_CHAT.some(c => c[0] === m.chat)) m.chat = 'normal'; m.hours = (Array.isArray(m.hours) ? m.hours : []).filter(x => Number.isInteger(x) && x >= 0 && x < 24).slice(-30); m.mins = (Array.isArray(m.mins) ? m.mins : []).filter(x => Number.isFinite(x) && x > 0).slice(-30); if (typeof m.seen !== 'string') delete m.seen; m.dis = +m.dis || 0; return m; }
 const petChat = () => petMem().chat;
-// Flashcards can be switched off in Me: then the buddy never offers cards.
+// Flashcards can be switched off in You: then the buddy never offers cards.
 const petCardsOn = () => !(db.sections && db.sections.Flashcards === false);
 const petDue = () => petCardsOn() ? (db.cards || []).filter(c => (c.due || 0) <= Date.now()) : [];
 // The exam date as a local day (a date typed as 2027-01-16 means that day here, not midnight UTC); the plan runs through exam day.
@@ -162,7 +162,7 @@ Object.assign(act, {
     if (what === 'area') { if (arg) act.qgo2(arg); return; }
   },
   // ×: the buddy stops for this visit. Ten in a row with nothing taken up, and it moves itself down a level.
-  petshush: () => { const m = petMem(); ui.petHeld = ''; petSceneDone(false); ui.petHush = true; m.dis = (m.dis || 0) + 1; let said = ''; if (m.dis >= 10 && m.chat !== 'quiet') { m.chat = m.chat === 'chatty' ? 'normal' : 'quiet'; m.dis = 0; said = petName() + ' will speak up less from now on. You can change that in Me.'; } save(); render(); if (said) toast(said); },
+  petshush: () => { const m = petMem(); ui.petHeld = ''; petSceneDone(false); ui.petHush = true; m.dis = (m.dis || 0) + 1; let said = ''; if (m.dis >= 10 && m.chat !== 'quiet') { m.chat = m.chat === 'chatty' ? 'normal' : 'quiet'; m.dis = 0; said = petName() + ' will speak up less from now on. You can change that in You.'; } save(); render(); if (said) toast(said); },
   petchat: (v) => { if (!PET_CHAT.some(c => c[0] === v)) return; const m = petMem(); m.chat = v; m.dis = 0; save(); render(); },
   petforget: (k) => { if (!PET_KNOWS.some(x => x[0] === k)) return; const m = petMem(), keep = k === 'habit' ? { hours: m.hours.slice(), mins: m.mins.slice() } : null; m.forgot[k] = true; if (k === 'habit') { m.hours = []; m.mins = []; } save(); ui.petKnowOpen = true; render(); undoToast(petName() + ' has forgotten that.', () => { delete m.forgot[k]; if (keep) { m.hours = keep.hours; m.mins = keep.mins; } }); },
   petrecall: (k) => { const m = petMem(); delete m.forgot[k]; save(); ui.petKnowOpen = true; render(); }

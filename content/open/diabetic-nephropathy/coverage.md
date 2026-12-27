@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 19.**
+- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 22.**
 - Checklist items: 18. **With an agreed statement: 3.** Partly: 11. Written but not agreed: 3. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,10 +10,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8285185 | 19 | 11 |
 | pmc10970506 | 9 | 6 |
 | gov-sglt2-dka | 2 | 2 |
-| pmc10572831 | 2 | 0 |
-| nhs-ramipril-about | 1 | 0 |
+| pmc10572831 | 2 | 1 |
+| nhs-ramipril-about | 1 | 1 |
 | pmc13764195 | 1 | 0 |
-| nhs-ramipril-how | 1 | 0 |
+| nhs-ramipril-how | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

@@ -9,7 +9,7 @@ let PH_ON = 0;
 const phOpen = (page, k) => { if (isPhone()) ui.phs = { p: page, k }; else if (page === 'Profile') ui.meSec = k; };
 const PH_IC = {
   tune: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>', plus: '<path d="M12 5v14M5 12h14"/>', find: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
-  cards: '<rect x="3" y="6" width="14" height="12" rx="1.5"/><path d="M7 3h14v12"/>', time: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', play: '<path d="M8 5v14l11-7z"/>', go: '<path d="m9 5 7 7-7 7"/>', fix: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/>', task: '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.5"/>', miss: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>', wax: '<path d="M12 3c2 2.5 3 4 3 5.5a3 3 0 0 1-6 0C9 7 10 5.5 12 3z"/><path d="M8 13h8v8H8z"/>'
+  cards: '<rect x="3" y="6" width="14" height="12" rx="1.5"/><path d="M7 3h14v12"/>', time: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', play: '<path d="M8 5v14l11-7z"/>', back: '<path d="M4 5v5h5"/><path d="M4.6 10a8 8 0 1 1-.6 4"/>', go: '<path d="m9 5 7 7-7 7"/>', fix: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/>', task: '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.5"/>', miss: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>', wax: '<path d="M12 3c2 2.5 3 4 3 5.5a3 3 0 0 1-6 0C9 7 10 5.5 12 3z"/><path d="M8 13h8v8H8z"/>'
 };
 const phPlay = (a, v, label) => `<button class="btn pri phplay" data-a="${a}" data-v="${esc(v)}" aria-label="${esc(label)}" title="${esc(label)}">${phIc('play')}</button>`;
 const phIc = (k, c) => `<svg viewBox="0 0 24 24" class="phic${c ? ' ' + c : ''}" aria-hidden="true">${PH_IC[k]}</svg>`;
@@ -24,7 +24,7 @@ function phLine(left) {
 function phRows(low) {
   const on = db.todayOn, carry = carryShown() ? carryList() : [], rows = [], now = new Date(), nm = now.getHours() * 60 + now.getMinutes();
   const row = (ic, t, sub, a, v, end) => `<li><button class="phr" data-a="${a}" data-v="${esc(String(v))}">${phIc(ic)}<span>${esc(t)}${sub ? `<small>${esc(sub)}</small>` : ''}</span>${end || phIc('go', 'phgoes')}</button></li>`;
-  carry.slice(1).filter(x => x.v !== 'Practice/Flashcards').forEach(x => rows.push(row('play', x.t, x.sub, x.a, x.v)));
+  carry.slice(1).filter(x => x.v !== 'Practice/Flashcards').forEach(x => rows.push(row(x.ic || 'play', x.t, x.sub, x.a, x.v)));
   const due = petDue().length; if (due && !on.cards && !(carry[0] && carry[0].v === 'Practice/Flashcards')) rows.push(row('cards', phCards(due) + ' due', '', 'goto', 'Practice/Flashcards'));
   // Someone who picked the bar or the timeline for their day keeps it, under Today; everyone else gets rows.
   const day = on.day && !db.dayView ? db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).sort((a, b) => a.start - b.start) : [], ev = (d) => row('time', d.label, d.where || '', 'dayopen', d.i, `<time>${hhmm(d.start)}</time>`);
@@ -37,15 +37,11 @@ function phRows(low) {
   tasks.filter(([t]) => t.done).forEach(([t, i]) => rows.push(`<li>${taskRow(t, i)}</li>`));
   return { rows, left, done: tasks.some(([t]) => t.done) };
 }
-function phFind() {
-  if (SAMPLE) return '';
-  const lab = gameList().length ? 'Find a topic or a game' : 'Find a topic';
-  return `<div class="phfind"><label class="phsr" for="hfind">${lab}</label>${phIc('find')}<input id="hfind" data-hfind type="search" autocomplete="off" placeholder="${lab}" data-enter="hfindfirst" value="${esc(ui.hfindQ || '')}"><div id="hfindout" class="hfindout" aria-live="polite">${hfindOut(ui.hfindQ)}</div></div>`;
-}
 function phCarry() {
   if (!carryShown()) return '';
   const x = carryList()[0];
-  if (!x) return `<section class="phmain mcard" aria-label="Start"><div><span><b>${(db.history || []).length || (db.cards || []).length || Object.keys(db.storyAt || {}).length ? 'A new topic' : 'Your first topic'}</b><small>A story to read, then cards and questions on it</small></span></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></section>`;
+  const f = !x && firstStory(); if (f) return `<section class="phmain phgo1 mcard" aria-label="Start"><div><span><b>${esc(f.n)}</b><small>Your first story, ${f.steps} short steps</small><button class="tlink s" data-a="go" data-v="Topics">Or pick your own</button></span></div>${phPlay('topicopen', f.n, 'Read ' + f.n)}</section>`;
+  if (!x) return `<section class="phmain mcard" aria-label="Start"><div><span><b>${newHere() ? 'Your first topic' : 'A new topic'}</b><small>A story to read, then cards and questions on it</small></span></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></section>`;
   return `<section class="phmain phgo1 mcard" aria-label="Carry on"><div>${carryRing(x.frac, x.t + '|' + x.sub)}<span><b>${esc(x.t)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ''}</span></div>${phPlay(x.a, x.v, 'Carry on: ' + x.t + (x.sub ? ', ' + x.sub : ''))}</section>`;
 }
 // low: the weakest area; edays: days to the exam; side: the boxes switched on in Customise Home; games: the starred games.
@@ -58,7 +54,7 @@ function phoneHome({ low, edays, side, games }) {
   const start = first ? startHere(true) : startHere();
   return `<div class="phtop"><p>${now.toLocaleDateString('en-GB', { weekday: 'short' })} ${now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}${edays > 0 ? ` · ${edays} ${edays === 1 ? 'day' : 'days'} to exams` : examToday() ? ' · Exam day' : ''} <span class="wiptag wipoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}>Offline</span></p><button class="phi" data-a="todayedit" aria-label="Customise Home">${phIc('tune')}</button></div>
 <div class="phhi">${pet ? `<button data-a="ask" aria-label="${petAskLabel(asleep)}">${petImg(db.pet.kind, asleep ? 'sleep' : 'hello', 1)}</button>` : ''}<div><h1><span class="hl" id="hhead">${hi}</span></h1>${say || first ? '' : `<p>${phLine(T.left)}</p>`}</div>${pet ? `<button class="phi phwax" data-a="petfocus" aria-label="Light a candle: the focus timer" title="Focus timer">${phIc('wax')}</button>` : ''}</div>
-${say}${first ? `${phFind()}${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phFind()}${phCarry()}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
+${say}${movedLine()}${first ? `${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phCarry()}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
 }
 
 // Typed straight into Today: "3pm teaching for 2 hours" is an event, "read chapter 3" a task. Only something that reads as a time of day
@@ -113,14 +109,14 @@ addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) phDock
 let PH_LOAD = null;
 function phLoad() {
   if (PH_LOAD || !isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/phonerest.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  PH_LOAD = css.then(() => loadScript('js/phonerest.js', () => typeof phSheets === 'function')).then(() => { if (!/^(Today|intro|setup|Practice|Links)$/.test(ui.page) && !(ui.page === 'Topics' && ui.topic)) render(); }).catch(() => { l.remove(); setTimeout(() => { PH_LOAD = null; }, 5000); });
+  PH_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/phonerest.js', () => typeof phSheets === 'function')).then(() => { if (!/^(intro|setup)$/.test(ui.page) && !(ui.page === 'Practice' && !ui.prHome) && !(ui.page === 'Topics' && ui.topic)) render(); }).catch(() => { l.remove(); setTimeout(() => { PH_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', phLoad); addEventListener('resize', phLoad);
-// The same for a computer: Topics, Stats and Me, each on one screen (js/home/lpages.js).
+// The same for a computer: Learn, How it's going and You, each on one screen (js/home/lpages.js).
 let LP_LOAD = null;
 function lpLoad() {
   if (LP_LOAD || isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/home/lpages.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  LP_LOAD = css.then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => loadScript('js/home/lpmore.js', () => typeof lmCalcs === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement|Links|More)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
+  LP_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', lpLoad); addEventListener('resize', lpLoad);
 for (const ev of ['online', 'offline']) addEventListener(ev, () => { const t = document.getElementById('phoff'); if (t) t.hidden = ev === 'online'; });

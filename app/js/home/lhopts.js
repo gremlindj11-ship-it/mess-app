@@ -5,7 +5,7 @@
 const LH_TONES = [['plain', 'Plain'], ['white', 'White'], ['gold', 'Gold'], ['tint', 'Tinted']], LH_WHITE = ['next', 'carry', 'cards'];
 // [type, id, label, choices or first value, first value]. on: yes or no. one: pick one. many: pick any, at least one.
 const LH_DEF = {
-  next: [['on', 'smart', 'Change with the time of day', true], ['on', 'learn', 'Learn from what I skip and start', true], ['many', 'show', 'What it can suggest', ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read'], ['Story', 'Cards', 'Questions', 'Station', 'Placement', 'To-dos', 'Read']], ['on', 'others', 'Other ideas under it', true], ['on', 'slot', 'How long you’re free', true]],
+  next: [['on', 'smart', 'Change with the time of day', true], ['on', 'learn', 'Learn from what I skip and start', true], ['many', 'show', 'What it can suggest', ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read'], ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read']], ['on', 'others', 'Other ideas under it', true], ['on', 'slot', 'How long you’re free', true]],
   carry: [['on', 'also', 'Others you’ve started', true]],
   day: [['one', 'view', 'Today as', ['Timescale', 'List'], 'Timescale'], ['on', 'week', 'The week along the top', true], ['on', 'tasks', 'To-dos', true], ['on', 'goes', 'Where each thing leads', true], ['on', 'free', 'Free time', true], ['on', 'past', 'What’s finished', true], ['on', 'type', 'A line to type into', true]],
   stats: [['many', 'show', 'What it tells you', ['Weak spot', 'Still to try', 'Tomorrow'], ['Weak spot', 'Still to try', 'Tomorrow']], ['on', 'cmp', 'Compare with last week', true]],

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 17.**
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 18.**
 - Checklist items: 18. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-muscular-dystrophy | 6 | 5 |
+| nhs-muscular-dystrophy | 6 | 6 |
 | pmc6462977 | 8 | 5 |
 | pmc10667703 | 7 | 3 |
 | pmc8998570 | 3 | 1 |

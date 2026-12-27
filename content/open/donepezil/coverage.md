@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 21.**
+- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 23.**
 - Checklist items: 16. **With an agreed statement: 14.** Partly: 1. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc13361284 | 4 | 2 |
+| pmc13361284 | 4 | 3 |
 | nhs-dementia-treatment | 4 | 4 |
 | nhs-dementia-with-lewy-bodies-treatment | 1 | 1 |
-| nhs-donepezil-about | 16 | 13 |
+| nhs-donepezil-about | 16 | 14 |
 | pmc5937610 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |

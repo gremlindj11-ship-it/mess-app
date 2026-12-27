@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 18.**
-- Checklist items: 18. **With an agreed statement: 2.** Partly: 13. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 23.**
+- Checklist items: 18. **With an agreed statement: 2.** Partly: 14. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10812596 | 17 | 8 |
+| pmc10812596 | 17 | 12 |
 | nhs-toxic-shock-syndrome | 6 | 6 |
-| pmc6141408 | 6 | 4 |
+| pmc6141408 | 6 | 5 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,6 +28,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Complications | Organ failure and death | partly | 4, 19, 28 |
 | 14 | Confused with | Deep vein thrombosis and gastroenteritis | partly | 10, 14 |
 | 15 | Often missed | Pain out of proportion | agreed | 13 |
-| 16 | Often missed | Negative blood cultures | written, not agreed | 17, 18 |
+| 16 | Often missed | Negative blood cultures | partly | 17, 18 |
 | 17 | Why | Why clindamycin is added | partly | 25, 26 |
 | 18 | Prevention | After recovery | partly | 8, 29 |

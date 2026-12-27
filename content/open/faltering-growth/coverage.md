@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 15.**
-- Checklist items: 18. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 1.
+- Statements written: 30. Checked by at least one checker: 30. **Agreed by two: 17.**
+- Checklist items: 18. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc7468984 | 12 | 8 |
+| pmc7468984 | 12 | 10 |
 | pmc10259217 | 17 | 7 |
 | nhs-baby-height-weight | 1 | 0 |
 
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Investigations | Few tests in a well child | agreed | 18, 19 |
 | 10 | Management | Treat the cause and support feeding | agreed | 22, 23, 24 |
 | 11 | Management | Mealtime and behavioural changes | agreed | 25 |
-| 12 | Management | When to admit and when to think of neglect | partly | 26, 27 |
+| 12 | Management | When to admit and when to think of neglect | agreed | 26, 27 |
 | 13 | Confused with | Normal variation in growth | agreed | 20 |
 | 14 | Confused with | Cow's milk allergy as a cause | agreed | 21 |
 | 15 | Often missed | More than one cause at once | written, not agreed | 7 |

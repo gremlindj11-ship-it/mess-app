@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 17.**
-- Checklist items: 21. **With an agreed statement: 15.** Partly: 2. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 20.**
+- Checklist items: 21. **With an agreed statement: 16.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11573344 | 13 | 9 |
-| pmc10776729 | 15 | 8 |
+| pmc10776729 | 15 | 11 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Risk factors | Prematurity and low birth weight | agreed | 3, 8 |
 | 5 | Risk factors | Formula feeding and long antibiotic courses | partly | 6, 7, 9, 10 |
 | 6 | Presentation | Abdominal signs and signs of sepsis | agreed | 11 |
-| 7 | Presentation | Worsening disease | partly | 13, 14, 15 |
+| 7 | Presentation | Worsening disease | agreed | 13, 14, 15 |
 | 8 | Investigations | Abdominal X-ray | written, not agreed | 16 |
 | 9 | Investigations | Blood tests and cultures | agreed | 18 |
 | 10 | Management | Bowel rest and supportive care | agreed | 19, 20 |

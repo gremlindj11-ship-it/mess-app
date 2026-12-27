@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 49. **Agreed by two: 30.**
+- Statements written: 54. Checked by at least one checker: 49. **Agreed by two: 32.**
 - Checklist items: 22. **With an agreed statement: 11.** Partly: 8. Written but not agreed: 1. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-transient-ischaemic-attack-tia | 5 | 2 |
 | nhs-transient-ischaemic-attack-tia-symptoms | 1 | 1 |
 | nhs-transient-ischaemic-attack-tia-causes | 4 | 4 |
-| nhs-transient-ischaemic-attack-tia-diagnosis | 6 | 3 |
+| nhs-transient-ischaemic-attack-tia-diagnosis | 6 | 4 |
 | nhs-transient-ischaemic-attack-tia-treatment | 12 | 10 |
 | pmc10342821 | 1 | 1 |
 | pmc5658709 | 7 | 3 |
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-tia-driving | 3 | 0 |
 | gov-dvla-neurological | 2 | 0 |
 | nhs-low-dose-aspirin-who | 2 | 1 |
-| pmc11091392 | 3 | 0 |
+| pmc11091392 | 3 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

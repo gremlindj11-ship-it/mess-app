@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 33.**
-- Checklist items: 36. **With an agreed statement: 19.** Partly: 7. Written but not agreed: 7. Nothing found in the sources: 3.
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 35.**
+- Checklist items: 36. **With an agreed statement: 21.** Partly: 7. Written but not agreed: 5. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,8 +14,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7693569 | 10 | 8 |
 | pmc12609676 | 7 | 7 |
 | pmc13081030 | 1 | 0 |
-| nhs-hrt-benefits-risks | 1 | 0 |
-| pmc11433414 | 1 | 0 |
+| nhs-hrt-benefits-risks | 1 | 1 |
+| pmc11433414 | 1 | 1 |
 | pmc12133558 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
@@ -54,5 +54,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 32 | Why | Why a positive D-dimer is nonspecific | agreed | 25 |
 | 33 | Elsewhere in the world | Diagnosis where access to ultrasound is limited | nothing found |  |
 | 34 | Cautions | The combined pill after a clot | written, not agreed | 42 |
-| 35 | Risk factors | HRT by patch or gel | written, not agreed | 43 |
-| 36 | Management | Treating before the scan | written, not agreed | 44 |
+| 35 | Risk factors | HRT by patch or gel | agreed | 43 |
+| 36 | Management | Treating before the scan | agreed | 44 |
