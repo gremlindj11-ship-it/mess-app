@@ -1,0 +1,198 @@
+{
+  "topic": "Amlodipine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how dihydropyridine calcium channel blockers work, what amlodipine treats, ankle swelling and other side effects, cautions, simvastatin, grapefruit and stopping.",
+  "not_covered": "The gaps list why ankle swelling responds poorly to diuretics, the highest simvastatin dose allowed with amlodipine, and overdose treatment.",
+  "idea": "Amlodipine opens up blood vessels. Most of what goes wrong comes from the same place: flushing, swelling, and a heart that speeds up in reply.",
+  "idea_rows": [
+    2,
+    7
+  ],
+  "steps": [
+    {
+      "h": "What does it do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It relaxes and widens blood vessels, so blood gets through more easily."
+        },
+        {
+          "row": 4,
+          "short": "It blocks L-type calcium channels, so less calcium gets into the cell. This type acts mainly on vessels."
+        },
+        {
+          "row": 3,
+          "short": "Verapamil and diltiazem are the other type. They slow the heart instead."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "High blood pressure, and preventing angina attacks."
+        },
+        {
+          "row": 17,
+          "short": "Usually taken at the same time every day, with or without food."
+        }
+      ]
+    },
+    {
+      "h": "Is it the drug?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Swollen ankles, headache, dizziness, flushing, palpitations, tiredness and an upset tummy are all common."
+        },
+        {
+          "row": 7,
+          "short": "The heart can speed up by reflex, and blood pressure can drop too far."
+        },
+        {
+          "row": 8,
+          "short": "Some of this eases after a week or so. Some lasts longer."
+        },
+        {
+          "row": 9,
+          "short": "Rarely: anaphylaxis, acute pancreatitis (sudden, severe tummy pain) or Stevens-Johnson syndrome."
+        }
+      ]
+    },
+    {
+      "h": "Before you prescribe",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Check for low blood pressure, heart failure, a recent heart attack or a narrowed valve."
+        },
+        {
+          "row": 13,
+          "short": "Simvastatin may not mix well with it."
+        },
+        {
+          "row": 15,
+          "short": "They should not have grapefruit or its juice. It can bring on more side effects."
+        },
+        {
+          "row": 14,
+          "short": "Look out for rifampicin, fluconazole, HIV medicines, ciclosporin and tacrolimus."
+        },
+        {
+          "row": 11,
+          "short": "Pregnancy: not usually recommended, because similar, safer medicines exist."
+        }
+      ]
+    },
+    {
+      "h": "Can they stop it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Amlodipine should not be stopped unless a doctor advises it. Stopping suddenly can be dangerous."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Amlodipine",
+          "url": "https://www.nhs.uk/medicines/amlodipine/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 24,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 22,
+          "short": "Took more than prescribed? They need to call NHS 111. An extra dose can be dangerous."
+        },
+        {
+          "row": 23,
+          "short": "Missed a dose: skip it, take the next at the usual time, and never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Swollen ankles on amlodipine: think of the drug.",
+    "Amlodipine should not be stopped unless a doctor advises it.",
+    "Ask about simvastatin and grapefruit."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Why ankle swelling from amlodipine responds poorly to diuretics"
+    },
+    {
+      "t": "The highest simvastatin dose allowed with amlodipine"
+    },
+    {
+      "t": "How an overdose is treated"
+    },
+    {
+      "t": "How to tell amlodipine ankles from heart failure"
+    }
+  ],
+  "predict": {
+    "q": "Someone starts amlodipine and their ankles swell. New heart failure?",
+    "opts": [
+      "Yes, amlodipine reveals heart failure",
+      "No, amlodipine removes fluid",
+      "It could just be the amlodipine"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Swollen ankles, feet and legs are a common side effect. Dihydropyridine calcium channel blockers can cause peripheral oedema.",
+    "rows": [
+      6,
+      7
+    ]
+  },
+  "explain": {
+    "q": "Someone on amlodipine has swollen ankles and a fast pulse. How could the drug explain both?",
+    "check": [
+      "Amlodipine relaxes and widens blood vessels",
+      "Peripheral oedema is a known effect",
+      "So is a reflex tachycardia"
+    ],
+    "rows": [
+      2,
+      7
+    ]
+  },
+  "remember_rows": [
+    [
+      6
+    ],
+    [
+      20
+    ],
+    [
+      13,
+      15
+    ]
+  ],
+  "trim": true
+}

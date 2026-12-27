@@ -1,0 +1,230 @@
+{
+  "topic": "Clopidogrel",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how clopidogrel is activated and blocks platelets, when it is used, its side effects, the interaction with omeprazole, and why it should not be stopped without advice.",
+  "not_covered": "The gaps list doses, timing before surgery and the place of genetic testing.",
+  "idea": "It locks onto platelets so they can't call others to clump. That prevents clots, and makes bleeding easier.",
+  "idea_rows": [
+    3,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Once active, it locks onto a platelet receptor for good, so platelets can't recruit each other."
+        },
+        {
+          "row": 4,
+          "short": "The liver has to switch it on. Some people's genes do that badly, and they get more stent clots."
+        },
+        {
+          "row": 15,
+          "short": "Omeprazole blocks the same liver enzyme."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "It takes two steps in the liver to become active."
+        }
+      ]
+    },
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It helps prevent clots in people at risk, such as after a heart attack, stroke or TIA, or with narrowed arteries."
+        },
+        {
+          "row": 7,
+          "short": "After a heart attack treated with a stent, stronger drugs come first. Use clopidogrel if they can't have those."
+        },
+        {
+          "row": 8,
+          "short": "If they also need an anticoagulant, clopidogrel is the one to add. Keep all three as short as possible."
+        },
+        {
+          "row": 9,
+          "short": "Minor stroke or high-risk TIA: aspirin with clopidogrel, short term."
+        },
+        {
+          "row": 6,
+          "short": "Ticagrelor is not approved for preventing another stroke, so clopidogrel may be used."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Nosebleeds, bleeding gums, heavier periods, bruises."
+        },
+        {
+          "row": 13,
+          "short": "Serious bleeding or anaphylaxis: call an ambulance or go to A&E straight away."
+        },
+        {
+          "row": 11,
+          "short": "Diarrhoea, stomach pain and heartburn."
+        },
+        {
+          "row": 14,
+          "short": "Take care with an ulcer, or kidney or liver problems."
+        }
+      ]
+    },
+    {
+      "h": "What are they taking with it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Omeprazole and esomeprazole are discouraged unless essential. Consider another PPI."
+        },
+        {
+          "row": 17,
+          "short": "Taking them at different times of day does not fix it."
+        },
+        {
+          "row": 18,
+          "short": "Ask if they buy omeprazole themselves."
+        },
+        {
+          "row": 20,
+          "short": "They should not drink grapefruit juice. It weakens clopidogrel."
+        },
+        {
+          "row": 19,
+          "short": "Look out for NSAIDs, sertraline and warfarin."
+        }
+      ]
+    },
+    {
+      "h": "Before you stop it",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22,
+          "short": "After a recent stent, stopping early is the strongest predictor of a clot in it."
+        },
+        {
+          "row": 21,
+          "short": "They should not stop it without talking to their doctor, even if they feel well."
+        },
+        {
+          "row": 23,
+          "short": "Surgery or dental work: it may need a short pause, but only on advice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clopidogrel",
+          "url": "https://www.nhs.uk/medicines/clopidogrel/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Taken too much and passed out, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 27,
+          "short": "Hit their head, or bleeding they are worried about: call NHS 111. Serious bleeding needs 999 or A&E."
+        },
+        {
+          "row": 28,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 25,
+          "short": "Sudden sore throat, high temperature or marked tiredness can be a problem with blood cells."
+        },
+        {
+          "row": 26,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 29,
+          "short": "Missed a dose: take it when they remember if the next is a long way off. If it is due soon, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Omeprazole can weaken it. Think of another PPI.",
+    "Serious bleeding: ambulance or A&E.",
+    "New stent: stopping early risks a clot in it."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How long to stop it before surgery"
+    },
+    {
+      "t": "The place of genetic testing"
+    },
+    {
+      "t": "How long to take it after a stent"
+    }
+  ],
+  "predict": {
+    "q": "Someone on clopidogrel after a stent needs a tooth out. They plan to skip a few days. OK?",
+    "opts": [
+      "Yes, bleeding is the bigger risk",
+      "No, only if a doctor or dentist advises it",
+      "Yes, if they take aspirin twice"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "It may need a short pause, but only on a doctor's or dentist's advice. After a recent stent, stopping early is the strongest predictor of a clot in it.",
+    "rows": [
+      22,
+      23
+    ]
+  },
+  "explain": {
+    "q": "Why shouldn't someone with a new stent stop clopidogrel by themselves?",
+    "check": [
+      "Stopping early is the strongest predictor of stent thrombosis",
+      "A pause before dental work needs a doctor's or dentist's advice"
+    ],
+    "rows": [
+      22,
+      23
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      13
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}
