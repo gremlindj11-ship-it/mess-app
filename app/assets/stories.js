@@ -289,7 +289,7 @@ const STORIES = {
     must: ['The first tests, and ruling out a heart attack', 'Tamponade: the signs', 'Bacterial pericarditis: hospital care'],
     gaps: [
       { t: 'When and how to get urgent help for chest pain (held until its 999 advice clears the numbers check)' },
-      { t: 'Complete diagnostic criteria, examination findings, specific ECG patterns and troponin interpretation' },
+      { t: 'Complete diagnostic criteria, examination findings and troponin interpretation' },
       { t: 'Reliable ECG and clinical distinctions from acute myocardial infarction, early repolarisation and myocardial involvement' },
       { t: 'Causes following myocardial injury or procedures, tuberculosis and pericarditis in kidney failure or pregnancy' },
       { t: 'Recognition and emergency management of tamponade and the physiology of how an effusion impairs filling' },
@@ -553,7 +553,7 @@ const STORIES = {
       { t: 'Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens. 2023. https://doi.org/10.3390/pathogens12040623. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens12040623' },
       { t: 'Nitrofurantoin now contraindicated in most patients with an estimated glomerular filtration rate (eGFR) of less than 45 ml/min/1.73m2, www.gov.uk (updated 2015-02-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/nitrofurantoin-now-contraindicated-in-most-patients-with-an-estimated-glomerular-filtration-rate-egfr-of-less-than-45-ml-min-1-73m2' }
     ],
-    must: ['Which antibiotic and for how long', 'UTI in pregnancy', 'Signs of a kidney infection'],
+    must: ['Which antibiotic and for how long', 'UTI in pregnancy'],
     gaps: [
       { t: 'How long to give antibiotics, and when waiting is safe' },
       { t: 'When to get urgent help' },
@@ -879,7 +879,6 @@ const STORIES = {
     ],
     must: ['What to do straight after a needlestick or other exposure (PEP)', 'Breastfeeding with HIV'],
     gaps: [
-      { t: 'The early flu-like illness' },
       { t: 'Emergency HIV medicine after exposure' },
       { t: 'PrEP' },
       { t: 'How long treatment takes to work' }
@@ -1318,7 +1317,7 @@ const STORIES = {
       { t: 'Glandular fever, www.nhs.uk (updated 2023-12-20). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/glandular-fever/' },
       { t: 'Alpay M, Yüksel Aslier NG, Danişman MA et al. Comparative Clinical Outcomes of Needle Aspiration and Incision & Drainage in Peritonsillar Abscess. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15062347. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm15062347' }
     ],
-    must: ['Who needs antibiotics', 'A sore throat in someone whose white cells may be low'],
+    must: ['A sore throat in someone whose white cells may be low'],
     gaps: [
       { t: 'How long symptoms last' },
       { t: 'Easing symptoms at home' },
@@ -1477,9 +1476,8 @@ const STORIES = {
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' },
       { t: 'Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry. 2020. https://doi.org/10.3389/fpsyt.2020.00377. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fpsyt.2020.00377' }
     ],
-    must: ['Mania and risk to self or others: urgent assessment', 'Lithium and its toxicity', 'Valproate and pregnancy', 'Antidepressants in bipolar disorder'],
+    must: ['Mania and risk to self or others: urgent assessment', 'Lithium and its toxicity', 'Antidepressants in bipolar disorder'],
     gaps: [
-      { t: 'Bipolar I and II' },
       { t: 'Lithium and its monitoring' }
     ]
   },
@@ -1576,7 +1574,7 @@ const STORIES = {
     gaps: [
       { t: 'Prerenal, renal and postrenal causes' },
       { t: 'Staging by creatinine and urine output' },
-      { t: 'High potassium and other dangerous results' }
+      { t: 'Treating high potassium, and other dangerous results' }
     ]
   },
   // built:Acute kidney injury:end
@@ -1640,8 +1638,6 @@ const STORIES = {
     ],
     must: ['Hospital treatment of an adrenal crisis'],
     gaps: [
-      { t: 'Sodium and potassium changes' },
-      { t: 'Why the skin darkens' },
       { t: 'Secondary adrenal insufficiency' }
     ]
   },
@@ -1687,7 +1683,7 @@ const STORIES = {
     ],
     must: ['Missed or suddenly stopped medicines', 'Medicines to avoid in Parkinson\'s'],
     gaps: [
-      { t: 'Medicine side effects and on-off fluctuations' },
+      { t: 'On-off fluctuations' },
       { t: 'Who gets it' }
     ]
   },
@@ -1740,7 +1736,6 @@ const STORIES = {
     ],
     must: ['Acute severe colitis and toxic megacolon', 'Medicines to avoid in a severe flare'],
     gaps: [
-      { t: 'Gut-wall depth and skip lesions' },
       { t: 'Primary sclerosing cholangitis and other links by disease' },
       { t: 'Monitoring for immunosuppressants and biologics' }
     ]
@@ -2021,8 +2016,8 @@ const STORIES = {
     must: ['Suicide risk, and when someone is in danger', 'Side effects and monitoring of antipsychotics'],
     gaps: [
       { t: 'Positive and negative symptoms by name' },
-      { t: 'Antipsychotic side effects and monitoring' },
-      { t: 'The Mental Health Act and early intervention in psychosis services' }
+      { t: 'Monitoring on antipsychotics' },
+      { t: 'The Mental Health Act' }
     ]
   },
   // built:Schizophrenia:end
@@ -3577,7 +3572,7 @@ const STORIES = {
       { t: 'Conti-Ramsden F, de Marvao A, Chappell LC. Pharmacotherapeutic options for the treatment of hypertension in pregnancy. Expert Opinion on Pharmacotherapy. 2024. https://doi.org/10.1080/14656566.2024.2398602. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1080/14656566.2024.2398602' },
       { t: 'Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12185989. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12185989' }
     ],
-    must: ['Unstable angina: telling it apart and what to do', 'When beta blockers are the wrong choice', 'Medicines that must not be mixed with nitrates'],
+    must: ['Unstable angina: telling it apart and what to do', 'When beta blockers are the wrong choice'],
     gaps: [
       { t: 'Formal definitions and grading of stable and unstable angina and reliable distinctions from acute coronary syndromes or non-cardiac chest pain' },
       { t: 'How to choose and interpret coronary imaging and functional tests, including when obstructive disease is absent' },
