@@ -252,7 +252,8 @@ const STORIES = {
       { h: 'How chest pain and other symptoms show', section: 'Presentation', rows: [6, 8], bridge: 'Chest pain is the main symptom, and position can change how it feels.', pts: [
         { t: 'Main symptom is chest pain, usually sharp/stabbing to shoulders/arms/tummy. Worse on deep breaths, swallowing, cough or lying (esp. left). Eases leaning forward [NHS]', full: 'The main symptom of pericarditis is chest pain. It usually feels sharp or stabbing, spreads to the shoulders, arms or tummy, worsens with deep breaths, swallowing, coughing or lying down, especially on the left side, and improves on leaning forward' },
         'People with pericarditis may also have a high temperature or feel hot, cold or shivery, have a cough, or have painful joints [NHS]'] },
-      { h: 'How tests help', section: 'Investigations', rows: [11, 12, 21, 22], bridge: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease.', pts: [
+      { h: 'How tests help', section: 'Investigations', rows: [11, 12, 21, 22, 23], bridge: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease.', pts: [
+        'Acute pericarditis is diagnosed when there are at least two of these: chest pain, a pericardial rub, ECG changes, or a new or worsening pericardial effusion [Bonaventura 2023]',
         { t: 'Transthoracic echo is first-line for pericardial disease because it is widely available and low cost. It is key for effusion size and signs of constriction. [Wassif 2025]', full: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease because it is widely available and low in cost. Echocardiography is key to assessing effusion size and signs of constrictive physiology' },
         'Early repolarisation and acute MI both have ECG abnormalities resembling acute pericarditis [Sarda 2022]',
         'Acute pericarditis and acute myocarditis can occur together in clinical practice because their causes overlap [Sarda 2022]'],
@@ -276,6 +277,7 @@ const STORIES = {
     sources: [
       { t: 'Pericarditis, www.nhs.uk (updated 2023-07-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/pericarditis/' },
       { t: 'Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports. 2025. https://doi.org/10.1007/s11886-025-02248-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11886-025-02248-1' },
+      { t: 'Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine. 2023. https://doi.org/10.31083/j.rcm2403077. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.31083/j.rcm2403077' },
       { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' }
     ],
     must: ['The first tests, and ruling out a heart attack', 'Tamponade: the signs', 'Bacterial pericarditis: hospital care'],
@@ -1157,8 +1159,9 @@ const STORIES = {
           ['Asymptomatic', 'PAD without symptoms.'],
           ['Intermittent claudication', 'Leg pain during exercise from insufficient muscle oxygen, improving with rest.'],
           ['Chronic limb-threatening ischaemia', 'The newer term replacing critical limb ischaemia, which described rest pain, ulceration or necrosis.']], src: 'Jansen-Chaparro 2021; NHS; Kavurma 2023', rule: 'In PAD, the groups distinguish absence of symptoms, exercise pain that eases with rest, and rest pain, ulceration or necrosis.' } },
-      { h: 'How PAD is assessed', section: 'Investigations', rows: [8], bridge: 'When PAD is suspected, a GP examines the legs and may arrange an ankle brachial pressure index (ABPI) test.', pts: [
-        { t: 'GPs examine legs in suspected PAD. They may ask about symptoms/family history and may order blood tests or ABPI for pressure/flow in the arms and ankles. [NHS]', full: 'If a GP thinks you might have peripheral arterial disease (PAD), they will examine your legs and may ask about symptoms and family history. They may also arrange tests such as blood tests and an ankle brachial pressure index (ABPI) test to measure blood pressure and blood flow in the arms and ankles' }] },
+      { h: 'How PAD is assessed', section: 'Investigations', rows: [8, 21], bridge: 'When PAD is suspected, a GP examines the legs and may arrange an ankle brachial pressure index (ABPI) test.', pts: [
+        { t: 'GPs examine legs in suspected PAD. They may ask about symptoms/family history and may order blood tests or ABPI for pressure/flow in the arms and ankles. [NHS]', full: 'If a GP thinks you might have peripheral arterial disease (PAD), they will examine your legs and may ask about symptoms and family history. They may also arrange tests such as blood tests and an ankle brachial pressure index (ABPI) test to measure blood pressure and blood flow in the arms and ankles' },
+        'In peripheral artery disease, arterial imaging such as duplex ultrasound or CT angiography is reserved in practice for people in whom revascularisation is being considered [Houghton 2024]'] },
       { h: 'What treatment can involve', section: 'Management', rows: [11, 12, 13, 14, 22, 24, 25], pts: [
         'People diagnosed with peripheral arterial disease should avoid smoking because it can worsen their symptoms [NHS]',
         'Treatment for peripheral arterial disease may include an exercise programme with the help of a healthcare professional, or you may be able to do it on your own [NHS]',
@@ -1214,6 +1217,9 @@ const STORIES = {
       { h: 'Like a cold at first', section: 'Presentation', rows: [6, 7], pts: [
         'At first, bronchiolitis looks like a cold, with sneezing, a runny or blocked nose and a slightly high temperature [NHS]',
         'A child with bronchiolitis may then develop a cough, faster breathing, difficulty feeding or eating, noisy breathing (wheezing or crackling) and irritability [NHS]'] },
+      { h: 'Does it need tests?', section: 'Investigations', rows: [20, 21], pts: [
+        'The diagnosis of bronchiolitis is based on the clinical history and physical examination [Manti 2023]',
+        'In the routine work-up of infants with bronchiolitis, laboratory tests and radiological exams are not usually indicated [Manti 2023]'] },
       { h: 'When to get help', section: 'Management', rows: [8, 9, 11, 25, 33], pts: [
         { t: 'Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake. [NHS]', full: 'Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake' },
         { t: 'Parents should ask for an urgent GP appointment or call 111 if a child\'s cold is getting worse, they are feeding or eating much less than normal, are very tired or irritable or not themselves, or the parent is worried. [NHS]', full: 'Parents should ask for an urgent GP appointment or call 111 if a child has a cold that is getting worse, is feeding or eating much less than normal, is very tired or irritable or not themselves, or the parent is worried' },
@@ -1477,8 +1483,9 @@ const STORIES = {
         'Many people with acute kidney injury have no symptoms, particularly when the injury is mild [NHS]',
         { t: 'Symptoms can include much less urine, thirst, nausea or vomiting, swollen feet or legs, tiredness, confusion or sleepiness, and breathlessness, particularly lying down. [NHS]', full: 'When symptoms of acute kidney injury occur they may include much less urine, marked thirst, nausea or vomiting, swollen feet or legs, tiredness, dizziness, confusion or sleepiness, and breathlessness, particularly when lying down' },
         'A person who thinks they may have acute kidney injury symptoms should seek an urgent GP appointment or help from NHS 111 [NHS]'] },
-      { h: 'Tests', section: 'Investigations', rows: [8, 9, 10, 11], bridge: 'Acute kidney injury diagnosis uses a blood test for creatinine.', pts: [
+      { h: 'Tests', section: 'Investigations', rows: [8, 9, 10, 11, 34], bridge: 'Acute kidney injury diagnosis uses a blood test for creatinine.', pts: [
         { t: 'Diagnosis uses a blood test for creatinine, a waste product made by muscles and removed by the kidneys; a level above the person\'s usual value means worse function. [NHS]', full: 'Acute kidney injury diagnosis uses a blood test for creatinine, a waste product made by muscles and removed by the kidneys. A level above the person\'s usual value indicates worse kidney function' },
+        'Imaging of the urinary collecting system is essential to detect obstruction as a cause of AKI [Turgut 2023]',
         'A doctor suspecting acute kidney injury may ask for a urine sample and how often the person is urinating, and may check pulse and blood pressure [NHS]',
         'Other tests for possible acute kidney injury may include an ECG (electrocardiogram) and imaging such as an X-ray, CT or ultrasound, depending on the suspected cause of the symptoms [NHS]',
         'A person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital [NHS]'] },
@@ -1503,6 +1510,7 @@ const STORIES = {
     sources: [
       { t: 'Acute kidney injury (AKI), www.nhs.uk (updated 2026-03-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/acute-kidney-injury/' },
       { t: 'Chang Y, Chou Y, Kan W et al. Sepsis and Acute Kidney Injury: A Review Focusing on the Bidirectional Interplay. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms23169159. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms23169159' },
+      { t: 'Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12010375. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12010375' },
       { t: 'Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13092455. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13092455' },
       { t: 'Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care. 2019. https://doi.org/10.1186/s13054-019-2314-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13054-019-2314-z' }
     ],
@@ -1529,7 +1537,8 @@ const STORIES = {
         { t: 'Symptoms include extreme tiredness, patches of darker skin, loss of appetite, weight loss, tummy pain, nausea or vomiting, salt craving and dizziness on standing. [NHS]', full: 'Symptoms of Addison\'s disease include extreme tiredness, areas of skin darker than the surrounding skin (which may be harder to see on brown or black skin), loss of appetite, weight loss, tummy pain, nausea or vomiting, salt craving and dizziness on standing' },
         { t: 'Other symptoms include joint pain, muscle weakness and cramps, headache, a slightly raised temperature, thirst, passing urine often, poor concentration, anxiety and depression. [NHS]', full: 'Other symptoms of Addison\'s disease include joint pain, muscle weakness and cramps, headache, a slightly raised temperature, thirst and passing urine often, poor concentration, anxiety and depression' },
         'Many symptoms of Addison\'s disease are the same as the symptoms of other conditions [NHS]'] },
-      { h: 'Testing the glands', section: 'Investigations', rows: [9], bridge: 'A GP refers someone who may have Addison\'s disease to a specialist, and tests may include a Synacthen test.', pts: [
+      { h: 'Testing the glands', section: 'Investigations', rows: [9, 29], bridge: 'A GP refers someone who may have Addison\'s disease to a specialist, and tests may include a Synacthen test.', pts: [
+        'The next step in suspected primary adrenal insufficiency is paired measurement of serum cortisol and plasma ACTH [Wolff 2023]',
         { t: 'A specialist may do a Synacthen test (blood samples before and after a Synacthen injection show how well the adrenals work) and blood tests of hormone levels and thyroid function. [NHS]', full: 'A specialist, after a GP refers someone (or their child) who may have Addison\'s disease, will ask about symptoms, and tests may include a Synacthen test, checking blood samples before and after a Synacthen injection to see how well the adrenal glands work, and blood tests of hormone levels and thyroid function' }] },
       { h: 'Replace the hormones, for life', section: 'Management', rows: [10, 11, 12, 13, 14], bridge: 'There is no cure, so the missing hormones are replaced.', pts: [
         'Addison\'s disease has no cure, and its main treatment is steroid medicine to replace the missing hormones [NHS]',
@@ -1558,7 +1567,8 @@ const STORIES = {
       'Adrenal crisis is an emergency: inject steroid and still call 999.'
     ],
     sources: [
-      { t: 'Addison\'s disease, www.nhs.uk (updated 2025-09-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/addisons-disease/' }
+      { t: 'Addison\'s disease, www.nhs.uk (updated 2025-09-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/addisons-disease/' },
+      { t: 'Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology. 2023. https://doi.org/10.3389/fendo.2023.1285901. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2023.1285901' }
     ],
     must: ['Hospital treatment of an adrenal crisis'],
     gaps: [
@@ -1730,10 +1740,12 @@ const STORIES = {
         'Endometriosis can cause, at any time, lower tummy and back pain, pain on opening the bowels or passing urine, pain during or after sex, and extreme tiredness [NHS]',
         'Endometriosis outside the pelvis, such as in the chest, may cause pain or bleeding there, with shortness of breath and coughing up blood [NHS]',
         'People with endometriosis may have difficulty getting pregnant and low mood or anxiety [NHS]'] },
-      { h: 'Why diagnosis takes time', section: 'Investigations', rows: [10, 11, 12, 13], bridge: 'Its symptoms look like several other conditions.', pts: [
+      { h: 'Why diagnosis takes time', section: 'Investigations', rows: [10, 11, 12, 13, 27, 28], bridge: 'Its symptoms look like several other conditions.', pts: [
         'Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome [NHS]',
         { t: 'A GP will ask about symptoms and relatives with endometriosis, and may examine the tummy and pelvis (including an internal exam) and do blood tests. [NHS]', full: 'A GP assessing possible endometriosis will ask about symptoms and any close relatives with endometriosis, and may do a physical examination of the tummy and pelvic area (including an internal vaginal exam) and blood tests' },
+        'Transvaginal ultrasound is considered the first-line imaging test for diagnosing endometriosis [Ortega-Gutiérrez 2025]',
         { t: 'Further tests include an ultrasound (of the tummy or inside the vagina), an MRI scan, and laparoscopy, a camera through a small cut, which can confirm the diagnosis. [NHS]', full: 'Further tests for endometriosis include an ultrasound scan (of the tummy or inside the vagina), an MRI scan, and laparoscopy (a camera passed through a small cut in the tummy), which can confirm the diagnosis' },
+        'A normal ultrasound or MRI should not exclude endometriosis; if clinical suspicion and symptoms persist, referral to a specialised unit is recommended [Ortega-Gutiérrez 2025]',
         'During a laparoscopy, doctors may be able to remove areas of endometriosis [NHS]'] },
       { h: 'Managing it', section: 'Management', rows: [14, 15, 16, 17, 18, 19], pts: [
         'The cause of endometriosis is not known and there is no cure, but treatment can help manage symptoms such as pain [NHS]',
@@ -1750,7 +1762,8 @@ const STORIES = {
       'Laparoscopy can confirm the diagnosis; diagnosis often takes a long time.'
     ],
     sources: [
-      { t: 'Endometriosis, www.nhs.uk (updated 2024-08-27). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/endometriosis/' }
+      { t: 'Endometriosis, www.nhs.uk (updated 2024-08-27). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/endometriosis/' },
+      { t: 'Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14134757. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14134757' }
     ],
     gaps: [
       { t: 'Adenomyosis' },
@@ -1762,7 +1775,7 @@ const STORIES = {
   // built:Diverticulitis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Diverticulitis': {
     shape: 'comparison',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers diverticulosis, diverticular disease and diverticulitis, their symptoms, tests, treatment, medicines to avoid, complications and emergency signs. The gaps list why diverticula form, fibre advice and when a CT is needed.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers diverticulosis, diverticular disease and diverticulitis, their symptoms, tests, treatment, medicines to avoid, complications and emergency signs. The gaps list why diverticula form and fibre advice.',
     idea: 'Diverticula are small pouches in the bowel wall: having them without symptoms is diverticulosis, symptoms make it diverticular disease, and infection or inflammation of them is diverticulitis.',
     steps: [
       { h: 'Pouches in the bowel wall', section: 'Pathophysiology', rows: [2, 3], pts: [
@@ -1776,8 +1789,10 @@ const STORIES = {
           ['Diverticulosis', 'Diverticula that cause no symptoms'],
           ['Diverticular disease', 'Diverticula causing symptoms such as lower left tummy pain'],
           ['Diverticulitis', 'Infection or inflammation of the bowel with diverticula: severe constant pain, high temperature']], src: 'NHS', rule: 'Symptoms turn diverticulosis into diverticular disease; infection or inflammation makes it diverticulitis.' } },
-      { h: 'Tests and treatment', section: 'Management', rows: [7, 8, 10], bridge: 'Because symptoms can look like other conditions, tests help.', pts: [
+      { h: 'Tests and treatment', section: 'Management', rows: [7, 8, 10, 21, 33], bridge: 'Because symptoms can look like other conditions, tests help.', pts: [
         'Tests for diverticular disease or diverticulitis may include a blood test, a stool sample, colonoscopy or flexible sigmoidoscopy, and a CT scan [NHS]',
+        'In suspected acute diverticulitis, colonoscopy should be avoided because air inflation and instruments risk perforating the bowel [Tursi 2022]',
+        'Contrast-enhanced CT of the abdomen is suggested as the first-choice imaging in suspected acute left-sided colonic diverticulitis [Sartelli 2020]',
         'Symptoms of diverticular disease can be helped by painkillers such as paracetamol, bulk-forming laxatives for constipation and diarrhoea, and antispasmodics for cramps [NHS]',
         { t: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of perforation. [NHS]', full: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of bowel perforation' }] },
       { h: 'Complications and emergencies', section: 'Complications', rows: [11, 12, 13, 14], pts: [
@@ -1793,12 +1808,13 @@ const STORIES = {
       'Avoid NSAIDs and opioids such as codeine with diverticular disease.'
     ],
     sources: [
-      { t: 'Diverticular disease and diverticulitis, www.nhs.uk (updated 2023-09-07). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/' }
+      { t: 'Diverticular disease and diverticulitis, www.nhs.uk (updated 2023-09-07). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/' },
+      { t: 'Tursi A, Papa V, Lopetuso LR et al. When to Perform a Colonoscopy in Diverticular Disease and Why: A Personalized Approach. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12101713. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm12101713' },
+      { t: 'Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES. 2020. https://doi.org/10.1186/s13017-020-00313-4. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13017-020-00313-4' }
     ],
     must: ['When colonoscopy is safe', 'Ruling out bowel cancer', 'Who needs antibiotics'],
     gaps: [
-      { t: 'Why diverticula form, and fibre advice' },
-      { t: 'When a CT scan is needed' }
+      { t: 'Why diverticula form, and fibre advice' }
     ]
   },
   // built:Diverticulitis:end
@@ -2129,11 +2145,11 @@ const STORIES = {
           { t: 'High-dose steroids once it is suspected, before it is confirmed' },
           { ask: 'Any vision problems?', paths: [{ if: 'Yes', then: 'Same-day hospital eye appointment as well' }, { if: 'No' }] },
           { t: 'Blood tests and referral to a specialist' }], src: 'NHS; Bilton 2023' } },
-      { h: 'Then look for proof', section: 'Investigations', rows: [7, 8, 23, 24, 25], bridge: 'Steroids have started, but the diagnosis is still not confirmed. No single blood test will settle it.', pts: [
+      { h: 'Then look for proof', section: 'Investigations', rows: [7, 8, 23, 25, 41], bridge: 'Steroids have started, but the diagnosis is still not confirmed. No single blood test will settle it.', pts: [
         'A GP assessing temporal arteritis asks about symptoms and examines the temples, then arranges blood tests and referral to a specialist [NHS]',
         'Further tests for temporal arteritis may include an ultrasound scan of the temples or a temporal artery biopsy under local anaesthetic to look for signs of the condition [NHS]',
         { t: 'No routine blood marker definitively diagnoses it: CRP, ESR or plasma viscosity, and platelets are not specific, but with the clinical findings, imaging or biopsy they may add certainty. [Bilton 2023]', full: 'No routine blood marker definitively diagnoses giant cell arteritis: CRP, ESR or plasma viscosity, and platelet count are not specific, but used together with the clinical findings, vascular imaging or biopsy they may add diagnostic certainty' },
-        'The presence of skip lesions in giant cell arteritis is a widely known factor limiting the sensitivity of temporal artery biopsy (TAB) [Bilton 2023]'],
+        'A false-negative temporal artery biopsy is usually due to patchy disease, where inflamed areas of artery alternate with normal areas (skip lesions) [Monti 2023]'],
         more: [
         { t: 'Typical ultrasound finding: a dilated superficial temporal artery with a dark, non-compressible halo in its wall, though the halo is not pathognomonic. [Szekeres 2022]', full: 'The typical ultrasound finding in giant cell arteritis is a dilated superficial temporal artery with a non-compressible, dark (hypoechoic) halo in the vessel wall, though this halo sign is not unique to the condition' }] },
       { h: 'Staying safe on steroids', section: 'Management', rows: [11, 12, 13, 14, 15, 28, 29, 30, 34], bridge: 'The lower steroid dose may go on for several years, and it should not be stopped suddenly unless a doctor says so.', pts: [
@@ -2160,7 +2176,8 @@ const STORIES = {
       { t: 'Temporal arteritis, www.nhs.uk (updated 2023-08-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/giant-cell-arteritis/' },
       { t: 'Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine. 2022. https://doi.org/10.3389/fmed.2022.1066503. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2022.1066503' },
       { t: 'Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye. 2023. https://doi.org/10.1038/s41433-023-02433-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41433-023-02433-y' },
-      { t: 'Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus. 2022. https://doi.org/10.7759/cureus.27606. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.27606' }
+      { t: 'Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus. 2022. https://doi.org/10.7759/cureus.27606. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.27606' },
+      { t: 'Monti S, Schäfer VS, Muratore F et al. Updates on the diagnosis and monitoring of giant cell arteritis. Frontiers in Medicine. 2023. https://doi.org/10.3389/fmed.2023.1125141. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2023.1125141' }
     ],
     gaps: [
       { t: 'The age it usually starts (written, but waiting for a second source)' },
@@ -3302,9 +3319,11 @@ const STORIES = {
         more: [
         'Kidney infections are among the possible causes of CKD [NHS]',
         'Glomerulonephritis, meaning kidney inflammation, can cause CKD [NHS]'] },
-      { h: 'How it is found', section: 'Investigations', rows: [3, 5], bridge: 'A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.', pts: [
+      { h: 'How it is found', section: 'Investigations', rows: [3, 5, 22, 23], bridge: 'A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.', pts: [
         'Early kidney disease usually has no symptoms and may only be diagnosed when blood or urine tests performed for another reason show a possible kidney problem [NHS]',
-        'CKD can be diagnosed using blood and urine tests looking for high levels of certain substances that indicate the kidneys are not working properly [NHS]'] },
+        'CKD can be diagnosed using blood and urine tests looking for high levels of certain substances that indicate the kidneys are not working properly [NHS]',
+        'Measuring albumin or protein in the urine helps to show the type of CKD and its prognosis, and can also be a target for treatment [Borg 2023]',
+        'Kidney ultrasound and specific blood tests are further tools for finding the cause of CKD, with a kidney biopsy in selected or severe cases [Borg 2023]'] },
       { h: 'What else kidney disease affects', section: 'Complications', rows: [14, 16, 21], bridge: 'Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.', pts: [
         'CKD conveys a high risk for coronary artery disease, heart failure, arrhythmias and sudden cardiac death [Zoccali 2023]',
         { t: 'In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia. [Zoccali 2023]', full: 'Inappropriately low erythropoietin synthesis by failing kidneys, accumulation of uremic toxins, iron deficiency and inflammation all participate in the pathogenesis of anaemia in patients with CKD' }],
@@ -3325,8 +3344,8 @@ const STORIES = {
     sources: [
       { t: 'Overview - Chronic kidney disease, www.nhs.uk (updated 2023-03-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-disease/' },
       { t: 'Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology. 2024. https://doi.org/10.3390/pathophysiology31040052. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathophysiology31040052' },
-      { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
       { t: 'Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology. 2023. https://doi.org/10.1155/2023/9609266. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2023/9609266' },
+      { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
       { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' }
     ],
     must: ['Slowing progression, medicines to stop, and when dialysis is urgent', 'Blood in the urine: ruling out other causes'],
@@ -3360,6 +3379,12 @@ const STORIES = {
         table: { cap: 'When to seek help', head: ['Situation', 'Action'], rows: [
           ['Suspected DVT', 'Urgent GP appointment or NHS 111'],
           ['DVT symptoms with chest pain or shortness of breath', 'Call 999 or go to A&E']], src: 'NHS', rule: 'Chest pain or shortness of breath with DVT symptoms calls for emergency help.' } },
+      { h: 'Can a blood test rule it out?', section: 'Investigations', rows: [24, 25], pts: [
+        'A negative D-dimer effectively excludes DVT when the pretest probability is low or moderate [Liederman 2020]',
+        'D-dimer testing for venous thromboembolism, which includes DVT, often gives false-positive results in people with advanced age, cancer or inflammation, because its specificity is poor [Bedrouni 2025]'] },
+      { h: 'How ultrasound looks for a clot', section: 'Investigations', rows: [26, 27], pts: [
+        'Compression ultrasound is the imaging test used most often for DVT [Liederman 2020]',
+        'A negative ultrasound of the proximal leg veins rules out an important proximal DVT but does not exclude an isolated distal DVT, so the proximal scan may need to be repeated [Liederman 2020]'] },
       { h: 'Treatment', section: 'Management', rows: [31, 45], pts: [
         'Anticoagulation is the cornerstone of deep vein thrombosis (DVT) treatment; if it is contraindicated, an inferior vena cava filter is an option, preferably a retrievable one [Zhang 2025]',
         'For venous thromboembolism, which includes DVT, direct oral anticoagulants are considered the first-line treatment for most patients [Bedrouni 2025]'] },
@@ -3376,8 +3401,9 @@ const STORIES = {
       { t: 'DVT (deep vein thrombosis), www.nhs.uk (updated 2026-04-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/' },
       { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
       { t: 'Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal. 2023. https://doi.org/10.1186/s12959-023-00550-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12959-023-00550-y' },
-      { t: 'Zhang Y, Guo S, Xu J. Multifunctional applications and research advances of low-molecular-weight heparin. Frontiers in Pharmacology. 2025. https://doi.org/10.3389/fphar.2025.1585762. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fphar.2025.1585762' },
+      { t: 'Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine. 2020. https://doi.org/10.3390/jcm9113509. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm9113509' },
       { t: 'Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14217668. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14217668' },
+      { t: 'Zhang Y, Guo S, Xu J. Multifunctional applications and research advances of low-molecular-weight heparin. Frontiers in Pharmacology. 2025. https://doi.org/10.3389/fphar.2025.1585762. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fphar.2025.1585762' },
       { t: 'Kabashneh S, Singh V, Alkassis S. A Comprehensive Literature Review on the Management of Distal Deep Vein Thrombosis. Cureus. 2020. https://doi.org/10.7759/cureus.8048. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.8048' }
     ],
     must: ['Treatment: which anticoagulant and for how long'],
