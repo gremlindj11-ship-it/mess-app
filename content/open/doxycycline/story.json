@@ -1,0 +1,237 @@
+{
+  "topic": "Doxycycline",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how doxycycline works, its uses, sunlight sensitivity, raised intracranial pressure, oesophagitis, effects on teeth, interactions with metal ions, and advice.",
+  "not_covered": "The gaps list doses, the length of the gap from antacids or iron, and choices in pregnancy.",
+  "idea": "It grabs hold of metals such as calcium and iron. That explains much of its trouble, from stained teeth to indigestion tablets.",
+  "idea_rows": [
+    4,
+    14,
+    20
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It binds the bacterial ribosome, so bacteria can't make protein."
+        },
+        {
+          "row": 4,
+          "short": "It also grabs metals, which causes most of the side effects."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "It leaves mostly through the gut, so it is a safer option when kidneys are poor."
+        }
+      ]
+    },
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Some chest, urine, gum and sexually transmitted infections."
+        },
+        {
+          "row": 6,
+          "short": "Also acne, rosacea, and preventing malaria."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Pressure can rise in the head. It is one of its most dangerous effects."
+        },
+        {
+          "row": 9,
+          "short": "Skin that burns in the sun: red, blistered and peeling."
+        },
+        {
+          "row": 7,
+          "short": "Headache, sickness and a rash are common."
+        },
+        {
+          "row": 13,
+          "short": "Rarely: harm to the liver, pancreas or gullet, or a severe skin reaction."
+        }
+      ]
+    },
+    {
+      "h": "Who should avoid it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It settles in growing teeth and bone, and can stain teeth for good."
+        },
+        {
+          "row": 15,
+          "short": "So it isn't usually given to younger children."
+        },
+        {
+          "row": 17,
+          "short": "Nor usually in pregnancy, because of the baby's teeth."
+        },
+        {
+          "row": 18,
+          "short": "Nor usually while breastfeeding."
+        },
+        {
+          "row": 19,
+          "short": "Take care with liver disease, lupus and myasthenia gravis."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "It is usually for people aged 12 or over."
+        }
+      ]
+    },
+    {
+      "h": "What are they taking with it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Iron, zinc and antacids may not mix well with it."
+        },
+        {
+          "row": 21,
+          "short": "They stick to it, and both work less well. Leave a gap between them."
+        },
+        {
+          "row": 22,
+          "short": "On warfarin: watch closely for bleeding."
+        },
+        {
+          "row": 11,
+          "short": "With a retinoid such as isotretinoin, pressure in the head is more of a risk."
+        }
+      ]
+    },
+    {
+      "h": "How do they take it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "They should take it with a glass of water, sitting or standing, and not lie down soon after. It can irritate the throat."
+        },
+        {
+          "row": 25,
+          "short": "They should finish the course, even if they feel better."
+        },
+        {
+          "row": 24,
+          "short": "Best to avoid alcohol. It can stop it working."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Swallow it upright with water, and don't lie down for at least 30 minutes."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Doxycycline",
+          "url": "https://www.nhs.uk/medicines/doxycycline/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 30,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 29,
+          "short": "Taken more than prescribed: get help from NHS 111. Too much can sometimes be dangerous."
+        },
+        {
+          "row": 28,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Raised pressure in the head is the dangerous one.",
+    "Not usually used in pregnancy or breastfeeding.",
+    "Iron and antacids may not mix well with it."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "How long to leave between doxycycline and antacids or iron"
+    },
+    {
+      "t": "Which antibiotic to use in pregnancy"
+    }
+  ],
+  "predict": {
+    "q": "Someone on doxycycline has a headache that keeps getting worse. Which dangerous side effect do you think of?",
+    "opts": [
+      "Just a common side effect",
+      "A migraine from the infection",
+      "Raised pressure in the head"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Raised pressure in the head is one of the most dangerous side effects of tetracyclines.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "What dangerous side effect of tetracyclines can show as a headache?",
+    "check": [
+      "Raised intracranial pressure",
+      "It is one of their most dangerous side effects"
+    ],
+    "rows": [
+      10
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      20
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,217 @@
+{
+ "topic": "Acetylcysteine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "acet-sba-rash",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 23-year-old woman is having intravenous acetylcysteine after a paracetamol overdose. Thirty minutes into the first infusion she has flushing, itching and urticaria. Her blood pressure, oxygen saturation and breathing are normal. She had the same reaction to acetylcysteine two years ago.",
+   "task": "What best describes this reaction?",
+   "options": [
+    {
+     "t": "Anaphylactoid, so treatment is still needed",
+     "role": "key",
+     "rows": [
+      18,
+      20
+     ]
+    },
+    {
+     "t": "Immune allergy, so treatment is banned",
+     "role": "do not",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "These reactions are likely not immune-mediated, and a past reaction is not a barrier."
+    },
+    {
+     "t": "Paracetamol toxicity, so more is needed",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This damages the liver. It does not cause urticaria during an infusion."
+    },
+    {
+     "t": "Liver failure, so transplant is needed",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Transplantation is for a liver that keeps deteriorating."
+    },
+    {
+     "t": "A dosing error, so levels are needed",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "Common reactions occur early in the initial infusion, without any error."
+    }
+   ],
+   "idea": "Reactions to acetylcysteine are likely to be anaphylactoid, and the benefits of treatment outweigh the risks."
+  },
+  {
+   "id": "acet-sba-stagger",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 35-year-old man is brought to the emergency department after taking too much paracetamol. He cannot say when he took it, and it may have been spread over the day. He feels well. His weight is 70 kg, and his liver blood tests are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start acetylcysteine without delay",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Plot a level on the nomogram first",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The nomogram should not be used when the timing is in doubt."
+    },
+    {
+     "t": "Wait for his liver tests to rise",
+     "role": "do not",
+     "rows": [
+      12,
+      8
+     ],
+     "why": "Time to treatment helps decide severity, so waiting is harmful."
+    },
+    {
+     "t": "Treat only if he has risk factors",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Risk factors are no longer used to decide treatment."
+    },
+    {
+     "t": "Refer him for liver transplantation",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is for liver injury that keeps getting worse despite treatment."
+    }
+   ],
+   "idea": "If the timing is in doubt or the overdose was staggered, acetylcysteine should be given without delay."
+  },
+  {
+   "id": "acet-sba-mech",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 19-year-old woman is treated with acetylcysteine after a paracetamol overdose. A timed level was above the treatment line. A medical student asks how the infusion protects her liver. Her liver blood tests have stayed normal.",
+   "task": "Which mechanism best answers the question?",
+   "options": [
+    {
+     "t": "Restoring glutathione in liver cells",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Binding paracetamol in the gut",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Acetylcysteine acts in the liver, not on paracetamol in the gut."
+    },
+    {
+     "t": "Blocking the enzyme that makes NAPQI",
+     "role": "do not",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "It allows NAPQI to be detoxified. It does not stop its formation."
+    },
+    {
+     "t": "Blocking immune attack on the liver",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The injury comes from oxidative stress and mitochondrial damage."
+    },
+    {
+     "t": "Speeding kidney clearance of the drug",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Its action is to provide cysteine and restore glutathione."
+    }
+   ],
+   "idea": "Acetylcysteine provides cysteine and restores glutathione, so NAPQI can be detoxified."
+  },
+  {
+   "id": "acet-sba-preg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 31-year-old woman who is 18 weeks pregnant comes to hospital after a paracetamol overdose. Her timed level is above the treatment line. She is worried that an infusion could harm her baby. She has no allergies, and her observations are normal.",
+   "task": "What is the most appropriate advice about acetylcysteine?",
+   "options": [
+    {
+     "t": "Give it as early as possible",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Give it only after delivery",
+     "role": "do not",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Late treatment was linked with miscarriage and fetal death."
+    },
+    {
+     "t": "Give it only if the liver fails",
+     "role": "do not",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "A level above the line is enough reason to treat."
+    },
+    {
+     "t": "Give it after a fetal scan",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "A scan should not delay treatment."
+    },
+    {
+     "t": "Give a lower dose for safety",
+     "role": "do not",
+     "rows": [
+      9,
+      22
+     ],
+     "why": "Doses come from weight-based tables. The advice in pregnancy is to treat early."
+    }
+   ],
+   "idea": "Pregnant women with a paracetamol overdose should be treated with acetylcysteine as early as possible."
+  }
+ ]
+}
