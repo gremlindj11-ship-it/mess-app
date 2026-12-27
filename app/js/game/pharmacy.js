@@ -248,7 +248,7 @@ ${sn ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="La
     const was = g.seen.pharmfix || 0; g.seen.pharmfix = FX.n; save();
     if (FX.n > 1 && FX.n - was === 1 && !phStill()) { const t0 = performance.now(), id = FX.last.id, tick = (now) => { const t = (now - t0) / 900; if (t >= 1 || !cv.isConnected) { spark = null; draw(); return; } spark = { id, t }; draw(); requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
   }
-  if (!g.seen.pharm1 && !SCN && !PHG) { g.seen.pharm1 = true; save(); phScene(1); }
+  if (!g.seen.pharm1 && !SCN && !PHG) { g.seen.pharm1 = true; save(); phScene(1, (whole) => { if (!$('#pharm')) return; render(); if (whole) return pharmPlay('calm'); const b = document.querySelector('.phgo'); if (b) b.scrollIntoView({ block: 'center' }); }, 'Tap to start'); } // the pharmacist has just said how to play, so the last tap starts a calm shift; skipping lands on the start buttons
 }
 const PH_TOOLS = ['volume', 'infusion', 'doseweight'];
 const GICO = {
@@ -267,12 +267,12 @@ const PH_SAY = {
   2: { ph: ['It moved. A year of estates tickets, and what it wanted was sums.', 'I am keeping the slips. Pinned up, where the shutter can see them.'],
     pet: { lub: 'It opened for you. Took me years to get that from anyone.', zip: 'Open already. I had a run-up planned.', nox: 'Open. I preferred it mysterious.', vee: 'An open hatch. I will stay this side. Mostly.', mito: 'I loosened it. Probably.', pip: 'Open. Shame. I liked the limbo.' } }
 };
-function phScene(n, done) {
+function phScene(n, done, last) { // last: what the final tap does, when it does more than close the scene
   const S = PH_SAY[n], k = phPet(), C = gCols(), g = phData(), pet = phPetImg(), sfx = phSfx();
   const ph = (say, fx) => ({ who: 'The pharmacist', face: phFace(), say, fx, pitch: 300 }), me = (say) => ({ who: PETS[k].name, face: petArt(k, 'hello', typeof petAcc === 'function' ? petAcc() : ''), say, pitch: 440 });
   const beats = n === 1 ? [ph(S.ph[0], 'rattle'), ...(k ? [me(S.pet[k])] : []), ph(S.ph[1]), ph(S.ph[2])] : [ph(S.ph[0], 'open'), ph(S.ph[1], 'pin'), ...(k ? [me(S.pet[k])] : [])];
   scenePlay({
-    name: n === 1 ? 'The stuck shutter' : 'The shutter opens', beats, sfx,
+    name: n === 1 ? 'The stuck shutter' : 'The shutter opens', beats, sfx, last,
     start: (v, f) => { v.open = 0; v.tilt = .02; v.pins = n === 1 ? g.pharm.shifts : Math.max(0, g.pharm.shifts - 1); v.zoom = 1; v.dark = 0; v.title = 0;
       if (n === 1 && !f.reduce) {                                                  // the opening shot: the light comes up, the camera pulls back from the hatch, a title card
         v.zoom = 1.7; v.dark = .8; f.to(v, { dark: 0 }, 900, 'out', 150);
@@ -289,7 +289,7 @@ function phScene(n, done) {
       if (v.dark > 0) { c.fillStyle = 'rgba(46,35,64,' + v.dark + ')'; c.fillRect(0, 0, GW, 190); }
       if (v.title > .02) { const t = Math.min(1.08, v.title); c.save(); c.translate(195, 95); c.scale(t, 1); c.fillStyle = 'rgba(74,53,80,.3)'; c.fillRect(-118, -25, 240, 56); c.fillStyle = '#FFF9EC'; c.fillRect(-120, -28, 240, 56); c.strokeStyle = '#D9A08C'; c.lineWidth = .8; c.strokeRect(-116, -24, 232, 48); c.fillStyle = '#7A5583'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '600 9px Georgia,"Times New Roman",serif'; c.fillText('M E S S   H O S P I T A L', 0, -12); c.fillStyle = '#4A3550'; c.font = '700 25px Georgia,"Times New Roman",serif'; c.fillText('The Pharmacy', 0, 8); c.restore(); }
     }
-  }, () => { if (done) done(); else if ($('#pharm')) render(); });
+  }, (whole) => { if (done) done(whole); else if ($('#pharm')) render(); });
 }
 let PH_SFX = null;
 function phSfx() { if (!PH_SFX) PH_SFX = new Sfx(); PH_SFX.set(!!phData().sound); return PH_SFX; }

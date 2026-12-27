@@ -95,12 +95,14 @@ document.addEventListener('input', (e) => {
   ui.hfindQ = t.value; out.innerHTML = hfindOut(t.value);
 });
 function hfindOut(v) {
-  v = String(v || ''); const hits = homeFindHits(v), places = placeRows(v), sub = ({ t, also }) => [also, t.kind === 'd' ? 'Drug' : t.kind === 'p' ? BEYOND : t.area].filter(Boolean).join(' · ');
+  v = String(v || ''); const hits = homeFindHits(v), named = placeRows(v, true), places = placeRows(v, false), sub = ({ t, also }) => [also, t.kind === 'd' ? 'Drug' : t.kind === 'p' ? BEYOND : t.area].filter(Boolean).join(' · ');
   // A symptom opens its own page, as in Learn. One named exactly comes before topics that only share a word with it.
   const near = hits.some(h => h.near), syms = v.trim().length > 1 && typeof symMatch === 'function' ? symMatch(v).filter(s => symFind(s.re).shows.length).slice(0, 3) : [], first = !hits.length || syms.length && syms[0].exact && hits[0].t.name.toLowerCase() !== v.trim().toLowerCase();
   const S = syms.map(s => `<button class="hfindhit" data-a="hfindsym" data-v="${esc(s.n)}"><b>${esc(s.n)}</b><span class="s m">Symptom</span></button>`).join(''), T = hits.map(h => `<button class="hfindhit"${h.near ? ' data-near' : ''} data-a="hfindgo" data-v="${esc(h.t.name)}"><b>${esc(h.t.name)}</b><span class="s m">${esc(sub(h))}</span></button>`).join('');
-  if (T || S || places) return (near ? '<p class="s m" style="margin:8px 0 0">Did you mean</p>' : '') + (first ? S + T : T + S) + places;
-  return v.trim().length < 2 ? '' : `<p class="s m" style="margin:8px 0 0">No topic by that name. ${typeof symHits === 'function' && symHits(v) ? '<button class="tlink" data-a="hfindin">See where stories mention it</button>' : '<button class="tlink" data-a="go" data-v="Topics">See all topics</button>'}</p>`;
+  // A place named in full comes first, unless a topic or symptom has that very name. Nothing by name: the story lines that say it, right here.
+  const low = v.trim().toLowerCase(), own = syms.length && syms[0].exact || hits.some(h => !h.near && (h.t.name.toLowerCase() === low || (h.also || '').toLowerCase() === low)), lines = !T && !S && !named && typeof symLines === 'function' ? symLines(v) : '';
+  if (T || S || places || named || lines) return (own ? '' : named) + (near ? '<p class="s m" style="margin:8px 0 0">Did you mean</p>' : '') + (first ? S + T : T + S) + (own ? named : '') + lines + places;
+  return v.trim().length < 2 ? '' : `<p class="s m" style="margin:8px 0 0">Nothing by that name. <button class="tlink" data-a="go" data-v="Topics">See all topics</button>${inClaude() ? '' : ' or <a class="tlink" href="../help.html" target="_blank" rel="noopener">look in Help</a>'}</p>`;
 }
 // Notes the topic you're on (called after each draw) and, as you read a story, the step you've reached.
 // The topic you open is noted, unless you're partway through a story: then only reading another story (scrolling it) moves

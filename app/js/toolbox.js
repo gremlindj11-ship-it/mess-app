@@ -30,7 +30,7 @@ const TB = {
   home: ['Toolbox', () => {
     const pins = LINKS.filter(l => db.pins[l.name]), links = db.pages.Links !== false;
     return (pins.length ? `<div class="tbpins" aria-label="Pinned links">${pins.map(l => `<a class="tbpin" ${tbLink(l)}>${esc(l.name)} <span aria-hidden="true">↗</span></a>`).join('')}</div>` : '')
-      + tbUl([db.pages.Tools !== false && tbRow('calc', 'Calculators', '', CALCS.length, 'toolbox', 'calc'), links && tbRow('links', 'Links', 'Good sites elsewhere', LINKS.length, 'toolbox', 'links'), tbRow('files', 'Bring your work in', 'Notes, slides, flashcards', '', 'lecopen')]) + tbCandle();
+      + tbUl([db.pages.Tools !== false && tbRow('calc', 'Calculators', '', CALCS.length, 'toolbox', 'calc'), links && tbRow('links', 'Links', 'Good sites elsewhere', LINKS.length, 'toolbox', 'links'), tbRow('files', 'Bring your work in', 'Notes, slides, flashcards', '', 'lecopen'), tbRow('ask', 'Help', inClaude() ? 'A short tour' : 'The guide, a tour, or message Sofia', '', 'toolbox', 'help')]) + tbCandle();
   }],
   calc: ['Calculators', () => {
     const q = (ui.calcQ || '').trim().toLowerCase(), open = (db.wins || []).map(w => w.id), cats = [...new Set(CALCS.map(c => c.cat))].map(cat => [cat, CALCS.filter(c => c.cat === cat && (c.name + ' ' + cat).toLowerCase().includes(q))]).filter(x => x[1].length);
@@ -41,6 +41,8 @@ const TB = {
     return `<p>Good sites for what Mess doesn’t do. A pinned one sits at the top of the Toolbox.</p><ul class="tbl">${[...LINKS].sort((a, b) => rank(b) - rank(a)).map(l => { const on = !!db.pins[l.name]; return `<li class="tblink"><a class="tbr" ${tbLink(l)}><span><b>${esc(l.name)} <span aria-hidden="true">↗</span></b><small>${esc(l.why)}</small></span></a><button class="ib${on ? ' on' : ''}" data-a="pin" data-v="${esc(l.name)}" aria-pressed="${on}" aria-label="Pin ${esc(l.name)}" title="${on ? 'Unpin' : 'Pin'}">${tbIc('pin')}</button></li>`; }).join('')}</ul>`;
   }, 'home'],
   wax: ['Your wax this week', () => { const d = waxWeek(); return `<div class="waxrow">${waxPile(d)}<ul class="waxst"><li><b>${waxFmt(d.reduce((a, x) => a + x[1][0], 0))}</b><span>lit this week</span></li><li><b>${d.reduce((a, x) => a + x[1][1], 0)}</b><span>candles</span></li><li><b>${waxFmt(Math.max(0, ...d.map(x => x[1][2])))}</b><span>longest</span></li></ul></div>`; }, 'home'],
+  // One place for help, opened from the Toolbox, the ? panel, You and Find anything. The message link opens the form in mailpanel.js.
+  help: ['Help', () => { const out = (ic, t, s, href, more = '') => `<li><a class="tbr" href="${href}"${more}>${tbIc(ic)}<span><b>${t}</b><small>${s}</small></span>${tbIc('go')}</a></li>`, web = !inClaude(); return tbUl([web && out('book', 'Help guide', 'How every part works', '../help.html', ' target="_blank" rel="noopener"'), tbRow('look', 'Show me around', 'A short tour', '', 'tourstart'), web && out('pen', 'Message Sofia', 'Something broken, or an idea', 'mailto:hello@messmed.co.uk?subject=Mess'), tbRow('pages', 'What moved', 'Where the old tabs went', '', 'toolbox', 'moved')]); }, 'home'],
   // Where the old tabs went. Every line goes there.
   moved: ['What moved', () => `<p>Nothing has gone. Tap a line to go there.</p>${tbUl([
     db.pages.Topics !== false && tbRow('book', 'Topics', 'Now Learn', '', 'go', 'Topics'), db.pages.Practice !== false && tbRow('ask', 'Practice', 'Now Practise', '', 'go', 'Practice'),
@@ -48,7 +50,7 @@ const TB = {
     db.pages.Links !== false && tbRow('links', 'Links', 'In the Toolbox', '', 'toolbox', 'links'), db.pages.Tools !== false && tbRow('calc', 'Calculators', 'In the Toolbox', '', 'toolbox', 'calc'), petOn() && tbRow('candle', 'Focus candle', 'In the Toolbox', '', 'toolbox', 'home'),
     tbRow('files', 'Bring your work in', 'In the Toolbox, or + on Learn', '', 'toolbox', 'home'), tbRow('me', 'Me and Backup', 'Now You, at the top right', '', 'go', 'Profile')])}`],
   yours: ['Make it yours', () => `<h3>Ways to practise</h3>${typeof waySheet === 'function' ? waySheet() : ''}<h3>How Mess looks</h3>${tbUl([
-    tbRow('home', 'Arrange Home', '', '', 'tbhome'), tbRow('look', 'Colours', '', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'goto', 'Profile/look'), tbRow('pet', 'Your buddy', '', petOn() ? petName() : 'Off', 'goto', 'Profile/pet'),
+    tbRow('home', 'Arrange Home', '', '', 'tbhome'), db.pages.Placement !== false && tbRow('pen', 'Open Mess on a quick note', 'On the days you pick', noteDays().length ? noteDays().length + (noteDays().length === 1 ? ' day' : ' days') : 'Off', 'tbnote'), tbRow('look', 'Colours', '', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'goto', 'Profile/look'), tbRow('pet', 'Your buddy', '', petOn() ? petName() : 'Off', 'goto', 'Profile/pet'),
     tbRow('pen', 'Case write-ups', '', db.layout.length + (db.layout.length === 1 ? ' section' : ' sections'), 'goto', 'Profile/write'), tbRow('pages', 'Turn pages off', '', '', 'goto', 'Profile/pages')])}`]
 };
 let TB_KEY = '', TB_FROM = ['toolbox', '']; // the press that fetched this file came before it could listen
@@ -65,18 +67,19 @@ Object.assign(act, {
   morelen: (v) => { if (!PF_LENS.includes(+v)) return; act.pflen(v); if (PF) { pfDraw(); toast(ui.pfSay); } render(); },
   tblight: () => { pfStart(pfSet().len, false); render(); toast('Candle lit. It stays lit wherever you go in Mess.'); const h = document.getElementById('tbh'); if (h) h.focus({ preventScroll: true }); },
   tbblow: () => { act.pfstop(); render(); const h = document.getElementById('tbh'); if (h) h.focus({ preventScroll: true }); },
+  tbnote: () => { ui.curId = null; ui.curAuto = false; ui.skillsOpen = false; ui.noteSet = true; go('Placement'); }, // the days are picked beside the log box (js/note.js)
   tbhome: () => { go('Today'); if (isPhone()) act.todayedit(); else if (act.lharr && document.getElementById('lhome')) act.lharr(); else act.todayedit(); }
 });
 { const draw = render; render = function () { const r = draw.apply(this, arguments); tbPaint(); return r; }; }
 // What leads somewhere else takes the sheet with it.
-const TB_GO = ['go', 'goto', 'lecopen', 'petfocus', 'winopen', 'tbhome'];
+const TB_GO = ['go', 'goto', 'lecopen', 'petfocus', 'winopen', 'tbhome', 'tbnote', 'tourstart'];
 document.addEventListener('click', (e) => {
   const s = document.getElementById('tbx'), b = e.target.closest && e.target.closest('[data-a]'); if (!s) { TB_FROM = b ? [b.dataset.a, b.dataset.v || ''] : null; return; }
   if (e.target === s) { e.stopPropagation(); act.tbshut(); return; }
   if (b && s.contains(b) && TB_GO.includes(b.dataset.a)) { ui.tbx = null; setTimeout(() => { if (!ui.tbx) tbPaint(); }, 0); }
 }, true);
 document.addEventListener('keydown', (e) => {
-  const b = document.getElementById('tbx'); if (!b) return; if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); act.tbshut(); return; }
+  const b = document.getElementById('tbx'); if (!b || document.getElementById('mailov')) return; /* the message form has the keys */ if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); act.tbshut(); return; }
   if (e.key !== 'Tab') return; const l = [...b.querySelectorAll('button,input,a[href]')].filter(x => x.offsetParent), i = l.indexOf(document.activeElement);
   if (e.shiftKey ? i <= 0 : i === l.length - 1) { e.preventDefault(); l[e.shiftKey ? l.length - 1 : 0].focus(); }
 }, true);

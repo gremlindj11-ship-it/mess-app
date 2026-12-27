@@ -82,19 +82,23 @@ const PLACES = () => { const has = (id) => gameList().some(g => g[0] === id), se
   ['Golden Hour', 'Game: sums and drug charts for the PSA', 'Practice/Pharmacy', 'golden hour games psa prescribing pharmacy sums rush chart scan drug calculations dose doses', has('pharm')],
   ['On call', 'Game: a short shift on a ward', 'Practice/On call', 'on call games ward shift', has('ward')],
   ['Bedside', 'Game: a patient you clerk yourself', 'Practice/Bedside', 'bedside games clerking patient', has('bside')],
-  ['Beat runner', 'Game: a quick one in Games', 'Games', 'beat runner games arcade', has('beat')],
+  ['Beat runner', 'Game: a quick one in Games', 'Games', 'beat runner, games, arcade, rhythm game', has('beat')],
   ['All games', 'Every game in one place', 'Games', 'all games arcade hospital play', gameList().length > 0],
   ['Prescribing', 'Practise for the PSA', 'Practice/Prescribing', 'prescribing psa drug calculations', sec],
-  ['OSCE', 'Practise: patients and stations', 'Practice/OSCE', 'osce stations', sec],
-  ['Questions', 'Practise: exam-style', 'Practice/Questions', 'questions sba quiz', sec],
-  ['Exam', 'Practise: timed, answers at the end', 'Practice/Exam', 'exam mock paper timed', sec],
-  ['Flashcards', 'Practise: review and Anki', 'Practice/Flashcards', 'flashcards anki', sec],
+  ['OSCE', 'Practise: patients and stations', 'Practice/OSCE', 'osce, osces, osce stations, stations, history taking, partner mode, with a friend, examination, communication skills', sec],
+  ['Questions', 'Practise: exam-style', 'Practice/Questions', 'questions, sba, sbas, quiz, mcq, mcqs, question bank, qbank, build-up, shuffle, exam style', sec],
+  ['Exam', 'Practise: timed, answers at the end', 'Practice/Exam', 'exam, exam mode, mock, mock exam, paper, timed, timed paper, timed exam', sec],
+  ['Flashcards', 'Practise: review and Anki', 'Practice/Flashcards', 'flashcards, flash cards, cards, my cards, anki, spaced repetition, review', sec],
+  ['Consultant', 'Practise: talk a case through', 'Practice/Consultant', 'consultant, talk to a consultant, case discussion, ward round, viva', sec],
   ['ECGs', 'Toolbox, Links: the best places to read them', 'Links/Imaging and ECGs', 'ecg ecgs ekg electrocardiogram heart tracing', db.pages.Links !== false],
   ['X-rays and scans', 'Toolbox, Links: cases and tutorials', 'Links/Imaging and ECGs', 'chest x-ray chest xray chest x ray cxr xrays xray x-ray x-rays x ray radiology imaging ct scan mri scans abdominal xray', db.pages.Links !== false],
   ['Calculators', 'Toolbox: every calculator', 'Tools', 'calculators scores', db.pages.Tools !== false]
 ].filter(p => p[4]); };
 // Each word typed has to start a word in its list (the rest of the app's pages, settings and calculators are fdPlaces in find.js): "psa", "game", "golden h".
-const placeFind = (q) => { q = String(q || '').trim().toLowerCase().replace(/\s+/g, ' '); if (q.length < 3) return []; const w = q.split(' '), named = (p) => p[0].toLowerCase().startsWith(q) ? 0 : 1; return [...PLACES(), ...(typeof fdPlaces === 'function' ? fdPlaces(q) : [])].filter(p => w.every(x => (' ' + p[3]).includes(' ' + x))).sort((a, b) => named(a) - named(b)).slice(0, 6); };
-const placeRows = (q) => placeFind(q).map(p => `<button class="hfindhit" data-a="placego" data-v="${p[2]}"><b style="white-space:nowrap">${p[0]}</b><span class="s m">${p[1]}</span></button>`).join('');
-Object.assign(act, { placego: (v) => { ui.hfindQ = ''; ui.tq = ''; if (v.startsWith('calc:')) act.winopen(v.slice(5)); else if (v === 'do:import') act.lecopen(); else if (v === 'do:focus') act.petfocus(); else goTo(v); } });
+// placeIs: a place's own name or one of its phrases, typed in full. Two letters only count that way ("AI").
+const placeIs = (p, q) => { q = String(q || '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/’/g, "'"); return p[0].toLowerCase().replace(/’/g, "'") === q || p[3].split(', ').includes(q); };
+const placeFind = (q) => { q = String(q || '').trim().toLowerCase().replace(/\s+/g, ' '); if (q.length < 2) return []; const all = q.replace(/’/g, "'").split(' '), kept = all.filter(x => !/^(a|an|the|my|to|of|i|do|is|in|on|for|me|this|it)$/.test(x)), w = kept.length ? kept : all /* "my cards" is cards */, named = (p) => placeIs(p, q) ? 0 : p[0].toLowerCase().startsWith(q) ? 1 : 2, two = q.length < 3; return [...PLACES(), ...(typeof fdPlaces === 'function' ? fdPlaces(q) : [])].filter(p => two ? placeIs(p, q) : placeIs(p, q) || w.every(x => (' ' + p[3]).includes(' ' + x))).sort((a, b) => named(a) - named(b)).slice(0, 6); };
+const placeRow = (p) => `<button class="hfindhit" data-a="placego" data-v="${p[2]}"><b style="white-space:nowrap">${p[0]}</b><span class="s m">${p[1]}</span></button>`;
+const placeRows = (q, is) => placeFind(q).filter(p => is === undefined || placeIs(p, q) === is).map(placeRow).join('') + (is === true || typeof fdMineRows !== 'function' ? '' : fdSkills(q) + fdSites(q) + fdMineRows(q)); // then what is the student's own (find.js)
+Object.assign(act, { placego: (v) => { ui.hfindQ = ''; ui.tq = ''; if (v.startsWith('calc:')) act.winopen(v.slice(5)); else if (v === 'do:import') act.lecopen(); else if (v === 'do:focus') act.petfocus(); else if (v.startsWith('act:')) { const [, a, x] = v.split(':'); act[a](x || ''); } else if (v.startsWith('help:')) window.open('../help.html' + (v.length > 5 ? '#' + v.slice(5) : ''), '_blank', 'noopener'); else goTo(v); } });
 Object.assign(act, { gamefav: (id) => { if (!gameList().some(g => g[0] === id)) return; const f = gameFavs(); db.favGames = f.includes(id) ? f.filter(k => k !== id) : [...f, id]; if (!f.includes(id)) db.todayOn.play = true; /* a new star always shows, even if the band was closed with its x */ if (typeof lhStar === 'function' && !isPhone() && !lhDb().old) lhStar(!f.includes(id)); /* the laptop's own Home */ save(); render(); const b = document.querySelector(`[data-a="gamefav"][data-v="${id}"]`); if (b) b.focus(); } });

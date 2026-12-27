@@ -33,11 +33,11 @@ const PH_ME = {
 };
 const phAi = () => ui.sample || aiReady() ? 'On' : PROVIDERS[db.ai] ? 'Needs your key' : db.builtin && db.builtin.ok === false ? (db.ai === 'own' ? 'Your own AI' : 'Off') : 'Free AI on';
 function phMe() {
-  const p = db.profile, nm = (p.name || '').trim(), on = ['Practice', 'Gaps', 'Topics', 'Placement', 'Links', 'Tools'].filter(x => db.pages[x] !== false).length + 1, kind = typeof rdKind === 'function' ? rdKind() : '';
+  const p = db.profile, nm = (p.name || '').trim(), kind = typeof rdKind === 'function' ? rdKind() : '';
   const saved = db.lastBackup ? new Date(db.lastBackup).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
   return `${phHead('You')}${phSay()}${damagedRow()}${spaceRow()}
 <button class="mewho mcard" data-a="phs" data-v="about"><i aria-hidden="true">${nm ? esc(nm[0].toUpperCase()) : '?'}</i><span><b>${esc(nm || 'About you')}</b><small>${esc([p.year, p.uni].filter(Boolean).join(' · ') || 'Your name, year and uni')}</small></span>${phIc('go', 'phgoes')}</button>
-${phUl([phRow('pet', 'Your buddy', petOn() ? petName() : 'Off', 'pet'), phRow('look', 'Colours', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'look'), typeof rdRow === 'function' && phRow('read', 'Reading and sound', kind === 'rec' ? 'Mess voice' : kind === 'natural' ? 'Natural voice' : 'Device voice', 'read'), phRow('ai', 'AI', phAi(), 'ai'), phRow('fix', 'Case write-ups', db.layout.length + (db.layout.length === 1 ? ' section' : ' sections'), 'write'), phRow('pages', 'Pages', on + ' on', 'pages'), ui.mcp && phRow('link', 'Your apps', '', 'apps'), phRow('save', 'Backup', saved && 'Saved ' + saved, 'save'), !inClaude() && phRow('install', 'Install Mess', installedApp() ? 'Installed' : '', 'install'), phRow('help', 'Help', '', 'help')])}${pfBits().tour}`;
+${phUl([phLi('tune', 'Make it yours', 'Colours, buddy, pages', 'toolbox', 'yours'), typeof rdRow === 'function' && phRow('read', 'Reading and sound', kind === 'rec' ? 'Mess voice' : kind === 'natural' ? 'Natural voice' : 'Device voice', 'read'), phRow('ai', 'AI', phAi(), 'ai'), ui.mcp && phRow('link', 'Your apps', '', 'apps'), phRow('save', 'Backup', saved && 'Saved ' + saved, 'save'), !inClaude() && phRow('install', 'Install Mess', installedApp() ? 'Installed' : '', 'install'), phLi('help', 'Help', '', 'toolbox', 'help')])}${pfBits().tour}`;
 }
 
 // ---------- Games
@@ -98,10 +98,10 @@ function phNext() {
   const m = Math.max(1, Math.round(s.length * 1.2)); return card('Up next', `${s.length} question${s.length === 1 ? '' : 's'}`, `About ${m} minute${m === 1 ? '' : 's'}. ${buOnLine(s)}`, 'waynext', '');
 }
 function phPrac() {
-  const off = wayOff();
+  const off = wayOff(), ways = wayNow(), how = db.pages.Gaps !== false ? phUl([phLi('bars', 'How it’s going', '', 'go', 'Gaps')]) : ''; // with many ways on it goes first, or it falls off the screen
   return `${phHead('Practise')}${phSay()}${phNext()}
-${phUl(wayNow().map(([k, t, s, n, w]) => { const c = n(); return phLi(k, t, c ? c + (w || '') : '', k === 'Games' ? 'go' : 'goto', k === 'Games' ? k : 'Practice/' + k); }))}
-${db.pages.Gaps !== false ? phUl([phLi('bars', 'How it’s going', '', 'go', 'Gaps')]) : ''}
+${ways.length > 4 ? how : ''}${phUl(ways.map(([k, t, s, n, w]) => { const c = n(); return phLi(k, t, c ? c + (w || '') : '', k === 'Games' ? 'go' : 'goto', k === 'Games' ? k : 'Practice/' + k); }))}
+${ways.length > 4 ? '' : how}
 <button class="phr wayplus" data-a="phs" data-v="ways">${phIc(off ? 'ways' : 'waysset')}<span>${off ? 'More ways to practise' : 'Ways to practise'}</span><em>${off ? off + ' tucked away' : 'all on'}</em></button>`;
 }
 act.waynext = () => { ui.prHome = false; ui.mode = 'Questions'; act.qgo('All'); window.scrollTo(0, 0); };
@@ -117,8 +117,8 @@ const statsPage = gaps;
 { const m = games; games = function () { if (!isPhone()) return m(); PH_ON = 2; return phGames(); }; }
 { const m = gaps; gaps = function () { if (!isPhone()) return m(); PH_ON = 2; return phStats(); }; }
 { const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Learn')) return h; PH_ON = 2; return phTopics(h); }; }
-// Placement: the strip goes.
-{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; PH_ON = db.cases.some(c => c.id === ui.curId) ? 1 : 2; return phOff() + h; }; }
+// Placement: the strip goes, and the list has the page's name over it.
+{ const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; const one = db.cases.some(c => c.id === ui.curId); PH_ON = one ? 1 : 2; return (one ? phOff() : phHead('Placement')) + h; }; }
 // ---------- the sheet. It is drawn with the page (flow.js, shell), so every control in it works and redraws as it does on a computer.
 // ui.phs: { p: the page it belongs to, k: which one }.
 const phTidy = (t, h) => h.replace(new RegExp('<h2[^>]*>\\s*' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*</h2>'), ''); // the sheet's own bar already says it

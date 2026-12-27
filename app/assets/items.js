@@ -8665,7 +8665,7 @@ const ITEMS = {
     "id": "hf-what-to-tell-patient",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What heart failure means",
+    "story_step": "Treatment",
     "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -8768,7 +8768,7 @@ const ITEMS = {
     "id": "hf-sba-type",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What heart failure means",
+    "story_step": "Why it happens",
     "stem": "A 78-year-old woman with obesity and chronic kidney disease has had increasing breathlessness on exertion and ankle swelling for 4 months. Echocardiography shows a normal ejection fraction with diastolic dysfunction.",
     "task": "What is the most likely diagnosis?",
     "options": [

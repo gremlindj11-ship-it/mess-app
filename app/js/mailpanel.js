@@ -107,7 +107,7 @@ textarea.mailin{min-height:120px;resize:vertical}
   });
   document.addEventListener('keydown', (e) => {
     const o = $('mailov'); if (!o) return;
-    if (e.key === 'Escape') { e.stopPropagation(); wantShut(); return; }
+    if (e.key === 'Escape') { e.stopImmediatePropagation(); wantShut(); return; }
     if (e.key === 'Tab') { const f = [...o.querySelectorAll('textarea, input:not([tabindex="-1"]), button, a[href]')], first = f[0], last = f[f.length - 1], inside = f.includes(document.activeElement);
       if (!inside || (e.shiftKey && document.activeElement === first)) { e.preventDefault(); (e.shiftKey ? last : first).focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
   }, true);

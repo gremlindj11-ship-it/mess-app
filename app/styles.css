@@ -1,5 +1,5 @@
 :root{--bg:#F6EEDD;--surface:#FFFAF0;--line:#E9DCC3;--text:#2A2040;--muted:#66586F;--acc:#2B2152;--mark:var(--acc);--on:#FFF6E2;--soft:#FFD76A;--warm:#FFCDB0;--onwarm:#7A1405;--mx:-999px;--my:-999px}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--text) 38%,transparent) transparent}
 body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.45 Geist,system-ui,sans-serif;transition:background .3s}
 a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--mark);outline-offset:2px}
@@ -435,6 +435,7 @@ details:not([open])>.ddmenu{display:none}
 .topfind>svg{position:absolute;left:14px;top:11px;width:22px;height:22px;color:var(--muted);pointer-events:none}
 .topfind input{display:block;width:100%;height:44px;padding:0 14px 0 46px;border:0;border-radius:99px;background:var(--bg);color:var(--text);font:inherit;font-size:16px;-webkit-appearance:none;appearance:none}.topfind input::placeholder{color:var(--muted);opacity:1}
 .topfind .hfindout:empty{display:none}.topfind .hfindout:not(:empty){position:absolute;z-index:40;top:50px;left:0;right:0;max-height:min(60dvh,460px);overflow:auto;margin:0;padding:6px 14px 10px;border-radius:var(--r-card);background:var(--surface);box-shadow:var(--float)}
+@media (min-width:760px){.topfind .hfindout:not(:empty){left:auto;width:max(100%,min(440px,46vw))}}
 .topi{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg);color:var(--text);cursor:pointer}.topi:hover{background:var(--tint)}.topi svg{width:22px;height:22px}
 .topyou{background:var(--soft);font:700 17px/1 'Bricolage Grotesque',sans-serif}.topyou:hover{background:var(--soft);box-shadow:0 0 0 2px var(--mark) inset}.topyou[aria-current]{box-shadow:0 0 0 2px var(--mark) inset}
 .movedline{display:flex;align-items:center;gap:4px 12px;margin:0 0 14px;padding:4px 6px 4px 14px;border-radius:var(--r-card);background:var(--soft);color:var(--text);font-size:15px}.movedline span{flex:1;min-width:0}.movedline .tlink{color:inherit;min-height:44px;white-space:nowrap}.movedline .ib{flex:none;width:44px;height:44px;background:none;color:inherit}
@@ -451,7 +452,7 @@ details:not([open])>.ddmenu{display:none}
 .cring{flex:none}.cring circle{fill:none;stroke:var(--line);stroke-width:3}.cring circle.on{stroke:var(--mark);stroke-linecap:round}.cring circle.on.fill{animation:ringfill .7s ease-out both}
 @keyframes ringfill{from{stroke-dasharray:0 94.25}}
 .carryalso{margin:8px 0 0}.carryalso .tlink{min-height:34px;margin-left:4px}
-.hfindout{display:flex;flex-direction:column;margin-top:6px}.hfindhit{font:inherit;display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:44px;padding:8px 12px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--text)}.hfindhit:hover{background:var(--surface)}.hfindhit b{font-weight:500}
+.hfindout{display:flex;flex-direction:column;margin-top:6px}.hfindhit{font:inherit;flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:44px;padding:8px 12px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--text)}.hfindhit:hover{background:var(--surface)}.hfindhit b{font-weight:500}.hfindhit>.s{text-align:right;max-width:48%}.fdline>.s,.fdm>.s{flex:none;max-width:45%;text-align:right}.fdall{align-self:flex-start;padding:10px 12px}.fdcard summary{list-style:none}.fdcard summary::-webkit-details-marker{display:none}.fdcard p{margin:0;padding:10px 12px;border-bottom:1px solid var(--line);white-space:pre-line}a.hfindhit{text-decoration:none}.fdflash{animation:fdfl 1.8s}@keyframes fdfl{0%,60%{background:var(--hi)}}
 .storyback{margin:0 0 14px}.storyback .tlink{min-height:36px;text-align:left}
 .tdoqs{flex:none;display:inline-flex;align-items:center;gap:8px}.tdoqsn{font-variant-numeric:tabular-nums;font-weight:500}
 .opt.ok{position:relative;padding-right:44px}.opt.ok::after{content:'';position:absolute;right:16px;top:50%;width:7px;height:13px;margin-top:-9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);animation:tickin .28s cubic-bezier(.2,.9,.3,1.4) both}

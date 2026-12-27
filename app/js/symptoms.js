@@ -130,6 +130,11 @@ function symHits(q) {
   const re = new RegExp('\\b' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), f = symFind(re), l = [...f.shows, ...f.also].sort((a, b) => a.n.localeCompare(b.n)); if (!l.length) return '';
   return `<section class="symhit" aria-label="In the stories"><h2>In the stories</h2><ul class="symrows">${l.slice(0, 8).map(x => symRow({ n: x.n, lines: x.lines.slice(0, 2) }, re)).join('')}</ul>${l.length > 8 ? `<p class="s m">And ${l.length - 8} more. Add a word to narrow it down.</p>` : ''}</section>`;
 }
+// The same lines in the Find anything box: the first three, a story each, and the way to the rest.
+function symLines(q) {
+  q = String(q || '').trim(); if (q.length < 4) return ''; const re = new RegExp('\\b' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), f = symFind(re), l = [...f.shows, ...f.also].sort((a, b) => a.n.localeCompare(b.n)); if (!l.length) return '';
+  return l.slice(0, 3).map(x => `<button class="hfindhit fdline" data-a="symstep" data-v="${esc(x.n + '|' + x.lines[0].k)}"><span>${symMark(x.lines[0].t, re)}</span><span class="s m">${esc(x.n)}</span></button>`).join('') + (l.length > 3 ? `<button class="tlink s fdall" data-a="hfindin">All ${l.length} stories that say it</button>` : '');
+}
 function symPage(s) {
   const f = symFind(s.re), g = symGaps().filter(n => !f.shows.some(x => x.n === n));
   return `<section class="tpage sympage">${pCrumb([{ t: 'Learn', a: 'topicsall', v: '' }, { t: 'Symptoms', a: 'symback', v: '' }, { t: s.n }])}<h1>${esc(s.n)}</h1><p class="s m symal">Also: ${esc(s.al.join(', '))}</p>${symNote()}${f.shows.length || f.also.length ? symLists(s.re) : '<p>No Mess story mentions this yet.</p>'}

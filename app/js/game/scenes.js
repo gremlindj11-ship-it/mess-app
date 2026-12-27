@@ -26,7 +26,7 @@ function scenePlay(sc, done) {
   const size = () => { const w = cv.getBoundingClientRect().width || 390, d = Math.min(3, devicePixelRatio || 1); S.k = w / W * d; cv.width = Math.round(w * d); cv.height = Math.round(w * H / W * d); };
   size(); S.size = size; addEventListener('resize', size);
   S.next = () => {
-    S.i++; const b = sc.beats[S.i]; if (!b) return sceneEnd();
+    S.i++; const b = sc.beats[S.i]; if (!b) return sceneEnd(true);
     S.typed = still ? b.say.length : 0; S.held = 0;
     box.querySelector('.scnwho').textContent = b.who; box.querySelector('.scnface').src = b.face; box.querySelector('#scnlive').textContent = b.who + ': ' + b.say;
     if (b.fx && sc.fx) sc.fx(b.fx, S.vars, S.feel);
@@ -45,7 +45,7 @@ function scenePlay(sc, done) {
       const was = Math.floor(S.typed); if (S.typed < b.say.length) S.typed = Math.min(b.say.length, S.typed + dt * SCN_CPS / 1000);
       if (Math.floor(S.typed) !== was && sc.sfx && Math.floor(S.typed) % 3 === 0) sc.sfx.tone(b.pitch || 330, 30, 'square', .025);
       const say = box.querySelector('.scnsay'), txt = b.say.slice(0, Math.floor(S.typed)); if (say.textContent !== txt) say.textContent = txt;
-      const more = box.querySelector('.scnmore'), end = S.i === sc.beats.length - 1 ? 'Tap to start' : 'Tap'; more.classList.toggle('on', S.typed >= b.say.length); if (more.textContent !== end) more.textContent = end;
+      const more = box.querySelector('.scnmore'), end = S.i === sc.beats.length - 1 ? sc.last || 'Tap' : 'Tap'; more.classList.toggle('on', S.typed >= b.say.length); if (more.textContent !== end) more.textContent = end;
     }
     if (SCN !== S) return;
     c.setTransform(S.k, 0, 0, S.k, 0, 0); c.imageSmoothingEnabled = false; if (sc.paint) sc.paint(c, S.vars, now, S.feel);
@@ -54,8 +54,8 @@ function scenePlay(sc, done) {
   if (sc.start) sc.start(S.vars, S.feel);
   S.next(); S.raf = requestAnimationFrame(S.frame); box.querySelector('#scnskip').focus();
 }
-function sceneEnd() {
+function sceneEnd(whole) { // whole: tapped through to the end, not skipped
   const S = SCN; if (!S) return; SCN = null; cancelAnimationFrame(S.raf); document.removeEventListener('keydown', S.key, true); removeEventListener('resize', S.size); S.box.remove();
   if (S.back && S.back.isConnected && S.back.focus) S.back.focus();
-  if (S.done) S.done();
+  if (S.done) S.done(whole === true);
 }

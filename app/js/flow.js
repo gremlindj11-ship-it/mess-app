@@ -133,7 +133,7 @@ function render() {
   ['#asklog', '#olog', '#clog'].forEach(s => { const e = $(s); if (e) e.scrollTop = e.scrollHeight; });
   if (ui.o.stage === 'live') tick();
   if (ui.askOpen && typeof askWhere === 'function') askWhere();
-  if (typeof pharmShow === 'function') pharmShow(); if (typeof bsShow === 'function') bsShow(); if (typeof examShow === 'function') examShow();
+  if (typeof pharmShow === 'function') pharmShow(); if (typeof bsShow === 'function') bsShow(); if (typeof examShow === 'function') examShow(); if (window.scrollY !== sx && ($('#pharm') || $('#bside'))) window.scrollTo(0, sx); // these rooms are filled only now, so the page was too short to go back to its place above
   // after askWhere, which changes the height of the chat's top and so of the messages below it
   { const al = $('#asklog'); if (al && aKeep !== null) al.scrollTop = aKeep; else if (al) { al.scrollTop = al.scrollHeight; if (typeof askScroll === 'function') askScroll(al); } }
   if (typeof tourPaint === 'function') tourPaint();
