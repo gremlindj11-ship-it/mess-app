@@ -256,3 +256,4 @@ Saved sources that repeat a figure another topic was held for (found by script, 
 | vertigo | Vertigo (figures) | pmc13647463, pmc13683429 |
 | whooping-cough | Whooping cough (figures) | gov-pertussis-factsheet |
 | zoledronic-acid | Zoledronic acid (figures) | gov-bisphosphonates-safety |
+| psa-real-drugs | PSA real drugs (figures) | pmc5393583 |
