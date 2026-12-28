@@ -1216,11 +1216,10 @@ const STORIES = {
       { t: 'Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing. 2024. https://doi.org/10.1093/ageing/afae114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ageing/afae114' },
       { t: 'Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113652. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12113652' }
     ],
-    must: ['A suddenly cold, painful leg (acute limb ischaemia)'],
     gaps: [
       { t: 'Pulse examination, how to perform and interpret ankle brachial pressure measurements, toe pressures and duplex ultrasound' },
       { t: 'Distinguishing PAD from neurogenic claudication and venous or musculoskeletal pain' },
-      { t: 'Acute limb ischaemia recognition and emergency referral, and detailed referral criteria for chronic limb-threatening ischaemia' },
+      { t: 'How to recognise acute limb ischaemia, and detailed referral criteria for chronic limb-threatening ischaemia' },
       { t: 'Foot care and individualised management in chronic kidney disease' },
       { t: 'Detailed revascularisation options and indications, and the effects of arterial calcification on pressure measurements' },
       { t: 'Detection and management where resources are limited' }
@@ -1325,7 +1324,6 @@ const STORIES = {
       { t: 'Galluzzi F, Garavello W. Treatment of Peritonsillar Abscess in Children: A Systematic Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13237361. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13237361' },
       { t: 'Alpay M, Yüksel Aslier NG, Danişman MA et al. Comparative Clinical Outcomes of Needle Aspiration and Incision & Drainage in Peritonsillar Abscess. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15062347. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm15062347' }
     ],
-    must: ['A sore throat in someone whose white cells may be low'],
     gaps: [
       { t: 'How long symptoms last' },
       { t: 'Easing symptoms at home' },
@@ -1426,12 +1424,11 @@ const STORIES = {
       { t: 'Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection. 2021. https://doi.org/10.1186/s12348-021-00242-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12348-021-00242-6' },
       { t: 'Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research. 2026. https://doi.org/10.1016/j.aopr.2026.05.002. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.aopr.2026.05.002' }
     ],
-    must: ['Stopping driving when sight falls below the standard', 'Warning signs after surgery', 'A white pupil in a child'],
+    must: ['Stopping driving when sight falls below the standard', 'A white pupil in a child'],
     gaps: [
       { t: 'Risk factors' },
       { t: 'How long the operation takes' },
-      { t: 'Eye drops after surgery' },
-      { t: 'Warning signs after surgery' }
+      { t: 'Eye drops after surgery' }
     ]
   },
   // built:Cataracts:end
@@ -1493,9 +1490,9 @@ const STORIES = {
       { t: 'Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry. 2020. https://doi.org/10.3389/fpsyt.2020.00377. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fpsyt.2020.00377' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' }
     ],
-    must: ['Mania and risk to self or others: urgent assessment', 'Lithium and its toxicity', 'Antidepressants in bipolar disorder'],
+    must: ['Mania and risk to self or others: urgent assessment', 'Antidepressants in bipolar disorder'],
     gaps: [
-      { t: 'Lithium and its monitoring' }
+      { t: 'Lithium monitoring' }
     ]
   },
   // built:Bipolar disorder:end
@@ -1836,16 +1833,17 @@ const STORIES = {
         'Endometriosis can cause, at any time, lower tummy and back pain, pain on opening the bowels or passing urine, pain during or after sex, and extreme tiredness [NHS]',
         'Endometriosis outside the pelvis, such as in the chest, may cause pain or bleeding there, with shortness of breath and coughing up blood [NHS]',
         'People with endometriosis may have difficulty getting pregnant and low mood or anxiety [NHS]'] },
-      { h: 'Why diagnosis takes time', section: 'Investigations', rows: [10, 11, 12, 13, 26, 27, 28, 29], bridge: 'Its symptoms look like several other conditions.', pts: [
+      { h: 'Why diagnosis takes time', section: 'Investigations', rows: [10, 11, 12, 13, 22, 26, 27, 28, 29], bridge: 'Its symptoms look like several other conditions.', pts: [
+        { t: 'In primary care, suspect endometriosis in women of reproductive age with severe period pain, pelvic pain and abnormal uterine bleeding, especially with pain during sex, painful defecation, or urinary or gastrointestinal symptoms. [Ortega-Gutiérrez 2025]', full: 'In primary care, endometriosis should be suspected in women of reproductive age with severe period pain, pelvic pain and abnormal uterine bleeding, especially with pain during sex, painful defecation, or urinary or gastrointestinal symptoms' },
         'Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome [NHS]',
         { t: 'A GP will ask about symptoms and relatives with endometriosis, and may examine the tummy and pelvis (including an internal exam) and do blood tests. [NHS]', full: 'A GP assessing possible endometriosis will ask about symptoms and any close relatives with endometriosis, and may do a physical examination of the tummy and pelvic area (including an internal vaginal exam) and blood tests' },
         'Transvaginal ultrasound is considered the first-line imaging test for diagnosing endometriosis [Ortega-Gutiérrez 2025]',
         { t: 'Further tests include an ultrasound (of the tummy or inside the vagina), an MRI scan, and laparoscopy, a camera through a small cut, which can confirm the diagnosis. [NHS]', full: 'Further tests for endometriosis include an ultrasound scan (of the tummy or inside the vagina), an MRI scan, and laparoscopy (a camera passed through a small cut in the tummy), which can confirm the diagnosis' },
-        'A normal ultrasound or MRI should not exclude endometriosis; if clinical suspicion and symptoms persist, referral to a specialised unit is recommended [Ortega-Gutiérrez 2025]',
-        'During a laparoscopy, doctors may be able to remove areas of endometriosis [NHS]'],
+        'A normal ultrasound or MRI should not exclude endometriosis; if clinical suspicion and symptoms persist, referral to a specialised unit is recommended [Ortega-Gutiérrez 2025]'],
         more: [
         'In endometriosis, examination findings may be subtle, and the absence of abnormal findings does not rule out a diagnosis [Ortega-Gutiérrez 2025]',
-        'CA-125 may be raised in endometriosis but is not recommended as a standalone diagnostic marker, because its sensitivity and specificity are low [Ortega-Gutiérrez 2025]'] },
+        'CA-125 may be raised in endometriosis but is not recommended as a standalone diagnostic marker, because its sensitivity and specificity are low [Ortega-Gutiérrez 2025]',
+        'During a laparoscopy, doctors may be able to remove areas of endometriosis [NHS]'] },
       { h: 'Managing it', section: 'Management', rows: [14, 15, 16, 17, 18, 19], pts: [
         'The cause of endometriosis is not known and there is no cure, but treatment can help manage symptoms such as pain [NHS]',
         { t: 'Medicines are often the first treatment: painkillers such as paracetamol and ibuprofen, and hormones such as the combined pill that can help ease pain. [NHS]', full: 'Medicines, often the first treatment for endometriosis, include painkillers such as paracetamol and ibuprofen, and hormones such as the combined contraceptive pill or other medicines that change hormone levels, which can help ease pain' },
@@ -3354,7 +3352,7 @@ const STORIES = {
       { t: 'Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines. 2022. https://doi.org/10.3390/biomedicines10010094. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/biomedicines10010094' },
       { t: 'Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1323465. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1323465' }
     ],
-    must: ['What the hospital does for a suspected rupture', 'New pain in someone with a known aneurysm'],
+    must: ['New pain in someone with a known aneurysm'],
     gaps: [
       { t: 'Diagnostic diameter, size bands and surveillance intervals' },
       { t: 'Screening eligibility and referral pathways' },
@@ -3420,7 +3418,6 @@ const STORIES = {
       { t: 'Sonaglioni A, Nicolosi GL, Lombardo M et al. Does Preliminary Chest Shape Assessment Improve the Prognostic Risk Stratification of Symptomatic Individuals with Primary Mitral Regurgitation? A Narrative Review of Traditional and Innovative Prognostic Indicators. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14238297. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14238297' },
       { t: 'Gaspardone C, Costa P, Barone G et al. Mitral Regurgitation in Contemporary Practice: From Diagnosis to Management. Reviews in Cardiovascular Medicine. 2026. https://doi.org/10.31083/RCM49149. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.31083/RCM49149' }
     ],
-    must: ['Sudden severe regurgitation: emergency care'],
     gaps: [
       { t: 'Characteristic murmur and examination findings and how to distinguish other valve murmurs' },
       { t: 'ECG and chest X-ray findings' },
