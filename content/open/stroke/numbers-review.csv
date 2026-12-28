@@ -1,0 +1,7 @@
+row,figure,where,verdict,why
+34,24 hours,nhs-stroke-diagnosis b9.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.115, below 0.15; not sent to the judge"
+54,48 hours,pmc7825668 b40.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.097, below 0.15; not sent to the judge"
+18,24 hours,pmc10196933 b70.s1,rejected,"gemini: The source refers to maintaining blood pressure for the first 24 hours after reperfusion, not the overall stroke treatments mentioned in the statement."
+33,24 hours,nhs-stroke-diagnosis b9.s1,rejected,"gemini: The source states symptoms last 'less than 24 hours', whereas the statement says they fully resolve 'within 24 hours', making the statement slightly more general."
+34,24 hours,pmc7825668 b15.s2,rejected,"gemini: The source defines the duration of a TIA as less than 24 hours, whereas the statement uses 24 hours as a referral timeframe."
+49,24 hours,pmc7825668 b42.s1,rejected,"gemini: The source discusses blood pressure measurement and outcomes at 24 hours, not the delay of aspirin therapy."
