@@ -1,0 +1,219 @@
+{
+  "topic": "Amiodarone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how amiodarone works, why it lasts so long, its harm to the lungs, thyroid, liver, heart, eyes and skin, its main interactions, and what to monitor.",
+  "not_covered": "The gaps list giving it through a drip, its place in cardiac arrest, treatment of thyroid harm, and pregnancy.",
+  "idea": "Amiodarone spreads widely through the body and leaves very slowly. It can harm the lungs, thyroid, liver, eyes, skin and nerves.",
+  "idea_rows": [
+    4,
+    7
+  ],
+  "steps": [
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Atrial fibrillation and other fast rhythms, usually when other treatments have failed or can't be used."
+        },
+        {
+          "row": 2,
+          "short": "It was first called a class III drug, but it has properties of all four classes."
+        }
+      ]
+    },
+    {
+      "h": "Why does it linger?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It spreads widely through the body and leaves very slowly. Its effects go on after you stop it."
+        }
+      ]
+    },
+    {
+      "h": "Lungs and thyroid",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Pneumonitis is common. Some of it turns to scarring that can kill."
+        },
+        {
+          "row": 10,
+          "short": "Stop it early and the lung damage is usually, but not always, reversible."
+        },
+        {
+          "row": 30,
+          "short": "The thyroid can go either way, underactive or overactive."
+        },
+        {
+          "row": 31,
+          "short": "Past thyroid disease is a contraindication."
+        },
+        {
+          "row": 13,
+          "short": "Overactive, first kind: extra iodine feeds a thyroid that is often already abnormal."
+        },
+        {
+          "row": 14,
+          "short": "Overactive, second kind: the gland is inflamed and leaks its hormone, usually in someone with no thyroid disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Look for breathlessness, a dry cough, tiredness, weight loss or fever."
+        },
+        {
+          "row": 12,
+          "short": "The thyroid is affected by the drug itself and by the iodine in it."
+        }
+      ]
+    },
+    {
+      "h": "The rest of the body",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "The heart slows, more so in older people, and the QT gets longer."
+        },
+        {
+          "row": 6,
+          "short": "Skin that burns in the sun, and less often a blue-grey face, ears and hands."
+        },
+        {
+          "row": 16,
+          "short": "Liver enzymes often rise and settle. Hepatitis and cirrhosis are far less common."
+        },
+        {
+          "row": 7,
+          "short": "Eyes and nerves can suffer too."
+        },
+        {
+          "row": 27,
+          "short": "Tiny deposits in the cornea are common, usually with no symptoms."
+        }
+      ]
+    },
+    {
+      "h": "What else are they taking?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Warfarin: watch the INR closely, and expect to lower the dose."
+        },
+        {
+          "row": 29,
+          "short": "Digoxin: lower the dose and watch the level."
+        },
+        {
+          "row": 19,
+          "short": "DOACs: their levels can rise, so bleeding may be more likely."
+        },
+        {
+          "row": 21,
+          "short": "Simvastatin: the risk of severe muscle breakdown may go up."
+        },
+        {
+          "row": 22,
+          "short": "Beta-blockers, verapamil or diltiazem: a very slow pulse or heart block."
+        },
+        {
+          "row": 17,
+          "short": "Not in severe sinus node disease, high-grade heart block or cardiogenic shock."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Check liver and thyroid before you start, then regularly."
+        },
+        {
+          "row": 25,
+          "short": "They should report new or worse breathing symptoms. Then consider a CT. Routine lung scans are not needed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "GOV.UK: Amiodarone, risks and monitoring",
+          "url": "https://www.gov.uk/drug-safety-update/amiodarone-cordarone-x-reminder-of-risks-of-treatment-and-need-for-patient-monitoring-and-supervision"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "New breathlessness on amiodarone: think of the lungs.",
+    "It is full of iodine: check the thyroid.",
+    "Watch simvastatin and anticoagulants."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to give it through a drip"
+    },
+    {
+      "t": "Its place in cardiac arrest"
+    },
+    {
+      "t": "How to treat amiodarone thyrotoxicosis"
+    },
+    {
+      "t": "Whether it can be used in pregnancy"
+    }
+  ],
+  "predict": {
+    "q": "Someone stopped amiodarone weeks ago. Is it out of their system?",
+    "opts": [
+      "Yes, it has all gone by now",
+      "No, it can linger for months",
+      "Yes, once the pulse goes back up"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "It has a half-life of weeks to months, so its effects go on after it is stopped.",
+    "rows": [
+      4
+    ]
+  },
+  "explain": {
+    "q": "Why can amiodarone cause problems after it is stopped?",
+    "check": [
+      "It spreads widely through the body",
+      "Its half-life is weeks to months",
+      "So its effects are prolonged"
+    ],
+    "rows": [
+      4
+    ]
+  },
+  "remember_rows": [
+    [
+      8,
+      25
+    ],
+    [
+      12
+    ],
+    [
+      19,
+      21
+    ]
+  ],
+  "trim": true
+}

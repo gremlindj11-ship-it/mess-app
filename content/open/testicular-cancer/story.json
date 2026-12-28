@@ -1,0 +1,343 @@
+{
+  "topic": "Testicular cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers germ cell tumours, risk factors, the painless testicular lump, torsion and other causes of pain or swelling, ultrasound, tumour markers, CT, inguinal orchidectomy, sperm banking, surveillance, BEP chemotherapy and late effects.",
+  "not_covered": "The gaps list urgent referral criteria, how long torsion can wait, prognostic scoring and follow-up schedules.",
+  "idea": "Most lumps in the scrotum are harmless. A solid, painless one in the testicle itself should make you suspect a germ cell tumour.",
+  "idea_rows": [
+    22,
+    14
+  ],
+  "predict": {
+    "q": "You suspect cancer in one testicle. What should the ultrasound look at?",
+    "opts": [
+      "Only the side with the lump",
+      "Both testicles",
+      "The scrotum, but only if there is pain"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Ultrasound of both testicles is required, to confirm that there is a mass and to examine the other testicle. A suspicious nodule is typically painless.",
+    "rows": [
+      25,
+      14
+    ]
+  },
+  "explain": {
+    "q": "Why do you scan both testicles when the lump is only on one side?",
+    "check": [
+      "The scan confirms there is a mass",
+      "It also examines the other testicle",
+      "Usually one side is affected, but both can be"
+    ],
+    "rows": [
+      25,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where does it come from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Most are germ cell tumours."
+        },
+        {
+          "row": 4,
+          "short": "In practice they are split into seminomas and non-seminomas, which include mixed tumours."
+        },
+        {
+          "row": 5,
+          "short": "The first step happens in the womb. The cells turn invasive with the hormones of puberty."
+        },
+        {
+          "row": 8,
+          "short": "It does not get more common with age. It peaks in young adults, and earlier for non-seminomas."
+        },
+        {
+          "row": 10,
+          "short": "The clear risks are cancer in the other testicle, family history and an undescended testicle."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "The small remainder of testicular cancers are sex cord or stromal cell tumours, and other non-specific stromal cell tumours."
+        },
+        {
+          "row": 7,
+          "short": "Testicular cancer mainly occurs in men aged 15 to 49."
+        },
+        {
+          "row": 9,
+          "short": "It may also be more likely in people with hypospadias or HIV, or from a white British background."
+        },
+        {
+          "row": 11,
+          "short": "Risk is 3.7–7.5 times higher in cryptorchid patients; corrective surgery diminishes this risk by half."
+        },
+        {
+          "row": 12,
+          "short": "The leading suggested explanation is the higher temperature of the undescended testicle, which stops spermatogonia from differentiating."
+        },
+        {
+          "row": 13,
+          "short": "In a large prospective study of testicular cancer, the relative risk was higher for brothers of affected patients than for their sons or fathers."
+        }
+      ]
+    },
+    {
+      "h": "What does it feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Suspect it in any male with a solid, painless nodule in the testicle."
+        },
+        {
+          "row": 15,
+          "short": "Or a bigger testicle, an ache, or a scrotum that feels heavy, firm or hard."
+        },
+        {
+          "row": 18,
+          "short": "Pain by itself is not usually cancer."
+        },
+        {
+          "row": 51,
+          "short": "Some already have signs of spread: back pain, leg swelling, breathlessness, cough, a neck mass or gynaecomastia."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "It usually affects one testicle, although both can be affected."
+        },
+        {
+          "row": 17,
+          "short": "Approximately 10% have symptoms of metastatic disease, such as lumbar back pain, leg swelling, dyspnoea, cough or gynaecomastia."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Sudden, severe pain, or pain with nausea or vomiting, needs immediate assessment in A&E."
+        },
+        {
+          "row": 19,
+          "short": "It can be torsion, which can cost them the testicle if it is not treated quickly."
+        },
+        {
+          "row": 22,
+          "short": "Most lumps are something less serious, such as a cyst or varicocele."
+        },
+        {
+          "row": 21,
+          "short": "Pain can also come from epididymitis, an injury or an inguinal hernia."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Examine it, and shine a torch through the scrotum to look for fluid."
+        },
+        {
+          "row": 25,
+          "short": "Ultrasound both testicles: confirm the mass, and check the other side."
+        },
+        {
+          "row": 29,
+          "short": "Take AFP, bHCG and LDH before surgery. Normal markers do not exclude it."
+        },
+        {
+          "row": 34,
+          "short": "Don't biopsy through the scrotum: it is not recommended, because it changes where the cancer can drain."
+        },
+        {
+          "row": 27,
+          "short": "A thoraco-abdominopelvic CT scan is a mandatory investigation."
+        },
+        {
+          "row": 28,
+          "short": "There is no evidence for FDG-PET in staging."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "When testicular cancer is possible, the GP checks the testicles and the lymph nodes at the top of the legs, and may refer urgently for more tests or to a specialist."
+        },
+        {
+          "row": 26,
+          "short": "Mandatory investigations include pre- and post-orchidectomy tumour markers such as AFP, bHCG and LDH."
+        },
+        {
+          "row": 30,
+          "short": "AFP is not elevated in pure seminomas, where an increase of AFP indicates a non-seminoma component."
+        },
+        {
+          "row": 6,
+          "short": "Regional metastases first appear in the retroperitoneal lymph nodes."
+        }
+      ]
+    },
+    {
+      "h": "How is it treated?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 36,
+          "short": "Fertility advice and sperm banking should be offered before any treatment starts."
+        },
+        {
+          "row": 32,
+          "short": "The testicle comes out through the groin, with the cord tied at the deep ring. It treats, and gives the histology."
+        },
+        {
+          "row": 33,
+          "short": "If metastases are life-threatening, chemotherapy may start immediately and surgery waits until they are stable."
+        },
+        {
+          "row": 35,
+          "short": "Patients are usually offered the choice of an artificial testicle."
+        },
+        {
+          "row": 38,
+          "short": "Losing one testicle does not usually affect fertility."
+        }
+      ],
+      "more": [
+        {
+          "row": 37,
+          "short": "Infertility or impaired spermatogenesis is common even before treatment. Surgery, cisplatin-based chemotherapy or radiotherapy can worsen it."
+        }
+      ]
+    },
+    {
+      "h": "What happens after surgery?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Markers that do not progressively decline to normal after orchidectomy provide early evidence of residual disease or recurrence."
+        },
+        {
+          "row": 40,
+          "short": "In early non-seminoma, watching everyone closely gives an excellent cure rate and spares many of them unnecessary treatment."
+        },
+        {
+          "row": 52,
+          "short": "Early seminoma: watching closely after surgery is preferred for most. Carboplatin is an alternative."
+        },
+        {
+          "row": 42,
+          "short": "Chemotherapy may be given to help stop it coming back, or if it has come back or spread."
+        },
+        {
+          "row": 44,
+          "short": "BEP is the most recommended regimen. EP or VIP may be used to avoid bleomycin."
+        }
+      ],
+      "more": [
+        {
+          "row": 41,
+          "short": "In stage I non-seminomatous germ cell tumours with lymphovascular invasion, one cycle of BEP is the most commonly recommended adjuvant treatment."
+        },
+        {
+          "row": 43,
+          "short": "Radiotherapy may be used for a certain type of testicular cancer that has spread to lymph nodes in the abdomen."
+        },
+        {
+          "row": 39,
+          "short": "In stage I seminoma, active surveillance is preferred for most patients. A single course of carboplatin is an alternative."
+        }
+      ]
+    },
+    {
+      "h": "What can treatment do later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 45,
+          "short": "After bleomycin, a sudden cough or breathlessness means you should suspect bleomycin toxicity."
+        },
+        {
+          "row": 47,
+          "short": "In the long run: second cancers, infertility, and damage to the heart, nerves, hearing, lungs and kidneys."
+        },
+        {
+          "row": 48,
+          "short": "Germ cell tumours are curable, so treatment aims to cure with as little harm as possible."
+        }
+      ],
+      "more": [
+        {
+          "row": 46,
+          "short": "BEP chemotherapy for testicular germ cell tumours is generally well tolerated, especially in patients with a good prognosis, although many patients may experience myelosuppression (especially neutropenia), fatigue, alopecia and, in some, nausea, peripheral neuropathy, tinnitus or hearing loss, and even renal and pulmonary toxicity."
+        },
+        {
+          "row": 49,
+          "short": "It may not be possible to cure advanced disease; treatment then aims to limit the cancer and its symptoms and help the patient live longer."
+        },
+        {
+          "row": 50,
+          "short": "Testicular cancer has a higher incidence in countries with a high human development index but a higher mortality in those with a low index."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Testicular cancer",
+          "url": "https://www.nhs.uk/conditions/testicular-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A solid, painless nodule in the testicle: suspect a germ cell tumour.",
+    "Ultrasound both testicles.",
+    "Offer sperm banking before any treatment starts."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      25
+    ],
+    [
+      36
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which people with a testicular lump meet urgent referral criteria"
+    },
+    {
+      "t": "How quickly testicular torsion must be operated on"
+    },
+    {
+      "t": "How prognostic groups are scored in metastatic disease"
+    },
+    {
+      "t": "How often markers and scans are repeated in follow-up"
+    }
+  ],
+  "trim": true
+}
