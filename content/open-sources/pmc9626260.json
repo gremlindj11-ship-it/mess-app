@@ -1,0 +1,653 @@
+{
+ "id": "pmc9626260",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC9626260",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9626260/fullTextXML",
+ "doi": "10.1098/rsos.220030",
+ "title": "The dynamics of scarlet fever in The Netherlands, 1906–1920: a historical analysis",
+ "authors": "McDonald SA, van Wijhe M, de Gier B et al",
+ "journal": "Royal Society Open Science",
+ "year": "2022",
+ "updated": "2022-11-02",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Published by the Royal Society under the terms of the Creative Commons Attribution License http://creativecommons.org/licenses/by/4.0/, which permits unrestricted use, provided the original author and source are credited.",
+ "credit": "McDonald SA, van Wijhe M, de Gier B et al. The dynamics of scarlet fever in The Netherlands, 1906–1920: a historical analysis. Royal Society Open Science. 2022. https://doi.org/10.1098/rsos.220030. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-23",
+ "sha256": "43fa7e3c1cd4bd47887f1f898e5a4d607bc6760650aa1f9e53c73e02b597a14d",
+ "sentences": 211,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Background.",
+    "Scarlet fever, an infectious disease caused by Streptococcus pyogenes, largely disappeared in developed countries during the twentieth century.",
+    "In recent years, scarlet fever is on the rise again, and there is a need for a better understanding of possible factors driving transmission.",
+    "Methods.",
+    "Using historical case notification data from the three largest cities in The Netherlands (Amsterdam, Rotterdam and The Hague) from 1906 to 1920, we inferred the transmission rate for scarlet fever using time-series susceptible-infected-recovered (TSIR) methods.",
+    "Through additive regression modelling, we investigated the contributions of meteorological variables and school term times to transmission rates.",
+    "Results.",
+    "Estimated transmission rates varied by city, and were highest overall for Rotterdam, the most densely populated city at that time.",
+    "High temperature, seasonal precipitation levels and school term timing were associated with transmission rates, but the roles of these factors were limited and not consistent over all three cities.",
+    "Conclusions.",
+    "While weather factors alone can only explain a small portion of the variability in transmission rates, these results help understand the historical dynamics of scarlet fever infection in an era with less advanced sanitation and no antibiotic treatment and may offer insights into the driving factors associated with its recent resurgence."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Group A streptococcus (Streptococcus pyogenes; GAS) can cause a wide range of disease manifestations, ranging from uncomplicated superficial infection to severe invasive disease, with a high mortality risk.",
+    "Scarlet fever represented a serious childhood infectious disease historically.",
+    "It largely disappeared in developed countries by the mid-twentieth century, coincidental with general improvements in hygiene, sanitation and nutrition and the development of antibiotics.",
+    "The epidemiological factors associated with declines or rises in the incidence of S. pyogenes infection and its clinical manifestation are not well understood, but high mortality rates for GAS have recently been reported .",
+    "It is important to improve our understanding of the historical dynamics of scarlet fever and the potential driving factors, especially given reports of scarlet fever resurgence in several countries since 2011 ."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Historical data on case notifications over time can convey useful information regarding disease occurrence and seasonal patterns of infection and temporal trends, but to better understand the drivers of infection, estimation of the transmission rate for GAS (causing scarlet fever) via statistical or dynamical modelling, is required.",
+    "Drivers of seasonal variation in S. pyogenes transmission and the occurrence of outbreaks can be categorized as ‘biological’, ‘social’ or ‘environmental’.",
+    "Biological factors concern the health status of the host; poor nutrition might be associated with increased susceptibility to infection.",
+    "The social aspect is associated with rates of effective contact, such as school attendance or living in overcrowded circumstances, while environmental drivers are associated with survival of the bacteria and effective colonization in the host.",
+    "Some factors can be classified as both environmental and social, for instance dry versus humid weather conditions might be associated with host colonization and effective contact rates."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Using a historical dataset of scarlet fever notifications in The Netherlands, our main objective was to gain insight into the dynamics of this disease, by investigating the associations of scarlet fever transmission with meteorological and other potential driving factors that might explain temporal variation in cases, and could trigger occasional large seasonal epidemics.",
+    "Specifically, we explored the extent to which weather factors such as high humidity levels, high temperatures and low seasonal rainfall might facilitate scarlet fever transmission.",
+    "We also investigated whether the timing of school terms (particularly the beginning of the school year, which occurred in the middle of the summer) was associated with the rate of transmission."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "Weekly data on notified scarlet fever cases from 1906 to 1920 were available at the municipality level from tables appearing in the weekly Nederlands Tijdschrift voor Geneeskunde, the main Dutch medical journal.",
+    "A preliminary step to digitize these reports was required, with extensive data entry error checking undertaken.",
+    "Case data were stratified into four groups consisting of the three largest municipalities in The Netherlands (during the study period and also at time of writing: Amsterdam, Rotterdam, Den Haag (The Hague)), with the fourth group aggregating together all remaining municipalities.",
+    "Data were missing for two weeks of our analysis period (i.e. 1908/week 20, 1916/week 38); cases for these weeks were imputed through simple interpolation between the number of cases in the prior and following weeks."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "Annual population size (at national and municipality levels) was available from two sources .",
+    "City-level population density in 1900 was also located , with density in 1925 calculated from population size.",
+    "National-level birth rate data were retrieved from Statistics Netherlands .",
+    "The historical timing of the main school holidays was difficult to locate .",
+    "Around the beginning of the twentieth century schools effectively determined their own summer vacation duration .",
+    "For each year, we set the summer holiday period at six weeks starting at the beginning of July—with the remainder of the year encoded as term time—recognizing this is an approximation only, as there would certainly have been variation in timing over our analysis period and between cities (electronic supplementary material, figure S1)."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Methods > Data sources",
+   "kind": "p",
+   "s": [
+    "The meteorological variables investigated were available at day-level granularity and had been recorded at the centrally located meteorological station in De Bilt and made available online by the Royal Netherlands Meteorological Institute .",
+    "From these data, we created the following covariates: average weekly temperature, average weekly absolute humidity (in g m −3), cumulative winter rainfall (with winter defined as week 49 of previous year through week 9 of index year) and cumulative spring rainfall (over weeks 10–22).",
+    "(Cumulative summer or autumn rainfall were less relevant as the modelled transmission rates started to rise early in the summer period.) We assumed that temperature and/or humidity would not affect transmission rates in a monotonic (linear) manner, but rather that more extreme weather conditions could be associated with transmission.",
+    "We, therefore, recoded average weekly temperature and absolute humidity into three categories (low extreme, non-extreme and high extreme), defined as the 1st quintile, quintiles 2–4 and the 5th quintile of the data over the entire study period."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Methods > Analysis and modelling approach",
+   "kind": "p",
+   "s": [
+    "Because scarlet fever notifications per time unit do not directly reflect the transmission rate of infection (which is also determined by the proportion of susceptible persons as well as potential other factors), which is the quantity of interest, we derive the time-varying transmission rate from case data through statistical modelling.",
+    "This required first reconstructing the time-series of susceptibles and then fitting time-series susceptible-infected-recovered (TSIR) models separately for each city."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Methods > Analysis and modelling approach > Reconstruction of the time-series of susceptibles",
+   "kind": "p",
+   "s": [
+    "For an endemic childhood disease setting, susceptible reconstruction methods can be used to estimate the weekly number of susceptible persons.",
+    "Given data on birth rates and incidence, and ignoring migration, it has been shown that variation in the number of susceptibles around a stable value of the proportion of susceptibles is equivalent to the residuals from the linear regression of cumulative births on cumulative cases .",
+    "We first describe the number of susceptibles at time t, S t, using the balance equation, equation (2.1).",
+    "In this equation (applicable to pre-vaccination era childhood infections; referred to as ‘balance’ because the number of births entering the susceptible class is balanced by the number of infected persons leaving), B t is the number of births at time t.",
+    "Following foundational methodological work , we estimate the number of true cases of infection at time t, I t, as the number of notified cases divided by the under-reporting factor, ρ: I t = C t / ρ t. with"
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Methods > Analysis and modelling approach > Reconstruction of the time-series of susceptibles",
+   "kind": "p",
+   "s": [
+    "Z t indicates the residual values obtained after regressing cumulative births on cumulative cases (Z t indicates the temporal dynamics in the number of susceptibles) while simultaneously estimating the time-varying under-reporting factor (ρ) using local Gaussian regression.",
+    "The mean number of susceptibles over the analysis period,, was inferred using equation (2.3) (below) by maximizing the profile likelihood in a generalized linear modelling framework.",
+    "This step was performed using the estpars function of the tsiR package for R ."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods > Analysis and modelling approach > Estimation of the scarlet fever transmission rate",
+   "kind": "p",
+   "s": [
+    "To estimate the time-varying transmission rate (β t), we fitted TSIR models to the notified case data separately for the three largest municipalities of The Netherlands.",
+    "This regression model is specified as follows:"
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods > Analysis and modelling approach > Estimation of the scarlet fever transmission rate",
+   "kind": "p",
+   "s": [
+    "The TSIR model is a computationally tractable version of the seasonally forced SIR model applicable for diseases with high infectivity, such as for many childhood infections, and relies on the fact that over a long time period the cumulative number of cases is strongly correlated with cumulative number of births.",
+    "Note that data on notified cases and births enters the model only in equation (2.1).",
+    "We set the time-step size (t) to the approximate length of the generation interval (two weeks) for scarlet fever ; the generation interval (the average time between consecutive infection events within a transmission chain) sets the size of the discrete interval .",
+    "The term α is an ‘homogeneity’ parameter and should equal one in the case of mass action.",
+    "TSIR models are derived by first estimating the under-reporting factor (ρ) and the residuals of the susceptible dynamics (Z t) (see above equation (2.1)) and then rewriting S t −1 in equation (2.3) in terms of the residual susceptibles, and finally converting to the log-linear form"
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Analysis and modelling approach > Estimation of the scarlet fever transmission rate",
+   "kind": "p",
+   "s": [
+    "Posterior estimates for β t and the ‘homogeneity’ parameter α were obtained using Markov-chain Monte Carlo sampling within JAGS .",
+    "R and JAGS code is available at https://doi.org/10.5281/zenodo.7152996.",
+    "Two chains of length 30 000 were run, with the first 10 000 samples discarded as burn-in.",
+    "Convergence and model fit were assessed graphically.",
+    "For the following univariate analyses, biweekly β was converted to weekly β via linear interpolation."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Analysis and modelling approach > Univariate associations between transmission rate and meteorological variables",
+   "kind": "p",
+   "s": [
+    "We calculated the cross-correlations between median estimated transmission rate (using equation (2.4), above) and extreme temperature and extreme absolute humidity, over a range of time lags.",
+    "These correlations were derived by averaging the cross-correlation values obtained for the three cities.",
+    "As weather effects on transmission could be immediate or delayed , we considered only lags of 0 or more weeks.",
+    "The lag with the strongest correlation was used in subsequent analyses.",
+    "We then fitted separate linear regression models for each meteorological variable and each city to visualize the univariate associations with estimated transmission rate.",
+    "For the relationships for estimated (log-transformed) transmission rate with extreme high/low average weekly temperature, and with extreme high/low average weekly humidity, we plotted the model-predicted log transmission rate for the two extreme quintiles and for quintiles 2–4.",
+    "Cumulative winter and cumulative spring rainfall were also investigated using univariate models."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > Analysis and modelling approach > Multi-factorial modelling of transmission rate",
+   "kind": "p",
+   "s": [
+    "As the investigated meteorological variables display strong seasonality, it is important to disentangle associations between transmission rate and these variables from associations with school-term timing.",
+    "Therefore, we adapted equation (2.4) to simultaneously fit terms for the school-term and meteorological covariates where β 0 is the intercept, T t is a binary variable encoding school term time (versus main summer holiday) and β 2.. k are regression coefficients for the k meteorological covariates, M 1.. k, t −lag, (in which extreme temperature and extreme absolute humidity values are from lag weeks previously; see above.",
+    "Note that β 2 and β 3 actually consist of two coefficients to encode the three levels of the corresponding categorical variables).",
+    "We specified vague Normal priors for all β coefficients.",
+    "Posterior estimates (median and 95% credible intervals) for the regression coefficients, β 1..k were obtained using JAGS."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Analysis and modelling approach > Multi-factorial modelling of transmission rate",
+   "kind": "p",
+   "s": [
+    "For estimation of the unique variance explained by the meteorological and school-term time covariates, we fitted multi-factorial additive linear models to the log-transformed transmission rate β t using ordinary least-squares regression"
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Analysis and modelling approach > Multi-factorial modelling of transmission rate",
+   "kind": "p",
+   "s": [
+    "Analogous to equation (2.5), α 0 is the intercept, T t encodes school term time and α 2..k are regression coefficients for the meteorological covariates.",
+    "Unique variance was estimated by removing one covariate at a time and subtracting the R 2 from the R 2 for the full model."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Analysis and modelling approach > Multi-factorial modelling of transmission rate",
+   "kind": "p",
+   "s": [
+    "Ordinary least-squares regression analyses were conducted in the R statistical programming environment, v.",
+    "3.6.0 ."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "A total of 116 812 cases of scarlet fever were reported over the period 1906–1920 in The Netherlands.",
+    "The mean notification rate over the analysis period was highest in Rotterdam, which also had the greatest population density (table 1).",
+    "Figure 1 shows the case notification rates over the analysis period, stratified by region.",
+    "There was a prominent rise in notification rates in 1918–1919 present in all time-series except for Amsterdam.",
+    "Seasonal cycles in notification rates are present, with the most (visually) pronounced seasonal fluctuations apparent only for the three largest municipalities—especially for Amsterdam; these occasional epidemic years did not generally overlap across the three cities.",
+    "Over all years, the week in which the greatest number of cases were notified occurred most frequently in the last half of September: week 39 (Amsterdam) and week 38 (Rotterdam); for Den Haag this occurred in week 44 (approximately end of October).",
+    "Table 1.",
+    "Population size and density in 1900 and 1925, with mean scarlet fever weekly notification rate in 1906–1920, for the three largest municipalities and for the rest of The Netherlands."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "City | weekly notification rate (per 100 000 persons) | population (×1000 persons) | population density (persons per km 2)"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "1900 | 1925 | 1900 | 1925"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Amsterdam | 4.6 | 511 | 712 | >3208 | 4472"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Rotterdam | 5.2 | 319 | 544 | 3775 | 6434"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Den Haag | 2.5 | 205 | 391 | 3313 | 5915"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "rest of the country | 1.8 | 4072 | 5668 | — | —"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "total | 3.",
+    "5 | 5107 | 7315 | 156 | 224"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure 1.",
+    "Weekly notification rates (cases per 100 000 population) for scarlet fever (1906–1920), stratified by city (i.e. the three largest municipalities and the rest of The Netherlands)."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The process of susceptible reconstruction indicated relatively low variability in Z t (the estimated number of susceptible persons); the standard deviation of Z t ranged from 905 (Den Haag) to 1219 (Rotterdam) to 4263 for Amsterdam (electronic supplementary material, table S1; table 1 for city population sizes)."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Time-series for the four meteorological variables and birth rate are shown in figure 2.",
+    "Figure 3 shows the mean weekly number of cases per 100 000 population for each city, averaged over the 15 years of the analysis period, with mean weekly temperature and mean weekly absolute humidity superimposed (also averaged over 15 years).",
+    "The inferred biweekly transmission rate (β t) for each city obtained by fitting TSIR models is shown in figure 4, with city-specific seasonality shown in figure 5, and model-fitted parameters are provided in electronic supplementary material, table S1.",
+    "The highest overall transmission rate (i.e. the number of infections per susceptible person per 14-day period) was estimated for Den Haag (mean β t of 0.0013 across the entire analysis period), followed by Rotterdam (mean β t of 0.00060) and Amsterdam (mean β t of 0.00015).",
+    "Figure 2.",
+    "Time-series data for four weather variables and annual birth rate, over the period 1906–1920.",
+    "(a) Extreme quintiles of the weekly average of mean daily temperature (for lowest quintile plotted as −1 and highest quintile as +1); (b) extreme quintiles of weekly average of mean daily absolute humidity (plotted on a numerical scale, with the lowest quintile at −1 and highest quintile at +1); (c) cumulative winter precipitation (mm); (d) cumulative spring precipitation (mm); (e) birth rate.",
+    "All weather variables were recorded at the centrally located meteorological station in De Bilt."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure 3.",
+    "Mean monthly scarlet fever cases per 100 000 (averaged over period 1906–1920), for Amsterdam, Rotterdam and Den Haag, with centrally measured temperature and absolute humidity.",
+    "The right-hand y -axis applies to the two weather variables; for temperature the scale is in degrees Celsius; for humidity the scale refers to absolute humidity * 2 (in g/m −3)."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure 4.",
+    "Fitted transmission rate parameter (β t) over period 1906–1920, for Amsterdam (upper panel), Rotterdam (centre panel) and Den Haag (lower panel).",
+    "Line indicates the median posterior estimate and shaded region the 95% credible intervals.",
+    "Note different y -axis scales."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure 5.",
+    "Mean monthly estimated transmission rate, plotted separately for Amsterdam, Rotterdam and Den Haag.",
+    "Values are relative to January (set to 1.0)."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The strongest correlations between log-transformed transmission rate and extreme high or low temperature and humidity were observed at lags of between 14 and 17 weeks (electronic supplementary material, table S2, figure S3).",
+    "We used the most recent lag identified (i.e. 14 weeks) to define lagged versions of these variables for use in all subsequent analyses.",
+    "Univariate regression modelling of log transmission rate (β t) as a function of each weather covariate indicated positive associations between β t and extreme high temperature for all three cities (i.e. β t tended to be higher in periods of the year in which the highest quintile (compared with quintiles 2–4) of temperature was recorded), and positive associations between β t and extreme humidity (electronic supplementary material, figure S4).",
+    "There were negative univariate associations between β t and cumulative winter precipitation for Amsterdam and Rotterdam (i.e. higher winter precipitation was associated with lower transmission in these two cities), and a negative association between β t and cumulative spring precipitation for Den Haag.",
+    "Discrepant univariate associations with cumulative winter and cumulative spring precipitation were apparent for Den Haag and for Amsterdam, respectively (i.e. higher winter precipitation associated with higher transmission in Den Haag, and higher spring precipitation associated with higher transmission in Amsterdam)."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The unique variance in transmission rate explained by each weather variable varied widely, between 0% and 12.7% depending on city; school term time only explained between 0.05% and 0.56% of the variance (table 2).",
+    "Collinearity between extreme high/low temperature and extreme high/low humidity was high (correlation coefficients of 0.70 and 0.83, respectively); therefore we retained only the temperature covariate in the multi-factorial analysis.",
+    "TSIR modelling (equation (2.5)) indicated that adjusting for the other covariates, there was a positive effect of extreme high temperature for all three cities (table 2), and negative effects of extreme low temperature for Rotterdam and Den Haag only.",
+    "A negative effect of cumulative spring precipitation was observed for Rotterdam and Den Haag, with a positive effect for Amsterdam.",
+    "For cumulative winter precipitation, there were reliable positive effects for Rotterdam and Den Haag only.",
+    "There were reliable positive effects of school term time for Rotterdam and Den Haag, but a reliable negative effect for Amsterdam.",
+    "Table 2.",
+    "Coefficients (median and 95% credible intervals (CrIs)) from TSIR models including school-term and meteorological covariates, over the period 1906–1920, for the three largest municipalities.",
+    "Unique variance was estimated from multi-factorial additive linear regression fitted to the estimated (log) scarlet fever transmission rate.",
+    "Note: coefficients reflect adjustment for other factors in the model."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "covariate | Amsterdam | Rotterdam | Den Haag"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Coef. | (95% CrI) | Coef. | (95% CrI) | Coef. | (95% CrI)"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "extreme mean weekly temperature (at lag 14 weeks)"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "highest quintile | 7.0 × 10 −02 | (6.0 × 10 −02, 8.0 × 10 −02) | 1.8 × 10 −01 | (1.7 × 10 −01, 1.9 × 10 −01) | 4.1 × 10 −02 | (2.8 × 10 −02, 5.5 × 10 −02)"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "lowest quintile | −1.1 × 10 −02 | (−2.2 × 10 −02, 1.5 × 10 −03) | −8.2 × 10 −02 | (−9.6 × 10 −02, −6.8 × 10 −02) | −4.0 × 10 −02 | (−5.6 × 10 −02, −2.6 × 10 −02)"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "quintiles 2–4 | Ref. | Ref. | Ref."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "unique variance (R 2) | 0.",
+    "42% | 0.",
+    "35% | 0.",
+    "21%"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "extreme mean weekly absolute humidity (at lag 14 weeks)"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "unique variance (R 2) | 0.",
+    "25% | 0.",
+    "25% | 0.",
+    "51%"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "cumul. winter prec. | 4.9 × 10 −06 | (−3.1 × 10 −06, 1.3 × 10 −05) | 3.0 × 10 −05 | (2.1 × 10 −05, 4.0 × 10 −05) | 7.8 × 10 −05 | (6.7 × 10 −05, 8.9 × 10 −05)"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "unique variance (R 2) | 1.",
+    "55% | 0.",
+    "26% | 12.",
+    "7%"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "cumul. spring prec. | 1.9 × 10 −05 | (9.3 × 10 −06, 2.9 × 10 −05) | −1.9 × 10 −05 | (−3.1 × 10 −05, −7.1 × 10 −06) | −6.5 × 10 −05 | (−8.0 × 10 −05, −5 × 10 −05)"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "unique variance (R 2) | 1.",
+    "05% | <0.",
+    "01% | 4.",
+    "63%"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "school term time | −8.7 × 10 −02 | (−1.0 × 10 −01, −7.5 × 10 −02) | 1.8 × 10 −01 | (1.7 × 10 −01, 2.0 × 10 −01) | 6.5 × 10 −02 | (4.5 × 10 −02, 8.4 × 10 −02)"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "unique variance (R 2) | 0.",
+    "05% | 0.",
+    "56% | 0.",
+    "13%"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "This historical analysis covered 15 years of scarlet fever notifications in three large cities at the beginning of the twentieth century in The Netherlands.",
+    "We observed multiple pronounced epidemic years in the three cities, but not in the rest of the country, and these epidemic years were not identical in each of the cities.",
+    "During our analysis period there was a large difference in population density between the three largest municipalities and the rest of the country.",
+    "It is conceivable that contact rates were higher in large cities compared with the rest of the country, leading to higher transmission rates and therefore to regular and more pronounced epidemics ."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Scarlet fever transmission may have been additionally influenced by meteorological factors such as relatively high temperatures and low seasonal rainfall, which help shape the seasonal patterns in transmission rate and cases (figures 3 and 5).",
+    "Our findings are suggestive of a role for extreme high temperature and/or extreme high humidity in the rise in transmission rates beginning in the summer months (figure 5), and for extreme low temperature being predictive of a low transmission rate.",
+    "The mechanism is unclear due to the long lag time involved; these factors may be correlates of a more generalized seasonal effect.",
+    "In any case, these factors could only explain a small proportion of the total variance.",
+    "Total seasonal precipitation might also play a role, as cumulative winter rainfall uniquely explained a relatively high proportion of variance for Den Haag (12.7%), and a dry spring was associated with an increased transmission rate for Rotterdam and Den Haag, consistent with analyses of historical scarlet fever mortality data from England and Wales .",
+    "Again, the mechanism is unknown but could relate to host factors (susceptibility).",
+    "However, the univariate associations for both rainfall variables, and the adjusted associations for cumulative spring rainfall, were inconsistent in direction between cities.",
+    "Variability in the estimated number of susceptibles in the population was relatively small, thus suggesting that depletion of the pool of susceptibles was probably not a strong determinant of across-season variation in scarlet fever incidence, in contrast to what has been observed through modelling infections such as measles ."
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "As also observed within a similar time period (1907–1931) in Copenhagen , several epidemic years in The Netherlands occurred in the early 1900s, even though scarlet fever in The Netherlands was declining before this time (based on mortality data; ), and notified case rates declined again from about 1920.",
+    "Our work complements the Danish evidence, by showing that epidemic years were only apparent for the three largest cities, and the existence of different patterns in estimated transmission rate between cities of reasonably similar size (but differing in population density) located only 50–100 km apart."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our results are partly consistent with findings of studies investigating associations between meteorological variables and contemporary scarlet fever outbreaks.",
+    "Lu et al. demonstrated positive lagged correlations between scarlet fever incidence with weekly temperature range and atmospheric pressure in Guangzhou City, China, as well as a negative correlation with weekly aggregate rainfall.",
+    "In a second Chinese study, Zhang et al. reported positive associations between scarlet fever incidence and temperature in Jiangsu province.",
+    "The mechanisms by which meteorological factors could impact the transmission of bacterial infection are not well understood.",
+    "One hypothesis could be that hot weather affects the host by creating favourable conditions for nasopharyngeal colonization, which then leads to a boost in disease cases.",
+    "However, such a hypothesis is not supported by the seasonality of contemporary scarlet fever, for which peak incidence occurs in late winter or early spring in temperate climates ."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Multi-factorial TSIR analysis indicated that the meteorological factors were independent of the ‘social’ driver investigated, school term time, which after controlling for the other covariates was positively associated with scarlet fever transmission in Rotterdam and Den Haag.",
+    "School term/holiday timing—a proxy for varying contact rates between schoolchildren—may be a partial driver (see electronic supplementary material, figure S1), but its role is less clear than for other infections, as shown by Metcalf et al. using a historical Copenhagen dataset and a TSIR modelling approach.",
+    "The authors observed a strong increase in scarlet fever transmission during late summer, before the end of the school summer vacation, which was also observed for diphtheria and varicella), and concluded that term-time forcing cannot explain this increase.",
+    "Our data partially concur; for some years, particularly visible in the data for Amsterdam (electronic supplementary material, figure S1), the notification rate began to rise during the school summer holiday yielding a peak in incidence within term time.",
+    "In The Netherlands, school (including home schooling) was compulsory for children aged 6–12 years only starting in 1901 .",
+    "The group of non-school attenders in this age group and children younger than 6 or older than 12 years may have been large enough to sustain transmission after the start of the term , which would predict only a modest degree of term-time forcing."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "A resurgence of scarlet fever, beginning around 2011, has been reported by a number of countries.",
+    "For instance, increased case notification rates have been observed since 2013/14 in England , since 2011 in Hong Kong and in mainland China , and since 2013 in South Korea .",
+    "Of particular concern was the recent (in 2016) increase in scarlet fever and invasive GAS disease in England leading to severe complications and hospitalization."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Several possible drivers for the return of scarlet fever have been proposed (see also ), depending on the region; these include emergence of new strains or transmission of known genetic element by horizontal gene transfer, for which population immunity is lacking , social factors such as overcrowding in classrooms and hospitals; rising birth rates (leading to increased number of susceptibles), and concurrent circulation of other ‘pre-disposing’ pathogens, such as respiratory viruses .",
+    "One prominent finding—emergence of a new emm1 lineage—offers a plausible explanation for the rise of invasive disease in England in 2016, but not of the initial increase in cases in 2013/14 .",
+    "Genetic mutations and antimicrobial resistance have also been put forward as factors for Hong Kong and Chinese settings .",
+    "In analyses of historical data, weather factors such as low absolute humidity or a dry versus wet spring/summer season have been proposed, and social factors affecting contact rates (e.g. school holiday timing) have been tested.",
+    "The observed resurgence in scarlet fever is largely based on surveillance (case) data; the present historical analysis suggests that interpretation of the recent outbreaks may benefit from estimation of transmission rates."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Although our model-based analysis has a number of strengths, we note several limitations.",
+    "First, we used available historical data on weather factors measured at a central location in The Netherlands in all analyses; however, there is probably little meaningful variation in these factors between the three largest municipalities, which are located only 50–100 km from each other.",
+    "Unmeasured confounders, such as the density of occupants per household, may have contributed to the observed between-city variation in effect directions for some weather variables.",
+    "Information on age at case notification was not available; we assumed that cases occurred mainly among school-age children; this was deemed reasonable as the majority of historical scarlet fever cases in Copenhagen were observed between 5 and 15 years of age .",
+    "Furthermore, the fitted case under-reporting parameters may capture factors other than completeness of case reporting."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "We lacked data regarding other potential driving factors affecting scarlet fever transmission.",
+    "Food shortages/nutritional deficiencies during the last years of WWI—bread rationing had begun in 1917—might account for part of the high incidence observed around that time, if poor nutrition increased susceptibility to infection .",
+    "The 1918/19 influenza pandemic occurred near the end of our analysis period, and we note that notification rates were relatively high in these years in all regions except Amsterdam.",
+    "Given that complications of GAS infection may be more severe when secondary to influenza , such an interaction could potentially explain these high notification rates.",
+    "Finally, we did not attempt to include the partial school closures that were in force at this time , but these took place after the modelled rise in transmission rate."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "This historical analysis of scarlet fever notifications in The Netherlands in the early twentieth century has shown associations between seasonal variables—namely meteorological factors (hot temperatures, high seasonal precipitation levels)—and increases in scarlet fever transmission, which both accounted for late-summer peaks in notified cases and may have contributed to the occurrence of occasional epidemic years.",
+    "However, the roles of these factors were limited and not consistent over the three cities.",
+    "The fact that pronounced epidemics did not occur in the same year for all cities cannot be explained by weather factors alone—and in our analysis between-city variation is unlikely to be accounted for by such factors, even if city-specific meteorological data were available."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "The recent rise in scarlet fever incidence reported in several countries could be partly due to changing climate conditions.",
+    "Similar analyses to ours could be applied to better understand the recent incidence trend in England.",
+    "For instance, three recent years (2014, 2017, 2018) were among the 10 hottest years on record in the UK ; weather conditions may have contributed to increasing transmission over a low endemic level of S. pyogenes.",
+    "However, the data from China may be more challenging to explain by local variability in weather factors, as a rise in scarlet fever incidence was observed across most regions.",
+    "Nevertheless, moderate changes in meteorological factors—as we inferred for historical data in The Netherlands—should not be ruled out as part explanation for the return of scarlet fever to England and China."
+   ]
+  }
+ ]
+}
