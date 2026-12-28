@@ -1,0 +1,28 @@
+# PSA Sums rush: the doses and strengths its sums use, each set beside its quote. Writer: Claude (PSA chat, 27 Dec 2026); put in this form by Claude (BUILD). Unchecked.
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: bihs-2023-hypertensive-crisis, gov-flu-antivirals, nhs-gabapentin-how, nhs-paracetamol-about, nhs-pregabalin-how, nhs-propranolol-how, nhs-trimethoprim-how, pmc10417789, pmc10744284, pmc11264139, pmc13294052, pmc13700855, pmc8139870.
+# The patients are invented; the checkers judge whether the line follows from the quote. Ids sum001 on are in psa-ids.csv, by row.
+1 | management | always | core | nhs-trimethoprim-how | b3.s1+b19.s1 | Trimethoprim, how long | : | A straightforward UTI in a woman or child: 3 days.
+2 | management | always | core | nhs-trimethoprim-how | b3.s1+b20.s1 | Trimethoprim, how long | : | A straightforward UTI in a man or a pregnant woman: 7 days.
+3 | management | always | core | nhs-propranolol-how | b6.s1+b6.s3 | Propranolol, liquid | : | 5 mg, 10 mg, 40 mg or 50 mg in 5 mL.
+4 | management | always | core | nhs-propranolol-how | b9.s1+b9.s2 | Propranolol, high blood pressure | : | If the first dose isn't enough, it can go up to a maximum of 160 mg twice a day.
+5 | management | always | core | nhs-paracetamol-about | b28.s1 | Paracetamol, liquid for adults | : | Usually 250 mg in 5 mL, or 500 mg in 5 mL.
+6 | management | always | core | nhs-paracetamol-about | b30.s1+b31.s1 | Paracetamol 250 mg in 5 mL liquid | : | One dose is 10 mL to 20 mL.
+7 | management | always | core | nhs-paracetamol-about | b34.s1+b35.s1 | Paracetamol 500 mg in 5 mL liquid | : | One dose is 5 mL to 10 mL.
+8 | management | always | core | nhs-paracetamol-about | b17.s1 | Paracetamol, tablets and capsules for adults | : | Usually 500 mg each.
+9 | management | always | core | nhs-pregabalin-how | b1.s1+b6.s1 | Pregabalin, standard tablets or capsules | : | Usually 150 mg to 600 mg a day, split into 2 or 3 separate doses.
+10 | management | always | core | nhs-pregabalin-how | b1.s1+b5.s1+b5.s2 | Pregabalin, liquid | : | 2.5 mL is usually the same as one 50 mg capsule. Always check the label.
+11 | management | always | core | nhs-pregabalin-how | b3.s1 | Pregabalin, standard tablets and capsules | : | 25 mg, 50 mg, 75 mg, 100 mg, 150 mg, 200 mg, 225 mg or 300 mg.
+12 | management | always | core | nhs-gabapentin-how | b3.s1 | Gabapentin, liquid | : | Usually 50 mg in 1 mL.
+13 | cautions | always | core | pmc8139870 | b48.s1+b49.s1 | Adrenaline for anaphylaxis, into the muscle, adult | : | 500 micrograms (0.5 mg). That's 0.5 mL of 1 mg/mL (1 in 1,000).
+14 | cautions | always | core | pmc8139870 | b50.s1+b51.s1 | Adrenaline for anaphylaxis, into the muscle, child over 12 | : | 500 micrograms (0.5 mL), the same as an adult. If they're small or haven't reached puberty: 300 micrograms (0.3 mL).
+15 | cautions | always | core | pmc8139870 | b50.s1+b52.s1 | Adrenaline for anaphylaxis, into the muscle, child 6 to 12 | : | 300 micrograms (0.3 mL).
+16 | cautions | always | core | pmc8139870 | b50.s1+b53.s1 | Adrenaline for anaphylaxis, into the muscle, child 6 months to 6 years | : | 150 micrograms (0.15 mL).
+17 | cautions | always | core | pmc11264139 | b82.s2 | Adrenaline (epinephrine) in cardiac arrest | : | Adults: a standard dose of 1 mg, every 3 to 5 minutes. Children: 0.01 mg/kg.
+18 | management | always | core | gov-flu-antivirals | b137.s1+b115.s1 | Oseltamivir for flu, infant under 12 months, at least 36 weeks since conception | : | 3 mg/kg a dose, twice a day.
+19 | management | always | core | gov-flu-antivirals | b137.s1+b137.s2 | Oseltamivir, liquid | : | Tamiflu oral suspension is 6 mg in 1 mL.
+20 | management | always | core | pmc13294052 | b91.s1 | Lidocaine, before cutting out a clotted pile | : | Lidocaine 1 to 2% with adrenaline (epinephrine) 1 in 100,000, 3 to 5 mL at the base. Not straight into the clot.
+21 | management | always | core | pmc13700855 | b38.s1+b38.s2 | Ceftriaxone, typhoid or paratyphoid, child | : | 75 mg/kg a day into a vein, at most 2 g a day.
+22 | management | always | core | bihs-2023-hypertensive-crisis | b45.s1+b45.s3+b45.s4 | Labetalol, severe pre-eclampsia, if a drip is needed | : | About 20 to 40 mg an hour, turned up as needed.
+23 | management | always | core | pmc10744284 | b2.s5+b2.s8 | Dopamine, slow heart rate, if atropine doesn't work | : | American guidelines: consider a drip at 5 to 20 micrograms/kg a minute.
+24 | management | always | core | pmc10417789 | b55.s1 | Dobutamine, stress echo for aortic stenosis | : | Start at 2.5 or 5 micrograms/kg a minute, and go up every 3 to 5 minutes, to at most 20.
