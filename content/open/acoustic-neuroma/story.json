@@ -1,0 +1,214 @@
+{
+  "topic": "Acoustic neuroma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the tumour arises, one-sided hearing loss, audiometry, MRI, monitoring, radiosurgery, surgery, complications and neurofibromatosis type 2.",
+  "not_covered": "The gaps list size cut-offs, scan intervals, the hearing difference that prompts a scan and surgical routes.",
+  "idea": "It is a benign tumour that usually grows slowly. The harm comes from what it presses on.",
+  "idea_rows": [
+    2,
+    6
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Hearing gone suddenly in one ear? That needs an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 32,
+          "short": "Often hearing loss in a single ear, ringing and vertigo, coming on gradually."
+        },
+        {
+          "row": 6,
+          "short": "Hearing goes, partly because the tumour presses on the cochlear nerve and the brainstem."
+        },
+        {
+          "row": 33,
+          "short": "A large one can sometimes cause headaches, blurred or double sight, a numb or weak face, unsteadiness and trouble swallowing."
+        },
+        {
+          "row": 11,
+          "short": "At first there may be nothing obvious."
+        },
+        {
+          "row": 29,
+          "short": "Rarely, a large one blocks the fluid in the brain (hydrocephalus). That can kill."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Usually hearing loss on one side, ringing and vertigo, coming on gradually."
+        },
+        {
+          "row": 12,
+          "short": "A large one: headaches, blurred sight, a numb or weak face."
+        }
+      ]
+    },
+    {
+      "h": "What is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It grows from Schwann cells on the balance part of the eighth nerve."
+        },
+        {
+          "row": 5,
+          "short": "A protein called merlin, which normally holds growth back, is lost."
+        },
+        {
+          "row": 7,
+          "short": "There is usually no obvious cause. A few have a form of neurofibromatosis."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The first test is a hearing test (pure-tone audiometry)."
+        },
+        {
+          "row": 15,
+          "short": "Worse on one side? They should have an MRI."
+        },
+        {
+          "row": 16,
+          "short": "MRI with gadolinium is the gold standard."
+        },
+        {
+          "row": 17,
+          "short": "Normal balance tests do not rule it out."
+        },
+        {
+          "row": 19,
+          "short": "Ménière's disease can look the same."
+        },
+        {
+          "row": 20,
+          "short": "A meningioma can sit in the same place. It sometimes shows calcium on CT."
+        }
+      ]
+    },
+    {
+      "h": "Do you have to treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Small? Often just regular MRI scans, with treatment usually only if it grows."
+        },
+        {
+          "row": 23,
+          "short": "Hearing may still get worse, even if the tumour doesn't grow."
+        },
+        {
+          "row": 24,
+          "short": "Radiosurgery can stop a small one, or a piece left behind, from growing."
+        },
+        {
+          "row": 26,
+          "short": "Large, growing and pressing on the brainstem: surgery."
+        }
+      ]
+    },
+    {
+      "h": "What comes after?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Regular MRI scans usually carry on, because it sometimes comes back."
+        },
+        {
+          "row": 31,
+          "short": "Hearing loss and ringing can last, even with treatment."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Surgery and radiosurgery can sometimes damage the face or the hearing."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acoustic neuroma",
+          "url": "https://www.nhs.uk/conditions/acoustic-neuroma/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "It doesn't spread.",
+    "Large and pressing on the brainstem: surgery.",
+    "It can come back, so the scans go on."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Size cut-offs and how often to scan"
+    },
+    {
+      "t": "How big a hearing difference should prompt a scan"
+    },
+    {
+      "t": "Which surgical route to choose"
+    },
+    {
+      "t": "Drug treatment in neurofibromatosis type 2"
+    }
+  ],
+  "predict": {
+    "q": "Hearing has gone in one ear, and the balance tests are normal. Can you stop there?",
+    "opts": [
+      "Yes, normal balance tests rule out a tumour",
+      "Yes, it is just age",
+      "No, they should have an MRI"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Hearing loss that is worse on one side should lead to an MRI. Normal balance tests don't change that.",
+    "rows": [
+      15,
+      17
+    ]
+  },
+  "explain": {
+    "q": "Someone's hearing is worse in one ear. Which scan, and why?",
+    "check": [
+      "MRI, to look for a vestibular schwannoma",
+      "Normal balance tests don't rule it out"
+    ],
+    "rows": [
+      15,
+      17
+    ]
+  },
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      26
+    ],
+    [
+      30
+    ]
+  ],
+  "trim": true
+}
