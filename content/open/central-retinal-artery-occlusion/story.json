@@ -1,0 +1,246 @@
+{
+  "topic": "Central retinal artery occlusion",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers embolic and arteritic causes, sudden painless loss of vision, the cherry-red spot, emergency review, the search for a source, secondary prevention and new vessels.",
+  "not_covered": "The gaps list the exact time window for thrombolysis, which antiplatelet to use and how long to follow up.",
+  "idea": "The retina loses its blood supply and can die. It is an emergency, and not only an eye problem.",
+  "idea_rows": [
+    2,
+    6
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Typically it is sudden, painless, and in one eye. It is an eye emergency."
+        },
+        {
+          "row": 20,
+          "short": "Suddenly can't see from one or both eyes: call an ambulance or go to A&E."
+        },
+        {
+          "row": 27,
+          "short": "A main artery block takes most of the sight. A branch block can be so mild they don't notice."
+        },
+        {
+          "row": 10,
+          "short": "Some keep their central sight, because another artery feeds the macula."
+        },
+        {
+          "row": 29,
+          "short": "Flashes, floaters or a dark curtain suggest a detached retina instead."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Typically one eye, sudden and painless."
+        }
+      ]
+    },
+    {
+      "h": "What blocked it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Usually a clot or plaque from the carotid, the heart or the aorta."
+        },
+        {
+          "row": 6,
+          "short": "The retina starves. If it lasts, it dies."
+        },
+        {
+          "row": 32,
+          "short": "The longer it lasts, the more nerve cells are lost."
+        },
+        {
+          "row": 8,
+          "short": "Less often it is inflammation, mostly giant cell arteritis."
+        },
+        {
+          "row": 9,
+          "short": "There the artery wall thickens until it closes."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "By about 240 minutes, the damage is massive and permanent."
+        }
+      ]
+    },
+    {
+      "h": "Look at the eye",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 33,
+          "short": "A cherry-red spot is the most common finding."
+        },
+        {
+          "row": 14,
+          "short": "Check visual acuity, colour, the visual field and the pupil reaction."
+        },
+        {
+          "row": 28,
+          "short": "A blocked vein looks different: twisted vessels, bleeds and swelling."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Classic: a cherry-red spot on a pale retina."
+        }
+      ]
+    },
+    {
+      "h": "Act now",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "See them fast, in case they can still have thrombolysis. Ask about giant cell arteritis every time."
+        },
+        {
+          "row": 22,
+          "short": "Giant cell arteritis suspected? High-dose steroids straight away."
+        },
+        {
+          "row": 18,
+          "short": "No treatment is officially recommended yet."
+        },
+        {
+          "row": 34,
+          "short": "Eye massage, draining fluid and pressure-lowering drugs do not change the outcome."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Eye massage and draining fluid don't change the outcome."
+        }
+      ]
+    },
+    {
+      "h": "Stop the next one",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Scan the arteries, and check lipids and HbA1c."
+        },
+        {
+          "row": 17,
+          "short": "Suspect atrial fibrillation? Holter monitor and echo."
+        },
+        {
+          "row": 23,
+          "short": "Too late for thrombolysis: an antiplatelet and the stroke clinic."
+        },
+        {
+          "row": 24,
+          "short": "Treat blood pressure, lipids, diabetes, weight and sleep apnoea. Help them stop smoking."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Consider a brain scan too."
+        }
+      ]
+    },
+    {
+      "h": "What can follow?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "A stroke or heart disease. Many have risk factors nobody had found."
+        },
+        {
+          "row": 12,
+          "short": "Sight rarely comes back by itself."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "New vessels can grow in the eye. Laser can treat them."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vision loss",
+          "url": "https://www.nhs.uk/conditions/vision-loss/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Think of it as a stroke, in the eye.",
+    "Giant cell arteritis? Start steroids at once.",
+    "Then look for the next stroke."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The exact time window for thrombolysis"
+    },
+    {
+      "t": "Which antiplatelet drug, and for how long"
+    },
+    {
+      "t": "How often the eye should be checked for new vessels"
+    }
+  ],
+  "predict": {
+    "q": "Someone suddenly loses sight in one eye with no pain. What else are they at risk of?",
+    "opts": [
+      "A stroke or heart attack",
+      "Nothing, it only affects the eye",
+      "Losing the other eye to infection"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "It is a stroke of the eye. They have a significant risk of a stroke or heart attack to come.",
+    "rows": [
+      2,
+      26
+    ]
+  },
+  "explain": {
+    "q": "Why does someone with a blocked retinal artery need a stroke work-up?",
+    "check": [
+      "It is like an ischaemic stroke",
+      "They are at risk of stroke and heart disease",
+      "Many have risk factors nobody had found"
+    ],
+    "rows": [
+      2,
+      26
+    ]
+  },
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      22
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
+}
