@@ -77,10 +77,11 @@ const STORIES = {
       { h: 'Small joints, worse in the morning', section: 'Presentation', rows: [5, 7], pts: [
         { t: 'Symptoms often start in the small joints of the hands or feet, usually both sides, with pain and stiffness often worse in the morning or after inactivity. [NHS]', full: 'Symptoms often evolve over weeks but can progress in days and vary, fluctuate or worsen in flares. Any joint can be affected, often initially small joints of hands or feet and typically but not always symmetrically. Throbbing or aching pain and stiffness are often worse in the morning or after inactivity. Hand stiffness can limit finger bending or making a fist. Inflamed joint lining can cause warmth, swelling or tenderness, and some people develop firm nearby nodules' },
         { t: 'Some people also have fatigue, fever, sweating, poor appetite or weight loss, and sometimes dry eyes or chest pain. [NHS]', full: 'Some people with rheumatoid arthritis have fatigue or low energy, fever, sweating, poor appetite or weight loss. Inflammation may sometimes cause dry eyes when eyes are affected or chest pain when the heart or lungs are involved' }] },
-      { h: 'No single test', section: 'Investigations', rows: [8, 9, 22], bridge: 'There is no definitive test for rheumatoid arthritis.', pts: [
+      { h: 'No single test', section: 'Investigations', rows: [8, 9, 20, 22], bridge: 'There is no definitive test for rheumatoid arthritis.', pts: [
         { t: 'It can be hard to diagnose because there is no definitive test; a GP examines the joints and refers to a rheumatologist if it is suspected. [NHS]', full: 'Rheumatoid arthritis can be difficult to diagnose because other conditions cause stiffness and inflammation and there is no definitive test. See a GP, who examines swelling and joint movement and asks about symptoms; report all symptoms to aid diagnosis. The GP refers to a rheumatologist if rheumatoid arthritis is suspected' },
         { t: 'Blood tests such as ESR and CRP may support the diagnosis but cannot prove or exclude it; anaemia is common. [NHS]', full: 'Blood tests may support diagnosis but cannot prove or exclude it. ESR and CRP assess inflammation, and a full blood count can assess health, look for other causes and detect anaemia, in which too few blood cells impair oxygen transport. Anaemia is common but does not establish rheumatoid arthritis' },
-        'Rheumatoid arthritis typically affects joints symmetrically and runs a chronic course, often with specific autoantibodies such as rheumatoid factor and anti-CCP [Wu 2024]'] },
+        'Rheumatoid arthritis typically affects joints symmetrically and runs a chronic course, often with specific autoantibodies such as rheumatoid factor and anti-CCP [Wu 2024]',
+        'Joint fluid findings in septic arthritis can overlap a lot with those in rheumatoid arthritis, gout and pseudogout, so rheumatoid arthritis is one of its many differentials [Turner 2021]'] },
       { h: 'DMARDs slow the damage', section: 'Management', rows: [12, 13, 16, 18, 19], bridge: 'Methotrexate is usually started first and needs regular blood checks for effects on blood cells and liver.', pts: [
         { t: 'Methotrexate needs regular blood checks for effects on blood cells and liver; DMARD benefit may take months, so keep taking it. [NHS]', full: 'Methotrexate requires regular blood checks for effects on blood cells and liver. Lung effects are less common; chest X-ray and possibly breathing testing at the start can provide a baseline if breathlessness or persistent dry cough develops. Most tolerate it well. DMARD benefit may take months, so keep taking it even if no initial effect, follow the doctor\'s instructions and seek advice for adverse effects' },
         'In autoimmune conditions, methotrexate should be taken once a week, never daily, and the patient should be told that taking it more often risks a fatal overdose [GOV.UK]',
@@ -102,6 +103,7 @@ const STORIES = {
       { t: 'Symptoms - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/' },
       { t: 'Diagnosis - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/' },
       { t: 'Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics. 2024. https://doi.org/10.3390/antibiotics13070596. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/antibiotics13070596' },
+      { t: 'Turner EHG, Lang MDH, Spiker AM. A narrative review of the last decade’s literature on the diagnostic accuracy of septic arthritis of the native joint. Journal of Experimental Orthopaedics. 2021. https://doi.org/10.1186/s40634-020-00315-w. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s40634-020-00315-w' },
       { t: 'Treatment - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/' },
       { t: 'Methotrexate once-weekly for autoimmune diseases: new measures to reduce risk of fatal overdose due to inadvertent daily instead of weekly dosing, www.gov.uk (updated 2020-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing' },
       { t: 'Methotrexate, www.nhs.uk (updated 2026-11-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/' },
@@ -595,7 +597,8 @@ const STORIES = {
         'Sickle cell disease is usually found in pregnancy or shortly after birth through NHS pregnancy and newborn screening [NHS]',
         { t: 'Most babies are checked for sickle cell disease by the newborn heel prick test, which can confirm the disease or show carrier status. [NHS]', full: 'Most babies are checked for sickle cell disease by the newborn heel prick test, which can confirm the disease or show carrier status and also checks for other inherited conditions such as cystic fibrosis' },
         'Anyone can have a blood test at any time, arranged through a GP, to find out if they are a sickle cell carrier at risk of having a child with the disease [NHS]'] },
-      { h: 'Symptoms and crises', section: 'Presentation', rows: [4, 5, 15, 40], pts: [
+      { h: 'Symptoms and crises', section: 'Presentation', rows: [4, 5, 15, 28, 40], pts: [
+        'Without oxygen, sickle haemoglobin tends to polymerise inside red cells, making them stiff and misshapen so that they can block blood vessels and cause a painful crisis [Mekontso 2025]',
         { t: 'Sickle cell symptoms affect everyone differently and for most come and go; other symptoms sometimes include blurred vision, a high temperature or priapism. [NHS]', full: 'In sickle cell disease, symptoms affect everyone differently and for most people come and go; other symptoms sometimes include blurred vision, a high temperature or a painful or persistent erection (priapism)' },
         { t: 'A sickle cell crisis is sudden severe pain or other symptoms lasting hours, days or weeks, which can be triggered by dehydration, a sudden temperature change or stress. [NHS]', full: 'A sickle cell crisis is a time of sudden severe pain or other symptoms, such as blurred vision, a high temperature or priapism, lasting hours, days or weeks, which can be triggered by dehydration, a sudden change in temperature or stress' },
         'People with sickle cell disease are more susceptible to infection with encapsulated bacteria, including pneumococci, Neisseria meningitidis and Haemophilus influenzae [Gonzales 2021]',
@@ -621,8 +624,8 @@ const STORIES = {
     ],
     sources: [
       { t: 'Sickle cell disease, www.nhs.uk (updated 2026-09-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sickle-cell-disease/' },
-      { t: 'Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins. 2021. https://doi.org/10.3390/toxins13020157. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/toxins13020157' },
       { t: 'Mekontso Dessap A, Dauger S, Khellaf M et al. Guidelines for the management of emergencies and critical illness in pediatric and adult patients with sickle cell disease. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01479-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01479-3' },
+      { t: 'Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins. 2021. https://doi.org/10.3390/toxins13020157. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/toxins13020157' },
       { t: 'Duminuco A, Del Fabro V, De Luca P et al. Emergencies in Hematology: Why, When and How I Treat?. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13247572. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13247572' }
     ],
     must: ['Acute chest syndrome: spotting it and treating it'],
@@ -1192,11 +1195,12 @@ const STORIES = {
         'Atherosclerosis, the build-up of fatty deposits, narrows or blocks arteries and restricts blood flow to the legs [NHS]',
         { t: 'PAD can be asymptomatic or cause intermittent claudication, where too little oxygen reaches muscles during exercise and causes leg pain that eases with rest. [Jansen-Chaparro 2021]', full: 'The clinical manifestations of PAD vary: PAD can be asymptomatic or manifest as intermittent claudication, characterised by leg pain during exercise due to insufficient oxygen supply to the muscles, with pain improving with rest' },
         'The study identified smoking, diabetes, hypertension and hypercholesterolaemia as major risk factors for peripheral arterial disease [Horváth 2022]'] },
-      { h: 'How leg symptoms differ', section: 'Presentation', rows: [4, 5, 6, 7, 10, 38], bridge: 'Leg pain on walking that improves after rest is the main symptom. If PAD worsens, pain can be constant or occur even at rest.', pts: [
+      { h: 'How leg symptoms differ', section: 'Presentation', rows: [4, 5, 6, 7, 10, 34, 38], bridge: 'Leg pain on walking that improves after rest is the main symptom. If PAD worsens, pain can be constant or occur even at rest.', pts: [
         'The main symptom of peripheral arterial disease is leg pain on walking that goes away after stopping and resting for a few minutes. This is sometimes called intermittent claudication [NHS]',
         'If peripheral arterial disease gets worse, the pain can be constant and can occur when you are not moving, and it may be worse at night [NHS]',
         'Possible symptoms of peripheral arterial disease include non-healing sores, wounds or ulcers on the legs and feet [NHS]',
-        'Chronic limb-threatening ischaemia, the advanced stage of peripheral arterial disease, is diagnosed by ischaemic rest pain, ulcers that do not heal, or gangrene [Popescu 2024]'],
+        'Chronic limb-threatening ischaemia, the advanced stage of peripheral arterial disease, is diagnosed by ischaemic rest pain, ulcers that do not heal, or gangrene [Popescu 2024]',
+        'Deep vein thrombosis and neurological impairment may cause symptoms similar to those of acute limb ischaemia [Enea 2023]'],
         table: { cap: 'Categories used in PAD, including in systems such as Fontaine or Rutherford', head: ['Category', 'What it describes'], rows: [
           ['Asymptomatic', 'PAD without symptoms.'],
           ['Intermittent claudication', 'Leg pain during exercise from insufficient muscle oxygen, improving with rest.'],
@@ -1232,9 +1236,9 @@ const STORIES = {
       { t: 'Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.777016. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2021.777016' },
       { t: 'Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life. 2022. https://doi.org/10.3390/life12071041. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/life12071041' },
       { t: 'Popescu AI, Rata AL, Barac S et al. Narrative Review of Biological Markers in Chronic Limb-Threatening Ischemia. Biomedicines. 2024. https://doi.org/10.3390/biomedicines12040798. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/biomedicines12040798' },
+      { t: 'Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113652. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12113652' },
       { t: 'Kavurma MM, Boccanfuso L, Cutmore C et al. A hidden problem: peripheral artery disease in women. European Heart Journal. Quality of Care & Clinical Outcomes. 2023. https://doi.org/10.1093/ehjqcco/qcad011. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ehjqcco/qcad011' },
-      { t: 'Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing. 2024. https://doi.org/10.1093/ageing/afae114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ageing/afae114' },
-      { t: 'Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113652. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12113652' }
+      { t: 'Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing. 2024. https://doi.org/10.1093/ageing/afae114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/ageing/afae114' }
     ],
     gaps: [
       { t: 'Pulse examination, how to perform and interpret ankle brachial pressure measurements, toe pressures and duplex ultrasound' },
@@ -1365,13 +1369,15 @@ const STORIES = {
         { t: 'Septic arthritis: sudden severe joint pain, being unable to move or bear weight on it, hot, swollen or red skin over it, and a high temperature, though not everyone has one. [NHS]', full: 'The main symptoms of septic arthritis are sudden severe joint pain, being unable to move or bear weight on the joint, hot, swollen or red skin over it (redness may be harder to see on black or brown skin), and a high temperature, though not everyone has one' },
         'Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away [NHS]',
         'Septic arthritis should always be suspected in a young child with a newly painful joint, especially with local signs of inflammation and raised inflammatory markers [Giani 2022]'] },
-      { h: 'Is the joint infected?', section: 'Investigations', rows: [17, 18, 20, 21, 22, 26], pts: [
+      { h: 'Is the joint infected?', section: 'Investigations', rows: [17, 18, 20, 21, 22, 26, 34], pts: [
         { t: 'Suspected septic arthritis of a native joint (SANJO), without signs of sepsis: sample the joint fluid before empirical antibiotics, to avoid a false negative culture. Identifying bacteria is the most important test on it. [Ravn 2023]', full: 'When septic arthritis of a native joint (SANJO) is suspected in someone without signs of sepsis, joint fluid should be sampled before empirical antibiotics are started, to avoid a false negative culture; identifying bacteria is the most important test on the fluid' },
         'Blood tests, including C-reactive protein (CRP), cannot confirm or exclude septic arthritis of a native joint (SANJO), so a normal CRP does not rule it out [Ravn 2023]',
         'Crystals in the joint fluid do not rule out septic arthritis of a native joint (SANJO); gout and pseudogout may also raise the joint white cell count [Ravn 2023]',
         'When crystal arthritis and septic arthritis may be present together, empirical treatment for septic arthritis is needed to avoid destruction of the joint [Wu 2024]',
         'X-rays may show a joint effusion and soft tissue swelling, but are not specific and should not be used to diagnose native joint septic arthritis (NJSA) [Wu 2024]',
-        { t: 'Too little joint fluid for every test in a suspected native joint infection? Test for bacteria first, then white cell count with the percentage of neutrophils, then crystals. [Ravn 2023]', full: 'Synovial fluid in suspected septic arthritis of a native joint (SANJO) should be tested for bacteria, then white cell count with the percentage of neutrophils, then crystals, in that order of priority if there is too little fluid for all of them' }] },
+        { t: 'Too little joint fluid for every test in a suspected native joint infection? Test for bacteria first, then white cell count with the percentage of neutrophils, then crystals. [Ravn 2023]', full: 'Synovial fluid in suspected septic arthritis of a native joint (SANJO) should be tested for bacteria, then white cell count with the percentage of neutrophils, then crystals, in that order of priority if there is too little fluid for all of them' }],
+        more: [
+        'In children, ultrasound cannot tell apart septic arthritis and transient synovitis [Khan 2024]'] },
       { h: 'Treatment in hospital', section: 'Management', rows: [6, 8, 19, 28, 30, 42], pts: [
         'Septic arthritis is an orthopaedic emergency that can end badly if it is not assessed and treated properly [Khan 2024]',
         { t: 'With sepsis or septic shock, empirical antibiotics must be started as soon as possible. Otherwise they are suggested after joint fluid and blood cultures have been taken. [Ravn 2023]', full: 'Antibiotic treatment for suspected septic arthritis of a native joint (SANJO) is suggested to be started after aspiration of synovial fluid for laboratory analysis and obtaining blood cultures; in cases with sepsis or septic shock, empirical antibiotic treatment must be started as soon as possible according to institutional sepsis guidelines' },
@@ -1527,9 +1533,10 @@ const STORIES = {
         'A build-up of chemicals found in urine is usually the cause of kidney stones and can form hard lumps in the kidneys [NHS]',
         'People who do not drink enough water to stay hydrated are more likely to develop kidney stones [NHS]',
         'Small kidney stones are common and unlikely to cause symptoms, and may pass in urine without being noticed [NHS]'] },
-      { h: 'The pain', section: 'Presentation', rows: [4, 6], bridge: 'Kidney stone pain usually starts in the side of the abdomen or lower back.', pts: [
+      { h: 'The pain', section: 'Presentation', rows: [4, 6, 33], bridge: 'Kidney stone pain usually starts in the side of the abdomen or lower back.', pts: [
         { t: 'The pain usually starts in the side or lower back, may spread to the groin, testicles or around the vaginal opening, and may come and go. [NHS]', full: 'Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, testicles or area around the vaginal opening, and may fluctuate between severe and milder pain or no pain' },
-        'A person with symptomatic kidney stones should seek urgent medical help [NHS]'] },
+        'A person with symptomatic kidney stones should seek urgent medical help [NHS]',
+        'An iliac artery aneurysm, which typically presents together with an abdominal aortic aneurysm, commonly mimics renal colic, and can present with hydronephrosis even without kidney stones [Bouwsema 2022]'] },
       { h: 'Treatment', section: 'Management', rows: [10, 19, 22, 26], pts: [
         { t: 'In acute renal colic, paracetamol and NSAIDs should come first, once contraindications are ruled out: they can give better pain relief than opioids. It usually needs immediate analgesia. [Akram 2024]', full: 'In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids' },
         { t: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended. Definitive stone treatment is delayed until the sepsis has resolved. [Akram 2024]', full: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended, and definitive stone treatment is delayed until the sepsis has resolved' },
@@ -1546,6 +1553,7 @@ const STORIES = {
     ],
     sources: [
       { t: 'Kidney stones, www.nhs.uk (updated 2026-09-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-stones/' },
+      { t: 'Bouwsema M, Bell C. Hickam’s Dictum Incarnate: A Case of Simultaneous Left-Sided Urolithiasis and Ruptured Iliac Artery Aneurysm. POCUS Journal. 2022. https://doi.org/10.24908/pocus.v7i1.15020. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.24908/pocus.v7i1.15020' },
       { t: 'Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041114' }
     ],
     must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm'],
@@ -1849,10 +1857,11 @@ const STORIES = {
         'Endometriosis is often found around the womb (ovaries, fallopian tubes and pelvic lining), sometimes on the bladder or bowel, and sometimes outside the pelvis, such as in the chest [NHS]',
         'Endometriosis symptoms arise when patches of endometriosis break down and bleed but the blood cannot leave the body [NHS]',
         'Endometriosis is commonly diagnosed in women and girls from puberty to the menopause, and can affect anyone who has or had a womb [NHS]'] },
-      { h: 'What it causes', section: 'Presentation', rows: [6, 7, 8], bridge: 'Endometriosis can cause symptoms at any time.', pts: [
+      { h: 'What it causes', section: 'Presentation', rows: [6, 7, 8, 21], bridge: 'Endometriosis can cause symptoms at any time.', pts: [
         'Endometriosis can cause, at any time, lower tummy and back pain, pain on opening the bowels or passing urine, pain during or after sex, and extreme tiredness [NHS]',
         'Endometriosis outside the pelvis, such as in the chest, may cause pain or bleeding there, with shortness of breath and coughing up blood [NHS]',
-        'People with endometriosis may have difficulty getting pregnant and low mood or anxiety [NHS]'] },
+        'People with endometriosis may have difficulty getting pregnant and low mood or anxiety [NHS]',
+        'Because endometriosis depends on oestrogen, its symptoms often worsen during menstruation and improve during pregnancy or after menopause [Ortega-Gutiérrez 2025]'] },
       { h: 'Why diagnosis takes time', section: 'Investigations', rows: [10, 11, 12, 13, 22, 26, 27, 28, 29], bridge: 'Its symptoms look like several other conditions.', pts: [
         { t: 'In primary care, suspect endometriosis in women of reproductive age with severe period pain, pelvic pain and abnormal uterine bleeding, especially with pain during sex, painful defecation, or urinary or gastrointestinal symptoms. [Ortega-Gutiérrez 2025]', full: 'In primary care, endometriosis should be suspected in women of reproductive age with severe period pain, pelvic pain and abnormal uterine bleeding, especially with pain during sex, painful defecation, or urinary or gastrointestinal symptoms' },
         'Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome [NHS]',
@@ -2188,11 +2197,13 @@ const STORIES = {
         'In pregnant women with chlamydia, doxycycline and levofloxacin are contraindicated, and azithromycin is suggested over erythromycin or amoxicillin [Rodrigues 2022]',
         'NAAT for genital chlamydia uses vaginal swabs in females and urine in males, with testing at the exposed site for infection of the rectum or throat [Grygiel-Górniak 2023]',
         'Nucleic acid amplification tests (NAATs) are deemed the most sensitive for detecting chlamydia and have since replaced culture as the diagnostic gold standard of choice [Grygiel-Górniak 2023]'] },
-      { h: 'If it is not treated', section: 'Complications', rows: [15, 16, 17, 18], bridge: 'Untreated chlamydia can spread and cause lasting harm.', pts: [
+      { h: 'If it is not treated', section: 'Complications', rows: [15, 16, 17, 18, 24], bridge: 'Untreated chlamydia can spread and cause lasting harm.', pts: [
         'Untreated chlamydia can lead to pelvic inflammatory disease (infection of the womb, fallopian tubes and ovaries), which can cause infertility or ectopic pregnancy [NHS]',
         'Untreated chlamydia can also cause infection in the testicles and reactive arthritis (joint pain), which usually gets better after a few months [NHS]',
         'Complications of chlamydia are easier to treat the sooner treatment starts [NHS]',
         'To avoid getting chlamydia and spreading it to others, people should not share sex toys, or should wash them and cover them with a new condom before someone else uses them [NHS]'],
+        more: [
+        'Reactive arthritis from chlamydia shows arthritis of a few joints on different sides, usually in the legs, with sausage-shaped digits or heel pain, and may come with urethritis and uveitis [Grygiel-Górniak 2023]'],
         read_more: [{ t: 'NHS: Chlamydia', url: 'https://www.nhs.uk/conditions/chlamydia/' }] }
     ],
     remember: [
@@ -2329,9 +2340,10 @@ const STORIES = {
     status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what retinal detachment is, its warning signs, when floaters are harmless, why it happens, surgery and recurrence. The gaps list positioning and recovery after surgery (held by the figures check) and which surgery suits which tear.',
     idea: 'Retinal detachment is when the retina comes loose and needs rapid treatment to protect vision; new floaters, flashes or a dark curtain across vision need urgent help, and surgery usually stops the eyesight getting worse.',
     steps: [
-      { h: 'The retina comes loose', section: 'Pathophysiology', rows: [2, 12], pts: [
+      { h: 'The retina comes loose', section: 'Pathophysiology', rows: [2, 12, 18], pts: [
         'Retinal detachment occurs when the retina, the thin layer at the back of the eye, comes loose and needs rapid treatment to avoid permanent effects on vision [NHS]',
-        { t: 'It usually follows posterior vitreous detachment, an ageing change in the eye gel; risk is higher with short sight, previous eye surgery, eye injury or a family history. [NHS]', full: 'Retinal detachment usually results from posterior vitreous detachment, a change in the gel that can happen with ageing. Why it leads to detachment in some people is unclear and there is no action to prevent it. Risk is higher with short-sightedness, previous eye surgery such as cataract surgery, eye injury or a family history of detachment' }] },
+        { t: 'It usually follows posterior vitreous detachment, an ageing change in the eye gel; risk is higher with short sight, previous eye surgery, eye injury or a family history. [NHS]', full: 'Retinal detachment usually results from posterior vitreous detachment, a change in the gel that can happen with ageing. Why it leads to detachment in some people is unclear and there is no action to prevent it. Risk is higher with short-sightedness, previous eye surgery such as cataract surgery, eye injury or a family history of detachment' },
+        'A full-thickness break in the retina is a main step in rhegmatogenous detachment because it lets liquefied vitreous reach the space beneath the retina [Davidović 2024]'] },
       { h: 'Warning signs', section: 'Presentation', rows: [3, 4, 15], pts: [
         'A detached retina can cause floaters resembling dots or lines, light flashes, a dark curtain or shadow, or visual changes such as blurring [NHS]',
         'The NHS advises urgent help from NHS 111 for floaters that appear or increase suddenly, light flashes, a dark curtain or shadow moving across vision, or sudden blurred eyesight [NHS]',
@@ -2361,6 +2373,7 @@ const STORIES = {
     ],
     sources: [
       { t: 'Detached retina (retinal detachment), www.nhs.uk (updated 2023-08-04). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/detached-retina-retinal-detachment/' },
+      { t: 'Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14141493. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics14141493' },
       { t: 'Floaters and flashes in the eyes, www.nhs.uk (updated 2023-06-20). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/floaters-and-flashes-in-the-eyes/' },
       { t: 'Danese C, Lanzetta P. Optical Coherence Tomography Findings in Rhegmatogenous Retinal Detachment: A Systematic Review. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11195819. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm11195819' }
     ],
@@ -3248,7 +3261,10 @@ const STORIES = {
         { t: 'Most type A cases give sudden sharp or stabbing chest pain; type B presents with local back pain or pain migrating to the abdomen, suggesting distal extension. [Yuan 2022]', full: 'Most patients with type A dissection have sudden sharp or stabbing chest pain, whereas those with type B dissection present with localised back pain or pain migrating to the abdomen, suggesting extension into the distal aorta' },
         { t: 'Presentation varies with age, comorbidities and complexity. Examine to consider and rule out ischaemia/malperfusion of brain, viscera, organs, cord and limbs. [Yuan 2022]', full: 'The presentation of aortic dissection can vary with age, comorbidities and complexities. Physical and neurological examinations should consider and rule out other ischaemia and malperfusion, including in the brain, viscera, end organs, spinal cord and extremities' }] },
       { h: 'What tests can miss', section: 'Investigations', rows: [17], bridge: 'D-dimer is much higher in dissection than in other causes of chest pain such as acute coronary syndrome, though not pulmonary embolism.', pts: [
-        { t: 'D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism. [Yao 2021]', full: 'D-dimer levels in acute aortic dissection are significantly higher than in other diseases where chest pain is prominent, such as acute coronary syndrome, with acute pulmonary embolism as the exception' }] }
+        { t: 'D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism. [Yao 2021]', full: 'D-dimer levels in acute aortic dissection are significantly higher than in other diseases where chest pain is prominent, such as acute coronary syndrome, with acute pulmonary embolism as the exception' }] },
+      { h: 'How it is treated', section: 'Management', rows: [21, 24], pts: [
+        'In aortic dissection, an intravenous labetalol or esmolol infusion (preferred for its shorter half-life), with or without morphine, is usually considered first line to lower blood pressure [Kulkarni 2022]',
+        'In aortic dissection, medicines that make the heart beat faster, such as nitroprusside and/or glyceryl trinitrate (GTN), are used only after beta blockade [Kulkarni 2022]'] }
     ],
     remember: [
       'Stanford type A involves the ascending aorta. Type B involves the descending aorta.',
@@ -3257,7 +3273,8 @@ const STORIES = {
     sources: [
       { t: 'Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life. 2022. https://doi.org/10.3390/life12101606. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/life12101606' },
       { t: 'Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes. 2022. https://doi.org/10.3390/genes13101814. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/genes13101814' },
-      { t: 'Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery. 2021. https://doi.org/10.1186/s13019-021-01726-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13019-021-01726-1' }
+      { t: 'Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery. 2021. https://doi.org/10.1186/s13019-021-01726-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13019-021-01726-1' },
+      { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' }
     ],
     must: ['The scan that confirms it', 'Emergency treatment', 'What to avoid giving when it is suspected'],
     gaps: [
@@ -3274,10 +3291,11 @@ const STORIES = {
     status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers warning signs and emergency help, what blocks the artery, why a raised troponin is not enough on its own, hospital treatment and preventing another heart attack. The gaps list topics outside the agreed statements.',
     idea: 'A heart attack happens when blood flow to the heart is blocked. Prolonged lack of oxygen kills heart muscle cells.',
     steps: [
-      { h: 'What does it look like?', section: 'Presentation', rows: [3, 10, 21], pts: [
+      { h: 'What does it look like?', section: 'Presentation', rows: [3, 10, 21, 33], pts: [
         { t: 'Myocardial infarction may have atypical symptoms or no symptoms at all. The symptoms linked with ischaemia are not specific for it, however long they last. [DeFilippis 2019]', full: 'Symptoms associated with myocardial ischaemia include, in various combinations, chest, upper-limb, mandibular or epigastric discomfort and dyspnoea or fatigue during exertion or at rest; regardless of duration these symptoms are not specific for myocardial ischaemia, and myocardial infarction may have atypical symptoms or no symptoms at all' }],
         more: [
-        { t: 'Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity. [NHS]', full: 'A heart attack is more likely in people who smoke, have high blood pressure or high cholesterol, have a close relative who has had a heart attack, have diabetes, or live with overweight or obesity' }],
+        { t: 'Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity. [NHS]', full: 'A heart attack is more likely in people who smoke, have high blood pressure or high cholesterol, have a close relative who has had a heart attack, have diabetes, or live with overweight or obesity' },
+        'Cardiac arrest is when the heart stops suddenly and causes loss of consciousness; it is life-threatening but different to a heart attack, and needs different treatment [NHS]'],
         table: { cap: 'Possible heart attack symptoms', head: ['Feature', 'Examples'], rows: [
           ['Chest and spreading pain', 'Crushing or squeezing chest pain that may spread to the arm, neck or jaw.'],
           ['Breathing and digestion', 'Breathlessness, nausea or vomiting, indigestion with chest burning or feeling full or bloated.'],
@@ -3299,7 +3317,7 @@ const STORIES = {
         'In acute coronary syndrome, plaque rupture, in which a thin-cap fibroatheroma fissures and exposes its lipid core, remains the commonest substrate; plaque erosion (endothelial denudation over proteoglycan-rich plaque without cap rupture) and calcified nodules (eruptive calcific protrusions through a disrupted cap) are much less frequent causes but may carry distinct clinical implications [Yuan 2025]',
         'Spontaneous coronary artery dissection, an increasingly recognised cause of acute coronary syndrome, is seen particularly in younger women, and is often associated with fibromuscular dysplasia or the peripartum or postpartum state [Yuan 2025]',
         'Epicardial coronary vasospasm can precipitate acute coronary syndrome through transient, intense vasoconstriction [Yuan 2025]'] },
-      { h: 'Is a raised troponin enough?', section: 'Investigations', rows: [8, 9, 12, 13, 14, 23, 35, 36, 59, 60], bridge: 'Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.', pts: [
+      { h: 'Is a raised troponin enough?', section: 'Investigations', rows: [8, 9, 12, 13, 14, 23, 35, 36, 59, 60, 84], bridge: 'Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.', pts: [
         'To find out if someone is having a heart attack, they will need tests including an electrocardiogram (ECG) and blood tests [NHS]',
         'Dynamic ST-segment changes are present in only a minority of people with myocardial infarction and cannot reliably distinguish type 1 from type 2 myocardial infarction [DeFilippis 2019]',
         { t: 'On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations. [DeFilippis 2019]', full: 'Myocardial injury may be acute or chronic: acute injury shows dynamic cardiac troponin changes on serial measurements, whereas chronic injury shows stable or minimally changing concentrations on serial measurements' },
@@ -3310,7 +3328,8 @@ const STORIES = {
         'Acute myocardial infarction is of two kinds: non-ST-segment elevation myocardial infarction (NSTEMI) and ST-segment elevation myocardial infarction (STEMI), in which ST-segment elevation is seen on the ECG [Sarda 2022]',
         'The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients with ST-elevation myocardial infarction need emergency reperfusion treatment [Sarda 2022]',
         { t: 'In suspected non-ST-elevation acute coronary syndrome, the European Society of Cardiology recommends coronary CT angiography when the diagnosis remains uncertain after biomarkers and ECG. [Yuan 2025]', full: 'In suspected non-ST-elevation acute coronary syndrome, guidelines from the European Society of Cardiology recommend coronary CT angiography when the diagnosis remains uncertain after biomarker and ECG evaluation; it has become increasingly valuable for rapidly ruling out obstructive coronary disease when the pre-test probability is low to intermediate' },
-        'Chronic myocardial injury is categorised by persistently elevated cardiac troponin without the dynamic rise or fall of acute myocardial infarction or acute nonischaemic injury; structural abnormalities such as left ventricular hypertrophy or dysfunction and noncardiac conditions such as diabetes or chronic kidney disease may contribute [DeFilippis 2019]'] },
+        'Chronic myocardial injury is categorised by persistently elevated cardiac troponin without the dynamic rise or fall of acute myocardial infarction or acute nonischaemic injury; structural abnormalities such as left ventricular hypertrophy or dysfunction and noncardiac conditions such as diabetes or chronic kidney disease may contribute [DeFilippis 2019]',
+        'Acute pericarditis and ST-elevation myocardial infarction (STEMI) are hard to tell apart because both cause acute chest pain and ST elevation on the ECG [Liu 2022]'] },
       { h: 'How is blood flow restored?', section: 'Management', rows: [15, 18, 55, 58, 62, 64, 67, 76], pts: [
         { t: 'If initial tests show a heart attack, further tests may include an echocardiogram to check for heart damage or a coronary angiogram to find the blockage, which may be treated at the same time. [NHS]', full: 'If initial tests show a heart attack, further tests may include an echocardiogram to check heart damage or a coronary angiogram to find exactly where blood flow is blocked, with the blockage possibly treated at the same time; a doctor will discuss what the results may mean' },
         { t: 'Depending on severity, treatment may include medicines to improve blood flow, coronary angioplasty with a stent to open blocked arteries, or bypass surgery to take blood around the blockage. [NHS]', full: 'A heart attack needs hospital treatment depending on severity, which may include medicines to treat the arterial blockage and improve blood flow, coronary angioplasty using a small plastic tube called a stent to open blocked arteries, or coronary bypass surgery using arteries from elsewhere in the body to take blood around the blockage' },
@@ -3342,7 +3361,8 @@ const STORIES = {
       { t: 'DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation. 2019. https://doi.org/10.1161/CIRCULATIONAHA.119.040631. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1161/CIRCULATIONAHA.119.040631' },
       { t: 'Heart attack, www.nhs.uk (updated 2026-03-31). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/heart-attack/' },
       { t: 'Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm15010016. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm15010016' },
-      { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' }
+      { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' },
+      { t: 'Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12071150. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm12071150' }
     ],
     must: ['How fast the ECG is done, and what happens next in STEMI', 'Aspirin and opening the artery'],
     gaps: [
@@ -3369,13 +3389,15 @@ const STORIES = {
         'Abdominal aortic aneurysms often cause no symptoms and are usually found at screening or during tests for another condition [NHS]',
         'A pulsating abdominal mass may point to an abdominal aortic aneurysm, but palpation of the abdomen is insensitive for detecting one [Kessler 2022]',
         'An abdominal ultrasound scan is the main test for finding out whether you have an abdominal aortic aneurysm [NHS]'] },
-      { h: 'What happens during monitoring', section: 'Management', rows: [13, 14, 16, 18, 19, 47], bridge: 'Regular scans are usually needed to see if the aneurysm is growing.', pts: [
+      { h: 'What happens during monitoring', section: 'Management', rows: [13, 14, 16, 18, 19, 30, 47], bridge: 'Regular scans are usually needed to see if the aneurysm is growing.', pts: [
         'Abdominal aortic aneurysms often enlarge over time, and regular scans are usually needed to see whether the aneurysm is growing [NHS]',
         'If the abdominal aortic aneurysm is small, lifestyle changes such as stopping smoking and eating healthily may be recommended to help stop it growing [NHS]',
         'Medicines to lower blood pressure and cholesterol may sometimes be needed in treating an abdominal aortic aneurysm and may help stop it getting bigger [NHS]',
         'In abdominal aortic aneurysm, antiplatelet drugs and statins help to reduce long-term cardiovascular risk, but no known drug reduces the aneurysm\'s growth or rupture [Scali 2023]',
         { t: 'Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment. [Scali 2023]', full: 'Despite other biological factors implicated in abdominal aortic aneurysm morbidity, diameter remains the single most important predictor used in perioperative assessments of rupture risk' },
-        'In abdominal aortic aneurysm, watchful waiting with best medical care is indicated for as long as the risk of elective surgical repair exceeds the risk of rupture [Kessler 2022]'] },
+        'In abdominal aortic aneurysm, watchful waiting with best medical care is indicated for as long as the risk of elective surgical repair exceeds the risk of rupture [Kessler 2022]'],
+        more: [
+        'Endovascular repair of an abdominal aortic aneurysm needs lifelong surveillance with regular imaging, because of the risk of late endoleak, stent graft migration or infection [Kessler 2022]'] },
       { h: 'When rupture is suspected', section: 'Management', rows: [7, 17, 27, 28], pts: [
         'Emergency surgery is needed if an abdominal aortic aneurysm ruptures [NHS]',
         { t: 'Rupture with acute bleeding is a surgical emergency. It can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows. [Kessler 2022]', full: 'A ruptured abdominal aortic aneurysm with acute bleeding is a surgical emergency that can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows' },
@@ -3492,14 +3514,16 @@ const STORIES = {
         more: [
         'Kidney infections are among the possible causes of CKD [NHS]',
         'Glomerulonephritis, meaning kidney inflammation, can cause CKD [NHS]'] },
-      { h: 'How it is found', section: 'Investigations', rows: [3, 5, 22, 23], bridge: 'A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.', pts: [
+      { h: 'How it is found', section: 'Investigations', rows: [3, 5, 22, 23, 40], bridge: 'A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.', pts: [
         'Early kidney disease usually has no symptoms and may only be diagnosed when blood or urine tests performed for another reason show a possible kidney problem [NHS]',
         'CKD can be diagnosed using blood and urine tests looking for high levels of certain substances that indicate the kidneys are not working properly [NHS]',
         'Measuring albumin or protein in the urine helps to show the type of CKD and its prognosis, and can also be a target for treatment [Borg 2023]',
-        'Kidney ultrasound and specific blood tests are further tools for finding the cause of CKD, with a kidney biopsy in selected or severe cases [Borg 2023]'] },
-      { h: 'What else kidney disease affects', section: 'Complications', rows: [14, 16, 21], bridge: 'Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.', pts: [
+        'Kidney ultrasound and specific blood tests are further tools for finding the cause of CKD, with a kidney biopsy in selected or severe cases [Borg 2023]',
+        'Blood in the urine must be checked, because it can be a sign of cancer [NHS]'] },
+      { h: 'What else kidney disease affects', section: 'Complications', rows: [14, 16, 21, 39], bridge: 'Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.', pts: [
         'CKD conveys a high risk for coronary artery disease, heart failure, arrhythmias and sudden cardiac death [Zoccali 2023]',
-        { t: 'In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia. [Zoccali 2023]', full: 'Inappropriately low erythropoietin synthesis by failing kidneys, accumulation of uremic toxins, iron deficiency and inflammation all participate in the pathogenesis of anaemia in patients with CKD' }],
+        { t: 'In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia. [Zoccali 2023]', full: 'Inappropriately low erythropoietin synthesis by failing kidneys, accumulation of uremic toxins, iron deficiency and inflammation all participate in the pathogenesis of anaemia in patients with CKD' },
+        'Most people with progressive CKD die before reaching kidney failure, because cardiovascular disease causes so many deaths [Zoccali 2023]'],
         table: { cap: 'CKD-mineral bone disorder is a systemic disorder caused by CKD. It can involve one or a combination of these abnormalities.', head: ['Area', 'Possible changes'], rows: [
           ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
           ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
@@ -3518,6 +3542,7 @@ const STORIES = {
       { t: 'Overview - Chronic kidney disease, www.nhs.uk (updated 2023-03-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-disease/' },
       { t: 'Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology. 2024. https://doi.org/10.3390/pathophysiology31040052. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathophysiology31040052' },
       { t: 'Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology. 2023. https://doi.org/10.1155/2023/9609266. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2023/9609266' },
+      { t: 'Blood in urine, www.nhs.uk (updated 2026-09-25). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/blood-in-urine/' },
       { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
       { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' }
     ],
@@ -3552,7 +3577,8 @@ const STORIES = {
         table: { cap: 'When to seek help', head: ['Situation', 'Action'], rows: [
           ['Suspected DVT', 'Urgent GP appointment or NHS 111'],
           ['DVT symptoms with chest pain or shortness of breath', 'Call 999 or go to A&E']], src: 'NHS', rule: 'Chest pain or shortness of breath with DVT symptoms calls for emergency help.' } },
-      { h: 'Can a blood test rule it out?', section: 'Investigations', rows: [24, 25], pts: [
+      { h: 'Can a blood test rule it out?', section: 'Investigations', rows: [23, 24, 25], pts: [
+        'In suspected venous thromboembolism, which includes DVT, any one symptom or sign is never enough to confirm or exclude the diagnosis [Liederman 2020]',
         'A negative D-dimer effectively excludes DVT when the pretest probability is low or moderate [Liederman 2020]',
         'D-dimer testing for venous thromboembolism, which includes DVT, often gives false-positive results in people with advanced age, cancer or inflammation, because its specificity is poor [Bedrouni 2025]'] },
       { h: 'How ultrasound looks for a clot', section: 'Investigations', rows: [26, 27], pts: [

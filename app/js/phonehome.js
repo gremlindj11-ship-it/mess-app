@@ -100,12 +100,16 @@ Object.assign(act, {
 // After every draw (boot.js): whether this is a phone's Home, and the sheet if one is open.
 function phAfter() { document.body.classList.toggle('phome', phHome() && !ui.tour); document.body.classList.toggle('phpg', PH_ON === 2 && !ui.tour); phDock(); phPaint(); }
 // The buddy in the page's own header takes the place of the floating one. A story is long, so once its header has scrolled away the floating one
-// is there (25 Dec 2026: it used to float from the start, on the first words of 20 of the 67 stories).
+// is there (25 Dec 2026: it used to float from the start, on the first words of 20 of the 67 stories). It stays out of the way while you read down,
+// and comes when you scroll back up a little or reach the end, so it never sits on the words being read (28 Dec 2026).
+let PH_UP_AT = 0, PH_DOWN = true;
+function phWay() { const y = Math.max(0, scrollY), end = y + innerHeight > document.documentElement.scrollHeight - 60; if (end) PH_DOWN = false; else if (y > PH_UP_AT + 6) PH_DOWN = true; else if (y < PH_UP_AT - 14) PH_DOWN = false; else if (PH_DOWN ? y < PH_UP_AT : y > PH_UP_AT) return; PH_UP_AT = y; } // measured from the furthest point reached, so a slow end to a flick counts
 function phDock() {
-  const b = document.querySelector('#app .phask'), on = !!b && !(ui.page === 'Topics' && !PH_ON && b.getBoundingClientRect().bottom < 0), c = document.body.classList; if (c.contains('phdock') === on) return;
+  if (ui.askOpen) { PH_DOWN = false; PH_UP_AT = scrollY; } // once its chat shuts it is still there, until you read on
+  const b = document.querySelector('#app .phask'), on = !!b && !(ui.page === 'Topics' && !PH_ON && b.getBoundingClientRect().bottom < 0 && !PH_DOWN), c = document.body.classList; if (c.contains('phdock') === on) return;
   c.toggle('phdock', on); if (!on && b) try { askDodge(); } catch (e) { }
 }
-addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) phDock(); }, { passive: true });
+addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) { phWay(); phDock(); } }, { passive: true });
 let PH_LOAD = null;
 function phLoad() {
   if (PH_LOAD || !isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/phonerest.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
