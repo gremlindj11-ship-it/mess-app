@@ -5,7 +5,7 @@
  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
  "covers": "It covers what happens in the brain, recognising a stroke, TIA, the first tests, treating a clot and a bleed, problems on the ward, who is at risk, and preventing another.",
  "not_covered": "The gaps list what the agreed statements leave out.",
- "idea": "A stroke happens when blood stops flowing to part of the brain. Most are ischaemic, caused by a blood clot; a haemorrhagic stroke occurs when a blood vessel bursts.",
+ "idea": "A stroke happens when blood stops flowing to part of the brain. In an ischaemic stroke, the most common type, a blood clot blocks the flow; in a haemorrhagic stroke, a blood vessel bursts.",
  "idea_rows": [
   2,
   15,
@@ -30,11 +30,13 @@
   "check": [
    "A TIA is a warning sign of an increased risk of a full stroke",
    "The risk is highest in the days and weeks after it",
-   "Aspirin will probably be given straight after a TIA"
+   "Low-dose aspirin will probably be given straight after a TIA",
+   "Call 999 straight away, even if the symptoms disappear"
   ],
   "rows": [
    35,
-   36
+   36,
+   34
   ]
  },
  "steps": [
@@ -73,6 +75,10 @@
      "row": 35
     },
     {
+     "row": 34,
+     "short": "Anyone with TIA or stroke symptoms should call 999 immediately. Even if the symptoms disappear, they should still be assessed in hospital and see a specialist within 24 hours of the onset."
+    },
+    {
      "row": 36
     },
     {
@@ -91,7 +97,7 @@
     },
     {
      "row": 41,
-     "short": "Check capillary blood glucose immediately."
+     "short": "In suspected stroke, check capillary blood glucose immediately."
     },
     {
      "row": 42,
@@ -127,7 +133,7 @@
      27,
      29
     ],
-    "rule": "A clot blocks the vessel in one and the vessel bursts in the other."
+    "rule": "Ischaemic: a blood clot blocks the flow. Haemorrhagic: a blood vessel bursts."
    },
    "more": [
     {
@@ -144,6 +150,10 @@
      "row": 27
     },
     {
+     "row": 26,
+     "short": "Eligible for intravenous thrombolysis? Start it as soon as possible. Alteplase is recommended for selected patients within 4.5 hours of symptom onset or of when they were last known well (dose in the full wording)."
+    },
+    {
      "row": 46,
      "short": "Too high for thrombolysis? If otherwise eligible, lower blood pressure below 185/110 mmHg before it starts."
     },
@@ -158,13 +168,13 @@
     {
      "row": 47,
      "short": "Why not open every artery? If the brain tissue is irreversibly damaged, it cannot improve the outcome, and it substantially increases the risk of haemorrhagic transformation and symptomatic bleeding."
-    },
-    {
-     "row": 49,
-     "short": "After intravenous thrombolysis, aspirin is generally delayed until more than 24 hours afterwards."
     }
    ],
    "more": [
+    {
+     "row": 49,
+     "short": "After intravenous thrombolysis, aspirin is generally delayed until more than 24 hours afterwards."
+    },
     {
      "row": 48,
      "short": "Parenteral anticoagulants such as heparin are key in acute coronary syndrome, but in acute ischaemic stroke they are contraindicated, at least in full therapeutic doses."
@@ -200,7 +210,7 @@
     },
     {
      "row": 70,
-     "short": "Bleed on apixaban or rivaroxaban: where andexanet alfa isn't authorised, prothrombin complex concentrate is the only option for reversal."
+     "short": "Factor Xa inhibitors such as apixaban and rivaroxaban: where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversal."
     },
     {
      "row": 29
@@ -208,8 +218,7 @@
    ],
    "more": [
     {
-     "row": 71,
-     "short": "Andexanet alfa was associated with more thrombotic events, including ischaemic stroke, than usual care in a trial of people with bleeding in the brain."
+     "row": 71
     }
    ]
   },
@@ -220,6 +229,9 @@
     {
      "row": 55,
      "short": "Patients should be admitted to a stroke unit, or to intensive care if critically ill."
+    },
+    {
+     "row": 69
     },
     {
      "row": 37
@@ -234,7 +246,7 @@
     },
     {
      "row": 53,
-     "short": "Cerebellar infarct with symptomatic obstructive hydrocephalus: ventriculostomy is recommended, with decompressive craniectomy, then or later, if the brainstem is compressed."
+     "short": "After cerebellar infarction, ventriculostomy is recommended for symptomatic obstructive hydrocephalus, with decompressive suboccipital craniectomy, then or later, if the brainstem is compressed."
     }
    ],
    "more": [
@@ -288,7 +300,7 @@
     },
     {
      "row": 59,
-     "short": "In non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists."
+     "short": "After an ischaemic stroke or TIA with non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists."
     },
     {
      "row": 60,
@@ -300,7 +312,7 @@
     },
     {
      "row": 20,
-     "short": "After a stroke or TIA the risk of another is higher. Quitting smoking, a balanced diet, exercise, less alcohol and medicines for underlying conditions can lower it."
+     "short": "After a stroke or TIA the risk of another is higher. Quitting smoking, a balanced diet, exercise and less alcohol can lower it. Keep taking medicines for underlying conditions, and ask a GP about any medicine problems."
     }
    ],
    "more": [
@@ -346,9 +358,6 @@
  ],
  "gaps": [
   {
-   "t": "The time window and dose for thrombolysis, and who can have thrombectomy in the first 6 hours"
-  },
-  {
    "t": "Blood pressure targets after a bleed"
   },
   {
@@ -368,6 +377,9 @@
   },
   {
    "t": "Screening for swallowing problems"
+  },
+  {
+   "t": "Who can have clot removal, and when"
   }
  ],
  "trim": true
