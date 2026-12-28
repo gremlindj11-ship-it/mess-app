@@ -1,0 +1,219 @@
+{
+  "trim": true,
+  "topic": "Basal cell carcinoma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what basal cell carcinoma is, who gets it, how the main types look, biopsy, surgery and the other treatments, and what happens if it is left.",
+  "not_covered": "The gaps list how quickly to refer, exact margins and follow-up after removal.",
+  "idea": "It is a cancer of the skin's lowest layer, and it grows slowly into what is around it.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Look at skin that has seen the sun: face, neck and ears."
+        },
+        {
+          "row": 9,
+          "short": "Most often a pearly lump with a rolled edge, and often an ulcer in the middle."
+        },
+        {
+          "row": 10,
+          "short": "Small blood vessels run across it. It usually doesn't hurt, but it can bleed or crust."
+        },
+        {
+          "row": 11,
+          "short": "On the trunk, it can be a flat, pink, shiny or scaly patch."
+        },
+        {
+          "row": 13,
+          "short": "Some look like a scar."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Ultraviolet light is the most common cause, from the sun or a sunbed."
+        },
+        {
+          "row": 5,
+          "short": "Also fair skin, age, weak immunity and some inherited conditions."
+        },
+        {
+          "row": 6,
+          "short": "Most have an overactive growth signal called Hedgehog."
+        },
+        {
+          "row": 30,
+          "short": "Vismodegib blocks that signal in advanced disease, though resistance can develop."
+        }
+      ]
+    },
+    {
+      "h": "Is it something worse?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A new or changing mole may be melanoma, which is more serious."
+        },
+        {
+          "row": 16,
+          "short": "Squamous cell carcinoma is less common, but sometimes spreads. Basal cell rarely does."
+        },
+        {
+          "row": 14,
+          "short": "High risk: large, near the eyes, nose or ears, or with features that make it likely to return."
+        },
+        {
+          "row": 12,
+          "short": "The infiltrating kind has blurred edges and often ulcerates."
+        }
+      ]
+    },
+    {
+      "h": "Prove it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "If cancer is possible, they may get an urgent referral."
+        },
+        {
+          "row": 18,
+          "short": "The specialist may cut it out and send it to the lab."
+        },
+        {
+          "row": 19,
+          "short": "Scans for spread are only needed if it is very large."
+        }
+      ]
+    },
+    {
+      "h": "Take it all out",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Surgery first: the whole tumour, with a rim of healthy skin."
+        },
+        {
+          "row": 21,
+          "short": "High risk, in a tricky spot: Mohs surgery suits better."
+        },
+        {
+          "row": 22,
+          "short": "In Mohs, the surgeon checks every edge under the microscope during the operation, so less healthy skin goes."
+        },
+        {
+          "row": 31,
+          "short": "High-risk tumours need treating early. They can destroy local tissue and come back."
+        }
+      ]
+    },
+    {
+      "h": "When surgery won't do",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Low risk: imiquimod cream. It can irritate the skin."
+        },
+        {
+          "row": 23,
+          "short": "Creams are useful, but cure fewer than surgery."
+        },
+        {
+          "row": 25,
+          "short": "Freezing suits small, low-risk ones. But then no one can check it under the microscope."
+        },
+        {
+          "row": 28,
+          "short": "Radiotherapy is for people who can't have surgery, or when surgery would do too much damage."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Non-melanoma skin cancer",
+          "url": "https://www.nhs.uk/conditions/non-melanoma-skin-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pearly lump, rolled edge: think basal cell.",
+    "Near the eyes, nose or ears: higher risk.",
+    "Freezing leaves nothing to look at under the microscope."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How quickly to refer a suspected basal cell carcinoma"
+    },
+    {
+      "t": "Exact excision margins"
+    },
+    {
+      "t": "What follow-up is needed after removal"
+    },
+    {
+      "t": "What to do when the margins are not clear"
+    }
+  ],
+  "predict": {
+    "q": "A pearly lump by the eye has grown slowly for years. It almost never spreads. Can you leave it?",
+    "opts": [
+      "No, it can destroy what's around it",
+      "Yes, it is harmless",
+      "Yes, freeze it if it grows"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "It rarely spreads, but near the eye it is high risk. High-risk tumours invade, and can destroy local tissue.",
+    "rows": [
+      14,
+      16,
+      31
+    ]
+  },
+  "explain": {
+    "q": "Why treat basal cell carcinoma if it rarely spreads?",
+    "check": [
+      "It invades and can destroy local tissue",
+      "Near the eyes, nose or ears it is higher risk",
+      "High-risk tumours come back more often"
+    ],
+    "rows": [
+      14,
+      16,
+      31
+    ]
+  },
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      14
+    ],
+    [
+      25
+    ]
+  ]
+}
