@@ -29,12 +29,15 @@ const STORIES = {
       { h: 'Lifestyle changes', section: 'Management', rows: [14, 16], pts: [
         'Lifestyle changes in type 2 diabetes or prediabetes can lower blood glucose, which can help manage diabetes and may avoid the need for medicines [NHS]',
         'People with type 2 diabetes should consult a health professional before moving to a very strict low-calorie diet, which may be unsuitable for those using insulin or other diabetes medicines [NHS]'] },
-      { h: 'Medicines', section: 'Management', rows: [18, 19, 20, 21, 22], bridge: 'People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor.', pts: [
+      { h: 'Medicines', section: 'Management', rows: [18, 19, 20, 21, 22, 31, 42], bridge: 'People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor.', pts: [
         { t: 'With no other serious health conditions, usual medicines: metformin plus an SGLT2 inhibitor; metformin improves how the body handles insulin, and SGLT2 inhibitors let excess glucose pass into urine. [NHS]', full: 'People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor. Metformin lowers glucose by improving how the body handles insulin; SGLT2 inhibitors let excess glucose pass into urine' },
         'People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone [NHS]',
         'People with type 2 diabetes and obesity may also be offered a GLP1 agonist if other treatments cannot lower their blood glucose [NHS]',
         'People whose type 2 diabetes does not improve with metformin or other diabetes medicines may need insulin, which is usually used for type 1 diabetes but can also be used for type 2 [NHS]',
-        'Too much insulin can cause hypoglycaemia, also called a hypo, in which blood glucose falls too low [NHS]'],
+        'Too much insulin can cause hypoglycaemia, also called a hypo, in which blood glucose falls too low [NHS]',
+        'Diabetes medicines can sometimes make blood sugar go too low, which is common with insulin and can also happen with some other diabetes medicines, such as gliclazide and glimepiride [NHS]'],
+        more: [
+        'Metformin\'s gastrointestinal side effects are common but transient and manageable, particularly with extended-release tablets, which are better tolerated [Jimoh 2026]'],
         read_more: [{ t: 'NHS: Type 2 diabetes', url: 'https://www.nhs.uk/conditions/type-2-diabetes/' }] }
     ],
     remember: [
@@ -47,7 +50,9 @@ const STORIES = {
       { t: 'Galicia-Garcia U, Benito-Vicente A, Jebari S et al. Pathophysiology of Type 2 Diabetes Mellitus. International Journal of Molecular Sciences. 2020. https://doi.org/10.3390/ijms21176275. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms21176275' },
       { t: 'Lu X, Xie Q, Pan X et al. Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy. Signal Transduction and Targeted Therapy. 2024. https://doi.org/10.1038/s41392-024-01951-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41392-024-01951-9' },
       { t: 'Symptoms of type 2 diabetes and how it\'s diagnosed, www.nhs.uk (updated 2025-02-10). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-2-diabetes/symptoms/' },
-      { t: 'Treatment for type 2 diabetes, www.nhs.uk (updated 2025-02-10). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/' }
+      { t: 'Treatment for type 2 diabetes, www.nhs.uk (updated 2025-02-10). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/' },
+      { t: 'Low blood sugar (hypoglycaemia), www.nhs.uk (updated 2023-08-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/' },
+      { t: 'Jimoh AO, Hudu SA, Sabir AA et al. Comparative Efficacy, Safety, and Cost‐Utility of DPP‐4 Inhibitors and Metformin Combination Therapy in Type 2 Diabetes: A Systematic Review of Real‐World Clinical and Economic Outcomes. Journal of Diabetes Research. 2026. https://doi.org/10.1155/jdr/8464330. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/jdr/8464330' }
     ],
     must: ['A hypo: spotting it and treating it', 'Hyperosmolar hyperglycaemic state', 'Ketoacidosis with SGLT2 inhibitors', 'Telling it from new type 1 diabetes'],
     gaps: [
@@ -72,11 +77,15 @@ const STORIES = {
       { h: 'Small joints, worse in the morning', section: 'Presentation', rows: [5, 7], pts: [
         { t: 'Symptoms often start in the small joints of the hands or feet, usually both sides, with pain and stiffness often worse in the morning or after inactivity. [NHS]', full: 'Symptoms often evolve over weeks but can progress in days and vary, fluctuate or worsen in flares. Any joint can be affected, often initially small joints of hands or feet and typically but not always symmetrically. Throbbing or aching pain and stiffness are often worse in the morning or after inactivity. Hand stiffness can limit finger bending or making a fist. Inflamed joint lining can cause warmth, swelling or tenderness, and some people develop firm nearby nodules' },
         { t: 'Some people also have fatigue, fever, sweating, poor appetite or weight loss, and sometimes dry eyes or chest pain. [NHS]', full: 'Some people with rheumatoid arthritis have fatigue or low energy, fever, sweating, poor appetite or weight loss. Inflammation may sometimes cause dry eyes when eyes are affected or chest pain when the heart or lungs are involved' }] },
-      { h: 'No single test', section: 'Investigations', rows: [8, 9], bridge: 'There is no definitive test for rheumatoid arthritis.', pts: [
+      { h: 'No single test', section: 'Investigations', rows: [8, 9, 22], bridge: 'There is no definitive test for rheumatoid arthritis.', pts: [
         { t: 'It can be hard to diagnose because there is no definitive test; a GP examines the joints and refers to a rheumatologist if it is suspected. [NHS]', full: 'Rheumatoid arthritis can be difficult to diagnose because other conditions cause stiffness and inflammation and there is no definitive test. See a GP, who examines swelling and joint movement and asks about symptoms; report all symptoms to aid diagnosis. The GP refers to a rheumatologist if rheumatoid arthritis is suspected' },
-        { t: 'Blood tests such as ESR and CRP may support the diagnosis but cannot prove or exclude it; anaemia is common. [NHS]', full: 'Blood tests may support diagnosis but cannot prove or exclude it. ESR and CRP assess inflammation, and a full blood count can assess health, look for other causes and detect anaemia, in which too few blood cells impair oxygen transport. Anaemia is common but does not establish rheumatoid arthritis' }] },
-      { h: 'DMARDs slow the damage', section: 'Management', rows: [12, 13], bridge: 'Methotrexate is usually started first and needs regular blood checks for effects on blood cells and liver.', pts: [
+        { t: 'Blood tests such as ESR and CRP may support the diagnosis but cannot prove or exclude it; anaemia is common. [NHS]', full: 'Blood tests may support diagnosis but cannot prove or exclude it. ESR and CRP assess inflammation, and a full blood count can assess health, look for other causes and detect anaemia, in which too few blood cells impair oxygen transport. Anaemia is common but does not establish rheumatoid arthritis' },
+        'Rheumatoid arthritis typically affects joints symmetrically and runs a chronic course, often with specific autoantibodies such as rheumatoid factor and anti-CCP [Wu 2024]'] },
+      { h: 'DMARDs slow the damage', section: 'Management', rows: [12, 13, 16, 18, 19], bridge: 'Methotrexate is usually started first and needs regular blood checks for effects on blood cells and liver.', pts: [
         { t: 'Methotrexate needs regular blood checks for effects on blood cells and liver; DMARD benefit may take months, so keep taking it. [NHS]', full: 'Methotrexate requires regular blood checks for effects on blood cells and liver. Lung effects are less common; chest X-ray and possibly breathing testing at the start can provide a baseline if breathlessness or persistent dry cough develops. Most tolerate it well. DMARD benefit may take months, so keep taking it even if no initial effect, follow the doctor\'s instructions and seek advice for adverse effects' },
+        'In autoimmune conditions, methotrexate should be taken once a week, never daily, and the patient should be told that taking it more often risks a fatal overdose [GOV.UK]',
+        'Methotrexate can cause a serious blood problem, which may show as easy bruising or bleeding, a sudden sore throat or a high temperature [NHS]',
+        'Methotrexate can affect how a baby develops, so the advice is to use contraception if there is a chance of getting pregnant while taking it [NHS]',
         { t: 'Painkillers and NSAIDs may also be used; NSAIDs ease pain and inflammation but do not stop progression. [NHS]', full: 'Additional symptom medicines may include paracetamol or co-codamol for pain without treating inflammation, and sometimes a traditional NSAID such as ibuprofen, naproxen or diclofenac or a COX-2 inhibitor such as celecoxib or etoricoxib. NSAIDs ease pain and inflammation but do not stop progression, and the doctor discusses risks, benefits and choice' }] },
       { h: 'Beyond the joints', section: 'Complications', rows: [15], bridge: 'Rheumatoid arthritis can lead to sometimes life-threatening complications.', pts: [
         { t: 'Complications include carpal tunnel syndrome, lung, heart or eye inflammation and a higher risk of heart attack or stroke; good control reduces these risks. [NHS]', full: 'Rheumatoid arthritis can lead to sometimes life-threatening complications including carpal tunnel syndrome, lung, heart or eye inflammation and increased heart attack or stroke risk. Good disease control can reduce these risks' }],
@@ -92,7 +101,10 @@ const STORIES = {
       { t: 'Causes - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/' },
       { t: 'Symptoms - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/' },
       { t: 'Diagnosis - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/' },
+      { t: 'Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics. 2024. https://doi.org/10.3390/antibiotics13070596. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/antibiotics13070596' },
       { t: 'Treatment - Rheumatoid arthritis, www.nhs.uk (updated 2023-03-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/' },
+      { t: 'Methotrexate once-weekly for autoimmune diseases: new measures to reduce risk of fatal overdose due to inadvertent daily instead of weekly dosing, www.gov.uk (updated 2020-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing' },
+      { t: 'Methotrexate, www.nhs.uk (updated 2026-11-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/' },
       { t: 'Taylor PC, Balsa Criado A, Mongey A et al. How to Get the Most from Methotrexate (MTX) Treatment for Your Rheumatoid Arthritis Patient?—MTX in the Treat-to-Target Strategy. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8040515. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm8040515' }
     ],
     must: ['Taking methotrexate safely, and when to stop it', 'One hot joint: ruling out infection'],
@@ -210,10 +222,11 @@ const STORIES = {
       { h: 'Get it checked', section: 'Investigations', rows: [7, 9], pts: [
         { t: 'Symptoms like these should be checked by a GP because they are sometimes caused by more serious conditions such as prostate cancer. [NHS]', full: 'Symptoms like those of an enlarged prostate should be checked by a GP because they are sometimes caused by more serious conditions such as prostate cancer, which may be easier to treat if found early' },
         'Tests for an enlarged prostate may include a urine test and a PSA blood test by the GP, and in hospital a urine flow test, a bladder ultrasound scan or a cystoscopy [NHS]'] },
-      { h: 'Treatment steps up', section: 'Management', rows: [10, 11, 12, 13], pts: [
+      { h: 'Treatment steps up', section: 'Management', rows: [10, 11, 12, 13, 17], pts: [
         'An enlarged prostate does not always need treatment; lifestyle changes are usually tried first when symptoms cause few problems, with medicines or surgery if symptoms worsen [NHS]',
         { t: 'Tamsulosin helps a person pee and oxybutynin helps urgency; for those at high risk of getting worse, finasteride helps stop the prostate growing. [NHS]', full: 'Medicines for moderate or severe symptoms of an enlarged prostate include medicines that help a person pee, such as tamsulosin, doxazosin or alfuzosin, medicines for needing to pee more often or more urgently, such as oxybutynin or tolterodine, and, for those at high risk of their condition getting worse, medicines that help stop the prostate growing by reducing hormone levels, such as finasteride or dutasteride' },
         { t: 'When medicines have not helped or symptoms are severe, the most common surgery is transurethral resection of the prostate (TURP). [NHS]', full: 'When medicines have not helped or symptoms are severe, the most common surgery for an enlarged prostate is transurethral resection of the prostate (TURP), removing part of the prostate through a thin tube passed up the penis to the prostate' },
+        'In benign prostatic hyperplasia, a catheter is needed for acute urinary retention, and for some people becomes a short-term or long-term solution [Zhou 2025]',
         { t: 'Support can include pads or sheaths for leaks, a catheter if the bladder cannot be emptied, and bladder or pelvic floor training. [NHS]', full: 'Support for living with an enlarged prostate can include pads, pants or sheaths to help with leaks or dribbling pee, a urinary catheter if the bladder cannot be emptied, bladder training, and pelvic floor muscle training' }],
         read_more: [{ t: 'NHS: Benign prostate enlargement', url: 'https://www.nhs.uk/conditions/benign-prostate-enlargement/' }] }
     ],
@@ -223,9 +236,10 @@ const STORIES = {
       'The most common surgery is transurethral resection of the prostate (TURP).'
     ],
     sources: [
-      { t: 'Enlarged prostate, www.nhs.uk (updated 2025-04-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/prostate-enlargement/' }
+      { t: 'Enlarged prostate, www.nhs.uk (updated 2025-04-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/prostate-enlargement/' },
+      { t: 'Zhou Y, Luo Q, Wang R et al. Integrated management strategies for benign prostatic hyperplasia. Frontiers in Urology. 2025. https://doi.org/10.3389/fruro.2025.1641171. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fruro.2025.1641171' }
     ],
-    must: ['Not being able to pass urine at all (acute retention)', 'Blood in the urine: when to suspect cancer', 'When oxybutynin is the wrong choice'],
+    must: ['Blood in the urine: when to suspect cancer', 'When oxybutynin is the wrong choice'],
     gaps: [
       { t: 'Who gets an enlarged prostate, and why' },
       { t: 'The GP examination and bladder diary' },
@@ -403,8 +417,9 @@ const STORIES = {
         'A femoral or inguinal hernia can cause a heavy, dragging feeling in the leg, while a hiatus hernia can cause indigestion such as heartburn or reflux [NHS]',
         'Pain in or around a hernia, usually with smaller hernias, can be a sign of strangulation, when the muscle tightens around the internal organs [NHS]',
         'A large hernia may not be painful, even if it looks uncomfortable, because the stretched weak muscle lets it pass through easily [NHS]'] },
-      { h: 'When to get help', section: 'Management', rows: [10, 12], pts: [
+      { h: 'When to get help', section: 'Management', rows: [10, 12, 14], pts: [
         'Anyone who thinks they have a hernia should see a GP (non-urgent), who may refer them for tests or treatment if needed [NHS]',
+        'Umbilical hernias often cause no symptoms, but they may suddenly become symptomatic, strangulated or obstructed, and then need emergency treatment [Walshaw 2024]',
         { t: 'Treatment depends on the type, the cause and whether it is new or has come back, and may include medicines for hiatus hernia indigestion, weight loss if overweight, or surgery to repair it. [NHS]', full: 'Treatment for a hernia depends on its type, cause and whether it is new or has come back, and may include medicines for hiatus hernia indigestion, weight loss if overweight, or surgery to repair it' }],
         read_more: [{ t: 'NHS: Hernia', url: 'https://www.nhs.uk/conditions/hernia/' }] }
     ],
@@ -414,7 +429,8 @@ const STORIES = {
       'A large hernia may not be painful.'
     ],
     sources: [
-      { t: 'Hernia, www.nhs.uk (updated 2026-05-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hernia/' }
+      { t: 'Hernia, www.nhs.uk (updated 2026-05-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hernia/' },
+      { t: 'Walshaw J, Kuligowska A, Smart NJ et al. Emergency umbilical hernia management: scoping review. BJS Open. 2024. https://doi.org/10.1093/bjsopen/zrae068. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/bjsopen/zrae068' }
     ],
     must: ['Strangulation and obstruction: emergency care', 'Hernias that need urgent referral even without symptoms'],
     gaps: [
@@ -437,10 +453,12 @@ const STORIES = {
       { h: 'A gout flare', section: 'Presentation', rows: [3, 5], bridge: 'Gout causes abrupt and severe pain in a joint.', pts: [
         { t: 'The main features are sudden severe joint pain, usually in the big toe but possible in other joints, with hot, swollen, red skin over the joint. [NHS]', full: 'The main features of gout are sudden severe joint pain, usually in the big toe but also possible in other joints of the feet, ankles, hands, wrists, elbows or knees, and hot, swollen, red skin over the joint. Redness may be harder to notice on brown or black skin' },
         { t: 'Get urgent GP or NHS 111 help if the pain is getting worse, there is a very high temperature or shivers, or the person feels sick or cannot eat: these can mean a joint infection. [NHS]', full: 'Someone with sudden joint pain and swelling should seek urgent GP or NHS 111 help if the pain is worsening, they have a very high temperature or feel hot, cold or shivery, or they feel sick or cannot eat. These can indicate a joint infection needing urgent care' }] },
-      { h: 'Tests', section: 'Investigations', rows: [6], pts: [
-        'A GP assessing gout may measure blood uric acid, which can form crystals around joints and cause pain [NHS]'] },
-      { h: 'Treatment and prevention', section: 'Management', rows: [8, 9, 14], pts: [
+      { h: 'Tests', section: 'Investigations', rows: [6, 20], pts: [
+        'A GP assessing gout may measure blood uric acid, which can form crystals around joints and cause pain [NHS]',
+        'In gout, examining joint fluid under polarised light is the gold standard for a definite diagnosis, confirmed by needle-shaped, negatively birefringent monosodium urate crystals [Abhishek 2025]'] },
+      { h: 'Treatment and prevention', section: 'Management', rows: [8, 9, 14, 17], pts: [
         'Gout flares are usually treated with an NSAID such as ibuprofen. If pain and swelling do not improve, steroid tablets or an injection may be offered [NHS]',
+        'For a gout flare, oral colchicine, NSAIDs and glucocorticoids have similar efficacy, with different side effects [Abhishek 2025]',
         { t: 'Gout can come back; frequent attacks or high uric acid may need uric acid-lowering medicine, taken regularly even when symptoms go. [NHS]', full: 'Gout can recur within months or after years and can recur more often without treatment. Frequent attacks or high uric acid may require uric acid-lowering medication, which should be taken regularly even when symptoms resolve' },
         'Healthy choices may prevent or reduce subsequent gout attacks. The NHS advises against having large quantities of sugary snacks and drinks [NHS]'] },
       { h: 'Long-term damage', section: 'Complications', rows: [15], bridge: 'Repeated untreated gout attacks over a long period may cause joint damage.', pts: [
@@ -453,12 +471,12 @@ const STORIES = {
       'Uric acid-lowering medicine should be taken regularly even when symptoms go.'
     ],
     sources: [
-      { t: 'Gout, www.nhs.uk (updated 2023-08-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gout/' }
+      { t: 'Gout, www.nhs.uk (updated 2023-08-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gout/' },
+      { t: 'Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine. 2025. https://doi.org/10.1016/j.clinme.2025.100331. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.clinme.2025.100331' }
     ],
     must: ['Ruling out an infected joint', 'Who should not have an NSAID, and the alternatives'],
     gaps: [
-      { t: 'How long attacks last' },
-      { t: 'Crystal findings in joint fluid' }
+      { t: 'How long attacks last' }
     ]
   },
   // built:Gout:end
@@ -714,8 +732,9 @@ const STORIES = {
         { t: 'Main PMOS symptoms also include depression, anxiety or other mental health problems, oily skin and acne, great tiredness, and acanthosis nigricans. [NHS]', full: 'The main symptoms of PMOS include depression, anxiety or other mental health problems, oily skin and acne, great tiredness, and thick dark patches of skin on the neck or armpits (acanthosis nigricans)' },
         'When PMOS causes problems getting pregnant, this is usually because the ovaries do not release an egg each month [NHS]',
         'Some PMOS symptoms are common and have many other possible causes, so having them does not definitely mean PMOS, but they should be checked [NHS]'] },
-      { h: 'Tests', section: 'Investigations', rows: [8], bridge: 'A person a GP thinks has PMOS may have tests arranged with a gynaecologist or endocrinologist.', pts: [
-        { t: 'PMOS tests, arranged with a gynaecologist or endocrinologist, include blood tests for hormone levels and insulin resistance and an ovarian ultrasound scan. [NHS]', full: 'A person a GP thinks has PMOS may have tests arranged with a gynaecologist or endocrinologist, including blood tests for hormone levels and insulin resistance and an ultrasound scan of the ovaries' }] },
+      { h: 'Tests', section: 'Investigations', rows: [8, 24], bridge: 'A person a GP thinks has PMOS may have tests arranged with a gynaecologist or endocrinologist.', pts: [
+        { t: 'PMOS tests, arranged with a gynaecologist or endocrinologist, include blood tests for hormone levels and insulin resistance and an ovarian ultrasound scan. [NHS]', full: 'A person a GP thinks has PMOS may have tests arranged with a gynaecologist or endocrinologist, including blood tests for hormone levels and insulin resistance and an ultrasound scan of the ovaries' },
+        'Fast-progressing signs of raised androgens, such as hirsutism, may be due to an androgen-secreting adrenocortical carcinoma rather than polycystic ovary syndrome [Yesiladali 2022]'] },
       { h: 'Treatment and lifestyle', section: 'Management', rows: [10, 13, 14], bridge: 'People with PMOS are advised to eat a healthy, balanced diet, exercise regularly and try to lose weight if overweight.', pts: [
         { t: 'PMOS advice: healthy balanced diet, regular exercise, weight loss if overweight, talking therapy for depression or anxiety, and hair removal including laser treatments. [NHS]', full: 'People with PMOS are advised to eat a healthy, balanced diet, exercise regularly, try to lose weight if overweight, try talking therapy if symptoms are causing depression or anxiety, and try removing unwanted hair by shaving, waxing or hair removal creams, or with permanent electrolysis or laser treatments' },
         { t: 'PMOS treatments: combined pill, progestogen-only pill or IUS for irregular periods, clomifene for fertility, and spironolactone or eflornithine for unwanted hair. [NHS]', full: 'PMOS symptoms are sometimes treated with the combined pill, progestogen-only pill or an IUS for irregular periods, clomifene to improve fertility, or spironolactone or eflornithine to reduce facial and body hair growth' },
@@ -731,7 +750,8 @@ const STORIES = {
       'PMOS can sometimes raise the risk of type 2 diabetes, high blood pressure, cardiovascular disease, non-alcoholic fatty liver disease and womb cancer.'
     ],
     sources: [
-      { t: 'Polyendocrine metabolic ovarian syndrome (PMOS), www.nhs.uk (updated 2026-06-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/' }
+      { t: 'Polyendocrine metabolic ovarian syndrome (PMOS), www.nhs.uk (updated 2026-06-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/' },
+      { t: 'Yesiladali M, Yazici MGK, Attar E et al. Differentiating Polycystic Ovary Syndrome from Adrenal Disorders. Diagnostics. 2022. https://doi.org/10.3390/diagnostics12092045. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics12092045' }
     ],
     must: ['Protecting the womb lining when periods are rare', 'Contraception with spironolactone'],
     gaps: [
@@ -2114,11 +2134,13 @@ const STORIES = {
         'In anyone with a vagina, gonorrhoea may cause yellow or greenish vaginal discharge, burning on passing urine, lower abdominal pain and, rarely, bleeding between periods [NHS]',
         'In anyone with a penis, gonorrhoea may cause burning on passing urine, discharge from the penis and sore testicles [NHS]',
         'Gonorrhoea in other areas exposed to semen or vaginal fluid can cause anal pain, itching and discharge, a sore throat, or red, painful eyes with discharge [NHS]'] },
-      { h: 'Test, treat, test again', section: 'Management', rows: [8, 9, 10, 12], pts: [
+      { h: 'Test, treat, test again', section: 'Management', rows: [8, 9, 10, 12, 25], pts: [
         'Testing for gonorrhoea may use a swab from the penis or vagina (which may be self-taken), a urine sample, and swabs from the anus, throat or eyes if affected [NHS]',
         'People without symptoms can still be tested for gonorrhoea, including with a home self-test kit, and may be tested for other STIs too [NHS]',
         'Gonorrhoea is treated with a single dose of antibiotics, by injection or tablets, which can start before test results are back [NHS]',
-        'Current and recent sexual partners of someone with gonorrhoea need testing; a sexual health clinic can help the patient contact them, or contact them itself, without naming the patient [NHS]'] },
+        'Current and recent sexual partners of someone with gonorrhoea need testing; a sexual health clinic can help the patient contact them, or contact them itself, without naming the patient [NHS]'],
+        more: [
+        'Culture in gonorrhoea assesses which antibiotics the bacteria are susceptible to, making it valuable in antibiotic resistance or treatment failure [Raccagni 2023]'] },
       { h: 'If it is not treated', section: 'Complications', rows: [14], bridge: 'Untreated gonorrhoea can cause complications in the eyes, the pelvis, and the testicles or prostate.', pts: [
         { t: 'Untreated gonorrhoea can cause conjunctivitis, pelvic inflammatory disease (which can lead to infertility), and infection of the testicles or prostate. [NHS]', full: 'Untreated gonorrhoea can cause gonococcal conjunctivitis (from touching the eyes after touching infected genital fluid), pelvic inflammatory disease (which can lead to infertility if not treated), and infection in the testicles or prostate (prostatitis)' }],
         read_more: [{ t: 'NHS: Gonorrhoea', url: 'https://www.nhs.uk/conditions/gonorrhoea/' }] }
@@ -2128,7 +2150,8 @@ const STORIES = {
       'Untreated, it can cause pelvic inflammatory disease and infertility.'
     ],
     sources: [
-      { t: 'Gonorrhoea, www.nhs.uk (updated 2024-12-16). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gonorrhoea/' }
+      { t: 'Gonorrhoea, www.nhs.uk (updated 2024-12-16). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gonorrhoea/' },
+      { t: 'Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12247767. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12247767' }
     ],
     must: ['Infection that has spread to joints or skin', 'Which antibiotic, and when to re-test', 'How long to wait before sex after treatment'],
     gaps: [
@@ -2565,9 +2588,10 @@ const STORIES = {
           ['Mild', 'Joint and skin problems and tiredness'],
           ['Moderate', 'Inflammation of other parts of the skin and body, including the lungs, heart and kidneys'],
           ['Severe', 'Inflammation with severe damage to the heart, lungs, brain or kidneys, which can be life-threatening']], src: 'NHS', rule: 'The severity groups reflect which parts of the body are affected and whether there is severe organ damage.' } },
-      { h: 'How doctors assess and monitor lupus', section: 'Investigations', rows: [12, 13, 14, 15], bridge: 'Assessment can take work because symptoms may resemble those of other conditions.', pts: [
+      { h: 'How doctors assess and monitor lupus', section: 'Investigations', rows: [12, 13, 14, 15, 22], bridge: 'Assessment can take work because symptoms may resemble those of other conditions.', pts: [
         'Lupus is not always easy to diagnose, because its symptoms can be similar to those of other conditions [NHS]',
         { t: 'GPs usually test blood when assessing lupus and may diagnose it when high levels of a certain antibody occur alongside typical symptoms. [NHS]', full: 'A GP assessing a person for lupus will usually do some blood tests, and may diagnose lupus if the tests show high levels of a certain type of antibody and the person also has the typical symptoms of lupus' },
+        'Lupus nephritis is clinically silent for a long time and is usually revealed by protein in the urine and, in proliferative types, by abnormal urinalysis and/or impaired kidney function [Tamirou 2021]',
         'A person being assessed for lupus might be referred for X-rays and scans of the heart, kidneys and other organs if the doctor thinks they might be affected [NHS]',
         'A person with confirmed lupus is advised to have regular checks and tests, such as blood tests to check for anaemia and urine tests to check for kidney problems [NHS]'] },
       { h: 'How lupus is managed', section: 'Management', rows: [16, 17, 18, 19, 21], bridge: 'Medicines may address different symptoms and organ problems, and severe lupus sometimes needs medicines that control immune activity.', pts: [
@@ -2585,7 +2609,8 @@ const STORIES = {
     predict: { q: 'What makes lupus an autoimmune condition?', opts: ['The immune system attacks healthy parts of the body', 'The condition passes from person to person'], a: 0, step: 0, why: 'In lupus the body\'s natural defence system attacks healthy parts of the body.', rows: [3, 4] },
     explain: { q: 'What are blood and urine checks used for after lupus is confirmed?', check: ['Blood tests can check for anaemia', 'Urine tests can check for kidney problems'], rows: [15] },
     sources: [
-      { t: 'Lupus, www.nhs.uk (updated 2023-07-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/lupus/' }
+      { t: 'Lupus, www.nhs.uk (updated 2023-07-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/lupus/' },
+      { t: 'Tamirou F, Houssiau FA. Management of Lupus Nephritis. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10040670. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm10040670' }
     ],
     must: ['Kidney involvement: how serious it is, and medicines to avoid'],
     gaps: [
@@ -2632,15 +2657,30 @@ const STORIES = {
         'Stroke can happen to anyone at any age, but its risk may increase in people who are pregnant and have pre-eclampsia [NHS]'],
         more: [
         'Atrial fibrillation is described among the most frequent cardiovascular causes of ischaemic stroke [Widimsky 2022]'] },
-      { h: 'How the stroke type is assessed', section: 'Investigations', rows: [14, 24, 40], bridge: 'Tests after a suspected stroke can show what type of stroke it was.', pts: [
+      { h: 'How the stroke type is assessed', section: 'Investigations', rows: [14, 24, 40, 41], bridge: 'Tests after a suspected stroke can show what type of stroke it was.', pts: [
         { t: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital, before any specific treatment for stroke. [Mead 2023]', full: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke' },
+        'In suspected stroke, capillary blood glucose should be checked immediately [Mead 2023]',
         { t: 'Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type. [NHS]', full: 'If a doctor thinks someone has had a stroke, they will arrange tests such as blood tests; CT, MRI and ultrasound scans to check in and around the brain; and an ECG to check the heart, with these tests able to show the stroke type' },
         { t: 'A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation. [Mead 2023]', full: 'Among the multiple stroke guidelines globally, in a review summary most recommendations came from high-income countries, and most did not consider comorbidity, resource implications or implementation' }] },
-      { h: 'Treatment in hospital', section: 'Management', rows: [27, 29, 36], pts: [
+      { h: 'Treatment in hospital', section: 'Management', rows: [27, 29, 45, 51, 62, 63, 70], pts: [
         'In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered [Mead 2023]',
+        'In reperfusion therapy for acute ischaemic stroke, patients with a clinically suspected large vessel occlusion should have non-invasive angiography, such as CT angiography [Mead 2023]',
         'In spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible [Mead 2023]',
-        'Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA) [NHS]'] },
-      { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21], bridge: 'Some stroke medicines are given long term.', pts: [
+        'For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate [Mead 2023]',
+        'Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban [Mukanova 2026]'],
+        more: [
+        'After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage [Mead 2023]',
+        'In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive [Mead 2023]'] },
+      { h: 'What can go wrong on the ward?', section: 'Complications', rows: [55, 56, 57, 69], pts: [
+        'Patients should be admitted to a stroke unit, a specialised and geographically defined hospital unit dedicated to managing stroke patients, or to an intensive care unit if critically ill [Mead 2023]',
+        'Difficulty swallowing (dysphagia) after a stroke has been associated with a high risk of aspiration pneumonia and death [Banda 2022]',
+        'In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available [Mead 2023]',
+        'In acute in-hospital medical care after stroke, antiseizure medications are only indicated for documented secondary seizures [Mead 2023]'] },
+      { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21, 36, 58, 59, 60], bridge: 'Some stroke medicines are given long term.', pts: [
+        'Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA) [NHS]',
+        'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, the recommended treatment is oral anticoagulation [Mead 2023]',
+        'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists [Mead 2023]',
+        'Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke [Mead 2023]',
         { t: 'After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke. [NHS]', full: 'After a stroke or TIA (mini-stroke), people are at higher risk of another stroke but can lower their risk by quitting smoking, eating a balanced diet, exercising and cutting down alcohol; they should not forget medicines for underlying conditions such as high blood pressure or diabetes and should talk to a GP about any medicine problems' }],
         table: { cap: 'What a home recovery plan after discharge may include', head: ['Area', 'Support'], rows: [
           ['Movement and one-sided numbness', 'Physiotherapy and exercises'],
@@ -2663,6 +2703,8 @@ const STORIES = {
       { t: 'Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal. 2022. https://doi.org/10.1093/eurheartj/ehac684. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehac684' },
       { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
       { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
+      { t: 'Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases. 2026. https://doi.org/10.3390/diseases14110414. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diseases14110414' },
+      { t: 'Banda KJ, Chu H, Kang XL et al. Prevalence of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatrics. 2022. https://doi.org/10.1186/s12877-022-02960-5. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12877-022-02960-5' },
       { t: 'Treatment - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/' },
       { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
     ],
@@ -3813,7 +3855,8 @@ const STORIES = {
         { t: 'By far the safest management of uncomplicated malignant hypertension is oral rather than intravenous therapy, unless there is a co-existent emergency condition or hypertension multi-organ damage [Kulkarni 2022]', learn: { k: 'm' }, r: 90 },
         { t: 'The British and Irish Hypertension Society (BIHS) criteria for emergency or same-day referral include malignant (accelerated phase) hypertension, hypertensive crisis, and pre-eclampsia and severe hypertension in pregnancy [Lewis 2024]', learn: { k: 'm' }, r: 79 },
         { t: 'National and international guidelines advise that adult referrals to secondary care hypertension specialists are targeted at patients in whom further investigations are likely to change management; referral is recommended as an emergency or same-day referral when patients have raised blood pressure with life-threatening target-organ damage, and as a routine referral when patients have, for example, suspected secondary hypertension, resistant hypertension or complex polypharmacy [Lewis 2024]', learn: { k: 'm' }, r: 78 }] },
-      { h: 'Groups that change the plan', section: 'Management', rows: [40, 80, 93], bridge: 'Some people need the plan adjusted', pts: [
+      { h: 'Groups that change the plan', section: 'Management', rows: [40, 80, 93, 98], bridge: 'Some people need the plan adjusted', pts: [
+        { t: 'When pregnancy is diagnosed, an ACE inhibitor or angiotensin receptor blocker should be stopped as soon as possible and, if appropriate, another treatment started [GOV.UK]', learn: { k: 'm' }, r: 98 },
         { t: 'Young-onset hypertension, women of childbearing potential: discuss plans for future pregnancy and contraception use and, where appropriate, the potential harmful effects of ACE inhibitors and angiotensin II receptor antagonists in pregnancy; drugs routinely used in pregnancy are named in the full wording [Kulkarni 2024]', full: 'In the investigation and treatment of young-onset hypertension, among women of childbearing potential it is important to discuss plans for future pregnancy and contraception use and, where appropriate, the potential harmful effects of ACE inhibitors and angiotensin II receptor antagonists in pregnancy; an informed decision can then be made about whether drugs that can be routinely used during pregnancy (such as modified-release nifedipine, amlodipine or beta blockers) should be used in place of drugs that block the renin-angiotensin-aldosterone system', learn: { k: 'm' }, r: 93 },
         { t: 'Contraceptive options for women with hypertension include non-hormonal options, progesterone-only pills and intra-uterine devices [Faconti 2024]', learn: { k: 'm' }, r: 40 }],
         more: [
@@ -3834,9 +3877,10 @@ const STORIES = {
       { t: 'Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine. 2026. https://doi.org/10.1016/j.clinme.2026.100597. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.clinme.2026.100597' },
       { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' },
       { t: 'Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension. 2024. https://doi.org/10.1038/s41371-023-00882-2. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-023-00882-2' },
+      { t: 'ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy, www.gov.uk (updated 2014-12-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy' },
       { t: 'Demiselle J, Florens N, Garnier-Kepka S et al. Hypertensive crisis in the critically ill. Annals of Intensive Care. 2026. https://doi.org/10.1016/j.aicoj.2026.100158. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.1016/j.aicoj.2026.100158' }
     ],
-    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol', 'Stopping ACE inhibitors and ARBs in pregnancy'],
+    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol'],
     gaps: [
       { t: 'The stages of hypertension', url: 'https://www.nice.org.uk/guidance/ng136' },
       { t: 'Which drug to start first, by age, ethnicity and diabetes, and the steps after it', url: 'https://www.nice.org.uk/guidance/ng136' },

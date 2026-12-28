@@ -5373,6 +5373,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-e153aac8177887ad",
+      "topic": "Benign prostatic hyperplasia",
+      "step": "management",
+      "text": "In benign prostatic hyperplasia, a catheter is needed for acute urinary retention, and for some people becomes a short-term or long-term solution.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zhou Y, Luo Q, Wang R et al. Integrated management strategies for benign prostatic hyperplasia. Frontiers in Urology 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12554669",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-e32cd45da71de72e",
       "topic": "Benign prostatic hyperplasia",
       "step": "management",
@@ -9892,6 +9905,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-3a828ab129ee41dd",
+      "topic": "Depression",
+      "step": "investigations",
+      "text": "Under DSM-5, a major depressive episode needs at least five of nine groups of symptoms together over a two-week period, and one of them must be depressed mood or markedly reduced interest or pleasure in activities.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Stolfi F, Abreu H, Sinella R et al. Omics approaches open new horizons in major depressive disorder: from biomarkers to precision medicine. Frontiers in Psychiatry 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11210496",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-c24cd50fd5d09938",
       "topic": "Depression",
       "step": "investigations",
@@ -10299,6 +10325,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7c5c087ceb946c7a",
+      "topic": "Diabetes type 2",
+      "step": "clinical features",
+      "text": "The common symptoms of type 1 diabetes, passing more urine, thirst, tiredness and losing weight without trying, develop quickly, over a few days or weeks, and untreated can lead to diabetic ketoacidosis.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Symptoms of type 1 diabetes and how it's diagnosed. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/type-1-diabetes/symptoms/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5f000e682bbf7b97",
       "topic": "Diabetes type 2",
       "step": "differential",
@@ -10351,6 +10390,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-444f05a5bbf9ecbb",
+      "topic": "Diabetes type 2",
+      "step": "management",
+      "text": "Management of diabetic ketoacidosis (DKA) and the hyperglycaemic hyperosmolar state (HHS) includes intravenous fluids, insulin and electrolytes, and finding and treating the precipitating cause.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Umpierrez GE, Davis GM, ElSayed NA et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11343900",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-57a1281edd7c7eb8",
       "topic": "Diabetes type 2",
       "step": "management",
@@ -10386,6 +10438,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Treatment for type 2 diabetes. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-dad5951a77c9c424",
+      "topic": "Diabetes type 2",
+      "step": "management",
+      "text": "Someone with a severe hypo who becomes unconscious should be put in the recovery position, given no food or drink because they cannot swallow safely, and given a glucagon injection straight away if one is available and the helper knows how to use it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Low blood sugar (hypoglycaemia). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "checked_on": "2026-12-09",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -10464,6 +10529,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Symptoms of type 2 diabetes and how it's diagnosed. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-fd1c28be2eda0bbe",
+      "topic": "Diabetes type 2",
+      "step": "risk factors",
+      "text": "Diabetes medicines can sometimes make blood sugar go too low, which is common with insulin and can also happen with some other diabetes medicines, such as gliclazide and glimepiride.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Low blood sugar (hypoglycaemia). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3ef1ffd8f1d9b684",
+      "topic": "Diabetes type 2",
+      "step": "side effects",
+      "text": "Metformin's gastrointestinal side effects are common but transient and manageable, particularly with extended-release tablets, which are better tolerated.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Jimoh AO, Hudu SA, Sabir AA et al. Comparative Efficacy, Safety, and Cost‐Utility of DPP‐4 Inhibitors and Metformin Combination Therapy in Type 2 Diabetes: A Systematic Review of Real‐World Clinical and Economic Outcomes. Journal of Diabetes Research 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13045289",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -14147,6 +14238,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2d3449187a0f64c6",
+      "topic": "Gonorrhoea",
+      "step": "clinical features",
+      "text": "The more common form of disseminated gonococcal infection is marked by joint pain and swelling that moves between joints, skin lesions and tenosynovitis; the less common form is purulent arthritis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Haroun M, Siraw BB, Salimova D et al. Disseminated Gonococcal Infection Presenting as an Isolated Rash in a Young Patient: A Case Report and Review of Atypical Presentations. Cureus 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC11947511",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-63fdd584b9ed1f67",
       "topic": "Gonorrhoea",
       "step": "clinical features",
@@ -14238,6 +14342,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-364303e955811edc",
+      "topic": "Gonorrhoea",
+      "step": "investigations",
+      "text": "Culture in gonorrhoea assesses which antibiotics the bacteria are susceptible to, making it valuable in antibiotic resistance or treatment failure.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10744250",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5fdb8cdb428a57b7",
       "topic": "Gonorrhoea",
       "step": "investigations",
@@ -14286,6 +14403,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/gonorrhoea/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a797d305a8e32a82",
+      "topic": "Gonorrhoea",
+      "step": "investigations",
+      "text": "Nucleic acid amplification testing (NAAT) is commonly used for the detection of Neisseria gonorrhoeae (GC), which causes gonorrhoea; however, culture and antimicrobial susceptibility testing (AST) should be requested in cases of suspected or documented treatment failure, or in disseminated cases, as well as for surveillance purposes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mitchell KK, Smith AC, Ayala JC et al. Review of Methods for Detecting Antimicrobial Resistance of Neisseria gonorrhoeae. Clinical infectious diseases: an official publication of the Infectious Diseases Society of America 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13845761",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -14515,6 +14645,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-3821d59588d3cb59",
+      "topic": "Gout",
+      "step": "investigations",
+      "text": "In a suspected gout flare that might be septic arthritis, the next step should be joint aspiration, ideally before antibiotics, unless there is sepsis, when intravenous antibiotics come first.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12226355",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-687df7f4da06399a",
       "topic": "Gout",
       "step": "investigations",
@@ -14528,6 +14671,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-f29618e64636d407",
+      "topic": "Gout",
+      "step": "investigations",
+      "text": "In gout, examining joint fluid under polarised light is the gold standard for a definite diagnosis, confirmed by needle-shaped, negatively birefringent monosodium urate crystals.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12226355",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5af032ccee212b35",
       "topic": "Gout",
       "step": "management",
@@ -14537,6 +14693,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Gout. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/gout/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6b920e550a913d4b",
+      "topic": "Gout",
+      "step": "management",
+      "text": "For a gout flare, oral colchicine, NSAIDs and glucocorticoids have similar efficacy, with different side effects.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12226355",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -15819,6 +15988,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Hernia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/hernia/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d2bf7afbf91c5841",
+      "topic": "Hernia",
+      "step": "complications",
+      "text": "Umbilical hernias often cause no symptoms, but they may suddenly become symptomatic, strangulated or obstructed, and then need emergency treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Walshaw J, Kuligowska A, Smart NJ et al. Emergency umbilical hernia management: scoping review. BJS Open 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11186979",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17222,6 +17404,19 @@ const EVIDENCE = {
   ],
   "Hypertension": [
     {
+      "id": "open-2580033ef9cb8dc3",
+      "topic": "Hypertension",
+      "step": "cautions",
+      "text": "Women planning pregnancy who take an ACE inhibitor or angiotensin receptor blocker should be switched to another blood pressure medicine with an established safety record in pregnancy, unless continued treatment is considered essential.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy",
+      "source_url": "https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-59ecdfa1bdc5cd26",
       "topic": "Hypertension",
       "step": "cautions",
@@ -17231,6 +17426,32 @@ const EVIDENCE = {
       "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11717708",
       "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d943bf1fa25432d1",
+      "topic": "Hypertension",
+      "step": "cautions",
+      "text": "Labetalol is contraindicated in patients with asthma, uncontrolled heart failure, sinus bradycardia or more than first-degree heart block.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Khan NN, Zurayyir EJ, Alghamdi AM et al. Management Strategies for Hypertensive Crisis: A Systematic Review. Cureus 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11389756",
+      "checked_on": "2026-12-02",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ff48c779bcde44a2",
+      "topic": "Hypertension",
+      "step": "cautions",
+      "text": "Spironolactone together with an ACE inhibitor or angiotensin receptor blocker raises the risk of severe high potassium, particularly with marked kidney impairment, so it should be used with caution.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Spironolactone and renin-angiotensin system drugs in heart failure: risk of potentially fatal hyperkalaemia—February 2016 article",
+      "source_url": "https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17716,6 +17937,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d2d25271aad447a9",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "When pregnancy is diagnosed, an ACE inhibitor or angiotensin receptor blocker should be stopped as soon as possible and, if appropriate, another treatment started.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy",
+      "source_url": "https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-dded4dd5d0db8c01",
       "topic": "Hypertension",
       "step": "management",
@@ -17725,6 +17959,19 @@ const EVIDENCE = {
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11239491",
       "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c0f1a4a560a2b91b",
+      "topic": "Hypertension",
+      "step": "monitoring",
+      "text": "When spironolactone is used with an ACE inhibitor or angiotensin receptor blocker, potassium and kidney function should be checked regularly, and treatment interrupted or stopped if potassium is high.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Spironolactone and renin-angiotensin system drugs in heart failure: risk of potentially fatal hyperkalaemia—February 2016 article",
+      "source_url": "https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -20851,6 +21098,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-59b9c37ba108b2d8",
+      "topic": "Multiple sclerosis",
+      "step": "pathophysiology",
+      "text": "Relapsing remitting MS, one of 3 main types, causes flare-ups of worsening symptoms (relapses) that then go away or improve (remission), and often develops into secondary progressive MS over time.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5a3fdc72921cb174",
       "topic": "Multiple sclerosis",
       "step": "pathophysiology",
@@ -22163,6 +22423,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Pelvic inflammatory disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d0c7b96a616c55f7",
+      "topic": "Pelvic inflammatory disease",
+      "step": "management",
+      "text": "In a sexually active young woman or another woman at risk of STIs who has pelvic or lower abdominal pain, treatment for presumed PID should be started if no cause other than PID can be identified, or if one or more of these is present on pelvic examination: cervical motion tenderness, uterine tenderness or adnexal tenderness.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8344968",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24220,6 +24493,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-8f20b20c850c92a4",
+      "topic": "Polycystic ovary syndrome",
+      "step": "complications",
+      "text": "The hormonal environment in polycystic ovary syndrome raises the risk of endometrial hyperplasia and cancer particularly in women who do not have treatment to induce ovulation or to counteract oestrogen with a progestogen.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Chou A, Bing R, Ding D. Endometrial Atypical Hyperplasia and Risk of Endometrial Cancer. Diagnostics 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11593242",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-d132d1b45059d846",
       "topic": "Polycystic ovary syndrome",
       "step": "complications",
@@ -24229,6 +24515,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Polyendocrine metabolic ovarian syndrome (PMOS). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-35107f8a98a73ca1",
+      "topic": "Polycystic ovary syndrome",
+      "step": "differential",
+      "text": "Fast-progressing signs of raised androgens, such as hirsutism, may be due to an androgen-secreting adrenocortical carcinoma rather than polycystic ovary syndrome.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yesiladali M, Yazici MGK, Attar E et al. Differentiating Polycystic Ovary Syndrome from Adrenal Disorders. Diagnostics 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9498167",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -24294,6 +24593,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Polyendocrine metabolic ovarian syndrome (PMOS). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bdc3965532988836",
+      "topic": "Polycystic ovary syndrome",
+      "step": "mechanism",
+      "text": "In polycystic ovary syndrome, metformin improves insulin sensitivity, which can partly correct the metabolic problems, lower the risk of glucose intolerance, reduce androgens and help control the menstrual cycle.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Drzewoski J, Hanefeld M, Carvalho F. The Current and Potential Therapeutic Use of Metformin—The Good Old Drug. Pharmaceuticals 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7915435",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25909,6 +26221,45 @@ const EVIDENCE = {
   ],
   "Rheumatoid arthritis": [
     {
+      "id": "open-26beb31029700f1d",
+      "topic": "Rheumatoid arthritis",
+      "step": "cautions",
+      "text": "Methotrexate can affect how a baby develops, so the advice is to use contraception if there is a chance of getting pregnant while taking it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Methotrexate. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/",
+      "checked_on": "2026-12-01",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ccab2783fe849244",
+      "topic": "Rheumatoid arthritis",
+      "step": "cautions",
+      "text": "In autoimmune conditions, methotrexate should be taken once a week, never daily, and the patient should be told that taking it more often risks a fatal overdose.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Methotrexate once-weekly for autoimmune diseases: new measures to reduce risk of fatal overdose due to inadvertent daily instead of weekly dosing",
+      "source_url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-752b0876227f1020",
+      "topic": "Rheumatoid arthritis",
+      "step": "clinical features",
+      "text": "Rheumatoid arthritis typically affects joints symmetrically and runs a chronic course, often with specific autoantibodies such as rheumatoid factor and anti-CCP.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11274354",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b0ca398ab7d374dc",
       "topic": "Rheumatoid arthritis",
       "step": "clinical features",
@@ -25944,6 +26295,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Overview - Rheumatoid arthritis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2666cd59238eb1a1",
+      "topic": "Rheumatoid arthritis",
+      "step": "differential",
+      "text": "Joint fluid findings in septic arthritis can overlap a lot with those in rheumatoid arthritis, gout and pseudogout, so rheumatoid arthritis is one of its many differentials.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Turner EHG, Lang MDH, Spiker AM. A narrative review of the last decade’s literature on the diagnostic accuracy of septic arthritis of the native joint. Journal of Experimental Orthopaedics 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7797010",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -26048,6 +26412,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Causes - Rheumatoid arthritis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/",
       "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9693370ec142d89b",
+      "topic": "Rheumatoid arthritis",
+      "step": "side effects",
+      "text": "Methotrexate can cause a serious blood problem, which may show as easy bruising or bleeding, a sudden sore throat or a high temperature.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Methotrexate. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     }
@@ -28289,6 +28666,32 @@ const EVIDENCE = {
   ],
   "Stroke": [
     {
+      "id": "open-5581dbf324f23734",
+      "topic": "Stroke",
+      "step": "cautions",
+      "text": "Unfractionated heparin and other parenteral anticoagulants, such as low molecular weight heparins, play a key role in the antithrombotic treatment of acute coronary syndromes but are contraindicated, at least in full therapeutic doses, in acute ischaemic stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10079392",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-7730ea7dd51863a6",
+      "topic": "Stroke",
+      "step": "cautions",
+      "text": "In early in-hospital stroke diagnosis, opening an occluded artery that supplies irreversibly damaged brain tissue cannot improve the outcome, but substantially increases the risk of haemorrhagic transformation and symptomatic bleeding within the brain.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10079392",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-80e61bec33142b59",
       "topic": "Stroke",
       "step": "cautions",
@@ -28299,6 +28702,19 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
       "jurisdiction": "global",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-fa99384df67eafb7",
+      "topic": "Stroke",
+      "step": "cautions",
+      "text": "Andexanet alfa, a reversal agent for factor Xa inhibitors, was associated with more thrombotic events, including ischaemic stroke, than usual care in a trial of people with bleeding in the brain.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13804505",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28328,10 +28744,75 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-82d65b4068769710",
+      "topic": "Stroke",
+      "step": "complications",
+      "text": "Difficulty swallowing (dysphagia) after a stroke has been associated with a high risk of aspiration pneumonia and death.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Banda KJ, Chu H, Kang XL et al. Prevalence of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatrics 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9103417",
+      "checked_on": "2026-12-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-271909952c7c2e7f",
       "topic": "Stroke",
       "step": "investigations",
       "text": "All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4df6af04e7988e74",
+      "topic": "Stroke",
+      "step": "investigations",
+      "text": "In hyperacute hospital care for stroke, an ECG and other blood tests (complete cell count, serum electrolytes and creatinine, INR and partial thromboplastin time, and serum troponin) should be obtained, but should not delay the start of reperfusion therapy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4f42acd516333ed1",
+      "topic": "Stroke",
+      "step": "investigations",
+      "text": "In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8f0bc9e5ff468b34",
+      "topic": "Stroke",
+      "step": "investigations",
+      "text": "In reperfusion therapy for acute ischaemic stroke, patients with a clinically suspected large vessel occlusion should have non-invasive angiography, such as CT angiography.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-90e23b17a3da54b8",
+      "topic": "Stroke",
+      "step": "investigations",
+      "text": "In suspected stroke, capillary blood glucose should be checked immediately.",
       "population": "",
       "numbers": "",
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
@@ -28393,10 +28874,101 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-325b8e012884bf35",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3342069fc6805e92",
       "topic": "Stroke",
       "step": "management",
       "text": "In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-462b99d830d82340",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "After cerebellar infarction, ventriculostomy is recommended for symptomatic obstructive hydrocephalus, with decompressive suboccipital craniectomy, at the same time or afterwards, if the brainstem is compressed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4696686738ecae71",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "In patients with spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4befead2abd5fc11",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-79fe997bc2036e97",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13804505",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-896613ef65b52173",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "Patients should be admitted to a stroke unit, a specialised and geographically defined hospital unit dedicated to managing stroke patients, or to an intensive care unit if critically ill.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f59e10075d76a677",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "In acute in-hospital medical care after stroke, antiseizure medications are only indicated for documented secondary seizures.",
       "population": "",
       "numbers": "",
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
@@ -28458,6 +29030,71 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-17d9eb358a7d68cf",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "Anticoagulants, which help to prevent blood clots, are usually offered to people whose transient ischaemic attack (TIA) was caused by a blood clot in the heart, often due to atrial fibrillation.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1c20028f1d4543c0",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4e02e1cdd2de2168",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8643d561beecd772",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bbb38c839cf0c68d",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, the recommended treatment is oral anticoagulation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-e073805d0f092a87",
       "topic": "Stroke",
       "step": "prevention",
@@ -28467,6 +29104,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Causes of a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stroke/causes/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e1305c6eb4a05195",
+      "topic": "Stroke",
+      "step": "prevention",
+      "text": "After a transient ischaemic attack (TIA), a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/",
+      "checked_on": "2026-12-07",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -28683,6 +29333,19 @@ const EVIDENCE = {
   ],
   "Systemic lupus erythematosus": [
     {
+      "id": "open-0a798be74a95f833",
+      "topic": "Systemic lupus erythematosus",
+      "step": "cautions",
+      "text": "Some medicines often used in lupus, including cyclophosphamide, mycophenolate and leflunomide, are contraindicated in pregnancy, because they may harm the developing baby and are linked with high rates of pregnancy loss.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wyszynski DF. Systemic lupus erythematosus and pregnancy: a comprehensive clinical review of maternal, fetal, and treatment considerations. Advances in Rheumatology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13495420",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-0c147898e30f1573",
       "topic": "Systemic lupus erythematosus",
       "step": "clinical features",
@@ -28744,6 +29407,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Lupus. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/lupus/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-faa153048b0e7d73",
+      "topic": "Systemic lupus erythematosus",
+      "step": "clinical features",
+      "text": "Lupus nephritis is clinically silent for a long time and is usually revealed by protein in the urine and, in proliferative types, by abnormal urinalysis and/or impaired kidney function.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tamirou F, Houssiau FA. Management of Lupus Nephritis. Journal of Clinical Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7916202",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -28848,6 +29524,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Lupus. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/lupus/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4e7a30a8ab783f03",
+      "topic": "Systemic lupus erythematosus",
+      "step": "management",
+      "text": "In lupus, stopping hydroxychloroquine triggers flares, while continuing it in pregnancy lowers the average steroid dose needed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dar S, Koirala S, Khan A et al. A Comprehensive Literature Review on Managing Systemic Lupus Erythematosus: Addressing Cardiovascular Disease Risk in Females and Its Autoimmune Disease Associations. Cureus 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10505685",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
