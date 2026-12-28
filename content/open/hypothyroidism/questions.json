@@ -1,0 +1,229 @@
+{
+ "topic": "Hypothyroidism",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hypo-sba-tft",
+   "kind": "tell apart",
+   "story_step": "Reading the blood tests",
+   "stem": "A 46-year-old woman has tiredness and weight gain. Her blood tests show a TSH above the reference range and a low free T4.",
+   "task": "What do these results most likely show?",
+   "options": [
+    {
+     "t": "Overt hypothyroidism",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Subclinical hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Subclinical disease has a high TSH with a normal free T4; hers is low."
+    },
+    {
+     "t": "Normal ageing",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Very mild TSH rises in older people may be ageing, but she is 46 with a low free T4."
+    },
+    {
+     "t": "Myxoedema coma",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Myxoedema coma is a very rare life-threatening state needing emergency care, not a blood test pattern in a well outpatient."
+    },
+    {
+     "t": "Calcium carbonate effect",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
+    }
+   ],
+   "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
+  },
+  {
+   "id": "hypo-sba-pregnant",
+   "kind": "next step",
+   "story_step": "Pregnancy and complications",
+   "stem": "A 30-year-old woman takes levothyroxine for hypothyroidism. Her TSH has been normal for two years. She sees her GP because a test shows that she is six weeks pregnant. She feels well.",
+   "task": "What is the most appropriate management of her levothyroxine?",
+   "options": [
+    {
+     "t": "Test now and adjust the dose",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Keep the dose and test after the birth",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Further tests are needed, and the dose will likely change during pregnancy."
+    },
+    {
+     "t": "Stop it until the second trimester",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Untreated hypothyroidism increases risks in pregnancy."
+    },
+    {
+     "t": "Halve the dose to protect the baby",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Too little treatment increases risks in pregnancy."
+    },
+    {
+     "t": "Continue it unless she has symptoms",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      3
+     ],
+     "why": "Symptoms can be mild and slow; tests are needed in pregnancy."
+    }
+   ],
+   "idea": "People with hypothyroidism who are pregnant should tell their GP; further tests are needed and the levothyroxine dose will likely change."
+  },
+  {
+   "id": "hypo-sba-calcium",
+   "kind": "why",
+   "story_step": "Replacing the hormone",
+   "stem": "A 67-year-old woman has taken a stable dose of levothyroxine for years. Her TSH has risen since she started a calcium carbonate tablet for her bones.",
+   "task": "What is the best explanation for her rising TSH?",
+   "options": [
+    {
+     "t": "Less levothyroxine is absorbed",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Her thyroid has recovered",
+     "role": "do not",
+     "rows": [
+      17,
+      7
+     ],
+     "why": "Treatment is generally lifelong; the change followed starting calcium carbonate."
+    },
+    {
+     "t": "Normal ageing",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
+    },
+    {
+     "t": "New Hashimoto disease",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      17
+     ],
+     "why": "Hashimoto disease is the main cause of hypothyroidism, but the timing points to the calcium."
+    },
+    {
+     "t": "Too much levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      17
+     ],
+     "why": "An incorrect dose causes side effects, but a rising TSH with calcium suggests reduced absorption."
+    }
+   ],
+   "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability."
+  },
+  {
+   "id": "hypt-data-subclinical",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the blood tests",
+   "stem": "A 34-year-old woman sees her GP with mild tiredness for three months. She takes no medicines and is not pregnant. Her pulse is 72 and her neck is normal. The same result was found on a repeat test three months later.",
+   "task": "How should these results be read?",
+   "options": [
+    {
+     "t": "Subclinical hypothyroidism",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Overt hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Overt disease has a high TSH with a low free T4. Her free T4 is normal."
+    },
+    {
+     "t": "Normal ageing of the thyroid",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Very mild rises in TSH may reflect normal ageing in older people. She is 34."
+    },
+    {
+     "t": "Poor levothyroxine absorption",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Calcium and iron can bind levothyroxine and raise the TSH. She takes no medicines."
+    },
+    {
+     "t": "Impending myxoedema coma",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a very rare result of severe hypothyroidism, and is more common in older people. Her free T4 is normal."
+    }
+   ],
+   "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4, whereas subclinical disease has a high TSH and a normal free T4.",
+   "data": [
+    {
+     "test": "TSH",
+     "value": "8.1",
+     "unit": "mU/L",
+     "normal": "0.4–4.0",
+     "flag": "high"
+    },
+    {
+     "test": "Free T4",
+     "value": "15.6",
+     "unit": "pmol/L",
+     "normal": "11.0–23.3",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 34-year-old woman sees her GP with mild tiredness for three months. She takes no medicines and is not pregnant. Her pulse is 72 and her neck is normal. The same result was found on a repeat test three months later. RESULTS: TSH 8.1 mU/L (normal 0.4–4.0); Free T4 15.6 pmol/L (normal 11.0–23.3)."
+  }
+ ]
+}
