@@ -140,12 +140,13 @@ const STORIES = {
           ['Bipolar disorder', 'Episodes of depression and episodes of excessively high mood (mania).']], src: 'NHS', rule: 'Episodes of excessively high mood (mania) point to bipolar disorder; grief is a natural response to loss that usually improves with time.' } },
       { h: 'Judging severity', section: 'Investigations', rows: [7], pts: [
         { t: 'Doctors classify depression as less severe (mild) or more severe (moderate or severe), based on the symptoms, how long it lasts and its effect on daily life. [NHS]', full: 'Doctors assessing depression in adults classify it as less severe (mild) or more severe (moderate or severe), based on the symptoms and their frequency and intensity, duration of depression and effect on daily life' }] },
-      { h: 'Treatment steps up', section: 'Management', rows: [12, 14, 15, 16, 42], bridge: 'Treatment depends on how severe the depression is.', pts: [
+      { h: 'Treatment steps up', section: 'Management', rows: [12, 14, 15, 16, 42, 43], bridge: 'Treatment depends on how severe the depression is.', pts: [
         'Someone with mild depression that is not improving may find a talking therapy helpful, with options including CBT and counselling [NHS]',
         { t: 'Someone with severe depression may be referred to a mental health team, which often gives intensive talking treatments as well as medicine. [NHS]', full: 'Someone with severe depression may be referred to a mental health team including psychologists, psychiatrists, specialist nurses and occupational therapists, which often provides intensive specialist talking treatments as well as prescribed medicine' },
         'SSRIs are the first-line medicine for most patients with depression, because they are effective and generally better tolerated than other antidepressants [Edinoff 2021]',
         'People starting an antidepressant should be advised to get urgent medical attention if they have new or worsening suicidal feelings, especially early in treatment or after a dose change [GOV.UK]',
-        'Someone stopping antidepressants will be advised to reduce their dose gradually to help avoid withdrawal symptoms [NHS]'],
+        'Someone stopping antidepressants will be advised to reduce their dose gradually to help avoid withdrawal symptoms [NHS]',
+        'The risk of suicidal thoughts and behaviours should be discussed when starting an antidepressant, changing its dose or at the next review [GOV.UK]'],
         read_more: [{ t: 'NHS: Depression in adults', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/' }] }
     ],
     remember: [
@@ -1261,9 +1262,10 @@ const STORIES = {
         'Bronchiolitis is different from bronchitis, which causes a cough with a lot of mucus and can affect any age [NHS]'] },
       { h: 'Who is at higher risk', rows: [5], pts: [
         'Children at higher risk of serious illness from bronchiolitis include those born very prematurely and those with a heart or lung condition or a weakened immune system [NHS]'] },
-      { h: 'Like a cold at first', section: 'Presentation', rows: [6, 7], pts: [
+      { h: 'Like a cold at first', section: 'Presentation', rows: [6, 7, 19], pts: [
         'At first, bronchiolitis looks like a cold, with sneezing, a runny or blocked nose and a slightly high temperature [NHS]',
-        'A child with bronchiolitis may then develop a cough, faster breathing, difficulty feeding or eating, noisy breathing (wheezing or crackling) and irritability [NHS]'] },
+        'A child with bronchiolitis may then develop a cough, faster breathing, difficulty feeding or eating, noisy breathing (wheezing or crackling) and irritability [NHS]',
+        'In younger infants, respiratory virus infections such as bronchiolitis can be associated with profound central autonomic dysfunction, which leads to prolonged pauses in breathing (apnoea) [Fainardi 2021]'] },
       { h: 'Does it need tests?', section: 'Investigations', rows: [20, 21, 22], pts: [
         'The diagnosis of bronchiolitis is based on the clinical history and physical examination [Manti 2023]',
         'In the routine work-up of infants with bronchiolitis, laboratory tests and radiological exams are not usually indicated [Manti 2023]',
@@ -1291,6 +1293,7 @@ const STORIES = {
     ],
     sources: [
       { t: 'Bronchiolitis, www.nhs.uk (updated 2026-02-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bronchiolitis/' },
+      { t: 'Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children. 2021. https://doi.org/10.3390/children8020066. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children8020066' },
       { t: 'Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics. 2023. https://doi.org/10.1186/s13052-022-01392-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13052-022-01392-6' }
     ],
     must: ['Who needs to be admitted, and supportive care in hospital'],
@@ -1313,10 +1316,11 @@ const STORIES = {
       { h: 'How it feels', section: 'Presentation', rows: [4, 5], pts: [
         { t: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include sore throat, trouble swallowing, high temperature, cough, headache, nausea and vomiting, earache and tiredness. [NHS]', full: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include a sore throat, trouble swallowing, a high temperature, cough, headache, nausea and vomiting, earache and tiredness' },
         'More severe symptoms of tonsillitis can include swollen painful neck glands (felt as a lump on the side of the neck), pus-filled spots or white patches on the tonsils, and bad breath [NHS]'] },
-      { h: 'Diagnosis', section: 'Investigations', rows: [12, 20, 35], pts: [
+      { h: 'Diagnosis', section: 'Investigations', rows: [12, 19, 20, 35], pts: [
         { t: 'A doctor can usually diagnose tonsillitis from symptoms and a throat look, and may take a throat swab for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away. [NHS]', full: 'A doctor can usually diagnose tonsillitis from the symptoms and a look in the throat, and may also take a throat swab to check for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away' },
         'Assessing tonsillitis or a sore throat should always include a score (Centor, McIsaac or FeverPAIN) to estimate how likely a bacterial cause is, mainly group A streptococcus [Guntinas-Lichius 2023]',
-        'People with strep throat typically do not present with a cough, coryza or conjunctivitis [Mustafa 2020]'] },
+        'People with strep throat typically do not present with a cough, coryza or conjunctivitis [Mustafa 2020]',
+        'Telling viral from bacterial tonsillitis on clinical symptoms is often not possible, and scoring systems only give a gross estimate of the probability of a bacterial tonsillitis [Guntinas-Lichius 2023]'] },
       { h: 'Treatment', section: 'Management', rows: [9, 11, 14, 23, 32, 36, 40], pts: [
         { t: 'A pharmacist can suggest for tonsillitis lozenges (local anaesthetic, antiseptic or anti-inflammatory), throat sprays (little proof they help) or antiseptic solutions. [NHS]', full: 'A pharmacist can advise on tonsillitis and suggest lozenges with a local anaesthetic, antiseptic or anti-inflammatory medicine, throat sprays (though there is little proof they help), or antiseptic solutions' },
         'In tonsillitis, antibiotics are started, directly or as a delayed prescription, only when bacterial tonsillitis is highly probable, especially in patients at risk [Guntinas-Lichius 2023]',
@@ -1533,10 +1537,11 @@ const STORIES = {
         'A build-up of chemicals found in urine is usually the cause of kidney stones and can form hard lumps in the kidneys [NHS]',
         'People who do not drink enough water to stay hydrated are more likely to develop kidney stones [NHS]',
         'Small kidney stones are common and unlikely to cause symptoms, and may pass in urine without being noticed [NHS]'] },
-      { h: 'The pain', section: 'Presentation', rows: [4, 6, 33], bridge: 'Kidney stone pain usually starts in the side of the abdomen or lower back.', pts: [
+      { h: 'The pain', section: 'Presentation', rows: [4, 6, 33, 34], bridge: 'Kidney stone pain usually starts in the side of the abdomen or lower back.', pts: [
         { t: 'The pain usually starts in the side or lower back, may spread to the groin, testicles or around the vaginal opening, and may come and go. [NHS]', full: 'Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, testicles or area around the vaginal opening, and may fluctuate between severe and milder pain or no pain' },
         'A person with symptomatic kidney stones should seek urgent medical help [NHS]',
-        'An iliac artery aneurysm, which typically presents together with an abdominal aortic aneurysm, commonly mimics renal colic, and can present with hydronephrosis even without kidney stones [Bouwsema 2022]'] },
+        'An iliac artery aneurysm, which typically presents together with an abdominal aortic aneurysm, commonly mimics renal colic, and can present with hydronephrosis even without kidney stones [Bouwsema 2022]',
+        'Renal colic is a possible red herring in someone with a symptomatic abdominal aortic aneurysm, so the aneurysm can be underdiagnosed [Seu 2025]'] },
       { h: 'Treatment', section: 'Management', rows: [10, 19, 22, 26], pts: [
         { t: 'In acute renal colic, paracetamol and NSAIDs should come first, once contraindications are ruled out: they can give better pain relief than opioids. It usually needs immediate analgesia. [Akram 2024]', full: 'In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids' },
         { t: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended. Definitive stone treatment is delayed until the sepsis has resolved. [Akram 2024]', full: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended, and definitive stone treatment is delayed until the sepsis has resolved' },
@@ -1554,6 +1559,7 @@ const STORIES = {
     sources: [
       { t: 'Kidney stones, www.nhs.uk (updated 2026-09-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-stones/' },
       { t: 'Bouwsema M, Bell C. Hickam’s Dictum Incarnate: A Case of Simultaneous Left-Sided Urolithiasis and Ruptured Iliac Artery Aneurysm. POCUS Journal. 2022. https://doi.org/10.24908/pocus.v7i1.15020. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.24908/pocus.v7i1.15020' },
+      { t: 'Seu R, Gartenberg A, Mirsky R et al. Point of Care Ultrasound (POCUS) Used to Rapidly Diagnose Both Renal Colic and a Symptomatic Abdominal Aortic Aneurysm in an Elderly Man with Left Flank Pain. POCUS Journal. 2025. https://doi.org/10.24908/pocusj.v10i01.18461. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.24908/pocusj.v10i01.18461' },
       { t: 'Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041114' }
     ],
     must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm'],
@@ -2181,11 +2187,12 @@ const STORIES = {
         'Chlamydia spreads through vaginal fluid and semen, during vaginal, oral or anal sex without a condom, or on sex toys and hands [NHS]',
         'Chlamydia in pregnancy can pass to the baby during birth [NHS]',
         'Most people with chlamydia have no symptoms [NHS]'] },
-      { h: 'Symptoms when there are any', section: 'Presentation', rows: [6, 7, 8, 38], bridge: 'When chlamydia does cause symptoms, they depend on where the infection is.', pts: [
+      { h: 'Symptoms when there are any', section: 'Presentation', rows: [6, 7, 8, 37, 38], bridge: 'When chlamydia does cause symptoms, they depend on where the infection is.', pts: [
         'In anyone with a vagina, chlamydia may cause unusual vaginal discharge, bleeding after sex or between periods, burning on passing urine and lower tummy pain [NHS]',
         { t: 'In anyone with a penis it may cause white, cloudy or watery discharge, burning and itching around the penis and testicles, testicular pain and swelling, and burning on passing urine. [NHS]', full: 'In anyone with a penis, chlamydia may cause white, cloudy or watery discharge from the penis, burning and itching around the testicles and penis, testicular pain and swelling, and burning on passing urine' },
         'Chlamydia in other areas exposed to semen or vaginal fluid can cause pain, bleeding and discharge from the bottom, a sore throat, or red, painful eyes with discharge [NHS]',
-        'If testicular torsion is suspected, patients should be referred to a urologist immediately for urgent treatment, while waiting for imaging results [Bao 2025]'] },
+        'If testicular torsion is suspected, patients should be referred to a urologist immediately for urgent treatment, while waiting for imaging results [Bao 2025]',
+        'Sudden, severe testicle pain can be caused by testicular torsion (twisting of the testicle), a serious problem that can lead to loss of the testicle if it is not treated quickly [NHS]'] },
       { h: 'Test, treat, test again', section: 'Management', rows: [9, 10, 11, 12, 13, 30, 31, 34, 35], pts: [
         'Testing for chlamydia may use a urine sample or a swab from the penis or vagina (which may be self-taken), and swabs from the anus, throat or eyes if affected [NHS]',
         'People without symptoms can still be tested for chlamydia, including with a home self-test kit sent to a lab, and may be offered tests for other STIs [NHS]',
@@ -2214,6 +2221,7 @@ const STORIES = {
     sources: [
       { t: 'Chlamydia, www.nhs.uk (updated 2024-10-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chlamydia/' },
       { t: 'Bao B, Wen H, Wang F et al. Inflammation of the male reproductive system: clinical aspects and mechanisms. Frontiers in Endocrinology. 2025. https://doi.org/10.3389/fendo.2025.1547020. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2025.1547020' },
+      { t: 'Testicle pain, www.nhs.uk (updated 2025-06-26). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/testicle-pain/' },
       { t: 'Rodrigues R, Marques L, Vieira-Baptista P et al. Therapeutic Options for Chlamydia trachomatis Infection: Present and Future. Antibiotics. 2022. https://doi.org/10.3390/antibiotics11111634. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/antibiotics11111634' },
       { t: 'Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms. 2023. https://doi.org/10.3390/microorganisms11051283. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/microorganisms11051283' }
     ],
