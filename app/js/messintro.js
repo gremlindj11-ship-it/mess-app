@@ -53,7 +53,7 @@ function mcAct(a, v) {
   if (a === 'skip') { if (mc.ended) return; mcEnd(); return; }
   mcClose();
   if (replay) { if (a === 'pick' && typeof act.petpick === 'function') act.petpick(v); return; }
-  if (a === 'pick') act.sbpick(v);
+  if (a === 'pick') { act.sbpick(v); if (ui.page === 'setup' && SETUP[ui.step] === 'buddy') act.sbchoose(); } // that was the choice: setup doesn't ask it again
   else if (a === 'none') act.sbnone();
   else render();
   const h = $('main h1, main .sbsay p'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }

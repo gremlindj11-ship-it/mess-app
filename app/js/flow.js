@@ -36,7 +36,7 @@ function sessBar() {
   if (ui.page === 'Practice' || ui.page === 'intro' || ui.page === 'setup') return '';
   if (ui.page === 'Today' && typeof carryShown === 'function' && carryShown()) return ''; // Home's Carry on already leads back to it
   const q = ui.q || {}; let kind = '', at = '', mode = '', frac = -1;
-  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { kind = 'Questions'; at = `${q.i + 1} of ${n}`; mode = 'Questions'; frac = q.i / n; } }
+  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { kind = 'Questions'; at = qAt(pool()); mode = 'Questions'; frac = q.i / n; } }
   if (!kind && ui.o && ui.o.stage === 'live' && ui.o.st) { kind = 'OSCE station'; at = ''; mode = 'OSCE'; }
   if (!kind) return '';
   // The ring never closes while a question is left (capped short of the full circle, since round ends add length).
@@ -104,7 +104,7 @@ function context(quiet) {
   if (ui.page === 'Placement') { const c = !ui.curAuto && db.cases.find(x => x.id === ui.curId); return c ? aiOut('Case: ' + c.title + '. ' + secsOf(c).map(([k, l]) => c[k] ? l + ': ' + c[k] : '').filter(Boolean).join(' '), !quiet) : 'Placement'; }
   if (ui.page === 'Topics' && ui.topic) { const t = TOPICS.get(ui.topic), st = (t.kind === 'd' ? TEACH_D : TEACH_C)[Math.min(ui.tsec || 0, (t.kind === 'd' ? TEACH_D : TEACH_C).length - 1)][0], i = ui.tsec || 0, nt = noteOwn(ui.topic, i); return 'the topic ' + ui.topic + ', section: ' + st + (nt ? '. My notes say: ' + aiOut(nt.join(' '), false) : ''); }
   if (ui.page === 'Topics' && practiceOpen()) { const p = practiceOpen(); return p.name + ', under ' + p.area + ' (not a condition or a drug)' + (p.src ? '. Its official source is: ' + p.src : '') + (p.where && p.where !== 'UK' ? ', which covers ' + p.where : '') + '. Mess has not written this yet'; }
-  if (ui.page === 'Gaps') { const low = db.scores.slice().sort((a, b) => a[1] - b[1]).slice(0, 3); return 'my study stats' + (low.length ? '. Weakest: ' + low.map(([a, v]) => a + ' ' + v + '%').join(', ') : ''); }
+  if (ui.page === 'Gaps') { const low = areaScores().sort((a, b) => a[1] - b[1]).slice(0, 3); return 'my study stats' + (low.length ? '. Weakest: ' + low.map(([a, v]) => a + ' ' + v + '%').join(', ') : ''); }
   return ui.page === 'Topics' ? 'my list of topics' : ui.page === 'Today' ? 'my plan for today' : ui.page;
 }
 // A topic page where nothing on the page goes to an AI (no bundle, and no notes of the student's own in this section):

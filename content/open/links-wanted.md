@@ -8,7 +8,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Pair | Need | Why | In the log now |
 |---|---|---|---|
 | Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | rejected L1, rejected L1, rejected L1, one checker so far, rejected L1 |
-| Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L3, rejected L3 |
+| Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L3, rejected L3, waiting for checkers |
 | Atrial fibrillation ↔ Heart failure | a path needs it | Heart path; related in the topic web | one checker so far, one checker so far, rejected L1 |
 | Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, rejected L3, one checker so far |
 | Chronic kidney disease ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, rejected L1, waiting for checkers, rejected L3 |
@@ -1037,14 +1037,14 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Urinary retention | related in the topic web | Haemorrhoids | 1 (0) |
 | Constipation | linked only | Benign prostatic hyperplasia, Coeliac disease, Depression, Diverticulitis, Eating disorders, Haemorrhoids, Hyperlipidaemia, Hypothyroidism, Inflammatory bowel disease, Iron deficiency anaemia, Schizophrenia, Tuberculosis, Urinary tract infection | 19 (10) |
 | Contraception | linked only | Deep vein thrombosis, Ectopic pregnancy, Epilepsy, Hyperlipidaemia, Hypertension, Hyperthyroidism, Pelvic inflammatory disease, Polycystic ovary syndrome, Urinary tract infection | 10 (4) |
-| Obesity | linked only | Acute coronary syndrome, Atrial flutter, Cushing's syndrome, Diabetes type 2, Diabetic nephropathy, Heart failure, Hyperlipidaemia, Miscarriage, Respiratory failure | 14 (8) |
+| Obesity | linked only | Acute coronary syndrome, Atrial flutter, Cushing's syndrome, Diabetes type 2, Diabetic nephropathy, Heart failure, Hyperlipidaemia, Miscarriage, Respiratory failure | 15 (8) |
 | Back pain | linked only | Abdominal aortic aneurysm, Aortic dissection, Endometriosis, Giant cell arteritis, Infective endocarditis, Osteoporosis | 6 (2) |
-| Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 10 (6) |
+| Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 11 (6) |
 | Menopause | linked only | Endometriosis, Giant cell arteritis, Gout, Osteoporosis, Systemic lupus erythematosus, Urinary tract infection | 8 (5) |
 | Shock | linked only | Acute coronary syndrome, Angina, Cardiac arrest, Kidney stones, Pericarditis, Pulmonary embolism | 8 (5) |
 | Syncope | linked only | Aortic stenosis, Atrial fibrillation, Atrial flutter, Eating disorders, Ectopic pregnancy, Heart failure | 6 (1) |
 | Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Sepsis, Tonsillitis | 12 (6) |
-| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | 7 (3) |
+| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Heart failure, Respiratory failure, Sepsis | 8 (3) |
 | Burns | linked only | Cholecystitis, Peptic ulcer, Retinal detachment, Self-harm | 4 (1) |
 | Congenital heart disease | linked only | Atrial flutter, Bronchiolitis, Hypertension, Infective endocarditis | 4 (3) |
 | Vasculitis | linked only | Acute kidney injury, Giant cell arteritis, Pericarditis, Pulmonary embolism | 5 (3) |
@@ -1139,11 +1139,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (487): rejected, kept so they are not suggested again
+## Held links (490): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 340 |
+| rejected L1: the row names both but says nothing about how they relate | 343 |
 | rejected L1: no relationship words in the quote | 94 |
 | rejected L3: The quote states that anemia is a systemic cause of Type 2 MI (supply/demand mis | 1 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |

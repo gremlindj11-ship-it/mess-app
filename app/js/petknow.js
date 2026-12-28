@@ -14,7 +14,7 @@ function petMem() { let m = db.petMem; if (!m || typeof m !== 'object' || Array.
 const petChat = () => petMem().chat;
 // Flashcards can be switched off in You: then the buddy never offers cards.
 const petCardsOn = () => !(db.sections && db.sections.Flashcards === false);
-const petDue = () => petCardsOn() ? (db.cards || []).filter(c => (c.due || 0) <= Date.now()) : [];
+const petDue = () => petCardsOn() ? (db.cards || []).filter(cardIsDue) : [];
 // The exam date as a local day (a date typed as 2027-01-16 means that day here, not midnight UTC); the plan runs through exam day.
 function petExamDay() { const e = petKnow('exam'), m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(e), d = m ? new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59) : e ? new Date(e) : null; if (m && d && (d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3])) return null; return d && !isNaN(d) ? d : null; }
 const petStory = (n) => typeof storyGet === 'function' && !!storyGet(n) && (typeof storyOn !== 'function' || storyOn(n));

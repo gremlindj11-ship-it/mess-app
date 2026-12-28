@@ -34,7 +34,7 @@ var FEATURES=[
  {"group":"Bring your own","name":"Diagrams","line":"Your AI turns notes into flowcharts, tables or trees.","px":"tree","in":["app/js/diagrams.js","flowchart"], "test":"features-walk"},
  {"group":"Bring your own","name":"Notes your way","line":"On a computer: key words bold, short lines, bigger text.","px":"text","in":["app/js/topics.js","Key words bold"], "test":"colours"},
  {"group":"Plan","name":"Your day","line":"Placement, tasks and revision on one bar.","px":"cal","in":["app/js/today.js","Your day"], "test":"home-tiles"},
- {"group":"Plan","name":"Weak spots","line":"Your scores by area, the lowest one first.","px":"bars","in":["app/js/today.js","Weakest topic"], "test":"features-walk"},
+ {"group":"Plan","name":"Weak spots","line":"Your scores by area, the lowest one first. Five answers in an area are enough.","px":"bars","in":["app/js/today.js","Weakest topic"], "test":"area-scores"},
  {"group":"Plan","name":"Scores from anywhere","line":"Paste a results page from any question bank.","px":"inbox","in":["app/js/stats.js","Passmed"], "test":"features-walk"},
  {"group":"Plan","name":"Pick up where you left off","line":"The step you left half read, waiting on Home.","px":"flag","in":["app/js/today.js","Pick up"], "test":"home-tiles"},
  {"group":"Plan","name":"Exam countdown","line":"Days to go, on Home if you want it there.","px":"aim","in":["app/js/today.js","Exam countdown"], "test":"home-tiles"},

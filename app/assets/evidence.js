@@ -14961,6 +14961,45 @@ const EVIDENCE = {
   ],
   "Heart failure": [
     {
+      "id": "open-15028871558b5744",
+      "topic": "Heart failure",
+      "step": "cautions",
+      "text": "Someone who thinks they have symptoms of heart failure should get them checked, and needs an urgent GP appointment or help from NHS 111 if they feel breathless when lying down or from everyday activity, or have suddenly gained weight.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/heart-failure/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e1e61f107bd58f05",
+      "topic": "Heart failure",
+      "step": "cautions",
+      "text": "Beta-blocker therapy should be started once patients are euvolaemic and clinically stable, with gradual dose titration to target or maximally tolerated doses.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Shahverdi E, Shahverdi A, Schneider C et al. Optimization and Real-World Implementation of Guideline-Directed Medical Therapy in Heart Failure With Reduced Ejection Fraction: A Contemporary Clinical Review. Cardiology Research 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13094103",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2e5c5959bd6ea48c",
+      "topic": "Heart failure",
+      "step": "clinical features",
+      "text": "In pulmonary oedema, cough is a common complaint and could be an early clue to it worsening; auscultation of the lungs generally reveals fine crackles (crepitant rales), but wheezes may also be present, and an absence of rales does not imply a lack of pulmonary venous pressure elevation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9085d1ebc072c469",
       "topic": "Heart failure",
       "step": "clinical features",
@@ -14970,6 +15009,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-949e0d184036d57e",
+      "topic": "Heart failure",
+      "step": "clinical features",
+      "text": "Signs of acute heart failure may include a raised jugular venous pressure, crackles in the lungs and peripheral oedema.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cole A, Ong VH, Denton CP. Renal Disease and Systemic Sclerosis: an Update on Scleroderma Renal Crisis. Clinical Reviews in Allergy & Immunology 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC10167155",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -14984,6 +15036,19 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC7218776",
       "checked_on": "2026-11-25",
       "jurisdiction": "Latin America",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c58054c2ed7993a2",
+      "topic": "Heart failure",
+      "step": "clinical features",
+      "text": "In severe cardiogenic pulmonary oedema there may be pink, frothy sputum.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15013,6 +15078,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-190ded628f9d23d5",
+      "topic": "Heart failure",
+      "step": "investigations",
+      "text": "Transthoracic echocardiography is the standard imaging test in suspected heart failure, and may show cardiomyopathy or valve disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Harding WC, Halawa AR, Aiche MM et al. Pleural Effusion: Shedding Light on Pleural Disease Beyond Infection and Malignancy. Medicina 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC11943497",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-45f883915e537962",
       "topic": "Heart failure",
       "step": "investigations",
@@ -15022,6 +15100,32 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-654cf58718d2d6ed",
+      "topic": "Heart failure",
+      "step": "investigations",
+      "text": "Natriuretic peptides are more accurate in heart failure with reduced than with preserved ejection fraction, because their release is linked to left ventricular wall stress.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10933980",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-748e2834a7dcdb12",
+      "topic": "Heart failure",
+      "step": "investigations",
+      "text": "In heart failure with preserved ejection fraction, NT-proBNP is significantly lower in patients with obesity than in those without.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10933980",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -15078,6 +15182,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1989a4228c8201d5",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "The European (ESC) and American (AHA/ACC/HFSA) heart failure guidelines proposed ARNIs, beta blockers, SGLT2 inhibitors and mineralocorticoid receptor antagonists as class IA first-line therapy in heart failure with reduced ejection fraction.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10969833",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1b1700a78cfd2a7a",
       "topic": "Heart failure",
       "step": "management",
@@ -15091,6 +15208,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1cf68398dd020e3f",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "In heart failure with preserved ejection fraction, SGLT2 inhibitors reduce the combined risk of cardiovascular death or hospital admission for heart failure.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10933980",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2f54b2168e9bf19f",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "In cardiogenic pulmonary oedema, if respiratory distress, respiratory acidosis or hypoxia persists on oxygen the recommended step is a trial of non-invasive ventilation (CPAP or bilevel) if there are no contraindications.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2f8583f6fbec1401",
       "topic": "Heart failure",
       "step": "management",
@@ -15100,6 +15243,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3d3eedf974f234f7",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "Large-scale trials such as COPERNICUS have shown that beta blockers, including carvedilol, reduce mortality and hospitalisation rates.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10969833",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -15126,6 +15282,58 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-873aefe376f56b7c",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "In heart failure with reduced ejection fraction, loop and thiazide diuretics do not provide a mortality benefit, but are essential for treating congestion.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10969833",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-90f7d73edce3c67b",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "Vasodilators for cardiogenic pulmonary oedema, which can be needed to reduce high filling pressures or left ventricular afterload, should be avoided or used with caution in right ventricular infarction or aortic stenosis, and lowered or stopped entirely if symptomatic hypotension develops.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-959fcb783f4f57f2",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "Intravenous loop diuretics such as furosemide are considered the cornerstone of treatment for cardiogenic pulmonary oedema.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c36e403211abf620",
+      "topic": "Heart failure",
+      "step": "management",
+      "text": "In cardiogenic pulmonary oedema that does not respond well to diuretics, a vasodilator that mainly lowers venous tone, such as glyceryl trinitrate (nitroglycerin), may be added to diuretic therapy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },

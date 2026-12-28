@@ -11,9 +11,9 @@ function lhFacts() {
   const tasks = db.tasks.map((t, i) => ({ i, t: String(t.t || t.text || ''), done: t.done, due: /^\d{8}$/.test(t.due || '') ? lhIsoIn(t.due) : undefined, day: /^\d{8}$/.test(t.day || '') ? lhIsoIn(t.day) : 0 })).filter(t => t.t && !t.done && !(t.day > 0));
   const wants = lookTodo().filter(x => x.on >= lhIso(14))[0], wantsIn = wants && db.cases.find(c => c.id === wants.id); // newest first, and only from the last two weeks
   return {
-    now: lhNowMins(), events, tasks, cards: (db.cards || []).filter(c => (c.due || 0) <= Date.now()).length, missed: lhWrongQs().length, back: missedBack().length, first: firstStory(), go: (t) => lhGo(t, opts), logged: db.cases.some(c => c.on === iso),
+    now: lhNowMins(), events, tasks, cards: (db.cards || []).filter(cardIsDue).length, missed: lhWrongQs().length, back: missedBack().length, first: firstStory(), go: (t) => lhGo(t, opts), logged: db.cases.some(c => c.on === iso),
     fresh: !(db.history || []).length && !db.resume, live: live ? { a: live.a, v: live.v, t: live.t, sub: live.sub } : null, story: read ? { n: read.t, step: m ? +m[1] : 1, of: m ? +m[2] : 0 } : null,
-    weak: low && qHave(low[0]) ? { n: low[0], pct: Math.round(low[1]) } : null, look: wants ? { t: wants.q.slice(0, 90), from: wantsIn.title, id: wants.id + '\u0001' + wants.q } : null
+    weak: low && low[1] < SCORE_FINE && qHave(low[0]) ? { n: low[0], pct: Math.round(low[1]) } : null, look: wants ? { t: wants.q.slice(0, 90), from: wantsIn.title, id: wants.id + '\u0001' + wants.q } : null
   };
 }
 Object.assign(act, {

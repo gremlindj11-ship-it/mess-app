@@ -68,6 +68,10 @@ const itemRec = (n, id) => { const L = itemLog(), l = L[itemKey(n, id)]; if (Arr
   return qs.some(q => q && q.id === raw) || !Array.isArray(old) ? null : old; };
 function itemLogged(n, id, ok) { const L = itemLog(), k = itemKey(n, id); L[k] = [...(itemRec(n, id) || []), { d: new Date().toISOString().slice(0, 10), ok: !!ok }].slice(-5); save(); }
 const itemLast = (n, id) => { const l = itemRec(n, id); return Array.isArray(l) && l.length ? l[l.length - 1] : null; };
+// A card for "tomorrow" is there when you wake up, not 24 hours later to the minute: one due at any time today counts from the
+// morning (days turn over at 4 am, for late nights). One you already turned today keeps its exact time, such as "again in 10 minutes".
+const cardDay = (t) => new Date(t - 4 * 36e5).toDateString();
+const cardIsDue = (c) => { const now = Date.now(), due = c.due || 0, last = c.fs && c.fs.last_review; return due <= now || cardDay(due) === cardDay(now) && !(last && cardDay(+new Date(last)) === cardDay(now)); };
 // Questions whose latest answer was wrong. Home offers the ones missed before today (missedBack), ten at most and the longest-waiting first;
 // one missed again today waits until tomorrow. This only offers them sooner: buildup.js still brings the step back at 3 and 7 days.
 const missedQs = () => Object.keys(itemLog()).length ? allQs().filter(q => { const l = q.item && itemLast(q.item.n, q.item.id); return !!l && !l.ok; }) : [];

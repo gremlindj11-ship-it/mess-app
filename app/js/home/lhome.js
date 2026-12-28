@@ -75,6 +75,7 @@ function lhBack(k) {
 const lhRe = (fn) => { const k = lhKeep(); fn(); lhBack(k); };
 // On a short window everything gets a little smaller, so five rows always fit.
 function lhMeasure(g) {
+  document.body.classList.remove('lppage'); // lpages.js takes it off too, but after this if it loaded later: the page would still be a story's, and Home half as wide
   g.style.zoom = ''; const room = innerHeight - g.getBoundingClientRect().top - scrollY - 22, need = LH_R * (LH_MIN + LH_GAP); LH.z = Math.max(.6, Math.min(1, Math.floor(room / need * 100) / 100)); if (LH.z < 1) g.style.zoom = LH.z;
   LH.rh = Math.max(LH_MIN, Math.min(150, Math.floor(room / LH.z / LH_R - LH_GAP))); LH.cw = (g.offsetWidth - LH_GAP * (LH_C - 1)) / LH_C; g.style.height = LH_R * (LH.rh + LH_GAP) - LH_GAP + 'px';
 }

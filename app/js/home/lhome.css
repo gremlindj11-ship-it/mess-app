@@ -801,7 +801,7 @@ body.lharr .ask{display:none}
 .lhsheet{width:min(560px,calc(100vw - 32px));max-height:min(84vh,760px);overflow:auto}.lhsheet .ihead{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}.lhsheet .lhbody>.ltype{margin:12px 0 0}.lhsheet .ltype input{background:var(--bg)}.lhsheet .card{border:0;padding:0;margin:0;box-shadow:none;background:none}
 .lhsheet h2:focus{outline:0}
 @media(prefers-reduced-motion:reduce){.wdg,.wdg *,.wdg ::before,.wdg ::after{animation:none!important;transition:none!important}}
-.lhslim{position:relative;z-index:11;height:50px;margin:-2px 0 12px}.lhslim>*{position:absolute;left:0;top:0;right:0;max-width:none;min-height:50px;box-sizing:border-box;border:0}.lhslim>*+*{display:none}
+.lhslim{position:relative;z-index:11;min-height:50px;margin:-2px 0 12px}.lhslim>*{position:relative;max-width:none;min-height:50px;box-sizing:border-box;border:0}.lhslim>*+*{display:none}
 .lhslim .petcard{display:flex;align-items:center;gap:12px;padding:5px 46px 5px 14px}.lhslim .petcardmain{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;margin:0;padding:0}.lhslim .petcardmain p{margin:0;font-size:15.5px}.lhslim .petcardmain .row{margin:0}
 .wdg .ltk li>.ltkb,.lhsheet .ltk li>.ltkb{margin-right:0}
 .wfoc img{width:60px;height:60px;margin:-11px}
@@ -839,3 +839,5 @@ body.lhtopask .lhslot{position:relative;z-index:20}
 .w-next .wst{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .w-next[data-shape=tall] .wst{-webkit-line-clamp:1}
 .w-next:is([data-shape=small],[data-shape=wide]) .wst{display:none}
+.ltype input{text-overflow:ellipsis}.ltype input:placeholder-shown{padding-right:10px}
+.wdg .wct h2{overflow-wrap:break-word;hyphens:auto}@media(min-height:760px) and (max-width:1000px){.lhpage .w-next[data-shape=big] .wnw .wct h2{font-size:29px}} /* an upright iPad: tall, but the box is narrow */
