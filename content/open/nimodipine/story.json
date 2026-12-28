@@ -1,0 +1,204 @@
+{
+  "topic": "Nimodipine",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how nimodipine acts, its use after subarachnoid haemorrhage, routes, low blood pressure, CYP3A4 interactions, monitoring and wrong-route errors.",
+  "not_covered": "The gaps list the conditions that rule it out, the blood pressure at which a dose is held, and dose changes in liver disease.",
+  "idea": "After a subarachnoid haemorrhage, the brain can be starved of blood later on. Nimodipine makes that less likely, as long as it doesn't drop the blood pressure.",
+  "idea_rows": [
+    5,
+    6,
+    12
+  ],
+  "predict": {
+    "q": "A patient on nimodipine after a subarachnoid haemorrhage has a falling blood pressure. Why does that matter so much?",
+    "opts": [
+      "Low pressure can starve the brain of blood",
+      "It means the aneurysm has bled again",
+      "It means the drug has stopped being absorbed"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Profound low blood pressure after subarachnoid haemorrhage is linked with less blood and oxygen reaching the brain, and may add to ischaemia.",
+    "rows": [
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why is low blood pressure on nimodipine a problem after a subarachnoid haemorrhage?",
+    "check": [
+      "Low blood pressure is its most important adverse effect",
+      "It is linked with less blood reaching the brain",
+      "It may add to brain ischaemia"
+    ],
+    "rows": [
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is a dihydropyridine calcium channel blocker."
+        },
+        {
+          "row": 3,
+          "short": "It was developed to open up the blood vessels of the brain."
+        },
+        {
+          "row": 4,
+          "short": "It probably does more than that, such as protecting nerve cells and reducing tiny clots."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "A sudden, extremely painful headache that doesn't go away, slurred speech, or weakness on one side: call 999."
+        },
+        {
+          "row": 5,
+          "short": "To prevent delayed cerebral ischaemia after a spontaneous subarachnoid haemorrhage."
+        },
+        {
+          "row": 7,
+          "short": "That is one of the most important causes of a poor outcome, especially if it leads to a stroke."
+        },
+        {
+          "row": 6,
+          "short": "It lowers that risk, and is the only medicine recommended for it."
+        },
+        {
+          "row": 8,
+          "short": "Give it from the beginning."
+        },
+        {
+          "row": 9,
+          "short": "By mouth. A nasogastric tube is possible but less effective. Into a vein only if the gut can't be used."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Oral nimodipine should be given every 4 hours, including during the night."
+        },
+        {
+          "row": 11,
+          "short": "Nimodipine should be given for 21 days after aneurysmal subarachnoid haemorrhage and then reduced stepwise."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Low blood pressure is the one that matters most."
+        },
+        {
+          "row": 13,
+          "short": "It can mean less blood and oxygen to the brain, just when it needs them."
+        },
+        {
+          "row": 15,
+          "short": "So monitor the blood pressure closely."
+        },
+        {
+          "row": 16,
+          "short": "If it drops: fluids, a vasopressor or a lower dose."
+        },
+        {
+          "row": 18,
+          "short": "It's a trade. Cutting the dose is linked with more delayed ischaemia."
+        },
+        {
+          "row": 17,
+          "short": "Still low on a vasopressor: reduce or pause it."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Clinically significant falls in blood pressure in an observational study of subarachnoid haemorrhage were more frequent after starting continuous intravenous nimodipine than after an oral dose."
+        },
+        {
+          "row": 21,
+          "short": "The oral solution of nimodipine causes diarrhoea."
+        }
+      ]
+    },
+    {
+      "h": "What makes it dangerous?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Liquid from the capsules must never go into a vein. It has caused deaths."
+        },
+        {
+          "row": 19,
+          "short": "Check for drugs that affect CYP3A4. They can push its level up or down."
+        },
+        {
+          "row": 20,
+          "short": "Food gets in the way of its absorption."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "One intravenous preparation contains ethanol, which irritates blood vessels and is potentially harmful to the liver."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Subarachnoid haemorrhage",
+          "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Subarachnoid haemorrhage: start it from the beginning.",
+    "Watch the blood pressure.",
+    "Never into a vein from the capsule."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      12
+    ],
+    [
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which conditions rule nimodipine out"
+    },
+    {
+      "t": "The blood pressure at which a dose is held"
+    },
+    {
+      "t": "Dose changes in liver disease"
+    }
+  ],
+  "trim": true
+}
