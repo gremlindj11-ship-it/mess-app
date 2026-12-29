@@ -561,9 +561,8 @@ const STORIES = {
         'The most common signs and symptoms of pyelonephritis, an infection of the upper urinary tract, are fever, chills, nausea, vomiting and costovertebral angle tenderness [Mancuso 2023]',
         { t: 'With a suspected UTI and confusion, drowsiness or difficulty speaking, the NHS advises calling 999 or going to A&E immediately, and not driving yourself. [NHS]', full: 'With suspected urinary tract infection and confusion, drowsiness or difficulty speaking in an adult or child, the NHS advises a 999 call or immediate A&E attendance. Do not drive yourself; arrange another driver or call for an ambulance, and bring any medicines being taken' },
         'Complicated obstructive pyelonephritis needs intravenous antibiotics, because it can rapidly lead to urosepsis [Mancuso 2023]'] },
-      { h: 'Which antibiotic comes first?', section: 'Management', rows: [10, 13, 26], pts: [
-        'A GP who suspects a urinary tract infection may request a urine test, although it is not needed in every case [NHS]',
-        'For acute uncomplicated cystitis, international guidelines recommend three first-line options which are fosfomycin, nitrofurantoin and pivmecillinam [Mancuso 2023]'],
+      { h: 'Which antibiotic comes first?', section: 'Management', rows: [10, 13], pts: [
+        'A GP who suspects a urinary tract infection may request a urine test, although it is not needed in every case [NHS]'],
         more: [
         { t: 'For symptom relief, people can rest, drink enough to pass pale urine regularly during the day, and avoid possible bladder irritants such as fruit juice, coffee and alcohol. [NHS]', full: 'For symptom relief during a urinary tract infection, people can rest and drink enough to pass pale urine regularly during the day, and avoid potential bladder irritants such as fruit juice, coffee and alcohol' }] },
       { h: 'Bacteria but no symptoms: treat it?', section: 'Management', rows: [23, 27], pts: [
@@ -576,7 +575,6 @@ const STORIES = {
         read_more: [{ t: 'NHS: Urinary tract infections', url: 'https://www.nhs.uk/conditions/urinary-tract-infections-utis/' }] }
     ],
     remember: [
-      'For acute uncomplicated cystitis, the first-line options in international guidelines are fosfomycin, nitrofurantoin and pivmecillinam.',
       'Antibiotic treatment of asymptomatic bacteriuria is not advised except during pregnancy and in other special circumstances.',
       'Pain in the back just under the ribs, or a very high or low temperature or shivering, could be symptoms of a kidney infection.'
     ],
@@ -673,10 +671,8 @@ const STORIES = {
         more: [
         { t: 'Symptoms in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature, blue, grey, pale or blotchy skin, lips or tongue, a rash that does not fade when pressed (rare in sepsis, may be meningitis), and being sleepier than normal or difficult to wake. [NHS]', full: 'Symptoms of sepsis in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature (feeling very hot or cold to touch), blue, grey, pale or blotchy skin, lips or tongue (which may be easier to see on the palms or soles on black or brown skin), a rash that does not fade when pressed (rare in sepsis, but it may be a symptom of meningitis), and being sleepier than normal or difficult to wake' },
         { t: 'A child or adult with sepsis may lack some of the listed symptoms. [NHS]', full: 'A child or adult with sepsis may lack some listed symptoms; seek immediate medical help if you or your child is unwell and you suspect something seriously wrong' }] },
-      { h: 'Cultures or antibiotics first?', section: 'Management', rows: [12, 22, 23, 24, 27, 28, 31], pts: [
+      { h: 'Cultures or antibiotics first?', section: 'Management', rows: [12, 22, 27, 28, 31], pts: [
         { t: 'Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit. [NHS]', full: 'Sepsis is treated in hospital, with care depending in part on age and severity. Treatment includes antibiotics, which may initially be general and later narrowed once the cause is confirmed, oxygen to support breathing and intravenous fluids for rehydration. Close monitoring in a specialist unit is sometimes needed' },
-        'In sepsis or septic shock, appropriate culture samples are required before antibiotic therapy is started [Guarino 2023]',
-        'In sepsis, giving prompt empirical antimicrobials is a crucial step, done when sepsis is identified and after the appropriate cultures have been collected [Guarino 2023]',
         { t: 'On admission to the emergency department, samples should be assessed as soon as possible: blood, plus other sites judged appropriate, such as urine or cerebrospinal fluid. [Guarino 2023]', full: 'In sepsis, microbiological samples should be assessed as soon as possible on admission to the emergency department, and include blood and fluid or tissue from other sites judged appropriate on clinical evaluation, such as urine or cerebrospinal fluid' },
         { t: 'The choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria. [Guarino 2023]', full: 'In sepsis, the choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria' }],
         more: [
@@ -700,12 +696,10 @@ const STORIES = {
           ['Chloride-rich solutions', 'High risk of hyperchloraemic acidosis, especially in large volumes'],
           ['Colloids', 'Linked in different studies to an increased risk of tubular necrosis and acute kidney injury'],
           ['Albumin', 'Did not improve short- or long-term mortality in multiple randomised trials and meta-analyses']], src: 'Guarino 2023' } },
-      { h: 'What else is easy to forget?', section: 'Management', rows: [20, 48, 49, 50, 51, 52], pts: [
-        { t: 'In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage. [La 2024]', full: 'In sepsis from certain infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage, although timely and appropriate source control may be restricted in resource-limited settings' },
+      { h: 'What else is easy to forget?', section: 'Management', rows: [48, 49, 50, 51], pts: [
         { t: 'Give patients with sepsis or septic shock venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin. Mechanical prophylaxis may be advised if there are absolute contraindications to heparin. [Guarino 2023]', full: 'Patients with sepsis or septic shock should be given venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin; mechanical prophylaxis may be advised for patients with absolute contraindications to heparin treatment' },
         { t: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication which often leads to multiple organ failure. [Guarino 2023]', full: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication characterised by suppression of fibrinolysis, which often leads to multiple organ failure' },
-        'Acute kidney injury is a common complication in septic patients, but sepsis alone is not an indication for renal replacement therapy [Guarino 2023]',
-        { t: 'Paracetamol should be given to treat symptoms in sepsis. It is not considered a pillar of treatment. [Guarino 2023]', full: 'In sepsis, acetaminophen (paracetamol) is not considered a pillar of treatment and should be given as a symptomatic drug' }],
+        'Acute kidney injury is a common complication in septic patients, but sepsis alone is not an indication for renal replacement therapy [Guarino 2023]'],
         more: [
         { t: 'Renal replacement therapy is commonly required in septic acute kidney injury with other absolute indications for dialysis, such as severe metabolic acidosis, refractory fluid overload, electrolyte imbalance or uraemic complications. [Guarino 2023]', full: 'Renal replacement therapy is commonly required in septic acute kidney injury associated with other absolute indications for dialysis, such as severe metabolic acidosis, refractory fluid overload, electrolyte imbalance and uraemic complications' }] },
       { h: 'What happens after sepsis?', rows: [13, 15], pts: [
@@ -714,17 +708,14 @@ const STORIES = {
         read_more: [{ t: 'NHS: Sepsis', url: 'https://www.nhs.uk/conditions/sepsis/' }] }
     ],
     remember: [
-      'In sepsis, collect the appropriate cultures, then give prompt empirical antimicrobials.',
-      'In sepsis from intra-abdominal or soft-tissue infections, source control is essential.'
+      'NHS emergency advice for sepsis: have someone else drive you to A&E or call 999 for an ambulance, rather than driving yourself, and bring any medicines you take.',
+      'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections.'
     ],
-    predict: { q: 'You suspect sepsis. What comes first: cultures or antibiotics?', opts: ['Cultures, then prompt antibiotics without waiting for the results', 'Antibiotics, with cultures once the patient is stable', 'Cultures, then antibiotics once the results are back'], a: 0, step: 2, why: 'In sepsis, appropriate cultures are required before antibiotic therapy is started. Prompt empirical antimicrobials then follow, given when sepsis is identified and after the cultures have been collected.', rows: [23, 24] },
-    explain: { q: 'In suspected sepsis, how do cultures and antibiotics fit together?', check: ['Appropriate cultures are required before antibiotic therapy is started', 'Prompt empirical antimicrobials are a crucial step once the cultures are collected', 'Treatment is re-evaluated daily, aiming to de-escalate as soon as culture results are available'], rows: [23, 24, 28] },
     sources: [
       { t: 'Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12093188. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12093188' },
-      { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' },
-      { t: 'La Via L, Sangiorgio G, Stefani S et al. The Global Burden of Sepsis and Septic Shock. Epidemiologia. 2024. https://doi.org/10.3390/epidemiologia5030032. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/epidemiologia5030032' }
+      { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' }
     ],
-    must: ['Signs in children and babies', 'What the team does in the first hour'],
+    must: ['Signs in children and babies', 'What the team does in the first hour', 'Finding and dealing with the source of the infection'],
     gaps: [
       { t: 'How soon to give antibiotics, and doses' },
       { t: 'How much fluid, and the blood pressure target' },
@@ -1041,9 +1032,8 @@ const STORIES = {
         'Febrile seizures differ from epileptic seizures and can occur in children with fever [NHS]',
         'A person who has had a seizure needs specialist review to assess the cause and possible epilepsy. The doctor asks what happened before, during and after, and bringing an eyewitness can help [NHS]',
         'Seizure investigation may include EEG for brain electrical activity, ECG for the heart, MRI or CT imaging, blood tests and genetic testing [NHS]'] },
-      { h: 'Anti-seizure medicines', section: 'Management', rows: [13, 16, 21, 22, 41], bridge: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures.', pts: [
+      { h: 'Anti-seizure medicines', section: 'Management', rows: [13, 16, 21, 22], bridge: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures.', pts: [
         { t: 'Anti-seizure medicines are the main epilepsy treatment; the choice depends on seizure type, age, sex and other conditions, and a person may need to try several. [NHS]', full: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures. The recommendation depends on factors including seizure type, age, sex and other health conditions, and a person may need to try different medicines before finding one that works' },
-        'For absence seizures, valproate and ethosuximide are more likely than lamotrigine to keep the patient seizure-free [Costa 2023]',
         { t: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, vagus nerve stimulation or a specialist ketogenic diet are rarely needed. [NHS]', full: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, a small electrical device implanted under chest skin for vagus nerve stimulation, or a specialist ketogenic diet to reduce seizures are rarely needed' },
         'Levetiracetam prevents seizures caused by epilepsy by blocking brain signals that can lead to them [NHS]',
         'Carbamazepine is a prescription-only anti-seizure medicine used in epilepsy, also used to help nerve pain and bipolar disorder [NHS]'] },
@@ -1069,7 +1059,6 @@ const STORIES = {
     sources: [
       { t: 'D\'Onofrio G, Roberti R, Riva A et al. Pharmacodynamic rationale for the choice of antiseizure medications in the paediatric population. Neurotherapeutics. 2024. https://doi.org/10.1016/j.neurot.2024.e00344. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.neurot.2024.e00344' },
       { t: 'Epilepsy, www.nhs.uk (updated 2025-03-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/epilepsy/' },
-      { t: 'Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24076050. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24076050' },
       { t: 'Levetiracetam - Common brands: Keppra, www.nhs.uk (updated 2026-07-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/levetiracetam/' },
       { t: 'Carbamazepine (Tegretol), www.nhs.uk (updated 2026-08-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/carbamazepine/' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' },
@@ -1514,7 +1503,7 @@ const STORIES = {
         { t: 'A GP who thinks it may be bipolar disorder refers to a psychiatrist, who asks about moods, behaviour, health and family history. [NHS]', full: 'A person a GP thinks may have bipolar disorder or another mental health condition will be referred to a mental health specialist (psychiatrist), who will ask about things like their moods, behaviour, health and family history' },
         'Bipolar disorder can take time to diagnose, because it affects everyone differently and its symptoms are similar to other mental health conditions [NHS]',
         'One manic episode is enough to diagnose bipolar I disorder, whereas bipolar II disorder needs at least one hypomanic episode and one major depressive episode [KATO 2021]'] },
-      { h: 'Treatment and staying well', section: 'Management', rows: [13, 14, 15, 16, 17, 18, 19, 22, 45], pts: [
+      { h: 'Treatment and staying well', section: 'Management', rows: [13, 14, 15, 16, 17, 18, 19, 22], pts: [
         'Lithium remains the first-choice medicine for preventing recurrences of manic and depressive episodes in bipolar disorder [Ferensztajn-Rochowiak 2023]',
         'Bipolar disorder cannot be cured, but a mental health specialist will agree a treatment plan, which may include mood-stabilising medicines and talking therapy such as CBT [NHS]',
         { t: 'If doctors worry a person is at risk of self-harm, suicide or harming someone else, they may need a hospital stay or home support from a crisis team. [NHS]', full: 'When doctors are worried that a person with bipolar disorder is at risk of self-harm, suicide or harming someone else, the person may need a hospital stay or support at home from a crisis team' },
@@ -1523,8 +1512,7 @@ const STORIES = {
         more: [
         'Some medicines for bipolar disorder need to be taken all the time while others are taken only when symptoms worsen, and side effects vary with the medicine and the person [NHS]',
         { t: 'To keep moods stable, avoid recreational drugs, smoking, too much alcohol or caffeine, shift work or very long hours, and night flights or crossing time zones if possible. [NHS]', full: 'To help keep moods stable, people with bipolar disorder are advised not to take recreational drugs, smoke, drink too much alcohol or drink lots of caffeinated drinks such as coffee, tea or cola; not to do shift work or work very long hours if they can avoid it; and not to fly at night or across time zones if they can avoid it' },
-        'People with bipolar disorder benefit from knowing what triggers their high and low moods, such as stress, too little sleep or being too busy [NHS]',
-        'In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective [KATO 2021]'] },
+        'People with bipolar disorder benefit from knowing what triggers their high and low moods, such as stress, too little sleep or being too busy [NHS]'] },
       { h: 'Lithium toxicity', section: 'Management', rows: [24, 25, 49, 50], pts: [
         { t: 'On lithium with diarrhoea and feeling sick, blurred vision, drowsiness, confusion or blackouts, shaking, muscle twitches or jerks, or trouble speaking: 999 or A&E now, and stop the lithium straight away. [NHS]', full: 'Stomach ache with nausea and diarrhoea, blurred vision, great thirst with passing a lot of urine or losing control of urine or faeces, feeling lightheaded or drowsy, confusion and blackouts, shaking, muscle weakness, or muscle twitches, jerks or spasms in the face, tongue, eyes or neck, or difficulty speaking, in someone taking lithium, need 999 or A&E now, and lithium stopped straight away, because these are signs of lithium toxicity, which is an emergency' },
         { t: 'Lithium intoxication: confusion, gross tremor (a fine tremor is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea. [Volkmann 2020]', full: 'Lithium intoxication is characterised by confusion, gross tremor (unlike the fine tremor that is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea' },
@@ -1552,7 +1540,7 @@ const STORIES = {
       { t: 'Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry. 2020. https://doi.org/10.3389/fpsyt.2020.00377. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fpsyt.2020.00377' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' }
     ],
-    must: ['Mania and risk to self or others: urgent assessment'],
+    must: ['Mania and risk to self or others: urgent assessment', 'Which medicines treat mania first'],
     gaps: [
       { t: 'Lithium monitoring' }
     ]
@@ -1574,8 +1562,7 @@ const STORIES = {
         'A person with symptomatic kidney stones should seek urgent medical help [NHS]',
         'An iliac artery aneurysm, which typically presents together with an abdominal aortic aneurysm, commonly mimics renal colic, and can present with hydronephrosis even without kidney stones [Bouwsema 2022]',
         'Renal colic is a possible red herring in someone with a symptomatic abdominal aortic aneurysm, so the aneurysm can be underdiagnosed [Seu 2025]'] },
-      { h: 'Treatment', section: 'Management', rows: [10, 19, 22, 26], pts: [
-        { t: 'In acute renal colic, paracetamol and NSAIDs should come first, once contraindications are ruled out: they can give better pain relief than opioids. It usually needs immediate analgesia. [Akram 2024]', full: 'In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids' },
+      { h: 'Treatment', section: 'Management', rows: [10, 22, 26], pts: [
         { t: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended. Definitive stone treatment is delayed until the sepsis has resolved. [Akram 2024]', full: 'In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended, and definitive stone treatment is delayed until the sepsis has resolved' },
         'Larger kidney stones may require a hospital procedure or surgery to break them up or remove them [NHS]',
         'Percutaneous nephrolithotomy is the first-line procedure for most large kidney stones [Akram 2024]'] },
@@ -1594,7 +1581,7 @@ const STORIES = {
       { t: 'Seu R, Gartenberg A, Mirsky R et al. Point of Care Ultrasound (POCUS) Used to Rapidly Diagnose Both Renal Colic and a Symptomatic Abdominal Aortic Aneurysm in an Elderly Man with Left Flank Pain. POCUS Journal. 2025. https://doi.org/10.24908/pocusj.v10i01.18461. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.24908/pocusj.v10i01.18461' },
       { t: 'Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041114' }
     ],
-    must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm', 'Which scan is used to find a stone'],
+    must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm', 'Which scan is used to find a stone', 'Pain relief in renal colic'],
     gaps: [
       { t: 'Stone types' },
       { t: 'Which scan is used' },
@@ -2746,10 +2733,9 @@ const STORIES = {
         { t: 'Parenteral anticoagulants such as heparin are key in acute coronary syndrome, but in acute ischaemic stroke they are contraindicated, at least in full therapeutic doses. [Widimsky 2022]', full: 'Unfractionated heparin and other parenteral anticoagulants, such as low molecular weight heparins, play a key role in the antithrombotic treatment of acute coronary syndromes but are contraindicated, at least in full therapeutic doses, in acute ischaemic stroke' },
         { t: 'Cerebral venous sinus thrombosis is different: anticoagulation should be started immediately after diagnosis, even if there is intracranial haemorrhage. [Mead 2023]', full: 'After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage' },
         { t: 'If cerebral venous sinus thrombosis is suspected and the plain CT or MRI is inconclusive, a CT or MR venogram should be done. [Mead 2023]', full: 'In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive' }] },
-      { h: 'It is a bleed: what do you reverse?', section: 'Management', rows: [50, 51, 70, 71], pts: [
+      { h: 'It is a bleed: what do you reverse?', section: 'Management', rows: [50, 51, 71], pts: [
         'In patients with spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible [Mead 2023]',
-        { t: 'Bleed related to heparin: protamine sulfate is the recommended treatment. [Mead 2023]', full: 'For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate' },
-        { t: 'Factor Xa inhibitors such as apixaban and rivaroxaban: where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversal. [Mukanova 2026]', full: 'Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban' }],
+        { t: 'Bleed related to heparin: protamine sulfate is the recommended treatment. [Mead 2023]', full: 'For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate' }],
         more: [
         'Andexanet alfa, a reversal agent for factor Xa inhibitors, was associated with more thrombotic events, including ischaemic stroke, than usual care in a trial of people with bleeding in the brain [Mukanova 2026]'] },
       { h: 'What can go wrong on the ward?', section: 'Complications', rows: [53, 55, 56, 57, 69], pts: [
@@ -2795,7 +2781,7 @@ const STORIES = {
       { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
       { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
     ],
-    must: ['Time limits for clot-busting and clot removal', 'Antiplatelets after a stroke that did not come from the heart', 'How fast someone with a TIA is seen'],
+    must: ['Time limits for clot-busting and clot removal', 'Antiplatelets after a stroke that did not come from the heart', 'How fast someone with a TIA is seen', 'Reversing anticoagulants after a brain bleed'],
     gaps: [
       { t: 'The time window and dose for thrombolysis' },
       { t: 'Calling 999 for a TIA (waiting for a second source for its 24-hour figure)' },
@@ -2978,17 +2964,11 @@ const STORIES = {
         { t: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload. High concentrations are linked with clinical worsening in acute PE. [Machanahalli 2022]', full: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload, and numerous studies have linked high concentrations with clinical worsening in patients with acute pulmonary embolism' }],
         more: [
         { t: 'CT signs of right ventricular dysfunction include a raised right to left ventricle diameter ratio (cut-off 0.9 or 1.0), bowing of the septum, pulmonary artery enlargement, and contrast refluxing into the vena cava. [Leidi 2022]', full: 'CTPA signs of right ventricular dysfunction (RVD) include an elevated right ventricle to left ventricle end-diastolic diameter ratio (cut-off of 0.9 or 1.0), bowing of the interventricular septum, pulmonary artery enlargement, and retrograde reflux of contrast into the vena cava' }] },
-      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [42, 43, 44, 47, 49, 50, 52, 53, 55, 65], pts: [
+      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [44, 49, 53], pts: [
         { t: 'Systemic thrombolysis clears thrombus rapidly, improving haemodynamics more quickly than anticoagulation alone. Patients with major PE have a lower mortality rate, but the benefit in intermediate-risk PE is unclear. [Machanahalli 2022]', full: 'Systemic thrombolysis achieves rapid thrombus clearance, improving pulmonary pressure, right ventricular dysfunction and haemodynamics more quickly than anticoagulation alone; while patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear' },
         { t: 'If a GP suspects a PE, the person is sent to hospital, where an anticoagulant injection may be given before any test results. If tests confirm it, anticoagulant treatment starts, as tablets or injections. [NHS]', full: 'Someone a GP thinks has a pulmonary embolism is sent to hospital, where they may be given an injection of anticoagulant medicine before any test results; anticoagulants stop blood clots getting bigger and prevent new clots forming, and if tests confirm a pulmonary embolism, anticoagulant treatment starts, as tablets or injections depending on what is most suitable' }],
         more: [
-        { t: 'In intermediate-risk PE the first choice is generally low-molecular-weight heparin or a direct oral anticoagulant. Intravenous unfractionated heparin may suit a patient on the verge of haemodynamic compromise. [Machanahalli 2022]', full: 'In intermediate-risk pulmonary embolism (PE), there are no clear recommendations on the anticoagulant of choice; the initial choice is generally between low-molecular-weight heparin and a direct oral anticoagulant, as these carry a lower risk of bleeding than unfractionated heparin, but a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin, as they might need fibrinolysis, catheter-based intervention or surgery' },
-        { t: 'Inferior vena cava filters can be considered with recurrent PE despite therapeutic anticoagulation, limited cardiopulmonary reserve that could make another PE fatal, or contraindications to anticoagulation. [Machanahalli 2022]', full: 'In pulmonary embolism (PE), inferior vena cava (IVC) filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation, has limited cardiopulmonary reserve that can lead to death from a subsequent PE, or has contraindications to anticoagulation' },
-        { t: 'Filters reduce the short-term risk of another PE but increase the long-run risk of deep vein thrombosis and have no impact on overall mortality. Retrieve them at the earliest when no longer necessary. [Machanahalli 2022]', full: 'Inferior vena cava (IVC) filters reduce the short-term risk of subsequent PE, according to a meta-analysis, but increase the risk of deep vein thrombosis in the long run and have no impact on overall mortality; they have their own complications, including filter thrombosis, IVC penetration, perforation, fracture or migration of the filter, device tilt and others, so it is important to retrieve them at the earliest when deemed no longer necessary' }],
-        table: { cap: 'Risk group and treatment', head: ['Risk', 'What puts it there', 'Management'], rows: [
-          ['High', 'Haemodynamic instability', 'Organ support and prompt reperfusion with thrombolytic therapies, or percutaneous or surgical thrombectomy'],
-          ['Intermediate', 'Haemodynamically stable with right heart strain', 'Mainly systemic anticoagulation. Routine systemic thrombolysis is not recommended'],
-          ['Low', 'Haemodynamically stable with no evidence of right heart strain', 'Outpatient treatment appears safe for low-risk people identified by PESI, sPESI or Hestia criteria and with no right ventricular dysfunction']], src: 'Machanahalli 2022; Leidi 2022', rule: 'Haemodynamic instability makes it high-risk, and right heart strain in a stable patient makes it intermediate-risk.' } },
+        { t: 'Filters reduce the short-term risk of another PE but increase the long-run risk of deep vein thrombosis and have no impact on overall mortality. Retrieve them at the earliest when no longer necessary. [Machanahalli 2022]', full: 'Inferior vena cava (IVC) filters reduce the short-term risk of subsequent PE, according to a meta-analysis, but increase the risk of deep vein thrombosis in the long run and have no impact on overall mortality; they have their own complications, including filter thrombosis, IVC penetration, perforation, fracture or migration of the filter, device tilt and others, so it is important to retrieve them at the earliest when deemed no longer necessary' }] },
       { h: 'What happens afterwards?', section: 'Complications', rows: [46, 57, 59, 60], pts: [
         { t: 'Chronic thromboembolic pulmonary hypertension can complicate PE. Right ventricular dilatation and wall hypertrophy raise oxygen demand beyond what coronary flow can meet, causing ischaemia, necrosis and fibrosis. [Bryce 2019]', full: 'In chronic thromboembolic pulmonary hypertension (CTEPH), a complication of pulmonary embolism, right ventricular dilatation and wall hypertrophy increase oxygen demand that coronary artery blood flow cannot meet, resulting in ischaemia, necrosis and fibrosis of the right ventricular wall' },
         { t: 'In someone in hospital for another condition, the medical team should help reduce the risk of deep vein thrombosis. [NHS]', full: 'The risk of a pulmonary embolism can be lowered, and if someone is staying in hospital being treated for another condition, their medical team should help reduce the risk of them getting deep vein thrombosis (DVT)' }],
@@ -2998,8 +2978,7 @@ const STORIES = {
     ],
     remember: [
       'In PE, a sudden rise in pulmonary artery pressure increases right ventricular afterload, and the right ventricle dilates and becomes ischaemic.',
-      'Haemodynamic instability makes a PE high-risk. In a stable patient, right heart strain makes it intermediate-risk.',
-      'High-risk PE relies on organ support and prompt reperfusion. Intermediate-risk PE is managed mainly by systemic anticoagulation.'
+      'Haemodynamic instability makes a PE high-risk. In a stable patient, right heart strain makes it intermediate-risk.'
     ],
     predict: { q: 'A clot blocks an artery in the lung. Why can the heart be what fails?', opts: ['The right ventricle has to push against a sudden rise in pressure', 'The left ventricle fills with too much blood', 'The clot moves on into the coronary arteries'], a: 0, step: 3, why: 'The abrupt increase in pulmonary artery pressure increases right ventricular afterload. The right ventricle dilates, the left ventricle underfills and coronary blood supply falls.', rows: [25] },
     explain: { q: 'How does a clot in the lung make the heart fail?', check: ['Pulmonary artery pressure rises abruptly, which increases right ventricular afterload', 'The right ventricle dilates and the left ventricle underfills', 'Coronary artery blood supply falls, so the right ventricle becomes ischaemic'], rows: [25] },
@@ -3013,7 +2992,7 @@ const STORIES = {
       { t: 'Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine. 2024. https://doi.org/10.3390/jpm14090926. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm14090926' },
       { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' }
     ],
-    must: ['Who should not have thrombolysis', 'Which scan confirms a pulmonary embolism, and when a V/Q scan is used instead'],
+    must: ['Who should not have thrombolysis', 'Which scan confirms a pulmonary embolism, and when a V/Q scan is used instead', 'Which anticoagulant is used in intermediate-risk PE', 'How intermediate-risk PE is treated, and when a vena cava filter is used'],
     gaps: [
       { t: 'Which scan confirms a PE' },
       { t: 'The blood pressure cut-offs for high-risk PE' },
@@ -3116,15 +3095,13 @@ const STORIES = {
         { t: 'Tests may include spirometry, a chest X-ray and blood tests. [NHS]', full: 'Tests for COPD may include spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems' }],
         more: [
         { t: 'COPD is underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests and inconsistent terminology (more in the full wording). [Rodrigues 2021]', full: 'COPD prevalence is generally higher than estimated by health authorities, making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding' }] },
-      { h: 'Which inhaler, and who gets a steroid?', section: 'Management', rows: [15, 16, 22, 26, 27, 36, 40], pts: [
+      { h: 'Which inhaler, and who gets a steroid?', section: 'Management', rows: [15, 16, 22, 27, 40], pts: [
         'In COPD, stopping smoking is the most effective way to limit progression, with less breathlessness, fewer exacerbations, slower loss of lung function and fewer deaths [Khan 2023]',
         { t: 'Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms. [NHS]', full: 'Medicines offered for COPD symptoms may include inhalers containing medicines that help widen the airways (bronchodilators)' },
-        'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma [Quint 2023]',
         'When COPD and asthma are confirmed to coexist, drug treatment should predominantly follow asthma guidelines, that is, an inhaled corticosteroid should be prescribed [Quint 2023]',
         { t: 'Severe COPD should be managed by a multidisciplinary team, with a holistic assessment. When stable, a long-acting beta-agonist with a long-acting muscarinic antagonist, and pulmonary rehabilitation, are recommended. [Fu 2022]', full: 'Severe COPD should be managed using a multidisciplinary approach with a holistic assessment; for stable patients, long-acting beta-agonist/long-acting muscarinic antagonist and pulmonary rehabilitation are recommended' }],
         more: [
-        'People with COPD may be given a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection [NHS]',
-        'In severe COPD, short-acting anticholinergic inhalers, nebulised opioids, oral theophylline or telehealth are not recommended [Fu 2022]'] },
+        'People with COPD may be given a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection [NHS]'] },
       { h: 'Who needs oxygen at home?', section: 'Management', rows: [29], pts: [
         'In severe COPD, long-term oxygen therapy is only recommended for patients with chronic severe hypoxaemia [Fu 2022]'] },
       { h: 'A bad flare: mask or ventilator?', section: 'Management', rows: [11, 30, 31, 32], pts: [
@@ -3136,11 +3113,8 @@ const STORIES = {
     ],
     remember: [
       'Airflow limitation is the hallmark of COPD, but the main symptom is breathlessness.',
-      'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.',
       'In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is strongly recommended as the first-line intervention.'
     ],
-    predict: { q: 'Someone with COPD is still breathless. Do they need an inhaled steroid?', opts: ['Only with eosinophilic COPD or asthma as well', 'Yes, everyone with COPD does', 'No, never in COPD'], a: 0, step: 3, why: 'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.', rows: [26] },
-    explain: { q: 'Who with COPD should have an inhaled corticosteroid?', check: ['People with eosinophilic COPD', 'People who also have asthma', 'Not everyone with COPD'], rows: [26, 27] },
     sources: [
       { t: 'Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14100979. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph14100979' },
       { t: 'Chronic obstructive pulmonary disease (COPD), www.nhs.uk (updated 2026-11-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/' },
@@ -3150,7 +3124,7 @@ const STORIES = {
       { t: 'Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13216350. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13216350' },
       { t: 'Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare. 2018. https://doi.org/10.3390/healthcare6040145. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare6040145' }
     ],
-    must: ['Treating a flare-up in hospital, including oxygen targets'],
+    must: ['Treating a flare-up in hospital, including oxygen targets', 'Which inhalers are used, and when an inhaled steroid is added'],
     gaps: [
       { t: 'The oxygen saturation target in a flare' },
       { t: 'The oxygen level that qualifies for oxygen at home' },
@@ -3184,7 +3158,7 @@ const STORIES = {
         more: [
         { t: 'FeNO is used with history, spirometry and other biomarkers to support the diagnosis, predict response to inhaled corticosteroids and find the best dose (more in the full wording). [Maniscalco 2023]', full: 'In asthma, FeNO has been used with clinical history, spirometry and other biomarkers to support the diagnosis, as a surrogate marker of airway eosinophilic inflammation, to predict response to inhaled corticosteroids and to establish the optimal dose for asthma control' },
         { t: 'Cough variant asthma shows as a dry cough without wheeze or breathlessness. Key criteria are a positive bronchial provocation test and bronchodilators preventing the cough. [Maniscalco 2023]', full: 'Cough variant asthma, an atypical asthma phenotype with airway hyperresponsiveness and chronic eosinophilic inflammation, shows itself as a non-productive cough without wheezing or shortness of breath; the most important diagnostic criteria are a positive bronchial provocation test and bronchodilator therapy preventing the cough' }] },
-      { h: 'Which inhaler?', section: 'Management', rows: [15, 16, 17, 18, 23, 24, 49, 50, 52], pts: [
+      { h: 'Which inhaler?', section: 'Management', rows: [15, 16, 17, 18, 23, 24, 49, 52], pts: [
         { t: 'Options are an anti-inflammatory reliever (AIR) for symptoms only, one maintenance and reliever (MART) inhaler, or a daily preventer plus a blue reliever. A blue reliever should not be given on its own. [NHS]', full: 'Depending on symptom severity, people with asthma may be offered an anti-inflammatory reliever (AIR) inhaler for symptoms only, a maintenance and reliever therapy (MART) inhaler for daily prevention and symptom relief, or two separate inhalers: a daily preventer and a blue reliever for symptoms. A blue reliever should not be given on its own' },
         'Inhaled corticosteroids are the mainstay of asthma medicines: they suppress eosinophilic inflammation, with fewer symptoms, attacks and asthma deaths [Couillard 2020]',
         'If inhalers fail to stop asthma symptoms, the care team may recommend a stronger inhaler or tablets that make breathing easier, such as montelukast [NHS]',
@@ -3193,17 +3167,15 @@ const STORIES = {
         { t: 'The care team explains medicines, monitoring, avoiding triggers and what to do if symptoms worsen. These go in an action plan to take to every appointment. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' }],
         more: [
         'Asthma is often lifelong, although asthma in young children sometimes goes away by the time they are teenagers or adults [NHS]',
-        { t: 'In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife. [NHS]', full: 'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well' },
-        'In asthma, short-acting beta-2 agonists such as salbutamol can still be used for relief, but always in combination with a regular inhaled corticosteroid [Couillard 2020]'] },
+        { t: 'In pregnancy, managing asthma is important for the health of mother and baby. Tell the doctor or midwife. [NHS]', full: 'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well' }] },
       { h: 'Quiet chest, normal gas: better?', section: 'Presentation', rows: [21, 43, 45, 47], pts: [
         'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]',
         'In a severe asthma exacerbation (life-threatening, requiring emergency management, or both) a normal or a raised carbon dioxide level is a criterion of severity [Le 2019]',
         { t: 'Signs of imminent respiratory arrest include paradoxical thoraco-abdominal movement, a silent chest without wheeze, and bradycardia (more in the full wording). [Kostakou 2019]', full: 'In an asthma exacerbation, signs of an imminent respiratory arrest that are crucial to identify include paradoxical thoraco-abdominal movement, a silent chest with absence of wheeze, and bradycardia, while the absence of pulsus paradoxus might imply muscle fatigue' },
         { t: 'In acute severe asthma, it is imperative to look for pneumothorax, pneumomediastinum and pneumonia, which might worsen the exacerbation and need their own treatment. [Kostakou 2019]', full: 'When examining a patient with acute severe asthma, it is imperative to diagnose any condition that might worsen the exacerbation and needs its own treatment: pneumothorax, pneumomediastinum and pneumonia' }] },
-      { h: 'What do you give, and when to ventilate?', section: 'Management', rows: [32, 33, 35, 37, 38, 39, 40], pts: [
+      { h: 'What do you give, and when to ventilate?', section: 'Management', rows: [32, 33, 37, 38, 39, 40], pts: [
         'In acute asthma exacerbations, repeated or continuous short-acting beta-2-agonist treatment is considered the cornerstone of therapy [Gayen 2024]',
         { t: 'In adults with moderate-to-severe exacerbations, ipratropium with a short-acting beta-2-agonist is recommended in the emergency department, and is associated with fewer hospitalisations. [Gayen 2024]', full: 'In adults with moderate-to-severe asthma exacerbations, ipratropium with a short-acting beta-2-agonist in the emergency department is recommended and is associated with fewer hospitalisations' },
-        { t: 'Systemic corticosteroids are essential when an exacerbation is refractory to intensive bronchodilators, as persistent obstruction is likely due to airway inflammation. The best dose in severe attacks is unclear. [Gayen 2024]', full: 'Systemic corticosteroid therapy is essential for the resolution of asthma exacerbations that are refractory to intensive bronchodilator therapy because persistent airflow obstruction is likely due to airway inflammation, but optimal corticosteroid dosing in severe asthma exacerbations is unclear' },
         { t: 'Main indications for invasive ventilation are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis or progressive fatigue. [Gayen 2024]', full: 'The primary indications for invasive mechanical ventilation in severe asthma exacerbations are respiratory arrest, extreme respiratory muscle fatigue and encephalopathy, often showing as worsening respiratory acidosis and/or progressive respiratory fatigue' }],
         more: [
         { t: 'High-dose beta-2-agonist therapy can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first. [Gayen 2024]', full: 'High-dose beta-2-agonist therapy, used in acute asthma, can cause a type B lactic acidosis that does not indicate tissue hypoperfusion, though it is important to rule hypoperfusion out first' },
@@ -3230,7 +3202,7 @@ const STORIES = {
       { t: 'Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8091283. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm8091283' },
       { t: 'Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13030859. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13030859' }
     ],
-    must: ['Grading an attack, including the life-threatening signs', 'Treating an acute attack in hospital'],
+    must: ['Grading an attack, including the life-threatening signs', 'Treating an acute attack in hospital', 'Which reliever inhaler is used, and when'],
     gaps: [
       { t: 'Peak flow cut-offs for severe and life-threatening attacks' },
       { t: 'When to give steroids and magnesium in an attack' },
@@ -3418,7 +3390,7 @@ const STORIES = {
         'In acute coronary syndrome, plaque rupture, in which a thin-cap fibroatheroma fissures and exposes its lipid core, remains the commonest substrate; plaque erosion (endothelial denudation over proteoglycan-rich plaque without cap rupture) and calcified nodules (eruptive calcific protrusions through a disrupted cap) are much less frequent causes but may carry distinct clinical implications [Yuan 2025]',
         'Spontaneous coronary artery dissection, an increasingly recognised cause of acute coronary syndrome, is seen particularly in younger women, and is often associated with fibromuscular dysplasia or the peripartum or postpartum state [Yuan 2025]',
         'Epicardial coronary vasospasm can precipitate acute coronary syndrome through transient, intense vasoconstriction [Yuan 2025]'] },
-      { h: 'Is a raised troponin enough?', section: 'Investigations', rows: [8, 9, 12, 13, 14, 23, 35, 36, 59, 60, 84], bridge: 'Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.', pts: [
+      { h: 'Is a raised troponin enough?', section: 'Investigations', rows: [8, 9, 12, 13, 14, 23, 35, 36, 59, 84], bridge: 'Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.', pts: [
         'To find out if someone is having a heart attack, they will need tests including an electrocardiogram (ECG) and blood tests [NHS]',
         'Dynamic ST-segment changes are present in only a minority of people with myocardial infarction and cannot reliably distinguish type 1 from type 2 myocardial infarction [DeFilippis 2019]',
         { t: 'On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations. [DeFilippis 2019]', full: 'Myocardial injury may be acute or chronic: acute injury shows dynamic cardiac troponin changes on serial measurements, whereas chronic injury shows stable or minimally changing concentrations on serial measurements' },
@@ -3428,22 +3400,18 @@ const STORIES = {
         more: [
         'Acute myocardial infarction is of two kinds: non-ST-segment elevation myocardial infarction (NSTEMI) and ST-segment elevation myocardial infarction (STEMI), in which ST-segment elevation is seen on the ECG [Sarda 2022]',
         'The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients with ST-elevation myocardial infarction need emergency reperfusion treatment [Sarda 2022]',
-        { t: 'In suspected non-ST-elevation acute coronary syndrome, the European Society of Cardiology recommends coronary CT angiography when the diagnosis remains uncertain after biomarkers and ECG. [Yuan 2025]', full: 'In suspected non-ST-elevation acute coronary syndrome, guidelines from the European Society of Cardiology recommend coronary CT angiography when the diagnosis remains uncertain after biomarker and ECG evaluation; it has become increasingly valuable for rapidly ruling out obstructive coronary disease when the pre-test probability is low to intermediate' },
         'Chronic myocardial injury is categorised by persistently elevated cardiac troponin without the dynamic rise or fall of acute myocardial infarction or acute nonischaemic injury; structural abnormalities such as left ventricular hypertrophy or dysfunction and noncardiac conditions such as diabetes or chronic kidney disease may contribute [DeFilippis 2019]',
         'Acute pericarditis and ST-elevation myocardial infarction (STEMI) are hard to tell apart because both cause acute chest pain and ST elevation on the ECG [Liu 2022]'] },
-      { h: 'How is blood flow restored?', section: 'Management', rows: [15, 18, 55, 58, 62, 64, 67, 76], pts: [
+      { h: 'How is blood flow restored?', section: 'Management', rows: [15, 18, 58, 62, 67, 76], pts: [
         { t: 'If initial tests show a heart attack, further tests may include an echocardiogram to check for heart damage or a coronary angiogram to find the blockage, which may be treated at the same time. [NHS]', full: 'If initial tests show a heart attack, further tests may include an echocardiogram to check heart damage or a coronary angiogram to find exactly where blood flow is blocked, with the blockage possibly treated at the same time; a doctor will discuss what the results may mean' },
-        { t: 'Depending on severity, treatment may include medicines to improve blood flow, coronary angioplasty with a stent to open blocked arteries, or bypass surgery to take blood around the blockage. [NHS]', full: 'A heart attack needs hospital treatment depending on severity, which may include medicines to treat the arterial blockage and improve blood flow, coronary angioplasty using a small plastic tube called a stent to open blocked arteries, or coronary bypass surgery using arteries from elsewhere in the body to take blood around the blockage' },
-        { t: 'In acute coronary syndrome treated with PCI, aspirin plus prasugrel or ticagrelor remains the default, with prasugrel preferred in invasive pathways. Clopidogrel is reserved for intolerance or where those are unsuitable. [Yuan 2025]', full: 'In acute coronary syndrome treated with percutaneous coronary intervention, aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor) remains the default antiplatelet backbone, with prasugrel preferred over ticagrelor in invasive pathways under European Society of Cardiology guidance; clopidogrel is reserved for intolerance or where the potent agents are unsuitable' }],
+        { t: 'Depending on severity, treatment may include medicines to improve blood flow, coronary angioplasty with a stent to open blocked arteries, or bypass surgery to take blood around the blockage. [NHS]', full: 'A heart attack needs hospital treatment depending on severity, which may include medicines to treat the arterial blockage and improve blood flow, coronary angioplasty using a small plastic tube called a stent to open blocked arteries, or coronary bypass surgery using arteries from elsewhere in the body to take blood around the blockage' }],
         more: [
         'In ST-elevation myocardial infarction with multivessel disease, complete revascularisation improves outcomes compared with treating only the culprit lesion by percutaneous coronary intervention [Yuan 2025]',
         'For patients at high risk of gastrointestinal bleeding who are taking dual antiplatelet therapy or triple therapy, proton-pump inhibitor co-therapy is recommended, and routine prescription can be guided by risk tools or factors such as a history of ulcer or bleeding, anaemia and advanced age [Yuan 2025]',
         'In cardiogenic shock due to acute myocardial infarction, early identification of low-flow states and prompt revascularisation remain central [Yuan 2025]',
-        { t: 'Spontaneous coronary artery dissection in a haemodynamically stable patient is managed conservatively as the prevailing approach, given high rates of spontaneous healing and the hazards of passing a wire. [Yuan 2025]', full: 'Spontaneous coronary artery dissection, an increasingly recognised cause of acute coronary syndrome, particularly in younger women and often associated with fibromuscular dysplasia or the peripartum or postpartum state, is managed conservatively in a haemodynamically stable patient as the prevailing approach, given high rates of spontaneous healing and the technical hazards of passing a wire for percutaneous coronary intervention in dissected segments' },
         { t: 'Treatment of vasomotor causes differs: calcium-channel blockers and nitrates for spasm, and tailored anti-anginal and risk-factor therapy for coronary microvascular dysfunction. [Yuan 2025]', full: 'Epicardial coronary vasospasm can precipitate acute coronary syndrome through transient, intense vasoconstriction; recognising vasomotor causes matters because treatment differs from purely atherothrombotic strategies: calcium-channel blockers and nitrates for spasm, and tailored anti-anginal and risk-factor therapy for coronary microvascular dysfunction; treatment targeted appropriately is associated with improved outcomes' }] },
-      { h: 'What stops the next one?', section: 'Management', rows: [19, 20, 69, 70, 71, 72, 73], bridge: 'Hospital treatment depends on severity. After a heart attack, long-term medicines are given to treat its causes.', pts: [
+      { h: 'What stops the next one?', section: 'Management', rows: [19, 20, 69, 71, 72, 73], bridge: 'Hospital treatment depends on severity. After a heart attack, long-term medicines are given to treat its causes.', pts: [
         { t: 'Long-term medicines after a heart attack may include antiplatelets, statins to lower cholesterol, and high-blood-pressure medicines such as ACE inhibitors and beta-blockers. [NHS]', full: 'After a heart attack, long-term medicines will be given to treat its causes and help reduce the risk of another heart attack; they may include antiplatelets to help stop arterial blockage, statins to lower cholesterol and high-blood-pressure medicines such as ACE inhibitors and beta-blockers' },
-        'After myocardial infarction, beta-blockers remain indicated for angina control, for arrhythmia suppression, and when left ventricular ejection fraction is reduced or heart failure is present [Yuan 2025]',
         { t: 'Smoking cessation is imperative. Every tobacco user should be offered evidence-based medicines, such as a nicotine patch plus a rapid-acting form, or varenicline. [Yuan 2025]', full: 'Smoking cessation is imperative, including after ST-elevation myocardial infarction, where outcomes are worse in smokers; evidence-based medicines should be offered to every tobacco user: combination nicotine replacement (a patch plus a rapid-acting form) improves long-term abstinence compared with a single form, and varenicline is among the most effective single treatments' },
         'Cardiac rehabilitation remains among the highest-value therapies in secondary prevention [Yuan 2025]'],
         more: [
@@ -3466,7 +3434,7 @@ const STORIES = {
       { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' },
       { t: 'Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12071150. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm12071150' }
     ],
-    must: ['How fast the ECG is done, and what happens next in STEMI', 'Aspirin and opening the artery'],
+    must: ['How fast the ECG is done, and what happens next in STEMI', 'Aspirin and opening the artery', 'Which antiplatelets are given, and to whom', 'Beta-blockers after a heart attack', 'Coronary artery dissection, and which scan is used in suspected NSTEMI'],
     gaps: [
       { t: 'The full treatment pathways for unstable angina, NSTEMI and STEMI' },
       { t: 'First aid while waiting for the ambulance, including aspirin' },
@@ -3500,10 +3468,8 @@ const STORIES = {
         'In abdominal aortic aneurysm, watchful waiting with best medical care is indicated for as long as the risk of elective surgical repair exceeds the risk of rupture [Kessler 2022]'],
         more: [
         'Endovascular repair of an abdominal aortic aneurysm needs lifelong surveillance with regular imaging, because of the risk of late endoleak, stent graft migration or infection [Kessler 2022]'] },
-      { h: 'When rupture is suspected', section: 'Management', rows: [7, 17, 27, 28], pts: [
-        'Emergency surgery is needed if an abdominal aortic aneurysm ruptures [NHS]',
-        { t: 'Rupture with acute bleeding is a surgical emergency. It can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows. [Kessler 2022]', full: 'A ruptured abdominal aortic aneurysm with acute bleeding is a surgical emergency that can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows' },
-        'In ruptured abdominal aortic aneurysm, boluses of crystalloid before surgery should be avoided because they are thought to cause or worsen bleeding [Scali 2023]'],
+      { h: 'When rupture is suspected', section: 'Management', rows: [7, 17], pts: [
+        'Emergency surgery is needed if an abdominal aortic aneurysm ruptures [NHS]'],
         flow: { cap: 'When to call 999', steps: [
           { ask: 'Sudden severe abdominal or back pain, struggling to breathe or stopped breathing, pale/grey skin, or loss of consciousness?', paths: [{ if: 'Any of these signs', then: 'Call 999. Possible rupture is life-threatening and needs hospital treatment as soon as possible.' }] },
           { t: 'Pale or grey skin may be easier to see on the palms or soles on brown or black skin.' },
@@ -3518,7 +3484,7 @@ const STORIES = {
       { t: 'Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines. 2022. https://doi.org/10.3390/biomedicines10010094. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/biomedicines10010094' },
       { t: 'Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1323465. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1323465' }
     ],
-    must: ['New pain in someone with a known aneurysm'],
+    must: ['New pain in someone with a known aneurysm', 'How a ruptured aneurysm is repaired', 'Fluids before surgery in a ruptured aneurysm'],
     gaps: [
       { t: 'Diagnostic diameter, size bands and surveillance intervals' },
       { t: 'Screening eligibility and referral pathways' },
@@ -3630,8 +3596,7 @@ const STORIES = {
           ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
           ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
           ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } },
-      { h: 'Treatment', section: 'Management', rows: [26, 28, 29, 30, 33, 43], pts: [
-        'Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence [Borg 2023]',
+      { h: 'Treatment', section: 'Management', rows: [28, 29, 30, 33, 43], pts: [
         'Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is a guideline-recommended addition for people who have both type 2 diabetes and CKD [Borg 2023]',
         { t: 'High potassium is managed by reviewing other medicines, moderating dietary potassium and considering bicarbonate for acidosis, diuretics for fluid overload or potassium binders, so kidney-protective medicines can continue. [Kog 2025]', full: 'Management of high potassium in CKD includes reviewing other medicines, moderating dietary potassium and considering bicarbonate for acidosis, diuretics for fluid overload or potassium binders, so that kidney-protective medicines can continue' },
         'Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis [Jourdain 2025]',
@@ -3887,14 +3852,12 @@ const STORIES = {
         'In heart failure with preserved ejection fraction, SGLT2 inhibitors reduce the combined risk of cardiovascular death or hospital admission for heart failure [Lucà 2024]'],
         more: [
         'Beta-blocker therapy should be started once patients are euvolaemic and clinically stable, with gradual dose titration to target or maximally tolerated doses [Shahverdi 2026]'] },
-      { h: 'When is it an emergency?', section: 'Complications', rows: [16, 30, 31, 33, 34, 41, 42, 48], pts: [
+      { h: 'When is it an emergency?', section: 'Complications', rows: [16, 30, 31, 41, 42, 48], pts: [
         { t: 'Call 999 for severe breathing difficulty with gasping, choking or inability to speak, pale, blue or grey lips or skin, or someone who has passed out (more in the full wording). [NHS]', full: 'The NHS emergency advice for heart failure is to call 999 for severe breathing difficulty with gasping or choking or inability to speak, pale or blue or grey lips or skin that may be easier to see on palms or soles or gums in brown or black skin, or someone who has passed out and is not responding normally; do not drive yourself to A&E, and the person answering 999 will advise what to do' },
         'Signs of acute heart failure may include a raised jugular venous pressure, crackles in the lungs and peripheral oedema [Cole 2022]',
         'In severe cardiogenic pulmonary oedema there may be pink, frothy sputum [Zanza 2023]',
-        'Intravenous loop diuretics such as furosemide are considered the cornerstone of treatment for cardiogenic pulmonary oedema [Zanza 2023]',
-        { t: 'If respiratory distress, respiratory acidosis or hypoxia persists on oxygen, the recommended step is a trial of non-invasive ventilation (CPAP or bilevel), if there are no contraindications. [Zanza 2023]', full: 'In cardiogenic pulmonary oedema, if respiratory distress, respiratory acidosis or hypoxia persists on oxygen the recommended step is a trial of non-invasive ventilation (CPAP or bilevel) if there are no contraindications' }],
+        'Intravenous loop diuretics such as furosemide are considered the cornerstone of treatment for cardiogenic pulmonary oedema [Zanza 2023]'],
         more: [
-        'In cardiogenic pulmonary oedema that does not respond well to diuretics, a vasodilator that mainly lowers venous tone, such as glyceryl trinitrate (nitroglycerin), may be added to diuretic therapy [Zanza 2023]',
         { t: 'Vasodilators in cardiogenic pulmonary oedema: avoid or use with caution in right ventricular infarction or aortic stenosis. Lower or stop them if symptomatic hypotension develops. [Zanza 2023]', full: 'Vasodilators for cardiogenic pulmonary oedema, which can be needed to reduce high filling pressures or left ventricular afterload, should be avoided or used with caution in right ventricular infarction or aortic stenosis, and lowered or stopped entirely if symptomatic hypotension develops' },
         { t: 'In pulmonary oedema, a cough could be an early clue to it worsening. Lungs generally have fine crackles, and may wheeze. No crackles does not mean pulmonary venous pressure is normal. [Zanza 2023]', full: 'In pulmonary oedema, cough is a common complaint and could be an early clue to it worsening; auscultation of the lungs generally reveals fine crackles (crepitant rales), but wheezes may also be present, and an absence of rales does not imply a lack of pulmonary venous pressure elevation' }] }
     ],
@@ -3918,6 +3881,7 @@ const STORIES = {
       { t: 'Cole A, Ong VH, Denton CP. Renal Disease and Systemic Sclerosis: an Update on Scleroderma Renal Crisis. Clinical Reviews in Allergy & Immunology. 2022. https://doi.org/10.1007/s12016-022-08945-x. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s12016-022-08945-x' },
       { t: 'Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine. 2023. https://doi.org/10.3390/arm91050034. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/arm91050034' }
     ],
+    must: ['Treating acute pulmonary oedema'],
     gaps: [
       { t: 'The BNP level that makes heart failure unlikely, and the one that needs a quick referral' },
       { t: 'The NYHA classes' },

@@ -10,34 +10,6 @@
     3,
     5
   ],
-  "predict": {
-    "q": "You suspect sepsis. What comes first: cultures or antibiotics?",
-    "opts": [
-      "Cultures, then prompt antibiotics without waiting for the results",
-      "Antibiotics, with cultures once the patient is stable",
-      "Cultures, then antibiotics once the results are back"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "In sepsis, appropriate cultures are required before antibiotic therapy is started. Prompt empirical antimicrobials then follow, given when sepsis is identified and after the cultures have been collected.",
-    "rows": [
-      23,
-      24
-    ]
-  },
-  "explain": {
-    "q": "In suspected sepsis, how do cultures and antibiotics fit together?",
-    "check": [
-      "Appropriate cultures are required before antibiotic therapy is started",
-      "Prompt empirical antimicrobials are a crucial step once the cultures are collected",
-      "Treatment is re-evaluated daily, aiming to de-escalate as soon as culture results are available"
-    ],
-    "rows": [
-      23,
-      24,
-      28
-    ]
-  },
   "steps": [
     {
       "h": "How does an infection damage organs?",
@@ -107,10 +79,11 @@
           "short": "Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit."
         },
         {
-          "row": 25
+          "row": 61,
+          "short": "Take samples for culture, including blood cultures where appropriate, before antimicrobials where possible, but don't delay treatment in severe sepsis. Cultures guide later changes and narrowing."
         },
         {
-          "row": 23
+          "row": 25
         },
         {
           "row": 24
@@ -125,6 +98,9 @@
         }
       ],
       "more": [
+        {
+          "row": 23
+        },
         {
           "row": 31,
           "short": "For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, according to the Surviving Sepsis Campaign guidelines."
@@ -267,19 +243,18 @@
   ],
   "remember": [
     "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection.",
-    "In sepsis, collect the appropriate cultures, then give prompt empirical antimicrobials.",
-    "In sepsis from intra-abdominal or soft-tissue infections, source control is essential."
+    "NHS emergency advice for sepsis: have someone else drive you to A&E or call 999 for an ambulance, rather than driving yourself, and bring any medicines you take.",
+    "Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections."
   ],
   "remember_rows": [
     [
       3
     ],
     [
-      23,
-      24
+      11
     ],
     [
-      20
+      17
     ]
   ],
   "moves": [

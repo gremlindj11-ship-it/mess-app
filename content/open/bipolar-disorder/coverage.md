@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 50. Checked by at least one checker: 47. **Agreed by two: 39.**
+- Statements written: 50. Checked by at least one checker: 48. **Agreed by two: 40.**
 - Checklist items: 16. **With an agreed statement: 13.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13051542 | 2 | 0 |
 | pmc11189790 | 3 | 2 |
 | pmc9054678 | 1 | 1 |
-| nhs-lithium-questions | 3 | 2 |
+| nhs-lithium-questions | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

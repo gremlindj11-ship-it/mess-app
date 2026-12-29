@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 61. Checked by at least one checker: 58. **Agreed by two: 41.**
+- Statements written: 61. Checked by at least one checker: 60. **Agreed by two: 42.**
 - Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 6. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10380792 | 2 | 0 |
 | pmc13361782 | 1 | 0 |
 | pmc12011779 | 1 | 0 |
-| gov-start-smart-then-focus-antimicrobial-stewardship | 1 | 0 |
+| gov-start-smart-then-focus-antimicrobial-stewardship | 1 | 1 |
 | pmc12024307 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

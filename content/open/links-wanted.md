@@ -7,18 +7,18 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 
 | Pair | Need | Why | In the log now |
 |---|---|---|---|
-| Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | rejected L1, rejected L1, rejected L1, one checker so far, rejected L1 |
+| Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | rejected L1, rejected L1, one checker so far, rejected L1 |
 | Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L3, rejected L3, waiting for checkers |
 | Atrial fibrillation ↔ Heart failure | a path needs it | Heart path; related in the topic web | one checker so far, one checker so far, rejected L1 |
-| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, waiting for checkers, rejected L3, one checker so far, waiting for checkers, rejected L1, rejected L1 |
+| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, rejected L3, one checker so far, waiting for checkers, rejected L1, rejected L1 |
 | Chronic kidney disease ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, rejected L1, waiting for checkers, rejected L3 |
 | Heart failure ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, waiting for checkers, rejected L3, rejected L1 |
 | Hypertension ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L1, one checker so far, rejected L1 |
-| Acute coronary syndrome ↔ Angina | look-alike pair | look-alike in acute-coronary-syndrome checklist: "Acute coronary syndrome compared with stable angina"; look-alike in angina checklist: "Stable angina compared with an acute coronary syndrome"; related in the topic web | rejected L1, rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1, rejected L3, one checker so far, rejected L3 |
+| Acute coronary syndrome ↔ Angina | look-alike pair | look-alike in acute-coronary-syndrome checklist: "Acute coronary syndrome compared with stable angina"; look-alike in angina checklist: "Stable angina compared with an acute coronary syndrome"; related in the topic web | rejected L1, rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L3, one checker so far, rejected L3 |
 | Acute coronary syndrome ↔ Aortic dissection | look-alike pair | look-alike in aortic-dissection checklist: "Acute coronary syndrome"; look-alike in aortic-dissection checklist: "Dissection that looks like a heart attack or stroke"; related in the topic web | rejected L1, waiting for checkers, rejected L1 |
 | Acute coronary syndrome ↔ Pericarditis | look-alike pair | look-alike in pericarditis checklist: "Acute myocardial infarction"; look-alike in pericarditis checklist: "Pericarditis and a heart attack"; related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1, rejected L1, rejected L1, waiting for checkers, rejected L1, rejected L1, waiting for checkers |
 | Acute kidney injury ↔ Chronic kidney disease | look-alike pair | look-alike in acute-kidney-injury checklist: "Chronic kidney disease"; look-alike in chronic-kidney-disease checklist: "Chronic kidney disease compared with acute kidney injury"; related in the topic web | waiting for checkers, waiting for checkers, rejected L1 |
-| Asthma ↔ COPD | look-alike pair | look-alike in asthma checklist: "COPD"; look-alike in copd checklist: "Asthma"; related in the topic web | rejected L1, one checker so far, rejected L1, rejected L1 |
+| Asthma ↔ COPD | look-alike pair | look-alike in asthma checklist: "COPD"; look-alike in copd checklist: "Asthma"; related in the topic web | rejected L1, one checker so far, rejected L1 |
 | Atrial fibrillation ↔ Atrial flutter | look-alike pair | look-alike in atrial-fibrillation checklist: "Distinguishing atrial fibrillation from atrial flutter"; look-alike in atrial-flutter checklist: "Flutter compared with atrial fibrillation"; related in the topic web | rejected L1, rejected L1, waiting for checkers, rejected L1, rejected L1, waiting for checkers |
 | Fractures ↔ Soft tissue injury | look-alike pair | look-alike in fractures checklist: "Bone against soft tissue injury"; look-alike in fractures checklist: "Wrist sprain against scaphoid fracture"; look-alike in soft-tissue-injury checklist: "Fracture" | no candidate |
 | Osteoarthritis ↔ Rheumatoid arthritis | look-alike pair | look-alike in osteoarthritis checklist: "Rheumatoid arthritis"; look-alike in rheumatoid-arthritis checklist: "Osteoarthritis"; related in the topic web | rejected L1 |
@@ -1043,11 +1043,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Obesity | linked only | Acute coronary syndrome, Atrial flutter, Cushing's syndrome, Diabetes type 2, Diabetic nephropathy, Heart failure, Hyperlipidaemia, Miscarriage, Respiratory failure | 15 (8) |
 | Shock | linked only | Acute coronary syndrome, Angina, Aortic dissection, Cardiac arrest, Infective endocarditis, Kidney stones, Pericarditis, Pulmonary embolism | 10 (7) |
 | Syncope | linked only | Aortic dissection, Aortic stenosis, Atrial fibrillation, Atrial flutter, Eating disorders, Ectopic pregnancy, Heart failure | 7 (1) |
-| Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Infective endocarditis, Sepsis, Tonsillitis | 14 (8) |
 | Back pain | linked only | Abdominal aortic aneurysm, Aortic dissection, Endometriosis, Giant cell arteritis, Infective endocarditis, Osteoporosis | 6 (2) |
 | Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 11 (6) |
 | Menopause | linked only | Endometriosis, Giant cell arteritis, Gout, Osteoporosis, Systemic lupus erythematosus, Urinary tract infection | 8 (5) |
-| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Heart failure, Respiratory failure, Sepsis | 8 (3) |
+| Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Infective endocarditis, Tonsillitis | 13 (8) |
+| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | 7 (3) |
 | Burns | linked only | Cholecystitis, Peptic ulcer, Retinal detachment, Self-harm | 4 (1) |
 | Congenital heart disease | linked only | Atrial flutter, Bronchiolitis, Hypertension, Infective endocarditis | 4 (3) |
 | Vasculitis | linked only | Acute kidney injury, Giant cell arteritis, Pericarditis, Pulmonary embolism | 5 (3) |
@@ -1147,11 +1147,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (529): rejected, kept so they are not suggested again
+## Held links (524): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 377 |
+| rejected L1: the row names both but says nothing about how they relate | 372 |
 | rejected L1: no relationship words in the quote | 99 |
 | rejected L3: The quote states that anemia is a systemic cause of Type 2 MI (supply/demand mis | 1 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |

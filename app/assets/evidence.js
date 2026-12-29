@@ -2,19 +2,6 @@
 const EVIDENCE = {
   "Abdominal aortic aneurysm": [
     {
-      "id": "open-b71ec6537ee951f7",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "cautions",
-      "text": "In ruptured abdominal aortic aneurysm, boluses of crystalloid before surgery should be avoided because they are thought to cause or worsen bleeding.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10749949",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-16442d85fce98093",
       "topic": "Abdominal aortic aneurysm",
       "step": "clinical features",
@@ -206,19 +193,6 @@ const EVIDENCE = {
       "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10749949",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e3e54b6ba4a3fbb4",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "management",
-      "text": "A ruptured abdominal aortic aneurysm with acute bleeding is a surgical emergency that can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC8773452",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -615,19 +589,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-fcd6f1b3bfbb9e78",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "In suspected non-ST-elevation acute coronary syndrome, guidelines from the European Society of Cardiology recommend coronary CT angiography when the diagnosis remains uncertain after biomarker and ECG evaluation; it has become increasingly valuable for rapidly ruling out obstructive coronary disease when the pre-test probability is low to intermediate.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-fef9e38db55a64d6",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -676,19 +637,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3eb86d6b02bec71a",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "Spontaneous coronary artery dissection, an increasingly recognised cause of acute coronary syndrome, particularly in younger women and often associated with fibromuscular dysplasia or the peripartum or postpartum state, is managed conservatively in a haemodynamically stable patient as the prevailing approach, given high rates of spontaneous healing and the technical hazards of passing a wire for percutaneous coronary intervention in dissected segments.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -884,32 +832,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eac5f21acd1b32c3",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "In acute coronary syndrome treated with percutaneous coronary intervention, aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor) remains the default antiplatelet backbone, with prasugrel preferred over ticagrelor in invasive pathways under European Society of Cardiology guidance; clopidogrel is reserved for intolerance or where the potent agents are unsuitable.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eef637462efde430",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "After myocardial infarction, beta-blockers remain indicated for angina control, for arrhythmia suppression, and when left ventricular ejection fraction is reduced or heart failure is present.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -4223,19 +4145,6 @@ const EVIDENCE = {
   ],
   "Asthma": [
     {
-      "id": "open-04957eabe73fe0e1",
-      "topic": "Asthma",
-      "step": "cautions",
-      "text": "In asthma, short-acting beta-2 agonists such as salbutamol can still be used for relief, but always in combination with a regular inhaled corticosteroid.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-048d23b6a4df8a55",
       "topic": "Asthma",
       "step": "clinical features",
@@ -4427,19 +4336,6 @@ const EVIDENCE = {
       "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC8504309",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-16cbef6506e3fcd5",
-      "topic": "Asthma",
-      "step": "management",
-      "text": "Systemic corticosteroid therapy is essential for the resolution of asthma exacerbations that are refractory to intensive bronchodilator therapy because persistent airflow obstruction is likely due to airway inflammation, but optimal corticosteroid dosing in severe asthma exacerbations is unclear.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10856115",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -5013,32 +4909,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-246b19b287e93bb9",
-      "topic": "Atrial fibrillation",
-      "step": "prevention",
-      "text": "In atrial fibrillation, European guidance advises oral anticoagulation when the CHA2DS2-VA score is 2 or more, and considering it when the score is 1.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11666470",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4d32e7cdfb4619e5",
-      "topic": "Atrial fibrillation",
-      "step": "prevention",
-      "text": "In atrial fibrillation, oral anticoagulation, preferably a direct oral anticoagulant, is advised for all eligible patients except those at low risk of stroke or thromboembolism; antiplatelets alone are not indicated for stroke prevention.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11666470",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6060,19 +5930,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f4bd57a702bc601b",
-      "topic": "Bipolar disorder",
-      "step": "management",
-      "text": "In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC11189790",
-      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -8446,19 +8303,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-72faa660bb1ebc9d",
-      "topic": "Chronic kidney disease",
-      "step": "management",
-      "text": "Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9995188",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-7822e253ed7a2748",
       "topic": "Chronic kidney disease",
       "step": "management",
@@ -8894,19 +8738,6 @@ const EVIDENCE = {
   ],
   "COPD": [
     {
-      "id": "open-c1f442ae3f89d4d2",
-      "topic": "COPD",
-      "step": "cautions",
-      "text": "In severe COPD, short-acting anticholinergic inhalers, nebulised opioids, oral theophylline or telehealth are not recommended.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9087316",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e8f19dc50e09a29b",
       "topic": "COPD",
       "step": "cautions",
@@ -9045,19 +8876,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9087316",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4f5a40b7774eef58",
-      "topic": "COPD",
-      "step": "management",
-      "text": "In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10366209",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -13825,19 +13643,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-dca1248ca8c02638",
-      "topic": "Epilepsy",
-      "step": "management",
-      "text": "For absence seizures, valproate and ethosuximide are more likely than lamotrigine to keep the patient seizure-free.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10093959",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e423a7bee5aad646",
       "topic": "Epilepsy",
       "step": "mechanism",
@@ -15949,19 +15754,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2f54b2168e9bf19f",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "In cardiogenic pulmonary oedema, if respiratory distress, respiratory acidosis or hypoxia persists on oxygen the recommended step is a trial of non-invasive ventilation (CPAP or bilevel) if there are no contraindications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2f8583f6fbec1401",
       "topic": "Heart failure",
       "step": "management",
@@ -16044,19 +15836,6 @@ const EVIDENCE = {
       "topic": "Heart failure",
       "step": "management",
       "text": "Intravenous loop diuretics such as furosemide are considered the cornerstone of treatment for cardiogenic pulmonary oedema.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c36e403211abf620",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "In cardiogenic pulmonary oedema that does not respond well to diuretics, a vasodilator that mainly lowers venous tone, such as glyceryl trinitrate (nitroglycerin), may be added to diuretic therapy.",
       "population": "",
       "numbers": "",
       "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
@@ -20570,19 +20349,6 @@ const EVIDENCE = {
       "topic": "Kidney stones",
       "step": "management",
       "text": "In sepsis from an infected, obstructed urinary system caused by stones, European and American urology guidelines strongly recommend urgent decompression with a percutaneous nephrostomy or a ureteric stent (neither is proven better), and delaying definitive stone treatment until the sepsis has resolved.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-94db0ad56b5cad99",
-      "topic": "Kidney stones",
-      "step": "management",
-      "text": "In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids.",
       "population": "",
       "numbers": "",
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
@@ -26033,19 +25799,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-355a32083568a222",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "In pulmonary embolism (PE), inferior vena cava (IVC) filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation, has limited cardiopulmonary reserve that can lead to death from a subsequent PE, or has contraindications to anticoagulation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-41ce471f68e0c738",
       "topic": "Pulmonary embolism",
       "step": "management",
@@ -26085,49 +25838,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-7d8ec2b3b3540bec",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "Routine systemic thrombolysis in intermediate-risk pulmonary embolism (PE) is not recommended by the guidelines.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-96179669f4d3e183",
       "topic": "Pulmonary embolism",
       "step": "management",
       "text": "Systemic thrombolysis achieves rapid thrombus clearance, improving pulmonary pressure, right ventricular dysfunction and haemodynamics more quickly than anticoagulation alone; while patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bf803048dd434bd6",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "Intermediate-risk pulmonary embolism (PE) is managed mainly by systemic anticoagulation; other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ef2ea0386be05dd1",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "In intermediate-risk pulmonary embolism (PE), there are no clear recommendations on the anticoagulant of choice; the initial choice is generally between low-molecular-weight heparin and a direct oral anticoagulant, as these carry a lower risk of bleeding than unfractionated heparin, but a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin, as they might need fibrinolysis, catheter-based intervention or surgery.",
       "population": "",
       "numbers": "",
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
@@ -28465,19 +28179,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-478ffcc7f79aa83d",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis or septic shock, appropriate culture samples are required before antibiotic therapy is started.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4e7cea4a83239e82",
       "topic": "Sepsis",
       "step": "management",
@@ -28569,19 +28270,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b2f13efeeda9a7e9",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis, giving prompt empirical antimicrobials is a crucial step, done when sepsis is identified and after the appropriate cultures have been collected.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-c7de571f73c4aacc",
       "topic": "Sepsis",
       "step": "management",
@@ -28603,32 +28291,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/sepsis/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e2ca2c120d38a096",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis, acetaminophen (paracetamol) is not considered a pillar of treatment and should be given as a symptomatic drug.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e6650560a720ba96",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis from certain infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage, although timely and appropriate source control may be restricted in resource-limited settings.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: La Via L, Sangiorgio G, Stefani S et al. The Global Burden of Sepsis and Septic Shock. Epidemiologia 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11348270",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -29858,19 +29520,6 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-79fe997bc2036e97",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13804505",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -31481,19 +31130,6 @@ const EVIDENCE = {
       "topic": "Urinary tract infection",
       "step": "management",
       "text": "Complicated obstructive pyelonephritis needs intravenous antibiotics, because it can rapidly lead to urosepsis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8637a874813a6638",
-      "topic": "Urinary tract infection",
-      "step": "management",
-      "text": "For acute uncomplicated cystitis, international guidelines recommend three first-line options which are fosfomycin, nitrofurantoin and pivmecillinam.",
       "population": "",
       "numbers": "",
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",

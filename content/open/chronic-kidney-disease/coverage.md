@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 36.**
-- Checklist items: 46. **With an agreed statement: 12.** Partly: 17. Written but not agreed: 5. Nothing found in the sources: 12.
+- Statements written: 48. Checked by at least one checker: 47. **Agreed by two: 39.**
+- Checklist items: 46. **With an agreed statement: 12.** Partly: 18. Written but not agreed: 4. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-kidney-disease | 14 | 13 |
 | pmc10478756 | 8 | 7 |
 | pmc11677577 | 3 | 2 |
-| pmc9995188 | 8 | 5 |
-| pmc12733500 | 4 | 2 |
+| pmc9995188 | 8 | 6 |
+| pmc12733500 | 4 | 4 |
 | pmc11200696 | 2 | 1 |
 | nhs-blood-in-urine | 1 | 1 |
 | nhs-bladder-cancer-symptoms | 1 | 1 |
@@ -29,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Causes and risk factors | Other medical and exposure-related causes | partly | 13 |
 | 7 | Causes and risk factors | People at risk and when to look for kidney disease | nothing found |  |
 | 8 | Pathophysiology | Loss of kidney function over time | partly | 25 |
-| 9 | Pathophysiology | Disturbance of fluid electrolyte and waste handling | written, not agreed | 30, 31 |
+| 9 | Pathophysiology | Disturbance of fluid electrolyte and waste handling | partly | 30, 31 |
 | 10 | Pathophysiology | Hormonal and metabolic consequences | partly | 16, 21, 34, 36, 37 |
 | 11 | Presentation | Presentation without symptoms | agreed | 3 |
 | 12 | Presentation | Symptoms of advanced kidney disease | agreed | 4 |

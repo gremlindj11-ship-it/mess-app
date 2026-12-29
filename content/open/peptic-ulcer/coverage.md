@@ -13,9 +13,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8005399 | 1 | 1 |
 | pmc11055769 | 1 | 1 |
 | pmc13283202 | 1 | 0 |
-| pmc10253886 | 3 | 2 |
+| pmc10253886 | 3 | 1 |
 | pmc5621101 | 3 | 1 |
-| pmc10621068 | 1 | 0 |
+| pmc10621068 | 1 | 1 |
 | nhs-pancreatic-cancer-treatment | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -36,12 +36,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Must know | Repeat endoscopy for a stomach ulcer | agreed | 34 |
 | 15 | Audit | When the breath test misleads | written, not agreed | 35 |
 | 16 | Must know | A bleeding ulcer: resuscitate first | agreed | 38 |
-| 17 | Investigations | Who with an upper gut bleed can go home: the Glasgow-Blatchford score | agreed | 39, 40 |
+| 17 | Investigations | Who with an upper gut bleed can go home: the Glasgow-Blatchford score | written, not agreed | 39, 40 |
 | 18 | Investigations | When to do the endoscopy | written, not agreed | 41 |
 | 19 | Treatment | When to transfuse | written, not agreed | 42 |
 | 20 | Presentation | How a perforated ulcer starts | agreed | 43 |
 | 21 | Investigations | Free air on imaging | agreed | 44 |
-| 22 | Treatment | What is in triple therapy | written, not agreed | 45 |
+| 22 | Treatment | What is in triple therapy | agreed | 45 |
 | 23 | Treatment | Why eradication length and medicines vary | written, not agreed | 46 |
 | 24 | Definition | Where the duodenum is | written, not agreed | 47 |
 | 25 | Presentation | Blood high up in the gut | agreed | 48 |

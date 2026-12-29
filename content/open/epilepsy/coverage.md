@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 38. **Agreed by two: 21.**
-- Checklist items: 36. **With an agreed statement: 10.** Partly: 11. Written but not agreed: 14. Nothing found in the sources: 1.
+- Statements written: 45. Checked by at least one checker: 42. **Agreed by two: 28.**
+- Checklist items: 36. **With an agreed statement: 14.** Partly: 11. Written but not agreed: 10. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -16,14 +16,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6352402 | 1 | 0 |
 | pmc11070715 | 1 | 1 |
 | pmc13588522 | 1 | 0 |
-| pmc9491413 | 4 | 0 |
+| pmc9491413 | 4 | 3 |
 | mhra-valproate-two-specialists | 2 | 0 |
 | pmc8836209 | 2 | 0 |
 | mhra-antiepileptics-pregnancy | 1 | 0 |
-| pmc10093959 | 2 | 0 |
-| pmc13081030 | 1 | 0 |
+| pmc10093959 | 2 | 2 |
+| pmc13081030 | 1 | 1 |
 | pmc8224075 | 2 | 0 |
-| pmc13108057 | 1 | 0 |
+| pmc13108057 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -53,13 +53,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | How medicines reduce seizures | partly | 20, 21 |
 | 25 | Elsewhere in the world | Neurocysticercosis burden | written, not agreed | 31 |
 | 26 | Elsewhere in the world | Neurocysticercosis presentation | nothing found |  |
-| 27 | Must know | Status epilepticus: when to treat and with what | written, not agreed | 32, 33, 34, 35 |
+| 27 | Must know | Status epilepticus: when to treat and with what | agreed | 32, 33, 34, 35 |
 | 28 | Must know | The current UK rules on valproate for people under 55 | written, not agreed | 36, 37 |
 | 29 | Audit | Valproate and birth defects | written, not agreed | 38 |
 | 30 | Audit | Folic acid before pregnancy | written, not agreed | 39 |
 | 31 | Management | Safer medicines in pregnancy | written, not agreed | 40 |
-| 32 | Management | Absence seizures | written, not agreed | 41 |
-| 33 | Management | Focal seizures | written, not agreed | 42 |
-| 34 | Cautions | Enzyme inducers and contraception | written, not agreed | 43, 46 |
+| 32 | Management | Absence seizures | agreed | 41 |
+| 33 | Management | Focal seizures | agreed | 42 |
+| 34 | Cautions | Enzyme inducers and contraception | agreed | 43, 46 |
 | 35 | Look-alikes | Fainting that looks like a fit | written, not agreed | 44 |
 | 36 | Look-alikes | What favours syncope | written, not agreed | 45 |

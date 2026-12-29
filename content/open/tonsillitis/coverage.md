@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 27.**
+- Statements written: 39. Checked by at least one checker: 39. **Agreed by two: 28.**
 - Checklist items: 16. **With an agreed statement: 13.** Partly: 1. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-tonsillitis | 15 | 12 |
-| pmc7593338 | 2 | 1 |
+| pmc7593338 | 2 | 2 |
 | pmc9447300 | 1 | 0 |
 | pmc10597714 | 9 | 6 |
 | pmc13026346 | 3 | 3 |
