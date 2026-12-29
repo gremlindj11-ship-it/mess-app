@@ -1,0 +1,242 @@
+{
+  "topic": "Keratitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the germs that infect the cornea, why contact lenses matter, how it presents, corneal scraping, first drops in the UK, when steroids are unsafe and what untreated infection can do.",
+  "not_covered": "The gaps list how long drops continue, antifungal and antiviral choice, and advice on going back to contact lenses.",
+  "idea": "Germs get into the cornea, the clear front of the eye. Bacteria are the most common cause, but water on lenses can bring in something rarer.",
+  "idea_rows": [
+    2,
+    3,
+    7
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 36,
+          "short": "A red eye with changed sight, or that hurts in bright light: 999 or A&E."
+        },
+        {
+          "row": 37,
+          "short": "Very painful, or they wear contact lenses: an urgent GP or optician appointment, or NHS 111."
+        },
+        {
+          "row": 11,
+          "short": "A painful eye, with a gap in the surface and a pale patch. It is an emergency."
+        },
+        {
+          "row": 15,
+          "short": "Contact lenses? Even if it looks like conjunctivitis, it needs a closer look."
+        },
+        {
+          "row": 35,
+          "short": "Also a swollen lid, worse sight and dislike of light."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Sore, red, swollen lid, blurred sight and dislike of light."
+        },
+        {
+          "row": 16,
+          "short": "They should stop wearing lenses until it is better."
+        },
+        {
+          "row": 31,
+          "short": "The eye is red."
+        },
+        {
+          "row": 14,
+          "short": "A simple scratch doesn't usually have a pale patch. If you see one, get eye doctors urgently."
+        }
+      ]
+    },
+    {
+      "h": "Why contact lenses?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Bacteria get trapped behind the lens, where tears can't wash them away."
+        },
+        {
+          "row": 34,
+          "short": "Sleeping in them raises the risk. So does showering in them."
+        },
+        {
+          "row": 7,
+          "short": "Water can bring Acanthamoeba."
+        },
+        {
+          "row": 30,
+          "short": "So no swimming or showering in lenses."
+        }
+      ]
+    },
+    {
+      "h": "Which germ?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Bacteria most often. Also viruses, fungi and protozoa."
+        },
+        {
+          "row": 5,
+          "short": "With lenses, Pseudomonas leads."
+        },
+        {
+          "row": 13,
+          "short": "Herpes simplex can do it too."
+        },
+        {
+          "row": 4,
+          "short": "Dry eyes, diabetes, eye surgery, injury and glaucoma drops all raise the risk."
+        },
+        {
+          "row": 29,
+          "short": "In developing countries, fungi lead."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Overall, Pseudomonas and Staphylococcus are reported most."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Fluorescein drops: herpes shows small branching lines."
+        },
+        {
+          "row": 18,
+          "short": "Scrape the cornea and send it off. That is the best test."
+        },
+        {
+          "row": 19,
+          "short": "Send the lens, its case and the solution too."
+        },
+        {
+          "row": 22,
+          "short": "Drops given before the sample may be why nothing grows."
+        },
+        {
+          "row": 21,
+          "short": "Getting worse? A special microscope can spot fungi or Acanthamoeba."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Broad antibacterial drops first. Change them when the results come back."
+        },
+        {
+          "row": 24,
+          "short": "Often a fluoroquinolone alone: it covers a lot and gets into the eye well."
+        },
+        {
+          "row": 25,
+          "short": "Acanthamoeba needs different drops, such as chlorhexidine with propamidine."
+        }
+      ]
+    },
+    {
+      "h": "What about steroids?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Don't know the germ? Steroids are not recommended."
+        },
+        {
+          "row": 27,
+          "short": "Virus on the surface: steroid drops are contraindicated at first. Deeper disease: they are used, with an antiviral by mouth."
+        },
+        {
+          "row": 28,
+          "short": "Untreated, it can scar, burst the cornea or take their sight."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Red eye",
+          "url": "https://www.nhs.uk/conditions/red-eye/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Red eye and contact lenses: always look closer.",
+    "Send the lens, its case and the solution.",
+    "Untreated, it can cost them their sight."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long antibiotic drops continue"
+    },
+    {
+      "t": "Which antifungal or antiviral to use"
+    },
+    {
+      "t": "When contact lenses can be worn again"
+    }
+  ],
+  "predict": {
+    "q": "Someone who wears contact lenses has what looks like conjunctivitis. Drops and wait?",
+    "opts": [
+      "Yes, it clears by itself",
+      "No, it always needs a closer look",
+      "Yes, if both eyes are red"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Conjunctivitis in someone who wears contact lenses always needs further investigation. In the UK, lenses are the biggest risk factor for an infected cornea.",
+    "rows": [
+      15,
+      5
+    ]
+  },
+  "explain": {
+    "q": "Why should a contact lens wearer with a red eye always be looked at properly?",
+    "check": [
+      "It could be an infected cornea",
+      "Lenses are the biggest risk factor in the UK"
+    ],
+    "rows": [
+      15,
+      5
+    ]
+  },
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      19
+    ],
+    [
+      28
+    ]
+  ],
+  "trim": true
+}
