@@ -119,14 +119,14 @@ function logPredict(all, at) {
     if (/[.!?]\s+$|\n\s*$/.test(t)) return []; // a new sentence: the row offers sections instead (logs.js)
     const tail = t.trim(), w = (tail.match(/[\w'-]+$/) || [''])[0].toLowerCase(), hit = LTHEN.find(([re]) => re.test(tail)); own.next.filter(x => x[0] === w).slice(0, 2).forEach(x => add(x[1], 0)); if (hit) { const l = hit[1], pre = l === LSAY.skill ? own.lines.filter(x => new RegExp('^(' + PROC + ')$', 'i').test(x)) : []; [...pre, ...l].forEach(x => add(x, 0)); } return out;
   }
-  const w = t.match(/\S+/g) || [], before = (n) => t.slice(0, t.length - n).trim(), names = topicNames();
+  const w = t.match(/\S+/g) || [], before = (n) => t.slice(0, t.length - n).trim(), names = topicNames(), whole = new Set(names.map(x => x.toLowerCase())); // a topic typed in full is not turned into a longer one
   for (let n = Math.min(4, w.length); n; n--) {
     if (n === 1 && out.length) break; // a longer phrase already fits
     const m = t.match(new RegExp('(?:\\S+\\s+){' + (n - 1) + '}\\S+$')), p = m[0].replace(/^[("']+/, ''), low = p.toLowerCase(); if (low.length < 2 || /[.!?;:,\n]/.test(p) || n === 1 && GRAMMAR.has(low) || !/^[a-z]/.test(low)) continue;
     const from = (l, min) => { if (low.length >= (min || 2)) l.forEach(x => { if (x.length > p.length && x.toLowerCase().startsWith(low)) add(x, p.length); }); };
     if (n === 1) { const short = [...TOPICS.values()].find(x => (x.al || []).some(a => a.length < 6 && (a.length < 4 ? a === p : a.toLowerCase() === low))); if (short) add(short.name, p.length); }
     if (start(p.length)) from(own.lines); const hit = LTHEN.find(([re]) => re.test(before(p.length))); if (hit) from(hit[1], 1);
-    from([...LSAY.skill, ...LSAY.went, ...LSAY.say, ...LSAY.where, ...LSAY.feel, ...LSAY.who]); from(names, n > 1 ? 4 : 3); if (n === 1) from(own.words, 3);
+    from([...LSAY.skill, ...LSAY.went, ...LSAY.say, ...LSAY.where, ...LSAY.feel, ...LSAY.who]); if (!whole.has(low)) from(names, n > 1 ? 4 : 3); if (n === 1) from(own.words, 3);
   }
   return out;
 }

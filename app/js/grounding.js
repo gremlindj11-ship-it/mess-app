@@ -50,7 +50,21 @@ function noteEvidence(n) {
   }));
   return { topic: n, source: String(note.src || 'Mess topic notes'), claims, kind: 'notes' };
 }
+// The checked facts (assets/evidence.js) are 256 KB, so they are fetched when a topic or its chat first needs them, not before Mess opens
+// (28 Dec 2026). The service worker keeps a copy, so this works offline too. A failed fetch is tried again the next time.
+const evReady = () => typeof EVIDENCE === 'object' && !!EVIDENCE;
+let EV_LOAD = null;
+const evLoad = () => evReady() ? Promise.resolve() : EV_LOAD = EV_LOAD || loadScript('assets/evidence.js', evReady).then(evDrawn, (e) => { EV_LOAD = null; throw e; });
+const evSoon = () => { if (!evReady()) evLoad().catch(() => { }); };
+// A topic already on screen is filled in where it stands: a whole redraw could move what is being read.
+function evDrawn() {
+  const n = ui.topic, bar = document.getElementById('mhas'), say = document.getElementById('tchatsay'); if (!n || ui.page !== 'Topics') return;
+  if (bar) { const open = bar.open; bar.outerHTML = messHasBar(n); const b = document.getElementById('mhas'); if (b) b.open = open; }
+  if (say) say.textContent = topicChatSay(n);
+  const gap = document.getElementById('ankixgaps'); if (gap) gap.innerHTML = ankixGapHTML(n);
+}
 function claimEvidence(n) {
+  evSoon();
   const claims = typeof EVIDENCE === 'object' && EVIDENCE ? EVIDENCE[n] : null;
   return Array.isArray(claims) && claims.length
     ? { topic: n, source: '', claims: claims.map(x => ({ ...x })), kind: 'claims' }

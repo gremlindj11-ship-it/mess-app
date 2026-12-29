@@ -13447,6 +13447,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Metronidazole is not a preferred first treatment, even when the infection is not severe.",
+      "src": "Rotondo 2026"
+     },
+     {
       "t": "Severe forms may need surgery.",
       "src": "Sinnathamby 2023"
      }
@@ -40291,10 +40295,6 @@ const DRAFTS = {
       "src": "Zainel 2021"
      },
      {
-      "t": "All adults with suspected bacterial meningitis should be given empirical steroids: they reduce deaths in pneumococcal meningitis.",
-      "src": "Ellis 2022"
-     },
-     {
       "t": "Bacterial meningitis is treated in hospital. Viral meningitis tends to get better on its own and can often be managed at home.",
       "src": "NHS"
      }
@@ -40362,7 +40362,6 @@ const DRAFTS = {
    "Zainel A, Mitchell H, Sadarangani M. Bacterial Meningitis in Children: Neurological Complications, Associated Risk Factors, and Prevention. Microorganisms. 2021. https://doi.org/10.3390/microorganisms9030535. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Ellis J, Harvey D, Defres S et al. Clinical management of community-acquired meningitis in adults in the UK and Ireland in 2017: a retrospective cohort study on behalf of the National Infection Trainees Collaborative for Audit and Research (NITCAR). BMJ Open. 2022. https://doi.org/10.1136/bmjopen-2022-062698. Licensed under CC BY 4.0. Reworded by Mess.",
    "Kim H, Roh Y, Yoon S. Blood Procalcitonin Level as a Diagnostic Marker of Pediatric Bacterial Meningitis: A Systematic Review and Meta-Analysis. Diagnostics. 2021. https://doi.org/10.3390/diagnostics11050846. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
@@ -44067,6 +44066,10 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
+      "t": "Looking at a baby's skin and eyes helps to exclude jaundice, but it isn't a precise way to judge how severe it is or whether treatment is needed.",
+      "src": "Saloojee 2024"
+     },
+     {
       "t": "Measure bilirubin with a blood test, or a light held to the skin.",
       "src": "NHS"
      },
@@ -44137,6 +44140,7 @@ const DRAFTS = {
    "Routray SS, Behera R, Mallick B et al. The Spectrum of Hemolytic Disease of the Newborn: Evaluating the Etiology of Unconjugated Hyperbilirubinemia Among Neonates Pertinent to Immunohematological Workup. Cureus. 2021. https://doi.org/10.7759/cureus.16940. Licensed under CC BY 4.0. Reworded by Mess.",
    "Arif M, Himayat M, Nasir H et al. Exaggerated Physiological Jaundice and Exchange Transfusion in Neonates. Cureus. 2025. https://doi.org/10.7759/cureus.90083. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Saloojee H. Innovative approaches to neonatal jaundice diagnosis and management in low-resourced settings. South African Family Practice. 2024. https://doi.org/10.4102/safp.v66i1.5833. Licensed under CC BY 4.0. Reworded by Mess.",
    "de Carvalho E, Ciocca ME, Porta G et al. Biliary Atresia: advances and challenges in early diagnosis and management. Jornal de Pediatria. 2026. https://doi.org/10.1016/j.jped.2026.101522. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
@@ -44372,12 +44376,12 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "If a dopamine medicine was stopped, restart it.",
-      "src": "Seth 2024"
+      "t": "Stop the drug that caused it immediately, with intensive supportive care.",
+      "src": "Özdemir 2026"
      },
      {
-      "t": "Do it immediately, alongside intensive supportive care.",
-      "src": "Özdemir 2026"
+      "t": "If a dopamine medicine was stopped, restart it.",
+      "src": "Seth 2024"
      },
      {
       "t": "If it followed stopping a dopamine medicine, giving levodopa may be lifesaving.",
@@ -51377,6 +51381,10 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
+      "t": "The CURB-65 score sorts patients into low-, intermediate- or high-risk groups, using confusion, urea, respiratory rate, blood pressure and age.",
+      "src": "Al Hussain 2021"
+     },
+     {
       "t": "Shadowing in both lungs or several lobes is linked with higher risks of sepsis, respiratory failure and death.",
       "src": "Asis 2026"
      }
@@ -51456,6 +51464,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Meyer Sauteur PM. Childhood community-acquired pneumonia. European Journal of Pediatrics. 2023. https://doi.org/10.1007/s00431-023-05366-6. Licensed under CC BY 4.0. Reworded by Mess.",
    "Méndez R, Aldás I, Menéndez R. Biomarkers in Community-Acquired Pneumonia (Cardiac and Non-Cardiac). Journal of Clinical Medicine. 2020. https://doi.org/10.3390/jcm9020549. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Al Hussain SK, Kurdi A, Abutheraa N et al. Validity of Pneumonia Severity Assessment Scores in Africa and South Asia: A Systematic Review and Meta-Analysis. Healthcare. 2021. https://doi.org/10.3390/healthcare9091202. Licensed under CC BY 4.0. Reworded by Mess.",
    "Asis A, McMahon D, Fujitani S et al. Severe community-acquired pneumonia: an integral approach. Journal of Intensive Care. 2026. https://doi.org/10.1186/s40560-026-00854-x. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
@@ -69383,6 +69392,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "It starts like a cold: runny nose, sore throat, mild cough, little or no fever.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Then come strong coughing fits that are hard to stop, worse at night, with a \"whoop\" on breathing in (not everyone has this) and vomiting afterwards.",
       "src": "GOV.UK"
      },
      {

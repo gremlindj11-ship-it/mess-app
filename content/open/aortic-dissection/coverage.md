@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 51. **Agreed by two: 14.**
+- Statements written: 54. Checked by at least one checker: 51. **Agreed by two: 14.**
 - Checklist items: 44. **With an agreed statement: 7.** Partly: 9. Written but not agreed: 23. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12916025 | 2 | 0 |
 | pmc13303851 | 5 | 0 |
 | pmc10374381 | 2 | 0 |
-| pmc13116751 | 1 | 0 |
+| pmc13116751 | 2 | 0 |
 | pmc13634295 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -34,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Presentation | Neurological and limb symptoms | written, not agreed | 11 |
 | 13 | Presentation | Aortic regurgitation | nothing found |  |
 | 14 | Assessment | Clinical probability | written, not agreed | 54 |
-| 15 | Assessment | CT angiography | written, not agreed | 15 |
+| 15 | Assessment | CT angiography | written, not agreed | 15, 55 |
 | 16 | Assessment | Echocardiography | written, not agreed | 14, 15 |
 | 17 | Assessment | Role of D-dimer | partly | 16, 17 |
 | 18 | Drug treatment | Acute pain relief | written, not agreed | 37 |

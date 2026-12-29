@@ -8528,7 +8528,7 @@ const ITEMS = {
     "id": "hf-reduced-or-preserved",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What heart failure means",
+    "story_step": "Weak pump or stiff pump?",
     "stem": "A man develops heart failure after an acute coronary syndrome. His heart failure is mainly due to systolic dysfunction.",
     "task": "Which type of heart failure does this describe?",
     "options": [
@@ -8562,7 +8562,7 @@ const ITEMS = {
     "id": "hf-low-bnp-preserved",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Tests",
+    "story_step": "Can you trust a low BNP?",
     "stem": "An older woman has breathlessness and swollen ankles. Heart failure with preserved ejection fraction is suspected, but her BNP comes back below the usual diagnostic threshold.",
     "task": "How should this BNP result be read?",
     "options": [
@@ -8596,7 +8596,7 @@ const ITEMS = {
     "id": "hf-first-step-gp",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Tests",
+    "story_step": "Can you trust a low BNP?",
     "stem": "A GP sees a man with breathlessness on everyday activity and ankle swelling, and suspects heart failure.",
     "task": "What should the GP arrange?",
     "options": [
@@ -8631,7 +8631,7 @@ const ITEMS = {
     "id": "hf-which-medicine-fluid",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Treatment",
+    "story_step": "What does each treatment do?",
     "stem": "A woman with heart failure has fluid build-up with swollen ankles and tummy.",
     "task": "Which medicine is given mainly to increase urination and reduce fluid build-up?",
     "options": [
@@ -8665,7 +8665,7 @@ const ITEMS = {
     "id": "hf-what-to-tell-patient",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Treatment",
+    "story_step": "What does each treatment do?",
     "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -8700,7 +8700,7 @@ const ITEMS = {
     "id": "hf-offer-to-everyone",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Living with it",
+    "story_step": "What does each treatment do?",
     "stem": "A woman has just been diagnosed with heart failure. She is stable on medicines and asks what support she should expect.",
     "task": "What should everyone diagnosed with heart failure be offered?",
     "options": [
@@ -8734,7 +8734,7 @@ const ITEMS = {
     "id": "hf-kidneys-two-way",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "Why does the body make it worse?",
     "stem": "A man with heart failure also has chronic kidney disease, and each seems to make the other worse.",
     "task": "Which explanation fits best?",
     "options": [
@@ -8768,7 +8768,7 @@ const ITEMS = {
     "id": "hf-sba-type",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "Weak pump or stiff pump?",
     "stem": "A 78-year-old woman with obesity and chronic kidney disease has had increasing breathlessness on exertion and ankle swelling for 4 months. Echocardiography shows a normal ejection fraction with diastolic dysfunction.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -8820,7 +8820,7 @@ const ITEMS = {
     "id": "hf-sba-bnp",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Tests",
+    "story_step": "Can you trust a low BNP?",
     "stem": "An 81-year-old man has breathlessness and ankle swelling. Echocardiography suggests heart failure with preserved ejection fraction. His NT-proBNP comes back below the usual diagnostic threshold.",
     "task": "How should the NT-proBNP result be interpreted?",
     "options": [
@@ -8877,7 +8877,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Weak pump or stiff pump?"
    },
    {
     "id": "hf-ref-dysfunction",
@@ -8887,7 +8887,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Weak pump or stiff pump?"
    },
    {
     "id": "hf-pef-dysfunction",
@@ -8897,7 +8897,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Weak pump or stiff pump?"
    },
    {
     "id": "hf-ref-neuro",
@@ -8907,7 +8907,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Why does the body make it worse?"
    },
    {
     "id": "hf-type-stage",
@@ -8917,7 +8917,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Can you trust a low BNP?"
    },
    {
     "id": "hf-type",
@@ -8927,7 +8927,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "What heart failure means"
+    "story_step": "Can you trust a low BNP?"
    },
    {
     "id": "hf-iron",
@@ -8937,7 +8937,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "Why it happens"
+    "story_step": "Weak pump or stiff pump?"
    },
    {
     "id": "hf-symptoms",
@@ -8947,7 +8947,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How it shows"
+    "story_step": "Who gets missed?"
    },
    {
     "id": "hf-bnp-trigger",
@@ -8957,7 +8957,7 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "Tests"
+    "story_step": "Can you trust a low BNP?"
    },
    {
     "id": "hf-furosemide",
@@ -8967,7 +8967,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Treatment"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-candesartan",
@@ -8977,7 +8977,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Treatment"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-beta-blocker",
@@ -8987,7 +8987,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Treatment"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-devices",
@@ -8997,7 +8997,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Treatment"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-severe",
@@ -9007,7 +9007,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "Treatment"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-rehab",
@@ -9017,7 +9017,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Living with it"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-palliative",
@@ -9027,7 +9027,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "Living with it"
+    "story_step": "What does each treatment do?"
    },
    {
     "id": "hf-chagas",
@@ -9037,7 +9037,7 @@ const ITEMS = {
     "rows": [
      28
     ],
-    "story_step": "Elsewhere in the world"
+    "story_step": "Weak pump or stiff pump?"
    },
    {
     "id": "hf-older-trap",
@@ -9047,7 +9047,7 @@ const ITEMS = {
     "rows": [
      23
     ],
-    "story_step": "How it shows"
+    "story_step": "Who gets missed?"
    },
    {
     "id": "hf-bnp-trap",
@@ -9057,7 +9057,7 @@ const ITEMS = {
     "rows": [
      24
     ],
-    "story_step": "Tests"
+    "story_step": "Can you trust a low BNP?"
    }
   ]
  },

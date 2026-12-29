@@ -8,7 +8,8 @@
 // Addresses stay at the same folder level as index.html, so every relative file path keeps working.
 
 const slug = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const ROUTE_PAGES = { Today: 'today', Practice: 'practice', Gaps: 'stats', Topics: 'topics', Placement: 'placement', Profile: 'profile', Note: 'note', Look: 'look-ups' };
+const ROUTE_PAGES = { Today: 'today', Practice: 'practice', Gaps: 'stats', Topics: 'topics', Placement: 'placement', Profile: 'profile', Note: 'note', Look: 'look-ups', Games: 'games' };
+const PRAC_MODES = ['OSCE', 'Questions', 'Exam', 'Prescribing', 'Flashcards', 'Consultant', 'On call', 'Bedside', 'Pharmacy']; // every way to practise has an address: add a new one here
 const routeOn = () => !window.claude && /^https?:$/.test(location.protocol) && history.pushState;
 const routeDir = () => location.pathname.replace(/[^/]*$/, '');
 function routeNow() {
@@ -31,13 +32,32 @@ function routeRead(seg) {
   ui.tsym = null;
   const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s) || { home: 'Today', me: 'Profile', you: 'Profile', study: 'Topics', learn: 'Topics', practise: 'Practice', links: 'Today', more: 'Today', toolbox: 'Today' }[s]; // the tabs' names, now and before
   if (page) { if (page === 'Today' && /^(links|more|toolbox)$/.test(s)) setTimeout(() => act.toolbox(s === 'links' ? 'links' : 'home'), 0); ui.page = page; ui.prHome = true; ui.ways = false; ui.topic = null; ui.ptopic = null; ui.citem = null; return true; }
-  if (s.startsWith('practice-')) { const m = ['OSCE', 'Questions', 'Exam', 'Prescribing', 'Flashcards', 'Consultant'].find(x => slug(x) === s.slice(9)); ui.page = 'Practice'; ui.prHome = ui.ways = false; if (m) wayUse(m); return true; }
+  if (s.startsWith('practice-')) { const w = s.slice(9), m = PRAC_MODES.find(x => slug(x) === (w === 'golden-hour' ? 'pharmacy' : w)); ui.page = 'Practice'; ui.prHome = !m; ui.ways = false; if (m) wayUse(m); return true; }
   if (s.startsWith('topic-')) { const t = [...TOPICS.values()].find(x => !x.mine && slug(x.name) === s.slice(6)); ui.page = 'Topics'; ui.topic = t ? t.name : null; ui.ptopic = null; ui.citem = null; return true; }
   if (s.startsWith('symptom-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tsym = s.slice(8); return true; }
   if (s.startsWith('inpractice-')) { const p = [...PRACTICE.values()].find(x => slug(x.name) === s.slice(11)); ui.page = 'Topics'; ui.topic = null; ui.citem = null; ui.ptopic = p ? p.name : null; return true; }
   if (s.startsWith('map-') && typeof curNow === 'function') { const cur = curNow(); ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; if (cur) { const it = curItems(cur).find(x => slug(x.label) === s.slice(4)); ui.citem = it ? it.area + '\u0001' + it.label : null; } return true; }
   return false;
 }
+// Back closes what is open on top (a sheet, the buddy's chat on a phone) and stays on the page. While something is open there is one extra
+// step in the history, at the same address; Back uses that step up, closing it any other way takes the step away, and a page opened from it
+// takes its place. It closes as Escape does, so what refuses Escape (words pasted into an import, an exam out of time) stays open on Back too.
+const SHEET = {
+  on: () => !!(history.state && history.state.sheet), going: false, t: 0, y: 0,
+  top: () => [...document.querySelectorAll('[aria-modal="true"]')].filter(e => !e.closest('[hidden],[inert]') && e.getClientRects().length).pop() || (ui.askOpen && isPhone() && document.getElementById('app')) || null,
+  check: () => {
+    if (SHEET.going || document.querySelector('.ecgv,.skcard')) return; // those two keep their own step
+    clearTimeout(SHEET.t); if (SHEET.top()) { if (!SHEET.on()) try { history.pushState({ mess: 1, sheet: 1 }, ''); } catch (e) { } return; }
+    if (SHEET.on()) SHEET.t = setTimeout(() => { if (SHEET.on() && !SHEET.top()) { SHEET.going = true; SHEET.y = scrollY; history.back(); setTimeout(() => { SHEET.going = false; }, 500); } }, 60); // one sheet may be about to open another
+  },
+  back: (e) => {
+    if (SHEET.going) { SHEET.going = false; e.stopImmediatePropagation(); const y = SHEET.y, put = () => { if (Math.abs(scrollY - y) > 1) scrollTo({ top: y, behavior: 'instant' }); }; put(); requestAnimationFrame(put); SHEET.check(); return; } // the browser puts back where the page was when the sheet opened, and it may have moved since
+    const m = !SHEET.on() && !document.querySelector('.ecgv,.skcard') && SHEET.top(); if (!m) return;
+    e.stopImmediatePropagation(); (m.contains(document.activeElement) ? document.activeElement : m).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+    if (SHEET.top() === m && m.id !== 'app' && !m.closest('#lecbox,.exsheet')) { const x = m.querySelector('[aria-label^="Close"]'); if (x) x.click(); }
+    setTimeout(SHEET.check, 0);
+  }
+};
 let ROUTE_LAST = null;
 // The browser tab says which page this is. A student's own topic stays "Your topic", like its address.
 const TITLES = { Practice: 'Practise', Gaps: 'How it’s going', Topics: 'Learn', Placement: 'Placement', Profile: 'You', Games: 'Games', Note: 'Quick note', Look: 'To look up' };
@@ -56,11 +76,12 @@ Object.assign(act, {
     toast(await copyText(url) ? 'Link copied. Paste it to a friend.' : 'Couldn’t copy. The link is ' + url);
   }
 });
-function routeSync() { const says = titleNow(); if (document.title !== says) document.title = says; if (!routeOn()) return; const want = routeDir() + routeNow(); if (location.pathname === want || ROUTE_LAST === want) return; ROUTE_LAST = want; try { history.pushState({ mess: 1 }, '', want); } catch (e) { } }
+function routeSync() { const says = titleNow(); if (document.title !== says) document.title = says; if (!routeOn()) return; const want = routeDir() + routeNow(); if (location.pathname === want || ROUTE_LAST === want) return; ROUTE_LAST = want; try { history[SHEET.on() ? 'replaceState' : 'pushState']({ mess: 1 }, '', want); } catch (e) { } }
 if (routeOn()) {
   const seg = location.pathname.split('/').pop();
   // A shared link (like /app/topic-copd) opens that screen even on a first visit, instead of the welcome page.
   // Nothing is saved as "set up": opening Mess itself later still shows the welcome and setup.
   if (seg && seg !== 'index.html' && !/\.[a-z0-9]+$/i.test(seg)) { if (!db.setupDone && /^(topic|map|inpractice|symptom)-/.test(slug(seg))) ui.guest = true; if (!routeRead(seg)) ui.guest = false; }
+  addEventListener('popstate', SHEET.back, true); new MutationObserver(SHEET.check).observe(document.body, { childList: true, subtree: true });
   addEventListener('popstate', () => { ROUTE_LAST = location.pathname; routeRead(location.pathname.split('/').pop()); ui.from = null; ui.askOpen = false; ui.tbx = null; render(); });
 }

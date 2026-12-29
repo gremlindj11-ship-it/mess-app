@@ -7,7 +7,15 @@ const hhmm = (n) => String(Math.floor(n / 60)).padStart(2, '0') + ':' + String(n
 const todayKey = () => { const d = new Date(); return d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); };
 function readICS(text) { const lines = text.replace(/\r?\n[ \t]/g, '').split(/\r?\n/), out = []; let ev = null; lines.forEach(l => { if (l === 'BEGIN:VEVENT') ev = {}; else if (l === 'END:VEVENT') { if (ev && ev.dt && ev.sum) out.push(ev); ev = null; } else if (ev) { if (l.startsWith('SUMMARY')) ev.sum = l.slice(l.indexOf(':') + 1).replace(/\\,/g, ','); if (l.startsWith('DTSTART')) ev.dt = l.slice(l.indexOf(':') + 1); if (l.startsWith('DTEND')) ev.end = l.slice(l.indexOf(':') + 1); } }); const local = (v) => { const m = v.match(/(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})/); if (!m) return null; return v.endsWith('Z') ? new Date(Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5])) : new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5]); }; return out.map(e => { const a = local(e.dt); if (!a) return null; const k = a.getFullYear() + String(a.getMonth() + 1).padStart(2, '0') + String(a.getDate()).padStart(2, '0'); if (k !== todayKey()) return null; const b = e.end ? local(e.end) : null, start = a.getHours() * 60 + a.getMinutes(); return { start, end: b ? b.getHours() * 60 + b.getMinutes() : start + 60, label: e.sum, date: k }; }).filter(Boolean); }
 // ---------- shared
-const lowest = () => db.scores.slice().sort((a, b) => a[1] - b[1])[0];
+// Every area with a score: a result you added, or else your last 50 answers in that area in Mess, once there are five.
+const SCORE_FROM = 5, SCORE_FINE = 80; // at 80% and up, Home does not nudge you to practise your lowest area
+const areaScores = () => {
+  const out = new Map(db.scores), c = {}, h = db.history || [];
+  for (let i = h.length - 1; i >= 0; i--) { const x = h[i], a = x && x.topic; if (!a || out.has(a)) continue; const r = c[a] = c[a] || [0, 0]; if (r[1] < 50) { r[1]++; if (x.ok) r[0]++; } }
+  const real = new Set(areas()); Object.entries(c).forEach(([a, [ok, n]]) => { if (n >= SCORE_FROM && real.has(a)) out.set(a, Math.round(ok / n * 100)); });
+  return [...out];
+};
+const lowest = () => areaScores().sort((a, b) => a[1] - b[1])[0];
 const reminders = () => db.memory.filter(m => m.folder === 'Mnemonics and teaching points');
 // ---------- today
 const DOODLE = { play: '<path d="M4 21V8l8-5 8 5v13"/><path d="M10 21v-6h4v6M12 7v4M10 9h4"/>', email: '<rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/>', calendar: '<rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M9 3v4M15 3v4M8 14h2M14 14h2"/>', exam: '<circle cx="12" cy="13" r="8"/><path d="M12 8v5l3 2M9 2.5h6"/>', lowest: '<path d="M4 20V4M4 20h16M8 9l4 3 3-2 5 6"/>', lastcase: '<path d="M4 7h6l2 2h8v10H4z"/>', station: '<path d="M6 3v6a5 5 0 0 0 10 0V3"/><path d="M11 14v3a4 4 0 0 0 8 0v-3"/>', fix: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/>', missed: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>', cards: '<rect x="3" y="6" width="14" height="12" rx="1.5"/><path d="M7 3h14v12"/>', reminders: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5.9 1.1.9 1.8h5.2c0-.7.3-1.3.9-1.8A6 6 0 0 0 12 3Z"/>', pickup: '<path d="M4 12h12M12 6l6 6-6 6"/>', day: '<path d="M3 8h18M3 16h18M7 8v8M13 8v8M18 8v8"/>', plan: '<path d="m4 6 1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6.5h9M11 12.5h9M11 18.5h9"/>' };
@@ -55,21 +63,22 @@ const iosDevice = () => /iPad/.test(navigator.userAgent) || navigator.platform =
 // "Carry on": the one filled button on Home, and where it goes. In order: a question set or OSCE station left part-way,
 // the story step you last read, questions missed before today, cards that are due. The first is the button; the others are quiet links under it.
 // Nothing to carry on: a new student gets one finished story to start on (firstStory), anyone else "Pick a topic". A section you can remove with ×, like the others.
-// The story a new student starts on, so the first tap is something to read and not a list of 400. The first one here that is live: finished
-// from symptoms to treatment, short steps, and the topic Practice's first questions are on too (buildup.js). Null once they have done anything.
-const FIRST_STORIES = ['Acute coronary syndrome', 'Sepsis', 'Epilepsy'];
+// The story a new student starts on, so the first tap is something to read and not a list of 400. The first one here that is live, complete
+// (topicDone) first, short steps, and it has its own questions. Not Acute coronary syndrome or Epilepsy until their treatment is in
+// (28 Dec 2026). Null once they have done anything.
+const FIRST_STORIES = ['Giant cell arteritis', 'Sepsis', 'Cholecystitis'];
 const newHere = () => !(db.history || []).length && !(db.cards || []).length && !Object.keys(db.storyAt || {}).length;
-function firstStory() { const n = newHere() && !(db.resume && db.resume.n) && FIRST_STORIES.find(x => TOPICS.has(x) && topicReady(x)); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
+function firstStory() { const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x)), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
 function carryList() {
   const out = [], q = ui.q || {};
-  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: `${q.i + 1} of ${n}`, frac: q.i / n }); }
+  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: qAt(pool()), frac: q.i / n }); }
   { const e = typeof examLive === 'function' && examLive(); if (e) out.push({ a: 'examback', v: '', t: 'Your exam', sub: `${Object.keys(e.pick || {}).length} of ${e.ids.length} answered, clock stopped`, frac: Object.keys(e.pick || {}).length / e.ids.length }); }
   if (ui.o && ui.o.stage === 'live' && ui.o.st) out.push({ a: 'sessgo', v: 'OSCE', t: 'OSCE station', sub: 'Under way', frac: -1 });
   const r = db.resume, t = r && r.n && TOPICS.has(r.n) ? r.n : '', st = t && typeof storyGet === 'function' ? storyGet(t) : null;
   const steps = st && (typeof storyOn !== 'function' || storyOn(t)) ? storySteps(st).length : 0, at = Math.min((r && r.step || 0) + 1, steps);
   if (t) out.push({ a: 'pickup', v: '', t, sub: steps ? `Story, step ${at} of ${steps}` : '', frac: steps ? (at - 1) / steps : -1 });
   const back = missedBack().length; if (back) out.push({ a: 'missedback', v: '', t: `${back} ${back === 1 ? 'question' : 'questions'} to try again`, sub: `You missed ${back === 1 ? 'it' : 'them'} last time`, frac: -1, ic: 'back' });
-  const due = db.todayOn.cards ? 0 : (db.cards || []).filter(c => (c.due || 0) <= Date.now()).length;
+  const due = db.todayOn.cards ? 0 : (db.cards || []).filter(cardIsDue).length;
   if (due) out.push({ a: 'goto', v: 'Practice/Flashcards', t: `${due} ${due === 1 ? 'card' : 'cards'} due`, sub: 'Review them', frac: -1 });
   return out;
 }
@@ -117,7 +126,7 @@ function resumeNote() {
 // The place itself: step k of the open topic, last when it is the story's last step.
 function storyPlace(k, last) {
   if (last && typeof petDid === 'function') petDid('story'); // read to its last step: kept even if the student then scrolls back up (the place moves, this does not)
-  if (last && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
+  if (last && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; if (typeof predRead === 'function') predRead(ui.topic); clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
   if (!db.storyAt || typeof db.storyAt !== 'object' || Array.isArray(db.storyAt)) db.storyAt = {}; const at = db.storyAt;
   if (!db.resume || db.resume.n !== ui.topic || k !== db.resume.step || at[ui.topic] !== k) { db.resume = { n: ui.topic, step: k }; at[ui.topic] = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
 }
@@ -167,7 +176,7 @@ function startHere(all) {
 // One task in the plan, and the one Mess adds for the weakest area (Plan here; Today on a phone, phonehome.js).
 const taskRow = (t, i) => { const r = taskRoute(t); return `<div class="task ${t.done ? 'done' : ''}" data-id="${i}"><button class="taskb" data-a="tasktoggle" data-v="${i}" aria-pressed="${t.done}"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">${esc(t.t)}</span>${t.sub ? `<br><small class="m">${esc(t.sub)}</small>` : ''}</span></button>${r && !t.done ? `<button class="taskgo" data-a="taskgo" data-v="${r}" title="Open ${esc(r.replace('/', ': '))}">Go →</button>` : ''}</div>`; };
 const taskLater = (t) => /^\d{8}$/.test(t.day || '') && t.day > todayKey(); // a to-do put on a later day waits for it
-const lowTaskOn = (low) => !!low && db.lowSkip !== todayKey() + low[0] && !db.tasks.some(t => t.t.includes(low[0]));
+const lowTaskOn = (low) => !!low && low[1] < SCORE_FINE && db.lowSkip !== todayKey() + low[0] && !db.tasks.some(t => t.t.includes(low[0]));
 const lowTask = (low) => `<div class="task"><button class="taskb" data-a="lowstrike"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">Practise ${esc(low[0])}</span><br><small class="m">Your lowest score: ${low[1]}%</small></span></button><button class="taskgo" data-a="taskgo" data-v="Practice/Questions">Go →</button></div>`;
 // The laptop's Home (js/home/): fetched when a computer first opens Mess, never on a phone. Until it is here Home is a heading; if it can't be
 // fetched, or the student went back to the old Home (db.lh.old), the page below is Home as before.

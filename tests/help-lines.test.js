@@ -14,7 +14,7 @@ const { tmpdir } = require('node:os');
   for (const m of unshown(open, stories, list)) bad.push(`${m.folder} (${m.source_id} ${m.source_at}): an agreed help fact that the live story does not show and the list does not name. Put it in the story, or record it with node tools/help-lines.mjs --unshown "<why>"`);
   for (const h of back(open, stories, list)) bad.push(`${h.folder} (${h.source_id} ${h.source_at}): the live story shows this line again; clear its removed_why so it is guarded`);
   // a line deleted from the list would hide a loss: the list only grows, or a line gets a removed_why
-  if (list.length < 57) bad.push(`the list has only ${list.length} lines; it had 57 on 26 Dec 2026. Take a line off with removed_why, never by deleting it`);
+  if (list.length < 58) bad.push(`the list has only ${list.length} lines; it had 58 on 28 Dec 2026. Take a line off with removed_why, never by deleting it`);
   // 2. made-up topics: the check must catch a lost line, let a line go with a reason, and follow a row whose number moved
   const t = mkdtempSync(join(tmpdir(), 'help-')), head = 'subject,relation,object,source_id,source_at';
   const topic = (folder, name, rows) => { mkdirSync(join(t, folder)); writeFileSync(join(t, folder, 'story.json'), JSON.stringify({ topic: name })); writeFileSync(join(t, folder, 'statements.csv'), head + '\n' + rows.join('\n') + '\n'); };

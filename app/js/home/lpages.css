@@ -80,7 +80,8 @@ body.lppage .work>.sheet{flex:1 1 0;min-height:0;padding:clamp(14px,2.4vh,26px) 
 .lpbar>div{min-width:0}
 .lpshut{width:36px;height:36px;display:grid;place-items:center;flex:none;border:0;border-radius:50%;background:none;color:var(--text);cursor:pointer}
 .lpshut:hover{background:var(--tint)}
-.lpseg{display:flex;gap:4px}
+.lpseg{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+.lpchart .lpseg .seg{padding-inline:9px}
 .lpmiss{margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.4}
 .lpbar+.lpmiss{border-top:0}
 .lp1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

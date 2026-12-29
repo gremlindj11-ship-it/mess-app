@@ -289,7 +289,7 @@ button,.btn,summary{touch-action:manipulation;-webkit-tap-highlight-color:transp
 /* The end: one calm navy band, the three facts as one row, Open Mess, and Nox. */
 .end{position:relative;margin-block:clamp(40px,5vw,64px)}.endin{background:var(--navy);color:var(--on);border-radius:28px;padding:clamp(28px,4vw,48px);text-align:center}
 .endin h2{margin:0 0 18px;font:700 var(--d2,clamp(30px,5vw,52px))/1.05 var(--display);letter-spacing:-.03em;color:var(--on)}
-.endfacts{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px}.endfacts li{display:flex;align-items:center;gap:8px;color:#D5DCEA}.endfacts b{font-weight:600}.endfacts .fpx svg{width:26px;height:26px}
+.endfacts{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px}.endfacts li{display:flex;align-items:center;gap:8px;color:#D5DCEA}.endfacts b{font-weight:600}.endfacts .fpx{flex:none}.endfacts .fpx svg{width:24px;height:24px}
 .end .petnox{position:absolute;right:clamp(12px,3vw,40px);bottom:14px;margin:0}.end .petnox .bub{margin-bottom:40px}.end .petnox .bub{background:var(--surface);color:var(--text)}
 @media (max-width:900px){.end .petnox{position:static;justify-content:flex-end;margin-top:10px}}
 /* 20:48 Sofia: the features are "super good but need to consider how we show it properly": all four at once, no tabs. */
@@ -299,7 +299,7 @@ button,.btn,summary{touch-action:manipulation;-webkit-tap-highlight-color:transp
 @media (max-width:900px){.knows .views{grid-template-columns:1fr}}
 .knows .views{background:none;border:0;padding:0;min-height:0}.knows .v,.knows .v[hidden]{display:grid;background:var(--surface);border-radius:22px;padding:22px}
 @media (max-width:520px){.knows .views{min-height:0}}
-@media (max-width:900px){.endfacts{flex-direction:column;align-items:center;gap:8px}}
+@media (max-width:900px){.endfacts{flex-direction:column;align-items:flex-start;gap:10px;width:max-content;max-width:100%;margin:0 auto 24px;text-align:left}.endfacts li{font-size:16px;line-height:1.4}}
 
 /* 14 Dec: every section pet sits on its kicker line, top right, at one size; no empty gap under 'Then it plans around you' */
 .how{position:relative}.how .petlub{position:absolute;right:0;top:clamp(32px,5vw,64px);margin:0}.how .petlub .bub{order:-1;border-radius:14px 14px 3px 14px}.how .petlub img,.web .petzip img{width:56px;height:63px}.knows h2{min-height:0}

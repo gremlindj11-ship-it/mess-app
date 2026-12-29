@@ -68,6 +68,28 @@ const itemRec = (n, id) => { const L = itemLog(), l = L[itemKey(n, id)]; if (Arr
   return qs.some(q => q && q.id === raw) || !Array.isArray(old) ? null : old; };
 function itemLogged(n, id, ok) { const L = itemLog(), k = itemKey(n, id); L[k] = [...(itemRec(n, id) || []), { d: new Date().toISOString().slice(0, 10), ok: !!ok }].slice(-5); save(); }
 const itemLast = (n, id) => { const l = itemRec(n, id); return Array.isArray(l) && l.length ? l[l.length - 1] : null; };
+// A card for "tomorrow" is there when you wake up, not 24 hours later to the minute: one due at any time today counts from the
+// morning (days turn over at 4 am, for late nights). One you already turned today keeps its exact time, such as "again in 10 minutes".
+const cardDay = (t) => new Date(t - 4 * 36e5).toDateString();
+const cardIsDue = (c) => { const now = Date.now(), due = c.due || 0, last = c.fs && c.fs.last_review; return due <= now || cardDay(due) === cardDay(now) && !(last && cardDay(+new Date(last)) === cardDay(now)); };
+// More than 25 due (back after a while away): Flashcards hands them over 20 at a time, the likeliest forgotten first, and says so.
+// Picking a topic, a short deck from the buddy, or "All of them" leaves the deck whole. ui.kset = the ids in this handful.
+const cardSet = () => typeof petPlan === 'function' && petPlan().cards || 20;
+function cardDeck() {
+  const due = cardsDue(); if (ui.kt || ui.kids || ui.kall) return due; if (!ui.kset && due.length > 25) ui.kset = due.slice(0, cardSet()).map(c => c.id);
+  return ui.kset ? due.filter(c => ui.kset.includes(c.id)) : due;
+}
+const cardNow = () => (ui.page === 'Practice' ? cardDeck() : cardsDue())[0]; // Home's own card box goes through them all
+// A card's topics, worked out once: reading them all again on every flip was the slow part with a big deck.
+const CARD_TOPICS = new WeakMap();
+const cardTopics = (c) => { const k = TOPICS.size + '|' + c.f + '|' + c.b + '|' + (c.topic || ''), had = CARD_TOPICS.get(c); if (had && had[0] === k) return had[1]; const l = topicsIn(c.f + ' ' + c.b + ' ' + (c.topic || '')); CARD_TOPICS.set(c, [k, l]); return l; };
+// One line to pick a topic, instead of a button for each.
+function cardPick(ts, due) {
+  const n = {}; due.forEach(c => new Set(cardTopics(c)).forEach(t => { n[t] = (n[t] || 0) + 1; }));
+  return `<label class="row" style="gap:8px;margin:0 0 12px;flex-wrap:nowrap;max-width:360px"><span class="s m">Topic</span><select class="f grow" data-ktpick style="min-width:0"><option value="">Everything due</option>${ts.slice().sort((a, b) => a.localeCompare(b)).map(t => `<option value="${esc(t)}"${ui.kt === t ? ' selected' : ''}>${esc(t)}${n[t] ? ` (${n[t]} due)` : ''}</option>`).join('')}</select></label>`;
+}
+document.addEventListener('change', (e) => { if (e.target.matches && e.target.matches('[data-ktpick]')) { act.ktset(e.target.value); const s = document.querySelector('[data-ktpick]'); if (s) s.focus({ preventScroll: true }); } });
+Object.assign(act, { kmore: () => { ui.kset = null; ui.flip = false; render(); }, kall: () => { ui.kall = true; ui.kset = null; ui.flip = false; render(); } });
 // Questions whose latest answer was wrong. Home offers the ones missed before today (missedBack), ten at most and the longest-waiting first;
 // one missed again today waits until tomorrow. This only offers them sooner: buildup.js still brings the step back at 3 and 7 days.
 const missedQs = () => Object.keys(itemLog()).length ? allQs().filter(q => { const l = q.item && itemLast(q.item.n, q.item.id); return !!l && !l.ok; }) : [];
