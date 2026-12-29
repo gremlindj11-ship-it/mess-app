@@ -1,0 +1,59 @@
+/* The student's own things on top of a topic (yours.js) */
+.yours,.lsyo,.yomark{--yo:color-mix(in srgb,var(--soft) 30%,var(--surface))}
+.yours{margin:0 0 20px;padding:12px;border-radius:var(--r-card);background:var(--yo)}
+.yohead{display:flex;align-items:center;justify-content:space-between;padding:0 0 8px 4px}
+.yohead h2{margin:0;font-size:19px}
+.yohead .ib{width:44px;height:44px;margin:-6px -6px -6px 0;display:grid;place-items:center}
+.yotiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+.yotile{display:grid;justify-items:center;align-content:center;gap:1px;min-height:84px;padding:8px 2px;border:0;border-radius:var(--r-ctl);background:var(--surface);color:var(--text);font:inherit;font-size:13px;line-height:1.25;text-align:center;cursor:pointer}
+.yotile b{font:800 21px/1.15 'Bricolage Grotesque',sans-serif}
+.yotile[aria-expanded=true]{background:var(--soft);color:var(--text)}
+.yoopen{padding:10px 4px 0;animation:yoin .2s ease-out}
+@keyframes yoin{from{opacity:0;transform:translateY(-5px)}}
+.yorow{display:flex;gap:12px;align-items:flex-start;width:100%;min-height:48px;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;font-size:15px;line-height:1.35;text-align:left}
+button.yorow{cursor:pointer}
+.yorow:first-child{border-top:0}
+.yorow>svg{flex:none}
+.yorow>span{flex:1;min-width:0;overflow-wrap:anywhere}
+.yorow b{font-weight:600}
+.yorow small{display:block;margin-top:2px;color:var(--muted);font-size:14px}
+.yorow i{flex:none;align-self:center;display:grid;place-items:center;color:var(--muted)}
+.yorow .yoplay{width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--on)}
+.yonotes h3,.yours .yolook h3{margin:10px 0 4px;font:600 14px Geist,sans-serif;letter-spacing:0;color:var(--muted)}
+.yonotes ul{margin:0 0 6px;padding-left:20px}
+.yocards{display:grid}
+.yocards .lp{font-size:15px}
+.yoall{justify-self:start;min-height:40px;font-size:15px}
+.yoacts{gap:8px;margin-top:8px;align-items:center}
+.yotry{margin:6px 0 4px}
+.yoadd{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:6px;margin-bottom:8px}
+.yoadd>span{display:grid;place-items:center}
+.yoadd>button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 8px;border:0;border-radius:var(--r-ctl);background:var(--surface);color:var(--text);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.yonone{padding:4px 6px 4px 12px}
+.yoslim{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0;border:0;background:none;color:var(--text);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.yoslim b{font-weight:600}.yoslim span{flex:1;min-width:0;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yoslim svg{flex:none;margin:0 8px}
+.yonone .yoadd{margin:4px 6px 8px 0}
+.yours .tform{margin-top:10px}
+/* a topic Mess hasn't written */
+.yofull{columns:320px;column-gap:12px;padding:0;background:none}
+.yofull .yorow>svg{display:none}
+.yofull>*{margin:0 0 12px;break-inside:avoid}
+.yofull .ynotes{background:var(--yo)}
+.yofull .ynotes h2{font-size:19px}
+.yosec{padding:14px 16px;border-radius:var(--r-card);background:var(--yo)}
+.yosec h2{display:flex;align-items:center;gap:9px;margin:0 0 4px;font-size:19px}
+.yofull .yoadd>button{background:var(--yo)}
+/* on a step */
+.yomark{display:inline-flex;align-items:center;gap:6px;min-height:36px;margin:0 0 10px;padding:0 13px 0 9px;border:0;border-radius:99px;background:var(--yo);color:var(--text);font:500 14px Geist,sans-serif;cursor:pointer}
+.yomark svg{width:18px;height:18px}
+/* a column beside the story */
+.lsy .lptwo{grid-template-columns:minmax(212px,23%) minmax(0,1fr) minmax(280px,27%)}
+.lsyo{min-height:0;overflow:auto;scrollbar-width:thin;background:var(--yo);padding-bottom:16px}
+.lsyo .yotile{font-size:12px}
+.lsyo .yours{margin:0;border-radius:0;padding:14px}
+.lsyo .lsyon{margin:0 18px;padding-top:4px}
+.lsyo .lsyon h3{margin:12px 0 6px;font:600 15px Geist,sans-serif;color:var(--text)}
+.lsy .lsb{float:none;width:auto;margin:0}
+@media(prefers-reduced-motion:reduce){.yoopen{animation:none}}
+@media print{.yours{break-inside:avoid}.yohead .ib,.yoadd,.yoacts,.yotry{display:none}}
