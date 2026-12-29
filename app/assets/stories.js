@@ -330,11 +330,12 @@ const STORIES = {
         'Pelvic inflammatory disease (PID) is an infection of the womb, fallopian tubes and ovaries that can affect anyone with a womb, and is easily treated with antibiotics if diagnosed early [NHS]',
         'PID is usually caused by sexually transmitted infections such as chlamydia and gonorrhoea, but can also be caused by common bacteria that live in the vagina [NHS]',
         { t: 'PID from vaginal bacteria is more likely after previous PID, a birth or miscarriage, or a coil, hysteroscopy, abortion or other procedure that opens the cervix. [NHS]', full: 'PID from vaginal bacteria is more likely after previous PID, a previous birth or miscarriage (which can damage the cervix), or having a coil (IUD or IUS) fitted, a hysteroscopy, an abortion or any other procedure that opens the cervix' }] },
-      { h: 'Symptoms', section: 'Presentation', rows: [3, 4, 5, 7], pts: [
+      { h: 'Symptoms', section: 'Presentation', rows: [3, 4, 5, 7, 38], pts: [
         'Some people with pelvic inflammatory disease have no symptoms [NHS]',
         { t: 'Symptoms may include pelvic or lower tummy pain, deep pain during sex, unusual heavy or painful periods, bleeding between periods or after sex, and unusual discharge. [NHS]', full: 'Symptoms of PID may include pain in the pelvis or lower tummy, pain deep inside during sex, heavy or painful periods that are unusual for the person, bleeding between periods or after sex, and vaginal discharge that looks, smells or feels unusual' },
         'Symptoms of PID may start quickly over a few days, or develop slowly and get worse over time [NHS]',
-        { t: 'Call 999 or go to A&E for severe or worsening pelvic pain, pain with heavy vaginal bleeding, sudden intense lower tummy pain, pain under the right ribs and shoulder, faintness, a very high temperature, or vomiting or feeling very unwell. [NHS]', full: 'Someone with possible PID should call 999 or go straight to A&E if they have pelvic pain that is severe, getting worse or hurts on moving or touching, pelvic pain with heavy vaginal bleeding, sharp sudden intense lower tummy pain, pain under the right ribs and in the right shoulder, dizziness or faintness, a very high temperature or feeling hot, cold or shivery, or nausea, vomiting or feeling very unwell' }] },
+        { t: 'Call 999 or go to A&E for severe or worsening pelvic pain, pain with heavy vaginal bleeding, sudden intense lower tummy pain, pain under the right ribs and shoulder, faintness, a very high temperature, or vomiting or feeling very unwell. [NHS]', full: 'Someone with possible PID should call 999 or go straight to A&E if they have pelvic pain that is severe, getting worse or hurts on moving or touching, pelvic pain with heavy vaginal bleeding, sharp sudden intense lower tummy pain, pain under the right ribs and in the right shoulder, dizziness or faintness, a very high temperature or feeling hot, cold or shivery, or nausea, vomiting or feeling very unwell' },
+        'Someone who has symptoms of PID and is, or might be, pregnant should ask for an urgent GP appointment or get help from NHS 111 [NHS]'] },
       { h: 'Examination', section: 'Investigations', rows: [8, 9, 10], bridge: 'A GP assessing possible PID will ask about symptoms.', pts: [
         { t: 'A GP will ask about symptoms, partners, contraception and pregnancy, and may arrange a blood test, pregnancy test or ultrasound, or refer to a sexual health clinic. [NHS]', full: 'A GP assessing possible PID will ask about symptoms, recent sexual partners, contraception and possible pregnancy, and may arrange a blood test, pregnancy test or ultrasound scan, or a referral to a sexual health clinic' },
         'Examination for PID includes feeling the tummy and pelvis, and may include a speculum check inside the vagina, as in cervical screening, to take samples of discharge for testing [NHS]',
@@ -637,7 +638,7 @@ const STORIES = {
       { t: 'Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children. 2026. https://doi.org/10.3390/children13050670. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children13050670' },
       { t: 'Duminuco A, Del Fabro V, De Luca P et al. Emergencies in Hematology: Why, When and How I Treat?. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13247572. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13247572' }
     ],
-    must: ['Acute chest syndrome: spotting it and treating it'],
+    must: ['Acute chest syndrome: spotting it and treating it', 'Hydroxycarbamide and pregnancy'],
     gaps: [
       { t: 'The main symptoms and when they start' },
       { t: 'Screening in pregnancy' }
@@ -936,9 +937,10 @@ const STORIES = {
         'Gestational diabetes can cause problems for mother and baby in pregnancy and after birth, but early detection and good management can lower the risks [NHS]',
         { t: 'Gestational diabetes can lead to low blood sugar or jaundice in the newborn, rarely stillbirth, and raises the mother\'s future risk of type 2 diabetes. [NHS]', full: 'Gestational diabetes can also lead to low blood sugar or jaundice in the newborn, sometimes needing hospital treatment, and rarely stillbirth; it also raises the mother\'s future risk of type 2 diabetes' },
         'Despite the condition, most pregnancies in women with gestational diabetes are otherwise normal, with healthy babies [NHS]'] },
-      { h: 'Lowering blood sugar', section: 'Management', rows: [15, 16], pts: [
+      { h: 'Lowering blood sugar', section: 'Management', rows: [15, 16, 29], pts: [
         'In gestational diabetes, controlling blood sugar lowers the chance of pregnancy problems, and a blood sugar testing kit is given to monitor treatment [NHS]',
-        { t: 'Diet changes and more activity (walking, swimming, prenatal yoga, after telling the midwife or doctor) may lower blood sugar, with tablets or insulin if not enough. [NHS]', full: 'Blood sugar in gestational diabetes may be lowered by diet changes and more activity, such as walking, swimming or prenatal yoga (after telling the midwife or doctor about a new activity), with tablets or insulin injections if these are not enough' }] },
+        { t: 'Diet changes and more activity (walking, swimming, prenatal yoga, after telling the midwife or doctor) may lower blood sugar, with tablets or insulin if not enough. [NHS]', full: 'Blood sugar in gestational diabetes may be lowered by diet changes and more activity, such as walking, swimming or prenatal yoga (after telling the midwife or doctor about a new activity), with tablets or insulin injections if these are not enough' },
+        'When lifestyle changes alone do not bring blood glucose to target in gestational diabetes, UK guidance recommends offering metformin [Gallagher 2024]'] },
       { h: 'After the birth', rows: [18, 20, 21], pts: [
         'Gestational diabetes normally goes away after birth, but women who had it are more likely to get it in future pregnancies and to develop type 2 diabetes [NHS]',
         { t: 'After gestational diabetes, see a GP without waiting for the next test if symptoms of high blood sugar appear, such as thirst, passing urine more often and a dry mouth. [NHS]', full: 'Women who had gestational diabetes should see their GP without waiting for their next test if they get symptoms of high blood sugar, such as increased thirst, passing urine more often and a dry mouth' },
@@ -951,7 +953,8 @@ const STORIES = {
       'Gestational diabetes normally goes away after birth, but women who had it are more likely to get it in future pregnancies and to develop type 2 diabetes.'
     ],
     sources: [
-      { t: 'Overview - Gestational diabetes, www.nhs.uk (updated 2022-12-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gestational-diabetes/' }
+      { t: 'Overview - Gestational diabetes, www.nhs.uk (updated 2022-12-08). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gestational-diabetes/' },
+      { t: 'Gallagher C, Hill J. Gestational Diabetes Mellitus Prevention: A Commentary. The practising midwife. 2024. https://doi.org/10.55975/TPDP7486. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.55975/TPDP7486' }
     ],
     must: ['When insulin is started straight away'],
     gaps: [

@@ -1014,7 +1014,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 |---|---|---|---|
 | Anaemia | related in the topic web | Acute coronary syndrome, Angina, Chronic kidney disease, Coeliac disease, Diverticulitis, Heart failure, Inflammatory bowel disease, Iron deficiency anaemia, Rheumatoid arthritis, Sickle cell disease, Systemic lupus erythematosus | 17 (9) |
 | Influenza | related in the topic web | Acute coronary syndrome, Addison's disease, Bronchiolitis, Meningitis, Otitis media, Pericarditis, Sickle cell disease, Tonsillitis, Upper respiratory tract infection, Vertigo | 13 (8) |
-| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 12 (5) |
+| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 13 (5) |
 | Dementia | related in the topic web | Brain tumours, Hypertension, Parkinson's disease, Peripheral arterial disease, Sepsis, Urinary tract infection | 12 (4) |
 | Falls | related in the topic web | Bipolar disorder, Diabetes type 2, Epilepsy, Parkinson's disease, Pulmonary embolism, Respiratory failure | 9 (4) |
 | Irritable bowel syndrome | related in the topic web | Appendicitis, Coeliac disease, Diverticulitis, Endometriosis, Inflammatory bowel disease | 5 (2) |
@@ -1147,11 +1147,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (488): rejected, kept so they are not suggested again
+## Held links (489): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 367 |
+| rejected L1: the row names both but says nothing about how they relate | 368 |
 | rejected L1: no relationship words in the quote | 99 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |
 | rejected L3: The quote lists atrial fibrillation as a complication of 'heart valve disease' g | 1 |

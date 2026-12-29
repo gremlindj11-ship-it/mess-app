@@ -14117,6 +14117,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-cf0d61aa547437f1",
+      "topic": "Gestational diabetes",
+      "step": "management",
+      "text": "When lifestyle changes alone do not bring blood glucose to target in gestational diabetes, UK guidance recommends offering metformin.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gallagher C, Hill J. Gestational Diabetes Mellitus Prevention: A Commentary. The practising midwife 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC7616812",
+      "checked_on": "2026-12-29",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3cd13ddb436f2f2b",
       "topic": "Gestational diabetes",
       "step": "pathophysiology",
@@ -18414,6 +18427,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11239491",
+      "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f7cb015a6f63c9a8",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "The British and Irish Hypertension Society says spironolactone should be the fourth-line drug of choice in resistant hypertension; if adding it is not tolerated or is contraindicated (e.g. clinically significant hyperkalaemia), referral to a hypertension specialist for advice on alternative agents should be considered.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -22979,6 +23005,19 @@ const EVIDENCE = {
       "topic": "Pelvic inflammatory disease",
       "step": "investigations",
       "text": "A GP assessing possible PID will ask about symptoms, recent sexual partners, contraception and possible pregnancy, and may arrange a blood test, pregnancy test or ultrasound scan, or a referral to a sexual health clinic.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Pelvic inflammatory disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-113d40d690c288f3",
+      "topic": "Pelvic inflammatory disease",
+      "step": "management",
+      "text": "Someone who has symptoms of PID and is, or might be, pregnant should ask for an urgent GP appointment or get help from NHS 111.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Pelvic inflammatory disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",

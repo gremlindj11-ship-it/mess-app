@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 113. Checked by at least one checker: 108. **Agreed by two: 59.**
-- Checklist items: 57. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 14. Nothing found in the sources: 3.
+- Statements written: 114. Checked by at least one checker: 109. **Agreed by two: 60.**
+- Checklist items: 57. **With an agreed statement: 37.** Partly: 4. Written but not agreed: 13. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-high-blood-pressure | 7 | 5 |
-| bihs-2025-resistant | 37 | 18 |
+| bihs-2025-resistant | 38 | 19 |
 | bihs-2024-young-onset | 21 | 11 |
 | bihs-2025-thresholds-targets | 6 | 2 |
 | bihs-2024-referral-management | 7 | 5 |
@@ -55,11 +55,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 27 | Drug treatment | When to start drug treatment | written, not agreed | 58, 59, 60, 61 |
 | 28 | Drug treatment | First drug: which class, by age, ethnicity and diabetes | partly | 62, 63, 111, 112 |
 | 29 | Drug treatment | Steps 2 and 3: combinations | partly | 64, 65, 74, 113 |
-| 30 | Drug treatment | Step 4: spironolactone, then alpha or beta blocker | agreed | 66, 67, 68, 114 |
+| 30 | Drug treatment | Step 4: spironolactone, then alpha or beta blocker | agreed | 66, 67, 68, 114, 115 |
 | 31 | Drug treatment | Treatment targets | written, not agreed | 71, 72 |
 | 32 | Drug treatment | Do not combine an ACE inhibitor with an ARB | nothing found |  |
 | 33 | Drug treatment | Side effects and cautions of the main classes | agreed | 68, 69, 70 |
-| 34 | Drug treatment | Blood tests after starting or changing drugs | written, not agreed | 67 |
+| 34 | Drug treatment | Blood tests after starting or changing drugs | partly | 67, 115 |
 | 35 | Drug treatment | Adherence and review | agreed | 64, 73 |
 | 36 | Resistant hypertension | What resistant hypertension is | written, not agreed | 74, 75 |
 | 37 | Resistant hypertension | Pseudo-resistance | agreed | 73, 76 |
