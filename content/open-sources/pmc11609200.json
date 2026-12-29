@@ -1,0 +1,1167 @@
+{
+ "id": "pmc11609200",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC11609200",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11609200/fullTextXML",
+ "doi": "10.3389/fpsyt.2024.1425416",
+ "title": "Multi-environment prediction of suicidal beliefs",
+ "authors": "Goddard AV, Su AY, Xiang Y et al",
+ "journal": "Frontiers in Psychiatry",
+ "year": "2024",
+ "updated": "2024-11-18",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does ",
+ "credit": "Goddard AV, Su AY, Xiang Y et al. Multi-environment prediction of suicidal beliefs. Frontiers in Psychiatry. 2024. https://doi.org/10.3389/fpsyt.2024.1425416. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "ecf50f0fc5f4fab9ffdeef3ea872b918cae9af7e45c7dcc2356414b1ec309716",
+ "sentences": 291,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Suicide disproportionately affects the military and veteran population, yet the task of identifying those at an increased risk of suicidal behavior remains challenging.",
+    "In the face of this complex issue, novel machine learning methods have been applied to study the relationship between suicide and potential risk factors, but are often not generalizable to new and unseen samples.",
+    "Herein, we examine the problem of prediction on unknown environments, commonly known as environment-wise domain adaptation, as it relates to the prediction of suicidal beliefs, measured with items from the Suicide Cognitions Scale (SCS).",
+    "We adapt several recently invariance-based models trained using a sample consisting of people without any prior suicidal ideation (SI) to the prediction of suicidal beliefs of those with prior SI.",
+    "In addition, we examine the possible causal relations regarding the SCS.",
+    "Using a prospective sample of 2744 primary care patients with 17 risk and protective factors, we show that, to some extent, these methods are able to generalize to a new environment, namely, a sample with prior SI.",
+    "Additionally, our results indicate suicidal ideation and suicidal behavior are likely to be causal children of SCS."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: suicide, domain adaptation, causal inference, invariance, primary care"
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "From 1999-2022, the suicide rate in the United States increased by more than 33%, rising from 10.5 per 100,000 to 14.3 per 100,000 ().",
+    "Suicide remains one of the leading causes of death in the United States, especially among military personnel and veterans ().",
+    "As a result, identifying those who are at an increased risk of suicidal behavior (SB) is an important task.",
+    "Even though many factors of suicidal behavior have been identified, the complex relationship between suicidal behavior and its many factors can make prediction difficult (,).",
+    "This is partly because the direct causes of suicide remain unknown.",
+    "Researchers have further posited that efforts to identify suicide’s causes are hampered by the construct’s complexity and heterogeneity.",
+    "Suicide can, for example, occur in the presence of mental illness but also in its absence (–), as a reaction to a life stressor or in the context of no obvious precipitant (,), and be impulsive or carefully planned (–)."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Owing to these complexities, researchers have argued that suicide is best understood as a complex adaptive system composed of multiple interacting and interdependent components, such that suicide is greater than the sum of its parts ().",
+    "Consistent with this perspective, machine learning has been increasingly used to analyze the complex relationship among suicide and its many factors (,).",
+    "While machine learning has proven useful for modeling nonlinear and interactive relationships among multiple risk and protective factors, machine learning models rarely replicate across samples, limiting their clinical utility in general practice settings (–).",
+    "While controlled experiments like randomized clinical trials can offer insights into the causes of suicidal behavior, this approach is often expensive and infeasible to employ with sufficient speed and scale, implicating the potential value of alternative approaches.",
+    "Novel computational methods that can reliably identify those at risk of suicidal behavior across diverse samples are therefore needed."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Accumulating research shows that the assessment of the suicidal belief system, typically measured with items from the Suicide Cognitions Scale (SCS), is a clinically useful method for identifying patients who will attempt suicide (,).",
+    "According to Rudd (), the suicidal belief system is a network of severely negative beliefs and perceptions about the self, others, and the world that confers psychological vulnerability to experiencing suicidal states.",
+    "Multiple studies show that SCS items distinguish patients who will attempt suicide from those who will not, even when accounting for suicidal ideation (, –).",
+    "Newer studies further show that SCS items also distinguish patients who will attempt suicide from those who will experience suicidal ideation only, () suggesting the suicidal belief system may causally relate to suicidal behavior as an outcome distinct from suicidal thinking."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "We wish to leverage this observation as a basis for applying several recently proposed methods to predict the suicidal belief system in unseen environments.",
+    "Such a prediction task is often referred to as environment-wise domain adaptation (–).",
+    "Like machine learning methods, these methods analyze complicated relationships among many predictor variables and an outcome.",
+    "Moreover, they are able to generalize across many domains, allowing robust predictions in new environments.",
+    "Specifically, we test the usefulness of such approaches by selecting the test environment (those who reported prior suicidal ideation) and the training environment (those who did not report prior suicidal ideation).",
+    "The goal is to extend a model built on the training environment to predict the test environment reliably.",
+    "Successful prediction of the suicidal belief system in the test environment will highlight the advantages of multi-environment domain adaption methods for identifying suicidal behaviors and further solidify it as an important factor (and possible causal predictor) of suicidal behavior and suicidal ideation.",
+    "To achieve this goal, we examined a unique class of prediction methods aimed toward identifying individuals who are at an increased risk of suicidal behavior in new environments.",
+    "The data used in this work was collected as part of the PRImary care Screening Methods (PRISM) study, a longitudinal cohort observation study aimed at testing various methods for identifying primary care patients who would later attempt suicide ()."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Methods > Participants and procedures",
+   "kind": "p",
+   "s": [
+    "Participants were 2744 primary care patients ranging from 18 to 89 (M=40.4, SD=19.6) years of age.",
+    "Patient characteristics are summarized in Table 1.",
+    "Patients were eligible to participate if they were at least 18 years old, eligible to receive medical services from the Department of Defense, able to understand and read the English language, and able to complete the informed consent process.",
+    "Patients were excluded if they had a medical or psychiatric condition that diminished their ability to provide informed consent (e.g., acute intoxication, psychosis).",
+    "Participants were recruited and enrolled from the waiting rooms of six primary care and family medicine clinics from July 2015 to August 2018.",
+    "Because we did not have approval to maintain information about patients who declined to participate, the overall refusal rate is unknown.",
+    "Study procedures were approved by the Naval Health Research Center Institutional Review Board (NHRC.2014.0046)."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Methods > Participants and procedures",
+   "kind": "caption",
+   "s": [
+    "Table 1 Sample demographics."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Variable | n (%)"
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Male | 1380 (51.3)"
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Female | 1279 (47.5)"
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Other | 9 (0.3)"
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Prefer not to Answer | 17 (0.6)"
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Unknown/Missing | 59 (2.2)"
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Race"
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "White/Caucasian | 1811 (67.3)"
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Black/African American | 506 (18.8)"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Asian | 115 (4.3)"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Native Amer./Alaska Native | 123 (4.6)"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Pac.",
+    "Isl./Native Hawaiian | 44 (1.6)"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Other | 272 (10.1)"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Hispanic/Latino Ethnicity"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Yes | 415 (15.4)"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "No | 2199 (81.7)"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Other | 20 (0.7)"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Prefer not to Answer | 51 (1.9)"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Prior Suicidal Ideation | 774 (28.8)"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Prior Suicidal Behavior | 238 (8.8)"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Methods > Participants and procedures",
+   "kind": "row",
+   "s": [
+    "Prior Nonsuicidal Self-Injury | 312 (11.6)"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Seventeen empirically supported risk and protective factors were selected as candidate causal variables.",
+    "The instruments used to assess these variables are described below with internal consistency estimates (i.e., Cronbach’s alpha) derived from the present sample.",
+    "Amongst these variables, the target variable SCS is also described."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Guilt, shame, and inward hostility.",
+    "The Differential Emotions Scale-IV (DES-IV;) is a 36-item self-report scale that assesses 12 distinct emotional states with 3 items each.",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating greater frequency of experiencing each emotion.",
+    "In this study, items measuring guilt, shame, and inward hostility were measured.",
+    "Cronbach’s alphas in the current sample were 0.92 for guilt, 0.89 for shame, and 0.92 for inward hostility.",
+    "The guilt, shame, and inward hostility items can be completed in less than 2 minutes."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Internal and external entrapment.",
+    "The Entrapment Scale (ES;) is a 16-item self-report scale that assesses external (10 items; e.g., “I am in a situation I feel trapped in”) and internal (6 items; e.g., “I want to get away from myself”) entrapment.",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating more severe levels of external and internal entrapment.",
+    "Cronbach’s alphas in the current sample were 0.95 for external entrapment and 0.94 for internal entrapment.",
+    "The ES can typically be completed in less than 3 minutes."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Social support.",
+    "The short form of the Interpersonal Support Evaluation List (ISEL-12;) is a 12-item self-report scale that assesses three facets of social support (4 items each): the perceived availability of advice or guidance from others (appraisal support), feelings of empathy and acceptance from others (belonging), and material help or assistance (tangible support).",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating stronger perceptions of each type of support.",
+    "Cronbach’s alphas in the current sample were 0.68 for appraisal support, 0.72 for belonging, and 0.57 and tangible support.",
+    "The ISEL-12 can typically be completed in less than 2 minutes."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Positive and negative affect.",
+    "The International Positive and Negative Affect Scale-Short Form (I-PANAS-SF;) is a 10-item self-report scale that assesses positive affect (5 items) and negative affect (5 items).",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating more intense positive or negative experience.",
+    "Cronbach’s alphas in the current sample were 0.86 for positive affect and 0.88 for negative affect.",
+    "The I-PANAS-SF can typically be completed in less than 1 minute."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Posttraumatic stress symptoms.",
+    "The Primary Care Posttraumatic Stress Disorder Checklist (PC-PTSD;) is a 4-item self-report scale designed to screen for a diagnosis of PTSD using items that assess the presence or absence of PTSD symptoms within the past month.",
+    "Items are rated using a yes/no response format and summed, with more yes responses indicating increased probability of a PTSD diagnosis.",
+    "The Kudar-Richardson estimate in the current sample was 0.86.",
+    "The PC-PTSD can typically be completed in less than 1 minute."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Depression symptoms.",
+    "The Patient Health Questionnaire Depression Subscale (PHQ-8;) is a 9-item self-report scale that assesses the frequency of the symptoms of a major depressive episode during the past two weeks.",
+    "Items are rated using a 4-point scale and summed, with higher scores indicating greater frequency of each symptom.",
+    "Item 9, which assesses frequency of suicidal ideation within the past two weeks, was omitted from the calculation of the total scale score so we could examine suicidal ideation as an independent predictor of suicidal behavior.",
+    "Cronbach’s alpha for the full scale in the current sample was 0.90.",
+    "The PHQ-9 can typically be completed in less than 2 minutes."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Suicidal ideation.",
+    "The ninth item of the PHQ-9 assesses the frequency of “thoughts that you would be better off dead, or thoughts of hurting yourself in some way” within the past two weeks.",
+    "The item is rated using a 4-point scale, with higher scores indicating more frequent suicidal ideation.",
+    "This item can typically be answered in less than 10 seconds."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Fearlessness about death.",
+    "The Acquired Capability for Suicide Scale-Fearlessness About Death (ACSS-FAD;) is an 8-item self-report scale that assesses fear of death (e.g., “The fact that I am going to die does not affect me”).",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating less fear of death (i.e., more fearlessness).",
+    "Cronbach’s alpha in the current sample was 0.71.",
+    "The ACSS-FAD can typically be completed in less than 2 minutes."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Reasons for living.",
+    "The Brief Reasons for Living Inventory (BRFLI;) is a 14-item self-report scale that assesses adaptive beliefs and expectations for living.",
+    "Items are rated using a 6-point rating scale and summed, with higher scores indicating a stronger motive to not attempt suicide.",
+    "Cronbach’s alpha in the current sample was 0.89.",
+    "The BRFLI can typically be completed in less than 3 minutes."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Sleep disturbance.",
+    "The Insomnia Severity Index (ISI;) is a 7-item self-report scale that assesses the severity of sleep disturbance and the impact of sleep disruption on one’s life within the past week.",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating greater subjective sleep disturbance.",
+    "Cronbach’s alpha in the current sample was 0.93.",
+    "The ISI can typically be completed in less than 1 minute."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Methods > Predictor variables",
+   "kind": "p",
+   "s": [
+    "Suicidal belief system.",
+    "The Suicide Cognitions Scale-Revised (SCS-R;) is a 16-item self-report scale designed to measure maladaptive suicidogenic beliefs and perceptions commonly reported by suicidal patients (e.g., “I can’t stand this pain anymore” and “Nothing can help solve my problems”).",
+    "Items are rated using a 5-point scale and summed, with higher scores indicating greater propensity to attempt suicide.",
+    "Cronbach’s alpha in the current sample was 0.97.",
+    "The SCS-R can typically be completed in less than 3 minutes."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Methods > Variable selection",
+   "kind": "p",
+   "s": [
+    "It is common for multi-environment domain adaptation methods to have a high complexity when the number of predictors is large.",
+    "Thus, it is infeasible to use the 17 possible predictors available from the PRISM study ().",
+    "Instead, lasso variable selection was used to select the subset of variables summarized in Table 2, where we adopted the conventional ten-fold cross-validation to choose the regularization parameter in lasso."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Methods > Variable selection",
+   "kind": "caption",
+   "s": [
+    "Table 2 Variables selected by lasso variable selection."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "Variable"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "I-PANAS-SF negative affect"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "PHQ-9 suicide ideation item"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "PHQ-9"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "ISEL appraisal"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "ES external"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "ES internal"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Methods > Variable selection",
+   "kind": "row",
+   "s": [
+    "DES-IV inward hostility"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Methods > Environment selection",
+   "kind": "p",
+   "s": [
+    "As mentioned, the test and training environments are chosen to be prior suicidal ideation (prior SI) and no prior SI, respectively.",
+    "We selected prior SI for our environments because it is commonly used in clinical settings as an indicator of elevated risk for suicidal behavior.",
+    "Multi-environment domain adaptation methods also require the training data to be partitioned into distinct environments.",
+    "We partitioned according to the demographic variables GENDER, AGE, and RACE (White vs. non-White) because suicidal behaviors are known to vary in frequency across these subgroups.",
+    "The variable Age was used to evenly split the training environment in two using a threshold of 28 years.",
+    "We considered prior suicide attempts (versus no prior attempts) as alternative test and train environments but there were an insufficient number of prior attempt cases after we partitioned by demographics to run our analyses."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Methods > Data analytic approach",
+   "kind": "p",
+   "s": [
+    "The methods used to predict in unknown environments rely on detecting models that are invariant across environments.",
+    "Given an index set of environments, the general assumption is that the conditional distribution of the target variable given its direct causes are invariant with respect to each environment.",
+    "This assumption follows closely with ideas concerning causality and is often referred to as ‘autonomy’ or ‘modularity’ (–) as well as ‘stability’ (,).",
+    "Thus, simply put, when we say some variable is a parent of a child variable, we mean the relationship is invariant over all possible environments (regarding what constitutes a possible environment, see ()."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Methods > Data analytic approach",
+   "kind": "p",
+   "s": [
+    "Each method used requires the relationship between the target and other variables to be linear.",
+    "This becomes an issue as the two possible children we considered, SB and SI, were binary variables.",
+    "To overcome this issue, we propose to vary each method slightly by using the log odds transformation on these variables.",
+    "The log-odds (logarithm of the odds) of a logistic regression model with response and predictors is defined as"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Methods > Data analytic approach",
+   "kind": "p",
+   "s": [
+    "where, is a vector of coefficients, and is the intercept term.",
+    "Most importantly to us, the log odds are linear in the predictors.",
+    "Thus, such a transform from binary variables into continuous ones allows us to apply a wide band of methods that require a linear relationship between the target and other variables, which is the main assumption we need in our approach.",
+    "A summary of the log odds transformation procedure is outlined in - Algorithm 1.",
+    "We employ this procedure in both the testing and the training environments before any prediction method is used.",
+    "For the training environment, the predictors used were those in Table 2 as well as SCS-R. In the testing environment, the target SCS was not available.",
+    "Thus, the log odds were estimated using only the predictors in Table 2.",
+    "To the best of our knowledge, this type of transform on binary variables has not been explored in a multi-environment regression setting."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "We now discuss the various methodologies used to estimate the target (SCS-R) in unseen environments in greater detail.",
+    "Each method relies on estimating various models given different subsets of suicidal predictors.",
+    "For each case, we use ordinary least squares (OLS) as the model estimate."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "Invariant Matching Property (IMP).",
+    "When the invariance principle mentioned above is violated, a series of recent work called IMP (–) takes advantage of invariances relating to child nodes as well as parent nodes of the target.",
+    "These methods use a novel invariant relationship, referred to as the IMP, involving a child of the target to identify invariant models.",
+    "This approach to detect invariant models is unique in that it is able to detect invariances amidst interventions on the target variable.",
+    "Models are accepted based on an invariance score determined by how closely the models follow the IMP.",
+    "Additionally, models are rejected based on a prediction score, meaning only the best invariant models are used.",
+    "Invariant models are identified using a possible child of the target and a subset of all possible predictors.",
+    "All accepted models are then used to predict on unknown environments."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "IMP inv.",
+    "The IMP inv () method can be considered a variant of the IMP method, as they share the same basic structure and assumptions.",
+    "The two methods vary in how invariance is scored.",
+    "Specifically, the IMP inv method is scored by testing that the IMP model’s residual distribution is invariant over environments."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "In addition to the predictor variables mentioned (Table 2), the IMP and IMP inv methods also require variables to act as child nodes.",
+    "In this setting, two possible choices of the child variable are considered.",
+    "These include whether or not participants reported suicidal behavior (SB) or suicidal ideation (SI) over the duration of the study."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "Invariant Causal Prediction (ICP).",
+    "Previously referred to as Method II (), the ICP method relies solely on invariance between parent and target and identifies invariant models by testing that the residual distribution of each linear model is invariant over environments.",
+    "Each invariant model corresponds to an accepted set of predictors.",
+    "Prediction in unknown environments occurs only using the model given by the intersection of all accepted sets.",
+    "While this allows ICP to control the family-wise error rate of falsely selecting at least one correct causal parent, it also makes the method conservative, often returning no invariant predictors (an empty intersection)."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Methods > Log odds transform.",
+   "kind": "p",
+   "s": [
+    "Stable Regression (SR).",
+    "Like IMP and IMP inv, SR () takes a less conservative approach to invariant prediction compared to ICP.",
+    "SR introduces a stable blanket, which is the set of predictors containing all information about the target.",
+    "The stable blanket relies on a weaker form of invariance dependent on expectation where = for all.",
+    "While SR identifies invariant models similarly to ICP based on the residual distribution, it also selects models that are not only invariant but also have high prediction power."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "In addition to IMP, IMP inv, ICP, and SR, we also compare with ordinary least squared (OLS).",
+    "While an OLS-trained model will not extend well to unknown environments, it serves as a good baseline in examining whether other methods are able to detect proper invariances.",
+    "The MATLAB platform and coding language are used to run all experiments.",
+    "To ensure there is no missing data, a participant is removed from this analysis if data does not exist for each risk and protective factor."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "For the various methods, we present the mean squared error (MSE) of each SCS-R estimator using test environment (with prior SI) and training environments (no prior SI).",
+    "We present results for settings when the child node is SI (see Table 3) and SB (see Table 4).",
+    "For almost all training environments, IMP, IMP inv, and SR report a smaller MSE compared to that of OLS.",
+    "This implies, at least to a certain degree, that these methods were able to generalize to the test environment.",
+    "The one case where IMP inv performed worse than OLS is for the environment Age.",
+    "ICP was unable to produce any invariant predictors in this setting, in line with the conservative nature of this method ().",
+    "When the child node was SI, the SR method was able to generalize to some degree in all environments except Age.",
+    "Particularly, when the child node was SB, the SR method outperformed IMP and IMP inv."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 3 Mean Squared Error results on the test environment when the child is SI."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Training Environments | IMP | IMP inv | SR | ICP | OLS"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "AGE | 51.9 | 73.6 | 61.1 | NA | 59.5"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "GENDER | 60.8 | 51.9 | 52.2 | NA | 62.7"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "RACE | 58.2 | 54.6 | 52.2 | NA | 63.9"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "We report NA if no invariance was identified.",
+    "Bold values indicate the highest Mean Squared Error over all methods."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 4 Mean Squared Error results on the test environment when the child is SB."
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Training Environments | IMP | IMP inv | SR | ICP | OLS"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "AGE | 55.6 | 52.1 | 52.0 | NA | 58.1"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "GENDER | 54.6 | 52.2 | 52.1 | NA | 56.3"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "RACE | 52.8 | 59.7 | 52.2 | NA | 56.5"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "We report NA if no invariance was identified.",
+    "Bold values indicate the highest Mean Squared Error over all methods."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "As mentioned in Section 2, the IMP and IMP inv approaches require access to a causal child of the target variable in order to predict in unknown environments.",
+    "We observed that in all cases, the MSE of either IMP or IMP inv is lower than that of OLS.",
+    "This further strengthens the belief that SCS-R is an important factor and possible causal predictor of SB and SI.",
+    "IMP can also be used in predicting causal parents using a voting procedure ().",
+    "In this approach, variables with more votes are more likely to be causal predictors.",
+    "Results of causal parent discovery using IMP can be seen in Tables 5 – 8.",
+    "While there is no clear parent of SCS-R, the variable ISEL appraisal consistently received the highest number of votes over environments and can be considered the most likely causal predictor of SCS-R."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 5 Votes for possible parents of SCS-R using IMP and SI as the child node."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | AGE | GENDER | RACE"
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "I-PANAS-SF negative affect | 1 | 3 | 33"
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 suicide ideation item | 1 | 3 | 9"
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 | 1 | 3 | 41"
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ISEL appraisal | 1 | 0 | 53"
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES external | 1 | 2 | 25"
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES internal | 1 | 3 | 36"
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DES-IV inward hostility | 1 | 2 | 12"
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 8 Votes for possible parents of SCS-R using IMP inv and SB as the child node."
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | AGE | GENDER | RACE"
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "I-PANAS-SF negative affect | 9 | 78 | 2"
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 suicide ideation item | 9 | 43 | 1"
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 | 9 | 38 | 2"
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ISEL appraisal | 8 | 115 | 2"
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES external | 3 | 37 | 2"
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES internal | 4 | 40 | 2"
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DES-IV inward hostility | 3 | 46 | 2"
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 6 Votes for possible parents of SCS-R using IMP inv and SI as the child node."
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | AGE | GENDER | RACE"
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "I-PANAS-SF negative affect | 1 | 3 | 35"
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 suicide ideation item | 1 | 3 | 9"
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 | 1 | 3 | 43"
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ISEL appraisal | 1 | 0 | 55"
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES external | 1 | 2 | 18"
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES internal | 1 | 3 | 38"
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DES-IV inward hostility | 1 | 2 | 13"
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 7 Votes for possible parents of SCS-R using IMP and SB as the child node."
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | AGE | GENDER | RACE"
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "I-PANAS-SF negative affect | 5 | 93 | 3"
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 suicide ideation item | 5 | 51 | 1"
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "PHQ-9 | 5 | 48 | 3"
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ISEL appraisal | 5 | 135 | 3"
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES external | 1 | 57 | 3"
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ES internal | 3 | 44 | 3"
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "DES-IV inward hostility | 3 | 53 | 3"
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Suicide has remained a leading cause of death among veterans and military personnel for many years, but the complex factors contributing to suicide remain poorly understood, due in part to the limitations of existing predictive modeling techniques like OLS and machine learning that are not generalizable to new samples and environments.",
+    "In light of these challenges, novel computational methods that overcome non-generalizability have great potential to advance our understanding of suicide.",
+    "In this study, we compared multiple domain adaptation techniques (IMP, IMP inv, SR, and ICP) to OLS for the prediction of the suicidal beliefs system: a variable that reliably differentiates patients who will attempt suicide from those who will not, indicating it is closely related to the processes and mechanisms underlying suicide.",
+    "Our results show that the IMP, IMP inv, and SR methods generally performed better than OLS and achieved smaller mean squared errors.",
+    "This suggests that, at least to some extent, these domain adaptation techniques can better generalize a suicide-prediction model developed in one environment to new, unknown environments."
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our findings derived from the IMP and IMP inv methods also support a possible causal role of suicidal beliefs, measured in this study with the SCS-R, as especially important factors related to, and possible causal predictors of, suicidal behavior.",
+    "This conclusion is based on the IMP and IMP inv methods’ requirement for an available child node to accurately predict unknown environments.",
+    "In this study, suicidal ideation and suicidal behavior were examined as possible child nodes.",
+    "When these two factors were included as child nodes, SCS-R scores could be predicted in unknown environments.",
+    "This implies that suicidal beliefs are probably causally related to suicidal ideation and suicidal behavior.",
+    "Additional research is needed to further test this possibility, but generally align with previous research showing that mental health treatments that directly target these beliefs can reduce suicide risk.",
+    "Brief cognitive behavioral therapy (BCBT) for suicide prevention, for instance, is a psychotherapy that has been shown to significantly reduce suicide attempts (,).",
+    "In BCBT, clinicians teach patients how to identify their suicidal beliefs and use cognitive reappraisal skills to reduce the intensity of these beliefs and replace them with more balanced and less extreme beliefs."
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our results also implicate the potential value of the IMP heuristic voting procedure for identifying potential causal predictors of variables.",
+    "Although no single predictor or set of predictors received an overwhelming majority of votes in this study, the appraisal subscale of the ISEL consistently received the most votes across training environments, suggesting it was more likely than all other variables to be causally related to suicidal beliefs.",
+    "Because appraisal support involves the perceived availability of people who provide advice and guidance (), our findings suggest that deficits in this particular dimension of social support may be an especially important contributor to heightened vulnerability for suicidal behavior."
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Given the importance of appraisal support found in this study, we recommend that military clinical strategies regarding mental health should promote a greater emphasis on this factor.",
+    "In comparison to civilian populations, male veterans tend to have less diverse social networks and report significantly lower appraisal social support ISEL scores than their male civilian counterparts, while female veterans have smaller social networks than female civilians ().",
+    "Furthermore, high levels of baseline PTSD in military populations have been linked to low levels of appraisal support ().",
+    "On the other hand, a significant, negative correlation has been found between received social support and disorders such as major depressive disorder, generalized anxiety disorder, PTSD, and suicidal ideation in US military populations ().",
+    "Altogether, our findings, combined with that of existing literature, suggest that the formal integration of a strong social support network into the treatment process may be effective in improving the mental health of VA patients.",
+    "Appraisal/social support has already been well-established as an important facilitator of good mental health in various contexts, such as substance recovery (in which many current protocols involve inviting a friend or a relative to attend treatment sessions), thought to be due to the protective, stress-buffering effect of social support in the face of distressing events (–).",
+    "Thus, for the VA, outreach efforts that improve perceived appraisal support, such as the Compassionate Contact Corps in which socially isolated veterans speak to volunteers, should be prioritized."
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Nevertheless, conclusions based on the present study should be made cautiously considering several study limitations.",
+    "First, our study was conducted in U.S. military medical clinics with adult patients.",
+    "Replication of these results in non-military settings is therefore needed before definitive conclusions for the general population can be made.",
+    "Likewise, our results may not generalize to pediatric or youth samples.",
+    "Our study also relied on self-report methodology, which can be vulnerable to motivated and socially desirable responding.",
+    "Future research using a variety of complementary assessment methods would be valuable for further testing the utility of domain adaptation techniques."
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Despite these limitations, our results provide useful information about the potential utility of domain adaptation techniques, a novel computational approach that could overcome the limitations of widely used but non-generalizable machine learning methods including logistic regression.",
+    "Additional work to further develop and refine domain adaptation techniques is therefore warranted."
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "Funding Statement",
+   "kind": "p",
+   "s": [
+    "The author(s) declare financial support was received for the research, authorship, and/or publication of this article.",
+    "This project was supported by the Office of the Assistant Secretary of Defense for Health Affairs, through the Defense Medical Research and Development Program under Award No. W81XWH-14-1-0272 (PI: CB)."
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "Ethics statement",
+   "kind": "p",
+   "s": [
+    "The studies involving humans were approved by Naval Health Research Center Institutional Review Board.",
+    "The studies were conducted in accordance with the local legislation and institutional requirements.",
+    "The participants provided their written informed consent to participate in this study."
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "Author disclaimer",
+   "kind": "p",
+   "s": [
+    "The views expressed in this article are those of the authors and do not necessarily reflect the official policy or position of the Department of the Navy, Department of Defense, nor the U.S. Government."
+   ]
+  }
+ ]
+}
