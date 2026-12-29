@@ -1,0 +1,209 @@
+{
+  "topic": "Haemangioma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how infantile haemangiomas grow and shrink, which ones are dangerous, who to refer, propranolol and its safety, and the look-alikes.",
+  "not_covered": "The gaps list doses, how long to treat, who needs a liver scan, and laser treatment.",
+  "idea": "A harmless growth of blood vessels, common in children. Most only need watching.",
+  "idea_rows": [
+    2,
+    15
+  ],
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "On the surface: bright red and raised. This is the most common type."
+        },
+        {
+          "row": 7,
+          "short": "Deeper: a skin-coloured lump, often bluish."
+        },
+        {
+          "row": 8,
+          "short": "Mostly on the head, above all the face, and the neck."
+        },
+        {
+          "row": 14,
+          "short": "You can usually tell from the story and by looking."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "More common in girls, twins, and babies born early or small."
+        }
+      ]
+    },
+    {
+      "h": "Is it something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 27,
+          "short": "There at birth, and grows in step with the child: a vascular malformation."
+        },
+        {
+          "row": 28,
+          "short": "A port wine stain: red, purple or dark, usually on the face and neck, there from birth."
+        },
+        {
+          "row": 29,
+          "short": "A congenital haemangioma is already fully grown at birth."
+        }
+      ]
+    },
+    {
+      "h": "What happens if you wait?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Most are small and go by themselves."
+        },
+        {
+          "row": 26,
+          "short": "Some leave loose fatty tissue, a scar or fine vessels."
+        }
+      ]
+    },
+    {
+      "h": "Which ones are trouble?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Near the eye, nose or mouth, sore, or getting bigger, darker or lumpier: it should be seen by a GP."
+        },
+        {
+          "row": 16,
+          "short": "Any that affect sight, breathing or feeding."
+        },
+        {
+          "row": 30,
+          "short": "On the jaw, chin, lower lip or front of the neck, it can block the airway. Listen for a hoarse voice or stridor."
+        },
+        {
+          "row": 10,
+          "short": "Near the eye: it can blur or block sight, and lead to a lazy eye or a squint."
+        },
+        {
+          "row": 25,
+          "short": "The usual complication is an ulcer, above all in large ones, or on the head and neck, armpit or nappy area."
+        },
+        {
+          "row": 11,
+          "short": "One spread over a large area of skin has more complications."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Lots on the skin? Others may be inside, mostly in the liver."
+        },
+        {
+          "row": 13,
+          "short": "Liver ones are mostly silent. A few cause bleeding, heart failure or an underactive thyroid."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Propranolol comes first if it threatens life or function, risks a scar, or has an ulcer that won't heal."
+        },
+        {
+          "row": 19,
+          "short": "Heart and lungs should be checked first, with pulse and blood pressure."
+        },
+        {
+          "row": 21,
+          "short": "It should be given after a feed, because it can drop the blood sugar."
+        },
+        {
+          "row": 22,
+          "short": "Watch for poor sleep, wheeze, a slow heart, low blood pressure and low sugar."
+        },
+        {
+          "row": 23,
+          "short": "Small, on the surface, no complications: timolol on the skin works."
+        },
+        {
+          "row": 24,
+          "short": "Can't have a beta blocker? Steroids are still used."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Birthmarks",
+          "url": "https://www.nhs.uk/conditions/birthmarks/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sight, breathing or feeding: it may need treatment.",
+    "Check the heart and lungs before propranolol.",
+    "There at birth and grows with the child? Think of a malformation."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When it stops growing, and when it goes"
+    },
+    {
+      "t": "How early to refer"
+    },
+    {
+      "t": "What to do when one may be blocking the airway"
+    }
+  ],
+  "predict": {
+    "q": "A baby's strawberry mark is growing next to one eye. Just wait for it to fade?",
+    "opts": [
+      "No, it may need treatment",
+      "Yes, they all go by themselves",
+      "Yes, until the baby is at school"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Most go by themselves. One that affects sight, breathing or feeding may need treatment.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Which strawberry marks may need treatment?",
+    "check": [
+      "Ones that affect sight",
+      "Ones that affect breathing or feeding"
+    ],
+    "rows": [
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      19
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}
