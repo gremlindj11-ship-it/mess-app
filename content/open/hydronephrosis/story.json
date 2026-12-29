@@ -1,0 +1,217 @@
+{
+  "topic": "Hydronephrosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what hydronephrosis is, its causes, symptoms, imaging, draining the kidney, the infected obstructed kidney, antenatal cases and diuresis after drainage.",
+  "not_covered": "The gaps list grading, choice between stent and nephrostomy in sepsis, and follow-up of children.",
+  "idea": "Urine can't get out, so the kidney swells. Treat it promptly and it usually does no lasting harm. Leave it, and the kidney can fail.",
+  "idea_rows": [
+    24,
+    25
+  ],
+  "steps": [
+    {
+      "h": "Why does a kidney swell?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Usually a blockage: a stone, a big prostate, a tumour, a clot, infection, pregnancy or an injured ureter."
+        },
+        {
+          "row": 19,
+          "short": "Both sides blocked, or the only kidney? That causes acute kidney injury."
+        },
+        {
+          "row": 6,
+          "short": "In pregnancy it is common: the womb presses, and progesterone plays a part. It rarely harms the kidneys unless both sides are blocked."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Pain in the back, side or tummy, trouble peeing, cloudy or bloody urine, or a fever."
+        },
+        {
+          "row": 32,
+          "short": "Any of these? They need an urgent GP appointment or NHS 111."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "CT without contrast is the standard test. It shows swelling above the blockage."
+        },
+        {
+          "row": 17,
+          "short": "A serious blockage can be there without any swelling."
+        },
+        {
+          "row": 18,
+          "short": "That can happen when they are dry, very early on, or with pelvic cancer or scarring behind the kidneys."
+        },
+        {
+          "row": 16,
+          "short": "And swelling isn't always a blockage: pregnancy, diuretics or lots of fluid can do it."
+        },
+        {
+          "row": 13,
+          "short": "Look for the cause too: blood, urine, and the prostate."
+        }
+      ]
+    },
+    {
+      "h": "What if it is infected?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Pus under pressure (pyonephrosis) destroys the kidney and can end in septic shock. It is an emergency."
+        },
+        {
+          "row": 11,
+          "short": "Classically: pain in the side, fever with shivering, and pus cells in the urine."
+        },
+        {
+          "row": 12,
+          "short": "With diabetes or weak immunity, it can look mild even when it is advanced."
+        },
+        {
+          "row": 29,
+          "short": "A clear urine culture doesn't rule it out: the infected urine is stuck above the blockage."
+        },
+        {
+          "row": 28,
+          "short": "Pyelonephritis is different: no real blockage, and no pus under pressure."
+        }
+      ]
+    },
+    {
+      "h": "Who needs draining now?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Urosepsis, pus, a single kidney, both sides blocked, kidneys that were already weak, or a high potassium: drainage is needed urgently."
+        },
+        {
+          "row": 22,
+          "short": "Blocked at the bladder: a catheter should go in. If that fails, consider one through the tummy wall."
+        },
+        {
+          "row": 21,
+          "short": "Blocked higher up: usually a ureteric stent. If that can't be done, consider a tube through the back into the kidney (nephrostomy)."
+        }
+      ]
+    },
+    {
+      "h": "What happens afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "The kidneys can pour out urine. That can dry them out and upset their salts."
+        },
+        {
+          "row": 27,
+          "short": "So if they are at risk, weight, fluids, urine output and electrolytes should be watched."
+        },
+        {
+          "row": 25,
+          "short": "Treated promptly, it does not usually cause lasting harm."
+        },
+        {
+          "row": 24,
+          "short": "Left alone, or severe, it can end in kidney failure."
+        }
+      ]
+    },
+    {
+      "h": "What if it is seen before birth?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "It is usually found at the routine scan in the middle of pregnancy."
+        },
+        {
+          "row": 7,
+          "short": "It usually needs no treatment, and often gets better during pregnancy or after birth."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hydronephrosis",
+          "url": "https://www.nhs.uk/conditions/hydronephrosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Infected and blocked: it needs draining urgently.",
+    "A clear urine culture doesn't rule it out.",
+    "Afterwards, watch fluids and electrolytes."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What to give first for an infected, blocked kidney"
+    },
+    {
+      "t": "Which babies need scans after birth"
+    },
+    {
+      "t": "How long a stent stays in"
+    }
+  ],
+  "predict": {
+    "q": "A blocked kidney is infected, but the urine culture is clear. How can that be?",
+    "opts": [
+      "The culture must have been mixed up",
+      "The infected urine is trapped above the blockage",
+      "Blocked kidneys can't get infected"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "In an infected, blocked kidney the infected urine is held back from the bladder. A clear culture doesn't rule it out.",
+    "rows": [
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why can the urine culture be clear in an infected, blocked kidney?",
+    "check": [
+      "The infected urine is held back above the blockage",
+      "A clear culture does not rule it out"
+    ],
+    "rows": [
+      29
+    ]
+  },
+  "remember_rows": [
+    [
+      23
+    ],
+    [
+      29
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}
