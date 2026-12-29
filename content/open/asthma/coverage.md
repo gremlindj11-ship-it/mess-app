@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 51. **Agreed by two: 42.**
+- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 42.**
 - Checklist items: 52. **With an agreed statement: 26.** Partly: 13. Written but not agreed: 7. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
@@ -18,6 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10453715 | 1 | 1 |
 | pmc10770773 | 1 | 0 |
 | pmc11376567 | 1 | 0 |
+| pmc13701895 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -43,7 +44,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Drug treatment | Reliever and preventer inhalers | agreed | 17 |
 | 21 | Drug treatment | Stepping up treatment | partly | 18 |
 | 22 | Drug treatment | Review of technique and adherence | partly | 15 |
-| 23 | Drug treatment | Oral corticosteroids | agreed | 22, 32, 35, 36 |
+| 23 | Drug treatment | Oral corticosteroids | agreed | 22, 32, 35, 36, 56 |
 | 24 | Emergencies and referral | Recognising a severe attack | agreed | 19, 31 |
 | 25 | Emergencies and referral | Immediate action in an attack | written, not agreed | 20 |
 | 26 | Emergencies and referral | When to call an ambulance | agreed | 21 |

@@ -159,7 +159,7 @@ Saved so a figure in an agreed row can be matched in a second allowed source (co
 | gonorrhoea | Gonorrhoea | wikipedia-gonorrhoea |
 | hypertension | Hypertension | wikipedia-hypertension |
 | hyperlipidaemia | Hyperlipidaemia | wikipedia-hyperlipidaemia |
-| pulmonary-embolism | Pulmonary embolism | wikipedia-pulmonary-embolism |
+| pulmonary-embolism | Pulmonary embolism | wikipedia-pulmonary-embolism, pmc4407886, pmc7146486, pmc11433414, pmc12609676 |
 | aortic-stenosis | Aortic stenosis | wikipedia-aortic-stenosis |
 | atrial-fibrillation | Atrial fibrillation | wikipedia-atrial-fibrillation |
 | heart-failure | Heart failure | wikipedia-heart-failure |

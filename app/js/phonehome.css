@@ -30,3 +30,11 @@
 .phsheet .ihead h2{outline:none}.phsheet .f{width:100%;font-size:16px;min-height:48px}.phsheet>.f{margin:0 0 12px}.phsheet>.btn.pri,.phsheet .fixin .btn{width:100%;min-height:48px}.phsheet .fixin .btn{background:var(--acc);color:var(--on)}.phsheet #daynote:empty{display:none}
 .phsheet .phr{min-height:62px}.phsheet .daybox{margin:0;padding:0;border:0}.phsheet .daybox>.row{display:none}
 @media (max-height:650px){.phhi{margin-bottom:11px}.phmain.mcard{padding:13px 16px;margin-bottom:8px}.phmain>div{margin-bottom:11px}}
+/* the whole card starts it, not only the round button (28 Dec 2026); a smaller choice on it keeps its own tap */
+.phgo1.mcard{position:relative}.phgo1 .phplay{position:static}.phgo1 .phplay::after{content:'';position:absolute;inset:0;border-radius:var(--r-card)}.phgo1 button:not(.phplay){position:relative;z-index:1}
+/* the usual glow on a pressed button is a filter, which would pull that area back onto the button before the tap lands */
+.phgo1 .phplay:is(:hover,:active,:focus){filter:none;transform:none}
+/* the same for a new student's Start here list: the row is the way in, not only its Go */
+.starthere .task:not(.done){position:relative;cursor:pointer}.starthere .task .btn,.starthere .task .btn:is(:hover,:active,:focus){position:static;filter:none;transform:none}.starthere .task .btn::after{content:'';position:absolute;inset:0}.starthere .task .tlink{position:relative;z-index:1}
+/* the Not complete yet label by a topic's name is a button too: tall enough for a thumb */
+.tnc{min-height:32px}

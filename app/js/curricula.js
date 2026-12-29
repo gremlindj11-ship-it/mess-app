@@ -25,12 +25,12 @@ function curTopics(cur) {
   const list = area === 'Drugs' ? [...TOPICS.values()].filter(t => t.kind === 'd').sort((a, b) => a.name.localeCompare(b.name)).map(t => `<button data-a="topicopen" data-v="${esc(t.name)}">${esc(t.name)}</button>`).join('') : (cur.areas[area] || []).map(([label]) => items.find(x => x.area === area && x.label === label)).map(btn).join('');
   const found = q ? items.filter(it => it.label.toLowerCase().includes(q) && !curTopicFor(it)) : [];
   // Written ones only, unless the student asks for the whole map (UKMLA lists over 400; most aren't written yet).
-  const rk = (it) => { const t = curTopicFor(it); return t ? (topicReady(t) ? 0 : 1) : 2; }; // written first, then being written, then not on Mess at all
+  const rk = (it) => { const t = curTopicFor(it); return t ? topicRank(t) : 3; }; // finished first, then written, then being written, then not on Mess at all
   const listFor = (a) => (cur.areas[a] || []).map(([label]) => items.find(x => x.area === a && x.label === label)).filter(it => it && (ui.curAll || curTopicFor(it))).sort((x, y) => rk(x) - rk(y)).map(it => Object.assign(new String(btn(it)), { ready: rk(it) === 0 }));
-  return { area, areaNames, st, list, found, picked, listFor, ready: items.filter(it => rk(it) === 0).length };
+  return { area, areaNames, st, list, found, picked, listFor, ready: items.filter(it => rk(it) === 0).length, wrote: items.filter(it => rk(it) < 2).length };
 }
 // How much of the course Mess has written, with its source. brief: the count alone, for the computer page (lpages.js), whose lists show the rest.
-const covLine = (cur, v, brief) => `<p class="s m ccov">${esc(cur.short)}: Mess has written <b>${v.ready}</b> of ${v.st.all} conditions so far. ${brief ? '' : `${v.st.done + (v.st.part || 0) - v.ready} more have a page you can add your own to while Mess writes them. `}<a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
+const covLine = (cur, v, brief) => `<p class="s m ccov">${esc(cur.short)}: ${wroteSay(v.ready, v.wrote, v.st.all) || `Mess has written <b>${v.ready}</b> of ${v.st.all} conditions so far.`} ${brief ? '' : `${v.st.done + (v.st.part || 0) - v.wrote} more have a page you can add your own to while Mess writes them. `}<a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
 // Wrap the Topics page: same header, search and "Yours so far", but the areas and lists come from the curriculum.
 { const base = topics; topics = function () {
   const cur = curNow(); if (!cur || ui.tnew || (ui.topic && TOPICS.has(ui.topic)) || (ui.ptopic && PRACTICE.has(ui.ptopic))) return base();
@@ -66,3 +66,9 @@ function guideText(t) {
     .replace(/\b(where|Where) UK guidance matters\b/g, (m, w) => w + ' ' + g + ' matters').replace(/\bper UK guidance\b/g, 'per ' + g)
     .replace(/\bfollowing NICE\b/g, 'following ' + g).replace(/\bUse UK spelling\.?\s*/g, '');
 }
+// ---------- "Not complete yet": which topics is topicPart in topics.js; how it is said and where a tap goes is here
+// The one sentence every count uses. done: finished, wrote: with a story to read.
+const wroteSay = (done, wrote, of) => ncOn() ? `<b>${done}</b> of ${of} conditions finished.${wrote > done ? ` ${wrote - done} more to read, not complete yet.` : ''}` : '';
+const ncTag = (n) => topicPart(n) ? ' <button class="aiflag tnc" style="background:none;cursor:pointer" data-a="tncgo" title="See what is missing">Not complete yet</button>' : '';
+act.tncgo = () => { if (!document.querySelector('.story') && storyHas(pageAt())) act.tview(); const pt = document.querySelector('.smust, .sfoot'); if (!pt) return; if (pt.closest('.lps') && pt.dataset.lsp && typeof lsShow === 'function') lsShow(pt.dataset.lsp, true);
+  const el = document.querySelector('.smust, .sfoot'), h = el.querySelector('b, button'); el.scrollIntoView({ block: 'center' }); if (h) { if (h.matches('b')) h.tabIndex = -1; h.focus({ preventScroll: true }); } };

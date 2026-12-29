@@ -81,10 +81,10 @@ const PH_TOPICS = {
 let PH_BASE = ''; // the usual page as last drawn, which the ⋯ sheet takes its menu from
 function phTopics(html) {
   const at = html.search(/<div class="t(views|found)/); if (at < 0) return html; PH_BASE = html;
-  const q = ui.tq || '', cur = typeof curNow === 'function' && curNow(), conds = cur ? 0 : [...TOPICS.values()].filter(t => t.kind === 'c' && !t.mine), v = cur && curTopics(cur), n = v ? v.ready : conds.filter(t => topicReady(t.name)).length, of = v ? v.st.all : conds.length, mine = q ? 0 : yourTopics().size;
+  const q = ui.tq || '', cur = typeof curNow === 'function' && curNow(), conds = cur ? 0 : [...TOPICS.values()].filter(t => t.kind === 'c' && !t.mine), v = cur && curTopics(cur), n = v ? v.wrote : conds.filter(t => topicReady(t.name)).length, dn = v ? v.ready : conds.filter(t => topicDone(t.name)).length, of = v ? v.st.all : conds.length, mine = q ? 0 : yourTopics().size;
   const end = html.indexOf('</div>', at) + 6, tabs = html.startsWith('<div class="tviews', at);
   return `${phHead('Learn', phBtn('plus', 'Add notes or cards', 'lecopen') + phBtn('dots', 'More for topics', 'phs', 'more'))}${phSay()}
-<p class="pgsub">${n} of ${of} conditions written so far.</p>
+<p class="pgsub">${wroteSay(dn, n, of) || `${n} of ${of} conditions written so far.`}</p>
 ${tabs ? html.slice(at, end).replace('Beyond conditions <', 'Beyond<span class="phsr"> conditions</span> <') + phUl([mine && phRow('mine', 'Your topics', mine, 'mine')]) + html.slice(end) : html.slice(at)}`;
 }
 

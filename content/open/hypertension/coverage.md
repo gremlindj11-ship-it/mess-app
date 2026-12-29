@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 109. Checked by at least one checker: 103. **Agreed by two: 51.**
-- Checklist items: 57. **With an agreed statement: 33.** Partly: 3. Written but not agreed: 18. Nothing found in the sources: 3.
+- Statements written: 113. Checked by at least one checker: 103. **Agreed by two: 56.**
+- Checklist items: 57. **With an agreed statement: 36.** Partly: 3. Written but not agreed: 15. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,15 +12,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | bihs-2024-young-onset | 21 | 11 |
 | bihs-2025-thresholds-targets | 6 | 2 |
 | bihs-2024-referral-management | 7 | 5 |
-| clinmed-2026-secondary-hypertension | 8 | 3 |
+| clinmed-2026-secondary-hypertension | 10 | 3 |
 | bihs-2023-hypertensive-crisis | 10 | 7 |
-| gov-ace-arb-pregnancy | 3 | 0 |
+| gov-ace-arb-pregnancy | 3 | 2 |
 | pmc11881908 | 3 | 0 |
-| pmc11389756 | 1 | 0 |
-| gov-hyperkalaemia-spironolactone | 3 | 0 |
+| pmc11389756 | 1 | 1 |
+| gov-hyperkalaemia-spironolactone | 3 | 2 |
 | nhs-ramipril-questions | 1 | 0 |
 | pmc10517705 | 1 | 0 |
 | pmc7825668 | 1 | 0 |
+| gov-ace-arb-breastfeeding | 1 | 0 |
+| pmc7098994 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -51,9 +53,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 25 | Lifestyle | Weight and exercise | agreed | 53, 54 |
 | 26 | Lifestyle | Alcohol, smoking, caffeine and diet | agreed | 54, 55, 56, 57 |
 | 27 | Drug treatment | When to start drug treatment | written, not agreed | 58, 59, 60, 61 |
-| 28 | Drug treatment | First drug: which class, by age, ethnicity and diabetes | partly | 62, 63 |
-| 29 | Drug treatment | Steps 2 and 3: combinations | partly | 64, 65, 74 |
-| 30 | Drug treatment | Step 4: spironolactone, then alpha or beta blocker | agreed | 66, 67, 68 |
+| 28 | Drug treatment | First drug: which class, by age, ethnicity and diabetes | partly | 62, 63, 111, 112 |
+| 29 | Drug treatment | Steps 2 and 3: combinations | partly | 64, 65, 74, 113 |
+| 30 | Drug treatment | Step 4: spironolactone, then alpha or beta blocker | agreed | 66, 67, 68, 114 |
 | 31 | Drug treatment | Treatment targets | written, not agreed | 71, 72 |
 | 32 | Drug treatment | Do not combine an ACE inhibitor with an ARB | nothing found |  |
 | 33 | Drug treatment | Side effects and cautions of the main classes | agreed | 68, 69, 70 |
@@ -73,9 +75,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 47 | Outcomes | Complications | agreed | 94, 95 |
 | 48 | Outcomes | What treatment achieves | agreed | 95, 96 |
 | 49 | Telling it apart | White coat effect, pain and anxiety, measurement error | agreed | 8 |
-| 50 | Must know | Stopping ACE inhibitors and ARBs in pregnancy | written, not agreed | 97, 98, 99 |
-| 51 | Must know | Who should not have labetalol | written, not agreed | 100, 101, 109 |
-| 52 | Must know | Checking potassium before a fourth drug | written, not agreed | 102, 103 |
+| 50 | Must know | Stopping ACE inhibitors and ARBs in pregnancy | agreed | 97, 98, 99 |
+| 51 | Must know | Who should not have labetalol | agreed | 100, 101, 109 |
+| 52 | Must know | Checking potassium before a fourth drug | agreed | 102, 103 |
 | 53 | Audit | How fast to lower blood pressure in an emergency | written, not agreed | 104 |
 | 54 | Cautions | Never an ACE inhibitor with an ARB | written, not agreed | 105 |
 | 55 | Investigations | Tests for everyone with hypertension | written, not agreed | 106 |

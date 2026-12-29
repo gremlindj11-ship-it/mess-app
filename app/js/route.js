@@ -9,6 +9,7 @@
 
 const slug = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ROUTE_PAGES = { Today: 'today', Practice: 'practice', Gaps: 'stats', Topics: 'topics', Placement: 'placement', Profile: 'profile', Note: 'note', Look: 'look-ups', Games: 'games' };
+const PRAC_MODES = ['OSCE', 'Questions', 'Exam', 'Prescribing', 'Flashcards', 'Consultant', 'On call', 'Bedside', 'Pharmacy']; // every way to practise has an address: add a new one here
 const routeOn = () => !window.claude && /^https?:$/.test(location.protocol) && history.pushState;
 const routeDir = () => location.pathname.replace(/[^/]*$/, '');
 function routeNow() {
@@ -31,7 +32,7 @@ function routeRead(seg) {
   ui.tsym = null;
   const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s) || { home: 'Today', me: 'Profile', you: 'Profile', study: 'Topics', learn: 'Topics', practise: 'Practice', links: 'Today', more: 'Today', toolbox: 'Today' }[s]; // the tabs' names, now and before
   if (page) { if (page === 'Today' && /^(links|more|toolbox)$/.test(s)) setTimeout(() => act.toolbox(s === 'links' ? 'links' : 'home'), 0); ui.page = page; ui.prHome = true; ui.ways = false; ui.topic = null; ui.ptopic = null; ui.citem = null; return true; }
-  if (s.startsWith('practice-')) { const m = ['OSCE', 'Questions', 'Exam', 'Prescribing', 'Flashcards', 'Consultant'].find(x => slug(x) === s.slice(9)); ui.page = 'Practice'; ui.prHome = ui.ways = false; if (m) wayUse(m); return true; }
+  if (s.startsWith('practice-')) { const w = s.slice(9), m = PRAC_MODES.find(x => slug(x) === (w === 'golden-hour' ? 'pharmacy' : w)); ui.page = 'Practice'; ui.prHome = !m; ui.ways = false; if (m) wayUse(m); return true; }
   if (s.startsWith('topic-')) { const t = [...TOPICS.values()].find(x => !x.mine && slug(x.name) === s.slice(6)); ui.page = 'Topics'; ui.topic = t ? t.name : null; ui.ptopic = null; ui.citem = null; return true; }
   if (s.startsWith('symptom-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tsym = s.slice(8); return true; }
   if (s.startsWith('inpractice-')) { const p = [...PRACTICE.values()].find(x => slug(x.name) === s.slice(11)); ui.page = 'Topics'; ui.topic = null; ui.citem = null; ui.ptopic = p ? p.name : null; return true; }

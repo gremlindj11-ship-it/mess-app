@@ -63,11 +63,12 @@ const iosDevice = () => /iPad/.test(navigator.userAgent) || navigator.platform =
 // "Carry on": the one filled button on Home, and where it goes. In order: a question set or OSCE station left part-way,
 // the story step you last read, questions missed before today, cards that are due. The first is the button; the others are quiet links under it.
 // Nothing to carry on: a new student gets one finished story to start on (firstStory), anyone else "Pick a topic". A section you can remove with ×, like the others.
-// The story a new student starts on, so the first tap is something to read and not a list of 400. The first one here that is live: finished
-// from symptoms to treatment, short steps, and the topic Practice's first questions are on too (buildup.js). Null once they have done anything.
-const FIRST_STORIES = ['Acute coronary syndrome', 'Sepsis', 'Epilepsy'];
+// The story a new student starts on, so the first tap is something to read and not a list of 400. The first one here that is live, complete
+// (topicDone) first, short steps, and it has its own questions. Not Acute coronary syndrome or Epilepsy until their treatment is in
+// (28 Dec 2026). Null once they have done anything.
+const FIRST_STORIES = ['Giant cell arteritis', 'Sepsis', 'Cholecystitis'];
 const newHere = () => !(db.history || []).length && !(db.cards || []).length && !Object.keys(db.storyAt || {}).length;
-function firstStory() { const n = newHere() && !(db.resume && db.resume.n) && FIRST_STORIES.find(x => TOPICS.has(x) && topicReady(x)); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
+function firstStory() { const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x)), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
 function carryList() {
   const out = [], q = ui.q || {};
   if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: qAt(pool()), frac: q.i / n }); }
@@ -125,7 +126,7 @@ function resumeNote() {
 // The place itself: step k of the open topic, last when it is the story's last step.
 function storyPlace(k, last) {
   if (last && typeof petDid === 'function') petDid('story'); // read to its last step: kept even if the student then scrolls back up (the place moves, this does not)
-  if (last && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
+  if (last && typeof STORY === 'object' && STORY[ui.topic]) { if (!db.storyRead || typeof db.storyRead !== 'object' || Array.isArray(db.storyRead)) db.storyRead = {}; if (db.storyRead[ui.topic] !== true) { db.storyRead[ui.topic] = true; if (typeof predRead === 'function') predRead(ui.topic); clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); } } // which stories were read to the end (db.storyAt is only the place to carry on from, and moves back when the student scrolls up)
   if (!db.storyAt || typeof db.storyAt !== 'object' || Array.isArray(db.storyAt)) db.storyAt = {}; const at = db.storyAt;
   if (!db.resume || db.resume.n !== ui.topic || k !== db.resume.step || at[ui.topic] !== k) { db.resume = { n: ui.topic, step: k }; at[ui.topic] = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
 }

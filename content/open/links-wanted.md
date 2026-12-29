@@ -3,7 +3,7 @@
 Built by `node tools/link-gaps.mjs` from links.csv, coverage.csv "Confused with" items, the topic web and paths-wanted.json. Do not edit by hand.
 Ranked by need: a path needs it, then a look-alike pair, then related in the topic web; count only breaks ties. Nothing here is a claim: a wanted link is something to look for in a source (content pipeline stage 1), never to write from memory.
 
-## Wanted links (468)
+## Wanted links (469)
 
 | Pair | Need | Why | In the log now |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Sarcoidosis ↔ Tuberculosis | look-alike pair | look-alike in sarcoidosis checklist: "Tuberculosis: both cause granulomas and enlarged hilar nodes; what tells them apart"; related in the topic web | no candidate |
 | Schizoaffective disorder ↔ Schizophrenia | look-alike pair | look-alike in schizoaffective-disorder checklist: "Bipolar disorder with psychosis"; look-alike in schizoaffective-disorder checklist: "Schizophrenia" | no candidate |
 | Sepsis ↔ Septic arthritis | look-alike pair | look-alike in septic-arthritis checklist: "Septic arthritis and transient synovitis (irritable hip) in a child"; related in the topic web | rejected L1, waiting for checkers, rejected L1 |
-| Stroke ↔ Transient ischaemic attack | look-alike pair | look-alike in transient-ischaemic-attack checklist: "Stroke"; related in the topic web | rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1, waiting for checkers, rejected L1, waiting for checkers, waiting for checkers, rejected L1 |
+| Stroke ↔ Transient ischaemic attack | look-alike pair | look-alike in transient-ischaemic-attack checklist: "Stroke"; related in the topic web | rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1, waiting for checkers, rejected L1, waiting for checkers, waiting for checkers, rejected L1 |
 | Abdominal aortic aneurysm ↔ Back pain | look-alike pair | look-alike in abdominal-aortic-aneurysm checklist: "Musculoskeletal back pain" | rejected L1 |
 | Abdominal aortic aneurysm ↔ Kidney stones | look-alike pair | look-alike in abdominal-aortic-aneurysm checklist: "Renal colic" | waiting for checkers, rejected L1 |
 | Abnormal blood film ↔ Disseminated intravascular coagulation | look-alike pair | look-alike in abnormal-blood-film checklist: "Fragments: thrombotic microangiopathy against DIC" | no candidate |
@@ -281,6 +281,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Genital herpes ↔ Shingles | look-alike pair | look-alike in shingles checklist: "Herpes simplex infection" | no candidate |
 | Genital herpes ↔ Syphilis | look-alike pair | look-alike in genital-herpes checklist: "Syphilis" | no candidate |
 | Genitourinary syndrome of menopause ↔ Lichen sclerosus | look-alike pair | look-alike in genitourinary-syndrome-of-menopause checklist: "Lichen sclerosus and other skin disease" | no candidate |
+| Giant cell arteritis ↔ Migraine | look-alike pair | look-alike in giant-cell-arteritis checklist: "Migraine, cluster headache and eye causes: what tells them apart" | no candidate |
 | Giant cell arteritis ↔ Optic neuritis | look-alike pair | look-alike in optic-neuritis checklist: "Giant cell arteritis" | no candidate |
 | Giant cell arteritis ↔ Pyrexia of unknown origin | look-alike pair | look-alike in pyrexia-of-unknown-origin checklist: "Giant cell arteritis" | no candidate |
 | Glandular fever ↔ HIV | look-alike pair | look-alike in glandular-fever checklist: "HIV and cytomegalovirus" | no candidate |
@@ -1013,7 +1014,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 |---|---|---|---|
 | Anaemia | related in the topic web | Acute coronary syndrome, Angina, Chronic kidney disease, Coeliac disease, Diverticulitis, Heart failure, Inflammatory bowel disease, Iron deficiency anaemia, Rheumatoid arthritis, Sickle cell disease, Systemic lupus erythematosus | 17 (7) |
 | Influenza | related in the topic web | Acute coronary syndrome, Addison's disease, Bronchiolitis, Meningitis, Otitis media, Pericarditis, Sickle cell disease, Tonsillitis, Upper respiratory tract infection, Vertigo | 13 (8) |
-| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 9 (3) |
+| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 8 (3) |
 | Dementia | related in the topic web | Brain tumours, Hypertension, Parkinson's disease, Peripheral arterial disease, Sepsis, Urinary tract infection | 12 (4) |
 | Falls | related in the topic web | Bipolar disorder, Diabetes type 2, Epilepsy, Parkinson's disease, Pulmonary embolism, Respiratory failure | 9 (4) |
 | Irritable bowel syndrome | related in the topic web | Appendicitis, Coeliac disease, Diverticulitis, Endometriosis, Inflammatory bowel disease | 5 (2) |
@@ -1072,7 +1073,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Papilloedema | linked only | Brain tumours, Hypertension | 2 (1) |
 | Peripheral neuropathy | linked only | Giant cell arteritis, Multiple sclerosis | 2 (0) |
 | Prolactinoma | linked only | Hyperthyroidism, Schizophrenia | 3 (2) |
-| Rhabdomyolysis | linked only | Acute kidney injury, Hyperlipidaemia | 3 (1) |
+| Rhabdomyolysis | linked only | Acute kidney injury, Hyperlipidaemia | 2 (1) |
 | Sjögren's syndrome | linked only | Pericarditis, Pulmonary embolism | 2 (1) |
 | Syphilis | linked only | Gonorrhoea, HIV | 2 (0) |
 | Systemic sclerosis | linked only | Pericarditis, Pulmonary embolism | 2 (1) |
@@ -1141,11 +1142,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (506): rejected, kept so they are not suggested again
+## Held links (504): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 359 |
+| rejected L1: the row names both but says nothing about how they relate | 357 |
 | rejected L1: no relationship words in the quote | 94 |
 | rejected L3: The quote states that anemia is a systemic cause of Type 2 MI (supply/demand mis | 1 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |

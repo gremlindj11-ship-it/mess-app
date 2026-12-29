@@ -101,7 +101,7 @@ select{background:var(--surface);color:var(--text);border:1px solid var(--line);
 select,select.f{-webkit-appearance:none;appearance:none;background-color:var(--surface);color:var(--text);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234C586E' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:34px;min-height:42px;border:1px solid var(--line);border-radius:var(--r-ctl);cursor:pointer}select:hover{border-color:var(--muted)}select:focus-visible{outline:2px solid var(--mark);outline-offset:1px}
 
 .toolx{width:34px;height:34px;background:none;border:0;font-size:20px;color:var(--text);border-radius:50%}.toolx:hover{background:var(--tint2)}
-.toolbody{padding:14px;overflow:auto}.toolh{font:600 13px Geist,sans-serif;letter-spacing:0;color:var(--muted);margin:12px 0 6px}
+.toolbody{padding:14px;overflow:auto}
 
 .calcdisp{background:var(--bg);border-radius:var(--r-ctl);padding:11px 14px;text-align:right;font-size:24px;margin-bottom:7px}.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.key{min-height:40px;border:0;border-radius:var(--r-ctl);background:var(--bg);font:500 16px 'Geist Mono',monospace}.key:hover{background:var(--line)}.key.op{background:var(--acc);color:var(--on)}.key.op:hover{opacity:.88;background:var(--acc)}.key.clr{grid-column:1/-1;font:500 14px Geist,sans-serif;color:var(--muted)}
 .calcitem{display:flex;align-items:center;gap:10px;width:100%;padding:8px 2px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;font-size:14px}.calcitem .box{flex:none;width:18px;height:18px;border:1.5px solid var(--muted);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1}.calcitem.on .box{background:var(--acc);border-color:var(--acc);color:var(--on)}.calcitem>span:nth-child(2){flex:1}
@@ -360,7 +360,7 @@ details:not([open])>.ddmenu{display:none}
 .swhy{display:block;margin:4px 0 2px;padding:6px 10px;border-left:3px solid var(--soft);background:var(--bg);border-radius:0 var(--r-card) var(--r-card) 0;font-size:.92em;color:var(--text)}.swhy b{font-weight:600}
 
 /* Guess first (stories) and explain cards */
-.spred{margin:0 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}.spred.spdone{padding:10px 14px}.spq{font-size:18px;font-weight:600;margin:4px 0 10px}.spopts{display:grid;gap:6px}.spopts .opt{text-align:left;margin:0}
+.spred{margin:0 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}.spred.spdone{padding:10px 14px}.spq{font-size:18px;font-weight:600;margin:4px 0 10px}.spopts{display:grid;gap:6px}.spopts .opt{text-align:left;margin:0}.spred.spq1{padding:0}.spqb{display:flex;gap:10px;align-items:center;width:100%;min-height:44px;padding:10px 14px;border:0;background:none;color:var(--text);font:inherit;font-size:15px;text-align:left;cursor:pointer}.spqb span{flex:1}.spqb::after{content:"";width:7px;height:7px;margin:-4px 3px 0;border:solid var(--mark);border-width:0 2px 2px 0;transform:rotate(45deg)}.spqb[aria-expanded=true]::after{transform:rotate(225deg);margin-top:4px}.spq1 .spopts{padding:0 14px 14px}
 .spans{margin:10px 0 4px;padding:10px 12px;border-radius:0 var(--r-card) var(--r-card) 0;border-left:3px solid var(--acc);background:var(--soft);color:var(--text)}.spans .s{color:var(--text)}
 .expchk{display:flex;gap:8px;align-items:flex-start;margin:0 0 6px;line-height:1.4}.expchk input{margin-top:3px;width:18px;height:18px;flex:none}
 /* AI-made cards stay marked until checked */
@@ -706,11 +706,9 @@ img.pet.still{animation:none!important}
 @media (prefers-reduced-motion:no-preference){#hton .htile:not(.pin):not(.hdrag){animation:hwob .32s ease-in-out infinite alternate}#hton .htile:nth-child(2n){animation-delay:-.16s}@keyframes hwob{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}}
 
 /* 10 Dec 2026: More is a page (tools.js more()): focus candle with its wax pile, play, bring your work in, and a small Tools section. Calm: theme colours only. */
-.more .mcols{display:grid;gap:14px}@media (min-width:900px){.more .mcols{grid-template-columns:1fr 1fr;align-items:start}}
+
 .mcard{background:var(--surface);border-radius:var(--r-sheet);padding:16px;margin-bottom:14px}.mcard h2{font-size:15px;margin:0 0 12px;display:flex;align-items:baseline;gap:8px}.mcard h2 small{margin-left:auto;font-weight:500;font-size:13px;color:var(--muted)}
-.mcard .pills{display:flex;gap:6px;flex-wrap:wrap}.mcard .pill{border:0;border-radius:999px;padding:7px 13px;font:600 13px/1.3 inherit;font-family:inherit;background:color-mix(in srgb,var(--acc) 9%,var(--surface));color:var(--text);cursor:pointer;text-decoration:none;min-height:34px;display:inline-flex;align-items:center}
-.mfocus{display:flex;gap:16px;align-items:center}.mfocus .pills{margin:8px 0 12px}.mcandle{flex:none;width:96px;height:116px;border-radius:var(--r-card);background:#2a2142}
-.waxd{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.waxd summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;min-height:32px;display:flex;align-items:center}
+.mcard .pills{display:flex;gap:6px;flex-wrap:wrap}.mcard .pill{border:0;border-radius:999px;padding:7px 13px;font:600 13px/1.3 inherit;font-family:inherit;background:color-mix(in srgb,var(--acc) 9%,var(--surface));color:var(--text);cursor:pointer;text-decoration:none;min-height:34px;display:inline-flex;align-items:center}.mcandle{flex:none;width:96px;height:116px;border-radius:var(--r-card);background:#2a2142}
 .waxrow{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;margin-top:8px}.waxsvg path{fill:color-mix(in srgb,var(--warm) 55%,var(--surface));stroke:var(--mark);stroke-width:1.4}.waxsvg .waxbase{fill:none}
 .waxst{list-style:none;margin:0;padding:0;display:flex;gap:16px}.waxst li{display:flex;flex-direction:column}.waxst b{font-size:18px}.waxst span{font-size:12px;color:var(--muted)}
 /* More: the hospital corridor. One door a room; pips = things fixed; the lamp is lit when a room is fully restored */

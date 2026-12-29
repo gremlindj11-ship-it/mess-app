@@ -841,3 +841,6 @@ body.lhtopask .lhslot{position:relative;z-index:20}
 .w-next:is([data-shape=small],[data-shape=wide]) .wst{display:none}
 .ltype input{text-overflow:ellipsis}.ltype input:placeholder-shown{padding-right:10px}
 .wdg .wct h2{overflow-wrap:break-word;hyphens:auto}@media(min-height:760px) and (max-width:1000px){.lhpage .w-next[data-shape=big] .wnw .wct h2{font-size:29px}} /* an upright iPad: tall, but the box is narrow */
+/* Right now: its words start it too, not only the round button (28 Dec 2026); every other button in the box keeps its own press.
+   Not "Move to tomorrow": that changes your list, so only its own button does it. */
+.w-next .wct{position:relative}.w-next .lplay,.w-next .lplay:is(:hover,:active){position:static;transform:none;filter:none}.w-next .lplay:not([data-a=lhmove])::after{content:'';position:absolute;inset:0;border-radius:var(--r-ctl)}.w-next button:not(.lplay),.w-next form{position:relative;z-index:1}

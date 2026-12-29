@@ -435,7 +435,7 @@ const STORIES = {
       { t: 'Hernia, www.nhs.uk (updated 2026-05-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hernia/' },
       { t: 'Walshaw J, Kuligowska A, Smart NJ et al. Emergency umbilical hernia management: scoping review. BJS Open. 2024. https://doi.org/10.1093/bjsopen/zrae068. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/bjsopen/zrae068' }
     ],
-    must: ['Strangulation and obstruction: emergency care', 'Hernias that need urgent referral even without symptoms'],
+    must: ['Strangulation and obstruction: emergency care', 'Hernias that need urgent referral even without symptoms', 'When a hernia is repaired and when it is watched'],
     gaps: [
       { t: 'Prevention' },
       { t: 'Types of hernia surgery' }
@@ -1053,7 +1053,7 @@ const STORIES = {
       { t: 'Carbamazepine (Tegretol), www.nhs.uk (updated 2026-08-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/carbamazepine/' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' }
     ],
-    must: ['Status epilepticus: when to treat and with what', 'The current UK rules on valproate for people under 55'],
+    must: ['Status epilepticus: when to treat and with what', 'The current UK rules on valproate for people under 55', 'Which medicine suits which type of seizure'],
     gaps: [
       { t: 'When to call 999 for a seizure' },
       { t: 'Stopping medicine after a seizure-free period' },
@@ -1498,8 +1498,7 @@ const STORIES = {
         { t: 'Lithium intoxication: confusion, gross tremor (a fine tremor is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea. [Volkmann 2020]', full: 'Lithium intoxication is characterised by confusion, gross tremor (unlike the fine tremor that is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea' },
         'Lithium poisoning can be caused by overdosing, whether intentional or accidental, dehydration, infection with fever, and the addition of other drugs [Ferensztajn-Rochowiak 2023]',
         'In suspected lithium toxicity, lithium should be stopped straight away and medical help sought [NHS]'] },
-      { h: 'What can go wrong with the medicines?', section: 'Management', rows: [26, 28, 36, 39], pts: [
-        'Lithium should never be stopped abruptly [Volkmann 2020]',
+      { h: 'What can go wrong with the medicines?', section: 'Management', rows: [26, 28, 39], pts: [
         'NSAIDs decrease lithium clearance by causing lithium to be reabsorbed in the distal nephron; aspirin does not have this effect [Ferensztajn-Rochowiak 2023]',
         'Combining lithium with thiazides, ACE inhibitors or angiotensin receptor blockers is generally not recommended [Ferensztajn-Rochowiak 2023]',
         'Valproate must not be prescribed to any woman or girl able to have children unless the conditions of the Pregnancy Prevention Programme are followed [GOV.UK]'] },
@@ -1562,7 +1561,7 @@ const STORIES = {
       { t: 'Seu R, Gartenberg A, Mirsky R et al. Point of Care Ultrasound (POCUS) Used to Rapidly Diagnose Both Renal Colic and a Symptomatic Abdominal Aortic Aneurysm in an Elderly Man with Left Flank Pain. POCUS Journal. 2025. https://doi.org/10.24908/pocusj.v10i01.18461. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.24908/pocusj.v10i01.18461' },
       { t: 'Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13041114. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13041114' }
     ],
-    must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm'],
+    must: ['An infected, blocked kidney: telling it apart and what to do', 'Look-alikes, including a ruptured aneurysm', 'Which scan is used to find a stone'],
     gaps: [
       { t: 'Stone types' },
       { t: 'Which scan is used' },
@@ -1595,12 +1594,11 @@ const STORIES = {
         'A person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital [NHS]'],
         more: [
         'Other tests for possible acute kidney injury may include an ECG (electrocardiogram) and imaging such as an X-ray, CT or ultrasound, depending on the suspected cause of the symptoms [NHS]'] },
-      { h: 'Treat the cause', section: 'Management', rows: [12, 13, 24, 43, 50], pts: [
+      { h: 'Treat the cause', section: 'Management', rows: [12, 13, 24, 50], pts: [
         { t: 'Treatment depends on severity and cause: medicines for infection or blood pressure, stopping a harmful medicine, IV fluids, a catheter, or surgery to remove an obstruction. [NHS]', full: 'Acute kidney injury treatment depends on severity and cause and may require hospital care, medicines to treat infection, raise blood pressure, reduce swelling or calm the immune system, changing or stopping a potentially harmful medicine, intravenous fluids, a flexible bladder catheter to drain urine, or surgery to remove a kidney or bladder obstruction' },
         'In AKI, diuretics should be kept for volume overload and not used to treat low urine output without overload [Tamargo 2024]',
         'Severe acute kidney injury may require dialysis to help clean the blood, usually for just days or weeks until the kidneys recover [NHS]',
-        'In acute kidney injury, nephrotoxic medicines such as NSAIDs and aminoglycosides should be avoided as far as possible, more to limit harm than for any unique benefit [Tamargo 2024]',
-        { t: 'Emergency dialysis is needed when severe hyperkalaemia occurs with all of these: very little or no urine, potassium still entering the blood, and overload that loop diuretics are unlikely to fix. [Bianchi 2019]', full: 'When a patient with severe hyperkalaemia passes very little or no urine (for example in stage 3 AKI), potassium is still entering the blood (for example in rhabdomyolysis), and the patient is volume-overloaded with loop diuretics unlikely to work, the treatment that should be performed is emergency dialysis' }] },
+        'In acute kidney injury, nephrotoxic medicines such as NSAIDs and aminoglycosides should be avoided as far as possible, more to limit harm than for any unique benefit [Tamargo 2024]'] },
       { h: 'Recovery and prevention', section: 'Complications', rows: [14, 15, 16, 17, 18], bridge: 'Many people recover fully, but not all.', pts: [
         { t: 'It can be life-threatening without treatment, but many people recover fully within weeks; serious cases take months, with blood tests and check-ups afterwards. [NHS]', full: 'Acute kidney injury can be life-threatening without treatment, but many people recover fully within weeks without long-term effects. More serious cases can take months to recover; regular blood tests and check-ups after recovery assess kidney function' },
         'Some people with acute kidney injury develop permanent kidney damage causing chronic kidney disease, more likely after severe injury or in people with other long-term health problems [NHS]',
@@ -1622,10 +1620,9 @@ const STORIES = {
       { t: 'Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children. 2025. https://doi.org/10.3390/children12040492. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children12040492' },
       { t: 'Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16233931. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics16233931' },
       { t: 'Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13092455. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13092455' },
-      { t: 'Bianchi S, Aucella F, De Nicola L et al. Management of hyperkalemia in patients with kidney disease: a position paper endorsed by the Italian Society of Nephrology. Journal of Nephrology. 2019. https://doi.org/10.1007/s40620-019-00617-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s40620-019-00617-y' },
       { t: 'Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care. 2019. https://doi.org/10.1186/s13054-019-2314-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13054-019-2314-z' }
     ],
-    must: ['High potassium: spotting it and treating it', 'Judging fluid balance before giving fluids'],
+    must: ['High potassium: spotting it and treating it', 'Judging fluid balance before giving fluids', 'Which treatment goes with which cause'],
     gaps: [
       { t: 'Prerenal, renal and postrenal causes' },
       { t: 'Staging by creatinine and urine output' },
@@ -2015,7 +2012,7 @@ const STORIES = {
       { t: 'Kamada T, Satoh K, Itoh T et al. Evidence-based clinical practice guidelines for peptic ulcer disease 2020. Journal of Gastroenterology. 2021. https://doi.org/10.1007/s00535-021-01769-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00535-021-01769-0' },
       { t: 'Steyn PF, Karusseit O. Gastric perforation biopsy: is it obsolete?. Langenbeck\'s Archives of Surgery. 2024. https://doi.org/10.1007/s00423-024-03325-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00423-024-03325-9' }
     ],
-    must: ['Repeat endoscopy for a stomach ulcer'],
+    must: ['Repeat endoscopy for a stomach ulcer', 'Which medicines clear H. pylori'],
     gaps: [
       { t: 'How soon to operate on a perforated ulcer' },
       { t: 'How long before a breath test to stop a proton pump inhibitor' },
@@ -2261,7 +2258,7 @@ const STORIES = {
     sources: [
       { t: 'Vertigo, www.nhs.uk (updated 2023-05-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/vertigo/' }
     ],
-    must: ['Sudden severe headache with vertigo', 'Signs of a stroke at the back of the brain'],
+    must: ['Sudden severe headache with vertigo', 'Signs of a stroke at the back of the brain', 'Which treatment goes with which cause, such as repositioning manoeuvres'],
     gaps: [
       { t: 'Telling inner ear vertigo from a stroke' },
       { t: 'Head-movement tests and repositioning manoeuvres' }
@@ -2574,7 +2571,7 @@ const STORIES = {
       { t: 'Medicines for high cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/treatment/' },
       { t: 'Atorvastatin - Common brands: Lipitor, www.nhs.uk (updated 2026-06-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/' }
     ],
-    must: ['Severe muscle pain or dark urine on a statin'],
+    must: ['Severe muscle pain or dark urine on a statin', 'The cholesterol target on treatment'],
     gaps: [
       { t: 'UK numerical cardiovascular-risk cut-offs, treatment targets and follow-up blood tests after starting treatment' },
       { t: 'Referral criteria and cascade testing for familial hypercholesterolaemia, including management in children' },
@@ -2697,8 +2694,7 @@ const STORIES = {
         'Difficulty swallowing (dysphagia) after a stroke has been associated with a high risk of aspiration pneumonia and death [Banda 2022]',
         'In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available [Mead 2023]',
         'In acute in-hospital medical care after stroke, antiseizure medications are only indicated for documented secondary seizures [Mead 2023]'] },
-      { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21, 36, 58, 59, 60], bridge: 'Some stroke medicines are given long term.', pts: [
-        'Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA) [NHS]',
+      { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21, 58, 59, 60], bridge: 'Some stroke medicines are given long term.', pts: [
         'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, the recommended treatment is oral anticoagulation [Mead 2023]',
         'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists [Mead 2023]',
         'Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke [Mead 2023]',
@@ -2726,7 +2722,6 @@ const STORIES = {
       { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
       { t: 'Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases. 2026. https://doi.org/10.3390/diseases14110414. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diseases14110414' },
       { t: 'Banda KJ, Chu H, Kang XL et al. Prevalence of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatrics. 2022. https://doi.org/10.1186/s12877-022-02960-5. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12877-022-02960-5' },
-      { t: 'Treatment - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/' },
       { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
     ],
     must: ['Emergency treatment, including clot-busting and clot removal', 'Preventing another stroke: which medicine and why', 'Symptoms that go away (TIA)'],
@@ -2931,7 +2926,7 @@ const STORIES = {
       { t: 'Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina. 2022. https://doi.org/10.3390/medicina58091186. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina58091186' },
       { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' }
     ],
-    must: ['Who should not have thrombolysis'],
+    must: ['Who should not have thrombolysis', 'Which scan confirms a pulmonary embolism, and when a V/Q scan is used instead'],
     gaps: [
       { t: 'Which scan confirms a PE' },
       { t: 'The blood pressure cut-offs for high-risk PE' },
@@ -3914,7 +3909,7 @@ const STORIES = {
       { t: 'ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy, www.gov.uk (updated 2014-12-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy' },
       { t: 'Demiselle J, Florens N, Garnier-Kepka S et al. Hypertensive crisis in the critically ill. Annals of Intensive Care. 2026. https://doi.org/10.1016/j.aicoj.2026.100158. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.1016/j.aicoj.2026.100158' }
     ],
-    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol'],
+    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol', 'Which drug to start first, and what is added next', 'Not combining an ACE inhibitor with an ARB', 'Drug choice in diabetes and kidney disease, and blood tests after a change'],
     gaps: [
       { t: 'The stages of hypertension', url: 'https://www.nice.org.uk/guidance/ng136' },
       { t: 'Which drug to start first, by age, ethnicity and diabetes, and the steps after it', url: 'https://www.nice.org.uk/guidance/ng136' },

@@ -1423,19 +1423,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-6f17ee00a36e2451",
-      "topic": "Acute kidney injury",
-      "step": "management",
-      "text": "When a patient with severe hyperkalaemia passes very little or no urine (for example in stage 3 AKI), potassium is still entering the blood (for example in rhabdomyolysis), and the patient is volume-overloaded with loop diuretics unlikely to work, the treatment that should be performed is emergency dialysis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bianchi S, Aucella F, De Nicola L et al. Management of hyperkalemia in patients with kidney disease: a position paper endorsed by the Italian Society of Nephrology. Journal of Nephrology 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6588653",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-7b621f9acf746c27",
       "topic": "Acute kidney injury",
       "step": "management",
@@ -5413,19 +5400,6 @@ const EVIDENCE = {
     }
   ],
   "Bipolar disorder": [
-    {
-      "id": "open-2b0e3e1e357c3496",
-      "topic": "Bipolar disorder",
-      "step": "cautions",
-      "text": "Lithium should never be stopped abruptly.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7221175",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
     {
       "id": "open-4246dc5ff3f55897",
       "topic": "Bipolar disorder",
@@ -28844,19 +28818,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Recovering from a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stroke/recovery/",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1da29af57940add3",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Low-dose aspirin will probably be given straight after a transient ischaemic attack (TIA).",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 071226 (7 December 2026): Treatment - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/",
-      "checked_on": "2026-12-07",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },

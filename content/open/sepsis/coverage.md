@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 59. Checked by at least one checker: 58. **Agreed by two: 41.**
+- Statements written: 61. Checked by at least one checker: 58. **Agreed by two: 41.**
 - Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 6. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
@@ -13,6 +13,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10380792 | 2 | 0 |
 | pmc13361782 | 1 | 0 |
 | pmc12011779 | 1 | 0 |
+| gov-start-smart-then-focus-antimicrobial-stewardship | 1 | 0 |
+| pmc12024307 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Assessment | Clinical assessment and severity tools | nothing found |  |
 | 10 | Investigations | Lactate and blood tests | nothing found |  |
 | 11 | Investigations | Cultures and source investigation | agreed | 19, 22, 23, 31 |
-| 12 | Management | Antibiotic timing | agreed | 12, 22, 23, 24, 25, 26, 27, 28 |
+| 12 | Management | Antibiotic timing | agreed | 12, 22, 23, 24, 25, 26, 27, 28, 61, 62 |
 | 13 | Management | Fluids and monitoring | agreed | 12, 32, 33, 34, 35, 36, 38 |
 | 14 | Management | Vasopressors and organ support | agreed | 12, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52 |
 | 15 | Management | Source control | agreed | 20 |

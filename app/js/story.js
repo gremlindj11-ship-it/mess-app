@@ -478,9 +478,18 @@ const predState = () => db.predict && typeof db.predict === 'object' && !Array.i
 const predOk = (s) => { const p = s && s.predict; return !!(p && p.q && Array.isArray(p.opts) && p.opts.length >= 2 && Number.isInteger(p.a) && p.opts[p.a] && Number.isInteger(p.step) && predSteps(s)[p.step]); };
 // Show the options in a fixed but mixed order, so the right one isn't always first.
 const predOrder = (n, k) => { let h = 0; for (const c of n) h = (h * 31 + c.charCodeAt(0)) >>> 0; return [...Array(k).keys()].sort((a, b) => ((a * 7 + h) % 11) - ((b * 7 + h) % 11)); };
+// In full, with why it helps, on the first three stories that ask one; after that a single line, the question itself,
+// and a tap opens the answers (Sofia, 28 Dec: "would get annoying on every single story after seen a few times").
+function predFull(n) {
+  const l = Array.isArray(db.predSeen) ? db.predSeen : (db.predSeen = []); if (l.includes(n)) return true;
+  if (new Set([...l, ...Object.keys(predState())].filter(x => x !== n)).size >= 3) return false;
+  l.push(n); save(); return true;
+}
 function predTop(n, s) {
   if (!predOk(s)) return ''; const p = s.predict, st = predState()[n], step = predSteps(s)[p.step];
-  if (!st) return `<section class="spred" aria-label="Before you read"><p class="s m" style="margin:0 0 4px"><b>Before you read: one question.</b> Guess first, even if you're not sure. Guessing, then finding the answer, makes it stick.</p><p class="spq">${esc(p.q)}</p><div class="spopts">${predOrder(n, p.opts.length).map(i => `<button class="opt" data-a="predpick" data-v="${i}">${esc(p.opts[i])}</button>`).join('')}</div><p class="s" style="margin:8px 0 0"><button class="tlink" data-a="predskip">Skip</button></p></section>`;
+  const opts = () => `<div class="spopts">${predOrder(n, p.opts.length).map(i => `<button class="opt" data-a="predpick" data-v="${i}">${esc(p.opts[i])}</button>`).join('')}</div>`;
+  if (!st && !predFull(n)) { const open = ui.predOpen === n; return `<section class="spred spq1" aria-label="Before you read"><button class="spqb" data-a="predopen" aria-expanded="${open}"><span><b>Guess first:</b> ${esc(p.q)}</span></button>${open ? opts() : ''}</section>`; }
+  if (!st) return `<section class="spred" aria-label="Before you read"><p class="s m" style="margin:0 0 4px"><b>Before you read: one question.</b> Guess first, even if you're not sure. Guessing, then finding the answer, makes it stick.</p><p class="spq">${esc(p.q)}</p>${opts()}<p class="s" style="margin:8px 0 0"><button class="tlink" data-a="predskip">Skip</button></p></section>`;
   if (st.skip) return '';
   return `<p class="spred spdone s">You guessed: <b>${esc(p.opts[st.pick] || '')}</b>. Look for the answer as you read: it's in step ${p.step + 1}, <button class="tlink" data-a="predjump" data-v="${p.step}">${esc(step.h)} ↓</button></p>`;
 }
@@ -494,7 +503,10 @@ function predExplainCard(n, s) {
   const e = s.explain; if (!e || !e.q || !Array.isArray(e.check) || !e.check.length) return;
   if (addCard(e.q, e.check.map(c => '• ' + c).join('\n'), 'Explain', n)) { const c = db.cards[db.cards.length - 1]; c.kind = 'explain'; c.check = e.check.slice(0, 4); c.due = Date.now() + 7 * 864e5; }
 }
+// Read to the end without opening the small line: the explain card still comes back in a week, as it does after a guess or a skip.
+function predRead(n) { const s = storyGet(n); if (predOk(s) && !predState()[n] && !predFull(n)) predExplainCard(n, s); }
 Object.assign(act, {
+  predopen: () => { const n = pageAt(); ui.predOpen = ui.predOpen === n ? null : n; render(); const b = document.querySelector('.spqb'); if (b) b.focus({ preventScroll: true }); },
   predpick: (v) => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { pick: +v, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
   predskip: () => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { skip: true, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
   predjump: (v) => { const el = document.getElementById('sstep' + v); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }

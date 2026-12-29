@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 42. Checked by at least one checker: 41. **Agreed by two: 35.**
-- Checklist items: 18. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
+- Statements written: 43. Checked by at least one checker: 41. **Agreed by two: 35.**
+- Checklist items: 19. **With an agreed statement: 16.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-giant-cell-arteritis | 15 | 14 |
-| pmc9927059 | 14 | 12 |
+| pmc9927059 | 15 | 12 |
 | pmc9792614 | 7 | 5 |
 | pmc9435397 | 1 | 1 |
 | pmc11349539 | 2 | 1 |
@@ -36,3 +36,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Investigations | Normal blood tests do not exclude it | agreed | 40 |
 | 17 | Investigations | Why a biopsy can miss it | agreed | 41 |
 | 18 | Investigations | Biopsy soon after steroids | written, not agreed | 42 |
+| 19 | Confused with | Migraine, cluster headache and eye causes: what tells them apart | written, not agreed | 44 |
