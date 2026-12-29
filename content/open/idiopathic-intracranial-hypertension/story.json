@@ -1,0 +1,244 @@
+{
+  "topic": "Idiopathic intracranial hypertension",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the criteria for diagnosis, who is affected, symptoms, the urgent work-up of papilloedema, lumbar puncture, weight loss, acetazolamide, and what to do when vision is failing.",
+  "not_covered": "The gaps list topiramate, pregnancy, stenting and care after a shunt.",
+  "idea": "The pressure in the head is high, and no cause is found. Losing weight is the one thing that changes the disease.",
+  "idea_rows": [
+    2,
+    21
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A headache that gets worse and more frequent."
+        },
+        {
+          "row": 8,
+          "short": "It may be worse in the morning or on coughing. Sight can go for a moment on bending down."
+        },
+        {
+          "row": 7,
+          "short": "A whooshing in the ears in time with the pulse, neck or back pain, double vision."
+        },
+        {
+          "row": 9,
+          "short": "Only the sixth nerve is typically affected. Any other nerve: think of another diagnosis."
+        }
+      ]
+    },
+    {
+      "h": "Is it an emergency?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Sudden severe headache, a change in sight, confusion, weakness, fever or a recent head injury: ambulance or A&E."
+        },
+        {
+          "row": 11,
+          "short": "Papilloedema: check blood pressure, in case it is malignant hypertension."
+        },
+        {
+          "row": 12,
+          "short": "All need an eye examination to confirm the swelling and check their sight."
+        },
+        {
+          "row": 30,
+          "short": "Papilloedema should have an urgent MRI of the brain. Can't get one? An urgent CT, then MRI."
+        },
+        {
+          "row": 31,
+          "short": "Scanning the veins too is mandatory, to rule out a clot."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "MRI of the brain within 24 hours. If you can't get one, a CT, then MRI."
+        },
+        {
+          "row": 15,
+          "short": "Venography too, to rule out a clot in the brain's veins."
+        }
+      ]
+    },
+    {
+      "h": "Why does the pressure rise?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "By definition there is no mass, no blocked fluid and no other cause."
+        },
+        {
+          "row": 5,
+          "short": "Nobody is sure. Most attention is on fluid not draining properly."
+        },
+        {
+          "row": 3,
+          "short": "It is mostly women, and strongly linked with obesity."
+        },
+        {
+          "row": 4,
+          "short": "Some antibiotics, lithium, thyroid medicines and too much vitamin A are linked with it."
+        }
+      ]
+    },
+    {
+      "h": "Measure it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Scan normal? Everyone with papilloedema needs a lumbar puncture."
+        },
+        {
+          "row": 18,
+          "short": "Lie them on their side, relaxed, with legs stretched out."
+        },
+        {
+          "row": 20,
+          "short": "The pressure should not be judged on its own."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "The opening pressure must be above 25 cm CSF."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Weight loss lowers the pressure, and helps the headaches and the swollen discs."
+        },
+        {
+          "row": 23,
+          "short": "Acetazolamide is an option, but the evidence is limited."
+        },
+        {
+          "row": 24,
+          "short": "It can cause tingling, odd tastes, tiredness, low mood and, rarely, kidney stones."
+        },
+        {
+          "row": 28,
+          "short": "Steroids are not recommended. A long course adds weight."
+        },
+        {
+          "row": 32,
+          "short": "They must be told early: painkillers taken too often can cause headaches of their own."
+        },
+        {
+          "row": 33,
+          "short": "Opioids should not be used for the headaches."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "With a BMI over 30, refer to a weight programme early."
+        },
+        {
+          "row": 29,
+          "short": "Too many painkillers can cause headaches of their own."
+        }
+      ]
+    },
+    {
+      "h": "If sight is going",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "They need surgery to save it."
+        },
+        {
+          "row": 26,
+          "short": "In the UK, a shunt that drains fluid to the abdomen is preferred."
+        },
+        {
+          "row": 27,
+          "short": "Repeated lumbar punctures are not recommended. The fluid comes straight back."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Intracranial hypertension",
+          "url": "https://www.nhs.uk/conditions/intracranial-hypertension/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Swollen discs: check the blood pressure.",
+    "Normal scan: lumbar puncture.",
+    "Losing weight treats the disease itself."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Whether topiramate has a place"
+    },
+    {
+      "t": "Treatment during pregnancy"
+    },
+    {
+      "t": "Venous sinus stenting"
+    },
+    {
+      "t": "Headache in someone who already has a shunt"
+    }
+  ],
+  "predict": {
+    "q": "Someone has headaches and swollen optic discs. The scans of the brain and its veins are normal. What next?",
+    "opts": [
+      "Nothing, the scan is normal",
+      "Lumbar puncture, to measure the pressure",
+      "Steroids to bring the swelling down"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "After normal imaging, everyone with papilloedema should have a lumbar puncture to check the opening pressure and the fluid.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Papilloedema with a normal scan. What does the lumbar puncture tell you?",
+    "check": [
+      "The opening pressure",
+      "Whether the fluid is normal"
+    ],
+    "rows": [
+      17
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      17
+    ],
+    [
+      21
+    ]
+  ],
+  "trim": true
+}
