@@ -1,0 +1,212 @@
+{
+ "topic": "Clozapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cloz-sba-fever",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood and heart",
+   "stem": "A 33-year-old man started clozapine nine weeks ago. He has a sore throat and a temperature of 38.9°C. His neutrophil count is 0.3 × 10⁹/L. Last month it was normal.",
+   "task": "What should be done about his clozapine?",
+   "options": [
+    {
+     "t": "Stop it immediately",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Halve the dose and repeat the count in a week",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Agranulocytosis means that clozapine must be stopped, not reduced."
+    },
+    {
+     "t": "Continue it and check a clozapine level",
+     "role": "do not",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "A level does not replace blood counts, and clozapine must be stopped."
+    },
+    {
+     "t": "Continue it and give antibiotics",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "He needs treatment for infection, but clozapine must also be stopped."
+    },
+    {
+     "t": "Continue it until a specialist clinic next month",
+     "role": "do not",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "This would leave him at risk of severe infection."
+    }
+   ],
+   "idea": "If agranulocytosis develops, clozapine must be stopped immediately."
+  },
+  {
+   "id": "cloz-sba-bowel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The bowel",
+   "stem": "A 58-year-old woman takes clozapine. She has not opened her bowels for six days. She now has abdominal pain and distension, and has vomited twice. Bowel sounds are absent. She has had no previous abdominal surgery.",
+   "task": "Which effect of clozapine is most likely to be responsible?",
+   "options": [
+    {
+     "t": "Impaired peristalsis",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Lowered seizure threshold",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This causes seizures, not a silent, distended abdomen."
+    },
+    {
+     "t": "Inflammation of the heart muscle",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Myocarditis would not explain absent bowel sounds and distension."
+    },
+    {
+     "t": "Loss of neutrophils",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This leads to infection and does not explain days of constipation."
+    },
+    {
+     "t": "Raised blood sugar",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "High blood sugar can occur, but constipation leading to obstruction fits better."
+    }
+   ],
+   "idea": "Clozapine can impair peristalsis through its anticholinergic properties, and this can progress to paralytic ileus."
+  },
+  {
+   "id": "cloz-sba-restart",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Missed doses",
+   "stem": "A 41-year-old man has taken a stable dose of clozapine for years. He was away from home and took none for five days. He is well, and his neutrophil count is normal. He asks to go back to his usual dose tonight.",
+   "task": "How should clozapine be restarted?",
+   "options": [
+    {
+     "t": "From a low dose, built up again",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "At his usual full dose",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Restarting at the full dose risks acute intoxication."
+    },
+    {
+     "t": "At half his usual dose",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "It should go back to a low dose, to avoid acute intoxication."
+    },
+    {
+     "t": "At his usual dose, split through the day",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "The total would not be low, which risks acute intoxication."
+    },
+    {
+     "t": "As a long-acting injection instead",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "After a gap it should be restarted at a low dose."
+    }
+   ],
+   "idea": "Clozapine that has been interrupted should be restarted at a low dose, to avoid acute intoxication."
+  },
+  {
+   "id": "cloz-sba-indication",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who gets it?",
+   "stem": "A 38-year-old man has been stable on the same dose of clozapine for three years. Two weeks ago he stopped smoking 30 cigarettes a day and switched to an e-cigarette. He is now very drowsy and drooling. He has no fever, and last week's full blood count was normal.",
+   "task": "Which test is most useful now?",
+   "options": [
+    {
+     "t": "Clozapine blood level",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Serum prolactin",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This does not explain drowsiness after stopping smoking."
+    },
+    {
+     "t": "Repeat neutrophil count",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      7
+     ],
+     "why": "He has no fever and a recent normal count; his symptoms followed the change in smoking."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "His symptoms followed the change in smoking, which calls for a clozapine level."
+    },
+    {
+     "t": "Serum creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "He has no fever or stiffness to suggest neuroleptic malignant syndrome."
+    }
+   ],
+   "idea": "Clozapine levels should be checked when someone stops smoking or switches to an e-cigarette."
+  }
+ ]
+}
