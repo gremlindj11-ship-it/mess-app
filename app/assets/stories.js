@@ -497,10 +497,11 @@ const STORIES = {
         { t: 'The most common named eating disorders are anorexia nervosa (controlling weight by eating too little, over-exercising or both), bulimia (losing control over eating, then drastic action to avoid weight gain) and binge eating disorder (eating large amounts until uncomfortably full). [NHS]', full: 'The most common named eating disorders are anorexia nervosa (controlling weight by eating too little, over-exercising or both), bulimia (losing control over how much is eaten, then taking drastic action to avoid weight gain) and binge eating disorder (eating large amounts until uncomfortably full)' },
         { t: 'OSFED, which a person may have if their symptoms do not exactly fit the expected symptoms of any specific eating disorder, is the most common eating disorder. [NHS]', full: 'Other specified feeding or eating disorder (OSFED), which a person may have if their symptoms do not exactly fit the expected symptoms of any specific eating disorder, is the most common eating disorder' },
         { t: 'ARFID is avoiding certain foods, limiting intake or both, not driven by weight or shape beliefs; reasons include a food\'s smell, taste or texture, a past upset such as choking, or little hunger. [NHS]', full: 'Avoidant/restrictive food intake disorder (ARFID) involves avoiding certain foods, limiting intake or both, not driven by beliefs about weight or shape; possible reasons include dislike of a food\'s smell, taste or texture, an upsetting past experience such as choking or vomiting, or little hunger or interest in eating' }] },
-      { h: 'Symptoms and signs', section: 'Presentation', rows: [7, 8, 9], bridge: 'Symptoms of eating disorders include spending a lot of time worrying about weight and body shape, avoiding social events involving food, eating very little, making oneself sick or taking laxatives after eating, over-exercising, very strict food habits or routines, and mood changes such as being withdrawn, anxious or depressed.', pts: [
+      { h: 'Symptoms and signs', section: 'Presentation', rows: [7, 8, 9, 19], bridge: 'Symptoms of eating disorders include spending a lot of time worrying about weight and body shape, avoiding social events involving food, eating very little, making oneself sick or taking laxatives after eating, over-exercising, very strict food habits or routines, and mood changes such as being withdrawn, anxious or depressed.', pts: [
         { t: 'Eating disorder symptoms include worry about weight and shape, avoiding social eating, eating very little, being sick or taking laxatives after eating, over-exercising, strict food routines, and mood changes. [NHS]', full: 'Symptoms of eating disorders include spending a lot of time worrying about weight and body shape, avoiding social events involving food, eating very little, making oneself sick or taking laxatives after eating, over-exercising, very strict food habits or routines, and mood changes such as being withdrawn, anxious or depressed' },
         { t: 'Physical signs of an eating disorder can include feeling cold, tired or dizzy, pain, tingling or numb limbs, a racing heart, fainting, bloating, constipation or diarrhoea, very high or low weight, and missed periods or delayed puberty. [NHS]', full: 'Physical signs of an eating disorder can include feeling cold, tired or dizzy, pain, tingling or numbness in the arms and legs from poor circulation, a racing heart, fainting or feeling faint, bloating, constipation or diarrhoea, very high or very low weight for age and height, and missed periods or other delayed signs of puberty' },
-        { t: 'Warning signs of an eating disorder in someone else include dramatic weight loss, lying about eating or weight, eating a lot very fast, bathroom trips after eating, lots of exercise, avoiding eating with others, tiny pieces or slow eating, and baggy clothes. [NHS]', full: 'Warning signs of an eating disorder in someone else, which can be very hard to spot, include dramatic weight loss, lying about how much or when they have eaten or about their weight, eating a lot very fast, going to the bathroom a lot after eating, exercising a lot, avoiding eating with others, cutting food into small pieces or eating very slowly, and loose or baggy clothes hiding weight loss' }] },
+        { t: 'Warning signs of an eating disorder in someone else include dramatic weight loss, lying about eating or weight, eating a lot very fast, bathroom trips after eating, lots of exercise, avoiding eating with others, tiny pieces or slow eating, and baggy clothes. [NHS]', full: 'Warning signs of an eating disorder in someone else, which can be very hard to spot, include dramatic weight loss, lying about how much or when they have eaten or about their weight, eating a lot very fast, going to the bathroom a lot after eating, exercising a lot, avoiding eating with others, cutting food into small pieces or eating very slowly, and loose or baggy clothes hiding weight loss' },
+        'In eating disorders, rapid weight loss, even in someone who is not underweight, is a key factor leading to medical instability and hospital admission [Brennan 2023]'] },
       { h: 'Getting help', section: 'Management', rows: [10, 11], pts: [
         { t: 'Anyone who thinks they may have an eating disorder should see a GP as soon as possible; the GP asks about eating and feelings, checks health and weight, and may refer to a specialist team. [NHS]', full: 'Anyone who thinks they may have an eating disorder should see a GP as soon as possible, who will ask about eating habits and feelings, check general health and weight, and may refer to an eating disorder specialist or team' },
         { t: 'Someone worried that another person has an eating disorder should tell them and encourage them to see a GP, perhaps offering to go along; the person may not realise, or may deny it or be secretive. [NHS]', full: 'Someone worried that another person has an eating disorder should tell them they are worried and encourage them to see a GP, perhaps offering to go along, knowing the person may not realise they have one or may deny it or be secretive and defensive' }] },
@@ -509,7 +510,10 @@ const STORIES = {
         { t: 'For bulimia or binge eating disorder, treatment may include guided self-help; most people are offered individual therapy, but people with binge eating disorder may be offered group therapy. [NHS]', full: 'For bulimia or binge eating disorder, treatment may include a guided self-help programme; most people are offered individual therapy, but those with binge eating disorder may be offered group therapy' },
         'Treatment for OSFED depends on which eating disorder the symptoms are most like; for example, symptoms most like anorexia are treated much like anorexia [NHS]',
         'Recovery from an eating disorder is possible, but it may take time and differs for everyone [NHS]'],
-        read_more: [{ t: 'NHS: Eating disorders', url: 'https://www.nhs.uk/conditions/eating-disorders/' }] }
+        read_more: [{ t: 'NHS: Eating disorders', url: 'https://www.nhs.uk/conditions/eating-disorders/' }] },
+      { h: 'When feeding starts again', section: 'Complications', rows: [18, 20], pts: [
+        'The first step in preventing refeeding syndrome is identifying people at risk, so that they are not given too much nutrition too fast [Ponzo 2020]',
+        'In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia) [Ponzo 2020]'] }
     ],
     remember: [
       'An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.',
@@ -517,7 +521,9 @@ const STORIES = {
       'Recovery from an eating disorder is possible, but it may take time and differs for everyone.'
     ],
     sources: [
-      { t: 'Overview – Eating disorders, www.nhs.uk (updated 2024-01-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/eating-disorders/' }
+      { t: 'Overview – Eating disorders, www.nhs.uk (updated 2024-01-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/eating-disorders/' },
+      { t: 'Brennan C, Illingworth S, Cini E et al. Medical instability in typical and atypical adolescent anorexia nervosa: a systematic review and meta-analysis. Journal of Eating Disorders. 2023. https://doi.org/10.1186/s40337-023-00779-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s40337-023-00779-y' },
+      { t: 'Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine. 2020. https://doi.org/10.1007/s11739-020-02525-7. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11739-020-02525-7' }
     ],
     must: ['Checking physical risk and when to admit', 'Refeeding syndrome'],
     gaps: [
@@ -1024,8 +1030,9 @@ const STORIES = {
         'Febrile seizures differ from epileptic seizures and can occur in children with fever [NHS]',
         'A person who has had a seizure needs specialist review to assess the cause and possible epilepsy. The doctor asks what happened before, during and after, and bringing an eyewitness can help [NHS]',
         'Seizure investigation may include EEG for brain electrical activity, ECG for the heart, MRI or CT imaging, blood tests and genetic testing [NHS]'] },
-      { h: 'Anti-seizure medicines', section: 'Management', rows: [13, 16, 21, 22], bridge: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures.', pts: [
+      { h: 'Anti-seizure medicines', section: 'Management', rows: [13, 16, 21, 22, 41], bridge: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures.', pts: [
         { t: 'Anti-seizure medicines are the main epilepsy treatment; the choice depends on seizure type, age, sex and other conditions, and a person may need to try several. [NHS]', full: 'Anti-seizure medicines are the main epilepsy treatment to prevent seizures. The recommendation depends on factors including seizure type, age, sex and other health conditions, and a person may need to try different medicines before finding one that works' },
+        'For absence seizures, valproate and ethosuximide are more likely than lamotrigine to keep the patient seizure-free [Costa 2023]',
         { t: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, vagus nerve stimulation or a specialist ketogenic diet are rarely needed. [NHS]', full: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, a small electrical device implanted under chest skin for vagus nerve stimulation, or a specialist ketogenic diet to reduce seizures are rarely needed' },
         'Levetiracetam prevents seizures caused by epilepsy by blocking brain signals that can lead to them [NHS]',
         'Carbamazepine is a prescription-only anti-seizure medicine used in epilepsy, also used to help nerve pain and bipolar disorder [NHS]'] },
@@ -1034,8 +1041,9 @@ const STORIES = {
         { t: 'A person on epilepsy medicine who is planning pregnancy or is pregnant should keep taking it and contact their specialist team straight away for a review. [NHS]', full: 'A person taking epilepsy medicine who is planning pregnancy or finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review' },
         { t: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. [GOV.UK]', full: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. The programme covers reproductive risks and avoiding pregnancy during treatment; clinicians discuss risks using supporting guides before clinician and patient sign the annual risk acknowledgement' },
         { t: 'A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant. [GOV.UK]', full: 'A person taking valproate should consult their specialist before stopping it and contact their doctor at once to discuss options if planning a family, possibly pregnant or known to be pregnant' }] },
-      { h: 'Emergencies and driving', rows: [7, 8, 17, 18], pts: [
+      { h: 'Emergencies and driving', rows: [7, 8, 17, 18, 33], pts: [
         'A prolonged seizure or several seizures without recovery between them can rarely occur and are called status epilepticus, which requires urgent treatment to prevent brain damage [NHS]',
+        'In convulsive status epilepticus, the first medicine given should be a benzodiazepine, started in pre-hospital care if possible [Pinto 2022]',
         { t: 'A person with epilepsy having a seizure does not always need hospital care; their care plan can describe emergency medicine and when to call 999. [NHS]', full: 'A person with epilepsy having a seizure does not always need hospital care; their usual care plan can describe emergency medicine and when to call 999, and someone who knows what to do and has been trained can follow it' },
         'The NHS advises urgent GP or NHS 111 help if someone thinks they or their child had a first seizure without going to hospital or they have had a seizure after a long seizure-free period [NHS]',
         'Anyone who has had any seizure must stop driving and tell the DVLA. Resuming depends on seizure type and how recently it occurred, and DVLA epilepsy and driving rules apply [NHS]'],
@@ -1049,9 +1057,11 @@ const STORIES = {
     sources: [
       { t: 'D\'Onofrio G, Roberti R, Riva A et al. Pharmacodynamic rationale for the choice of antiseizure medications in the paediatric population. Neurotherapeutics. 2024. https://doi.org/10.1016/j.neurot.2024.e00344. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.neurot.2024.e00344' },
       { t: 'Epilepsy, www.nhs.uk (updated 2025-03-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/epilepsy/' },
+      { t: 'Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24076050. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24076050' },
       { t: 'Levetiracetam - Common brands: Keppra, www.nhs.uk (updated 2026-07-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/levetiracetam/' },
       { t: 'Carbamazepine (Tegretol), www.nhs.uk (updated 2026-08-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/carbamazepine/' },
-      { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' }
+      { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' },
+      { t: 'Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria. 2022. https://doi.org/10.1590/0004-282X-ANP-2022-S113. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1590/0004-282X-ANP-2022-S113' }
     ],
     must: ['Status epilepticus: when to treat and with what', 'The current UK rules on valproate for people under 55', 'Which medicine suits which type of seizure'],
     gaps: [
@@ -1575,7 +1585,8 @@ const STORIES = {
     status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what acute kidney injury is, its causes, symptoms, tests, treatment, recovery and prevention. The gaps list prerenal, renal and postrenal grouping, staging by creatinine and urine output, and hyperkalaemia.',
     idea: 'Acute kidney injury is a sudden decline in how well the kidneys work, caused by problems inside or outside the kidneys; it is diagnosed with a creatinine blood test and treated by finding and treating the cause.',
     steps: [
-      { h: 'Kidneys that suddenly struggle', section: 'Pathophysiology', rows: [2, 3, 19, 21, 28], pts: [
+      { h: 'Kidneys that suddenly struggle', section: 'Pathophysiology', rows: [2, 3, 19, 21, 28, 45], pts: [
+        'Causes of acute kidney injury (AKI) are grouped as prerenal, intrarenal and postrenal [Turgut 2023]',
         'Acute kidney injury is a sudden decline in how well the kidneys work that can be very serious in some people; anyone who suspects it should seek medical help [NHS]',
         { t: 'It can come from problems inside or outside the kidneys: sepsis, dehydration, low blood pressure or blood loss, obstruction such as stones, long-term conditions, some medicines and scan contrast. [NHS]', full: 'Acute kidney injury can result from problems inside or outside the kidneys, including infection or sepsis, dehydration, low blood pressure or blood loss, swelling or obstruction from conditions such as stones, prostatitis, tumours or vasculitis, long-term kidney, heart or liver conditions, long-term use of some medicines such as ACE inhibitors, NSAIDs or diuretics, and contrast sometimes injected for scans such as CT or angiography' },
         'Diuretics, ACE inhibitors and angiotensin receptor blockers are associated with AKI because they can reduce circulating volume, blood flow to the kidneys or filtration [Turgut 2023]',
@@ -1594,8 +1605,9 @@ const STORIES = {
         'A person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital [NHS]'],
         more: [
         'Other tests for possible acute kidney injury may include an ECG (electrocardiogram) and imaging such as an X-ray, CT or ultrasound, depending on the suspected cause of the symptoms [NHS]'] },
-      { h: 'Treat the cause', section: 'Management', rows: [12, 13, 24, 50], pts: [
+      { h: 'Treat the cause', section: 'Management', rows: [12, 13, 24, 47, 50], pts: [
         { t: 'Treatment depends on severity and cause: medicines for infection or blood pressure, stopping a harmful medicine, IV fluids, a catheter, or surgery to remove an obstruction. [NHS]', full: 'Acute kidney injury treatment depends on severity and cause and may require hospital care, medicines to treat infection, raise blood pressure, reduce swelling or calm the immune system, changing or stopping a potentially harmful medicine, intravenous fluids, a flexible bladder catheter to drain urine, or surgery to remove a kidney or bladder obstruction' },
+        'Prerenal AKI, caused by low circulating volume and poor kidney perfusion, is often responsive to fluids, which help maintain kidney perfusion and counteract impaired autoregulation [Tamargo 2024]',
         'In AKI, diuretics should be kept for volume overload and not used to treat low urine output without overload [Tamargo 2024]',
         'Severe acute kidney injury may require dialysis to help clean the blood, usually for just days or weeks until the kidneys recover [NHS]',
         'In acute kidney injury, nephrotoxic medicines such as NSAIDs and aminoglycosides should be avoided as far as possible, more to limit harm than for any unique benefit [Tamargo 2024]'] },
@@ -1614,8 +1626,8 @@ const STORIES = {
       'Treatment depends on the cause; many people recover fully within weeks, but some develop chronic kidney disease.'
     ],
     sources: [
-      { t: 'Acute kidney injury (AKI), www.nhs.uk (updated 2026-03-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/acute-kidney-injury/' },
       { t: 'Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12010375. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12010375' },
+      { t: 'Acute kidney injury (AKI), www.nhs.uk (updated 2026-03-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/acute-kidney-injury/' },
       { t: 'Chang Y, Chou Y, Kan W et al. Sepsis and Acute Kidney Injury: A Review Focusing on the Bidirectional Interplay. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms23169159. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms23169159' },
       { t: 'Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children. 2025. https://doi.org/10.3390/children12040492. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children12040492' },
       { t: 'Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16233931. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics16233931' },
@@ -2243,11 +2255,15 @@ const STORIES = {
         'Other causes of vertigo include migraine and some medicines (the leaflet shows if vertigo is a listed side effect), and sometimes the cause is unknown [NHS]'] },
       { h: 'Warning signs', section: 'Presentation', rows: [7], bridge: 'Some symptoms alongside vertigo need urgent help.', pts: [
         'A person with vertigo should call 999 or go to A&E if they also have double vision or vision loss, hearing loss, trouble speaking, or weakness, numbness or tingling in an arm or leg [NHS]'] },
-      { h: 'Assessment and treatment', section: 'Management', rows: [5, 8, 9, 10], bridge: 'A GP assessing vertigo asks about symptoms to find the cause.', pts: [
+      { h: 'Telling the ear from the brain', section: 'Investigations', rows: [19, 32], pts: [
+        'People with vestibular neuritis are generally able to stand unaided, unlike the pronounced instability of the trunk seen in some acute cerebellar disorders such as stroke [Kaski 2025]',
+        'In a suspected posterior circulation stroke, early non-contrast CT and diffusion-weighted MRI have limited sensitivity, so an early scan can miss it [Seetge 2026]'] },
+      { h: 'Assessment and treatment', section: 'Management', rows: [5, 8, 9, 10, 26], bridge: 'A GP assessing vertigo asks about symptoms to find the cause.', pts: [
         { t: 'A GP asks about symptoms to find the cause, may test balance by moving quickly from sitting to lying (which can bring on symptoms), and may refer to a specialist. [NHS]', full: 'A GP assessing vertigo asks about symptoms to find the cause, may do a simple test of moving quickly from sitting to lying to check balance, which could bring on symptoms, and may refer to a specialist' },
         'To ease vertigo, a person with vertigo should avoid bending over to pick things up (squatting instead) and stretching the neck, for example reaching up to a high shelf [NHS]',
         'Most people with vertigo get better without treatment; otherwise treatment depends on the cause, and may include antibiotics for an infection, balance exercises, or sometimes antihistamines [NHS]',
-        'Drivers with vertigo must tell the DVLA [NHS]'],
+        'Drivers with vertigo must tell the DVLA [NHS]',
+        'Typical benign positional vertigo of the posterior canal can usually be treated effectively and immediately with an Epley or a Semont manoeuvre by a physiotherapist, audiologist or doctor [Halmágyi 2023]'],
         read_more: [{ t: 'NHS: Vertigo', url: 'https://www.nhs.uk/conditions/vertigo/' }] }
     ],
     remember: [
@@ -2256,7 +2272,10 @@ const STORIES = {
       'Vertigo with double vision, trouble speaking or limb weakness means 999.'
     ],
     sources: [
-      { t: 'Vertigo, www.nhs.uk (updated 2023-05-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/vertigo/' }
+      { t: 'Vertigo, www.nhs.uk (updated 2023-05-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/vertigo/' },
+      { t: 'Kaski D. Acute vertigo: stroke or not?. Current Opinion in Neurology. 2025. https://doi.org/10.1097/WCO.0000000000001444. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1097/WCO.0000000000001444' },
+      { t: 'Seetge J, Tarnutzer AA. Diagnostic challenges in posterior circulation ischemic stroke presenting with acute dizziness and vertigo. Frontiers in Neurology. 2026. https://doi.org/10.3389/fneur.2026.1960712. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fneur.2026.1960712' },
+      { t: 'Halmágyi GM, Akdal G, Welgampola MS et al. Neurological update: neuro-otology 2023. Journal of Neurology. 2023. https://doi.org/10.1007/s00415-023-11922-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00415-023-11922-9' }
     ],
     must: ['Sudden severe headache with vertigo', 'Signs of a stroke at the back of the brain', 'Which treatment goes with which cause, such as repositioning manoeuvres'],
     gaps: [
@@ -2894,10 +2913,11 @@ const STORIES = {
         { t: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload. High concentrations are linked with clinical worsening in acute PE. [Machanahalli 2022]', full: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload, and numerous studies have linked high concentrations with clinical worsening in patients with acute pulmonary embolism' }],
         more: [
         { t: 'CT signs of right ventricular dysfunction include a raised right to left ventricle diameter ratio (cut-off 0.9 or 1.0), bowing of the septum, pulmonary artery enlargement, and contrast refluxing into the vena cava. [Leidi 2022]', full: 'CTPA signs of right ventricular dysfunction (RVD) include an elevated right ventricle to left ventricle end-diastolic diameter ratio (cut-off of 0.9 or 1.0), bowing of the interventricular septum, pulmonary artery enlargement, and retrograde reflux of contrast into the vena cava' }] },
-      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [42, 43, 44, 47, 49, 50, 52, 53, 55, 65], pts: [
+      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [42, 43, 44, 47, 49, 50, 52, 53, 55, 65, 66], pts: [
         { t: 'Systemic thrombolysis clears thrombus rapidly, improving haemodynamics more quickly than anticoagulation alone. Patients with major PE have a lower mortality rate, but the benefit in intermediate-risk PE is unclear. [Machanahalli 2022]', full: 'Systemic thrombolysis achieves rapid thrombus clearance, improving pulmonary pressure, right ventricular dysfunction and haemodynamics more quickly than anticoagulation alone; while patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear' },
         { t: 'If a GP suspects a PE, the person is sent to hospital, where an anticoagulant injection may be given before any test results. If tests confirm it, anticoagulant treatment starts, as tablets or injections. [NHS]', full: 'Someone a GP thinks has a pulmonary embolism is sent to hospital, where they may be given an injection of anticoagulant medicine before any test results; anticoagulants stop blood clots getting bigger and prevent new clots forming, and if tests confirm a pulmonary embolism, anticoagulant treatment starts, as tablets or injections depending on what is most suitable' }],
         more: [
+        'Recent major surgery, trauma and brain metastases, which can also bring on a pulmonary embolism, are absolute or relative contraindications to systemic thrombolysis [Patel 2026]',
         { t: 'In intermediate-risk PE the first choice is generally low-molecular-weight heparin or a direct oral anticoagulant. Intravenous unfractionated heparin may suit a patient on the verge of haemodynamic compromise. [Machanahalli 2022]', full: 'In intermediate-risk pulmonary embolism (PE), there are no clear recommendations on the anticoagulant of choice; the initial choice is generally between low-molecular-weight heparin and a direct oral anticoagulant, as these carry a lower risk of bleeding than unfractionated heparin, but a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin, as they might need fibrinolysis, catheter-based intervention or surgery' },
         { t: 'Inferior vena cava filters can be considered with recurrent PE despite therapeutic anticoagulation, limited cardiopulmonary reserve that could make another PE fatal, or contraindications to anticoagulation. [Machanahalli 2022]', full: 'In pulmonary embolism (PE), inferior vena cava (IVC) filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation, has limited cardiopulmonary reserve that can lead to death from a subsequent PE, or has contraindications to anticoagulation' },
         { t: 'Filters reduce the short-term risk of another PE but increase the long-run risk of deep vein thrombosis and have no impact on overall mortality. Retrieve them at the earliest when no longer necessary. [Machanahalli 2022]', full: 'Inferior vena cava (IVC) filters reduce the short-term risk of subsequent PE, according to a meta-analysis, but increase the risk of deep vein thrombosis in the long run and have no impact on overall mortality; they have their own complications, including filter thrombosis, IVC penetration, perforation, fracture or migration of the filter, device tilt and others, so it is important to retrieve them at the earliest when deemed no longer necessary' }],
@@ -2924,7 +2944,8 @@ const STORIES = {
       { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
       { t: 'Pulmonary embolism, www.nhs.uk (updated 2026-10-15). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/pulmonary-embolism/' },
       { t: 'Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina. 2022. https://doi.org/10.3390/medicina58091186. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina58091186' },
-      { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' }
+      { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' },
+      { t: 'Patel S, Thulasidasan N, Booth CC et al. Outcomes of catheter intervention for acute pulmonary emboli in a tertiary United Kingdom centre with an established Pulmonary Embolism Response Team (PERT). CVIR Endovascular. 2026. https://doi.org/10.1186/s42155-026-00699-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s42155-026-00699-3' }
     ],
     must: ['Who should not have thrombolysis', 'Which scan confirms a pulmonary embolism, and when a V/Q scan is used instead'],
     gaps: [
@@ -2958,10 +2979,13 @@ const STORIES = {
           ['Temperature and general symptoms', 'High temperature or feeling hot, cold or shivery. Headache, marked tiredness, joint or muscle pain, frequent heavy night sweats, breathlessness, loss of appetite or unintended weight loss may also occur.'],
           ['Skin, nails, fingers and toes', 'Small dark spots on the skin or red spots on palms or soles, which can be less obvious on brown or black skin. Dark spots or lines under the fingernails or small painful lumps on fingers or toes.'],
           ['Other pain', 'Chest or back pain']], src: 'NHS' } },
-      { h: 'How doctors investigate', section: 'Investigations', rows: [3, 13, 24], bridge: 'When doctors suspect infective endocarditis, blood cultures and imaging are central to diagnosis.', pts: [
+      { h: 'How doctors investigate', section: 'Investigations', rows: [3, 13, 24, 41, 42, 44], bridge: 'When doctors suspect infective endocarditis, blood cultures and imaging are central to diagnosis.', pts: [
         { t: 'For symptoms, doctors examine you, listen to the chest and ask about recent dental/medical procedures. Suspected endocarditis usually gets cardiology referral. [NHS]', full: 'If you have symptoms of endocarditis, a doctor will examine you, listen to your chest and ask about recent dental treatment or other medical procedures. If they suspect endocarditis, you will usually be referred to a heart specialist (cardiologist)' },
         { t: 'Modified Duke criteria use clinical, microbiology and imaging findings. Diagnosis relies mainly on blood cultures and imaging for vegetations or complications. [Cuervo 2021]', full: 'The modified Duke criteria for infective endocarditis combine clinical, microbiological and imaging information. Diagnosis relies mainly on blood cultures and imaging tests that can detect anatomical changes such as valve vegetations or associated complications' },
-        { t: 'Pulmonary emboli on chest CT may help diagnose right-sided IE of the native tricuspid valve in IV drug use, or right-sided IE linked to a pacemaker. [Cuervo 2021]', full: 'Pulmonary emboli on chest CT may help diagnose right-sided endocarditis involving a native tricuspid valve in people who inject drugs intravenously, or right-sided endocarditis associated with a pacemaker' }] },
+        { t: 'Pulmonary emboli on chest CT may help diagnose right-sided IE of the native tricuspid valve in IV drug use, or right-sided IE linked to a pacemaker. [Cuervo 2021]', full: 'Pulmonary emboli on chest CT may help diagnose right-sided endocarditis involving a native tricuspid valve in people who inject drugs intravenously, or right-sided endocarditis associated with a pacemaker' },
+        'Transthoracic echocardiography is a mainstay of diagnosis but has limited sensitivity in prosthetic valve endocarditis and paravalvular complications [Cuervo 2021]',
+        'Transoesophageal echocardiography, a mainstay of diagnosis, is indicated in prosthetic valve endocarditis and for detecting and characterising valvular and paravalvular complications [Cuervo 2021]',
+        'In endocarditis caused by Streptococcus gallolyticus or Enterococcus faecalis, colonoscopy is used to detect colorectal disease or neoplastic processes [Cuervo 2021]'] },
       { h: 'What can go wrong', section: 'Complications', rows: [9, 21, 23], bridge: 'Damage to heart tissue or valves may require surgery.', pts: [
         { t: 'About half with IE need surgery to remove/repair damaged heart tissue/valves. By site, pacemaker may need fitting for normal rhythm or removal/replacement. [NHS]', full: 'About half of people with endocarditis need surgery to remove or repair damaged heart tissue or valves. Depending on the site of infection, a pacemaker may need to be fitted to maintain a normal heartbeat, or an existing pacemaker may need to be removed and replaced' }],
         table: { cap: 'Vegetations are the hallmark of infective endocarditis', head: ['What happens', 'Effect'], rows: [
@@ -2972,6 +2996,9 @@ const STORIES = {
           { t: 'Stroke can complicate endocarditis.' },
           { ask: 'Does the person have possible stroke symptoms?', paths: [{ if: 'Facial weakness, potentially one-sided droop and difficulty smiling', then: 'Call 999 immediately' }, { if: 'Weakness or numbness in an arm or one side, or inability to raise and hold up both arms', then: 'Call 999 immediately' }, { if: 'Slurred or confused-sounding speech, difficulty speaking or finding words', then: 'Call 999 immediately' }, { if: 'Blurred vision or loss of sight in one or both eyes', then: 'Call 999 immediately' }] },
           { t: 'Stroke needs immediate treatment.' }], src: 'NHS' } },
+      { h: 'How it is treated', section: 'Management', rows: [37, 45], pts: [
+        'To eradicate the organism, it has been postulated that treatment of infective endocarditis must involve bactericidal antibiotics given parenterally, in high doses and for prolonged periods [Cuervo 2021]',
+        'In left-sided valve endocarditis, surgery is indicated for heart failure when severe acute regurgitation, obstruction or a fistula causes refractory pulmonary oedema or cardiogenic shock [Cuervo 2021]'] },
       { h: 'How recovery and prevention fit together', section: 'Management', rows: [18, 20, 25], bridge: 'Endocarditis is more likely to recur in someone who has already had it.', pts: [
         { t: 'During and after endocarditis recovery, regular checks and blood tests verify the infection is gone and look for damage that could lead to e.g. heart failure. [NHS]', full: 'During and after recovery from endocarditis, regular check-ups and blood tests are needed to make sure the infection has gone and look for damage that could cause other complications such as heart failure' },
         'A person who has had endocarditis is more likely to get it again so it is important to know the symptoms and seek help quickly if symptoms suggest it has returned [NHS]'],
@@ -3256,18 +3283,22 @@ const STORIES = {
         table: { cap: 'Two Stanford types', head: ['Type', 'Distribution', 'DeBakey'], rows: [
           ['A', 'Involves the ascending aorta', 'I and II'],
           ['B', 'Involves the descending thoracic and abdominal aorta', 'IIIa and IIIb']], src: 'Yuan 2022', rule: 'Ascending aortic involvement identifies Stanford type A.' } },
-      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [6, 8], bridge: 'In pregnancy, inherited aortic disease such as Marfan syndrome is the biggest risk factor.', pts: [
+      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [6, 8, 29], bridge: 'In pregnancy, inherited aortic disease such as Marfan syndrome is the biggest risk factor.', pts: [
         'Syndromic heritable thoracic aortic diseases such as Marfan syndrome are the most significant risk factor for pregnancy-associated acute aortic dissection [Zhou 2022]',
-        { t: 'Pregnancy brings haemodynamic and rapid hormonal changes, raising thoracic aortic aneurysm/dissection risk. Genetic/environmental wall damage also raises risk. [Zhou 2022]', full: 'Pregnancy leads to haemodynamic changes and rapid hormonal alterations and is a risk factor for thoracic aortic aneurysms and dissections (TAD). Identified genetic variants and environmental conditions that disrupt aortic wall integrity also increase TAD risk' }] },
+        { t: 'Pregnancy brings haemodynamic and rapid hormonal changes, raising thoracic aortic aneurysm/dissection risk. Genetic/environmental wall damage also raises risk. [Zhou 2022]', full: 'Pregnancy leads to haemodynamic changes and rapid hormonal alterations and is a risk factor for thoracic aortic aneurysms and dissections (TAD). Identified genetic variants and environmental conditions that disrupt aortic wall integrity also increase TAD risk' },
+        'Bicuspid aortic valve is a well-known risk factor for dilatation of the ascending aorta and aortic root, aneurysm formation, and aortic dissection or rupture [Yuan 2022]'] },
       { h: 'How it can present', section: 'Presentation', rows: [9, 10, 13], pts: [
         'The presentation of aortic dissection can vary with age, comorbidities and complexities. The classic presentation is severe, tearing pain in the chest or back with an acute onset [Yuan 2022]',
         { t: 'Most type A cases give sudden sharp or stabbing chest pain; type B presents with local back pain or pain migrating to the abdomen, suggesting distal extension. [Yuan 2022]', full: 'Most patients with type A dissection have sudden sharp or stabbing chest pain, whereas those with type B dissection present with localised back pain or pain migrating to the abdomen, suggesting extension into the distal aorta' },
         { t: 'Presentation varies with age, comorbidities and complexity. Examine to consider and rule out ischaemia/malperfusion of brain, viscera, organs, cord and limbs. [Yuan 2022]', full: 'The presentation of aortic dissection can vary with age, comorbidities and complexities. Physical and neurological examinations should consider and rule out other ischaemia and malperfusion, including in the brain, viscera, end organs, spinal cord and extremities' }] },
       { h: 'What tests can miss', section: 'Investigations', rows: [17], bridge: 'D-dimer is much higher in dissection than in other causes of chest pain such as acute coronary syndrome, though not pulmonary embolism.', pts: [
         { t: 'D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism. [Yao 2021]', full: 'D-dimer levels in acute aortic dissection are significantly higher than in other diseases where chest pain is prominent, such as acute coronary syndrome, with acute pulmonary embolism as the exception' }] },
-      { h: 'How it is treated', section: 'Management', rows: [21, 24], pts: [
+      { h: 'How it is treated', section: 'Management', rows: [21, 24, 31, 33, 35], pts: [
         'In aortic dissection, an intravenous labetalol or esmolol infusion (preferred for its shorter half-life), with or without morphine, is usually considered first line to lower blood pressure [Kulkarni 2022]',
-        'In aortic dissection, medicines that make the heart beat faster, such as nitroprusside and/or glyceryl trinitrate (GTN), are used only after beta blockade [Kulkarni 2022]'] }
+        'In aortic dissection, medicines that make the heart beat faster, such as nitroprusside and/or glyceryl trinitrate (GTN), are used only after beta blockade [Kulkarni 2022]',
+        'Type A aortic dissection is generally considered a life-threatening condition that requires emergency open surgical repair [Yuan 2022]',
+        'Type B aortic dissection is considered clinically to be complicated or uncomplicated, depending on high-risk features [Yuan 2022]',
+        'In uncomplicated type B aortic dissection, the treatment used traditionally is optimal medical therapy [Yuan 2022]'] }
     ],
     remember: [
       'Stanford type A involves the ascending aorta. Type B involves the descending aorta.',
@@ -3279,11 +3310,11 @@ const STORIES = {
       { t: 'Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery. 2021. https://doi.org/10.1186/s13019-021-01726-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13019-021-01726-1' },
       { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' }
     ],
-    must: ['The scan that confirms it', 'Emergency treatment', 'What to avoid giving when it is suspected'],
+    must: ['The scan that confirms it', 'What to avoid giving when it is suspected'],
     gaps: [
       { t: 'How dissections that start in the arch without involving the ascending aorta are classified' },
       { t: 'First-line imaging and escalation pathways for suspected dissection' },
-      { t: 'Medical stabilisation, operative or endovascular treatment, and follow-up' },
+      { t: 'Endovascular treatment and follow-up' },
       { t: 'Distinguishing dissection from other acute causes of chest pain using a validated pathway' }
     ]
   },
@@ -3531,10 +3562,12 @@ const STORIES = {
           ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
           ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
           ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } },
-      { h: 'Treatment', section: 'Management', rows: [26, 29, 43], pts: [
+      { h: 'Treatment', section: 'Management', rows: [26, 28, 29, 30, 43], pts: [
         'Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence [Borg 2023]',
         'Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is a guideline-recommended addition for people who have both type 2 diabetes and CKD [Borg 2023]',
-        'Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis [Jourdain 2025]'] }
+        'Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis [Jourdain 2025]',
+        'The benefit of the SGLT2 inhibitor dapagliflozin on kidney outcomes in CKD was present in people with and without diabetes [Borg 2023]',
+        'High potassium in advanced CKD is made worse by medicines that slow progression, including ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists [Kog 2025]'] }
     ],
     remember: [
       'Early kidney disease usually causes no symptoms. It may be diagnosed after blood or urine tests for another reason.',
@@ -3547,7 +3580,8 @@ const STORIES = {
       { t: 'Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology. 2023. https://doi.org/10.1155/2023/9609266. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2023/9609266' },
       { t: 'Blood in urine, www.nhs.uk (updated 2026-09-25). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/blood-in-urine/' },
       { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
-      { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' }
+      { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' },
+      { t: 'Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14248917. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14248917' }
     ],
     must: ['Slowing progression, medicines to stop, and when dialysis is urgent', 'Blood in the urine: ruling out other causes'],
     gaps: [
@@ -3863,8 +3897,9 @@ const STORIES = {
       { h: 'Lifestyle, for everyone', section: 'Management', rows: [54, 56], bridge: 'Bringing it down starts with what the person can change', pts: [
         { t: 'Lifestyle interventions should be recommended for all individuals with hypertension; there is a consensus on this despite the uncertainties [Kulkarni 2024]', learn: { k: 'm' }, r: 54 },
         { t: 'A causal association between alcohol consumption and increased blood pressure has been established by randomised controlled trials and Mendelian randomisation studies [Faconti 2024]', learn: { k: 'm' }, r: 56 }] },
-      { h: 'Starting a drug, and the target', section: 'Management', rows: [62, 64, 69, 70], bridge: 'Alongside lifestyle, the next decision is when to add a drug', pts: [
+      { h: 'Starting a drug, and the target', section: 'Management', rows: [62, 64, 69, 70, 105], bridge: 'Alongside lifestyle, the next decision is when to add a drug', pts: [
         { t: 'There are lots of different medicines for high blood pressure, and the medicine recommended depends on things like how high the blood pressure is, the person\'s age and their ethnicity [NHS]', learn: { k: 'm' }, r: 62 },
+        { t: 'Taking an ACE inhibitor and an angiotensin receptor blocker together is not recommended because of an increased risk of high potassium, low blood pressure and impaired kidney function [GOV.UK]', learn: { k: 'u', why: 'Taking an ACE inhibitor and an angiotensin receptor blocker together is not recommended because of an increased risk of high potassium, low blood pressure and impaired kidney function' }, r: 105 },
         { t: 'Long-acting blood pressure drugs are strongly preferred, to minimise the impact of a missed dose and reduce blood pressure variability [Lewis 2024]', learn: { k: 'u', why: 'Long-acting blood pressure drugs are strongly preferred, to minimise the impact of a missed dose and reduce blood pressure variability' }, r: 64 }],
         more: [
         { t: 'In people who cannot tolerate standard doses of amlodipine because of ankle oedema, switching to a more lipophilic agent, such as lercanidipine or lacidipine, may be helpful [Faconti 2024]', learn: { k: 'm' }, r: 69 },
@@ -3905,15 +3940,15 @@ const STORIES = {
       { t: 'Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension. 2025. https://doi.org/10.1038/s41371-025-01055-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-025-01055-z' },
       { t: 'Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine. 2026. https://doi.org/10.1016/j.clinme.2026.100597. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.clinme.2026.100597' },
       { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' },
+      { t: 'Spironolactone and renin-angiotensin system drugs in heart failure: risk of potentially fatal hyperkalaemia—February 2016 article, www.gov.uk (updated 2016-12-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia' },
       { t: 'Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension. 2024. https://doi.org/10.1038/s41371-023-00882-2. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-023-00882-2' },
       { t: 'ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy, www.gov.uk (updated 2014-12-11). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy' },
       { t: 'Demiselle J, Florens N, Garnier-Kepka S et al. Hypertensive crisis in the critically ill. Annals of Intensive Care. 2026. https://doi.org/10.1016/j.aicoj.2026.100158. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.1016/j.aicoj.2026.100158' }
     ],
-    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol', 'Which drug to start first, and what is added next', 'Not combining an ACE inhibitor with an ARB', 'Drug choice in diabetes and kidney disease, and blood tests after a change'],
+    must: ['Checking potassium before a fourth drug', 'Who should not have labetalol', 'Which drug to start first, and what is added next', 'Drug choice in diabetes and kidney disease, and blood tests after a change'],
     gaps: [
       { t: 'The stages of hypertension', url: 'https://www.nice.org.uk/guidance/ng136' },
       { t: 'Which drug to start first, by age, ethnicity and diabetes, and the steps after it', url: 'https://www.nice.org.uk/guidance/ng136' },
-      { t: 'Not combining an ACE inhibitor with an ARB', url: 'https://www.nice.org.uk/guidance/ng136' },
       { t: 'Drug choice in diabetes and chronic kidney disease', url: 'https://www.nice.org.uk/guidance/ng136' },
       { t: 'Blood tests after starting or changing a drug', url: 'https://www.nice.org.uk/guidance/ng136' }
     ]

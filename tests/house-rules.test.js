@@ -5,6 +5,8 @@
 //    A student's own key or own AI may be named.
 // 3. No new kind of Durable Object. One added on 21 Dec 2026 stopped the live site updating (error 10067, wrangler.jsonc). Adding one
 //    on purpose means freeing a place first, then changing CLASSES here in the same pull request.
+// 4. With reduced motion asked for, nothing moves: the app stops every CSS animation, the site stops each one that loops, and every script
+//    that draws frames asks first. In the games an animation plays once: only the two loops named in LOOPS may repeat.
 // Each rule is first tried on made-up mistakes, so a rule that stops noticing fails too.
 const { readdirSync, readFileSync, statSync } = require('fs'), { join } = require('path');
 const root = join(__dirname, '..'), errs = [], read = (f) => readFileSync(join(root, f), 'utf8');
@@ -44,6 +46,19 @@ const CLASSES = ['AskGate'];
 const wrangler = (t) => { const o = JSON.parse(t.replace(/"(?:\\.|[^"\\])*"|\/\/.*$|\/\*[\s\S]*?\*\//gm, m => m[0] === '"' ? m : '').replace(/,(\s*[}\]])/g, '$1')), all = [o, ...Object.values(o.env || {})]; return [...new Set(all.flatMap(e => [...((e.durable_objects || {}).bindings || []).map(b => b.class_name), ...(e.migrations || []).flatMap(m => [...(m.new_sqlite_classes || []), ...(m.new_classes || [])])]))].sort(); };
 if (wrangler('{ "migrations": [{ "tag": "v2", "new_sqlite_classes": ["Locker"] }] } // x').join() !== 'Locker') errs.push('rule 3 no longer notices a new class');
 const got = wrangler(read('wrangler.jsonc')); if (got.join() !== CLASSES.join()) errs.push(`wrangler.jsonc has Durable Object classes ${got.join(', ') || 'none'}; expected ${CLASSES.join(', ')}. A new one can stop the live site updating: read rule 3 above first`);
+
+// ---- 4. nothing moves for someone who asked for that, and game animations play once
+const css = (t) => t.replace(/\/\*[\s\S]*?\*\//g, ''), LOOPS = ['.gmug .st', '.scnmore.on'];
+// Every looping rule as [selector, the @media it sits in], by walking the braces.
+const loops = (t) => { const out = [], st = []; let at = 0; t = css(t); for (let i = 0; i < t.length; i++) { if (t[i] === '{') { st.push(t.slice(at, i).trim()); at = i + 1; } else if (t[i] === '}') { const sel = st.pop() || '', body = t.slice(at, i); if (/animation[^;]*\binfinite\b/.test(body)) out.push([sel, st.join(' ')]); at = i + 1; } else if (t[i] === ';' && !st.length) at = i + 1; } return out; };
+const stops = (t) => [...css(t).matchAll(/@media\s*\(prefers-reduced-motion:\s*reduce\)\s*\{((?:[^{}]*\{[^{}]*\})*)/g)].flatMap(m => [...m[1].matchAll(/([^{}]*)\{([^{}]*)\}/g)]).filter(m => /animation:none/.test(m[2])).flatMap(m => m[1].split(',').map(x => x.trim()));
+const moving = (t) => { const no = stops(t); return loops(t).filter(([sel, on]) => !/no-preference/.test(on) && !sel.split(',').every(x => no.includes(x.trim()))).map(x => x[0]); };
+if (moving('.a{animation:x 1s infinite}@media (prefers-reduced-motion:reduce){.b{animation:none}}').join() !== '.a' || moving('.a{animation:x 1s infinite}@media (prefers-reduced-motion:reduce){.a,.b{animation:none!important}}@media (prefers-reduced-motion:no-preference){.c{animation:x 1s infinite}}').length) errs.push('rule 4 no longer tells a loop that stops from one that does not');
+if (!/@media \(prefers-reduced-motion:reduce\)\{\*,::before,::after\{animation:none!important/.test(read('app/styles.css'))) errs.push('app/styles.css no longer stops every animation for someone who asked for reduced motion');
+for (const x of moving(read('site.css'))) errs.push('site.css: this never stops with reduced motion: ' + x);
+for (const f of readdirSync(join(root, 'app/js/game')).filter(f => f.endsWith('.css'))) for (const [x] of loops(read('app/js/game/' + f))) if (!LOOPS.includes(x)) errs.push(`app/js/game/${f}: ${x} repeats for ever; a game animation plays once`);
+const FRAMES = /requestAnimationFrame|\.animate\(/, ASKS = /prefers-reduced-motion|petStill|[a-z]{2}Still\(|\bstill\b/;
+for (const f of files.filter(f => /^app\/js\/(game\/|oncall)/.test(f))) { const t = read(f); if (FRAMES.test(t) && !ASKS.test(t)) errs.push(f + ' draws moving pictures and never asks about reduced motion'); }
 
 if (errs.length) { console.error('house-rules FAILED:\n- ' + errs.join('\n- ')); process.exit(1); }
 console.log(`house-rules passed (${files.length} files)`);

@@ -44380,10 +44380,6 @@ const DRAFTS = {
       "src": "Özdemir 2026"
      },
      {
-      "t": "Stopping the drug is the single most important treatment.",
-      "src": "Macedo 2024"
-     },
-     {
       "t": "If a dopamine medicine was stopped, restart it.",
       "src": "Seth 2024"
      },
@@ -44485,8 +44481,8 @@ const DRAFTS = {
   ],
   "sources": [
    "Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina. 2026. https://doi.org/10.3390/medicina62020378. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Macedo E, Rodrigues F, Marques AR et al. Neuroleptic Malignant Syndrome: An Intensive Care Unit Case of Exceptionally High Creatinine Kinase and Myoglobin Levels. Cureus. 2024. https://doi.org/10.7759/cureus.56306. Licensed under CC BY 4.0. Reworded by Mess.",
    "Seth NH, Raghuveer R, Qureshi MI et al. Integrating Physiotherapy in Neuroleptic Malignant Syndrome Management: A Case Report. Cureus. 2024. https://doi.org/10.7759/cureus.62808. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Macedo E, Rodrigues F, Marques AR et al. Neuroleptic Malignant Syndrome: An Intensive Care Unit Case of Exceptionally High Creatinine Kinase and Myoglobin Levels. Cureus. 2024. https://doi.org/10.7759/cureus.56306. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sweileh WM. Neuroleptic malignant syndrome and serotonin syndrome: a comparative bibliometric analysis. Orphanet Journal of Rare Diseases. 2024. https://doi.org/10.1186/s13023-024-03227-5. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
