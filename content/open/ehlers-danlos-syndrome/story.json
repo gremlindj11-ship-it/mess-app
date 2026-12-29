@@ -1,0 +1,216 @@
+{
+  "topic": "Ehlers-Danlos syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers collagen genes, the hypermobile, classical and vascular types, conditions that look similar, genetic testing, support, and safety in vascular disease.",
+  "not_covered": "The gaps list Beighton cut-offs, the rarest types and drug doses.",
+  "idea": "The tissue that holds the body together is weak. The most common type loosens joints; the vascular type can threaten life.",
+  "idea_rows": [
+    2,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Bendy joints, stretchy skin, easy bruising, pain, slow healing."
+        },
+        {
+          "row": 10,
+          "short": "Classical type: skin splits, and leaves thin, wrinkly scars."
+        },
+        {
+          "row": 24,
+          "short": "Dizzy with a racing heart on standing (POTS) is increasingly linked with the bendy type."
+        },
+        {
+          "row": 30,
+          "short": "Getting worse, affecting their life, or worried about a baby or toddler? They should see a GP."
+        }
+      ]
+    },
+    {
+      "h": "When is it dangerous?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Vascular type: thin, see-through skin with visible veins, and bruises in odd places."
+        },
+        {
+          "row": 11,
+          "short": "Big eyes, a thin nose and lips, no ear lobes. A normal face should not stop you testing."
+        },
+        {
+          "row": 13,
+          "short": "Arteries can tear or balloon. The bowel or womb can rupture."
+        },
+        {
+          "row": 16,
+          "short": "It is still mostly found after something has torn."
+        },
+        {
+          "row": 31,
+          "short": "Things can go wrong suddenly, and A&E staff may not know the condition. So they are given an emergency card to carry."
+        }
+      ]
+    },
+    {
+      "h": "What is wrong?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Vascular type: a fault in type III collagen. It is autosomal dominant."
+        },
+        {
+          "row": 4,
+          "short": "Other types: faults in collagen, or in the enzymes that make it."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A bowel that perforates by itself should mean genetic testing."
+        },
+        {
+          "row": 20,
+          "short": "The bendy type is diagnosed from the story and the examination. The others have a known gene."
+        },
+        {
+          "row": 18,
+          "short": "Easy bruising can also be a clotting disorder or non-accidental injury."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "The Beighton score counts how many joints bend too far."
+        }
+      ]
+    },
+    {
+      "h": "How do they live with it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "There is no cure. Physiotherapy, occupational therapy and CBT may help."
+        },
+        {
+          "row": 23,
+          "short": "Skipping heavy lifting and contact sports may help."
+        }
+      ]
+    },
+    {
+      "h": "How do you keep the vascular type safe?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Medicines that lower blood pressure, such as celiprolol."
+        },
+        {
+          "row": 26,
+          "short": "The evidence that they prevent tears is still limited."
+        },
+        {
+          "row": 27,
+          "short": "The heart and vessels should be scanned regularly. Avoid invasive procedures if you can."
+        },
+        {
+          "row": 28,
+          "short": "A colonoscopy can perforate the bowel, so think hard first."
+        },
+        {
+          "row": 32,
+          "short": "Vascular type: pregnancy can kill, so care should be in a specialist centre."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Pregnancy should be looked after in a specialist centre."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ehlers-Danlos syndromes",
+          "url": "https://www.nhs.uk/conditions/ehlers-danlos-syndromes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "No typical face? Still test.",
+    "There is no cure. Physiotherapy may help.",
+    "Easy bruising: also think of clotting problems and abuse."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Beighton score cut-offs by age"
+    },
+    {
+      "t": "The rarest types of Ehlers-Danlos syndrome"
+    },
+    {
+      "t": "Drug doses"
+    },
+    {
+      "t": "How to manage chronic pain and fatigue in the hypermobile type"
+    }
+  ],
+  "predict": {
+    "q": "A young person's bowel perforates for no clear reason. What should you test for?",
+    "opts": [
+      "Coeliac disease",
+      "Vascular Ehlers-Danlos syndrome",
+      "Nothing, it can just happen"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "A bowel that perforates by itself should prompt genetic testing for vascular Ehlers-Danlos syndrome in all cases.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "A bowel perforates by itself. Why test for vascular Ehlers-Danlos?",
+    "check": [
+      "It can affect internal organs",
+      "Genetic testing should follow in all cases"
+    ],
+    "rows": [
+      15,
+      7
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      22
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}
