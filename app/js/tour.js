@@ -35,8 +35,6 @@ const tourVal = (v) => typeof v === 'function' ? v() : v;
 const TOUR_KEEP = ['openedTopic', 'resume', 'storyAt'];
 function tourStart() { findShut(); ui.tbx = null; ui.askOpen = false; ui.tour = { i: 0, was: JSON.stringify(TOUR_KEEP.map(k => db[k])) }; tourShow(); }
 function tourShow() { const s = TOUR[ui.tour.i]; if (s.go) s.go(); else render(); }
-// Leaving the tour early: the first one, started from setup, still ends on the Optional extras.
-function tourQuit() { const toX = ui.tour && ui.tour.setup && !db.extrasSeen; tourEnd(); if (toX) sbExtras(); }
 function tourEnd(to) {
   if (ui.tour && ui.tour.was) JSON.parse(ui.tour.was).forEach((v, i) => { db[TOUR_KEEP[i]] = v === null ? undefined : v; });
   ui.tour = null; db.toured = true; save(); const el = document.getElementById('tour'); if (el) el.remove();
@@ -48,10 +46,9 @@ Object.assign(act, {
   askshut: () => { ui.askOpen = false; ui.report = false; ui.askFocus = 'closed'; render(); },
   petme: () => { ui.askOpen = false; ui.askFocus = ''; if (ui.page !== 'Profile') go('Profile'); else render(); const b = document.querySelector('.pfbuddy'); if (b) { b.scrollIntoView({ block: 'start' }); const h = document.getElementById('buddyh'); if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) { } } } },
   tournext: () => { if (!ui.tour) return; if (ui.tour.i >= TOUR.length - 1) return tourEnd('Today'); ui.tour.i++; tourShow(); },
-  tourskip: () => tourQuit(),
+  tourskip: () => tourEnd(),
   tourgo: (v) => tourEnd(v),
-  // The first time through, the map's Start studying leads to the optional extras (AI key, install, bring in, exam date); after that, Home.
-  tourdone: () => { if (db.extrasSeen) return tourEnd('Today'); tourEnd(); sbExtras(); },
+  tourdone: () => tourEnd('Today'),
   // "Where is…?": a fixed list of places, and anything typed next is matched by words on this device (no AI needed).
   askhelp: () => act.toolbox('help'),
   whereis: () => { ui.whereMode = true; ui.askLog.push({ me: false, text: 'Where to? Tap a place, or type what you\'re after, like "lecture slides" or "backups".', go: [['Learn', 'Topics'], ['Practise', 'Practice'], ['How it’s going', 'Gaps'], ['Placement', 'Placement'], ['Toolbox', 'Tools'], ['You', 'Profile']].map(([label, v]) => ({ a: 'go', v, label })).concat([{ a: 'lecopen', label: '+ Add notes or cards' }]) }); render(); const i = $('#askin'); if (i) { i.placeholder = 'Where is…'; i.focus(); } }
@@ -112,6 +109,6 @@ function tourPlace() {
 if (typeof addEventListener === 'function') { addEventListener('resize', () => tourPlace()); addEventListener('scroll', () => { if (ui.tour) tourPlace(); }, { passive: true }); }
 // Escape skips the tour, like the Skip button; Tab stays inside the bubble.
 if (typeof document !== 'undefined') document.addEventListener('keydown', (e) => {
-  if (!ui.tour) return; if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); tourQuit(); return; }
+  if (!ui.tour) return; if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); tourEnd(); return; }
   if (e.key === 'Tab') { const bs = [...document.querySelectorAll('#tour .tourbub button')]; if (!bs.length) return; const i = bs.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); bs[bs.length - 1].focus(); } else if (!e.shiftKey && i === bs.length - 1) { e.preventDefault(); bs[0].focus(); } else if (i < 0) { e.preventDefault(); bs[0].focus(); } }
 }, true);

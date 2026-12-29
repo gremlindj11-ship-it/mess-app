@@ -412,13 +412,14 @@ function autoFix(Q) {
     const ranked = n ? fixRank(n, text, right) : []; if (ranked.length) { k = ranked[0].k; alts = ranked.slice(1, 3).map(r => r.k); }
   }
   if (!n || k < 0) return null;
-  const pts = fixPoints(n, k, text, right); if (!pts.length) return null;
+  const line = Q.item && typeof missLine === 'function' ? missLine(n, k, missWant(Q)) : null, pts = line && line.k === k ? [{ t: line.t, why: '' }] : fixPoints(n, k, text, right); if (!pts.length) return null;
   const e = { id: 'm' + Date.now(), d: new Date().toISOString(), text, right, from: 'q', auto: true, n, k, alts, pts, reason: '', card: '' };
   // Sofia 20:48: "should be optional". Finding the step always happens; the card is made by itself only when the student
   // has switched that on (db.autoCard), otherwise one tap makes it from the same checked lines.
   if (db.autoCard) fixCard(e); missLog().unshift(e); db.missLog = missLog().slice(0, 200); return e;
 }
 function autoFixHTML(q) {
+  { const Q = pool()[q.i], h = Q && Q.item && typeof missHTML === 'function' ? missHTML(Q, q.fix && q.fix.i === q.i ? missLog().find(x => x.id === q.fix.id) : null) : ''; if (h) return h; } // a question written for a step (steps.js)
   const e = q.fix && q.fix.i === q.i && missLog().find(x => x.id === q.fix.id), st = e && fixStep(e); if (!st) return '';
   const on = !!db.autoCard;
   return `<div class="autofix" role="status"><span class="didtag">Mess found this</span><p style="margin:0 0 4px"><b>The step that explains it:</b> ${esc(e.n)}, ${esc(st.h)}</p><p class="s m" style="margin:0 0 10px">${e.card ? 'A flashcard made from that step comes back tomorrow.' : 'Make a flashcard from that step and it comes back tomorrow.'}</p><div class="row" style="gap:8px;align-items:center"><button class="btn sm" data-a="afopen">Open the step</button>${e.card ? '<button class="tlink s" data-a="afundo">Undo the card</button>' : '<button class="btn sm" data-a="afcard">Make the flashcard</button>'}<button class="afauto tlink s" data-a="afauto" aria-pressed="${on}">${on ? '✓ Making cards by itself' : 'Do this by itself'}</button></div></div>`;

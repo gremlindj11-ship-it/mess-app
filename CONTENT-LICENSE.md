@@ -13,6 +13,7 @@ Only Mess's own writing, made from open sources and published by Mess:
 - Packs made by Mess from that writing, and packs contributed to the Mess library unless they say otherwise
 
 ## What it never covers
+- **The games**, including their cases and characters' lines. See [GAMES-LICENSE.md](GAMES-LICENSE.md).
 - **Anything in `private/`.** That includes `private/frozen/`, which holds what was made from NICE, BTS, SIGN or GOLD guidance and was taken off the site on 26 Nov 2026.
 - **The old guideline folders in `content/`** (every folder under `content/` other than `open/`, `open-sources/` and `gmc/`), `content/sources/`, and anything listed in `content/rights-frozen.json`. They rest on guidance whose owners' terms apply, and Mess does not licence them to anyone.
 - **The open sources themselves**, including the exact quotes Mess keeps beside each statement and the saved pages in `content/open-sources/`. They keep their own licences, listed in `content/rights.json`.
@@ -27,7 +28,7 @@ As long as they:
 - **Share alike:** release their version under the same licence, so it stays open.
 
 ## Not covered either
-- **The code.** That's AGPL v3, in [LICENSE](LICENSE).
+- **The code.** That's AGPL v3, in [LICENSE](LICENSE), except the games.
 - **The Mess name and logo.**
 - **Curriculum labels from their publishers.** For example, condition and presentation names from the *MLA content map* are © General Medical Council and reproduced with acknowledgement, as the GMC permits.
 - **Third-party libraries and linked resources.** They keep their own licences.

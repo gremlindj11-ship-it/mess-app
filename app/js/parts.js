@@ -128,3 +128,16 @@ document.addEventListener('toggle', (e) => {
   if (short > 0) d.dataset.grew = '1'; if (short > 0) sheet.style.paddingBottom = (parseFloat(getComputedStyle(sheet).paddingBottom) + short) + 'px';
   const over = m.getBoundingClientRect().bottom - (innerHeight - gap); if (over > 0) window.scrollBy(0, over);
 }, true);
+
+// Work that is not being kept: a bar on top of every page, above games and boxes too, until a save works. It sits outside #app, so a redraw
+// never takes it away. Mess tries again by itself every few seconds, and when the student comes back to it (they may have made room).
+let SAVE_T = 0;
+const SAVE_CSS = '#savebar{position:sticky;top:0;z-index:2200;display:flex;align-items:center;justify-content:center;gap:14px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:#8f1d2c;color:#fff;font-size:14px;line-height:1.4}#savebar p{margin:0}#savebar .btn{flex:none;background:#fff;color:#5c0f1a;border:0;box-shadow:none}#savebar .btn:focus-visible{outline:3px solid #fff;outline-offset:2px}body.savebad :is(#manual,#ownshowbox,#inbox,.overlay,.pov,.qn,#examfull,.gov,.skcard,.ecgv,.tour,.bpick,.ghcave){top:var(--sbar);height:auto}@media print{#savebar{display:none}}'; // here and not in a stylesheet: when storage is full a late file may not come
+function saveBar(was) {
+  let b = document.getElementById('savebar'); clearInterval(SAVE_T); document.body.classList.toggle('savebad', !!SAVE_BAD);
+  if (!SAVE_BAD) { if (b) b.remove(); document.body.style.removeProperty('--sbar'); if (was) toast('Saving again.'); return; }
+  if (!b) { b = document.createElement('div'); b.id = 'savebar'; b.setAttribute('role', 'alert'); document.body.prepend(b); }
+  b.innerHTML = `<style>${SAVE_CSS}</style><p><b>${SAVE_BAD === 'off' ? 'This browser won’t let Mess save.' : 'Your work isn’t saving.'}</b> ${SAVE_BAD === 'off' ? 'That’s usual in a private window. Close it and this work is gone.' : 'There’s no room left on this device.'}</p><button class="btn sm" data-a="backup">Save a backup file</button>`;
+  const fit = () => document.body.style.setProperty('--sbar', b.offsetHeight + 'px'); fit(); if (!saveBar.on) { saveBar.on = true; addEventListener('resize', () => { const x = document.getElementById('savebar'); if (x) document.body.style.setProperty('--sbar', x.offsetHeight + 'px'); }); document.addEventListener('visibilitychange', () => { if (SAVE_BAD && !document.hidden) save(); }); }
+  SAVE_T = setInterval(() => { if (SAVE_BAD) save(); }, 8000);
+}

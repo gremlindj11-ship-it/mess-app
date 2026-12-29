@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Golden Hour (games-upgrade-teardown.md 8.2, 8.7, 8.8; Sofia "Y" 19 Dec): the Pharmacy, repainted as a pharmacy by the sea.
 // Art in code: soft washes, paper grain, light as the clock. The sun's height is time: high in the afternoon,
 // setting as a busy shift runs out. Never a red flashing timer.

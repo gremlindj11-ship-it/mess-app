@@ -39,6 +39,10 @@ const NUM = String.raw`\d+(?:[.,·]\d+)?`, WORD = Object.keys(WORDS).join('|');
 // range with the unit on both ends ("70% to 80%") all read as the plain form ("2.5-7%", "70-80%")
 export const clean = (text) => String(text).replace(/[０-９．]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/％/g, '%')
   .replace(/[–—～〜]/g, '-').replace(/(\d)\s?%\s?(-|to)\s?(\d+(?:[.,·]\d+)?)\s?%/g, '$1 $2 $3%').replace(/(\d)\s?-\s?(\d)/g, '$1-$2');
+const ONE_OF = /^(side|arm|leg|eye|ear|joint|knee|hip|shoulder|elbow|wrist|ankle|lung|kidney|breast|testicle|nostril|limb|pupil)$/i; // not foot, finger or hand: those measure
+// ...but not when it is a count that matters ("more than 1 joint", "1 joint or more"), a dose ("1 eye drop"), a ratio or range
+// ("1 joint in 5", "1 arm to 2"), a measure, or "1 side effect"
+const ONE_NOT_BEFORE = /(more than|at least|over|under|fewer than|less than|up to|only|exactly|[>≥<≤=])\s*$/i, ONE_NOT_AFTER = /^\s*(effects?|drops?|sprays?|puffs?|or more|or fewer|long|above|below|breadth|width|tip|length|(in|to|per|of|out of|or)\s+\d)\b|^\s*[-\/:\d]/i;
 export function figures(text) {
   const t = ' ' + clean(text) + ' ', out = [], seen = new Set();
   const push = (value, unit, raw, ordinal) => { const k = value + '|' + unit + (ordinal ? '|ord' : ''); if (!seen.has(k)) { seen.add(k); out.push({ value, unit, raw: raw.trim(), ...(ordinal ? { ordinal: true } : {}) }); } };
@@ -49,6 +53,9 @@ export function figures(text) {
     if (/(type|stage|grade|class|nyha)\s$/.test(before) && !m[3]) continue;
     if (/\b(fig\.?|figure|table|box|ref\.?|step|phase)\s$/i.test(t.slice(Math.max(0, m.index - 8), m.index))) continue; // a label such as Figure 7, not a figure
     if (/^(999|111|112|911)$/.test(m[1]) && !m[3]) continue; // phone numbers, not figures
+    // a bare "1" before a body part or "side" is ordinary English, as a bare "one" is (the NHS writes "1 arm", "1 side", "1 joint");
+    // "1 mg", "1 hour", "1 in 5" and "1 to 2 joints" are still figures
+    if (m[1] === '1' && !m[3] && !m[4] && m[5] && ONE_OF.test(m[5]) && t[m.index + 1] === ' ' && !ONE_NOT_BEFORE.test(t.slice(Math.max(0, m.index - 14), m.index)) && !ONE_NOT_AFTER.test(t.slice(m.index + m[0].length))) continue;
     if (m[5] && /^[a-z]/i.test(m[5]) && !unitOf(m[5]) && /^[A-Z0-9]/.test(m[5]) && t[m.index + m[1].length] !== ' ') continue; // a name like 4C
     const sep = m[2] ? (/^(-|to)$/.test(m[2]) ? '-' : '/') : '', v = m[3] ? norm(m[1]) + sep + norm(m[3]) : norm(m[1]);
     const unit = m[4] ? '%' : unitOf(m[5]);
@@ -130,6 +137,9 @@ function queueSources(folder) {
   return lines.flatMap(line => (line.split('|')[3] || '').split(/[\s,]+/).map(x => x.replace(/`/g, '').trim()).filter(x => /^[a-z0-9-]+$/.test(x)));
 }
 let docs = {}, SRCS = [SRC];
+// A sentence kept as an article's account of UK guidance (its number is in the block's "g", see fetch-open.mjs) is never a second
+// source: the line it would back need not say "UK guidance".
+const ukg = (b, k) => (b.g || []).includes(k + 1);
 const doc = (id) => { if (!(id in docs)) { const f = SRCS.map(d => join(d, id + '.json')).find(existsSync); docs[id] = f ? JSON.parse(readFileSync(f, 'utf8')) : null; } return docs[id]; };
 const allowed = (d) => !!d && maySave(byId(d.register));
 // a source marked "second" in the register (Wikipedia): anyone can edit it, so no match from it counts until a reader accepts it
@@ -164,14 +174,14 @@ export function checkTopic(dir, { sources = '', also = [] } = {}) {
       // no reader rejected that same sentence (a rejection always wins)
       const named = review.find(v => v.verdict === 'accepted' && v.row === String(i + 2) && v.figure === f.raw && !rejected.has(`${v.row}|${v.figure}|${v.where}`) && (() => {
         const [id, at] = String(v.where).split(' '), m = /^(b\d+)\.s(\d+)$/.exec(at || ''), d = id !== r.source_id && from.includes(id) && doc(id);
-        const b = m && d && (d.blocks || []).find(x => x.at === m[1]); const sen = (b && b.s || [])[Number(m[2]) - 1] || ''; return !!(b && (inSentence(f, sen) || (!ACT.has(f.kind) && nearIn(f, sen)))); })());
+        const b = m && d && (d.blocks || []).find(x => x.at === m[1]); const sen = b && !ukg(b, Number(m[2]) - 1) && (b.s || [])[Number(m[2]) - 1] || ''; return !!(b && (inSentence(f, sen) || (!ACT.has(f.kind) && nearIn(f, sen)))); })());
       if (named) { where = named.where; best = Infinity; }
       if (!named) for (const id of from.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
-        if (!inSentence(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
+        if (ukg(b, k) || !inSentence(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
         // shared content words come from the sentence itself (a section heading would let unrelated sentences under it count)
         const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > best) { best = n; where = at; } });
       if (!where && !named && !ACT.has(f.kind)) { let nb = 1; for (const id of from.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
-        if (!nearIn(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
+        if (ukg(b, k) || !nearIn(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
         const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > nb) { nb = n; f.near = at; } }); }
       if (where && (ACT.has(f.kind) || secondOnly(where) || byFinder.has(String(where).split(' ')[0])) && !accepted.has(`${i + 2}|${f.raw}|${where}`)) { f.unreviewed = where; where = ''; }
       (where ? found : missing).push(where ? `${f.raw} (${where})` : `${f.raw} [${f.kind}]${f.unreviewed ? ` (match to review: ${f.unreviewed})` : f.near ? ` (near match to review: ${f.near})` : ''}`); if (!where) f.missing = true;

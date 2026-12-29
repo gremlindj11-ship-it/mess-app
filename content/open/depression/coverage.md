@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 37.**
+- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 38.**
 - Checklist items: 27. **With an agreed statement: 16.** Partly: 4. Written but not agreed: 3. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12028769 | 3 | 3 |
 | pmc13186301 | 5 | 4 |
 | pmc8036742 | 3 | 1 |
-| pmc11210496 | 2 | 0 |
+| pmc11210496 | 2 | 1 |
 | pmc7815511 | 1 | 0 |
 | mhra-antidepressants-2026 | 3 | 2 |
 | nhs-postpartum-psychosis | 1 | 1 |

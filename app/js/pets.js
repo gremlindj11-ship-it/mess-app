@@ -42,14 +42,7 @@ const PET_CARD = {
   mito: { likes: 'Reps. More reps.', dislikes: 'Skipping warm-ups.' },
   pip: { likes: 'Downhills. Tight corners.', dislikes: 'Traffic jams.' }
 };
-// The light colour of each pet, for the iris and the screen behind its first words.
 const PET_TINT = { lub: '#FFC2D3', zip: '#FFF0B0', vee: '#E7DCFF', nox: '#D9D4F0', mito: '#FFD2B0', pip: '#FF8A8A' };
-const PET_VOICE = {
-  lub: { hello: "Hi! You make my heart skip a beat. In a healthy way.", intro: "I'll keep this brief. Unlike your last lecture.", picks: "{name}. Lovely. Two questions, no wrong answers. Unlike the rest of this year.", offer: "Tour, {name}? {stops} stops. Shorter than any \"quick question\" on a ward round.", extra: "A few extras, {name}. All optional. I'm not needy. I just beat all day for you.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  zip: { hello: "Zip! Hi! Hello! Hi! Sorry, signals crossed.", intro: "Fair warning: I have the attention span of a… sorry, what were we doing?", picks: "{name}! Locked in. Two quick questions before I forget I asked.", offer: "Tour, {name}? {stops} stops. I'll try not to skip any. No promises.", extra: "Extras. All optional. Do them now while I've still got your attention. Or mine.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  nox: { hello: "Nox. …Hey. Don’t make it weird.", intro: "I do my best work after midnight. So will you, apparently.", picks: "{name}. Noted. Two questions. Answer honestly. I can tell.", offer: "Tour, {name}. {stops} stops. I'll keep the enthusiasm to a minimum.", extra: "Extras. All optional. Like sleep, apparently.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  vee: { hello: "Heh. Vee. Relax, I’m only contagious with good vibes.", intro: "I'm told I grow on people. Let's find out.", picks: "{name}. Noted. Two questions. I'm nosy, not a data broker.", offer: "Tour, {name}? {stops} stops. Exposure is the best teacher. Ask my whole family.", extra: "Extras, {name}. No pressure. Okay, a tiny bit of peer pressure.", skip: 'Fine by me. Tap me any time if you get lost.' }
-};
 // The pet's card: who it is, likes and dislikes, in the same words as the pets page.
 const petCard = (k) => PETS[k] ? `<b>${PETS[k].name}, ${PETS[k].what}.</b> ${esc(PETS[k].blurb)}${PET_CARD[k] ? `<span class="pcl">Likes: ${esc(PET_CARD[k].likes)}</span><span class="pcl">Dislikes: ${esc(PET_CARD[k].dislikes)}</span>` : ''}` : '';
 const petOn = () => !!(db.pet && db.pet.on && petMine().includes(db.pet.kind)); // a saved buddy that left the roster, or one not found yet, is off until picked again

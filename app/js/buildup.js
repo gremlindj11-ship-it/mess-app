@@ -180,14 +180,9 @@ function buStrip() {
   const cells = list.slice(q.i, q.i + 10).map((Q, j) => { const o = q.bu.at[qKey(Q)] || { why: 'mix' }; return `<i class="bu-${o.why} k-${o.learn || 'u'}${j === 0 ? ' now' : ''}" title="${BU_WHY[o.why] || ''}">${buIco(o)}</i>`; }).join('');
   return `<div class="bustrip" role="img" aria-label="What's coming: ${esc([...new Set(list.slice(q.i, q.i + 10).map(Q => (BU_WHY[(q.bu.at[qKey(Q)] || {}).why] || 'Mixed in').toLowerCase()))].join(', '))}">${cells}</div>`;
 }
-function buMissBox(Q) {
-  const q = ui.q, it = Q && Q.item, o = buOn() && q.bu.at[qKey(Q)]; if (!it || !o || typeof stepOf !== 'function' || stepOf(it.n, it.step) < 0) return '';
-  const later = q.bu.back === q.i, found = Q.kind !== 'CARD' && typeof autoFixHTML === 'function' && !!autoFixHTML(q);
-  return `<div class="bumiss" role="status"><b>Not this time. Here's the plan:</b><ol><li><span>Now</span>${found ? 'Read the step below' : `Read step ${o.idx + 1}, ${esc(o.h)}`}</li>${later ? `<li><span>In ${BU_GAP} questions</span>One more on this step</li>` : ''}<li><span>Then</span>Back in 3 days, and again 7 days after you get it right</li></ol>${found ? '' : `<button class="btn sm" data-a="stepopen" aria-haspopup="dialog">Read step ${o.idx + 1}</button>`}</div>`;
-}
 function buCardHTML(Q) {
   const q = ui.q, list = pool(), o = buOn() && q.bu.at[qKey(Q)], shown = q.pick !== null && q.pick !== undefined, flip = shown || q.flip === q.i;
-  return `${qTop(typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : '')}${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row mono s m" style="justify-content:space-between"><span>${qPlace(list, '')} · CARD · SCORE ${q.score}</span>${buChip(o)}</div><div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : buMissBox(Q)}<div class="row qnextr"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
+  return `${qTop(typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : '')}${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row mono s m" style="justify-content:space-between"><span>${qPlace(list, '')} · CARD · SCORE ${q.score}</span>${buChip(o)}</div><div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : missHTML(Q)}<div class="row qnextr"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
 }
 // "On Asthma, then COPD and 2 more": the topics in the set, in the order they come.
 function buOnLine(s) { const ns = [...new Set(s.map(o => o.n).filter(Boolean))].map(buName); return ns.length ? 'On ' + ns[0] + (ns.length === 2 ? ' and ' + ns[1] : ns.length === 3 ? ', ' + ns[1] + ' and ' + ns[2] : ns.length > 3 ? ', ' + ns[1] + ' and ' + (ns.length - 2) + ' more' : '') : ''; }
@@ -214,8 +209,6 @@ function buStartHTML(base) {
     let h = base(); const o = Q && q.bu.at[qKey(Q)];
     h = h.replace('<div class="cols">', buStrip() + '<div class="cols">');
     if (o) h = h.replace(/(<div class="row mono s m" style="justify-content:space-between"><span>QUESTION [^<]*<\/span>)/, '$1' + buChip(o));
-    const ans = q.pick !== null && q.pick !== undefined;
-    if (ans && Q && q.pick !== Q.a) { const m = buMissBox(Q); h = h.includes('<div class="autofix"') ? h.replace('<div class="autofix"', m + '<div class="autofix"') : h.replace('<div class="row qnextr">', m + '<div class="row qnextr">'); }
     return h;
   };
 }

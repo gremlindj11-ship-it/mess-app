@@ -235,6 +235,7 @@ Saved sources that repeat a figure another topic was held for (found by script, 
 | mumps | Mumps (figures) | gov-schools-a-to-z |
 | neonatal-jaundice | Neonatal jaundice (figures) | nhs-newborn-jaundice-causes |
 | obesity-in-pregnancy | Obesity in pregnancy (figures) | pmc9964264 |
+| peptic-ulcer | Peptic ulcer (figures) | pmc11099229 |
 | peripheral-arterial-disease | Peripheral arterial disease (figures) | pmc11908747 |
 | peritonitis | Peritonitis (figures) | pmc9917479 |
 | pleural-effusion | Pleural effusion (figures) | pmc11130797 |

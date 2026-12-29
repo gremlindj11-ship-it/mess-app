@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 17.**
+- Statements written: 29. Checked by at least one checker: 28. **Agreed by two: 17.**
 - Checklist items: 16. **With an agreed statement: 10.** Partly: 2. Written but not agreed: 4. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 19. **Agreed by two: 11.**
-- Checklist items: 12. **With an agreed statement: 5.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
+- Statements written: 23. Checked by at least one checker: 19. **Agreed by two: 12.**
+- Checklist items: 12. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-hernia | 16 | 11 |
-| pmc11186979 | 1 | 0 |
+| pmc11186979 | 1 | 1 |
 | nhs-inguinal-hernia-repair | 1 | 0 |
 | pmc8881429 | 3 | 0 |
 | pmc11180487 | 1 | 0 |
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Escalation | When to see a GP or get urgent help | agreed | 10, 11 |
 | 5 | Management | Treatment options | agreed | 12 |
 | 6 | Prevention | Lowering the chance | written, not agreed | 13 |
-| 7 | Must know | Strangulation and obstruction: emergency care | written, not agreed | 14, 15, 16, 17, 19, 20 |
+| 7 | Must know | Strangulation and obstruction: emergency care | agreed | 14, 15, 16, 17, 19, 20 |
 | 8 | Must know | Hernias that need urgent referral even without symptoms | written, not agreed | 18 |
 | 9 | Prognosis | Babies' umbilical hernias | written, not agreed | 21 |
 | 10 | Management | Groin hernias without symptoms | written, not agreed | 22 |

@@ -5314,6 +5314,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999.",
+      "src": "NHS"
+     },
+     {
       "t": "Another serious side effect: call NHS 111.",
       "src": "NHS"
      },
@@ -5342,6 +5346,7 @@ const DRAFTS = {
   "sources": [
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics. 2026. https://doi.org/10.1155/cdr/4127131. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -24905,6 +24910,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999.",
+      "src": "NHS"
+     },
+     {
       "t": "Too much, and dizzy, sleepy, seeing double, slurring words or passing out: 999 or A&E.",
       "src": "NHS"
      },
@@ -33174,6 +33183,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999.",
+      "src": "NHS"
+     },
+     {
       "t": "Another serious side effect: call NHS 111.",
       "src": "NHS"
      },
@@ -33196,7 +33209,8 @@ const DRAFTS = {
   "sources": [
    "Altoum SM, Al-Mahayri ZN, Ali BR. Antihypertensives associated adverse events: a review of mechanisms and pharmacogenomic biomarkers available evidence in multi-ethnic populations. Frontiers in Pharmacology. 2023. https://doi.org/10.3389/fphar.2023.1286494. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess."
+   "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Infection control and sharps injuries": {
@@ -37665,6 +37679,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999.",
+      "src": "NHS"
+     },
+     {
       "t": "Another serious side effect: call NHS 111.",
       "src": "NHS"
      },
@@ -37693,6 +37711,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences. 2026. https://doi.org/10.3390/ijms27104272. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },

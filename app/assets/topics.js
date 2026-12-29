@@ -517,11 +517,18 @@ TOPIC_RAW.split('\n').forEach(l => { const [name, al, area, rel, drugs] = l.spli
 DRUG_RAW.split('\n').forEach(l => { const [name, al, cls] = l.split('|'); TOPICS.set(name, { name, kind: 'd', area: cls, al: al ? al.split(',') : [], rel: [], drugs: [] }); });
 TOPICS.forEach(t => { if (t.kind === 'd') t.rel = [...TOPICS.values()].filter(x => x.drugs.includes(t.name)).map(x => x.name); });
 // Short capital abbreviations must match exactly, so "as" or "pad" in normal writing don't tag.
-let topicRe; function buildTopicRe() { topicRe = (() => { const pairs = []; TOPICS.forEach(t => [t.name, ...t.al].forEach(a => pairs.push([a, t.name]))); pairs.sort((a, b) => b[0].length - a[0].length); return pairs.map(([a, n]) => { const strict = a.length <= 5 && a === a.toUpperCase() && a.toLowerCase() !== 'af'; return [new RegExp('(^|[^A-Za-z0-9])' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', strict ? '' : 'i'), n]; }); })(); }
+// 29 Dec 2026: trying all 1,500 names on every card made Topics take 13 s for a student with 3,000 cards. A name can only match a text that
+// holds the name's first word whole, so topicsIn looks those up first (TOPIC_AT) and tries only the names that could be there. Same answers, same order.
+let topicRe, TOPIC_AT, TOPIC_ANY; function buildTopicRe() { topicRe = (() => { const pairs = []; TOPICS.forEach(t => [t.name, ...t.al].forEach(a => pairs.push([a, t.name]))); pairs.sort((a, b) => b[0].length - a[0].length); return pairs.map(([a, n]) => { const strict = a.length <= 5 && a === a.toUpperCase() && a.toLowerCase() !== 'af'; return [new RegExp('(^|[^A-Za-z0-9])' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', strict ? '' : 'i'), n, a]; }); })();
+  TOPIC_AT = new Map(); TOPIC_ANY = []; topicRe.forEach(([, , a], i) => { const w = a.match(/[A-Za-z0-9]+/); if (!w) return TOPIC_ANY.push(i); const k = w[0].toLowerCase(), l = TOPIC_AT.get(k); if (l) l.push(i); else TOPIC_AT.set(k, [i]); }); }
 buildTopicRe();
 // A student's own topics sit on top of the shared web, and auto tags pick them up.
 function syncMyTopics(list) { [...TOPICS.values()].filter(t => t.mine).forEach(t => TOPICS.delete(t.name)); (list || []).forEach(t => { if (t && t.name && !TOPICS.has(t.name)) TOPICS.set(t.name, { name: t.name, kind: t.kind === 'd' ? 'd' : 'c', area: t.area || '', al: t.al || [], rel: t.rel || [], drugs: t.drugs || [], own: t.rel || [], mine: true }); }); TOPICS.forEach(t => { if (t.kind === 'd') t.rel = [...new Set([...(t.own || []), ...[...TOPICS.values()].filter(x => x.drugs.includes(t.name)).map(x => x.name)])]; }); buildTopicRe(); }
-function topicsIn(text) { if (!text) return []; const out = []; topicRe.forEach(([re, n]) => { if (!out.includes(n) && re.test(text)) out.push(n); }); return out; }
+function topicsIn(text) {
+  if (!text) return []; const words = new Set((String(text).match(/[A-Za-z0-9]+/g) || []).map(w => w.toLowerCase())), at = TOPIC_ANY.slice(), out = [];
+  words.forEach(w => { const l = TOPIC_AT.get(w); if (l) at.push(...l); });
+  at.sort((a, b) => a - b).forEach(i => { const [re, n] = topicRe[i]; if (!out.includes(n) && re.test(text)) out.push(n); }); return out;
+}
 
 // "In practice": what the exam tests that is not a diagnosis or a drug. Law and ethics, certificates and duties,
 // prevention, safe practice, consultation skills, evidence and projects. These link to conditions by situation,

@@ -9,7 +9,7 @@
 // The columns match the old claims files, so tools/ai-factcheck.mjs and tools/consensus.mjs check these unchanged.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { quoteAt, SET_ASIDE, SET_ASIDE_ART, RESTRICTED } from './fetch-open.mjs';
+import { quoteAt, guidanceProblem, SET_ASIDE, SET_ASIDE_ART, RESTRICTED } from './fetch-open.mjs';
 import { byId, mayWrite, OPEN, objs, ROOT, licenceOk } from './rights.mjs';
 
 const args = process.argv.slice(2), dir = args.find(a => !a.startsWith('--')), FILL = args.includes('--fill');
@@ -79,7 +79,8 @@ rows.forEach((r, i) => { const at = `${csvFile} row ${i + 2}`, d = doc(r.source_
   if (!real) errs.push(`${at}: nothing at ${r.source_at} in ${r.source_id}`);
   else if (norm(real) !== norm(r.source_quote)) errs.push(`${at}: the quote is not, word for word, the text at ${r.source_at} in ${r.source_id}`);
   if (r.source_quote.includes(SET_ASIDE) || r.source_quote.includes(SET_ASIDE_ART)) errs.push(`${at}: the quote includes a sentence that was set aside`);
-  if (RESTRICTED.test(r.source_quote) || RESTRICTED.test(claim)) errs.push(`${at}: names guidance a model may not read`);
+  // Restricted guidance may be named in one case only (Sofia, 29 Dec 2026): see guidanceProblem in tools/fetch-open.mjs.
+  { const why = guidanceProblem(d, r.source_at, r.source_quote, claim); if (why) errs.push(`${at}: ${why}`); }
   if (norm(r.source_quote).toLowerCase() === claim.toLowerCase()) errs.push(`${at}: the statement is a copy of its quote. Write it in Mess's own words.`);
   if (!/[.?]$/.test(claim)) errs.push(`${at}: the statement does not end as a sentence`);
   if (seen.has(claim)) errs.push(`${at}: same statement as row ${seen.get(claim)}`); seen.set(claim, i + 2); });

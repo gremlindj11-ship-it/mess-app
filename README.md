@@ -90,7 +90,7 @@ Mess is built on other people's generous work.
 
 ## Licence
 
-Copyright (c) 2026 Sofia Vidal. Mess is free software under the [GNU AGPL v3](LICENSE): you can use, change and share it, but if you share or host a changed version, you must share your code under the same licence. The projects above keep their own licences.
+Copyright (c) 2026 Sofia Vidal. Mess's code is free software under the [GNU AGPL v3](LICENSE), except the games: you can use, change and share it, but if you share or host a changed version, you must share your code under the same licence. The games are all rights reserved: see [GAMES-LICENSE.md](GAMES-LICENSE.md). The projects above keep their own licences.
 
 **Notes, stories and other written content** (Mess's own writing from open sources: `content/open/`, `app/assets/notes.js`, `app/assets/stories.js` and Mess's own packs; never anything in `private/` or the old guideline folders) are under [CC BY-NC-SA 4.0](CONTENT-LICENSE.md) from 12 Dec 2026: anyone can share, translate and adapt them for non-commercial use, as long as they credit Mess and release their version under the same licence. Commercial use needs written permission (hello@messmed.co.uk). Copies taken before 12 Dec 2026 keep CC BY-SA 4.0. Curriculum labels belong to their publishers (e.g. the GMC's MLA content map, reproduced with acknowledgement) and aren't covered.
 

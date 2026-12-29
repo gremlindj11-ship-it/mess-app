@@ -68,7 +68,12 @@ const iosDevice = () => /iPad/.test(navigator.userAgent) || navigator.platform =
 // (28 Dec 2026). Null once they have done anything.
 const FIRST_STORIES = ['Giant cell arteritis', 'Sepsis', 'Cholecystitis'];
 const newHere = () => !(db.history || []).length && !(db.cards || []).length && !Object.keys(db.storyAt || {}).length;
-function firstStory() { const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x)), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
+const firstSay = (f, then) => f.steps ? `${f.steps} short steps${then || ''}` : 'Your notes, lectures and cards go on it';
+const firstOr = (f) => f.n === db.firstPick ? 'Or pick another' : 'Or pick your own'; // they picked this one on the first opening's board
+const firstAs = (f) => f.steps ? 'Your first story' : 'Your first topic';
+// What the student pinned on the first opening's notice board comes first (db.firstPick, opening.js), whether or not Mess has written it.
+function firstStory() { const own = typeof db.firstPick === 'string' && TOPICS.has(db.firstPick) && newHere() && !(db.resume && db.resume.n) ? db.firstPick : ''; if (own) return { n: own, steps: topicReady(own) ? storySteps(storyGet(own)).length : 0 };
+  const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x)), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
 function carryList() {
   const out = [], q = ui.q || {};
   if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: qAt(pool()), frac: q.i / n }); }
@@ -79,6 +84,7 @@ function carryList() {
   if (t) out.push({ a: 'pickup', v: '', t, sub: steps ? `Story, step ${at} of ${steps}` : '', frac: steps ? (at - 1) / steps : -1 });
   const back = missedBack().length; if (back) out.push({ a: 'missedback', v: '', t: `${back} ${back === 1 ? 'question' : 'questions'} to try again`, sub: `You missed ${back === 1 ? 'it' : 'them'} last time`, frac: -1, ic: 'back' });
   const due = db.todayOn.cards ? 0 : (db.cards || []).filter(cardIsDue).length;
+  if (typeof seenCarry === 'function') out[seenEve() ? 'unshift' : 'push'](...seenCarry()); // something from placement, for tonight (seen.js)
   if (due) out.push({ a: 'goto', v: 'Practice/Flashcards', t: `${due} ${due === 1 ? 'card' : 'cards'} due`, sub: 'Review them', frac: -1 });
   return out;
 }
@@ -88,7 +94,7 @@ const carryRing = (frac, key) => { if (frac < 0) return ''; const fresh = ui.rin
 function pickUp() {
   if (!carryShown()) return '';
   const list = carryList(), x = list[0], rest = list.slice(1, 3), X = '<button class="xsec" data-a="secoff" data-v="pickup" aria-label="Remove this section">×</button>';
-  const f = !x && firstStory(); if (f) return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Start"><div class="carrytxt"><small>Your first story</small><b>${esc(f.n)}</b><small>${f.steps} short steps, then questions on it</small><button class="tlink s" data-a="go" data-v="Topics">Or pick your own</button></div><button class="icob btn pri" data-a="topicopen" data-v="${esc(f.n)}" aria-label="Read ${esc(f.n)}">${PLAY}</button></div></section>`;
+  const f = !x && firstStory(); if (f) return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Start"><div class="carrytxt"><small>${firstAs(f)}</small><b>${esc(f.n)}</b><small>${firstSay(f, ', then questions on it')}</small><button class="tlink s" data-a="go" data-v="Topics">${firstOr(f)}</button></div><button class="icob btn pri" data-a="topicopen" data-v="${esc(f.n)}" aria-label="${f.steps ? 'Read' : 'Open'} ${esc(f.n)}">${PLAY}</button></div></section>`;
   if (!x) return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Start"><div class="carrytxt"><small>Start</small><b>${newHere() ? 'Your first topic' : 'A new topic'}</b><small>A story to read, then cards and questions on it</small></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></div></section>`;
   return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Carry on">${carryRing(x.frac, x.t + '|' + x.sub)}<div class="carrytxt"><small>Carry on</small><b>${esc(x.t)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ''}</div><button class="icob btn pri" data-a="${x.a}" data-v="${x.v}" aria-label="Carry on: ${esc(x.t)}${x.sub ? ', ' + esc(x.sub) : ''}">${PLAY}</button></div>${rest.length ? `<p class="carryalso s m">Or ${rest.map(y => `<button class="tlink" data-a="${y.a}" data-v="${y.v}">${esc(y.t)}${y.sub ? ' · ' + esc(y.sub.charAt(0).toLowerCase() + y.sub.slice(1)) : ''}</button>`).join(' ')}</p>` : ''}</section>`;
 }
@@ -160,14 +166,14 @@ function backupNudge() {
   return `<div class="nudge" role="note"><span>${ios ? 'Safari can clear your work if Mess isn’t opened for a week. Save a copy somewhere safe.' : db.lastBackup ? 'It’s been a month since you saved a copy of your work.' : 'Your work only lives in this browser. Save a copy somewhere safe.'}</span><button class="btn sm" data-a="backup">Download a backup</button><button class="tlink s" data-a="backuplater">Later</button></div>`;
 }
 // One reminder at a time. On an iPhone the install card comes first, since it fixes the cause; elsewhere the backup reminder does.
-const keepNudge = () => isIOS() ? installCard() || backupNudge() : backupNudge() || installCard();
+const keepNudge = () => (isIOS() ? installCard() || backupNudge() : backupNudge() || installCard()) || (typeof useAsk === 'function' ? useAsk() : '');
 // Day one (Sofia, 7 Dec "ok" to the onboarding brief): until the student has done anything, Home shows only Find a topic and
 // Start here, so the first screen is three to five things. Everything else appears once there's something to show.
 const dayOne = () => !SAMPLE && !ui.todayEdit && !db.openedTopic && !(db.history || []).length && !(db.cards || []).length && !(db.cases || []).length && !(db.tasks || []).length && !(db.scores || []).length && !(db.lectures || []).length && !Object.keys(db.myNotes || {}).length && !Object.keys(db.itemLog || {}).length && !db.examDate;
 function startHere(all) {
   if (db.startDone || ui.todayEdit) return '';
   const did = { topic: !!((db.cards || []).length || Object.keys(db.myNotes || {}).length || db.openedTopic), bring: !!((db.lectures || []).length || (db.cards || []).some(c => c.src && c.src !== c.topic) || (db.myQs || []).some(q => q.src)), exam: !!db.examDate, q: !!(db.history || []).length };
-  const f = firstStory(), items = [f ? ['topic', 'Read your first story', `${esc(f.n)}, ${f.steps} short steps`, 'topicopen', f.n, '<button class="tlink s" data-a="go" data-v="Topics">Or pick your own</button>'] : ['topic', 'Open a condition', 'Notes, questions and cards, all on one page', 'go', 'Topics'], ['q', 'Try a few questions', 'They count towards your stats', 'starttry', ''], ['bring', 'Bring in what you already have', 'Cards, notes or questions from NotebookLM, Quizlet, Anki or any AI', 'lecopen', ''], ['exam', 'Add your exam date', 'So Home counts down and plans around it', 'startexam', '']];
+  const f = firstStory(), items = [f ? ['topic', f.steps ? 'Read your first story' : 'Open your first topic', `${esc(f.n)}, ${f.steps ? firstSay(f) : 'for your notes and lectures'}`, 'topicopen', f.n, `<button class="tlink s" data-a="go" data-v="Topics">${firstOr(f)}</button>`] : ['topic', 'Open a condition', 'Notes, questions and cards, all on one page', 'go', 'Topics'], ['q', 'Try a few questions', 'They count towards your stats', 'starttry', ''], ['bring', 'Bring in what you already have', 'Cards, notes or questions from NotebookLM, Quizlet, Anki or any AI', 'lecopen', ''], ['exam', 'Add your exam date', 'So Home counts down and plans around it', 'startexam', '']];
   // The Carry on card already offers one when there's nothing to carry on: don't ask twice.
   const shown = !all && carryShown() && !carryList().length ? items.filter(([k]) => k !== 'topic') : items;
   if (shown.every(([k]) => did[k])) return '';

@@ -1,6 +1,8 @@
 // Run every Mess test: node tests/run.mjs
 //   --quiet       no line for a passing test, just the count; each failure gets its problem lines and the path of its full log
 //   --only name   run only the tests whose file name contains "name" (for example --only story)
+//   --release     what Cloudflare runs before every release (wrangler.jsonc): the tests that need no browser, without the slow ones about
+//                 the checking tools and the public copy, which change nothing a student gets. A failure stops the release.
 //   --jobs N      how many tests run at once (default 4, or MESS_JOBS; 1 = one at a time, as before)
 // Needs Node and Playwright (npm i playwright, then npx playwright install chromium).
 // Starts a small local server for app/, copies the test files somewhere temporary,
@@ -56,7 +58,10 @@ if (!PUBLIC) {
 // a timing check miss: it counts as passed only if that second run passes, and it is named either way.
 const jobsArg = args.includes('--jobs') ? Number(args[args.indexOf('--jobs') + 1]) : Number(process.env.MESS_JOBS);
 const JOBS = Math.max(1, Math.min(Number.isFinite(jobsArg) && jobsArg > 0 ? Math.floor(jobsArg) : 4, cpus().length || 1));
-const files = readdirSync(here).filter(f => f.endsWith('.test.js') && (!only || f.includes(only))).sort();
+const RELEASE = args.includes('--release'), LATER = ['export-clean', 'check-numbers', 'check-seconds', 'check-records', 'cloudflare-checker', 'seconds-filter', 'find-seconds', 'pipeline'];
+if (RELEASE) process.env.MESS_RELEASE = '1'; // Cloudflare's copy has no origin/main to compare with (cache-version.test.js)
+const forRelease = (f) => !LATER.includes(f.replace('.test.js', '')) && !/playwright|chromium/.test(readFileSync(join(here, f), 'utf8'));
+const files = readdirSync(here).filter(f => f.endsWith('.test.js') && (!only || f.includes(only)) && (!RELEASE || forRelease(f))).sort();
 const runOne = (f, dir, ms) => new Promise((res) => {
   const priv = readFileSync(join(here, f), 'utf8').startsWith('// PRIVATE-ONLY');
   const c = spawn('node', [join(here, f), dir], { env: { ...process.env, MESS_URL: priv ? fixtureUrl : url, ...(priv && fixturePacks ? { MESS_PACKS: fixturePacks } : {}) } });
@@ -65,6 +70,7 @@ const runOne = (f, dir, ms) => new Promise((res) => {
   c.on('close', (code) => { clearTimeout(t); if (over) out += `\nError: the test did not finish in ${ms / 1000} s and was stopped`; const problems = bad(out); res({ f, out, problems, ok: code === 0 && !over && !problems.length }); });
   c.on('error', (e) => { clearTimeout(t); res({ f, out: out + '\nError: ' + e.message, problems: ['Error: ' + e.message], ok: false }); });
 });
+if (RELEASE && files.length < 50) { console.log('Error: only ' + files.length + ' release tests found; expected 50 or more.'); process.exit(1); }
 let failed = 0, passed = 0; const again = [], second = [];
 const report = (r, dir) => { failed++; const log = join(dir, r.f.replace(/\.js$/, '.log')); writeFileSync(log, r.out);
   const lines = r.problems.length ? r.problems : r.out.split('\n').slice(-6); console.log(`✗ ${r.f}\n  ${lines.slice(0, QUIET ? 15 : lines.length).join('\n  ')}${QUIET ? `\n  full output: ${log}` : ''}`); };

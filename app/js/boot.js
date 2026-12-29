@@ -47,7 +47,7 @@ document.addEventListener('change', async (e) => { const t = e.target, d = t.dat
 });
 document.addEventListener('input', (e) => { const t = e.target, d = t.dataset || {};
   if ('note' in d) { const sel = getSelection(), n = sel.anchorNode; if (n && n.nodeType === 3 && e.data === ' ') { const before = n.nodeValue.slice(0, sel.anchorOffset), m = before.match(/(?:^|\s)(PC|HPC|PMH|DH|SH|FH|ROS|OE|IMP|PLAN)\/ $/i); if (m) { const r = document.createRange(), len = m[1].length + 2; r.setStart(n, sel.anchorOffset - len); r.setEnd(n, sel.anchorOffset); sel.removeAllRanges(); sel.addRange(r); document.execCommand('insertText', false, SHORT[m[1].toUpperCase()] + ': '); } } saveNote(t); }
-  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value; save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value; } const f = flagOf(c), el = $('#flag'); if (el) el.innerHTML = f ? `<div class="warn" role="alert" style="margin-bottom:8px">${f}</div>` : ''; }
+  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value; save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value; } const el = $('#flag'); if (el && whoOn()) el.innerHTML = flagBox(c); }
   if ('cv' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id][d.cv] = t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('cvs' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id]['s' + d.cvs] = +t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('oq' in d) { ui.oq = t.value; render(); }
@@ -203,5 +203,11 @@ const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelector
 addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/locker.js'; document.head.append(s); });
 // Matching with the student's own Anki (ankimatch.js) is not needed to open Mess, so it comes in just after. Everything that calls it copes without it.
 addEventListener('load', () => loadScript('js/ankimatch.js', () => typeof ankixBox === 'function').then(() => { if (/^(Practice|Topics)$/.test(ui.page)) render(); }, () => {}));
+// So do the weekly counts, off until the student says yes (uses.js).
+addEventListener('load', () => loadScript('js/uses.js', () => typeof useRow === 'function').then(() => { if (/^(Today|Profile)$/.test(ui.page)) render(); }, () => {}));
 // So does the "Clear" or "Got lost" tap at the end of a story (felt.js).
 addEventListener('load', () => loadScript('js/felt.js', () => typeof feltHTML === 'function').then(() => { if (ui.page === 'Topics' && ui.topic) render(); }, () => {}));
+// So do the student's own things on top of a topic page (yours.js), sooner when a topic is what opened.
+{ const go = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/yours.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l); css.then(() => loadScript('js/yours.js', () => typeof yoBox === 'function')).then(() => { if (ui.page !== 'Topics' || !ui.topic) return; const top = scrollY < 9; render(); if (top) window.scrollTo(0, 0); /* it goes in above the story, which holds its place */ }, () => l.remove()); }; if (ui.page === 'Topics') go(); else addEventListener('load', go); }
+// So does what follows a placement log: five minutes on it that evening (seen.js).
+addEventListener('load', () => loadScript('js/seen.js', () => typeof seenOffer === 'function').then(() => { if (ui.page === 'Today' && db.seen) render(); }, () => {}));

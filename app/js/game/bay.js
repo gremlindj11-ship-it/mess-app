@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/bay.js · The Bedside room: one hospital bay, by night or by day, drawn in code, lit by the lamp over the bed.
 // The lamp warms what faces it; the monitor adds a little cold green (red when the patient is worse); the window is moonlight.
 const BAY_W = 192, BAY_H = 112;

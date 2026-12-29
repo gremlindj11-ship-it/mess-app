@@ -41,12 +41,12 @@ const git = (cwd, ...a) => { const r = spawnSync('git', a, { cwd, encoding: 'buf
   if (!sw.startsWith(T.PLACEHOLDER)) errs.push(`line 1 of app/sw.js must start with ${T.PLACEHOLDER} (the stamp is written only at build time; was a stamped line committed?)`);
   const wr = fs.readFileSync(join(root, 'wrangler.jsonc'), 'utf8').replace(/^\s*\/\/.*$/gm, '');
   let build = ''; try { build = (JSON.parse(wr).build || {}).command || ''; } catch { errs.push('wrangler.jsonc does not parse'); }
-  if (!/^node tools\/stamp-cache\.mjs( && node worker\/stories-page\.mjs)?$/.test(build)) errs.push('wrangler.jsonc must run "node tools/stamp-cache.mjs" as its build command, got: ' + JSON.stringify(build));
+  if (!/^node tests\/run\.mjs --release --quiet && node tools\/stamp-cache\.mjs && node worker\/stories-page\.mjs$/.test(build)) errs.push('wrangler.jsonc must run the release tests, then "node tools/stamp-cache.mjs", as its build command, got: ' + JSON.stringify(build));
 
   // 3. Against main: if app/ differs, the stamp differs.
   const baseRef = process.env.MESS_BASE || 'origin/main';
   const list = git(root, 'ls-tree', '-r', '--name-only', baseRef, '--', 'app');
-  if (list === null) { const why = `no ${baseRef} to compare with, so the stamp was not compared`; if (process.env.CI) errs.push(why); else console.log('note: ' + why); }
+  if (list === null) { const why = `no ${baseRef} to compare with, so the stamp was not compared`; if (process.env.CI && !process.env.MESS_RELEASE) errs.push(why); else console.log('note: ' + why); }
   else {
     const mainFiles = list.toString().split('\n').filter(Boolean).map(p => [p.slice(4), git(root, 'show', `${baseRef}:${p}`)]);
     const here = T.appFiles(join(root, 'app')), mainStamp = T.stampOf(mainFiles), hereStamp = T.stampOf(here);

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 19. **Agreed by two: 12.**
-- Checklist items: 45. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 20. Nothing found in the sources: 4.
+- Statements written: 40. Checked by at least one checker: 19. **Agreed by two: 15.**
+- Checklist items: 45. **With an agreed statement: 19.** Partly: 5. Written but not agreed: 17. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gout | 14 | 12 |
-| pmc12226355 | 19 | 0 |
+| pmc12226355 | 19 | 3 |
 | pmc13480399 | 4 | 0 |
 | nhs-allopurinol-questions | 1 | 0 |
 | pmc3906026 | 1 | 0 |
@@ -42,9 +42,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | Why lowering urate helps | partly | 9 |
 | 25 | Elsewhere in the world | Regional burden | nothing found |  |
 | 26 | Elsewhere in the world | Access to diagnosis and treatment | nothing found |  |
-| 27 | Must know | Ruling out an infected joint | written, not agreed | 16 |
-| 28 | Must know | Who should not have an NSAID, and the alternatives | written, not agreed | 17, 18, 19 |
-| 29 | Audit | Crystals under the microscope | written, not agreed | 20 |
+| 27 | Must know | Ruling out an infected joint | agreed | 16 |
+| 28 | Must know | Who should not have an NSAID, and the alternatives | agreed | 17, 18, 19 |
+| 29 | Audit | Crystals under the microscope | agreed | 20 |
 | 30 | Must know | A normal urate level during a flare | written, not agreed | 21, 22 |
 | 31 | Must know | What not to stop during a flare | written, not agreed | 23 |
 | 32 | Treatment | The first-choice urate-lowering medicine | written, not agreed | 24 |

@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · oncall.js · On call: a short shift on a ward (claude/on-call-brief.md parts 1, 2 and 4; research in claude/games-teardown.md).
 // - Checked content only: a bed is one agreed question from ITEMS (steps.js itemsOf), wording unchanged; the feedback is that
 //   question's own idea and the picked option's own why. Nothing written for the game says anything clinical.

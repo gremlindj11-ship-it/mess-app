@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/pharmacy.js · The Pharmacy room and its first level, Sums rush (psa-plan Part 3, speed track S1).
 // Loaded only when the room is opened (practice.js gameLoad), with feel.js and scenes.js.
 // - One verb: TYPE the answer, then stamp the slip. Eight sums a shift, one of each kind, fresh numbers every time.
@@ -438,7 +439,7 @@ ${k && finished && !s.left ? `<p class="gpet">${petImg(k, 'cheer', 1)}<span>${es
   begin(); G.raf = requestAnimationFrame(G.frame);
 }
 function pharmClose() {
-  const G = PHG; if (!G) return; PHG = null; cancelAnimationFrame(G.raf); document.removeEventListener('keydown', G.key, true); removeEventListener('resize', G.size); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
+  const G = PHG; if (!G) return; PHG = null; cancelAnimationFrame(G.raf); G.sfx.rest(); document.removeEventListener('keydown', G.key, true); removeEventListener('resize', G.size); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
   const g = phData(), after = () => { if ($('#pharm')) render(); const b = document.querySelector('[data-a="pharmplay"]'); if (b) b.focus(); };
   if (g.pharm.shifts > 0 && !g.seen.pharm2) { g.seen.pharm2 = true; save(); phScene(2, after); } else after(); // the shutter opens after the first finished shift
 }

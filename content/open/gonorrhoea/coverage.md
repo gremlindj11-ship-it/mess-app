@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 42. Checked by at least one checker: 40. **Agreed by two: 24.**
+- Statements written: 42. Checked by at least one checker: 40. **Agreed by two: 27.**
 - Checklist items: 15. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gonorrhoea | 13 | 13 |
-| pmc11947511 | 5 | 3 |
-| pmc10744250 | 7 | 4 |
+| pmc11947511 | 5 | 4 |
+| pmc10744250 | 7 | 5 |
 | pmc11124187 | 4 | 1 |
-| pmc13845761 | 2 | 0 |
+| pmc13845761 | 2 | 1 |
 | pmc8344968 | 9 | 2 |
 | pmc12784215 | 2 | 1 |
 

@@ -64,7 +64,7 @@ let PV_LOAD = null;
 function pvLoad() { return PV_LOAD = PV_LOAD || loadScript('js/partner.js', () => typeof partnerStart === 'function').then(() => { if (ui.page === 'Practice' && ui.mode === 'OSCE') render(); }, () => { PV_LOAD = null; }); }
 // The sums on their own: Home's prescribing sum and the Pharmacy both ask for them, and they are fetched once.
 let SUMS_LOAD = null;
-const sumsLoad = () => SUMS_LOAD = SUMS_LOAD || loadScript('js/game/sums.js', () => typeof SUMS !== 'undefined').catch((e) => { SUMS_LOAD = null; throw e; });
+const sumsLoad = () => SUMS_LOAD = SUMS_LOAD || loadScript('js/sums.js', () => typeof SUMS !== 'undefined').catch((e) => { SUMS_LOAD = null; throw e; });
 let GAME_LOAD = null;
 function gameLoad() {
   if (GAME_LOAD) return GAME_LOAD;

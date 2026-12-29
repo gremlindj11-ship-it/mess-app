@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess games: the ward, On call's room (knowledge: on-call-brief.md "Round 4 changes", rooms-and-story.md).
 // A pixel picture of the shift in oncall.js: one bed for each patient, the desk, the trolley, your pet.
 // Tapping a bed walks the pet over and opens it; every bed is ALSO the labelled button under the picture,

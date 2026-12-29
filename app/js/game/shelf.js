@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Shelf run, Golden Hour's third level (psa-plan.md Part 3, S2; pharmacy-game-teardown.md "S2 Shelf run").
 // The verb is "find": a slip asks for one thing about one medicine. You look it up in your own BNF (another tab, the app,
 // the book), come back, and tap the heading you found it under. Mess times the look-up and knows only the heading.
@@ -184,7 +185,7 @@ ${more ? `<p class="gsmart" id="shmore"><b>Day ${dn} adds:</b> ${esc(more.map(x 
   begin(); G.raf = requestAnimationFrame(G.frame);
 }
 function shelfClose(quiet) {
-  const G = SHG; if (!G) return; SHG = null; cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
+  const G = SHG; if (!G) return; SHG = null; G.sfx.rest(); cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
   if (quiet) return;
   const g = phData(), after = () => { if ($('#pharm')) render(); const b = document.querySelector('[data-a="shelfplay"]'); if (b) b.focus(); };
   if (g.pharm.shifts > 0 && !g.seen.pharm2) { g.seen.pharm2 = true; save(); phScene(2, after); } else after();

@@ -158,9 +158,29 @@ function itemQs() {
 // Which topic a question is on can be the answer, so it shows once you've answered, or if every question in the set is on that one
 // topic, because then you picked it (23 Dec 2026).
 const qTopicShows = () => { const q = ui.q; return (q.pick !== null && q.pick !== undefined) || (!!q.flip && (pool()[q.i] || {}).kind === 'CARD') || new Set(pool().map(x => x.item ? x.item.n : x.tp || x.topic)).size === 1; };
+// After a miss (29 Dec 2026): the line of the story that answers it, on the same screen, word for word. Picked by how much of the
+// question's own explanation the line holds, rarer words counting more. Under MISS_LINE nothing is quoted: a near miss teaches the wrong thing.
+const MISS_LINE = .33, MISS_FAR = .55;
+function missLine(n, k, want) {
+  const s = storyGet(n), top = new Set(fixWords(n)), w = [...new Set(fixWords(want))].filter(x => !top.has(x)); if (!s || !w.length) return null;
+  const all = storySteps(s).flatMap((st, i) => [...st.pts, ...(st.more || [])].map(ptT).filter(Boolean).map(t => ({ t, k: i, on: new Set(fixWords(t)) })));
+  const best = (l) => { const wt = {}; w.forEach(x => { wt[x] = 1 / Math.sqrt(l.filter(p => p.on.has(x)).length || 1); }); const tot = w.reduce((a, x) => a + wt[x], 0); return l.map(p => ({ t: p.t, k: p.k, sc: w.reduce((a, x) => a + (p.on.has(x) ? wt[x] : 0), 0) / tot })).sort((a, b) => b.sc - a.sc)[0]; };
+  const here = best(all.filter(p => p.k === k)); if (here && here.sc >= MISS_LINE) return here; const far = best(all); return far && far.sc >= MISS_FAR ? far : null;
+}
+const missWant = (Q) => Q.kind === 'CARD' ? Q.front + ' ' + Q.back : Q.why + ' ' + Q.opts[Q.a];
+// One box, not three: where it is, the line, when it comes back, and a flashcard if they want one.
+function missHTML(Q, e) {
+  const q = ui.q, it = Q && Q.item, k = it ? stepOf(it.n, it.step) : -1; if (k < 0) return '';
+  const l = missLine(it.n, k, missWant(Q)), at = l ? l.k : k, st = storySteps(storyGet(it.n))[at], bu = typeof buOn === 'function' && buOn(), card = Q.kind === 'CARD';
+  const back = [bu && q.bu.back === q.i ? `One more on this in ${BU_GAP} questions.` : '', card ? bu ? 'Back in 3 days.' : '' : bu ? 'This question is back tomorrow, the step in 3 days.' : 'This question is back tomorrow.'].filter(Boolean).join(' '), on = !!db.autoCard;
+  return `<div class="autofix miss" role="status"><p class="s m">${esc(it.n)} › ${esc(st.h)}</p>${l ? `<blockquote>${storyText(l.t, it.n, new Set())}</blockquote>` : ''}<div class="row"><button class="btn sm" data-a="stepopen" data-v="${at}" aria-haspopup="dialog">Read the step</button>${!e ? '' : e.card ? '<span class="s m">Flashcard made</span><button class="tlink s" data-a="afundo">Undo the card</button>' : '<button class="btn sm" data-a="afcard">Make the flashcard</button>'}${e ? `<button class="afauto tlink s" data-a="afauto" aria-pressed="${on}">${on ? '✓ Making cards by itself' : 'Do this by itself'}</button>` : ''}</div>${back ? `<p class="s missback">${missIc}${back}</p>` : ''}</div>`;
+}
+const missIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="M8 5 4 9l4 4"/></svg>';
+const missedNow = (Q) => { const p = ui.q.pick; return p !== null && p !== undefined && (Q.kind === 'CARD' ? p === 0 : p !== Q.a); };
 function itemWhere(Q) {
   const it = Q && Q.item; if (!it || !qTopicShows()) return ''; const k = stepOf(it.n, it.step), t = typeof TOPICS === 'object' && TOPICS.get ? TOPICS.get(it.n) : null;
   if (k < 0) return `<p class="s m itwhere">${esc(t && t.name || it.n)}</p>`;
+  if (missedNow(Q)) return ''; // the box after a miss says it
   return `<p class="row s m itwhere"><span>${esc(t && t.name || it.n)} › ${esc(it.step)}</span><button class="btn sm" data-a="stepopen" aria-haspopup="dialog">Open in topic</button></p>`;
 }
 function stepBodyHTML(n, k) {
@@ -179,10 +199,10 @@ function stepPaint() {
   const h = m.querySelector('#stephd'), box = m.querySelector('.stepbox'); if (box) box.scrollTop = 0; if (h) h.focus({ preventScroll: true });
 }
 Object.assign(act, {
-  stepopen: () => { const Q = typeof pool === 'function' ? pool()[ui.q.i] : null, it = Q && Q.item, k = it ? stepOf(it.n, it.step) : -1; if (k < 0) return; const a = document.activeElement; ui.stepFrom = a && a.dataset && a.dataset.a === 'stepopen' ? a : null; ui.stepAt = { n: it.n, k }; stepPaint(); },
+  stepopen: (v) => { const Q = typeof pool === 'function' ? pool()[ui.q.i] : null, it = Q && Q.item, k = it ? stepOf(it.n, it.step) : -1; if (k < 0) return; const a = document.activeElement; ui.stepFrom = a && a.dataset && a.dataset.a === 'stepopen' ? a : null; ui.stepAt = { n: it.n, k: v !== undefined && storySteps(storyGet(it.n))[+v] ? +v : k }; stepPaint(); },
   stepshut: () => { ui.stepAt = null; stepPaint(); const f = (ui.stepFrom && ui.stepFrom.isConnected ? ui.stepFrom : null) || document.querySelector('[data-a="stepopen"]'); ui.stepFrom = null; if (f && f.isConnected) try { f.focus({ preventScroll: true }); } catch (e) { } },
   // Leaves the question where it is: Practice comes back to the same question (ui.q is kept).
-  stepgo: () => { const at = ui.stepAt; ui.stepAt = null; ui.stepFrom = null; stepPaint(); if (!at) return; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } go('Topics'); act.topicopen(at.n); const el = document.getElementById('sstep' + at.k); if (el) { el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }
+  stepgo: () => { const at = ui.stepAt; ui.stepAt = null; ui.stepFrom = null; stepPaint(); if (!at) return; const e = ui.q.fix && ui.q.fix.i === ui.q.i && missLog().find(x => x.id === ui.q.fix.id); if (e && e.n === at.n && e.k === at.k) ui.fixAt = { n: e.n, k: e.k, text: e.text, id: e.id }; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } go('Topics'); act.topicopen(at.n); const el = document.getElementById('sstep' + at.k); if (el) { el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }
 });
 document.addEventListener('keydown', (e) => {
   if (!ui.stepAt) return;

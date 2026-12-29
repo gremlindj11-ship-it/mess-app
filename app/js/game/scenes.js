@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/scenes.js · The scene player: short cutscenes for the games and the storyline. Loaded only when a game opens.
 // Rules (mess-game-builder skill): 15 seconds at most, always skippable (Skip, Escape), never straight before a question,
 // no sound unless the student turned sounds on. A tap finishes the line being typed, the next tap moves on. A line never
@@ -55,7 +56,7 @@ function scenePlay(sc, done) {
   S.next(); S.raf = requestAnimationFrame(S.frame); box.querySelector('#scnskip').focus();
 }
 function sceneEnd(whole) { // whole: tapped through to the end, not skipped
-  const S = SCN; if (!S) return; SCN = null; cancelAnimationFrame(S.raf); document.removeEventListener('keydown', S.key, true); removeEventListener('resize', S.size); S.box.remove();
+  const S = SCN; if (!S) return; SCN = null; if (typeof PH_SFX !== 'undefined' && PH_SFX) PH_SFX.rest(); cancelAnimationFrame(S.raf); document.removeEventListener('keydown', S.key, true); removeEventListener('resize', S.size); S.box.remove();
   if (S.back && S.back.isConnected && S.back.focus) S.back.focus();
   if (S.done) S.done(whole === true);
 }

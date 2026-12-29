@@ -16923,7 +16923,7 @@ const ITEMS = {
     "id": "stroke-fast-action",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "How to recognise a stroke",
+    "story_step": "What is happening in the brain?",
     "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
     "task": "What should the person with him do?",
     "options": [
@@ -16960,7 +16960,7 @@ const ITEMS = {
     "id": "stroke-clot-versus-burst",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What interrupts blood flow",
+    "story_step": "Clot or bleed: why does it matter?",
     "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
     "task": "Which interpretation describes the two strokes?",
     "options": [
@@ -16997,7 +16997,7 @@ const ITEMS = {
     "id": "stroke-viable-penumbra",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What interrupts blood flow",
+    "story_step": "What is happening in the brain?",
     "stem": "A patient has an acute ischaemic stroke. The team explains the urgency using the phrase 'time is brain'.",
     "task": "Which tissue are they trying to save?",
     "options": [
@@ -17031,7 +17031,7 @@ const ITEMS = {
     "id": "stroke-atrial-fibrillation-risk",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Who is at higher risk",
+    "story_step": "Who is at higher risk?",
     "stem": "A person with atrial fibrillation asks how the rhythm relates to the risk of ischaemic stroke.",
     "task": "Which explanation is accurate?",
     "options": [
@@ -17068,7 +17068,7 @@ const ITEMS = {
     "id": "stroke-pre-eclampsia-risk",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Who is at higher risk",
+    "story_step": "Who is at higher risk?",
     "stem": "A pregnant woman with pre-eclampsia asks about stroke risk.",
     "task": "Which explanation should she be given?",
     "options": [
@@ -17102,7 +17102,7 @@ const ITEMS = {
     "id": "stroke-ecg-purpose",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How the stroke type is assessed",
+    "story_step": "Clot or bleed: why does it matter?",
     "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
     "task": "Which test is arranged for that purpose?",
     "options": [
@@ -17136,7 +17136,7 @@ const ITEMS = {
     "id": "stroke-cognitive-rehabilitation",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How recovery and prevention fit together",
+    "story_step": "What stops the next one?",
     "stem": "A woman returns home after a stroke. She needs help with memory and concentration.",
     "task": "Which intervention may address these problems in her recovery plan?",
     "options": [
@@ -17170,7 +17170,7 @@ const ITEMS = {
     "id": "stroke-tia-blood-pressure-medicine",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How recovery and prevention fit together",
+    "story_step": "What stops the next one?",
     "stem": "A person who has had a TIA is changing their diet and asks about the medicine they take for high blood pressure.",
     "task": "What advice applies to their existing medicine?",
     "options": [
@@ -17210,7 +17210,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-arms",
@@ -17220,7 +17220,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-speech",
@@ -17230,7 +17230,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-time-to-call",
@@ -17240,7 +17240,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-vision",
@@ -17250,7 +17250,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-ischaemic-mechanism",
@@ -17260,7 +17260,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-haemorrhagic-mechanism",
@@ -17270,7 +17270,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-time-is-brain",
@@ -17280,7 +17280,7 @@ const ITEMS = {
     "rows": [
      23
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "What is happening in the brain?"
    },
    {
     "id": "stroke-sickle-cell-risk",
@@ -17290,7 +17290,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-migraine-risk",
@@ -17300,7 +17300,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-pregnancy-risk",
@@ -17310,7 +17310,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-atrial-fibrillation-risk",
@@ -17320,7 +17320,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-diabetes-risk",
@@ -17330,7 +17330,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-tests-purpose",
@@ -17340,7 +17340,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-heart-ecg",
@@ -17350,7 +17350,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-brain-scans",
@@ -17360,7 +17360,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-recurrence-after-tia",
@@ -17370,7 +17370,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-medicines-problems",
@@ -17380,7 +17380,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-physiotherapy",
@@ -17390,7 +17390,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-cbt",
@@ -17400,7 +17400,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-cognitive-rehab",
@@ -17410,7 +17410,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    }
   ]
  },

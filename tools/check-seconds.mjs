@@ -35,7 +35,7 @@ Verdict "accepted" only if all three are "yes"; otherwise "rejected". Some items
 const docs = {}, doc = (id) => (id in docs) ? docs[id] : (docs[id] = existsSync(join(SRC, id + '.json')) ? JSON.parse(readFileSync(join(SRC, id + '.json'), 'utf8')) : null);
 export function sentenceAt(where) {
   const [id, at] = String(where).split(' '), m = /^(b\d+)\.s(\d+)$/.exec(at || ''), d = m && doc(id); if (!d) return null;
-  const b = (d.blocks || []).find(x => x.at === m[1]), s = b && (b.s || [])[Number(m[2]) - 1]; if (!s) return null;
+  const b = (d.blocks || []).find(x => x.at === m[1]), s = b && (b.s || [])[Number(m[2]) - 1]; if (!s || (b.g || []).includes(Number(m[2]))) return null; // never an article's account of UK guidance
   const reg = byId(d.register); if (!reg || !(maySave(reg) || maySecond(reg))) return null;        // only what a model may read
   return { sentence: s, source: [d.title, d.publisher || d.journal].filter(Boolean).join(', ') || id };
 }

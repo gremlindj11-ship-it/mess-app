@@ -2,6 +2,12 @@
 // Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 
+// The app's security policy (which scripts may run, where data may go) comes from Cloudflare as a header, "/app/*" in _headers. As a tag in the
+// page it made Chrome fetch the 60-odd scripts one at a time (29 Dec 2026). If the header is ever lost, this same rule still holds: it is put
+// in here, before any of a student's own words are drawn. With both in place they are one rule twice. Kept the same by tests/app-policy.test.js.
+const APP_POLICY = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; worker-src 'self' blob:; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'self' mailto:";
+if (/^https?:$/.test(location.protocol) && !window.claude) { const m = document.createElement('meta'); m.httpEquiv = 'Content-Security-Policy'; m.content = APP_POLICY; document.head.append(m); }
+
 // Sites Mess never links to (Sofia, 30 Nov): guideline bodies whose text can't be used (NICE incl. CKS and BNF, BTS, SIGN, GOLD) and revision sites.
 const OUT_HOST = /(^|\.)(nice\.org\.uk|brit-thoracic\.org\.uk|sign\.ac\.uk|goldcopd\.org|geekymedics\.com|passmedicine\.com|quesmed\.(com|co\.uk)|pastest\.(com|co\.uk)|medicinescomplete\.com|iatrox\.com|zerotofinals\.com|teachme[a-z]*\.(com|info)|amboss\.com|osmosis\.org|medicstudyguide\.com|onexamination\.com|pulsenotes\.com|uworld\.com)$/i;
 const outSite = (u) => { try { return OUT_HOST.test(new URL(String(u)).hostname.replace(/\.+$/, '')); } catch (e) { return false; } };
@@ -36,7 +42,7 @@ function cleanItems(d) {
   objs('day'); objs('other'); objs('memory', x => S(x.text) ? x : null); objs('reports');
   if (Array.isArray(d.scores)) d.scores = d.scores.filter(x => Array.isArray(x) && S(x[0]) && N(x[1])); else d.scores = [];
   objs('history', x => !(S(x.d) && !isNaN(new Date(x.d))) ? null : ({ ...x, topic: S(x.topic) ? x.topic : '', ts: strs(x.ts) }));
-  objs('cases', x => !Object.keys(x).some(k => S(x[k]) && x[k].trim()) ? null : ({ ...x, id: S(x.id) ? x.id : 'c' + Date.now() + Math.random().toString(36).slice(2, 6), title: S(x.title) ? x.title : 'Untitled case', folder: S(x.folder) ? x.folder : '', ...('note' in x ? { note: S(x.note) ? x.note : '' } : {}), ...(x.tags ? { tags: strs(x.tags) } : {}) }));
+  objs('cases', x => !Object.keys(x).some(k => S(x[k]) && x[k].trim()) ? null : ({ ...x, id: S(x.id) ? x.id : 'c' + Date.now() + Math.random().toString(36).slice(2, 6), title: S(x.title) ? x.title : 'Untitled case', folder: S(x.folder) ? x.folder : '', ...('note' in x ? { note: S(x.note) ? x.note : '' } : {}), ...(x.tags ? { tags: strs(x.tags) } : {}), ...('fine' in x ? { fine: strs(x.fine) } : {}) }));
   // Look-ups (looks.js): the answers kept in a log, the ones left, and which log a card came from.
   d.cases.forEach(c => {
     if ('looked' in c) { c.looked = (Array.isArray(c.looked) ? c.looked : []).filter(e => O(e) && S(e.was) && e.was && S(e.q) && e.q.trim()).slice(0, 50).map(e => ({ was: e.was.slice(0, 300), q: e.q.slice(0, 300), a: S(e.a) ? e.a.slice(0, 2000) : '', topic: S(e.topic) ? e.topic.slice(0, 120) : '', step: S(e.step) ? e.step.slice(0, 200) : '', on: S(e.on) && /^\d{4}-\d\d-\d\d$/.test(e.on) ? e.on : '' })); if (!c.looked.length) delete c.looked; }

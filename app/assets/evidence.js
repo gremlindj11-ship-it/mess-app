@@ -3034,6 +3034,19 @@ const EVIDENCE = {
   ],
   "Aortic dissection": [
     {
+      "id": "open-6ec0a7aef33e7a7c",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "People with aortic dissection misdiagnosed as acute coronary syndrome are typically given antithrombotic medicine, which increases bleeding, the need for blood products and possibly mortality.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Eggleton S, Ryan J, Gallego B. Deep learning in the early diagnosis of acute aortic dissection. Frontiers in Cardiovascular Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13303851",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-aba748c2b2b393fd",
       "topic": "Aortic dissection",
       "step": "cautions",
@@ -3056,6 +3069,19 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d5222966744b0615",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "Around 50% of misdiagnosed cases of aortic dissection were labelled acute coronary syndrome, which is managed with dual antiplatelet therapy while acute type A aortic dissection needs prompt surgery; giving dual antiplatelets to a patient with a misdiagnosed acute type A aortic dissection could lead to catastrophic outcomes, such as a significantly higher risk of bleeding that might lead to shock if it is caused by delaying surgical management.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Elzoghby KM, Almutawa R, Ahmed RS et al. Retrograde Type A Aortic Dissection With a Double Aortic Valve Sign Presenting As Acute Coronary Syndrome: A Case Report and Literature Review. Cureus 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12916025",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -3121,6 +3147,19 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-7b20b9540b75f337",
+      "topic": "Aortic dissection",
+      "step": "investigations",
+      "text": "CT angiography (CTA) of the aorta remains the primary diagnostic modality in suspected acute aortic dissection (AAD), offering high sensitivity and specificity for detecting the dissection, characterising the flap and showing branch vessel involvement.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Androutsopoulou V, Magouliotis DE, Xanthopoulos A et al. Acute Aortic Dissection in Women: A Comprehensive Review of Sex-Specific Differences, Clinical Management, and Outcomes. Journal of Cardiovascular Development and Disease 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13116751",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -4379,6 +4418,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0f9c9e6530f11a5b",
+      "topic": "Asthma",
+      "step": "management",
+      "text": "In mild asthma, following recent practice-changing trials, the first step in treatment is an inhaled corticosteroid with a fast-acting long-acting beta-2 agonist, such as budesonide-formoterol or beclometasone-formoterol, taken as needed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-16cbef6506e3fcd5",
       "topic": "Asthma",
       "step": "management",
@@ -4452,6 +4504,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6453c8d24b0f1e58",
+      "topic": "Asthma",
+      "step": "management",
+      "text": "Oral corticosteroids have been the standard of care for acute asthma exacerbations for several decades; systematic reviews confirm they reduce the risk of relapse, the need for short-acting beta-2 agonists and the rate of hospital admission in the acute phase.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Stâncoi AA, Pallag A, Burlou-Nagy (Fati) C et al. Glucocorticoids in the Management of Bronchial Asthma: From Pathophysiology to Precision Medicine. Biomedicines 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13701895",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -5618,6 +5683,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ddc48c886b2d72f9",
+      "topic": "Bipolar disorder",
+      "step": "cautions",
+      "text": "When a person or their doctor decides to stop lithium, it must be reduced gradually over a number of weeks or months; if it is stopped suddenly, the symptoms of the condition are likely to come back.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Common questions about lithium - Brand names: Priadel, Camcolit, Liskonum, Li-Liquid. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -8903,6 +8981,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1cfff577aed2d58a",
+      "topic": "COPD",
+      "step": "management",
+      "text": "In COPD, stopping smoking is the most effective way to limit progression, with less breathlessness, fewer exacerbations, slower loss of lung function and fewer deaths.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Khan KS, Jawaid S, Memon UA et al. Management of Chronic Obstructive Pulmonary Disease (COPD) Exacerbations in Hospitalized Patients From Admission to Discharge: A Comprehensive Review of Therapeutic Interventions. Cureus 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10505355",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -13292,6 +13383,32 @@ const EVIDENCE = {
   ],
   "Epilepsy": [
     {
+      "id": "open-48ba0be22cc88928",
+      "topic": "Epilepsy",
+      "step": "cautions",
+      "text": "Enzyme-inducing antiepileptic drugs, including carbamazepine and oxcarbazepine, can reduce how well oral contraceptives work, so contraception fails more often.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Castro Rivero LC, Zúñiga Gómez E, Durán Monge PR. Contraception in Women With Medical Comorbidities: Clinical Risk Stratification and Individualized Therapeutic Strategies. Cureus 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13081030",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-5ad7441a8f8cc820",
+      "topic": "Epilepsy",
+      "step": "cautions",
+      "text": "Carbamazepine, an enzyme-inducing anti-seizure medicine, lowers the levels of contraceptive hormones. It is linked to more breakthrough bleeding and ovulation on low-dose combined pills. This supports not relying on oestrogen-containing pills alone and choosing non-oral long-acting methods when feasible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Waluszewska I, Borowiec A, Paciorek A et al. Cardiovascular Safety of Hormonal Contraception: Method-Specific Risks and Clinical Implications. Medical Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13108057",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-91b97a134989e9ec",
       "topic": "Epilepsy",
       "step": "cautions",
@@ -13461,6 +13578,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0230a8f7cf78e442",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "In convulsive status epilepticus, evidence-based choices for second-line treatment are phenytoin or fosphenytoin, levetiracetam and valproic acid.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-05d00c0a069404b4",
       "topic": "Epilepsy",
       "step": "management",
@@ -13487,6 +13617,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-3b22e27d117eddb1",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "In convulsive status epilepticus, if there is no immediate venous access, the first option is intramuscular midazolam.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-551ba7535f570621",
       "topic": "Epilepsy",
       "step": "management",
@@ -13496,6 +13639,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/epilepsy/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-65e12b7fa3f17bcd",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "For focal onset seizures, a Cochrane review found that lamotrigine performed better than most other treatments for treatment failure for any reason and due to adverse events, including carbamazepine, and was as effective as levetiracetam for any treatment failure outcome.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10093959",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -14153,6 +14309,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2312ae61c68edb0f",
+      "topic": "Giant cell arteritis",
+      "step": "differential",
+      "text": "Up to 50% of people with giant cell arteritis have constitutional symptoms such as fever, weight loss, night sweats, loss of appetite, malaise and depression; these may help narrow the differential diagnosis from an eye cause or a pain syndrome, such as migraine or cluster headache, to a systemic cause, although many systemic conditions can show these symptoms.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -16291,6 +16460,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-48194cc165d0d478",
+      "topic": "Hernia",
+      "step": "management",
+      "text": "For an inguinal hernia with symptoms, European Hernia Society guidelines recommend surgery regardless of age and frailty; without symptoms, whether to repair it is debated and watching is an option.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ceresoli M, Carissimi F, Nigro A et al. Emergency hernia repair in the elderly: multivariate analysis of morbidity and mortality from an Italian registry. Hernia 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8881429",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-0562154d6f612de8",
       "topic": "Hernia",
       "step": "pathophysiology",
@@ -18158,6 +18340,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-ad4697be53e2e569",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "In the Black African population, thiazide diuretics and calcium channel blockers, rather than ACE inhibitors, are now considered the most effective antihypertensives.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Godman B, Basu D, Pillay Y et al. Review of Ongoing Activities and Challenges to Improve the Care of Patients With Type 2 Diabetes Across Africa and the Implications for the Future. Frontiers in Pharmacology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7098994",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b57746997a6fd623",
       "topic": "Hypertension",
       "step": "management",
@@ -18218,6 +18413,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "GOV.UK: ACE inhibitors and angiotensin II receptor antagonists: not for use in pregnancy",
       "source_url": "https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-not-for-use-in-pregnancy",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d4c0545fa65c51f4",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "ACE inhibitors and angiotensin II receptor antagonists are licensed for a range of conditions including hypertension, and may be particularly suitable for young patients with high blood pressure (but not those of black ethnic origin) and those with some comorbidities such as diabetic nephropathy.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: ACE inhibitors and angiotensin II receptor antagonists: recommendations on how to use for breastfeeding",
+      "source_url": "https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-recommendations-on-how-to-use-for-breastfeeding",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -21410,6 +21618,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-13a734969cfefbc9",
+      "topic": "Multiple sclerosis",
+      "step": "management",
+      "text": "Sudden weakness or numbness in 1 arm, sudden loss or blurring of vision, or sudden balance and coordination problems need a 999 call or A&E, because they could be signs of a stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-23cc5361bef09c19",
       "topic": "Multiple sclerosis",
       "step": "management",
@@ -22975,19 +23196,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-37850cfcb4ef3c9b",
-      "topic": "Peptic ulcer",
-      "step": "investigations",
-      "text": "A Glasgow-Blatchford score of 0 or 1 in upper gastrointestinal bleeding best identifies very low-risk patients who will not need hospital treatment or die, and most guidelines recommend it for safe outpatient care.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10253886",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4f22ce9c73c0c71b",
       "topic": "Peptic ulcer",
       "step": "investigations",
@@ -23218,6 +23426,19 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d0d9e11261af50d4",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "Standard triple therapy, one of the most common treatments used to clear Helicobacter pylori, consists of a proton pump inhibitor and two antibiotics. Commonly prescribed proton pump inhibitors include omeprazole, lansoprazole, pantoprazole, rabeprazole and esomeprazole. Commonly used antibiotics include amoxicillin, clarithromycin, levofloxacin, metronidazole and others.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10621068",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25292,19 +25513,6 @@ const EVIDENCE = {
   ],
   "Pulmonary embolism": [
     {
-      "id": "open-171a409d59d66aa6",
-      "topic": "Pulmonary embolism",
-      "step": "cautions",
-      "text": "Recent major surgery, trauma and brain metastases, which can also bring on a pulmonary embolism, are absolute or relative contraindications to systemic thrombolysis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Patel S, Thulasidasan N, Booth CC et al. Outcomes of catheter intervention for acute pulmonary emboli in a tertiary United Kingdom centre with an established Pulmonary Embolism Response Team (PERT). CVIR Endovascular 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13190918",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-71baaad186bfdfa8",
       "topic": "Pulmonary embolism",
       "step": "clinical features",
@@ -25396,6 +25604,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0b3272fac2524123",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "A ventilation-perfusion (V/Q) scan is an alternative test for pulmonary embolism in patients who cannot have intravenous contrast, for example with renal failure or contrast allergy, in young females, and in patients who cannot fit into the CT scanner.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ngarmukos S, Kim K, Wongsak S et al. Asia-Pacific venous thromboembolism consensus in knee and hip arthroplasty and hip fracture surgery: Part 1. Diagnosis and risk factors. Knee Surgery & Related Research 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8214263",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-161885b83e5c7e46",
       "topic": "Pulmonary embolism",
       "step": "investigations",
@@ -25461,6 +25682,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-8aba939f0d0c14bd",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "The ECG may suggest and strengthen the diagnosis of pulmonary embolism, with changes such as sinus tachycardia, right bundle branch block, right axis deviation or the S1Q3T3 pattern.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-94dea40d28f8262d",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In haemodynamically unstable patients in whom CTPA is not feasible or would delay treatment, transthoracic echocardiography is the initial test of choice.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucki M, Grygiel-Górniak B, Lucka E et al. Pulmonary Embolism in Antiphospholipid Syndrome (APS)—Where Are We and Where Are We Going?. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12841358",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b1a66889789915e8",
       "topic": "Pulmonary embolism",
       "step": "investigations",
@@ -25470,6 +25717,58 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c5f11bfea20fedaf",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In a patient with a low or intermediate clinical probability of pulmonary embolism (PE), a D-dimer below the threshold means PE is considered excluded and imaging can safely be withheld.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: van Es N, Takada T, Kraaijpoel N et al. Diagnostic management of acute pulmonary embolism: a prediction model based on a patient data meta-analysis. European Heart Journal 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10917087",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d081d6e7a021ab43",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In pregnant women with suspected pulmonary embolism, a chest X-ray should be done first, and if it is normal a V/Q scan is recommended, because it gives a low radiation dose to both the fetus and the mother (European Society of Cardiology guidelines).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d9370f75cc7aec40",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "The ECG changes of pulmonary embolism, such as sinus tachycardia, right bundle branch block, right axis deviation or the S1Q3T3 pattern, may be absent even in a massive embolism.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-de930af3695d18a3",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "CT pulmonary angiography (CTPA) is the current gold standard for diagnosing pulmonary embolism; it shows the clot inside the vessel and measures the pressure load on the right ventricle at the same time.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucki M, Grygiel-Górniak B, Lucka E et al. Pulmonary Embolism in Antiphospholipid Syndrome (APS)—Where Are We and Where Are We Going?. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12841358",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -28019,6 +28318,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/sepsis/",
       "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b26d317f4dcfea8c",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "Appropriate specimens for culture, including blood cultures where appropriate, should be obtained before starting antimicrobial treatment where possible, but treatment should not be delayed in cases of severe sepsis; the cultures guide targeting of treatment if the patient later deteriorates and support de-escalation to narrow-spectrum treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },

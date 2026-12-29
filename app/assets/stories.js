@@ -19,9 +19,10 @@ const STORIES = {
       { h: 'Who gets it', rows: [3, 10], pts: [
         'Type 2 diabetes occurs in adults and sometimes in children [NHS]',
         'Type 2 diabetes is less common in children, but ethnic background, weight, physical activity and family history can also raise their risk [NHS]'] },
-      { h: 'Symptoms, or none', section: 'Presentation', rows: [6, 7], pts: [
+      { h: 'Symptoms, or none', section: 'Presentation', rows: [6, 7, 38], pts: [
         'People with type 2 diabetes may develop symptoms gradually, and some do not develop symptoms [NHS]',
-        { t: 'Type 2 diabetes most commonly causes marked tiredness, increased urination, persistent thirst and weight loss; also blurred vision, slow-healing wounds, genital itching or thrush. [NHS]', full: 'Adults and children with type 2 diabetes have the same possible symptoms most commonly marked tiredness, increased urination, persistent thirst and unintentional weight loss; other symptoms can include blurred vision, slow-healing cuts or wounds, genital itching or recurring thrush' }] },
+        { t: 'Type 2 diabetes most commonly causes marked tiredness, increased urination, persistent thirst and weight loss; also blurred vision, slow-healing wounds, genital itching or thrush. [NHS]', full: 'Adults and children with type 2 diabetes have the same possible symptoms most commonly marked tiredness, increased urination, persistent thirst and unintentional weight loss; other symptoms can include blurred vision, slow-healing cuts or wounds, genital itching or recurring thrush' },
+        { t: 'Type 1 diabetes is faster: passing more urine, thirst, tiredness and losing weight without trying develop over a few days or weeks. Untreated, it can lead to diabetic ketoacidosis. [NHS]', full: 'The common symptoms of type 1 diabetes, passing more urine, thirst, tiredness and losing weight without trying, develop quickly, over a few days or weeks, and untreated can lead to diabetic ketoacidosis' }] },
       { h: 'Diagnosis and prediabetes', section: 'Investigations', rows: [11, 12, 13], pts: [
         'A blood test measuring glucose is used to diagnose type 2 diabetes, with results typically available in a few days [NHS]',
         'Prediabetes describes blood glucose above normal but below the level needed for a diabetes diagnosis, and indicates a greater future risk of diabetes [NHS]',
@@ -50,11 +51,12 @@ const STORIES = {
       { t: 'Galicia-Garcia U, Benito-Vicente A, Jebari S et al. Pathophysiology of Type 2 Diabetes Mellitus. International Journal of Molecular Sciences. 2020. https://doi.org/10.3390/ijms21176275. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms21176275' },
       { t: 'Lu X, Xie Q, Pan X et al. Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy. Signal Transduction and Targeted Therapy. 2024. https://doi.org/10.1038/s41392-024-01951-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41392-024-01951-9' },
       { t: 'Symptoms of type 2 diabetes and how it\'s diagnosed, www.nhs.uk (updated 2025-02-10). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-2-diabetes/symptoms/' },
+      { t: 'Symptoms of type 1 diabetes and how it\'s diagnosed, www.nhs.uk (updated 2024-10-31). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-1-diabetes/symptoms/' },
       { t: 'Treatment for type 2 diabetes, www.nhs.uk (updated 2025-02-10). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/type-2-diabetes/understanding-medication/' },
       { t: 'Low blood sugar (hypoglycaemia), www.nhs.uk (updated 2023-08-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/' },
       { t: 'Jimoh AO, Hudu SA, Sabir AA et al. Comparative Efficacy, Safety, and Cost‐Utility of DPP‐4 Inhibitors and Metformin Combination Therapy in Type 2 Diabetes: A Systematic Review of Real‐World Clinical and Economic Outcomes. Journal of Diabetes Research. 2026. https://doi.org/10.1155/jdr/8464330. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/jdr/8464330' }
     ],
-    must: ['A hypo: spotting it and treating it', 'Hyperosmolar hyperglycaemic state', 'Ketoacidosis with SGLT2 inhibitors', 'Telling it from new type 1 diabetes'],
+    must: ['A hypo: spotting it and treating it', 'Hyperosmolar hyperglycaemic state', 'Ketoacidosis with SGLT2 inhibitors'],
     gaps: [
       { t: 'Who is at higher risk' },
       { t: 'The diabetes course' },
@@ -138,8 +140,9 @@ const STORIES = {
           ['Depression', 'Low mood that lasts for weeks or months and affects daily life.'],
           ['Grief', 'A natural response to loss; symptoms of depression usually improve with time.'],
           ['Bipolar disorder', 'Episodes of depression and episodes of excessively high mood (mania).']], src: 'NHS', rule: 'Episodes of excessively high mood (mania) point to bipolar disorder; grief is a natural response to loss that usually improves with time.' } },
-      { h: 'Judging severity', section: 'Investigations', rows: [7], pts: [
-        { t: 'Doctors classify depression as less severe (mild) or more severe (moderate or severe), based on the symptoms, how long it lasts and its effect on daily life. [NHS]', full: 'Doctors assessing depression in adults classify it as less severe (mild) or more severe (moderate or severe), based on the symptoms and their frequency and intensity, duration of depression and effect on daily life' }] },
+      { h: 'Judging severity', section: 'Investigations', rows: [7, 41], pts: [
+        { t: 'Doctors classify depression as less severe (mild) or more severe (moderate or severe), based on the symptoms, how long it lasts and its effect on daily life. [NHS]', full: 'Doctors assessing depression in adults classify it as less severe (mild) or more severe (moderate or severe), based on the symptoms and their frequency and intensity, duration of depression and effect on daily life' },
+        { t: 'Ask directly about suicide. At medical visits, patients often talk about physical problems without mentioning suicidal thoughts and plans unless asked directly. [Kim 2021]', full: 'At medical visits, which are an opportunity to identify and refer patients at risk of suicide, patients often talk about their physical problems without discussing suicidal thoughts and plans unless asked directly' }] },
       { h: 'Treatment steps up', section: 'Management', rows: [12, 14, 15, 16, 42, 43], bridge: 'Treatment depends on how severe the depression is.', pts: [
         'Someone with mild depression that is not improving may find a talking therapy helpful, with options including CBT and counselling [NHS]',
         { t: 'Someone with severe depression may be referred to a mental health team, which often gives intensive talking treatments as well as medicine. [NHS]', full: 'Someone with severe depression may be referred to a mental health team including psychologists, psychiatrists, specialist nurses and occupational therapists, which often provides intensive specialist talking treatments as well as prescribed medicine' },
@@ -158,15 +161,16 @@ const STORIES = {
       { t: 'Depression in adults, www.nhs.uk (updated ). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/' },
       { t: 'Symptoms - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/' },
       { t: 'Causes - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/causes/' },
+      { t: 'Kim S, Lee H, Lee K. Which PHQ-9 Items Can Effectively Screen for Suicide? Machine Learning Approaches. International Journal of Environmental Research and Public Health. 2021. https://doi.org/10.3390/ijerph18073339. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijerph18073339' },
       { t: 'Treatment - Depression in adults, www.nhs.uk (updated 2023-07-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/' },
       { t: 'Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International. 2021. https://doi.org/10.3390/neurolint13030038. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/neurolint13030038' },
       { t: 'Antidepressants: new safety measures for all patients to improve communication of the risk of suicidal thoughts and behaviours and persistent sexual dysfunction, www.gov.uk (updated 2026-10-15). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction' }
     ],
-    must: ['Asking about suicide, and what to do about risk'],
+    must: ['What to do about suicide risk'],
     gaps: [
       { t: 'Watchful waiting for mild depression' },
       { t: 'When antidepressants are used' },
-      { t: 'Asking about suicide and self-harm' }
+      { t: 'What to do when someone is at risk of suicide or self-harm' }
     ]
   },
   // built:Depression:end
@@ -272,9 +276,10 @@ const STORIES = {
         'Sudden chest pain is not specific to pericarditis: it can also come from myocardial infarction, pulmonary embolism, aortic dissection, or gut and musculoskeletal problems [Mangas 2026]'],
         more: [
         'In a person with shock, bulging neck veins should raise suspicion of obstructive shock, for example from cardiac tamponade or pneumothorax [Zotzmann 2022]'] },
-      { h: 'How tests help', section: 'Investigations', rows: [11, 12, 21, 22, 23, 43], bridge: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease.', pts: [
+      { h: 'How tests help', section: 'Investigations', rows: [11, 12, 21, 22, 23, 24, 43], bridge: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease.', pts: [
         'Acute pericarditis is diagnosed when there are at least two of these: chest pain, a pericardial rub, ECG changes, or a new or worsening pericardial effusion [Bonaventura 2023]',
         'On the ECG, PR segment depression is rather sensitive and specific for pericarditis, along with diffuse ST-segment elevation [Bonaventura 2023]',
+        { t: 'But ECG changes are nondiagnostic or atypical in up to 40% of patients with pericarditis, and PR segment depression may often be the only change (more in the full wording). [Bonaventura 2023]', full: 'PR segment depression is rather sensitive and specific for pericarditis, along with widespread ST elevation, and it may often be the only ECG change; nondiagnostic or atypical changes are found in up to 40% of patients' },
         { t: 'Transthoracic echo is first-line for pericardial disease because it is widely available and low cost. It is key for effusion size and signs of constriction. [Wassif 2025]', full: 'Transthoracic echocardiography is the first-line imaging test for pericardial disease because it is widely available and low in cost. Echocardiography is key to assessing effusion size and signs of constrictive physiology' },
         'Early repolarisation and acute MI both have ECG abnormalities resembling acute pericarditis [Sarda 2022]',
         'Acute pericarditis and acute myocarditis can occur together in clinical practice because their causes overlap [Sarda 2022]'],
@@ -451,14 +456,15 @@ const STORIES = {
       { h: 'Uric acid crystals', section: 'Pathophysiology', rows: [2, 11, 12, 13], pts: [
         'Gout is a form of arthritis that causes abrupt and severe pain in a joint [NHS]',
         'Excess uric acid in blood causes gout and may lead to painful crystals around the joints [NHS]',
-        { t: 'Gout sometimes runs in families and is more common in men, particularly with age; risk may be higher with overweight, alcohol, diuretics, ACE inhibitors, hypertension or kidney problems. [NHS]', full: 'Gout sometimes runs in families and is more common in men, particularly with age. Risk may be higher with overweight, alcohol, menopause, medicines such as diuretics or blood pressure medicines such as ACE inhibitors, high cholesterol, hypertension, kidney problems, osteoarthritis, diabetes, surgery or injury' },
+        { t: 'Gout sometimes runs in families and is more common in men, particularly with age; risk may be higher with overweight, alcohol, menopause, diuretics, ACE inhibitors, hypertension or kidney problems. [NHS]', full: 'Gout sometimes runs in families and is more common in men, particularly with age. Risk may be higher with overweight, alcohol, menopause, medicines such as diuretics or blood pressure medicines such as ACE inhibitors, high cholesterol, hypertension, kidney problems, osteoarthritis, diabetes, surgery or injury' },
         'A flare may be triggered by a febrile illness, excessive alcohol or a very large meal, dehydration, a joint injury or certain medicines. Seek treatment immediately as a flare starts [NHS]'] },
       { h: 'A gout flare', section: 'Presentation', rows: [3, 5], bridge: 'Gout causes abrupt and severe pain in a joint.', pts: [
         { t: 'The main features are sudden severe joint pain, usually in the big toe but possible in other joints, with hot, swollen, red skin over the joint. [NHS]', full: 'The main features of gout are sudden severe joint pain, usually in the big toe but also possible in other joints of the feet, ankles, hands, wrists, elbows or knees, and hot, swollen, red skin over the joint. Redness may be harder to notice on brown or black skin' },
         { t: 'Get urgent GP or NHS 111 help if the pain is getting worse, there is a very high temperature or shivers, or the person feels sick or cannot eat: these can mean a joint infection. [NHS]', full: 'Someone with sudden joint pain and swelling should seek urgent GP or NHS 111 help if the pain is worsening, they have a very high temperature or feel hot, cold or shivery, or they feel sick or cannot eat. These can indicate a joint infection needing urgent care' }] },
-      { h: 'Tests', section: 'Investigations', rows: [6, 20], pts: [
+      { h: 'Tests', section: 'Investigations', rows: [6, 16, 20], pts: [
         'A GP assessing gout may measure blood uric acid, which can form crystals around joints and cause pain [NHS]',
-        'In gout, examining joint fluid under polarised light is the gold standard for a definite diagnosis, confirmed by needle-shaped, negatively birefringent monosodium urate crystals [Abhishek 2025]'] },
+        'In gout, examining joint fluid under polarised light is the gold standard for a definite diagnosis, confirmed by needle-shaped, negatively birefringent monosodium urate crystals [Abhishek 2025]',
+        { t: 'Could a suspected flare be septic arthritis? The next step should be joint aspiration, ideally before antibiotics. If there is sepsis, intravenous antibiotics come first. [Abhishek 2025]', full: 'In a suspected gout flare that might be septic arthritis, the next step should be joint aspiration, ideally before antibiotics, unless there is sepsis, when intravenous antibiotics come first' }] },
       { h: 'Treatment and prevention', section: 'Management', rows: [8, 9, 14, 17], pts: [
         'Gout flares are usually treated with an NSAID such as ibuprofen. If pain and swelling do not improve, steroid tablets or an injection may be offered [NHS]',
         'For a gout flare, oral colchicine, NSAIDs and glucocorticoids have similar efficacy, with different side effects [Abhishek 2025]',
@@ -477,7 +483,7 @@ const STORIES = {
       { t: 'Gout, www.nhs.uk (updated 2023-08-24). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gout/' },
       { t: 'Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine. 2025. https://doi.org/10.1016/j.clinme.2025.100331. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.clinme.2025.100331' }
     ],
-    must: ['Ruling out an infected joint', 'Who should not have an NSAID, and the alternatives'],
+    must: ['Who should not have an NSAID, and the alternatives'],
     gaps: [
       { t: 'How long attacks last' }
     ]
@@ -610,9 +616,10 @@ const STORIES = {
         { t: 'A sickle cell crisis is sudden severe pain or other symptoms lasting hours, days or weeks, which can be triggered by dehydration, a sudden temperature change or stress. [NHS]', full: 'A sickle cell crisis is a time of sudden severe pain or other symptoms, such as blurred vision, a high temperature or priapism, lasting hours, days or weeks, which can be triggered by dehydration, a sudden change in temperature or stress' },
         'People with sickle cell disease are more susceptible to infection with encapsulated bacteria, including pneumococci, Neisseria meningitidis and Haemophilus influenzae [Gonzales 2021]',
         'Sickle cell disease differs between people in pain and number of crises, and outside a crisis a person may feel generally well [NHS]'] },
-      { h: 'When to call 999', section: 'Management', rows: [6], bridge: 'A person should call 999, rather than drive to A&E, if they may be having a sickle cell crisis with severe pain, breathing difficulty or vomiting.', pts: [
+      { h: 'When to call 999', section: 'Management', rows: [6], pts: [
         { t: 'Call 999, not drive to A&E, for a sickle cell crisis with severe pain, breathing difficulty or vomiting, for sickle cell disease with a high temperature, or for priapism. [NHS]', full: 'A person should call 999, rather than drive to A&E, if they may be having a sickle cell crisis with severe pain, breathing difficulty or vomiting, if they have sickle cell disease and a high temperature, or if they have priapism' }] },
-      { h: 'What is acute chest syndrome?', section: 'Complications', rows: [20, 25], pts: [
+      { h: 'What is acute chest syndrome?', section: 'Complications', rows: [20, 25, 36], pts: [
+        { t: 'In a child with sickle cell disease and respiratory symptoms or signs, particularly hypoxia, suspect acute chest syndrome even when the first chest X-ray is normal. (First tests are in the full wording.) [Ramirez 2026]', full: 'In a child with sickle cell disease who has respiratory symptoms or signs, particularly with hypoxia, clinicians should suspect acute chest syndrome even when the first chest X-ray is normal; essential first tests include a chest X-ray, full blood count, haemolysis markers, blood cultures and tests for respiratory viruses, including RSV, influenza and COVID-19' },
         'Acute chest syndrome, which can develop from a vaso-occlusive crisis, is the leading cause of death in adults with sickle cell disease [Mekontso 2025]',
         'In acute chest syndrome in sickle cell disease treatment may need empirical antibiotics, adequate pain relief, and a simple or exchange transfusion [Duminuco 2024]'] },
       { h: 'Treatment', section: 'Management', rows: [10, 11, 12], bridge: 'Treatments for sickle cell disease are usually given with a specialist team.', pts: [
@@ -633,6 +640,7 @@ const STORIES = {
       { t: 'Sickle cell disease, www.nhs.uk (updated 2026-09-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sickle-cell-disease/' },
       { t: 'Mekontso Dessap A, Dauger S, Khellaf M et al. Guidelines for the management of emergencies and critical illness in pediatric and adult patients with sickle cell disease. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01479-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01479-3' },
       { t: 'Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins. 2021. https://doi.org/10.3390/toxins13020157. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/toxins13020157' },
+      { t: 'Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children. 2026. https://doi.org/10.3390/children13050670. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children13050670' },
       { t: 'Duminuco A, Del Fabro V, De Luca P et al. Emergencies in Hematology: Why, When and How I Treat?. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13247572. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13247572' }
     ],
     must: ['Acute chest syndrome: spotting it and treating it'],
@@ -749,9 +757,10 @@ const STORIES = {
         { t: 'PMOS advice: healthy balanced diet, regular exercise, weight loss if overweight, talking therapy for depression or anxiety, and hair removal including laser treatments. [NHS]', full: 'People with PMOS are advised to eat a healthy, balanced diet, exercise regularly, try to lose weight if overweight, try talking therapy if symptoms are causing depression or anxiety, and try removing unwanted hair by shaving, waxing or hair removal creams, or with permanent electrolysis or laser treatments' },
         { t: 'PMOS treatments: combined pill, progestogen-only pill or IUS for irregular periods, clomifene for fertility, and spironolactone or eflornithine for unwanted hair. [NHS]', full: 'PMOS symptoms are sometimes treated with the combined pill, progestogen-only pill or an IUS for irregular periods, clomifene to improve fertility, or spironolactone or eflornithine to reduce facial and body hair growth' },
         { t: 'If other treatments have not worked, laparoscopic ovarian drilling uses heat or laser to remove ovarian tissue and may help release more eggs. [NHS]', full: 'If other PMOS treatments or lifestyle changes have not worked, a doctor may suggest laparoscopic ovarian drilling, which uses heat or laser to remove ovarian tissue and may help release more eggs, sometimes raising the chance of pregnancy' }] },
-      { h: 'Long-term risks', section: 'Complications', rows: [16, 17], pts: [
+      { h: 'Long-term risks', section: 'Complications', rows: [16, 17, 18], pts: [
         'PMOS can sometimes raise the risk of type 2 diabetes, high blood pressure, cardiovascular disease, non-alcoholic fatty liver disease and womb cancer [NHS]',
-        'Regular check-ups can lower the risk of the serious conditions linked to PMOS, and anyone worried should talk to their doctor [NHS]'],
+        'Regular check-ups can lower the risk of the serious conditions linked to PMOS, and anyone worried should talk to their doctor [NHS]',
+        { t: 'The hormones in PCOS raise the risk of endometrial hyperplasia and cancer, particularly in women who do not have treatment to induce ovulation or to counteract oestrogen with a progestogen. [Chou 2024]', full: 'The hormonal environment in polycystic ovary syndrome raises the risk of endometrial hyperplasia and cancer particularly in women who do not have treatment to induce ovulation or to counteract oestrogen with a progestogen' }],
         read_more: [{ t: 'NHS: Polycystic ovary syndrome', url: 'https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/' }] }
     ],
     remember: [
@@ -761,7 +770,8 @@ const STORIES = {
     ],
     sources: [
       { t: 'Polyendocrine metabolic ovarian syndrome (PMOS), www.nhs.uk (updated 2026-06-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/' },
-      { t: 'Yesiladali M, Yazici MGK, Attar E et al. Differentiating Polycystic Ovary Syndrome from Adrenal Disorders. Diagnostics. 2022. https://doi.org/10.3390/diagnostics12092045. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics12092045' }
+      { t: 'Yesiladali M, Yazici MGK, Attar E et al. Differentiating Polycystic Ovary Syndrome from Adrenal Disorders. Diagnostics. 2022. https://doi.org/10.3390/diagnostics12092045. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics12092045' },
+      { t: 'Chou A, Bing R, Ding D. Endometrial Atypical Hyperplasia and Risk of Endometrial Cancer. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14222471. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics14222471' }
     ],
     must: ['Protecting the womb lining when periods are rare', 'Contraception with spironolactone'],
     gaps: [
@@ -779,7 +789,8 @@ const STORIES = {
       { h: 'The immune system attacks the nerves', section: 'Pathophysiology', rows: [2, 3], pts: [
         'Multiple sclerosis (MS) is a condition of the brain and spinal cord that cannot yet be cured, though treatment can often help manage it [NHS]',
         'Multiple sclerosis happens when the immune system attacks the brain and nerves, for reasons that are not clear [NHS]'] },
-      { h: 'Symptoms that come and go', section: 'Presentation', rows: [4, 5, 6, 12], pts: [
+      { h: 'Symptoms that come and go', section: 'Presentation', rows: [4, 5, 6, 8, 12], pts: [
+        'Sudden weakness or numbness in 1 arm, sudden loss or blurring of vision, or sudden balance and coordination problems need a 999 call or A&E, because they could be signs of a stroke [NHS]',
         'Symptoms of MS may come in flare-ups (relapses) and go (remissions), and may worsen over time [NHS]',
         { t: 'Common MS symptoms: extreme tiredness (fatigue), vision problems such as blurring or eye pain, numbness or tingling, and feeling off balance, dizzy or clumsy. [NHS]', full: 'Some of the most common symptoms of MS, which affects everyone differently, include extreme tiredness (fatigue), vision or eye problems such as blurred vision or eye pain, numbness or tingling in parts of the body, and feeling off balance, dizzy or clumsy' },
         { t: 'Other common MS symptoms: muscle cramps, spasms and stiffness, bladder problems, memory or concentration problems, and sexual problems. [NHS]', full: 'Other common symptoms of MS include muscle cramps, spasms and stiffness, needing to pass urine more often or bladder control problems, memory or concentration problems, and sexual problems such as vaginal dryness or erection problems' },
@@ -809,7 +820,6 @@ const STORIES = {
     must: ['How treatment is chosen, including when antibodies come first'],
     gaps: [
       { t: 'Relapsing remitting MS' },
-      { t: 'Stroke signs that need 999' },
       { t: 'Who is more likely to get MS' }
     ]
   },
@@ -1036,11 +1046,12 @@ const STORIES = {
         { t: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, vagus nerve stimulation or a specialist ketogenic diet are rarely needed. [NHS]', full: 'For most people, epilepsy medicines prevent seizures effectively; brain surgery, a small electrical device implanted under chest skin for vagus nerve stimulation, or a specialist ketogenic diet to reduce seizures are rarely needed' },
         'Levetiracetam prevents seizures caused by epilepsy by blocking brain signals that can lead to them [NHS]',
         'Carbamazepine is a prescription-only anti-seizure medicine used in epilepsy, also used to help nerve pain and bipolar disorder [NHS]'] },
-      { h: 'Pregnancy and valproate', section: 'Management', rows: [15, 19, 24, 26], pts: [
+      { h: 'Pregnancy and valproate', section: 'Management', rows: [15, 19, 24, 26, 43], pts: [
         { t: 'Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception; contraception or a change of medicine may be needed. [NHS]', full: 'Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception. Discuss treatment with a specialist if either partner takes epilepsy medicine and pregnancy is possible; contraception or a change of medicine may be needed' },
         { t: 'A person on epilepsy medicine who is planning pregnancy or is pregnant should keep taking it and contact their specialist team straight away for a review. [NHS]', full: 'A person taking epilepsy medicine who is planning pregnancy or finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review' },
         { t: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. [GOV.UK]', full: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. The programme covers reproductive risks and avoiding pregnancy during treatment; clinicians discuss risks using supporting guides before clinician and patient sign the annual risk acknowledgement' },
-        { t: 'A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant. [GOV.UK]', full: 'A person taking valproate should consult their specialist before stopping it and contact their doctor at once to discuss options if planning a family, possibly pregnant or known to be pregnant' }] },
+        { t: 'A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant. [GOV.UK]', full: 'A person taking valproate should consult their specialist before stopping it and contact their doctor at once to discuss options if planning a family, possibly pregnant or known to be pregnant' },
+        'Enzyme-inducing antiepileptic drugs, including carbamazepine and oxcarbazepine, can reduce how well oral contraceptives work, so contraception fails more often [Castro 2026]'] },
       { h: 'Emergencies and driving', rows: [7, 8, 17, 18, 33], pts: [
         'A prolonged seizure or several seizures without recovery between them can rarely occur and are called status epilepticus, which requires urgent treatment to prevent brain damage [NHS]',
         'In convulsive status epilepticus, the first medicine given should be a benzodiazepine, started in pre-hospital care if possible [Pinto 2022]',
@@ -1061,6 +1072,7 @@ const STORIES = {
       { t: 'Levetiracetam - Common brands: Keppra, www.nhs.uk (updated 2026-07-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/levetiracetam/' },
       { t: 'Carbamazepine (Tegretol), www.nhs.uk (updated 2026-08-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/carbamazepine/' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' },
+      { t: 'Castro Rivero LC, Zúñiga Gómez E, Durán Monge PR. Contraception in Women With Medical Comorbidities: Clinical Risk Stratification and Individualized Therapeutic Strategies. Cureus. 2026. https://doi.org/10.7759/cureus.105102. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.105102' },
       { t: 'Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria. 2022. https://doi.org/10.1590/0004-282X-ANP-2022-S113. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1590/0004-282X-ANP-2022-S113' }
     ],
     must: ['Status epilepticus: when to treat and with what', 'The current UK rules on valproate for people under 55', 'Which medicine suits which type of seizure'],
@@ -1164,14 +1176,17 @@ const STORIES = {
         'The ECG diagnosis of atrial flutter should be based on atrial rather than ventricular activity, because different degrees of atrioventricular block can produce irregular ventricular rates [Abdala-Lizarraga 2024]',
         { t: 'Prior surgery or ablation, class IC antiarrhythmics or structural heart disease can give atypical ECG findings. Some left atrial flutters mimic typical ECGs. [Abdala-Lizarraga 2024]', full: 'In atrial flutter, previous surgery or ablation, class IC antiarrhythmic drugs or structural heart disease can cause atypical findings, while some left atrial flutters can mimic the ECG morphology of typical flutter' },
         { t: 'Atypical flutter shows no P waves and uniform F waves. Marked conduction delay may give an isoelectric line. Some have matching inferior/V1 F-wave polarity. [Abdala-Lizarraga 2024]', full: 'The ECG of atypical atrial flutter shows absent P waves and uniform flutter waves; unlike typical flutter, an isoelectric line may appear if conduction is significantly delayed, and some patients have concordant F-wave polarity in the inferior leads and V1' }] },
-      { h: 'What can follow atrial flutter', section: 'Complications', rows: [3, 4, 5, 23, 38, 40], bridge: 'Atrial flutter is associated with higher risks of heart failure, stroke and all-cause mortality.', pts: [
+      { h: 'What can follow atrial flutter', section: 'Complications', rows: [3, 4, 5, 23, 40], bridge: 'Atrial flutter is associated with higher risks of heart failure, stroke and all-cause mortality.', pts: [
         'People with atrial flutter have an increased risk of heart failure, stroke and all-cause mortality [Abdala-Lizarraga 2024]',
         'About half of people diagnosed with atrial flutter develop atrial fibrillation during follow-up, including after cavotricuspid isthmus ablation [Abdala-Lizarraga 2024]',
         'People with atrial flutter may develop serious secondary complications such as heart failure, myocardial ischaemia, tachycardia-induced cardiomyopathy, stroke or systemic embolism [Abdala-Lizarraga 2024]',
-        { t: 'Earlier studies found lower adverse-event rates in atrial flutter than in atrial fibrillation, and higher rates than in healthy people without arrhythmias. [Abdala-Lizarraga 2024]', full: 'Prognosis differs between atrial flutter and atrial fibrillation: previous studies found adverse-event rates in atrial flutter to be lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias' },
-        'Because many people with atrial flutter also have intermittent atrial fibrillation, the measures used to prevent thromboembolism are the same as for people with atrial fibrillation [Abdala-Lizarraga 2024]'],
+        { t: 'Earlier studies found lower adverse-event rates in atrial flutter than in atrial fibrillation, and higher rates than in healthy people without arrhythmias. [Abdala-Lizarraga 2024]', full: 'Prognosis differs between atrial flutter and atrial fibrillation: previous studies found adverse-event rates in atrial flutter to be lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias' }],
         more: [
-        'The epidemiology of atrial flutter is uncertain because atrial flutter and atrial fibrillation can coexist [Abdala-Lizarraga 2024]'] }
+        'The epidemiology of atrial flutter is uncertain because atrial flutter and atrial fibrillation can coexist [Abdala-Lizarraga 2024]'] },
+      { h: 'Treatment', section: 'Management', rows: [26, 31, 38], pts: [
+        { t: 'With haemodynamic instability due to a rapid ventricular response, the preferred technique is synchronised cardioversion, a highly effective and safe method of rhythm control. [Abdala-Lizarraga 2024]', full: 'In atrial flutter with haemodynamic instability due to a rapid ventricular response, the preferred technique is synchronised cardioversion, which is a highly effective and safe method of rhythm control' },
+        { t: 'Radiofrequency ablation is the treatment of choice for rhythm control. Consider it after the first symptomatic episode, because flutter often recurs and ablation has high success with few complications. [Abdala-Lizarraga 2024]', full: 'In atrial flutter, radiofrequency ablation is considered the treatment of choice for rhythm control, and should be considered after the first symptomatic episode, because flutter often recurs and ablation has high success with few complications' },
+        'Because many people with atrial flutter also have intermittent atrial fibrillation, the measures used to prevent thromboembolism are the same as for people with atrial fibrillation [Abdala-Lizarraga 2024]'] }
     ],
     remember: [
       'Typical flutter has a cavotricuspid isthmus circuit. Atypical flutter has a circuit independent of that isthmus.',
@@ -1183,14 +1198,14 @@ const STORIES = {
     sources: [
       { t: 'Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine. 2024. https://doi.org/10.31083/j.rcm2501011. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.31083/j.rcm2501011' }
     ],
-    must: ['Treatment, including when someone is unstable', 'Preventing stroke'],
+    must: ['Slowing the heart rate', 'Preventing stroke'],
     gaps: [
       { t: 'Recognition of asymptomatic or intermittent atrial flutter and the role of rhythm monitoring' },
       { t: 'Specific atrioventricular conduction ratios and recognition when flutter waves are hidden' },
       { t: 'Distinguishing atrial fibrillation, sinus or focal atrial tachycardia and other supraventricular tachycardias' },
       { t: 'Echocardiography, blood tests and assessment of reversible contributors' },
       { t: 'Stroke-risk assessment and prevention, urgent referral and recognition of instability' },
-      { t: 'Rate control, rhythm conversion, ablation, recurrence and follow-up pathways' },
+      { t: 'Rate control, recurrence and follow-up' },
       { t: 'Regional burden and presentation or care where resources are limited' }
     ]
   },
@@ -1270,8 +1285,9 @@ const STORIES = {
       { h: 'A virus, usually RSV', section: 'Pathophysiology', rows: [3, 4], pts: [
         'Bronchiolitis is caused by a viral infection, usually respiratory syncytial virus (RSV), which is very common and spreads easily in coughs and sneezes [NHS]',
         'Bronchiolitis is different from bronchitis, which causes a cough with a lot of mucus and can affect any age [NHS]'] },
-      { h: 'Who is at higher risk', rows: [5], pts: [
-        'Children at higher risk of serious illness from bronchiolitis include those born very prematurely and those with a heart or lung condition or a weakened immune system [NHS]'] },
+      { h: 'Who is at higher risk', rows: [5, 34], pts: [
+        'Children at higher risk of serious illness from bronchiolitis include those born very prematurely and those with a heart or lung condition or a weakened immune system [NHS]',
+        { t: 'Prematurity, bronchopulmonary dysplasia (a chronic lung disease), congenital heart disease, immunodeficiency, neuromuscular disease, cystic fibrosis and Down syndrome raise the risk of severe bronchiolitis. [Manti 2023]', full: 'Prematurity, bronchopulmonary dysplasia (a chronic lung disease), congenital heart disease, immunodeficiency, neuromuscular disease, cystic fibrosis and Down syndrome raise the risk of severe bronchiolitis' }] },
       { h: 'Like a cold at first', section: 'Presentation', rows: [6, 7, 19], pts: [
         'At first, bronchiolitis looks like a cold, with sneezing, a runny or blocked nose and a slightly high temperature [NHS]',
         'A child with bronchiolitis may then develop a cough, faster breathing, difficulty feeding or eating, noisy breathing (wheezing or crackling) and irritability [NHS]',
@@ -1303,8 +1319,8 @@ const STORIES = {
     ],
     sources: [
       { t: 'Bronchiolitis, www.nhs.uk (updated 2026-02-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bronchiolitis/' },
-      { t: 'Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children. 2021. https://doi.org/10.3390/children8020066. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children8020066' },
-      { t: 'Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics. 2023. https://doi.org/10.1186/s13052-022-01392-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13052-022-01392-6' }
+      { t: 'Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics. 2023. https://doi.org/10.1186/s13052-022-01392-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13052-022-01392-6' },
+      { t: 'Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children. 2021. https://doi.org/10.3390/children8020066. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/children8020066' }
     ],
     must: ['Who needs to be admitted, and supportive care in hospital'],
     gaps: [
@@ -1450,7 +1466,10 @@ const STORIES = {
         { t: 'After surgery, floaters that appear or multiply suddenly, flashes, a dark curtain or shadow, or sudden blurring could indicate retinal detachment. The NHS advises contacting NHS 111. [NHS]', full: 'After cataract surgery, the NHS advises NHS 111 help if floaters appear or multiply suddenly, flashes occur, a dark curtain or shadow moves across vision, or sight suddenly blurs, as these could indicate retinal detachment' }] },
       { h: 'Driving', rows: [9], pts: [
         'People with cataracts may still drive if vision is good enough, but must tell the DVLA if it fails the minimum driving standards. Ask an optician if uncertain [NHS]'],
-        read_more: [{ t: 'NHS: Cataracts', url: 'https://www.nhs.uk/conditions/cataracts/' }] }
+        read_more: [{ t: 'NHS: Cataracts', url: 'https://www.nhs.uk/conditions/cataracts/' }] },
+      { h: 'A white pupil in a child', section: 'Presentation', rows: [26, 35], pts: [
+        'The main symptom of retinoblastoma is a white glow or white reflection in the centre of the eye (pupil) [NHS]',
+        { t: 'Infants with possible congenital cataract should be referred urgently to specialists. Surgery for visually significant cataract is best in the first few weeks of life, and visual outcomes decline rapidly after that (more in the full wording). [Self 2020]', full: 'Infants identified with possible congenital cataract (CC) by non-specialist screening procedures should be referred urgently to specialists to confirm diagnosis, as surgery for visually significant cataract is best performed in the first few weeks of life and visual outcomes decline rapidly thereafter; subsequent referral to a specialist paediatric cataract service should be considered similarly urgent' }] }
     ],
     remember: [
       'Cataract is clouding of the eye\'s lens that causes blurred vision and sight loss.',
@@ -1462,7 +1481,8 @@ const STORIES = {
       { t: 'Cataract surgery, www.nhs.uk (updated 2025-03-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cataract-surgery/' },
       { t: 'Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye. 2020. https://doi.org/10.1038/s41433-020-1115-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41433-020-1115-6' },
       { t: 'Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection. 2021. https://doi.org/10.1186/s12348-021-00242-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12348-021-00242-6' },
-      { t: 'Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research. 2026. https://doi.org/10.1016/j.aopr.2026.05.002. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.aopr.2026.05.002' }
+      { t: 'Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research. 2026. https://doi.org/10.1016/j.aopr.2026.05.002. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.aopr.2026.05.002' },
+      { t: 'Symptoms of retinoblastoma, www.nhs.uk (updated 2026-09-16). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/retinoblastoma/symptoms/' }
     ],
     must: ['Stopping driving when sight falls below the standard', 'A white pupil in a child'],
     gaps: [
@@ -1485,7 +1505,7 @@ const STORIES = {
         'A high mood in bipolar disorder is called mania when severe and hypomania when mild [NHS]',
         { t: 'High mood can bring feeling very happy, excited, irritable or aggressive, lots of energy, restlessness or little need for sleep, racing thoughts or poor concentration, fast speech that may not make sense, and a high sex drive. [NHS]', full: 'Symptoms of high mood in bipolar disorder include feeling very happy and excited or very irritable or aggressive, lots of energy, restlessness or little need for sleep, racing thoughts or poor concentration, fast or excessive speech that may not make sense, and a high sex drive' },
         { t: 'It can also bring overconfidence, impulsive spending, rude or unusual behaviour, and hallucinations, delusions or paranoia. [NHS]', full: 'Other high mood symptoms in bipolar disorder include feeling overconfident or adventurous, impulsive or extravagant behaviour such as spending lots of money, saying or doing things that are rude, inappropriate or not usual for the person, and hallucinations, delusions or paranoia' }] },
-      { h: 'Low mood', section: 'Presentation', rows: [8, 9], bridge: 'Symptoms of low mood in bipolar disorder include feeling sad or upset.', pts: [
+      { h: 'Low mood', section: 'Presentation', rows: [8, 9], pts: [
         { t: 'Low mood can bring sadness, loss of interest, low energy, sleeping badly or a lot, eating too much or too little, and low confidence. [NHS]', full: 'Symptoms of low mood in bipolar disorder include feeling sad or upset, loss of interest in things usually enjoyed, low energy or great tiredness, sleeping badly or a lot, eating too much or too little, and low confidence' },
         { t: 'It can also bring feeling worthless or hopeless, poor concentration, avoiding people, and suicidal thoughts or thoughts of self-harm. [NHS]', full: 'Other symptoms of low mood in bipolar disorder include feeling worthless or hopeless, poor concentration, avoiding seeing or spending time with other people, and suicidal thoughts or thoughts of self-harm' }] },
       { h: 'Getting a diagnosis', section: 'Investigations', rows: [11, 12, 44], pts: [
@@ -1504,14 +1524,15 @@ const STORIES = {
         'People with bipolar disorder benefit from knowing what triggers their high and low moods, such as stress, too little sleep or being too busy [NHS]',
         'In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective [KATO 2021]'] },
       { h: 'Lithium toxicity', section: 'Management', rows: [24, 25, 49, 50], pts: [
-        { t: 'On lithium with diarrhoea and feeling sick, blurred vision, drowsiness, confusion or blackouts, shaking, muscle twitches or jerks, or trouble speaking: 999 or A&E now. [NHS]', full: 'Stomach ache with nausea and diarrhoea, blurred vision, great thirst with passing a lot of urine or losing control of urine or faeces, feeling lightheaded or drowsy, confusion and blackouts, shaking, muscle weakness, or muscle twitches, jerks or spasms in the face, tongue, eyes or neck, or difficulty speaking, in someone taking lithium, need 999 or A&E now, and lithium stopped straight away, because these are signs of lithium toxicity, which is an emergency' },
+        { t: 'On lithium with diarrhoea and feeling sick, blurred vision, drowsiness, confusion or blackouts, shaking, muscle twitches or jerks, or trouble speaking: 999 or A&E now, and stop the lithium straight away. [NHS]', full: 'Stomach ache with nausea and diarrhoea, blurred vision, great thirst with passing a lot of urine or losing control of urine or faeces, feeling lightheaded or drowsy, confusion and blackouts, shaking, muscle weakness, or muscle twitches, jerks or spasms in the face, tongue, eyes or neck, or difficulty speaking, in someone taking lithium, need 999 or A&E now, and lithium stopped straight away, because these are signs of lithium toxicity, which is an emergency' },
         { t: 'Lithium intoxication: confusion, gross tremor (a fine tremor is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea. [Volkmann 2020]', full: 'Lithium intoxication is characterised by confusion, gross tremor (unlike the fine tremor that is a typical side effect at therapeutic levels), ataxia, falls, convulsions, and gut symptoms such as vomiting and diarrhoea' },
         'Lithium poisoning can be caused by overdosing, whether intentional or accidental, dehydration, infection with fever, and the addition of other drugs [Ferensztajn-Rochowiak 2023]',
         'In suspected lithium toxicity, lithium should be stopped straight away and medical help sought [NHS]'] },
-      { h: 'What can go wrong with the medicines?', section: 'Management', rows: [26, 28, 39], pts: [
+      { h: 'What can go wrong with the medicines?', section: 'Management', rows: [26, 28, 37, 39], pts: [
         'NSAIDs decrease lithium clearance by causing lithium to be reabsorbed in the distal nephron; aspirin does not have this effect [Ferensztajn-Rochowiak 2023]',
         'Combining lithium with thiazides, ACE inhibitors or angiotensin receptor blockers is generally not recommended [Ferensztajn-Rochowiak 2023]',
-        'Valproate must not be prescribed to any woman or girl able to have children unless the conditions of the Pregnancy Prevention Programme are followed [GOV.UK]'] },
+        'Valproate must not be prescribed to any woman or girl able to have children unless the conditions of the Pregnancy Prevention Programme are followed [GOV.UK]',
+        { t: 'Antidepressants may worsen the course of bipolar disorder in patients with mixed symptoms or rapid cycling, by raising the risk of switching mood or losing effect after repeated use. [Volkmann 2020]', full: 'Antidepressants may worsen the course of bipolar disorder in patients with mixed symptoms or rapid cycling, by increasing the risk of switching mood or through loss of effect after repeated exposure' }] },
       { h: 'What raises the chance', section: 'Pathophysiology', rows: [20, 21], pts: [
         'The exact cause of bipolar disorder is not known, but it is more likely in someone whose parent, brother or sister has it [NHS]',
         { t: 'Things that can raise the chance include childhood trauma or abuse, stressful events, drugs such as cannabis or cocaine, and the parasite Toxoplasma gondii. [NHS]', full: 'Things that can raise the chance of bipolar disorder include childhood trauma or abuse, a stressful event such as relationship problems, abuse, the death of someone close or money problems, recreational drugs such as cannabis or cocaine, and the parasite Toxoplasma gondii' }],
@@ -1529,7 +1550,7 @@ const STORIES = {
       { t: 'Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry. 2020. https://doi.org/10.3389/fpsyt.2020.00377. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fpsyt.2020.00377' },
       { t: 'Valproate – reproductive risks, www.gov.uk (updated 2025-09-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/guidance/valproate-reproductive-risks' }
     ],
-    must: ['Mania and risk to self or others: urgent assessment', 'Antidepressants in bipolar disorder'],
+    must: ['Mania and risk to self or others: urgent assessment'],
     gaps: [
       { t: 'Lithium monitoring' }
     ]
@@ -1671,13 +1692,15 @@ const STORIES = {
         'People with Addison\'s disease usually need to take their medicine every day for life, and it is important not to run out [NHS]',
         'People with Addison\'s disease may need extra medicine when unwell, before surgery or during stressful periods such as exams [NHS]',
         'People taking steroids for Addison\'s disease should carry a steroid emergency card at all times, showing they take steroid medicine that should not be stopped suddenly [NHS]'] },
-      { h: 'Adrenal crisis', section: 'Complications', rows: [15, 16, 17, 18, 19, 45], pts: [
+      { h: 'Adrenal crisis', section: 'Complications', rows: [15, 16, 17, 18, 19, 39, 45], pts: [
         'Adrenal crisis, the most serious complication of Addison\'s disease, is a rapid worsening of symptoms that can be triggered by infection, an accident or injury, or surgery [NHS]',
-        'Gastroenteritis may be especially dangerous in adrenal insufficiency, because vomiting and diarrhoea undermine the absorption of oral medicine and may worsen dehydration [Bizzarri 2023]',
+        { t: 'With signs and symptoms of primary adrenal insufficiency, especially in someone acutely unwell, treatment should not be delayed: delays may be associated with a catastrophic adrenal crisis. [Shaikh 2023]', full: 'In patients with signs and symptoms of primary adrenal insufficiency, especially when they are acutely unwell, treatment should not be delayed, as delays may be associated with a catastrophic adrenal crisis' },
         'Adrenal crisis, the most serious complication of Addison\'s disease, can cause severe dehydration, low blood pressure, seizures, loss of consciousness, stroke and cardiac arrest [NHS]',
         'Adrenal crisis is a medical emergency, usually treated with an injection of steroid medicine; people should be given an emergency kit to inject themselves if needed [NHS]',
         { t: 'Call 999 for sudden worsening, a fast heart rate, feeling very dizzy on standing, severe tummy pain, vomiting, confusion or drowsiness, or loss of consciousness: signs of adrenal crisis. [NHS]', full: 'A person with Addison\'s disease should call 999 if symptoms suddenly worsen or they have a fast heart rate, feel very dizzy or light-headed (particularly on standing), have severe tummy or side pain, muscle weakness, pain or spasms, nausea or vomiting, feel very drowsy, irritable or confused, or lose consciousness: these could be signs of adrenal crisis' },
         'A person with possible adrenal crisis should still call 999 even after giving themselves an emergency steroid injection [NHS]'],
+        more: [
+        'Gastroenteritis may be especially dangerous in adrenal insufficiency, because vomiting and diarrhoea undermine the absorption of oral medicine and may worsen dehydration [Bizzarri 2023]'],
         flow: { cap: 'Possible adrenal crisis', steps: [
           { t: 'Symptoms suddenly worsen' },
           { t: 'Inject emergency steroid if you have the kit' },
@@ -1719,15 +1742,18 @@ const STORIES = {
         { t: 'Symptoms start gradually. The main ones (parkinsonism) are a tremor starting in a resting hand or arm, slowness (bradykinesia) with a shuffling walk, and stiffness (rigidity). [NHS]', full: 'Parkinson\'s symptoms usually start gradually and mildly and vary in order and severity; having most or all is unlikely. Main motor features, sometimes called parkinsonism, include tremor usually starting in a resting hand or arm, bradykinesia that can impair daily tasks with a small-step shuffling gait, and rigidity that impairs movement and facial expression and may cause painful dystonia' }] },
       { h: 'Beyond movement', section: 'Presentation', rows: [6], bridge: 'Other Parkinson\'s symptoms can include impaired balance and loss of smell.', pts: [
         { t: 'Other symptoms can include poor balance and falls, loss of smell (sometimes years before), swallowing problems, anxiety or depression, memory problems and dementia. [NHS]', full: 'Other Parkinson\'s symptoms can include impaired balance with falls and injury, loss of smell sometimes years before other symptoms, dysphagia that can cause malnutrition or dehydration, anxiety or depression, mild problems with memory and planning, and dementia with worse memory, personality changes, hallucinations or delusions' }] },
-      { h: 'Making the diagnosis', section: 'Investigations', rows: [7, 8], bridge: 'No test for Parkinson\'s disease is conclusive.', pts: [
+      { h: 'Making the diagnosis', section: 'Investigations', rows: [7, 8, 31], bridge: 'No test for Parkinson\'s disease is conclusive.', pts: [
         { t: 'It is diagnosed from symptoms, history and examination, as no test is conclusive; a neurologist or geriatrician assesses movement, and a SPECT scan may help exclude other causes. [NHS]', full: 'Parkinson\'s disease is diagnosed using symptoms, history and detailed examination, as no test is conclusive. GPs ask about problems and may use simple mental or physical tasks such as walking. Early diagnosis can be difficult when symptoms are mild. Suspected disease is referred, usually to a neurologist or geriatrician who generally assesses movement with exercises. A scan such as SPECT may help exclude other causes in some cases' },
-        { t: 'Parkinsonism means tremor, stiffness and slowness; Parkinson\'s is the commonest cause. Others include some antipsychotics, other brain diseases and multiple small strokes. [NHS]', full: 'Parkinsonism describes tremor, rigidity and slowness. Parkinson\'s disease is the most common form. Rarer causes include medicines such as certain antipsychotics, with usual improvement after stopping; progressive supranuclear palsy, multiple system atrophy and corticobasal degeneration; and cerebrovascular disease with multiple small strokes causing brain tissue death' }] },
-      { h: 'Replacing dopamine', section: 'Management', rows: [9, 10, 11, 12, 36, 37], pts: [
+        { t: 'Parkinsonism means tremor, stiffness and slowness; Parkinson\'s is the commonest cause. Others include some antipsychotics, other brain diseases and multiple small strokes. [NHS]', full: 'Parkinsonism describes tremor, rigidity and slowness. Parkinson\'s disease is the most common form. Rarer causes include medicines such as certain antipsychotics, with usual improvement after stopping; progressive supranuclear palsy, multiple system atrophy and corticobasal degeneration; and cerebrovascular disease with multiple small strokes causing brain tissue death' },
+        { t: 'A good response to dopaminergic therapy is typical in Parkinson\'s disease. A poor or absent response, and rapid progression, suggest an atypical parkinsonian syndrome, but not which one. [Schröter 2023]', full: 'A good response to dopaminergic therapy is typical in Parkinson\'s disease (PD), whereas a poor or absent response, and rapid progression, suggest an atypical parkinsonian syndrome but not which one' }] },
+      { h: 'Replacing dopamine', section: 'Management', rows: [9, 10, 11, 12, 24, 36, 37], pts: [
         { t: 'Most people eventually need levodopa, which brain cells turn into dopamine; it is combined with benserazide or carbidopa so less breaks down in the blood. [NHS]', full: 'Most people eventually need levodopa, converted in brain nerve cells to dopamine that transmits signals for movement and usually improves motor problems. Usually taken as tablets or liquid, it is often combined with benserazide or carbidopa to reduce breakdown in blood before reaching the brain and reduce nausea or vomiting, tiredness and dizziness' },
         { t: 'Medicines help movement symptoms. Three common types are levodopa, dopamine agonists and monoamine oxidase-B inhibitors. [NHS]', full: 'Medicines can improve motor symptoms such as tremor and movement problems but vary in usefulness and short- and long-term effects. Three commonly used types are levodopa, dopamine agonists and monoamine oxidase-B inhibitors' },
         { t: 'There is no cure, but therapy, medicines and sometimes surgery reduce symptoms; mild early symptoms may not need treatment yet. [NHS]', full: 'Parkinson\'s disease has no current cure, but physiotherapy or occupational therapy, medicines and sometimes brain surgery can reduce major symptoms and preserve quality of life. Mild early symptoms may not need treatment, but specialist monitoring may be needed' },
         'Dopamine agonists for Parkinson\'s disease can cause hallucinations and increased confusion, so they need caution, particularly in older people [NHS]',
         'Dopamine agonists, especially at high doses, have been linked in some people to compulsive behaviour, including gambling, shopping and an excessive interest in sex [NHS]',
+        { t: 'In Parkinson\'s disease, stopping dopaminergic medicine abruptly, especially levodopa, can bring on severe slowness, rigidity and prolonged off times. Rarely it causes parkinsonism-hyperpyrexia syndrome (features in the full wording). [Sun 2026]', full: 'In Parkinson\'s disease, stopping dopaminergic medicine abruptly, especially levodopa, can bring on severe slowness, rigidity and prolonged off times; rarely it causes parkinsonism-hyperpyrexia syndrome, with high temperature, autonomic instability, altered consciousness and raised creatine kinase' }],
+        more: [
         { t: 'Some people have deep brain stimulation: a pacemaker-like device sends a tiny current to set areas of the brain. It can ease symptoms but is not a cure. [NHS]', full: 'Most people receive medicines; some may have deep brain stimulation at UK specialist neuroscience centres if suitable, with discussion of benefits and risks. A chest-wall pulse generator like a pacemaker connects to one or two fine wires under the skin positioned in specific brain areas, providing a tiny current to stimulate affected regions. Surgery can ease symptoms in some but does not cure Parkinson\'s disease' }] },
       { h: 'Outlook', section: 'Complications', rows: [13], bridge: 'Progression of Parkinson\'s disease can make symptoms and independent daily activities worse.', pts: [
         { t: 'Symptoms can get worse over time. Parkinson\'s does not directly cause death, but can make serious infections more likely; most now have normal or near-normal life expectancy. [NHS]', full: 'Progression can make symptoms and independent daily activities worse. Many respond well with mild or moderate disability, while a minority respond less well and may develop severe disability. Parkinson\'s does not directly cause death but can strain the body and increase vulnerability to serious or fatal infections in some people. Most now have normal or near-normal life expectancy with treatment advances' }],
@@ -1743,9 +1769,11 @@ const STORIES = {
       { t: 'Causes - Parkinson\'s disease, www.nhs.uk (updated 2022-11-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/parkinsons-disease/causes/' },
       { t: 'Symptoms - Parkinson\'s disease, www.nhs.uk (updated 2022-11-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/parkinsons-disease/symptoms/' },
       { t: 'Diagnosis - Parkinson\'s disease, www.nhs.uk (updated 2022-11-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/parkinsons-disease/diagnosis/' },
-      { t: 'Treatment - Parkinson\'s disease, www.nhs.uk (updated 2022-11-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/parkinsons-disease/treatment/' }
+      { t: 'Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission. 2023. https://doi.org/10.1007/s00702-023-02634-5. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s00702-023-02634-5' },
+      { t: 'Treatment - Parkinson\'s disease, www.nhs.uk (updated 2022-11-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/parkinsons-disease/treatment/' },
+      { t: 'Sun X, Qian D, Zhao W et al. Rotigotine transdermal patch in Parkinson’s disease: a narrative review of pharmacology, clinical evidence, special-population management, and health economics. Frontiers in Pharmacology. 2026. https://doi.org/10.3389/fphar.2026.1933610. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fphar.2026.1933610' }
     ],
-    must: ['Missed or suddenly stopped medicines', 'Medicines to avoid in Parkinson\'s'],
+    must: ['Medicines to avoid in Parkinson\'s'],
     gaps: [
       { t: 'On-off fluctuations' },
       { t: 'Who gets it' }
@@ -1771,16 +1799,20 @@ const STORIES = {
         'The NHS advises urgent GP or NHS 111 help for black or dark red stool or bloody diarrhoea in its Crohn\'s disease advice [NHS]'] },
       { h: 'Tests', section: 'Investigations', rows: [6], pts: [
         { t: 'Crohn\'s needs specialist referral: tests may include blood and stool tests, endoscopy or colonoscopy with biopsy, MRI, CT or ultrasound. No single test diagnoses it. [NHS]', full: 'Suspected Crohn\'s disease may prompt GP blood and stool tests and requires specialist hospital referral for confirmation and treatment. Tests may include camera examination via the throat or anus, such as endoscopy, gastroscopy or colonoscopy, biopsy, MRI, CT or ultrasound. No single test diagnoses it, and diagnosis often takes time because symptoms vary and overlap with other conditions' }] },
-      { h: 'Medicines, then surgery', section: 'Management', rows: [7, 8, 13, 29, 44], bridge: 'Medicines treat and prevent flares; surgery is for disease medicines cannot control or for complications.', pts: [
+      { h: 'Medicines, then surgery', section: 'Management', rows: [7, 8, 13, 44], bridge: 'Medicines treat and prevent flares; surgery is for disease medicines cannot control or for complications.', pts: [
         { t: 'Crohn\'s medicines include steroids, mesalazine, immunosuppressants such as azathioprine and biologics such as infliximab; liquid nutrition can replace medicines in some, including children. [NHS]', full: 'For Crohn\'s flare treatment or prevention, options include anti-inflammatory medicines such as steroids, mesalazine or sulfasalazine, immunosuppressants such as azathioprine or mercaptopurine, biologics such as adalimumab or infliximab, and symptom medicines such as painkillers, laxatives or antidiarrhoeals. Enteral liquid nutrition may replace medicines in some, including children or people unable to take steroids' },
         { t: 'Ulcerative colitis medicines include aminosalicylates such as mesalazine, short courses of steroids for flares, immunosuppressants and biologic or targeted medicines. [NHS]', full: 'Ulcerative colitis care aims to ease flares and prevent recurrence, depending on symptoms and affected bowel extent. Anti-inflammatory options include aminosalicylates such as mesalazine or sulfasalazine, usually short courses of steroids such as prednisolone for flares, immunosuppressants and biologic or targeted medicines blocking specific proteins, alone or in combination' },
         { t: 'Crohn\'s surgery removes damaged bowel for severe symptoms or complications; it can reduce symptoms, but they may return in another part of the gut. [NHS]', full: 'Crohn\'s surgery may be offered for localised symptoms or severe symptoms that do not respond to medicines, or may be needed for complications. It can involve removing damaged bowel and joining healthy ends or creating an ileostomy or colostomy. Surgery can reduce symptoms, but symptoms may return in another part of the gut' },
-        'In left-sided ulcerative colitis and ulcerative proctitis, topical (rectal) 5-ASA works better than oral 5-ASA or topical steroids [Gisbert 2024]',
+        'In left-sided ulcerative colitis and ulcerative proctitis, topical (rectal) 5-ASA works better than oral 5-ASA or topical steroids [Gisbert 2024]'] },
+      { h: 'Acute severe ulcerative colitis', section: 'Management', rows: [20, 24, 29], pts: [
+        { t: 'Intravenous corticosteroids remain the cornerstone of management and should be started promptly, along with general management measures and close monitoring. [Rosiou 2021]', full: 'In acute severe ulcerative colitis, intravenous corticosteroids remain the cornerstone of management and should be started promptly, along with general management measures and close monitoring' },
+        { t: 'Avoid NSAIDs, which are associated with exacerbation. Withdraw anticholinergic, anti-diarrhoeal and opioid drugs, which can precipitate colonic dilatation. [Rosiou 2021]', full: 'In acute severe ulcerative colitis, a medical emergency that warrants in-patient management, NSAIDs should be avoided because they are associated with exacerbation, and anticholinergic, anti-diarrhoeal and opioid drugs should be withdrawn because they can precipitate colonic dilatation' },
         'Patients with acute severe ulcerative colitis who are assessed with a suitable scoring system and fail to respond to intravenous corticosteroids by day 3 should be offered rescue therapy [Rosiou 2021]'] },
-      { h: 'Acute severe colitis: what changes?', section: 'Management', rows: [21, 28, 47], pts: [
+      { h: 'Acute severe colitis: what changes?', section: 'Management', rows: [21, 27, 28, 47], pts: [
         'Corticosteroids should promptly follow clinical and endoscopic findings consistent with acute severe colitis, regardless of culture or stool assay results, to prevent complications [Kuriakose 2024]',
         'In acute severe ulcerative colitis, antibiotics are not recommended routinely; they are only recommended when infection is considered or immediately before surgery [Rosiou 2021]',
-        'In ulcerative colitis, unlike Crohn\'s disease, continuous abdominal pain is rare; in severe ulcerative colitis, its presence suggests possible toxic megacolon [Gisbert 2024]'] },
+        'In ulcerative colitis, unlike Crohn\'s disease, continuous abdominal pain is rare; in severe ulcerative colitis, its presence suggests possible toxic megacolon [Gisbert 2024]',
+        { t: 'In inflammatory bowel disease, venous thromboembolism risk is threefold higher, and rises further in flares and in hospital on steroids. Low molecular weight heparin and graduated compression stockings are advised unless contraindicated. Rectal bleeding does not rule out the heparin. [Rosiou 2021]', full: 'Because venous thromboembolism risk in inflammatory bowel disease is threefold higher and rises further in flares and in hospital on steroids, low molecular weight heparin and graduated compression stockings are advised unless contraindicated; rectal bleeding is not a contraindication to low molecular weight heparin' }] },
       { h: 'Complications', section: 'Complications', rows: [15], bridge: 'Ulcerative colitis is rarely life-threatening, but it can cause problems beyond the gut.', pts: [
         { t: 'Ulcerative colitis complications include poor nutrient absorption, delayed growth in children, anaemia, a higher bowel cancer risk (so screening is offered), osteoporosis, depression and anxiety. [NHS]', full: 'Ulcerative colitis is rarely life-threatening but severe flares may need emergency hospital treatment. Serious complications may include nutrient deficiency due to impaired digestion, delayed puberty or growth in children, anaemia, increased bowel cancer risk with regular screening offered, osteoporosis, depression and anxiety' }],
         read_more: [{ t: 'NHS: Inflammatory bowel disease', url: 'https://www.nhs.uk/conditions/inflammatory-bowel-disease/' }, { t: 'NHS: Crohn\'s disease', url: 'https://www.nhs.uk/conditions/crohns-disease/' }, { t: 'NHS: Ulcerative colitis', url: 'https://www.nhs.uk/conditions/ulcerative-colitis/' }] }
@@ -1798,7 +1830,7 @@ const STORIES = {
       { t: 'Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine. 2021. https://doi.org/10.1007/s11739-021-02704-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11739-021-02704-0' },
       { t: 'Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin. 2024. https://doi.org/10.1093/bmb/ldae006. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/bmb/ldae006' }
     ],
-    must: ['Acute severe colitis and toxic megacolon', 'Medicines to avoid in a severe flare'],
+    must: ['Acute severe colitis and toxic megacolon'],
     gaps: [
       { t: 'Primary sclerosing cholangitis and other links by disease' },
       { t: 'Monitoring for immunosuppressants and biologics' }
@@ -1933,12 +1965,14 @@ const STORIES = {
       { h: 'How is acute diverticulitis confirmed?', section: 'Investigations', rows: [20, 21], pts: [
         'Suspected acute left-sided colonic diverticulitis should not be diagnosed on clinical examination alone [Sartelli 2020]',
         'Contrast-enhanced CT of the abdomen is suggested as the first-choice imaging in suspected acute left-sided colonic diverticulitis [Sartelli 2020]'] },
-      { h: 'Tests and treatment', section: 'Management', rows: [7, 8, 10, 23, 33], bridge: 'Because symptoms can look like other conditions, tests help.', pts: [
+      { h: 'Tests and treatment', section: 'Management', rows: [7, 8, 10, 23, 33, 35], bridge: 'Because symptoms can look like other conditions, tests help.', pts: [
         'Tests for diverticular disease or diverticulitis may include a blood test, a stool sample, colonoscopy or flexible sigmoidoscopy, and a CT scan [NHS]',
         'In suspected acute diverticulitis, colonoscopy should be avoided because air inflation and instruments risk perforating the bowel [Tursi 2022]',
         'Symptoms of diverticular disease can be helped by painkillers such as paracetamol, bulk-forming laxatives for constipation and diarrhoea, and antispasmodics for cramps [NHS]',
         'People with normal immunity who have uncomplicated diverticulitis without signs of systemic inflammation should not be prescribed antibiotics [Sartelli 2020]',
-        { t: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of perforation. [NHS]', full: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of bowel perforation' }] },
+        { t: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of perforation. [NHS]', full: 'People with diverticular disease should not take NSAIDs such as ibuprofen or opioids such as codeine, which can cause stomach problems or constipation and raise the risk of bowel perforation' }],
+        more: [
+        { t: 'Afterwards, evidence supports colonoscopy only for complicated disease, persistent alarm symptoms or imaging that suggests cancer, not as routine in uncomplicated cases without alarm symptoms (listed in the full wording). [Suárez 2026]', full: 'After acute diverticulitis, evidence supports colonoscopy only for complicated disease, persistent alarm symptoms (abdominal pain, weight loss, altered bowel habit, blood in the stool or iron-deficiency anaemia) or imaging that suggests cancer; it is not justified as routine in uncomplicated cases without alarm symptoms' }] },
       { h: 'Complications and emergencies', section: 'Complications', rows: [11, 12, 13, 14, 38], pts: [
         { t: 'Rare serious complications include an abscess, bowel blockage, a fistula to another organ such as the bladder, and perforation, which can cause peritonitis. [NHS]', full: 'Rare serious complications of diverticulitis include an abscess, bowel blockage, a fistula to another organ such as the bladder, and perforation, which can cause peritonitis' },
         'Complicated diverticulitis, with an abscess, perforation, fistula or obstruction, often shows signs of peritonitis and more marked blood test changes than uncomplicated disease [Suárez 2026]',
@@ -1958,7 +1992,7 @@ const STORIES = {
       { t: 'Tursi A, Papa V, Lopetuso LR et al. When to Perform a Colonoscopy in Diverticular Disease and Why: A Personalized Approach. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12101713. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm12101713' },
       { t: 'Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16071051. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics16071051' }
     ],
-    must: ['When colonoscopy is safe', 'Ruling out bowel cancer', 'Who needs antibiotics'],
+    must: ['When colonoscopy is safe', 'Who needs antibiotics'],
     gaps: [
       { t: 'Why diverticula form, and fibre advice' }
     ]
@@ -2046,7 +2080,7 @@ const STORIES = {
         'Schizophrenia is often described by doctors as a type of psychosis, meaning the person may not always be able to tell their own thoughts and ideas apart from reality [NHS]',
         'The exact cause of schizophrenia is unknown; most experts think genes and environment combine, making some people more vulnerable, with triggers such as a stressful life event or drug misuse [NHS]'] },
       { h: 'Two kinds of symptom', section: 'Presentation', rows: [4, 5, 6], bridge: 'Symptoms can include hallucinations, delusions and muddled thoughts and speech, and there are other symptoms too.', pts: [
-        { t: 'Symptoms can include hallucinations (hearing or seeing things that do not exist outside the mind), delusions (unusual beliefs not based on reality) and muddled thoughts and speech. [NHS]', full: 'Symptoms of schizophrenia can include hallucinations (hearing or seeing things that do not exist outside the mind), delusions (unusual beliefs not based on reality), and muddled thoughts and speech based on hallucinations or delusions' },
+        { t: 'Symptoms can include hallucinations (hearing or seeing things that do not exist outside the mind), delusions (unusual beliefs not based on reality), and muddled thoughts and speech based on them. [NHS]', full: 'Symptoms of schizophrenia can include hallucinations (hearing or seeing things that do not exist outside the mind), delusions (unusual beliefs not based on reality), and muddled thoughts and speech based on hallucinations or delusions' },
         { t: 'Other symptoms include losing interest in everyday activities, not looking after oneself, avoiding people and feeling disconnected from one\'s feelings. [NHS]', full: 'Other symptoms of schizophrenia can include losing interest in everyday activities, not wanting to look after oneself (such as personal hygiene), avoiding people including friends, and feeling disconnected from one\'s feelings' },
         'People with schizophrenia do not have a split personality, and schizophrenia does not usually make someone violent [NHS]'] },
       { h: 'Getting a diagnosis', section: 'Investigations', rows: [7, 8, 43], bridge: 'There is no single test, so the earlier someone is seen, the better.', pts: [
@@ -2064,7 +2098,10 @@ const STORIES = {
       { h: 'Choosing an antipsychotic', section: 'Management', rows: [17, 20, 40], pts: [
         'Second-generation antipsychotics for schizophrenia have a markedly lower risk of extrapyramidal side effects but an increased risk of metabolic complications [Vieta 2025]',
         'Calling schizophrenia treatment-resistant (TRS) requires failure of at least two adequate treatment episodes with different antipsychotics [Tuovinen 2023]',
-        'Clozapine for treatment-resistant schizophrenia can cause serious and even life-threatening adverse effects, mostly low granulocyte counts, myocarditis and constipation [Skokou 2022]'] }
+        'Clozapine for treatment-resistant schizophrenia can cause serious and even life-threatening adverse effects, mostly low granulocyte counts, myocarditis and constipation [Skokou 2022]'] },
+      { h: 'Suicide risk', section: 'Complications', rows: [39, 42], pts: [
+        { t: 'Suicide risk is substantially raised throughout the first decade of schizophrenia and stays raised during patients\' lives. Depression and past suicidal behaviour are important contributors (more in the full wording). [Sher 2019]', full: 'In schizophrenia, suicide risk is substantially raised throughout the first decade of illness and stays raised during patients\' lives, with times of worsening or improvement; depression and past suicidal behaviour are important contributors' },
+        { t: 'Prevention should include recognising who is at risk, giving the best possible treatment for psychotic symptoms, and managing depression and substance misuse. [Sher 2019]', full: 'Preventing suicidal behaviour in schizophrenia should include recognising who is at risk, giving the best possible treatment for psychotic symptoms, and managing depression and substance misuse' }] }
     ],
     remember: [
       'Schizophrenia is a type of psychosis: a person may not always be able to tell their own thoughts apart from reality.',
@@ -2077,7 +2114,8 @@ const STORIES = {
       { t: 'Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals. 2022. https://doi.org/10.3390/ph15070817. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph15070817' },
       { t: 'Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina. 2026. https://doi.org/10.3390/medicina62020378. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina62020378' },
       { t: 'Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry. 2025. https://doi.org/10.1186/s12991-025-00620-7. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12991-025-00620-7' },
-      { t: 'Tuovinen N, Hofer A. Resting-state functional MRI in treatment-resistant schizophrenia. Frontiers in Neuroimaging. 2023. https://doi.org/10.3389/fnimg.2023.1127508. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fnimg.2023.1127508' }
+      { t: 'Tuovinen N, Hofer A. Resting-state functional MRI in treatment-resistant schizophrenia. Frontiers in Neuroimaging. 2023. https://doi.org/10.3389/fnimg.2023.1127508. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fnimg.2023.1127508' },
+      { t: 'Sher L, Kahn RS. Suicide in Schizophrenia: An Educational Overview. Medicina. 2019. https://doi.org/10.3390/medicina55070361. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina55070361' }
     ],
     must: ['Suicide risk, and when someone is in danger', 'Side effects and monitoring of antipsychotics'],
     gaps: [
@@ -2158,12 +2196,13 @@ const STORIES = {
         'In anyone with a vagina, gonorrhoea may cause yellow or greenish vaginal discharge, burning on passing urine, lower abdominal pain and, rarely, bleeding between periods [NHS]',
         'In anyone with a penis, gonorrhoea may cause burning on passing urine, discharge from the penis and sore testicles [NHS]',
         'Gonorrhoea in other areas exposed to semen or vaginal fluid can cause anal pain, itching and discharge, a sore throat, or red, painful eyes with discharge [NHS]'] },
-      { h: 'Test, treat, test again', section: 'Management', rows: [8, 9, 10, 12, 25], pts: [
+      { h: 'Test, treat, test again', section: 'Management', rows: [8, 9, 10, 12, 25, 35], bridge: 'People without symptoms can still be tested for gonorrhoea.', pts: [
         'Testing for gonorrhoea may use a swab from the penis or vagina (which may be self-taken), a urine sample, and swabs from the anus, throat or eyes if affected [NHS]',
-        'People without symptoms can still be tested for gonorrhoea, including with a home self-test kit, and may be tested for other STIs too [NHS]',
         'Gonorrhoea is treated with a single dose of antibiotics, by injection or tablets, which can start before test results are back [NHS]',
+        { t: 'Neisseria gonorrhoeae has developed resistance to all antibiotic classes used against it. Ceftriaxone is the only first-line option as a single drug before sensitivities are known. [Luckey 2026]', full: 'Because Neisseria gonorrhoeae has developed resistance to all current and previously used classes of antibiotics for gonorrhoea, ceftriaxone is the only remaining option for treating gonorrhoea first line with a single drug before sensitivities are known' },
         'Current and recent sexual partners of someone with gonorrhoea need testing; a sexual health clinic can help the patient contact them, or contact them itself, without naming the patient [NHS]'],
         more: [
+        'People without symptoms can still be tested for gonorrhoea, including with a home self-test kit, and may be tested for other STIs too [NHS]',
         'Culture in gonorrhoea assesses which antibiotics the bacteria are susceptible to, making it valuable in antibiotic resistance or treatment failure [Raccagni 2023]'] },
       { h: 'If it is not treated', section: 'Complications', rows: [14], bridge: 'Untreated gonorrhoea can cause complications in the eyes, the pelvis, and the testicles or prostate.', pts: [
         { t: 'Untreated gonorrhoea can cause conjunctivitis, pelvic inflammatory disease (which can lead to infertility), and infection of the testicles or prostate. [NHS]', full: 'Untreated gonorrhoea can cause gonococcal conjunctivitis (from touching the eyes after touching infected genital fluid), pelvic inflammatory disease (which can lead to infertility if not treated), and infection in the testicles or prostate (prostatitis)' }],
@@ -2175,11 +2214,12 @@ const STORIES = {
     ],
     sources: [
       { t: 'Gonorrhoea, www.nhs.uk (updated 2024-12-16). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/gonorrhoea/' },
+      { t: 'Luckey A, Balasegaram M, Barbee LA et al. Zoliflodacin versus ceftriaxone plus azithromycin for treatment of uncomplicated urogenital gonorrhoea: an international, randomised, controlled, open-label, phase 3, non-inferiority clinical trial. Lancet (London, England). 2026. https://doi.org/10.1016/S0140-6736(25)01953-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/S0140-6736(25)01953-1' },
       { t: 'Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12247767. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12247767' }
     ],
-    must: ['Infection that has spread to joints or skin', 'Which antibiotic, and when to re-test', 'How long to wait before sex after treatment'],
+    must: ['Infection that has spread to joints or skin', 'When to re-test', 'How long to wait before sex after treatment'],
     gaps: [
-      { t: 'Antibiotic resistance and which antibiotic is used' },
+      { t: 'Antibiotic dose, and when to re-test' },
       { t: 'Eye infection in newborns' },
       { t: 'Disseminated gonococcal infection' }
     ]
@@ -2553,7 +2593,7 @@ const STORIES = {
         'Statins have been observed to stabilise atherosclerotic plaques and decrease the risk of cardiovascular events [Merćep 2022]',
         'Statins are usually taken long term, to keep the risk of a heart attack or stroke as low as possible with age [NHS]',
         'Dyslipidaemias are still unrecognised and undertreated in low-income countries, where statins are inaccessible to broad segments of the world\'s population [Merćep 2022]'] },
-      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 63, 85, 90], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
+      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 62, 63, 85, 90], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
         { t: 'Most can take statins. They should not be taken in severe liver disease, pregnancy, when trying to conceive or at childbearing age without contraception. [NHS]', full: 'Most people can take statins, but statins should not be taken by people who have severe liver disease, are pregnant or trying to get pregnant, or are of childbearing age and not using contraception' },
         'Common side effects of statins include headaches, dizziness, feeling sick, feeling more tired or weaker than usual, flatulence, constipation or diarrhoea, muscle pain and sleep problems [NHS]',
         'People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects [NHS]',
@@ -2561,6 +2601,7 @@ const STORIES = {
         'Statins are generally well tolerated but can have significant adverse effects, including myopathy and rhabdomyolysis [Merćep 2022]',
         'Stopping statins may affect your cholesterol levels; talk to a doctor or pharmacist before stopping [NHS]'],
         more: [
+        { t: 'True statin intolerance is rare in placebo-controlled randomised trials, so most people at high risk of major cardiovascular events can use another statin or a lower dose (more in the full wording). [Merćep 2022]', full: 'True statin intolerance is rare in placebo-controlled randomised trials, despite public concern about milder muscle symptoms, so another statin or a lower dose can be used in most people at high risk of major cardiovascular events' },
         'Taking statins with other medicines, herbal remedies or some foods or drinks can stop the medicines working properly or increase the risk of side effects [NHS]'] },
       { h: 'How other medicines work', section: 'Management', rows: [66, 67, 70, 72, 73, 74, 76], bridge: 'Other medicines may be used if statins do not work or cannot be taken.', pts: [
         { t: 'If statins fail or cannot be taken, ezetimibe tablets (sometimes with bempedoic acid) or injections (e.g. alirocumab, evolocumab, inclisiran) may be used. [NHS]', full: 'Other medicines for high cholesterol may be used if statins do not work or you cannot take them, including tablets such as ezetimibe (sometimes with bempedoic acid) and injections such as alirocumab, evolocumab and inclisiran' },
@@ -2631,12 +2672,13 @@ const STORIES = {
         'Lupus nephritis is clinically silent for a long time and is usually revealed by protein in the urine and, in proliferative types, by abnormal urinalysis and/or impaired kidney function [Tamirou 2021]',
         'A person being assessed for lupus might be referred for X-rays and scans of the heart, kidneys and other organs if the doctor thinks they might be affected [NHS]',
         'A person with confirmed lupus is advised to have regular checks and tests, such as blood tests to check for anaemia and urine tests to check for kidney problems [NHS]'] },
-      { h: 'How lupus is managed', section: 'Management', rows: [16, 17, 18, 19, 21], bridge: 'Medicines may address different symptoms and organ problems, and severe lupus sometimes needs medicines that control immune activity.', pts: [
+      { h: 'How lupus is managed', section: 'Management', rows: [16, 17, 18, 19, 21, 23], bridge: 'Medicines may address different symptoms and organ problems, and severe lupus sometimes needs medicines that control immune activity.', pts: [
         { t: 'Lupus therapy may include anti-inflammatories e.g. ibuprofen, hydroxychloroquine for fatigue/skin/joints, steroid tablets/injections/creams for nephritis/rash. [NHS]', full: 'Treatment for lupus may include anti-inflammatory medicines like ibuprofen; hydroxychloroquine for fatigue and skin and joint problems; and steroid tablets, injections and creams for kidney inflammation and rashes' },
         'Immunosuppressant or biological medicines are sometimes used to treat severe lupus; they help to calm or control the body\'s immune system [NHS]',
         'A person with lupus should not smoke: smoking makes lupus worse, so it is important to stop [NHS]',
         'A person with lupus should not sit in direct sunlight or spend a lot of time in rooms with fluorescent lights [NHS]',
-        { t: 'Lupus can cause pregnancy complications. See a doctor before trying to get pregnant to discuss risks and check whether medicines need changing. [NHS]', full: 'Lupus can cause complications in pregnancy; a person with lupus should see a doctor before trying to get pregnant, who can discuss the risks and check whether their medicine needs to be changed' }] }
+        { t: 'Lupus can cause pregnancy complications. See a doctor before trying to get pregnant to discuss risks and check whether medicines need changing. [NHS]', full: 'Lupus can cause complications in pregnancy; a person with lupus should see a doctor before trying to get pregnant, who can discuss the risks and check whether their medicine needs to be changed' },
+        { t: 'Some lupus medicines, including cyclophosphamide, mycophenolate and leflunomide, are contraindicated in pregnancy: they may harm the developing baby and are linked with high rates of pregnancy loss. [Wyszynski 2026]', full: 'Some medicines often used in lupus, including cyclophosphamide, mycophenolate and leflunomide, are contraindicated in pregnancy, because they may harm the developing baby and are linked with high rates of pregnancy loss' }] }
     ],
     remember: [
       'In lupus the body\'s immune system attacks healthy parts of the body.',
@@ -2647,7 +2689,8 @@ const STORIES = {
     explain: { q: 'What are blood and urine checks used for after lupus is confirmed?', check: ['Blood tests can check for anaemia', 'Urine tests can check for kidney problems'], rows: [15] },
     sources: [
       { t: 'Lupus, www.nhs.uk (updated 2023-07-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/lupus/' },
-      { t: 'Tamirou F, Houssiau FA. Management of Lupus Nephritis. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10040670. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm10040670' }
+      { t: 'Tamirou F, Houssiau FA. Management of Lupus Nephritis. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10040670. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm10040670' },
+      { t: 'Wyszynski DF. Systemic lupus erythematosus and pregnancy: a comprehensive clinical review of maternal, fetal, and treatment considerations. Advances in Rheumatology. 2026. https://doi.org/10.1186/s42358-026-00555-x. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s42358-026-00555-x' }
     ],
     must: ['Kidney involvement: how serious it is, and medicines to avoid'],
     gaps: [
@@ -2663,93 +2706,96 @@ const STORIES = {
   // built:Stroke:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Stroke': {
     shape: 'emergency',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers emergency recognition, stroke types, risk factors, assessment, recovery and prevention. The gaps list the diagnostic and treatment decisions outside the agreed statements.',
-    idea: 'A stroke happens when blood stops flowing to part of the brain and needs urgent hospital medical help. In acute ischaemic stroke, “time is brain” refers to saving the penumbra, brain tissue that is ischaemic and still viable.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what happens in the brain, recognising a stroke, TIA, the first tests, treating a clot and a bleed, problems on the ward, who is at risk, and preventing another. The gaps list what the agreed statements leave out.',
+    idea: 'A stroke happens when blood stops flowing to part of the brain. In an ischaemic stroke, the most common type, a blood clot blocks the flow; in a haemorrhagic stroke, a blood vessel bursts.',
     steps: [
-      { h: 'How to recognise a stroke', section: 'Presentation', rows: [2, 3, 4], pts: [
-        { t: 'In stroke, blood stops reaching part of the brain. It can affect speech/movement and recovery can be long. Urgent hospital care is needed as it can be fatal. [NHS]', full: 'A stroke happens when blood stops flowing to part of the brain; it can affect speech and movement and take a long time to recover from, and needs urgent hospital medical help because it can be life-threatening' }],
-        table: { cap: 'Other signs of stroke', head: ['Where it shows', 'What it can look like'], rows: [
-          ['Movement and sensation', 'Weakness or numbness down one side of the body'],
-          ['Sight', 'Blurred vision or loss of sight in one or both eyes'],
-          ['Language and thinking', 'Difficulty speaking or thinking of words, confusion or memory loss'],
-          ['Other symptoms', 'Dizziness or falling over, a severe headache, or feeling or being sick']], src: 'NHS' },
-        flow: { cap: 'FAST for the main symptoms, which can begin suddenly', steps: [
-          { t: 'Face. One side of the face may droop, making it hard to smile.' },
-          { t: 'Arms. One arm may be weak or numb so the person cannot lift both arms fully and keep them raised.' },
-          { t: 'Speech. Speech may be slurred or sound confused.' },
-          { t: 'Time to call 999.' }], src: 'NHS' } },
-      { h: 'What interrupts blood flow', section: 'Pathophysiology', rows: [15, 16, 23], bridge: 'The type of stroke depends on what happens to the blood vessel.', pts: [
-        'An ischaemic stroke happens when a blood clot blocks blood flow to the brain, and is the most common type of stroke [NHS]',
-        'A haemorrhagic stroke occurs when a blood vessel bursts [NHS]',
-        'Neurologists\' phrase \'time is brain\' refers to saving the penumbra: ischaemic but still viable brain tissue in acute ischaemic stroke [Widimsky 2022]'],
-        table: { cap: 'Ischaemic and haemorrhagic stroke', head: ['Type', 'What happens'], rows: [
-          ['Ischaemic', 'A blood clot blocks blood flow to the brain. This is the most common type.'],
-          ['Haemorrhagic', 'A blood vessel bursts.']], src: 'NHS', rule: 'A clot that blocks blood flow causes an ischaemic stroke. A burst blood vessel causes a haemorrhagic stroke.' } },
-      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [7, 8, 9, 10, 11, 12, 13], bridge: 'Stroke can happen at any age, and some conditions increase risk.', pts: [
-        { t: 'CVD, esp. hypertension/AF, is a leading ischaemic stroke cause. Cardiologists help other specialists on acute admission and traditionally focus on prevention. [Widimsky 2022]', full: 'Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke, which is why cardiologists, while cooperating with other specialists during the acute admission, traditionally focused on stroke prevention' },
-        'Diabetes is one of the conditions that increase the risk of stroke [NHS]',
-        'High cholesterol is one of the conditions that increase the risk of stroke [NHS]',
-        'Stroke can happen to anyone at any age, but its risk may increase in people with sickle cell disease (SCD) [NHS]',
-        'Stroke can happen to anyone at any age, but its risk may increase in people with migraines [NHS]',
-        'Stroke can happen to anyone at any age, but its risk may increase in people who are pregnant and have pre-eclampsia [NHS]'],
+      { h: 'What is happening in the brain?', section: 'Pathophysiology', rows: [2, 23], pts: [
+        { t: 'A stroke happens when blood stops flowing to part of the brain. It can affect speech and movement, can be life-threatening and needs urgent hospital medical help. [NHS]', full: 'A stroke happens when blood stops flowing to part of the brain; it can affect speech and movement and take a long time to recover from, and needs urgent hospital medical help because it can be life-threatening' },
+        'Neurologists\' phrase \'time is brain\' refers to saving the penumbra: ischaemic but still viable brain tissue in acute ischaemic stroke [Widimsky 2022]'] },
+      { h: 'Would you recognise it?', section: 'Presentation', rows: [3, 4], pts: [
+        { t: 'The main symptoms can begin suddenly: facial weakness, with one side drooping; being unable to lift both arms and keep them raised; and slurred or confused speech. FAST: face, arms, speech, time to call 999. [NHS]', full: 'The main stroke symptoms can begin suddenly and may include facial weakness with one side drooping and difficulty smiling; inability to lift both arms fully and keep them raised because one arm is weak or numb; and speech that is slurred or sounds confused. The easiest way to remember them is FAST: face, arms, speech and time to call 999' },
+        { t: 'Other signs include weakness or numbness down one side, blurred vision or loss of sight, difficulty speaking or thinking of words, confusion and memory loss, dizziness or falling, a severe headache, and feeling or being sick. [NHS]', full: 'Other signs that someone is having a stroke include weakness or numbness down one side of the body; blurred vision or loss of sight in one or both eyes; finding it difficult to speak or think of words; confusion and memory loss; feeling dizzy or falling over; a severe headache; and feeling or being sick' }] },
+      { h: 'The symptoms have gone. Is it over?', section: 'Presentation', rows: [35], pts: [
+        'A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it [NHS]'] },
+      { h: 'Clot or bleed: why does it matter?', section: 'Management', rows: [14, 15, 16, 27, 29, 40, 41, 43], pts: [
+        { t: 'Everyone with suspected acute stroke should have a CT head or MRI brain without delay on arrival, before any specific stroke treatment. [Mead 2023]', full: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke' },
+        { t: 'In suspected stroke, check capillary blood glucose immediately. [Mead 2023]', full: 'In suspected stroke, capillary blood glucose should be checked immediately' },
+        { t: 'An ECG and bloods (full blood count, electrolytes, creatinine, clotting, troponin) should be done too, but should not delay the start of reperfusion therapy. [Mead 2023]', full: 'In hyperacute hospital care for stroke, an ECG and other blood tests (complete cell count, serum electrolytes and creatinine, INR and partial thromboplastin time, and serum troponin) should be obtained, but should not delay the start of reperfusion therapy' }],
         more: [
-        'Atrial fibrillation is described among the most frequent cardiovascular causes of ischaemic stroke [Widimsky 2022]'] },
-      { h: 'How the stroke type is assessed', section: 'Investigations', rows: [14, 24, 40, 41], bridge: 'Tests after a suspected stroke can show what type of stroke it was.', pts: [
-        { t: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital, before any specific treatment for stroke. [Mead 2023]', full: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke' },
-        'In suspected stroke, capillary blood glucose should be checked immediately [Mead 2023]',
-        { t: 'Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type. [NHS]', full: 'If a doctor thinks someone has had a stroke, they will arrange tests such as blood tests; CT, MRI and ultrasound scans to check in and around the brain; and an ECG to check the heart, with these tests able to show the stroke type' },
-        { t: 'A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation. [Mead 2023]', full: 'Among the multiple stroke guidelines globally, in a review summary most recommendations came from high-income countries, and most did not consider comorbidity, resource implications or implementation' }] },
-      { h: 'Treatment in hospital', section: 'Management', rows: [27, 29, 45, 51, 62, 63, 70], pts: [
+        { t: 'If a stroke is suspected, tests include blood tests, CT, MRI and ultrasound scans in and around the brain, and an ECG. These tests can show the stroke type. [NHS]', full: 'If a doctor thinks someone has had a stroke, they will arrange tests such as blood tests; CT, MRI and ultrasound scans to check in and around the brain; and an ECG to check the heart, with these tests able to show the stroke type' }],
+        table: { cap: 'The two types of stroke', head: ['Type', 'What happens', 'An early treatment decision'], rows: [
+          ['Ischaemic', 'A blood clot blocks blood flow to the brain', 'Eligible patients should receive intravenous thrombolysis, even if mechanical thrombectomy is being considered'],
+          ['Haemorrhagic', 'A blood vessel bursts', 'If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop it immediately and reverse its effect as soon as possible']], src: 'NHS; Mead 2023', rule: 'Ischaemic: a blood clot blocks the flow. Haemorrhagic: a blood vessel bursts.' } },
+      { h: 'It is a clot: what opens the vessel?', section: 'Management', rows: [27, 45, 47, 48, 62, 63], pts: [
         'In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered [Mead 2023]',
-        'In reperfusion therapy for acute ischaemic stroke, patients with a clinically suspected large vessel occlusion should have non-invasive angiography, such as CT angiography [Mead 2023]',
-        'In spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible [Mead 2023]',
-        'For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate [Mead 2023]',
-        'Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban [Mukanova 2026]'],
+        { t: 'If a large vessel occlusion is suspected, non-invasive angiography, such as CT angiography, should be done. [Mead 2023]', full: 'In reperfusion therapy for acute ischaemic stroke, patients with a clinically suspected large vessel occlusion should have non-invasive angiography, such as CT angiography' },
+        { t: 'Why not open every artery? If the brain tissue is irreversibly damaged, it cannot improve the outcome, and it substantially increases the risk of haemorrhagic transformation and symptomatic bleeding. [Widimsky 2022]', full: 'In early in-hospital stroke diagnosis, opening an occluded artery that supplies irreversibly damaged brain tissue cannot improve the outcome, but substantially increases the risk of haemorrhagic transformation and symptomatic bleeding within the brain' }],
         more: [
-        'After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage [Mead 2023]',
-        'In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive [Mead 2023]'] },
-      { h: 'What can go wrong on the ward?', section: 'Complications', rows: [55, 56, 57, 69], pts: [
-        'Patients should be admitted to a stroke unit, a specialised and geographically defined hospital unit dedicated to managing stroke patients, or to an intensive care unit if critically ill [Mead 2023]',
+        { t: 'Parenteral anticoagulants such as heparin are key in acute coronary syndrome, but in acute ischaemic stroke they are contraindicated, at least in full therapeutic doses. [Widimsky 2022]', full: 'Unfractionated heparin and other parenteral anticoagulants, such as low molecular weight heparins, play a key role in the antithrombotic treatment of acute coronary syndromes but are contraindicated, at least in full therapeutic doses, in acute ischaemic stroke' },
+        { t: 'Cerebral venous sinus thrombosis is different: anticoagulation should be started immediately after diagnosis, even if there is intracranial haemorrhage. [Mead 2023]', full: 'After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage' },
+        { t: 'If cerebral venous sinus thrombosis is suspected and the plain CT or MRI is inconclusive, a CT or MR venogram should be done. [Mead 2023]', full: 'In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive' }] },
+      { h: 'It is a bleed: what do you reverse?', section: 'Management', rows: [50, 51, 70, 71], pts: [
+        'In patients with spontaneous intracerebral haemorrhage associated with an anticoagulant, the anticoagulant should be stopped immediately and its effect reversed as soon as possible [Mead 2023]',
+        { t: 'Bleed related to heparin: protamine sulfate is the recommended treatment. [Mead 2023]', full: 'For intracerebral haemorrhage related to heparin, the recommended treatment is protamine sulfate' },
+        { t: 'Factor Xa inhibitors such as apixaban and rivaroxaban: where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversal. [Mukanova 2026]', full: 'Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban' }],
+        more: [
+        'Andexanet alfa, a reversal agent for factor Xa inhibitors, was associated with more thrombotic events, including ischaemic stroke, than usual care in a trial of people with bleeding in the brain [Mukanova 2026]'] },
+      { h: 'What can go wrong on the ward?', section: 'Complications', rows: [53, 55, 56, 57, 69], pts: [
+        { t: 'Patients should be admitted to a stroke unit, or to intensive care if critically ill. [Mead 2023]', full: 'Patients should be admitted to a stroke unit, a specialised and geographically defined hospital unit dedicated to managing stroke patients, or to an intensive care unit if critically ill' },
         'Difficulty swallowing (dysphagia) after a stroke has been associated with a high risk of aspiration pneumonia and death [Banda 2022]',
-        'In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available [Mead 2023]',
-        'In acute in-hospital medical care after stroke, antiseizure medications are only indicated for documented secondary seizures [Mead 2023]'] },
-      { h: 'How recovery and prevention fit together', section: 'Management', rows: [20, 21, 58, 59, 60], bridge: 'Some stroke medicines are given long term.', pts: [
-        'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, the recommended treatment is oral anticoagulation [Mead 2023]',
-        'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists [Mead 2023]',
-        'Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke [Mead 2023]',
-        { t: 'After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke. [NHS]', full: 'After a stroke or TIA (mini-stroke), people are at higher risk of another stroke but can lower their risk by quitting smoking, eating a balanced diet, exercising and cutting down alcohol; they should not forget medicines for underlying conditions such as high blood pressure or diabetes and should talk to a GP about any medicine problems' }],
-        table: { cap: 'What a home recovery plan after discharge may include', head: ['Area', 'Support'], rows: [
-          ['Movement and one-sided numbness', 'Physiotherapy and exercises'],
-          ['Anxiety, depression and tiredness', 'Cognitive behavioural therapy (CBT)'],
-          ['Memory, concentration, thinking and mood', 'Cognitive rehabilitation'],
-          ['Speech, swallowing or vision', 'Exercises'],
-          ['Bowel or bladder problems', 'Advice, exercises and medicines']], src: 'NHS' } }
+        { t: 'Limited mobility: use thigh-high intermittent pneumatic compression devices, if available. [Mead 2023]', full: 'In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available' },
+        { t: 'After cerebellar infarction, ventriculostomy is recommended for symptomatic obstructive hydrocephalus, with decompressive suboccipital craniectomy, then or later, if the brainstem is compressed. [Mead 2023]', full: 'After cerebellar infarction, ventriculostomy is recommended for symptomatic obstructive hydrocephalus, with decompressive suboccipital craniectomy, at the same time or afterwards, if the brainstem is compressed' }],
+        more: [
+        { t: 'Antiseizure medicines are only indicated for documented secondary seizures. [Mead 2023]', full: 'In acute in-hospital medical care after stroke, antiseizure medications are only indicated for documented secondary seizures' }] },
+      { h: 'Who is at higher risk?', section: 'Pathophysiology', rows: [7, 8, 9, 10, 12, 13], pts: [
+        { t: 'Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke. [Widimsky 2022]', full: 'Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke, which is why cardiologists, while cooperating with other specialists during the acute admission, traditionally focused on stroke prevention' },
+        'Diabetes is one of the conditions that increase the risk of stroke [NHS]',
+        'High cholesterol is one of the conditions that increase the risk of stroke [NHS]'],
+        more: [
+        { t: 'Stroke risk may increase in pregnancy with pre-eclampsia. [NHS]', full: 'Stroke can happen to anyone at any age, but its risk may increase in people who are pregnant and have pre-eclampsia' },
+        { t: 'Stroke risk may increase with sickle cell disease. [NHS]', full: 'Stroke can happen to anyone at any age, but its risk may increase in people with sickle cell disease (SCD)' },
+        { t: 'Stroke risk may increase with migraines. [NHS]', full: 'Stroke can happen to anyone at any age, but its risk may increase in people with migraines' }] },
+      { h: 'What stops the next one?', section: 'Management', rows: [20, 21, 31, 32, 58, 59, 60], pts: [
+        { t: 'With non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, oral anticoagulation is recommended after an ischaemic stroke or TIA. [Mead 2023]', full: 'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation or flutter, whether paroxysmal, persistent or permanent, the recommended treatment is oral anticoagulation' },
+        { t: 'After an ischaemic stroke or TIA with non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists. [Mead 2023]', full: 'In patients with ischaemic stroke or TIA who have non-valvular atrial fibrillation, direct oral anticoagulants are preferred over vitamin K antagonists' },
+        { t: 'Suitable for anticoagulation? Then antiplatelets should not be given for secondary prevention of stroke. [Mead 2023]', full: 'Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke' },
+        { t: 'After a TIA, a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level. [NHS]', full: 'After a transient ischaemic attack (TIA), a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level' },
+        { t: 'After a stroke or TIA the risk of another is higher. Quitting smoking, a balanced diet, exercise and less alcohol can lower it. Keep taking medicines for underlying conditions, and ask a GP about any medicine problems. [NHS]', full: 'After a stroke or TIA (mini-stroke), people are at higher risk of another stroke but can lower their risk by quitting smoking, eating a balanced diet, exercising and cutting down alcohol; they should not forget medicines for underlying conditions such as high blood pressure or diabetes and should talk to a GP about any medicine problems' }],
+        more: [
+        { t: 'After discharge, a home recovery plan may include physiotherapy, CBT for anxiety, depression and tiredness, cognitive rehabilitation, exercises for speech, swallowing and vision, and help with bowel or bladder problems. [NHS]', full: 'In supporting recovery after a stroke, after discharge the healthcare team continues support by creating a home recovery plan that may include physiotherapy and exercises for movement and problems such as one-sided numbness; CBT for anxiety, depression and tiredness; cognitive rehabilitation for memory, concentration, thinking and mood; exercises for speech, swallowing and vision; and advice, exercises and medicines for bowel or bladder problems' },
+        { t: 'Anticoagulants are usually offered to people whose TIA was caused by a blood clot in the heart, often due to atrial fibrillation. [NHS]', full: 'Anticoagulants, which help to prevent blood clots, are usually offered to people whose transient ischaemic attack (TIA) was caused by a blood clot in the heart, often due to atrial fibrillation' }] }
     ],
     remember: [
-      'FAST is face, arms, speech and time to call 999.',
-      'An ischaemic stroke involves a blood clot blocking blood flow to the brain. A haemorrhagic stroke happens when a blood vessel bursts.',
-      'After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke.'
+      'A TIA is a warning sign of an increased risk of a full stroke, highest in the days and weeks after it.',
+      'Everyone with suspected acute stroke should have brain imaging without delay, before any specific stroke treatment.',
+      'If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop the anticoagulant immediately and reverse its effect as soon as possible.'
     ],
-    predict: { q: 'What does “time is brain” refer to in acute ischaemic stroke?', opts: ['Saving affected brain tissue that is still viable', 'Reducing the chance of a later stroke during recovery'], a: 0, step: 1, why: 'The penumbra is ischaemic brain tissue that is still viable in acute ischaemic stroke.', rows: [20, 23] },
-    explain: { q: 'What do the letters in FAST prompt you to notice or do?', check: ['Face weakness or drooping and difficulty smiling', 'Arm weakness or numbness that prevents lifting and keeping both arms raised', 'Slurred or confused-sounding speech', 'Time to call 999'], rows: [3] },
+    predict: { q: 'Someone\'s face drooped and their speech slurred, but it has all gone back to normal. Is the danger over?', opts: ['No, it is a warning sign of an increased risk of a full stroke', 'Yes, once the symptoms have gone the risk has passed', 'Yes, unless the same symptoms come back'], a: 0, step: 2, why: 'A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it.', rows: [35] },
     sources: [
       { t: 'Stroke, www.nhs.uk (updated ). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/' },
-      { t: 'Symptoms of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/symptoms/' },
-      { t: 'Diagnosing a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/diagnosis/' },
       { t: 'Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal. 2022. https://doi.org/10.1093/eurheartj/ehac684. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehac684' },
-      { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
+      { t: 'Symptoms of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/symptoms/' },
+      { t: 'Treatment - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/' },
       { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
+      { t: 'Diagnosing a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/diagnosis/' },
       { t: 'Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases. 2026. https://doi.org/10.3390/diseases14110414. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diseases14110414' },
       { t: 'Banda KJ, Chu H, Kang XL et al. Prevalence of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatrics. 2022. https://doi.org/10.1186/s12877-022-02960-5. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12877-022-02960-5' },
+      { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
       { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
     ],
-    must: ['Emergency treatment, including clot-busting and clot removal', 'Preventing another stroke: which medicine and why', 'Symptoms that go away (TIA)'],
+    must: ['Time limits for clot-busting and clot removal', 'Antiplatelets after a stroke that did not come from the heart', 'How fast someone with a TIA is seen'],
     gaps: [
-      { t: 'Distinguishing stroke from TIA, seizure, migraine and other mimics, and emergency action after symptoms resolve' },
-      { t: 'Localising brain injury, the effect of lesion site, and scoring severity' },
-      { t: 'Interpreting imaging and assessment for deterioration, swallowing difficulties and acute complications' },
-      { t: 'Specific acute treatments, eligibility and treatment windows' },
-      { t: 'Individualised prevention regimens, rehabilitation pathways and long-term follow-up' }
+      { t: 'The time window and dose for thrombolysis' },
+      { t: 'Calling 999 for a TIA (waiting for a second source for its 24-hour figure)' },
+      { t: 'Blood pressure targets after a bleed' },
+      { t: 'Reversing warfarin after a bleed' },
+      { t: 'What else can look like a stroke, such as a seizure or migraine' },
+      { t: 'Working out which part of the brain is affected, and scoring severity' },
+      { t: 'When to start aspirin if there was no thrombolysis' },
+      { t: 'The blood pressure needed before thrombolysis' },
+      { t: 'Antiplatelets after a stroke that did not come from the heart' },
+      { t: 'Screening for swallowing problems' },
+      { t: 'Who can have clot removal, and when' }
     ]
   },
   // built:Stroke:end
@@ -2837,9 +2883,10 @@ const STORIES = {
         more: [
         'Hypercapnic acidosis impairs diaphragmatic function in spontaneously breathing patients, through effects on afferent transmission by the vagal nerve [Morales-Quinteros 2019]',
         'Hypercapnia potentiates hypoxic pulmonary vasoconstriction, reducing intrapulmonary shunt and improving gas exchange in normal and diseased lungs [Morales-Quinteros 2019]'] },
-      { h: 'Is a normal saturation enough?', section: 'Investigations', rows: [35, 38], pts: [
+      { h: 'Is a normal saturation enough?', section: 'Investigations', rows: [35, 38, 42], pts: [
         'The diagnosis of obesity hypoventilation syndrome is often delayed because pulse oximetry is used alone, which neglects possible hypercapnia at onset, even without hypoxaemia [Orozco 2024]',
-        { t: 'In Guillain-Barré syndrome, respiratory muscle weakness can lead to respiratory failure. Pulse oximetry is rarely useful, because desaturation typically occurs late. Head lift and forced vital capacity are commonly used to assess patients. [Weiss 2025]', full: 'In Guillain-Barré syndrome, where respiratory muscle weakness can lead to respiratory failure, pulse oximetry is rarely useful, because desaturation typically occurs late; the ability to lift the head and forced vital capacity are commonly used to assess patients' }] },
+        { t: 'In Guillain-Barré syndrome, respiratory muscle weakness can lead to respiratory failure. Pulse oximetry is rarely useful, because desaturation typically occurs late. Head lift and forced vital capacity are commonly used to assess patients. [Weiss 2025]', full: 'In Guillain-Barré syndrome, where respiratory muscle weakness can lead to respiratory failure, pulse oximetry is rarely useful, because desaturation typically occurs late; the ability to lift the head and forced vital capacity are commonly used to assess patients' },
+        { t: 'In opioid-induced respiratory depression, extra oxygen may keep the oxygen saturation normal while breathing falls and carbon dioxide rises, so oximetry shows the problem late (more in the full wording). [Wen 2026]', full: 'In opioid-induced respiratory depression, which may develop after extubation and go unrecognised during intermittent postoperative observation, supplemental oxygen may preserve the oxygen saturation (SpO2) while minute ventilation falls and arterial carbon dioxide rises, because SpO2 reflects haemoglobin saturation, not ventilation, which delays detection of hypoventilation by oximetry' }] },
       { h: 'What does oxygen treat?', section: 'Management', rows: [13, 28, 30, 31, 49], pts: [
         'Oxygen is a treatment for hypoxaemia, not breathlessness, and supplemental oxygen does not improve dyspnoea and breathlessness in patients who are not hypoxaemic [Thille 2024]',
         'High-concentration oxygen therapy increases arterial carbon dioxide in patients with COPD, asthma, pneumonia, obesity and acute lung injury [Pilcher 2020]',
@@ -2868,6 +2915,7 @@ const STORIES = {
       { t: 'Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare. 2018. https://doi.org/10.3390/healthcare6040145. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/healthcare6040145' },
       { t: 'Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society. 2024. https://doi.org/10.1093/sleepadvances/zpae033. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/sleepadvances/zpae033' },
       { t: 'Weiss N, Marois C, Le Guennec L et al. Critical insights for intensivists on Guillain-Barré syndrome. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01464-w. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01464-w' },
+      { t: 'Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine. 2026. https://doi.org/10.3389/fmed.2026.1961833. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2026.1961833' },
       { t: 'Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine. 2020. https://doi.org/10.1186/s12890-020-1132-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12890-020-1132-z' },
       { t: 'Ovtcharenko N, Ho E, Alhazzani W et al. High-flow nasal cannula versus non-invasive ventilation for acute hypercapnic respiratory failure in adults: a systematic review and meta-analysis of randomized trials. Critical Care. 2022. https://doi.org/10.1186/s13054-022-04218-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13054-022-04218-3' }
     ],
@@ -2875,8 +2923,7 @@ const STORIES = {
     gaps: [
       { t: 'Blood gas definitions and thresholds for respiratory failure subtypes' },
       { t: 'Oxygen saturation targets, escalation criteria and settings for ventilatory support' },
-      { t: 'Treatment pathways for specific causes and follow-up' },
-      { t: 'How opioids affect breathing and the saturation' }
+      { t: 'Treatment pathways for specific causes and follow-up' }
     ]
   },
   // built:Respiratory failure:end
@@ -2898,9 +2945,12 @@ const STORIES = {
         { t: 'Presentations range widely, from an asymptomatic incidental finding to circulatory collapse and sudden death. [Leidi 2022]', full: 'PE, defined as the obstruction of a pulmonary artery, mostly resulting from thrombotic material dislodged from the lower limbs, has a wide variety of presentations, ranging from an asymptomatic incidental finding to circulatory collapse and sudden death' },
         'Symptoms of a pulmonary embolism include difficulty breathing that comes on suddenly, chest pain that is worse when breathing in, and coughing up blood [NHS]',
         { t: 'There may also be pain and swelling in the leg (usually the calf) or arm, and red, blue or darker skin, which is harder to see on black or brown skin. These are symptoms of a deep vein thrombosis (DVT). [NHS]', full: 'With a pulmonary embolism, you may also have pain and swelling in your leg (usually the calf) or arm, and the skin may become red, blue or darker than usual (harder to see on black or brown skin); these are symptoms of a blood clot, also called DVT (deep vein thrombosis)' }] },
-      { h: 'Which test comes first?', section: 'Investigations', rows: [11, 36], pts: [
+      { h: 'Which test comes first?', section: 'Investigations', rows: [11, 36, 73, 75, 79], pts: [
         'Diagnosis of PE often requires a sequential strategy combining a pre-test probability assessment, D-dimer measurement when indicated, and thoracic imaging [Leidi 2022]',
-        { t: 'CT angiography is more widely accessible than echocardiography and is often the first imaging used when assessing PE risk from right ventricular dysfunction. [Machanahalli 2022]', full: 'In risk stratifying PE based on right ventricular dysfunction, CT angiography (CTA) is more widely accessible than echocardiography (both are used) and is often the first imaging modality pursued' }] },
+        'In a patient with a low or intermediate clinical probability of pulmonary embolism (PE), a D-dimer below the threshold means PE is considered excluded and imaging can safely be withheld [van 2023]',
+        { t: 'CT angiography is more widely accessible than echocardiography and is often the first imaging used when assessing PE risk from right ventricular dysfunction. [Machanahalli 2022]', full: 'In risk stratifying PE based on right ventricular dysfunction, CT angiography (CTA) is more widely accessible than echocardiography (both are used) and is often the first imaging modality pursued' },
+        'In haemodynamically unstable patients in whom CTPA is not feasible or would delay treatment, transthoracic echocardiography is the initial test of choice [Lucki 2026]',
+        'The ECG changes of pulmonary embolism, such as sinus tachycardia, right bundle branch block, right axis deviation or the S1Q3T3 pattern, may be absent even in a massive embolism [Moroi 2024]'] },
       { h: 'Why can the heart fail?', section: 'Pathophysiology', rows: [24, 25, 27], pts: [
         { t: 'An abrupt rise in pulmonary artery pressure increases right ventricular afterload. The right ventricle dilates, the left ventricle underfills and coronary supply falls, so the right ventricle becomes ischaemic. [Machanahalli 2022]', full: 'In pulmonary embolism, the abrupt increase in pulmonary artery pressure increases right ventricular afterload and right ventricular tension; as afterload rises, the right ventricle dilates, the left ventricle underfills and coronary artery blood supply falls, resulting in decreased right ventricular perfusion and dysfunction from ischaemia' },
         { t: 'Hypoxia from the emboli worsens afterload further: it causes localised vasoconstriction by stimulating release of mediators such as serotonin, thromboxane and histamine. [Bryce 2019]', full: 'In acute pulmonary embolus, right ventricular afterload is further worsened when hypoxia induced by the emboli causes localised vasoconstriction by stimulating the release of vasoactive mediators such as serotonin, thromboxane and histamine' }],
@@ -2913,11 +2963,10 @@ const STORIES = {
         { t: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload. High concentrations are linked with clinical worsening in acute PE. [Machanahalli 2022]', full: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload, and numerous studies have linked high concentrations with clinical worsening in patients with acute pulmonary embolism' }],
         more: [
         { t: 'CT signs of right ventricular dysfunction include a raised right to left ventricle diameter ratio (cut-off 0.9 or 1.0), bowing of the septum, pulmonary artery enlargement, and contrast refluxing into the vena cava. [Leidi 2022]', full: 'CTPA signs of right ventricular dysfunction (RVD) include an elevated right ventricle to left ventricle end-diastolic diameter ratio (cut-off of 0.9 or 1.0), bowing of the interventricular septum, pulmonary artery enlargement, and retrograde reflux of contrast into the vena cava' }] },
-      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [42, 43, 44, 47, 49, 50, 52, 53, 55, 65, 66], pts: [
+      { h: 'Who needs the clot cleared fast?', section: 'Management', rows: [42, 43, 44, 47, 49, 50, 52, 53, 55, 65], pts: [
         { t: 'Systemic thrombolysis clears thrombus rapidly, improving haemodynamics more quickly than anticoagulation alone. Patients with major PE have a lower mortality rate, but the benefit in intermediate-risk PE is unclear. [Machanahalli 2022]', full: 'Systemic thrombolysis achieves rapid thrombus clearance, improving pulmonary pressure, right ventricular dysfunction and haemodynamics more quickly than anticoagulation alone; while patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear' },
         { t: 'If a GP suspects a PE, the person is sent to hospital, where an anticoagulant injection may be given before any test results. If tests confirm it, anticoagulant treatment starts, as tablets or injections. [NHS]', full: 'Someone a GP thinks has a pulmonary embolism is sent to hospital, where they may be given an injection of anticoagulant medicine before any test results; anticoagulants stop blood clots getting bigger and prevent new clots forming, and if tests confirm a pulmonary embolism, anticoagulant treatment starts, as tablets or injections depending on what is most suitable' }],
         more: [
-        'Recent major surgery, trauma and brain metastases, which can also bring on a pulmonary embolism, are absolute or relative contraindications to systemic thrombolysis [Patel 2026]',
         { t: 'In intermediate-risk PE the first choice is generally low-molecular-weight heparin or a direct oral anticoagulant. Intravenous unfractionated heparin may suit a patient on the verge of haemodynamic compromise. [Machanahalli 2022]', full: 'In intermediate-risk pulmonary embolism (PE), there are no clear recommendations on the anticoagulant of choice; the initial choice is generally between low-molecular-weight heparin and a direct oral anticoagulant, as these carry a lower risk of bleeding than unfractionated heparin, but a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin, as they might need fibrinolysis, catheter-based intervention or surgery' },
         { t: 'Inferior vena cava filters can be considered with recurrent PE despite therapeutic anticoagulation, limited cardiopulmonary reserve that could make another PE fatal, or contraindications to anticoagulation. [Machanahalli 2022]', full: 'In pulmonary embolism (PE), inferior vena cava (IVC) filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation, has limited cardiopulmonary reserve that can lead to death from a subsequent PE, or has contraindications to anticoagulation' },
         { t: 'Filters reduce the short-term risk of another PE but increase the long-run risk of deep vein thrombosis and have no impact on overall mortality. Retrieve them at the earliest when no longer necessary. [Machanahalli 2022]', full: 'Inferior vena cava (IVC) filters reduce the short-term risk of subsequent PE, according to a meta-analysis, but increase the risk of deep vein thrombosis in the long run and have no impact on overall mortality; they have their own complications, including filter thrombosis, IVC penetration, perforation, fracture or migration of the filter, device tilt and others, so it is important to retrieve them at the earliest when deemed no longer necessary' }],
@@ -2943,17 +2992,18 @@ const STORIES = {
       { t: 'Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11092533. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm11092533' },
       { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
       { t: 'Pulmonary embolism, www.nhs.uk (updated 2026-10-15). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/pulmonary-embolism/' },
+      { t: 'van Es N, Takada T, Kraaijpoel N et al. Diagnostic management of acute pulmonary embolism: a prediction model based on a patient data meta-analysis. European Heart Journal. 2023. https://doi.org/10.1093/eurheartj/ehad417. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehad417' },
       { t: 'Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina. 2022. https://doi.org/10.3390/medicina58091186. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina58091186' },
-      { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' },
-      { t: 'Patel S, Thulasidasan N, Booth CC et al. Outcomes of catheter intervention for acute pulmonary emboli in a tertiary United Kingdom centre with an established Pulmonary Embolism Response Team (PERT). CVIR Endovascular. 2026. https://doi.org/10.1186/s42155-026-00699-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s42155-026-00699-3' }
+      { t: 'Lucki M, Grygiel-Górniak B, Lucka E et al. Pulmonary Embolism in Antiphospholipid Syndrome (APS)—Where Are We and Where Are We Going?. International Journal of Molecular Sciences. 2026. https://doi.org/10.3390/ijms27020895. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms27020895' },
+      { t: 'Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine. 2024. https://doi.org/10.3390/jpm14090926. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm14090926' },
+      { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' }
     ],
     must: ['Who should not have thrombolysis', 'Which scan confirms a pulmonary embolism, and when a V/Q scan is used instead'],
     gaps: [
       { t: 'Which scan confirms a PE' },
       { t: 'The blood pressure cut-offs for high-risk PE' },
       { t: 'How to score PESI or the Wells score' },
-      { t: 'How long to give anticoagulation' },
-      { t: 'ECG changes in PE' }
+      { t: 'How long to give anticoagulation' }
     ]
   },
   // built:Pulmonary embolism:end
@@ -3051,7 +3101,8 @@ const STORIES = {
         { t: 'Tests may include spirometry, a chest X-ray and blood tests. [NHS]', full: 'Tests for COPD may include spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems' }],
         more: [
         { t: 'COPD is underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests and inconsistent terminology (more in the full wording). [Rodrigues 2021]', full: 'COPD prevalence is generally higher than estimated by health authorities, making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding' }] },
-      { h: 'Which inhaler, and who gets a steroid?', section: 'Management', rows: [15, 16, 22, 26, 27, 36], pts: [
+      { h: 'Which inhaler, and who gets a steroid?', section: 'Management', rows: [15, 16, 22, 26, 27, 36, 40], pts: [
+        'In COPD, stopping smoking is the most effective way to limit progression, with less breathlessness, fewer exacerbations, slower loss of lung function and fewer deaths [Khan 2023]',
         { t: 'Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms. [NHS]', full: 'Medicines offered for COPD symptoms may include inhalers containing medicines that help widen the airways (bronchodilators)' },
         'In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma [Quint 2023]',
         'When COPD and asthma are confirmed to coexist, drug treatment should predominantly follow asthma guidelines, that is, an inhaled corticosteroid should be prescribed [Quint 2023]',
@@ -3078,6 +3129,7 @@ const STORIES = {
     sources: [
       { t: 'Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14100979. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph14100979' },
       { t: 'Chronic obstructive pulmonary disease (COPD), www.nhs.uk (updated 2026-11-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/' },
+      { t: 'Khan KS, Jawaid S, Memon UA et al. Management of Chronic Obstructive Pulmonary Disease (COPD) Exacerbations in Hospitalized Patients From Admission to Discharge: A Comprehensive Review of Therapeutic Interventions. Cureus. 2023. https://doi.org/10.7759/cureus.43694. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.43694' },
       { t: 'Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine. 2023. https://doi.org/10.1038/s41533-023-00347-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41533-023-00347-6' },
       { t: 'Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine. 2022. https://doi.org/10.1177/02692163221079697. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/02692163221079697' },
       { t: 'Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13216350. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13216350' },
@@ -3090,7 +3142,6 @@ const STORIES = {
       { t: 'Which long-acting inhalers to start with' },
       { t: 'Pulmonary rehabilitation' },
       { t: 'Spirometry values used for diagnosis' },
-      { t: 'Stopping smoking' },
       { t: 'The spirometry pattern that shows airflow obstruction' },
       { t: 'Bronchodilators and antibiotics in a flare' }
     ]
@@ -3293,12 +3344,12 @@ const STORIES = {
         { t: 'Presentation varies with age, comorbidities and complexity. Examine to consider and rule out ischaemia/malperfusion of brain, viscera, organs, cord and limbs. [Yuan 2022]', full: 'The presentation of aortic dissection can vary with age, comorbidities and complexities. Physical and neurological examinations should consider and rule out other ischaemia and malperfusion, including in the brain, viscera, end organs, spinal cord and extremities' }] },
       { h: 'What tests can miss', section: 'Investigations', rows: [17], bridge: 'D-dimer is much higher in dissection than in other causes of chest pain such as acute coronary syndrome, though not pulmonary embolism.', pts: [
         { t: 'D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism. [Yao 2021]', full: 'D-dimer levels in acute aortic dissection are significantly higher than in other diseases where chest pain is prominent, such as acute coronary syndrome, with acute pulmonary embolism as the exception' }] },
-      { h: 'How it is treated', section: 'Management', rows: [21, 24, 31, 33, 35], pts: [
+      { h: 'How it is treated', section: 'Management', rows: [21, 22, 24, 31, 35], pts: [
         'In aortic dissection, an intravenous labetalol or esmolol infusion (preferred for its shorter half-life), with or without morphine, is usually considered first line to lower blood pressure [Kulkarni 2022]',
         'In aortic dissection, medicines that make the heart beat faster, such as nitroprusside and/or glyceryl trinitrate (GTN), are used only after beta blockade [Kulkarni 2022]',
         'Type A aortic dissection is generally considered a life-threatening condition that requires emergency open surgical repair [Yuan 2022]',
         'Type B aortic dissection is considered clinically to be complicated or uncomplicated, depending on high-risk features [Yuan 2022]',
-        'In uncomplicated type B aortic dissection, the treatment used traditionally is optimal medical therapy [Yuan 2022]'] }
+        { t: 'Surgery is preferred in type A, and in some type B, including a leak or threatened rupture cutting blood flow to internal organs. Medical management is the choice for acute uncomplicated type B and chronic dissections. [Kulkarni 2022]', full: 'Surgical treatment is preferred in type A aortic dissection, and in some type B dissections, including where there is evidence of a leak or impending rupture compromising blood flow to the visceral (internal) organs, whereas medical management is the treatment of choice for acute uncomplicated type B and chronic dissections' }] }
     ],
     remember: [
       'Stanford type A involves the ascending aorta. Type B involves the descending aorta.',
@@ -3310,7 +3361,7 @@ const STORIES = {
       { t: 'Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery. 2021. https://doi.org/10.1186/s13019-021-01726-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13019-021-01726-1' },
       { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' }
     ],
-    must: ['The scan that confirms it', 'What to avoid giving when it is suspected'],
+    must: ['The scan that confirms it', 'What to avoid giving when it is suspected', 'When to call 999'],
     gaps: [
       { t: 'How dissections that start in the arch without involving the ascending aorta are classified' },
       { t: 'First-line imaging and escalation pathways for suspected dissection' },
@@ -3325,8 +3376,9 @@ const STORIES = {
     status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers warning signs and emergency help, what blocks the artery, why a raised troponin is not enough on its own, hospital treatment and preventing another heart attack. The gaps list topics outside the agreed statements.',
     idea: 'A heart attack happens when blood flow to the heart is blocked. Prolonged lack of oxygen kills heart muscle cells.',
     steps: [
-      { h: 'What does it look like?', section: 'Presentation', rows: [3, 10, 21, 33], pts: [
-        { t: 'Myocardial infarction may have atypical symptoms or no symptoms at all. The symptoms linked with ischaemia are not specific for it, however long they last. [DeFilippis 2019]', full: 'Symptoms associated with myocardial ischaemia include, in various combinations, chest, upper-limb, mandibular or epigastric discomfort and dyspnoea or fatigue during exertion or at rest; regardless of duration these symptoms are not specific for myocardial ischaemia, and myocardial infarction may have atypical symptoms or no symptoms at all' }],
+      { h: 'What does it look like?', section: 'Presentation', rows: [3, 10, 21, 33, 39], pts: [
+        { t: 'Myocardial infarction may have atypical symptoms or no symptoms at all. The symptoms linked with ischaemia are not specific for it, however long they last. [DeFilippis 2019]', full: 'Symptoms associated with myocardial ischaemia include, in various combinations, chest, upper-limb, mandibular or epigastric discomfort and dyspnoea or fatigue during exertion or at rest; regardless of duration these symptoms are not specific for myocardial ischaemia, and myocardial infarction may have atypical symptoms or no symptoms at all' },
+        { t: 'Pericarditis pain is different: usually sharp or stabbing, worse on breathing in deeply, swallowing, coughing or lying down, and better when leaning forward (more in the full wording). [NHS]', full: 'Pericarditis is inflammation of the lining around the heart that causes chest pain, which usually feels sharp or stabbing, spreads to the shoulders, arms or tummy, gets worse on breathing in deeply, swallowing, coughing or lying down (especially on the left side) and gets better when leaning forward; it is not usually serious but can sometimes cause serious health problems' }],
         more: [
         { t: 'Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity. [NHS]', full: 'A heart attack is more likely in people who smoke, have high blood pressure or high cholesterol, have a close relative who has had a heart attack, have diabetes, or live with overweight or obesity' },
         'Cardiac arrest is when the heart stops suddenly and causes loss of consciousness; it is life-threatening but different to a heart attack, and needs different treatment [NHS]'],
@@ -3393,6 +3445,7 @@ const STORIES = {
     explain: { q: 'Why is a raised troponin not enough to diagnose a heart attack?', check: ['Troponin changes may also reflect non-ischaemic myocardial injury', 'Changes on serial measurements show that the injury is acute', 'Acute myocardial infarction also needs evidence of ischaemia'], rows: [8, 9, 59] },
     sources: [
       { t: 'DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation. 2019. https://doi.org/10.1161/CIRCULATIONAHA.119.040631. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1161/CIRCULATIONAHA.119.040631' },
+      { t: 'Pericarditis, www.nhs.uk (updated 2023-07-17). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/pericarditis/' },
       { t: 'Heart attack, www.nhs.uk (updated 2026-03-31). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/heart-attack/' },
       { t: 'Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm15010016. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm15010016' },
       { t: 'Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.30633. Licensed under CC BY 3.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.30633' },
@@ -3562,9 +3615,10 @@ const STORIES = {
           ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
           ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
           ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } },
-      { h: 'Treatment', section: 'Management', rows: [26, 28, 29, 30, 43], pts: [
+      { h: 'Treatment', section: 'Management', rows: [26, 28, 29, 30, 33, 43], pts: [
         'Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence [Borg 2023]',
         'Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is a guideline-recommended addition for people who have both type 2 diabetes and CKD [Borg 2023]',
+        { t: 'High potassium is managed by reviewing other medicines, moderating dietary potassium and considering bicarbonate for acidosis, diuretics for fluid overload or potassium binders, so kidney-protective medicines can continue. [Kog 2025]', full: 'Management of high potassium in CKD includes reviewing other medicines, moderating dietary potassium and considering bicarbonate for acidosis, diuretics for fluid overload or potassium binders, so that kidney-protective medicines can continue' },
         'Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis [Jourdain 2025]',
         'The benefit of the SGLT2 inhibitor dapagliflozin on kidney outcomes in CKD was present in people with and without diabetes [Borg 2023]',
         'High potassium in advanced CKD is made worse by medicines that slow progression, including ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists [Kog 2025]'] }
@@ -3580,8 +3634,8 @@ const STORIES = {
       { t: 'Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology. 2023. https://doi.org/10.1155/2023/9609266. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2023/9609266' },
       { t: 'Blood in urine, www.nhs.uk (updated 2026-09-25). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/blood-in-urine/' },
       { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' },
-      { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' },
-      { t: 'Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14248917. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14248917' }
+      { t: 'Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14248917. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm14248917' },
+      { t: 'Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01517-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-025-01517-0' }
     ],
     must: ['Slowing progression, medicines to stop, and when dialysis is urgent', 'Blood in the urine: ruling out other causes'],
     gaps: [
@@ -3624,6 +3678,8 @@ const STORIES = {
       { h: 'Treatment', section: 'Management', rows: [31, 45], pts: [
         'Anticoagulation is the cornerstone of deep vein thrombosis (DVT) treatment; if it is contraindicated, an inferior vena cava filter is an option, preferably a retrievable one [Zhang 2025]',
         'For venous thromboembolism, which includes DVT, direct oral anticoagulants are considered the first-line treatment for most patients [Bedrouni 2025]'] },
+      { h: 'Treating a DVT in pregnancy', section: 'Management', rows: [41], pts: [
+        { t: 'Low-molecular-weight heparin is the anticoagulant of choice, except with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta. [Bedrouni 2025]', full: 'For venous thromboembolism, including DVT, in pregnancy, low-molecular-weight heparin is the anticoagulant of choice, except in patients with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta' }] },
       { h: 'What can follow a DVT', section: 'Complications', rows: [3, 13, 22], pts: [
         'DVT can be very serious because blood clots can travel to the lungs, which is called a pulmonary embolism [NHS]',
         { t: 'Popliteal/femoral/iliac DVT embolises far more often than isolated below-knee calf DVT (peroneal, posterior/anterior tibial and muscular veins). [Kabashneh 2020]', full: 'A proximal DVT in the popliteal, femoral or iliac veins is far more likely to embolise than a distal DVT below the knee confined to the calf veins (peroneal, posterior, anterior tibial and muscular veins) without a proximal component' },

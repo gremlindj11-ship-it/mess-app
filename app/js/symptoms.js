@@ -75,20 +75,22 @@ const symText = (p) => { const h = ptT(p), src = h.match(SRC_TAIL); return src ?
 // points alone left Acute coronary syndrome off Chest pain, because its symptoms are in a table (23 Dec 2026).
 const symItems = (st) => [...(st.pts || []), ...(st.more || [])].map(symText).concat(st.table && Array.isArray(st.table.rows) ? st.table.rows.map(r => r.map(symText).join(': ')) : []);
 const SYM_NOT = /\bhay fever\b|\bwhen cold, anxious or stressed\b/gi, symHas = (re, t) => re.test(t.replace(SYM_NOT, ' ')); // the word is there, the symptom isn't
+// Each step's lines with the look-alike words already out, made once: every symptom is tried on every line (29 Dec 2026).
+const SYM_LINE = new WeakMap(), symLineOf = (st) => { let l = SYM_LINE.get(st); if (!l) SYM_LINE.set(st, l = symItems(st).map(t => [t, t.replace(SYM_NOT, ' ')])); return l; };
 const symShows = (st, t) => st.section === 'Presentation' && !SYM_HELP.test(t);
 const symStories = () => Object.keys(typeof STORIES !== 'undefined' ? STORIES : {}).filter(n => TOPICS.has(n) && topicReady(n) && Array.isArray(STORIES[n].steps)).sort((a, b) => a.localeCompare(b));
 // Conditions with a line that matches: { shows: [{ n, lines: [{ k, h, t }] }], also: [...] }. A condition is in one list only.
 function symFind(re) {
   const shows = [], also = [];
   for (const n of symStories()) { const a = [], b = [];
-    STORIES[n].steps.forEach((st, k) => symItems(st).forEach(t => { if (symHas(re, t)) (symShows(st, t) ? a : b).push({ k, h: st.h, t }); }));
+    STORIES[n].steps.forEach((st, k) => symLineOf(st).forEach(([t, c]) => { if (re.test(c)) (symShows(st, t) ? a : b).push({ k, h: st.h, t }); }));
     if (a.length) shows.push({ n, lines: a }); else if (b.length) also.push({ n, lines: b }); }
   return { shows, also };
 }
 // Stories that don't list their main symptoms yet: their own "not covered yet" list says so, or no symptom above is in how they show.
 let SYM_GAPS = null, SYM_HAVE = null;
 const symGaps = () => SYM_GAPS = SYM_GAPS || symStories().filter(n => (STORIES[n].gaps || []).some(g => /^the main symptoms|^symptoms of|^signs of/i.test(ptT(g)))
-  || !STORIES[n].steps.some(st => symItems(st).some(t => symShows(st, t) && SYMPTOMS.some(s => symHas(s.re, t)))));
+  || !STORIES[n].steps.some(st => symLineOf(st).some(([t, c]) => symShows(st, t) && SYMPTOMS.some(s => s.re.test(c)))));
 const symHave = () => SYM_HAVE = SYM_HAVE || SYMPTOMS.map(s => ({ s, c: symFind(s.re).shows.length })).filter(x => x.c); // only symptoms with something to show
 // Everyday words for the same thing count as one ("sore calf" is calf pain, "swollen limb" is a swollen leg), in any order, so the list
 // above doesn't need every way of saying it (23 Dec 2026).
