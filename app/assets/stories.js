@@ -715,7 +715,7 @@ const STORIES = {
       { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' },
       { t: 'Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings, www.gov.uk (updated 2023-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings' }
     ],
-    must: ['Signs in children and babies', 'What the team does in the first hour', 'How often antibiotics are reviewed'],
+    must: ['What the team does in the first hour', 'How often antibiotics are reviewed'],
     gaps: [
       { t: 'How soon to give antibiotics, and doses' },
       { t: 'How much fluid, and the blood pressure target' },
