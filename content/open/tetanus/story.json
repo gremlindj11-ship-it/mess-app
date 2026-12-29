@@ -1,0 +1,227 @@
+{
+  "topic": "Tetanus",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the toxin causes spasms, who is at risk, lockjaw, clinical diagnosis, emergency treatment, and protecting patients with tetanus-prone wounds.",
+  "not_covered": "The gaps list immunoglobulin doses, booster timing by age, and long-term recovery.",
+  "idea": "The toxin climbs the motor nerves and switches off the brakes. With nothing holding them back, the muscles lock and go into spasm, while the patient stays fully awake.",
+  "idea_rows": [
+    5,
+    12
+  ],
+  "predict": {
+    "q": "Someone has a stiff jaw and painful spasms, but doesn't remember a wound. Does that rule out tetanus?",
+    "opts": [
+      "Yes, it needs a dirty wound",
+      "No, sometimes there is no wound",
+      "Yes, unless they inject drugs"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "Tetanus may follow injecting drug use or abdominal surgery, and sometimes no wound is reported.",
+    "rows": [
+      4
+    ]
+  },
+  "explain": {
+    "q": "How do you recognise tetanus, and what do you do about it?",
+    "check": [
+      "A stiff jaw and painful spasms, in someone fully conscious",
+      "There may be no wound",
+      "It is an emergency that needs hospital treatment at once"
+    ],
+    "rows": [
+      11,
+      12,
+      4,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Lockjaw first of all, then stiffness and spasms: trouble swallowing, an arched back, a rigid abdomen."
+        },
+        {
+          "row": 11,
+          "short": "Fever, sweating and a fast heart go with it."
+        },
+        {
+          "row": 12,
+          "short": "They stay fully conscious."
+        },
+        {
+          "row": 4,
+          "short": "There may be no wound at all. Injecting drugs and abdominal surgery can cause it too."
+        },
+        {
+          "row": 15,
+          "short": "The diagnosis is mainly clinical."
+        },
+        {
+          "row": 18,
+          "short": "A negative wound test or a protective antibody level doesn't rule it out."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "It is an emergency. They need hospital treatment immediately."
+        },
+        {
+          "row": 16,
+          "short": "Don't wait for the lab, but take blood before giving immunoglobulin."
+        },
+        {
+          "row": 21,
+          "short": "Give intravenous immunoglobulin."
+        },
+        {
+          "row": 20,
+          "short": "Clean out the wound early, and give antibiotics that cover anaerobes."
+        },
+        {
+          "row": 22,
+          "short": "Benzodiazepines for the spasms, a quiet room, treatment for swings in pulse and blood pressure, and ventilation if needed."
+        },
+        {
+          "row": 14,
+          "short": "Suspected local tetanus is treated as tetanus too, not as a dirty wound."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Localised tetanus causes stiffness and spasms around the infected site only, and may become generalised."
+        },
+        {
+          "row": 17,
+          "short": "In tetanus, tissue is the best specimen; tissue or deep wound specimens are tested using culture and PCR."
+        },
+        {
+          "row": 23,
+          "short": "Give a reinforcing vaccine dose as soon as possible after treatment starts."
+        },
+        {
+          "row": 29,
+          "short": "Suspected cases must be reported, because tetanus is notifiable."
+        }
+      ]
+    },
+    {
+      "h": "What makes it dangerous?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Breathing can fail, and the pulse and blood pressure can become unstable."
+        }
+      ]
+    },
+    {
+      "h": "What about someone with a dirty wound, but no tetanus?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Prone to tetanus: punctures, such as a rusty nail through a boot, and wounds with something stuck in them."
+        },
+        {
+          "row": 9,
+          "short": "High risk: heavy soil or manure, or a lot of dead tissue."
+        },
+        {
+          "row": 25,
+          "short": "Clean every wound thoroughly. High-risk ones need the dead tissue cut away."
+        },
+        {
+          "row": 30,
+          "short": "Any tetanus-prone wound without a full vaccine course, or if unsure: a vaccine dose straight away, and tetanus immunoglobulin in a different site."
+        },
+        {
+          "row": 26,
+          "short": "For a high-risk wound, consider intramuscular tetanus immunoglobulin. That isn't the intravenous kind used for tetanus itself."
+        },
+        {
+          "row": 7,
+          "short": "Check their vaccines: an incomplete course makes it likelier."
+        }
+      ]
+    },
+    {
+      "h": "Why does it cause spasm?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Clostridium tetani lives without oxygen and makes a nerve toxin."
+        },
+        {
+          "row": 3,
+          "short": "Its spores are in soil, and get in through a wound."
+        },
+        {
+          "row": 5,
+          "short": "The toxin stops glycine and GABA being released, so nothing calms the motor nerves."
+        },
+        {
+          "row": 6,
+          "short": "Botulism is the opposite: the muscles go floppy."
+        },
+        {
+          "row": 28,
+          "short": "Full vaccination is the best prevention."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Tetanus",
+          "url": "https://www.nhs.uk/conditions/tetanus/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Tetanus is an emergency: hospital treatment is needed immediately.",
+    "The patient stays conscious.",
+    "Clean every wound thoroughly, and cut away dead tissue in a high-risk one."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      12
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Immunoglobulin doses"
+    },
+    {
+      "t": "Booster timing by age and last dose"
+    },
+    {
+      "t": "Recovery and rehabilitation"
+    }
+  ],
+  "trim": true
+}
