@@ -1,0 +1,24 @@
+/* Results table and ECG picture in a question (qdata.js), and the full-size ECG (ecgview.js). Loaded only when a question has one. */
+.qxt{width:100%;max-width:560px;border-collapse:collapse;margin:0 0 18px;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
+.qxt th,.qxt td{text-align:left;vertical-align:baseline;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);font-weight:400}
+.qxt tr>:last-child{padding-right:0}
+.qxt thead th{font-size:12px;color:var(--muted);padding-top:0}
+.qxt .qxv{white-space:nowrap}.qxt td small{font-size:12px;color:var(--muted)}
+.qxt .off .qxv{font-weight:600}
+.qxf{font-size:12px;font-weight:600;color:var(--bad);white-space:nowrap}
+.qxn{color:var(--muted);white-space:nowrap}
+.qxsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.qxe{margin:0 0 18px;max-width:760px}
+.qxe button{display:block;position:relative;width:100%;padding:0;border:1px solid var(--line);border-radius:var(--r-ctl);overflow:hidden;background:#fff;cursor:zoom-in}
+.qxe img{display:block;width:100%;height:auto}
+.qxe .lost{padding:28px 16px;cursor:pointer;color:var(--text);background:var(--surface);font:inherit}
+.qxbig{position:absolute;right:8px;bottom:8px;width:36px;height:36px;display:grid;place-items:center;border-radius:var(--r-ctl);background:#fff;color:#1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.qxe figcaption{margin-top:6px;line-height:1.4}.qxe figcaption small{font-size:12px}.qxw{margin:0 0 8px}
+.qtask{font:500 18px/1.4 Geist,sans-serif;margin:0 0 14px}
+.ecgv{position:fixed;inset:0;height:100dvh;z-index:400;display:flex;flex-direction:column;background:#fff;color:#1b1b1f}
+.ecgs{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;outline-offset:-4px}
+.ecgs img{position:absolute;left:50%;top:50%;max-width:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;pointer-events:none}
+.ecgb{display:flex;align-items:center;gap:6px;padding:6px max(10px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));border-top:1px solid #ddd}
+.ecgb small{flex:1;min-width:0;font-size:12px;line-height:1.3;color:#55555f}.ecgb small a{color:inherit}
+.ecgb button{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:var(--r-ctl);background:#f0f0f3;color:#1b1b1f}
+.ecgb button:disabled{opacity:.4}
