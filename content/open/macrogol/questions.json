@@ -1,0 +1,213 @@
+{
+ "topic": "Macrogol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "macr-sba-thick",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What must you check first?",
+   "stem": "An 83-year-old man in a care home has dysphagia after a stroke and drinks fluids thickened with a starch-based powder. He is constipated, and macrogol sachets are prescribed. A carer plans to stir the powder into his thickened juice. His kidney function is normal.",
+   "task": "What is the main danger of this plan?",
+   "options": [
+    {
+     "t": "The drink becomes thin and he may aspirate",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "The drink sets solid and blocks his bowel",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The mixture becomes thin and watery, not solid."
+    },
+    {
+     "t": "The laxative is absorbed and harms his liver",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Macrogol passes through the gut without being absorbed."
+    },
+    {
+     "t": "The laxative stops working and he is impacted",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "The known problem is loss of thickening, not loss of the laxative effect."
+    },
+    {
+     "t": "The starch raises his potassium level",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A high potassium is a possible side effect of macrogol, not of the starch."
+    }
+   ],
+   "idea": "A macrogol laxative can thin a starch-thickened drink, which may raise the risk of aspiration in dysphagia."
+  },
+  {
+   "id": "macr-sba-opioid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When do you use it?",
+   "stem": "A 52-year-old woman takes lactulose for long-term constipation. Her stools are now soft and regular, but she has troublesome bloating and wind. She drinks well and eats enough fibre. Examination is normal.",
+   "task": "What is the most suitable change to her treatment?",
+   "options": [
+    {
+     "t": "Switch to macrogol",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Increase the lactulose dose",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Bloating is reported more often with lactulose, and her stools are already soft."
+    },
+    {
+     "t": "Add ispaghula husk",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "Her stools are already soft; bloating is reported less often with macrogol."
+    },
+    {
+     "t": "Add loperamide",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Her problem is bloating, which is reported less often with macrogol."
+    },
+    {
+     "t": "Switch to senna",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "A stimulant is added if bulk-forming and osmotic laxatives are not effective."
+    }
+   ],
+   "idea": "Bloating, diarrhoea and loose stools are reported less often with macrogol than with lactulose."
+  },
+  {
+   "id": "macr-sba-potassium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What goes wrong?",
+   "stem": "A 77-year-old man with chronic kidney disease has taken macrogol daily for two weeks. He has new muscle weakness and a heart rate of 42 beats per minute. He has no vomiting. His bowels open once a day, and he drinks well.",
+   "task": "Which blood result would best explain his symptoms?",
+   "options": [
+    {
+     "t": "High potassium",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Low potassium",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "Weakness with a slow heartbeat fits a high potassium."
+    },
+    {
+     "t": "High calcium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+    },
+    {
+     "t": "Low sodium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the listed effect that causes weakness and a slow heartbeat."
+    },
+    {
+     "t": "Low magnesium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+    }
+   ],
+   "idea": "Macrogol can cause a high potassium, with muscle weakness and a slow heartbeat."
+  },
+  {
+   "id": "macr-sba-moa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How does it work?",
+   "stem": "A 29-year-old woman who is 20 weeks pregnant has hard, painful stools despite eating more fibre. Her pharmacist suggests macrogol. She is worried about it reaching her baby. She is otherwise well and takes only folic acid.",
+   "task": "Which fact about macrogol best answers her worry?",
+   "options": [
+    {
+     "t": "It passes through the gut unabsorbed",
+     "role": "key",
+     "rows": [
+      4,
+      15
+     ]
+    },
+    {
+     "t": "It is broken down by the liver",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "It is not absorbed or metabolised."
+    },
+    {
+     "t": "It stimulates the bowel muscle",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Stimulant laxatives such as senna are a different group."
+    },
+    {
+     "t": "It adds bulk like dietary fibre",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This describes a bulk-forming laxative."
+    },
+    {
+     "t": "It draws potassium into the bowel",
+     "role": "do not",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "It does not cause significant absorption of electrolytes, and any problem would be a high blood potassium."
+    }
+   ],
+   "idea": "Macrogol and its bound water pass through the gut without being absorbed, and it can be taken in pregnancy."
+  }
+ ]
+}
