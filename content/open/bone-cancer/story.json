@@ -1,0 +1,225 @@
+{
+  "topic": "Bone cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the main types of primary bone cancer, warning symptoms, X-ray and MRI, specialist biopsy, and treatment by type.",
+  "not_covered": "The gaps list survival figures, chemotherapy regimens, secondary bone cancer treatment and giant cell tumour.",
+  "idea": "Pain, a lump, or both. If you suspect bone cancer, refer before anyone takes a sample.",
+  "idea_rows": [
+    7,
+    22
+  ],
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Bone pain, above all at night, or a lump. Night pain is a red flag."
+        },
+        {
+          "row": 9,
+          "short": "Near a joint: stiff, or a limp."
+        },
+        {
+          "row": 10,
+          "short": "A squashed spinal cord, or other nerve symptoms, can be how it first shows. So can a break."
+        },
+        {
+          "row": 11,
+          "short": "A recent knock does not rule it out."
+        },
+        {
+          "row": 30,
+          "short": "Bone pain or tenderness, above all if worse at night or with a lump or weight loss? They should see a GP."
+        }
+      ]
+    },
+    {
+      "h": "Which tumour?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "In children: osteosarcoma or Ewing sarcoma."
+        },
+        {
+          "row": 4,
+          "short": "Osteosarcoma: near the end of a long bone, mostly around the knee."
+        },
+        {
+          "row": 6,
+          "short": "More likely after radiotherapy, with Paget's disease, or with Li-Fraumeni syndrome."
+        },
+        {
+          "row": 5,
+          "short": "Ewing sarcoma comes from a fused gene."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Chondrosarcoma is the most common in adults, and in older people."
+        }
+      ]
+    },
+    {
+      "h": "Did it start in the bone?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20,
+          "short": "In an older adult, spread from another cancer is likely. Look for it first: CT, a scan of the skeleton and a myeloma screen."
+        },
+        {
+          "row": 14,
+          "short": "A slow-growing chondrosarcoma can look just like a harmless cartilage lump."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "In adults, spread from breast, lung, kidney, thyroid or prostate is far more common."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "X-ray: bone destroyed, new bone, or swelling around it. Look further."
+        },
+        {
+          "row": 17,
+          "short": "Normal X-ray, but the pain stays? Urgent MRI, or refer."
+        },
+        {
+          "row": 22,
+          "short": "They should go to a bone sarcoma centre before any biopsy. A bad biopsy can spoil the treatment."
+        },
+        {
+          "row": 21,
+          "short": "The biopsy should be done there, with the surgeons."
+        },
+        {
+          "row": 18,
+          "short": "Confirmed? They should have a CT of the chest."
+        },
+        {
+          "row": 19,
+          "short": "No blood test is specific to it."
+        }
+      ]
+    },
+    {
+      "h": "How is it treated?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Osteosarcoma: chemotherapy, surgery, then more chemotherapy."
+        },
+        {
+          "row": 25,
+          "short": "Ewing sarcoma: chemotherapy, with surgery, radiotherapy or both."
+        },
+        {
+          "row": 24,
+          "short": "Chondrosarcoma: surgery. Chemotherapy only for some types."
+        },
+        {
+          "row": 27,
+          "short": "Bone broken, or about to? Splint it and treat the pain. It should not be fixed inside until you know what it is."
+        }
+      ]
+    },
+    {
+      "h": "What comes later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Osteosarcoma in the lungs: taking it out, if possible, may help people live longer."
+        },
+        {
+          "row": 28,
+          "short": "Survivors can get a second cancer."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bone cancer",
+          "url": "https://www.nhs.uk/conditions/bone-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A recent knock does not rule it out.",
+    "Refer first, biopsy after.",
+    "Confirmed? CT the chest."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Survival by type and stage"
+    },
+    {
+      "t": "Names and doses of chemotherapy regimens"
+    },
+    {
+      "t": "Treatment of cancer that has spread to bone from elsewhere"
+    },
+    {
+      "t": "Giant cell tumour of bone"
+    },
+    {
+      "t": "What to do first for a squashed spinal cord: see Spinal cord compression"
+    }
+  ],
+  "predict": {
+    "q": "Bone pain won't go away, but the X-ray is normal. Reassure them?",
+    "opts": [
+      "Yes, an X-ray rules out cancer",
+      "Yes, if they had a recent knock",
+      "No, get an urgent MRI or refer"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "A normal X-ray doesn't rule out bone cancer. Pain that stays needs an urgent MRI, or referral to a bone sarcoma centre.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Bone pain that stays, with a normal X-ray. What do you do?",
+    "check": [
+      "A normal X-ray does not rule out bone cancer",
+      "Urgent MRI, or refer to a bone sarcoma centre"
+    ],
+    "rows": [
+      17
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      22
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}
