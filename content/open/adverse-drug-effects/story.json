@@ -1,0 +1,204 @@
+{
+  "topic": "Adverse drug effects",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers the types of reaction, what to do about each, who is at risk, and prescribing cascades. Much of it comes from one review of older people.",
+  "not_covered": "The gaps list what no open source covered.",
+  "idea": "Some reactions are a drug's normal effect going too far. Others have nothing to do with it. Knowing which one you have tells you what to do.",
+  "idea_rows": [
+    14,
+    3,
+    17,
+    19
+  ],
+  "predict": {
+    "q": "Someone on a long-term antipsychotic develops stiffness and a tremor. A colleague suggests an anti-Parkinson drug. What do you ask first?",
+    "opts": [
+      "Which anti-Parkinson drug is best?",
+      "Is it just their age?",
+      "Could the antipsychotic be causing it?"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Giving an extra drug for a side effect mistaken for a new condition is a prescribing cascade, and this is a typical one.",
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "explain": {
+    "q": "What is a prescribing cascade, and how do you avoid one?",
+    "check": [
+      "An extra medicine is given for a reaction that was mistaken for a new condition",
+      "Treat a new symptom as a possible drug reaction",
+      "Review every medicine, including herbal and over-the-counter ones"
+    ],
+    "rows": [
+      9,
+      8,
+      11
+    ]
+  },
+  "steps": [
+    {
+      "h": "What are the main types?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Type A reactions can be predicted from how the drug works. They make up most side effects."
+        },
+        {
+          "row": 16,
+          "short": "Examples: a postural drop with blood pressure tablets, slow breathing with opioids, bleeding with warfarin."
+        },
+        {
+          "row": 3,
+          "short": "Type B reactions are unrelated to the drug's effect or its dose."
+        },
+        {
+          "row": 18,
+          "short": "They are uncommon but more often fatal, such as anaphylaxis to penicillin."
+        },
+        {
+          "row": 13,
+          "short": "Allergic or non-allergic mechanisms cause them."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Type A reactions are pharmacologically predictable, and make up most side effects (figure in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What about the other letters?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 20,
+          "short": "C, chronic: builds up with the cumulative dose, such as adrenal suppression from corticosteroids."
+        },
+        {
+          "row": 21,
+          "short": "D, delayed: such as tardive dyskinesia."
+        },
+        {
+          "row": 22,
+          "short": "E, end of treatment: such as withdrawal from opiates, or cardiac ischaemia after stopping a beta-blocker."
+        },
+        {
+          "row": 24,
+          "short": "F, failure: such as the pill not working because of an enzyme inducer."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The extended types: C (cumulative dose), D (timing), E (withdrawal) and F (failure of treatment)."
+        }
+      ]
+    },
+    {
+      "h": "What do you do about it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Type A: lower the dose, stop the drug if necessary, and look at what else they take."
+        },
+        {
+          "row": 19,
+          "short": "Type B: stop the drug, and avoid it in the future."
+        },
+        {
+          "row": 23,
+          "short": "Type E: withdraw the drug slowly, or start it again."
+        },
+        {
+          "row": 12,
+          "short": "Patients, carers and staff can all report a suspected side effect on a Yellow Card."
+        }
+      ]
+    },
+    {
+      "h": "Who gets them?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In older adults, the most relevant age-related factor is polypharmacy."
+        },
+        {
+          "row": 15,
+          "short": "Antiplatelets, diuretics, NSAIDs and anticoagulants caused much of the preventable harm that led to admission."
+        },
+        {
+          "row": 7,
+          "short": "Preventable reactions were often linked to prescribing problems, low adherence and too little monitoring."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "In a review of preventable drug-related admissions, 51% involved four groups: antiplatelets, diuretics, NSAIDs and anticoagulants."
+        }
+      ]
+    },
+    {
+      "h": "What is a prescribing cascade?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "An extra medicine is prescribed for a reaction that was mistaken for a new condition."
+        },
+        {
+          "row": 10,
+          "short": "A typical one: an anti-Parkinson drug for movement symptoms caused by a long-term antipsychotic."
+        },
+        {
+          "row": 8,
+          "short": "In older people on many medicines, increase new drugs slowly, and suspect a drug when a new symptom appears."
+        },
+        {
+          "row": 11,
+          "short": "Before adding a drug, review everything, including herbal and over-the-counter medicines and past reactions."
+        }
+      ],
+      "bridge": "More medicines bring more reactions, and a missed reaction can bring yet another medicine."
+    }
+  ],
+  "remember": [
+    "New symptom? Check the drug chart first.",
+    "Type A: lower the dose. Type B: stop and avoid.",
+    "Report it on a Yellow Card."
+  ],
+  "remember_rows": [
+    [
+      8,
+      9
+    ],
+    [
+      17,
+      19
+    ],
+    [
+      12
+    ]
+  ],
+  "moves": [
+    {
+      "move": "comparison",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What to report on a Yellow Card for new medicines, older medicines and children"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,228 @@
+{
+  "topic": "Chronic glaucoma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary open-angle glaucoma: what it is, why it is silent, how it is found, laser, eye drops and surgery, and the emergency that it must not be confused with.",
+  "not_covered": "The gaps list driving, pressure thresholds and the pattern of field loss.",
+  "idea": "The optic nerve is damaged slowly, and it can't be cured. Eye pressure is the one risk factor you can change.",
+  "idea_rows": [
+    2,
+    15,
+    16
+  ],
+  "steps": [
+    {
+      "h": "Is it the emergency kind?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Sudden bad eye pain, a red eye, blurred vision, vomiting or headache: call an ambulance or go to A&E."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Glaucoma",
+          "url": "https://www.nhs.uk/conditions/glaucoma/"
+        }
+      ]
+    },
+    {
+      "h": "Why does nobody notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "There are usually no symptoms. It creeps up over years, and most people don't know."
+        },
+        {
+          "row": 11,
+          "short": "It is usually picked up at a routine eye test."
+        },
+        {
+          "row": 9,
+          "short": "Both eyes are usually affected, though one may be worse."
+        },
+        {
+          "row": 4,
+          "short": "More likely with a close relative who has it, a Black African, Caribbean or Asian background, short sight or diabetes."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Long-term steroids can cause it too."
+        }
+      ]
+    },
+    {
+      "h": "What is going wrong?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Fluid can't drain through its mesh, so pressure builds and nerve cells die."
+        },
+        {
+          "row": 7,
+          "short": "Sometimes the pressure is normal, and the nerve is still damaged."
+        },
+        {
+          "row": 3,
+          "short": "This is the open-angle type, the most common."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "As nerve fibres die, the optic disc looks hollowed out (cupping)."
+        }
+      ]
+    },
+    {
+      "h": "Who confirms it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Refer to an ophthalmologist for more tests."
+        },
+        {
+          "row": 32,
+          "short": "They look at the disc, scan the nerve and test the visual field."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "They look at the disc, scan the nerve and test the visual field."
+        }
+      ]
+    },
+    {
+      "h": "Lower the pressure",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Laser is an effective, safe alternative to drops. The trial's researchers said to offer it first."
+        },
+        {
+          "row": 19,
+          "short": "Latanoprost drops help fluid drain out."
+        },
+        {
+          "row": 22,
+          "short": "Beta-blocker drops make less fluid."
+        },
+        {
+          "row": 23,
+          "short": "Timolol may not suit asthma, COPD, heart failure, or a slow or irregular heartbeat."
+        },
+        {
+          "row": 26,
+          "short": "If it is advanced or won't settle: surgery, such as a trabeculectomy."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Drops like latanoprost lower the pressure most."
+        },
+        {
+          "row": 21,
+          "short": "Latanoprost can sting, and slowly change eye colour."
+        },
+        {
+          "row": 24,
+          "short": "Beta-blocker drops can tighten the airways and slow the heart."
+        }
+      ]
+    },
+    {
+      "h": "Keep them seeing",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Treatment slows it, but can't cure it."
+        },
+        {
+          "row": 27,
+          "short": "They need regular check-ups, and it is important not to miss them."
+        },
+        {
+          "row": 28,
+          "short": "Worldwide, it is the leading cause of blindness that can't be reversed."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Lower the pressure to slow the damage.",
+    "Timolol drops: ask about asthma and the heart.",
+    "Sudden pain, red eye, vomiting: call an ambulance or go to A&E."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which part of the visual field is lost first"
+    },
+    {
+      "t": "What pressure leads to referral or treatment"
+    },
+    {
+      "t": "When glaucoma must be reported to the driving authority"
+    },
+    {
+      "t": "How often follow-up is needed"
+    },
+    {
+      "t": "What is offered first in the UK"
+    }
+  ],
+  "predict": {
+    "q": "Someone with asthma has chronic glaucoma. Timolol drops lower the pressure. Fine to give?",
+    "opts": [
+      "Yes, eye drops can't affect the lungs",
+      "Careful, timolol may not suit asthma",
+      "Yes, if the eye is red"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Timolol drops may not be suitable for people with asthma, COPD, heart failure, or a slow or irregular heartbeat.",
+    "rows": [
+      23
+    ]
+  },
+  "explain": {
+    "q": "Who may timolol eye drops not suit?",
+    "check": [
+      "Asthma or COPD",
+      "A slow or irregular heartbeat",
+      "Heart failure"
+    ],
+    "rows": [
+      23
+    ]
+  },
+  "remember_rows": [
+    [
+      15,
+      16
+    ],
+    [
+      23
+    ],
+    [
+      29
+    ]
+  ],
+  "trim": true
+}

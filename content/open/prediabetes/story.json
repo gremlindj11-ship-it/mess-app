@@ -1,0 +1,231 @@
+{
+  "topic": "Prediabetes",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what prediabetes is, why glucose rises, how it is found, how it differs from type 2 diabetes, and what lowers the risk.",
+  "not_covered": "The gaps list how often to repeat tests, when metformin is offered in the UK and tests that can mislead.",
+  "idea": "The blood glucose is above normal, but not in the diabetes range. Even so, some of the beta cells have already gone.",
+  "idea_rows": [
+    2,
+    4
+  ],
+  "predict": {
+    "q": "Someone has just been told they have prediabetes, and they feel fine. What do you tell them about type 2 diabetes?",
+    "opts": [
+      "It will come whatever they do",
+      "They already have it",
+      "It can be prevented or delayed"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "The risk is high, but weight, diet and activity can all be changed to prevent or delay it.",
+    "rows": [
+      5,
+      7
+    ]
+  },
+  "explain": {
+    "q": "Someone with prediabetes asks if there is any point in changing anything. What do you say?",
+    "check": [
+      "The risk of type 2 diabetes is high",
+      "Weight, diet and activity can prevent or delay it",
+      "They may be able to join the NHS Diabetes Prevention Programme"
+    ],
+    "rows": [
+      5,
+      7,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Blood glucose above normal, but not high enough to be diabetes. Also called non-diabetic hyperglycaemia."
+        },
+        {
+          "row": 4,
+          "short": "Some beta cells are already lost, and the tissues respond poorly to insulin."
+        },
+        {
+          "row": 3,
+          "short": "When the beta cells can't keep up, the glucose rises."
+        },
+        {
+          "row": 6,
+          "short": "Weight is the main risk you can change. Age, family history and ethnicity you can't."
+        },
+        {
+          "row": 8,
+          "short": "Steroids can push glucose up too."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Most people have no symptoms, so it is found on a blood test."
+        },
+        {
+          "row": 10,
+          "short": "Thirst, passing more urine, tiredness and weight loss point to type 2 diabetes itself."
+        },
+        {
+          "row": 11,
+          "short": "It is defined by the HbA1c or the fasting glucose."
+        },
+        {
+          "row": 13,
+          "short": "Some are found in routine care."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "NHS Health Checks should include a diabetes risk assessment or filter, which should lead onto blood testing for those identified at risk."
+        },
+        {
+          "row": 14,
+          "short": "For the NHS Diabetes Prevention Programme, non-diabetic hyperglycaemia is defined as an HbA1c of 6.0 to 6.4% or a fasting plasma glucose of 5.5 to 6.9 mmol/l."
+        },
+        {
+          "row": 20,
+          "short": "Primary care can support the Diabetes Prevention Programme by keeping an up-to-date register of people with non-diabetic hyperglycaemia."
+        }
+      ]
+    },
+    {
+      "h": "How do you lower the risk?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Weight, diet and activity are the targets."
+        },
+        {
+          "row": 17,
+          "short": "They may be able to join the NHS Diabetes Prevention Programme, which has been shown to help."
+        },
+        {
+          "row": 27,
+          "short": "People who have had gestational diabetes can get help from it too."
+        },
+        {
+          "row": 21,
+          "short": "Metformin delayed or prevented diabetes in a large trial."
+        },
+        {
+          "row": 22,
+          "short": "It lowers glucose without raising the risk of hypos or weight gain."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "The higher risk of type 2 diabetes in people with prediabetes can be reduced through lifestyle changes."
+        },
+        {
+          "row": 18,
+          "short": "People already diagnosed with type 2 diabetes are not eligible."
+        },
+        {
+          "row": 19,
+          "short": "Its core goals are a healthy weight and meeting dietary and physical activity recommendations."
+        }
+      ]
+    },
+    {
+      "h": "What can it lead to?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Type 2 diabetes, above all."
+        },
+        {
+          "row": 23,
+          "short": "It is also linked with heart disease, stroke, kidney disease, cancer and dementia."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "The link between prediabetes and death from any cause is stronger when prediabetes is defined by impaired glucose tolerance than when it is defined by HbA1c."
+        },
+        {
+          "row": 25,
+          "short": "Prediabetes means a higher risk of getting diabetes in the future."
+        },
+        {
+          "row": 26,
+          "short": "Patients prescribed high-intensity statins must be monitored for the onset of diabetes, especially with prediabetes."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Diabetes",
+          "url": "https://www.nhs.uk/conditions/diabetes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Prediabetes is above normal, but not yet diabetes.",
+    "Weight, diet and activity can prevent or delay type 2 diabetes.",
+    "After gestational diabetes, the prevention programme can help too."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      7
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often to repeat the blood test"
+    },
+    {
+      "t": "When metformin is offered in the UK"
+    },
+    {
+      "t": "Conditions that make HbA1c misleading"
+    },
+    {
+      "t": "The role of weight-loss medicines"
+    },
+    {
+      "t": "How soon to test someone with symptoms of diabetes, see type 2 diabetes"
+    },
+    {
+      "t": "How often to repeat the blood test"
+    },
+    {
+      "t": "When metformin is offered in the UK"
+    },
+    {
+      "t": "Conditions that make HbA1c misleading"
+    },
+    {
+      "t": "The role of weight-loss medicines"
+    }
+  ],
+  "trim": true
+}
