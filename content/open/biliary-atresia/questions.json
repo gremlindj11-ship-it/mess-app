@@ -1,0 +1,272 @@
+{
+ "topic": "Biliary atresia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ba-sba-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it conjugated?",
+   "stem": "A 4-week-old girl is still jaundiced. She was born at term, is exclusively breastfed and is feeding well. Her mother says her nappies are stained dark yellow and her stools have become pale and creamy. She is alert, with a liver edge palpable 3 cm below the costal margin.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent conjugated bilirubin test",
+     "role": "key",
+     "rows": [
+      12,
+      15
+     ]
+    },
+    {
+     "t": "Reassurance about breast milk jaundice",
+     "role": "do not",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Most prolonged jaundice is benign, but pale stools and dark urine need prompt assessment."
+    },
+    {
+     "t": "Phototherapy without further tests",
+     "role": "do not",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "Pale stools suggest cholestasis, so the cause has to be found."
+    },
+    {
+     "t": "Change from breast to formula milk",
+     "role": "do not",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "Feeding does not explain pale stools with dark urine."
+    },
+    {
+     "t": "Review once her weight has been tracked",
+     "role": "do not",
+     "rows": [
+      9,
+      26
+     ],
+     "why": "Poor weight gain is subtle early on, and outcomes worsen with delay."
+    }
+   ],
+   "idea": "Persistent jaundice with pale stools or conjugated hyperbilirubinaemia needs prompt assessment for biliary atresia."
+  },
+  {
+   "id": "ba-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the bile ducts",
+   "stem": "A 5-week-old boy has conjugated hyperbilirubinaemia, raised gamma-GT and persistently white stools. Fasting ultrasound at a specialist centre shows a normal gallbladder, no triangular cord sign and no dilated bile ducts. Tests for infection and metabolic disease are negative.",
+   "task": "How should this ultrasound result be interpreted?",
+   "options": [
+    {
+     "t": "Biliary atresia is still possible",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Biliary atresia has been excluded",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "A normal gallbladder or absent cord sign does not rule it out, particularly early on."
+    },
+    {
+     "t": "A choledochal cyst is most likely",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This would be suggested by dilated ducts inside the liver."
+    },
+    {
+     "t": "Benign newborn jaundice is confirmed",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "White stools and conjugated bilirubin point to cholestasis."
+    },
+    {
+     "t": "Established cirrhosis is most likely",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      11
+     ],
+     "why": "This develops some months after birth, and the scan does not show it."
+    }
+   ],
+   "idea": "A normal gallbladder or no triangular cord sign on ultrasound does not rule out biliary atresia, particularly in its earliest stages."
+  },
+  {
+   "id": "ba-sba-kasai",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Restore the flow",
+   "stem": "A 6-week-old girl has conjugated jaundice and white stools. Ultrasound shows a tiny, irregular gallbladder and a triangular cord sign. At operation, a cholangiogram shows no open bile ducts outside the liver. Her liver is not cirrhotic.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Kasai portoenterostomy",
+     "role": "key",
+     "rows": [
+      24,
+      21,
+      26
+     ]
+    },
+    {
+     "t": "Primary liver transplantation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "This is usually for failure of bile drainage or later complications."
+    },
+    {
+     "t": "Endoscopic biliary stenting",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      24
+     ],
+     "why": "The ducts are obliterated, so there is no channel to stent."
+    },
+    {
+     "t": "Removal of the gallbladder alone",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      25
+     ],
+     "why": "This would not let bile leave the liver."
+    },
+    {
+     "t": "Long-term intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Antibiotics treat cholangitis; they do not restore bile flow."
+    }
+   ],
+   "idea": "Kasai portoenterostomy is the primary treatment to restore bile flow in biliary atresia."
+  },
+  {
+   "id": "ba-sba-chol",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After the Kasai",
+   "stem": "A 7-month-old boy had a Kasai portoenterostomy at 7 weeks and his jaundice cleared. He now has a temperature of 39.1°C, is irritable and is yellow again. His stools have become pale since yesterday. His chest is clear and his urine dipstick shows bilirubin only.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Intravenous broad-spectrum antibiotics",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Paracetamol and review next day",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Fever, pale stools and worsening jaundice after this operation need urgent treatment."
+    },
+    {
+     "t": "Oral antibiotics for two weeks",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "The treatment is urgent and intravenous."
+    },
+    {
+     "t": "Emergency liver transplantation",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is considered for recurrent cholangitis or other complications, not a first episode."
+    },
+    {
+     "t": "A repeat Kasai portoenterostomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "The infection has to be treated first, and his bile was draining before it."
+    }
+   ],
+   "idea": "Cholangitis after a Kasai operation causes fever, pale stools and worsening jaundice, and needs urgent intravenous broad-spectrum antibiotics."
+  },
+  {
+   "id": "ba-sba-cyst",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Find the bile ducts",
+   "stem": "A 6-week-old girl has conjugated jaundice and intermittently pale stools. Ultrasound shows a cystic swelling at the porta hepatis that joins widely dilated bile ducts inside the liver. Her gallbladder looks normal. Liver enzymes are raised and infection tests are negative.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Obstructed choledochal cyst",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Biliary atresia",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      2
+     ],
+     "why": "Dilated ducts inside the liver make this highly unlikely."
+    },
+    {
+     "t": "Alagille syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is a medical cause of cholestasis and does not dilate the ducts."
+    },
+    {
+     "t": "Neonatal hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is a disease of the liver tissue, not an obstruction of large ducts."
+    },
+    {
+     "t": "Progressive familial cholestasis",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is a medical cause of cholestasis without a cyst."
+    }
+   ],
+   "idea": "Dilated bile ducts inside the liver make biliary atresia highly unlikely, and suggest an obstructed choledochal cyst or inspissated bile syndrome."
+  }
+ ]
+}
