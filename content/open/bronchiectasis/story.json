@@ -1,0 +1,226 @@
+{
+  "trim": true,
+  "topic": "Bronchiectasis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the vicious cycle, causes, typical picture, CT diagnosis, tests for the cause, airway clearance, exacerbations, Pseudomonas, long-term antibiotics, macrolide safety and haemoptysis.",
+  "not_covered": "The gaps list antibiotic choices and course lengths, clubbing, vaccination and surgery.",
+  "idea": "The airways are stretched and can't clear mucus. Germs settle in it, and the inflammation stretches the airways more.",
+  "idea_rows": [
+    3,
+    4
+  ],
+  "steps": [
+    {
+      "h": "Asthma that never quite fits",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A long-term cough with thick, coloured sputum, and one chest infection after another."
+        },
+        {
+          "row": 8,
+          "short": "It is often labelled asthma, COPD or bronchitis, because the symptoms overlap."
+        },
+        {
+          "row": 9,
+          "short": "Suspect it when someone with that label keeps flaring, or keeps coughing pus despite good treatment."
+        },
+        {
+          "row": 7,
+          "short": "Wheeze, breathlessness, crackles, chest pain and coughing up blood can happen too."
+        }
+      ]
+    },
+    {
+      "h": "The vicious cycle",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Widened airways, poor clearance, infection and inflammation keep feeding each other."
+        },
+        {
+          "row": 5,
+          "short": "Possible causes: a bad infection (pneumonia, tuberculosis, measles, whooping cough), an immune problem, rheumatoid arthritis or bowel disease."
+        }
+      ]
+    },
+    {
+      "h": "Prove it, then ask why",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "High-resolution CT shows the widened airways."
+        },
+        {
+          "row": 12,
+          "short": "Spirometry can't make the diagnosis. It may be normal, obstructive, restrictive or mixed."
+        },
+        {
+          "row": 11,
+          "short": "Then everyone should have a full blood count, immunoglobulins, electrophoresis, aspergillus serology and sputum culture, including non-tuberculous mycobacteria."
+        },
+        {
+          "row": 13,
+          "short": "Non-tuberculous mycobacteria are missed unless you ask the lab to look."
+        }
+      ]
+    },
+    {
+      "h": "Every day",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Teach airway clearance."
+        },
+        {
+          "row": 15,
+          "short": "If that isn't enough, a medicine to loosen mucus may help."
+        },
+        {
+          "row": 16,
+          "short": "Breathless or can't exercise: pulmonary rehabilitation."
+        },
+        {
+          "row": 17,
+          "short": "Long-term inhaled steroids are not suggested, unless they have asthma or COPD too."
+        }
+      ]
+    },
+    {
+      "h": "When it flares",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Take sputum first, then give antibiotics guided by past results and how bad it is."
+        },
+        {
+          "row": 20,
+          "short": "Feeling stable but the culture is positive? That alone should not lead to antibiotics."
+        },
+        {
+          "row": 25,
+          "short": "Flares keep coming despite good care: offer long-term macrolides."
+        },
+        {
+          "row": 26,
+          "short": "First, send sputum for non-tuberculous mycobacteria. A macrolide alone can lead to resistance."
+        },
+        {
+          "row": 27,
+          "short": "And do an ECG, because macrolides can prolong the QT."
+        },
+        {
+          "row": 24,
+          "short": "High risk and chronic Pseudomonas: long-term inhaled antibiotics."
+        }
+      ]
+    },
+    {
+      "h": "Danger signs",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 30,
+          "short": "More than a few streaks, or severe difficulty breathing: ambulance or A&E."
+        },
+        {
+          "row": 31,
+          "short": "A few streaks, or a cough quickly getting worse: urgent GP appointment."
+        },
+        {
+          "row": 22,
+          "short": "Pseudomonas: repeat the culture and call secondary care at once. Never wait and see."
+        },
+        {
+          "row": 23,
+          "short": "It predicts a poor outcome."
+        },
+        {
+          "row": 28,
+          "short": "Coughing up blood is a red flag. New? Chest X-ray and secondary care."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bronchiectasis",
+          "url": "https://www.nhs.uk/conditions/bronchiectasis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Asthma or COPD that never fits: think of bronchiectasis.",
+    "CT makes the diagnosis.",
+    "Clear the chest every day, and save antibiotics for flares."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic choices and course lengths"
+    },
+    {
+      "t": "Clubbing as a sign"
+    },
+    {
+      "t": "Vaccination"
+    },
+    {
+      "t": "When surgery or transplant is considered"
+    },
+    {
+      "t": "What to do about a steroid inhaler they already take"
+    }
+  ],
+  "predict": {
+    "q": "Someone with bronchiectasis feels no worse than usual, but the sputum grows a common bacterium. Antibiotics?",
+    "opts": [
+      "No, not for a positive culture alone",
+      "Yes, any growth needs treating",
+      "Yes, for life"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "If symptoms haven't got worse, a positive culture alone should not lead to antibiotics. Pseudomonas is the one never to sit on.",
+    "rows": [
+      20,
+      22
+    ]
+  },
+  "explain": {
+    "q": "When does a positive sputum culture in bronchiectasis need action?",
+    "check": [
+      "Not alone, if symptoms are stable",
+      "Always act on Pseudomonas: repeat it and call secondary care",
+      "In a flare, take sputum first, then antibiotics"
+    ],
+    "rows": [
+      20,
+      22,
+      19
+    ]
+  },
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      10
+    ],
+    [
+      14,
+      20
+    ]
+  ]
+}

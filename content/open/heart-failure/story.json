@@ -1,0 +1,301 @@
+{
+  "topic": "Heart failure",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and six open-access review papers",
+  "covers": "It covers reduced and preserved ejection fraction, the hormone response that makes it worse, the kidneys, tests and their limits, treatment, the medicines that help people live longer, acute pulmonary oedema, and when to call 999.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Heart failure means the heart cannot pump blood properly. It does not mean the heart has stopped or is about to stop.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "The heart’s ejection fraction is normal. Can this still be heart failure?",
+    "opts": [
+      "Yes, with diastolic dysfunction",
+      "No, the ejection fraction must be low",
+      "Only after a heart attack"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Heart failure with preserved ejection fraction is predominantly characterised by diastolic dysfunction. It often results from comorbidities such as obesity, chronic kidney disease or chronic obstructive pulmonary disease.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "How can someone have heart failure with a normal ejection fraction?",
+    "check": [
+      "Heart failure with preserved ejection fraction is mainly diastolic dysfunction",
+      "It often follows comorbidities such as obesity or chronic kidney disease",
+      "Up to one-third of outpatients with it may have BNP below typical thresholds"
+    ],
+    "rows": [
+      19,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "Weak pump or stiff pump?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 46
+        }
+      ],
+      "table": {
+        "cap": "Two kinds of heart failure",
+        "head": [
+          "",
+          "Reduced ejection fraction",
+          "Preserved ejection fraction"
+        ],
+        "rows": [
+          [
+            "Main problem",
+            "Systolic dysfunction",
+            "Diastolic dysfunction"
+          ],
+          [
+            "Often follows",
+            "Direct damage, such as an acute coronary syndrome, cardiomyopathy or valve disease",
+            "Comorbidities such as obesity, chronic kidney disease or COPD, or disorders such as cardiac amyloidosis"
+          ]
+        ],
+        "claims": [
+          19,
+          20
+        ],
+        "rule": "Reduced is mainly systolic, and preserved is mainly diastolic."
+      },
+      "more": [
+        {
+          "row": 5,
+          "short": "Other possible causes include valve disease, cardiomyopathy, rhythm problems, chronic kidney disease, anaemia, haemochromatosis and thyroid problems."
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 28
+        }
+      ]
+    },
+    {
+      "h": "Why does the body make it worse?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "In reduced ejection fraction, sympathetic and renin–angiotensin–aldosterone activation is not adequately opposed by natriuretic peptides. The chambers thicken and dilate, which impairs pumping."
+        },
+        {
+          "row": 25,
+          "short": "Heart failure can cause chronic kidney disease through raised venous pressure and low output. In turn, poor kidney function may worsen heart failure through sodium and fluid retention (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Who gets missed?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Symptoms include breathlessness on everyday activity or lying down, tiredness, light-headedness, swollen legs or tummy, sudden weight gain and coughing at night (more in the full wording)."
+        },
+        {
+          "row": 23,
+          "short": "Older people with preserved ejection fraction may lack classic symptoms. Reduced exercise tolerance may also reflect ageing or noncardiac causes, and comorbidities can mimic the signs."
+        },
+        {
+          "row": 44,
+          "short": "Think you have symptoms of heart failure? Get them checked. Breathless lying down or from everyday activity, or sudden weight gain: urgent GP appointment or help from NHS 111."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "It can be hard to diagnose early. Breathlessness and exercise intolerance overlap with chronic obstructive pulmonary disease, chronic kidney disease, anaemia and diabetes."
+        }
+      ]
+    },
+    {
+      "h": "Can you trust a low BNP?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 47
+        },
+        {
+          "row": 22,
+          "short": "BNP is produced mainly by ventricular cardiomyocytes in response to volume or pressure overload. BNP and NT-proBNP are normally very low, but increase significantly in heart failure."
+        },
+        {
+          "row": 35
+        },
+        {
+          "row": 24
+        }
+      ],
+      "more": [
+        {
+          "row": 49
+        },
+        {
+          "row": 43
+        },
+        {
+          "row": 8,
+          "short": "Tests may include blood and urine samples, an ECG, a chest X-ray, echocardiogram or MRI, and lung tests such as peak flow and spirometry."
+        },
+        {
+          "row": 7
+        }
+      ]
+    },
+    {
+      "h": "What does each treatment do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Medicines may include diuretics such as furosemide to reduce fluid, candesartan or enalapril to widen vessels so the heart does less work, and beta blockers to slow it so it needs less oxygen."
+        },
+        {
+          "row": 12,
+          "short": "Surgery may improve flow through blocked arteries, repair or replace valves, or fit a pacemaker or implantable cardioverter defibrillator."
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 14,
+          "short": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation, which may include safe-exercise advice and support (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 10
+        },
+        {
+          "row": 18,
+          "short": "Treatment should include referral to a palliative or symptom-control team. Palliative care focuses on quality of life for anyone with a lifelong incurable illness (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Which drugs help people live longer?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 50,
+          "short": "Reduced ejection fraction, first-line in European and American guidelines: an ARNI, a beta blocker, an SGLT2 inhibitor and a mineralocorticoid receptor antagonist."
+        },
+        {
+          "row": 38
+        },
+        {
+          "row": 37
+        },
+        {
+          "row": 45
+        }
+      ],
+      "more": [
+        {
+          "row": 39
+        },
+        {
+          "row": 40,
+          "short": "Reduced ejection fraction: start an ARNI, ACE inhibitor or ARB if systolic pressure is at least 90 to 100 mm Hg and renal function is stable. Contraindicated with past angioedema, pregnancy or severe hyperkalaemia. Monitor blood pressure, creatinine and potassium."
+        }
+      ]
+    },
+    {
+      "h": "When is it an emergency?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Call 999 for severe breathing difficulty with gasping, choking or inability to speak, pale, blue or grey lips or skin, or someone who has passed out (more in the full wording)."
+        },
+        {
+          "row": 41
+        },
+        {
+          "row": 30
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 32,
+          "short": "In cardiogenic pulmonary oedema, give oxygen for hypoxaemia (saturation below 90%), not as routine: without hypoxaemia it may narrow blood vessels and reduce cardiac output."
+        },
+        {
+          "row": 33,
+          "short": "If respiratory distress, respiratory acidosis or hypoxia persists on oxygen, the recommended step is a trial of non-invasive ventilation (CPAP or bilevel), if there are no contraindications."
+        }
+      ],
+      "more": [
+        {
+          "row": 34
+        },
+        {
+          "row": 48,
+          "short": "Vasodilators in cardiogenic pulmonary oedema: avoid or use with caution in right ventricular infarction or aortic stenosis. Lower or stop them if symptomatic hypotension develops."
+        },
+        {
+          "row": 42,
+          "short": "In pulmonary oedema, a cough could be an early clue to it worsening. Lungs generally have fine crackles, and may wheeze. No crackles does not mean pulmonary venous pressure is normal."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Heart failure with preserved ejection fraction is mainly diastolic dysfunction, and with reduced ejection fraction mainly systolic dysfunction.",
+    "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical diagnostic thresholds.",
+    "Severe breathing difficulty with gasping, choking or being unable to speak needs a 999 call."
+  ],
+  "remember_rows": [
+    [
+      19,
+      20
+    ],
+    [
+      24
+    ],
+    [
+      16
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    },
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The BNP level that makes heart failure unlikely, and the one that needs a quick referral"
+    },
+    {
+      "t": "The NYHA classes"
+    },
+    {
+      "t": "The doses of each medicine"
+    },
+    {
+      "t": "The blood pressure needed before an ARNI, ACE inhibitor or ARB"
+    }
+  ],
+  "trim": true
+}
