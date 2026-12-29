@@ -1,0 +1,357 @@
+{
+ "id": "pmc8036742",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC8036742",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8036742/fullTextXML",
+ "doi": "10.3390/ijerph18073339",
+ "title": "Which PHQ-9 Items Can Effectively Screen for Suicide? Machine Learning Approaches",
+ "authors": "Kim S, Lee H, Lee K",
+ "journal": "International Journal of Environmental Research and Public Health",
+ "year": "2021",
+ "updated": "2021-03-24",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (http://creativecommons.org/licenses/by/4.0/).",
+ "credit": "Kim S, Lee H, Lee K. Which PHQ-9 Items Can Effectively Screen for Suicide? Machine Learning Approaches. International Journal of Environmental Research and Public Health. 2021. https://doi.org/10.3390/ijerph18073339. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "b867eacaa41801c05c79264a097f8ace04b240411828810768216015882d62df",
+ "sentences": 153,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "(1) Background: The Patient Health Questionnaire-9 (PHQ-9) is a tool that screens patients for depression in primary care settings.",
+    "In this study, we evaluated the efficacy of PHQ-9 in evaluating suicidal ideation (2) Methods: A total of 8760 completed questionnaires collected from college students were analyzed.",
+    "The PHQ-9 was scored in combination with and evaluated against four categories (PHQ-2, PHQ-8, PHQ-9, and PHQ-10).",
+    "Suicidal ideations were evaluated using the Mini-International Neuropsychiatric Interview suicidality module.",
+    "Analyses used suicide ideation as the dependent variable, and machine learning (ML) algorithms, k-nearest neighbors, linear discriminant analysis (LDA), and random forest.",
+    "(3) Results: Random forest application using the nine items of the PHQ-9 revealed an excellent area under the curve with a value of 0.841, with 94.3% accuracy.",
+    "The positive and negative predictive values were 84.95% (95% CI = 76.03–91.52) and 95.54% (95% CI = 94.42–96.48), respectively.",
+    "(4) Conclusion: This study confirmed that ML algorithms using PHQ-9 in the primary care field are reliably accurate in screening individuals with suicidal ideation."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Most individuals who die by suicide have visited mental health services providers within one year before death (rates of contact average 32%, range = 16–46%) .",
+    "These medical visits are an opportunity for clinicians to identify and refer patients at risk of suicide; however, patients often talk about their physical problems without discussing suicidal ideations and plans unless asked directly .",
+    "It can be easy to overlook suicide risk assessments even when the risk is high if the patient denies a suicide attempt or refuses a psychiatric evaluation."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Because depression and suicide are often associated in primary care, clinicians use depression tests as a suicide risk detection tool.",
+    "However, depression screening tests were not designed to evaluate suicide-related risk factors .",
+    "In addition, the cost-effectiveness of the suicide risk assessment scale as a first-line screening strategy is limited because of the relatively low prevalence of suicide among primary care patients ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The Patient Health Questionnaire (PHQ-9) is an effective screening tool for major depressive disorders and is a reliable and useful evaluation tool for moderate symptoms of depression in various clinical environments .",
+    "This tool has been verified for screening for depression in the general population and various groups outside the primary care environment ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Item 9, the final item of PHQ-9, is generally used in research to determine the existence of suicidal ideation .",
+    "Therefore, item 9 is sometimes referred to as the PHQ-9 suicide question, because it specifically evaluates the frequency of passive accidents due to death or self-harm over the preceding two weeks.",
+    "It is widely used as a single scale for studies on the prevalence of suicidal ideas .",
+    "In addition, item 9 of PHQ-9 can be used as a predictor of suicidal death or risk even when depression severity is reduced .",
+    "Higher scores in question 9 are better at predicting suicide risk and mortality .",
+    "Additionally, PHQ-9 has been used to detect patients at risk of suicide in several studies .",
+    "The American Heart Association Science Advisory recommends that all patients who answer “yes” to item 9 of PHQ-9 be immediately assessed for suicide ."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "However, the predictive value of PHQ-9 item 9 on suicide risk remains unclear.",
+    "Additionally, some studies have argued that item 9 responses yield a high false-positive ratio by evaluating both the thought of passive death and desire for self-harm in a single-response question .",
+    "Therefore, studies are being conducted on the predictive value of item 9 of PHQ-9 for suicide or depression ."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Classifying and predicting individuals with high suicide risk using PHQ-9 will assist with suicide prevention and intervention.",
+    "Item 9 is widely used as a suicide screening tool; however, no studies have assessed the efficacy of PHQ-9 as a suicide screening tool using machine learning (ML) techniques.",
+    "Machine learning algorithms have been proposed to improve diagnostic and prognostic accuracy and determine treatment options .",
+    "Various machine learning studies are focused on suicide prediction and machine learning analysis has an advantage in its accuracy and scalability compared to conventional statistical approaches ."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "These can investigate a wide range of complex associations between many potential factors to generate algorithms that optimize predictions and reliably predict risk .",
+    "This study sought to effectively distinguish individuals with suicidal ideations by applying the latest ML algorithms to the PHQ-9 results and reveal suicide risk prediction accuracy."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "This study used a part of the questionnaire dataset conducted at Kongju National University from 2013 to 2015.",
+    "Informed written consent was obtained from all participants.",
+    "In total, 8760 responses (4354 males, 4406 females) were analyzed .",
+    "A total of 742 (8.5%) participants were classified as a suicide group, and the remainder were classified as a control group (8018, 91.5%).",
+    "This study was approved by the Kongju National University Institutional Review Board (approval No. KNU2015-38)."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The Patient Health Questionnaire (PHQ) is a self-report questionnaire designed to help diagnose and detect mental disorders commonly encountered in the primary clinical setting .",
+    "It consists of 9 questions to help diagnose a major depressive disorder.",
+    "PHQ-2 is composed of two items, depressed mood and anhedonia, which are the core symptoms among the diagnostic criteria for major depressive disorders in DSM-IV.",
+    "The items score how often these feelings have occurred in the last two weeks.",
+    "In this study, four versions were classified according to the combined criteria of the questionnaire items.",
+    "These were named PHQ-2 using the sum of the first two questions; PHQ-8, incorporating 8 questions and excluding question 9; and PHQ-9, incorporating up to 9 questions.",
+    "The sum of up to the 10th question (‘how difficult have these problems made it for you’), which is the question about difficulties due to depression symptoms, is referred to as PHQ-10 (Appendix A)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The Mini-International Neuropsychiatric Interview (MINI) was developed in the US and Europe in 1998 for the diagnosis of axis I psychiatric disorders in DSM-IV and the International Classification of Diseases 10th edition (ICD-10).",
+    "It is used as a structured interview tool in multicenter clinical studies and epidemiological investigations .",
+    "Suicide risk is evaluated with 6 questions.",
+    "In this study, participants who responded positively to questions 1−3, which are related to suicidal ideation, were classified into the suicide ideations group.",
+    "In this study, the standardized Korean version 5.0 was used ."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Responses to PHQ-9 were input into the ML algorithms to assess which questions influenced actual suicidal ideations.",
+    "The algorithms used were k-nearest neighbors classification (KNN), linear discriminant analysis (LDA), and random forest classification.",
+    "The k-nearest neighbors (kNN) is a non-parametric classification method that is simple and effective in many cases .",
+    "The kNN algorithm collects existing classes and classifies new classes based on the comparison measure.",
+    "It has been used as a non-parametric technique for pattern recognition and statistical estimation .",
+    "Linear discriminant analysis (LDA) determines the correlation between a categorical variable and an interrelated variable.",
+    "In LDA, an entity of interest is presumed to belong to only one of the groups .",
+    "Random forest algorithm is the grouping of tree predictors, such that each tree is influenced by the values of a random vector experimented both individually and with the same dissemination for all trees in the forest.",
+    "Random forests are an operational tool in estimation.",
+    "Introducing the proper type of chance makes them precise classifiers and regressors.",
+    "Furthermore, random forests analyze the data by considering the strength of discrete analysts and their associations ."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The abovementioned machine learning (ML) models are based on critical features.",
+    "ML algorithms are designed to maximize their clinical significance and generalization potential.",
+    "In fact, ML models have been shown to be able to predict suicide tendencies .",
+    "Although ML algorithms have improved the accuracy of suicide risk detection; for a number of reasons, perfect predictions using ML are not possible and result in false positives and false positives ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "Therefore, clinical implications are important to reduce these errors and increase accuracy.",
+    "We analyzed three machine learning algorithms accordingly.",
+    "The target variable (y) was binary.",
+    "We collected 8713 questionnaires, from which 5576 responses were used as training data, 1395 were used as validation data, and 1742 were used as test data.",
+    "In LDA, 6971 people were used as train data and 1742 were used as test data.",
+    "Suicide ideation with/without group ML analyses were performed using JASP v0.14.4 (Amsterdam, Netherland).",
+    "The dependent variable was suicidal ideation and the independent variables were combinations of 10 items of PHQ-9.",
+    "A Chi-Square test of independence and a t-test were conducted.",
+    "In addition, we calculated the sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV) with a 95% confidence interval (95% CI) by calculating the sum according to each version of PHQ-2, PHQ-8, PHQ-9, and PHQ-10.",
+    "The calculation consisted of suicide ideation groups with a PHQ-2 cutoff score > 1, PHQ-8 cutoff score > 4, PHQ-9 cutoff score > 5, PHQ-10 cutoff score > 5."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The area under the curve (AUC) of the receiver operating curve (ROC) was measured for each algorithm.",
+    "An AUC close to 1 indicates a better model.",
+    "An AUC of 0.5–0.6 indicates a coincidence and 0.6–0.7 indicates a bad model, while 0.7–0.8 is worthless, 0.8–0.9 is good, and 0.9–1.0 is excellent .",
+    "All statistical analyses were performed using JASP v0.14.4 (Amsterdam, the Netherland) and MedCalc v19.6.1 (MedCalc Software, Mariakerke, Belgium).",
+    "All p values were obtained using two-tailed tests, and p < 0.05 was considered statistically significant.",
+    "To control for multiple comparisons, a Bonferroni corrected α was adopted for each item’s score (0.05/10 = 0.005)."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "This study aimed to differentiate the suicide ideation group using a patient health questionnaire (PHQ)-9 items by applying the latest ML algorithm models.",
+    "Validation was performed using MINI as the gold standard.",
+    "We used the subtotal score of PHQ-9 items, sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and area under the receiver operating characteristic curve (AUC) for comparison with the clinical diagnosis of suicide ideation using 95% confidence intervals for each measure ."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Results > 3.1. Experimental Results > 3.1.1. General Characteristics",
+   "kind": "p",
+   "s": [
+    "Of all participants, 742 (8.5%) were included in the suicidal ideation group.",
+    "In the suicidal ideation group, the proportion of women was significantly higher than men (X 2 = 48.61, p < 0.001, Table 1).",
+    "The age difference between groups was not significant; however, the total score for each PHQ-9 item and the sum of each scoring method was significantly higher in the suicidal ideation group (Table 1)."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Results > 3.1. Experimental Results > 3.1.2. PHQ Cutoff Scores",
+   "kind": "p",
+   "s": [
+    "When 5 points were used as a cut-off point in the evaluation using the total score of PHQ-9, the sensitivity and specificity were 71.56% and 76.54%.",
+    "The AUC was 0.817 (Table 2); however, the PPV was 22.01%.",
+    "Interestingly, the PPV was low (17.9–22.01%) in all four types of evaluation using the total score.",
+    "In contrast, the NPV was high (96.68–97.10%).",
+    "The cut-off threshold score was 5 for the sensitivity and specificity of PHQ-9 (PPV = 22.01, NPV = 96.68)."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "3. Results > 3.1. Experimental Results > 3.1.3. PHQ Item Combination by ML Technique",
+   "kind": "p",
+   "s": [
+    "The ML analysis revealed an accuracy of >90%, which was excellent in all item combinations.",
+    "An accuracy of 94.4% was found in the PHQ-10 (Table 3).",
+    "The AUC was 0.848 in ML with the linear discriminant technique in PHQ-8.",
+    "When nine items were used, the positive and negative predictive values were 84.95% (95% CI = 76.03–91.52) and 95.54% (95% CI = 94.42–96.48), respectively, which showed good diagnostic performance."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "The purpose of this study was to predict and report suicidal ideations using the ML analyses of a combination of 10 items from the PHQ-9, which is the most used depression assessment tool in primary healthcare.",
+    "We found differences between ML techniques; however, we confirmed that KNN, LDA, and random forest all predicted suicidal ideations at an excellent level.",
+    "In particular, all techniques showed a high level of accuracy.",
+    "This means that the depression screening tool can be used to predict suicide risk using ML without requiring direct confirmation of suicide ideations and attempts."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "The ninth item on the PHQ-9 is used to indicate the existence of suicidal ideations.",
+    "In fact, it is widely used as a single measure of the prevalence of suicidal ideations .",
+    "All ML techniques showed that PHQ-9 and PHQ-10 scored a higher accuracy than PHQ-2 and 8, which exclude item 9.",
+    "The AUC analysis revealed that LDA and random forest analyses were superior (0.816–0.846).",
+    "In addition, PPV and NPV were 62.71–84.95% and 93.82–95.54%, which were higher than the PPVs of PHQ-2 and 8 (37.14–69.57%).",
+    "The ninth item asks patients “How often have you been bothered by thoughts that you would be better off dead or of hurting yourself in some way?” This question refers to self-harm and suicidal thoughts.",
+    "Most people with suicidal ideations or self-harm respond positively to this question .",
+    "In our study, the predicted values of PHQ-9 and PHQ-10—which included this item—were more related to suicide.",
+    "Therefore, all PHQ-9 items using ML, including item 9, better predict suicidal ideation than the shortened PHQ-2 and PHQ-8."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "There are limitations to the single use of the ninth item of PHQ-9 as an effective suicide screening tool.",
+    "Further studies are assessing which items are the best predictors of suicide risk .",
+    "In this study, PHQ-9 and PHQ-10 were more accurate than PHQ-2 and PHQ-8 even when using a cut-off point on the total number of PHQ questions, and without using ML.",
+    "This indicated that the inclusion of PHQ-9 item 9 can predict suicidal ideations even while controlling for different statistical techniques.",
+    "Our study showed similar results to a previous study that found that having positive scores on the depressive symptoms in items 1–8 was less important than item 9 when assessing suicide .",
+    "The PHQ-9 is designed to measure the severity of depression, but if it was specifically focused on suicidal ideation, its prediction of suicidal ideation might be more accurate.",
+    "In particular, since this study has confirmed the possibility of predicting suicide risk through PHQ-9—including item 9, which measures suicidal ideation— suicide risk can be considered to be an indirect measurement compared with other suicide screening tools.",
+    "Rather than directly assessing suicidal ideation, indirect measures such as an emotion regulation questionnaire and an anger rumination scale are better predictors of actual suicide attempts .",
+    "Therefore, PHQ-9— a tool commonly used in clinical settings or various groups— would be more useful and effective in discriminating thoughts about suicide indirectly than a measurement tool that directly screens for suicide in an early screening measure.",
+    "A previous study sought to predict suicide risk using the Columbia-Suicide Severity Rating Scale (C-SSRS), based on the PHQ-9 cut-off value.",
+    "They showed high sensitivity and specificity, but low PPV (22.0–30.4%) .",
+    "In this study, measurements using the cut-off value of the existing statistical method showed similar PPV values (17.90–22.01%); however, the PHQ-9 had the highest PPV (84.95%) score when using the ML technique.",
+    "Because the PHQ-9 was originally developed to screen for depression and not for suicide, these results indicate that PHQ-9 and PHQ-10 would be very useful for screening suicide risk in a primary care situation."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "The accurate prediction of suicide attempts requires a complex combination of hundreds of risk factors; therefore, traditional statistical techniques are not ideal for this analysis.",
+    "For example, generally strong predictors—such as previous suicidal behavior, depression, despair, or male gender—also appear to be weak predictors of risk .",
+    "A recent meta-analysis has reported that predicting suicide attempts using previously known risk factors is not effective due to methodological limitations (AUC = 0.56–0.58).",
+    "They argue that it is necessary to use a risk algorithm using ML to improve this .",
+    "These techniques will accurately predict suicidal behavior and actual suicide through longitudinal records of patients , socio-demographic information, psychopathological factors, and control for risk factors .",
+    "Other ML studies have shown suicidal ideation as a better potential predictor of suicidal risk than suicidal attempts .",
+    "Suicide ideation is considered to be an important precursor to a later attempted and completed suicide and can be considered a first step on the pathway to suicide .",
+    "Therefore, the strength of this study is that it analyzed the usefulness of PHQ-9 as a suicide ideation screening tool for the first steps leading to suicide attempts and planning through ML algorithms.",
+    "Screening tools should be applied differently to determine whether actionable risks exist and identify risk factors that should be ignored.",
+    "This will enable easy management by front-line staff.",
+    "Furthermore, it should be highly sensitive to confidently rule out patients who do not show any visible risk .",
+    "Hence, the PHQ-9 is suitable as a screening tool in the primary care setting, which has been confirmed through this study.",
+    "However, these algorithmic predictions cannot predict when these people will manifest suicidal risk.",
+    "Further research is required to assess the correct therapeutic approach for those at risk ."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "There are limitations to this study.",
+    "First, it is difficult to say that these results are representative of the entire population, as the survey was conducted at one university.",
+    "Second, as a self-reported study, there is an inherent respondent bias.",
+    "This survey was conducted for a large number of students, but it was conducted only in the form of a self-report, and we could only use the MINI model of suicidality for comparison.",
+    "Third, there was no information on clinical diagnosis or psychiatric treatment because this was a study in a non-clinical group.",
+    "This is a retrospective analysis using existing data; therefore, it was difficult to obtain additional information.",
+    "Fourth, the MINI suicidality module has not been sufficiently verified.",
+    "However, the most effective screening method for evaluating suicide is to ask directly and the first three questions of MINI would not have been efficient in evaluating suicidal ideations.",
+    "Although in this study we have not considered the effect of depression, it may act as a confounding variable.",
+    "Therefore, future confirmatory studies will need to be conducted on individuals with major depressive disorder."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "4. Discussion",
+   "kind": "p",
+   "s": [
+    "Nevertheless, this study confirmed that analysis using ML can be used very accurately when screening for people with suicidal ideations using PHQ-9, a simple depression screening tool.",
+    "The possibility of predicting and evaluating the risk using national prevalence studies or simple evaluation in the primary care field was presented.",
+    "Justification for population-based screening and prevention would require both evidence that the screening predicts suicidal risk in the general population and evidence that some feasible intervention can reduce that risk .",
+    "Therefore, in the future, if clinical data are added and analyzed through long-term follow-up for a wider range of groups, the value of PHQ-9 in suicide risk assessment will increase."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "5. Conclusions",
+   "kind": "p",
+   "s": [
+    "This study confirmed that ML with PHQ-9 provides reliable accuracy in classifying and predicting suicidal ideations of individuals.",
+    "All ML algorithms indicated that if the PHQ-9 included item 9, then the prediction accuracy was high.",
+    "AUC analysis revealed that LDA and random forest analyses were superior among all ML algorithms tested.",
+    "These findings can help clinicians to detect and treat high-risk suicide groups early in the primary care field."
+   ]
+  }
+ ]
+}

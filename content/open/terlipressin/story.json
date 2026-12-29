@@ -1,0 +1,209 @@
+{
+  "topic": "Terlipressin",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how terlipressin narrows gut blood vessels, its two uses, the risks of ischaemia, breathing failure and low sodium, and what to monitor.",
+  "not_covered": "The gaps list doses, exact thresholds and the rest of the treatment of variceal bleeding.",
+  "idea": "Terlipressin tightens the blood vessels of the gut. That slows a variceal bleed and sends blood back to the kidneys, but it can starve other tissues.",
+  "idea_rows": [
+    23,
+    4,
+    9
+  ],
+  "predict": {
+    "q": "A patient on terlipressin for a variceal bleed gets chest pain. What might the drug have done?",
+    "opts": [
+      "Caused a clot to break off a varix",
+      "Raised their potassium",
+      "Narrowed the arteries to the heart"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Terlipressin may cause myocardial ischaemia, especially in people who already have heart or lung disease.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "Why can terlipressin cause chest pain or cold, painful fingers?",
+    "check": [
+      "It narrows blood vessels",
+      "It can rarely cause serious ischaemia of the heart, skin, limbs or gut",
+      "Heart or lung disease makes it more likely"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 23,
+          "short": "It narrows the gut's vessels, so less blood reaches the portal vein and the pressure in the varices falls."
+        },
+        {
+          "row": 4,
+          "short": "The same squeeze sends more blood to the kidneys, which helps in hepatorenal syndrome."
+        },
+        {
+          "row": 5,
+          "short": "It is a prodrug, turned into lysine vasopressin in the body."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Terlipressin is a synthetic pituitary hormone that acts as a vasopressin analogue."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "For bleeding oesophageal varices, and as an emergency treatment for hepatorenal syndrome."
+        },
+        {
+          "row": 7,
+          "short": "Hepatorenal syndrome is kidney failure in someone with cirrhosis and ascites. This kind gets worse fast."
+        },
+        {
+          "row": 24,
+          "short": "There, it goes with albumin."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Rarely, serious ischaemia of the heart, skin, limbs or gut."
+        },
+        {
+          "row": 10,
+          "short": "It may starve the heart muscle of blood or congest the lungs, especially with heart or lung disease already."
+        },
+        {
+          "row": 13,
+          "short": "It also makes the body hold water, so sodium falls."
+        },
+        {
+          "row": 8,
+          "short": "Tummy pain, diarrhoea, foot pain or a slow heart can happen."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "If terlipressin causes severe lactic acidosis from widespread vasospasm, a rare complication, treatment involves stopping it at once, supporting the circulation and considering another drug, such as octreotide, for varices."
+        }
+      ]
+    },
+    {
+      "h": "Who needs extra care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "In a hepatorenal trial it reversed the syndrome, but came with more deaths, breathing problems and sepsis than placebo."
+        },
+        {
+          "row": 21,
+          "short": "That warning on breathing and sepsis is about hepatorenal syndrome, not variceal bleeding."
+        },
+        {
+          "row": 14,
+          "short": "In hepatorenal syndrome, avoid it in advanced kidney dysfunction or severe liver disease, unless the benefit outweighs the risk."
+        },
+        {
+          "row": 15,
+          "short": "Settle any breathing problem before you start."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "The most common respiratory side effects were respiratory failure, breathlessness and pulmonary oedema."
+        }
+      ]
+    },
+    {
+      "h": "What do you watch?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Blood pressure, heart rate, oxygen, sodium, potassium and fluid balance."
+        },
+        {
+          "row": 18,
+          "short": "In hepatorenal syndrome, look for infection every day."
+        },
+        {
+          "row": 16,
+          "short": "Breathing failure or fluid overload: consider less albumin, and stop it if severe or not settling."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "A continuous infusion may cause fewer severe adverse events than bolus injection."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Cirrhosis",
+          "url": "https://www.nhs.uk/conditions/cirrhosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "It narrows gut vessels: for varices and hepatorenal syndrome.",
+    "It can starve the heart, skin, limbs or gut.",
+    "Watch the breathing and the sodium."
+  ],
+  "remember_rows": [
+    [
+      6,
+      23
+    ],
+    [
+      9
+    ],
+    [
+      13,
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Exact kidney and liver thresholds"
+    },
+    {
+      "t": "Other treatment of variceal bleeding"
+    },
+    {
+      "t": "What to do about chest pain on it"
+    }
+  ],
+  "trim": true
+}
