@@ -1,0 +1,230 @@
+{
+  "trim": true,
+  "topic": "Blepharitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the anterior and posterior types, why the lid margin becomes inflamed, symptoms, signs at the slit lamp, stepwise treatment and complications.",
+  "not_covered": "The gaps list antibiotic choice and course length, how long to continue lid cleaning and treatment of Demodex.",
+  "idea": "The edges of the eyelids stay inflamed. Washing them every day is often all it takes.",
+  "idea_rows": [
+    5,
+    18
+  ],
+  "steps": [
+    {
+      "h": "What do they feel?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Sore, itchy, gritty eyes. Crusts on the lashes, and lids stuck together on waking."
+        },
+        {
+          "row": 31,
+          "short": "Eye pain, changed sight or a very red eye: an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 17,
+          "short": "They can't pass it on."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "It is worse in the morning, and comes and goes."
+        },
+        {
+          "row": 16,
+          "short": "Eye pain, a very red eye or changed sight can be a sign of something more serious."
+        }
+      ]
+    },
+    {
+      "h": "Front or back of the lid?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Front: around the lashes. Back: the oil glands."
+        },
+        {
+          "row": 12,
+          "short": "Brittle scales round the lashes: staphylococcal."
+        },
+        {
+          "row": 13,
+          "short": "Greasy flakes, and seborrhoeic dermatitis elsewhere: the seborrhoeic kind."
+        },
+        {
+          "row": 14,
+          "short": "Sleeves round the base of the lashes: Demodex mites."
+        },
+        {
+          "row": 15,
+          "short": "Capped glands with thick oil, like toothpaste: the back of the lid."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "The mites feed on skin cells at the root."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Too many bacteria, mites, or blocked oil glands."
+        },
+        {
+          "row": 7,
+          "short": "Without good oil, tears are unstable. The eye gets dry and sore."
+        },
+        {
+          "row": 8,
+          "short": "Rosacea and seborrhoeic dermatitis can be behind it."
+        },
+        {
+          "row": 3,
+          "short": "An infection can bring it on suddenly, but that is rare."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Isotretinoin for acne can set it off."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Wash the lids every day. That is often enough."
+        },
+        {
+          "row": 21,
+          "short": "Blocked glands: warm, clean, then gently massage."
+        },
+        {
+          "row": 20,
+          "short": "They should not wear contact lenses or eye makeup while it is bad."
+        },
+        {
+          "row": 22,
+          "short": "Not clearing? Antibiotic ointment on the lid."
+        },
+        {
+          "row": 25,
+          "short": "Tetracyclines help in another way: they calm inflammation."
+        },
+        {
+          "row": 24,
+          "short": "Severe, or other eye symptoms: an eye specialist."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "For a cyst or other complication: antibiotic drops or tablets."
+        }
+      ]
+    },
+    {
+      "h": "What can follow?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "A stye: an inflamed lump from a lash root or gland."
+        },
+        {
+          "row": 29,
+          "short": "A chalazion: a firm, painless lump from a blocked gland."
+        },
+        {
+          "row": 26,
+          "short": "Lashes can fall out, lose colour or grow inwards."
+        },
+        {
+          "row": 28,
+          "short": "When it is severe, the cornea can be damaged and sight lost."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Blepharitis",
+          "url": "https://www.nhs.uk/conditions/blepharitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pain, very red, or sight changes: think again.",
+    "Other people can't catch it.",
+    "Symptoms? They should not wear lenses or eye makeup."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic, and for how long"
+    },
+    {
+      "t": "How long lid cleaning should continue"
+    },
+    {
+      "t": "How Demodex is treated in the UK"
+    },
+    {
+      "t": "When a lump or lost lashes on one lid needs checking for cancer"
+    }
+  ],
+  "predict": {
+    "q": "Someone has sore, crusty eyelids. Which of these would worry you?",
+    "opts": [
+      "Flakes on the lashes",
+      "Lids stuck together in the morning",
+      "Eye pain or a change in sight"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Pain, a change in sight or a very red eye can mean something more serious. Crusts and sticky lids are part of blepharitis.",
+    "rows": [
+      10,
+      16
+    ]
+  },
+  "explain": {
+    "q": "What tells you sore eyelids may be more than blepharitis?",
+    "check": [
+      "Eye pain",
+      "A change in sight",
+      "A very red eye"
+    ],
+    "rows": [
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      20
+    ]
+  ]
+}

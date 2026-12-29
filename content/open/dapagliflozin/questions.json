@@ -1,0 +1,217 @@
+{
+ "topic": "Dapagliflozin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dapa-sba-ketones",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 56-year-old woman with type 2 diabetes takes metformin and dapagliflozin. She has eaten little for three days because of a dental infection. She now has vomiting, abdominal pain and deep, rapid breathing. Glucose is 10.2 mmol/L, venous pH 7.17, bicarbonate 9 mmol/L (normal 22 to 29) and lactate 1.6 mmol/L (normal below 2).",
+   "task": "Which test is most likely to confirm the cause of her illness?",
+   "options": [
+    {
+     "t": "Blood ketones",
+     "role": "key",
+     "rows": [
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Urine glucose",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Dapagliflozin puts glucose into the urine in everyone who takes it, so this would not explain the acidosis."
+    },
+    {
+     "t": "Urine culture",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Severe urinary tract infection is a rare effect, but it would not directly explain this acidosis with a normal lactate."
+    },
+    {
+     "t": "Repeat eGFR",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "An early dip in eGFR is common after starting and does not explain a severe acidosis."
+    },
+    {
+     "t": "Repeat glucose",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Ketoacidosis can occur with only moderately raised glucose, so another reading would not settle it."
+    }
+   ],
+   "idea": "People taking an SGLT2 inhibitor with signs of ketoacidosis should be tested for raised ketones, even if glucose is near normal."
+  },
+  {
+   "id": "dapa-sba-dip",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 68-year-old man with chronic kidney disease started dapagliflozin four weeks ago. He feels well and is eating and drinking normally. Blood pressure is 132/76 mmHg and potassium is normal. His eGFR has gone from 49 to 45 mL/min/1.73 m². It had been steady for a year.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Continue dapagliflozin and keep monitoring",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Stop dapagliflozin as it has harmed the kidney",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "The early dip is generally not structural injury, and stopping without need may lose long-term benefit."
+    },
+    {
+     "t": "Stop dapagliflozin as it now lowers glucose less",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Heart and kidney benefits have been seen even when glucose lowering is weaker."
+    },
+    {
+     "t": "Pause dapagliflozin until ketones are normal",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Pausing is for major surgery or acute serious illness; he is well."
+    },
+    {
+     "t": "Change dapagliflozin to gliclazide",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      22
+     ],
+     "why": "Gliclazide treats diabetes; he takes dapagliflozin for chronic kidney disease."
+    }
+   ],
+   "idea": "An early eGFR dip after starting an SGLT2 inhibitor is common and generally not structural injury, so stopping without need may lose benefit."
+  },
+  {
+   "id": "dapa-sba-restart",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 49-year-old man with type 2 diabetes has recovered from diabetic ketoacidosis, which developed while he was taking dapagliflozin. No infection, change in insulin, surgery or other cause was found. His ketones and kidney function are now normal and he is ready to go home.",
+   "task": "What is the most appropriate plan for his diabetes medicines?",
+   "options": [
+    {
+     "t": "Avoid every medicine in the SGLT2 class",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Restart dapagliflozin now ketones are normal",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "That applies after a planned pause for surgery or illness, not after ketoacidosis with no other cause."
+    },
+    {
+     "t": "Change dapagliflozin to empagliflozin",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "No SGLT2 inhibitor should be restarted, and empagliflozin is in the same class."
+    },
+    {
+     "t": "Restart dapagliflozin when next unwell",
+     "role": "do not",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Acute illness is a time to interrupt the medicine and raises the risk of ketoacidosis."
+    },
+    {
+     "t": "Restart dapagliflozin and check glucose daily",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Ketoacidosis can occur with only moderately raised glucose, so glucose checks would not make this safe."
+    }
+   ],
+   "idea": "After ketoacidosis, no SGLT2 inhibitor should be restarted unless another cause was identified and resolved."
+  },
+  {
+   "id": "dapa-sba-fluid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 77-year-old woman with heart failure takes furosemide. Since dapagliflozin was added two weeks ago she has felt light-headed on standing and passes much more urine. Blood pressure is 94/56 mmHg, down from 118/70. Glucose is 6.4 mmol/L, ketones are normal and she has no fever.",
+   "task": "Which effect of dapagliflozin best explains her symptoms?",
+   "options": [
+    {
+     "t": "Osmotic loss of fluid",
+     "role": "key",
+     "rows": [
+      4,
+      22
+     ]
+    },
+    {
+     "t": "Low blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "This can cause dizziness, but her glucose is normal."
+    },
+    {
+     "t": "Ketoacidosis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This can occur without a very high glucose, but her ketones are normal."
+    },
+    {
+     "t": "Severe urinary infection",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is a rare serious effect; she has no fever, and the fluid loss explains her symptoms."
+    },
+    {
+     "t": "Angioedema",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This rare reaction causes swelling, not extra urine and a gradual fall in blood pressure."
+    }
+   ],
+   "idea": "Glucose left in the kidney tubule produces an osmotic loss of fluid, and dapagliflozin may not mix well with diuretics."
+  }
+ ]
+}
