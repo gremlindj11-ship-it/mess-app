@@ -1,0 +1,291 @@
+{
+  "topic": "Osteoarthritis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what changes in the joint, who gets it, the joints it affects, diagnosis without routine tests, exercise, medicines, steroid injections and joint replacement.",
+  "not_covered": "The gaps list why stiffness follows rest, sudden flares, medicine doses and recovery after joint replacement.",
+  "idea": "Osteoarthritis affects the whole joint, not just the cartilage: bone, lining and capsule all change too.",
+  "idea_rows": [
+    16,
+    15
+  ],
+  "predict": {
+    "q": "An older person's knee hurts more the more they use it, with nothing to suggest another cause. What matters most now?",
+    "opts": [
+      "An X-ray and blood tests to confirm it",
+      "Regular exercise",
+      "Resting the knee until the pain goes"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Exercise is one of the most important treatments. X-rays and blood tests are not usually necessary, and not using the joints can cause muscle wasting and may worsen stiffness.",
+    "rows": [
+      31,
+      27,
+      13
+    ]
+  },
+  "explain": {
+    "q": "Why do you suggest exercise rather than rest for osteoarthritis?",
+    "check": [
+      "Exercise is one of the most important treatments, and usually improves symptoms",
+      "Not using the joints can waste the muscles",
+      "Rest may make stiffness worse"
+    ],
+    "rows": [
+      31,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is happening in the joint?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The cartilage slowly breaks down. This is not an autoimmune disease like rheumatoid arthritis."
+        },
+        {
+          "row": 15,
+          "short": "Then the bone hardens and grows spurs, the lining gets inflamed and the capsule stiffens."
+        },
+        {
+          "row": 17,
+          "short": "Obesity adds more than weight: fat tissue releases chemicals that inflame the joint."
+        },
+        {
+          "row": 18,
+          "short": "Old injuries, age, family history and being a woman raise the risk too."
+        }
+      ]
+    },
+    {
+      "h": "Which joints, and what do they feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24,
+          "short": "A GP may suspect osteoarthritis if joint pain gets worse the more the joints are used."
+        },
+        {
+          "row": 5,
+          "short": "Knees, hips and the small joints of the hands are the usual ones."
+        },
+        {
+          "row": 21,
+          "short": "Bony swellings at the end joints of the fingers are called Heberden's nodes."
+        },
+        {
+          "row": 22,
+          "short": "A bad hip often gives groin pain, and trouble putting on shoes and socks."
+        },
+        {
+          "row": 23,
+          "short": "A bad knee hurts most on walking, particularly hills or stairs, and may give way."
+        },
+        {
+          "row": 19,
+          "short": "Expect stiffness after rest, grating, limited movement and wasted muscles."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Hands: often the base of the thumb, the joints closest to the fingertips and the middle finger joints."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Prolonged morning stiffness can be a sign of rheumatoid arthritis."
+        },
+        {
+          "row": 29,
+          "short": "Sudden severe pain in a hot, swollen joint they can't move suggests septic arthritis, even without a fever."
+        },
+        {
+          "row": 30,
+          "short": "Suspected septic arthritis needs urgent medical help."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Morning stiffness in osteoarthritis usually wears off within 30 minutes of getting up. In rheumatoid arthritis it often lasts longer."
+        }
+      ]
+    },
+    {
+      "h": "Do you need an X-ray?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Usually not. X-rays and blood tests may be used to rule out other causes, such as rheumatoid arthritis or a fracture."
+        },
+        {
+          "row": 28,
+          "short": "If you do see one: narrowed joint space, osteophytes and hardened bone under the cartilage."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "A GP may suspect osteoarthritis in a person aged 45 or older with joint pain that worsens with use and with no morning stiffness or stiffness lasting less than 30 minutes."
+        },
+        {
+          "row": 44,
+          "short": "On X-ray: narrowed joint space, subchondral bone hardening or cystic changes, or both, and marginal osteophytes."
+        }
+      ]
+    },
+    {
+      "h": "What helps most?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Exercise is one of the most important treatments, at any age or fitness level."
+        },
+        {
+          "row": 13,
+          "short": "Not using the joint can waste the muscle, and may make the stiffness worse."
+        },
+        {
+          "row": 32,
+          "short": "Being overweight or obese often makes osteoarthritis worse, because it puts extra strain on some joints."
+        },
+        {
+          "row": 11,
+          "short": "Hip or knee osteoarthritis that affects mobility may need a walking aid, such as a stick or cane."
+        }
+      ]
+    },
+    {
+      "h": "Which painkiller?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "NSAID gels or creams can work particularly well for knees and hands."
+        },
+        {
+          "row": 10,
+          "short": "If they don't ease the pain, NSAID tablets may be needed."
+        },
+        {
+          "row": 36,
+          "short": "With NSAID tablets, a proton pump inhibitor is usually prescribed too, to protect the stomach."
+        },
+        {
+          "row": 45,
+          "short": "Use NSAIDs with caution in older people, and in kidney, liver or heart disease."
+        },
+        {
+          "row": 34,
+          "short": "Paracetamol is only normally tried if they can't take other medicines, because it often does not work well."
+        },
+        {
+          "row": 37,
+          "short": "Opioids are usually short term only, because of drowsiness, nausea and constipation."
+        }
+      ],
+      "more": [
+        {
+          "row": 35,
+          "short": "NSAID tablets may not suit people with asthma, a stomach ulcer, angina, or a past heart attack or stroke."
+        },
+        {
+          "row": 46,
+          "short": "Ibuprofen, an NSAID, may not mix well with anticoagulants such as warfarin."
+        },
+        {
+          "row": 38,
+          "short": "Steroid injections may be offered to some people when other treatments have not worked. They can ease pain for several weeks or months."
+        },
+        {
+          "row": 39,
+          "short": "In osteoarthritis, corticosteroid injections give temporary pain relief but pose potential risks of joint damage, including faster progression of the disease."
+        }
+      ]
+    },
+    {
+      "h": "When is it time for a new joint?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40,
+          "short": "Only a small number need surgery: when other treatments fail or daily life is seriously affected."
+        },
+        {
+          "row": 42,
+          "short": "Total hip arthroplasty is the most effective treatment for end-stage hip osteoarthritis."
+        },
+        {
+          "row": 7,
+          "short": "It has no cure, but it does not necessarily get worse, and can sometimes improve."
+        },
+        {
+          "row": 43,
+          "short": "Long-term pain makes depression more likely, and pain and inactivity feed each other."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Surgery for osteoarthritis may greatly improve symptoms, mobility and quality of life."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Osteoarthritis",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Exercise is one of the most important treatments for osteoarthritis.",
+    "X-rays and blood tests are not usually needed to diagnose osteoarthritis.",
+    "Sudden severe pain in a hot, swollen joint could be septic arthritis, which needs urgent help."
+  ],
+  "remember_rows": [
+    [
+      31
+    ],
+    [
+      27
+    ],
+    [
+      29,
+      30
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Why joints stiffen after rest"
+    },
+    {
+      "t": "How to manage a sudden flare"
+    },
+    {
+      "t": "Medicine doses"
+    },
+    {
+      "t": "Recovery after joint replacement"
+    }
+  ],
+  "trim": true
+}
