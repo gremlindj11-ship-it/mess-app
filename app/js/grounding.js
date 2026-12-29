@@ -54,7 +54,7 @@ function noteEvidence(n) {
 // (28 Dec 2026). The service worker keeps a copy, so this works offline too. A failed fetch is tried again the next time.
 const evReady = () => typeof EVIDENCE === 'object' && !!EVIDENCE;
 let EV_LOAD = null;
-const evLoad = () => evReady() ? Promise.resolve() : EV_LOAD = EV_LOAD || loadScript('assets/evidence.js', evReady).then(evDrawn, (e) => { EV_LOAD = null; throw e; });
+const evLoad = () => evReady() ? Promise.resolve() : EV_LOAD = EV_LOAD || loadScript('assets/evidence.js', evReady).then(() => { ukFacts(); evDrawn(); }, (e) => { EV_LOAD = null; throw e; });
 const evSoon = () => { if (!evReady()) evLoad().catch(() => { }); };
 // A topic already on screen is filled in where it stands: a whole redraw could move what is being read.
 function evDrawn() {
@@ -65,7 +65,7 @@ function evDrawn() {
 }
 function claimEvidence(n) {
   evSoon();
-  const claims = typeof EVIDENCE === 'object' && EVIDENCE ? EVIDENCE[n] : null;
+  const all = typeof EVIDENCE === 'object' && EVIDENCE ? EVIDENCE[n] : null, claims = Array.isArray(all) ? all.filter(x => !ukNo(x)) : null;
   return Array.isArray(claims) && claims.length
     ? { topic: n, source: '', claims: claims.map(x => ({ ...x })), kind: 'claims' }
     : null;

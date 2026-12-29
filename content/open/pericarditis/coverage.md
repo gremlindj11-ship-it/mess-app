@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 65. Checked by at least one checker: 63. **Agreed by two: 41.**
-- Checklist items: 51. **With an agreed statement: 24.** Partly: 9. Written but not agreed: 8. Nothing found in the sources: 10.
+- Statements written: 64. Checked by at least one checker: 61. **Agreed by two: 40.**
+- Checklist items: 51. **With an agreed statement: 23.** Partly: 9. Written but not agreed: 9. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-pericarditis | 9 | 7 |
+| nhs-pericarditis | 8 | 7 |
 | pmc12263481 | 19 | 12 |
 | pmc9683083 | 7 | 7 |
 | pmc11264016 | 5 | 3 |
 | pmc11266805 | 4 | 3 |
-| pmc11270445 | 1 | 1 |
+| pmc11270445 | 1 | 0 |
 | pmc13128203 | 11 | 2 |
 | pmc8580109 | 2 | 0 |
 | pmc13806885 | 3 | 3 |
@@ -47,7 +47,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Drug treatment | The role and limits of corticosteroids | agreed | 14, 30, 31 |
 | 25 | Drug treatment | Treatment of a specific underlying cause | agreed | 14, 32, 33 |
 | 26 | Procedures | When drainage or surgery is needed | agreed | 34, 39, 57 |
-| 27 | Emergencies and referral | Chest pain or other symptoms requiring urgent assessment | agreed | 15, 16, 66 |
+| 27 | Emergencies and referral | Chest pain or other symptoms requiring urgent assessment | agreed | 15, 16 |
 | 28 | Emergencies and referral | Who needs admission and specialist care | written, not agreed | 33 |
 | 29 | Special groups | Immunosuppressed people | partly | 17 |
 | 30 | Special groups | Pericarditis in pregnancy | nothing found |  |
@@ -64,7 +64,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | Why ECG changes can be widespread | nothing found |  |
 | 42 | Elsewhere in the world | Tuberculous pericarditis in settings where tuberculosis is common | nothing found |  |
 | 43 | Elsewhere in the world | Recognising tuberculous pericarditis where advanced tests are hard to access | nothing found |  |
-| 44 | Must know | Bacterial pericarditis: hospital care | agreed | 41 |
+| 44 | Must know | Bacterial pericarditis: hospital care | written, not agreed | 41 |
 | 45 | Audit | What the ECG shows | agreed | 42, 43 |
 | 46 | Causes | Causes other than a virus | agreed | 45, 46, 47, 48 |
 | 47 | Confused with | Pericarditis and a heart attack | agreed | 49, 50 |

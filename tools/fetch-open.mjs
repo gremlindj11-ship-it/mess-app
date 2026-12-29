@@ -360,10 +360,11 @@ export async function fetchOpen(target, { id, from } = {}) {
   return { ...head, sentences: kept, set_aside, blocks };
 }
 // The text of one or more sentences, by address: "b3.s2", "b3.s2-s4" or "b3" for the whole block. "b3.h" is the heading the
-// block sits under (for a list whose meaning is in its heading).
+// block sits under (for a list whose meaning is in its heading), and "b3.hh" the heading one level above that
+// (an NHS "Call 999 or go to A&E if:" box split into "A baby or child under 5 years:" and "An adult or child aged 5 years or over:").
 export function quoteAt(doc, at) {
   if (String(at).includes('+')) { const parts = String(at).split('+').map(a => quoteAt(doc, a)); return parts.every(Boolean) ? parts.join(' ') : null; }
-  const h = String(at).trim().match(/^(b\d+)\.h$/); if (h) { const b = doc.blocks.find(x => x.at === h[1]), t = b && b.path.split(' > ').pop(); return t && !RESTRICTED.test(t) ? t : null; }
+  const h = String(at).trim().match(/^(b\d+)\.(hh?)$/); if (h) { const b = doc.blocks.find(x => x.at === h[1]), parts = b ? b.path.split(' > ') : [], t = parts.length >= h[2].length ? parts[parts.length - h[2].length] : null; return t && !RESTRICTED.test(t) ? t : null; }
   const m = String(at).trim().match(/^(b\d+)(?:\.s(\d+)(?:-s?(\d+))?)?$/); if (!m) return null;
   const b = doc.blocks.find(x => x.at === m[1]); if (!b) return null;
   const lo = m[2] ? +m[2] : 1, hi = m[3] ? +m[3] : m[2] ? +m[2] : b.s.length; if (lo < 1 || hi > b.s.length || lo > hi) return null;

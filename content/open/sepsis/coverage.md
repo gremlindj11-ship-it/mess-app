@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 61. Checked by at least one checker: 60. **Agreed by two: 42.**
+- Statements written: 63. Checked by at least one checker: 62. **Agreed by two: 44.**
 - Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 6. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-sepsis | 19 | 13 |
+| nhs-sepsis | 21 | 15 |
 | pmc10179263 | 32 | 26 |
 | pmc11348270 | 4 | 2 |
 | pmc10380792 | 2 | 0 |
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Adult warning signs | agreed | 6, 53, 54, 55, 58 |
 | 6 | Presentation | Child warning signs | written, not agreed | 7 |
 | 7 | Presentation | Signs of organ dysfunction | partly | 3, 4, 6, 7, 30, 53, 54, 55, 58 |
-| 8 | Assessment | Emergency help and escalation | agreed | 2, 8, 10, 11 |
+| 8 | Assessment | Emergency help and escalation | agreed | 2, 8, 10, 11, 63, 64 |
 | 9 | Assessment | Clinical assessment and severity tools | nothing found |  |
 | 10 | Investigations | Lactate and blood tests | nothing found |  |
 | 11 | Investigations | Cultures and source investigation | agreed | 19, 22, 23, 31 |

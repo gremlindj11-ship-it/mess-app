@@ -282,7 +282,8 @@ const ITEMS = {
       "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
      }
     ],
-    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
+    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing.",
+    "uk": 0
    },
    {
     "id": "acs-sba-chronic",
@@ -327,7 +328,121 @@ const ITEMS = {
       "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
      }
     ],
-    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
+    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute.",
+    "uk": 0
+   },
+   {
+    "id": "acs-sba-scad",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How is blood flow restored?",
+    "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+    "task": "What is the most appropriate approach?",
+    "options": [
+     {
+      "t": "Stenting of the dissected segment",
+      "role": "do not",
+      "rows": [
+       55,
+       56
+      ],
+      "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+     },
+     {
+      "t": "Coronary artery bypass surgery",
+      "role": "elsewhere",
+      "rows": [
+       56,
+       55,
+       18
+      ],
+      "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+     },
+     {
+      "t": "Conservative management",
+      "role": "key",
+      "rows": [
+       55,
+       54
+      ]
+     },
+     {
+      "t": "Staged stenting of non-culprit lesions",
+      "role": "elsewhere",
+      "rows": [
+       63,
+       53
+      ],
+      "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+     },
+     {
+      "t": "Calcium-channel blocker and nitrate for spasm",
+      "role": "elsewhere",
+      "rows": [
+       58,
+       55
+      ],
+      "why": "These treat coronary spasm, not a dissection."
+     }
+    ],
+    "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous.",
+    "uk": 0
+   },
+   {
+    "id": "acs-sba-spasm",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How is blood flow restored?",
+    "stem": "A 47-year-old man has severe chest pain at rest with a small troponin rise. Angiography shows no plaque disruption. During the test one artery narrows tightly, reproducing his pain, and then opens fully again.",
+    "task": "Which treatment is most appropriate for the cause of his pain?",
+    "options": [
+     {
+      "t": "Coronary artery bypass surgery",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       58
+      ],
+      "why": "Bypass surgery takes blood around a blockage; he has spasm, not a fixed blockage."
+     },
+     {
+      "t": "Stent at the site of narrowing",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       58
+      ],
+      "why": "Stents open blocked arteries; his artery opened fully again, and spasm is treated with calcium-channel blockers and nitrates."
+     },
+     {
+      "t": "Calcium-channel blocker and nitrate",
+      "role": "key",
+      "rows": [
+       58,
+       57
+      ]
+     },
+     {
+      "t": "Conservative care for a dissection",
+      "role": "elsewhere",
+      "rows": [
+       55,
+       58
+      ],
+      "why": "This is the approach for a stable spontaneous dissection, not for vasospasm."
+     },
+     {
+      "t": "Combination nicotine replacement",
+      "role": "elsewhere",
+      "rows": [
+       73,
+       58
+      ],
+      "why": "This helps people who smoke to stop; it does not treat coronary spasm."
+     }
+    ],
+    "idea": "Coronary vasospasm is treated with calcium-channel blockers and nitrates, unlike atherothrombotic acute coronary syndrome.",
+    "uk": 0
    },
    {
     "id": "acs-sba-multivessel",
@@ -379,7 +494,8 @@ const ITEMS = {
       "why": "Staged treatment is supported in most patients, especially with heart-failure symptoms."
      }
     ],
-    "idea": "In STEMI with multivessel disease, treat the culprit acutely and stage the other lesions before discharge."
+    "idea": "In STEMI with multivessel disease, treat the culprit acutely and stage the other lesions before discharge.",
+    "uk": 0
    },
    {
     "id": "acs-sba-smoking",
@@ -430,7 +546,8 @@ const ITEMS = {
       "why": "A patch plus a rapid-acting form improves long-term abstinence compared with a single form."
      }
     ],
-    "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form."
+    "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -728,7 +845,8 @@ const ITEMS = {
       "why": "NSAIDs are a recognised cause of acute kidney injury."
      }
     ],
-    "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury."
+    "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -864,63 +982,8 @@ const ITEMS = {
       "why": "CT looks for a cause once primary adrenal insufficiency is diagnosed and antibodies are negative."
      }
     ],
-    "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH."
-   },
-   {
-    "id": "add-sba-fludro",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Replace the hormones, for life",
-    "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
-    "task": "Which change to her treatment is most appropriate?",
-    "options": [
-     {
-      "t": "Change hydrocortisone to prednisolone",
-      "role": "elsewhere",
-      "rows": [
-       11,
-       36
-      ],
-      "why": "Another glucocorticoid does not replace the missing mineralocorticoid."
-     },
-     {
-      "t": "Add fludrocortisone",
-      "role": "key",
-      "rows": [
-       36,
-       28,
-       27
-      ]
-     },
-     {
-      "t": "Double her hydrocortisone long term",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       36
-      ],
-      "why": "Extra steroid is for illness, surgery or stress; the problem here is lack of mineralocorticoid."
-     },
-     {
-      "t": "Restrict salt in her diet",
-      "role": "do not",
-      "rows": [
-       27,
-       36
-      ],
-      "why": "Her raised potassium and salt craving come from low aldosterone, which needs replacing."
-     },
-     {
-      "t": "Stop hydrocortisone while tests are repeated",
-      "role": "do not",
-      "rows": [
-       14,
-       37
-      ],
-      "why": "Steroid medicine should not be stopped suddenly, as this may lead to an adrenal crisis."
-     }
-    ],
-    "idea": "Patients with primary adrenal insufficiency need fludrocortisone for mineralocorticoid deficiency as well as a glucocorticoid."
+    "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -1305,7 +1368,8 @@ const ITEMS = {
       "why": "This is the usual cause of angina, but his arteries are normal and the pain came with an allergic reaction."
      }
     ],
-    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
+    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -1921,43 +1985,6 @@ const ITEMS = {
     "idea": "Cusp-edge calcification with commissural fusion and a triangular systolic opening suggests a rheumatic cause of aortic stenosis."
    },
    {
-    "id": "as-hidden-symptoms",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How it shows",
-    "stem": "A patient with severe aortic stenosis reports no symptoms in daily life. She has cut back her activities to avoid breathlessness.",
-    "task": "Which test is recommended to uncover symptoms or abnormal blood pressure responses?",
-    "options": [
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       27,
-       45
-      ]
-     },
-     {
-      "t": "Computed tomography of the valve",
-      "role": "elsewhere",
-      "rows": [
-       45,
-       46
-      ],
-      "why": "Computed tomography can assess calcification and valve anatomy. Exercise stress echocardiography is recommended when activity restriction may hide symptoms or an abnormal blood pressure response."
-     },
-     {
-      "t": "Cardiac catheterisation to measure pressure",
-      "role": "elsewhere",
-      "rows": [
-       45,
-       48
-      ],
-      "why": "Catheterisation measures pressure directly in rare cases with discordant Doppler echocardiography. The test recommended for apparent absence of symptoms after cutting activity is exercise stress echocardiography."
-     }
-    ],
-    "idea": "People with severe aortic stenosis can seem symptom-free when they limit daily activities. Exercise stress echocardiography is recommended in this situation to expose symptoms or abnormal blood pressure responses."
-   },
-   {
     "id": "as-diagnostic-test",
     "kind": "next step",
     "answer_first": true,
@@ -1992,44 +2019,8 @@ const ITEMS = {
       "why": "An electrocardiogram may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
      }
     ],
-    "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis."
-   },
-   {
-    "id": "as-first-echo-measurement",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "What the echo measures",
-    "stem": "A patient with suspected aortic stenosis has an echocardiogram. The operator starts taking measurements after looking at the valve.",
-    "task": "Which measurement comes first?",
-    "options": [
-     {
-      "t": "Aortic valve area",
-      "role": "elsewhere",
-      "rows": [
-       32,
-       36
-      ],
-      "why": "Valve area should always be calculated, particularly at very low or very high flow. The first measurement is aortic jet velocity."
-     },
-     {
-      "t": "Mean valve gradient",
-      "role": "elsewhere",
-      "rows": [
-       32,
-       35
-      ],
-      "why": "The mean gradient should always be measured. The first measurement when looking for aortic stenosis is aortic jet velocity."
-     },
-     {
-      "t": "Aortic jet velocity",
-      "role": "key",
-      "rows": [
-       30,
-       32
-      ]
-     }
-    ],
-    "idea": "The first measurement when looking for aortic stenosis is aortic jet velocity, obtained with continuous-wave Doppler."
+    "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis.",
+    "uk": 0
    },
    {
     "id": "as-site-of-obstruction",
@@ -2138,59 +2129,8 @@ const ITEMS = {
       "why": "Mechanical valve thrombosis after surgical replacement can cause stroke or heart attack. Tissue damage during transcatheter valve deployment can cause the conduction abnormality described here."
      }
     ],
-    "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis."
-   },
-   {
-    "id": "as-sba-stress-echo",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How it shows",
-    "stem": "A 74-year-old man has severe aortic stenosis on echocardiography. He says he has no symptoms. His wife mentions that over the past year he has given up gardening and now rarely walks to the shops.",
-    "task": "What is the most appropriate next investigation?",
-    "options": [
-     {
-      "t": "Routine check-ups only",
-      "role": "do not",
-      "rows": [
-       27,
-       45
-      ],
-      "why": "People with severe aortic stenosis often limit activity to avoid symptoms, so they can be wrongly classed as having none."
-     },
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       45
-      ]
-     },
-     {
-      "t": "Chest X-ray",
-      "role": "elsewhere",
-      "rows": [
-       29,
-       45
-      ],
-      "why": "A chest X-ray is one test for valve disease, but exercise stress echocardiography is recommended to unmask symptoms."
-     },
-     {
-      "t": "CT of the aortic valve",
-      "role": "elsewhere",
-      "rows": [
-       46
-      ],
-      "why": "CT assesses calcification and leaflet and annulus anatomy; it does not unmask symptoms."
-     },
-     {
-      "t": "Cardiac catheterisation",
-      "role": "elsewhere",
-      "rows": [
-       48
-      ],
-      "why": "Catheterisation is used in rare cases where Doppler echocardiography measurements disagree."
-     }
-    ],
-    "idea": "Severe aortic stenosis can be wrongly classed as asymptomatic when patients limit their activity, so exercise stress echocardiography is recommended to unmask symptoms."
+    "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis.",
+    "uk": 0
    },
    {
     "id": "as-sba-statin",
@@ -2241,7 +2181,8 @@ const ITEMS = {
       "why": "Lipoprotein (a) is a risk factor, but no medicine has been shown to slow progression."
      }
     ],
-    "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on."
+    "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on.",
+    "uk": 0
    },
    {
     "id": "as-sba-dynamic",
@@ -2345,7 +2286,8 @@ const ITEMS = {
       "why": "Valvuloplasty gives no long-term improvement; it is a temporary bridge for high-risk patients."
      }
     ],
-    "idea": "In rheumatic aortic valve disease, surgical valve replacement is still the first choice: less calcification, younger patients and limited evidence for TAVR."
+    "idea": "In rheumatic aortic valve disease, surgical valve replacement is still the first choice: less calcification, younger patients and limited evidence for TAVR.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -2427,7 +2369,8 @@ const ITEMS = {
     "rows": [
      28
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-first-echo-measurement",
@@ -2437,7 +2380,8 @@ const ITEMS = {
     "rows": [
      32
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-multiple-echo-windows",
@@ -2447,7 +2391,8 @@ const ITEMS = {
     "rows": [
      33
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-calcific-ct",
@@ -2467,7 +2412,8 @@ const ITEMS = {
     "rows": [
      48
     ],
-    "story_step": "When the measurements disagree"
+    "story_step": "When the measurements disagree",
+    "uk": 0
    },
    {
     "id": "as-subvalvular-peak",
@@ -2497,7 +2443,8 @@ const ITEMS = {
     "rows": [
      53
     ],
-    "story_step": "When treatment changes"
+    "story_step": "When treatment changes",
+    "uk": 0
    },
    {
     "id": "as-transcatheter-delivery",
@@ -2507,7 +2454,8 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "How the procedures differ"
+    "story_step": "How the procedures differ",
+    "uk": 0
    },
    {
     "id": "as-balloon-durability",
@@ -2517,7 +2465,8 @@ const ITEMS = {
     "rows": [
      66
     ],
-    "story_step": "How the procedures differ"
+    "story_step": "How the procedures differ",
+    "uk": 0
    },
    {
     "id": "as-heyde-mechanism",
@@ -2775,7 +2724,8 @@ const ITEMS = {
       "why": "Fixed obstruction develops in a subset of people with asthma; FeNO reflects airway inflammation, and his spirometry is normal."
      }
     ],
-    "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity."
+    "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity.",
+    "uk": 0
    },
    {
     "id": "asthma-sba-cough",
@@ -2880,7 +2830,8 @@ const ITEMS = {
       "why": "This must be considered first, but her warm hands, normal blood pressure and urine output make it unlikely."
      }
     ],
-    "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first."
+    "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -3559,7 +3510,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular."
+    "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular.",
+    "uk": 0
    },
    {
     "id": "flutter-atypical-delay",
@@ -3749,7 +3701,8 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "How it shows and how the ECG helps"
+    "story_step": "How it shows and how the ECG helps",
+    "uk": 0
    },
    {
     "id": "atrial-flutter-ventricular-irregularity",
@@ -3759,7 +3712,8 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "How it shows and how the ECG helps"
+    "story_step": "How it shows and how the ECG helps",
+    "uk": 0
    },
    {
     "id": "atrial-flutter-ecg-mimic",
@@ -3982,7 +3936,8 @@ const ITEMS = {
       "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
      }
     ],
-    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -4070,7 +4025,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated."
+    "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated.",
+    "uk": 0
    },
    {
     "id": "br-sba-salbutamol",
@@ -4121,7 +4077,8 @@ const ITEMS = {
       "why": "Antibiotics are for a strong suspicion or clear evidence of secondary bacterial infection."
      }
     ],
-    "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm."
+    "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm.",
+    "uk": 0
    },
    {
     "id": "br-sba-apnoea",
@@ -4388,7 +4345,8 @@ const ITEMS = {
       "why": "This treats clouding of the capsule, which does not cause sudden pain and redness."
      }
     ],
-    "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous."
+    "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous.",
+    "uk": 0
    },
    {
     "id": "cat-sba-capsule",
@@ -4443,7 +4401,8 @@ const ITEMS = {
       "why": "The lens can become displaced after surgery, but his is well placed; the capsule behind it is cloudy."
      }
     ],
-    "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser."
+    "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -4665,59 +4624,6 @@ const ITEMS = {
     "idea": "Pelvic inflammatory disease from chlamydia can inflame the surface of the liver, causing right upper abdominal or pleuritic pain."
    },
    {
-    "id": "chl-sba-pregnancy",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Test, treat, test again",
-    "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
-    "task": "What is the most appropriate treatment for her?",
-    "options": [
-     {
-      "t": "Doxycycline after the birth",
-      "role": "do not",
-      "rows": [
-       35,
-       4
-      ],
-      "why": "Chlamydia can pass to the baby during birth, so she needs a suitable antibiotic now."
-     },
-     {
-      "t": "Levofloxacin now",
-      "role": "do not",
-      "rows": [
-       35
-      ],
-      "why": "Levofloxacin is contraindicated in pregnancy; azithromycin is suggested instead."
-     },
-     {
-      "t": "Doxycycline now",
-      "role": "do not",
-      "rows": [
-       35,
-       34
-      ],
-      "why": "Doxycycline is first-line for uncomplicated infection in other adults but is contraindicated in pregnancy."
-     },
-     {
-      "t": "Azithromycin now",
-      "role": "key",
-      "rows": [
-       35
-      ]
-     },
-     {
-      "t": "No treatment unless pain starts",
-      "role": "do not",
-      "rows": [
-       11,
-       4
-      ],
-      "why": "Chlamydia is treated with antibiotics even without pain, and it can pass to the baby during birth."
-     }
-    ],
-    "idea": "Doxycycline is contraindicated in pregnancy; azithromycin is suggested for pregnant women with chlamydia."
-   },
-   {
     "id": "chl-sba-joints",
     "kind": "next step",
     "answer_first": true,
@@ -4766,7 +4672,8 @@ const ITEMS = {
       "why": "This looks for rheumatoid arthritis, which would not explain recent urethritis with a few joints in the legs."
      }
     ],
-    "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT."
+    "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -6343,7 +6250,8 @@ const ITEMS = {
       "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
      }
     ],
-    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
+    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH.",
+    "uk": 0
    },
    {
     "id": "dep-sba-mirtazapine",
@@ -6396,7 +6304,8 @@ const ITEMS = {
       "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
      }
     ],
-    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
+    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -7605,61 +7514,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "gca-sba-negative",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Then look for proof",
-    "stem": "A 76-year-old woman has had three weeks of new temporal headache, scalp tenderness and jaw pain on chewing. Her CRP and platelet count are raised. Her headache settled within two days of starting high-dose prednisolone. A biopsy of a short segment of one temporal artery, taken a week later, is reported as normal.",
-    "task": "What is the most appropriate next step?",
-    "options": [
-     {
-      "t": "Change to treatment for migraine",
-      "role": "elsewhere",
-      "rows": [
-       16,
-       24
-      ],
-      "why": "New headache at 76 with jaw pain and raised inflammatory markers fits arteritis, whatever this biopsy shows."
-     },
-     {
-      "t": "Replace prednisolone with methotrexate",
-      "role": "elsewhere",
-      "rows": [
-       30,
-       27
-      ],
-      "why": "Methotrexate may be used to reduce relapse and steroid dose; high-dose steroid is the main treatment."
-     },
-     {
-      "t": "Replace prednisolone with low-dose aspirin",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       27
-      ],
-      "why": "Aspirin may be added to lower the risk of stroke; it does not treat the arteritis."
-     },
-     {
-      "t": "Continue treatment for giant cell arteritis",
-      "role": "key",
-      "rows": [
-       24,
-       23
-      ]
-     },
-     {
-      "t": "Stop prednisolone today",
-      "role": "do not",
-      "rows": [
-       13,
-       24
-      ],
-      "why": "Skip lesions limit the sensitivity of a biopsy, and steroids should not be stopped suddenly."
-     }
-    ],
-    "idea": "Skip lesions limit the sensitivity of temporal artery biopsy, so a normal result does not rule giant cell arteritis out."
-   },
-   {
     "id": "gca-sba-optic",
     "kind": "tell apart",
     "answer_first": true,
@@ -7708,60 +7562,8 @@ const ITEMS = {
       "why": "Here the disc looks normal at first because the damage is behind the eye; his disc is pale and swollen."
      }
     ],
-    "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis."
-   },
-   {
-    "id": "gca-sba-tocilizumab",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Staying safe on steroids",
-    "stem": "A 71-year-old man with giant cell arteritis has relapsed twice while his prednisolone was being reduced, and he now has diabetes and a vertebral fracture. His specialist adds weekly tocilizumab injections so that the steroid dose can come down.",
-    "task": "How does the new drug control the disease?",
-    "options": [
-     {
-      "t": "Inhibition of folate metabolism",
-      "role": "elsewhere",
-      "rows": [
-       30,
-       29
-      ],
-      "why": "This is how methotrexate works, which is another option for reducing relapse."
-     },
-     {
-      "t": "Blockade of the interleukin-6 receptor",
-      "role": "key",
-      "rows": [
-       29,
-       19
-      ]
-     },
-     {
-      "t": "Inhibition of platelet cyclo-oxygenase",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       29
-      ],
-      "why": "This is how aspirin works; it may lower the risk of stroke but does not treat the inflammation."
-     },
-     {
-      "t": "Neutralisation of tumour necrosis factor",
-      "role": "elsewhere",
-      "rows": [
-       29
-      ],
-      "why": "This is how drugs such as adalimumab work; tocilizumab acts on interleukin-6 signalling."
-     },
-     {
-      "t": "Depletion of circulating B cells",
-      "role": "elsewhere",
-      "rows": [
-       29
-      ],
-      "why": "This is how rituximab works; tocilizumab acts on interleukin-6 signalling."
-     }
-    ],
-    "idea": "Tocilizumab blocks the interleukin-6 receptor and has significant glucocorticoid-sparing effects in giant cell arteritis."
+    "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -9186,48 +8988,6 @@ const ITEMS = {
     "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
    },
    {
-    "id": "lipids-established-cvd",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When treatment changes",
-    "stem": "A patient with established cardiovascular disease asks about starting a medicine to lower cholesterol and reduce the risk of a heart attack or stroke.",
-    "task": "Which medicine may be offered as her initial treatment?",
-    "options": [
-     {
-      "t": "Ezetimibe",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       55,
-       66,
-       76
-      ],
-      "why": "Ezetimibe can be used if statins do not work or cannot be taken, or added to a statin as second-line treatment."
-     },
-     {
-      "t": "Evolocumab",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       55,
-       66,
-       71,
-       76
-      ],
-      "why": "Evolocumab is a PCSK9 inhibitor. These follow statin plus ezetimibe if that combination is insufficient or major cardiovascular event risk is high."
-     },
-     {
-      "t": "Atorvastatin",
-      "role": "key",
-      "rows": [
-       54,
-       55
-      ]
-     }
-    ],
-    "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
-   },
-   {
     "id": "lipids-atorvastatin-grapefruit",
     "kind": "safety",
     "answer_first": true,
@@ -9445,59 +9205,6 @@ const ITEMS = {
      }
     ],
     "idea": "Statins should not be taken by people who are pregnant or trying to get pregnant, or of childbearing age and not using contraception."
-   },
-   {
-    "id": "hl-sba-muscle",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Using statins safely",
-    "stem": "A 66-year-old woman had a myocardial infarction last year. She has taken atorvastatin since then and now reports mild aching in her thighs. She has no weakness, her urine is a normal colour and she wants to stop the tablets because she read that statins damage muscles.",
-    "task": "What is the most appropriate next step after checking the cause of her symptoms?",
-    "options": [
-     {
-      "t": "Use another statin or a lower dose",
-      "role": "key",
-      "rows": [
-       62,
-       59
-      ]
-     },
-     {
-      "t": "Stop statins and give no lipid-lowering",
-      "role": "do not",
-      "rows": [
-       85,
-       84
-      ],
-      "why": "Stopping statins may affect cholesterol levels; they are usually taken long term to keep heart attack and stroke risk low."
-     },
-     {
-      "t": "Add ezetimibe and keep the same dose",
-      "role": "elsewhere",
-      "rows": [
-       76,
-       59
-      ],
-      "why": "Ezetimibe adds LDL lowering but does not address side effects; a doctor may change the statin or the dose."
-     },
-     {
-      "t": "Stop statins and start an apoC-III drug",
-      "role": "elsewhere",
-      "rows": [
-       77
-      ],
-      "why": "ApoC-III drugs are a new class aimed at lowering triglycerides."
-     },
-     {
-      "t": "Switch straight to evolocumab injections",
-      "role": "elsewhere",
-      "rows": [
-       76
-      ],
-      "why": "PCSK9 inhibitors come after a statin plus ezetimibe is not enough."
-     }
-    ],
-    "idea": "True statin intolerance is rare in placebo-controlled trials, so another statin or a lower dose can be used in most people at high cardiovascular risk."
    },
    {
     "id": "hl-sba-mechanism",
@@ -9999,7 +9706,8 @@ const ITEMS = {
      }
     ],
     "idea": "Retinal changes are key to diagnosing malignant hypertension, so fundoscopy is done in everyone presenting with severely raised blood pressure.",
-    "writer": "claude"
+    "writer": "claude",
+    "uk": 0
    },
    {
     "id": "htn-sba-severe",
@@ -10051,7 +9759,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy."
+    "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy.",
+    "uk": 0
    },
    {
     "id": "htn-sba-white-coat",
@@ -10445,7 +10154,8 @@ const ITEMS = {
     "rows": [
      49
     ],
-    "story_step": "What it damages, and looking for it"
+    "story_step": "What it damages, and looking for it",
+    "uk": 0
    },
    {
     "id": "hbp-lifestyle",
@@ -10485,7 +10195,8 @@ const ITEMS = {
     "rows": [
      84
     ],
-    "story_step": "Severe and emergency"
+    "story_step": "Severe and emergency",
+    "uk": 0
    },
    {
     "id": "hbp-organ-damage-referral",
@@ -10552,7 +10263,8 @@ const ITEMS = {
       "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
      }
     ],
-    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
+    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4.",
+    "uk": 0
    },
    {
     "id": "hypo-sba-calcium",
@@ -10605,7 +10317,8 @@ const ITEMS = {
       "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
      }
     ],
-    "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability."
+    "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -10827,7 +10540,8 @@ const ITEMS = {
       "why": "Imaging is part of the criteria. It can show anatomical findings such as vegetations and associated complications."
      }
     ],
-    "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis."
+    "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis.",
+    "uk": 0
    },
    {
     "id": "ie-vegetation-emboli",
@@ -11028,7 +10742,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How doctors investigate"
+    "story_step": "How doctors investigate",
+    "uk": 0
    },
    {
     "id": "endocarditis-diagnostic-tests",
@@ -11038,7 +10753,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How doctors investigate"
+    "story_step": "How doctors investigate",
+    "uk": 0
    },
    {
     "id": "endocarditis-right-sided-ct",
@@ -11187,7 +10903,8 @@ const ITEMS = {
       "why": "Opioid drugs can precipitate colonic dilatation in acute severe ulcerative colitis."
      }
     ],
-    "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed."
+    "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed.",
+    "uk": 0
    },
    {
     "id": "ibd-sba-scope",
@@ -11342,7 +11059,8 @@ const ITEMS = {
       "why": "Ferritin measures iron stores; the deficiency is already confirmed and the cause needs finding."
      }
     ],
-    "idea": "If the reason for iron deficiency anaemia is unclear, tests for the cause can include a faecal immunochemical test for blood in a stool sample, since gastrointestinal bleeding is a common cause."
+    "idea": "If the reason for iron deficiency anaemia is unclear, tests for the cause can include a faecal immunochemical test for blood in a stool sample, since gastrointestinal bleeding is a common cause.",
+    "uk": 0
    },
    {
     "id": "ida-sba-tablets",
@@ -11405,7 +11123,8 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Can you trust the ferritin?"
+    "story_step": "Can you trust the ferritin?",
+    "uk": 0
    },
    {
     "id": "ida-tsat",
@@ -11415,7 +11134,8 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Can you trust the ferritin?"
+    "story_step": "Can you trust the ferritin?",
+    "uk": 0
    },
    {
     "id": "ida-food",
@@ -11683,7 +11403,8 @@ const ITEMS = {
       "why": "Ventricular functional regurgitation involves left ventricular remodelling and dysfunction. Here the left ventricle is preserved."
      }
     ],
-    "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved."
+    "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved.",
+    "uk": 0
    },
    {
     "id": "mr-ventricular-tethering",
@@ -11720,7 +11441,8 @@ const ITEMS = {
       "why": "A leaflet perforation points to primary disease. Ventricular remodelling and dysfunction can tether the leaflets in the ventricular functional form."
      }
     ],
-    "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure."
+    "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure.",
+    "uk": 0
    },
    {
     "id": "mr-limited-activity",
@@ -11756,7 +11478,8 @@ const ITEMS = {
       "why": "A symptom report in someone who limits daily activity does not establish contractility. Even ejection fraction can overestimate contractility in mitral regurgitation."
      }
     ],
-    "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise."
+    "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise.",
+    "uk": 0
    },
    {
     "id": "mr-main-imaging",
@@ -11792,7 +11515,8 @@ const ITEMS = {
       "why": "Transoesophageal echocardiography is complementary when transthoracic measurements are suboptimal or inconclusive."
      }
     ],
-    "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation."
+    "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation.",
+    "uk": 0
    },
    {
     "id": "mr-surgery-imaging",
@@ -11827,7 +11551,8 @@ const ITEMS = {
       "why": "Exercise echocardiography provides information about clinical and haemodynamic tolerance. Detailed lesion assessment for surgery is a particular strength of transoesophageal imaging."
      }
     ],
-    "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning."
+    "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning.",
+    "uk": 0
    },
    {
     "id": "mr-pregnancy-advice",
@@ -11988,7 +11713,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "Why the valve leaks"
+    "story_step": "Why the valve leaks",
+    "uk": 0
    },
    {
     "id": "mr-closing-and-tethering",
@@ -12008,7 +11734,8 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Why the valve leaks"
+    "story_step": "Why the valve leaks",
+    "uk": 0
    },
    {
     "id": "mr-atrial-annulus",
@@ -12078,7 +11805,8 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How imaging guides assessment"
+    "story_step": "How imaging guides assessment",
+    "uk": 0
    },
    {
     "id": "mr-doppler-jet",
@@ -12792,7 +12520,8 @@ const ITEMS = {
       "why": "The increased T2-STIR signal disappears in the chronic phase. Late gadolinium enhancement then correlates with severity and outcomes."
      }
     ],
-    "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging."
+    "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging.",
+    "uk": 0
    },
    {
     "id": "peri-constriction-pressure",
@@ -12898,7 +12627,8 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-second-imaging",
@@ -12908,7 +12638,8 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-fluid-leak",
@@ -12938,7 +12669,8 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-vasculitis-recurrence",
@@ -14046,7 +13778,8 @@ const ITEMS = {
       "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
      }
     ],
-    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
+    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging.",
+    "uk": 0
    },
    {
     "id": "pe-ct-right-ventricular-dysfunction",
@@ -14118,7 +13851,8 @@ const ITEMS = {
       "why": "Elevated troponin in PE has been associated with short-term mortality and adverse outcomes."
      }
     ],
-    "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction."
+    "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction.",
+    "uk": 0
    },
    {
     "id": "pe-chronic-right-ventricular-ischaemia",
@@ -14256,7 +13990,8 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Which test comes first?"
+    "story_step": "Which test comes first?",
+    "uk": 0
    },
    {
     "id": "pe-adverse-imaging-finding",
@@ -14296,6 +14031,17 @@ const ITEMS = {
     "rows": [
      42
     ],
+    "story_step": "Who needs the clot cleared fast?",
+    "uk": 0
+   },
+   {
+    "id": "pe-thrombolysis-trap",
+    "kind": "trap",
+    "front": "What is the recommendation about routine systemic thrombolysis in intermediate-risk pulmonary embolism?",
+    "back": "It is not recommended routinely.",
+    "rows": [
+     50
+    ],
     "story_step": "Who needs the clot cleared fast?"
    },
    {
@@ -14306,7 +14052,8 @@ const ITEMS = {
     "rows": [
      55
     ],
-    "story_step": "Who needs the clot cleared fast?"
+    "story_step": "Who needs the clot cleared fast?",
+    "uk": 0
    },
    {
     "id": "pe-cteph-right-ventricle-oxygen",
@@ -14355,7 +14102,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
+    "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it.",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-07",
@@ -14501,7 +14249,8 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?"
+    "story_step": "What does oxygen treat?",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-13",
@@ -14511,7 +14260,8 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?"
+    "story_step": "What does oxygen treat?",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-18",
@@ -15337,58 +15087,59 @@ const ITEMS = {
     "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection."
    },
    {
-    "id": "sepsis-sba-narrow",
+    "id": "sepsis-sba-second-pressor",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Cultures or antibiotics first?",
-    "stem": "A 49-year-old woman is on day 2 of a broad-spectrum intravenous antibiotic for sepsis from a urinary tract infection. She is improving. Her blood cultures have grown Escherichia coli, which is sensitive to all the antibiotics tested.",
-    "task": "What is the most appropriate change to her treatment?",
+    "story_step": "Which fluid, and what if it is not enough?",
+    "stem": "A 58-year-old man is in intensive care with septic shock from a perforated bowel, which has been repaired. He has had enough fluid. Despite an increasing noradrenaline (norepinephrine) infusion, his mean arterial pressure is still too low. His pulse is 124/min.",
+    "task": "What is the most appropriate addition to his treatment?",
     "options": [
      {
-      "t": "Leave treatment unchanged and review it in one week",
+      "t": "Albumin",
       "role": "do not",
       "rows": [
-       28
+       35,
+       42
       ],
-      "why": "Antimicrobial treatment for sepsis should be re-evaluated daily."
+      "why": "Albumin did not improve mortality in sepsis trials; vasopressin should be combined with noradrenaline to control the pressure."
      },
      {
-      "t": "Add a second broad-spectrum antibiotic to the first",
-      "role": "do not",
+      "t": "Paracetamol",
+      "role": "elsewhere",
       "rows": [
-       28,
-       12
+       52,
+       42
       ],
-      "why": "She is improving and the organism is known, so the aim is to de-escalate, not to broaden."
+      "why": "Paracetamol can be given for symptoms, but it does not treat refractory shock."
      },
      {
-      "t": "Continue the broad-spectrum antibiotic for the full course",
-      "role": "do not",
-      "rows": [
-       28,
-       12
-      ],
-      "why": "Treatment should be re-evaluated daily, aiming to de-escalate as soon as culture results are available."
-     },
-     {
-      "t": "Switch to a narrower antibiotic that covers the organism",
+      "t": "Vasopressin",
       "role": "key",
       "rows": [
-       28,
-       12
+       42
       ]
      },
      {
-      "t": "Stop all antibiotics now that she is improving",
+      "t": "Adrenaline (epinephrine)",
       "role": "do not",
       "rows": [
-       28,
-       12
+       42,
+       44
       ],
-      "why": "Culture results are used to narrow antibiotic treatment, not to end it on day 2."
+      "why": "Vasopressin, rather than adrenaline, should be combined with noradrenaline; adrenaline may also cause more tachycardia and raise blood lactate."
+     },
+     {
+      "t": "A synthetic colloid",
+      "role": "do not",
+      "rows": [
+       34,
+       42
+      ],
+      "why": "Colloids have been linked to acute kidney injury in sepsis, and he needs better pressure control, not more volume."
      }
     ],
-    "idea": "Re-evaluate sepsis antibiotics daily and de-escalate as soon as culture results allow."
+    "idea": "In refractory septic shock, add vasopressin, rather than adrenaline, to noradrenaline.",
+    "uk": 0
    },
    {
     "id": "sepsis-sba-leak",
@@ -15442,7 +15193,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema."
+    "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema.",
+    "uk": 0
    }
   ],
   "cards": [

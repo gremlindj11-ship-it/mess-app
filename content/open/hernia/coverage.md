@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 20. **Agreed by two: 13.**
-- Checklist items: 12. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 23. Checked by at least one checker: 19. **Agreed by two: 12.**
+- Checklist items: 12. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-hernia | 16 | 11 |
 | pmc11186979 | 1 | 1 |
 | nhs-inguinal-hernia-repair | 1 | 0 |
-| pmc8881429 | 3 | 1 |
+| pmc8881429 | 3 | 0 |
 | pmc11180487 | 1 | 0 |
 | pmc12968044 | 1 | 0 |
 
@@ -25,6 +25,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Must know | Strangulation and obstruction: emergency care | agreed | 14, 15, 16, 17, 19, 20 |
 | 8 | Must know | Hernias that need urgent referral even without symptoms | written, not agreed | 18 |
 | 9 | Prognosis | Babies' umbilical hernias | written, not agreed | 21 |
-| 10 | Management | Groin hernias without symptoms | agreed | 22 |
+| 10 | Management | Groin hernias without symptoms | written, not agreed | 22 |
 | 11 | Complications | Groin hernias left alone | written, not agreed | 23 |
 | 12 | Risk factors | Incisional hernia | written, not agreed | 24 |

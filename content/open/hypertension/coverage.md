@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 113. Checked by at least one checker: 108. **Agreed by two: 59.**
-- Checklist items: 57. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 14. Nothing found in the sources: 3.
+- Statements written: 113. Checked by at least one checker: 103. **Agreed by two: 56.**
+- Checklist items: 57. **With an agreed statement: 36.** Partly: 3. Written but not agreed: 15. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -17,12 +17,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-ace-arb-pregnancy | 3 | 2 |
 | pmc11881908 | 3 | 0 |
 | pmc11389756 | 1 | 1 |
-| gov-hyperkalaemia-spironolactone | 3 | 3 |
+| gov-hyperkalaemia-spironolactone | 3 | 2 |
 | nhs-ramipril-questions | 1 | 0 |
 | pmc10517705 | 1 | 0 |
 | pmc7825668 | 1 | 0 |
-| gov-ace-arb-breastfeeding | 1 | 1 |
-| pmc7098994 | 1 | 1 |
+| gov-ace-arb-breastfeeding | 1 | 0 |
+| pmc7098994 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 51 | Must know | Who should not have labetalol | agreed | 100, 101, 109 |
 | 52 | Must know | Checking potassium before a fourth drug | agreed | 102, 103 |
 | 53 | Audit | How fast to lower blood pressure in an emergency | written, not agreed | 104 |
-| 54 | Cautions | Never an ACE inhibitor with an ARB | agreed | 105 |
+| 54 | Cautions | Never an ACE inhibitor with an ARB | written, not agreed | 105 |
 | 55 | Investigations | Tests for everyone with hypertension | written, not agreed | 106 |
 | 56 | Cautions | Combined contraception and high blood pressure | written, not agreed | 107 |
 | 57 | Management | Drugs used in pregnancy | written, not agreed | 108, 110 |

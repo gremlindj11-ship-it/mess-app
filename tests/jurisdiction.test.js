@@ -30,5 +30,14 @@ try {
   d = make('stale', base); run(d, '--fill'); const f = join(d, 'statements.csv'); const t = fs.readFileSync(f, 'utf8').trim().split('\n');
   t[t.length - 1] = t[t.length - 1].replace('"LMIC"', '"UK"'); fs.writeFileSync(f, t.join('\n') + '\n');
   if (!/can't be "UK"/.test(run(d).out)) errs.push('an Elsewhere row marked UK passed check-open');
+  // Nothing is stamped "UK" by default (29 Dec 2026): an NHS page is UK, a paper that names no place is "unknown".
+  { const rs = rowsOf(real), fromNhs = rs.filter(x => /^nhs-/.test(x.source_id)), fromPaper = rs.filter(x => /^pmc/.test(x.source_id));
+    if (!fromNhs.length || !fromPaper.length) errs.push('the atrial fibrillation folder no longer has both NHS and paper rows to test with');
+    if (fromNhs.some(x => x.jurisdiction !== 'UK')) errs.push('an NHS row is not "UK"');
+    if (fromPaper.some(x => x.jurisdiction === 'UK')) errs.push('a paper row is stamped "UK"');
+    d = make('stamped'); const f2 = join(d, 'statements.csv'), t2 = fs.readFileSync(f2, 'utf8').split('\n'), k = t2.findIndex(l => /"unknown","draft","pmc/.test(l));
+    if (k < 0) errs.push('no paper row with an unknown place to test with'); else { t2[k] = t2[k].replace('"unknown","draft","pmc', '"UK","draft","pmc'); fs.writeFileSync(f2, t2.join('\n'));
+      if (!/is not a UK public body's page/.test(run(d).out)) errs.push('a paper row stamped "UK" by hand passed check-open'); }
+    d = make('awayunknown', base + ' | @unknown'); if (run(d, '--fill').code === 0) errs.push('"@unknown" was accepted for an Elsewhere line'); }
 } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 console.log('ERRS', errs);

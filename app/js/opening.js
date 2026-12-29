@@ -9,6 +9,7 @@ const OP_START = ['Asthma', 'Hypertension', 'Pulmonary embolism', ...FIRST_STORI
 const OP_MINE = { slides: 'Slides', anki: 'Anki cards', patient: 'A patient' };
 const opSvg = (p) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const OP_IC = { learn: opSvg('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>'), prac: opSvg('<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>'), place: opSvg('<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/>'), home: opSvg('<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>') };
+const OP_SLIDE = opSvg('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>'); // the Make it yours symbol, as it is on every page
 const OP = { top: '', mine: [], fresh: null, q: '', door: null }; // fresh: null while the board first appears, then the last thing added
 const opKind = () => petOn() ? db.pet.kind : '';
 const opBuddy = (mood) => opKind() ? petImg(opKind(), mood, 2) : '';
@@ -42,7 +43,7 @@ function opNotes() {
 }
 function opBoard() {
   const n = esc(OP.top);
-  return `<main class="opboard${OP.fresh === null && !petStill() ? ' opfirst' : ''}"><div class="opin"><div class="opask">${opBuddy('cheer')}<div class="opsay" aria-live="polite"><h1>${OP.mine.length ? 'And yours joins on.' : 'Good. Now it’s everywhere.'}</h1></div></div><div class="opmap"><svg aria-hidden="true"></svg><button class="opn ophub" data-a="opback"><b>${n}</b><small>Change</small></button>${opNotes()}</div><section class="opyours"><h2>Now add something of yours</h2><p>Just pretend.</p><div class="opys">${Object.entries(OP_MINE).map(([k, l]) => `<button data-a="opmine" data-v="${k}" aria-pressed="${OP.mine.includes(k)}">${l}</button>`).join('')}</div><button class="btn pri" data-a="opgo">Start with ${n}</button></section></div></main>`;
+  return `<main class="opboard${OP.fresh === null && !petStill() ? ' opfirst' : ''}"><div class="opin"><div class="opask">${opBuddy('cheer')}<div class="opsay" aria-live="polite"><h1>${OP.mine.length ? 'And yours joins on.' : 'Good. Now it’s everywhere.'}</h1></div></div><div class="opmap"><svg aria-hidden="true"></svg><button class="opn ophub" data-a="opback"><b>${n}</b><small>Change</small></button>${opNotes()}</div><section class="opyours"><h2>Now add something of yours</h2><p>Just pretend.</p><div class="opys">${Object.entries(OP_MINE).map(([k, l]) => `<button data-a="opmine" data-v="${k}" aria-pressed="${OP.mine.includes(k)}">${l}</button>`).join('')}</div><button class="btn pri" data-a="opgo">Start with ${n}</button><p class="oplater">Ready as it is. Change almost anything <span class="opl">later ${OP_SLIDE}</span><span class="twvh"> in Make it yours</span></p></section></div></main>`;
 }
 // The red strings, from the topic's pin to each note's. Drawn after every redraw, because they need the notes' real places.
 function opStrings() {

@@ -71,7 +71,7 @@ const itemLast = (n, id) => { const l = itemRec(n, id); return Array.isArray(l) 
 // A card for "tomorrow" is there when you wake up, not 24 hours later to the minute: one due at any time today counts from the
 // morning (days turn over at 4 am, for late nights). One you already turned today keeps its exact time, such as "again in 10 minutes".
 const cardDay = (t) => new Date(t - 4 * 36e5).toDateString();
-const cardIsDue = (c) => { const now = Date.now(), due = c.due || 0, last = c.fs && c.fs.last_review; return due <= now || cardDay(due) === cardDay(now) && !(last && cardDay(+new Date(last)) === cardDay(now)); };
+const cardIsDue = (c) => { if (UK_CARDS.has(c.f)) return false; const now = Date.now(), due = c.due || 0, last = c.fs && c.fs.last_review; return due <= now || cardDay(due) === cardDay(now) && !(last && cardDay(+new Date(last)) === cardDay(now)); };
 // More than 25 due (back after a while away): Flashcards hands them over 20 at a time, the likeliest forgotten first, and says so.
 // Picking a topic, a short deck from the buddy, or "All of them" leaves the deck whole. ui.kset = the ids in this handful.
 const cardSet = () => typeof petPlan === 'function' && petPlan().cards || 20;

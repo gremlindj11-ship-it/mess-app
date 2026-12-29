@@ -6,7 +6,7 @@
 const { readFileSync } = require('node:fs'), { join } = require('node:path');
 (async () => {
   const { storiesOf, HELP, shownText } = await import('../tools/help-lines.mjs'), { objs } = await import('../tools/rights.mjs'), errs = [];
-  const root = join(__dirname, '..'), list = objs(readFileSync(join(root, 'content/open/no-urgent-help.csv'), 'utf8')), FLOOR = 25;
+  const root = join(__dirname, '..'), list = objs(readFileSync(join(root, 'content/open/no-urgent-help.csv'), 'utf8')), FLOOR = 26; // 29 Dec 2026, on purpose: aortic stenosis, whose only urgent wording waits behind the "UK practice not checked yet" tap, with its reason
   // the stories that had no urgent-help line when this test went in; only these may sit on the list with no reason yet
   const FIRST = new Set(["Anxiety", "Aortic dissection", "Atrial flutter", "COPD", "Chronic kidney disease", "Cushing's syndrome", "Diabetes type 2", "Eating disorders", "Endometriosis", "Gestational diabetes", "Gonorrhoea", "HIV", "Hyperlipidaemia", "Iron deficiency anaemia", "Multiple sclerosis", "Parkinson's disease", "Pericarditis", "Peripheral arterial disease", "Pleural effusion", "Polycystic ovary syndrome", "Respiratory failure", "Rheumatoid arthritis", "Sarcoidosis", "Schizophrenia", "Systemic lupus erythematosus"]);
   // only words a reader is shown (idea, steps, closing lines), and "non-urgent" is not urgent

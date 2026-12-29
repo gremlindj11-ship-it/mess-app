@@ -73,7 +73,7 @@ const firstOr = (f) => f.n === db.firstPick ? 'Or pick another' : 'Or pick your 
 const firstAs = (f) => f.steps ? 'Your first story' : 'Your first topic';
 // What the student pinned on the first opening's notice board comes first (db.firstPick, opening.js), whether or not Mess has written it.
 function firstStory() { const own = typeof db.firstPick === 'string' && TOPICS.has(db.firstPick) && newHere() && !(db.resume && db.resume.n) ? db.firstPick : ''; if (own) return { n: own, steps: topicReady(own) ? storySteps(storyGet(own)).length : 0 };
-  const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x)), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
+  const can = FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x) && itemQs().some(q => q.tp === x && q.kind === 'SBA')), n = newHere() && !(db.resume && db.resume.n) && (can.find(topicDone) || can[0]); return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
 function carryList() {
   const out = [], q = ui.q || {};
   if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: qAt(pool()), frac: q.i / n }); }

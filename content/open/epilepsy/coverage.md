@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 42. **Agreed by two: 28.**
-- Checklist items: 36. **With an agreed statement: 14.** Partly: 11. Written but not agreed: 10. Nothing found in the sources: 1.
+- Statements written: 46. Checked by at least one checker: 43. **Agreed by two: 29.**
+- Checklist items: 36. **With an agreed statement: 15.** Partly: 10. Written but not agreed: 10. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-epilepsy | 18 | 16 |
+| nhs-epilepsy | 19 | 17 |
 | nhs-lamotrigine | 1 | 0 |
 | nhs-levetiracetam | 1 | 1 |
 | nhs-carbamazepine | 1 | 1 |
@@ -34,8 +34,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Postictal features | partly | 4 |
 | 6 | Assessment | First suspected seizure | agreed | 8, 9 |
 | 7 | Investigations | EEG and imaging | agreed | 9, 10 |
-| 8 | Management | Seizure first aid | partly | 6, 7 |
-| 9 | Management | Emergency escalation and status epilepticus | partly | 6, 7, 18, 29 |
+| 8 | Management | Seizure first aid | partly | 6, 7, 47 |
+| 9 | Management | Emergency escalation and status epilepticus | partly | 6, 7, 18, 29, 47 |
 | 10 | Management | Long-term treatment principles | agreed | 13, 14 |
 | 11 | Management | Lamotrigine | written, not agreed | 20 |
 | 12 | Management | Levetiracetam | agreed | 21 |
@@ -48,7 +48,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Confused with | Syncope and other mimics | partly | 11 |
 | 20 | Confused with | Febrile or provoked seizures | partly | 5, 11 |
 | 21 | Often missed | Seizures without convulsions | agreed | 3, 12 |
-| 22 | Often missed | Prolonged seizures or failure to recover | partly | 6, 18 |
+| 22 | Often missed | Prolonged seizures or failure to recover | agreed | 6, 18, 47 |
 | 23 | Why | Why seizures arise | written, not agreed | 28 |
 | 24 | Why | How medicines reduce seizures | partly | 20, 21 |
 | 25 | Elsewhere in the world | Neurocysticercosis burden | written, not agreed | 31 |

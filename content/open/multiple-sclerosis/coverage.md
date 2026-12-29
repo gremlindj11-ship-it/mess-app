@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 26. **Agreed by two: 18.**
-- Checklist items: 16. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 8. Nothing found in the sources: 0.
+- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 17.**
+- Checklist items: 16. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-multiple-sclerosis | 19 | 18 |
+| nhs-multiple-sclerosis | 19 | 17 |
 | pmc10769939 | 2 | 0 |
 | pmc12336074 | 1 | 0 |
 | pmc12650676 | 4 | 0 |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 |---|---|---|---|---|
 | 1 | Definition | What MS is and its cause | agreed | 2, 3 |
 | 2 | Presentation | Common symptoms and relapses | agreed | 4, 5, 6 |
-| 3 | Escalation | GP and stroke-like 999 signs | agreed | 7, 8 |
+| 3 | Escalation | GP and stroke-like 999 signs | partly | 7, 8 |
 | 4 | Investigations | Neurologist and tests | agreed | 9, 10 |
 | 5 | Types | Relapsing remitting secondary and primary progressive | agreed | 11, 12 |
 | 6 | Management | Medicines | agreed | 13, 14, 15 |

@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 41. Checked by at least one checker: 40. **Agreed by two: 30.**
-- Checklist items: 42. **With an agreed statement: 15.** Partly: 15. Written but not agreed: 4. Nothing found in the sources: 8.
+- Statements written: 41. Checked by at least one checker: 39. **Agreed by two: 28.**
+- Checklist items: 42. **With an agreed statement: 13.** Partly: 14. Written but not agreed: 7. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-copd | 12 | 11 |
 | pmc8539950 | 7 | 7 |
-| pmc9087316 | 8 | 5 |
+| pmc9087316 | 8 | 4 |
 | pmc10366209 | 5 | 2 |
 | pmc6315392 | 1 | 1 |
 | pmc11546100 | 2 | 2 |
 | pmc10179263 | 1 | 0 |
 | pmc11816589 | 1 | 0 |
-| pmc10505355 | 2 | 1 |
+| pmc10505355 | 2 | 0 |
 | nhs-lung-cancer-symptoms | 1 | 1 |
 | pmc11376567 | 1 | 0 |
 
@@ -26,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Definition and measurement | Grading airflow obstruction | nothing found |  |
 | 4 | Causes and risk factors | Smoking and secondhand smoke | agreed | 8 |
 | 5 | Causes and risk factors | Occupational exposure and air pollution | agreed | 8 |
-| 6 | Causes and risk factors | Alpha-1 antitrypsin deficiency | partly | 21 |
+| 6 | Causes and risk factors | Alpha-1 antitrypsin deficiency | written, not agreed | 21 |
 | 7 | Pathophysiology | Small-airway narrowing and emphysema | partly | 2, 4, 5 |
 | 8 | Pathophysiology | Air trapping and hyperinflation | partly | 5, 6, 7 |
 | 9 | Presentation | Progressive exertional breathlessness | agreed | 9, 10 |
@@ -36,7 +36,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Assessment | Symptoms and smoking history | partly | 12 |
 | 14 | Assessment | Chest X-ray and alternative diagnoses | partly | 13 |
 | 15 | Assessment | Oximetry and blood gases | nothing found |  |
-| 16 | Assessment | Assessing breathlessness and function | agreed | 21 |
+| 16 | Assessment | Assessing breathlessness and function | written, not agreed | 21 |
 | 17 | Lifestyle | Smoking cessation | nothing found |  |
 | 18 | Lifestyle | Pulmonary rehabilitation | written, not agreed | 18, 35 |
 | 19 | Lifestyle | Vaccination | nothing found |  |
@@ -60,6 +60,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Elsewhere in the world | Household air pollution and COPD where clean fuels are scarce | partly | 20 |
 | 38 | Must know | Who needs home oxygen | written, not agreed | 38 |
 | 39 | Risk factors | Smoking as the main risk factor | written, not agreed | 39 |
-| 40 | Management | Stopping smoking | agreed | 40 |
+| 40 | Management | Stopping smoking | written, not agreed | 40 |
 | 41 | Differential | Signs that point to lung cancer | agreed | 41 |
 | 42 | Investigations | Confirming COPD on spirometry | written, not agreed | 42 |

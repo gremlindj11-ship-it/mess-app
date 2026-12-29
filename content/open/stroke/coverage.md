@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 71. Checked by at least one checker: 70. **Agreed by two: 45.**
+- Statements written: 72. Checked by at least one checker: 71. **Agreed by two: 46.**
 - Checklist items: 47. **With an agreed statement: 9.** Partly: 23. Written but not agreed: 8. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
@@ -16,7 +16,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-stroke-recovery | 2 | 1 |
 | pmc10196933 | 32 | 19 |
 | nhs-transient-ischaemic-attack-tia-treatment | 5 | 4 |
-| nhs-transient-ischaemic-attack-tia | 2 | 0 |
+| nhs-transient-ischaemic-attack-tia | 3 | 1 |
 | pmc8713735 | 1 | 0 |
 | pmc7825668 | 1 | 0 |
 | pmc8321897 | 1 | 0 |
@@ -68,7 +68,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 39 | Elsewhere in the world | Diagnosis treatment and rehabilitation where resources are limited | partly | 24, 25 |
 | 40 | Must know | Emergency treatment, including clot-busting and clot removal | agreed | 26, 27, 28, 29, 38 |
 | 41 | Must know | Preventing another stroke: which medicine and why | agreed | 30, 31, 32, 39 |
-| 42 | Must know | Symptoms that go away (TIA) | agreed | 33, 34, 35, 36, 72 |
+| 42 | Must know | Symptoms that go away (TIA) | agreed | 33, 34, 35, 36, 72, 73 |
 | 43 | Audit | Checking swallowing | agreed | 37, 69 |
 | 44 | Risk factors | Hypertension and both kinds of stroke | written, not agreed | 65 |
 | 45 | Cautions | Migraine with aura and the combined pill | written, not agreed | 66 |

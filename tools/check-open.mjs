@@ -9,7 +9,7 @@
 // The columns match the old claims files, so tools/ai-factcheck.mjs and tools/consensus.mjs check these unchanged.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { quoteAt, guidanceProblem, SET_ASIDE, SET_ASIDE_ART, RESTRICTED } from './fetch-open.mjs';
+import { quoteAt, guidanceProblem, guidanceAt, SET_ASIDE, SET_ASIDE_ART, RESTRICTED } from './fetch-open.mjs';
 import { byId, mayWrite, OPEN, objs, ROOT, licenceOk } from './rights.mjs';
 
 const args = process.argv.slice(2), dir = args.find(a => !a.startsWith('--')), FILL = args.includes('--fill');
@@ -27,12 +27,22 @@ const readable = (d) => { const [y, m, dd] = String(d || '').split('-'); return 
 // The credit keeps the terms' exact "as at DDMMYY"; the readable date comes after it, outside the credit's wording.
 const label = (d) => d.kind === 'nhs' ? `Information from the NHS website, as at ${asAt(d.fetched)} (${readable(d.fetched)}): ${d.title}. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.` : d.kind === 'govuk' ? 'GOV.UK: ' + d.title : d.kind === 'law' ? 'legislation.gov.uk: ' + d.title : `Article: ${d.authors}. ${d.title}. ${d.journal} ${d.year}`;
 const srcFile = join(dir, 'statements.src.txt'), csvFile = join(dir, 'statements.csv');
-// Jurisdiction. A statement is the UK's unless it covers an "Elsewhere in the world" checklist item: then it takes the
-// geography of what its source says there, never "UK" by default. That is the line's own 10th part ("| @LMIC"), read
-// from its quote, or else the saved source's "jurisdiction" field (what the source as a whole is about). Allowed:
-// "all", country codes like IN or US, or one of REGIONS (check-claims.mjs holds the same list).
+// Jurisdiction comes from the saved source, never "UK" by default (content rules, 29 Dec 2026: every line used to be
+// stamped "UK", so a line from an American or European paper read as the UK's). A statement is "UK" only when its
+// source is a UK public body's page (UK_REGISTERS) or it is a "UK guidance recommends" line that passes guidanceProblem.
+// Otherwise it takes the saved source's "jurisdiction" field (what the source as a whole is about; a paper that says UK
+// gives "GB"), and "unknown" when the source has none. A statement that covers an "Elsewhere in the world" checklist item takes its own 10th part
+// ("| @LMIC"), read from its quote, or else the source's field, and is refused without either. Allowed: "all",
+// "unknown", country codes like IN or US, or one of REGIONS (check-claims.mjs holds the same list).
+// A UK society's own position paper also counts (rules thread, 29 Dec 2026): its saved source names the society in "uk_society".
+export const UK_REGISTERS = new Set(['nhs-website', 'gov-uk', 'legislation-gov-uk', 'mhra-par']);
+// A "UK guidance" line is the UK's only when its quote says so too: kept guidance sentences of an open article (guidanceAt),
+// or a quote that itself names the UK. The words "UK guidance" in Mess's own line prove nothing by themselves.
+const ukLine = (d, where, quote, claim) => /\bUK guidance\b/.test(claim) && !guidanceProblem(d, where, quote, claim) && (guidanceAt(d, where).ok || /\b(UK|United Kingdom|British|NHS)\b/.test(quote));
+// A paper about people in Britain is not UK practice: its lines say "GB" (the country), never "UK" (what the UK does).
+const placeOf = (d, where, quote, claim) => UK_REGISTERS.has(d.register) || d.uk_society || ukLine(d, where, quote, claim) ? 'UK' : !d.jurisdiction ? 'unknown' : d.jurisdiction === 'UK' ? 'GB' : d.jurisdiction;
 export const REGIONS = ['global', 'LMIC', 'high-income', 'Europe', 'North America', 'Latin America', 'sub-Saharan Africa', 'South Asia'];
-const GEO = new RegExp(`^(all|${REGIONS.join('|')}|[A-Z]{2})(\\s*[,;]\\s*(${REGIONS.join('|')}|[A-Z]{2}))*$`);
+const GEO = new RegExp(`^(all|unknown|${REGIONS.join('|')}|[A-Z]{2})(\\s*[,;]\\s*(${REGIONS.join('|')}|[A-Z]{2}))*$`);
 const elsewhereItems = () => { const f = join(dir, 'coverage.csv'); if (!existsSync(f)) return new Set();
   return new Set(readFileSync(f, 'utf8').split('\n').slice(1).map(l => l.split(',')).filter(c => /^elsewhere in the world$/i.test((c[1] || '').trim())).map(c => c[0].trim())); };
 const isElsewhere = (covers, items) => String(covers || '').split(/[;,\s]+/).filter(Boolean).some(x => items.has(x.replace(/p$/, '')));
@@ -47,14 +57,14 @@ if (FILL) {
   lines.forEach((l, i) => { if (!l.trim() || l.startsWith('#')) return; const p = l.split(' | ').map(x => x.trim()), at = `${srcFile} line ${i + 1}`;
     const geo = p.length === 10 && p[9].startsWith('@') ? p.pop().slice(1).trim() : null;
     if (p.length !== 9) return errs.push(`${at}: expected 9 parts separated by " | " (and an optional 10th, "@" and a geography), got ${p.length}`);
-    if (geo !== null && !GEO.test(geo)) return errs.push(`${at}: geography "${geo}" should be "all", a country code or one of ${REGIONS.join(', ')}`);
+    if (geo !== null && (!GEO.test(geo) || geo === 'unknown')) return errs.push(`${at}: geography "${geo}" should be "all", a country code or one of ${REGIONS.join(', ')}`);
     const [covers, step, sure, level, s, where, subject, relation, object] = p, id = short[s] || s, d = doc(id);
     if (!d) return errs.push(`${at}: no saved source "${id}"`);
     const quote = quoteAt(d, where); if (!quote) return errs.push(`${at}: nothing at ${where} in ${id}`);
     const elsewhere = isElsewhere(covers, away);
     if (geo !== null && !elsewhere) return errs.push(`${at}: a geography is only for lines that cover an "Elsewhere in the world" item`);
     if (elsewhere && !geo && !d.jurisdiction) return errs.push(`${at}: covers an "Elsewhere in the world" item: add "| @" and the geography its quote is about, or a "jurisdiction" to content/open-sources/${id}.json`);
-    const jurisdiction = elsewhere ? (geo || d.jurisdiction) : 'UK';
+    const jurisdiction = elsewhere ? (geo || d.jurisdiction) : placeOf(d, where, quote, [subject, relation, object].join(' '));
     rows.push({ topic, step, subject, relation, object, how_often_or_sure: sure, numbers: '', level, source: label(d), source_version: d.updated || d.fetched, source_url: d.url, source_quote: quote, checked_on: d.fetched, jurisdiction, status: 'draft', source_id: id, source_at: where, covers }); });
   if (errs.length) { errs.forEach(e => console.log('✗ ' + e)); process.exit(1); }
   writeFileSync(csvFile, COLS.map(q).join(',') + '\n' + rows.map(r => COLS.map(c => q(r[c])).join(',')).join('\n') + '\n');
@@ -70,6 +80,8 @@ rows.forEach((r, i) => { const at = `${csvFile} row ${i + 2}`, d = doc(r.source_
   if (!['core', 'extension'].includes(r.level)) errs.push(`${at}: level should be core or extension`);
   const away = elsewhereItems();
   if (r.jurisdiction && isElsewhere(r.covers, away) && r.jurisdiction === 'UK') errs.push(`${at}: covers an "Elsewhere in the world" item, so its jurisdiction can't be "UK" (refill: --fill)`);
+  if (isElsewhere(r.covers, away) && r.jurisdiction === 'unknown') errs.push(`${at}: covers an "Elsewhere in the world" item, so it must say which part of the world (its own "| @" geography, or a "jurisdiction" on its source)`);
+  if (r.jurisdiction === 'UK' && d && !isElsewhere(r.covers, away) && placeOf(d, r.source_at, r.source_quote, claim) !== 'UK') errs.push(`${at}: jurisdiction is "UK" but its source ${r.source_id} is not a UK public body's page and the line is not a "UK guidance recommends" line (refill: --fill)`);
   if (r.jurisdiction && !GEO.test(r.jurisdiction)) errs.push(`${at}: jurisdiction "${r.jurisdiction}" should be "all", a country code or one of ${REGIONS.join(', ')}`);
   if (r.status !== 'draft') errs.push(`${at}: status must be draft. A statement is only ever "agreed" through consensus.csv`);
   if (!d) return errs.push(`${at}: no saved source "${r.source_id}" in content/open-sources/`);
