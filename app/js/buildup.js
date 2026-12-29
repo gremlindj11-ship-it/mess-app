@@ -160,9 +160,9 @@ function buAnswered(Q, ok) {
 // A set started elsewhere (Test me on this, a topic's questions) is not a build-up set, even if q.bu is left over.
 // "Question 3 of 10" stays out of 10: a question added because one was missed (buildup.js) is called extra and never moves the count.
 const qExtra = () => buOn() && ui.q.bu.extra || new Set();
-const qPlace = (l, w) => { const x = qExtra(), i = ui.q.i, before = l.slice(0, i).filter(q => x.has(q)).length, n = l.length - x.size; return x.has(l[i]) ? `EXTRA · ${i - before} OF ${n} DONE` : `${w}${i + 1 - before} OF ${n}`; };
+const qPlace = (l, w) => { const x = qExtra(), i = ui.q.i, before = l.slice(0, i).filter(q => x.has(q)).length, n = l.length - x.size; return x.has(l[i]) ? `Extra, ${i - before} of ${n} done` : `${w}${i + 1 - before} of ${n}`; };
 // The same count for Home and the bar that waits for you: "5 of 10", as the question itself says it.
-const qAt = (l) => qPlace(l, '').replace(/^EXTRA · /, '').replace(' OF ', ' of ').replace(' DONE', ' done');
+const qAt = (l) => qPlace(l, '').replace(/^Extra, /, '');
 const buOn = () => !!(ui.q.bu && ui.q.only && ui.q.bu.list === ui.q.only);
 const BU_IC = { back: 'M3 5h6v1h-6zM2 4h1v3h-1zM3 3h1v1h-1zM3 7h1v1h-1zM4 2h1v1h-1zM4 8h1v1h-1z', mix: 'M1 3h3v1h1v1h1v1h1v1h1v1h1v1h-2v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2zM1 8h3v-1h1v-1h1v1h-1v1h-1v1h-3zM7 4h1v-1h2v1h-2v1h-1zM9 2h1v1h-1zM9 9h1v1h-1zM10 3h1v1h-1zM10 8h1v1h-1z', new: 'M3 1h1v10h-1zM4 1h5v1h1v2h-1v1h-5z' };
 const buIco = (o) => o.why === 'layer' && typeof learnIco === 'function' && LEARN[o.learn] ? learnIco(o.learn, 14) : `<svg class="lpx" viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="${BU_IC[o.why] || BU_IC.mix}"/></svg>`;
@@ -182,7 +182,7 @@ function buStrip() {
 }
 function buCardHTML(Q) {
   const q = ui.q, list = pool(), o = buOn() && q.bu.at[qKey(Q)], shown = q.pick !== null && q.pick !== undefined, flip = shown || q.flip === q.i;
-  return `${qTop(typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : '')}${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row mono s m" style="justify-content:space-between"><span>${qPlace(list, '')} · CARD · SCORE ${q.score}</span>${buChip(o)}</div><div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : missHTML(Q)}<div class="row qnextr"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
+  return `${qTop(typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : '')}${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row qmeta s m" style="justify-content:space-between"><span>${qPlace(list, 'Card ')}, score ${q.score}</span>${buChip(o)}</div><div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : missHTML(Q)}<div class="row qnextr"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
 }
 // "On Asthma, then COPD and 2 more": the topics in the set, in the order they come.
 function buOnLine(s) { const ns = [...new Set(s.map(o => o.n).filter(Boolean))].map(buName); return ns.length ? 'On ' + ns[0] + (ns.length === 2 ? ' and ' + ns[1] : ns.length === 3 ? ', ' + ns[1] + ' and ' + ns[2] : ns.length > 3 ? ', ' + ns[1] + ' and ' + (ns.length - 2) + ' more' : '') : ''; }
@@ -208,7 +208,7 @@ function buStartHTML(base) {
     const Q = pool()[q.i]; if (Q && Q.kind === 'CARD') return buCardHTML(Q);
     let h = base(); const o = Q && q.bu.at[qKey(Q)];
     h = h.replace('<div class="cols">', buStrip() + '<div class="cols">');
-    if (o) h = h.replace(/(<div class="row mono s m" style="justify-content:space-between"><span>QUESTION [^<]*<\/span>)/, '$1' + buChip(o));
+    if (o) h = h.replace(/(<div class="row qmeta s m" style="justify-content:space-between"><span>Question [^<]*<\/span>)/, '$1' + buChip(o));
     return h;
   };
 }

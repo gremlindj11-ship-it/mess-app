@@ -40,7 +40,7 @@ function lqCards(pane) {
 }
 // One question.
 function lqOne(pg, pane) {
-  const c = pane.querySelector('.c3'), top = pane.querySelector('.qtop'), back = top && top.querySelector('[data-a="qstage"]'), strip = pane.querySelector('.bustrip'), meta = c.querySelector(':scope>.row.mono'), head = document.createElement('header'); head.className = 'lphead';
+  const c = pane.querySelector('.c3'), top = pane.querySelector('.qtop'), back = top && top.querySelector('[data-a="qstage"]'), strip = pane.querySelector('.bustrip'), meta = c.querySelector(':scope>.row.qmeta'), head = document.createElement('header'); head.className = 'lphead';
   if (back) { back.className = 'lpshut'; back.removeAttribute('style'); back.setAttribute('aria-label', 'Leave these questions'); back.title = 'Leave these questions'; back.innerHTML = lpIc('back'); head.append(back); }
   const mid = document.createElement('div'); mid.className = 'lqmid'; if (strip) mid.append(strip); if (meta) { meta.removeAttribute('style'); mid.append(meta); } const acts = document.createElement('div'); acts.className = 'lpacts'; if (top) { acts.append(...top.querySelector('.row').children); top.remove(); } acts.insertAdjacentHTML('beforeend', '<span class="lhslot" id="lhslot" hidden></span>'); head.append(mid, acts);
   const l = document.createElement('div'), r = document.createElement('div'), abg = pane.querySelector('.cols>:not(.c3)'); l.className = 'lql'; r.className = 'lqr'; c.removeAttribute('style'); const opts = c.querySelector('.rdable>.opt') && c.querySelector('.rdable'); if (opts) r.classList.add('rdable');

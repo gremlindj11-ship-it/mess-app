@@ -55,7 +55,7 @@ function showNBar() { if (document.activeElement && document.activeElement.datas
 // topic or the topics it names; notes count once. Mess's own questions are not counted: the row is about what's yours. A topic the student added themselves is listed even with nothing on it yet.
 function yourTopics() {
   const m = new Map(), at = (n) => { if (!m.has(n)) m.set(n, { cards: 0, cases: 0, qs: 0, notes: 0, own: false }); return m.get(n); };
-  db.cases.forEach(c => topicsIn(caseText(c)).forEach(n => at(n).cases++));
+  db.cases.forEach(c => caseTopics(c).forEach(n => at(n).cases++));
   (db.cards || []).forEach(c => topicsIn(c.f + ' ' + c.b + ' ' + (c.topic || '')).forEach(n => at(n).cards++));
   (db.myQs || []).forEach(x => { let tags = []; try { tags = qTags(x); } catch (e) { tags = TOPICS.has(x.tp) ? [x.tp] : []; } tags.forEach(n => { if (TOPICS.has(n)) at(n).qs++; }); }); // your own questions, tagged the way the topic page tags them
   Object.keys(db.myNotes || {}).forEach(n => { if (TOPICS.has(n) && Object.keys(db.myNotes[n]).length) at(n).notes = 1; });
@@ -111,8 +111,8 @@ const topicView = () => ['c', 's', 'd', 'b'].includes(ui.tview) ? ui.tview : 'c'
 function topicGroup(key, label, itemsHtml, count, i, phone, ready = -1) {
   const open = (ui.tareaOpen || {})[key], body = `<div class="tlist2">${itemsHtml}</div>`;
   const ct = ready < 0 || ready === count ? `<span class="tct">${count}</span>` : /* all written: no bar (Sofia: when it's complete, don't show the bar) */ `<span class="tct trc" title="${ready} of ${count} ${ncOn() ? 'finished' : 'written'}" aria-label="${ready} of ${count} ${ncOn() ? 'finished' : 'written'}"><span class="trbar" style="--r:${Math.round(100 * ready / Math.max(1, count))}%" aria-hidden="true"></span>${ready}/${count}</span>`;
-  return phone ? `<details class="tarea" style="${popOf(i)}" data-tarea="${esc(key)}"${open ? ' open' : ''}><summary><span class="tdot"></span>${esc(label)}${ct}</summary>${body}</details>`
-    : `<section class="tarea" style="${popOf(i)}" data-tarea="${esc(key)}"><h2 class="tah2"><span class="tdot"></span>${esc(label)}${ct}</h2>${body}</section>`;
+  return phone ? `<details class="tarea" style="${popOf(i)}" data-tarea="${esc(key)}"${open ? ' open' : ''}><summary>${esc(label)}${ct}</summary>${body}</details>`
+    : `<section class="tarea" style="${popOf(i)}" data-tarea="${esc(key)}"><h2 class="tah2">${esc(label)}${ct}</h2>${body}</section>`;
 }
 // Sofia, 12 Dec: every topic stays tappable (students add their own to any of them), but it must be clear which ones Mess has
 // written. Written = it has a live story (stories are Mess's own checked content; notes.js is empty). A story that is being

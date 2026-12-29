@@ -5018,6 +5018,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-246b19b287e93bb9",
+      "topic": "Atrial fibrillation",
+      "step": "prevention",
+      "text": "In atrial fibrillation, European guidance advises oral anticoagulation when the CHA2DS2-VA score is 2 or more, and considering it when the score is 1.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11666470",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4d32e7cdfb4619e5",
+      "topic": "Atrial fibrillation",
+      "step": "prevention",
+      "text": "In atrial fibrillation, oral anticoagulation, preferably a direct oral anticoagulant, is advised for all eligible patients except those at low risk of stroke or thromboembolism; antiplatelets alone are not indicated for stroke prevention.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11666470",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9228fca8b44fce97",
       "topic": "Atrial fibrillation",
       "step": "risk factors",
@@ -8985,6 +9011,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-b55a16bf65467d7d",
+      "topic": "COPD",
+      "step": "investigations",
+      "text": "Assessment of people with COPD should cover breathlessness on the MRC scale, symptom burden on the COPD Assessment Test, walking distance, oxygen saturation, and past admissions and exacerbations; comorbidities and alpha-1 antitrypsin deficiency should also be assessed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9087316",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1cfff577aed2d58a",
       "topic": "COPD",
       "step": "management",
@@ -9314,6 +9353,19 @@ const EVIDENCE = {
   ],
   "Cushing's syndrome": [
     {
+      "id": "open-6612a4c37d92ce84",
+      "topic": "Cushing's syndrome",
+      "step": "cautions",
+      "text": "If the adrenal glands are suppressed, stopping a topical steroid suddenly is dangerous, and the person is likely to need oral steroid replacement.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Topical steroids: introduction of new labelling and a reminder of the possibility of severe side effects, including Topical Steroid Withdrawal Reactions",
+      "source_url": "https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1a609f0b6bf61ebf",
       "topic": "Cushing's syndrome",
       "step": "clinical features",
@@ -9388,6 +9440,58 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Cushing's syndrome. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/cushings-syndrome/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c414f12644c44bf",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "To diagnose Cushing's syndrome, at least two first-line tests should be abnormal.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c8d998d54f9db79",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Before testing for Cushing's syndrome, long-term steroid treatment as the cause should be ruled out first, and the likelihood of Cushing's syndrome assessed from its relatively specific signs.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f3a7897a4ac02277",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Once Cushing's syndrome (CS) is confirmed, plasma ACTH is measured to find the type: a high level suggests an ACTH-dependent cause, and a suppressed level indicates an ACTH-independent one.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f596c9d17192339e",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "In Cushing's syndrome, a raised ACTH is typically followed by a pituitary MRI, because ACTH-dependent disease most commonly comes from a corticotroph pituitary adenoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -12675,6 +12779,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1fe78705f8961847",
+      "topic": "Eating disorders",
+      "step": "complications",
+      "text": "During refeeding, low potassium can cause arrhythmias and cardiac arrest, and using up thiamine can cause Wernicke encephalopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-47435ea33c46763e",
       "topic": "Eating disorders",
       "step": "management",
@@ -13195,6 +13312,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Endometriosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/endometriosis/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0dd1ef3f91df0dc0",
+      "topic": "Endometriosis",
+      "step": "management",
+      "text": "After surgery for endometriosis, hormonal therapy is essential to suppress remaining microscopic disease, reduce the risk of recurrence and maintain long-term symptom relief, because removing all endometriotic tissue is often not possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Piriyev E, Schiermeier S, Römer T. Hormonal Treatment of Endometriosis: A Narrative Review. Pharmaceuticals 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12030075",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17168,6 +17298,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a92f14c057e1a687",
+      "topic": "Hyperlipidaemia",
+      "step": "investigations",
+      "text": "Before muscle symptoms are put down to atorvastatin, check for the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and kidney impairment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-acf9d7307d038da7",
       "topic": "Hyperlipidaemia",
       "step": "investigations",
@@ -17779,6 +17922,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-25be150defc04bdc",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Statin-associated muscle symptoms (SAMS) range from muscle pain (myalgia) with a normal creatine kinase to uncommon myopathy and very rare rhabdomyolysis or immune-mediated necrotising myopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2f1f30c3de0bdead",
       "topic": "Hyperlipidaemia",
       "step": "side effects",
@@ -17788,6 +17944,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 261126 (26 November 2026): Statins. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/medicines/statins/",
       "checked_on": "2026-11-26",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-64fc52dfa9fe222e",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Atorvastatin can cause muscle inflammation and damage, which may show as muscle cramps, severe pain and weakness, sometimes with a high temperature and red or brown urine.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Atorvastatin - Common brands: Lipitor. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -23900,6 +24069,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-88dcf14d58ef9b45",
+      "topic": "Pericarditis",
+      "step": "management",
+      "text": "In purulent (bacterial) pericarditis, pericardial drainage should be performed urgently, with broad-spectrum antibiotics as quickly as possible, then treatment guided by the bacteria's sensitivity.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dybowska M, Szturmowicz M, Lewandowska K et al. Fibrinolytic Therapy in Purulent Pericarditis. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11270445",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-a79df5371c9d5400",
       "topic": "Pericarditis",
       "step": "management",
@@ -24732,6 +24914,19 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f18adf7615aa9b47",
+      "topic": "Pleural effusion",
+      "step": "pathophysiology",
+      "text": "A pleural effusion can be thought of as excessive fluid production that overwhelms the usual mechanisms of resorption, disruption of those mechanisms, or both.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7761906",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -27211,6 +27406,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-916b94ddda398438",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Having sarcoidosis does not exclude other causes of a high calcium, the most important being hyperparathyroidism and cancer, particularly lymphoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b835016ddb2bfc2c",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Diagnosis of sarcoidosis is not standardised but rests on a compatible clinical and/or radiological picture, non-necrotising granulomatous inflammation on histology in one or more tissues, and exclusion of other causes of granulomatous disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5222415e77cb616e",
       "topic": "Sarcoidosis",
       "step": "investigations",
@@ -27363,6 +27584,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Sarcoidosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/sarcoidosis/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6f4da9dbcac6299b",
+      "topic": "Sarcoidosis",
+      "step": "pathophysiology",
+      "text": "High calcium in sarcoidosis is mostly explained by active vitamin D (calcitriol) made by activated macrophages inside the granulomas.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -30503,6 +30737,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Tonsillitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/tonsillitis/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4385c9847ba1c9db",
+      "topic": "Tonsillitis",
+      "step": "investigations",
+      "text": "FeverPAIN, a scoring system to help diagnose strep throat, counts fever during the previous day, purulence, attending rapidly, inflamed tonsils, and no cough or coryza.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mustafa Z, Ghaffari M. Diagnostic Methods, Clinical Guidelines, and Antibiotic Treatment for Group A Streptococcal Pharyngitis: A Narrative Review. Frontiers in Cellular and Infection Microbiology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7593338",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },

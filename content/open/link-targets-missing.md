@@ -30,6 +30,7 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Peritonitis | listed, no agreed statements | Appendicitis, Diverticulitis, Peptic ulcer | appendicitis 12 (leads to); diverticulitis 11 (leads to); diverticulitis 29 (treated together); diverticulitis 30 (treated together); diverticulitis 31 (treated together); diverticulitis 38 (mentions); peptic-ulcer 20 (treated together); peptic-ulcer 44 (mentions) |
 | Heart block | listed, no agreed statements | Atrial flutter, Depression, Hypertension | atrial-flutter 22 (mentions); atrial-flutter 27 (mentions); atrial-flutter 34 (mentions); depression 29 (leads to); hypertension 101 (mentions) |
 | Postural hypotension | listed, no agreed statements | Addison's disease, Diabetic ketoacidosis, Parkinson's disease | addisons-disease 24 (mentions); diabetic-ketoacidosis 33 (mentions); parkinsons-disease 22 (leads to); parkinsons-disease 32 (looks like) |
+| Prolactinoma | listed, no agreed statements | Cushing's syndrome, Hyperthyroidism, Schizophrenia | cushings-syndrome 22 (mentions); hyperthyroidism 5 (mentions); schizophrenia 25 (leads to); schizophrenia 27 (leads to) |
 | Pulmonary hypertension | listed, no agreed statements | Angina, Mitral regurgitation, Pulmonary embolism | angina 45 (comes from); mitral-regurgitation 5 (mentions); pulmonary-embolism 24 (leads to); pulmonary-embolism 57 (mentions) |
 | Sleep apnoea | listed, no agreed statements | Atrial fibrillation, Atrial flutter, Hypertension | atrial-fibrillation 13 (comes from); atrial-flutter 33 (comes from); hypertension 33 (comes from); hypertension 48 (mentions) |
 | Candidiasis | listed, no agreed statements | Diabetes type 1, Diabetes type 2, Gestational diabetes | diabetes-type-1 4 (looks like); diabetes-type-2 6 (mentions); gestational-diabetes 8 (mentions) |
@@ -45,17 +46,18 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | COVID-19 | listed, no agreed statements | Sickle cell disease, Upper respiratory tract infection | sickle-cell-disease 36 (mentions); upper-respiratory-tract-infection 4 (looks like); upper-respiratory-tract-infection 18 (mentions) |
 | Glomerulonephritis | listed, no agreed statements | Acute kidney injury, Chronic kidney disease | acute-kidney-injury 30 (mentions); acute-kidney-injury 46 (comes from); chronic-kidney-disease 10 (comes from) |
 | Infertility | listed, no agreed statements | Chlamydia, Gonorrhoea | chlamydia 15 (leads to); chlamydia 22 (leads to); gonorrhoea 14 (leads to) |
-| Prolactinoma | listed, no agreed statements | Hyperthyroidism, Schizophrenia | hyperthyroidism 5 (mentions); schizophrenia 25 (leads to); schizophrenia 27 (leads to) |
+| Rhabdomyolysis | listed, no agreed statements | Acute kidney injury, Hyperlipidaemia | acute-kidney-injury 27 (comes from); hyperlipidaemia 60 (mentions); hyperlipidaemia 94 (mentions) |
 | Acute angle-closure glaucoma | listed, no agreed statements | Cataracts, Retinal detachment | cataracts 27 (leads to); retinal-detachment 29 (treated together) |
 | Airway compromise and management | listed, no agreed statements | Asthma, Tonsillitis | asthma 4 (mentions); tonsillitis 29 (leads to) |
 | Cystic fibrosis | listed, no agreed statements | Bronchiolitis, Sickle cell disease | bronchiolitis 34 (comes from); sickle-cell-disease 9 (mentions) |
+| Frailty and sarcopenia | listed, no agreed statements | Hernia, Hyperlipidaemia | hernia 22 (treated together); hyperlipidaemia 95 (mentions) |
 | Hepatitis | listed, no agreed statements | Cirrhosis, HIV | cirrhosis 8 (leads to); hiv 19 (mentions) |
 | Hydronephrosis | listed, no agreed statements | Endometriosis, Kidney stones | endometriosis 36 (leads to); kidney-stones 33 (looks like) |
+| Lymphoma | listed, no agreed statements | Helicobacter pylori, Sarcoidosis | helicobacter-pylori 9 (mentions); sarcoidosis 40 (looks like) |
 | Ovarian cyst | listed, no agreed statements | Appendicitis, Endometriosis | appendicitis 6 (looks like); endometriosis 35 (mentions) |
 | Papilloedema | listed, no agreed statements | Brain tumours, Hypertension | brain-tumours 15 (leads to); hypertension 86 (mentions) |
 | Peripheral neuropathy | listed, no agreed statements | Giant cell arteritis, Multiple sclerosis | giant-cell-arteritis 20 (mentions); multiple-sclerosis 10 (mentions) |
 | Pneumothorax | listed, no agreed statements | Asthma, Pericarditis | asthma 47 (looks like); pericarditis 38 (mentions) |
-| Rhabdomyolysis | listed, no agreed statements | Acute kidney injury, Hyperlipidaemia | acute-kidney-injury 27 (comes from); hyperlipidaemia 60 (mentions) |
 | Sjögren's syndrome | listed, no agreed statements | Pericarditis, Pulmonary embolism | pericarditis 3 (comes from); pulmonary-embolism 16 (comes from) |
 | Syphilis | listed, no agreed statements | Gonorrhoea, HIV | gonorrhoea 31 (mentions); hiv 19 (mentions) |
 | Systemic sclerosis | listed, no agreed statements | Pericarditis, Pulmonary embolism | pericarditis 3 (comes from); pulmonary-embolism 16 (comes from) |
@@ -68,19 +70,21 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Marfan syndrome | listed, no agreed statements | Aortic dissection | aortic-dissection 6 (comes from); aortic-dissection 7 (comes from); aortic-dissection 28 (mentions) |
 | Phaeochromocytoma | listed, no agreed statements | Hypertension | hypertension 30 (mentions); hypertension 36 (treated together); hypertension 85 (leads to) |
 | Prediabetes | listed, no agreed statements | Diabetes type 2 | diabetes-type-2 12 (looks like); diabetes-type-2 13 (mentions); diabetes-type-2 14 (treated together) |
+| Refeeding syndrome | listed, no agreed statements | Eating disorders | eating-disorders 18 (mentions); eating-disorders 20 (mentions); eating-disorders 22 (comes from) |
 | Cerebral venous sinus thrombosis | listed, no agreed statements | Stroke | stroke 62 (treated together); stroke 63 (mentions) |
 | Compartment syndrome | listed, no agreed statements | Acute kidney injury | acute-kidney-injury 23 (leads to); acute-kidney-injury 48 (leads to) |
 | Diabetes insipidus | listed, no agreed statements | Bipolar disorder | bipolar-disorder 30 (mentions); bipolar-disorder 31 (comes from) |
 | Gangrene | listed, no agreed statements | Peripheral arterial disease | peripheral-arterial-disease 15 (leads to); peripheral-arterial-disease 38 (mentions) |
+| Hypercalcaemia | listed, no agreed statements | Sarcoidosis | sarcoidosis 35 (mentions); sarcoidosis 40 (looks like) |
 | Postnatal depression | listed, no agreed statements | Depression | depression 10 (comes from); depression 44 (mentions) |
 | Prostate cancer | listed, no agreed statements | Benign prostatic hyperplasia | benign-prostatic-hyperplasia 7 (looks like); benign-prostatic-hyperplasia 16 (looks like) |
-| Refeeding syndrome | listed, no agreed statements | Eating disorders | eating-disorders 18 (mentions); eating-disorders 20 (mentions) |
 | Respiratory arrest | not in Mess | Asthma | asthma 38 (treated together); asthma 43 (mentions) |
 | Retinoblastoma | listed, no agreed statements | Cataracts | cataracts 34 (looks like); cataracts 35 (looks like) |
 | Serotonin syndrome | listed, no agreed statements | Depression | depression 24 (comes from); depression 26 (mentions) |
 | Toxic megacolon | listed, no agreed statements | Inflammatory bowel disease | inflammatory-bowel-disease 36 (treated together); inflammatory-bowel-disease 47 (mentions) |
 | Acne | listed, no agreed statements | Polycystic ovary syndrome | polycystic-ovary-syndrome 6 (mentions) |
 | ADHD | listed, no agreed statements | Hypertension | hypertension 37 (comes from) |
+| Alcohol misuse | listed, no agreed statements | Eating disorders | eating-disorders 22 (leads to) |
 | Autonomic neuropathy | listed, no agreed statements | Bronchiolitis | bronchiolitis 19 (leads to) |
 | B12 deficiency | listed, no agreed statements | Drug classes | drug-classes 22 (mentions) |
 | Bladder cancer | listed, no agreed statements | Chronic kidney disease | chronic-kidney-disease 41 (looks like) |
@@ -100,17 +104,16 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Fatty liver disease | listed, no agreed statements | Polycystic ovary syndrome | polycystic-ovary-syndrome 16 (leads to) |
 | Food allergy | listed, no agreed statements | Asthma | asthma 10 (comes from) |
 | Fractures | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 53 (leads to) |
-| Frailty and sarcopenia | listed, no agreed statements | Hernia | hernia 22 (treated together) |
 | Gastroenteritis | listed, no agreed statements | Addison's disease | addisons-disease 45 (mentions) |
 | Genital herpes | listed, no agreed statements | Chlamydia | chlamydia 25 (comes from) |
 | Haemochromatosis | listed, no agreed statements | Heart failure | heart-failure 5 (comes from) |
 | Hyperosmolar state | listed, no agreed statements | Diabetes type 2 | diabetes-type-2 34 (comes from) |
+| Hyperparathyroidism | listed, no agreed statements | Sarcoidosis | sarcoidosis 40 (looks like) |
 | Hypertensive retinopathy | listed, no agreed statements | Hypertension | hypertension 86 (mentions) |
 | Incidental finding | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 9 (mentions) |
 | Liver cancer | listed, no agreed statements | Cirrhosis | cirrhosis 6 (leads to) |
 | Liver failure | listed, no agreed statements | Cirrhosis | cirrhosis 6 (leads to) |
 | Lung cancer | listed, no agreed statements | COPD | copd 41 (looks like) |
-| Lymphoma | listed, no agreed statements | Helicobacter pylori | helicobacter-pylori 9 (mentions) |
 | Malabsorption | listed, no agreed statements | Coeliac disease | coeliac-disease 4 (comes from) |
 | Melanoma | listed, no agreed statements | Hypertension | hypertension 70 (leads to) |
 | Meniere's disease | listed, no agreed statements | Vertigo | vertigo 11 (leads to) |

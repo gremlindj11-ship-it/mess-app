@@ -18,9 +18,34 @@ const qTags = (Q) => [...new Set([...(Q.tp ? [Q.tp] : []), ...topicsIn(Q.stem + 
 const histTopics = (x) => x.ts || [];
 const areaOf = (n) => { const t = TOPICS.get(n); if (!t) return (PRACTICE.get(n) || {}).area || ''; return t.kind === 'c' ? t.area : ((TOPICS.get(t.rel[0]) || {}).area || 'Drugs'); };
 // Words that hold a topic's name but mean something else, so "ST depression" isn't tagged as Depression.
-const NOT_TOPIC = /\b(st|st[- ]segment|respiratory|cns|(bone )?marrow|sternal|skull|convex)[- ]depression\b|\b(dc|electric|synchronised) shocks?\b|\bfalls asleep\b/gi;
-const caseTopics = (c) => topicsIn(caseText(c).replace(NOT_TOPIC, ' '));
+const NOT_TOPIC = /\b(st|pr|segment|respiratory|cns|(bone )?marrow|sternal|skull|convex)[- ]depression\b|\b(dc|electric|synchronised) shocks?\b|\bfalls asleep\b|\bstroke volume\b|\binsulin (resistance|secretion|sensitivity)\b/gi;
+// "No history of asthma" doesn't file the patient under Asthma (29 Dec 2026). Only the name straight after the words that rule it out is left out, and its
+// "or" list ("denies angina or COPD"); "no asthma attacks", "no change in heart failure" and "no PE on CTPA" are still about them. The student's words are never changed.
+const NOT_HAD = /\b(?:no|nil|denies|denied|denying|without|never had|(?:does|do|did)(?:n['’]t| not) have)\s+(?:(?:any|known|previous|prior|past|current|personal|family|medical|history|hx|pmh|fh|of)\s+)*/gi, NOT_HAD_END = /^\s*(?:$|[.,;:!?)\n/]|(?:or|nor|and|but|previously|before|currently)\b)/i;
+function notHad(text) {
+  let out = text, m; NOT_HAD.lastIndex = 0;
+  while ((m = NOT_HAD.exec(text))) {
+    let at = m.index + m[0].length, wait = []; const cut = ([i, n]) => { out = out.slice(0, i) + ' '.repeat(n) + out.slice(i + n); };
+    for (let k = 0; k < 12; k++) {
+      const rest = text.slice(at, at + 90), names = topicsIn(rest); let n = 0; topicRe.forEach(([re, t]) => { if (!names.includes(t)) return; const x = re.exec(rest); if (x && x.index === 0 && !x[1]) n = Math.max(n, x[0].length); });
+      if (!n || !NOT_HAD_END.test(rest.slice(n))) break; if (k === 0 || !wait.length) cut([at, n]); else wait.push([at, n]);
+      const or = /^\s*(?:,\s*)?(?:or|nor|\/)\s*/i.exec(rest.slice(n)), comma = /^\s*,\s*/.exec(rest.slice(n)); if (or) { wait.filter(Boolean).forEach(cut); wait = []; at += n + or[0].length; } else if (comma) { if (!wait.length) wait.push(null); at += n + comma[0].length; } else break;
+    }
+  }
+  return out;
+}
+const CASE_TP = new WeakMap(); // the topics in a log, kept until its words or the list of topics change
+function caseTopics(c) {
+  const text = caseText(c), was = CASE_TP.get(c), off = Array.isArray(c.untag) ? c.untag : []; let l = was && was.text === text && was.re === topicRe ? was.l : null;
+  if (!l) { l = topicsIn(notHad(text.replace(NOT_TOPIC, ' '))); CASE_TP.set(c, { text, re: topicRe, l }); }
+  return l.filter(n => !off.includes(n));
+}
 const caseTags = (c) => db.autoTag === false ? [] : caseTopics(c).slice(0, 6);
+// A log's own tags, on the log: each opens its topic and has a small × for when it's wrong. What was taken off stays off that log, with one tap to put it back.
+const caseChips = (c) => { const l = caseTags(c), off = db.autoTag !== false && Array.isArray(c.untag) && c.untag.length; return l.map(n => `<span class="ctag">${tChip(n)}<button class="ctagx" data-a="tagoff" data-v="${esc(n)}" aria-label="Take ${esc(n)} off this log" title="Not about ${esc(n)}">×</button></span>`).join('') + (off ? `<button class="tag ctagback" data-a="tagback" aria-label="Put back the tags you took off" title="Put back the tags you took off">↺ ${c.untag.length}</button>` : ''); };
+const tagCase = () => db.cases.find(x => x.id === ui.curId), tagShow = (f) => { save(); render(); const g = document.getElementById('casetags'), t = g && (g.querySelector(f) || g.querySelector('button')) || document.getElementById('casetitle'); if (t) t.focus({ preventScroll: true }); };
+act.tagoff = (v) => { const c = tagCase(); if (!c) return; c.untag = [...new Set([...(Array.isArray(c.untag) ? c.untag : []), v])]; tagShow('.ctagback'); };
+act.tagback = () => { const c = tagCase(); if (!c) return; delete c.untag; tagShow('.ctagx'); };
 // ---------- links + profile
 // ---------- topics: the web that joins everything up
 // A quick log (js/logs.js) has one Notes section, plus any case sections already filled in. A case has the student's whole layout.

@@ -20,7 +20,7 @@ var FEATURES=[
  {"group":"Practise","name":"Build-up order","line":"Each question builds on the last. Misses come back.","px":"steps","live":"2026-12-21","in":["app/js/buildup.js","Why this order"], "test":"buildup"},
  {"group":"Practise","name":"Exam mode","line":"A timed paper at exam pace, answers at the end.","px":"clock","live":"2026-12-22","in":["app/js/exam.js","Sit a paper"], "test":"exam-mode"},
  {"group":"Practise","name":"Flashcards","line":"Each one comes back just before you’d forget it.","px":"cards","in":["app/js/practice.js","FSRS"], "test":"cards-return"},
- {"group":"Practise","name":"Dose sums","line":"Drug calculations, marked as you go.","px":"pen","in":["app/js/practice.js","CALCULATION"], "test":"press-all"},
+ {"group":"Practise","name":"Dose sums","line":"Drug calculations, marked as you go.","px":"pen","in":["app/js/practice.js","Calculation"], "test":"press-all"},
  {"group":"Practise","name":"OSCE stations","line":"Stations to practise, or add your own.","px":"clip","in":["app/js/practice.js","ready. Partner mode"], "test":"features-walk"},
  {"group":"Practise","name":"Partner mode","line":"A friend holds your phone, plays the part and marks you.","px":"two","live":"2026-12-15","in":["app/js/partner.js","Partner mode"], "test":"partner-mode"},
  {"group":"Practise","name":"Consultant","line":"Keeps asking why. Needs your own AI, any of them.","px":"steth","in":["app/js/practice.js","Talk it through with your consultant"], "test":"practice-works"},

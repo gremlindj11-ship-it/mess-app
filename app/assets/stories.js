@@ -517,9 +517,10 @@ const STORIES = {
         'Treatment for OSFED depends on which eating disorder the symptoms are most like; for example, symptoms most like anorexia are treated much like anorexia [NHS]',
         'Recovery from an eating disorder is possible, but it may take time and differs for everyone [NHS]'],
         read_more: [{ t: 'NHS: Eating disorders', url: 'https://www.nhs.uk/conditions/eating-disorders/' }] },
-      { h: 'When feeding starts again', section: 'Complications', rows: [18, 20], pts: [
+      { h: 'When feeding starts again', section: 'Complications', rows: [18, 20, 22], pts: [
         'The first step in preventing refeeding syndrome is identifying people at risk, so that they are not given too much nutrition too fast [Ponzo 2020]',
-        'In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia) [Ponzo 2020]'] }
+        'In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia) [Ponzo 2020]',
+        'During refeeding, low potassium can cause arrhythmias and cardiac arrest, and using up thiamine can cause Wernicke encephalopathy [Ponzo 2020]'] }
     ],
     remember: [
       'An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.',
@@ -531,7 +532,7 @@ const STORIES = {
       { t: 'Brennan C, Illingworth S, Cini E et al. Medical instability in typical and atypical adolescent anorexia nervosa: a systematic review and meta-analysis. Journal of Eating Disorders. 2023. https://doi.org/10.1186/s40337-023-00779-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s40337-023-00779-y' },
       { t: 'Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine. 2020. https://doi.org/10.1007/s11739-020-02525-7. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11739-020-02525-7' }
     ],
-    must: ['Checking physical risk and when to admit', 'Refeeding syndrome'],
+    must: ['Checking physical risk and when to admit'],
     gaps: [
       { t: 'A table telling the types apart' }
     ]
@@ -1342,9 +1343,10 @@ const STORIES = {
       { h: 'How it feels', section: 'Presentation', rows: [4, 5], pts: [
         { t: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include sore throat, trouble swallowing, high temperature, cough, headache, nausea and vomiting, earache and tiredness. [NHS]', full: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include a sore throat, trouble swallowing, a high temperature, cough, headache, nausea and vomiting, earache and tiredness' },
         'More severe symptoms of tonsillitis can include swollen painful neck glands (felt as a lump on the side of the neck), pus-filled spots or white patches on the tonsils, and bad breath [NHS]'] },
-      { h: 'Diagnosis', section: 'Investigations', rows: [12, 19, 20, 35], pts: [
+      { h: 'Diagnosis', section: 'Investigations', rows: [12, 17, 19, 20, 35], pts: [
         { t: 'A doctor can usually diagnose tonsillitis from symptoms and a throat look, and may take a throat swab for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away. [NHS]', full: 'A doctor can usually diagnose tonsillitis from the symptoms and a look in the throat, and may also take a throat swab to check for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away' },
         'Assessing tonsillitis or a sore throat should always include a score (Centor, McIsaac or FeverPAIN) to estimate how likely a bacterial cause is, mainly group A streptococcus [Guntinas-Lichius 2023]',
+        'FeverPAIN, a scoring system to help diagnose strep throat, counts fever during the previous day, purulence, attending rapidly, inflamed tonsils, and no cough or coryza [Mustafa 2020]',
         'People with strep throat typically do not present with a cough, coryza or conjunctivitis [Mustafa 2020]',
         'Telling viral from bacterial tonsillitis on clinical symptoms is often not possible, and scoring systems only give a gross estimate of the probability of a bacterial tonsillitis [Guntinas-Lichius 2023]'] },
       { h: 'Treatment', section: 'Management', rows: [9, 11, 14, 23, 32, 36, 40], pts: [
@@ -2463,12 +2465,16 @@ const STORIES = {
         { t: 'Symptoms include extra fat on the neck, upper back and tummy with thin-looking arms and legs, a red round face, easy bruising, stretch marks and weakness at the tops of the arms and legs. [NHS]', full: 'Symptoms of Cushing\'s syndrome, which often come on gradually, include extra fat on the neck, upper back, chest and tummy with arms and legs that may look thin, a red round face (redness harder to see on brown or black skin), easy bruising and stretch marks on the tummy, hips, breasts and under the arms, and muscle weakness, especially at the tops of the arms and legs' },
         { t: 'Other symptoms include low sex drive, mood changes such as irritability, anxiety or depression, irregular or stopped periods, and excess hair growth. [NHS]', full: 'Other symptoms of Cushing\'s syndrome include low sex drive, mood changes such as irritability, anxiety or depression, irregular or stopped periods, and excessive hair growth (hirsutism)' },
         'Cushing\'s syndrome is rare in children, and in a child the main symptoms are obesity and being short for their age [NHS]'] },
-      { h: 'Checking cortisol', section: 'Investigations', rows: [10, 11, 12], bridge: 'Symptoms, especially in someone taking steroids, are a reason to see a GP.', pts: [
+      { h: 'Checking cortisol', section: 'Investigations', rows: [10, 11, 12, 18, 21, 22], bridge: 'Symptoms, especially in someone taking steroids, are a reason to see a GP.', pts: [
         'People with symptoms of Cushing\'s syndrome, especially if they take steroid medicine, should see a GP (non-urgent) [NHS]',
         'A GP who suspects Cushing\'s syndrome can arrange a check of the cortisol level in a blood, urine or saliva sample [NHS]',
-        { t: 'People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands, such as blood tests and scans of the brain and kidneys. [NHS]', full: 'People with suspected Cushing\'s syndrome who have high cortisol may be referred to an endocrinologist for further tests of the pituitary and adrenal glands, which may include blood tests and scans of the brain and kidneys' }] },
-      { h: 'Treat the cause', section: 'Management', rows: [13, 14, 15], bridge: 'Treatment depends on the cause and how severe the symptoms are.', pts: [
+        { t: 'People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands, such as blood tests and scans of the brain and kidneys. [NHS]', full: 'People with suspected Cushing\'s syndrome who have high cortisol may be referred to an endocrinologist for further tests of the pituitary and adrenal glands, which may include blood tests and scans of the brain and kidneys' },
+        'To diagnose Cushing\'s syndrome, at least two first-line tests should be abnormal [Yorke 2017]',
+        'Once Cushing\'s syndrome (CS) is confirmed, plasma ACTH is measured to find the type: a high level suggests an ACTH-dependent cause, and a suppressed level indicates an ACTH-independent one [Wright 2023]',
+        'In Cushing\'s syndrome, a raised ACTH is typically followed by a pituitary MRI, because ACTH-dependent disease most commonly comes from a corticotroph pituitary adenoma [Wright 2023]'] },
+      { h: 'Treat the cause', section: 'Management', rows: [13, 14, 15, 20], bridge: 'Treatment depends on the cause and how severe the symptoms are.', pts: [
         { t: 'Treatment depends on the cause: gradually cutting down steroid medicine when steroids are the cause, or medicine to control how much cortisol the adrenal glands make. [NHS]', full: 'Treatment for Cushing\'s syndrome depends on the cause and how severe the symptoms are, and can include gradually cutting down steroid medicine when steroids are the cause, or medicine to control how much cortisol the adrenal glands make' },
+        'If the adrenal glands are suppressed, stopping a topical steroid suddenly is dangerous, and the person is likely to need oral steroid replacement [GOV.UK]',
         { t: 'Other treatments include radiotherapy or surgery for a pituitary growth, or surgery on the adrenal glands; removing both adrenals means lifelong hormone replacement. [NHS]', full: 'Other treatments for Cushing\'s syndrome include radiotherapy to get rid of a non-cancerous pituitary growth, surgery to remove a growth in the pituitary or adrenal glands, or surgery to remove the adrenal glands, after which medicines to replace adrenal hormones are needed for life' },
         'After treatment for Cushing\'s syndrome, the cortisol level is checked again, and further treatment may be needed if it is still high [NHS]'] },
       { h: 'If it is not treated', section: 'Complications', rows: [16], bridge: 'Untreated, too much cortisol harms many systems.', pts: [
@@ -2481,11 +2487,14 @@ const STORIES = {
       'Treatment depends on the cause.'
     ],
     sources: [
-      { t: 'Cushing\'s syndrome, www.nhs.uk (updated 2025-03-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cushings-syndrome/' }
+      { t: 'Cushing\'s syndrome, www.nhs.uk (updated 2025-03-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cushings-syndrome/' },
+      { t: 'Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology. 2017. https://doi.org/10.1155/2017/1547358. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2017/1547358' },
+      { t: 'Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology. 2023. https://doi.org/10.3389/fendo.2023.1230447. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2023.1230447' },
+      { t: 'Topical steroids: introduction of new labelling and a reminder of the possibility of severe side effects, including Topical Steroid Withdrawal Reactions , www.gov.uk (updated 2024-05-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions' }
     ],
     must: ['Why long-term steroids are not stopped suddenly', 'Which cortisol test is used first'],
     gaps: [
-      { t: 'Dexamethasone suppression test and ACTH levels' },
+      { t: 'Dexamethasone suppression test' },
       { t: 'Ectopic ACTH' },
       { t: 'How steroid doses are reduced' }
     ]
@@ -2593,14 +2602,16 @@ const STORIES = {
         'Statins have been observed to stabilise atherosclerotic plaques and decrease the risk of cardiovascular events [Merćep 2022]',
         'Statins are usually taken long term, to keep the risk of a heart attack or stroke as low as possible with age [NHS]',
         'Dyslipidaemias are still unrecognised and undertreated in low-income countries, where statins are inaccessible to broad segments of the world\'s population [Merćep 2022]'] },
-      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 62, 63, 85, 90], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
+      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 62, 63, 85, 90, 92, 95], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
         { t: 'Most can take statins. They should not be taken in severe liver disease, pregnancy, when trying to conceive or at childbearing age without contraception. [NHS]', full: 'Most people can take statins, but statins should not be taken by people who have severe liver disease, are pregnant or trying to get pregnant, or are of childbearing age and not using contraception' },
         'Common side effects of statins include headaches, dizziness, feeling sick, feeling more tired or weaker than usual, flatulence, constipation or diarrhoea, muscle pain and sleep problems [NHS]',
-        'People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects [NHS]',
+        'Atorvastatin can cause muscle inflammation and damage, which may show as muscle cramps, severe pain and weakness, sometimes with a high temperature and red or brown urine [NHS]',
         'If you think your medicine is causing side effects, talk to a doctor, who will check what is causing your symptoms and may prescribe another statin or change your dose [NHS]',
         'Statins are generally well tolerated but can have significant adverse effects, including myopathy and rhabdomyolysis [Merćep 2022]',
         'Stopping statins may affect your cholesterol levels; talk to a doctor or pharmacist before stopping [NHS]'],
         more: [
+        'Before muscle symptoms are put down to atorvastatin, check for the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and kidney impairment [Wang 2026]',
+        'People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects [NHS]',
         { t: 'True statin intolerance is rare in placebo-controlled randomised trials, so most people at high risk of major cardiovascular events can use another statin or a lower dose (more in the full wording). [Merćep 2022]', full: 'True statin intolerance is rare in placebo-controlled randomised trials, despite public concern about milder muscle symptoms, so another statin or a lower dose can be used in most people at high risk of major cardiovascular events' },
         'Taking statins with other medicines, herbal remedies or some foods or drinks can stop the medicines working properly or increase the risk of side effects [NHS]'] },
       { h: 'How other medicines work', section: 'Management', rows: [66, 67, 70, 72, 73, 74, 76], bridge: 'Other medicines may be used if statins do not work or cannot be taken.', pts: [
@@ -2629,7 +2640,8 @@ const STORIES = {
       { t: 'Getting tested - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/getting-tested/' },
       { t: 'How to lower your cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/' },
       { t: 'Medicines for high cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/treatment/' },
-      { t: 'Atorvastatin - Common brands: Lipitor, www.nhs.uk (updated 2026-06-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/' }
+      { t: 'Atorvastatin - Common brands: Lipitor, www.nhs.uk (updated 2026-06-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/' },
+      { t: 'Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics. 2026. https://doi.org/10.1155/cdr/4127131. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/cdr/4127131' }
     ],
     must: ['Severe muscle pain or dark urine on a statin', 'The cholesterol target on treatment'],
     gaps: [
@@ -2819,11 +2831,13 @@ const STORIES = {
         'The main symptoms of pulmonary sarcoidosis are shortness of breath and a persistent dry cough; some people have pain and discomfort in their chest, but this is uncommon [NHS]',
         { t: 'Many have skin involvement, which can cause tender bumps/patches (esp. lower legs/arms) and upper-body bumps, red-brown/purple by skin colour and disease type. [NHS]', full: 'Skin involvement, which occurs in many people with sarcoidosis, can cause tender bumps or patches on the skin (particularly the lower legs and arms) as well as bumps on the upper body; these can be reddish-brown or purple, depending on skin colour and the type of sarcoidosis' },
         { t: 'If other organs are affected, symptoms may include swollen tender glands, joint pain, sore/red eyes or arrhythmia (sites and other symptoms in full wording). [NHS]', full: 'If other organs are affected, a person with sarcoidosis may also have tender and swollen glands in the face, neck, armpits or groin; tiredness and a general feeling of being unwell; painful joints; red or sore eyes; an abnormal heart rhythm (arrhythmia); a blocked or stuffy nose; pain in the bones; kidney stones; or headache' }] },
-      { h: 'How doctors investigate', section: 'Investigations', rows: [10, 20, 21, 22], bridge: 'A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.', pts: [
+      { h: 'How doctors investigate', section: 'Investigations', rows: [10, 20, 21, 22, 35, 40], bridge: 'A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.', pts: [
         'Some people with sarcoidosis have no symptoms at all, and the condition is diagnosed after an X-ray carried out for another reason [NHS]',
         'A person whose symptoms suggest pulmonary sarcoidosis (sarcoidosis affecting the lungs) may have a chest X-ray or a CT scan of the lungs to look for signs of the condition [NHS]',
         { t: 'In some suspected lung cases, doctors may use a flexible camera and light down the throat to view the lungs and may take a small tissue sample for microscopy. [NHS]', full: 'In some cases of suspected pulmonary sarcoidosis, doctors may want to examine the inside of the lungs using an endoscope (a long, thin, flexible tube with a light source and a camera at the end) passed down the throat; a small sample of lung tissue may also be removed during this test to be studied under a microscope, which is known as a biopsy' },
-        'If doctors think sarcoidosis may be affecting other organs, such as the skin, heart or eyes, scans or examinations of these areas will usually be carried out [NHS]'] },
+        'If doctors think sarcoidosis may be affecting other organs, such as the skin, heart or eyes, scans or examinations of these areas will usually be carried out [NHS]',
+        'High calcium in sarcoidosis is mostly explained by active vitamin D (calcitriol) made by activated macrophages inside the granulomas [Sève 2021]',
+        'Having sarcoidosis does not exclude other causes of a high calcium, the most important being hyperparathyroidism and cancer, particularly lymphoma [Sève 2021]'] },
       { h: 'How the course can differ', section: 'Complications', rows: [16, 17, 18, 19], bridge: 'Symptoms resolve within a few years in most people. For some people, sarcoidosis slowly worsens and causes organ damage.', pts: [
         'Most people with sarcoidosis develop symptoms suddenly, but these usually clear within a few months or years and the condition does not come back; this is known as acute sarcoidosis [NHS]',
         { t: 'A few with chronic sarcoidosis have gradual symptoms that worsen until severe. Many granulomas can form in an organ and stop it working properly. [NHS]', full: 'A few people with sarcoidosis find their symptoms develop gradually and get worse over time, to the point where they become severely affected; lots of granulomas may form in an organ and prevent it from working properly. This is known as chronic sarcoidosis' },
@@ -2853,9 +2867,10 @@ const STORIES = {
     predict: { q: 'What develops in the organs in sarcoidosis?', opts: ['Small patches of swollen tissue called granulomas', 'Weakened bone from long-term steroid use', 'Stones in the kidney'], a: 0, step: 0, why: 'Granulomas are small patches of swollen tissue that develop in the organs in sarcoidosis.', rows: [2, 28, 31] },
     explain: { q: 'How do steroid tablets help when treatment is recommended for sarcoidosis?', check: ['Reduce inflammation and prevent scarring', 'Relieve symptoms and help prevent damage to affected organs'], rows: [27] },
     sources: [
-      { t: 'Sarcoidosis, www.nhs.uk (updated 2022-10-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sarcoidosis/' }
+      { t: 'Sarcoidosis, www.nhs.uk (updated 2022-10-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sarcoidosis/' },
+      { t: 'Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells. 2021. https://doi.org/10.3390/cells10040766. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/cells10040766' }
     ],
-    must: ['High calcium, and who should not take supplements', 'Ruling out tuberculosis and lymphoma'],
+    must: ['Who should not take vitamin D or calcium supplements', 'Ruling out tuberculosis and lymphoma'],
     gaps: [
       { t: 'Granuloma histology and how to exclude other causes of granulomas' },
       { t: 'Specific named skin, eye, cardiac, musculoskeletal and neurological manifestations and syndromes' },

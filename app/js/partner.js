@@ -80,30 +80,30 @@ function pvPaint() {
 <p class="s pverr" id="pverr" role="alert">${esc(P.err || '')}</p>
 <div class="row" style="gap:8px"><button class="btn pri" data-p="save">Save</button>${f.id ? '<button class="btn" data-p="del">Delete this sheet</button>' : ''}</div></div>`;
   } else if (P.step === 'hand') {
-    h = `<div class="pvin"><div class="pvhead"><div class="mono s m">PARTNER MODE</div>${x}</div><h1>${esc(st.label)}</h1>
+    h = `<div class="pvin"><div class="pvhead"><div class="s m">Partner mode</div>${x}</div><h1>${esc(st.label)}</h1>
 <ol class="pvsteps"><li><b>Hand this phone to your partner.</b> From here on it is theirs.</li><li><b>You do the station out loud, on them.</b> ${st.sections.length ? 'They play the patient from the script.' : 'They watch and tick.'}</li><li><b>They tick the mark sheet as you go.</b> ${st.marks.length} mark${st.marks.length === 1 ? '' : 's'}, and the clock runs itself.</li></ol>
 <div class="pvopts"><div class="row" role="group" aria-label="Station length" style="gap:6px">${PV_MINS.map(m => `<button class="seg ${P.mins === m ? 'on' : ''}" data-p="mins" data-v="${m}" aria-pressed="${P.mins === m}">${m} min</button>`).join('')}</div><button class="seg ${P.read ? 'on' : ''}" data-p="read" aria-pressed="${P.read}">1 min reading time</button></div>
 <button class="btn pri big" data-p="begin">I'm the partner. Start</button></div>`;
   } else if (P.step === 'read') {
-    h = `<div class="pvin"><div class="pvtop" id="pvtop"><div><div class="mono s">READING TIME</div><b class="pvclock" id="pvclock" role="timer"></b></div>${x}<span class="pvbar" id="pvbar"><i></i></span></div>
-<p class="s m">Partner: hold this up for them to read.</p><div class="card pvcard"><div class="mono s m">CANDIDATE INSTRUCTIONS · ${P.mins} MINUTES</div><div class="pvwho">${esc(st.who)}</div>${st.brief ? `<p>${esc(st.brief)}</p>` : ''}</div>
+    h = `<div class="pvin"><div class="pvtop" id="pvtop"><div><div class="s">Reading time</div><b class="pvclock" id="pvclock" role="timer"></b></div>${x}<span class="pvbar" id="pvbar"><i></i></span></div>
+<p class="s m">Partner: hold this up for them to read.</p><div class="card pvcard"><div class="s m">Candidate instructions, ${P.mins} minutes</div><div class="pvwho">${esc(st.who)}</div>${st.brief ? `<p>${esc(st.brief)}</p>` : ''}</div>
 <button class="btn pri big" data-p="go">Start the station now</button></div>`;
   } else if (P.step === 'live') {
     const got = st.marks.filter((m, i) => P.ticks[i]).length, script = st.sections.length > 0;
-    h = `<div class="pvin"><div class="pvtop" id="pvtop"><div><div class="mono s">${esc(st.label)}</div><b class="pvclock" id="pvclock" role="timer"></b></div>${x}<span class="pvbar" id="pvbar"><i></i></span><p class="pvsay" id="pvsay" role="status"></p></div>
-${script ? `<div class="row pvtabs" role="tablist"><button class="seg ${P.tab === 'marks' ? 'on' : ''}" role="tab" aria-selected="${P.tab === 'marks'}" data-p="tab" data-v="marks">Mark sheet <span id="pvgot">${got}</span>/${st.marks.length}</button><button class="seg ${P.tab === 'script' ? 'on' : ''}" role="tab" aria-selected="${P.tab === 'script'}" data-p="tab" data-v="script">Patient script</button></div>` : `<div class="mono s m">MARK SHEET · <span id="pvgot">${got}</span>/${st.marks.length}</div>`}
+    h = `<div class="pvin"><div class="pvtop" id="pvtop"><div><div class="s">${esc(st.label)}</div><b class="pvclock" id="pvclock" role="timer"></b></div>${x}<span class="pvbar" id="pvbar"><i></i></span><p class="pvsay" id="pvsay" role="status"></p></div>
+${script ? `<div class="row pvtabs" role="tablist"><button class="seg ${P.tab === 'marks' ? 'on' : ''}" role="tab" aria-selected="${P.tab === 'marks'}" data-p="tab" data-v="marks">Mark sheet <span id="pvgot">${got}</span>/${st.marks.length}</button><button class="seg ${P.tab === 'script' ? 'on' : ''}" role="tab" aria-selected="${P.tab === 'script'}" data-p="tab" data-v="script">Patient script</button></div>` : `<div class="s m">Mark sheet, <span id="pvgot">${got}</span>/${st.marks.length}</div>`}
 ${P.tab === 'script' && script ? `<div class="card pvcard">${st.open ? `<p style="margin:0 0 10px;font-size:17px"><b style="font-weight:600">Start by saying:</b> "${esc(st.open)}"</p>` : ''}<p class="s m" style="margin:0 0 6px">Only say what you're asked.</p>${st.sections.map(([hd, l]) => `<div class="scriptsec"><h3>${esc(hd)}</h3><ul>${[].concat(l || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`
     : `<div class="pvmarks">${st.marks.map((m, i) => `<button class="pvmark ${P.ticks[i] ? 'done' : ''}" data-p="tick" data-v="${i}" aria-pressed="${!!P.ticks[i]}"><span class="dot"></span><span>${esc(m)}</span></button>`).join('')}</div>
 <label class="pvlab" for="pvn">Notes for the feedback</label><textarea class="f" id="pvn" data-pf="notes" rows="2" maxlength="600" placeholder="Anything you want to tell them after">${esc(P.notes)}</textarea>`}
 <button class="btn pri big" data-p="end">End the station</button></div>`;
   } else if (P.step === 'wrap') {
-    h = `<div class="pvin"><div class="pvhead"><div class="mono s m">BEFORE YOU HAND IT BACK</div>${x}</div><h1>Two lines of feedback</h1>
+    h = `<div class="pvin"><div class="pvhead"><div class="s m">Before you hand it back</div>${x}</div><h1>Two lines of feedback</h1>
 <label class="pvlab" for="pvw">One thing they did well</label><input class="f" id="pvw" data-pf="well" maxlength="200" value="${esc(P.well)}">
 <label class="pvlab" for="pvc">One thing to change next time</label><input class="f" id="pvc" data-pf="change" maxlength="200" value="${esc(P.change)}">
 <button class="btn pri big" data-p="result">Show the result</button><button class="btn" data-p="backlive">Back to the mark sheet</button></div>`;
   } else if (P.step === 'result') {
     const r = P.res, rec = pvRecord(st.id), again = rec && rec.runs > 1 ? r.missed.filter(m => (pvData().runs.filter(q => q.id === st.id)[1] || { missed: [] }).missed.includes(m)) : [];
-    h = `<div class="pvin"><div class="pvhead"><div class="mono s m">${esc(st.label)} · HAND IT BACK</div>${x}</div><h1 id="pvscore">${r.got} / ${r.total}</h1>
+    h = `<div class="pvin"><div class="pvhead"><div class="s m">${esc(st.label)} · Hand it back</div>${x}</div><h1 id="pvscore">${r.got} / ${r.total}</h1>
 <p class="s m">Ticked by your partner. ${pvClock(r.secs)} of ${P.mins}:00 used.</p>
 ${r.missed.length ? `<h2 class="pvh2">Not ticked</h2><ul class="pvlist miss">${r.missed.map(m => `<li>${esc(m)}${again.includes(m) ? ' <span class="whyc">Missed last time too</span>' : ''}</li>`).join('')}</ul>` : '<p class="pvall">Every line ticked.</p>'}
 ${r.well || r.change || r.notes ? `<h2 class="pvh2">From your partner</h2><div class="card pvcard">${r.well ? `<p><b>Did well:</b> ${esc(r.well)}</p>` : ''}${r.change ? `<p><b>To change:</b> ${esc(r.change)}</p>` : ''}${r.notes ? `<p><b>Notes:</b> ${esc(r.notes)}</p>` : ''}</div>` : ''}

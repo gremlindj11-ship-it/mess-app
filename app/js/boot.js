@@ -176,7 +176,7 @@ function askDodge() {
   // the same page as last time, and where it sits still covers nothing: it stays put
   const key = ui.page + '|' + (ui.topic || '') + '|' + innerWidth + 'x' + innerHeight + '|' + (spot ? spot.left + ':' + spot.up : '') + '|' + b.className, cur = ui.askD || [0, 0];
   if (ui.askKey !== key) { ui.askKey = key; ui.askNew = Date.now() + 450; } // a page that has just opened is still laying itself out: it may choose again for a moment, then it stays
-  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && covers(cur[0], cur[1]) <= (ui.askN || 0)) { apply(); return; }
+  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && (ui.askBack /* back after hiding while they read down (phDock): the same place, as when scrolling */ || covers(cur[0], cur[1]) <= (ui.askN || 0))) { apply(); return; }
   // The first spot over nothing wins, its own side first. A page that is all list has none: then the first over no words and no
   // small button (once there is one, the rest are only asked if they are quite empty), and failing that the least bad one.
   const ks = Array.from({ length: Math.max(13, Math.floor(innerHeight / 52)) }, (x, i) => i * 26); let at = null, least = 1e6;

@@ -10,7 +10,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | rejected L1, rejected L1, rejected L1, one checker so far, rejected L1 |
 | Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L3, rejected L3, waiting for checkers |
 | Atrial fibrillation ↔ Heart failure | a path needs it | Heart path; related in the topic web | one checker so far, one checker so far, rejected L1 |
-| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, rejected L3, one checker so far, waiting for checkers, rejected L1, rejected L1 |
+| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, waiting for checkers, rejected L3, one checker so far, waiting for checkers, rejected L1, rejected L1 |
 | Chronic kidney disease ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, rejected L1, waiting for checkers, rejected L3 |
 | Heart failure ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, waiting for checkers, rejected L3, rejected L1 |
 | Hypertension ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L1, one checker so far, rejected L1 |
@@ -330,7 +330,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Liver cancer ↔ Metastatic cancer | look-alike pair | look-alike in liver-cancer checklist: "Secondary cancer in the liver" | no candidate |
 | Lung abscess ↔ Lung cancer | look-alike pair | look-alike in lung-abscess checklist: "Lung cancer" | no candidate |
 | Lung abscess ↔ Pneumonia | look-alike pair | look-alike in lung-abscess checklist: "Empyema and necrotising pneumonia" | no candidate |
-| Lymphoma ↔ Sarcoidosis | look-alike pair | look-alike in sarcoidosis checklist: "Lymphoma: enlarged hilar nodes with fever" | no candidate |
+| Lymphoma ↔ Sarcoidosis | look-alike pair | look-alike in sarcoidosis checklist: "Lymphoma: enlarged hilar nodes with fever" | rejected L1 |
 | Lymphoma ↔ Thyroid cancer | look-alike pair | look-alike in thyroid-cancer checklist: "Benign nodules and thyroid lymphoma" | no candidate |
 | Lymphoma ↔ Toxoplasmosis | look-alike pair | look-alike in toxoplasmosis checklist: "Primary CNS lymphoma" | no candidate |
 | Magnesium sulfate ↔ Pre-eclampsia | look-alike pair | look-alike in magnesium-sulfate checklist: "Other anticonvulsants in eclampsia" | no candidate |
@@ -1008,7 +1008,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 - Your project: Good results and a good project
 - Zoledronic acid: Zoledronic acid and oral bisphosphonates
 
-## Wanted topics (131)
+## Wanted topics (134)
 
 | Topic | Need | Linked from | Links (still in play) |
 |---|---|---|---|
@@ -1025,6 +1025,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Hyponatraemia | related in the topic web | Addison's disease, Depression | 5 (2) |
 | Pneumothorax | related in the topic web | Asthma, Pericarditis | 2 (0) |
 | Urinary retention | related in the topic web | Benign prostatic hyperplasia, Haemorrhoids | 2 (0) |
+| Alcohol misuse | related in the topic web | Eating disorders | 1 (1) |
 | Bowel obstruction | related in the topic web | Appendicitis | 1 (1) |
 | Cholangitis | related in the topic web | Cholecystitis | 1 (0) |
 | Colorectal cancer | related in the topic web | Inflammatory bowel disease | 1 (1) |
@@ -1058,22 +1059,24 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Myocarditis | linked only | Acute coronary syndrome, Pericarditis, Schizophrenia | 8 (3) |
 | Peritonitis | linked only | Appendicitis, Diverticulitis, Peptic ulcer | 8 (2) |
 | Postural hypotension | linked only | Addison's disease, Diabetic ketoacidosis, Parkinson's disease | 4 (1) |
+| Prolactinoma | linked only | Cushing's syndrome, Hyperthyroidism, Schizophrenia | 4 (2) |
 | Pulmonary hypertension | linked only | Angina, Mitral regurgitation, Pulmonary embolism | 4 (2) |
 | Acute angle-closure glaucoma | linked only | Cataracts, Retinal detachment | 2 (1) |
 | Acute respiratory distress syndrome | linked only | Diabetic ketoacidosis, Respiratory failure | 5 (2) |
 | Airway compromise and management | linked only | Asthma, Tonsillitis | 2 (1) |
 | Cystic fibrosis | linked only | Bronchiolitis, Sickle cell disease | 2 (1) |
+| Frailty and sarcopenia | linked only | Hernia, Hyperlipidaemia | 2 (0) |
 | Gastrointestinal perforation | linked only | Diverticulitis, Peptic ulcer | 8 (1) |
 | Glomerulonephritis | linked only | Acute kidney injury, Chronic kidney disease | 3 (2) |
 | Hiatus hernia | linked only | GORD, Hernia | 4 (2) |
 | Hydronephrosis | linked only | Endometriosis, Kidney stones | 2 (2) |
 | Infertility | linked only | Chlamydia, Gonorrhoea | 3 (3) |
+| Lymphoma | linked only | Helicobacter pylori, Sarcoidosis | 2 (0) |
 | Neuroleptic malignant syndrome | linked only | Parkinson's disease, Schizophrenia | 9 (2) |
 | Ovarian cyst | linked only | Appendicitis, Endometriosis | 2 (0) |
 | Papilloedema | linked only | Brain tumours, Hypertension | 2 (1) |
 | Peripheral neuropathy | linked only | Giant cell arteritis, Multiple sclerosis | 2 (0) |
-| Prolactinoma | linked only | Hyperthyroidism, Schizophrenia | 3 (2) |
-| Rhabdomyolysis | linked only | Acute kidney injury, Hyperlipidaemia | 2 (1) |
+| Rhabdomyolysis | linked only | Acute kidney injury, Hyperlipidaemia | 3 (1) |
 | Sjögren's syndrome | linked only | Pericarditis, Pulmonary embolism | 2 (1) |
 | Syphilis | linked only | Gonorrhoea, HIV | 2 (0) |
 | Systemic sclerosis | linked only | Pericarditis, Pulmonary embolism | 2 (1) |
@@ -1100,16 +1103,16 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Fatty liver disease | linked only | Polycystic ovary syndrome | 1 (1) |
 | Food allergy | linked only | Asthma | 1 (1) |
 | Fractures | linked only | Pulmonary embolism | 1 (1) |
-| Frailty and sarcopenia | linked only | Hernia | 1 (0) |
 | Gangrene | linked only | Peripheral arterial disease | 2 (1) |
 | Genital herpes | linked only | Chlamydia | 1 (1) |
 | Haemochromatosis | linked only | Heart failure | 1 (1) |
+| Hypercalcaemia | linked only | Sarcoidosis | 2 (0) |
+| Hyperparathyroidism | linked only | Sarcoidosis | 1 (0) |
 | Hypertensive retinopathy | linked only | Hypertension | 1 (0) |
 | Incidental finding | linked only | Pulmonary embolism | 1 (0) |
 | Labyrinthitis | linked only | Vertigo | 3 (1) |
 | Liver cancer | linked only | Cirrhosis | 1 (1) |
 | Liver failure | linked only | Cirrhosis | 1 (1) |
-| Lymphoma | linked only | Helicobacter pylori | 1 (0) |
 | Malabsorption | linked only | Coeliac disease | 1 (1) |
 | Marfan syndrome | linked only | Aortic dissection | 3 (2) |
 | Melanoma | linked only | Hypertension | 1 (0) |
@@ -1130,7 +1133,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Raised intracranial pressure | linked only | Brain tumours | 1 (1) |
 | Raynaud's phenomenon | linked only | Systemic lupus erythematosus | 1 (0) |
 | Rectal prolapse | linked only | Haemorrhoids | 1 (0) |
-| Refeeding syndrome | linked only | Eating disorders | 2 (0) |
+| Refeeding syndrome | linked only | Eating disorders | 3 (1) |
 | Respiratory arrest | linked only | Asthma | 2 (0) |
 | Retinoblastoma | linked only | Cataracts | 2 (0) |
 | Serotonin syndrome | linked only | Depression | 2 (1) |
@@ -1144,12 +1147,12 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (521): rejected, kept so they are not suggested again
+## Held links (529): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 372 |
-| rejected L1: no relationship words in the quote | 96 |
+| rejected L1: the row names both but says nothing about how they relate | 377 |
+| rejected L1: no relationship words in the quote | 99 |
 | rejected L3: The quote states that anemia is a systemic cause of Type 2 MI (supply/demand mis | 1 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |
 | rejected L3: The quote specifically discusses Vasospastic Angina (VSA), not Angina in general | 1 |

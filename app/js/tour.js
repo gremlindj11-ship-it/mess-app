@@ -86,7 +86,7 @@ function tourPaint() {
   const acts = s.map ? `<div class="tourmap">${TOUR_MAP.map(([l, d, v]) => `<button data-a="tourgo" data-v="${v}"><b>${l}</b><span>${tourVal(d)}</span></button>`).join('')}</div><button class="btn pri" data-a="tourdone">Start studying</button>`
     : `<button class="btn pri" data-a="tournext">Next</button><button class="btn" data-a="tourskip">Skip the tour</button>`;
   el.className = 'tour' + (s.sel ? '' : ' tourmid');
-  el.innerHTML = `<div class="tourspot" aria-hidden="true"></div><div class="tourbub" role="dialog" aria-modal="true" aria-labelledby="tourline">${count ? `<div class="mono s m tourcount">${count}</div>` : ''}<div class="tourrow">${pet ? petImg(db.pet.kind, mood, 2, 'tourpet hop') : ''}<p id="tourline">${esc(say)}${joke}${note}</p></div><div class="row tourbtns">${acts}</div></div>`;
+  el.innerHTML = `<div class="tourspot" aria-hidden="true"></div><div class="tourbub" role="dialog" aria-modal="true" aria-labelledby="tourline">${count ? `<div class="s m tourcount">${count}</div>` : ''}<div class="tourrow">${pet ? petImg(db.pet.kind, mood, 2, 'tourpet hop') : ''}<p id="tourline">${esc(say)}${joke}${note}</p></div><div class="row tourbtns">${acts}</div></div>`;
   tourPlace(); requestAnimationFrame(tourPlace); setTimeout(tourPlace, 260); // again once the ? has moved out of the way (askDodge) and settled
   const f = el.querySelector('.tourbub .btn.pri, .tourbub button'); if (f && !el.contains(document.activeElement)) f.focus({ preventScroll: true });
 }

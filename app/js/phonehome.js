@@ -107,7 +107,7 @@ function phWay() { const y = Math.max(0, scrollY), end = y + innerHeight > docum
 function phDock() {
   if (ui.askOpen) { PH_DOWN = false; PH_UP_AT = scrollY; } // once its chat shuts it is still there, until you read on
   const b = document.querySelector('#app .phask'), on = !!b && !(ui.page === 'Topics' && !PH_ON && b.getBoundingClientRect().bottom < 0 && !PH_DOWN), c = document.body.classList; if (c.contains('phdock') === on) return;
-  c.toggle('phdock', on); if (!on && b) try { askDodge(); } catch (e) { }
+  c.toggle('phdock', on); if (!on && b) { ui.askBack = true; try { askDodge(); } catch (e) { } ui.askBack = false; }
 }
 addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) { phWay(); phDock(); } }, { passive: true });
 let PH_LOAD = null;

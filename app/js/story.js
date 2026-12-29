@@ -37,7 +37,8 @@ function storyText(t, self, seen) {
   // The source label at the end of a point ("[NHS]") stays in the data but is not drawn after the point: the page
   // reads clean, and every label is listed in the one Sources fold at the bottom (storySources). Sofia, 25 Nov 2026.
   const src = h.match(SRC_TAIL); if (src) h = h.slice(0, src.index);
-  h = h.replace(storyLinkRe(), (m, pre, name, at, all) => { if (/(pulmonary|portal|intracranial|ocular|idiopathic intracranial)\s+$/i.test(all.slice(Math.max(0, at - 30), at + pre.length))) return m; const real = [...TOPICS.keys()].find(k => esc(k).toLowerCase() === name.toLowerCase()); if (!real || real === self || seen.has(real)) return m; seen.add(real); return `${pre}<button class="slink" data-a="topicopen" data-v="${esc(real)}">${name}</button>`; });
+  const not = [...h.matchAll(NOT_TOPIC)].map(x => [x.index, x.index + x[0].length]); // "respiratory depression" isn't Depression, "stroke volume" isn't Stroke
+  h = h.replace(storyLinkRe(), (m, pre, name, at, all) => { if (not.some(([a, b]) => at + pre.length >= a && at + m.length <= b)) return m; if (/(pulmonary|portal|intracranial|ocular|idiopathic intracranial)\s+$/i.test(all.slice(Math.max(0, at - 30), at + pre.length))) return m; const real = [...TOPICS.keys()].find(k => esc(k).toLowerCase() === name.toLowerCase()); if (!real || real === self || seen.has(real)) return m; seen.add(real); return `${pre}<button class="slink" data-a="topicopen" data-v="${esc(real)}">${name}</button>`; });
   return h;
 }
 // A point is a string, or { t, why } where "why" says why it matters clinically (e.g. why ethnicity
