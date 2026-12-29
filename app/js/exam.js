@@ -83,7 +83,7 @@ const exOpen = () => !!(examLive() && ui.exOpen && ui.page === 'Practice' && ui.
 function exSync() { // called after every redraw of the app
   const e = db.exam, box = document.getElementById('exam'), on = exOpen();
   if (box) box.innerHTML = examWhole(e) && e.done && ui.exOpen ? exResult(e) : exStart();
-  let f = exFull(); if (!on) { if (f) { f.remove(); document.body.classList.remove('exlock'); } return; }
+  exBeat(on); let f = exFull(); if (!on) { if (f) { f.remove(); document.body.classList.remove('exlock'); } return; }
   if (!f) { f = document.createElement('div'); f.id = 'examfull'; f.className = 'exam'; f.setAttribute('role', 'dialog'); f.setAttribute('aria-modal', 'true'); f.setAttribute('aria-label', 'Exam paper'); document.body.appendChild(f); document.body.classList.add('exlock'); EX_AT = performance.now(); }
   const top = f.dataset.i === String(e.i) ? f.scrollTop : 0; f.innerHTML = exLive(e); f.dataset.i = e.i; f.scrollTop = top;
 }
@@ -97,7 +97,9 @@ function exTick() {
   if (e.limit && was < e.limit && e.used >= e.limit && !e.over) { e.over = true; ui.exSheet = 'time'; save(); exSync(); exFocus('exshh'); return; }
   if (t - EX_SAVED > 5000) { EX_SAVED = t; save(); }
 }
-setInterval(exTick, 500); addEventListener('pagehide', () => { if (exOpen()) save(); });
+let EX_T = 0; // ticks only while the paper is on screen
+function exBeat(on) { if (on && !EX_T) { EX_AT = performance.now(); EX_T = setInterval(exTick, 500); } else if (!on && EX_T) { clearInterval(EX_T); EX_T = 0; } }
+addEventListener('pagehide', () => { if (exOpen()) save(); });
 document.addEventListener('change', (ev) => { if (ev.target && ev.target.id === 'exarea') { exSet().area = ev.target.value; render(); } });
 document.addEventListener('keydown', (ev) => {
   if (!exOpen() || document.getElementById('stepbox')) return; const f = exFull(), k = ev.key; if (!f) return;

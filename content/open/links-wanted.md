@@ -323,7 +323,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Kawasaki disease ↔ Scarlet fever | look-alike pair | look-alike in scarlet-fever checklist: "Kawasaki disease" | no candidate |
 | Keratitis ↔ Uveitis | look-alike pair | look-alike in uveitis checklist: "Conjunctivitis, acute glaucoma, keratitis and scleritis" | no candidate |
 | Kidney cancer ↔ Polycystic kidney disease | look-alike pair | look-alike in kidney-cancer checklist: "Polycystic kidney disease" | no candidate |
-| Labyrinthitis ↔ Vertigo | look-alike pair | look-alike in labyrinthitis checklist: "Meniere's disease" | waiting for checkers, rejected L1, rejected L1 |
+| Labyrinthitis ↔ Vertigo | look-alike pair | look-alike in labyrinthitis checklist: "Meniere's disease" | waiting for checkers |
 | Leukaemia ↔ Lymphoma | look-alike pair | look-alike in leukaemia checklist: "Lymphoblastic lymphoma" | no candidate |
 | Leukaemia ↔ Myeloproliferative disorders | look-alike pair | look-alike in myeloproliferative-disorders checklist: "Chronic myeloid leukaemia" | no candidate |
 | Lichen planus ↔ Psoriasis | look-alike pair | look-alike in lichen-planus checklist: "Psoriasis, eczema, ringworm and pityriasis rosea" | no candidate |
@@ -389,7 +389,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Shingles ↔ Trigeminal neuralgia | look-alike pair | look-alike in trigeminal-neuralgia checklist: "Post-herpetic neuralgia and dental pain" | no candidate |
 | Shock ↔ Spinal cord injury | look-alike pair | look-alike in spinal-cord-injury checklist: "Spinal shock and neurogenic shock" | no candidate |
 | Stroke ↔ Syphilis | look-alike pair | look-alike in syphilis checklist: "Stroke and dementia" | no candidate |
-| Stroke ↔ Vertigo | look-alike pair | look-alike in vertigo checklist: "Stroke or inner ear: the bedside signs and the limits of early scans" | rejected L1, rejected L1 |
+| Stroke ↔ Vertigo | look-alike pair | look-alike in vertigo checklist: "Stroke or inner ear: the bedside signs and the limits of early scans" | no candidate |
 | Terlipressin ↔ Varices | look-alike pair | look-alike in terlipressin checklist: "Advice for varices and for hepatorenal syndrome" | no candidate |
 | Testicular cancer ↔ Testicular torsion | look-alike pair | look-alike in testicular-cancer checklist: "Testicular torsion and epididymitis" | no candidate |
 | Urinary incontinence ↔ Urinary retention | look-alike pair | look-alike in urinary-retention checklist: "Urinary incontinence from overflow" | no candidate |
@@ -400,7 +400,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Acute pancreatitis ↔ Gallstones | related in the topic web | related in the topic web | waiting for checkers |
 | Angina ↔ Hyperlipidaemia | related in the topic web | related in the topic web | no candidate |
 | Anxiety ↔ Depression | related in the topic web | related in the topic web | rejected L1 |
-| Aortic dissection ↔ Hypertension | related in the topic web | related in the topic web | rejected L1, rejected L3, rejected L1 |
+| Aortic dissection ↔ Hypertension | related in the topic web | related in the topic web | rejected L3, rejected L1 |
 | Appendicitis ↔ Ectopic pregnancy | related in the topic web | related in the topic web | rejected L1 |
 | Asthma ↔ Bronchiolitis | related in the topic web | related in the topic web | one checker so far |
 | Asthma ↔ Respiratory failure | related in the topic web | related in the topic web | rejected L1, rejected L1, rejected L1 |
@@ -1008,13 +1008,13 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 - Your project: Good results and a good project
 - Zoledronic acid: Zoledronic acid and oral bisphosphonates
 
-## Wanted topics (130)
+## Wanted topics (129)
 
 | Topic | Need | Linked from | Links (still in play) |
 |---|---|---|---|
 | Anaemia | related in the topic web | Acute coronary syndrome, Angina, Chronic kidney disease, Coeliac disease, Diverticulitis, Heart failure, Inflammatory bowel disease, Iron deficiency anaemia, Rheumatoid arthritis, Sickle cell disease, Systemic lupus erythematosus | 17 (7) |
 | Influenza | related in the topic web | Acute coronary syndrome, Addison's disease, Bronchiolitis, Meningitis, Otitis media, Pericarditis, Sickle cell disease, Tonsillitis, Upper respiratory tract infection, Vertigo | 13 (8) |
-| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 12 (5) |
+| Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 8 (3) |
 | Dementia | related in the topic web | Brain tumours, Hypertension, Parkinson's disease, Peripheral arterial disease, Sepsis, Urinary tract infection | 12 (4) |
 | Falls | related in the topic web | Bipolar disorder, Diabetes type 2, Epilepsy, Parkinson's disease, Pulmonary embolism, Respiratory failure | 9 (4) |
 | Irritable bowel syndrome | related in the topic web | Appendicitis, Coeliac disease, Diverticulitis, Endometriosis, Inflammatory bowel disease | 5 (2) |
@@ -1037,15 +1037,15 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Prostate cancer | related in the topic web | Benign prostatic hyperplasia | 2 (0) |
 | Sinusitis | related in the topic web | Upper respiratory tract infection | 4 (1) |
 | Upper GI bleed | related in the topic web | Peptic ulcer | 1 (0) |
-| Constipation | linked only | Benign prostatic hyperplasia, Chronic kidney disease, Coeliac disease, Depression, Diverticulitis, Eating disorders, Haemorrhoids, Hyperlipidaemia, Hypothyroidism, Inflammatory bowel disease, Iron deficiency anaemia, Schizophrenia, Tuberculosis, Urinary tract infection | 20 (11) |
+| Constipation | linked only | Benign prostatic hyperplasia, Coeliac disease, Depression, Diverticulitis, Eating disorders, Haemorrhoids, Hyperlipidaemia, Hypothyroidism, Inflammatory bowel disease, Iron deficiency anaemia, Schizophrenia, Tuberculosis, Urinary tract infection | 19 (10) |
 | Contraception | linked only | Deep vein thrombosis, Ectopic pregnancy, Epilepsy, Hyperlipidaemia, Hypertension, Hyperthyroidism, Pelvic inflammatory disease, Polycystic ovary syndrome, Rheumatoid arthritis, Urinary tract infection | 11 (4) |
 | Obesity | linked only | Acute coronary syndrome, Atrial flutter, Cushing's syndrome, Diabetes type 2, Diabetic nephropathy, Heart failure, Hyperlipidaemia, Miscarriage, Respiratory failure | 15 (8) |
-| Shock | linked only | Acute coronary syndrome, Angina, Cardiac arrest, Infective endocarditis, Kidney stones, Pericarditis, Pulmonary embolism | 9 (6) |
-| Syncope | linked only | Aortic dissection, Aortic stenosis, Atrial fibrillation, Atrial flutter, Eating disorders, Ectopic pregnancy, Heart failure | 7 (1) |
-| Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Infective endocarditis, Sepsis, Tonsillitis | 14 (8) |
 | Back pain | linked only | Abdominal aortic aneurysm, Aortic dissection, Endometriosis, Giant cell arteritis, Infective endocarditis, Osteoporosis | 6 (2) |
 | Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 11 (6) |
 | Menopause | linked only | Endometriosis, Giant cell arteritis, Gout, Osteoporosis, Systemic lupus erythematosus, Urinary tract infection | 8 (5) |
+| Shock | linked only | Acute coronary syndrome, Angina, Cardiac arrest, Kidney stones, Pericarditis, Pulmonary embolism | 8 (5) |
+| Syncope | linked only | Aortic stenosis, Atrial fibrillation, Atrial flutter, Eating disorders, Ectopic pregnancy, Heart failure | 6 (1) |
+| Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Sepsis, Tonsillitis | 12 (6) |
 | Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Heart failure, Respiratory failure, Sepsis | 8 (3) |
 | Burns | linked only | Cholecystitis, Peptic ulcer, Retinal detachment, Self-harm | 4 (1) |
 | Congenital heart disease | linked only | Atrial flutter, Bronchiolitis, Hypertension, Infective endocarditis | 4 (3) |
@@ -1054,7 +1054,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Conjunctivitis | linked only | Chlamydia, Gonorrhoea, Tonsillitis | 3 (2) |
 | Heart block | linked only | Atrial flutter, Depression, Hypertension | 5 (1) |
 | Malnutrition | linked only | Cirrhosis, Hypoglycaemia, Parkinson's disease | 3 (3) |
-| Metastatic cancer | linked only | Brain tumours, Pleural effusion, Pulmonary embolism | 4 (2) |
+| Metastatic cancer | linked only | Brain tumours, Pleural effusion, Pulmonary embolism | 3 (2) |
 | Myocarditis | linked only | Acute coronary syndrome, Pericarditis, Schizophrenia | 8 (3) |
 | Peritonitis | linked only | Appendicitis, Diverticulitis, Peptic ulcer | 8 (2) |
 | Postural hypotension | linked only | Addison's disease, Diabetic ketoacidosis, Parkinson's disease | 4 (1) |
@@ -1105,12 +1105,12 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Haemochromatosis | linked only | Heart failure | 1 (1) |
 | Hypertensive retinopathy | linked only | Hypertension | 1 (0) |
 | Incidental finding | linked only | Pulmonary embolism | 1 (0) |
-| Labyrinthitis | linked only | Vertigo | 3 (1) |
+| Labyrinthitis | linked only | Vertigo | 1 (1) |
 | Liver cancer | linked only | Cirrhosis | 1 (1) |
 | Liver failure | linked only | Cirrhosis | 1 (1) |
 | Lymphoma | linked only | Helicobacter pylori | 1 (0) |
 | Malabsorption | linked only | Coeliac disease | 1 (1) |
-| Marfan syndrome | linked only | Aortic dissection | 3 (2) |
+| Marfan syndrome | linked only | Aortic dissection | 2 (2) |
 | Melanoma | linked only | Hypertension | 1 (0) |
 | Meniere's disease | linked only | Vertigo | 1 (1) |
 | Metabolic syndrome | linked only | Hyperlipidaemia | 1 (0) |
@@ -1129,7 +1129,6 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Raised intracranial pressure | linked only | Brain tumours | 1 (1) |
 | Raynaud's phenomenon | linked only | Systemic lupus erythematosus | 1 (0) |
 | Rectal prolapse | linked only | Haemorrhoids | 1 (0) |
-| Refeeding syndrome | linked only | Eating disorders | 2 (0) |
 | Respiratory arrest | linked only | Asthma | 2 (0) |
 | Retinoblastoma | linked only | Cataracts | 2 (0) |
 | Serotonin syndrome | linked only | Depression | 2 (1) |
@@ -1143,12 +1142,12 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (516): rejected, kept so they are not suggested again
+## Held links (504): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 367 |
-| rejected L1: no relationship words in the quote | 96 |
+| rejected L1: the row names both but says nothing about how they relate | 357 |
+| rejected L1: no relationship words in the quote | 94 |
 | rejected L3: The quote states that anemia is a systemic cause of Type 2 MI (supply/demand mis | 1 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |
 | rejected L3: The quote specifically discusses Vasospastic Angina (VSA), not Angina in general | 1 |

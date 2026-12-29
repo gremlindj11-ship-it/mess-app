@@ -55,7 +55,7 @@ function scenePlay(sc, done) {
   S.next(); S.raf = requestAnimationFrame(S.frame); box.querySelector('#scnskip').focus();
 }
 function sceneEnd(whole) { // whole: tapped through to the end, not skipped
-  const S = SCN; if (!S) return; SCN = null; cancelAnimationFrame(S.raf); document.removeEventListener('keydown', S.key, true); removeEventListener('resize', S.size); S.box.remove();
+  const S = SCN; if (!S) return; SCN = null; if (typeof PH_SFX !== 'undefined' && PH_SFX) PH_SFX.rest(); cancelAnimationFrame(S.raf); document.removeEventListener('keydown', S.key, true); removeEventListener('resize', S.size); S.box.remove();
   if (S.back && S.back.isConnected && S.back.focus) S.back.focus();
   if (S.done) S.done(whole === true);
 }

@@ -184,7 +184,7 @@ ${more ? `<p class="gsmart" id="shmore"><b>Day ${dn} adds:</b> ${esc(more.map(x 
   begin(); G.raf = requestAnimationFrame(G.frame);
 }
 function shelfClose(quiet) {
-  const G = SHG; if (!G) return; SHG = null; cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
+  const G = SHG; if (!G) return; SHG = null; G.sfx.rest(); cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
   if (quiet) return;
   const g = phData(), after = () => { if ($('#pharm')) render(); const b = document.querySelector('[data-a="shelfplay"]'); if (b) b.focus(); };
   if (g.pharm.shifts > 0 && !g.seen.pharm2) { g.seen.pharm2 = true; save(); phScene(2, after); } else after();

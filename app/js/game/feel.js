@@ -52,7 +52,8 @@
 
   // Sounds made in code (no files). Off until the player turns them on.
   function Sfx() { this.on = false; this.ac = null; }
-  Sfx.prototype.set = function (on) { this.on = on; if (on && !this.ac) { var A = G.AudioContext || G.webkitAudioContext; if (A) this.ac = new A(); } if (on && this.ac && this.ac.state === 'suspended') this.ac.resume(); };
+  Sfx.prototype.set = function (on) { this.on = on; if (on && !this.ac) { var A = G.AudioContext || G.webkitAudioContext; if (A) this.ac = new A(); } if (on && this.ac && (this.asleep || this.ac.state === 'suspended')) { this.asleep = false; this.ac.resume(); } };
+  Sfx.prototype.rest = function () { if (this.ac && this.ac.state !== 'closed') { this.asleep = true; this.ac.suspend(); } }; // set() wakes it, even straight after: falling asleep takes a moment, and until then it still says it is running
   Sfx.prototype.tone = function (f, ms, type, vol, slide, at) {
     if (!this.on || !this.ac) return; var a = this.ac, t = a.currentTime + (at || 0) / 1000, o = a.createOscillator(), g = a.createGain();
     o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(30, f * slide), t + ms / 1000);

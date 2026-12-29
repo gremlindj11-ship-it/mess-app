@@ -209,7 +209,7 @@ ${finished && g.pharm.shifts > 1 && g.pharm.shifts <= restoreState('pharm', 99).
   begin(); G.raf = requestAnimationFrame(G.frame);
 }
 function chartClose(quiet) {
-  const G = CHG; if (!G) return; CHG = null; cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
+  const G = CHG; if (!G) return; CHG = null; G.sfx.rest(); cancelAnimationFrame(G.raf); G.timers.forEach(clearTimeout); document.removeEventListener('keydown', G.key, true); removeEventListener('popstate', G.pop); G.box.remove(); document.body.classList.remove('govopen');
   if (quiet) return;
   const g = phData(), after = () => { if ($('#pharm')) render(); const b = document.querySelector('[data-a="chartplay"]'); if (b) b.focus(); };
   if (g.pharm.shifts > 0 && !g.seen.pharm2) { g.seen.pharm2 = true; save(); phScene(2, after); } else after(); // the shutter opens after the first finished round in the room

@@ -1397,19 +1397,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-37b85493713390d2",
-      "topic": "Acute kidney injury",
-      "step": "management",
-      "text": "Prerenal AKI, caused by low circulating volume and poor kidney perfusion, is often responsive to fluids, which help maintain kidney perfusion and counteract impaired autoregulation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11084889",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4782e4812dbb1a80",
       "topic": "Acute kidney injury",
       "step": "management",
@@ -1470,19 +1457,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8c1d1fb3cf04acf9",
-      "topic": "Acute kidney injury",
-      "step": "management",
-      "text": "In the emergency treatment of hyperkalaemia, the first step, membrane stabilisation with intravenous calcium, is indicated whenever ECG changes are present; it antagonises the effect of potassium on the cardiac membrane within minutes without lowering serum potassium.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13858569",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -1557,19 +1531,6 @@ const EVIDENCE = {
       "topic": "Acute kidney injury",
       "step": "mechanism",
       "text": "Drug-induced acute interstitial nephritis, a form of drug-induced AKI, is produced by an unpredictable delayed hypersensitivity reaction.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9821234",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-53929a391d5ca8cb",
-      "topic": "Acute kidney injury",
-      "step": "pathophysiology",
-      "text": "Causes of acute kidney injury (AKI) are grouped as prerenal, intrarenal and postrenal.",
       "population": "",
       "numbers": "",
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
@@ -3047,19 +3008,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b93b6146acbecf04",
-      "topic": "Aortic dissection",
-      "step": "cautions",
-      "text": "In aortic dissection, whose presentation varies with age, comorbidities and complexities, syncope or hypotension at presentation usually indicates a poor outcome (increased in-hospital mortality), because of underlying conditions such as cardiac tamponade and aortic rupture that need immediate intervention.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-3b834222f769fadc",
       "topic": "Aortic dissection",
       "step": "clinical features",
@@ -3086,19 +3034,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b42150a40ff39856",
-      "topic": "Aortic dissection",
-      "step": "clinical features",
-      "text": "Type B aortic dissection is considered clinically to be complicated or uncomplicated, depending on high-risk features.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-7e2c2b3bb895f0ed",
       "topic": "Aortic dissection",
       "step": "differential",
@@ -3112,75 +3047,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-222f5e9b05b40cb4",
-      "topic": "Aortic dissection",
-      "step": "investigations",
-      "text": "In subacute and chronic aortic dissection, MRI and magnetic resonance angiography are recommended over CT angiography because they involve less exposure to ionising radiation, especially in young patients.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-efe4aeb433765fa4",
       "topic": "Aortic dissection",
       "step": "investigations",
       "text": "The presentation of aortic dissection can vary with age, comorbidities and complexities. Physical and neurological examinations should consider and rule out other ischaemia and malperfusion, including in the brain, viscera, end organs, spinal cord and extremities.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1b8ee7a3552c2a15",
-      "topic": "Aortic dissection",
-      "step": "management",
-      "text": "Patients with aortic dissection who have genetic defects need more extensive attention and personalised solutions, including lifestyle measures, medication, family planning and pre-emptive surgery.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-87128b1ce38b2014",
-      "topic": "Aortic dissection",
-      "step": "management",
-      "text": "Type A aortic dissection is generally considered a life-threatening condition that requires emergency open surgical repair.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8b6a1f0513f4f5e8",
-      "topic": "Aortic dissection",
-      "step": "management",
-      "text": "In uncomplicated type B aortic dissection, the treatment used traditionally is optimal medical therapy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-a3d34a9d26dc1446",
-      "topic": "Aortic dissection",
-      "step": "management",
-      "text": "In managing aortic dissection, where rapid diagnosis and advanced multidisciplinary treatment are critical, the most important aspects of treatment are control of hypertension, control of pulse rate, and pain relief.",
       "population": "",
       "numbers": "",
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
@@ -3212,32 +3082,6 @@ const EVIDENCE = {
       "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ddefbac19a63baf9",
-      "topic": "Aortic dissection",
-      "step": "management",
-      "text": "Even after successful surgical or endovascular treatment of aortic dissection, optimised medical management, including beta-blockers, angiotensin II receptor antagonists and statins, is essential to maintain controlled blood pressure and inflammation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-9c18b5e51ba5ebdd",
-      "topic": "Aortic dissection",
-      "step": "monitoring",
-      "text": "Aortic dissection should be treated as a systemic condition, since the whole aorta and its branches can be affected by dissection, aneurysmal degeneration and rupture; follow-up and lifelong surveillance are therefore critical to long-term outcomes.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -3307,19 +3151,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-584b981afbad65f3",
-      "topic": "Aortic dissection",
-      "step": "risk factors",
-      "text": "A wide spectrum of connective tissue diseases, such as Marfan syndrome, Loeys–Dietz syndrome and type IV Ehlers–Danlos syndrome, are known to predispose to both aortic aneurysms and aortic dissections.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-af2fadd841436e54",
       "topic": "Aortic dissection",
       "step": "risk factors",
@@ -3328,19 +3159,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9602170",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c7e7aa52b7d62bd3",
-      "topic": "Aortic dissection",
-      "step": "risk factors",
-      "text": "Bicuspid aortic valve is a well-known risk factor for dilatation of the ascending aorta and aortic root, aneurysm formation, and aortic dissection or rupture.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -8368,19 +8186,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-81a2df5023562f85",
-      "topic": "Chronic kidney disease",
-      "step": "management",
-      "text": "The benefit of the SGLT2 inhibitor dapagliflozin on kidney outcomes in CKD was present in people with and without diabetes.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9995188",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-ae114eec22acd759",
       "topic": "Chronic kidney disease",
       "step": "management",
@@ -8585,32 +8390,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-dde44add2c3c568c",
-      "topic": "Chronic kidney disease",
-      "step": "risk factors",
-      "text": "In people with advanced CKD, NSAIDs, trimethoprim with sulfamethoxazole, beta-blockers, ciclosporin and tacrolimus are further risk factors for high potassium, as are diabetes, heart failure and constipation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12733500",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1c4e6847a2f799ab",
-      "topic": "Chronic kidney disease",
-      "step": "side effects",
-      "text": "High potassium in advanced CKD is made worse by medicines that slow progression, including ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12733500",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     }
@@ -12519,19 +12298,6 @@ const EVIDENCE = {
   ],
   "Eating disorders": [
     {
-      "id": "open-8597d0118eae0409",
-      "topic": "Eating disorders",
-      "step": "clinical features",
-      "text": "In eating disorders, rapid weight loss, even in someone who is not underweight, is a key factor leading to medical instability and hospital admission.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Brennan C, Illingworth S, Cini E et al. Medical instability in typical and atypical adolescent anorexia nervosa: a systematic review and meta-analysis. Journal of Eating Disorders 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10080852",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-96979a94266eac3a",
       "topic": "Eating disorders",
       "step": "clinical features",
@@ -12554,19 +12320,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Overview – Eating disorders. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/eating-disorders/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-a53a54ebef5a7db8",
-      "topic": "Eating disorders",
-      "step": "clinical features",
-      "text": "In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
-      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -12697,19 +12450,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Overview – Eating disorders. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/eating-disorders/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-97324869d307b737",
-      "topic": "Eating disorders",
-      "step": "prevention",
-      "text": "The first step in preventing refeeding syndrome is identifying people at risk, so that they are not given too much nutrition too fast.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
-      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -13474,19 +13214,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2d59fc625cfa6678",
-      "topic": "Epilepsy",
-      "step": "management",
-      "text": "In convulsive status epilepticus, the first medicine given should be a benzodiazepine, started in pre-hospital care if possible.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-551ba7535f570621",
       "topic": "Epilepsy",
       "step": "management",
@@ -13535,19 +13262,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/epilepsy/",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-dca1248ca8c02638",
-      "topic": "Epilepsy",
-      "step": "management",
-      "text": "For absence seizures, valproate and ethosuximide are more likely than lamotrigine to keep the patient seizure-free.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10093959",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17703,19 +17417,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e4dcd4379a653733",
-      "topic": "Hypertension",
-      "step": "cautions",
-      "text": "Taking an ACE inhibitor and an angiotensin receptor blocker together is not recommended because of an increased risk of high potassium, low blood pressure and impaired kidney function.",
-      "population": "",
-      "numbers": "",
-      "source": "GOV.UK: Spironolactone and renin-angiotensin system drugs in heart failure: risk of potentially fatal hyperkalaemia—February 2016 article",
-      "source_url": "https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-ff48c779bcde44a2",
       "topic": "Hypertension",
       "step": "cautions",
@@ -18972,19 +18673,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4fc81f5e40210ae4",
-      "topic": "Infective endocarditis",
-      "step": "complications",
-      "text": "In infective endocarditis, uncontrolled infection is shown by persistent fever or positive blood cultures despite appropriate antibiotics, particularly with growing vegetations, an abscess, a pseudoaneurysm, a fistula, prosthetic valve involvement or a new conduction abnormality.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13514560",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-8286d6feabdfd190",
       "topic": "Infective endocarditis",
       "step": "complications",
@@ -19024,49 +18712,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2adba8c5637bd7e0",
-      "topic": "Infective endocarditis",
-      "step": "investigations",
-      "text": "Transthoracic echocardiography is a mainstay of diagnosis but has limited sensitivity in prosthetic valve endocarditis and paravalvular complications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-57d78c310ca58a8f",
       "topic": "Infective endocarditis",
       "step": "investigations",
       "text": "The modified Duke criteria for infective endocarditis combine clinical, microbiological and imaging information. Diagnosis relies mainly on blood cultures and imaging tests that can detect anatomical changes such as valve vegetations or associated complications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b3d7e3ef1ce122f6",
-      "topic": "Infective endocarditis",
-      "step": "investigations",
-      "text": "Transoesophageal echocardiography, a mainstay of diagnosis, is indicated in prosthetic valve endocarditis and for detecting and characterising valvular and paravalvular complications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e155d6f5b631901b",
-      "topic": "Infective endocarditis",
-      "step": "investigations",
-      "text": "In endocarditis caused by Streptococcus gallolyticus or Enterococcus faecalis, colonoscopy is used to detect colorectal disease or neoplastic processes.",
       "population": "",
       "numbers": "",
       "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
@@ -19089,32 +18738,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4d389ac96ba35798",
-      "topic": "Infective endocarditis",
-      "step": "management",
-      "text": "In left-sided valve endocarditis, surgery is indicated for heart failure when severe acute regurgitation, obstruction or a fistula causes refractory pulmonary oedema or cardiogenic shock.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-595a2fa075ecc858",
-      "topic": "Infective endocarditis",
-      "step": "management",
-      "text": "In left-sided valve endocarditis, surgery is indicated for uncontrolled infection, which includes locally uncontrolled infection (abscess, false aneurysm, fistula or enlarging vegetation); blood cultures that stay positive despite appropriate antibiotics; and infection caused by fungi or multidrug-resistant organisms, or prosthetic valve endocarditis caused by staphylococci or non-HACEK Gram-negative bacteria.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-78b78a58135359c0",
       "topic": "Infective endocarditis",
       "step": "management",
@@ -19123,19 +18746,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/endocarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-aa49a7e7ebca38a3",
-      "topic": "Infective endocarditis",
-      "step": "management",
-      "text": "To eradicate the organism, it has been postulated that treatment of infective endocarditis must involve bactericidal antibiotics given parenterally, in high doses and for prolonged periods.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -19176,19 +18786,6 @@ const EVIDENCE = {
       "source": "Article: Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13514560",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-cc5c18feb9ce5e44",
-      "topic": "Infective endocarditis",
-      "step": "mechanism",
-      "text": "In treating infective endocarditis, its pathophysiological peculiarities must be taken into account, such as very high concentrations of bacteria protected from immune responses within vegetations, and possible bacteria with reduced metabolism embedded in biofilms.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -25292,19 +24889,6 @@ const EVIDENCE = {
   ],
   "Pulmonary embolism": [
     {
-      "id": "open-171a409d59d66aa6",
-      "topic": "Pulmonary embolism",
-      "step": "cautions",
-      "text": "Recent major surgery, trauma and brain metastases, which can also bring on a pulmonary embolism, are absolute or relative contraindications to systemic thrombolysis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Patel S, Thulasidasan N, Booth CC et al. Outcomes of catheter intervention for acute pulmonary emboli in a tertiary United Kingdom centre with an established Pulmonary Embolism Response Team (PERT). CVIR Endovascular 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13190918",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-71baaad186bfdfa8",
       "topic": "Pulmonary embolism",
       "step": "clinical features",
@@ -31115,32 +30699,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-698413c9cf9fe495",
-      "topic": "Vertigo",
-      "step": "differential",
-      "text": "People with vestibular neuritis are generally able to stand unaided, unlike the pronounced instability of the trunk seen in some acute cerebellar disorders such as stroke.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kaski D. Acute vertigo: stroke or not?. Current Opinion in Neurology 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12799255",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-0bd123127d929293",
-      "topic": "Vertigo",
-      "step": "investigations",
-      "text": "In a suspected posterior circulation stroke, early non-contrast CT and diffusion-weighted MRI have limited sensitivity, so an early scan can miss it.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Seetge J, Tarnutzer AA. Diagnostic challenges in posterior circulation ischemic stroke presenting with acute dizziness and vertigo. Frontiers in Neurology 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13647463",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-1e19002c6f6d99ca",
       "topic": "Vertigo",
       "step": "investigations",
@@ -31150,32 +30708,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Vertigo. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/vertigo/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ad2d0a6506f78607",
-      "topic": "Vertigo",
-      "step": "investigations",
-      "text": "Vestibular neuritis can be confidently diagnosed from horizontal nystagmus in one direction beating away from the affected ear, a positive head impulse test towards the affected side, and gait unsteadiness.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kaski D. Acute vertigo: stroke or not?. Current Opinion in Neurology 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12799255",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-047de6003a5efbdc",
-      "topic": "Vertigo",
-      "step": "management",
-      "text": "Typical benign positional vertigo of the posterior canal can usually be treated effectively and immediately with an Epley or a Semont manoeuvre by a physiotherapist, audiologist or doctor.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Halmágyi GM, Akdal G, Welgampola MS et al. Neurological update: neuro-otology 2023. Journal of Neurology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10632253",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
