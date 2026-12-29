@@ -1,0 +1,213 @@
+{
+  "topic": "Cerebral venous sinus thrombosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how a clot raises intracranial pressure, who is at risk, the headache, seizures and focal signs, CT and MR venography, anticoagulation and emergency surgery.",
+  "not_covered": "The gaps list length of anticoagulation, D-dimer, seizure treatment and contraception afterwards.",
+  "idea": "A clot blocks the way out. Blood and fluid back up, and the pressure in the head climbs.",
+  "idea_rows": [
+    2,
+    4
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Sudden, extremely painful headache that won't go, a weak face or arm, or trouble speaking: call 999."
+        },
+        {
+          "row": 11,
+          "short": "Headache, double vision, swollen optic discs, confusion."
+        },
+        {
+          "row": 31,
+          "short": "A severe headache should make you suspect it."
+        },
+        {
+          "row": 5,
+          "short": "If other veins cope, the only signs are those of high pressure in the head."
+        },
+        {
+          "row": 13,
+          "short": "Seizures are more common than in other strokes."
+        },
+        {
+          "row": 12,
+          "short": "If it starts suddenly, it can also show itself as a subarachnoid bleed with no artery to blame."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Bad headache with sickness or lost sight: think of it."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Often young people, above all in pregnancy or on a pill with oestrogen."
+        },
+        {
+          "row": 9,
+          "short": "Look for infection nearby too: face, sinuses or mastoid."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Clotting disorders, cancer, infection and the time after birth raise the risk."
+        }
+      ]
+    },
+    {
+      "h": "What does the clot do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Veins can't empty, and less fluid is taken back, so pressure climbs."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "The damage doesn't follow one artery, and it often bleeds."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Plain CT leaves you suspicious? CT or MR venography should be next."
+        },
+        {
+          "row": 19,
+          "short": "With contrast, the clot leaves an empty triangle (the empty delta sign)."
+        },
+        {
+          "row": 18,
+          "short": "An unusual headache with changes in sight, nerves or thinking should be scanned, even if it came on suddenly."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "A plain CT can look normal."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Anticoagulate, mostly even if there is bleeding."
+        },
+        {
+          "row": 27,
+          "short": "With antiphospholipid syndrome, warfarin is the one to use."
+        },
+        {
+          "row": 26,
+          "short": "Early studies suggest that direct oral anticoagulants may be safe for some."
+        },
+        {
+          "row": 28,
+          "short": "Getting worse despite that, with the brain pushed across? Emergency surgery can save them."
+        },
+        {
+          "row": 29,
+          "short": "What kills is the brain being squeezed down by swelling or a big bleed."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Low-molecular-weight heparin is generally preferred."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stroke",
+          "url": "https://www.nhs.uk/conditions/stroke/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Seizures are more common than in other strokes.",
+    "Still suspect it after CT? Image the veins.",
+    "Antiphospholipid syndrome: warfarin."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to continue anticoagulation"
+    },
+    {
+      "t": "The role of D-dimer"
+    },
+    {
+      "t": "Treating and preventing seizures"
+    },
+    {
+      "t": "Contraception and future pregnancy"
+    },
+    {
+      "t": "Whether to stop a pill with oestrogen, and what to use instead"
+    }
+  ],
+  "predict": {
+    "q": "There is a clot in the brain's veins, and the scan shows some bleeding too. Do you still give an anticoagulant?",
+    "opts": [
+      "No, never with a bleed",
+      "Yes, mostly",
+      "Only after surgery"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Anticoagulation is the standard treatment, and it is mostly given even when there is bleeding inside the skull.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "How do you treat a clot in the brain's veins when there is bleeding too?",
+    "check": [
+      "Anticoagulation is the standard treatment",
+      "It is mostly given even with bleeding"
+    ],
+    "rows": [
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      17
+    ],
+    [
+      27
+    ]
+  ],
+  "trim": true
+}
