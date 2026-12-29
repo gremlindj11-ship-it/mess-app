@@ -210,7 +210,7 @@ Saved sources that repeat a figure another topic was held for (found by script, 
 | diabetes-type-2 | Diabetes type 2 (figures) | pmc7356684, pmc9572242, pmc11595154 |
 | diabetic-ketoacidosis | Diabetic ketoacidosis (figures) | pmc10289692 |
 | diabetic-retinopathy | Diabetic retinopathy (figures) | gov-diabetic-eye-screening-programme-overview |
-| epilepsy | Epilepsy (figures) | pmc6352402 |
+| epilepsy | Epilepsy (figures) | pmc6352402, pmc3948384 |
 | equality-and-adjustments | Equality and adjustments (figures) | gov-health-disparities-and-health-inequalities-apply, pmc7422602, nhs-kidney-pharmacy-remedies, gov-learning-disabilities-applying-all-our-health, govuk-overprescribing-review |
 | essential-tremor | Essential tremor (figures) | pmc7774361 |
 | falls | Falls (figures) | bihs-2024-young-onset |

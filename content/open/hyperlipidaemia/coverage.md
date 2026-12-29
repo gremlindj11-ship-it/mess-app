@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 100. Checked by at least one checker: 95. **Agreed by two: 70.**
-- Checklist items: 43. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 9. Nothing found in the sources: 3.
+- Statements written: 100. Checked by at least one checker: 95. **Agreed by two: 73.**
+- Checklist items: 43. **With an agreed statement: 29.** Partly: 4. Written but not agreed: 7. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,10 +15,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-high-cholesterol-getting-tested | 6 | 3 |
 | nhs-high-cholesterol-treatment | 4 | 4 |
 | nhs-statins | 12 | 11 |
-| nhs-atorvastatin-questions | 2 | 1 |
+| nhs-atorvastatin-questions | 2 | 2 |
 | nhs-simvastatin-questions | 1 | 0 |
 | gov-dsu-atorvastatin-interactions | 1 | 0 |
-| pmc13633432 | 2 | 0 |
+| pmc13633432 | 2 | 2 |
 | pmc11816589 | 1 | 0 |
 | pmc11266816 | 3 | 0 |
 | pmc8588698 | 1 | 0 |
@@ -61,9 +61,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 33 | Why | Why ezetimibe adds to a statin (blocks cholesterol absorption in the gut) | agreed | 67, 68 |
 | 34 | Elsewhere in the world | How common high cholesterol and familial hypercholesterolaemia are around the world | agreed | 86, 87, 88 |
 | 35 | Elsewhere in the world | Access to lipid testing and lipid-lowering drugs where resources are short | agreed | 89 |
-| 36 | Must know | Severe muscle pain or dark urine on a statin | written, not agreed | 92 |
+| 36 | Must know | Severe muscle pain or dark urine on a statin | agreed | 92 |
 | 37 | Audit | Macrolide antibiotics with a statin | written, not agreed | 93 |
-| 38 | Audit | Muscle symptoms on a statin | written, not agreed | 94, 95 |
+| 38 | Audit | Muscle symptoms on a statin | agreed | 94, 95 |
 | 39 | Clinical features | When to suspect familial hypercholesterolaemia | written, not agreed | 97 |
 | 40 | Management | Testing the family | written, not agreed | 98 |
 | 41 | Clinical features | No xanthomas does not rule it out | written, not agreed | 99 |

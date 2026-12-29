@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 61. Checked by at least one checker: 59. **Agreed by two: 26.**
-- Checklist items: 40. **With an agreed statement: 17.** Partly: 4. Written but not agreed: 11. Nothing found in the sources: 8.
+- Statements written: 61. Checked by at least one checker: 60. **Agreed by two: 27.**
+- Checklist items: 40. **With an agreed statement: 19.** Partly: 3. Written but not agreed: 10. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7695997 | 19 | 8 |
 | pmc9601808 | 5 | 2 |
 | pmc13000056 | 19 | 10 |
-| pmc7761906 | 11 | 3 |
+| pmc7761906 | 11 | 4 |
 | pmc11481422 | 2 | 1 |
 | pmc11130797 | 1 | 0 |
 | pmc11899816 | 2 | 2 |
@@ -19,11 +19,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What a pleural effusion is (fluid in the pleural space) | written, not agreed | 45 |
+| 1 | Definition | What a pleural effusion is (fluid in the pleural space) | agreed | 45 |
 | 2 | Definition | Transudate versus exudate | agreed | 46 |
 | 3 | Causes and who gets it | Common causes: heart failure, pneumonia, cancer, tuberculosis, pulmonary embolism | agreed | 2, 26, 27, 47, 52, 61 |
 | 4 | Causes and who gets it | Malignant pleural effusion: how common, which cancers | agreed | 2, 3, 5, 9, 21 |
-| 5 | Pathophysiology | Why fluid collects (more made than is drained) | partly | 29, 45, 46, 57 |
+| 5 | Pathophysiology | Why fluid collects (more made than is drained) | agreed | 29, 45, 46, 57 |
 | 6 | Presentation | Breathlessness and what drives it | agreed | 6, 37 |
 | 7 | Presentation | Other symptoms: chest pain, cough, systemic symptoms | partly | 7, 37 |
 | 8 | Presentation | Signs: stony dull percussion, reduced breath sounds | nothing found |  |

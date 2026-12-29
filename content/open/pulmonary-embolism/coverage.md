@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 80. Checked by at least one checker: 70. **Agreed by two: 43.**
-- Checklist items: 45. **With an agreed statement: 15.** Partly: 13. Written but not agreed: 10. Nothing found in the sources: 7.
+- Statements written: 80. Checked by at least one checker: 77. **Agreed by two: 50.**
+- Checklist items: 45. **With an agreed statement: 18.** Partly: 12. Written but not agreed: 8. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,12 +13,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9964264 | 12 | 6 |
 | pmc6375098 | 10 | 3 |
 | pmc13190918 | 2 | 0 |
-| pmc12841358 | 4 | 0 |
+| pmc12841358 | 4 | 2 |
 | pmc13081045 | 2 | 0 |
-| pmc11433414 | 4 | 0 |
+| pmc11433414 | 4 | 3 |
 | nhs-hrt-benefits-risks | 1 | 0 |
-| pmc10917087 | 1 | 0 |
-| pmc8214263 | 1 | 0 |
+| pmc10917087 | 1 | 1 |
+| pmc8214263 | 1 | 1 |
 | pmc11508303 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -34,9 +34,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Presentation | Signs: fast heart rate, fast breathing, low oxygen, signs of a leg DVT | partly | 7 |
 | 10 | Presentation | Collapse and low blood pressure in a massive (high-risk) PE | partly | 8, 9, 29, 30, 31 |
 | 11 | Assessment | Clinical probability scoring (Wells score) before testing | partly | 11 |
-| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | partly | 11, 73 |
-| 13 | Assessment | CT pulmonary angiography as the main imaging test | partly | 11, 36, 74, 75 |
-| 14 | Assessment | Ventilation/perfusion (V/Q) scan, for example in pregnancy or kidney impairment | written, not agreed | 76, 77 |
+| 12 | Assessment | D-dimer: when it helps and why a positive result is not diagnostic | agreed | 11, 73 |
+| 13 | Assessment | CT pulmonary angiography as the main imaging test | agreed | 11, 36, 74, 75 |
+| 14 | Assessment | Ventilation/perfusion (V/Q) scan, for example in pregnancy or kidney impairment | agreed | 76, 77 |
 | 15 | Assessment | ECG, chest X-ray and blood gases: what they can show | partly | 35, 78, 79 |
 | 16 | Assessment | Echocardiography and troponin for right heart strain and risk | agreed | 35, 36, 37, 38, 39, 40 |
 | 17 | Severity | Risk stratification: high, intermediate and low risk | agreed | 29, 30, 34, 40, 41, 63, 64, 65, 80 |
@@ -48,7 +48,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Management | Outpatient treatment of low-risk PE | agreed | 54, 55 |
 | 24 | Management | Bleeding risk on anticoagulation | written, not agreed | 51 |
 | 25 | Prevention | Preventing clots in hospital and after surgery | partly | 60, 62 |
-| 26 | Special groups | Pregnancy and after birth | written, not agreed | 17, 77 |
+| 26 | Special groups | Pregnancy and after birth | partly | 17, 77 |
 | 27 | Special groups | Cancer-associated clots | partly | 16, 21, 22, 23 |
 | 28 | Outlook and complications | Death and how common PE is | agreed | 28, 31, 32, 33, 46, 58, 59 |
 | 29 | Outlook and complications | Recurrence | nothing found |  |

@@ -5765,6 +5765,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-af1e0d937b60abd0",
+      "topic": "Bipolar disorder",
+      "step": "interactions",
+      "text": "Some medicines may not mix well with lithium, including non-steroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen, medicines that make you pee more (diuretics) such as furosemide, and medicines used to treat high blood pressure such as lisinopril or losartan.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Lithium - Common brands: Priadel. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/how-and-when-to-take-lithium/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-21cf54a9fdf9d6da",
       "topic": "Bipolar disorder",
       "step": "investigations",
@@ -8846,6 +8859,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-b55a16bf65467d7d",
+      "topic": "COPD",
+      "step": "investigations",
+      "text": "Assessment of people with COPD should cover breathlessness on the MRC scale, symptom burden on the COPD Assessment Test, walking distance, oxygen saturation, and past admissions and exacerbations; comorbidities and alpha-1 antitrypsin deficiency should also be assessed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9087316",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1cfff577aed2d58a",
       "topic": "COPD",
       "step": "management",
@@ -9126,6 +9152,19 @@ const EVIDENCE = {
   ],
   "Cushing's syndrome": [
     {
+      "id": "open-6612a4c37d92ce84",
+      "topic": "Cushing's syndrome",
+      "step": "cautions",
+      "text": "If the adrenal glands are suppressed, stopping a topical steroid suddenly is dangerous, and the person is likely to need oral steroid replacement.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Topical steroids: introduction of new labelling and a reminder of the possibility of severe side effects, including Topical Steroid Withdrawal Reactions",
+      "source_url": "https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1a609f0b6bf61ebf",
       "topic": "Cushing's syndrome",
       "step": "clinical features",
@@ -9201,6 +9240,58 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/cushings-syndrome/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c414f12644c44bf",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "To diagnose Cushing's syndrome, at least two first-line tests should be abnormal.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c8d998d54f9db79",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Before testing for Cushing's syndrome, long-term steroid treatment as the cause should be ruled out first, and the likelihood of Cushing's syndrome assessed from its relatively specific signs.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f3a7897a4ac02277",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Once Cushing's syndrome (CS) is confirmed, plasma ACTH is measured to find the type: a high level suggests an ACTH-dependent cause, and a suppressed level indicates an ACTH-independent one.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f596c9d17192339e",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "In Cushing's syndrome, a raised ACTH is typically followed by a pituitary MRI, because ACTH-dependent disease most commonly comes from a corticotroph pituitary adenoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12493,6 +12584,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1fe78705f8961847",
+      "topic": "Eating disorders",
+      "step": "complications",
+      "text": "During refeeding, low potassium can cause arrhythmias and cardiac arrest, and using up thiamine can cause Wernicke encephalopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-47435ea33c46763e",
       "topic": "Eating disorders",
       "step": "management",
@@ -13021,6 +13125,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0dd1ef3f91df0dc0",
+      "topic": "Endometriosis",
+      "step": "management",
+      "text": "After surgery for endometriosis, hormonal therapy is essential to suppress remaining microscopic disease, reduce the risk of recurrence and maintain long-term symptom relief, because removing all endometriotic tissue is often not possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Piriyev E, Schiermeier S, Römer T. Hormonal Treatment of Endometriosis: A Narrative Review. Pharmaceuticals 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12030075",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5336801a5f4094e7",
       "topic": "Endometriosis",
       "step": "management",
@@ -13325,6 +13443,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a2233d8b11a8c99c",
+      "topic": "Epilepsy",
+      "step": "clinical features",
+      "text": "Convulsive status epilepticus is defined after 5 minutes of seizure and is a major emergency.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-bfba969bf9981205",
       "topic": "Epilepsy",
       "step": "complications",
@@ -13430,6 +13562,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0941af0033a5dd67",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "If someone is thought to be having a seizure, the NHS reasons to call 999 include that it is the first time it has happened, that they do not recover as usual afterwards, or that they have another seizure without recovering between seizures.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2d59fc625cfa6678",
       "topic": "Epilepsy",
       "step": "management",
@@ -13455,6 +13600,19 @@ const EVIDENCE = {
       "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-53fb342af1c7febc",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "If someone is thought to be having a seizure, the NHS advises calling 999 if it lasts longer than is usual for them, or longer than 5 minutes when it is not known how long their seizures usually last.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16948,6 +17106,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a92f14c057e1a687",
+      "topic": "Hyperlipidaemia",
+      "step": "investigations",
+      "text": "Before muscle symptoms are put down to atorvastatin, check for the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and kidney impairment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-acf9d7307d038da7",
       "topic": "Hyperlipidaemia",
       "step": "investigations",
@@ -17550,6 +17721,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-25be150defc04bdc",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Statin-associated muscle symptoms (SAMS) range from muscle pain (myalgia) with a normal creatine kinase to uncommon myopathy and very rare rhabdomyolysis or immune-mediated necrotising myopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2f1f30c3de0bdead",
       "topic": "Hyperlipidaemia",
       "step": "side effects",
@@ -17559,6 +17743,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 261126 (26 November 2026): Statins. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/medicines/statins/",
       "checked_on": "2026-11-26",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-64fc52dfa9fe222e",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Atorvastatin can cause muscle inflammation and damage, which may show as muscle cramps, severe pain and weakness, sometimes with a high temperature and red or brown urine.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Atorvastatin - Common brands: Lipitor. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -23112,6 +23309,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-508edee42787fbb0",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "People with a stomach ulcer may be offered antibiotics to treat H. pylori infection, and may need tests after treatment to make sure it has worked.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/treatment/",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-54b5c3501c8c6b85",
       "topic": "Peptic ulcer",
       "step": "management",
@@ -23149,6 +23359,19 @@ const EVIDENCE = {
       "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-661408c200d0c4cd",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "People with a stomach ulcer may be offered medicines to reduce the amount of acid in the stomach, such as proton pump inhibitors; a doctor may also recommend stopping or changing medicines that may be making symptoms worse.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/treatment/",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23681,6 +23904,20 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-88dcf14d58ef9b45",
+      "topic": "Pericarditis",
+      "step": "management",
+      "text": "In purulent (bacterial) pericarditis, pericardial drainage should be performed urgently, with broad-spectrum antibiotics as quickly as possible, then treatment guided by the bacteria's sensitivity.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dybowska M, Szturmowicz M, Lewandowska K et al. Fibrinolytic Therapy in Purulent Pericarditis. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11270445",
+      "checked_on": "2026-12-23",
       "jurisdiction": "unknown",
       "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
@@ -24490,6 +24727,19 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f18adf7615aa9b47",
+      "topic": "Pleural effusion",
+      "step": "pathophysiology",
+      "text": "A pleural effusion can be thought of as excessive fluid production that overwhelms the usual mechanisms of resorption, disruption of those mechanisms, or both.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7761906",
+      "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -26950,6 +27200,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-916b94ddda398438",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Having sarcoidosis does not exclude other causes of a high calcium, the most important being hyperparathyroidism and cancer, particularly lymphoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b835016ddb2bfc2c",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Diagnosis of sarcoidosis is not standardised but rests on a compatible clinical and/or radiological picture, non-necrotising granulomatous inflammation on histology in one or more tissues, and exclusion of other causes of granulomatous disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5222415e77cb616e",
       "topic": "Sarcoidosis",
       "step": "investigations",
@@ -27103,6 +27379,19 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/sarcoidosis/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6f4da9dbcac6299b",
+      "topic": "Sarcoidosis",
+      "step": "pathophysiology",
+      "text": "High calcium in sarcoidosis is mostly explained by active vitamin D (calcitriol) made by activated macrophages inside the granulomas.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28000,6 +28289,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-6092cd347c855422",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "In secondary care, the urgency of starting antimicrobial treatment in adults and children with suspected sepsis should be guided by National Early Warning Scores (NEWS2 for adults, PEWS for children), combined with clinical and laboratory assessments of severity, urgency and probability of infection.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6fbae7de469c06d6",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "Clinicians should ensure that source control (for example incision and drainage of pus, or removal of infected prosthetic material such as urinary and intravascular catheters) is implemented promptly where appropriate; it should be achieved as soon as possible following initial resuscitation, and for suitable infections it is associated with reduced treatment failure and improved survival.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-7f34cbed876bbf3a",
       "topic": "Sepsis",
       "step": "management",
@@ -28095,6 +28410,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-da11bded5106b8ee",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "For an adult who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast; being confused, having slurred speech or not making sense; blue, pale or blotchy skin (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a very high or very low temperature, feeling hot or cold to the touch, or being shivery; or a rash that does not fade when pressed. They should not drive themselves to A&E: someone else should drive them, or call 999 and ask for an ambulance.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-e2ca2c120d38a096",
       "topic": "Sepsis",
       "step": "management",
@@ -28113,6 +28441,19 @@ const EVIDENCE = {
       "topic": "Sepsis",
       "step": "management",
       "text": "Sepsis is treated in hospital, with care depending in part on age and severity. Treatment includes antibiotics, which may initially be general and later narrowed once the cause is confirmed, oxygen to support breathing and intravenous fluids for rehydration. Close monitoring in a specialist unit is sometimes needed.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-faa11fd5d90f0fdc",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "For a baby or young child who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast or having difficulty breathing, sometimes with grunting noises; blue, grey, pale or blotchy skin, lips or tongue (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a rash that does not fade when pressed; a weak, high-pitched or continuous cry; or not responding as they normally do, not feeding, being difficult to wake or being more sleepy than usual.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -29280,6 +29621,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-423955ffa4563bcc",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "Anyone with symptoms of a transient ischaemic attack (TIA) or stroke should call 999 immediately and ask for an ambulance; even if the symptoms disappear while waiting for the ambulance, they still need to be assessed in hospital.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Overview - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/",
+      "checked_on": "2026-12-07",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-462b99d830d82340",
       "topic": "Stroke",
       "step": "management",
@@ -30140,6 +30494,19 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/tonsillitis/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4385c9847ba1c9db",
+      "topic": "Tonsillitis",
+      "step": "investigations",
+      "text": "FeverPAIN, a scoring system to help diagnose strep throat, counts fever during the previous day, purulence, attending rapidly, inflamed tonsils, and no cough or coryza.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mustafa Z, Ghaffari M. Diagnostic Methods, Clinical Guidelines, and Antibiotic Treatment for Group A Streptococcal Pharyngitis: A Narrative Review. Frontiers in Cellular and Infection Microbiology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7593338",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 52. Checked by at least one checker: 50. **Agreed by two: 40.**
+- Statements written: 52. Checked by at least one checker: 50. **Agreed by two: 43.**
 - Checklist items: 30. **With an agreed statement: 16.** Partly: 8. Written but not agreed: 3. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -10,9 +10,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-acute-kidney-injury | 15 | 14 |
 | pmc6346585 | 3 | 3 |
 | pmc9408949 | 1 | 1 |
-| pmc9821234 | 15 | 13 |
-| pmc11084889 | 8 | 6 |
-| pmc13858569 | 6 | 1 |
+| pmc9821234 | 15 | 14 |
+| pmc11084889 | 8 | 7 |
+| pmc13858569 | 6 | 2 |
 | pmc6588653 | 1 | 1 |
 | pmc10816903 | 1 | 0 |
 | pmc10333414 | 1 | 0 |

@@ -392,9 +392,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Underactive thyroid', url: 'https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/' }] }
     ],
     remember: [
-      { t: 'Hashimoto disease is the main UK cause of hypothyroidism.', uk: 0 },
-      { t: 'TSH is the most sensitive marker: high TSH with low free T4 is overt hypothyroidism.', uk: 0 },
-      { t: 'Treatment is levothyroxine, generally for life, with blood tests to check the dose.', uk: 0 }
+      'Hashimoto disease is the main UK cause of hypothyroidism.',
+      'TSH is the most sensitive marker: high TSH with low free T4 is overt hypothyroidism.',
+      'Treatment is levothyroxine, generally for life, with blood tests to check the dose.'
     ],
     sources: [
       { t: 'Underactive thyroid (hypothyroidism), www.nhs.uk (updated 2025-04-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/' },
@@ -518,21 +518,22 @@ const STORIES = {
         'Treatment for OSFED depends on which eating disorder the symptoms are most like; for example, symptoms most like anorexia are treated much like anorexia [NHS]',
         'Recovery from an eating disorder is possible, but it may take time and differs for everyone [NHS]'],
         read_more: [{ t: 'NHS: Eating disorders', url: 'https://www.nhs.uk/conditions/eating-disorders/' }] },
-      { h: 'When feeding starts again', section: 'Complications', rows: [18, 20], pts: [
+      { h: 'When feeding starts again', section: 'Complications', rows: [18, 20, 22], pts: [
         { t: 'The first step in preventing refeeding syndrome is identifying people at risk, so that they are not given too much nutrition too fast [Ponzo 2020]', uk: 0 },
-        'In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia) [Ponzo 2020]'] }
+        'In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia) [Ponzo 2020]',
+        'During refeeding, low potassium can cause arrhythmias and cardiac arrest, and using up thiamine can cause Wernicke encephalopathy [Ponzo 2020]'] }
     ],
     remember: [
-      { t: 'An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.', uk: 0 },
-      { t: 'Other specified feeding or eating disorder (OSFED) is the most common eating disorder.', uk: 0 },
-      { t: 'Recovery from an eating disorder is possible, but it may take time and differs for everyone.', uk: 0 }
+      'An eating disorder is a mental health condition in which control of food is used to cope with feelings and situations.',
+      'Other specified feeding or eating disorder (OSFED) is the most common eating disorder.',
+      'Recovery from an eating disorder is possible, but it may take time and differs for everyone.'
     ],
     sources: [
       { t: 'Overview – Eating disorders, www.nhs.uk (updated 2024-01-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/eating-disorders/' },
       { t: 'Brennan C, Illingworth S, Cini E et al. Medical instability in typical and atypical adolescent anorexia nervosa: a systematic review and meta-analysis. Journal of Eating Disorders. 2023. https://doi.org/10.1186/s40337-023-00779-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s40337-023-00779-y' },
       { t: 'Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine. 2020. https://doi.org/10.1007/s11739-020-02525-7. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s11739-020-02525-7' }
     ],
-    must: ['Checking physical risk and when to admit', 'Refeeding syndrome'],
+    must: ['Checking physical risk and when to admit'],
     gaps: [
       { t: 'A table telling the types apart' }
     ]
@@ -625,9 +626,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Sickle cell disease', url: 'https://www.nhs.uk/conditions/sickle-cell-disease/' }] }
     ],
     remember: [
-      { t: 'Someone who carries the sickle cell trait does not have sickle cell disease, an inherited condition, and cannot develop it, but could pass it on to their children.', uk: 0 },
-      { t: 'A sickle cell crisis is a time of sudden severe pain or other symptoms, which can be triggered by dehydration, a sudden change in temperature or stress.', uk: 0 },
-      { t: 'People with sickle cell disease should not drink alcohol or smoke, which can raise the risk of a lung condition called acute chest syndrome.', uk: 0 }
+      'Someone who carries the sickle cell trait does not have sickle cell disease, an inherited condition, and cannot develop it, but could pass it on to their children.',
+      'A sickle cell crisis is a time of sudden severe pain or other symptoms, which can be triggered by dehydration, a sudden change in temperature or stress.',
+      'People with sickle cell disease should not drink alcohol or smoke, which can raise the risk of a lung condition called acute chest syndrome.'
     ],
     sources: [
       { t: 'Sickle cell disease, www.nhs.uk (updated 2026-09-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sickle-cell-disease/' },
@@ -647,7 +648,7 @@ const STORIES = {
   'Sepsis': {
     shape: 'emergency',
     status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what sepsis is, the signs, screening scores, cultures and antimicrobials, why blood pressure falls, fluids and vasopressors, source control, complications and recovery. The gaps list what the agreed statements leave out, including timings and doses held by the figures check.',
-    idea: 'Sepsis is life-threatening organ dysfunction resulting from a dysregulated response of the host to infection. It typically develops within a few hours.',
+    idea: 'Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection.',
     steps: [
       { h: 'How does an infection damage organs?', section: 'Pathophysiology', rows: [3, 16, 17, 29], pts: [
         'Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection [Guarino 2023]',
@@ -655,24 +656,27 @@ const STORIES = {
         { t: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections. [NHS]', full: 'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, urinary tract infections, abdominal infections such as appendicitis, and skin infections such as cellulitis or infected wounds' }],
         more: [
         { t: 'Most frequently isolated Gram-positive pathogens in sepsis or septic shock: Staphylococcus aureus and Streptococcus pneumoniae. Most commonly identified Gram-negative bacteria: Escherichia coli, Klebsiella and Pseudomonas species. [Guarino 2023]', full: 'In sepsis or septic shock, the most frequently isolated Gram-positive pathogens are Staphylococcus aureus and Streptococcus pneumoniae; the most commonly identified Gram-negative bacteria are Escherichia coli, Klebsiella and Pseudomonas species' }] },
-      { h: 'Would you spot it?', section: 'Presentation', rows: [5, 8, 9, 10, 11, 53, 55], pts: [
+      { h: 'Would you spot it?', section: 'Presentation', rows: [5, 8, 9, 10, 11, 53, 55, 63, 64], pts: [
         { t: 'Common symptoms in adults include confusion or slurred speech, uncontrollable shivering, muscle pain, difficulty breathing, blue, pale, grey or blotchy skin, lips or tongue (may be easier to see on the palms or soles on black or brown skin), and a high or low temperature. A high temperature is less common in older adults. [NHS]', full: 'Common symptoms of sepsis in adults include confusion or slurred speech, uncontrollable shivering, muscle pain, difficulty breathing, blue, pale, grey or blotchy skin, lips or tongue (which may be easier to see on the palms or soles on black or brown skin), and a high or low temperature, though a high temperature is less common in older adults' },
         'Signs of sepsis can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating [NHS]',
         'Anyone suspecting sepsis in themselves or their child needs medical help straight away [NHS]',
-        { t: 'NHS emergency advice for sepsis: have someone else drive you to A&E or call 999 for an ambulance, rather than driving yourself, and bring any medicines you take. [NHS]', full: 'In the NHS sepsis emergency advice, people are advised to have someone else drive them to A&E or call 999 for an ambulance rather than driving themselves, and to bring any medicines they take' },
+        { t: 'Adult who might have sepsis: call 999 or go to A&E. Signs include very fast breathing; confusion, slurred speech or not making sense; blue, pale or blotchy skin (on black or brown skin, may be easier to see on the palms or soles); a very high or very low temperature; or a rash that does not fade when pressed. They should not drive themselves. [NHS]', full: 'For an adult who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast; being confused, having slurred speech or not making sense; blue, pale or blotchy skin (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a very high or very low temperature, feeling hot or cold to the touch, or being shivery; or a rash that does not fade when pressed. They should not drive themselves to A&E: someone else should drive them, or call 999 and ask for an ambulance' },
+        { t: 'Baby or young child who might have sepsis: call 999 or go to A&E. Signs include very fast or difficult breathing; blue, grey, pale or blotchy skin, lips or tongue (on black or brown skin, may be easier to see on the palms or soles); a rash that does not fade when pressed; a weak, high-pitched or continuous cry; or not feeding, not responding as normal or being difficult to wake. [NHS]', full: 'For a baby or young child who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast or having difficulty breathing, sometimes with grunting noises; blue, grey, pale or blotchy skin, lips or tongue (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a rash that does not fade when pressed; a weak, high-pitched or continuous cry; or not responding as they normally do, not feeding, being difficult to wake or being more sleepy than usual' },
         'Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock [NHS]'],
         more: [
+        { t: 'NHS emergency advice for sepsis: have someone else drive you to A&E or call 999 for an ambulance, rather than driving yourself, and bring any medicines you take. [NHS]', full: 'In the NHS sepsis emergency advice, people are advised to have someone else drive them to A&E or call 999 for an ambulance rather than driving themselves, and to bring any medicines they take' },
         { t: 'Symptoms in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature, blue, grey, pale or blotchy skin, lips or tongue, a rash that does not fade when pressed (rare in sepsis, may be meningitis), and being sleepier than normal or difficult to wake. [NHS]', full: 'Symptoms of sepsis in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature (feeling very hot or cold to touch), blue, grey, pale or blotchy skin, lips or tongue (which may be easier to see on the palms or soles on black or brown skin), a rash that does not fade when pressed (rare in sepsis, but it may be a symptom of meningitis), and being sleepier than normal or difficult to wake' },
         { t: 'A child or adult with sepsis may lack some of the listed symptoms. [NHS]', full: 'A child or adult with sepsis may lack some listed symptoms; seek immediate medical help if you or your child is unwell and you suspect something seriously wrong' }] },
-      { h: 'Cultures or antibiotics first?', section: 'Management', rows: [12, 22, 27, 31], pts: [
+      { h: 'Cultures or antibiotics first?', section: 'Management', rows: [12, 22, 27, 31, 61], pts: [
         { t: 'Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit. [NHS]', full: 'Sepsis is treated in hospital, with care depending in part on age and severity. Treatment includes antibiotics, which may initially be general and later narrowed once the cause is confirmed, oxygen to support breathing and intravenous fluids for rehydration. Close monitoring in a specialist unit is sometimes needed' },
+        { t: 'Take samples for culture, including blood cultures where appropriate, before antimicrobials where possible, but don\'t delay treatment in severe sepsis. Cultures guide later changes and narrowing. [GOV.UK]', full: 'Appropriate specimens for culture, including blood cultures where appropriate, should be obtained before starting antimicrobial treatment where possible, but treatment should not be delayed in cases of severe sepsis; the cultures guide targeting of treatment if the patient later deteriorates and support de-escalation to narrow-spectrum treatment' },
         { t: 'On admission to the emergency department, samples should be assessed as soon as possible: blood, plus other sites judged appropriate, such as urine or cerebrospinal fluid. [Guarino 2023]', full: 'In sepsis, microbiological samples should be assessed as soon as possible on admission to the emergency department, and include blood and fluid or tissue from other sites judged appropriate on clinical evaluation, such as urine or cerebrospinal fluid', uk: 0 },
         { t: 'The choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria. [Guarino 2023]', full: 'In sepsis, the choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria', uk: 0 }],
         more: [
         { t: 'For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, according to the Surviving Sepsis Campaign guidelines. [Guarino 2023]', full: 'For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, as expressed in the Surviving Sepsis Campaign guidelines', uk: 0 }] },
       { h: 'Why does the blood pressure fall?', section: 'Pathophysiology', rows: [36, 37, 38], pts: [
         'The pathogenesis of septic shock is closely related to loss of vasomotor tone, with consequent systemic vasodilation and hypotension [Guarino 2023]',
-        { t: 'In sepsis, shedding of the endothelial glycocalyx leads to increased vascular permeability with oedema. This raises interstitial pressure and worsens tissue perfusion. [Guarino 2023]', full: 'In sepsis, shedding of the endothelial glycocalyx leads to leukocyte diapedesis and increased vascular permeability with oedema, which raises interstitial pressure and worsens tissue perfusion' }],
+        { t: 'In sepsis, shedding of the endothelial glycocalyx leads to leukocyte diapedesis and increased vascular permeability with oedema. This raises interstitial pressure and worsens tissue perfusion. [Guarino 2023]', full: 'In sepsis, shedding of the endothelial glycocalyx leads to leukocyte diapedesis and increased vascular permeability with oedema, which raises interstitial pressure and worsens tissue perfusion' }],
         more: [
         { t: 'In sepsis, fluid overload can damage the glycocalyx, leading to poor clinical outcomes [Guarino 2023]', uk: 0 }] },
       { h: 'Which fluid, and what if it is not enough?', section: 'Management', rows: [32, 33, 34, 35, 41, 42, 43, 44, 45], pts: [
@@ -690,7 +694,7 @@ const STORIES = {
           ['Albumin', 'Did not improve short- or long-term mortality in multiple randomised trials and meta-analyses']], src: 'Guarino 2023', uk: 0 } },
       { h: 'What else is easy to forget?', section: 'Management', rows: [48, 49, 50, 51, 52], pts: [
         { t: 'Give patients with sepsis or septic shock venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin. Mechanical prophylaxis may be advised if there are absolute contraindications to heparin. [Guarino 2023]', full: 'Patients with sepsis or septic shock should be given venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin; mechanical prophylaxis may be advised for patients with absolute contraindications to heparin treatment', uk: 0 },
-        { t: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication which often leads to multiple organ failure. [Guarino 2023]', full: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication characterised by suppression of fibrinolysis, which often leads to multiple organ failure' },
+        { t: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication with suppressed fibrinolysis, which often leads to multiple organ failure. [Guarino 2023]', full: 'Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication characterised by suppression of fibrinolysis, which often leads to multiple organ failure' },
         { t: 'Acute kidney injury is a common complication in septic patients, but sepsis alone is not an indication for renal replacement therapy [Guarino 2023]', uk: 0 },
         { t: 'Paracetamol should be given to treat symptoms in sepsis. It is not considered a pillar of treatment. [Guarino 2023]', full: 'In sepsis, acetaminophen (paracetamol) is not considered a pillar of treatment and should be given as a symptomatic drug', uk: 0 }],
         more: [
@@ -701,12 +705,13 @@ const STORIES = {
         read_more: [{ t: 'NHS: Sepsis', url: 'https://www.nhs.uk/conditions/sepsis/' }] }
     ],
     remember: [
-      'NHS emergency advice for sepsis: have someone else drive you to A&E or call 999 for an ambulance, rather than driving yourself, and bring any medicines you take.',
+      'An adult who might have sepsis should go to A&E or call 999. They should not drive themselves.',
       'Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections.'
     ],
     sources: [
       { t: 'Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12093188. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm12093188' },
-      { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' }
+      { t: 'Sepsis, www.nhs.uk (updated 2026-05-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sepsis/' },
+      { t: 'Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings, www.gov.uk (updated 2023-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings' }
     ],
     must: ['Signs in children and babies', 'What the team does in the first hour', 'Finding and dealing with the source of the infection', 'How often antibiotics are reviewed, and which early warning score is used'],
     gaps: [
@@ -894,9 +899,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: HIV and AIDS', url: 'https://www.nhs.uk/conditions/hiv-and-aids/' }] }
     ],
     remember: [
-      { t: 'Someone on effective HIV treatment with an undetectable viral load (an extremely low level of HIV in the blood) cannot pass HIV on to anyone else.', uk: 0 },
-      { t: 'The early symptoms of HIV can also be caused by many common conditions, and there may be no other symptoms for years, so many people with HIV do not know they have it.', uk: 0 },
-      { t: 'HIV is not caught from kissing, hugging, shaking hands, toilet seats, food, drinks, or everyday household items such as cups and cutlery.', uk: 0 }
+      'Someone on effective HIV treatment with an undetectable viral load (an extremely low level of HIV in the blood) cannot pass HIV on to anyone else.',
+      'The early symptoms of HIV can also be caused by many common conditions, and there may be no other symptoms for years, so many people with HIV do not know they have it.',
+      'HIV is not caught from kissing, hugging, shaking hands, toilet seats, food, drinks, or everyday household items such as cups and cutlery.'
     ],
     sources: [
       { t: 'HIV and AIDS, www.nhs.uk (updated 2025-07-09). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/hiv-and-aids/' },
@@ -1036,10 +1041,11 @@ const STORIES = {
         { t: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. [GOV.UK]', full: 'Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed. The programme covers reproductive risks and avoiding pregnancy during treatment; clinicians discuss risks using supporting guides before clinician and patient sign the annual risk acknowledgement' },
         { t: 'A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant. [GOV.UK]', full: 'A person taking valproate should consult their specialist before stopping it and contact their doctor at once to discuss options if planning a family, possibly pregnant or known to be pregnant' },
         { t: 'Enzyme-inducing antiepileptic drugs, including carbamazepine and oxcarbazepine, can reduce how well oral contraceptives work, so contraception fails more often [Castro 2026]', uk: 0 }] },
-      { h: 'Emergencies and driving', rows: [7, 8, 17, 18, 33], pts: [
+      { h: 'Emergencies and driving', rows: [7, 8, 17, 18, 33, 47], pts: [
         'A prolonged seizure or several seizures without recovery between them can rarely occur and are called status epilepticus, which requires urgent treatment to prevent brain damage [NHS]',
         { t: 'In convulsive status epilepticus, the first medicine given should be a benzodiazepine, started in pre-hospital care if possible [Pinto 2022]', uk: 0 },
-        { t: 'A person with epilepsy having a seizure does not always need hospital care; their care plan can describe emergency medicine and when to call 999. [NHS]', full: 'A person with epilepsy having a seizure does not always need hospital care; their usual care plan can describe emergency medicine and when to call 999, and someone who knows what to do and has been trained can follow it' },
+        { t: 'NHS reasons to call 999 for a seizure include: it is the first one, the person does not recover as usual, or another seizure follows without recovery in between. [NHS]', full: 'If someone is thought to be having a seizure, the NHS reasons to call 999 include that it is the first time it has happened, that they do not recover as usual afterwards, or that they have another seizure without recovering between seizures' },
+        { t: 'A person with epilepsy having a seizure does not always need hospital care. Their care plan can describe emergency medicine and when to call 999, and someone trained who knows what to do can follow it. [NHS]', full: 'A person with epilepsy having a seizure does not always need hospital care; their usual care plan can describe emergency medicine and when to call 999, and someone who knows what to do and has been trained can follow it' },
         'The NHS advises urgent GP or NHS 111 help if someone thinks they or their child had a first seizure without going to hospital or they have had a seizure after a long seizure-free period [NHS]',
         'Anyone who has had any seizure must stop driving and tell the DVLA. Resuming depends on seizure type and how recently it occurred, and DVLA epilepsy and driving rules apply [NHS]'],
         read_more: [{ t: 'NHS: Epilepsy', url: 'https://www.nhs.uk/conditions/epilepsy/' }] }
@@ -1047,7 +1053,7 @@ const STORIES = {
     remember: [
       'A seizure can have causes other than epilepsy. Epilepsy is usually diagnosed after more than one seizure or when tests show a risk of further seizures.',
       'A person taking epilepsy medicine who is planning pregnancy or finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review.',
-      'Anyone who has had any seizure must stop driving and tell the DVLA.'
+      'Anyone who has had any seizure must stop driving and tell the DVLA. Resuming depends on seizure type and how recently it occurred, and DVLA epilepsy and driving rules apply.'
     ],
     sources: [
       { t: 'D\'Onofrio G, Roberti R, Riva A et al. Pharmacodynamic rationale for the choice of antiseizure medications in the paediatric population. Neurotherapeutics. 2024. https://doi.org/10.1016/j.neurot.2024.e00344. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.neurot.2024.e00344' },
@@ -1060,7 +1066,7 @@ const STORIES = {
     ],
     must: ['Status epilepticus: when to treat and with what', 'The current UK rules on valproate for people under 55', 'Which medicine suits which type of seizure'],
     gaps: [
-      { t: 'When to call 999 for a seizure' },
+      { t: 'How long a seizure lasts before calling 999, and the rest of the NHS list of reasons to call' },
       { t: 'Stopping medicine after a seizure-free period' },
       { t: 'How big valproate\'s risks in pregnancy are' }
     ]
@@ -1294,9 +1300,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Bronchiolitis', url: 'https://www.nhs.uk/conditions/bronchiolitis/' }] }
     ],
     remember: [
-      { t: 'Bronchiolitis is caused by a viral infection, usually respiratory syncytial virus (RSV).', uk: 0 },
-      { t: 'Bronchiolitis is different from bronchitis, which causes a cough with a lot of mucus and can affect any age.', uk: 0 },
-      { t: 'Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment.', uk: 0 }
+      'Bronchiolitis is caused by a viral infection, usually respiratory syncytial virus (RSV).',
+      'Bronchiolitis is different from bronchitis, which causes a cough with a lot of mucus and can affect any age.',
+      'Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment.'
     ],
     sources: [
       { t: 'Bronchiolitis, www.nhs.uk (updated 2026-02-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/bronchiolitis/' },
@@ -1323,8 +1329,9 @@ const STORIES = {
       { h: 'How it feels', section: 'Presentation', rows: [4, 5], pts: [
         { t: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include sore throat, trouble swallowing, high temperature, cough, headache, nausea and vomiting, earache and tiredness. [NHS]', full: 'Tonsillitis can feel like a bad cold or flu, with red swollen tonsils and symptoms that can include a sore throat, trouble swallowing, a high temperature, cough, headache, nausea and vomiting, earache and tiredness' },
         'More severe symptoms of tonsillitis can include swollen painful neck glands (felt as a lump on the side of the neck), pus-filled spots or white patches on the tonsils, and bad breath [NHS]'] },
-      { h: 'Diagnosis', section: 'Investigations', rows: [12, 19, 20], pts: [
+      { h: 'Diagnosis', section: 'Investigations', rows: [12, 17, 19, 20], pts: [
         { t: 'A doctor can usually diagnose tonsillitis from symptoms and a throat look, and may take a throat swab for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away. [NHS]', full: 'A doctor can usually diagnose tonsillitis from the symptoms and a look in the throat, and may also take a throat swab to check for bacteria, or a blood test for glandular fever if symptoms are severe or will not go away' },
+        'FeverPAIN, a scoring system to help diagnose strep throat, counts fever during the previous day, purulence, attending rapidly, inflamed tonsils, and no cough or coryza [Mustafa 2020]',
         'People with strep throat typically do not present with a cough, coryza or conjunctivitis [Mustafa 2020]',
         'Telling viral from bacterial tonsillitis on clinical symptoms is often not possible, and scoring systems only give a gross estimate of the probability of a bacterial tonsillitis [Guntinas-Lichius 2023]'] },
       { h: 'Treatment', section: 'Management', rows: [9, 11, 14, 23, 32, 36, 40], pts: [
@@ -1404,9 +1411,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Septic arthritis', url: 'https://www.nhs.uk/conditions/septic-arthritis/' }] }
     ],
     remember: [
-      { t: 'Septic arthritis is a serious joint infection that should be treated as soon as possible.', uk: 0 },
-      { t: 'Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away.', uk: 0 },
-      { t: 'Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back.', uk: 0 }
+      'Septic arthritis is a serious joint infection that should be treated as soon as possible.',
+      'Symptoms of septic arthritis usually develop quickly over a few days and need checking straight away.',
+      'Antibiotic tablets for septic arthritis should be taken for as long as instructed even if the person feels better, because stopping too soon could let the infection come back.'
     ],
     sources: [
       { t: 'Septic arthritis, www.nhs.uk (updated 2026-09-03). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/septic-arthritis/' },
@@ -1457,9 +1464,9 @@ const STORIES = {
         { t: 'Infants with possible congenital cataract should be referred urgently to specialists. Surgery for visually significant cataract is best in the first few weeks of life, and visual outcomes decline rapidly after that (more in the full wording). [Self 2020]', full: 'Infants identified with possible congenital cataract (CC) by non-specialist screening procedures should be referred urgently to specialists to confirm diagnosis, as surgery for visually significant cataract is best performed in the first few weeks of life and visual outcomes decline rapidly thereafter; subsequent referral to a specialist paediatric cataract service should be considered similarly urgent', uk: 0 }] }
     ],
     remember: [
-      { t: 'Cataract is clouding of the eye\'s lens that causes blurred vision and sight loss.', uk: 0 },
-      { t: 'Only surgery removes cataracts.', uk: 0 },
-      { t: 'People with cataracts must tell the DVLA if their vision fails the minimum driving standards.', uk: 0 }
+      'Cataract is clouding of the eye\'s lens that causes blurred vision and sight loss.',
+      'Only surgery removes cataracts.',
+      'People with cataracts must tell the DVLA if their vision fails the minimum driving standards.'
     ],
     sources: [
       { t: 'Cataracts in adults, www.nhs.uk (updated 2025-03-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cataracts/' },
@@ -1908,9 +1915,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Endometriosis', url: 'https://www.nhs.uk/conditions/endometriosis/' }] }
     ],
     remember: [
-      { t: 'In endometriosis, cells like those lining the womb grow in other parts of the body.', uk: 0 },
-      { t: 'The patches bleed but the blood cannot leave the body, which causes pain.', uk: 0 },
-      { t: 'Laparoscopy can confirm the diagnosis; diagnosis often takes a long time.', uk: 0 }
+      'In endometriosis, cells like those lining the womb grow in other parts of the body.',
+      'The patches bleed but the blood cannot leave the body, which causes pain.',
+      'Laparoscopy can confirm the diagnosis; diagnosis often takes a long time.'
     ],
     sources: [
       { t: 'Endometriosis, www.nhs.uk (updated 2024-08-27). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/endometriosis/' },
@@ -2070,9 +2077,9 @@ const STORIES = {
         { t: 'Prevention should include recognising who is at risk, giving the best possible treatment for psychotic symptoms, and managing depression and substance misuse. [Sher 2019]', full: 'Preventing suicidal behaviour in schizophrenia should include recognising who is at risk, giving the best possible treatment for psychotic symptoms, and managing depression and substance misuse', uk: 0 }] }
     ],
     remember: [
-      { t: 'Schizophrenia is a type of psychosis: a person may not always be able to tell their own thoughts apart from reality.', uk: 0 },
-      { t: 'It is not a split personality, and it does not usually make someone violent.', uk: 0 },
-      { t: 'Treatment is usually antipsychotic medicines and CBT, and many people recover.', uk: 0 }
+      'Schizophrenia is a type of psychosis: a person may not always be able to tell their own thoughts apart from reality.',
+      'It is not a split personality, and it does not usually make someone violent.',
+      'Treatment is usually antipsychotic medicines and CBT, and many people recover.'
     ],
     sources: [
       { t: 'Overview - Schizophrenia, www.nhs.uk (updated 2023-04-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/schizophrenia/' },
@@ -2396,9 +2403,9 @@ const STORIES = {
         read_more: [{ t: 'NHS: Detached retina', url: 'https://www.nhs.uk/conditions/detached-retina-retinal-detachment/' }] }
     ],
     remember: [
-      { t: 'New floaters, flashes or a dark curtain across vision need urgent help.', uk: 0 },
-      { t: 'Long-standing floaters that are not getting worse are usually harmless.', uk: 0 },
-      { t: 'Surgery usually stops the eyesight getting worse.', uk: 0 }
+      'New floaters, flashes or a dark curtain across vision need urgent help.',
+      'Long-standing floaters that are not getting worse are usually harmless.',
+      'Surgery usually stops the eyesight getting worse.'
     ],
     sources: [
       { t: 'Detached retina (retinal detachment), www.nhs.uk (updated 2023-08-04). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/detached-retina-retinal-detachment/' },
@@ -2428,12 +2435,16 @@ const STORIES = {
         { t: 'Symptoms include extra fat on the neck, upper back and tummy with thin-looking arms and legs, a red round face, easy bruising, stretch marks and weakness at the tops of the arms and legs. [NHS]', full: 'Symptoms of Cushing\'s syndrome, which often come on gradually, include extra fat on the neck, upper back, chest and tummy with arms and legs that may look thin, a red round face (redness harder to see on brown or black skin), easy bruising and stretch marks on the tummy, hips, breasts and under the arms, and muscle weakness, especially at the tops of the arms and legs' },
         { t: 'Other symptoms include low sex drive, mood changes such as irritability, anxiety or depression, irregular or stopped periods, and excess hair growth. [NHS]', full: 'Other symptoms of Cushing\'s syndrome include low sex drive, mood changes such as irritability, anxiety or depression, irregular or stopped periods, and excessive hair growth (hirsutism)' },
         'Cushing\'s syndrome is rare in children, and in a child the main symptoms are obesity and being short for their age [NHS]'] },
-      { h: 'Checking cortisol', section: 'Investigations', rows: [10, 11, 12], bridge: 'Symptoms, especially in someone taking steroids, are a reason to see a GP.', pts: [
+      { h: 'Checking cortisol', section: 'Investigations', rows: [10, 11, 12, 18, 21, 22], bridge: 'Symptoms, especially in someone taking steroids, are a reason to see a GP.', pts: [
         'People with symptoms of Cushing\'s syndrome, especially if they take steroid medicine, should see a GP (non-urgent) [NHS]',
         'A GP who suspects Cushing\'s syndrome can arrange a check of the cortisol level in a blood, urine or saliva sample [NHS]',
-        { t: 'People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands, such as blood tests and scans of the brain and kidneys. [NHS]', full: 'People with suspected Cushing\'s syndrome who have high cortisol may be referred to an endocrinologist for further tests of the pituitary and adrenal glands, which may include blood tests and scans of the brain and kidneys' }] },
-      { h: 'Treat the cause', section: 'Management', rows: [13, 14, 15], bridge: 'Treatment depends on the cause and how severe the symptoms are.', pts: [
+        { t: 'People with high cortisol may be referred to an endocrinologist for tests of the pituitary and adrenal glands, such as blood tests and scans of the brain and kidneys. [NHS]', full: 'People with suspected Cushing\'s syndrome who have high cortisol may be referred to an endocrinologist for further tests of the pituitary and adrenal glands, which may include blood tests and scans of the brain and kidneys' },
+        'To diagnose Cushing\'s syndrome, at least two first-line tests should be abnormal [Yorke 2017]',
+        'Once Cushing\'s syndrome (CS) is confirmed, plasma ACTH is measured to find the type: a high level suggests an ACTH-dependent cause, and a suppressed level indicates an ACTH-independent one [Wright 2023]',
+        'In Cushing\'s syndrome, a raised ACTH is typically followed by a pituitary MRI, because ACTH-dependent disease most commonly comes from a corticotroph pituitary adenoma [Wright 2023]'] },
+      { h: 'Treat the cause', section: 'Management', rows: [13, 14, 15, 20], bridge: 'Treatment depends on the cause and how severe the symptoms are.', pts: [
         { t: 'Treatment depends on the cause: gradually cutting down steroid medicine when steroids are the cause, or medicine to control how much cortisol the adrenal glands make. [NHS]', full: 'Treatment for Cushing\'s syndrome depends on the cause and how severe the symptoms are, and can include gradually cutting down steroid medicine when steroids are the cause, or medicine to control how much cortisol the adrenal glands make' },
+        'If the adrenal glands are suppressed, stopping a topical steroid suddenly is dangerous, and the person is likely to need oral steroid replacement [GOV.UK]',
         { t: 'Other treatments include radiotherapy or surgery for a pituitary growth, or surgery on the adrenal glands; removing both adrenals means lifelong hormone replacement. [NHS]', full: 'Other treatments for Cushing\'s syndrome include radiotherapy to get rid of a non-cancerous pituitary growth, surgery to remove a growth in the pituitary or adrenal glands, or surgery to remove the adrenal glands, after which medicines to replace adrenal hormones are needed for life' },
         'After treatment for Cushing\'s syndrome, the cortisol level is checked again, and further treatment may be needed if it is still high [NHS]'] },
       { h: 'If it is not treated', section: 'Complications', rows: [16], bridge: 'Untreated, too much cortisol harms many systems.', pts: [
@@ -2446,11 +2457,14 @@ const STORIES = {
       'Treatment depends on the cause.'
     ],
     sources: [
-      { t: 'Cushing\'s syndrome, www.nhs.uk (updated 2025-03-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cushings-syndrome/' }
+      { t: 'Cushing\'s syndrome, www.nhs.uk (updated 2025-03-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/cushings-syndrome/' },
+      { t: 'Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology. 2017. https://doi.org/10.1155/2017/1547358. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2017/1547358' },
+      { t: 'Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology. 2023. https://doi.org/10.3389/fendo.2023.1230447. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2023.1230447' },
+      { t: 'Topical steroids: introduction of new labelling and a reminder of the possibility of severe side effects, including Topical Steroid Withdrawal Reactions , www.gov.uk (updated 2024-05-29). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions' }
     ],
     must: ['Why long-term steroids are not stopped suddenly', 'Which cortisol test is used first'],
     gaps: [
-      { t: 'Dexamethasone suppression test and ACTH levels' },
+      { t: 'Dexamethasone suppression test' },
       { t: 'Ectopic ACTH' },
       { t: 'How steroid doses are reduced' }
     ]
@@ -2558,14 +2572,16 @@ const STORIES = {
         'Statins have been observed to stabilise atherosclerotic plaques and decrease the risk of cardiovascular events [Merćep 2022]',
         'Statins are usually taken long term, to keep the risk of a heart attack or stroke as low as possible with age [NHS]',
         'Dyslipidaemias are still unrecognised and undertreated in low-income countries, where statins are inaccessible to broad segments of the world\'s population [Merćep 2022]'] },
-      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 62, 63, 85, 90], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
+      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 62, 63, 85, 90, 92, 95], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
         { t: 'Most can take statins. They should not be taken in severe liver disease, pregnancy, when trying to conceive or at childbearing age without contraception. [NHS]', full: 'Most people can take statins, but statins should not be taken by people who have severe liver disease, are pregnant or trying to get pregnant, or are of childbearing age and not using contraception' },
         'Common side effects of statins include headaches, dizziness, feeling sick, feeling more tired or weaker than usual, flatulence, constipation or diarrhoea, muscle pain and sleep problems [NHS]',
-        'People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects [NHS]',
+        'Atorvastatin can cause muscle inflammation and damage, which may show as muscle cramps, severe pain and weakness, sometimes with a high temperature and red or brown urine [NHS]',
         'If you think your medicine is causing side effects, talk to a doctor, who will check what is causing your symptoms and may prescribe another statin or change your dose [NHS]',
         'Statins are generally well tolerated but can have significant adverse effects, including myopathy and rhabdomyolysis [Merćep 2022]',
         'Stopping statins may affect your cholesterol levels; talk to a doctor or pharmacist before stopping [NHS]'],
         more: [
+        'Before muscle symptoms are put down to atorvastatin, check for the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and kidney impairment [Wang 2026]',
+        'People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects [NHS]',
         { t: 'True statin intolerance is rare in placebo-controlled randomised trials, so most people at high risk of major cardiovascular events can use another statin or a lower dose (more in the full wording). [Merćep 2022]', full: 'True statin intolerance is rare in placebo-controlled randomised trials, despite public concern about milder muscle symptoms, so another statin or a lower dose can be used in most people at high risk of major cardiovascular events', uk: 0 },
         'Taking statins with other medicines, herbal remedies or some foods or drinks can stop the medicines working properly or increase the risk of side effects [NHS]'] },
       { h: 'How other medicines work', section: 'Management', rows: [66, 67, 70, 72, 73, 74], bridge: 'Other medicines may be used if statins do not work or cannot be taken.', pts: [
@@ -2593,7 +2609,8 @@ const STORIES = {
       { t: 'Getting tested - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/getting-tested/' },
       { t: 'How to lower your cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/' },
       { t: 'Medicines for high cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/treatment/' },
-      { t: 'Atorvastatin - Common brands: Lipitor, www.nhs.uk (updated 2026-06-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/' }
+      { t: 'Atorvastatin - Common brands: Lipitor, www.nhs.uk (updated 2026-06-23). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/' },
+      { t: 'Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics. 2026. https://doi.org/10.1155/cdr/4127131. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/cdr/4127131' }
     ],
     must: ['Severe muscle pain or dark urine on a statin', 'The cholesterol target on treatment', 'What is added when a statin is not enough'],
     gaps: [
@@ -2677,8 +2694,9 @@ const STORIES = {
       { h: 'Would you recognise it?', section: 'Presentation', rows: [3, 4], pts: [
         { t: 'The main symptoms can begin suddenly: facial weakness, with one side drooping; being unable to lift both arms and keep them raised; and slurred or confused speech. FAST: face, arms, speech, time to call 999. [NHS]', full: 'The main stroke symptoms can begin suddenly and may include facial weakness with one side drooping and difficulty smiling; inability to lift both arms fully and keep them raised because one arm is weak or numb; and speech that is slurred or sounds confused. The easiest way to remember them is FAST: face, arms, speech and time to call 999' },
         { t: 'Other signs include weakness or numbness down one side, blurred vision or loss of sight, difficulty speaking or thinking of words, confusion and memory loss, dizziness or falling, a severe headache, and feeling or being sick. [NHS]', full: 'Other signs that someone is having a stroke include weakness or numbness down one side of the body; blurred vision or loss of sight in one or both eyes; finding it difficult to speak or think of words; confusion and memory loss; feeling dizzy or falling over; a severe headache; and feeling or being sick' }] },
-      { h: 'The symptoms have gone. Is it over?', section: 'Presentation', rows: [35], pts: [
-        'A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it [NHS]'] },
+      { h: 'The symptoms have gone. Is it over?', section: 'Presentation', rows: [35, 73], pts: [
+        'A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it [NHS]',
+        { t: 'Symptoms of a TIA or stroke: call 999 immediately. Even if they disappear while waiting for the ambulance, the person still needs to be assessed in hospital. [NHS]', full: 'Anyone with symptoms of a transient ischaemic attack (TIA) or stroke should call 999 immediately and ask for an ambulance; even if the symptoms disappear while waiting for the ambulance, they still need to be assessed in hospital' }] },
       { h: 'Clot or bleed: why does it matter?', section: 'Management', rows: [14, 15, 16, 27, 29, 40, 41, 43], pts: [
         { t: 'Everyone with suspected acute stroke should have a CT head or MRI brain without delay on arrival, before any specific stroke treatment. [Mead 2023]', full: 'All patients with suspected acute stroke should have brain imaging (CT of the head or MRI of the brain) without delay on arrival at hospital and before they receive any specific treatment for stroke', uk: 0 },
         { t: 'In suspected stroke, check capillary blood glucose immediately. [Mead 2023]', full: 'In suspected stroke, capillary blood glucose should be checked immediately', uk: 0 },
@@ -2691,7 +2709,7 @@ const STORIES = {
       { h: 'It is a clot: what opens the vessel?', section: 'Management', rows: [27, 45, 47, 62], pts: [
         'In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered [Mead 2023]',
         { t: 'If a large vessel occlusion is suspected, non-invasive angiography, such as CT angiography, should be done. [Mead 2023]', full: 'In reperfusion therapy for acute ischaemic stroke, patients with a clinically suspected large vessel occlusion should have non-invasive angiography, such as CT angiography', uk: 0 },
-        { t: 'Why not open every artery? If the brain tissue is irreversibly damaged, it cannot improve the outcome, and it substantially increases the risk of haemorrhagic transformation and symptomatic bleeding. [Widimsky 2022]', full: 'In early in-hospital stroke diagnosis, opening an occluded artery that supplies irreversibly damaged brain tissue cannot improve the outcome, but substantially increases the risk of haemorrhagic transformation and symptomatic bleeding within the brain', uk: 0 }],
+        { t: 'Opening an artery that supplies irreversibly damaged brain tissue cannot improve the outcome, but substantially increases the risk of haemorrhagic transformation and symptomatic bleeding in the brain. [Widimsky 2022]', full: 'In early in-hospital stroke diagnosis, opening an occluded artery that supplies irreversibly damaged brain tissue cannot improve the outcome, but substantially increases the risk of haemorrhagic transformation and symptomatic bleeding within the brain', uk: 0 }],
         more: [
         { t: 'Cerebral venous sinus thrombosis is different: anticoagulation should be started immediately after diagnosis, even if there is intracranial haemorrhage. [Mead 2023]', full: 'After a diagnosis of cerebral venous sinus thrombosis, anticoagulation should be started immediately, even if there is intracranial haemorrhage', uk: 0 }] },
       { h: 'It is a bleed: what do you reverse?', section: 'Management', rows: [50, 51, 71], pts: [
@@ -2718,7 +2736,7 @@ const STORIES = {
         { t: 'After a TIA, a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level. [NHS]', full: 'After a transient ischaemic attack (TIA), a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level' },
         { t: 'After a stroke or TIA the risk of another is higher. Quitting smoking, a balanced diet, exercise and less alcohol can lower it. Keep taking medicines for underlying conditions, and ask a GP about any medicine problems. [NHS]', full: 'After a stroke or TIA (mini-stroke), people are at higher risk of another stroke but can lower their risk by quitting smoking, eating a balanced diet, exercising and cutting down alcohol; they should not forget medicines for underlying conditions such as high blood pressure or diabetes and should talk to a GP about any medicine problems' }],
         more: [
-        { t: 'After discharge, a home recovery plan may include physiotherapy, CBT for anxiety, depression and tiredness, cognitive rehabilitation, exercises for speech, swallowing and vision, and help with bowel or bladder problems. [NHS]', full: 'In supporting recovery after a stroke, after discharge the healthcare team continues support by creating a home recovery plan that may include physiotherapy and exercises for movement and problems such as one-sided numbness; CBT for anxiety, depression and tiredness; cognitive rehabilitation for memory, concentration, thinking and mood; exercises for speech, swallowing and vision; and advice, exercises and medicines for bowel or bladder problems' },
+        { t: 'After discharge, the team makes a home recovery plan. It may include physiotherapy, CBT, cognitive rehabilitation, exercises for speech, swallowing and vision, and help with bowel or bladder problems. [NHS]', full: 'In supporting recovery after a stroke, after discharge the healthcare team continues support by creating a home recovery plan that may include physiotherapy and exercises for movement and problems such as one-sided numbness; CBT for anxiety, depression and tiredness; cognitive rehabilitation for memory, concentration, thinking and mood; exercises for speech, swallowing and vision; and advice, exercises and medicines for bowel or bladder problems' },
         { t: 'Anticoagulants are usually offered to people whose TIA was caused by a blood clot in the heart, often due to atrial fibrillation. [NHS]', full: 'Anticoagulants, which help to prevent blood clots, are usually offered to people whose transient ischaemic attack (TIA) was caused by a blood clot in the heart, often due to atrial fibrillation' }] }
     ],
     remember: [
@@ -2732,6 +2750,7 @@ const STORIES = {
       { t: 'Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal. 2022. https://doi.org/10.1093/eurheartj/ehac684. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehac684' },
       { t: 'Symptoms of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/symptoms/' },
       { t: 'Treatment - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/treatment/' },
+      { t: 'Overview - Transient ischaemic attack (TIA), www.nhs.uk (updated 2023-06-28). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/' },
       { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
       { t: 'Diagnosing a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/diagnosis/' },
       { t: 'Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases. 2026. https://doi.org/10.3390/diseases14110414. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diseases14110414' },
@@ -2742,7 +2761,7 @@ const STORIES = {
     must: ['Time limits for clot-busting and clot removal', 'Antiplatelets after a stroke that did not come from the heart', 'How fast someone with a TIA is seen', 'Reversing anticoagulants after a brain bleed', 'Anticoagulants and stockings after a stroke, and where patients are cared for'],
     gaps: [
       { t: 'The time window and dose for thrombolysis' },
-      { t: 'Calling 999 for a TIA (waiting for a second source for its 24-hour figure)' },
+      { t: 'How soon a specialist should see a TIA' },
       { t: 'Blood pressure targets after a bleed' },
       { t: 'Reversing warfarin after a bleed' },
       { t: 'What else can look like a stroke, such as a seizure or migraine' },
@@ -2775,11 +2794,13 @@ const STORIES = {
         'The main symptoms of pulmonary sarcoidosis are shortness of breath and a persistent dry cough; some people have pain and discomfort in their chest, but this is uncommon [NHS]',
         { t: 'Many have skin involvement, which can cause tender bumps/patches (esp. lower legs/arms) and upper-body bumps, red-brown/purple by skin colour and disease type. [NHS]', full: 'Skin involvement, which occurs in many people with sarcoidosis, can cause tender bumps or patches on the skin (particularly the lower legs and arms) as well as bumps on the upper body; these can be reddish-brown or purple, depending on skin colour and the type of sarcoidosis' },
         { t: 'If other organs are affected, symptoms may include swollen tender glands, joint pain, sore/red eyes or arrhythmia (sites and other symptoms in full wording). [NHS]', full: 'If other organs are affected, a person with sarcoidosis may also have tender and swollen glands in the face, neck, armpits or groin; tiredness and a general feeling of being unwell; painful joints; red or sore eyes; an abnormal heart rhythm (arrhythmia); a blocked or stuffy nose; pain in the bones; kidney stones; or headache' }] },
-      { h: 'How doctors investigate', section: 'Investigations', rows: [10, 20, 21, 22], bridge: 'A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.', pts: [
+      { h: 'How doctors investigate', section: 'Investigations', rows: [10, 20, 21, 22, 35, 40], bridge: 'A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.', pts: [
         'Some people with sarcoidosis have no symptoms at all, and the condition is diagnosed after an X-ray carried out for another reason [NHS]',
         'A person whose symptoms suggest pulmonary sarcoidosis (sarcoidosis affecting the lungs) may have a chest X-ray or a CT scan of the lungs to look for signs of the condition [NHS]',
         { t: 'In some suspected lung cases, doctors may use a flexible camera and light down the throat to view the lungs and may take a small tissue sample for microscopy. [NHS]', full: 'In some cases of suspected pulmonary sarcoidosis, doctors may want to examine the inside of the lungs using an endoscope (a long, thin, flexible tube with a light source and a camera at the end) passed down the throat; a small sample of lung tissue may also be removed during this test to be studied under a microscope, which is known as a biopsy' },
-        'If doctors think sarcoidosis may be affecting other organs, such as the skin, heart or eyes, scans or examinations of these areas will usually be carried out [NHS]'] },
+        'If doctors think sarcoidosis may be affecting other organs, such as the skin, heart or eyes, scans or examinations of these areas will usually be carried out [NHS]',
+        'High calcium in sarcoidosis is mostly explained by active vitamin D (calcitriol) made by activated macrophages inside the granulomas [Sève 2021]',
+        'Having sarcoidosis does not exclude other causes of a high calcium, the most important being hyperparathyroidism and cancer, particularly lymphoma [Sève 2021]'] },
       { h: 'How the course can differ', section: 'Complications', rows: [16, 17, 18, 19], bridge: 'Symptoms resolve within a few years in most people. For some people, sarcoidosis slowly worsens and causes organ damage.', pts: [
         'Most people with sarcoidosis develop symptoms suddenly, but these usually clear within a few months or years and the condition does not come back; this is known as acute sarcoidosis [NHS]',
         { t: 'A few with chronic sarcoidosis have gradual symptoms that worsen until severe. Many granulomas can form in an organ and stop it working properly. [NHS]', full: 'A few people with sarcoidosis find their symptoms develop gradually and get worse over time, to the point where they become severely affected; lots of granulomas may form in an organ and prevent it from working properly. This is known as chronic sarcoidosis' },
@@ -2809,9 +2830,10 @@ const STORIES = {
     predict: { q: 'What develops in the organs in sarcoidosis?', opts: ['Small patches of swollen tissue called granulomas', 'Weakened bone from long-term steroid use', 'Stones in the kidney'], a: 0, step: 0, why: 'Granulomas are small patches of swollen tissue that develop in the organs in sarcoidosis.', rows: [2, 28, 31] },
     explain: { q: 'How do steroid tablets help when treatment is recommended for sarcoidosis?', check: ['Reduce inflammation and prevent scarring', 'Relieve symptoms and help prevent damage to affected organs'], rows: [27] },
     sources: [
-      { t: 'Sarcoidosis, www.nhs.uk (updated 2022-10-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sarcoidosis/' }
+      { t: 'Sarcoidosis, www.nhs.uk (updated 2022-10-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sarcoidosis/' },
+      { t: 'Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells. 2021. https://doi.org/10.3390/cells10040766. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/cells10040766' }
     ],
-    must: ['High calcium, and who should not take supplements', 'Ruling out tuberculosis and lymphoma'],
+    must: ['Who should not take vitamin D or calcium supplements', 'Ruling out tuberculosis and lymphoma'],
     gaps: [
       { t: 'Granuloma histology and how to exclude other causes of granulomas' },
       { t: 'Specific named skin, eye, cardiac, musculoskeletal and neurological manifestations and syndromes' },
