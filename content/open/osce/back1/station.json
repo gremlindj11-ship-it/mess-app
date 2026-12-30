@@ -1,0 +1,367 @@
+{
+ "writer": "claude",
+ "id": "back1",
+ "title": "Back pain",
+ "n": 0,
+ "who": {
+  "name": "Marcus Bell",
+  "dob": "29 October 1982",
+  "age": 44,
+  "job": "removal man"
+ },
+ "door": "You are a foundation doctor in A&E. Marcus Bell, 44, has come in with back pain that is getting worse.",
+ "first": "It's my back. The tablets aren't touching it.",
+ "hold": "Don't mention the numbness between your legs, your bladder or sex unless they ask directly. If they only ask 'Any other symptoms?', say your legs feel weak.",
+ "hx": [
+  [
+   "The pain",
+   [
+    [
+     "when",
+     "When did it start?",
+     "Three weeks ago. I was lifting a washing machine and felt it go.",
+     "A slipped disc is the most common cause of sciatica. A back injury can cause it too.",
+     "back-pain 8"
+    ],
+    [
+     "site",
+     "Where is it? Does it go anywhere?",
+     "Low down in the middle, then down the back of my right leg to my foot.",
+     "Pain down the back of one leg to the foot is typical of sciatica.",
+     "back-pain 10"
+    ],
+    [
+     "char",
+     "What is it like? How bad?",
+     "Burning, like an electric shock. 8 out of 10.",
+     "Sciatica pain is sharp and burning.",
+     "back-pain 10"
+    ],
+    [
+     "worse",
+     "Which is worse, the back or the leg?",
+     "The leg, by miles.",
+     "In sciatica the leg pain is usually worse than the back pain.",
+     "back-pain 11"
+    ],
+    [
+     "new",
+     "Has it changed lately?",
+     "Yes. Since yesterday it goes down my left leg as well.",
+     "Pain, tingling, weakness or numbness in both legs with back pain needs 999 or A&E.",
+     "back-pain 18"
+    ],
+    [
+     "ease",
+     "What makes it better or worse?",
+     "Lying on my side helps. Bending is murder."
+    ],
+    [
+     "walk",
+     "Can you walk?",
+     "Slowly, holding on to things."
+    ]
+   ]
+  ],
+  [
+   "The nerves",
+   [
+    [
+     "weak",
+     "Any weakness in your legs?",
+     "My right foot keeps catching on the stairs. Today both legs feel weak.",
+     "Leg weakness is one of the signs of cauda equina syndrome.",
+     "back-pain 13"
+    ],
+    [
+     "numb",
+     "Any numbness or tingling?",
+     "Pins and needles in both feet."
+    ],
+    [
+     "sad",
+     "Any numbness between your legs, or around your bottom?",
+     "Yes. When I wipe, I can't really feel it. That started yesterday.",
+     "Loss of feeling around the genitals or bottom (saddle anaesthesia) is a sign of cauda equina syndrome.",
+     "back-pain 13; back-pain 18"
+    ],
+    [
+     "blad",
+     "Any change when you pee? When did you last go?",
+     "Last night. I don't feel like I need to, but I've leaked a bit.",
+     "Not being able to go, with leaking, means the cauda equina syndrome is complete, so it is even more urgent.",
+     "back-pain 14; back-pain 17"
+    ],
+    [
+     "bow",
+     "Any change in your bowels, or any accidents?",
+     "I have not been for two days. No accidents.",
+     "A change in bowel control is a warning sign with back pain.",
+     "back-pain 18"
+    ],
+    [
+     "sex",
+     "Any change in sex, or feeling down there?",
+     "It all feels numb. I couldn't get an erection this morning.",
+     "A change in sexual function is a warning sign with back pain.",
+     "back-pain 18"
+    ]
+   ]
+  ],
+  [
+   "Looking for a serious cause",
+   [
+    [
+     "ca",
+     "Ever had cancer? Any weight loss?",
+     "No, neither.",
+     "Back pain is very rarely caused by cancer, but it matters.",
+     "back-pain 5"
+    ],
+    [
+     "night",
+     "Does it wake you at night?",
+     "Only when I roll over.",
+     "Back pain at night is suspicious if cancer may have spread to the spine.",
+     "back-pain 23"
+    ],
+    [
+     "inf",
+     "Any fever? Ever injected drugs?",
+     "No, and no.",
+     "An infection is a rare but serious cause of back pain.",
+     "back-pain 5"
+    ],
+    [
+     "trau",
+     "Any fall or accident?",
+     "No, just the lifting.",
+     "Back pain after a serious accident needs 999 or A&E.",
+     "back-pain 19"
+    ],
+    [
+     "aaa",
+     "Any tummy pain, or feeling faint?",
+     "No.",
+     "Sudden, severe tummy or back pain can be a burst aortic aneurysm.",
+     "abdominal-aortic-aneurysm 7"
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "pmh",
+     "Any medical conditions or operations?",
+     "I put my back out five years ago. It settled in a month. No operations."
+    ],
+    [
+     "ster",
+     "Any steroids, thin bones or problems with your immune system?",
+     "No."
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "What have you taken?",
+     "Naproxen and co-codamol from my GP. Two co-codamol at eight this morning.",
+     "Codeine can cause constipation, but do not blame it for his bowels until cauda equina syndrome has been ruled out.",
+     "codeine 8; back-pain 18"
+    ],
+    [
+     "all",
+     "Allergies?",
+     "Penicillin. I came out in a rash."
+    ],
+    [
+     "eat",
+     "When did you last eat or drink?",
+     "Toast at eight. Tea about ten."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Anything that runs in the family?",
+     "Bad backs. We all lift things for a living."
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "home",
+     "Who is at home?",
+     "My partner and two kids."
+    ],
+    [
+     "help",
+     "Is anyone with you today?",
+     "My partner drove me. She is in the waiting room."
+    ],
+    [
+     "work",
+     "How has it affected work?",
+     "I've been off three weeks. I'm self-employed, so no work, no pay."
+    ],
+    [
+     "etoh",
+     "Smoking, alcohol, drugs?",
+     "Ten a day. A few beers at the weekend. No drugs."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "A slipped disc, like last time."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "Not being able to lift again."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "Stronger painkillers."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Can I just have something stronger and go home?",
+ "dx": "Suspected cauda equina syndrome, probably from a slipped disc",
+ "present": "Marcus is a 44-year-old removal man. Three weeks ago he hurt his back lifting, with burning pain down his right leg to the foot. Since yesterday it goes down both legs, with pins and needles in both feet. Both legs feel weak, his right foot catches on the stairs, and he has numbness around his bottom and genitals. He has not passed urine since last night, does not feel the need, and has leaked. He has not opened his bowels for two days and could not get an erection today. He has no fever, cancer, weight loss or serious accident. He takes naproxen and co-codamol and is allergic to penicillin. He last ate at eight. I am worried about cauda equina syndrome. He needs an urgent MRI and a senior review now.",
+ "ddx": [
+  [
+   "Cauda equina syndrome",
+   "Back pain with symptoms in both legs, weakness, saddle numbness, and changes in his bladder, bowels and sexual function",
+   "He has not had a scan yet, and only a scan can settle it",
+   "back-pain 12; back-pain 13; back-pain 16; back-pain 18"
+  ],
+  [
+   "Sciatica from a slipped disc",
+   "It started with lifting, with burning pain down one leg to the foot",
+   "It would not explain the saddle numbness or the change in his bladder. He probably has a slipped disc and cauda equina syndrome together",
+   "back-pain 8; back-pain 10; back-pain 13"
+  ],
+  [
+   "Cancer pressing on the spinal cord or its nerves",
+   "Back pain with leg weakness",
+   "He has no cancer or weight loss, and it began with lifting. An MRI would show it",
+   "spinal-cord-compression 2; spinal-cord-compression 15; spinal-cord-compression 22"
+  ],
+  [
+   "An infection in the spine",
+   "Back pain that is getting worse",
+   "No fever and no drug injecting",
+   "back-pain 5"
+  ],
+  [
+   "A muscle strain",
+   "It started when he was lifting",
+   "A strain would not cause numbness, weakness or bladder changes",
+   "back-pain 3; back-pain 18"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Tell a senior straight away. Cauda equina syndrome is a surgical emergency.",
+     "back-pain 17"
+    ],
+    [
+     "Examine the power and feeling in his legs, and the feeling around his bottom and genitals. Explain why, and offer a chaperone.",
+     "back-pain 13; back-pain 18"
+    ],
+    [
+     "Check whether his bladder is full. He may be in retention without feeling it.",
+     "back-pain 14"
+    ],
+    [
+     "Arrange an urgent MRI. The diagnosis needs both the clinical picture and a scan.",
+     "back-pain 16; back-pain 17"
+    ],
+    [
+     "Ask your senior if he should stop eating and drinking, because he may need an operation.",
+     "back-pain 17"
+    ]
+   ]
+  ],
+  [
+   "Can he go home with stronger painkillers?",
+   [
+    [
+     "No. Numbness around the genitals or bottom, or a change in bladder, bowels or sexual function, needs A&E now.",
+     "back-pain 18"
+    ],
+    [
+     "Tell him why: \"The nerves at the bottom of your spine may be squashed. If they are, you may need an operation quickly.\"",
+     "back-pain 12; back-pain 17"
+    ]
+   ]
+  ],
+  [
+   "The MRI shows a large slipped disc pressing on the nerves. How is it treated?",
+   [
+    [
+     "Surgery to take the pressure off the nerves (decompression).",
+     "back-pain 17"
+    ],
+    [
+     "Do not delay. Many studies suggest that earlier surgery gives better long-term results.",
+     "back-pain 17"
+    ]
+   ]
+  ],
+  [
+   "What if he only had pain down one leg, with no warning signs?",
+   [
+    [
+     "That would be sciatica. It usually gets better in a few weeks to a few months.",
+     "back-pain 45"
+    ],
+    [
+     "Offer painkillers, exercises and physiotherapy, and tell him not to stay in bed for long.",
+     "back-pain 40; back-pain 34"
+    ],
+    [
+     "Tell him to come straight back with numbness between his legs, trouble with his bladder or bowels, or symptoms in both legs.",
+     "back-pain 18"
+    ]
+   ]
+  ],
+  [
+   "How would you ask about sex and his bladder without embarrassing him?",
+   [
+    [
+     "Say why first: \"I ask everyone with back pain some personal questions, because the answers can change what we do today.\"",
+     "not clinical"
+    ],
+    [
+     "Use plain words, ask one thing at a time, and do not rush him.",
+     "not clinical"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "You would rather stand than sit.",
+  "If they ask about sex without saying why, say \"What has that got to do with my back?\" Answer once they explain.",
+  "You describe all pain in terms of furniture."
+ ]
+}
