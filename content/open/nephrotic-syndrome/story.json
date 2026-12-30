@@ -1,0 +1,313 @@
+{
+  "topic": "Nephrotic syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the defining features, causes in children and adults, oedema, telling it from nephritic syndrome, tests and biopsy, steroids and supportive care, clots, infection and relapse.",
+  "not_covered": "The gaps list steroid doses, choosing between immune treatments, congenital nephrotic syndrome and pregnancy.",
+  "idea": "In nephrotic syndrome the kidney's filter becomes leaky and protein pours into the urine. Low albumin and swelling follow, and what else goes wrong depends on which proteins are lost.",
+  "idea_rows": [
+    5,
+    2
+  ],
+  "predict": {
+    "q": "Someone with nephrotic syndrome gets a swollen, painful calf. Why are they at higher risk of a clot?",
+    "opts": [
+      "They lose clotting factors in their urine",
+      "Their blood is too dilute to flow properly",
+      "They lose anticoagulant proteins in their urine"
+    ],
+    "a": 2,
+    "step": 5,
+    "why": "The urine loses anticoagulant proteins such as antithrombin III, protein C and protein S, and concentrated blood adds to the risk.",
+    "rows": [
+      36
+    ]
+  },
+  "explain": {
+    "q": "Losing protein in the urine causes more than swelling. Why do these patients clot, and why do children get infections?",
+    "check": [
+      "Anticoagulant proteins such as antithrombin III are lost",
+      "Concentrated blood adds to the clot risk",
+      "Immunoglobulins and complement are lost, so infection is more likely"
+    ],
+    "rows": [
+      36,
+      39
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is leaking, and why?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "The three features are heavy protein in the urine, low blood albumin and swelling all over."
+        },
+        {
+          "row": 3,
+          "short": "It isn't a disease itself, but a sign of an underlying kidney disease."
+        },
+        {
+          "row": 6,
+          "short": "Podocyte damage, changes in slit diaphragm proteins and immune-mediated injury all contribute to the leak."
+        },
+        {
+          "row": 7,
+          "short": "Low albumin lowers oncotic pressure, but that isn't the whole story: salt and water retention adds a lot."
+        }
+      ]
+    },
+    {
+      "h": "What damages the filter?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "In most children it is minimal change disease, where the kidney looks nearly normal under an ordinary microscope."
+        },
+        {
+          "row": 9,
+          "short": "Electron microscopy shows what is lost: the podocyte foot processes."
+        },
+        {
+          "row": 10,
+          "short": "In adults, membranous nephropathy is the most common primary cause."
+        },
+        {
+          "row": 11,
+          "short": "It can also come from diabetes, lupus, other glomerular disease, HIV or hepatitis, mostly in adults."
+        },
+        {
+          "row": 12,
+          "short": "Drugs linked to it include NSAIDs, penicillamine and rifampicin."
+        }
+      ],
+      "more": [
+        {
+          "row": 45,
+          "short": "Parasitic infections such as malaria and schistosomiasis are more commonly associated with nephrotic syndrome in regions where they are endemic."
+        }
+      ]
+    },
+    {
+      "h": "Nephrotic or nephritic?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "The swelling usually starts around the eyes, then the lower legs and the rest of the body."
+        },
+        {
+          "row": 14,
+          "short": "High levels of protein occasionally make the urine frothy."
+        },
+        {
+          "row": 15,
+          "short": "Minimal change disease comes on fast. Membranous nephropathy creeps up."
+        },
+        {
+          "row": 17,
+          "short": "Nephritic syndrome also causes oedema, but often with new or worse high blood pressure."
+        },
+        {
+          "row": 18,
+          "short": "Red cell casts, misshapen red cells and a rising creatinine point to nephritic."
+        }
+      ]
+    },
+    {
+      "h": "How do you confirm it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Anyone with new, unexplained oedema should be evaluated for nephrotic syndrome."
+        },
+        {
+          "row": 19,
+          "short": "A dipstick with a lot of protein and a low blood albumin usually make the diagnosis."
+        },
+        {
+          "row": 22,
+          "short": "A kidney biopsy is the gold standard for the exact pattern."
+        },
+        {
+          "row": 21,
+          "short": "Children generally only need one if the picture is atypical, steroids fail or a secondary cause is suspected."
+        },
+        {
+          "row": 23,
+          "short": "Anti-PLA2R antibodies are highly specific for membranous nephropathy, and may avoid a biopsy."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "In children with nephrotic syndrome, a spot urine protein-to-creatinine ratio or a 24-hour urine collection helps to measure how much protein is lost."
+        },
+        {
+          "row": 4,
+          "short": "The proteinuria that defines nephrotic syndrome is more than 3.5 g in 24 hours."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "If there is an underlying cause, treatment should primarily target that."
+        },
+        {
+          "row": 25,
+          "short": "In children, the main treatment is steroids."
+        },
+        {
+          "row": 31,
+          "short": "Drugs that block the renin-angiotensin system should be used to reduce the protein leak."
+        },
+        {
+          "row": 46,
+          "short": "Limit salt, and use diuretics for the oedema."
+        },
+        {
+          "row": 33,
+          "short": "Take care with loop diuretics in children: too much can drop their circulating volume and blood pressure."
+        },
+        {
+          "row": 34,
+          "short": "Children with severe symptoms may be admitted to hospital for albumin infusions."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Children diagnosed for the first time are normally prescribed at least a 4-week course of prednisolone, then a smaller dose every other day for 4 more weeks."
+        },
+        {
+          "row": 32,
+          "short": "Diuretics remain the cornerstone of oedema management, and sodium intake should be limited to 2 g/day."
+        }
+      ]
+    },
+    {
+      "h": "What else leaves with the protein?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 36,
+          "short": "Anticoagulant proteins are lost too, so the blood clots more easily."
+        },
+        {
+          "row": 35,
+          "short": "Clots are common, particularly in membranous nephropathy. Low albumin is the strongest predictor."
+        },
+        {
+          "row": 39,
+          "short": "Immunoglobulins and complement are lost, so children have a higher risk of infection."
+        },
+        {
+          "row": 40,
+          "short": "Peritonitis, pneumonia, cellulitis and urine infections are the most common in children. Spontaneous bacterial peritonitis needs early antibiotics."
+        },
+        {
+          "row": 43,
+          "short": "Plasma leaks from the circulation, which can cause acute kidney injury."
+        },
+        {
+          "row": 42,
+          "short": "The liver responds to low albumin by making more lipoproteins, so cholesterol rises."
+        }
+      ],
+      "bridge": "Albumin isn't the only protein that leaks.",
+      "more": [
+        {
+          "row": 37,
+          "short": "In nephrotic syndrome with very low albumin, the review's authors believe that preventive anticoagulation should be given, but bleeding risk should be considered and there are no randomised trial data confirming that it is effective and safe."
+        },
+        {
+          "row": 38,
+          "short": "The primary mechanism of acute kidney injury in nephrotic syndrome is decreased intravascular volume due to plasma leakage from hypoalbuminaemia, leading to prerenal azotaemia; other potential mechanisms include renal vein thrombosis, resulting from urinary loss of anticoagulant proteins, and concurrent interstitial or tubular inflammation, as observed in cases of non-steroidal anti-inflammatory drug (NSAID)-induced nephritis."
+        }
+      ]
+    },
+    {
+      "h": "What happens to the child in the long run?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Most children respond well to steroids and are not at risk of kidney failure."
+        },
+        {
+          "row": 29,
+          "short": "Most relapse between remissions, but less often with age."
+        },
+        {
+          "row": 30,
+          "short": "If steroids don't work, focal segmental glomerulosclerosis is often behind it, and chronic kidney disease is more likely."
+        },
+        {
+          "row": 41,
+          "short": "They are advised to have the pneumococcal vaccine, but should not have live vaccines while on medicines for it."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "If steroids cannot maintain remission or cause significant side effects, options include levamisole, cyclophosphamide, ciclosporin, tacrolimus, mycophenolate and rituximab."
+        },
+        {
+          "row": 44,
+          "short": "In a child with nephrotic syndrome, 3+ or more of protein on the morning dipstick for 3 days in a row means a relapse."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Nephrotic syndrome in children",
+          "url": "https://www.nhs.uk/conditions/nephrotic-syndrome/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Anyone with new oedema of unknown cause should be evaluated for nephrotic syndrome.",
+    "Nephrotic syndrome raises the risk of clots, because anticoagulant proteins are lost in the urine.",
+    "Children on medicines for nephrotic syndrome should not have live vaccines."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      36
+    ],
+    [
+      41
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Steroid doses and how to reduce them"
+    },
+    {
+      "t": "How to choose between the other immune treatments"
+    },
+    {
+      "t": "Congenital nephrotic syndrome"
+    },
+    {
+      "t": "Nephrotic syndrome in pregnancy"
+    }
+  ],
+  "trim": true
+}
