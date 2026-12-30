@@ -1,0 +1,12 @@
+row,figure,where,verdict,why
+18,6,pmc12458075 b10.s1,accepted,two checkers: gemini and qwen
+18,90,pmc12458075 b10.s1,rejected,"gemini and qwen: The statement specifies a pulse > 90/min, whereas the source sentence specifies a pulse rate of ≥ 90 bpm."
+18,37.8,pmc12458075 b10.s1,rejected,"gemini and qwen: The source defines the threshold as temperature greater than or equal to 37.8 °C, whereas the statement specifies strictly greater than 37.8 °C."
+18,30 mm,pmc12458075 b10.s1,accepted,two checkers: gemini and qwen
+23,5.5 cm,pmc12458075 b40.s4,rejected,"gemini and qwen: The source sentence mentions a colonic diameter > 5.5 cm as elevating the risk of steroid failure and colectomy, not as defining toxic megacolon."
+29,day 3,pmc12458075 b51.s1,accepted,two checkers: gemini and qwen
+33,7 days,pmc12458075 b79.s3,rejected,"gemini and qwen: The statement specifies failing rescue therapy, whereas the source describes performing colectomy within 7 days of refractoriness to medical therapy in general."
+37,6,pmc12458075 b10.s1,rejected,"qwen: The source defines the criteria for Acute Severe Ulcerative Colitis (ASUC) but does not explicitly state that such patients 'should be admitted to hospital', which is a management recommendation not p"
+37,90,pmc12458075 b10.s1,rejected,"gemini and qwen: The source defines the systemic toxicity criterion as a pulse rate of at least 90 bpm, whereas the statement requires a pulse strictly above 90/min."
+37,37.8,pmc12458075 b10.s1,rejected,"qwen: The source defines the criteria for ASUC but does not explicitly state that such patients 'should be admitted to hospital', which is a management recommendation not present in the provided text."
+37,30 mm,pmc12458075 b10.s1,accepted,two checkers: gemini and qwen
