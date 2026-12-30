@@ -1,0 +1,240 @@
+{
+  "topic": "Trigeminal neuralgia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the pain and its triggers, blood vessel compression, secondary causes, MRI, carbamazepine and its checks, second-line medicines, surgery and outlook.",
+  "not_covered": "The gaps list doses, treatment in pregnancy, success rates of surgery and other types of facial pain.",
+  "idea": "Something irritates the trigeminal nerve, usually a blood vessel pressing on it. After that, a light touch on the face can set off a bolt of pain.",
+  "idea_rows": [
+    6,
+    9,
+    2
+  ],
+  "predict": {
+    "q": "What would you try first for the pain of trigeminal neuralgia?",
+    "opts": [
+      "Morphine",
+      "Carbamazepine",
+      "A tablet to take when each attack starts"
+    ],
+    "a": 1,
+    "step": 4,
+    "why": "Carbamazepine is usually first. Opioids are generally ineffective and should be avoided, and treatment taken to stop an attack is not useful because attacks are so brief.",
+    "rows": [
+      17,
+      23,
+      24
+    ]
+  },
+  "explain": {
+    "q": "Why are ordinary painkillers no use in trigeminal neuralgia?",
+    "check": [
+      "Attacks are too brief for a painkiller taken at the time",
+      "So preventive medicine is the mainstay, usually carbamazepine first",
+      "Opioids are generally ineffective and should be avoided"
+    ],
+    "rows": [
+      24,
+      17,
+      23
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does an attack feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Very severe, brief, like an electric shock, and it keeps coming back."
+        },
+        {
+          "row": 9,
+          "short": "Harmless things set it off: light touch, talking, chewing, brushing teeth, washing, shaving."
+        },
+        {
+          "row": 3,
+          "short": "It is usually on one side, in the lower part of the face."
+        },
+        {
+          "row": 28,
+          "short": "It can lead to weight loss, isolation and depression, so ask."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The pain of trigeminal neuralgia most often affects the maxillary (V2) and mandibular (V3) divisions of the trigeminal nerve."
+        },
+        {
+          "row": 5,
+          "short": "It affects more women than men."
+        },
+        {
+          "row": 10,
+          "short": "Examination is generally normal, though approximately 30% of cases can have sensory changes, including mild hypoaesthesia."
+        }
+      ]
+    },
+    {
+      "h": "What should make you doubt it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Pain on both sides, or swapping sides, is rare: look for an underlying cause."
+        },
+        {
+          "row": 12,
+          "short": "If nothing sets the attacks off, think again."
+        },
+        {
+          "row": 13,
+          "short": "A watering eye, red eye or blocked nose with the pain suggests a trigeminal autonomic headache such as cluster."
+        },
+        {
+          "row": 14,
+          "short": "Pain where they had shingles is usually post-herpetic neuralgia."
+        }
+      ]
+    },
+    {
+      "h": "Why does the nerve misfire?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Usually a blood vessel presses on the nerve inside the skull."
+        },
+        {
+          "row": 7,
+          "short": "The pressure is thought to strip its myelin near the brainstem."
+        },
+        {
+          "row": 8,
+          "short": "Multiple sclerosis or a tumour can do the same."
+        }
+      ]
+    },
+    {
+      "h": "Who needs a scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Everyone should have an MRI as part of the work-up."
+        },
+        {
+          "row": 16,
+          "short": "It excludes other causes, and shows whether surgery on the vessel could help."
+        }
+      ]
+    },
+    {
+      "h": "Which medicine?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Carbamazepine is usually first."
+        },
+        {
+          "row": 18,
+          "short": "If it fails, try oxcarbazepine, or the other way round."
+        },
+        {
+          "row": 19,
+          "short": "Second line includes lamotrigine, gabapentin, pregabalin and baclofen."
+        },
+        {
+          "row": 21,
+          "short": "On carbamazepine, watch kidney and liver tests and calcium. Sodium can fall."
+        },
+        {
+          "row": 22,
+          "short": "People of Han Chinese, Hong Kong Chinese or Thai origin need an HLA test first, because of Stevens-Johnson syndrome."
+        },
+        {
+          "row": 23,
+          "short": "A severe flare that stops them eating or drinking may need admission. Opioids are generally ineffective, and should be avoided."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Treatments taken to stop an attack are not useful because attacks are so brief; preventive medicines are the mainstay."
+        },
+        {
+          "row": 20,
+          "short": "In remission, carbamazepine should be stopped slowly unless a doctor says otherwise."
+        }
+      ]
+    },
+    {
+      "h": "When is it time for surgery?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "When they do not respond to medicines, or cannot tolerate them."
+        },
+        {
+          "row": 26,
+          "short": "If a vessel is pressing on the nerve, microvascular decompression is the first choice."
+        },
+        {
+          "row": 27,
+          "short": "If not, or if they are frail, a procedure that damages the nerve is preferred."
+        },
+        {
+          "row": 29,
+          "short": "It is usually long term, and the gaps between attacks often get shorter."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Trigeminal neuralgia",
+          "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Carbamazepine is usually the first treatment.",
+    "Everyone with it should have an MRI.",
+    "Opioids are generally ineffective, and should be avoided."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      15
+    ],
+    [
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses of carbamazepine"
+    },
+    {
+      "t": "Treatment in pregnancy"
+    },
+    {
+      "t": "Success rates of surgery"
+    },
+    {
+      "t": "Persistent idiopathic facial pain"
+    }
+  ],
+  "trim": true
+}

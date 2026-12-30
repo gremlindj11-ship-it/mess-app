@@ -1,0 +1,268 @@
+{
+ "topic": "Leg ulcers",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "legu-sba-abpi",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Check the arteries first",
+   "stem": "A 76-year-old woman has a shallow ulcer above her medial ankle with brown skin staining and oedema. She has had a deep vein thrombosis in that leg. Her foot pulses can be felt. She walks little and reports no calf pain. Compression bandaging is planned.",
+   "task": "What should be done before compression starts?",
+   "options": [
+    {
+     "t": "Ankle brachial pressure index",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Biopsy of the ulcer edge",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is for ulcers that look atypical or do not improve with compression."
+    },
+    {
+     "t": "Bone scan of the lower leg",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for suspected osteomyelitis."
+    },
+    {
+     "t": "Nothing, as the pulses can be felt",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Palpable pulses cannot rule out arterial disease."
+    },
+    {
+     "t": "Endovenous vein ablation",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Ablation treats superficial reflux alongside compression; it does not replace the artery check."
+    }
+   ],
+   "idea": "The ankle brachial index should be measured in all patients, because palpable pulses cannot rule out arterial disease."
+  },
+  {
+   "id": "legu-sba-compression",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Heal a venous ulcer",
+   "stem": "A 69-year-old man has a shallow, weeping ulcer in the gaiter region with surrounding dermatitis and hyperpigmentation. His ankle brachial pressure index is normal. There is no fever, spreading redness or pus. The ulcer has been cleaned and dressed.",
+   "task": "What is the most important further treatment?",
+   "options": [
+    {
+     "t": "Compression bandaging",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Oral flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "There are no signs of infection."
+    },
+    {
+     "t": "Bed rest with the leg level",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Gentle exercise, with the leg raised at rest, is advised."
+    },
+    {
+     "t": "Arterial revascularisation",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      22
+     ],
+     "why": "His arterial pressure index is normal and the features are venous."
+    },
+    {
+     "t": "Excision with a skin graft",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Compression with good wound care is the mainstay; grafting is not the first step."
+    }
+   ],
+   "idea": "Compression with good wound care is the mainstay of treatment for venous leg ulcers."
+  },
+  {
+   "id": "legu-sba-arterial",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Read the ulcer",
+   "stem": "A 72-year-old man who smokes has a painful ulcer on the tip of his great toe. The pain is worse at night and eases when he hangs his leg down. His foot is cold and turns pale when raised. There is no oedema or skin staining.",
+   "task": "What is the most likely type of ulcer?",
+   "options": [
+    {
+     "t": "Arterial ulcer",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Venous ulcer",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Venous ulcers usually lie in the gaiter region with oedema and skin changes."
+    },
+    {
+     "t": "Neuropathic ulcer",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "In diabetes, these occur on the sole of the foot."
+    },
+    {
+     "t": "Pressure ulcer",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "The cold foot and pallor on raising point to poor arterial supply."
+    },
+    {
+     "t": "Malignant ulcer",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      26
+     ],
+     "why": "Malignant change is suspected in chronic, atypical or non-healing ulcers."
+    }
+   ],
+   "idea": "A painful distal ulcer on a cold foot that changes colour when raised suggests arterial disease."
+  },
+  {
+   "id": "legu-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Check the arteries first",
+   "stem": "A 74-year-old woman has had an ulcer on her calf for eight months. It has not improved despite well-applied compression and good dressings. Its edge is now raised and irregular. Her ankle brachial index is normal and there are no signs of infection.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the ulcer edge",
+     "role": "key",
+     "rows": [
+      17,
+      26
+     ]
+    },
+    {
+     "t": "Tighter compression bandages",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Good compression has already failed, and the ulcer now looks atypical."
+    },
+    {
+     "t": "A course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "There are no signs of infection."
+    },
+    {
+     "t": "A different type of dressing",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "A new dressing would delay finding another cause."
+    },
+    {
+     "t": "Repeat ankle brachial index",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "It is already normal and does not explain a raised, irregular edge."
+    }
+   ],
+   "idea": "An ulcer that does not improve with compression or looks atypical should have its edges biopsied."
+  },
+  {
+   "id": "legu-sba-recur",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Trouble and recurrence",
+   "stem": "A 66-year-old man's venous ulcer has healed after months of compression bandaging. His ankle brachial index is normal. He has declined vein surgery. He asks what will best reduce the chance of another ulcer.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep wearing compression stockings",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Stop compression now that it has healed",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Poor adherence to compression leads to more recurrence."
+    },
+    {
+     "t": "Rest in a chair for most of the day",
+     "role": "do not",
+     "rows": [
+      24,
+      5
+     ],
+     "why": "Walking and leg raising are advised; a weak calf pump makes venous disease worse."
+    },
+    {
+     "t": "Keep a dressing on the healed skin",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Dressings cover an open ulcer."
+    },
+    {
+     "t": "Take antibiotics to prevent infection",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "Antibiotics do not address the venous cause."
+    }
+   ],
+   "idea": "Compression stockings can prevent recurrence, and poor adherence raises the rate."
+  }
+ ]
+}
