@@ -9,7 +9,7 @@
 const LK = { open: null, step: '', busy: false, say: '', keys: [], code: '', both: null, saved: 0, raw: null, wait: 0, hook: false };
 const LK_LS = 'mess-locker', LK_CASE = ['cases', 'folders', 'logFolder', 'logGoals'], LK_HOLD = [...LK_CASE, 'reports', 'lastBackup', 'backupLater', 'installLater', 'builtin', 'odOn', 'odOk'], LK_MAX = 1_450_000;
 // Things Mess notes by itself when it is opened. They travel, but on their own they don't count as new work, or two devices would seem to disagree every day.
-const LK_SMALL = ['visitDays', 'lastDay', 'dayUsed', 'firstWork', 'resume', 'opens', 'dayView', 'homeLater', 'topicView', 'introSeen', 'extrasSeen', 'toured', 'rdKKVoice'];
+const LK_SMALL = ['visitDays', 'lastDay', 'dayUsed', 'firstWork', 'resume', 'opens', 'dayView', 'homeLater', 'topicView', 'learnView', 'introSeen', 'yoUse', 'adapt', 'extrasSeen', 'toured', 'rdKKVoice'];
 const lkCan = () => /^https?:$/.test(location.protocol) && !SAMPLE && !inClaude() && !!window.PublicKeyCredential && !!(window.crypto && crypto.subtle) && typeof CompressionStream !== 'undefined';
 const lkGet = () => { try { const o = JSON.parse(localStorage.getItem(LK_LS) || 'null'); return o && typeof o.acc === 'string' ? o : null; } catch (e) { return null; } };
 const lkSet = (o) => { try { if (o) localStorage.setItem(LK_LS, JSON.stringify(o)); else localStorage.removeItem(LK_LS); } catch (e) { } };

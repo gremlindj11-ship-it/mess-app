@@ -6,6 +6,7 @@
 //   weak     { n, pct }                        missed  questions got wrong, not redone  skip    ids put aside today, oldest first
 //   tasks    [{ i, t, due: days from today }]  go      text => where it leads (lhGo)    learned what lhLearn has counted
 //   back     how many of those were missed before today, ten at most          first   { n, steps } the story to start a new student on
+//   seen     { n, s, w: a week on, today } a topic they said yes to after a placement log (seen.js)
 //   look     { t, from, id } to look up        logged  has anything been logged today   live    { a, v, t, sub } a set, paper or station left part-way
 const LH_KINDS = ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read'], LH_BANDS = ['morning', 'afternoon', 'evening'];
 const lhBand = (m) => m < 720 ? 'morning' : m < 1020 ? 'afternoon' : 'evening', LH_CLIN = /\b(?:ward|clinic|theatre|placement|bedside|on[- ]call|take|clerking|night shift|gp surgery)\b/i;
@@ -19,6 +20,7 @@ function lhNow(f) {
   if (f.live) add('live', 'Questions', 118, { t: 'Finish ' + lhLow(f.live.t), s: f.live.sub || '', y: 'You left this part-way', ic: 'play', a: f.live.a, v: f.live.v, mins: 10 });
   if (f.story) { const left = f.story.of ? Math.max(1, f.story.of - f.story.step + 1) : 0; add('story', 'Story', !sm ? 100 : gap && gap.m >= 25 && !late ? 80 : 40, { t: (f.story.step > 1 ? 'Finish ' : 'Read ') + f.story.n, s: f.story.of ? `Step ${f.story.step} of ${f.story.of}` : 'Where you left off', y: [gap && gap.m >= 25 && !late && sm ? free : '', left ? few(left, 'step') + ' left' : ''].filter(Boolean).join('. ') || 'You started this', ic: 'book', a: 'pickup', v: '', mins: 20 }); }
   const set = f.cards > 25 ? f.cardSet || 20 : f.cards; // the handful Flashcards opens with (steps.js)
+  if (f.seen) add('seen', f.seen.sc ? 'Questions' : 'Placement', now >= 1020 ? 104 : !f.seen.today ? 92 : 64, { t: f.seen.n, s: f.seen.s, y: f.seen.w ? 'Once more, so it sticks' : now >= 1020 && f.seen.today ? f.seen.sc ? 'From your lowest score' : 'You saw it today' : f.seen.today ? 'For tonight, or now if you like' : f.seen.sc ? 'From your lowest score' : 'You saw it on placement', ic: 'case', a: 'seengo', v: f.seen.n, mins: f.seen.w ? 1 : 5 });
   if (f.cards) add('cards', 'Cards', !sm ? 90 : on === 'Cards' ? 120 : late ? 88 : gap && gap.m < 25 ? 84 : 62, { t: `Go over ${few(set, 'card')}`, s: set < f.cards ? `${f.cards} due in all` : 'Due today', y: on === 'Cards' ? plan : late && sm ? 'A quick one to end the day' : gap && gap.m < 25 && sm ? `${free}, and cards fit a short gap` : 'They came up for review today', ic: 'cards', a: 'goto', v: 'Practice/Flashcards', mins: Math.max(3, Math.min(30, Math.round(set / 2))) });
   if (on === 'Questions') add('plan', 'Questions', 120, { t: cur.t, s: 'Until ' + lhAt(cur.e), y: plan, ic: 'help', a: 'goto', v: 'Practice/Questions', mins: cur.e - now });
   if (f.weak) add('weak', 'Questions', !sm ? 80 : late ? 50 : 66, { t: 'Practise ' + f.weak.n, s: f.weak.pct + '% so far', y: 'Your lowest', ic: 'help', a: 'qgo2', v: f.weak.n, mins: 12 });
@@ -39,7 +41,7 @@ function lhNow(f) {
     if (f.learn !== false && f.learned) { const L = lhLearned(f.learned), b = lhBand(now); for (const x of out) { const k = L[x.kind + ':' + b]; if (!k || x.n >= 100) continue; /* what was planned, or left part-way, is never moved */ x.n += Math.min(18, k.go * 6) - Math.min(36, k.no * 12); if (k.go >= 2 && k.go > k.no) x.y += `. You often do this in the ${b}`; } }
   }
   const sk = f.skip || []; out.sort((a, b) => sk.indexOf(a.id) - sk.indexOf(b.id) || b.n - a.n); // put aside: after everything else, the one skipped first comes back first
-  if (!out.length && f.fresh && f.first) return [{ id: 'none', kind: '', n: 0, t: f.first.n, s: 'Your first story', y: `${f.first.steps} short steps, then questions on it`, ic: 'book', a: 'topicopen', v: f.first.n, mins: 20 }, { id: 'pick', kind: '', n: 0, t: 'Or pick your own', s: 'Every topic', y: '', ic: 'find', a: 'go', v: 'Topics', mins: 20 }];
+  if (!out.length && f.fresh && f.first) return [{ id: 'none', kind: '', n: 0, t: f.first.n, s: f.first.steps ? 'Your first story' : 'Your first topic', y: f.first.steps ? `${f.first.steps} short steps, then questions on it` : 'Your notes, lectures and cards go on it', ic: 'book', a: 'topicopen', v: f.first.n, mins: 20 }, { id: 'pick', kind: '', n: 0, t: firstOr(f.first), s: 'Every topic', y: '', ic: 'find', a: 'go', v: 'Topics', mins: 20 }];
   return out.length ? out : [{ id: 'none', kind: '', n: 0, t: f.fresh ? 'Your first topic' : 'Nothing needs you right now', s: f.fresh ? 'A story to read, then cards and questions on it' : 'Pick any topic, or stop here', y: '', ic: 'book', a: 'go', v: 'Topics', mins: 20 }];
 }
 // What it learns: how often each kind was started or skipped, by time of day. Only counts, on this device. A saved copy can hold anything, so only

@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 41. **Agreed by two: 17.**
-- Checklist items: 35. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 19. Nothing found in the sources: 0.
+- Statements written: 45. Checked by at least one checker: 41. **Agreed by two: 22.**
+- Checklist items: 35. **With an agreed statement: 14.** Partly: 5. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,14 +13,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-type-2-diabetes-symptoms | 8 | 6 |
 | nhs-type-2-diabetes-understanding-medication | 11 | 7 |
 | pmc7098994 | 2 | 0 |
-| nhs-low-blood-sugar-hypoglycaemia | 4 | 0 |
-| pmc11343900 | 3 | 0 |
+| nhs-low-blood-sugar-hypoglycaemia | 4 | 2 |
+| pmc11343900 | 3 | 1 |
 | gov-sglt2-ketones | 2 | 0 |
 | pmc10628058 | 1 | 0 |
-| nhs-type-1-diabetes-symptoms | 1 | 0 |
+| nhs-type-1-diabetes-symptoms | 1 | 1 |
 | pmc7947876 | 2 | 0 |
 | pmc13356581 | 1 | 0 |
-| pmc13045289 | 1 | 0 |
+| pmc13045289 | 1 | 1 |
 | pmc7349723 | 1 | 0 |
 | pmc11508869 | 1 | 0 |
 | nhs-gestational-diabetes | 1 | 0 |
@@ -38,7 +38,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Management | Healthy diet and physical activity | partly | 14 |
 | 9 | Management | Weight management | partly | 16 |
 | 10 | Management | Medication options and indications | partly | 14, 18, 19, 20, 21 |
-| 11 | Management | Medication adverse effects | partly | 16, 19, 22, 42 |
+| 11 | Management | Medication adverse effects | agreed | 16, 19, 22, 42 |
 | 12 | Monitoring | Monitoring glucose control | written, not agreed | 23 |
 | 13 | Monitoring | Screening for complications | written, not agreed | 23, 24 |
 | 14 | Complications | Microvascular complications | written, not agreed | 25 |
@@ -54,10 +54,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | How medicines lower glucose | agreed | 18 |
 | 25 | Elsewhere in the world | Access to diabetes diagnosis and treatment | written, not agreed | 26 |
 | 26 | Elsewhere in the world | Burden or control in lower-resource settings | written, not agreed | 27 |
-| 27 | Must know | A hypo: spotting it and treating it | written, not agreed | 28, 29, 30, 31 |
-| 28 | Must know | Hyperosmolar hyperglycaemic state | written, not agreed | 32, 33, 34 |
+| 27 | Must know | A hypo: spotting it and treating it | agreed | 28, 29, 30, 31 |
+| 28 | Must know | Hyperosmolar hyperglycaemic state | agreed | 32, 33, 34 |
 | 29 | Must know | Ketoacidosis with SGLT2 inhibitors | written, not agreed | 35, 36 |
-| 30 | Must know | Telling it from new type 1 diabetes | written, not agreed | 37, 38 |
+| 30 | Must know | Telling it from new type 1 diabetes | agreed | 37, 38 |
 | 31 | Audit | Metformin and the kidneys | written, not agreed | 41 |
 | 32 | Management | Who gains most from an SGLT2 inhibitor | written, not agreed | 43 |
 | 33 | Management | GLP-1 receptor agonists beyond obesity | written, not agreed | 44 |

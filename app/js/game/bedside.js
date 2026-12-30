@@ -1,9 +1,13 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Bedside (19 Dec 2026, Sofia "Yesss" to games-upgrade-teardown.md 4-6): a patient you clerk yourself.
 // Ask, Examine (tap the body; every spot is also a button), Order (results come back on a game clock),
 // Call, Decide, then a minute-by-minute debrief. Plays case cards from assets/cases.js (format:
 // build-app/games/bedside/teardown.md). Only cards whose status is "checked" and whose every clinical
 // line carries its quote are played; with none, the mode is hidden. Scripted worsening never ends in death.
 // Game minutes per action, never real seconds. No streaks, no scores to beat, no doses.
+// Each case is adapted from a published report under CC BY 4.0, which asks for its authors, a link to it, a link to the licence and a note that it was changed.
+const bsLink = (x) => { const u = x && String(x.url || ''); return /^https:\/\//.test(u) && !outSite(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">Read the report ↗</a>. ` : ''; };
+const bsLic = (x) => { const l = x && String(x.licence || ''); return l === 'CC BY 4.0' ? '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 ↗</a>' : esc(l); };
 const BS_COST = { ask: 1, exam: 2, ord: 1, call: 3 };
 const BS_TABS = [['ask', 'Ask'], ['exam', 'Examine'], ['ord', 'Order'], ['call', 'Call'], ['dec', 'Decide']];
 const BS_GROUPS = { complaint: 'The problem', history: 'Their history', meds: 'Medicines', social: 'Life at home', family: 'Family', other: 'Anything else' };
@@ -93,7 +97,7 @@ ${low.length ? `<p class="bshint">Didn't change anything here: ${low.map(t => es
 <div class="bscard"><h3>The answer</h3><p><b>${esc(c.dx.options[c.dx.right])}</b>. ${esc((c.dispo.options.find(o => o.id === c.dispo.right) || {}).label || '')}.</p>
 ${c.real && c.real.text ? `<details><summary>What happened in the real case</summary><p>${esc(c.real.text)}</p>${(c.real.q || []).map(q => `<p class="bsquote">“${esc(q)}”</p>`).join('')}</details>` : ''}
 ${(c.learn || []).filter(l => typeof STORY === 'object' && STORY[l.topic]).map(l => `<p><button class="bslink" data-k="learn" data-v="${esc(l.topic)}">Read the Mess story: ${esc(l.topic)}</button></p>`).join('')}
-<p class="bssrc">${esc(c.source && c.source.cite || '')} ${esc(c.source && c.source.licence || '')}.${c.source && c.source.via ? ' Case adapted via ' + esc(c.source.via) + '.' : ''} Patient name made up. ${fix('case', 'case')}</p></div>
+<p class="bssrc">${esc(c.source && c.source.cite || '')} ${bsLink(c.source)}${bsLic(c.source)}.${c.source && c.source.via ? ' Case shortened and adapted by Mess, via ' + esc(c.source.via) + '.' : ''} Patient name made up. ${fix('case', 'case')}</p></div>
 ${S.daily ? `<div class="bscard"><h3>Today's patient: share without spoilers</h3><pre class="bsshare">${esc(bsShare(c, S))}</pre><div class="bsrow"><button class="btn" data-k="copy">Copy for a friend</button></div><p class="bshint">No streaks, no scores to beat. Friends get the same patient today.</p></div>` : ''}${typeof restoreStrip === 'function' && typeof ocGame === 'function' ? restoreStrip('ward', ocGame().ward.shifts) : ''}
 <div class="bsrow"><button class="btn" data-k="again">See ${esc(c.patient.name)} again</button><button class="btn pri" data-k="list">Next bay</button></div></div>`;
 }

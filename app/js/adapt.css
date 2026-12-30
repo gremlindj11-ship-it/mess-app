@@ -1,0 +1,18 @@
+/* What Mess arranges by itself (js/adapt.js, which loads this): the small mark, the rows of copies, and its part of Make it yours. */
+.admk{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer}
+.admk:hover{background:var(--tint);color:var(--text)}
+.admk::after{content:'';position:absolute;inset:-8px}
+.admk svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.adhd{display:flex;align-items:center;gap:4px;min-height:32px}.adhd b{font-weight:600;font-size:15px}.hfindout .adhd{min-height:44px;padding-left:12px}
+.adusual{margin:0 0 14px}.adchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.adchip{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-height:44px;padding:6px 14px;border:0;border-radius:var(--r-ctl);background:var(--tint);color:var(--text);font:inherit;font-size:15px;font-weight:600;line-height:1.25;text-align:left;text-decoration:none;overflow-wrap:anywhere;cursor:pointer}.adchip:hover{background:var(--tint2)}
+a.hfindhit{text-decoration:none}
+.adline{display:flex;width:100%;align-items:center;gap:10px}.adline>:first-child{flex:1;min-width:0}.lplist .adline{flex:0 0 44px}.lplist .adline .lpi{flex:1;height:44px}.lplist .adline .admk{margin-right:8px}
+.adtuck{display:flex;align-items:center;gap:12px;margin:12px 0 0;padding:8px 14px;border-radius:var(--r-card);background:var(--bg);color:var(--muted);font-size:14px;line-height:1.35}.adtuck span{flex:1;min-width:0}.adtuck .tlink{flex:none;min-height:44px}
+.lplist .adtuck{flex:none;flex-wrap:wrap;gap:4px 10px;padding:10px 12px;background:var(--surface)}.lplist .adtuck span{flex:1 1 120px}
+.qn .adlogs{flex:none;justify-content:flex-start;margin:0 var(--gut) 8px;padding:0;background:none}.qn .adlogs .btn{min-height:44px}
+.lhome>.adusual{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-4px 0 14px}.lhome>.adusual .adchips{margin:0}
+.lpg>.adusual{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 10px}.lpg>.adusual .adchips{margin:0}
+.tbsheet .adsay{margin:0 0 6px;font-size:18px;font-weight:600;line-height:1.3;color:var(--text)}.adgo{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 12px}.adgo .btn{min-height:46px}
+.tbsheet .adnote{margin:12px 0 0;font-size:14px}.adsw small{overflow-wrap:anywhere}
+.tbsheet .adwh{display:inline-flex;align-items:center;min-height:44px}

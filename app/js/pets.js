@@ -42,14 +42,7 @@ const PET_CARD = {
   mito: { likes: 'Reps. More reps.', dislikes: 'Skipping warm-ups.' },
   pip: { likes: 'Downhills. Tight corners.', dislikes: 'Traffic jams.' }
 };
-// The light colour of each pet, for the iris and the screen behind its first words.
 const PET_TINT = { lub: '#FFC2D3', zip: '#FFF0B0', vee: '#E7DCFF', nox: '#D9D4F0', mito: '#FFD2B0', pip: '#FF8A8A' };
-const PET_VOICE = {
-  lub: { hello: "Hi! You make my heart skip a beat. In a healthy way.", intro: "I'll keep this brief. Unlike your last lecture.", picks: "{name}. Lovely. Two questions, no wrong answers. Unlike the rest of this year.", offer: "Tour, {name}? {stops} stops. Shorter than any \"quick question\" on a ward round.", extra: "A few extras, {name}. All optional. I'm not needy. I just beat all day for you.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  zip: { hello: "Zip! Hi! Hello! Hi! Sorry, signals crossed.", intro: "Fair warning: I have the attention span of a… sorry, what were we doing?", picks: "{name}! Locked in. Two quick questions before I forget I asked.", offer: "Tour, {name}? {stops} stops. I'll try not to skip any. No promises.", extra: "Extras. All optional. Do them now while I've still got your attention. Or mine.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  nox: { hello: "Nox. …Hey. Don’t make it weird.", intro: "I do my best work after midnight. So will you, apparently.", picks: "{name}. Noted. Two questions. Answer honestly. I can tell.", offer: "Tour, {name}. {stops} stops. I'll keep the enthusiasm to a minimum.", extra: "Extras. All optional. Like sleep, apparently.", skip: 'Fine by me. Tap me any time if you get lost.' },
-  vee: { hello: "Heh. Vee. Relax, I’m only contagious with good vibes.", intro: "I'm told I grow on people. Let's find out.", picks: "{name}. Noted. Two questions. I'm nosy, not a data broker.", offer: "Tour, {name}? {stops} stops. Exposure is the best teacher. Ask my whole family.", extra: "Extras, {name}. No pressure. Okay, a tiny bit of peer pressure.", skip: 'Fine by me. Tap me any time if you get lost.' }
-};
 // The pet's card: who it is, likes and dislikes, in the same words as the pets page.
 const petCard = (k) => PETS[k] ? `<b>${PETS[k].name}, ${PETS[k].what}.</b> ${esc(PETS[k].blurb)}${PET_CARD[k] ? `<span class="pcl">Likes: ${esc(PET_CARD[k].likes)}</span><span class="pcl">Dislikes: ${esc(PET_CARD[k].dislikes)}</span>` : ''}` : '';
 const petOn = () => !!(db.pet && db.pet.on && petMine().includes(db.pet.kind)); // a saved buddy that left the roster, or one not found yet, is off until picked again
@@ -239,7 +232,7 @@ const petArt = (() => {
   return art;
 })();
 
-// ---------- what the buddy wears (pets brief 11d, teardown 8.22). All free. Three made for each pet ("Just theirs"), glasses and a
+// ---------- what the buddy wears (pets brief 11d, teardown 8.22). All free. Three made for each pet (its name and "only"), glasses and a
 // nightcap (Free), a hat for its month (Seasonal: it turns up by itself until the student picks anything, "Nothing" included), and
 // hats found by finishing things (Found: shown only once found, never lost, never a locked slot). MESS_PET_MONTH is a test hook.
 const PET_HATS = { glasses: ['Glasses', 'Free'], night: ['Nightcap', 'Free'], santa: ['Santa hat', 'Seasonal'], witch: ['Witch hat', 'Seasonal'], party: ['Party hat', 'Found'], grad: ['Graduation cap', 'Found'] };
@@ -248,7 +241,7 @@ const petMonth = () => window.MESS_PET_MONTH !== undefined && window.MESS_PET_MO
 const petHatsFound = () => { const f = db.pet && db.pet.hats; return Array.isArray(f) ? f.filter(h => PET_HATS[h] && PET_HATS[h][1] === 'Found') : []; };
 function petWearList(k) {
   if (!PETS[k]) return []; const m = petMonth(), found = petHatsFound();
-  return [{ id: 'none', label: 'Nothing', tag: '' }, ...petArt.own(k).map((label, i) => ({ id: 'own' + (i + 1), label, tag: 'Just theirs' })),
+  return [{ id: 'none', label: 'Nothing', tag: '' }, ...petArt.own(k).map((label, i) => ({ id: 'own' + (i + 1), label, tag: PETS[k].name + ' only' })),
     ...Object.entries(PET_HATS).filter(([id, [, tag]]) => tag === 'Free' || (tag === 'Seasonal' && PET_SEASON[id] === m) || (tag === 'Found' && found.includes(id))).map(([id, [label, tag]]) => ({ id, label, tag }))];
 }
 // What it has on now: the student's pick if it is still on the list, or this month's hat if they have never picked.
@@ -307,7 +300,7 @@ if (typeof addEventListener === 'function') ['pointerdown', 'keydown'].forEach(e
 // ---------- picking and turning off (Me › Your buddy is a later job; these are the parts the first run and Me need now)
 Object.assign(act, {
   petpick: (k) => { if (!petMine().includes(k)) return; if (petOn() && db.pet.kind === k) { petTap(); return; } ui.petTaps = []; ui.petTrick = 0; clearTimeout(ui.petTrickT); /* taps and a trick belong to the buddy they were for */ db.pet = Object.assign({}, db.pet || {}, { found: petFound(), on: true, kind: k }); save(); if (ui.page === 'Profile') toast(PETS[k] ? PETS[k].name + ' is your buddy now. Tap ' + PETS[k].name + ' in the corner any time.' : ''); render(); petWake(); },
-  petoff: () => { db.pet = Object.assign({}, db.pet || {}, { on: false }); ui.petAway = false; ui.petTucked = false; save(); toast('Buddy turned off. The ? is back in the corner, and does the same things.'); render(); },
+  petoff: () => { if (!petOn()) return; db.pet = Object.assign({}, db.pet || {}, { on: false }); ui.petAway = false; ui.petTucked = false; save(); toast('Buddy turned off. The ? is back in the corner, and does the same things.'); render(); },
   pettuck: () => { ui.petAway = true; ui.askOpen = false; render(); petPeek(); const b = askEl(); if (b) b.focus({ preventScroll: true }); toast(petName() + ' is napping ' + (phHome() ? 'beside your name' : isPhone() ? 'behind the tabs' : 'at the bottom of the screen') + '. Tap to wake.'); }, // "Hide me for now": the buddy leaves its corner; only a small sleeping head shows
   petwearstep: (v) => { if (!petOn()) return; const list = petWearList(db.pet.kind), cur = petAcc() || 'none', i = Math.max(0, list.findIndex(x => x.id === cur)), it = list[(i + (+v < 0 ? -1 : 1) + list.length) % list.length]; if (!it) return; act.petwear(it.id); const b = document.querySelector('.bwarr[data-v="' + (+v < 0 ? -1 : 1) + '"]'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
   petwear: (v) => { if (!petOn()) return; const it = petWearList(db.pet.kind).find(x => x.id === v); if (!it) return; db.pet = Object.assign({}, db.pet, { acc: it.id }); ui.wearHop = it.id; save(); render(); const b = document.querySelector('.bwear [aria-pressed="true"]'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
@@ -374,7 +367,7 @@ function petWearRow() {
 function buddyRow() {
   petFindCheck();
   const on = petOn(), k = on ? db.pet.kind : null;
-  return `<section class="pfbuddy" aria-labelledby="buddyh" style="padding:18px 0;border-top:1px solid var(--line)"><h2 id="buddyh" style="margin:0 0 4px">Your buddy</h2><p class="s m" style="margin:0 0 10px">${on ? `${PETS[k].name}, ${PETS[k].what}, sits where the ? was. Tap it to find things, see the tour again, or get help with a page.` : 'No buddy. The ? in the corner does the same things.'}</p><div class="row sbpets" role="group" aria-label="Pick a buddy">${petMine().map(q => `<button class="sbpet sm" data-a="petpick" data-v="${q}" aria-pressed="${k === q}" aria-label="${PETS[q].name}, ${PETS[q].what}">${k === q && petTrickOn() ? petImg(q, 'cheer', 1, 'trick trick-' + q) : petImg(q, k === q ? 'hello' : 'idle', 1)}<b>${PETS[q].name}</b></button>`).join('')}${PET_ORDER.filter(q => !petMine().includes(q)).map(q => `<span class="sbpet sm sbq3" aria-hidden="true">${petImg(q, 'idle', 1, 'shadow')}<b>?</b></span>`).join('')}</div>${on && petTrickOn() ? `<p class="s pettrick" id="pettrick" role="status">${esc(PET_TRICK[k] || '')}</p>` : ''}${on ? petWearRow() : ''}${on ? `<div class="row" style="margin-top:10px;gap:8px"><button class="btn sm" data-a="petstill" aria-pressed="${!!db.pet.still}">${db.pet.still ? `Let ${PETS[k].name} move` : `Hold ${PETS[k].name} still`}</button><button class="btn sm" data-a="petoff">Turn ${PETS[k].name} off</button></div>` : ''}${typeof petKnowRow === 'function' ? petKnowRow() : ''}${typeof prRow === 'function' ? prRow() : ''}</section>`;
+  return `<section class="pfbuddy" aria-labelledby="buddyh" style="padding:18px 0;border-top:1px solid var(--line)"><h2 id="buddyh" style="margin:0 0 4px">Your buddy</h2><p class="s m" style="margin:0 0 10px">${on ? `${PETS[k].name}, ${PETS[k].what}, sits where the ? was. Tap it to find things, see the tour again, or get help with a page.` : 'No buddy. The ? in the corner does the same things.'}</p><div class="row sbpets" role="group" aria-label="Pick a buddy">${petMine().map(q => `<button class="sbpet sm" data-a="petpick" data-v="${q}" aria-pressed="${k === q}" aria-label="${PETS[q].name}, ${PETS[q].what}">${k === q && petTrickOn() ? petImg(q, 'cheer', 1, 'trick trick-' + q) : petImg(q, k === q ? 'hello' : 'idle', 1)}<b>${PETS[q].name}</b></button>`).join('')}${PET_ORDER.filter(q => !petMine().includes(q)).map(q => `<span class="sbpet sm sbq3" aria-hidden="true">${petImg(q, 'idle', 1, 'shadow')}<b>?</b></span>`).join('')}<button class="sbpet sm sbnone" data-a="petoff" aria-pressed="${!on}" aria-label="No one, no buddy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 18 18 6"/></svg><b>No one</b></button></div>${on && petTrickOn() ? `<p class="s pettrick" id="pettrick" role="status">${esc(PET_TRICK[k] || '')}</p>` : ''}${on ? petWearRow() : ''}${on ? `<div class="row" style="margin-top:10px;gap:8px"><button class="btn sm" data-a="petstill" aria-pressed="${!!db.pet.still}">${db.pet.still ? `Let ${PETS[k].name} move` : `Hold ${PETS[k].name} still`}</button></div>` : ''}${typeof petKnowRow === 'function' ? petKnowRow() : ''}${typeof prRow === 'function' ? prRow() : ''}</section>`;
 }
 
 // ---------- the loading pet (pets brief 11a, teardown 8.13): on a wait that can pass a second the buddy walks a thin line

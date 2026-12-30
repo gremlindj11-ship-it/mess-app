@@ -13,7 +13,7 @@ const lsOn = () => !isPhone() && db.storyOne !== true;
 const lsAt = () => { const n = pageAt(); return ui.ls && ui.ls.n === n ? ui.ls.p : 'idea'; };
 const lsParts = () => [...document.querySelectorAll('.lps .lplist .lpi')].map(b => b.dataset.v);
 // What a block at the end of the page belongs to: links out of this topic, or the student's own things on it.
-const lsKind = (e) => e.matches('.prow') || /^(Also|Drugs|Used in|Related|Read more|Official source|Comes up)/.test((e.querySelector('h3,p') || e).textContent.trim()) ? 'links' : 'mine';
+const lsKind = (e) => e.matches('.prow') || /^(Goes with|Also|Drugs|Used in|Related|Read more|Official source|Comes up)/.test((e.querySelector('h3,p') || e).textContent.trim()) ? 'links' : 'mine';
 function lsLay() {
   const pg = document.querySelector('#app .tpage'), story = pg && pg.querySelector('.sgrid .story'), n = pageAt(); if (!story || isPhone() || !storyGet(n)) return;
   const srd = story.querySelector('.srd'), one = (t, on, ic) => `<button class="ib rdignore" data-a="lsone" aria-label="${t}" title="${t}">${lpIc(ic)}</button>`;
@@ -26,7 +26,8 @@ function lsLay() {
   // ---- what follows it, and what sits above it
   for (const e of [...col.children]) { if (e === story) continue; if (e.matches('.tafter')) { for (const x of [...e.children]) mark(x, lsKind(x)); } else mark(e, ui.tform ? 'mine' : 'links'); }
   const crumb = pg.querySelector(':scope>.pcrumb, :scope>[data-a="practiceback"]'), h1 = pg.querySelector('h1'), sub = (h1.closest('.thead') || h1).nextElementSibling, thead = h1.closest('.thead');
-  for (const e of [...pg.children].filter(e => ![crumb, h1, thead, sub, grid].includes(e)).reverse()) { mark(e, 'idea'); story.prepend(e); }
+  const yo = typeof yoCol === 'function' && yoCol(n) && pg.querySelector(':scope>.yours[data-on]'); // their own things: a column where there is room, else above the big idea (yours.js)
+  for (const e of [...pg.children].filter(e => ![crumb, h1, thead, sub, grid, yo].includes(e)).reverse()) { mark(e, 'idea'); story.prepend(e); }
   if (srd) srd.insertAdjacentHTML('beforeend', one('Read it as one page', false, 'one'));
   // ---- the header
   const head = document.createElement('header'), left = document.createElement('div'), acts = document.createElement('div'); head.className = 'lphead'; acts.className = 'lpacts';
@@ -36,22 +37,23 @@ function lsLay() {
   const s = storySteps(storyGet(n)), num = (p) => [...pg.querySelectorAll(`[data-lsp="${p}"]`)], has = (p) => num(p).some(e => e.childNodes.length), item = (p, t, ic, html = '') => `<button class="lpi" data-a="lspart" data-v="${p}">${ic}<span class="lpt">${esc(t)}</span>${html}</button>`;
   const mine = num('mine').reduce((a, e) => a + [...e.querySelectorAll('h3 .m')].reduce((c, x) => c + (+x.textContent || 0), 0), 0);
   const list = document.createElement('nav'); list.className = 'lplist'; list.setAttribute('aria-label', 'Parts of this topic'); list.dataset.keep = 'lslist';
-  list.innerHTML = item('idea', 'The big idea', lpIc('idea')) + s.map((x, i) => item(i, x.h, `<span class="lsn">${i + 1}</span>`, stepMark(n, i))).join('') + (has('end') ? item('end', 'Remember', lpIc('end')) : '') + '<hr>' + [['ask', 'Ask about it', 'ask'], ['mine', 'Cards and questions', 'mine'], ['links', 'Goes with it', 'links'], ['src', 'Sources', 'src']].filter(x => has(x[0])).map(([p, t, ic]) => item(p, t, lpIc(ic), p === 'mine' && mine ? `<span class="tct">${mine}</span>` : '')).join('');
+  list.innerHTML = item('idea', 'The big idea', lpIc('idea')) + s.map((x, i) => item(i, x.h, `<span class="lsn">${i + 1}</span>`, stepMark(n, i))).join('') + (has('end') ? item('end', 'Remember', lpIc('end')) : '') + '<hr>' + [['ask', 'Ask about it', 'ask'], ['mine', typeof yoBox !== 'function' ? 'Cards and questions' : libFor(n).length ? 'Anki and questions' : 'Questions', 'mine'], ['links', 'Goes with it', 'links'], ['src', 'Sources', 'src']].filter(x => has(x[0])).map(([p, t, ic]) => item(p, t, lpIc(ic), p === 'mine' && mine ? `<span class="tct">${mine}</span>` : '')).join('');
   // ---- the open part: a step's table and diagram beside it, then your note on it
   for (const e of steps) { const b = document.createElement('div'); b.className = 'lsb'; const wide = e.querySelector('.stable tr') && e.querySelector('.stable tr').children.length > (innerWidth < 1180 ? 2 : 3); for (const x of e.querySelectorAll(':scope>.sflow,:scope>.stable')) if (!wide || x.matches('.sflow')) b.append(x); e.querySelector('h2').after(b); }
   const pane = document.createElement('div'); pane.className = 'lppane'; pane.append(...col.childNodes);
   const bar = document.createElement('div'); bar.className = 'lsbar'; bar.innerHTML = `<p class="s m">${story.querySelector('#sfp-chk') ? STORY_CHECKED : ''}</p><button class="lpshut" data-a="lsstep" data-v="-1" aria-label="Back one part" title="Back">${lpIc('back')}</button><button class="btn" data-a="lsstep" data-v="1">Next ${lpIc('go')}</button>`;
   const right = document.createElement('div'); right.className = 'lsright'; right.append(pane, bar); const two = document.createElement('div'); two.className = 'lptwo'; two.append(list, right); const note = side && side.querySelector('#ssnote'); if (note) note.remove();
+  if (yo) { const c = document.createElement('div'), s = document.createElement('div'); c.className = 'lsyo'; c.dataset.keep = 'lsyo'; s.className = 'lsyon'; c.append(yo, s); two.append(c); } pg.classList.toggle('lsy', !!yo);
   pg.replaceChildren(head, two); pg.classList.add('lpg', 'lps'); if (note) pg.lsNote = note;
   lsPaint(); if (focus && focus !== document.body && focus.isConnected && document.activeElement !== focus) try { focus.focus({ preventScroll: true }); } catch (e) { }
 }
 // Shows the open part. Nothing is redrawn, so a fold, a half-typed note or a test on another step stays as it was.
 function lsPaint() {
-  const pg = document.querySelector('.lps'); if (!pg) return; const l = lsParts(), n = pageAt(); let p = String(lsAt()); if (!l.includes(p)) p = 'idea'; const k = /^\d+$/.test(p) ? +p : -1, pane = pg.querySelector('.lppane');
+  const pg = document.querySelector('.lps'); if (!pg) return; const l = lsParts(), n = pageAt(); let p = String(lsAt()); if (!l.includes(p)) p = 'idea'; const k = /^\d+$/.test(p) ? +p : -1, pane = pg.querySelector('.lppane'), slot = pg.querySelector('.lsyon'); if (slot) slot.hidden = k < 0;
   for (const e of pg.querySelectorAll('[data-lsp]')) e.classList.toggle('lsoff', e.dataset.lsp !== p);
   for (const b of pg.querySelectorAll('.lplist .lpi')) { const on = b.dataset.v === p; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
   pane.dataset.keep = 'ls' + n + p; const at = l.indexOf(p), nx = pg.querySelector('.lsbar .btn'), bk = pg.querySelector('.lsbar .lpshut'), last = !/^(idea|\d+)$/.test(p) || !/^(end|\d+)$/.test(l[at + 1] || ''); nx.hidden = last; bk.disabled = at < 1;
-  if (k >= 0) { const note = pg.lsNote || pg.querySelector('#ssnote'), b = pg.querySelector('#sstep' + k + ' .lsb'); ui.side = { n, k }; if (note && b && note.parentElement !== b) { note.innerHTML = sideNoteHTML(n, k); b.append(note); } pg.lsNote = note; }
+  if (k >= 0) { const note = pg.lsNote || pg.querySelector('#ssnote'), b = slot || pg.querySelector('#sstep' + k + ' .lsb'); ui.side = { n, k }; if (note && b && (note.parentElement !== b || slot && note.dataset.at !== n + k)) { note.innerHTML = sideNoteHTML(n, k); note.dataset.at = n + k; b.append(note); } pg.lsNote = note; }
 }
 function lsShow(p, quiet) {
   const pg = document.querySelector('.lps'); if (!pg || !lsParts().includes(String(p))) return; ui.ls = { n: pageAt(), p: String(p) }; lsPaint(); const pane = pg.querySelector('.lppane'); pane.scrollTop = 0;

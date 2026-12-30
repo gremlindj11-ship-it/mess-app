@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess games: "Restore the hospital", the thread that joins the rooms (knowledge: rooms-and-story.md).
 // Each room starts a bit shabby. Every FINISHED round in a room fixes its next thing, in order.
 // Finishing is the only input: never a score, never right answers, and nothing is ever un-fixed.

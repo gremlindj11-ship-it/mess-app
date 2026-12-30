@@ -15,6 +15,7 @@ import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 import { heldRows } from './audit-holds.mjs';
 import { repeats } from './repeats.mjs';
+import { SOFT_HELP, HARD_HELP } from './help-lines.mjs';
 
 export const ROOT = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), 'utf8'), has = (p) => existsSync(new URL(p, ROOT));
@@ -69,6 +70,8 @@ export function draftOf(dir, live = LIVE) {
     const pts = s.pts.filter(p => p.short && !drop(p.short) && !bad.has(p.row) && rows(p.row)).map(p => { const c = rows(p.row); used.add(c.source_id); return { t: p.short, src: name(src(c)) }; });
     if (pts.length) out.push({ h: s.h, ...(!s.bridge || drop(s.bridge) || saysBad(s.bridge) || pts.some(p => repeats(s.bridge, p.t)) ? {} : { bridge: s.bridge }), ...(s.section ? { section: s.section } : {}), pts });
   }
+  // Rule J: when the 999 line is hidden (held, disputed, or it has a figure), the softer "serious side effect: call 111" line goes too.
+  if (!out.some(s => s.pts.some(p => HARD_HELP.test(p.t)))) { for (const s of out) s.pts = s.pts.filter(p => !SOFT_HELP.test(p.t)); for (let i = out.length - 1; i >= 0; i--) if (!out[i].pts.length) out.splice(i, 1); }
   if (out.length < 3) return { topic: st.topic, off: 'fewer than three steps left' };
   return { topic: st.topic, draft: { status: 'unchecked', written: '22 Dec 2026', ...idea, steps: out, remember: (st.remember || []).filter(t => !drop(t) && !saysBad(t)), gaps: (st.gaps || []).map(g => g.t), sources: [...used].map(id => files.get(id).credit || claims.find(c => c.source_id === id).source) } };
 }

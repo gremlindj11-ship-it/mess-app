@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/pharmacy.js · The Pharmacy room and its first level, Sums rush (psa-plan Part 3, speed track S1).
 // Loaded only when the room is opened (practice.js gameLoad), with feel.js and scenes.js.
 // - One verb: TYPE the answer, then stamp the slip. Eight sums a shift, one of each kind, fresh numbers every time.

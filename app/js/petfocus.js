@@ -47,7 +47,7 @@ function pfTick() {
 }
 // Leaving and coming back (another tab, another app, the screen off).
 // A floating note, always: toast() writes into the page's own note when there is one, and that can be scrolled out of sight.
-function pfFloat(t) { ui.note = t; let f = document.getElementById('ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000); }
+function pfFloat(t) { ui.note = t; let f = document.getElementById('ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), toastMs(t)); }
 function pfAway(gone) {
   if (!PF) { if (!gone && ui.pfMissed) { ui.pfMissed = false; if (!document.getElementById('pfbox')) pfFloat(ui.pfSay); } return; } const now = Date.now();
   if (gone) { pfTick(); if (!PF) return; /* it burnt down in that tick */ PF.away = true; PF.awayAt = now; }
@@ -101,7 +101,11 @@ const pfDesk = () => !!PF && petOn() && !ui.petAway;
 const pfDeskLabel = () => petName() + ' is studying with you, the candle is lit. Open the chat; Timer is at the top';
 const pfMini = () => '<canvas class="pfmini" aria-hidden="true"></canvas>';
 // Swap only the corner button's picture, like petCorner(): lighting or ending never redraws the page under the student.
+// One buddy at a time (Sofia, 30 Dec 2026: "why have two pets now"): while the candle's own picture is open, or the corner buddy is at its desk, the one in
+// the page's header steps out, and the corner one waits behind the open picture.
+const pfAlone = () => { const c = document.body.classList; c.toggle('pflit', pfDesk() && !ui.tour); c.toggle('pfopen', !!document.getElementById('pfbox')); };
 function pfCorner() {
+  pfAlone();
   const b = document.querySelector('.ask.askpet'); if (!b || ui.askOpen || b.classList.contains('askthis')) return; const desk = pfDesk();
   if (desk) ui.petTucked = false; b.classList.toggle('askdesk', desk); if (desk) b.classList.remove('tucked');
   const tuck = !desk && (ui.petTucked || ui.petAway);
@@ -127,11 +131,11 @@ function pfPaint(focusSel) {
 }
 function pfOpen() {
   if (!petOn() || document.getElementById('pfbox')) return; ui.askOpen = false; render();
-  const m = document.createElement('div'); m.id = 'pfbox'; m.className = 'overlay'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'pfhd'); document.body.appendChild(m);
+  const m = document.createElement('div'); m.id = 'pfbox'; m.className = 'overlay'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'pfhd'); document.body.appendChild(m); pfAlone();
   m.addEventListener('change', (e) => { if (e.target.matches('[data-pfnums]')) { pfSave({ nums: e.target.checked }); pfPaint('[data-pfnums]'); } });
   pfPaint('[data-a="pfgo"], [data-a="pfstop"]'); pfLoad(); if (!pfRoomT) pfRoomT = setInterval(pfRoomTick, 200); if (PF && !pfT) pfT = setInterval(pfTick, 500);
 }
-function pfClose() { const m = document.getElementById('pfbox'); if (!m) return; m.remove(); const b = askEl(); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } }
+function pfClose() { const m = document.getElementById('pfbox'); if (!m) return; m.remove(); pfAlone(); const b = askEl(); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } }
 document.addEventListener('keydown', (e) => {
   const m = document.getElementById('pfbox'); if (!m) return;
   if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); pfClose(); return; }
@@ -149,4 +153,4 @@ Object.assign(act, {
 
 // After each redraw the corner button is new: paint the desk into it. Called from boot.js's render chain, which is the
 // one that survives (boot.js rebuilds render from renderBase, so a wrapper made here would be dropped).
-function pfAfterRender() { if (PF) pfDraw(); if (document.getElementById('pfmore')) pfLoad().then(pfMore); }
+function pfAfterRender() { pfAlone(); if (PF) pfDraw(); if (document.getElementById('pfmore')) pfLoad().then(pfMore); }

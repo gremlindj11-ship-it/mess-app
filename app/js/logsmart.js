@@ -103,7 +103,7 @@ function ownWords() {
   const sig = db.cases.length + ':' + (db.cases[0] ? db.cases[0].id : ''); if (LOWN && LOWN.sig === sig) return LOWN;
   const next = new Map(), words = new Map(), lines = new Map(), up = (m, k) => m.set(k, (m.get(k) || 0) + 1);
   db.cases.slice(0, 200).forEach(c => {
-    if (!c || flagOf(c)) return; if (typeof c.title === 'string' && c.kind && c.title.length <= 40 && !/\d/.test(c.title)) up(lines, c.title);
+    if (!c || caseWho(c).length) return; if (typeof c.title === 'string' && c.kind && c.title.length <= 40 && !/\d/.test(c.title)) up(lines, c.title);
     String(caseText(c)).split(/[.!?;:\n,]+/).forEach(s => { const w = s.trim().split(/\s+/); if (/\b(Dr|Prof|Sister|Nurse) [A-Z]/.test(s)) return; w.forEach((x, i) => { const fit = (y) => /^[a-z][a-z'-]*$/.test(y); if (x.length > 4 && fit(x)) up(words, x); if (i && w[i + 1] && fit(x) && fit(w[i + 1])) up(next, w[i - 1].toLowerCase() + '\u0001' + x + ' ' + w[i + 1]); }); });
   });
   const twice = (m) => [...m].filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).map(x => x[0]); return LOWN = { sig, next: twice(next).map(x => x.split('\u0001')), words: twice(words), lines: twice(lines) };

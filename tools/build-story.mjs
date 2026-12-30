@@ -47,6 +47,7 @@ import { rowsFile, sourceFor, byId, maySecond, mayWrite } from './rights.mjs';
 // The two story readers every story needs: the same two seats as every claim, gemini and qwen, or a stand-in for one (tools/checkers.mjs)
 import { seat, emptySeats, blocked } from './checkers.mjs';
 import { heldRows, mustKnow } from './audit-holds.mjs';
+import { ukUnchecked, ukKeptOpen, repeatsRow } from './uk-check.mjs';
 import { takeawayState } from './takeaway.mjs';
 import { repeats } from './repeats.mjs';
 import { spawnSync } from 'node:child_process';
@@ -166,7 +167,7 @@ function build(dir) {
       else { const od = join(dir, '..', m[1]); if (!existsSync(join(od, 'consensus.csv'))) { E(`${w}: hook topic ${m[1]} has no consensus.csv`); return; }
         const oc = objs(join(od, rowsFile(od) || 'statements.csv'))[r - 2], os = new Map(objs(join(od, 'consensus.csv')).map(x => [Number(x.row), x.status])).get(r);
         if (!oc || os !== 'agreed') { E(`${w}: hook ${p.hook} is not an agreed row (${os || 'missing'})`); return; }
-        items.push({ kind: 'what one point hooks onto (another topic)', summary: `${full} This hooks onto: ${sentence(oc)}`, claims: [{ claim: full, guideline_quote: c.source_quote }, { claim: sentence(oc), guideline_quote: oc.source_quote }] }); out = { k: 'l', hook: sentence(oc), at: [{ n: topicName(od, m[1]), row: r }] }; } }
+        items.push({ kind: 'what one point hooks onto (another topic)', summary: `${full} This hooks onto: ${sentence(oc)}`, claims: [{ claim: full, guideline_quote: c.source_quote }, { claim: sentence(oc), guideline_quote: oc.source_quote }] }); out = { k: 'l', hook: sentence(oc), at: [{ n: topicName(od, m[1]), row: r }], ...(ukUnchecked(od, objs(join(od, rowsFile(od) || 'statements.csv'))).has(r) ? { uk: 0 } : {}) }; } }
     if (p.learn === 'memorise') { out = { k: 'm' }; const tr = tricks.find(t => (t.rows || []).includes(p.row));
       if (tr && trickAgreed(tr)) { const words = Array.isArray(tr.words) ? tr.words : [], text = [full, p.short || ''].join(' ');
         if (!words.length) E(`${w}: trick ${tr.id} has passed its checks but has no "words" (the exact words in the point it is about)`);
@@ -174,7 +175,11 @@ function build(dir) {
     if (p.learn === 'memorise' && (c.mechanism_why || '').trim()) E(`${w}: tagged memorise, but the row has a mechanism_why. It has a reason: teach it (understand)`);
     if (p.learn !== 'understand' && p.why_rows) E(`${w}: why_rows only goes with "understand"`);
     if (p.learn !== 'link' && p.hook) E(`${w}: hook only goes with "link"`); return out; };
-  const point = (p, where, main) => {
+  // "UK practice not checked yet" (tools/uk-check.mjs): a point, table, flow or line resting on such a row carries uk: 0.
+  const UKO = open ? ukKeptOpen(dir, claims) : new Set(), UKX = open ? ukUnchecked(dir, claims) : new Set(), ukx = (rows) => (rows || []).some(r => UKX.has(Number(r))), ukMark = (r) => r === null || r === undefined ? r : typeof r === 'string' ? { t: r, uk: 0 } : { ...r, uk: 0 };
+  const point = (p, where, main) => { const r = point0(p, where, main); if (r && typeof r === 'object' && r.learn && (r.learn.at || []).some(a => a.n === st.topic && UKX.has(a.row))) r.learn = { ...r.learn, uk: 0 }; return r && UKX.has(p.row) ? ukMark(r) : r && UKO.has(Number(p.row)) ? (typeof r === 'string' ? { t: r, uk: 'open' } : { ...r, uk: 'open' }) : r; };
+  // A kept-open row (keep_open in uk-not-checked.csv) stays on the page; uk: "open" lets the app put "UK practice not checked yet" beside it. Points only, never a closing line.
+  const point0 = (p, where, main) => {
     const c = claim(p.row, where); if (!c) return null; used.add(p.row);
     const full = sentence(c), tag = ` [${tagOf(p.row, c)}]`, n = nums(full + ' ' + c.source_quote), s = strengths(full);
     const summary = (text, what) => { for (const x of nums(text)) if (!n.has(x)) E(`${where}, row ${p.row}: the ${what} has the number ${x}, which is not in the claim`); for (const x of strengths(text)) if (!s.has(x)) E(`${where}, row ${p.row}: the ${what} says "${x}" but the claim does not. Keep the claim's strength`); if (s.has('should not') && s.size === 1 && !/\bnot\b/i.test(text)) E(`${where}, row ${p.row}: the claim says "should not" and the ${what} has lost the "not"`); };
@@ -217,6 +222,9 @@ function build(dir) {
     if (s.read_more !== undefined) { const rm = Array.isArray(s.read_more) ? s.read_more : [];
       if (!rm.length || rm.length > 3 || rm.some(x => !x || !x.t || !/^https:\/\//.test(x.url || ''))) E(`${where}: "read_more" needs 1 to 3 links, each with "t" and an https "url"`);
       else { const bad = rm.filter(x => !sourceFor({ url: x.url })); if (bad.length) E(`${where}: read more link ${bad[0].url} is not a source in content/rights.json`); else o.read_more = rm.map(x => ({ t: x.t, url: x.url })); } }
+    if (o.table && ukx(s.table.claims)) o.table.uk = 0; if (o.flow && ukx(s.flow.claims)) o.flow.uk = 0;
+    // a linking line is marked when it mostly repeats an unchecked row of the two steps it joins
+    if (o.bridge && [...new Set([k ? st.steps[k - 1] : {}, s].flatMap(x => [...(x.pts || []), ...(x.more || [])].map(p => p && p.row)))].some(r => UKX.has(r) && claims[r - 2] && repeatsRow(o.bridge, sentence(claims[r - 2]), 0.6))) o.bridge_uk = 0;
     return o; });
   if (!visuals) L('no table or diagram. If the plan (question 7) names one, build it');
   if (Array.isArray(st.moves)) for (const m of st.moves) { const k = (m && m.step) - 1, y = st.steps[k], what = `move "${m && m.move}"`, M = y && HELD_VIS.get(y)?.has(['tell apart', 'threshold ladder'].includes(m && m.move) ? 'table' : 'flow') ? L : E;
@@ -237,9 +245,9 @@ function build(dir) {
   if (st.explain && !st.predict) L('"explain" without "predict": the app only makes the week-later card when a story has a guess-first question');
   if (st.predict) { const p = st.predict, ok = p.q && Array.isArray(p.opts) && p.opts.length >= 2 && p.opts.length <= 4 && Number.isInteger(p.a) && p.opts[p.a] && Number.isInteger(p.step) && steps[p.step] && Array.isArray(p.rows) && p.rows.length;
     if (!ok) E('"predict" needs "q", 2 to 4 "opts", "a" (the right option\'s index), "step" (where the story answers it) and "rows"');
-    else { cellCheck([p.opts[p.a], p.why || ''], p.rows, 'the guess-first answer'); item('the guess-first question and its right answer', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim(), p.rows); story_extra.predict = { q: p.q, opts: p.opts, a: p.a, step: p.step, ...(p.why ? { why: p.why } : {}), rows: p.rows }; } }
+    else { cellCheck([p.opts[p.a], p.why || ''], p.rows, 'the guess-first answer'); item('the guess-first question and its right answer', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim(), p.rows); story_extra.predict = { q: p.q, opts: p.opts, a: p.a, step: p.step, ...(p.why ? { why: p.why } : {}), rows: p.rows, ...(ukx(p.rows) ? { uk: 0 } : {}) }; } }
   if (st.explain) { const e = st.explain; if (!e.q || !Array.isArray(e.check) || e.check.length < 2 || e.check.length > 4 || !Array.isArray(e.rows) || !e.rows.length) E('"explain" needs "q", 2 to 4 "check" lines and "rows"');
-    else { cellCheck(e.check, e.rows, 'the explain checklist'); item('the explain-later question and the points a good answer covers', `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows); story_extra.explain = { q: e.q, check: e.check, rows: e.rows }; } }
+    else { cellCheck(e.check, e.rows, 'the explain checklist'); item('the explain-later question and the points a good answer covers', `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows); story_extra.explain = { q: e.q, check: e.check, rows: e.rows, ...(ukx(e.rows) ? { uk: 0 } : {}) }; } }
   const mainRows = st.steps.flatMap(s => (s.pts || []).map(p => p.row)).filter(r => claims[r - 2]);
   if (st.idea) item('the big idea of the whole story', st.idea, st.idea_rows || []);
   (st.remember || []).forEach((r, i) => item('one of the closing lines to remember', r, (st.remember_rows || [])[i] || mainRows));
@@ -253,7 +261,19 @@ function build(dir) {
   const status = (open
     ? `Written by AI from ${st.from}. Every point comes from a statement that at least two independent AI models checked against its source's own words; short versions, tables and diagrams are Mess's own summaries of those statements. It has not been checked against a clinical guideline. ${st.covers} ${st.not_covered}`
     : `Written by AI from ${st.from}. Every point comes from a claim that at least two independent AI models checked against the guideline text; short versions, tables and diagrams are Mess's own summaries of those claims. ${st.covers} ${st.not_covered}`).replace(/\s+/g, ' ').trim();
-  const story = { shape: st.shape, status, idea: st.idea, steps, remember: st.remember, ...story_extra };
+  // The closing lines and the big idea: marked by the rows they name, or, where a closing line names none, when it mostly repeats an unchecked row the story uses.
+  const ukUsed = [...new Set([...used, ...(st.idea_rows || []), ...(st.remember_rows || []).flat(), ...st.steps.flatMap(s => [...(s.pts || []), ...(s.more || [])].flatMap(p => (p && p.why_rows) || []))].map(Number))].filter(r => UKX.has(r) && claims[r - 2]), says = (text, share) => ukUsed.some(r => repeatsRow(String(text || '').replace(/\s*\[[^\]]*\]\s*$/, ''), sentence(claims[r - 2]), share)), remember = (st.remember || []).map((t, i) => { const rs = (st.remember_rows || [])[i] || []; return ukx(rs) || says(t, rs.length ? 0.75 : 0.6) || (!rs.length && ukUsed.length) ? { t, uk: 0 } : t; }); // a closing line that names no rows, in a story with a waiting row, can't be shown to rest on checked rows: it waits too
+  // Anything else that mostly repeats an unchecked row is marked too, whatever rows it names: when unsure, hide (Sofia's card, 29 Dec 2026).
+  for (const o of steps) { if (o.table && o.table.uk !== 0 && [o.table.rule, ...o.table.rows.flat()].some(x => says(x))) o.table.uk = 0;
+    if (o.flow && o.flow.uk !== 0 && o.flow.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then])]).some(x => says(x))) o.flow.uk = 0;
+    for (const x of [...(o.pts || []), ...(o.more || [])]) if (x && typeof x === 'object' && x.learn && x.learn.uk !== 0 && (says(x.learn.why) || says(x.learn.hook))) x.learn = { ...x.learn, uk: 0 }; }
+  for (const k of ['predict', 'explain']) { const x = story_extra[k]; if (x && x.uk !== 0 && (k === 'predict' ? [x.opts[x.a], x.why] : x.check).some(y => says(y))) x.uk = 0; }
+  const story = { shape: st.shape, status, idea: st.idea, ...(ukx(st.idea_rows) || says(st.idea) ? { idea_uk: 0 } : {}), steps, remember, ...story_extra };
+  // An unchecked row's words must not show openly anywhere else in the same story: the big idea, a closing or linking line, a table, a flow,
+  // the guess-first answer, the explain list, or another point's reason or hook. (A point's own text is tied to its own row, so it is marked exactly.)
+  { const openText = [story.idea_uk === 0 ? '' : story.idea, ...remember.filter(x => typeof x === 'string'), ...steps.flatMap(o => [o.bridge_uk === 0 ? '' : o.bridge, ...[...(o.pts || []), ...(o.more || [])].filter(x => x && typeof x === 'object').flatMap(x => [x.uk === 0 ? '' : x.why, x.learn && x.learn.uk !== 0 ? x.learn.why : '', x.learn && x.learn.uk !== 0 ? x.learn.hook : '']), ...(o.table && o.table.uk !== 0 ? [o.table.rule, ...o.table.rows.map(r => r.join(' '))] : []), ...(o.flow && o.flow.uk !== 0 ? o.flow.steps.map(x => x.t || [x.ask, ...x.paths.flatMap(p => [p.if, p.then])].join(' ')) : [])]),
+      ...(story.predict && story.predict.uk !== 0 ? [[story.predict.opts[story.predict.a], story.predict.why].join(' ')] : []), ...(story.explain && story.explain.uk !== 0 ? story.explain.check : [])].filter(Boolean);
+    for (const r of ukUsed) { const full = sentence(claims[r - 2]), hit = openText.find(t => repeatsRow(String(t).replace(/\s*\[[^\]]*\]\s*$/, ''), full)); if (hit) E(`row ${r} is not checked against UK practice, but its words show openly elsewhere in the story: "${String(hit).slice(0, 80)}". Name the row there (remember_rows, idea_rows, rows, claims) or reword the line`); } }
   if (open) {
     // Every source a point rests on, with the credit its licence asks for (CC BY and the Open Government Licence both do).
     const rowsUsed = new Set([...used, ...(st.idea_rows || []), ...(st.remember_rows || []).flat()].map(Number));
@@ -280,15 +300,15 @@ function build(dir) {
 // One entry in stories.js, in the house style: a point a line, single quotes.
 const q = (s) => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r/g, '\\r').replace(/\n/g, '\\n').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + "'";
 const at = (a) => a && a.length ? `, at: [${a.map(x => `{ n: ${q(x.n)}, row: ${x.row} }`).join(', ')}]` : '';
-const lq = (l) => `{ k: ${q(l.k)}${l.why ? `, why: ${q(l.why)}` : ''}${l.hook ? `, hook: ${q(l.hook)}` : ''}${at(l.at)}${l.trick ? `, trick: { text: ${q(l.trick.text)}, words: [${l.trick.words.map(q).join(', ')}] }` : ''} }`;
-const pt = (p) => typeof p === 'string' ? q(p) : `{ t: ${q(p.t)}${p.full ? `, full: ${q(p.full)}` : ''}${p.why ? `, why: ${q(p.why)}` : ''}${p.learn ? `, learn: ${lq(p.learn)}` : ''}${p.r ? `, r: ${p.r}` : ''} }`;
-const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)}${t.rule ? `, rule: ${q(t.rule)}` : ''} }`;
-const fl = (f) => `{ cap: ${q(f.cap)}, steps: [\n          ${f.steps.map(x => x.t ? `{ t: ${q(x.t)} }` : `{ ask: ${q(x.ask)}, paths: [${x.paths.map(p => `{ if: ${q(p.if)}${p.then ? `, then: ${q(p.then)}` : ''} }`).join(', ')}] }`).join(',\n          ')}], src: ${q(f.src)} }`;
-export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)\n  ${q(topic)}: {\n    shape: ${q(s.shape)},\n    status: ${q(s.status)},\n    idea: ${q(s.idea)},\n    steps: [\n` +
-  s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''}${st.read_more ? `,\n        read_more: [${st.read_more.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(', ')}]` : ''} }`).join(',\n') +
-  `\n    ],\n    remember: [\n      ${s.remember.map(q).join(',\n      ')}\n    ]` +
-  (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''} }` : '') +
-  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''} }` : '') +
+const lq = (l) => `{ k: ${q(l.k)}${l.why ? `, why: ${q(l.why)}` : ''}${l.hook ? `, hook: ${q(l.hook)}` : ''}${at(l.at)}${l.trick ? `, trick: { text: ${q(l.trick.text)}, words: [${l.trick.words.map(q).join(', ')}] }` : ''}${l.uk === 0 ? ', uk: 0' : ''} }`;
+const pt = (p) => typeof p === 'string' ? q(p) : `{ t: ${q(p.t)}${p.full ? `, full: ${q(p.full)}` : ''}${p.why ? `, why: ${q(p.why)}` : ''}${p.learn ? `, learn: ${lq(p.learn)}` : ''}${p.r ? `, r: ${p.r}` : ''}${p.uk === 0 ? ', uk: 0' : p.uk === 'open' ? ', uk: "open"' : ''} }`;
+const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)}${t.rule ? `, rule: ${q(t.rule)}` : ''}${t.uk === 0 ? ', uk: 0' : ''} }`;
+const fl = (f) => `{ cap: ${q(f.cap)}, steps: [\n          ${f.steps.map(x => x.t ? `{ t: ${q(x.t)} }` : `{ ask: ${q(x.ask)}, paths: [${x.paths.map(p => `{ if: ${q(p.if)}${p.then ? `, then: ${q(p.then)}` : ''} }`).join(', ')}] }`).join(',\n          ')}], src: ${q(f.src)}${f.uk === 0 ? ', uk: 0' : ''} }`;
+export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)\n  ${q(topic)}: {\n    shape: ${q(s.shape)},\n    status: ${q(s.status)},\n    idea: ${q(s.idea)},${s.idea_uk === 0 ? '\n    idea_uk: 0,' : ''}\n    steps: [\n` +
+  s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''}${st.bridge_uk === 0 ? ' bridge_uk: 0,' : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''}${st.read_more ? `,\n        read_more: [${st.read_more.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(', ')}]` : ''} }`).join(',\n') +
+  `\n    ],\n    remember: [\n      ${s.remember.map(r => typeof r === 'string' ? q(r) : `{ t: ${q(r.t)}, uk: 0 }`).join(',\n      ')}\n    ]` +
+  (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''}${s.predict.uk === 0 ? ', uk: 0' : ''} }` : '') +
+  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''}${s.explain.uk === 0 ? ', uk: 0' : ''} }` : '') +
   (s.sources ? `,\n    sources: [\n      ${s.sources.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(',\n      ')}\n    ]` : '') +
   (s.must ? `,\n    must: [${s.must.map(q).join(', ')}]` : '') +
   (s.gaps ? `,\n    gaps: [\n      ${s.gaps.map(x => `{ t: ${q(x.t)}${x.url ? `, url: ${q(x.url)}` : ''} }`).join(',\n      ')}\n    ]` : '') +

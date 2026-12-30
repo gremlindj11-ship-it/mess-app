@@ -282,7 +282,8 @@ const ITEMS = {
       "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
      }
     ],
-    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
+    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing.",
+    "uk": 0
    },
    {
     "id": "acs-sba-chronic",
@@ -327,7 +328,8 @@ const ITEMS = {
       "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
      }
     ],
-    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
+    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute.",
+    "uk": 0
    },
    {
     "id": "acs-sba-scad",
@@ -383,7 +385,8 @@ const ITEMS = {
       "why": "These treat coronary spasm, not a dissection."
      }
     ],
-    "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+    "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous.",
+    "uk": 0
    },
    {
     "id": "acs-sba-spasm",
@@ -438,110 +441,8 @@ const ITEMS = {
       "why": "This helps people who smoke to stop; it does not treat coronary spasm."
      }
     ],
-    "idea": "Coronary vasospasm is treated with calcium-channel blockers and nitrates, unlike atherothrombotic acute coronary syndrome."
-   },
-   {
-    "id": "acs-sba-antiplatelet",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How is blood flow restored?",
-    "stem": "A 59-year-old man has just had a stent placed for a non-ST-elevation myocardial infarction. He has no history of bleeding or stroke, takes no anticoagulant and has no drug intolerances.",
-    "task": "Which antiplatelet treatment is the usual default?",
-    "options": [
-     {
-      "t": "Aspirin and clopidogrel",
-      "role": "elsewhere",
-      "rows": [
-       64
-      ],
-      "why": "Clopidogrel is reserved for intolerance or where prasugrel or ticagrelor is unsuitable."
-     },
-     {
-      "t": "Aspirin alone",
-      "role": "do not",
-      "rows": [
-       64
-      ],
-      "why": "The default after a stent for acute coronary syndrome is aspirin plus a potent P2Y12 inhibitor."
-     },
-     {
-      "t": "Clopidogrel alone",
-      "role": "do not",
-      "rows": [
-       64
-      ],
-      "why": "The default is two antiplatelets, and clopidogrel is reserved for when potent agents are unsuitable."
-     },
-     {
-      "t": "Prasugrel and ticagrelor",
-      "role": "do not",
-      "rows": [
-       64
-      ],
-      "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
-     },
-     {
-      "t": "Aspirin and prasugrel",
-      "role": "key",
-      "rows": [
-       64
-      ]
-     }
-    ],
-    "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
-   },
-   {
-    "id": "acs-sba-ppi",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "How is blood flow restored?",
-    "stem": "A 78-year-old woman is going home after a stent for a myocardial infarction. She takes aspirin and ticagrelor. She has had a bleeding gastric ulcer in the past and has mild anaemia.",
-    "task": "What is the most appropriate step to reduce her risk of gastrointestinal bleeding?",
-    "options": [
-     {
-      "t": "Stop both antiplatelet drugs",
-      "role": "do not",
-      "rows": [
-       64,
-       67
-      ],
-      "why": "Aspirin plus a P2Y12 inhibitor is the default after a stent; a proton-pump inhibitor is recommended alongside it."
-     },
-     {
-      "t": "Wait and treat only if she bleeds",
-      "role": "do not",
-      "rows": [
-       67
-      ],
-      "why": "Her ulcer history, anaemia and age mark high risk, so co-therapy is recommended now."
-     },
-     {
-      "t": "Prescribe a calcium-channel blocker",
-      "role": "elsewhere",
-      "rows": [
-       58,
-       67
-      ],
-      "why": "This treats coronary spasm and does not protect against gastrointestinal bleeding."
-     },
-     {
-      "t": "Prescribe a proton-pump inhibitor",
-      "role": "key",
-      "rows": [
-       67
-      ]
-     },
-     {
-      "t": "Swap aspirin for prasugrel",
-      "role": "do not",
-      "rows": [
-       64,
-       67
-      ],
-      "why": "This pairs two P2Y12 inhibitors; one is combined with aspirin, with a proton-pump inhibitor added."
-     }
-    ],
-    "idea": "People on dual antiplatelet therapy at high risk of gastrointestinal bleeding should have a proton-pump inhibitor."
+    "idea": "Coronary vasospasm is treated with calcium-channel blockers and nitrates, unlike atherothrombotic acute coronary syndrome.",
+    "uk": 0
    },
    {
     "id": "acs-sba-multivessel",
@@ -593,113 +494,8 @@ const ITEMS = {
       "why": "Staged treatment is supported in most patients, especially with heart-failure symptoms."
      }
     ],
-    "idea": "In STEMI with multivessel disease, treat the culprit acutely and stage the other lesions before discharge."
-   },
-   {
-    "id": "acs-sba-shock",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How is blood flow restored?",
-    "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
-    "task": "What is the central part of her treatment?",
-    "options": [
-     {
-      "t": "Prompt revascularisation",
-      "role": "key",
-      "rows": [
-       76
-      ]
-     },
-     {
-      "t": "Revascularisation once shock settles",
-      "role": "do not",
-      "rows": [
-       76
-      ],
-      "why": "Prompt revascularisation is central in cardiogenic shock due to infarction, so it should not wait."
-     },
-     {
-      "t": "CT coronary angiography",
-      "role": "elsewhere",
-      "rows": [
-       60,
-       76
-      ],
-      "why": "This is for suspected acute coronary syndrome when the diagnosis is still uncertain; hers is established."
-     },
-     {
-      "t": "Early cardiac rehabilitation",
-      "role": "elsewhere",
-      "rows": [
-       72,
-       76
-      ],
-      "why": "This is a high-value part of secondary prevention after recovery, not a treatment for shock."
-     },
-     {
-      "t": "Conservative management",
-      "role": "elsewhere",
-      "rows": [
-       55,
-       76
-      ],
-      "why": "This suits a stable patient with spontaneous coronary artery dissection, not infarction with shock."
-     }
-    ],
-    "idea": "In cardiogenic shock from acute MI, recognise low flow early and revascularise promptly."
-   },
-   {
-    "id": "acs-sba-ctca",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Is a raised troponin enough?",
-    "stem": "A 45-year-old woman has had an episode of chest pain. Her ECG and serial troponins have not settled whether this is an acute coronary syndrome. She is now pain-free and stable, and her pre-test probability of coronary disease is low to intermediate.",
-    "task": "Which investigation is most appropriate next?",
-    "options": [
-     {
-      "t": "Echocardiography",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       60
-      ],
-      "why": "This checks for heart damage after a heart attack; it does not show whether her arteries are obstructed."
-     },
-     {
-      "t": "CT coronary angiography",
-      "role": "key",
-      "rows": [
-       60
-      ]
-     },
-     {
-      "t": "A single further troponin",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       60
-      ],
-      "why": "Troponin levels cannot accurately tell the causes of myocardial injury apart, and serial tests have already left doubt."
-     },
-     {
-      "t": "Invasive coronary angiography",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       60
-      ],
-      "why": "This finds and may treat a blockage after a heart attack is shown; CT can rapidly rule out obstructive disease at her level of risk."
-     },
-     {
-      "t": "No further investigation",
-      "role": "do not",
-      "rows": [
-       60
-      ],
-      "why": "CT coronary angiography is recommended when the diagnosis stays uncertain after biomarkers and ECG."
-     }
-    ],
-    "idea": "When ACS remains uncertain after ECG and troponin, CT coronary angiography can rapidly rule out obstructive disease."
+    "idea": "In STEMI with multivessel disease, treat the culprit acutely and stage the other lesions before discharge.",
+    "uk": 0
    },
    {
     "id": "acs-sba-smoking",
@@ -750,7 +546,8 @@ const ITEMS = {
       "why": "A patch plus a rapid-acting form improves long-term abstinence compared with a single form."
      }
     ],
-    "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form."
+    "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -1048,7 +845,8 @@ const ITEMS = {
       "why": "NSAIDs are a recognised cause of acute kidney injury."
      }
     ],
-    "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury."
+    "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -1184,63 +982,8 @@ const ITEMS = {
       "why": "CT looks for a cause once primary adrenal insufficiency is diagnosed and antibodies are negative."
      }
     ],
-    "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH."
-   },
-   {
-    "id": "add-sba-fludro",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Replace the hormones, for life",
-    "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
-    "task": "Which change to her treatment is most appropriate?",
-    "options": [
-     {
-      "t": "Change hydrocortisone to prednisolone",
-      "role": "elsewhere",
-      "rows": [
-       11,
-       36
-      ],
-      "why": "Another glucocorticoid does not replace the missing mineralocorticoid."
-     },
-     {
-      "t": "Add fludrocortisone",
-      "role": "key",
-      "rows": [
-       36,
-       28,
-       27
-      ]
-     },
-     {
-      "t": "Double her hydrocortisone long term",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       36
-      ],
-      "why": "Extra steroid is for illness, surgery or stress; the problem here is lack of mineralocorticoid."
-     },
-     {
-      "t": "Restrict salt in her diet",
-      "role": "do not",
-      "rows": [
-       27,
-       36
-      ],
-      "why": "Her raised potassium and salt craving come from low aldosterone, which needs replacing."
-     },
-     {
-      "t": "Stop hydrocortisone while tests are repeated",
-      "role": "do not",
-      "rows": [
-       14,
-       37
-      ],
-      "why": "Steroid medicine should not be stopped suddenly, as this may lead to an adrenal crisis."
-     }
-    ],
-    "idea": "Patients with primary adrenal insufficiency need fludrocortisone for mineralocorticoid deficiency as well as a glucocorticoid."
+    "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -1625,7 +1368,8 @@ const ITEMS = {
       "why": "This is the usual cause of angina, but his arteries are normal and the pain came with an allergic reaction."
      }
     ],
-    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
+    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -2241,43 +1985,6 @@ const ITEMS = {
     "idea": "Cusp-edge calcification with commissural fusion and a triangular systolic opening suggests a rheumatic cause of aortic stenosis."
    },
    {
-    "id": "as-hidden-symptoms",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How it shows",
-    "stem": "A patient with severe aortic stenosis reports no symptoms in daily life. She has cut back her activities to avoid breathlessness.",
-    "task": "Which test is recommended to uncover symptoms or abnormal blood pressure responses?",
-    "options": [
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       27,
-       45
-      ]
-     },
-     {
-      "t": "Computed tomography of the valve",
-      "role": "elsewhere",
-      "rows": [
-       45,
-       46
-      ],
-      "why": "Computed tomography can assess calcification and valve anatomy. Exercise stress echocardiography is recommended when activity restriction may hide symptoms or an abnormal blood pressure response."
-     },
-     {
-      "t": "Cardiac catheterisation to measure pressure",
-      "role": "elsewhere",
-      "rows": [
-       45,
-       48
-      ],
-      "why": "Catheterisation measures pressure directly in rare cases with discordant Doppler echocardiography. The test recommended for apparent absence of symptoms after cutting activity is exercise stress echocardiography."
-     }
-    ],
-    "idea": "People with severe aortic stenosis can seem symptom-free when they limit daily activities. Exercise stress echocardiography is recommended in this situation to expose symptoms or abnormal blood pressure responses."
-   },
-   {
     "id": "as-diagnostic-test",
     "kind": "next step",
     "answer_first": true,
@@ -2312,44 +2019,8 @@ const ITEMS = {
       "why": "An electrocardiogram may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
      }
     ],
-    "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis."
-   },
-   {
-    "id": "as-first-echo-measurement",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "What the echo measures",
-    "stem": "A patient with suspected aortic stenosis has an echocardiogram. The operator starts taking measurements after looking at the valve.",
-    "task": "Which measurement comes first?",
-    "options": [
-     {
-      "t": "Aortic valve area",
-      "role": "elsewhere",
-      "rows": [
-       32,
-       36
-      ],
-      "why": "Valve area should always be calculated, particularly at very low or very high flow. The first measurement is aortic jet velocity."
-     },
-     {
-      "t": "Mean valve gradient",
-      "role": "elsewhere",
-      "rows": [
-       32,
-       35
-      ],
-      "why": "The mean gradient should always be measured. The first measurement when looking for aortic stenosis is aortic jet velocity."
-     },
-     {
-      "t": "Aortic jet velocity",
-      "role": "key",
-      "rows": [
-       30,
-       32
-      ]
-     }
-    ],
-    "idea": "The first measurement when looking for aortic stenosis is aortic jet velocity, obtained with continuous-wave Doppler."
+    "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis.",
+    "uk": 0
    },
    {
     "id": "as-site-of-obstruction",
@@ -2458,59 +2129,8 @@ const ITEMS = {
       "why": "Mechanical valve thrombosis after surgical replacement can cause stroke or heart attack. Tissue damage during transcatheter valve deployment can cause the conduction abnormality described here."
      }
     ],
-    "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis."
-   },
-   {
-    "id": "as-sba-stress-echo",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How it shows",
-    "stem": "A 74-year-old man has severe aortic stenosis on echocardiography. He says he has no symptoms. His wife mentions that over the past year he has given up gardening and now rarely walks to the shops.",
-    "task": "What is the most appropriate next investigation?",
-    "options": [
-     {
-      "t": "Routine check-ups only",
-      "role": "do not",
-      "rows": [
-       27,
-       45
-      ],
-      "why": "People with severe aortic stenosis often limit activity to avoid symptoms, so they can be wrongly classed as having none."
-     },
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       45
-      ]
-     },
-     {
-      "t": "Chest X-ray",
-      "role": "elsewhere",
-      "rows": [
-       29,
-       45
-      ],
-      "why": "A chest X-ray is one test for valve disease, but exercise stress echocardiography is recommended to unmask symptoms."
-     },
-     {
-      "t": "CT of the aortic valve",
-      "role": "elsewhere",
-      "rows": [
-       46
-      ],
-      "why": "CT assesses calcification and leaflet and annulus anatomy; it does not unmask symptoms."
-     },
-     {
-      "t": "Cardiac catheterisation",
-      "role": "elsewhere",
-      "rows": [
-       48
-      ],
-      "why": "Catheterisation is used in rare cases where Doppler echocardiography measurements disagree."
-     }
-    ],
-    "idea": "Severe aortic stenosis can be wrongly classed as asymptomatic when patients limit their activity, so exercise stress echocardiography is recommended to unmask symptoms."
+    "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis.",
+    "uk": 0
    },
    {
     "id": "as-sba-statin",
@@ -2561,7 +2181,8 @@ const ITEMS = {
       "why": "Lipoprotein (a) is a risk factor, but no medicine has been shown to slow progression."
      }
     ],
-    "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on."
+    "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on.",
+    "uk": 0
    },
    {
     "id": "as-sba-dynamic",
@@ -2665,7 +2286,8 @@ const ITEMS = {
       "why": "Valvuloplasty gives no long-term improvement; it is a temporary bridge for high-risk patients."
      }
     ],
-    "idea": "In rheumatic aortic valve disease, surgical valve replacement is still the first choice: less calcification, younger patients and limited evidence for TAVR."
+    "idea": "In rheumatic aortic valve disease, surgical valve replacement is still the first choice: less calcification, younger patients and limited evidence for TAVR.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -2747,7 +2369,8 @@ const ITEMS = {
     "rows": [
      28
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-first-echo-measurement",
@@ -2757,7 +2380,8 @@ const ITEMS = {
     "rows": [
      32
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-multiple-echo-windows",
@@ -2767,7 +2391,8 @@ const ITEMS = {
     "rows": [
      33
     ],
-    "story_step": "What the echo measures"
+    "story_step": "What the echo measures",
+    "uk": 0
    },
    {
     "id": "as-calcific-ct",
@@ -2787,7 +2412,8 @@ const ITEMS = {
     "rows": [
      48
     ],
-    "story_step": "When the measurements disagree"
+    "story_step": "When the measurements disagree",
+    "uk": 0
    },
    {
     "id": "as-subvalvular-peak",
@@ -2817,7 +2443,8 @@ const ITEMS = {
     "rows": [
      53
     ],
-    "story_step": "When treatment changes"
+    "story_step": "When treatment changes",
+    "uk": 0
    },
    {
     "id": "as-transcatheter-delivery",
@@ -2827,7 +2454,8 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "How the procedures differ"
+    "story_step": "How the procedures differ",
+    "uk": 0
    },
    {
     "id": "as-balloon-durability",
@@ -2837,7 +2465,8 @@ const ITEMS = {
     "rows": [
      66
     ],
-    "story_step": "How the procedures differ"
+    "story_step": "How the procedures differ",
+    "uk": 0
    },
    {
     "id": "as-heyde-mechanism",
@@ -3095,7 +2724,8 @@ const ITEMS = {
       "why": "Fixed obstruction develops in a subset of people with asthma; FeNO reflects airway inflammation, and his spirometry is normal."
      }
     ],
-    "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity."
+    "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity.",
+    "uk": 0
    },
    {
     "id": "asthma-sba-cough",
@@ -3200,7 +2830,8 @@ const ITEMS = {
       "why": "This must be considered first, but her warm hands, normal blood pressure and urine output make it unlikely."
      }
     ],
-    "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first."
+    "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -3879,7 +3510,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular."
+    "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular.",
+    "uk": 0
    },
    {
     "id": "flutter-atypical-delay",
@@ -4069,7 +3701,8 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "How it shows and how the ECG helps"
+    "story_step": "How it shows and how the ECG helps",
+    "uk": 0
    },
    {
     "id": "atrial-flutter-ventricular-irregularity",
@@ -4079,7 +3712,8 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "How it shows and how the ECG helps"
+    "story_step": "How it shows and how the ECG helps",
+    "uk": 0
    },
    {
     "id": "atrial-flutter-ecg-mimic",
@@ -4302,7 +3936,8 @@ const ITEMS = {
       "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
      }
     ],
-    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -4390,7 +4025,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated."
+    "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated.",
+    "uk": 0
    },
    {
     "id": "br-sba-salbutamol",
@@ -4441,7 +4077,8 @@ const ITEMS = {
       "why": "Antibiotics are for a strong suspicion or clear evidence of secondary bacterial infection."
      }
     ],
-    "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm."
+    "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm.",
+    "uk": 0
    },
    {
     "id": "br-sba-apnoea",
@@ -4708,7 +4345,8 @@ const ITEMS = {
       "why": "This treats clouding of the capsule, which does not cause sudden pain and redness."
      }
     ],
-    "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous."
+    "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous.",
+    "uk": 0
    },
    {
     "id": "cat-sba-capsule",
@@ -4763,7 +4401,8 @@ const ITEMS = {
       "why": "The lens can become displaced after surgery, but his is well placed; the capsule behind it is cloudy."
      }
     ],
-    "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser."
+    "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -4985,59 +4624,6 @@ const ITEMS = {
     "idea": "Pelvic inflammatory disease from chlamydia can inflame the surface of the liver, causing right upper abdominal or pleuritic pain."
    },
    {
-    "id": "chl-sba-pregnancy",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Test, treat, test again",
-    "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
-    "task": "What is the most appropriate treatment for her?",
-    "options": [
-     {
-      "t": "Doxycycline after the birth",
-      "role": "do not",
-      "rows": [
-       35,
-       4
-      ],
-      "why": "Chlamydia can pass to the baby during birth, so she needs a suitable antibiotic now."
-     },
-     {
-      "t": "Levofloxacin now",
-      "role": "do not",
-      "rows": [
-       35
-      ],
-      "why": "Levofloxacin is contraindicated in pregnancy; azithromycin is suggested instead."
-     },
-     {
-      "t": "Doxycycline now",
-      "role": "do not",
-      "rows": [
-       35,
-       34
-      ],
-      "why": "Doxycycline is first-line for uncomplicated infection in other adults but is contraindicated in pregnancy."
-     },
-     {
-      "t": "Azithromycin now",
-      "role": "key",
-      "rows": [
-       35
-      ]
-     },
-     {
-      "t": "No treatment unless pain starts",
-      "role": "do not",
-      "rows": [
-       11,
-       4
-      ],
-      "why": "Chlamydia is treated with antibiotics even without pain, and it can pass to the baby during birth."
-     }
-    ],
-    "idea": "Doxycycline is contraindicated in pregnancy; azithromycin is suggested for pregnant women with chlamydia."
-   },
-   {
     "id": "chl-sba-joints",
     "kind": "next step",
     "answer_first": true,
@@ -5086,7 +4672,8 @@ const ITEMS = {
       "why": "This looks for rheumatoid arthritis, which would not explain recent urethritis with a few joints in the legs."
      }
     ],
-    "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT."
+    "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -6663,7 +6250,8 @@ const ITEMS = {
       "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
      }
     ],
-    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
+    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH.",
+    "uk": 0
    },
    {
     "id": "dep-sba-mirtazapine",
@@ -6716,7 +6304,8 @@ const ITEMS = {
       "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
      }
     ],
-    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
+    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -7925,61 +7514,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "gca-sba-negative",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Then look for proof",
-    "stem": "A 76-year-old woman has had three weeks of new temporal headache, scalp tenderness and jaw pain on chewing. Her CRP and platelet count are raised. Her headache settled within two days of starting high-dose prednisolone. A biopsy of a short segment of one temporal artery, taken a week later, is reported as normal.",
-    "task": "What is the most appropriate next step?",
-    "options": [
-     {
-      "t": "Change to treatment for migraine",
-      "role": "elsewhere",
-      "rows": [
-       16,
-       24
-      ],
-      "why": "New headache at 76 with jaw pain and raised inflammatory markers fits arteritis, whatever this biopsy shows."
-     },
-     {
-      "t": "Replace prednisolone with methotrexate",
-      "role": "elsewhere",
-      "rows": [
-       30,
-       27
-      ],
-      "why": "Methotrexate may be used to reduce relapse and steroid dose; high-dose steroid is the main treatment."
-     },
-     {
-      "t": "Replace prednisolone with low-dose aspirin",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       27
-      ],
-      "why": "Aspirin may be added to lower the risk of stroke; it does not treat the arteritis."
-     },
-     {
-      "t": "Continue treatment for giant cell arteritis",
-      "role": "key",
-      "rows": [
-       24,
-       23
-      ]
-     },
-     {
-      "t": "Stop prednisolone today",
-      "role": "do not",
-      "rows": [
-       13,
-       24
-      ],
-      "why": "Skip lesions limit the sensitivity of a biopsy, and steroids should not be stopped suddenly."
-     }
-    ],
-    "idea": "Skip lesions limit the sensitivity of temporal artery biopsy, so a normal result does not rule giant cell arteritis out."
-   },
-   {
     "id": "gca-sba-optic",
     "kind": "tell apart",
     "answer_first": true,
@@ -8028,60 +7562,8 @@ const ITEMS = {
       "why": "Here the disc looks normal at first because the damage is behind the eye; his disc is pale and swollen."
      }
     ],
-    "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis."
-   },
-   {
-    "id": "gca-sba-tocilizumab",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Staying safe on steroids",
-    "stem": "A 71-year-old man with giant cell arteritis has relapsed twice while his prednisolone was being reduced, and he now has diabetes and a vertebral fracture. His specialist adds weekly tocilizumab injections so that the steroid dose can come down.",
-    "task": "How does the new drug control the disease?",
-    "options": [
-     {
-      "t": "Inhibition of folate metabolism",
-      "role": "elsewhere",
-      "rows": [
-       30,
-       29
-      ],
-      "why": "This is how methotrexate works, which is another option for reducing relapse."
-     },
-     {
-      "t": "Blockade of the interleukin-6 receptor",
-      "role": "key",
-      "rows": [
-       29,
-       19
-      ]
-     },
-     {
-      "t": "Inhibition of platelet cyclo-oxygenase",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       29
-      ],
-      "why": "This is how aspirin works; it may lower the risk of stroke but does not treat the inflammation."
-     },
-     {
-      "t": "Neutralisation of tumour necrosis factor",
-      "role": "elsewhere",
-      "rows": [
-       29
-      ],
-      "why": "This is how drugs such as adalimumab work; tocilizumab acts on interleukin-6 signalling."
-     },
-     {
-      "t": "Depletion of circulating B cells",
-      "role": "elsewhere",
-      "rows": [
-       29
-      ],
-      "why": "This is how rituximab works; tocilizumab acts on interleukin-6 signalling."
-     }
-    ],
-    "idea": "Tocilizumab blocks the interleukin-6 receptor and has significant glucocorticoid-sparing effects in giant cell arteritis."
+    "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -9506,48 +8988,6 @@ const ITEMS = {
     "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
    },
    {
-    "id": "lipids-established-cvd",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When treatment changes",
-    "stem": "A patient with established cardiovascular disease asks about starting a medicine to lower cholesterol and reduce the risk of a heart attack or stroke.",
-    "task": "Which medicine may be offered as her initial treatment?",
-    "options": [
-     {
-      "t": "Ezetimibe",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       55,
-       66,
-       76
-      ],
-      "why": "Ezetimibe can be used if statins do not work or cannot be taken, or added to a statin as second-line treatment."
-     },
-     {
-      "t": "Evolocumab",
-      "role": "elsewhere",
-      "rows": [
-       54,
-       55,
-       66,
-       71,
-       76
-      ],
-      "why": "Evolocumab is a PCSK9 inhibitor. These follow statin plus ezetimibe if that combination is insufficient or major cardiovascular event risk is high."
-     },
-     {
-      "t": "Atorvastatin",
-      "role": "key",
-      "rows": [
-       54,
-       55
-      ]
-     }
-    ],
-    "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
-   },
-   {
     "id": "lipids-atorvastatin-grapefruit",
     "kind": "safety",
     "answer_first": true,
@@ -9765,59 +9205,6 @@ const ITEMS = {
      }
     ],
     "idea": "Statins should not be taken by people who are pregnant or trying to get pregnant, or of childbearing age and not using contraception."
-   },
-   {
-    "id": "hl-sba-muscle",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Using statins safely",
-    "stem": "A 66-year-old woman had a myocardial infarction last year. She has taken atorvastatin since then and now reports mild aching in her thighs. She has no weakness, her urine is a normal colour and she wants to stop the tablets because she read that statins damage muscles.",
-    "task": "What is the most appropriate next step after checking the cause of her symptoms?",
-    "options": [
-     {
-      "t": "Use another statin or a lower dose",
-      "role": "key",
-      "rows": [
-       62,
-       59
-      ]
-     },
-     {
-      "t": "Stop statins and give no lipid-lowering",
-      "role": "do not",
-      "rows": [
-       85,
-       84
-      ],
-      "why": "Stopping statins may affect cholesterol levels; they are usually taken long term to keep heart attack and stroke risk low."
-     },
-     {
-      "t": "Add ezetimibe and keep the same dose",
-      "role": "elsewhere",
-      "rows": [
-       76,
-       59
-      ],
-      "why": "Ezetimibe adds LDL lowering but does not address side effects; a doctor may change the statin or the dose."
-     },
-     {
-      "t": "Stop statins and start an apoC-III drug",
-      "role": "elsewhere",
-      "rows": [
-       77
-      ],
-      "why": "ApoC-III drugs are a new class aimed at lowering triglycerides."
-     },
-     {
-      "t": "Switch straight to evolocumab injections",
-      "role": "elsewhere",
-      "rows": [
-       76
-      ],
-      "why": "PCSK9 inhibitors come after a statin plus ezetimibe is not enough."
-     }
-    ],
-    "idea": "True statin intolerance is rare in placebo-controlled trials, so another statin or a lower dose can be used in most people at high cardiovascular risk."
    },
    {
     "id": "hl-sba-mechanism",
@@ -10319,7 +9706,8 @@ const ITEMS = {
      }
     ],
     "idea": "Retinal changes are key to diagnosing malignant hypertension, so fundoscopy is done in everyone presenting with severely raised blood pressure.",
-    "writer": "claude"
+    "writer": "claude",
+    "uk": 0
    },
    {
     "id": "htn-sba-severe",
@@ -10371,7 +9759,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy."
+    "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy.",
+    "uk": 0
    },
    {
     "id": "htn-sba-white-coat",
@@ -10765,7 +10154,8 @@ const ITEMS = {
     "rows": [
      49
     ],
-    "story_step": "What it damages, and looking for it"
+    "story_step": "What it damages, and looking for it",
+    "uk": 0
    },
    {
     "id": "hbp-lifestyle",
@@ -10805,7 +10195,8 @@ const ITEMS = {
     "rows": [
      84
     ],
-    "story_step": "Severe and emergency"
+    "story_step": "Severe and emergency",
+    "uk": 0
    },
    {
     "id": "hbp-organ-damage-referral",
@@ -10872,7 +10263,8 @@ const ITEMS = {
       "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
      }
     ],
-    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
+    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4.",
+    "uk": 0
    },
    {
     "id": "hypo-sba-calcium",
@@ -10925,7 +10317,8 @@ const ITEMS = {
       "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
      }
     ],
-    "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability."
+    "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -11147,7 +10540,8 @@ const ITEMS = {
       "why": "Imaging is part of the criteria. It can show anatomical findings such as vegetations and associated complications."
      }
     ],
-    "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis."
+    "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis.",
+    "uk": 0
    },
    {
     "id": "ie-vegetation-emboli",
@@ -11348,7 +10742,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How doctors investigate"
+    "story_step": "How doctors investigate",
+    "uk": 0
    },
    {
     "id": "endocarditis-diagnostic-tests",
@@ -11358,7 +10753,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How doctors investigate"
+    "story_step": "How doctors investigate",
+    "uk": 0
    },
    {
     "id": "endocarditis-right-sided-ct",
@@ -11507,7 +10903,8 @@ const ITEMS = {
       "why": "Opioid drugs can precipitate colonic dilatation in acute severe ulcerative colitis."
      }
     ],
-    "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed."
+    "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed.",
+    "uk": 0
    },
    {
     "id": "ibd-sba-scope",
@@ -11662,7 +11059,8 @@ const ITEMS = {
       "why": "Ferritin measures iron stores; the deficiency is already confirmed and the cause needs finding."
      }
     ],
-    "idea": "If the reason for iron deficiency anaemia is unclear, tests for the cause can include a faecal immunochemical test for blood in a stool sample, since gastrointestinal bleeding is a common cause."
+    "idea": "If the reason for iron deficiency anaemia is unclear, tests for the cause can include a faecal immunochemical test for blood in a stool sample, since gastrointestinal bleeding is a common cause.",
+    "uk": 0
    },
    {
     "id": "ida-sba-tablets",
@@ -11725,7 +11123,8 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Can you trust the ferritin?"
+    "story_step": "Can you trust the ferritin?",
+    "uk": 0
    },
    {
     "id": "ida-tsat",
@@ -11735,7 +11134,8 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Can you trust the ferritin?"
+    "story_step": "Can you trust the ferritin?",
+    "uk": 0
    },
    {
     "id": "ida-food",
@@ -12003,7 +11403,8 @@ const ITEMS = {
       "why": "Ventricular functional regurgitation involves left ventricular remodelling and dysfunction. Here the left ventricle is preserved."
      }
     ],
-    "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved."
+    "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved.",
+    "uk": 0
    },
    {
     "id": "mr-ventricular-tethering",
@@ -12040,7 +11441,8 @@ const ITEMS = {
       "why": "A leaflet perforation points to primary disease. Ventricular remodelling and dysfunction can tether the leaflets in the ventricular functional form."
      }
     ],
-    "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure."
+    "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure.",
+    "uk": 0
    },
    {
     "id": "mr-limited-activity",
@@ -12076,7 +11478,8 @@ const ITEMS = {
       "why": "A symptom report in someone who limits daily activity does not establish contractility. Even ejection fraction can overestimate contractility in mitral regurgitation."
      }
     ],
-    "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise."
+    "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise.",
+    "uk": 0
    },
    {
     "id": "mr-main-imaging",
@@ -12112,7 +11515,8 @@ const ITEMS = {
       "why": "Transoesophageal echocardiography is complementary when transthoracic measurements are suboptimal or inconclusive."
      }
     ],
-    "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation."
+    "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation.",
+    "uk": 0
    },
    {
     "id": "mr-surgery-imaging",
@@ -12147,7 +11551,8 @@ const ITEMS = {
       "why": "Exercise echocardiography provides information about clinical and haemodynamic tolerance. Detailed lesion assessment for surgery is a particular strength of transoesophageal imaging."
      }
     ],
-    "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning."
+    "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning.",
+    "uk": 0
    },
    {
     "id": "mr-pregnancy-advice",
@@ -12308,7 +11713,8 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "Why the valve leaks"
+    "story_step": "Why the valve leaks",
+    "uk": 0
    },
    {
     "id": "mr-closing-and-tethering",
@@ -12328,7 +11734,8 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Why the valve leaks"
+    "story_step": "Why the valve leaks",
+    "uk": 0
    },
    {
     "id": "mr-atrial-annulus",
@@ -12398,7 +11805,8 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How imaging guides assessment"
+    "story_step": "How imaging guides assessment",
+    "uk": 0
    },
    {
     "id": "mr-doppler-jet",
@@ -13112,7 +12520,8 @@ const ITEMS = {
       "why": "The increased T2-STIR signal disappears in the chronic phase. Late gadolinium enhancement then correlates with severity and outcomes."
      }
     ],
-    "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging."
+    "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging.",
+    "uk": 0
    },
    {
     "id": "peri-constriction-pressure",
@@ -13218,7 +12627,8 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-second-imaging",
@@ -13228,7 +12638,8 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-fluid-leak",
@@ -13258,7 +12669,8 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How tests help"
+    "story_step": "How tests help",
+    "uk": 0
    },
    {
     "id": "pericarditis-vasculitis-recurrence",
@@ -14366,7 +13778,8 @@ const ITEMS = {
       "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
      }
     ],
-    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
+    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging.",
+    "uk": 0
    },
    {
     "id": "pe-ct-right-ventricular-dysfunction",
@@ -14404,77 +13817,6 @@ const ITEMS = {
     "idea": "Interventricular septal bowing is a CT pulmonary angiogram sign of right ventricular dysfunction. In pulmonary embolism, right ventricular dysfunction is associated with adverse outcomes."
    },
    {
-    "id": "pe-high-risk-reperfusion",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A patient with acute high-risk pulmonary embolism receives organ support.",
-    "task": "Which treatment strategy is used alongside this support?",
-    "options": [
-     {
-      "t": "Prompt reperfusion with thrombolysis or thrombectomy",
-      "role": "key",
-      "rows": [
-       42
-      ]
-     },
-     {
-      "t": "Systemic anticoagulation as the main treatment",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       43
-      ],
-      "why": "Systemic anticoagulation is the main treatment in intermediate-risk PE. High-risk acute PE relies on organ support and prompt reperfusion."
-     },
-     {
-      "t": "An inferior vena cava filter as the main treatment",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       52
-      ],
-      "why": "A filter is not the main treatment for high-risk PE: it can be considered in particular situations, such as recurrent PE despite therapeutic anticoagulation or a contraindication to anticoagulation."
-     }
-    ],
-    "idea": "High-risk acute pulmonary embolism calls for organ support and prompt reperfusion, with thrombolysis or percutaneous or surgical thrombectomy."
-   },
-   {
-    "id": "pe-intermediate-risk-treatment",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A patient is diagnosed with intermediate-risk pulmonary embolism.",
-    "task": "Which treatment is the main approach for patients in this risk group?",
-    "options": [
-     {
-      "t": "Surgical embolectomy",
-      "role": "elsewhere",
-      "rows": [
-       43
-      ],
-      "why": "Surgical embolectomy is one option. Systemic anticoagulation is the main approach in this risk group."
-     },
-     {
-      "t": "Systemic anticoagulation",
-      "role": "key",
-      "rows": [
-       43
-      ]
-     },
-     {
-      "t": "Routine systemic thrombolysis",
-      "role": "do not",
-      "rows": [
-       43,
-       50
-      ],
-      "why": "Routine systemic thrombolysis is not recommended in intermediate-risk pulmonary embolism."
-     }
-    ],
-    "idea": "Systemic anticoagulation is the main treatment in intermediate-risk PE. Routine systemic thrombolysis is not recommended."
-   },
-   {
     "id": "pe-outpatient-selection",
     "kind": "tell apart",
     "answer_first": true,
@@ -14509,43 +13851,8 @@ const ITEMS = {
       "why": "Elevated troponin in PE has been associated with short-term mortality and adverse outcomes."
      }
     ],
-    "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction."
-   },
-   {
-    "id": "pe-filter-recurrence",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
-    "task": "Which additional option can be considered because of the recurrence?",
-    "options": [
-     {
-      "t": "Place an inferior vena cava filter",
-      "role": "key",
-      "rows": [
-       52
-      ]
-     },
-     {
-      "t": "Give routine systemic thrombolysis",
-      "role": "do not",
-      "rows": [
-       50,
-       52
-      ],
-      "why": "Routine systemic thrombolysis is not recommended for intermediate-risk PE. The option specifically linked to recurrence despite therapeutic anticoagulation is a filter."
-     },
-     {
-      "t": "Arrange outpatient treatment as a low-risk case",
-      "role": "elsewhere",
-      "rows": [
-       52,
-       55
-      ],
-      "why": "Outpatient treatment appears safe only in selected patients identified as low risk who have no right ventricular dysfunction. Recurrence during therapeutic anticoagulation is a reason a filter can be considered."
-     }
-    ],
-    "idea": "Recurrent PE despite therapeutic anticoagulation is one situation in which an inferior vena cava filter can be considered."
+    "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction.",
+    "uk": 0
    },
    {
     "id": "pe-chronic-right-ventricular-ischaemia",
@@ -14582,266 +13889,6 @@ const ITEMS = {
      }
     ],
     "idea": "Right ventricular dilatation and wall hypertrophy increase oxygen demand in chronic thromboembolic pulmonary hypertension. Coronary blood flow cannot meet it, resulting in right ventricular wall ischaemia."
-   },
-   {
-    "id": "pe-sba-intermediate",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A 59-year-old woman has pleuritic chest pain and breathlessness. Blood pressure is 132/80 mmHg and pulse 104/min. CT pulmonary angiography shows bilateral pulmonary emboli with a right-to-left ventricular diameter ratio of 1.1, and her troponin is raised. She is alert and stable.",
-    "task": "What is the most appropriate initial treatment?",
-    "options": [
-     {
-      "t": "Systemic anticoagulation with LMWH or a DOAC",
-      "role": "key",
-      "rows": [
-       43,
-       47
-      ]
-     },
-     {
-      "t": "Routine systemic thrombolysis",
-      "role": "do not",
-      "rows": [
-       50
-      ],
-      "why": "Routine systemic thrombolysis in intermediate-risk PE is not recommended."
-     },
-     {
-      "t": "Outpatient DOAC with clinic follow-up",
-      "role": "do not",
-      "rows": [
-       55
-      ],
-      "why": "Outpatient treatment appears safe only for low-risk PE with no right ventricular dysfunction."
-     },
-     {
-      "t": "Inferior vena cava filter insertion",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "IVC filters are considered for recurrent PE despite anticoagulation, limited reserve or contraindications to anticoagulation."
-     },
-     {
-      "t": "Surgical embolectomy",
-      "role": "elsewhere",
-      "rows": [
-       43,
-       42
-      ],
-      "why": "Intermediate-risk PE is managed mainly by anticoagulation; embolectomy is an other option, and reperfusion is the mainstay for high-risk PE."
-     }
-    ],
-    "idea": "Intermediate-risk PE (stable, but right ventricular dysfunction) is treated mainly with anticoagulation; routine thrombolysis is not recommended."
-   },
-   {
-    "id": "pe-sba-ivc",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A 74-year-old man is diagnosed with an acute pulmonary embolism. He is haemodynamically stable. The same day he has a large haematemesis, and the gastroenterology team advise that anticoagulation is contraindicated.",
-    "task": "Which intervention should be considered?",
-    "options": [
-     {
-      "t": "Low-molecular-weight heparin",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "IVC filters can be considered when there are contraindications to anticoagulation."
-     },
-     {
-      "t": "Outpatient care with no treatment",
-      "role": "do not",
-      "rows": [
-       3,
-       55
-      ],
-      "why": "PE can be life-threatening if not treated quickly; outpatient care is for low-risk PE that is being treated."
-     },
-     {
-      "t": "An inferior vena cava filter",
-      "role": "key",
-      "rows": [
-       52
-      ]
-     },
-     {
-      "t": "A direct oral anticoagulant",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "Anticoagulation is contraindicated here; an IVC filter can be considered instead."
-     },
-     {
-      "t": "Systemic thrombolysis",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       50
-      ],
-      "why": "Thrombolysis is reperfusion for high-risk PE and is not routinely recommended otherwise."
-     }
-    ],
-    "idea": "IVC filters can be considered in PE when anticoagulation is contraindicated, PE recurs despite anticoagulation, or cardiopulmonary reserve is limited."
-   },
-   {
-    "id": "pe-sba-outpatient",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A 41-year-old woman with no other illnesses has a small segmental pulmonary embolism on CT pulmonary angiography. She is comfortable, with normal observations. Her sPESI score is 0 and there is no right ventricular dysfunction on imaging.",
-    "task": "What is the most appropriate plan?",
-    "options": [
-     {
-      "t": "Systemic thrombolysis",
-      "role": "elsewhere",
-      "rows": [
-       42
-      ],
-      "why": "Reperfusion with thrombolysis is for high-risk PE."
-     },
-     {
-      "t": "No anticoagulation, as the clot is small",
-      "role": "do not",
-      "rows": [
-       44
-      ],
-      "why": "If tests confirm a PE, anticoagulant treatment starts."
-     },
-     {
-      "t": "An inferior vena cava filter",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "IVC filters are for recurrent PE despite anticoagulation, limited reserve or contraindications to anticoagulation."
-     },
-     {
-      "t": "Anticoagulation as an outpatient",
-      "role": "key",
-      "rows": [
-       55,
-       44
-      ]
-     },
-     {
-      "t": "Admission for close monitoring",
-      "role": "elsewhere",
-      "rows": [
-       34,
-       55
-      ],
-      "why": "Hospital monitoring is for patients at increased risk of complications; low-risk PE without RV dysfunction can be treated as an outpatient."
-     }
-    ],
-    "idea": "Low-risk PE (by PESI, sPESI or Hestia) without right ventricular dysfunction can be treated with anticoagulation as an outpatient."
-   },
-   {
-    "id": "pe-sba-ufh",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Who needs the clot cleared fast?",
-    "stem": "A 63-year-old man with intermediate-risk pulmonary embolism is becoming more tachycardic and his blood pressure is falling, though he is not yet shocked. The team choose intravenous unfractionated heparin rather than LMWH or a DOAC.",
-    "task": "What is the best reason for this choice?",
-    "options": [
-     {
-      "t": "Guidelines name it for all intermediate-risk PE",
-      "role": "elsewhere",
-      "rows": [
-       47
-      ],
-      "why": "There are no clear recommendations on the anticoagulant of choice in intermediate-risk PE."
-     },
-     {
-      "t": "He may soon need fibrinolysis, catheter treatment or surgery",
-      "role": "key",
-      "rows": [
-       47
-      ]
-     },
-     {
-      "t": "It clears thrombus faster than thrombolysis",
-      "role": "elsewhere",
-      "rows": [
-       49
-      ],
-      "why": "Systemic thrombolysis clears thrombus more quickly than anticoagulation alone."
-     },
-     {
-      "t": "It has a lower bleeding risk than LMWH or a DOAC",
-      "role": "elsewhere",
-      "rows": [
-       47
-      ],
-      "why": "LMWH and DOACs carry a lower bleeding risk than unfractionated heparin."
-     },
-     {
-      "t": "It lowers the long-term risk of DVT",
-      "role": "elsewhere",
-      "rows": [
-       53,
-       44
-      ],
-      "why": "Anticoagulants stop clots growing and prevent new ones; the long-term DVT point in the rows is about IVC filters, which raise that risk."
-     }
-    ],
-    "idea": "A PE patient on the verge of haemodynamic compromise may be best served by IV unfractionated heparin, as they might need fibrinolysis, catheter intervention or surgery."
-   },
-   {
-    "id": "pe-sba-before-scan",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Which test comes first?",
-    "stem": "A 59-year-old woman has sudden breathlessness, pleuritic chest pain and a swollen right calf. Her pulse is 108 per minute, blood pressure 128/76 mmHg and oxygen saturation 93% on air. Her pre-test probability of pulmonary embolism is high. CT pulmonary angiography cannot be done for six hours. She has no bleeding risk factors.",
-    "task": "What is the most appropriate immediate management?",
-    "options": [
-     {
-      "t": "Inferior vena cava filter insertion",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "IVC filters are considered when anticoagulation is contraindicated or fails."
-     },
-     {
-      "t": "No treatment until the scan confirms it",
-      "role": "do not",
-      "rows": [
-       44,
-       3
-      ],
-      "why": "Anticoagulant may be given before any test results, and PE can be life-threatening if not treated quickly."
-     },
-     {
-      "t": "Discharge with outpatient follow-up",
-      "role": "do not",
-      "rows": [
-       55
-      ],
-      "why": "Outpatient care is for confirmed low-risk PE on PESI, sPESI or Hestia with no right ventricular dysfunction."
-     },
-     {
-      "t": "Systemic thrombolysis",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       50
-      ],
-      "why": "Thrombolysis is reperfusion for high-risk PE; she is haemodynamically stable."
-     },
-     {
-      "t": "Anticoagulant injection before the scan",
-      "role": "key",
-      "rows": [
-       44,
-       11
-      ]
-     }
-    ],
-    "idea": "In suspected PE, an anticoagulant injection may be given before any test results, because anticoagulants stop clots growing and prevent new ones."
    }
   ],
   "cards": [
@@ -14943,7 +13990,8 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Which test comes first?"
+    "story_step": "Which test comes first?",
+    "uk": 0
    },
    {
     "id": "pe-adverse-imaging-finding",
@@ -14983,17 +14031,8 @@ const ITEMS = {
     "rows": [
      42
     ],
-    "story_step": "Who needs the clot cleared fast?"
-   },
-   {
-    "id": "pe-intermediate-risk-mainstay",
-    "kind": "recall",
-    "front": "What is the main treatment for intermediate-risk pulmonary embolism?",
-    "back": "Systemic anticoagulation.",
-    "rows": [
-     43
-    ],
-    "story_step": "Who needs the clot cleared fast?"
+    "story_step": "Who needs the clot cleared fast?",
+    "uk": 0
    },
    {
     "id": "pe-thrombolysis-trap",
@@ -15013,7 +14052,8 @@ const ITEMS = {
     "rows": [
      55
     ],
-    "story_step": "Who needs the clot cleared fast?"
+    "story_step": "Who needs the clot cleared fast?",
+    "uk": 0
    },
    {
     "id": "pe-cteph-right-ventricle-oxygen",
@@ -15062,7 +14102,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
+    "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it.",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-07",
@@ -15208,7 +14249,8 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?"
+    "story_step": "What does oxygen treat?",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-13",
@@ -15218,7 +14260,8 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?"
+    "story_step": "What does oxygen treat?",
+    "uk": 0
    },
    {
     "id": "respiratory-failure-18",
@@ -15990,112 +15033,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "sepsis-sba-treatment",
-    "kind": "next step",
-    "story_step": "Cultures or antibiotics first?",
-    "stem": "A 68-year-old man is brought to the emergency department with a cough, confusion and fast breathing. He is cold and clammy, his skin is mottled and he has passed very little urine today. The team suspect sepsis from a chest infection. Blood cultures have been taken, but the organism will not be known for some time.",
-    "task": "What is the most appropriate treatment now?",
-    "options": [
-     {
-      "t": "Wait for the organism to be confirmed before giving any antibiotics",
-      "role": "do not",
-      "rows": [
-       12,
-       5
-      ],
-      "why": "Sepsis can progress to septic shock within hours; antibiotics may start general and be narrowed once the cause is confirmed."
-     },
-     {
-      "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later",
-      "role": "key",
-      "rows": [
-       12,
-       17
-      ]
-     },
-     {
-      "t": "Surgical debridement of the infected tissue",
-      "role": "elsewhere",
-      "rows": [
-       20,
-       17
-      ],
-      "why": "Source control such as debridement is essential for soft-tissue or intra-abdominal sources, but his source is a chest infection."
-     },
-     {
-      "t": "Oral antibiotics and discharge home with advice to return if worse",
-      "role": "do not",
-      "rows": [
-       12,
-       5
-      ],
-      "why": "Sepsis is treated in hospital, and without treatment it can progress to potentially fatal septic shock."
-     },
-     {
-      "t": "Physiotherapy and counselling to support his recovery",
-      "role": "elsewhere",
-      "rows": [
-       15
-      ],
-      "why": "These help post-sepsis syndrome after the illness, not the acute treatment of sepsis."
-     }
-    ],
-    "idea": "Sepsis is treated in hospital with antibiotics, which may start general and be narrowed once the cause is confirmed, plus oxygen and intravenous fluids."
-   },
-   {
-    "id": "sepsis-sba-source",
-    "kind": "next step",
-    "story_step": "What else is easy to forget?",
-    "stem": "A 54-year-old woman is in hospital with sepsis. She has been started on intravenous antibiotics, oxygen and fluids. A CT scan of her abdomen shows a collection of pus next to her appendix.",
-    "task": "What is the most important additional step?",
-    "options": [
-     {
-      "t": "Close monitoring alone without drainage",
-      "role": "do not",
-      "rows": [
-       12,
-       20
-      ],
-      "why": "Monitoring may be needed, but in sepsis from an intra-abdominal infection source control is essential."
-     },
-     {
-      "t": "Discharge with oral antibiotics",
-      "role": "do not",
-      "rows": [
-       12,
-       20
-      ],
-      "why": "Sepsis is treated in hospital, and an abscess needs source control such as drainage."
-     },
-     {
-      "t": "Physiotherapy and counselling",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       20
-      ],
-      "why": "These treat post-sepsis syndrome; with an abdominal abscess, source control is essential."
-     },
-     {
-      "t": "Stopping the antibiotics once she feels better",
-      "role": "do not",
-      "rows": [
-       12,
-       20
-      ],
-      "why": "Antibiotics may be narrowed once the cause is confirmed, but the abscess still needs source control."
-     },
-     {
-      "t": "Drainage of the abscess",
-      "role": "key",
-      "rows": [
-       20
-      ]
-     }
-    ],
-    "idea": "In sepsis from intra-abdominal or soft-tissue infections, source control such as surgical debridement or abscess drainage is essential."
-   },
-   {
     "id": "sepsis-sba-definition",
     "kind": "why",
     "story_step": "How does an infection damage organs?",
@@ -16150,116 +15087,6 @@ const ITEMS = {
     "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection."
    },
    {
-    "id": "sepsis-sba-recovery",
-    "kind": "next step",
-    "story_step": "What happens after sepsis?",
-    "stem": "A 39-year-old woman was treated in intensive care for sepsis from pneumonia. Four months later she sees her GP with ongoing tiredness, weakness and low mood. Her infection has fully cleared.",
-    "task": "What is the most appropriate management?",
-    "options": [
-     {
-      "t": "Physiotherapy, counselling and extra support",
-      "role": "key",
-      "rows": [
-       15,
-       13
-      ]
-     },
-     {
-      "t": "Urgent referral to the emergency department",
-      "role": "elsewhere",
-      "rows": [
-       10,
-       15
-      ],
-      "why": "Suspected sepsis needs help straight away, but slow recovery after sepsis is expected and treated by symptoms."
-     },
-     {
-      "t": "Surgical drainage to look for a hidden abscess",
-      "role": "elsewhere",
-      "rows": [
-       20,
-       15
-      ],
-      "why": "Drainage is source control in acute sepsis; her symptoms fit post-sepsis syndrome."
-     },
-     {
-      "t": "A further course of general antibiotics",
-      "role": "do not",
-      "rows": [
-       12,
-       15
-      ],
-      "why": "Her infection has cleared; post-sepsis syndrome treatment addresses symptoms rather than infection."
-     },
-     {
-      "t": "Admission for intravenous fluids and oxygen",
-      "role": "elsewhere",
-      "rows": [
-       12,
-       15
-      ],
-      "why": "Fluids and oxygen treat acute sepsis, not post-sepsis syndrome."
-     }
-    ],
-    "idea": "Recovery from sepsis can take weeks or months, and post-sepsis syndrome treatment addresses symptoms with physiotherapy, counselling and extra support."
-   },
-   {
-    "id": "sepsis-sba-cultures",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Cultures or antibiotics first?",
-    "stem": "A 74-year-old woman is brought to the emergency department with two days of loin pain and shivering. She is newly confused. Temperature 38.9 °C, pulse 118/min, blood pressure 88/50 mmHg. Sepsis from a kidney infection is suspected and intravenous access is in place. The nurse has the first dose of empirical antibiotics ready.",
-    "task": "What should be done next?",
-    "options": [
-     {
-      "t": "Infuse albumin first to improve her chance of survival",
-      "role": "do not",
-      "rows": [
-       35,
-       24
-      ],
-      "why": "Albumin did not improve mortality in multiple randomised trials and meta-analyses, and it would delay antimicrobials."
-     },
-     {
-      "t": "Take blood and urine cultures, then give the antibiotics",
-      "role": "key",
-      "rows": [
-       23,
-       24,
-       22
-      ]
-     },
-     {
-      "t": "Hold the antibiotics until the organism is identified",
-      "role": "do not",
-      "rows": [
-       24,
-       23
-      ],
-      "why": "Cultures are collected before antibiotics, but prompt empirical treatment follows straight after collection, not after the result."
-     },
-     {
-      "t": "Wait for a procalcitonin level to decide on antibiotics",
-      "role": "do not",
-      "rows": [
-       31,
-       24
-      ],
-      "why": "Adding procalcitonin was less effective than clinical evaluation alone for deciding when to start antimicrobials."
-     },
-     {
-      "t": "Give paracetamol and reassess once her fever settles",
-      "role": "do not",
-      "rows": [
-       52,
-       24
-      ],
-      "why": "Paracetamol only treats symptoms and is not a pillar of sepsis treatment; prompt antimicrobials are the crucial step."
-     }
-    ],
-    "idea": "In sepsis, take cultures before antibiotics, then give prompt empirical antimicrobials."
-   },
-   {
     "id": "sepsis-sba-second-pressor",
     "kind": "next step",
     "answer_first": true,
@@ -16311,116 +15138,8 @@ const ITEMS = {
       "why": "Colloids have been linked to acute kidney injury in sepsis, and he needs better pressure control, not more volume."
      }
     ],
-    "idea": "In refractory septic shock, add vasopressin, rather than adrenaline, to noradrenaline."
-   },
-   {
-    "id": "sepsis-sba-narrow",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Cultures or antibiotics first?",
-    "stem": "A 49-year-old woman is on day 2 of a broad-spectrum intravenous antibiotic for sepsis from a urinary tract infection. She is improving. Her blood cultures have grown Escherichia coli, which is sensitive to all the antibiotics tested.",
-    "task": "What is the most appropriate change to her treatment?",
-    "options": [
-     {
-      "t": "Leave treatment unchanged and review it in one week",
-      "role": "do not",
-      "rows": [
-       28
-      ],
-      "why": "Antimicrobial treatment for sepsis should be re-evaluated daily."
-     },
-     {
-      "t": "Add a second broad-spectrum antibiotic to the first",
-      "role": "do not",
-      "rows": [
-       28,
-       12
-      ],
-      "why": "She is improving and the organism is known, so the aim is to de-escalate, not to broaden."
-     },
-     {
-      "t": "Continue the broad-spectrum antibiotic for the full course",
-      "role": "do not",
-      "rows": [
-       28,
-       12
-      ],
-      "why": "Treatment should be re-evaluated daily, aiming to de-escalate as soon as culture results are available."
-     },
-     {
-      "t": "Switch to a narrower antibiotic that covers the organism",
-      "role": "key",
-      "rows": [
-       28,
-       12
-      ]
-     },
-     {
-      "t": "Stop all antibiotics now that she is improving",
-      "role": "do not",
-      "rows": [
-       28,
-       12
-      ],
-      "why": "Culture results are used to narrow antibiotic treatment, not to end it on day 2."
-     }
-    ],
-    "idea": "Re-evaluate sepsis antibiotics daily and de-escalate as soon as culture results allow."
-   },
-   {
-    "id": "sepsis-sba-rrt",
-    "kind": "threshold",
-    "answer_first": true,
-    "story_step": "What else is easy to forget?",
-    "stem": "A 66-year-old man in intensive care with septic shock has developed acute kidney injury. His creatinine is rising and he is passing little urine. The team discuss whether he needs renal replacement therapy.",
-    "task": "Which additional finding would be the strongest reason to start it?",
-    "options": [
-     {
-      "t": "A fever that persists despite paracetamol",
-      "role": "elsewhere",
-      "rows": [
-       52,
-       50
-      ],
-      "why": "Paracetamol treats the symptom; a fever is not an indication for renal replacement therapy."
-     },
-     {
-      "t": "Escherichia coli growing in his blood cultures",
-      "role": "elsewhere",
-      "rows": [
-       29,
-       28,
-       50
-      ],
-      "why": "This is a common organism in sepsis and guides the choice of antibiotic, not the decision to dialyse."
-     },
-     {
-      "t": "Fluid overload that does not respond to treatment",
-      "role": "key",
-      "rows": [
-       50
-      ]
-     },
-     {
-      "t": "The need to add vasopressin to noradrenaline",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       50
-      ],
-      "why": "This reflects refractory shock, which is treated with vasopressors; it is not itself an indication for dialysis."
-     },
-     {
-      "t": "Confirmation that his kidney injury is due to sepsis",
-      "role": "do not",
-      "rows": [
-       49,
-       50
-      ],
-      "why": "Sepsis alone is not an indication for renal replacement therapy; other absolute indications for dialysis are needed."
-     }
-    ],
-    "idea": "Septic kidney injury needs renal replacement therapy when there is an absolute indication, such as refractory fluid overload or severe metabolic acidosis."
+    "idea": "In refractory septic shock, add vasopressin, rather than adrenaline, to noradrenaline.",
+    "uk": 0
    },
    {
     "id": "sepsis-sba-leak",
@@ -16474,7 +15193,8 @@ const ITEMS = {
       ]
      }
     ],
-    "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema."
+    "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema.",
+    "uk": 0
    }
   ],
   "cards": [
@@ -16517,16 +15237,6 @@ const ITEMS = {
      12
     ],
     "story_step": "Cultures or antibiotics first?"
-   },
-   {
-    "id": "sep-source",
-    "kind": "recall",
-    "front": "What is essential in sepsis from an intra-abdominal or soft-tissue infection, besides antibiotics?",
-    "back": "Source control, such as surgical debridement or abscess drainage.",
-    "rows": [
-     20
-    ],
-    "story_step": "What else is easy to forget?"
    }
   ]
  },
@@ -16923,7 +15633,7 @@ const ITEMS = {
     "id": "stroke-fast-action",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "How to recognise a stroke",
+    "story_step": "What is happening in the brain?",
     "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
     "task": "What should the person with him do?",
     "options": [
@@ -16960,7 +15670,7 @@ const ITEMS = {
     "id": "stroke-clot-versus-burst",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What interrupts blood flow",
+    "story_step": "Clot or bleed: why does it matter?",
     "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
     "task": "Which interpretation describes the two strokes?",
     "options": [
@@ -16997,7 +15707,7 @@ const ITEMS = {
     "id": "stroke-viable-penumbra",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What interrupts blood flow",
+    "story_step": "What is happening in the brain?",
     "stem": "A patient has an acute ischaemic stroke. The team explains the urgency using the phrase 'time is brain'.",
     "task": "Which tissue are they trying to save?",
     "options": [
@@ -17031,7 +15741,7 @@ const ITEMS = {
     "id": "stroke-atrial-fibrillation-risk",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Who is at higher risk",
+    "story_step": "Who is at higher risk?",
     "stem": "A person with atrial fibrillation asks how the rhythm relates to the risk of ischaemic stroke.",
     "task": "Which explanation is accurate?",
     "options": [
@@ -17068,7 +15778,7 @@ const ITEMS = {
     "id": "stroke-pre-eclampsia-risk",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Who is at higher risk",
+    "story_step": "Who is at higher risk?",
     "stem": "A pregnant woman with pre-eclampsia asks about stroke risk.",
     "task": "Which explanation should she be given?",
     "options": [
@@ -17102,7 +15812,7 @@ const ITEMS = {
     "id": "stroke-ecg-purpose",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How the stroke type is assessed",
+    "story_step": "Clot or bleed: why does it matter?",
     "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
     "task": "Which test is arranged for that purpose?",
     "options": [
@@ -17136,7 +15846,7 @@ const ITEMS = {
     "id": "stroke-cognitive-rehabilitation",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How recovery and prevention fit together",
+    "story_step": "What stops the next one?",
     "stem": "A woman returns home after a stroke. She needs help with memory and concentration.",
     "task": "Which intervention may address these problems in her recovery plan?",
     "options": [
@@ -17170,7 +15880,7 @@ const ITEMS = {
     "id": "stroke-tia-blood-pressure-medicine",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How recovery and prevention fit together",
+    "story_step": "What stops the next one?",
     "stem": "A person who has had a TIA is changing their diet and asks about the medicine they take for high blood pressure.",
     "task": "What advice applies to their existing medicine?",
     "options": [
@@ -17210,7 +15920,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-arms",
@@ -17220,7 +15930,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-speech",
@@ -17230,7 +15940,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-time-to-call",
@@ -17240,7 +15950,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-vision",
@@ -17250,7 +15960,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How to recognise a stroke"
+    "story_step": "Would you recognise it?"
    },
    {
     "id": "stroke-ischaemic-mechanism",
@@ -17260,7 +15970,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-haemorrhagic-mechanism",
@@ -17270,7 +15980,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-time-is-brain",
@@ -17280,7 +15990,7 @@ const ITEMS = {
     "rows": [
      23
     ],
-    "story_step": "What interrupts blood flow"
+    "story_step": "What is happening in the brain?"
    },
    {
     "id": "stroke-sickle-cell-risk",
@@ -17290,7 +16000,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-migraine-risk",
@@ -17300,7 +16010,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-pregnancy-risk",
@@ -17310,7 +16020,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-atrial-fibrillation-risk",
@@ -17320,7 +16030,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-diabetes-risk",
@@ -17330,7 +16040,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Who is at higher risk"
+    "story_step": "Who is at higher risk?"
    },
    {
     "id": "stroke-tests-purpose",
@@ -17340,7 +16050,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-heart-ecg",
@@ -17350,7 +16060,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-brain-scans",
@@ -17360,7 +16070,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How the stroke type is assessed"
+    "story_step": "Clot or bleed: why does it matter?"
    },
    {
     "id": "stroke-recurrence-after-tia",
@@ -17370,7 +16080,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-medicines-problems",
@@ -17380,7 +16090,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-physiotherapy",
@@ -17390,7 +16100,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-cbt",
@@ -17400,7 +16110,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "stroke-home-cognitive-rehab",
@@ -17410,7 +16120,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How recovery and prevention fit together"
+    "story_step": "What stops the next one?"
    }
   ]
  },

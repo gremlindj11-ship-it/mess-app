@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/scenes.js · The scene player: short cutscenes for the games and the storyline. Loaded only when a game opens.
 // Rules (mess-game-builder skill): 15 seconds at most, always skippable (Skip, Escape), never straight before a question,
 // no sound unless the student turned sounds on. A tap finishes the line being typed, the next tap moves on. A line never

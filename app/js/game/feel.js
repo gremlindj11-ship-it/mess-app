@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/feel.js · The feel kit: the small set of moves every Mess game shares. Plain canvas and DOM, no library.
 // Loaded only when a game opens (practice.js gameLoad). Tweens with easing, squash, a short freeze on a hit, a 2-3 px shake,
 // small particles, a forgiving snap for drops, and sounds made in code (off until the student turns them on).

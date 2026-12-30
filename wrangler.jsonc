@@ -26,7 +26,9 @@
   // the migration { "tag": "v2", "new_sqlite_classes": ["Locker"] } and the Locker export in worker/index.js, all in the same change.
   "vars": { "LOCKER": "off" },
   "previews": {},
+  // Before every release the tests that need no browser run (about 2 minutes). One that fails stops the release, and the site stays as it was.
+  // The full set, with a browser, is still run by hand before a pull request: a pass here does not replace it.
   "build": {
-    "command": "node tools/stamp-cache.mjs && node worker/stories-page.mjs"
+    "command": "node tests/run.mjs --release --quiet && node tools/stamp-cache.mjs && node worker/stories-page.mjs"
   }
 }

@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Shelf run, Golden Hour's third level (psa-plan.md Part 3, S2; pharmacy-game-teardown.md "S2 Shelf run").
 // The verb is "find": a slip asks for one thing about one medicine. You look it up in your own BNF (another tab, the app,
 // the book), come back, and tap the heading you found it under. Mess times the look-up and knows only the heading.

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 35.**
-- Checklist items: 36. **With an agreed statement: 21.** Partly: 7. Written but not agreed: 5. Nothing found in the sources: 3.
+- Statements written: 46. Checked by at least one checker: 46. **Agreed by two: 36.**
+- Checklist items: 36. **With an agreed statement: 22.** Partly: 7. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-deep-vein-thrombosis-dvt | 16 | 9 |
+| nhs-deep-vein-thrombosis-dvt | 17 | 10 |
 | pmc7286578 | 2 | 2 |
 | pmc9964264 | 2 | 2 |
 | pmc10601227 | 4 | 4 |
@@ -38,8 +38,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Lifestyle | Measures to reduce travel-associated risk | written, not agreed | 21 |
 | 17 | Lifestyle | Advice after diagnosis | written, not agreed | 20 |
 | 18 | Drug treatment | Starting anticoagulation | agreed | 30, 45 |
-| 19 | Drug treatment | Choice of anticoagulant | agreed | 18, 31 |
-| 20 | Drug treatment | Duration of treatment | written, not agreed | 18 |
+| 19 | Drug treatment | Choice of anticoagulant | agreed | 18, 31, 47 |
+| 20 | Drug treatment | Duration of treatment | agreed | 18, 47 |
 | 21 | Emergencies and referral | Urgent assessment for suspected DVT | agreed | 15, 16 |
 | 22 | Emergencies and referral | Symptoms suggesting pulmonary embolism | agreed | 17 |
 | 23 | Special groups | Pregnancy | agreed | 10, 19, 32, 33, 34, 41 |

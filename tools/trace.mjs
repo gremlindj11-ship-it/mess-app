@@ -66,7 +66,7 @@ export function trace({ stories = load('app/assets/stories.js', 'STORIES'), evid
         if (!p.full) return point(untag(p.t), path);
         agreed(path + '.full', p.full); summary(path + '.t', untag(p.t)); if (p.why) { const r = rows.find(x => norm(x.why_it_matters) === norm(p.why) || norm(x.mechanism_why) === norm(p.why)); r ? add(path + '.why', p.why, 'row why line') : summary(path + '.why', p.why); } } };
     if (st.idea) summary('idea', st.idea);
-    (st.remember || []).forEach((r, i) => summary(`remember[${i}]`, r));
+    (st.remember || []).forEach((r, i) => summary(`remember[${i}]`, typeof r === 'string' ? r : r.t)); // a line waiting for its UK check is { t, uk: 0 } (tools/uk-check.mjs)
     (st.steps || []).forEach((s, k) => { const P = `steps[${k}]`;
       if (s.h) label(P + '.h', s.h); if (s.bridge) summary(P + '.bridge', s.bridge);
       (s.pts || []).forEach((p, i) => point(p, `${P}.pts[${i}]`)); (s.more || []).forEach((p, i) => point(p, `${P}.more[${i}]`));

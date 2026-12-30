@@ -2,19 +2,6 @@
 const EVIDENCE = {
   "Abdominal aortic aneurysm": [
     {
-      "id": "open-b71ec6537ee951f7",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "cautions",
-      "text": "In ruptured abdominal aortic aneurysm, boluses of crystalloid before surgery should be avoided because they are thought to cause or worsen bleeding.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10749949",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-16442d85fce98093",
       "topic": "Abdominal aortic aneurysm",
       "step": "clinical features",
@@ -24,7 +11,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -50,7 +37,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -63,7 +50,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -89,7 +76,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -102,7 +89,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -115,7 +102,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -128,7 +115,8 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -154,7 +142,8 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -180,7 +169,8 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -206,20 +196,8 @@ const EVIDENCE = {
       "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10749949",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e3e54b6ba4a3fbb4",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "management",
-      "text": "A ruptured abdominal aortic aneurysm with acute bleeding is a surgical emergency that can be repaired by open surgery or endovascular repair, with endovascular repair the method of choice if the anatomy allows.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC8773452",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -232,7 +210,8 @@ const EVIDENCE = {
       "source": "Article: Bakewell R, Krokidis M, Winterbottom A. Endovascular Abdominal Aortic Aneurysm Repair: Overview of Current Guidance, Strategies, and New Technologies, Perspectives from the United Kingdom. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9506302",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -245,7 +224,8 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -323,7 +303,7 @@ const EVIDENCE = {
       "source": "Article: Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10749949",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -336,7 +316,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -349,7 +329,7 @@ const EVIDENCE = {
       "source": "Article: Kessler V, Klopf J, Eilenberg W et al. AAA Revisited: A Comprehensive Review of Risk Factors, Management, and Hallmarks of Pathogenesis. Biomedicines 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8773452",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -377,7 +357,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -442,7 +422,7 @@ const EVIDENCE = {
       "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324403",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -455,7 +435,7 @@ const EVIDENCE = {
       "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324403",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -468,7 +448,8 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -481,7 +462,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -494,7 +475,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -507,7 +488,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -520,7 +501,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -533,7 +514,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -546,7 +527,7 @@ const EVIDENCE = {
       "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
       "source_url": "https://europepmc.org/article/PMC/PMC5329082",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -559,7 +540,8 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -572,7 +554,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -585,7 +568,7 @@ const EVIDENCE = {
       "source": "Article: Mashiah G, Elbassel R, Zornitzki L. Occlusive Myocardial Infarction: A Practical Review of STEMI-Negative Coronary Occlusion in Acute Coronary Syndromes. Medicina 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13707315",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -615,19 +598,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-fcd6f1b3bfbb9e78",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "In suspected non-ST-elevation acute coronary syndrome, guidelines from the European Society of Cardiology recommend coronary CT angiography when the diagnosis remains uncertain after biomarker and ECG evaluation; it has become increasingly valuable for rapidly ruling out obstructive coronary disease when the pre-test probability is low to intermediate.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-fef9e38db55a64d6",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -637,20 +607,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-0ba072954eba7296",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "In cardiogenic shock due to acute myocardial infarction, early identification of low-flow states and prompt revascularisation remain central.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -663,7 +620,8 @@ const EVIDENCE = {
       "source": "Article: Tersalvi G, Biasco L, Cioffi GM et al. Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7408729",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -689,20 +647,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-47e36df1e71ba654",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "After myocardial infarction, decades of randomised evidence support ACE inhibitors or angiotensin receptor blockers and mineralocorticoid receptor antagonists, especially when left ventricular dysfunction or heart failure is present.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -715,7 +661,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -728,7 +675,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -741,7 +689,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -754,7 +703,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -819,7 +769,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -832,7 +783,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -845,7 +797,8 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -871,7 +824,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -884,32 +838,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eac5f21acd1b32c3",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "In acute coronary syndrome treated with percutaneous coronary intervention, aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor) remains the default antiplatelet backbone, with prasugrel preferred over ticagrelor in invasive pathways under European Society of Cardiology guidance; clopidogrel is reserved for intolerance or where the potent agents are unsuitable.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eef637462efde430",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "After myocardial infarction, beta-blockers remain indicated for angina control, for arrhythmia suppression, and when left ventricular ejection fraction is reduced or heart failure is present.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -936,7 +864,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -949,7 +877,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -975,7 +903,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -988,7 +916,7 @@ const EVIDENCE = {
       "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
       "source_url": "https://europepmc.org/article/PMC/PMC5329082",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1001,7 +929,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1014,7 +942,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1053,7 +981,7 @@ const EVIDENCE = {
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1066,7 +994,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1092,7 +1020,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1105,7 +1033,8 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1183,7 +1112,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -1198,7 +1127,8 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1211,7 +1141,8 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1224,7 +1155,7 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1237,7 +1168,8 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1250,7 +1182,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1263,7 +1195,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1276,7 +1208,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1315,7 +1247,8 @@ const EVIDENCE = {
       "source": "Article: Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13858569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1345,19 +1278,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2a0d167ffb5e74b7",
-      "topic": "Acute kidney injury",
-      "step": "investigations",
-      "text": "Imaging of the urinary collecting system is essential to detect obstruction as a cause of AKI.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9821234",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-43dc88c49baf3520",
       "topic": "Acute kidney injury",
       "step": "investigations",
@@ -1367,7 +1287,7 @@ const EVIDENCE = {
       "source": "Article: Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12025397",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1397,6 +1317,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-37b85493713390d2",
+      "topic": "Acute kidney injury",
+      "step": "management",
+      "text": "Prerenal AKI, caused by low circulating volume and poor kidney perfusion, is often responsive to fluids, which help maintain kidney perfusion and counteract impaired autoregulation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11084889",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-4782e4812dbb1a80",
       "topic": "Acute kidney injury",
       "step": "management",
@@ -1406,7 +1340,8 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1445,7 +1380,8 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1458,7 +1394,22 @@ const EVIDENCE = {
       "source": "Article: Tamargo C, Hanouneh M, Cervantes CE. Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084889",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8c1d1fb3cf04acf9",
+      "topic": "Acute kidney injury",
+      "step": "management",
+      "text": "In the emergency treatment of hyperkalaemia, the first step, membrane stabilisation with intravenous calcium, is indicated whenever ECG changes are present; it antagonises the effect of potassium on the cardiac membrane within minutes without lowering serum potassium.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13858569",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1484,7 +1435,8 @@ const EVIDENCE = {
       "source": "Article: Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6346585",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1497,7 +1449,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1510,7 +1462,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1523,7 +1475,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1536,7 +1488,20 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-53929a391d5ca8cb",
+      "topic": "Acute kidney injury",
+      "step": "pathophysiology",
+      "text": "Causes of acute kidney injury (AKI) are grouped as prerenal, intrarenal and postrenal.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9821234",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1549,7 +1514,7 @@ const EVIDENCE = {
       "source": "Article: Chang Y, Chou Y, Kan W et al. Sepsis and Acute Kidney Injury: A Review Focusing on the Bidirectional Interplay. International Journal of Molecular Sciences 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9408949",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1562,7 +1527,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1588,7 +1553,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1627,7 +1592,7 @@ const EVIDENCE = {
       "source": "Article: Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6346585",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1640,7 +1605,7 @@ const EVIDENCE = {
       "source": "Article: Fortrie G, de Geus HRH, Betjes MGH. The aftermath of acute kidney injury: a narrative review of long-term mortality and renal function. Critical Care 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6346585",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1679,7 +1644,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1692,7 +1657,7 @@ const EVIDENCE = {
       "source": "Article: Turgut F, Awad AS, Abdel-Rahman EM. Acute Kidney Injury: Medical Causes and Pathogenesis. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9821234",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -1761,7 +1726,8 @@ const EVIDENCE = {
       "source": "Article: Bizzarri C, Capalbo D, Wasniewska MG et al. Adrenal crisis in infants and young children with adrenal insufficiency: Management and prevention. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9968740",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1774,7 +1740,7 @@ const EVIDENCE = {
       "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10667925",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1800,7 +1766,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1826,7 +1792,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1891,7 +1857,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1904,7 +1870,7 @@ const EVIDENCE = {
       "source": "Article: Lousada LM, Mendonca BB, Bachega TASS. Adrenal crisis and mortality rate in adrenal insufficiency and congenital adrenal hyperplasia. Archives of Endocrinology and Metabolism 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC10522175",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1917,7 +1883,7 @@ const EVIDENCE = {
       "source": "Article: Stokland AM, Breivik L, Dalen I et al. Risk and outcomes of adrenal crisis in primary adrenal insufficiency: Evidence from a 24‐year nationwide cohort study. Journal of Internal Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13641282",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1930,7 +1896,7 @@ const EVIDENCE = {
       "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10667925",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1956,7 +1922,7 @@ const EVIDENCE = {
       "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10667925",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1969,7 +1935,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1982,7 +1948,8 @@ const EVIDENCE = {
       "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10667925",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1995,7 +1962,7 @@ const EVIDENCE = {
       "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10667925",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2008,7 +1975,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2051,19 +2018,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-315b4d7e0086c2f2",
-      "topic": "Addison's disease",
-      "step": "management",
-      "text": "Patients with primary adrenal insufficiency need both glucocorticoid replacement, with hydrocortisone or cortisone acetate as standard, and fludrocortisone for mineralocorticoid deficiency.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Wolff ASB, Kucuka I, Oftedal BE. Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives. Frontiers in Endocrinology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10667925",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4b799ad9d7cebd9f",
       "topic": "Addison's disease",
       "step": "management",
@@ -2086,7 +2040,8 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2112,7 +2067,8 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2177,7 +2133,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2203,7 +2159,7 @@ const EVIDENCE = {
       "source": "Article: Pelewicz K, Miśkiewicz P. Glucocorticoid Withdrawal—An Overview on When and How to Diagnose Adrenal Insufficiency in Clinical Practice. Diagnostics 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8072923",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2216,7 +2172,7 @@ const EVIDENCE = {
       "source": "Article: Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10217071",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2270,7 +2226,8 @@ const EVIDENCE = {
       "source": "Article: Mehdi SS, Khanum M. Anaphylaxis Management in Acute Care Settings: A Review Based on UK Guidelines. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13155647",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2283,7 +2240,8 @@ const EVIDENCE = {
       "source": "Article: Dodd A, Hughes A, Sargant N et al. Evidence update for the treatment of anaphylaxis. Resuscitation 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8139870",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2324,7 +2282,8 @@ const EVIDENCE = {
       "source": "Article: Conti-Ramsden F, de Marvao A, Chappell LC. Pharmacotherapeutic options for the treatment of hypertension in pregnancy. Expert Opinion on Pharmacotherapy 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11881908",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2350,7 +2309,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2402,7 +2361,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2428,7 +2387,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2441,7 +2400,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2454,7 +2413,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2467,7 +2426,8 @@ const EVIDENCE = {
       "source": "Article: Hachulla E, Agard C, Allanore Y et al. French recommendations for the management of systemic sclerosis. Orphanet Journal of Rare Diseases 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8310704",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2480,7 +2440,8 @@ const EVIDENCE = {
       "source": "Article: Hachulla E, Agard C, Allanore Y et al. French recommendations for the management of systemic sclerosis. Orphanet Journal of Rare Diseases 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8310704",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2493,7 +2454,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2506,7 +2467,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2519,7 +2480,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2532,7 +2493,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2571,7 +2532,8 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2584,7 +2546,8 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2597,7 +2560,8 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2610,7 +2574,8 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2649,7 +2614,8 @@ const EVIDENCE = {
       "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10531720",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2662,7 +2628,8 @@ const EVIDENCE = {
       "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10531720",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2701,7 +2668,8 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2714,7 +2682,8 @@ const EVIDENCE = {
       "source": "Article: Giubilato S, Lucà F, Abrignani MG et al. Management of Residual Risk in Chronic Coronary Syndromes. Clinical Pathways for a Quality-Based Secondary Prevention. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10531720",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2727,7 +2696,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2740,7 +2709,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2753,7 +2722,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2766,7 +2735,7 @@ const EVIDENCE = {
       "source": "Article: Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7035719",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2779,7 +2748,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2805,7 +2774,7 @@ const EVIDENCE = {
       "source": "Article: Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9409871",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -2995,6 +2964,20 @@ const EVIDENCE = {
   ],
   "Aortic dissection": [
     {
+      "id": "open-6ec0a7aef33e7a7c",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "People with aortic dissection misdiagnosed as acute coronary syndrome are typically given antithrombotic medicine, which increases bleeding, the need for blood products and possibly mortality.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Eggleton S, Ryan J, Gallego B. Deep learning in the early diagnosis of acute aortic dissection. Frontiers in Cardiovascular Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13303851",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-aba748c2b2b393fd",
       "topic": "Aortic dissection",
       "step": "cautions",
@@ -3005,6 +2988,35 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b93b6146acbecf04",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "In aortic dissection, whose presentation varies with age, comorbidities and complexities, syncope or hypotension at presentation usually indicates a poor outcome (increased in-hospital mortality), because of underlying conditions such as cardiac tamponade and aortic rupture that need immediate intervention.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d5222966744b0615",
+      "topic": "Aortic dissection",
+      "step": "cautions",
+      "text": "Around 50% of misdiagnosed cases of aortic dissection were labelled acute coronary syndrome, which is managed with dual antiplatelet therapy while acute type A aortic dissection needs prompt surgery; giving dual antiplatelets to a patient with a misdiagnosed acute type A aortic dissection could lead to catastrophic outcomes, such as a significantly higher risk of bleeding that might lead to shock if it is caused by delaying surgical management.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Elzoghby KM, Almutawa R, Ahmed RS et al. Retrograde Type A Aortic Dissection With a Double Aortic Valve Sign Presenting As Acute Coronary Syndrome: A Case Report and Literature Review. Cureus 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12916025",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3017,7 +3029,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3030,7 +3042,20 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b42150a40ff39856",
+      "topic": "Aortic dissection",
+      "step": "clinical features",
+      "text": "Type B aortic dissection is considered clinically to be complicated or uncomplicated, depending on high-risk features.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3043,7 +3068,33 @@ const EVIDENCE = {
       "source": "Article: Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8627055",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-222f5e9b05b40cb4",
+      "topic": "Aortic dissection",
+      "step": "investigations",
+      "text": "In subacute and chronic aortic dissection, MRI and magnetic resonance angiography are recommended over CT angiography because they involve less exposure to ionising radiation, especially in young patients.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-7b20b9540b75f337",
+      "topic": "Aortic dissection",
+      "step": "investigations",
+      "text": "CT angiography (CTA) of the aorta remains the primary diagnostic modality in suspected acute aortic dissection (AAD), offering high sensitivity and specificity for detecting the dissection, characterising the flap and showing branch vessel involvement.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Androutsopoulou V, Magouliotis DE, Xanthopoulos A et al. Acute Aortic Dissection in Women: A Comprehensive Review of Sex-Specific Differences, Clinical Management, and Outcomes. Journal of Cardiovascular Development and Disease 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13116751",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3056,7 +3107,63 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1b8ee7a3552c2a15",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "Patients with aortic dissection who have genetic defects need more extensive attention and personalised solutions, including lifestyle measures, medication, family planning and pre-emptive surgery.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-87128b1ce38b2014",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "Type A aortic dissection is generally considered a life-threatening condition that requires emergency open surgical repair.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8b6a1f0513f4f5e8",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "In uncomplicated type B aortic dissection, the treatment used traditionally is optimal medical therapy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a3d34a9d26dc1446",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "In managing aortic dissection, where rapid diagnosis and advanced multidisciplinary treatment are critical, the most important aspects of treatment are control of hypertension, control of pulse rate, and pain relief.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3070,6 +3177,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3083,6 +3191,35 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ddefbac19a63baf9",
+      "topic": "Aortic dissection",
+      "step": "management",
+      "text": "Even after successful surgical or endovascular treatment of aortic dissection, optimised medical management, including beta-blockers, angiotensin II receptor antagonists and statins, is essential to maintain controlled blood pressure and inflammation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c18b5e51ba5ebdd",
+      "topic": "Aortic dissection",
+      "step": "monitoring",
+      "text": "Aortic dissection should be treated as a systemic condition, since the whole aorta and its branches can be affected by dissection, aneurysmal degeneration and rupture; follow-up and lifelong surveillance are therefore critical to long-term outcomes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3095,7 +3232,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3108,7 +3245,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3121,7 +3258,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3134,7 +3271,7 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3147,7 +3284,20 @@ const EVIDENCE = {
       "source": "Article: Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9602170",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-584b981afbad65f3",
+      "topic": "Aortic dissection",
+      "step": "risk factors",
+      "text": "A wide spectrum of connective tissue diseases, such as Marfan syndrome, Loeys–Dietz syndrome and type IV Ehlers–Danlos syndrome, are known to predispose to both aortic aneurysms and aortic dissections.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3160,7 +3310,20 @@ const EVIDENCE = {
       "source": "Article: Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9602170",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c7e7aa52b7d62bd3",
+      "topic": "Aortic dissection",
+      "step": "risk factors",
+      "text": "Bicuspid aortic valve is a well-known risk factor for dilatation of the ascending aorta and aortic root, aneurysm formation, and aortic dissection or rupture.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3173,7 +3336,7 @@ const EVIDENCE = {
       "source": "Article: Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9602170",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -3201,7 +3364,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3227,7 +3390,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3240,7 +3403,8 @@ const EVIDENCE = {
       "source": "Article: Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8878614",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "LMIC",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3266,7 +3430,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3279,7 +3443,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3292,7 +3456,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3305,7 +3469,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3318,7 +3482,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3331,7 +3495,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3344,7 +3508,8 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3370,7 +3535,8 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3383,7 +3549,8 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3396,7 +3563,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3409,20 +3577,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b170225c590b769c",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Patients with severe aortic stenosis can be mistakenly classed as having no symptoms because they limit daily activities to avoid symptoms such as breathlessness, so exercise stress echocardiography is recommended in them to unmask symptoms or abnormal blood pressure responses.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3435,20 +3590,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-d93504ade4060b90",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "In aortic stenosis, aortic valve area should always be calculated, particularly with very low or very high flow rates, because unlike flow velocity and pressure gradients, which vary with cardiac output, it is more stable over a range of haemodynamic states.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3461,7 +3603,8 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3474,7 +3617,8 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3487,7 +3631,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3500,7 +3645,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3514,6 +3660,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8878614",
       "checked_on": "2026-11-25",
       "jurisdiction": "LMIC",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3526,7 +3673,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3539,7 +3687,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3565,7 +3714,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3578,7 +3728,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3591,7 +3742,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3604,7 +3756,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3617,7 +3770,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3631,6 +3785,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8878614",
       "checked_on": "2026-11-25",
       "jurisdiction": "LMIC",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3643,7 +3798,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3656,7 +3812,8 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3669,7 +3826,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3695,7 +3852,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3708,7 +3865,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3721,7 +3878,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3734,7 +3891,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3747,7 +3904,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3760,7 +3917,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3773,7 +3930,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3786,7 +3943,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3812,7 +3969,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3825,7 +3982,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3838,7 +3995,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3851,7 +4008,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3864,7 +4021,7 @@ const EVIDENCE = {
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -3877,7 +4034,7 @@ const EVIDENCE = {
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4002,19 +4159,6 @@ const EVIDENCE = {
   ],
   "Asthma": [
     {
-      "id": "open-04957eabe73fe0e1",
-      "topic": "Asthma",
-      "step": "cautions",
-      "text": "In asthma, short-acting beta-2 agonists such as salbutamol can still be used for relief, but always in combination with a regular inhaled corticosteroid.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-048d23b6a4df8a55",
       "topic": "Asthma",
       "step": "clinical features",
@@ -4037,7 +4181,7 @@ const EVIDENCE = {
       "source": "Article: Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10649630",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4050,7 +4194,7 @@ const EVIDENCE = {
       "source": "Article: Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6780340",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4102,7 +4246,7 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4115,7 +4259,8 @@ const EVIDENCE = {
       "source": "Article: Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6780340",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4167,7 +4312,7 @@ const EVIDENCE = {
       "source": "Article: Le Conte P, Terzi N, Mortamet G et al. Management of severe asthma exacerbation: guidelines from the Société Française de Médecine d’Urgence, the Société de Réanimation de Langue Française and the French Group for Pediatric Intensive Care and Emergencies. Annals of Intensive Care 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6787133",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4180,7 +4325,8 @@ const EVIDENCE = {
       "source": "Article: Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10649630",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4193,20 +4339,22 @@ const EVIDENCE = {
       "source": "Article: Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10649630",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-16cbef6506e3fcd5",
+      "id": "open-0f9c9e6530f11a5b",
       "topic": "Asthma",
       "step": "management",
-      "text": "Systemic corticosteroid therapy is essential for the resolution of asthma exacerbations that are refractory to intensive bronchodilator therapy because persistent airflow obstruction is likely due to airway inflammation, but optimal corticosteroid dosing in severe asthma exacerbations is unclear.",
+      "text": "In mild asthma, following recent practice-changing trials, the first step in treatment is an inhaled corticosteroid with a fast-acting long-acting beta-2 agonist, such as budesonide-formoterol or beclometasone-formoterol, taken as needed.",
       "population": "",
       "numbers": "",
-      "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10856115",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8504309",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4232,7 +4380,8 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4271,7 +4420,22 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6453c8d24b0f1e58",
+      "topic": "Asthma",
+      "step": "management",
+      "text": "Oral corticosteroids have been the standard of care for acute asthma exacerbations for several decades; systematic reviews confirm they reduce the risk of relapse, the need for short-acting beta-2 agonists and the rate of hospital admission in the acute phase.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Stâncoi AA, Pallag A, Burlou-Nagy (Fati) C et al. Glucocorticoids in the Management of Bronchial Asthma: From Pathophysiology to Precision Medicine. Biomedicines 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13701895",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4284,7 +4448,8 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4297,7 +4462,8 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4336,7 +4502,8 @@ const EVIDENCE = {
       "source": "Article: Couillard S, Connolly C, Borg C et al. Asthma in pregnancy: An update. Obstetric Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC8504309",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4349,7 +4516,7 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4375,7 +4542,7 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4388,7 +4555,7 @@ const EVIDENCE = {
       "source": "Article: Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7253669",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4401,7 +4568,7 @@ const EVIDENCE = {
       "source": "Article: Maniscalco M, Fuschillo S, Mormile I et al. Exhaled Nitric Oxide as Biomarker of Type 2 Diseases. Cells 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10649630",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4427,7 +4594,7 @@ const EVIDENCE = {
       "source": "Article: Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7253669",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4440,7 +4607,7 @@ const EVIDENCE = {
       "source": "Article: Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7253669",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4453,7 +4620,7 @@ const EVIDENCE = {
       "source": "Article: Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7253669",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4518,7 +4685,7 @@ const EVIDENCE = {
       "source": "Article: Altaş U, Altaş ZM, Öz F et al. Evaluation of Neuropsychiatric Effects of Montelukast–Levocetirizine Combination Therapy in Children with Asthma and Allergic Rhinitis. Children 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10453715",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4531,7 +4698,8 @@ const EVIDENCE = {
       "source": "Article: Gayen S, Dachert S, Lashari BH et al. Critical Care Management of Severe Asthma Exacerbations. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10856115",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -4572,7 +4740,7 @@ const EVIDENCE = {
       "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11666470",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4667,19 +4835,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-cb6e91838200204c",
-      "topic": "Atrial fibrillation",
-      "step": "management",
-      "text": "In haemodynamically unstable patients with atrial fibrillation, emergency electrical cardioversion must be performed.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Lucà F, Giubilato S, Di Fusco SA et al. Anticoagulation in Atrial Fibrillation Cardioversion: What Is Crucial to Take into Account. Journal of Clinical Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8348761",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d4851f23d085850b",
       "topic": "Atrial fibrillation",
       "step": "management",
@@ -4702,7 +4857,7 @@ const EVIDENCE = {
       "source": "Article: Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4715,7 +4870,7 @@ const EVIDENCE = {
       "source": "Article: Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4728,7 +4883,7 @@ const EVIDENCE = {
       "source": "Article: Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4767,7 +4922,7 @@ const EVIDENCE = {
       "source": "Article: Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4808,7 +4963,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4821,7 +4977,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4834,7 +4991,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4847,7 +5004,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4860,7 +5017,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4873,7 +5030,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4886,7 +5043,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4899,7 +5056,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4912,7 +5070,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4925,7 +5083,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4938,7 +5096,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4951,7 +5109,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4964,7 +5122,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4977,20 +5136,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-428fdbf939e8f2cf",
-      "topic": "Atrial flutter",
-      "step": "management",
-      "text": "In atrial flutter, radiofrequency ablation is considered the treatment of choice for rhythm control, and should be considered after the first symptomatic episode, because flutter often recurs and ablation has high success with few complications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11262378",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5003,7 +5150,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5016,7 +5164,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5029,7 +5178,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5042,7 +5192,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5055,7 +5206,8 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5068,7 +5220,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5081,7 +5233,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5094,7 +5246,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5107,7 +5259,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5120,7 +5272,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5133,7 +5285,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5146,7 +5298,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5159,7 +5311,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5172,7 +5324,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5185,7 +5337,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5198,7 +5350,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5211,7 +5363,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5224,7 +5376,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5237,7 +5389,7 @@ const EVIDENCE = {
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11262378",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -5369,7 +5521,8 @@ const EVIDENCE = {
       "source": "Article: Zhou Y, Luo Q, Wang R et al. Integrated management strategies for benign prostatic hyperplasia. Frontiers in Urology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12554669",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5423,7 +5576,8 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5436,6 +5590,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ddc48c886b2d72f9",
+      "topic": "Bipolar disorder",
+      "step": "cautions",
+      "text": "When a person or their doctor decides to stop lithium, it must be reduced gradually over a number of weeks or months; if it is stopped suddenly, the symptoms of the condition are likely to come back.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Common questions about lithium - Brand names: Priadel, Camcolit, Liskonum, Li-Liquid. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/",
+      "checked_on": "2026-12-01",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -5527,7 +5694,7 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5553,7 +5720,7 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5566,7 +5733,7 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5579,20 +5746,8 @@ const EVIDENCE = {
       "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9867198",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-0b7e18c6452bf57f",
-      "topic": "Bipolar disorder",
-      "step": "interactions",
-      "text": "Combining lithium with thiazides, ACE inhibitors or angiotensin receptor blockers is generally not recommended.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9867198",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5604,6 +5759,20 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9867198",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-af1e0d937b60abd0",
+      "topic": "Bipolar disorder",
+      "step": "interactions",
+      "text": "Some medicines may not mix well with lithium, including non-steroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen, medicines that make you pee more (diuretics) such as furosemide, and medicines used to treat high blood pressure such as lisinopril or losartan.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Lithium - Common brands: Priadel. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/lithium/how-and-when-to-take-lithium/",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -5618,7 +5787,8 @@ const EVIDENCE = {
       "source": "Article: KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC11189790",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5657,7 +5827,7 @@ const EVIDENCE = {
       "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9867198",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5683,7 +5853,8 @@ const EVIDENCE = {
       "source": "Article: Kishi T, Ikuta T, Matsuda Y et al. Pharmacological treatment for bipolar mania: a systematic review and network meta-analysis of double-blind randomized controlled trials. Molecular Psychiatry 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC9054678",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5761,7 +5932,8 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5778,19 +5950,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-f4bd57a702bc601b",
-      "topic": "Bipolar disorder",
-      "step": "management",
-      "text": "In the manic state of bipolar I disorder, many typical and atypical antipsychotics, as well as lithium, valproate and carbamazepine, have been effective.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: KATO T. Bipolar Disorder: From Pathophysiology to Treatment. Juntendo Medical Journal 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC11189790",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-40fe9b0bb645d193",
       "topic": "Bipolar disorder",
       "step": "mechanism",
@@ -5800,7 +5959,7 @@ const EVIDENCE = {
       "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9867198",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5813,7 +5972,8 @@ const EVIDENCE = {
       "source": "Article: Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7221175",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5852,7 +6012,7 @@ const EVIDENCE = {
       "source": "Article: Ferensztajn-Rochowiak E, Rybakowski JK. Long-Term Lithium Therapy: Side Effects and Interactions. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9867198",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5880,7 +6040,7 @@ const EVIDENCE = {
       "source": "Article: Ogasawara C, Philbrick BD, Adamson DC et al. Meningioma: A Review of Epidemiology, Pathology, Diagnosis, Treatment, and Future Directions. Biomedicines 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8004084",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5906,7 +6066,7 @@ const EVIDENCE = {
       "source": "Article: Ogasawara C, Philbrick BD, Adamson DC et al. Meningioma: A Review of Epidemiology, Pathology, Diagnosis, Treatment, and Future Directions. Biomedicines 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8004084",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5932,7 +6092,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5945,7 +6105,7 @@ const EVIDENCE = {
       "source": "Article: Ogasawara C, Philbrick BD, Adamson DC et al. Meningioma: A Review of Epidemiology, Pathology, Diagnosis, Treatment, and Future Directions. Biomedicines 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8004084",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5971,7 +6131,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5984,7 +6144,8 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5997,7 +6158,8 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6010,7 +6172,8 @@ const EVIDENCE = {
       "source": "Article: Ogasawara C, Philbrick BD, Adamson DC et al. Meningioma: A Review of Epidemiology, Pathology, Diagnosis, Treatment, and Future Directions. Biomedicines 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8004084",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6023,7 +6186,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6049,7 +6212,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6062,7 +6225,7 @@ const EVIDENCE = {
       "source": "Article: Ogasawara C, Philbrick BD, Adamson DC et al. Meningioma: A Review of Epidemiology, Pathology, Diagnosis, Treatment, and Future Directions. Biomedicines 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8004084",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6075,7 +6238,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6088,7 +6251,7 @@ const EVIDENCE = {
       "source": "Article: Sipos D, Raposa BL, Freihat O et al. Glioblastoma: Clinical Presentation, Multidisciplinary Management, and Long-Term Outcomes. Cancers 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11719842",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -6142,7 +6305,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6155,7 +6318,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6168,7 +6332,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6181,7 +6346,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6194,7 +6359,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6207,7 +6372,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6220,7 +6386,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6233,7 +6400,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6246,7 +6414,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6272,7 +6440,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6285,7 +6453,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6311,7 +6480,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6337,7 +6507,8 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6350,7 +6521,8 @@ const EVIDENCE = {
       "source": "Article: Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7909574",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6363,7 +6535,7 @@ const EVIDENCE = {
       "source": "Article: Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7909574",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6376,7 +6548,7 @@ const EVIDENCE = {
       "source": "Article: Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7909574",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6389,7 +6561,7 @@ const EVIDENCE = {
       "source": "Article: Fainardi V, Abelli L, Muscarà M et al. Update on the Role of High-Flow Nasal Cannula in Infants with Bronchiolitis. Children 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7909574",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6480,7 +6652,7 @@ const EVIDENCE = {
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -6495,7 +6667,8 @@ const EVIDENCE = {
       "source": "Article: Jaeger D, Marquez AM, Kosmopoulos M et al. A Narrative Review of Drug Therapy in Adult and Pediatric Cardiac Arrest. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264139",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6508,7 +6681,8 @@ const EVIDENCE = {
       "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12194942",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6521,7 +6695,8 @@ const EVIDENCE = {
       "source": "Article: Jaeger D, Marquez AM, Kosmopoulos M et al. A Narrative Review of Drug Therapy in Adult and Pediatric Cardiac Arrest. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264139",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6534,7 +6709,7 @@ const EVIDENCE = {
       "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12194942",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6547,7 +6722,7 @@ const EVIDENCE = {
       "source": "Article: Jezeršek J, Strnad M. Contemporary Practices in Refractory Out-of-Hospital Cardiac Arrest: A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12194942",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6560,7 +6735,7 @@ const EVIDENCE = {
       "source": "Article: Kane A, Nolan J. Changes to the European Resuscitation Council guidelines for adult resuscitation. BJA Education 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9214439",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -6588,7 +6763,7 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6601,7 +6776,7 @@ const EVIDENCE = {
       "source": "Article: Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8053629",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6614,7 +6789,7 @@ const EVIDENCE = {
       "source": "Article: Wadbudhe AM, Tidke SC, Tidake PK. Endophthalmitis After Cataract Surgery: A Postoperative Complication. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9643356",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6640,7 +6815,7 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6653,7 +6828,7 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6679,7 +6854,7 @@ const EVIDENCE = {
       "source": "Article: Lind C, Olsen K, Angelsen NK et al. Clinical course, treatment and visual outcome of an outbreak of Burkholderia contaminans endophthalmitis following cataract surgery. Journal of Ophthalmic Inflammation and Infection 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8053629",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6692,7 +6867,7 @@ const EVIDENCE = {
       "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7784951",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6705,7 +6880,7 @@ const EVIDENCE = {
       "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7784951",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6718,7 +6893,7 @@ const EVIDENCE = {
       "source": "Article: Wadbudhe AM, Tidke SC, Tidake PK. Endophthalmitis After Cataract Surgery: A Postoperative Complication. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9643356",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6757,7 +6932,7 @@ const EVIDENCE = {
       "source": "Article: Kaewkhaw R, Rojanaporn D. Retinoblastoma: Etiology, Modeling, and Treatment. Cancers 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7465685",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6783,7 +6958,7 @@ const EVIDENCE = {
       "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7784951",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6835,7 +7010,8 @@ const EVIDENCE = {
       "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7784951",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6861,7 +7037,8 @@ const EVIDENCE = {
       "source": "Article: Self JE, Taylor R, Solebo AL et al. Cataract management in children: a review of the literature and current practice across five large UK centres. Eye 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7784951",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6887,7 +7064,8 @@ const EVIDENCE = {
       "source": "Article: Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13694961",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6913,7 +7091,8 @@ const EVIDENCE = {
       "source": "Article: Wadbudhe AM, Tidke SC, Tidake PK. Endophthalmitis After Cataract Surgery: A Postoperative Complication. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9643356",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6926,7 +7105,7 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6939,7 +7118,7 @@ const EVIDENCE = {
       "source": "Article: Luo Q, Yang L, Guan X et al. Lens capsule-related complications in cataract phacoemulsification: Advances in pathophysiology and clinical management. Advances in Ophthalmology Practice and Research 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13694961",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -6991,7 +7170,7 @@ const EVIDENCE = {
       "source": "Article: Grzybowski A, Kanclerz P, Huerva V et al. Diabetes and Phacoemulsification Cataract Surgery: Difficulties, Risks and Potential Complications. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6572121",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7004,7 +7183,7 @@ const EVIDENCE = {
       "source": "Article: Grzybowski A, Kanclerz P, Huerva V et al. Diabetes and Phacoemulsification Cataract Surgery: Difficulties, Risks and Potential Complications. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6572121",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7017,7 +7196,7 @@ const EVIDENCE = {
       "source": "Article: de Diego-García L, Rejas-González R, Latre IC et al. Pharmacological Strategies for Cataract Management: From Molecular Targets to Clinical Translation. International Journal of Molecular Sciences 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12193184",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -7177,7 +7356,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7229,7 +7408,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7242,7 +7421,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7268,7 +7447,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7281,7 +7460,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7294,7 +7473,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7320,7 +7499,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7359,7 +7538,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7424,7 +7603,8 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7437,7 +7617,8 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7450,7 +7631,7 @@ const EVIDENCE = {
       "source": "Article: Bao B, Wen H, Wang F et al. Inflammation of the male reproductive system: clinical aspects and mechanisms. Frontiers in Endocrinology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12213417",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7476,7 +7657,8 @@ const EVIDENCE = {
       "source": "Article: Rodrigues R, Marques L, Vieira-Baptista P et al. Therapeutic Options for Chlamydia trachomatis Infection: Present and Future. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9686482",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7515,7 +7697,8 @@ const EVIDENCE = {
       "source": "Article: Rodrigues R, Marques L, Vieira-Baptista P et al. Therapeutic Options for Chlamydia trachomatis Infection: Present and Future. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9686482",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7528,20 +7711,8 @@ const EVIDENCE = {
       "source": "Article: Dukers-Muijrers NHTM, Evers YJ, Hoebe CJPA et al. Controversies and evidence on Chlamydia testing and treatment in asymptomatic women and men who have sex with men: a narrative review. BMC Infectious Diseases 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8922931",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-feaf0a11830f940d",
-      "topic": "Chlamydia",
-      "step": "management",
-      "text": "In pregnant women with chlamydia, doxycycline and levofloxacin are contraindicated, and azithromycin is suggested over erythromycin or amoxicillin.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Rodrigues R, Marques L, Vieira-Baptista P et al. Therapeutic Options for Chlamydia trachomatis Infection: Present and Future. Antibiotics 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9686482",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7567,7 +7738,7 @@ const EVIDENCE = {
       "source": "Article: Grygiel-Górniak B, Folga BA. Chlamydia trachomatis —An Emerging Old Entity?. Microorganisms 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221348",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7608,7 +7779,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7634,7 +7805,7 @@ const EVIDENCE = {
       "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7643471",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7660,7 +7831,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7673,7 +7844,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7699,7 +7870,8 @@ const EVIDENCE = {
       "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7643471",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7712,7 +7884,8 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7725,7 +7898,8 @@ const EVIDENCE = {
       "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7643471",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7738,7 +7912,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7751,19 +7925,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Acute cholecystitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1e754de3dbf9beb8",
-      "topic": "Cholecystitis",
-      "step": "management",
-      "text": "In all patients with severe acute cholecystitis in whom cholecystectomy is contraindicated, gallbladder drainage should be performed; the method of choice is through the skin and liver under ultrasound guidance.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11084823",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -7816,7 +7977,8 @@ const EVIDENCE = {
       "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7643471",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7829,7 +7991,8 @@ const EVIDENCE = {
       "source": "Article: Pisano M, Allievi N, Gurusamy K et al. 2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7643471",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7855,7 +8018,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7881,7 +8044,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -7933,7 +8096,7 @@ const EVIDENCE = {
       "source": "Article: Mencarini L, Vestito A, Zagari RM et al. The Diagnosis and Treatment of Acute Cholecystitis: A Comprehensive Narrative Review for a Practical Approach. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11084823",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -7948,7 +8111,8 @@ const EVIDENCE = {
       "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12733500",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8000,7 +8164,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8013,7 +8177,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8043,19 +8207,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e267f08a336a21ba",
-      "topic": "Chronic kidney disease",
-      "step": "indications",
-      "text": "Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is a guideline-recommended addition for people who have both type 2 diabetes and CKD.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9995188",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-39dcc4b3d4bb5ebb",
       "topic": "Chronic kidney disease",
       "step": "investigations",
@@ -8065,7 +8216,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8078,7 +8229,7 @@ const EVIDENCE = {
       "source": "Article: Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13207202",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8104,7 +8255,7 @@ const EVIDENCE = {
       "source": "Article: Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13207202",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8117,7 +8268,8 @@ const EVIDENCE = {
       "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9995188",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8130,7 +8282,8 @@ const EVIDENCE = {
       "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9995188",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8143,7 +8296,8 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8156,20 +8310,8 @@ const EVIDENCE = {
       "source": "Article: Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12267776",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-72faa660bb1ebc9d",
-      "topic": "Chronic kidney disease",
-      "step": "management",
-      "text": "Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9995188",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8182,7 +8324,22 @@ const EVIDENCE = {
       "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12733500",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-81a2df5023562f85",
+      "topic": "Chronic kidney disease",
+      "step": "management",
+      "text": "The benefit of the SGLT2 inhibitor dapagliflozin on kidney outcomes in CKD was present in people with and without diabetes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9995188",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8195,7 +8352,8 @@ const EVIDENCE = {
       "source": "Article: Borg R, Carlson N, Søndergaard J et al. The Growing Challenge of Chronic Kidney Disease: An Overview of Current Knowledge. International Journal of Nephrology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9995188",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8221,7 +8379,8 @@ const EVIDENCE = {
       "source": "Article: Jourdain M, Chatti IG, Housni B et al. Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference. Annals of Intensive Care 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12267776",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8234,7 +8393,7 @@ const EVIDENCE = {
       "source": "Article: Badura K, Janc J, Wąsik J et al. Anemia of Chronic Kidney Disease—A Narrative Review of Its Pathophysiology, Diagnosis, and Management. Biomedicines 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11200696",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8247,7 +8406,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8260,7 +8419,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8286,7 +8445,7 @@ const EVIDENCE = {
       "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10478756",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8312,7 +8471,7 @@ const EVIDENCE = {
       "source": "Article: Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11677577",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8391,6 +8550,32 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-dde44add2c3c568c",
+      "topic": "Chronic kidney disease",
+      "step": "risk factors",
+      "text": "In people with advanced CKD, NSAIDs, trimethoprim with sulfamethoxazole, beta-blockers, ciclosporin and tacrolimus are further risk factors for high potassium, as are diabetes, heart failure and constipation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12733500",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1c4e6847a2f799ab",
+      "topic": "Chronic kidney disease",
+      "step": "side effects",
+      "text": "High potassium in advanced CKD is made worse by medicines that slow progression, including ACE inhibitors, angiotensin receptor blockers and mineralocorticoid receptor antagonists.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kog ZX, Lee IWZ, Teh SP. Rethinking Potassium Management in Chronic Kidney Disease—A Modern Approach. Journal of Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12733500",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -8569,19 +8754,6 @@ const EVIDENCE = {
   ],
   "COPD": [
     {
-      "id": "open-c1f442ae3f89d4d2",
-      "topic": "COPD",
-      "step": "cautions",
-      "text": "In severe COPD, short-acting anticholinergic inhalers, nebulised opioids, oral theophylline or telehealth are not recommended.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9087316",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e8f19dc50e09a29b",
       "topic": "COPD",
       "step": "cautions",
@@ -8591,7 +8763,8 @@ const EVIDENCE = {
       "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9087316",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8617,7 +8790,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8686,42 +8859,30 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-277975fcd6c2ab81",
+      "id": "open-b55a16bf65467d7d",
       "topic": "COPD",
-      "step": "management",
-      "text": "Severe COPD should be managed using a multidisciplinary approach with a holistic assessment; for stable patients, long-acting beta-agonist/long-acting muscarinic antagonist and pulmonary rehabilitation are recommended.",
+      "step": "investigations",
+      "text": "Assessment of people with COPD should cover breathlessness on the MRC scale, symptom burden on the COPD Assessment Test, walking distance, oxygen saturation, and past admissions and exacerbations; comorbidities and alpha-1 antitrypsin deficiency should also be assessed.",
       "population": "",
       "numbers": "",
       "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9087316",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4f5a40b7774eef58",
+      "id": "open-1cfff577aed2d58a",
       "topic": "COPD",
       "step": "management",
-      "text": "In COPD, inhaled corticosteroid use should be limited to people with eosinophilic COPD and those with concomitant asthma.",
+      "text": "In COPD, stopping smoking is the most effective way to limit progression, with less breathlessness, fewer exacerbations, slower loss of lung function and fewer deaths.",
       "population": "",
       "numbers": "",
-      "source": "Article: Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10366209",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5daa26ab6f8f79de",
-      "topic": "COPD",
-      "step": "management",
-      "text": "In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is strongly recommended as the first-line intervention; if not contraindicated it should be preferred to high-flow nasal oxygen, which had a higher rate of failure as a first-line intervention.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11546100",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "source": "Article: Khan KS, Jawaid S, Memon UA et al. Management of Chronic Obstructive Pulmonary Disease (COPD) Exacerbations in Hospitalized Patients From Admission to Discharge: A Comprehensive Review of Therapeutic Interventions. Cureus 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10505355",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8734,7 +8895,8 @@ const EVIDENCE = {
       "source": "Article: Fu Y, Chapman EJ, Boland AC et al. Evidence-based management approaches for patients with severe chronic obstructive pulmonary disease (COPD): A practice review. Palliative Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9087316",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8773,20 +8935,8 @@ const EVIDENCE = {
       "source": "Article: Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare 2018",
       "source_url": "https://europepmc.org/article/PMC/PMC6315392",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f2faa317625b3822",
-      "topic": "COPD",
-      "step": "management",
-      "text": "When COPD and asthma are confirmed to coexist, drug treatment should predominantly follow asthma guidelines, that is, an inhaled corticosteroid should be prescribed.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10366209",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8799,7 +8949,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8812,7 +8962,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8825,7 +8975,7 @@ const EVIDENCE = {
       "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11546100",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8838,7 +8988,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8851,7 +9001,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8877,7 +9027,7 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9002,6 +9152,19 @@ const EVIDENCE = {
   ],
   "Cushing's syndrome": [
     {
+      "id": "open-6612a4c37d92ce84",
+      "topic": "Cushing's syndrome",
+      "step": "cautions",
+      "text": "If the adrenal glands are suppressed, stopping a topical steroid suddenly is dangerous, and the person is likely to need oral steroid replacement.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Topical steroids: introduction of new labelling and a reminder of the possibility of severe side effects, including Topical Steroid Withdrawal Reactions",
+      "source_url": "https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1a609f0b6bf61ebf",
       "topic": "Cushing's syndrome",
       "step": "clinical features",
@@ -9077,6 +9240,58 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/cushings-syndrome/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c414f12644c44bf",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "To diagnose Cushing's syndrome, at least two first-line tests should be abnormal.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9c8d998d54f9db79",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Before testing for Cushing's syndrome, long-term steroid treatment as the cause should be ruled out first, and the likelihood of Cushing's syndrome assessed from its relatively specific signs.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yorke E, Atiase Y, Akpalu J et al. Screening for Cushing Syndrome at the Primary Care Level: What Every General Practitioner Must Know. International Journal of Endocrinology 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5551520",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f3a7897a4ac02277",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "Once Cushing's syndrome (CS) is confirmed, plasma ACTH is measured to find the type: a high level suggests an ACTH-dependent cause, and a suppressed level indicates an ACTH-independent one.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f596c9d17192339e",
+      "topic": "Cushing's syndrome",
+      "step": "investigations",
+      "text": "In Cushing's syndrome, a raised ACTH is typically followed by a pituitary MRI, because ACTH-dependent disease most commonly comes from a corticotroph pituitary adenoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wright K, van Rossum EFC, Zan E et al. Emerging diagnostic methods and imaging modalities in cushing’s syndrome. Frontiers in Endocrinology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10407789",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9208,7 +9423,8 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9286,7 +9502,7 @@ const EVIDENCE = {
       "source": "Article: Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10601227",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9299,7 +9515,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9312,7 +9528,7 @@ const EVIDENCE = {
       "source": "Article: Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10601227",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9325,7 +9541,7 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9338,7 +9554,7 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9351,7 +9567,7 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9364,7 +9580,8 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9377,7 +9594,7 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9390,7 +9607,8 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9403,7 +9621,8 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9416,7 +9635,7 @@ const EVIDENCE = {
       "source": "Article: Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10601227",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9429,7 +9648,8 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9442,6 +9662,20 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1e8c701228b72539",
+      "topic": "Deep vein thrombosis",
+      "step": "management",
+      "text": "DVT is treated with blood-thinning medicines; other treatments may also be needed if a condition has caused the DVT, and if the cause is not clear, further tests may be needed to find out what caused it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -9455,7 +9689,8 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9481,7 +9716,8 @@ const EVIDENCE = {
       "source": "Article: Zhang Y, Guo S, Xu J. Multifunctional applications and research advances of low-molecular-weight heparin. Frontiers in Pharmacology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12133558",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9494,7 +9730,8 @@ const EVIDENCE = {
       "source": "Article: Kabashneh S, Singh V, Alkassis S. A Comprehensive Literature Review on the Management of Distal Deep Vein Thrombosis. Cureus 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7286578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9507,7 +9744,8 @@ const EVIDENCE = {
       "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11433414",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9520,7 +9758,8 @@ const EVIDENCE = {
       "source": "Article: Liederman Z, Chan N, Bhagirath V. Current Challenges in Diagnosis of Venous Thromboembolism. Journal of Clinical Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7693569",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9533,7 +9772,8 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9546,7 +9786,8 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9572,7 +9813,8 @@ const EVIDENCE = {
       "source": "Article: Bedrouni W, Bedrouni M, Douketis J. New Horizons in Venous Thromboembolism Management: A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12609676",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9598,7 +9840,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9611,7 +9853,7 @@ const EVIDENCE = {
       "source": "Article: Kabashneh S, Singh V, Alkassis S. A Comprehensive Literature Review on the Management of Distal Deep Vein Thrombosis. Cureus 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7286578",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9624,7 +9866,7 @@ const EVIDENCE = {
       "source": "Article: Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10601227",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9665,7 +9907,8 @@ const EVIDENCE = {
       "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7177924",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9678,7 +9921,8 @@ const EVIDENCE = {
       "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7177924",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9691,7 +9935,8 @@ const EVIDENCE = {
       "source": "Article: Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7177924",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -9732,7 +9977,8 @@ const EVIDENCE = {
       "source": "Article: Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12028769",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9758,7 +10004,8 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9771,7 +10018,7 @@ const EVIDENCE = {
       "source": "Article: Kim S, Lee H, Lee K. Which PHQ-9 Items Can Effectively Screen for Suicide? Machine Learning Approaches. International Journal of Environmental Research and Public Health 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8036742",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9875,7 +10122,8 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9888,7 +10136,7 @@ const EVIDENCE = {
       "source": "Article: Stolfi F, Abreu H, Sinella R et al. Omics approaches open new horizons in major depressive disorder: from biomarkers to precision medicine. Frontiers in Psychiatry 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11210496",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9940,7 +10188,8 @@ const EVIDENCE = {
       "source": "Article: Berlin Viniegra JP. Management of Treatment-Resistant Depression: An Updated Narrative Review of Current and Emerging Treatments. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13186301",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9953,7 +10202,8 @@ const EVIDENCE = {
       "source": "Article: Țăpoi C, Alexander L, Pinto da Costa M et al. Editorial: Electroconvulsive therapy: from mechanisms to clinical practice. Frontiers in Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12642602",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -9979,7 +10229,8 @@ const EVIDENCE = {
       "source": "Article: Berlin Viniegra JP. Management of Treatment-Resistant Depression: An Updated Narrative Review of Current and Emerging Treatments. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13186301",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10005,7 +10256,8 @@ const EVIDENCE = {
       "source": "Article: Berlin Viniegra JP. Management of Treatment-Resistant Depression: An Updated Narrative Review of Current and Emerging Treatments. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13186301",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10031,7 +10283,8 @@ const EVIDENCE = {
       "source": "Article: Berlin Viniegra JP. Management of Treatment-Resistant Depression: An Updated Narrative Review of Current and Emerging Treatments. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13186301",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10057,7 +10310,8 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10070,7 +10324,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10083,7 +10337,8 @@ const EVIDENCE = {
       "source": "Article: Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12028769",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10109,7 +10364,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10122,7 +10377,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10135,7 +10390,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10148,7 +10403,7 @@ const EVIDENCE = {
       "source": "Article: Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12028769",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10161,7 +10416,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10174,7 +10429,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10187,7 +10442,7 @@ const EVIDENCE = {
       "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8395812",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -10373,7 +10628,8 @@ const EVIDENCE = {
       "source": "Article: Umpierrez GE, Davis GM, ElSayed NA et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11343900",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10438,7 +10694,7 @@ const EVIDENCE = {
       "source": "Article: Galicia-Garcia U, Benito-Vicente A, Jebari S et al. Pathophysiology of Type 2 Diabetes Mellitus. International Journal of Molecular Sciences 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7503727",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10451,7 +10707,7 @@ const EVIDENCE = {
       "source": "Article: Lu X, Xie Q, Pan X et al. Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy. Signal Transduction and Targeted Therapy 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11445387",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10529,7 +10785,7 @@ const EVIDENCE = {
       "source": "Article: Jimoh AO, Hudu SA, Sabir AA et al. Comparative Efficacy, Safety, and Cost‐Utility of DPP‐4 Inhibitors and Metformin Combination Therapy in Type 2 Diabetes: A Systematic Review of Real‐World Clinical and Economic Outcomes. Journal of Diabetes Research 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13045289",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10557,7 +10813,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10570,7 +10827,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10583,7 +10840,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10609,7 +10866,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10622,7 +10879,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10635,7 +10892,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10648,7 +10905,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10661,7 +10918,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10674,7 +10931,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10687,7 +10944,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10700,7 +10957,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10713,7 +10970,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10726,7 +10983,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10739,7 +10996,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10752,7 +11009,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10778,7 +11035,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10804,7 +11061,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10817,7 +11074,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10869,7 +11127,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10882,7 +11141,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10895,7 +11155,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10908,7 +11169,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10921,7 +11182,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10934,7 +11195,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10947,7 +11208,8 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10973,7 +11235,7 @@ const EVIDENCE = {
       "source": "Article: Kostopoulou E, Sinopidis X, Fouzas S et al. Diabetic Ketoacidosis in Children and Adolescents; Diagnostic and Therapeutic Pitfalls. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10416834",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10986,7 +11248,7 @@ const EVIDENCE = {
       "source": "Article: Kostopoulou E, Sinopidis X, Fouzas S et al. Diabetic Ketoacidosis in Children and Adolescents; Diagnostic and Therapeutic Pitfalls. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10416834",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -10999,7 +11261,7 @@ const EVIDENCE = {
       "source": "Article: Kostopoulou E, Sinopidis X, Fouzas S et al. Diabetic Ketoacidosis in Children and Adolescents; Diagnostic and Therapeutic Pitfalls. Diagnostics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10416834",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11012,7 +11274,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11038,7 +11300,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11051,7 +11313,7 @@ const EVIDENCE = {
       "source": "Article: Elendu C, David JA, Udoyen A et al. Comprehensive review of diabetic ketoacidosis: an update. Annals of Medicine and Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10289692",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -11092,7 +11354,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11105,7 +11367,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11118,7 +11380,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11131,7 +11393,7 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11144,7 +11406,7 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11157,7 +11419,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11170,7 +11432,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11183,7 +11445,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11196,7 +11458,8 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11209,7 +11472,8 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11222,7 +11486,8 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11235,7 +11500,8 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11248,7 +11514,7 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11261,7 +11527,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11274,7 +11540,7 @@ const EVIDENCE = {
       "source": "Article: Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8285185",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11287,7 +11553,7 @@ const EVIDENCE = {
       "source": "Article: Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10970506",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -11302,7 +11568,8 @@ const EVIDENCE = {
       "source": "Article: Tursi A, Papa V, Lopetuso LR et al. When to Perform a Colonoscopy in Diverticular Disease and Why: A Personalized Approach. Journal of Personalized Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9605603",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11315,7 +11582,7 @@ const EVIDENCE = {
       "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13073761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11328,7 +11595,7 @@ const EVIDENCE = {
       "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13073761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11341,7 +11608,7 @@ const EVIDENCE = {
       "source": "Article: Phan HS, Strate LL. Management of Colonic Diverticular Disease in the Older Adult. Current Gastroenterology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12182447",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11380,7 +11647,7 @@ const EVIDENCE = {
       "source": "Article: Phan HS, Strate LL. Management of Colonic Diverticular Disease in the Older Adult. Current Gastroenterology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12182447",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11406,7 +11673,7 @@ const EVIDENCE = {
       "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13073761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11423,19 +11690,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-38c6f2ffb135f1cd",
-      "topic": "Diverticulitis",
-      "step": "investigations",
-      "text": "Suspected acute left-sided colonic diverticulitis should not be diagnosed on clinical examination alone.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7206757",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e63449aa766608a8",
       "topic": "Diverticulitis",
       "step": "investigations",
@@ -11445,7 +11699,8 @@ const EVIDENCE = {
       "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13073761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11462,19 +11717,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-fae46f319910a96e",
-      "topic": "Diverticulitis",
-      "step": "investigations",
-      "text": "Contrast-enhanced CT of the abdomen is suggested as the first-choice imaging in suspected acute left-sided colonic diverticulitis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7206757",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-0fe3db6ccc25144b",
       "topic": "Diverticulitis",
       "step": "management",
@@ -11484,7 +11726,8 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11510,7 +11753,8 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11523,7 +11767,8 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11549,7 +11794,8 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11588,7 +11834,8 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11601,19 +11848,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Diverticular disease and diverticulitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
       "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-dedd241814d65e42",
-      "topic": "Diverticulitis",
-      "step": "management",
-      "text": "People with normal immunity who have uncomplicated diverticulitis without signs of systemic inflammation should not be prescribed antibiotics.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7206757",
-      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -11640,7 +11874,7 @@ const EVIDENCE = {
       "source": "Article: Suárez M, Martínez R, Torres AM et al. Utility of Colonoscopy After Acute Colonic Diverticulitis. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13073761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11666,7 +11900,7 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -11679,7 +11913,7 @@ const EVIDENCE = {
       "source": "Article: Sartelli M, Weber DG, Kluger Y et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7206757",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -12298,6 +12532,19 @@ const EVIDENCE = {
   ],
   "Eating disorders": [
     {
+      "id": "open-8597d0118eae0409",
+      "topic": "Eating disorders",
+      "step": "clinical features",
+      "text": "In eating disorders, rapid weight loss, even in someone who is not underweight, is a key factor leading to medical instability and hospital admission.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Brennan C, Illingworth S, Cini E et al. Medical instability in typical and atypical adolescent anorexia nervosa: a systematic review and meta-analysis. Journal of Eating Disorders 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10080852",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-96979a94266eac3a",
       "topic": "Eating disorders",
       "step": "clinical features",
@@ -12324,6 +12571,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a53a54ebef5a7db8",
+      "topic": "Eating disorders",
+      "step": "clinical features",
+      "text": "In refeeding syndrome, the only universally recognised feature is low blood phosphate (hypophosphataemia).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-dda40c655c088c3e",
       "topic": "Eating disorders",
       "step": "clinical features",
@@ -12334,6 +12594,19 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/eating-disorders/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1fe78705f8961847",
+      "topic": "Eating disorders",
+      "step": "complications",
+      "text": "During refeeding, low potassium can cause arrhythmias and cardiac arrest, and using up thiamine can cause Wernicke encephalopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12451,6 +12724,20 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/eating-disorders/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-97324869d307b737",
+      "topic": "Eating disorders",
+      "step": "prevention",
+      "text": "The first step in preventing refeeding syndrome is identifying people at risk, so that they are not given too much nutrition too fast.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7843537",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12636,7 +12923,7 @@ const EVIDENCE = {
       "source": "Article: Piriyev E, Schiermeier S, Römer T. Hormonal Treatment of Endometriosis: A Narrative Review. Pharmaceuticals 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12030075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12649,7 +12936,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12675,7 +12962,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12688,7 +12975,8 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12714,7 +13002,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12727,7 +13015,7 @@ const EVIDENCE = {
       "source": "Article: Piriyev E, Schiermeier S, Römer T. Hormonal Treatment of Endometriosis: A Narrative Review. Pharmaceuticals 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12030075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12766,7 +13054,8 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12805,7 +13094,8 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12818,7 +13108,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12831,7 +13121,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12848,6 +13138,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0dd1ef3f91df0dc0",
+      "topic": "Endometriosis",
+      "step": "management",
+      "text": "After surgery for endometriosis, hormonal therapy is essential to suppress remaining microscopic disease, reduce the risk of recurrence and maintain long-term symptom relief, because removing all endometriotic tissue is often not possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Piriyev E, Schiermeier S, Römer T. Hormonal Treatment of Endometriosis: A Narrative Review. Pharmaceuticals 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12030075",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5336801a5f4094e7",
       "topic": "Endometriosis",
       "step": "management",
@@ -12857,7 +13161,8 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12948,7 +13253,7 @@ const EVIDENCE = {
       "source": "Article: Ortega-Gutiérrez M, Muñoz-Gamez A, Girón-Prieto MdlS. Primary Care Approach to Endometriosis: Diagnostic Challenges and Management Strategies—A Narrative Review. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12251040",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -12987,7 +13292,7 @@ const EVIDENCE = {
       "source": "Article: Imperiale L, Nisolle M, Noël J et al. Three Types of Endometriosis: Pathogenesis, Diagnosis and Treatment. State of the Art. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9918005",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13000,7 +13305,7 @@ const EVIDENCE = {
       "source": "Article: Imperiale L, Nisolle M, Noël J et al. Three Types of Endometriosis: Pathogenesis, Diagnosis and Treatment. State of the Art. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9918005",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13031,6 +13336,34 @@ const EVIDENCE = {
     }
   ],
   "Epilepsy": [
+    {
+      "id": "open-48ba0be22cc88928",
+      "topic": "Epilepsy",
+      "step": "cautions",
+      "text": "Enzyme-inducing antiepileptic drugs, including carbamazepine and oxcarbazepine, can reduce how well oral contraceptives work, so contraception fails more often.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Castro Rivero LC, Zúñiga Gómez E, Durán Monge PR. Contraception in Women With Medical Comorbidities: Clinical Risk Stratification and Individualized Therapeutic Strategies. Cureus 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13081030",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-5ad7441a8f8cc820",
+      "topic": "Epilepsy",
+      "step": "cautions",
+      "text": "Carbamazepine, an enzyme-inducing anti-seizure medicine, lowers the levels of contraceptive hormones. It is linked to more breakthrough bleeding and ovulation on low-dose combined pills. This supports not relying on oestrogen-containing pills alone and choosing non-oral long-acting methods when feasible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Waluszewska I, Borowiec A, Paciorek A et al. Cardiovascular Safety of Hormonal Contraception: Method-Specific Risks and Clinical Implications. Medical Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13108057",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-91b97a134989e9ec",
       "topic": "Epilepsy",
@@ -13123,6 +13456,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a2233d8b11a8c99c",
+      "topic": "Epilepsy",
+      "step": "clinical features",
+      "text": "Convulsive status epilepticus is defined after 5 minutes of seizure and is a major emergency.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-bfba969bf9981205",
       "topic": "Epilepsy",
       "step": "complications",
@@ -13201,10 +13548,78 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-0230a8f7cf78e442",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "In convulsive status epilepticus, evidence-based choices for second-line treatment are phenytoin or fosphenytoin, levetiracetam and valproic acid.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-05d00c0a069404b4",
       "topic": "Epilepsy",
       "step": "management",
       "text": "A person with epilepsy having a seizure does not always need hospital care; their usual care plan can describe emergency medicine and when to call 999, and someone who knows what to do and has been trained can follow it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0941af0033a5dd67",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "If someone is thought to be having a seizure, the NHS reasons to call 999 include that it is the first time it has happened, that they do not recover as usual afterwards, or that they have another seizure without recovering between seizures.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2d59fc625cfa6678",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "In convulsive status epilepticus, the first medicine given should be a benzodiazepine, started in pre-hospital care if possible.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3b22e27d117eddb1",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "In convulsive status epilepticus, if there is no immediate venous access, the first option is intramuscular midazolam.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pinto LF, de Oliveira JPS, Midon AM. Status epilepticus: review on diagnosis, monitoring and treatment. Arquivos de Neuro-Psiquiatria 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9491413",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-53fb342af1c7febc",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "If someone is thought to be having a seizure, the NHS advises calling 999 if it lasts longer than is usual for them, or longer than 5 minutes when it is not known how long their seizures usually last.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Epilepsy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -13224,6 +13639,20 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/epilepsy/",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-65e12b7fa3f17bcd",
+      "topic": "Epilepsy",
+      "step": "management",
+      "text": "For focal onset seizures, a Cochrane review found that lamotrigine performed better than most other treatments for treatment failure for any reason and due to adverse events, including carbamazepine, and was as effective as levetiracetam for any treatment failure outcome.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10093959",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13301,7 +13730,7 @@ const EVIDENCE = {
       "source": "Article: D'Onofrio G, Roberti R, Riva A et al. Pharmacodynamic rationale for the choice of antiseizure medications in the paediatric population. Neurotherapeutics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11070715",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -13342,7 +13771,7 @@ const EVIDENCE = {
       "source": "Article: Minardi C, Minacapelli R, Valastro P et al. Epilepsy in Children: From Diagnosis to Treatment with Focus on Emergency. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6352402",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13433,7 +13862,7 @@ const EVIDENCE = {
       "source": "Article: Minardi C, Minacapelli R, Valastro P et al. Epilepsy in Children: From Diagnosis to Treatment with Focus on Emergency. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6352402",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13446,7 +13875,7 @@ const EVIDENCE = {
       "source": "Article: Minardi C, Minacapelli R, Valastro P et al. Epilepsy in Children: From Diagnosis to Treatment with Focus on Emergency. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6352402",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13485,7 +13914,7 @@ const EVIDENCE = {
       "source": "Article: Sawires R, Buttery J, Fahey M. A Review of Febrile Seizures: Recent Advances in Understanding of Febrile Seizure Pathophysiology and Commonly Implicated Viral Triggers. Frontiers in Pediatrics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC8793886",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13701,6 +14130,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-cf0d61aa547437f1",
+      "topic": "Gestational diabetes",
+      "step": "management",
+      "text": "When lifestyle changes alone do not bring blood glucose to target in gestational diabetes, UK guidance recommends offering metformin.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Gallagher C, Hill J. Gestational Diabetes Mellitus Prevention: A Commentary. The practising midwife 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC7616812",
+      "checked_on": "2026-12-29",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3cd13ddb436f2f2b",
       "topic": "Gestational diabetes",
       "step": "pathophysiology",
@@ -13777,7 +14219,7 @@ const EVIDENCE = {
       "source": "Article: Petzinna SM, Bauer C, Schäfer VS. Vascular-adhesion protein 1 in giant cell arteritis and polymyalgia rheumatica. Frontiers in Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11349539",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13790,7 +14232,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13803,7 +14245,7 @@ const EVIDENCE = {
       "source": "Article: Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9435397",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13842,7 +14284,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13855,7 +14297,8 @@ const EVIDENCE = {
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13868,7 +14311,20 @@ const EVIDENCE = {
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2312ae61c68edb0f",
+      "topic": "Giant cell arteritis",
+      "step": "differential",
+      "text": "Up to 50% of people with giant cell arteritis have constitutional symptoms such as fever, weight loss, night sweats, loss of appetite, malaise and depression; these may help narrow the differential diagnosis from an eye cause or a pain syndrome, such as migraine or cluster headache, to a systemic cause, although many systemic conditions can show these symptoms.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC9927059",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13881,7 +14337,7 @@ const EVIDENCE = {
       "source": "Article: Monti S, Schäfer VS, Muratore F et al. Updates on the diagnosis and monitoring of giant cell arteritis. Frontiers in Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9995793",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13894,7 +14350,7 @@ const EVIDENCE = {
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13920,7 +14376,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13946,7 +14402,8 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13959,7 +14416,7 @@ const EVIDENCE = {
       "source": "Article: Ramon A, Greigert H, Ornetti P et al. Predictive Factors of Giant Cell Arteritis in Polymyalgia Rheumatica Patients. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9785629",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13972,7 +14429,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -13985,20 +14442,8 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2f6187737f0ad3d1",
-      "topic": "Giant cell arteritis",
-      "step": "management",
-      "text": "In giant cell arteritis, low-dose methotrexate gives a modest reduction in relapse and in total glucocorticoid dose, and is used routinely in clinical practice in the UK and Europe.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9927059",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14011,7 +14456,8 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14024,7 +14470,8 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14115,7 +14562,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14128,7 +14575,7 @@ const EVIDENCE = {
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14141,7 +14588,7 @@ const EVIDENCE = {
       "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14180,7 +14627,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14193,7 +14640,7 @@ const EVIDENCE = {
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -14208,7 +14655,7 @@ const EVIDENCE = {
       "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10744250",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14221,7 +14668,7 @@ const EVIDENCE = {
       "source": "Article: Haroun M, Siraw BB, Salimova D et al. Disseminated Gonococcal Infection Presenting as an Isolated Rash in a Young Patient: A Case Report and Review of Atypical Presentations. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11947511",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14286,7 +14733,7 @@ const EVIDENCE = {
       "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10744250",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14312,7 +14759,7 @@ const EVIDENCE = {
       "source": "Article: Haroun M, Siraw BB, Salimova D et al. Disseminated Gonococcal Infection Presenting as an Isolated Rash in a Young Patient: A Case Report and Review of Atypical Presentations. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11947511",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14325,7 +14772,8 @@ const EVIDENCE = {
       "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10744250",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14338,7 +14786,7 @@ const EVIDENCE = {
       "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8344968",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14351,7 +14799,7 @@ const EVIDENCE = {
       "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8344968",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14390,7 +14838,7 @@ const EVIDENCE = {
       "source": "Article: Mitchell KK, Smith AC, Ayala JC et al. Review of Methods for Detecting Antimicrobial Resistance of Neisseria gonorrhoeae. Clinical infectious diseases: an official publication of the Infectious Diseases Society of America 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13845761",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14403,7 +14851,7 @@ const EVIDENCE = {
       "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10744250",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14442,7 +14890,8 @@ const EVIDENCE = {
       "source": "Article: Luckey A, Balasegaram M, Barbee LA et al. Zoliflodacin versus ceftriaxone plus azithromycin for treatment of uncomplicated urogenital gonorrhoea: an international, randomised, controlled, open-label, phase 3, non-inferiority clinical trial. Lancet (London, England) 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12784215",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14455,7 +14904,7 @@ const EVIDENCE = {
       "source": "Article: Haroun M, Siraw BB, Salimova D et al. Disseminated Gonococcal Infection Presenting as an Isolated Rash in a Young Patient: A Case Report and Review of Atypical Presentations. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11947511",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14481,7 +14930,7 @@ const EVIDENCE = {
       "source": "Article: Colón Pérez J, Villarino Fernández R, Domínguez Lago A et al. Addressing Sexually Transmitted Infections Due to Neisseria gonorrhoeae in the Present and Future. Microorganisms 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11124187",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14494,7 +14943,8 @@ const EVIDENCE = {
       "source": "Article: Raccagni AR, Ranzenigo M, Bruzzesi E et al. Neisseria gonorrhoeae Antimicrobial Resistance: The Future of Antibiotic Therapy. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10744250",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14507,7 +14957,7 @@ const EVIDENCE = {
       "source": "Article: Haroun M, Siraw BB, Salimova D et al. Disseminated Gonococcal Infection Presenting as an Isolated Rash in a Young Patient: A Case Report and Review of Atypical Presentations. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11947511",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -14628,7 +15078,8 @@ const EVIDENCE = {
       "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12226355",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14654,7 +15105,8 @@ const EVIDENCE = {
       "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12226355",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14680,7 +15132,8 @@ const EVIDENCE = {
       "source": "Article: Abhishek A, Cipolletta E. Gout on the acute medical take. Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12226355",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14786,7 +15239,8 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14799,7 +15253,7 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14812,7 +15266,7 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14838,7 +15292,8 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14851,7 +15306,7 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14864,7 +15319,7 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14903,7 +15358,8 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14968,7 +15424,8 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14981,7 +15438,8 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15020,7 +15478,7 @@ const EVIDENCE = {
       "source": "Article: Spiridon E, Ichim C, Anderco P et al. Radiofrequency Ablation for Hemorrhoidal Disease. Life 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13301189",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15046,7 +15504,7 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15059,7 +15517,7 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15085,7 +15543,7 @@ const EVIDENCE = {
       "source": "Article: Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13294052",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15117,19 +15575,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e1e61f107bd58f05",
-      "topic": "Heart failure",
-      "step": "cautions",
-      "text": "Beta-blocker therapy should be started once patients are euvolaemic and clinically stable, with gradual dose titration to target or maximally tolerated doses.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Shahverdi E, Shahverdi A, Schneider C et al. Optimization and Real-World Implementation of Guideline-Directed Medical Therapy in Heart Failure With Reduced Ejection Fraction: A Contemporary Clinical Review. Cardiology Research 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13094103",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2e5c5959bd6ea48c",
       "topic": "Heart failure",
       "step": "clinical features",
@@ -15139,7 +15584,7 @@ const EVIDENCE = {
       "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10604083",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15165,7 +15610,7 @@ const EVIDENCE = {
       "source": "Article: Cole A, Ong VH, Denton CP. Renal Disease and Systemic Sclerosis: an Update on Scleroderma Renal Crisis. Clinical Reviews in Allergy & Immunology 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10167155",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15191,7 +15636,7 @@ const EVIDENCE = {
       "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10604083",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15204,7 +15649,7 @@ const EVIDENCE = {
       "source": "Article: Upadhya B, Kitzman DW. Heart failure with preserved ejection fraction: New approaches to diagnosis and management. Clinical Cardiology 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC7021648",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15217,7 +15662,7 @@ const EVIDENCE = {
       "source": "Article: Lam CSP, Chandramouli C, Ahooja V et al. SGLT ‐2 Inhibitors in Heart Failure: Current Management, Unmet Needs, and Therapeutic Prospects. Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6818035",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15230,7 +15675,7 @@ const EVIDENCE = {
       "source": "Article: Harding WC, Halawa AR, Aiche MM et al. Pleural Effusion: Shedding Light on Pleural Disease Beyond Infection and Malignancy. Medicina 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11943497",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15256,7 +15701,7 @@ const EVIDENCE = {
       "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10933980",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15269,7 +15714,7 @@ const EVIDENCE = {
       "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10933980",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15308,7 +15753,7 @@ const EVIDENCE = {
       "source": "Article: Upadhya B, Kitzman DW. Heart failure with preserved ejection fraction: New approaches to diagnosis and management. Clinical Cardiology 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC7021648",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15321,19 +15766,6 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1989a4228c8201d5",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "The European (ESC) and American (AHA/ACC/HFSA) heart failure guidelines proposed ARNIs, beta blockers, SGLT2 inhibitors and mineralocorticoid receptor antagonists as class IA first-line therapy in heart failure with reduced ejection fraction.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10969833",
-      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -15360,20 +15792,8 @@ const EVIDENCE = {
       "source": "Article: Lucà F, Oliva F, Abrignani MG et al. Heart Failure with Preserved Ejection Fraction: How to Deal with This Chameleon. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10933980",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2f54b2168e9bf19f",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "In cardiogenic pulmonary oedema, if respiratory distress, respiratory acidosis or hypoxia persists on oxygen the recommended step is a trial of non-invasive ventilation (CPAP or bilevel) if there are no contraindications.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15399,7 +15819,8 @@ const EVIDENCE = {
       "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10969833",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15438,7 +15859,8 @@ const EVIDENCE = {
       "source": "Article: Kourek C, Briasoulis A, Papamichail A et al. Beyond Quadruple Therapy and Current Therapeutic Strategies in Heart Failure with Reduced Ejection Fraction: Medical Therapies with Potential to Become Part of the Therapeutic Armamentarium. International Journal of Molecular Sciences 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10969833",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15451,7 +15873,8 @@ const EVIDENCE = {
       "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10604083",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15464,20 +15887,8 @@ const EVIDENCE = {
       "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10604083",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c36e403211abf620",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "In cardiogenic pulmonary oedema that does not respond well to diuretics, a vasodilator that mainly lowers venous tone, such as glyceryl trinitrate (nitroglycerin), may be added to diuretic therapy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zanza C, Saglietti F, Tesauro M et al. Cardiogenic Pulmonary Edema in Emergency Medicine. Advances in Respiratory Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10604083",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15516,7 +15927,7 @@ const EVIDENCE = {
       "source": "Article: Castiglione V, Aimo A, Vergaro G et al. Biomarkers for the diagnosis and management of heart failure. Heart Failure Reviews 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8898236",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15529,7 +15940,7 @@ const EVIDENCE = {
       "source": "Article: Lam CSP, Chandramouli C, Ahooja V et al. SGLT ‐2 Inhibitors in Heart Failure: Current Management, Unmet Needs, and Therapeutic Prospects. Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6818035",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15542,7 +15953,7 @@ const EVIDENCE = {
       "source": "Article: Castiglione V, Aimo A, Vergaro G et al. Biomarkers for the diagnosis and management of heart failure. Heart Failure Reviews 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8898236",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15555,7 +15966,7 @@ const EVIDENCE = {
       "source": "Article: Castiglione V, Aimo A, Vergaro G et al. Biomarkers for the diagnosis and management of heart failure. Heart Failure Reviews 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8898236",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15568,7 +15979,7 @@ const EVIDENCE = {
       "source": "Article: Castiglione V, Aimo A, Vergaro G et al. Biomarkers for the diagnosis and management of heart failure. Heart Failure Reviews 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8898236",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15635,7 +16046,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15648,7 +16059,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15674,7 +16085,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15700,7 +16111,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15713,7 +16124,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15726,7 +16137,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15739,7 +16150,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15752,7 +16163,8 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15765,7 +16177,8 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15778,7 +16191,8 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15791,7 +16205,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15804,7 +16219,8 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15817,7 +16233,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15830,7 +16247,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15843,7 +16260,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15856,7 +16273,7 @@ const EVIDENCE = {
       "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10621068",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15869,7 +16286,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15882,7 +16299,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15895,7 +16312,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -15908,7 +16325,7 @@ const EVIDENCE = {
       "source": "Article: Marginean CM, Cioboata R, Olteanu M et al. The Importance of Accurate Early Diagnosis and Eradication in Helicobacter pylori Infection: Pictorial Summary Review in Children and Adults. Antibiotics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9854763",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -15975,7 +16392,7 @@ const EVIDENCE = {
       "source": "Article: Walshaw J, Kuligowska A, Smart NJ et al. Emergency umbilical hernia management: scoping review. BJS Open 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11186979",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16002,6 +16419,20 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/hernia/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-48194cc165d0d478",
+      "topic": "Hernia",
+      "step": "management",
+      "text": "For an inguinal hernia with symptoms, European Hernia Society guidelines recommend surgery regardless of age and frailty; without symptoms, whether to repair it is debated and watching is an option.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ceresoli M, Carissimi F, Nigro A et al. Emergency hernia repair in the elderly: multivariate analysis of morbidity and mortality from an Italian registry. Hernia 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC8881429",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16213,7 +16644,7 @@ const EVIDENCE = {
       "source": "Article: Moschese D, Lazzarin S, Colombo ML et al. Breakthrough Acute HIV Infections among Pre-Exposure Prophylaxis Users with High Adherence: A Narrative Review. Viruses 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11209220",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16304,7 +16735,8 @@ const EVIDENCE = {
       "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8344968",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16488,7 +16920,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16501,7 +16933,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16514,7 +16946,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16553,7 +16985,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16579,7 +17011,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16700,6 +17132,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a92f14c057e1a687",
+      "topic": "Hyperlipidaemia",
+      "step": "investigations",
+      "text": "Before muscle symptoms are put down to atorvastatin, check for the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and kidney impairment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-acf9d7307d038da7",
       "topic": "Hyperlipidaemia",
       "step": "investigations",
@@ -16765,19 +17210,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-1e97722815bbffdc",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "Ezetimibe is the second-line treatment in combination with statins, with PCSK9 inhibitors next when statin plus ezetimibe is not enough or patients are at high risk of major cardiovascular events.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-252598cdcd592668",
       "topic": "Hyperlipidaemia",
       "step": "management",
@@ -16800,7 +17232,8 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16813,7 +17246,8 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16878,7 +17312,8 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16930,7 +17365,8 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16943,7 +17379,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16956,7 +17392,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16969,7 +17405,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16982,7 +17418,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -16995,7 +17431,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17008,7 +17444,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17021,7 +17457,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17034,7 +17470,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17047,7 +17483,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17060,7 +17496,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17073,7 +17509,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17086,7 +17522,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17099,7 +17535,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17112,7 +17548,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17138,7 +17574,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17151,7 +17587,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17164,7 +17600,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17177,7 +17613,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17190,7 +17626,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17229,7 +17665,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17242,7 +17678,7 @@ const EVIDENCE = {
       "source": "Article: Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8363437",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17255,7 +17691,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17307,7 +17743,20 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-25be150defc04bdc",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Statin-associated muscle symptoms (SAMS) range from muscle pain (myalgia) with a normal creatine kinase to uncommon myopathy and very rare rhabdomyolysis or immune-mediated necrotising myopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Wang H, Pan Y, Li Y et al. Atorvastatin Safety Reappraised: From Pharmacogenomic Mechanisms to Personalized Risk Management. Cardiovascular Therapeutics 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13633432",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17324,6 +17773,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-64fc52dfa9fe222e",
+      "topic": "Hyperlipidaemia",
+      "step": "side effects",
+      "text": "Atorvastatin can cause muscle inflammation and damage, which may show as muscle cramps, severe pain and weakness, sometimes with a high temperature and red or brown urine.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 011226 (1 December 2026): Atorvastatin - Common brands: Lipitor. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/atorvastatin/common-questions-about-atorvastatin/",
+      "checked_on": "2026-12-01",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6a49e64113af7211",
       "topic": "Hyperlipidaemia",
       "step": "side effects",
@@ -17333,7 +17795,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17359,7 +17821,8 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17372,7 +17835,7 @@ const EVIDENCE = {
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -17413,6 +17876,20 @@ const EVIDENCE = {
       "source": "Article: Khan NN, Zurayyir EJ, Alghamdi AM et al. Management Strategies for Hypertensive Crisis: A Systematic Review. Cureus 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11389756",
       "checked_on": "2026-12-02",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e4dcd4379a653733",
+      "topic": "Hypertension",
+      "step": "cautions",
+      "text": "Taking an ACE inhibitor and an angiotensin receptor blocker together is not recommended because of an increased risk of high potassium, low blood pressure and impaired kidney function.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Spironolactone and renin-angiotensin system drugs in heart failure: risk of potentially fatal hyperkalaemia—February 2016 article",
+      "source_url": "https://www.gov.uk/drug-safety-update/spironolactone-and-renin-angiotensin-system-drugs-in-heart-failure-risk-of-potentially-fatal-hyperkalaemia",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17687,6 +18164,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17739,6 +18217,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17804,6 +18283,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17859,6 +18339,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-ad4697be53e2e569",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "In the Black African population, thiazide diuretics and calcium channel blockers, rather than ACE inhibitors, are now considered the most effective antihypertensives.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Godman B, Basu D, Pillay Y et al. Review of Ongoing Activities and Challenges to Improve the Care of Patients With Type 2 Diabetes Across Africa and the Implications for the Future. Frontiers in Pharmacology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7098994",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b57746997a6fd623",
       "topic": "Hypertension",
       "step": "management",
@@ -17895,6 +18389,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17924,6 +18419,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d4c0545fa65c51f4",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "ACE inhibitors and angiotensin II receptor antagonists are licensed for a range of conditions including hypertension, and may be particularly suitable for young patients with high blood pressure (but not those of black ethnic origin) and those with some comorbidities such as diabetic nephropathy.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: ACE inhibitors and angiotensin II receptor antagonists: recommendations on how to use for breastfeeding",
+      "source_url": "https://www.gov.uk/drug-safety-update/ace-inhibitors-and-angiotensin-ii-receptor-antagonists-recommendations-on-how-to-use-for-breastfeeding",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-dded4dd5d0db8c01",
       "topic": "Hypertension",
       "step": "management",
@@ -17932,6 +18440,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11239491",
+      "checked_on": "2026-11-21",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f7cb015a6f63c9a8",
+      "topic": "Hypertension",
+      "step": "management",
+      "text": "The British and Irish Hypertension Society says spironolactone should be the fourth-line drug of choice in resistant hypertension; if adding it is not tolerated or is contraindicated (e.g. clinically significant hyperkalaemia), referral to a hypertension specialist for advice on alternative agents should be considered.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -17959,7 +18480,7 @@ const EVIDENCE = {
       "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13319879",
       "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -17972,7 +18493,7 @@ const EVIDENCE = {
       "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13319879",
       "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18089,7 +18610,7 @@ const EVIDENCE = {
       "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13319879",
       "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18420,7 +18941,7 @@ const EVIDENCE = {
       "source": "Article: Leng O, Razvi S. Hypothyroidism in the older population. Thyroid Research 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6367787",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18433,7 +18954,8 @@ const EVIDENCE = {
       "source": "Article: Biondi B, Calzolaio M, Ghezzi F et al. A narrative review on liquid and soft gelatin formulations of levothyroxine versus tablets to personalize thyroid hormone replacement therapy in patients with hypothyroidism. Frontiers in Endocrinology 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13871086",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18446,7 +18968,8 @@ const EVIDENCE = {
       "source": "Article: Caron P, Grunenwald S, Persani L et al. Factors influencing the levothyroxine dose in the hormone replacement therapy of primary hypothyroidism in adults. Reviews in Endocrine & Metabolic Disorders 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8528480",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18472,7 +18995,7 @@ const EVIDENCE = {
       "source": "Article: Leng O, Razvi S. Hypothyroidism in the older population. Thyroid Research 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6367787",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18524,7 +19047,8 @@ const EVIDENCE = {
       "source": "Article: Centanni M, Benvenga S, Sachmechi I. Diagnosis and management of treatment-refractory hypothyroidism: an expert consensus report. Journal of Endocrinological Investigation 2017",
       "source_url": "https://europepmc.org/article/PMC/PMC5680379",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18604,7 +19128,8 @@ const EVIDENCE = {
       "source": "Article: Hayat S, Faisal A, Ans H et al. Therapeutic Dilemmas in the Management of Stroke Among Patients With Infective Endocarditis (IE): A Literature Review. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12702090",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18617,7 +19142,8 @@ const EVIDENCE = {
       "source": "Article: Hayat S, Faisal A, Ans H et al. Therapeutic Dilemmas in the Management of Stroke Among Patients With Infective Endocarditis (IE): A Literature Review. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12702090",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18656,7 +19182,7 @@ const EVIDENCE = {
       "source": "Article: Nappi F, Martuscelli G, Bellomo F et al. Infective Endocarditis in High-Income Countries. Metabolites 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9329978",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "high-income",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18673,6 +19199,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-4fc81f5e40210ae4",
+      "topic": "Infective endocarditis",
+      "step": "complications",
+      "text": "In infective endocarditis, uncontrolled infection is shown by persistent fever or positive blood cultures despite appropriate antibiotics, particularly with growing vegetations, an abscess, a pseudoaneurysm, a fistula, prosthetic valve involvement or a new conduction abnormality.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13514560",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-8286d6feabdfd190",
       "topic": "Infective endocarditis",
       "step": "complications",
@@ -18682,7 +19221,7 @@ const EVIDENCE = {
       "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7937698",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18708,7 +19247,21 @@ const EVIDENCE = {
       "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7937698",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-2adba8c5637bd7e0",
+      "topic": "Infective endocarditis",
+      "step": "investigations",
+      "text": "Transthoracic echocardiography is a mainstay of diagnosis but has limited sensitivity in prosthetic valve endocarditis and paravalvular complications.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18721,7 +19274,36 @@ const EVIDENCE = {
       "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7937698",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b3d7e3ef1ce122f6",
+      "topic": "Infective endocarditis",
+      "step": "investigations",
+      "text": "Transoesophageal echocardiography, a mainstay of diagnosis, is indicated in prosthetic valve endocarditis and for detecting and characterising valvular and paravalvular complications.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-e155d6f5b631901b",
+      "topic": "Infective endocarditis",
+      "step": "investigations",
+      "text": "In endocarditis caused by Streptococcus gallolyticus or Enterococcus faecalis, colonoscopy is used to detect colorectal disease or neoplastic processes.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18738,6 +19320,34 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-4d389ac96ba35798",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "In left-sided valve endocarditis, surgery is indicated for heart failure when severe acute regurgitation, obstruction or a fistula causes refractory pulmonary oedema or cardiogenic shock.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-595a2fa075ecc858",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "In left-sided valve endocarditis, surgery is indicated for uncontrolled infection, which includes locally uncontrolled infection (abscess, false aneurysm, fistula or enlarging vegetation); blood cultures that stay positive despite appropriate antibiotics; and infection caused by fungi or multidrug-resistant organisms, or prosthetic valve endocarditis caused by staphylococci or non-HACEK Gram-negative bacteria.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-78b78a58135359c0",
       "topic": "Infective endocarditis",
       "step": "management",
@@ -18748,6 +19358,33 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/endocarditis/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-991265feb1d8999b",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "Treatment for endocarditis usually involves medicine and sometimes surgery; a person who feels well enough, and whose tests show the infection is under control, may be able to finish having the IV medicine at home, and some people may need to continue taking tablets for a few more weeks after the IV treatment has finished.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/endocarditis/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-aa49a7e7ebca38a3",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "To eradicate the organism, it has been postulated that treatment of infective endocarditis must involve bactericidal antibiotics given parenterally, in high doses and for prolonged periods.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18786,7 +19423,21 @@ const EVIDENCE = {
       "source": "Article: Loreni F, Fortuni F, Affronti A et al. Infective Endocarditis on Aortic Valve: From Diagnosis to Cardiac Surgical Intervention—Narrative Review. Journal of Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13514560",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-cc5c18feb9ce5e44",
+      "topic": "Infective endocarditis",
+      "step": "mechanism",
+      "text": "In treating infective endocarditis, its pathophysiological peculiarities must be taken into account, such as very high concentrations of bacteria protected from immune responses within vegetations, and possible bacteria with reduced metabolism embedded in biofilms.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18866,7 +19517,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18879,7 +19531,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18892,7 +19545,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18905,7 +19559,7 @@ const EVIDENCE = {
       "source": "Article: Gisbert JP, Chaparro M. Common Mistakes in Managing Patients with Inflammatory Bowel Disease. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11355176",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18931,7 +19585,7 @@ const EVIDENCE = {
       "source": "Article: Włodarczyk J, Burzyński J, Czerwiński B et al. Management of Pelvic Pain in Patients with Crohn’s Disease—Current Overview. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9862261",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -18996,7 +19650,7 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19009,7 +19663,7 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19022,7 +19676,7 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19048,7 +19702,8 @@ const EVIDENCE = {
       "source": "Article: Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC12458075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19074,7 +19729,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19113,7 +19769,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19126,20 +19783,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b864c98bb114f943",
-      "topic": "Inflammatory bowel disease",
-      "step": "management",
-      "text": "In left-sided ulcerative colitis and ulcerative proctitis, topical (rectal) 5-ASA works better than oral 5-ASA or topical steroids.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Gisbert JP, Chaparro M. Common Mistakes in Managing Patients with Inflammatory Bowel Disease. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11355176",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19165,7 +19810,8 @@ const EVIDENCE = {
       "source": "Article: Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC12458075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19178,7 +19824,8 @@ const EVIDENCE = {
       "source": "Article: Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC12458075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19191,7 +19838,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19204,7 +19852,8 @@ const EVIDENCE = {
       "source": "Article: Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC12458075",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19230,7 +19879,7 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19243,7 +19892,8 @@ const EVIDENCE = {
       "source": "Article: Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8354863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19323,7 +19973,8 @@ const EVIDENCE = {
       "source": "Article: Moscheo C, Licciardello M, Samperi P et al. New Insights into Iron Deficiency Anemia in Children: A Practical Review. Metabolites 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9029079",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19336,7 +19987,7 @@ const EVIDENCE = {
       "source": "Article: Rohr M, Brandenburg V, Brunner-La Rocca H. How to diagnose iron deficiency in chronic disease: A review of current methods and potential marker for the outcome. European Journal of Medical Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9827648",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19375,7 +20026,8 @@ const EVIDENCE = {
       "source": "Article: Rohr M, Brandenburg V, Brunner-La Rocca H. How to diagnose iron deficiency in chronic disease: A review of current methods and potential marker for the outcome. European Journal of Medical Research 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9827648",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19600,7 +20252,7 @@ const EVIDENCE = {
       "source": "Article: Latcu S, Novacescu D, Baloi A et al. Pyonephrosis—An Updated Morphological Glimpse into the Contemporary Management of an Immemorial Pathology: A Narrative Review. Diagnostics 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13703377",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19613,7 +20265,7 @@ const EVIDENCE = {
       "source": "Article: Wróblewski K, Wróblewska P, Szukalska S et al. Current Perspectives on Urolithiasis: Pathogenesis, Clinical Management, and Treatment. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12883049",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19639,7 +20291,7 @@ const EVIDENCE = {
       "source": "Article: Razi A, Ghiaei A, Dolatabadi FK et al. Unraveling the association of bacteria and urinary stones in patients with urolithiasis: an update review article. Frontiers in Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11392849",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19652,7 +20304,7 @@ const EVIDENCE = {
       "source": "Article: Bouwsema M, Bell C. Hickam’s Dictum Incarnate: A Case of Simultaneous Left-Sided Urolithiasis and Ruptured Iliac Artery Aneurysm. POCUS Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9979919",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19665,7 +20317,7 @@ const EVIDENCE = {
       "source": "Article: Seu R, Gartenberg A, Mirsky R et al. Point of Care Ultrasound (POCUS) Used to Rapidly Diagnose Both Renal Colic and a Symptomatic Abdominal Aortic Aneurysm in an Elderly Man with Left Flank Pain. POCUS Journal 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12057473",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19678,7 +20330,8 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19691,7 +20344,7 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19704,7 +20357,7 @@ const EVIDENCE = {
       "source": "Article: Minotti B, Treglia G, Pascale M et al. Prevalence of microhematuria in renal colic and urolithiasis: a systematic review and meta-analysis. BMC Urology 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7414650",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19717,7 +20370,7 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19743,7 +20396,8 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19769,7 +20423,8 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19782,7 +20437,8 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19795,20 +20451,8 @@ const EVIDENCE = {
       "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10889283",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-94db0ad56b5cad99",
-      "topic": "Kidney stones",
-      "step": "management",
-      "text": "In acute renal colic caused by ureteral stones, which usually presents as an emergency that requires immediate and adequate analgesia, paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) should be used as a first-line drug after ruling out contraindications, as they can prove to be very effective and provide better pain relief than opioids.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Akram M, Jahrreiss V, Skolarikos A et al. Urological Guidelines for Kidney Stones: Overview and Comprehensive Update. Journal of Clinical Medicine 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10889283",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19821,7 +20465,7 @@ const EVIDENCE = {
       "source": "Article: Ormanji MS, Rodrigues FG, Heilberg IP. Dietary Recommendations for Bariatric Patients to Prevent Kidney Stone Formation. Nutrients 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7284744",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19834,7 +20478,7 @@ const EVIDENCE = {
       "source": "Article: Razi A, Ghiaei A, Dolatabadi FK et al. Unraveling the association of bacteria and urinary stones in patients with urolithiasis: an update review article. Frontiers in Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11392849",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19847,7 +20491,7 @@ const EVIDENCE = {
       "source": "Article: Wróblewski K, Wróblewska P, Szukalska S et al. Current Perspectives on Urolithiasis: Pathogenesis, Clinical Management, and Treatment. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12883049",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19860,7 +20504,7 @@ const EVIDENCE = {
       "source": "Article: Gu H, Luo J, Wu J et al. Increasing Nonsteroidal Anti-inflammatory Drugs and Reducing Opioids or Paracetamol in the Management of Acute Renal Colic: Based on Three-Stage Study Design of Network Meta-Analysis of Randomized Controlled Trials. Frontiers in Pharmacology 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6395447",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19873,7 +20517,7 @@ const EVIDENCE = {
       "source": "Article: Wróblewski K, Wróblewska P, Szukalska S et al. Current Perspectives on Urolithiasis: Pathogenesis, Clinical Management, and Treatment. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12883049",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19912,7 +20556,7 @@ const EVIDENCE = {
       "source": "Article: Dobrek L. Lower Urinary Tract Disorders as Adverse Drug Reactions—A Literature Review. Pharmaceuticals 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10383968",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -19992,7 +20636,7 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20018,7 +20662,7 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20031,7 +20675,7 @@ const EVIDENCE = {
       "source": "Article: Trevisan G, Bonin S, Ruscio M. A Practical Approach to the Diagnosis of Lyme Borreliosis: From Clinical Heterogeneity to Laboratory Methods. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7390863",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20044,7 +20688,7 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20070,7 +20714,8 @@ const EVIDENCE = {
       "source": "Article: Nguala S, Baux E, Patrat-Delon S et al. Methodological Quality Assessment with the AGREE II Scale and a Comparison of European and American Guidelines for the Treatment of Lyme Borreliosis: A Systematic Review. Pathogens 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8399315",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20083,7 +20728,8 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20096,7 +20742,8 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20122,7 +20769,8 @@ const EVIDENCE = {
       "source": "Article: Rauer S, Kastenbauer S, Dersch R et al. Guidelines for diagnosis and treatment in neurology – Lyme neuroborreliosis. GMS German Medical Science 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12584707",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20559,7 +21207,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20572,7 +21220,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20598,7 +21246,8 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20611,7 +21260,8 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20624,7 +21274,8 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20637,7 +21288,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20650,7 +21301,8 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20689,7 +21341,8 @@ const EVIDENCE = {
       "source": "Article: Sonaglioni A, Nicolosi GL, Lombardo M et al. Does Preliminary Chest Shape Assessment Improve the Prognostic Risk Stratification of Symptomatic Individuals with Primary Mitral Regurgitation? A Narrative Review of Traditional and Innovative Prognostic Indicators. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12693287",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20702,7 +21355,8 @@ const EVIDENCE = {
       "source": "Article: Sonaglioni A, Nicolosi GL, Lombardo M et al. Does Preliminary Chest Shape Assessment Improve the Prognostic Risk Stratification of Symptomatic Individuals with Primary Mitral Regurgitation? A Narrative Review of Traditional and Innovative Prognostic Indicators. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12693287",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20728,7 +21382,8 @@ const EVIDENCE = {
       "source": "Article: Gaspardone C, Costa P, Barone G et al. Mitral Regurgitation in Contemporary Practice: From Diagnosis to Management. Reviews in Cardiovascular Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13540021",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20741,7 +21396,8 @@ const EVIDENCE = {
       "source": "Article: Tabata M. Lifetime management of primary mitral regurgitation through integrated surgical and transcatheter reinterventions. npj Cardiovascular Health 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13201851",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20793,7 +21449,7 @@ const EVIDENCE = {
       "source": "Article: Iliakis P, Dimitriadis K, Pyrpyris N et al. Atrial Functional Mitral Regurgitation: From Diagnosis to Current Interventional Therapies. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11396481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20806,7 +21462,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20819,7 +21475,7 @@ const EVIDENCE = {
       "source": "Article: Iliakis P, Dimitriadis K, Pyrpyris N et al. Atrial Functional Mitral Regurgitation: From Diagnosis to Current Interventional Therapies. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11396481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20832,7 +21488,7 @@ const EVIDENCE = {
       "source": "Article: Iliakis P, Dimitriadis K, Pyrpyris N et al. Atrial Functional Mitral Regurgitation: From Diagnosis to Current Interventional Therapies. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11396481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20845,7 +21501,7 @@ const EVIDENCE = {
       "source": "Article: Iliakis P, Dimitriadis K, Pyrpyris N et al. Atrial Functional Mitral Regurgitation: From Diagnosis to Current Interventional Therapies. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11396481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20858,7 +21514,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20871,7 +21527,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20884,7 +21540,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20897,7 +21553,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20910,7 +21566,7 @@ const EVIDENCE = {
       "source": "Article: Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10036770",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20998,6 +21654,19 @@ const EVIDENCE = {
       "topic": "Multiple sclerosis",
       "step": "investigations",
       "text": "Tests for MS may include checks of movement, coordination, vision, balance and reflexes, blood tests, an MRI scan for nerve damage in the brain or spinal cord, a lumbar puncture, and sensor tests of how fast messages travel from the eyes or ears to the brain.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-13a734969cfefbc9",
+      "topic": "Multiple sclerosis",
+      "step": "management",
+      "text": "Sudden weakness or numbness in 1 arm, sudden loss or blurring of vision, or sudden balance and coordination problems need a 999 call or A&E, because they could be signs of a stroke.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -21397,7 +22066,8 @@ const EVIDENCE = {
       "source": "Article: Ledwos N, Baer J, Husain MI et al. Psilocybin-assisted psychotherapy for treatment-resistant obsessive–compulsive disorder: protocol for an open-label pilot study. BJPsych Open 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12724097",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21475,7 +22145,8 @@ const EVIDENCE = {
       "source": "Article: Singh A, Anjankar VP, Sapkale B. Obsessive-Compulsive Disorder (OCD): A Comprehensive Review of Diagnosis, Comorbidities, and Treatment Approaches. Cureus 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10726089",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21488,7 +22159,8 @@ const EVIDENCE = {
       "source": "Article: Singh A, Anjankar VP, Sapkale B. Obsessive-Compulsive Disorder (OCD): A Comprehensive Review of Diagnosis, Comorbidities, and Treatment Approaches. Cureus 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10726089",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21795,7 +22467,7 @@ const EVIDENCE = {
       "source": "Article: Caparrotta TM, Antoine DJ, Dear JW. Are some people at increased risk of paracetamol-induced liver injury? A critical review of the literature. European Journal of Clinical Pharmacology 2017",
       "source_url": "https://europepmc.org/article/PMC/PMC5765191",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -21810,7 +22482,8 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21823,7 +22496,8 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21836,7 +22510,7 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21849,7 +22523,7 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21875,7 +22549,7 @@ const EVIDENCE = {
       "source": "Article: Grosu C, Noea O, Maștaleru A et al. Neurogenic Orthostatic Hypotension in Parkinson Disease—A Narrative Review of Diagnosis and Management. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11765550",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21901,7 +22575,7 @@ const EVIDENCE = {
       "source": "Article: Sun X, Qian D, Zhao W et al. Rotigotine transdermal patch in Parkinson’s disease: a narrative review of pharmacology, clinical evidence, special-population management, and health economics. Frontiers in Pharmacology 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13680828",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21914,7 +22588,7 @@ const EVIDENCE = {
       "source": "Article: Sun X, Qian D, Zhao W et al. Rotigotine transdermal patch in Parkinson’s disease: a narrative review of pharmacology, clinical evidence, special-population management, and health economics. Frontiers in Pharmacology 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13680828",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21927,7 +22601,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21940,7 +22614,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21953,7 +22627,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21966,7 +22640,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21979,7 +22653,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -21992,7 +22666,7 @@ const EVIDENCE = {
       "source": "Article: Schröter N, van Eimeren T, Classen J et al. Significance of clinical symptoms and red flags in early differential diagnosis of Parkinson’s disease and atypical Parkinsonian syndromes. Journal of Neural Transmission 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10199882",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22031,7 +22705,8 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22044,7 +22719,8 @@ const EVIDENCE = {
       "source": "Article: Höllerhage M, Becktepe J, Classen J et al. Pharmacotherapy of motor symptoms in early and mid-stage Parkinson’s disease: guideline “Parkinson’s disease” of the German Society of Neurology. Journal of Neurology 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11561004",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22057,7 +22733,8 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22122,7 +22799,8 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22135,7 +22813,7 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22148,7 +22826,7 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22200,7 +22878,7 @@ const EVIDENCE = {
       "source": "Article: Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7851275",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22213,7 +22891,7 @@ const EVIDENCE = {
       "source": "Article: Sun X, Qian D, Zhao W et al. Rotigotine transdermal patch in Parkinson’s disease: a narrative review of pharmacology, clinical evidence, special-population management, and health economics. Frontiers in Pharmacology 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13680828",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22226,7 +22904,7 @@ const EVIDENCE = {
       "source": "Article: Höllerhage M, Becktepe J, Classen J et al. Pharmacotherapy of motor symptoms in early and mid-stage Parkinson’s disease: guideline “Parkinson’s disease” of the German Society of Neurology. Journal of Neurology 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11561004",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22362,6 +23040,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-113d40d690c288f3",
+      "topic": "Pelvic inflammatory disease",
+      "step": "management",
+      "text": "Someone who has symptoms of PID and is, or might be, pregnant should ask for an urgent GP appointment or get help from NHS 111.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Pelvic inflammatory disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-28bb0c5905c8a700",
       "topic": "Pelvic inflammatory disease",
       "step": "management",
@@ -22410,7 +23101,8 @@ const EVIDENCE = {
       "source": "Article: Workowski KA, Bachmann LH, Chan PA et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8344968",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22477,7 +23169,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22516,7 +23209,7 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22529,7 +23222,7 @@ const EVIDENCE = {
       "source": "Article: Beales I. Recent advances in the management of peptic ulcer bleeding. F1000Research 2017",
       "source_url": "https://europepmc.org/article/PMC/PMC5621101",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22568,20 +23261,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-37850cfcb4ef3c9b",
-      "topic": "Peptic ulcer",
-      "step": "investigations",
-      "text": "A Glasgow-Blatchford score of 0 or 1 in upper gastrointestinal bleeding best identifies very low-risk patients who will not need hospital treatment or die, and most guidelines recommend it for safe outpatient care.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10253886",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22594,7 +23275,7 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22607,20 +23288,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-cddc6991688aa2d7",
-      "topic": "Peptic ulcer",
-      "step": "investigations",
-      "text": "There are strong recommendations to biopsy all gastric ulcers to rule out cancer, especially when an ulcer is not healing.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Steyn PF, Karusseit O. Gastric perforation biopsy: is it obsolete?. Langenbeck's Archives of Surgery 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11055769",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22633,7 +23302,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22646,7 +23316,8 @@ const EVIDENCE = {
       "source": "Article: Kamada T, Satoh K, Itoh T et al. Evidence-based clinical practice guidelines for peptic ulcer disease 2020. Journal of Gastroenterology 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8005399",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22663,19 +23334,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-1d4e009c278b46f7",
-      "topic": "Peptic ulcer",
-      "step": "management",
-      "text": "In bleeding peptic ulcer, a positive Helicobacter pylori test should lead to eradication therapy to avoid recurrent bleeding, then assessment of whether it worked, and renewed treatment if eradication has failed.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2a089a5dc09fb09c",
       "topic": "Peptic ulcer",
       "step": "management",
@@ -22685,7 +23343,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22698,7 +23357,7 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22711,6 +23370,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-508edee42787fbb0",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "People with a stomach ulcer may be offered antibiotics to treat H. pylori infection, and may need tests after treatment to make sure it has worked.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/treatment/",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -22750,6 +23422,20 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-661408c200d0c4cd",
+      "topic": "Peptic ulcer",
+      "step": "management",
+      "text": "People with a stomach ulcer may be offered medicines to reduce the amount of acid in the stomach, such as proton pump inhibitors; a doctor may also recommend stopping or changing medicines that may be making symptoms worse.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 231226 (23 December 2026): Stomach ulcer. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/stomach-ulcer/treatment/",
+      "checked_on": "2026-12-23",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -22763,7 +23449,7 @@ const EVIDENCE = {
       "source": "Article: Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10253886",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22776,7 +23462,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22802,7 +23489,8 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22815,20 +23503,22 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d1f8d18d6188ce9b",
+      "id": "open-d0d9e11261af50d4",
       "topic": "Peptic ulcer",
       "step": "management",
-      "text": "Unstable patients with a bleeding peptic ulcer that does not respond to endoscopy or embolisation are suggested to have immediate surgery.",
+      "text": "Standard triple therapy, one of the most common treatments used to clear Helicobacter pylori, consists of a proton pump inhibitor and two antibiotics. Commonly prescribed proton pump inhibitors include omeprazole, lansoprazole, pantoprazole, rabeprazole and esomeprazole. Commonly used antibiotics include amoxicillin, clarithromycin, levofloxacin, metronidazole and others.",
       "population": "",
       "numbers": "",
-      "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC6947898",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "source": "Article: Sun Q, Yuan C, Zhou S et al. Helicobacter pylori infection: a dynamic process from diagnosis to treatment. Frontiers in Cellular and Infection Microbiology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10621068",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22854,7 +23544,7 @@ const EVIDENCE = {
       "source": "Article: Amalia R, Vidyani A, I’tishom R et al. The Prevalence, Etiology and Treatment of Gastroduodenal Ulcers and Perforation: A Systematic Review. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10888557",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22880,7 +23570,7 @@ const EVIDENCE = {
       "source": "Article: Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC6947898",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22934,7 +23624,7 @@ const EVIDENCE = {
       "source": "Article: Zotzmann V, Rottmann FA, Müller-Pelzer K et al. Obstructive Shock, from Diagnosis to Treatment. Reviews in Cardiovascular Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC11266805",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22960,7 +23650,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22973,7 +23663,7 @@ const EVIDENCE = {
       "source": "Article: Alhammouri AT, Omar BA. Regional Pericarditis Mimicking Inferior Myocardial Infarction following Abdominal Surgery. Case Reports in Medicine 2014",
       "source_url": "https://europepmc.org/article/PMC/PMC3970338",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22986,7 +23676,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -22999,7 +23689,7 @@ const EVIDENCE = {
       "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13806885",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23012,7 +23702,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23025,7 +23715,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23038,7 +23728,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23051,7 +23741,7 @@ const EVIDENCE = {
       "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324403",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23064,7 +23754,7 @@ const EVIDENCE = {
       "source": "Article: Mangas GdM, Rodriguez JGV, dos Santos JARdB et al. Fundamentos da Pericardite Aguda: Estado da Arte. Arquivos Brasileiros de Cardiologia 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13128203",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23077,7 +23767,7 @@ const EVIDENCE = {
       "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13806885",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23090,7 +23780,7 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23103,7 +23793,8 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23116,7 +23807,7 @@ const EVIDENCE = {
       "source": "Article: Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264016",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23129,7 +23820,7 @@ const EVIDENCE = {
       "source": "Article: Liu Y, Lin C, Cheng C et al. A Deep Learning Algorithm for Detecting Acute Pericarditis by Electrocardiogram. Journal of Personalized Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9324403",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23142,7 +23833,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23155,7 +23846,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23168,7 +23859,7 @@ const EVIDENCE = {
       "source": "Article: Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264016",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23181,7 +23872,8 @@ const EVIDENCE = {
       "source": "Article: Bonaventura A, Thomas GK, Golino M et al. Novel Pathophysiological, Diagnostic and Therapeutic Concepts in Acute and Recurrent Pericarditis. Reviews in Cardiovascular Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC11264016",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23194,7 +23886,8 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23207,7 +23900,8 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23220,7 +23914,8 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23233,7 +23928,8 @@ const EVIDENCE = {
       "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23259,7 +23955,8 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23272,7 +23969,22 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-88dcf14d58ef9b45",
+      "topic": "Pericarditis",
+      "step": "management",
+      "text": "In purulent (bacterial) pericarditis, pericardial drainage should be performed urgently, with broad-spectrum antibiotics as quickly as possible, then treatment guided by the bacteria's sensitivity.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Dybowska M, Szturmowicz M, Lewandowska K et al. Fibrinolytic Therapy in Purulent Pericarditis. Reviews in Cardiovascular Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC11270445",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23285,7 +23997,8 @@ const EVIDENCE = {
       "source": "Article: Zotzmann V, Rottmann FA, Müller-Pelzer K et al. Obstructive Shock, from Diagnosis to Treatment. Reviews in Cardiovascular Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC11266805",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23311,7 +24024,7 @@ const EVIDENCE = {
       "source": "Article: Zotzmann V, Rottmann FA, Müller-Pelzer K et al. Obstructive Shock, from Diagnosis to Treatment. Reviews in Cardiovascular Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC11266805",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23324,7 +24037,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23350,7 +24063,7 @@ const EVIDENCE = {
       "source": "Article: Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13806885",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23363,7 +24076,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23376,7 +24089,7 @@ const EVIDENCE = {
       "source": "Article: Mangas GdM, Rodriguez JGV, dos Santos JARdB et al. Fundamentos da Pericardite Aguda: Estado da Arte. Arquivos Brasileiros de Cardiologia 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13128203",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23389,7 +24102,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23415,7 +24128,7 @@ const EVIDENCE = {
       "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -23443,7 +24156,7 @@ const EVIDENCE = {
       "source": "Article: Kavurma MM, Boccanfuso L, Cutmore C et al. A hidden problem: peripheral artery disease in women. European Heart Journal. Quality of Care & Clinical Outcomes 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10284269",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23456,7 +24169,7 @@ const EVIDENCE = {
       "source": "Article: Popescu AI, Rata AL, Barac S et al. Narrative Review of Biological Markers in Chronic Limb-Threatening Ischemia. Biomedicines 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11047884",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23469,7 +24182,7 @@ const EVIDENCE = {
       "source": "Article: Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10254060",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23521,7 +24234,8 @@ const EVIDENCE = {
       "source": "Article: Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10254060",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23534,7 +24248,7 @@ const EVIDENCE = {
       "source": "Article: Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10254060",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23547,7 +24261,7 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23560,7 +24274,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23573,7 +24288,7 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23590,19 +24305,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-0cc1aaf61f6041f9",
-      "topic": "Peripheral arterial disease",
-      "step": "management",
-      "text": "Single-agent clopidogrel is still recommended as first-line antithrombotic treatment in symptomatic peripheral artery disease.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11178507",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-1c2787cbba09fd6e",
       "topic": "Peripheral arterial disease",
       "step": "management",
@@ -23612,20 +24314,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4c70653dc3ecc6e7",
-      "topic": "Peripheral arterial disease",
-      "step": "management",
-      "text": "Statins are recommended for everyone with peripheral artery disease, to prevent cardiovascular events.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11178507",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23638,7 +24328,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23651,7 +24342,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23664,7 +24356,8 @@ const EVIDENCE = {
       "source": "Article: Enea I, Martelli E. Focus on the Prevention of Acute Limb Ischemia: Centrality of the General Practitioner from the Point of View of the Internist. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10254060",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23690,7 +24383,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23703,7 +24397,8 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23742,7 +24437,7 @@ const EVIDENCE = {
       "source": "Article: Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8645843",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23794,7 +24489,7 @@ const EVIDENCE = {
       "source": "Article: Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8645843",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23807,7 +24502,7 @@ const EVIDENCE = {
       "source": "Article: Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11178507",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23820,7 +24515,7 @@ const EVIDENCE = {
       "source": "Article: Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9320565",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23846,7 +24541,7 @@ const EVIDENCE = {
       "source": "Article: Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9320565",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -23861,7 +24556,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23874,7 +24569,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23887,7 +24582,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23900,7 +24595,7 @@ const EVIDENCE = {
       "source": "Article: Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9601808",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23913,7 +24608,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23926,7 +24621,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23939,7 +24634,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23952,7 +24647,7 @@ const EVIDENCE = {
       "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7761906",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23965,7 +24660,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -23978,20 +24673,7 @@ const EVIDENCE = {
       "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7761906",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-67c188f85bb2a43d",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "If someone with what is presumed to be a simple pneumonia does not respond to appropriate antibiotics the next step should be to look for an associated pleural effusion.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pearce C, Crapnell A, Bedawi EO et al. Pleural Infection: Diagnosis, Management, and Future Directions. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC11899816",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24004,7 +24686,8 @@ const EVIDENCE = {
       "source": "Article: Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9601808",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24017,7 +24700,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24043,7 +24726,8 @@ const EVIDENCE = {
       "source": "Article: Pearce C, Crapnell A, Bedawi EO et al. Pleural Infection: Diagnosis, Management, and Future Directions. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11899816",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24056,7 +24740,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24069,7 +24753,7 @@ const EVIDENCE = {
       "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7761906",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24082,7 +24766,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24095,7 +24779,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24108,7 +24792,20 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f18adf7615aa9b47",
+      "topic": "Pleural effusion",
+      "step": "pathophysiology",
+      "text": "A pleural effusion can be thought of as excessive fluid production that overwhelms the usual mechanisms of resorption, disruption of those mechanisms, or both.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sundaralingam A, Bedawi EO, Rahman NM. Diagnostics in Pleural Disease. Diagnostics 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7761906",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24121,7 +24818,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24134,7 +24831,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24147,7 +24844,7 @@ const EVIDENCE = {
       "source": "Article: Rijal Y, Banjade P, Oli S et al. Elusive Unilateral Pleural Effusion: Keys to Clinching the Diagnosis. Cureus 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11481422",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24160,7 +24857,7 @@ const EVIDENCE = {
       "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7695997",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24186,7 +24883,7 @@ const EVIDENCE = {
       "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -24227,7 +24924,7 @@ const EVIDENCE = {
       "source": "Article: Meyer Sauteur PM. Childhood community-acquired pneumonia. European Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10950989",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24240,7 +24937,7 @@ const EVIDENCE = {
       "source": "Article: Al Hussain SK, Kurdi A, Abutheraa N et al. Validity of Pneumonia Severity Assessment Scores in Africa and South Asia: A Systematic Review and Meta-Analysis. Healthcare 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8467534",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24344,7 +25041,7 @@ const EVIDENCE = {
       "source": "Article: Meyer Sauteur PM. Childhood community-acquired pneumonia. European Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10950989",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24396,7 +25093,8 @@ const EVIDENCE = {
       "source": "Article: Meyer Sauteur PM. Childhood community-acquired pneumonia. European Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10950989",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24409,7 +25107,7 @@ const EVIDENCE = {
       "source": "Article: Shaddock EJ. How and when to use common biomarkers in community-acquired pneumonia. Pneumonia 2016",
       "source_url": "https://europepmc.org/article/PMC/PMC5471704",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24476,7 +25174,7 @@ const EVIDENCE = {
       "source": "Article: Chou A, Bing R, Ding D. Endometrial Atypical Hyperplasia and Risk of Endometrial Cancer. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11593242",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24502,7 +25200,7 @@ const EVIDENCE = {
       "source": "Article: Yesiladali M, Yazici MGK, Attar E et al. Differentiating Polycystic Ovary Syndrome from Adrenal Disorders. Diagnostics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9498167",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24580,7 +25278,7 @@ const EVIDENCE = {
       "source": "Article: Drzewoski J, Hanefeld M, Carvalho F. The Current and Potential Therapeutic Use of Metformin—The Good Old Drug. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7915435",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24647,7 +25345,7 @@ const EVIDENCE = {
       "source": "Article: Petzinna SM, Bauer C, Schäfer VS. Vascular-adhesion protein 1 in giant cell arteritis and polymyalgia rheumatica. Frontiers in Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11349539",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24660,7 +25358,7 @@ const EVIDENCE = {
       "source": "Article: Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9435397",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24898,7 +25596,7 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24937,7 +25635,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24950,7 +25648,7 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24963,7 +25661,7 @@ const EVIDENCE = {
       "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6375098",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24976,7 +25674,20 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0b3272fac2524123",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "A ventilation-perfusion (V/Q) scan is an alternative test for pulmonary embolism in patients who cannot have intravenous contrast, for example with renal failure or contrast allergy, in young females, and in patients who cannot fit into the CT scanner.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ngarmukos S, Kim K, Wongsak S et al. Asia-Pacific venous thromboembolism consensus in knee and hip arthroplasty and hip fracture surgery: Part 1. Diagnosis and risk factors. Knee Surgery & Related Research 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8214263",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -24989,7 +25700,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25002,7 +25713,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25015,7 +25726,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25028,7 +25739,8 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25041,7 +25753,34 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8aba939f0d0c14bd",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "The ECG may suggest and strengthen the diagnosis of pulmonary embolism, with changes such as sinus tachycardia, right bundle branch block, right axis deviation or the S1Q3T3 pattern.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-94dea40d28f8262d",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In haemodynamically unstable patients in whom CTPA is not feasible or would delay treatment, transthoracic echocardiography is the initial test of choice.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucki M, Grygiel-Górniak B, Lucka E et al. Pulmonary Embolism in Antiphospholipid Syndrome (APS)—Where Are We and Where Are We Going?. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12841358",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25054,7 +25793,60 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c5f11bfea20fedaf",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In a patient with a low or intermediate clinical probability of pulmonary embolism (PE), a D-dimer below the threshold means PE is considered excluded and imaging can safely be withheld.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: van Es N, Takada T, Kraaijpoel N et al. Diagnostic management of acute pulmonary embolism: a prediction model based on a patient data meta-analysis. European Heart Journal 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10917087",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d081d6e7a021ab43",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "In pregnant women with suspected pulmonary embolism, a chest X-ray should be done first, and if it is normal a V/Q scan is recommended, because it gives a low radiation dose to both the fetus and the mother (European Society of Cardiology guidelines).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-d9370f75cc7aec40",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "The ECG changes of pulmonary embolism, such as sinus tachycardia, right bundle branch block, right axis deviation or the S1Q3T3 pattern, may be absent even in a massive embolism.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11433414",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-de930af3695d18a3",
+      "topic": "Pulmonary embolism",
+      "step": "investigations",
+      "text": "CT pulmonary angiography (CTPA) is the current gold standard for diagnosing pulmonary embolism; it shows the clot inside the vessel and measures the pressure load on the right ventricle at the same time.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lucki M, Grygiel-Górniak B, Lucka E et al. Pulmonary Embolism in Antiphospholipid Syndrome (APS)—Where Are We and Where Are We Going?. International Journal of Molecular Sciences 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC12841358",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25067,7 +25859,8 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25080,7 +25873,7 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25106,7 +25899,8 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25119,20 +25913,8 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-355a32083568a222",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "In pulmonary embolism (PE), inferior vena cava (IVC) filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation, has limited cardiopulmonary reserve that can lead to death from a subsequent PE, or has contraindications to anticoagulation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25145,7 +25927,8 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25158,7 +25941,8 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25184,7 +25968,7 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25197,33 +25981,8 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bf803048dd434bd6",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "Intermediate-risk pulmonary embolism (PE) is managed mainly by systemic anticoagulation; other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ef2ea0386be05dd1",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "In intermediate-risk pulmonary embolism (PE), there are no clear recommendations on the anticoagulant of choice; the initial choice is generally between low-molecular-weight heparin and a direct oral anticoagulant, as these carry a lower risk of bleeding than unfractionated heparin, but a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin, as they might need fibrinolysis, catheter-based intervention or surgery.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25262,7 +26021,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25275,7 +26034,7 @@ const EVIDENCE = {
       "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6375098",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25288,7 +26047,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25301,7 +26060,7 @@ const EVIDENCE = {
       "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6375098",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25314,7 +26073,7 @@ const EVIDENCE = {
       "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25366,7 +26125,7 @@ const EVIDENCE = {
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25392,7 +26151,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25405,7 +26164,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25418,7 +26177,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25431,7 +26190,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25444,7 +26203,7 @@ const EVIDENCE = {
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -25459,7 +26218,7 @@ const EVIDENCE = {
       "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11223067",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25472,7 +26231,8 @@ const EVIDENCE = {
       "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13760335",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25485,7 +26245,7 @@ const EVIDENCE = {
       "source": "Article: Weiss N, Marois C, Le Guennec L et al. Critical insights for intensivists on Guillain-Barré syndrome. Annals of Intensive Care 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12092332",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25498,7 +26258,8 @@ const EVIDENCE = {
       "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13760335",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25511,7 +26272,8 @@ const EVIDENCE = {
       "source": "Article: Ovtcharenko N, Ho E, Alhazzani W et al. High-flow nasal cannula versus non-invasive ventilation for acute hypercapnic respiratory failure in adults: a systematic review and meta-analysis of randomized trials. Critical Care 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9648030",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25524,7 +26286,7 @@ const EVIDENCE = {
       "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13760335",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25537,7 +26299,7 @@ const EVIDENCE = {
       "source": "Article: Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7203892",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25550,7 +26312,8 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25563,7 +26326,7 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25576,7 +26339,7 @@ const EVIDENCE = {
       "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11546100",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25589,7 +26352,7 @@ const EVIDENCE = {
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25602,7 +26365,7 @@ const EVIDENCE = {
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25615,7 +26378,7 @@ const EVIDENCE = {
       "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11223067",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25628,7 +26391,7 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25641,7 +26404,7 @@ const EVIDENCE = {
       "source": "Article: Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare 2018",
       "source_url": "https://europepmc.org/article/PMC/PMC6315392",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25654,7 +26417,7 @@ const EVIDENCE = {
       "source": "Article: Wen J, Fu Q. Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approaches. Frontiers in Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13760335",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25667,7 +26430,7 @@ const EVIDENCE = {
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25680,7 +26443,7 @@ const EVIDENCE = {
       "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9855693",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25693,7 +26456,7 @@ const EVIDENCE = {
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25706,7 +26469,7 @@ const EVIDENCE = {
       "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9855693",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25719,7 +26482,7 @@ const EVIDENCE = {
       "source": "Article: Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7203892",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25732,7 +26495,7 @@ const EVIDENCE = {
       "source": "Article: Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6780340",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25745,7 +26508,7 @@ const EVIDENCE = {
       "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9855693",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25758,7 +26521,7 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25771,7 +26534,7 @@ const EVIDENCE = {
       "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11223067",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25784,7 +26547,7 @@ const EVIDENCE = {
       "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11546100",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25797,7 +26560,7 @@ const EVIDENCE = {
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
       "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25810,7 +26573,7 @@ const EVIDENCE = {
       "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11546100",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -25851,7 +26614,7 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25864,7 +26627,7 @@ const EVIDENCE = {
       "source": "Article: Danese C, Lanzetta P. Optical Coherence Tomography Findings in Rhegmatogenous Retinal Detachment: A Systematic Review. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9571044",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25877,7 +26640,7 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25929,7 +26692,8 @@ const EVIDENCE = {
       "source": "Article: Danese C, Lanzetta P. Optical Coherence Tomography Findings in Rhegmatogenous Retinal Detachment: A Systematic Review. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9571044",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25955,7 +26719,8 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -25981,7 +26746,8 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26033,7 +26799,8 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26059,7 +26826,7 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26085,7 +26852,7 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26098,7 +26865,7 @@ const EVIDENCE = {
       "source": "Article: Davidović S, Babović S, Miljković A et al. Updates on Treatment Modalities for Primary Rhegmatogenous Retinal Detachment Repair. Diagnostics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11276041",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26111,7 +26878,8 @@ const EVIDENCE = {
       "source": "Article: Salzmann S, Wakili P, Al-Nawaiseh S et al. High-Precision Optical Coherence Tomography Navigated Laser Retinopexy for Retinal Breaks. Life 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221983",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26124,7 +26892,8 @@ const EVIDENCE = {
       "source": "Article: Salzmann S, Wakili P, Al-Nawaiseh S et al. High-Precision Optical Coherence Tomography Navigated Laser Retinopexy for Retinal Breaks. Life 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10221983",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26137,7 +26906,7 @@ const EVIDENCE = {
       "source": "Article: Danese C, Lanzetta P. Optical Coherence Tomography Findings in Rhegmatogenous Retinal Detachment: A Systematic Review. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9571044",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26176,7 +26945,7 @@ const EVIDENCE = {
       "source": "Article: Lee S, Kim J. Rhegmatogenous Retinal Detachment with Giant Retinal Tear: Case Series and Literature Review. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11354980",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26230,7 +26999,7 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26282,7 +27051,7 @@ const EVIDENCE = {
       "source": "Article: Turner EHG, Lang MDH, Spiker AM. A narrative review of the last decade’s literature on the diagnostic accuracy of septic arthritis of the native joint. Journal of Experimental Orthopaedics 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7797010",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26496,6 +27265,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-916b94ddda398438",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Having sarcoidosis does not exclude other causes of a high calcium, the most important being hyperparathyroidism and cancer, particularly lymphoma.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b835016ddb2bfc2c",
+      "topic": "Sarcoidosis",
+      "step": "differential",
+      "text": "Diagnosis of sarcoidosis is not standardised but rests on a compatible clinical and/or radiological picture, non-necrotising granulomatous inflammation on histology in one or more tissues, and exclusion of other causes of granulomatous disease.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-5222415e77cb616e",
       "topic": "Sarcoidosis",
       "step": "investigations",
@@ -26652,6 +27447,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-6f4da9dbcac6299b",
+      "topic": "Sarcoidosis",
+      "step": "pathophysiology",
+      "text": "High calcium in sarcoidosis is mostly explained by active vitamin D (calcitriol) made by activated macrophages inside the granulomas.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sève P, Pacheco Y, Durupt F et al. Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. Cells 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8066110",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9b8c6cdccb6d1141",
       "topic": "Sarcoidosis",
       "step": "prognosis",
@@ -26780,7 +27588,8 @@ const EVIDENCE = {
       "source": "Article: Andafa TW, Adekanmbi SA, Ugwumba CM et al. Early Recognition of Neuroleptic Malignant Syndrome Without Hyperthermia: A Narrative Review. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13570673",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26793,7 +27602,8 @@ const EVIDENCE = {
       "source": "Article: Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9317288",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26806,7 +27616,7 @@ const EVIDENCE = {
       "source": "Article: Andafa TW, Adekanmbi SA, Ugwumba CM et al. Early Recognition of Neuroleptic Malignant Syndrome Without Hyperthermia: A Narrative Review. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13570673",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26819,7 +27629,7 @@ const EVIDENCE = {
       "source": "Article: Rosenberg H, Pollock N, Schiemann A et al. Malignant hyperthermia: a review. Orphanet Journal of Rare Diseases 2015",
       "source_url": "https://europepmc.org/article/PMC/PMC4524368",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26832,7 +27642,7 @@ const EVIDENCE = {
       "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12942336",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26858,7 +27668,7 @@ const EVIDENCE = {
       "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12942336",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26884,7 +27694,7 @@ const EVIDENCE = {
       "source": "Article: Andafa TW, Adekanmbi SA, Ugwumba CM et al. Early Recognition of Neuroleptic Malignant Syndrome Without Hyperthermia: A Narrative Review. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13570673",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26949,7 +27759,8 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26962,7 +27773,8 @@ const EVIDENCE = {
       "source": "Article: Tuovinen N, Hofer A. Resting-state functional MRI in treatment-resistant schizophrenia. Frontiers in Neuroimaging 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10406237",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26975,7 +27787,8 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -26988,7 +27801,8 @@ const EVIDENCE = {
       "source": "Article: Sher L, Kahn RS. Suicide in Schizophrenia: An Educational Overview. Medicina 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6681260",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27001,7 +27815,8 @@ const EVIDENCE = {
       "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12942336",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27014,7 +27829,8 @@ const EVIDENCE = {
       "source": "Article: Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12942336",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27027,7 +27843,8 @@ const EVIDENCE = {
       "source": "Article: Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9317288",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27092,7 +27909,7 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27105,7 +27922,7 @@ const EVIDENCE = {
       "source": "Article: Lobo MC, Whitehurst TS, Kaar SJ et al. New and emerging treatments for schizophrenia: a narrative review of their pharmacology, efficacy and side-effect profile relative to established antipsychotics. Neuroscience and biobehavioral reviews 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7616977",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27170,7 +27987,7 @@ const EVIDENCE = {
       "source": "Article: Sher L, Kahn RS. Suicide in Schizophrenia: An Educational Overview. Medicina 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6681260",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27196,7 +28013,7 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27209,7 +28026,7 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27222,7 +28039,7 @@ const EVIDENCE = {
       "source": "Article: Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9317288",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27235,7 +28052,7 @@ const EVIDENCE = {
       "source": "Article: Vieta E, Montejo ÁL, Pillinger T et al. Managing schizophrenia with affective, sexual, metabolic and substance-use comorbidities: pharmacological considerations from an expert consensus. Annals of General Psychiatry 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12859896",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27248,7 +28065,7 @@ const EVIDENCE = {
       "source": "Article: Skokou M, Karavia EA, Drakou Z et al. Adverse Drug Reactions in Relation to Clozapine Plasma Levels: A Systematic Review. Pharmaceuticals 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9317288",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -27356,7 +28173,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27408,20 +28226,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2737fcf78520c66a",
-      "topic": "Sepsis",
-      "step": "investigations",
-      "text": "Sepsis guidelines discourage using qSOFA as the only screening tool; they recommend the National Early Warning Score (NEWS) or the SIRS score instead, because these have better sensitivity than qSOFA in predicting the patient's outcome.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27434,7 +28239,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27460,7 +28266,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27473,7 +28280,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27486,7 +28294,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27499,7 +28308,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27512,20 +28322,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-478ffcc7f79aa83d",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis or septic shock, appropriate culture samples are required before antibiotic therapy is started.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27551,6 +28349,33 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6092cd347c855422",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "In secondary care, the urgency of starting antimicrobial treatment in adults and children with suspected sepsis should be guided by National Early Warning Scores (NEWS2 for adults, PEWS for children), combined with clinical and laboratory assessments of severity, urgency and probability of infection.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6fbae7de469c06d6",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "Clinicians should ensure that source control (for example incision and drainage of pus, or removal of infected prosthetic material such as urinary and intravascular catheters) is implemented promptly where appropriate; it should be achieved as soon as possible following initial resuscitation, and for suitable infections it is associated with reduced treatment failure and improved survival.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -27564,7 +28389,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27577,7 +28403,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27590,7 +28417,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27607,15 +28435,15 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b2f13efeeda9a7e9",
+      "id": "open-b26d317f4dcfea8c",
       "topic": "Sepsis",
       "step": "management",
-      "text": "In sepsis, giving prompt empirical antimicrobials is a crucial step, done when sepsis is identified and after the appropriate cultures have been collected.",
+      "text": "Appropriate specimens for culture, including blood cultures where appropriate, should be obtained before starting antimicrobial treatment where possible, but treatment should not be delayed in cases of severe sepsis; the cultures guide targeting of treatment if the patient later deteriorates and support de-escalation to narrow-spectrum treatment.",
       "population": "",
       "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
+      "source": "GOV.UK: Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+      "source_url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -27629,7 +28457,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27637,6 +28466,19 @@ const EVIDENCE = {
       "topic": "Sepsis",
       "step": "management",
       "text": "A child or adult with sepsis may lack some listed symptoms; seek immediate medical help if you or your child is unwell and you suspect something seriously wrong.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-da11bded5106b8ee",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "For an adult who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast; being confused, having slurred speech or not making sense; blue, pale or blotchy skin (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a very high or very low temperature, feeling hot or cold to the touch, or being shivery; or a rash that does not fade when pressed. They should not drive themselves to A&E: someone else should drive them, or call 999 and ask for an ambulance.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -27655,20 +28497,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e6650560a720ba96",
-      "topic": "Sepsis",
-      "step": "management",
-      "text": "In sepsis from certain infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage, although timely and appropriate source control may be restricted in resource-limited settings.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: La Via L, Sangiorgio G, Stefani S et al. The Global Burden of Sepsis and Septic Shock. Epidemiologia 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11348270",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27676,6 +28506,19 @@ const EVIDENCE = {
       "topic": "Sepsis",
       "step": "management",
       "text": "Sepsis is treated in hospital, with care depending in part on age and severity. Treatment includes antibiotics, which may initially be general and later narrowed once the cause is confirmed, oxygen to support breathing and intravenous fluids for rehydration. Close monitoring in a specialist unit is sometimes needed.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-faa11fd5d90f0fdc",
+      "topic": "Sepsis",
+      "step": "management",
+      "text": "For a baby or young child who might have sepsis, NHS advice is to call 999 or go to A&E. Signs include breathing very fast or having difficulty breathing, sometimes with grunting noises; blue, grey, pale or blotchy skin, lips or tongue (on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet); a rash that does not fade when pressed; a weak, high-pitched or continuous cry; or not responding as they normally do, not feeding, being difficult to wake or being more sleepy than usual.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Sepsis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -27707,7 +28550,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27720,7 +28563,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27733,20 +28576,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-447523f21474e26b",
-      "topic": "Sepsis",
-      "step": "monitoring",
-      "text": "Antimicrobial treatment for sepsis should be re-evaluated daily, aiming to de-escalate correctly as soon as culture results are available.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10179263",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27785,7 +28615,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27811,7 +28641,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27824,7 +28654,8 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27863,7 +28694,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27876,7 +28707,7 @@ const EVIDENCE = {
       "source": "Article: Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10179263",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -27891,7 +28722,7 @@ const EVIDENCE = {
       "source": "Article: Khan A, Elsheikh AM, Alansari K. Etiology of septic arthritis in children of Qatar. Journal of the American College of Emergency Physicians Open 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486801",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27917,7 +28748,7 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27930,7 +28761,7 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27969,7 +28800,7 @@ const EVIDENCE = {
       "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9140113",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27982,7 +28813,7 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -27995,7 +28826,7 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28008,7 +28839,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28021,7 +28853,7 @@ const EVIDENCE = {
       "source": "Article: Khan A, Elsheikh AM, Alansari K. Etiology of septic arthritis in children of Qatar. Journal of the American College of Emergency Physicians Open 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486801",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28034,7 +28866,8 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28047,7 +28880,7 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28060,7 +28893,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28073,7 +28907,7 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28086,7 +28920,7 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28099,7 +28933,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28112,7 +28947,8 @@ const EVIDENCE = {
       "source": "Article: Wu KA, Kugelman DN, Seidelman JL et al. Native Joint Septic Arthritis. Antibiotics 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11274354",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28138,7 +28974,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28177,7 +29014,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28203,7 +29041,8 @@ const EVIDENCE = {
       "source": "Article: Ravn C, Neyt J, Benito N et al. Guideline for management of septic arthritis in native joints (SANJO). Journal of Bone and Joint Infection 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9901514",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28216,7 +29055,8 @@ const EVIDENCE = {
       "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9140113",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28268,7 +29108,7 @@ const EVIDENCE = {
       "source": "Article: Giani T, Cimaz R. Septic Arthritis and Related Conditions. Children 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9140113",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28309,7 +29149,7 @@ const EVIDENCE = {
       "source": "Article: Rai P, Ataga KI. Drug Therapies for the Management of Sickle Cell Disease. F1000Research 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7388199",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28348,7 +29188,7 @@ const EVIDENCE = {
       "source": "Article: Khan MI, Patel N, Meda RT et al. Sickle Cell Disease and Its Respiratory Complications. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9517690",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28361,7 +29201,7 @@ const EVIDENCE = {
       "source": "Article: Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13204565",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28374,7 +29214,7 @@ const EVIDENCE = {
       "source": "Article: Mekontso Dessap A, Dauger S, Khellaf M et al. Guidelines for the management of emergencies and critical illness in pediatric and adult patients with sickle cell disease. Annals of Intensive Care 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12123041",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28387,7 +29227,7 @@ const EVIDENCE = {
       "source": "Article: Khan MI, Patel N, Meda RT et al. Sickle Cell Disease and Its Respiratory Complications. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9517690",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28400,7 +29240,8 @@ const EVIDENCE = {
       "source": "Article: Ramirez V, Mercier-Ross J. Acute Chest Syndrome in Children with Sickle Cell Disease: A Narrative Review. Children 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13204565",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28478,7 +29319,8 @@ const EVIDENCE = {
       "source": "Article: Duminuco A, Del Fabro V, De Luca P et al. Emergencies in Hematology: Why, When and How I Treat?. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11728391",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28517,7 +29359,7 @@ const EVIDENCE = {
       "source": "Article: Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7922783",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28530,7 +29372,7 @@ const EVIDENCE = {
       "source": "Article: Mekontso Dessap A, Dauger S, Khellaf M et al. Guidelines for the management of emergencies and critical illness in pediatric and adult patients with sickle cell disease. Annals of Intensive Care 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12123041",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28608,7 +29450,7 @@ const EVIDENCE = {
       "source": "Article: Gonzales J, Chakraborty T, Romero M et al. Streptococcus pneumoniae and Its Virulence Factors H 2 O 2 and Pneumolysin Are Potent Mediators of the Acute Chest Syndrome in Sickle Cell Disease. Toxins 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7922783",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28621,7 +29463,7 @@ const EVIDENCE = {
       "source": "Article: Khan MI, Patel N, Meda RT et al. Sickle Cell Disease and Its Respiratory Complications. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9517690",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28640,19 +29482,6 @@ const EVIDENCE = {
   ],
   "Stroke": [
     {
-      "id": "open-5581dbf324f23734",
-      "topic": "Stroke",
-      "step": "cautions",
-      "text": "Unfractionated heparin and other parenteral anticoagulants, such as low molecular weight heparins, play a key role in the antithrombotic treatment of acute coronary syndromes but are contraindicated, at least in full therapeutic doses, in acute ischaemic stroke.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC10079392",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-7730ea7dd51863a6",
       "topic": "Stroke",
       "step": "cautions",
@@ -28662,7 +29491,8 @@ const EVIDENCE = {
       "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10079392",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28676,6 +29506,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
       "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28688,7 +29519,8 @@ const EVIDENCE = {
       "source": "Article: Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13804505",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28727,7 +29559,7 @@ const EVIDENCE = {
       "source": "Article: Banda KJ, Chu H, Kang XL et al. Prevalence of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatrics 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9103417",
       "checked_on": "2026-12-25",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28740,7 +29572,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28753,20 +29586,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4f42acd516333ed1",
-      "topic": "Stroke",
-      "step": "investigations",
-      "text": "In suspected cerebral venous sinus thrombosis, a non-invasive venogram (CT or MR venography) should be done if the plain CT or MRI is inconclusive.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28779,7 +29600,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28792,7 +29614,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28831,7 +29654,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28844,7 +29668,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28857,6 +29682,19 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
+      "jurisdiction": "global",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-423955ffa4563bcc",
+      "topic": "Stroke",
+      "step": "management",
+      "text": "Anyone with symptoms of a transient ischaemic attack (TIA) or stroke should call 999 immediately and ask for an ambulance; even if the symptoms disappear while waiting for the ambulance, they still need to be assessed in hospital.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 071226 (7 December 2026): Overview - Transient ischaemic attack (TIA). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/",
+      "checked_on": "2026-12-07",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -28870,7 +29708,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28883,7 +29722,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28896,33 +29736,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-79fe997bc2036e97",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Where andexanet alfa is not authorised, prothrombin complex concentrate is the only option for reversing factor Xa inhibitors such as apixaban and rivaroxaban.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13804505",
-      "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-896613ef65b52173",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Patients should be admitted to a stroke unit, a specialised and geographically defined hospital unit dedicated to managing stroke patients, or to an intensive care unit if critically ill.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28935,7 +29750,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -28948,7 +29764,7 @@ const EVIDENCE = {
       "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10079392",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29004,32 +29820,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-1c20028f1d4543c0",
-      "topic": "Stroke",
-      "step": "prevention",
-      "text": "Patients who are suitable for anticoagulation should not receive antiplatelets for secondary prevention of stroke.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4e02e1cdd2de2168",
-      "topic": "Stroke",
-      "step": "prevention",
-      "text": "In acute in-hospital medical care after stroke, patients with limited mobility should be treated with thigh-high intermittent pneumatic compression devices, if available.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-8643d561beecd772",
       "topic": "Stroke",
       "step": "prevention",
@@ -29039,7 +29829,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29052,7 +29843,8 @@ const EVIDENCE = {
       "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10196933",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "global",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29117,7 +29909,7 @@ const EVIDENCE = {
       "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10079392",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29156,7 +29948,7 @@ const EVIDENCE = {
       "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10079392",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29237,6 +30029,7 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29293,19 +30086,6 @@ const EVIDENCE = {
     }
   ],
   "Systemic lupus erythematosus": [
-    {
-      "id": "open-0a798be74a95f833",
-      "topic": "Systemic lupus erythematosus",
-      "step": "cautions",
-      "text": "Some medicines often used in lupus, including cyclophosphamide, mycophenolate and leflunomide, are contraindicated in pregnancy, because they may harm the developing baby and are linked with high rates of pregnancy loss.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Wyszynski DF. Systemic lupus erythematosus and pregnancy: a comprehensive clinical review of maternal, fetal, and treatment considerations. Advances in Rheumatology 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13495420",
-      "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
     {
       "id": "open-0c147898e30f1573",
       "topic": "Systemic lupus erythematosus",
@@ -29381,7 +30161,7 @@ const EVIDENCE = {
       "source": "Article: Tamirou F, Houssiau FA. Management of Lupus Nephritis. Journal of Clinical Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC7916202",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29498,7 +30278,8 @@ const EVIDENCE = {
       "source": "Article: Dar S, Koirala S, Khan A et al. A Comprehensive Literature Review on Managing Systemic Lupus Erythematosus: Addressing Cardiovascular Disease Risk in Females and Its Autoimmune Disease Associations. Cureus 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10505685",
       "checked_on": "2026-12-23",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29604,7 +30385,8 @@ const EVIDENCE = {
       "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12468943",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29617,7 +30399,7 @@ const EVIDENCE = {
       "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12468943",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29630,7 +30412,7 @@ const EVIDENCE = {
       "source": "Article: Cassaro F, Arena S, Bonfiglio R et al. Utility of Clinical Signs in the Diagnosis of Testicular Torsion in Pediatric Age: Optimization of Timing in a Time-Sensitive Pathology. Children 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12468943",
       "checked_on": "2026-12-24",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -29645,7 +30427,8 @@ const EVIDENCE = {
       "source": "Article: Banerjee A, Jamil A, Khan EA et al. Severe Neutropenia Due to Carbimazole and the Importance of Early Recognition and Management. Cureus 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC11980012",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29684,7 +30467,7 @@ const EVIDENCE = {
       "source": "Article: Mustafa Z, Ghaffari M. Diagnostic Methods, Clinical Guidelines, and Antibiotic Treatment for Group A Streptococcal Pharyngitis: A Narrative Review. Frontiers in Cellular and Infection Microbiology 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7593338",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29697,7 +30480,7 @@ const EVIDENCE = {
       "source": "Article: Galluzzi F, Garavello W. Treatment of Peritonsillar Abscess in Children: A Systematic Review. Journal of Clinical Medicine 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11642394",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29723,7 +30506,7 @@ const EVIDENCE = {
       "source": "Article: Alpay M, Yüksel Aslier NG, Danişman MA et al. Comparative Clinical Outcomes of Needle Aspiration and Incision & Drainage in Peritonsillar Abscess. Journal of Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13026346",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29762,7 +30545,7 @@ const EVIDENCE = {
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10597714",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29779,16 +30562,16 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-7e0d004be9531141",
+      "id": "open-4385c9847ba1c9db",
       "topic": "Tonsillitis",
       "step": "investigations",
-      "text": "Assessing tonsillitis or a sore throat should always include a score (Centor, McIsaac or FeverPAIN) to estimate how likely a bacterial cause is, mainly group A streptococcus.",
+      "text": "FeverPAIN, a scoring system to help diagnose strep throat, counts fever during the previous day, purulence, attending rapidly, inflamed tonsils, and no cough or coryza.",
       "population": "",
       "numbers": "",
-      "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10597714",
+      "source": "Article: Mustafa Z, Ghaffari M. Diagnostic Methods, Clinical Guidelines, and Antibiotic Treatment for Group A Streptococcal Pharyngitis: A Narrative Review. Frontiers in Cellular and Infection Microbiology 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7593338",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29853,7 +30636,8 @@ const EVIDENCE = {
       "source": "Article: Alpay M, Yüksel Aslier NG, Danişman MA et al. Comparative Clinical Outcomes of Needle Aspiration and Incision & Drainage in Peritonsillar Abscess. Journal of Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13026346",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29866,7 +30650,8 @@ const EVIDENCE = {
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10597714",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29879,7 +30664,8 @@ const EVIDENCE = {
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10597714",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29905,7 +30691,8 @@ const EVIDENCE = {
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10597714",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29918,7 +30705,7 @@ const EVIDENCE = {
       "source": "Article: Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10597714",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -29957,7 +30744,7 @@ const EVIDENCE = {
       "source": "Article: Alpay M, Yüksel Aslier NG, Danişman MA et al. Comparative Clinical Outcomes of Needle Aspiration and Incision & Drainage in Peritonsillar Abscess. Journal of Clinical Medicine 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC13026346",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30184,7 +30971,7 @@ const EVIDENCE = {
       "source": "Article: Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12148406",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30262,7 +31049,7 @@ const EVIDENCE = {
       "source": "Article: Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12148406",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30275,7 +31062,7 @@ const EVIDENCE = {
       "source": "Article: Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12148406",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30301,7 +31088,8 @@ const EVIDENCE = {
       "source": "Article: Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12148406",
       "checked_on": "2026-12-22",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30394,7 +31182,7 @@ const EVIDENCE = {
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10145414",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30511,20 +31299,8 @@ const EVIDENCE = {
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10145414",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8637a874813a6638",
-      "topic": "Urinary tract infection",
-      "step": "management",
-      "text": "For acute uncomplicated cystitis, international guidelines recommend three first-line options which are fosfomycin, nitrofurantoin and pivmecillinam.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30537,7 +31313,8 @@ const EVIDENCE = {
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10145414",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30567,19 +31344,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e083980ccf011cbf",
-      "topic": "Urinary tract infection",
-      "step": "management",
-      "text": "Asymptomatic urinary tract infection should be treated only in selected cases, such as pregnant women, neutropenic patients and people having genitourinary surgery, because antibiotics may add to resistance.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10145414",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-6727cac35d9d33ec",
       "topic": "Urinary tract infection",
       "step": "mechanism",
@@ -30589,7 +31353,7 @@ const EVIDENCE = {
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10145414",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30628,7 +31392,7 @@ const EVIDENCE = {
       "source": "Article: Mancuso G, Midiri A, Gerace E et al. Urinary Tract Infections: The Current Scenario and Future Prospects. Pathogens 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10145414",
       "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -30699,6 +31463,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-698413c9cf9fe495",
+      "topic": "Vertigo",
+      "step": "differential",
+      "text": "People with vestibular neuritis are generally able to stand unaided, unlike the pronounced instability of the trunk seen in some acute cerebellar disorders such as stroke.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kaski D. Acute vertigo: stroke or not?. Current Opinion in Neurology 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12799255",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0bd123127d929293",
+      "topic": "Vertigo",
+      "step": "investigations",
+      "text": "In a suspected posterior circulation stroke, early non-contrast CT and diffusion-weighted MRI have limited sensitivity, so an early scan can miss it.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Seetge J, Tarnutzer AA. Diagnostic challenges in posterior circulation ischemic stroke presenting with acute dizziness and vertigo. Frontiers in Neurology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13647463",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1e19002c6f6d99ca",
       "topic": "Vertigo",
       "step": "investigations",
@@ -30709,6 +31499,33 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/vertigo/",
       "checked_on": "2026-12-09",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ad2d0a6506f78607",
+      "topic": "Vertigo",
+      "step": "investigations",
+      "text": "Vestibular neuritis can be confidently diagnosed from horizontal nystagmus in one direction beating away from the affected ear, a positive head impulse test towards the affected side, and gait unsteadiness.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kaski D. Acute vertigo: stroke or not?. Current Opinion in Neurology 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12799255",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-047de6003a5efbdc",
+      "topic": "Vertigo",
+      "step": "management",
+      "text": "Typical benign positional vertigo of the posterior canal can usually be treated effectively and immediately with an Epley or a Semont manoeuvre by a physiotherapist, audiologist or doctor.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Halmágyi GM, Akdal G, Welgampola MS et al. Neurological update: neuro-otology 2023. Journal of Neurology 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10632253",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {

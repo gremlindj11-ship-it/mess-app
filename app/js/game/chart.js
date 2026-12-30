@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Chart scan, the Pharmacy's second level (psa-plan.md Part 3, S3; pharmacy-game-teardown.md "S3 Chart scan").
 // The verb is "stamp": a drug chart comes to the hatch, you tap the slip and send the chart back, or sign it if there is none.
 // Rules that must stay true (mess-game-builder skill):

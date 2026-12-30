@@ -16,6 +16,14 @@ import { heldRows } from './audit-holds.mjs';
 
 // A help fact tells the reader where to go and how fast. Clinical timing ("endoscopy as soon as possible") is not one.
 export const HELP = /\b999\b|\b111\b|A&E|urgent GP|GP urgently|ambulance|same[- ]day appointment|(urgent|immediate) medical (help|attention)/i;
+// Rule J (content rules, 29 Dec 2026): no softer help line without its 999 line. A page that sends "a serious side effect" to
+// NHS 111, a GP or a pharmacist must also show a line that sends the worst version to 999. pairLost returns the lone softer line.
+export const SOFT_HELP = /serious side effects?[^.]{0,80}\b(111|GP|pharmacist)\b|\b(111|GP|pharmacist)\b[^.]{0,80}serious side effects?/i, HARD_HELP = /\b999\b|ambulance/i;
+// A line waiting for its UK check (uk: 0, tools/uk-check.mjs) sits behind a tap, so it is not "shown".
+const strings = (v, out = []) => { if (typeof v === 'string') out.push(v); else if (v && typeof v === 'object' && v.uk !== 0) for (const x of Object.values(v)) strings(x, out); return out; };
+// only what a reader is told: the big idea, the steps and the closing lines (a gaps list saying "when to call 999" is not a 999 line)
+export const shownText = (story) => strings([story.idea, story.steps, story.remember]);
+export const pairLost = (story) => { const t = shownText(story), soft = t.find(x => SOFT_HELP.test(x)); return soft && !t.some(x => HARD_HELP.test(x)) ? soft : ''; };
 // What a step's own words must still carry for its help line to count as shown: the same, or plain urgency words.
 const URGENT = new RegExp(HELP.source + '|emergency|straight away|as soon as possible|urgent', 'i');
 const cell = (v) => /[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v);

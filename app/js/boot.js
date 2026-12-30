@@ -47,7 +47,7 @@ document.addEventListener('change', async (e) => { const t = e.target, d = t.dat
 });
 document.addEventListener('input', (e) => { const t = e.target, d = t.dataset || {};
   if ('note' in d) { const sel = getSelection(), n = sel.anchorNode; if (n && n.nodeType === 3 && e.data === ' ') { const before = n.nodeValue.slice(0, sel.anchorOffset), m = before.match(/(?:^|\s)(PC|HPC|PMH|DH|SH|FH|ROS|OE|IMP|PLAN)\/ $/i); if (m) { const r = document.createRange(), len = m[1].length + 2; r.setStart(n, sel.anchorOffset - len); r.setEnd(n, sel.anchorOffset); sel.removeAllRanges(); sel.addRange(r); document.execCommand('insertText', false, SHORT[m[1].toUpperCase()] + ': '); } } saveNote(t); }
-  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value; save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value; } const f = flagOf(c), el = $('#flag'); if (el) el.innerHTML = f ? `<div class="warn" role="alert" style="margin-bottom:8px">${f}</div>` : ''; }
+  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value; save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value; } const el = $('#flag'); if (el && whoOn()) el.innerHTML = flagBox(c); }
   if ('cv' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id][d.cv] = t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('cvs' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id]['s' + d.cvs] = +t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('oq' in d) { ui.oq = t.value; render(); }
@@ -176,7 +176,7 @@ function askDodge() {
   // the same page as last time, and where it sits still covers nothing: it stays put
   const key = ui.page + '|' + (ui.topic || '') + '|' + innerWidth + 'x' + innerHeight + '|' + (spot ? spot.left + ':' + spot.up : '') + '|' + b.className, cur = ui.askD || [0, 0];
   if (ui.askKey !== key) { ui.askKey = key; ui.askNew = Date.now() + 450; } // a page that has just opened is still laying itself out: it may choose again for a moment, then it stays
-  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && covers(cur[0], cur[1]) <= (ui.askN || 0)) { apply(); return; }
+  else if (Date.now() > (ui.askNew || 0) && cur[1] <= Math.max(0, r.top - 8) && (ui.askBack /* back after hiding while they read down (phDock): the same place, as when scrolling */ || covers(cur[0], cur[1]) <= (ui.askN || 0))) { apply(); return; }
   // The first spot over nothing wins, its own side first. A page that is all list has none: then the first over no words and no
   // small button (once there is one, the rest are only asked if they are quite empty), and failing that the least bad one.
   const ks = Array.from({ length: Math.max(13, Math.floor(innerHeight / 52)) }, (x, i) => i * 26); let at = null, least = 1e6;
@@ -203,5 +203,15 @@ const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelector
 addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/locker.js'; document.head.append(s); });
 // Matching with the student's own Anki (ankimatch.js) is not needed to open Mess, so it comes in just after. Everything that calls it copes without it.
 addEventListener('load', () => loadScript('js/ankimatch.js', () => typeof ankixBox === 'function').then(() => { if (/^(Practice|Topics)$/.test(ui.page)) render(); }, () => {}));
+// So do the weekly counts, off until the student says yes (uses.js).
+addEventListener('load', () => loadScript('js/uses.js', () => typeof useRow === 'function').then(() => { if (/^(Today|Profile)$/.test(ui.page)) render(); }, () => {}));
 // So does the "Clear" or "Got lost" tap at the end of a story (felt.js).
 addEventListener('load', () => loadScript('js/felt.js', () => typeof feltHTML === 'function').then(() => { if (ui.page === 'Topics' && ui.topic) render(); }, () => {}));
+// So do the student's own things on top of a topic page (yours.js), sooner when a topic is what opened.
+{ const go = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/yours.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l); css.then(() => loadScript('js/yours.js', () => typeof yoBox === 'function')).then(() => { if (ui.page !== 'Topics' || !ui.topic) return; const top = scrollY < 9; render(); if (top) window.scrollTo(0, 0); /* it goes in above the story, which holds its place */ }, () => l.remove()); }; if (ui.page === 'Topics') go(); else addEventListener('load', go); }
+// Learn's subjects as drawings that fill as you read, or a list (shelf.js); until it is in, the usual list is there.
+{ const go = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/shelf.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l); css.then(() => loadScript('js/shelf.js', () => typeof shfLap === 'function')).then(() => { if (ui.page === 'Topics' && !ui.topic && !ui.ptopic) render(); }, () => l.remove()); }; if (ui.page === 'Topics') go(); else addEventListener('load', go); }
+// "Goes with it" at the end of a story (goes.js); until it is in, the plain list of related topics is there.
+addEventListener('load', () => loadScript('js/goes.js', () => typeof goesBox === 'function').then(() => { if (ui.page === 'Topics' && ui.topic) render(); }, () => {}));
+// So does what follows a placement log: five minutes on it that evening (seen.js).
+addEventListener('load', () => loadScript('js/seen.js', () => typeof seenOffer === 'function').then(() => { if (ui.page === 'Today' && db.seen) render(); }, () => {}));

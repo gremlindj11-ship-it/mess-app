@@ -11,7 +11,7 @@ const WAYS = [
   ['Prescribing', 'Prescribing sums', 'Sums on a made-up label', () => 0], ['Consultant', 'Consultant', 'Talk something through', () => aiReady() ? 0 : 'needs the AI'],
   ['Games', 'Games', 'Practise by playing', () => 0]
 ];
-const wayAll = () => WAYS.filter(w => w[0] !== 'Games' || gameList().length), wayNow = () => wayAll().filter(w => wayOn(w[0])), wayOff = () => wayAll().length - wayNow().length;
+const wayAll = () => WAYS.filter(w => w[0] !== 'Games' || gameList().length), wayNow = () => { const l = wayAll().filter(w => wayOn(w[0])); return typeof adWays === 'function' ? adWays(l) : l; /* in the order they use them (adapt.js) */ }, wayOff = () => wayAll().length - wayNow().length;
 const WAY_FIRST = ['Questions', 'Flashcards'], waySmall = () => wayAll().every(w => wayOn(w[0]) === WAY_FIRST.includes(w[0]));
 const WAY_IC = {
   Questions: '<circle cx="12" cy="12" r="9"/><path d="M9.600 9.500a2.500 2.500 0 1 1 3.600 2.300c-.8.4-1.200.9-1.200 1.700M12 16.800v.2"/>', Flashcards: '<rect x="3" y="8" width="14" height="11" rx="2"/><path d="M7 8V6.500A1.500 1.500 0 0 1 8.500 5h11A1.500 1.500 0 0 1 21 6.500v8a1.500 1.500 0 0 1-1.500 1.500H17"/>',
@@ -22,7 +22,7 @@ const WAY_IC = {
 // The switches: the same list in a phone's sheet and on a computer's right-hand side.
 const WAY_SAY = 'Switch on what you want. Each one then sits on Practise.';
 function waySheet() {
-  return `${isPhone() ? `<p class="s m wayp">${WAY_SAY}</p>` : '' /* a computer says it under the page's name */}<div class="waylist">${wayAll().map(([k, t, s]) => `<button class="wayrow" role="switch" aria-checked="${wayOn(k)}" data-a="wayset" data-v="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${WAY_IC[k]}</svg><span><b>${t}</b><small>${s}</small></span><i class="waysw" aria-hidden="true"></i></button>`).join('')}</div>${waySmall() ? '' : '<p class="wayp"><button class="tlink" data-a="waysmall">Go back to the small start</button></p>'}`;
+  return `${isPhone() ? `<p class="s m wayp">${WAY_SAY}</p>` : '' /* a computer says it under the page's name */}<div class="waylist">${wayAll().map(([k, t, s]) => [k, t, s, typeof adHid === 'function' && wayOn(k) && adHid(k)]).map(([k, t, s, hid]) => `<button class="wayrow" role="switch" aria-checked="${wayOn(k) && !hid}" data-a="wayset" data-v="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${WAY_IC[k]}</svg><span><b>${t}</b><small>${hid ? 'Mess tucked it away: not opened for 3 weeks' : s}</small></span><i class="waysw" aria-hidden="true"></i></button>`).join('')}</div>${waySmall() ? '' : '<p class="wayp"><button class="tlink" data-a="waysmall">Go back to the small start</button></p>'}`;
 }
 const wayFocus = (v) => { const b = document.querySelector(`[data-a="wayset"][data-v="${v}"]`); if (b) b.focus({ preventScroll: true }); };
 Object.assign(act, {

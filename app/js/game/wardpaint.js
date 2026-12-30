@@ -1,3 +1,4 @@
+// © 2026 Sofia Vidal. All rights reserved. Not covered by the AGPL: see GAMES-LICENSE.md.
 // Mess · game/wardpaint.js · The On call ward, painted in code the way the Bedside bay is (bay.js): plaster, a wooden rail, painted
 // panels, lino. The light tells you who needs you: the lamp over a bed is on while that patient is waiting, a call light glows when
 // they want another look, and it is off with the curtain part drawn once they are settled. Nothing here knows any medicine.

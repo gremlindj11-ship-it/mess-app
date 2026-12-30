@@ -10,20 +10,21 @@ const noteTime = (c) => { const m = /^c(\d{13})$/.exec(c.id), d = m && new Date(
 const noteToday = () => db.cases.filter(c => c && c.kind && c.on === dayBack(0));
 // The words of a log in one piece. The title is the first line again unless the rest left it out.
 const noteSaid = (c) => { const flat = (x) => x.replace(/\s+/g, ' ').replace(/[.…]$/, ''), rest = secsOf(c).map(([k]) => c[k]).filter(Boolean).join('\n'), t = String(c.title || ''); return !rest || flat(t).includes(flat(rest)) ? t : rest.replace(/\s+/g, ' ').includes(t.replace(/…$/, '')) ? rest : t + (/[.!?…]$/.test(t) ? ' ' : '. ') + rest; };
-const noteAll = () => noteToday().reverse().map(c => [noteTime(c), noteSaid(c)].filter(Boolean).join('  ')).join('\n');
+const noteAll = (l) => l.map(c => [noteTime(c), noteSaid(c)].filter(Boolean).join('  ')).join('\n');
 const noteWarn = () => { const f = noteFlag(); return f ? `<p>${f.what} Take it out to save.</p><button class="tlink" data-a="notefine">It isn’t</button>` : ''; };
 function notePage() {
   LSUG.l = []; // no suggested words here, so Tab must not put one in
   const l = noteToday(), ic = (p) => `<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   return `<main class="qn" id="qn"><header class="qntop"><h1>Quick note</h1><button class="lmic ${MIC ? 'on' : ''}" data-a="logmic" aria-label="${MIC ? 'Stop listening' : 'Say it'}" aria-pressed="${!!MIC}">${ic('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>')}</button><button class="lmic" data-a="go" data-v="Today" aria-label="Home" title="Home">${ic('<path d="M4 11.5 12 4l8 7.500V20h-5.500v-5.500h-5V20H4z"/>')}</button><button class="btn pri lsave" data-a="notesave" ${LOGD.t.trim() ? '' : 'hidden'}>Save</button></header>
-  <p id="logsay" class="s m qnsay" role="status">${esc(MIC_SAY)}</p><textarea id="logt" data-logt aria-label="Your note" placeholder="What did you see? No names or dates of birth." autocapitalize="sentences">${esc(LOGD.t)}</textarea>
+  ${typeof adNoteTop === 'function' ? adNoteTop() : ''}<p id="logsay" class="s m qnsay" role="status">${esc(MIC_SAY)}</p><textarea id="logt" data-logt aria-label="Your note" placeholder="What did you see? No names or dates of birth." autocapitalize="sentences">${esc(LOGD.t)}</textarea>
   <div class="qnwarn" id="qnwarn" role="alert">${noteWarn()}</div><div class="qnstart" role="group" aria-label="Start a line with">${NOTE_STARTS.map(s => `<button data-a="notestart" data-v="${s}">${s}</button>`).join('')}</div>
-  ${l.length ? `<section class="qnlist" aria-label="Today’s notes"><div class="lsaved"><b>${l.length} ${l.length === 1 ? 'note' : 'notes'} today</b>${lookLink()}<button class="tlink" data-a="notecopy">Copy all</button></div>${l.map(c => `<button class="qnrow" data-a="noteopen" data-v="${esc(c.id)}"><time>${noteTime(c)}</time><span>${esc(noteSaid(c))}</span></button>`).join('')}</section>` : ''}</main>`;
+  ${leaveBox('note')}${l.length ? `<section class="qnlist" aria-label="Today’s notes"><div class="lsaved"><b>${l.length} ${l.length === 1 ? 'note' : 'notes'} today</b>${lookLink()}<button class="tlink" data-a="qncopy">Copy all</button></div>${l.map(c => `<button class="qnrow" data-a="noteopen" data-v="${esc(c.id)}"><time>${noteTime(c)}</time><span>${esc(noteSaid(c))}</span></button>`).join('')}</section>` : ''}</main>`;
 }
 // Called whenever the words change (logPaint in logs.js).
 function notePaint() { const w = document.getElementById('qnwarn'); if (!w) return; const h = noteWarn(); if (w.innerHTML !== h) w.innerHTML = h; const b = document.querySelector('.qn .lsave'); if (b) b.setAttribute('aria-disabled', !!h); }
 // The page is as tall as what the keyboard leaves, so Save and the box are never behind it.
 if (window.visualViewport) { const v = () => { const q = document.getElementById('qn'); if (!q) return; const w = window.visualViewport; q.style.height = w.height + 'px'; q.style.top = w.offsetTop + 'px'; q.classList.toggle('typing', innerHeight - w.height > 150); }; visualViewport.addEventListener('resize', v); visualViewport.addEventListener('scroll', v); }
+LEAVE.note = ['Copy', (l) => copyOut(noteAll(l), 'Copied. Paste it into your logbook or a document.')];
 Object.assign(act, {
   noteopen: (v) => { const t = document.activeElement; if (t && t.blur) t.blur(); act.caseopen(v); }, // or Placement's own box would keep the keyboard up
   notesave: () => {
@@ -32,7 +33,7 @@ Object.assign(act, {
   },
   notefine: () => { const f = noteFlag(); if (!f) return; LOGD.fine = [...(Array.isArray(LOGD.fine) ? LOGD.fine : []), f.it]; logKeep(); notePaint(); const t = document.getElementById('logt'); if (t) t.focus({ preventScroll: true }); },
   notestart: (v) => { const t = document.getElementById('logt'); if (!t || !NOTE_STARTS.includes(v)) return; micDrop(); t.focus({ preventScroll: true }); t.setSelectionRange(t.value.length, t.value.length); logType((t.value.trim() && !/\n\s*$/.test(t.value) ? '\n' : '') + v + ' ', 0); },
-  notecopy: async () => { toast(await copyText(noteAll()) ? 'Copied. Paste it into your logbook or a document.' : 'Couldn’t copy here.'); },
+  qncopy: () => leaveAsk('note', noteToday().reverse()),
   // ---- when Mess opens on it (Placement's menu)
   noteset: () => { ui.noteSet = !ui.noteSet; render(); const b = document.querySelector('.qnset button'); if (b) b.focus({ preventScroll: true }); },
   noteday: (v) => { const n = +v, l = noteDays(); if (!NOTE_DAYS.some(d => d[0] === n)) return; db.noteDays = l.includes(n) ? l.filter(x => x !== n) : [...l, n]; db.noteAsked = true; save(); render(); const b = document.querySelector(`.qnset [data-v="${n}"]`); if (b) b.focus({ preventScroll: true }); },

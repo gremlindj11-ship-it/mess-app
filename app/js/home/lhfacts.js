@@ -13,7 +13,7 @@ function lhFacts() {
   return {
     now: lhNowMins(), events, tasks, cards: (db.cards || []).filter(cardIsDue).length, cardSet: cardSet(), missed: lhWrongQs().length, back: missedBack().length, first: firstStory(), go: (t) => lhGo(t, opts), logged: db.cases.some(c => c.on === iso),
     fresh: !(db.history || []).length && !db.resume, live: live ? { a: live.a, v: live.v, t: live.t, sub: live.sub } : null, story: read ? { n: read.t, step: m ? +m[1] : 1, of: m ? +m[2] : 0 } : null,
-    weak: low && low[1] < SCORE_FINE && qHave(low[0]) ? { n: low[0], pct: Math.round(low[1]) } : null, look: wants ? { t: wants.q.slice(0, 90), from: wantsIn.title, id: wants.id + '\u0001' + wants.q } : null
+    weak: low && low[1] < SCORE_FINE && qHave(low[0]) ? { n: low[0], pct: Math.round(low[1]) } : null, seen: typeof seenNow === 'function' ? seenNow() : null, look: wants ? { t: wants.q.slice(0, 90), from: wantsIn.title, id: wants.id + '\u0001' + wants.q } : null
   };
 }
 Object.assign(act, {

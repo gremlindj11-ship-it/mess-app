@@ -14,6 +14,8 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { ukUnchecked, ukItems, ukKeptOpen } from './uk-check.mjs';
+import { objs } from './rights.mjs';
 
 const base = process.argv[2] || 'content/open', out = process.argv[3] || 'app/assets/items.js';
 const run = (tool, dir) => JSON.parse(execFileSync(process.execPath, [tool, dir, '--agreed-json'], { encoding: 'utf8' }) || '[]');
@@ -38,7 +40,11 @@ for (const t of readdirSync(base).sort()) {
   if (ITEMS[name]) { console.log(`✗ two folders give the topic "${name}"`); process.exit(1); }
   // A question with results or an ECG to read waits until the app can show them (tools/check-questions.mjs, "data" and "image").
   const keep = (x) => { if (x.data || x.image || x.checker_text) { notes.push(`${t}: ${x.id} left out, the app can't show its results or picture yet`); return false; } if (steps.has(x.story_step)) return true; notes.push(`${t}: ${x.id} left out, its story_step "${x.story_step}" is not a step title`); return false; };
-  const questions = hasQ ? run('tools/check-questions.mjs', dir).filter(keep).map(x => place(name, t, x)) : [], cards = hasC ? run('tools/check-cards.mjs', dir).filter(keep).map(x => place(name, t, x)) : [];
+  // "UK practice not checked yet" (tools/uk-check.mjs): an item resting on such a row, by its own rows or any option's, carries "uk": 0 and the app holds it back.
+  const srows = existsSync(join(dir, 'statements.csv')) ? objs(readFileSync(join(dir, 'statements.csv'), 'utf8')) : [], ukx = new Set([...ukUnchecked(dir, srows), ...ukKeptOpen(dir, srows)]);
+  const uki = ukItems(dir);
+  const uk = (x) => [...(x.rows || []), ...(x.options || []).flatMap(o => o.rows || [])].some(r => ukx.has(Number(r))) || uki.has(x.id) ? { ...x, uk: 0 } : x;
+  const questions = hasQ ? run('tools/check-questions.mjs', dir).filter(keep).map(x => uk(place(name, t, x))) : [], cards = hasC ? run('tools/check-cards.mjs', dir).filter(keep).map(x => uk(place(name, t, x))) : [];
   if (questions.length || cards.length) ITEMS[name] = { order: 'students', questions, cards };
 }
 const head = `/* Mess-made cards and questions, agreed items only, by topic: { "<topic>": { order: "students", questions: [...], cards: [...] } },

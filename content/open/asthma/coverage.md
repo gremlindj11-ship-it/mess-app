@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 42.**
-- Checklist items: 52. **With an agreed statement: 26.** Partly: 13. Written but not agreed: 7. Nothing found in the sources: 6.
+- Statements written: 55. Checked by at least one checker: 53. **Agreed by two: 44.**
+- Checklist items: 52. **With an agreed statement: 27.** Partly: 13. Written but not agreed: 6. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,11 +14,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10856115 | 11 | 9 |
 | pmc6780340 | 5 | 2 |
 | pmc6787133 | 2 | 1 |
-| pmc8504309 | 4 | 2 |
+| pmc8504309 | 4 | 3 |
 | pmc10453715 | 1 | 1 |
 | pmc10770773 | 1 | 0 |
 | pmc11376567 | 1 | 0 |
-| pmc13701895 | 1 | 0 |
+| pmc13701895 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 45 | Must know | Treating an acute attack in hospital | written, not agreed | 46 |
 | 46 | Management | What an inhaled steroid is for | agreed | 49 |
 | 47 | Cautions | Never a blue inhaler alone | agreed | 50 |
-| 48 | Management | As-needed combination inhaler first | written, not agreed | 51 |
+| 48 | Management | As-needed combination inhaler first | agreed | 51 |
 | 49 | Side effects | Montelukast and mood | agreed | 52 |
 | 50 | Management | Oral steroids in pregnancy | written, not agreed | 53 |
 | 51 | Management | Inhaled steroids in pregnancy | written, not agreed | 54 |

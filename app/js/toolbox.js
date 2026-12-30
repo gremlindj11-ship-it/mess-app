@@ -29,7 +29,7 @@ function tbCandle() {
 const TB = {
   home: ['Toolbox', () => {
     const pins = LINKS.filter(l => db.pins[l.name]), links = db.pages.Links !== false;
-    return (pins.length ? `<div class="tbpins" aria-label="Pinned links">${pins.map(l => `<a class="tbpin" ${tbLink(l)}>${esc(l.name)} <span aria-hidden="true">↗</span></a>`).join('')}</div>` : '')
+    return (typeof adTools === 'function' ? adTools() : '') + (pins.length ? `<div class="tbpins" aria-label="Pinned links">${pins.map(l => `<a class="tbpin" ${tbLink(l)}>${esc(l.name)} <span aria-hidden="true">↗</span></a>`).join('')}</div>` : '')
       + tbUl([db.pages.Tools !== false && tbRow('calc', 'Calculators', '', CALCS.length, 'toolbox', 'calc'), links && tbRow('links', 'Links', 'Good sites elsewhere', LINKS.length, 'toolbox', 'links'), tbRow('files', 'Bring your work in', 'Notes, slides, flashcards', '', 'lecopen'), tbRow('ask', 'Help', inClaude() ? 'A short tour' : 'The guide, a tour, or message Sofia', '', 'toolbox', 'help')]) + tbCandle();
   }],
   calc: ['Calculators', () => {
@@ -49,10 +49,12 @@ const TB = {
     db.pages.Gaps !== false && tbRow('wax', 'Stats', 'In Practise, as How it’s going', '', 'go', 'Gaps'), gameList().length && tbRow('door', 'Games', 'In Practise', '', 'go', 'Games'),
     db.pages.Links !== false && tbRow('links', 'Links', 'In the Toolbox', '', 'toolbox', 'links'), db.pages.Tools !== false && tbRow('calc', 'Calculators', 'In the Toolbox', '', 'toolbox', 'calc'), petOn() && tbRow('candle', 'Focus candle', 'In the Toolbox', '', 'toolbox', 'home'),
     tbRow('files', 'Bring your work in', 'In the Toolbox, or + on Learn', '', 'toolbox', 'home'), tbRow('me', 'Me and Backup', 'Now You, at the top right', '', 'go', 'Profile')])}`],
-  yours: ['Make it yours', () => `<h3>Ways to practise</h3>${typeof waySheet === 'function' ? waySheet() : ''}<h3>How Mess looks</h3>${tbUl([
+  why: ['Why is this here?', () => typeof adWhy === 'function' ? adWhy() : '', ''], // the small mark on what Mess moved (adapt.js)
+  yours: ['Make it yours', () => `${typeof adYours === 'function' ? adYours() : ''}<h3>Ways to practise</h3>${typeof waySheet === 'function' ? waySheet() : ''}<h3>How Mess looks</h3>${tbUl([
     tbRow('home', 'Arrange Home', '', '', 'tbhome'), db.pages.Placement !== false && tbRow('pen', 'Open Mess on a quick note', 'On the days you pick', noteDays().length ? noteDays().length + (noteDays().length === 1 ? ' day' : ' days') : 'Off', 'tbnote'), tbRow('look', 'Colours', '', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'goto', 'Profile/look'), tbRow('pet', 'Your buddy', '', petOn() ? petName() : 'Off', 'goto', 'Profile/pet'),
     tbRow('pen', 'Case write-ups', '', db.layout.length + (db.layout.length === 1 ? ' section' : ' sections'), 'goto', 'Profile/write'), tbRow('pages', 'Turn pages off', '', '', 'goto', 'Profile/pages')])}`]
 };
+{ const y = TB.yours[1]; TB.yours[1] = () => { const h = y(), a = '<h3>How Mess looks</h3>'; return typeof shfSet === 'function' && db.pages.Topics !== false ? ui.page === 'Topics' ? shfSet() + h : h.replace(a, () => shfSet() + a) : h; }; } // Learn as drawings or a list (shelf.js): first when it was opened from Learn
 let TB_KEY = '', TB_FROM = ['toolbox', '']; // the press that fetched this file came before it could listen
 function tbPaint() {
   let b = document.getElementById('tbx'); const k = ui.page === 'intro' || ui.page === 'setup' ? '' : ui.tbx, d = k && TB[k]; document.documentElement.classList.toggle('tblock', !!d);
@@ -65,7 +67,7 @@ function tbPaint() {
 Object.assign(act, {
   tbshut: () => { ui.tbx = null; tbPaint(); const b = TB_FROM && [...document.querySelectorAll('#app [data-a]')].find(x => x.dataset.a === TB_FROM[0] && (x.dataset.v || '') === TB_FROM[1]); if (b) b.focus({ preventScroll: true }); },
   morelen: (v) => { if (!PF_LENS.includes(+v)) return; act.pflen(v); if (PF) { pfDraw(); toast(ui.pfSay); } render(); },
-  tblight: () => { pfStart(pfSet().len, false); render(); toast('Candle lit. It stays lit wherever you go in Mess.'); const h = document.getElementById('tbh'); if (h) h.focus({ preventScroll: true }); },
+  tblight: () => { pfStart(pfSet().len, false); render(); toast('Candle lit.'); const h = document.getElementById('tbh'); if (h) h.focus({ preventScroll: true }); },
   tbblow: () => { act.pfstop(); render(); const h = document.getElementById('tbh'); if (h) h.focus({ preventScroll: true }); },
   tbnote: () => { ui.curId = null; ui.curAuto = false; ui.skillsOpen = false; ui.noteSet = true; go('Placement'); }, // the days are picked beside the log box (js/note.js)
   tbhome: () => { go('Today'); if (isPhone()) act.todayedit(); else if (act.lharr && document.getElementById('lhome')) act.lharr(); else act.todayedit(); }

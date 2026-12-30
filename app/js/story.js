@@ -37,7 +37,8 @@ function storyText(t, self, seen) {
   // The source label at the end of a point ("[NHS]") stays in the data but is not drawn after the point: the page
   // reads clean, and every label is listed in the one Sources fold at the bottom (storySources). Sofia, 25 Nov 2026.
   const src = h.match(SRC_TAIL); if (src) h = h.slice(0, src.index);
-  h = h.replace(storyLinkRe(), (m, pre, name, at, all) => { if (/(pulmonary|portal|intracranial|ocular|idiopathic intracranial)\s+$/i.test(all.slice(Math.max(0, at - 30), at + pre.length))) return m; const real = [...TOPICS.keys()].find(k => esc(k).toLowerCase() === name.toLowerCase()); if (!real || real === self || seen.has(real)) return m; seen.add(real); return `${pre}<button class="slink" data-a="topicopen" data-v="${esc(real)}">${name}</button>`; });
+  const not = [...h.matchAll(NOT_TOPIC)].map(x => [x.index, x.index + x[0].length]); // "respiratory depression" isn't Depression, "stroke volume" isn't Stroke
+  h = h.replace(storyLinkRe(), (m, pre, name, at, all) => { if (not.some(([a, b]) => at + pre.length >= a && at + m.length <= b)) return m; if (/(pulmonary|portal|intracranial|ocular|idiopathic intracranial)\s+$/i.test(all.slice(Math.max(0, at - 30), at + pre.length))) return m; const real = [...TOPICS.keys()].find(k => esc(k).toLowerCase() === name.toLowerCase()); if (!real || real === self || seen.has(real)) return m; seen.add(real); return `${pre}<button class="slink" data-a="topicopen" data-v="${esc(real)}">${name}</button>`; });
   return h;
 }
 // A point is a string, or { t, why } where "why" says why it matters clinically (e.g. why ethnicity
@@ -126,7 +127,7 @@ act.learnsee = (v) => {
 // A fold inside the story opens from a small plus, no words (Sofia, 23 Dec 2026: "just have it as a plus or arrow maybe? not as
 // distracting less words"). The words are its label for a screen reader and on hover.
 const plusSum = (label) => `<summary class="xp" aria-label="${label}" title="${label}"></summary>`;
-const ptHTML = (p, n, seen) => `<li data-pk="${learnKey(ptT(p))}">${learnMark(storyText(ptT(p), n, seen), p)}${ptFull(p) ? `<details class="dd ddinline sfull">${plusSum('Full wording')}<span class="sfulltext">${storyText(ptFull(p), n, seen)}</span></details>` : ''}${ptWhy(p) && whyOn() ? `<span class="swhy"><b>Why it matters:</b> ${storyText(ptWhy(p), n, seen)}</span>` : ''}${learnTag(p, n, seen)}</li>`;
+const ptHTML = (p, n, seen) => `<li data-pk="${learnKey(ptT(p))}">${learnMark(storyText(ptT(p), n, seen), p)}${ukSoft(p, n)}${ptFull(p) ? `<details class="dd ddinline sfull">${plusSum('Full wording')}<span class="sfulltext">${storyText(ptFull(p), n, seen)}</span></details>` : ''}${ptWhy(p) && whyOn() ? `<span class="swhy"><b>Why it matters:</b> ${storyText(ptWhy(p), n, seen)}</span>` : ''}${learnTag(p, n, seen)}</li>`;
 // Stories built from open sources (content/open/<topic>/) say what no open source covered, with where to read it,
 // and list every source with the credit its licence asks for. Mess's own stories only: a pack can't add links here.
 const httpsOk = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
@@ -174,12 +175,12 @@ act.sfoot = (v) => {
   document.querySelectorAll('.sfootp').forEach(p => { p.hidden = !(open && p.id === 'sfp-' + v); });
 };
 function storyHTML(t) {
-  const n = t.name, s = storyGet(n), seen = new Set(), steps = (s.steps || []).filter(x => x && x.h && Array.isArray(x.pts)).map(x => ({ ...x, pts: x.pts.filter(ptT), more: (x.more || []).filter(ptT) }));
+  const n = t.name, s = storyGet(n), seen = new Set(), steps = (s.steps || []).filter(x => x && x.h && Array.isArray(x.pts)).map(x => ({ ...x, src0: x, pts: x.pts.filter(ptT), more: (x.more || []).filter(ptT) }));
   const testAt = t.kind === 'p' ? -1 : (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
   return `<div class="story" data-n="${esc(n)}">
-    ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}${typeof shareBtn === 'function' && !(TOPICS.get(n) || {}).mine ? shareBtn() : ''}</div>` : ''}${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
-    ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}${typeof stepNoteHTML === 'function' ? stepNoteHTML(n, k) : ''}${lookAny() ? lookAt(n, st.h) : ''}</li>`).join('')}</ol>
-    ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}${typeof storyEndHTML === 'function' ? storyEndHTML(n) : ''}
+    ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}${typeof shareBtn === 'function' && !(TOPICS.get(n) || {}).mine ? shareBtn() : ''}</div>` : ''}${predTop(n, s)}${s.idea ? `<p class="sidea">${storyText(s.idea, n, seen)}</p>` : ''}${ukIdea(n)}${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
+    ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${ukStep(n, (s.steps || []).indexOf(st.src0))}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}${typeof stepNoteHTML === 'function' ? stepNoteHTML(n, k) : ''}${lookAny() ? lookAt(n, st.h) : ''}</li>`).join('')}</ol>
+    ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(ptT(r), n, seen)}${ukSoft(r, n)}</li>`).join('')}</ol></div>` : ''}${typeof storyEndHTML === 'function' ? storyEndHTML(n) : ''}
     <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}${typeof secHas === 'function' && secHas(n) ? '<button class="btn" data-a="tview">Notes by heading</button>' : ''}</div>${storyMust(n, s)}
     ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${t.kind === 'p' ? '' : topicChat(n)}
   </div>`;
@@ -203,8 +204,8 @@ act.storyjump = (v) => { ui.noPlace = null; const el = document.getElementById('
   if (!storyOn(t.name)) return html.slice(0, a) + '<p class="s" style="margin:-4px 0 12px"><button class="tlink" data-a="tview">✦ Read it as a story</button></p>' + html.slice(a);
   // Beside the story: where you are in it and your note on that step (storyside in steps.js). What was there (related topics, your
   // cases, cards) comes after the story instead, where it is what to do next.
-  const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + webRow(t) + '</div>\n  ' + html.slice(b);
-  return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + webRow(t) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
+  const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + '</div>\n  ' + html.slice(b);
+  return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
 }; }
 Object.assign(act, {
   whytoggle: () => { db.whyOn = !whyOn(); save(); render(); },
@@ -412,13 +413,14 @@ function autoFix(Q) {
     const ranked = n ? fixRank(n, text, right) : []; if (ranked.length) { k = ranked[0].k; alts = ranked.slice(1, 3).map(r => r.k); }
   }
   if (!n || k < 0) return null;
-  const pts = fixPoints(n, k, text, right); if (!pts.length) return null;
+  const line = Q.item && typeof missLine === 'function' ? missLine(n, k, missWant(Q)) : null, pts = line && line.k === k ? [{ t: line.t, why: '' }] : fixPoints(n, k, text, right); if (!pts.length) return null;
   const e = { id: 'm' + Date.now(), d: new Date().toISOString(), text, right, from: 'q', auto: true, n, k, alts, pts, reason: '', card: '' };
   // Sofia 20:48: "should be optional". Finding the step always happens; the card is made by itself only when the student
   // has switched that on (db.autoCard), otherwise one tap makes it from the same checked lines.
   if (db.autoCard) fixCard(e); missLog().unshift(e); db.missLog = missLog().slice(0, 200); return e;
 }
 function autoFixHTML(q) {
+  { const Q = pool()[q.i], h = Q && Q.item && typeof missHTML === 'function' ? missHTML(Q, q.fix && q.fix.i === q.i ? missLog().find(x => x.id === q.fix.id) : null) : ''; if (h) return h; } // a question written for a step (steps.js)
   const e = q.fix && q.fix.i === q.i && missLog().find(x => x.id === q.fix.id), st = e && fixStep(e); if (!st) return '';
   const on = !!db.autoCard;
   return `<div class="autofix" role="status"><span class="didtag">Mess found this</span><p style="margin:0 0 4px"><b>The step that explains it:</b> ${esc(e.n)}, ${esc(st.h)}</p><p class="s m" style="margin:0 0 10px">${e.card ? 'A flashcard made from that step comes back tomorrow.' : 'Make a flashcard from that step and it comes back tomorrow.'}</p><div class="row" style="gap:8px;align-items:center"><button class="btn sm" data-a="afopen">Open the step</button>${e.card ? '<button class="tlink s" data-a="afundo">Undo the card</button>' : '<button class="btn sm" data-a="afcard">Make the flashcard</button>'}<button class="afauto tlink s" data-a="afauto" aria-pressed="${on}">${on ? '✓ Making cards by itself' : 'Do this by itself'}</button></div></div>`;

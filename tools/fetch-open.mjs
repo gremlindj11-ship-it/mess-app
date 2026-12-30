@@ -20,6 +20,11 @@
 // - A site that sends a text-and-data-mining reservation (the TDMRep "tdm-reservation: 1" header) is refused.
 // - A sentence that names a body whose guidance a model may not read (NICE, SIGN, BTS, GOLD, the BNF, CKS) is set
 //   aside: it is replaced by a marker, so neither the writer nor a checker ever sees another site's summary of it.
+//   One exception, for open-access articles only (Sofia, decision card of 29 Dec 2026, "Allow, marked as UK guidance"): a body
+//   sentence in which the article's authors describe NICE's advice in their own words is kept and listed in the block's "g"
+//   (its sentence numbers). It is still set aside if it names any other restricted body, gives NICE's web address, carries a
+//   quotation, sits under a heading that names restricted guidance, or is a caption, note or table. tools/check-open.mjs then
+//   makes any statement that rests on such a sentence say "UK guidance".
 // - A table or figure credited to someone else is set aside whole: an article's licence does not cover it.
 // - An MHRA Public Assessment Report: only the lay summary (MHRA's own words) is kept. The scientific discussion and the annexed
 //   product information, leaflet and label (the company's wording) are never saved. A PDF with no lay summary is refused.
@@ -40,6 +45,13 @@ export const SET_ASIDE = '[set aside: names guidance a model may not read]', SET
 const FLAG = '\u27e6needs-source\u27e7';
 // Bodies marked frozen or link-only in the register whose guidance must not reach a model through someone else's summary.
 export const RESTRICTED = /\bNICE\b|National Institute for Health and Care Excellence|\b(?:NG|CG|TA|QS)\s?\d{1,4}\b|\bSIGN\b(?!\s+(?:of|in|for|that|up)\b)|Scottish Intercollegiate|\bBTS\b|British Thoracic Society|\bGOLD\s+(?:20\d\d|report|guideline|strategy|group|stage|criteria|recommend|suggest|advise|state)|\b20\d\d\s+GOLD\b|Global Initiative for Chronic Obstructive|\bBNFC?\b|British National Formulary|\bCKS\b|Clinical Knowledge Summar|sign\.ac\.uk|nice\.org\.uk|brit-thoracic\.org|goldcopd\.org/;
+// NICE named by its name or a guideline number. What is left of a sentence once these are taken out must name no restricted body.
+export const UK_GUIDANCE = /\bNICE\b|National Institute for Health and Care Excellence|\b(?:NG|CG|TA|QS)\s?\d{1,4}\b/g;
+// Still set aside, even in an article: any quotation mark (a quote can run over several sentences, so one mark is enough), a web
+// address, a lead-in to a list ("NICE recommends:"), accreditation, and any other body's name, read loosely and in any case.
+const QUOTED = /[\u201c\u201d"\u00ab\u00bb\u2018\u201e]|(?:^|[^A-Za-z])['\u2019]|['\u2019](?![A-Za-z])/;
+const OTHER = /\bGOLD\b|\bSIGN\b|\bBTS\b|\bBNF\b|\bCKS\b|thoracic society|formulary|scottish intercollegiate|clinical knowledge summar|accredit|\bwww\.|https?:|\.org\b|\.uk\b/i;
+export const ownWords = (s) => { s = String(s); return RESTRICTED.test(s) && !OTHER.test(s) && !QUOTED.test(s) && !/:\s*$/.test(s) && !RESTRICTED.test(s.replace(UK_GUIDANCE, ' ')); };
 const CREDITED = /reproduced|reprinted|adapted from|adapted with|with permission|by permission|courtesy of|copyright|©/i;
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ge: '≥', le: '≤', ndash: '–', mdash: '—', times: '×', deg: '°', plusmn: '±', micro: 'µ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', hellip: '…', pound: '£' };
 export const plain = (h) => String(h).replace(/<[^>]+>/g, ' ').replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m).replace(/[   ]/g, ' ').replace(/\s+/g, ' ').replace(/\s+([,.;:)\]])/g, '$1').replace(/([(\[])\s+/g, '$1').replace(/\[\s*(?:[,–-]\s*)*\]/g, '').replace(/\s+/g, ' ').trim();
@@ -57,10 +69,12 @@ export function sentences(t) {
 // Blocks of text become numbered sentences; a sentence naming restricted guidance becomes a marker, and so does everything under a
 // heading that names it (22 Dec 2026: a review's "British thoracic society (BTS) guidelines" section had only its first line set aside).
 export const UNDER = '[heading set aside: names guidance a model may not read]';
-export function number(blocks) {
-  let aside = 0, kept = 0;
-  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: RESTRICTED.test(b.path || '') ? UNDER : b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'cut' ? [SET_ASIDE_CUT] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART || s === SET_ASIDE_CUT) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s) || RESTRICTED.test(b.path || '')) { aside++; return SET_ASIDE; } kept++; return s; }) }));
-  return { blocks: out, set_aside: aside, kept };
+export function number(blocks, opt = {}) {
+  let aside = 0, kept = 0, guidance = 0;
+  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: RESTRICTED.test(b.path || '') ? UNDER : b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'cut' ? [SET_ASIDE_CUT] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART || s === SET_ASIDE_CUT) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (opt.guidance && !b.inset && (b.kind || 'p') === 'p' && !RESTRICTED.test(b.path || '') && ownWords(s)) { kept++; guidance++; return s; } if (RESTRICTED.test(s) || RESTRICTED.test(b.path || '')) { aside++; return SET_ASIDE; } kept++; return s; }) }));
+  // Which kept sentences describe UK guidance: their numbers go in the block's "g", so a check can tell them from the rest.
+  if (opt.guidance) { const src = blocks.filter(b => b.text); out.forEach((b, i) => { const g = b.kind === 'p' && b.path !== UNDER && !src[i].inset ? b.s.map((t, k) => ownWords(t) ? k + 1 : 0).filter(Boolean) : []; if (g.length) b.g = g; }); }
+  return { blocks: out, set_aside: aside, kept, ...(opt.guidance ? { uk_guidance: guidance } : {}) };
 }
 
 // HTML (NHS, GOV.UK): headings, paragraphs, list items and table rows, in order.
@@ -142,13 +156,16 @@ export function jatsBlocks(xml) {
     const rows = [...whole.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map(r => [...r[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/g)].map(c => plain(c[1])).filter(Boolean).join(' | ')).filter(Boolean);
     return (cap ? `<p data-k="caption">${cap}</p>` : '') + rows.map(r => `<p data-k="row">${r.replace(/</g, '&lt;')}</p>`).join('') + (foot ? `<p data-k="note">${foot}</p>` : ''); };
   x = x.replace(/<table-wrap\b[\s\S]*?<\/table-wrap>/g, w => art(null, w)).replace(/<fig\b[\s\S]*?<\/fig>/g, w => art(null, w));
+  // Paragraphs inside a block quote, box, list or statement are not the authors' running text: marked, so number() keeps none of
+  // them as an account of UK guidance. The mark is not saved.
+  x = x.replace(/<(disp-quote|boxed-text|list|statement|def-list|verse-group)\b[\s\S]*?<\/\1>/g, w => w.replace(/<p\b/g, '<p data-inset="1"'));
   const blocks = [], path = []; let depth = 0, skip = 0;
   for (const m of x.matchAll(/<(\/?)sec\b[^>]*>|<title>([\s\S]*?)<\/title>|<p\b([^>]*)>([\s\S]*?)<\/p>/g)) {
     if (m[0].startsWith('</sec')) { if (skip === depth) skip = 0; path.length = Math.max(0, --depth); continue; }
     if (m[0].startsWith('<sec')) { depth++; continue; }
     if (m[2] !== undefined) { const t = plain(m[2]); if (depth) { path[depth - 1] = t; path.length = depth; if (!skip && BACK.test(t)) skip = depth; } continue; }
     if (skip) continue;
-    const text = plain(m[4]), kind = (m[3].match(/data-k="(\w+)"/) || [])[1] || 'p'; if (text) blocks.push({ path: path.filter(Boolean).join(' > '), kind, text });
+    const text = plain(m[4]), kind = (m[3].match(/data-k="(\w+)"/) || [])[1] || 'p'; if (text) blocks.push({ path: path.filter(Boolean).join(' > '), kind, text, ...(/data-inset=/.test(m[3]) ? { inset: true } : {}) });
   }
   return blocks;
 }
@@ -296,7 +313,7 @@ export async function fetchOpen(target, { id, from } = {}) {
     const date = (xml.match(/<pub-date[^>]*pub-type="epub"[^>]*>([\s\S]*?)<\/pub-date>/) || xml.match(/<pub-date[^>]*>([\s\S]*?)<\/pub-date>/) || ['', ''])[1], ymd = ['year', 'month', 'day'].map(k => (date.match(new RegExp(`<${k}>(\\d+)</${k}>`)) || [])[1]).filter(Boolean).map((v, i) => i ? v.padStart(2, '0') : v).join('-');
     const authors = jatsAuthors(xml), who = authors.length > 3 ? authors.slice(0, 3).join(', ') + ' et al' : authors.join(', ');
     doc = { id: id || pmc.toLowerCase(), register: s.id, kind: 'article', url: `https://europepmc.org/article/PMC/${pmc}`, fetched_from: api, doi, title, authors: who, journal, year, updated: ymd, licence: lic.id, licence_evidence: lic.evidence,
-      credit: `${who}. ${title}. ${journal}. ${year}. https://doi.org/${doi}. Licensed under ${lic.id.replace(/^CC-BY-/, 'CC BY ').replace('CC0-1.0', 'CC0')}. Reworded by Mess.`, ...number(jatsBlocks(xml)) };
+      credit: `${who}. ${title}. ${journal}. ${year}. https://doi.org/${doi}. Licensed under ${lic.id.replace(/^CC-BY-/, 'CC BY ').replace('CC0-1.0', 'CC0')}. Reworded by Mess.`, ...number(jatsBlocks(xml), { guidance: true }) };
   } else if (/^https:\/\/mhraproducts4853\.blob\.core\.windows\.net\/docs\/[0-9a-f]{20,}$/.test(target)) {
     if (!/^mhra-par-[a-z0-9-]+$/.test(id || '')) throw new Error('not saved: give a report a name, --id mhra-par-<drug>');
     const s = allowFetch(target), r = from ? null : await fetch(target, { headers: { 'user-agent': UA, accept: 'application/pdf' } }); if (r && !r.ok) throw new Error(`${new URL(target).hostname} said ${r.status} for ${target}`);
@@ -343,14 +360,39 @@ export async function fetchOpen(target, { id, from } = {}) {
   return { ...head, sentences: kept, set_aside, blocks };
 }
 // The text of one or more sentences, by address: "b3.s2", "b3.s2-s4" or "b3" for the whole block. "b3.h" is the heading the
-// block sits under (for a list whose meaning is in its heading).
+// block sits under (for a list whose meaning is in its heading), and "b3.hh" the heading one level above that
+// (an NHS "Call 999 or go to A&E if:" box split into "A baby or child under 5 years:" and "An adult or child aged 5 years or over:").
 export function quoteAt(doc, at) {
   if (String(at).includes('+')) { const parts = String(at).split('+').map(a => quoteAt(doc, a)); return parts.every(Boolean) ? parts.join(' ') : null; }
-  const h = String(at).trim().match(/^(b\d+)\.h$/); if (h) { const b = doc.blocks.find(x => x.at === h[1]), t = b && b.path.split(' > ').pop(); return t && !RESTRICTED.test(t) ? t : null; }
+  const h = String(at).trim().match(/^(b\d+)\.(hh?)$/); if (h) { const b = doc.blocks.find(x => x.at === h[1]), parts = b ? b.path.split(' > ') : [], t = parts.length >= h[2].length ? parts[parts.length - h[2].length] : null; return t && !RESTRICTED.test(t) ? t : null; }
   const m = String(at).trim().match(/^(b\d+)(?:\.s(\d+)(?:-s?(\d+))?)?$/); if (!m) return null;
   const b = doc.blocks.find(x => x.at === m[1]); if (!b) return null;
   const lo = m[2] ? +m[2] : 1, hi = m[3] ? +m[3] : m[2] ? +m[2] : b.s.length; if (lo < 1 || hi > b.s.length || lo > hi) return null;
   return b.s.slice(lo - 1, hi).join(' ');
+}
+
+// The sentences at an address that name restricted guidance: how many there are, and whether every one was kept on purpose as
+// the authors' own account of UK guidance (listed in its block's "g"). Used by tools/check-open.mjs.
+export function guidanceAt(doc, at) {
+  let named = 0, kept = 0;
+  for (const a of String(at).split('+')) {
+    const m = a.trim().match(/^(b\d+)(?:\.s(\d+)(?:-s?(\d+))?)?$/); if (!m) continue;
+    const b = doc.blocks.find(x => x.at === m[1]); if (!b) continue;
+    const lo = m[2] ? +m[2] : 1, hi = m[3] ? +m[3] : m[2] ? +m[2] : b.s.length;
+    for (let k = lo; k <= hi && k <= b.s.length; k++) if (RESTRICTED.test(b.s[k - 1])) { named++; if ((b.g || []).includes(k) && ownWords(b.s[k - 1])) kept++; }
+  }
+  return { named, kept, ok: named > 0 && named === kept };
+}
+
+// What is wrong, if anything, with a statement or quote that names restricted guidance ('' when neither does, or when it is
+// the one allowed case). Allowed: the quote is an open-access article's own account of NICE's advice, every such sentence was
+// kept on purpose when the article was saved, and the statement says "UK guidance" and names no other restricted body.
+export function guidanceProblem(doc, at, quote, claim) {
+  if (!RESTRICTED.test(quote) && !RESTRICTED.test(claim)) return '';
+  const g = RESTRICTED.test(quote) && doc && doc.register === 'open-access-article' ? guidanceAt(doc, at) : { ok: false };
+  if (!g.ok || RESTRICTED.test(String(claim).replace(UK_GUIDANCE, ' '))) return 'names guidance a model may not read';
+  if (!/\bUK guidance\b/.test(claim)) return 'rests on an article\'s account of UK guidance, so the statement must say "UK guidance" (for example "UK guidance recommends ...")';
+  return '';
 }
 
 if (process.argv[1] && process.argv[1].endsWith('fetch-open.mjs')) {

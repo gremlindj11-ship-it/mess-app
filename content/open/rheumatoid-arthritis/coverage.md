@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 21. **Agreed by two: 11.**
-- Checklist items: 36. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 16. Nothing found in the sources: 2.
+- Statements written: 36. Checked by at least one checker: 30. **Agreed by two: 16.**
+- Checklist items: 36. **With an agreed statement: 18.** Partly: 3. Written but not agreed: 13. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,10 +12,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-rheumatoid-arthritis-symptoms | 3 | 2 |
 | nhs-rheumatoid-arthritis-diagnosis | 3 | 2 |
 | nhs-rheumatoid-arthritis-treatment | 4 | 3 |
-| mhra-methotrexate-weekly | 1 | 0 |
-| nhs-methotrexate-questions | 4 | 0 |
-| pmc7797010 | 2 | 0 |
-| pmc11274354 | 2 | 0 |
+| mhra-methotrexate-weekly | 1 | 1 |
+| nhs-methotrexate-questions | 4 | 2 |
+| pmc7797010 | 2 | 1 |
+| pmc11274354 | 2 | 1 |
 | pmc6518419 | 5 | 0 |
 | pmc12828435 | 2 | 0 |
 | pmc12470368 | 1 | 0 |
@@ -46,9 +46,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why early treatment matters | agreed | 8, 14 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
-| 23 | Must know | Taking methotrexate safely, and when to stop it | written, not agreed | 16, 17, 18, 19 |
-| 24 | Must know | One hot joint: ruling out infection | written, not agreed | 20, 21 |
-| 25 | Audit | Antibodies in rheumatoid arthritis | written, not agreed | 22 |
+| 23 | Must know | Taking methotrexate safely, and when to stop it | agreed | 16, 17, 18, 19 |
+| 24 | Must know | One hot joint: ruling out infection | agreed | 20, 21 |
+| 25 | Audit | Antibodies in rheumatoid arthritis | agreed | 22 |
 | 26 | Treatment | How the first methotrexate is started, with a steroid while it works | written, not agreed | 23 |
 | 27 | Must know | Folic acid and methotrexate on different days | written, not agreed | 24 |
 | 28 | Must know | Antibiotics that are dangerous with methotrexate | written, not agreed | 25, 26, 36, 37 |

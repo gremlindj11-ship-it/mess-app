@@ -24,7 +24,7 @@ function phLine(left) {
 function phRows(low) {
   const on = db.todayOn, carry = carryShown() ? carryList() : [], rows = [], now = new Date(), nm = now.getHours() * 60 + now.getMinutes();
   const row = (ic, t, sub, a, v, end) => `<li><button class="phr" data-a="${a}" data-v="${esc(String(v))}">${phIc(ic)}<span>${esc(t)}${sub ? `<small>${esc(sub)}</small>` : ''}</span>${end || phIc('go', 'phgoes')}</button></li>`;
-  carry.slice(1).filter(x => x.v !== 'Practice/Flashcards').forEach(x => rows.push(row(x.ic || 'play', x.t, x.sub, x.a, x.v)));
+  carry.slice(phMain() ? 0 : 1).filter(x => x.v !== 'Practice/Flashcards').forEach(x => rows.push(row(x.ic || 'play', x.t, x.sub, x.a, x.v)));
   const due = petDue().length; if (due && !on.cards && !(carry[0] && carry[0].v === 'Practice/Flashcards')) rows.push(row('cards', phCards(due) + ' due', '', 'goto', 'Practice/Flashcards'));
   // Someone who picked the bar or the timeline for their day keeps it, under Today; everyone else gets rows.
   const day = on.day && !db.dayView ? db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).sort((a, b) => a.start - b.start) : [], ev = (d) => row('time', d.label, d.where || '', 'dayopen', d.i, `<time>${hhmm(d.start)}</time>`);
@@ -37,10 +37,11 @@ function phRows(low) {
   tasks.filter(([t]) => t.done).forEach(([t, i]) => rows.push(`<li>${taskRow(t, i)}</li>`));
   return { rows, left, done: tasks.some(([t]) => t.done) };
 }
+const phMain = () => typeof adMain === 'function' ? adMain() : ''; // where they usually start, once they asked Home to do that (adapt.js); what to carry on with is then a row
 function phCarry() {
   if (!carryShown()) return '';
-  const x = carryList()[0];
-  const f = !x && firstStory(); if (f) return `<section class="phmain phgo1 mcard" aria-label="Start"><div><span><b>${esc(f.n)}</b><small>Your first story, ${f.steps} short steps</small><button class="tlink s" data-a="go" data-v="Topics">Or pick your own</button></span></div>${phPlay('topicopen', f.n, 'Read ' + f.n)}</section>`;
+  const x = carryList()[0]; if (phMain()) return phMain();
+  const f = !x && firstStory(); if (f) return `<section class="phmain phgo1 mcard" aria-label="Start"><div><span><b>${esc(f.n)}</b><small>${firstAs(f)}${f.steps ? ', ' + firstSay(f) : ''}</small><button class="tlink s" data-a="go" data-v="Topics">${firstOr(f)}</button></span></div>${phPlay('topicopen', f.n, (f.steps ? 'Read ' : 'Open ') + f.n)}</section>`;
   if (!x) return `<section class="phmain mcard" aria-label="Start"><div><span><b>${newHere() ? 'Your first topic' : 'A new topic'}</b><small>A story to read, then cards and questions on it</small></span></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></section>`;
   return `<section class="phmain phgo1 mcard" aria-label="Carry on"><div>${carryRing(x.frac, x.t + '|' + x.sub)}<span><b>${esc(x.t)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ''}</span></div>${phPlay(x.a, x.v, 'Carry on: ' + x.t + (x.sub ? ', ' + x.sub : ''))}</section>`;
 }
@@ -51,10 +52,10 @@ function phoneHome({ low, edays, side, games }) {
   const pet = petOn(), asleep = pet && (ui.petTucked || ui.petAway), say = petHome(), T = phRows(low), rows = T.rows, all = ui.phAll;
   const lists = on.day || on.plan || rows.length, more = rows.length - 3;
   const list = lists ? `<section class="phtoday" aria-label="Today"><div class="phh"><h2>Today</h2></div><div class="phtype"><label class="phsr" for="phin">Add to today: a time makes it an event, anything else is a task</label><input id="phin" type="text" autocomplete="off" enterkeyhint="done" placeholder="3pm teaching, or a task" data-enter="phtype"><button class="phi" data-a="phtype" aria-label="Add">${phIc('plus')}</button></div><p class="phsr" id="phsaid" role="status">${esc(ui.phSaid || '')}</p>${rows.length ? `<ul class="phl">${(all ? rows : rows.slice(0, 3)).join('')}</ul>` : ''}${more > 0 ? `<button class="phmore" data-a="phmore" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${more} more ▾`}</button>` : ''}${T.done && (all || more < 1) ? '<button class="phmore" data-a="taskclear">Clear done tasks</button>' : ''}<button class="phmore" data-a="phadd" data-v="fix">Got something wrong?</button></section>` : '';
-  const start = first ? startHere(true) : startHere();
+  const pinned = first && db.firstPick && firstStory(), start = first ? startHere(!pinned) : startHere(); // what they pinned on the first opening's board is the one main thing
   return `<div class="phtop"><p>${now.toLocaleDateString('en-GB', { weekday: 'short' })} ${now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}${edays > 0 ? ` · ${edays} ${edays === 1 ? 'day' : 'days'} to exams` : examToday() ? ' · Exam day' : ''} <span class="wiptag wipoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}>Offline</span></p><button class="phi" data-a="todayedit" aria-label="Make it yours: arrange Home">${phIc('tune')}</button></div>
 <div class="phhi">${pet ? `<button data-a="ask" aria-label="${petAskLabel(asleep)}">${petImg(db.pet.kind, asleep ? 'sleep' : 'hello', 1)}</button>` : ''}<div><h1><span class="hl" id="hhead">${hi}</span></h1>${say || first ? '' : `<p>${phLine(T.left)}</p>`}</div>${pet ? `<button class="phi phwax" data-a="petfocus" aria-label="Light a candle: the focus timer" title="Focus timer">${phIc('wax')}</button>` : ''}</div>
-${say}${movedLine()}${first ? `${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phCarry()}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
+${say}${first ? `${pinned ? phCarry() : ''}${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phCarry()}${typeof adHome === 'function' ? adHome() : ''}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
 }
 
 // Typed straight into Today: "3pm teaching for 2 hours" is an event, "read chapter 3" a task. Only something that reads as a time of day
@@ -107,20 +108,20 @@ function phWay() { const y = Math.max(0, scrollY), end = y + innerHeight > docum
 function phDock() {
   if (ui.askOpen) { PH_DOWN = false; PH_UP_AT = scrollY; } // once its chat shuts it is still there, until you read on
   const b = document.querySelector('#app .phask'), on = !!b && !(ui.page === 'Topics' && !PH_ON && b.getBoundingClientRect().bottom < 0 && !PH_DOWN), c = document.body.classList; if (c.contains('phdock') === on) return;
-  c.toggle('phdock', on); if (!on && b) try { askDodge(); } catch (e) { }
+  c.toggle('phdock', on); if (!on && b) { ui.askBack = true; try { askDodge(); } catch (e) { } ui.askBack = false; }
 }
 addEventListener('scroll', () => { if (ui.page === 'Topics' && isPhone()) { phWay(); phDock(); } }, { passive: true });
 let PH_LOAD = null;
 function phLoad() {
   if (PH_LOAD || !isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/phonerest.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  PH_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/phonerest.js', () => typeof phSheets === 'function')).then(() => { if (!/^(intro|setup)$/.test(ui.page) && !(ui.page === 'Practice' && !ui.prHome) && !(ui.page === 'Topics' && ui.topic)) render(); }).catch(() => { l.remove(); setTimeout(() => { PH_LOAD = null; }, 5000); });
+  PH_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/adapt.js', () => typeof adPaint === 'function')).then(() => loadScript('js/phonerest.js', () => typeof phSheets === 'function')).then(() => { if (!/^(intro|setup)$/.test(ui.page) && !(ui.page === 'Practice' && !ui.prHome) && !(ui.page === 'Topics' && ui.topic)) render(); }).catch(() => { l.remove(); setTimeout(() => { PH_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', phLoad); addEventListener('resize', phLoad);
 // The same for a computer: Learn, How it's going and You, each on one screen (js/home/lpages.js).
 let LP_LOAD = null;
 function lpLoad() {
   if (LP_LOAD || isPhone()) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/home/lpages.css'; const css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); document.head.append(l);
-  LP_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
+  LP_LOAD = css.then(() => loadScript('js/ways.js', () => typeof waySheet === 'function')).then(() => loadScript('js/adapt.js', () => typeof adPaint === 'function')).then(() => loadScript('js/home/lpages.js', () => typeof lpMe === 'function')).then(() => loadScript('js/home/lpstory.js', () => typeof lsLay === 'function')).then(() => loadScript('js/home/lpprac.js', () => typeof lqLay === 'function')).then(() => loadScript('js/home/lpplace.js', () => typeof lcLay === 'function')).then(() => { if (/^(Gaps|Profile|Topics|Practice|Placement)$/.test(ui.page) && !ui.tnew && !ui.tfedit) render(); }).catch(() => { l.remove(); setTimeout(() => { LP_LOAD = null; }, 5000); });
 }
 document.addEventListener('DOMContentLoaded', lpLoad); addEventListener('resize', lpLoad);
 for (const ev of ['online', 'offline']) addEventListener(ev, () => { const t = document.getElementById('phoff'); if (t) t.hidden = ev === 'online'; });

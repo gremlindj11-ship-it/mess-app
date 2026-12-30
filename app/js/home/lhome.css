@@ -785,6 +785,8 @@ body.lharr .ask{display:none}
 .lhslim{margin:-4px 0 12px}.lhslim>*{margin:0!important}
 .lhslot{display:flex;align-items:center;justify-content:center;min-width:56px;height:56px}
 .lhslot .ask.lhask{position:static;transform:none!important;margin:0}
+/* No buddy: the ? is a plain symbol like the ones beside it (Sofia, 29 Dec 2026: "tidy all") */
+.lhslot .ask.lhask:not(.askpet,.askthis){position:relative;inset:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:none;box-shadow:none;color:var(--text);font-size:14px}.lhslot .ask.lhask:not(.askpet,.askthis)::before{content:'';position:absolute;inset:11px;border:1.75px solid currentColor;border-radius:50%}.lhslot .ask.lhask:not(.askpet,.askthis):hover{background:var(--tint);filter:none}
 .wopt{position:fixed;z-index:60}
 .wfb{position:absolute;z-index:1;display:grid;place-items:center;border:2px dashed var(--line);border-radius:20px;background:none;color:var(--muted);font:400 30px/1 Geist,sans-serif;cursor:pointer}.wfb:hover,.wfb:focus-visible{border-color:var(--mark);color:var(--mark)}
 .wph{position:absolute;border-radius:20px;background:var(--soft);opacity:.6}
