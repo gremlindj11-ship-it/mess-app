@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 86. Checked by at least one checker: 84. **Agreed by two: 64.**
+- Statements written: 86. Checked by at least one checker: 86. **Agreed by two: 67.**
 - Checklist items: 40. **With an agreed statement: 20.** Partly: 15. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -19,10 +19,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11366986 | 1 | 0 |
 | pmc8467899 | 2 | 0 |
 | pmc5967999 | 1 | 0 |
-| pmc12525322 | 1 | 0 |
+| pmc12525322 | 1 | 1 |
 | pmc9324403 | 2 | 2 |
 | pmc13707315 | 1 | 1 |
-| gov-health-matters-stopping-smoking-what-works | 2 | 0 |
+| gov-health-matters-stopping-smoking-what-works | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
