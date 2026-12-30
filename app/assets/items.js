@@ -6979,7 +6979,7 @@ const ITEMS = {
    {
     "id": "ep-sba-pregnant",
     "kind": "next step",
-    "story_step": "Pregnancy and valproate",
+    "story_step": "What if there is a pregnancy?",
     "stem": "A 27-year-old woman with epilepsy has been seizure-free for two years on an anti-seizure medicine. She does a home pregnancy test because her period is late, and it is positive. She is worried the medicine could harm the baby and asks her GP what to do.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -7032,7 +7032,7 @@ const ITEMS = {
    {
     "id": "ep-sba-driving",
     "kind": "safety",
-    "story_step": "Emergencies and driving",
+    "story_step": "Can they drive home?",
     "stem": "A 42-year-old delivery driver is brought to the emergency department after collapsing at home with stiffening and shaking of all four limbs, witnessed by his partner. He has never had a seizure before. He is now fully recovered and asks whether he can drive his van to work tomorrow.",
     "task": "What is the most appropriate advice about driving?",
     "options": [
@@ -7084,7 +7084,7 @@ const ITEMS = {
    {
     "id": "ep-sba-status",
     "kind": "tell apart",
-    "story_step": "Emergencies and driving",
+    "story_step": "What if it will not stop?",
     "stem": "A 19-year-old man with known epilepsy has a generalised seizure with stiffening and jerking in a shopping centre. The jerking stops, but before he wakes up a second seizure starts, followed by a third. He has not regained consciousness between them.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -7144,7 +7144,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "Emergencies and driving"
+    "story_step": "What if it will not stop?"
    },
    {
     "id": "ep-driving",
@@ -7154,7 +7154,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Emergencies and driving"
+    "story_step": "Can they drive home?"
    },
    {
     "id": "ep-pregnant",
@@ -7164,7 +7164,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "Pregnancy and valproate"
+    "story_step": "What if there is a pregnancy?"
    },
    {
     "id": "ep-valproate",
@@ -7174,7 +7174,7 @@ const ITEMS = {
     "rows": [
      24
     ],
-    "story_step": "Pregnancy and valproate"
+    "story_step": "What if there is a pregnancy?"
    },
    {
     "id": "ep-diagnosis",
@@ -7184,7 +7184,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Not every seizure is epilepsy"
+    "story_step": "One seizure: is it epilepsy?"
    },
    {
     "id": "ep-absence",
@@ -7194,7 +7194,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "What a seizure looks like"
+    "story_step": "Which type was it?"
    }
   ]
  },
