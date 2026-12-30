@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 84. Checked by at least one checker: 84. **Agreed by two: 64.**
+- Statements written: 86. Checked by at least one checker: 84. **Agreed by two: 64.**
 - Checklist items: 40. **With an agreed statement: 20.** Partly: 15. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -22,6 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12525322 | 1 | 0 |
 | pmc9324403 | 2 | 2 |
 | pmc13707315 | 1 | 1 |
+| gov-health-matters-stopping-smoking-what-works | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -44,7 +45,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 17 | Assessment | Clinical assessment and differential diagnosis | partly | 9, 15 |
 | 18 | Assessment | Coronary angiography and culprit identification | agreed | 15, 60 |
 | 19 | Assessment | Risk assessment and complications at presentation | written, not agreed | 45, 61 |
-| 20 | Lifestyle | Risk-factor modification after an event | agreed | 30, 73, 74 |
+| 20 | Lifestyle | Risk-factor modification after an event | agreed | 30, 73, 74, 86, 87 |
 | 21 | Lifestyle | Cardiac rehabilitation and recovery | agreed | 20, 32, 72 |
 | 22 | Drug treatment | Initial antithrombotic treatment | agreed | 18, 42, 64, 65, 66, 67 |
 | 23 | Drug treatment | Reperfusion and invasive treatment | agreed | 18, 36, 41, 49, 55, 56, 61, 62, 63, 82 |

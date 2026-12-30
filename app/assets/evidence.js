@@ -479,6 +479,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-7b94bf3c7b442b25",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "In suspected acute coronary syndrome (ACS), a 12-lead ECG is the recommended frontline test; it can show where the heart is affected (e.g. inferior, anterior, posterior) and guides urgent reperfusion decisions.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Bdir S, Jaber M, Tanbouz O et al. Artificial Intelligence for Myocardial Infarction Detection via Electrocardiogram: A Scoping Review. Journal of Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12525322",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-81bcfd5baaa69319",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -802,6 +815,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-ccdcfb63d54afa37",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "For stopping smoking, there is good evidence that combination nicotine replacement therapy (NRT) is more effective than using a single product.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Health matters: stopping smoking – what works?",
+      "source_url": "https://www.gov.uk/government/publications/health-matters-stopping-smoking-what-works/health-matters-stopping-smoking-what-works",
+      "checked_on": "2026-12-24",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-cf1fcfeaac98d0ea",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -851,6 +877,19 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
       "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3e41ba7164957462",
+      "topic": "Acute coronary syndrome",
+      "step": "mechanism",
+      "text": "A nicotine patch releases nicotine slowly into the body to help keep it at a constant level, while a fast-acting product such as an inhaler, lozenge or gum helps with immediate cravings.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: Health matters: stopping smoking – what works?",
+      "source_url": "https://www.gov.uk/government/publications/health-matters-stopping-smoking-what-works/health-matters-stopping-smoking-what-works",
+      "checked_on": "2026-12-24",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -2211,6 +2250,21 @@ const EVIDENCE = {
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Addison's disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/addisons-disease/",
       "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
+  "Alcohol withdrawal": [
+    {
+      "id": "open-9a0380f9c9cdd458",
+      "topic": "Alcohol withdrawal",
+      "step": "cautions",
+      "text": "Intravenous benzodiazepines should not be given outside emergency department resuscitation or high dependency settings, because of the risk of respiratory depression and the staff skills needed.",
+      "population": "",
+      "numbers": "",
+      "source": "GOV.UK: 16. Alcohol care in acute hospitals",
+      "source_url": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/16-alcohol-care-in-acute-hospitals",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     }
@@ -4744,6 +4798,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-f557039593ba593f",
+      "topic": "Atrial fibrillation",
+      "step": "clinical features",
+      "text": "In people with atrial fibrillation (AF), the main symptoms include an irregular heartbeat, where the pulse is not steady, and palpitations: suddenly feeling the heart pounding, racing, fluttering, skipping or missing a beat, which may last from a few seconds up to a few minutes.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Atrial fibrillation. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f83d7d563da9c873",
+      "topic": "Atrial fibrillation",
+      "step": "clinical features",
+      "text": "In people with atrial fibrillation (AF), the main symptoms include feeling very tired, finding it harder to exercise, chest pain or tightness, and feeling short of breath, lightheaded, dizzy or about to faint.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Atrial fibrillation. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-fa6f88f9a1e431bd",
       "topic": "Atrial fibrillation",
       "step": "complications",
@@ -4783,6 +4863,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-9e0ab128dd948a7d",
+      "topic": "Atrial fibrillation",
+      "step": "consequences",
+      "text": "People with atrial fibrillation (AF) are at higher risk of stroke and death; anticoagulation lowers both risks, but raises the risk of bleeding.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Apenteng PN, Virdone S, Hobbs FR et al. Two-year outcomes of UK patients newly diagnosed with atrial fibrillation: findings from the prospective observational cohort study GARFIELD-AF. The British Journal of General Practice 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9119814",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-01bc9a7b1d256374",
       "topic": "Atrial fibrillation",
       "step": "investigations",
@@ -4793,6 +4886,19 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6993da18ecbb870f",
+      "topic": "Atrial fibrillation",
+      "step": "investigations",
+      "text": "Atrial fibrillation (AF) is most often diagnosed from a 12-lead ECG showing an irregular rhythm with no P waves, or with rapid irregular fibrillatory waves.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Lindow T, Kron J, Thulesius H et al. Erroneous computer-based interpretations of atrial fibrillation and atrial flutter in a Swedish primary health care setting. Scandinavian Journal of Primary Health Care 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6883419",
+      "checked_on": "2026-12-30",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -4923,6 +5029,20 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8744894",
       "checked_on": "2026-11-25",
       "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-4d32e7cdfb4619e5",
+      "topic": "Atrial fibrillation",
+      "step": "prevention",
+      "text": "In atrial fibrillation, oral anticoagulation, preferably a direct oral anticoagulant, is advised for all eligible patients except those at low risk of stroke or thromboembolism; antiplatelets alone are not indicated for stroke prevention.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11666470",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5306,6 +5426,19 @@ const EVIDENCE = {
       "topic": "Atrial flutter",
       "step": "pathophysiology",
       "text": "Atypical atrial flutter is an atrial macroreentrant tachycardia whose circuit does not depend on the cavotricuspid isthmus and can be in either the right or left atrium.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11262378",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-8ae3fa9b96838231",
+      "topic": "Atrial flutter",
+      "step": "pathophysiology",
+      "text": "In atrial flutter, different degrees of atrioventricular block may cause irregular ventricular rates.",
       "population": "",
       "numbers": "",
       "source": "Article: Abdala-Lizarraga J, Quesada-Ocete J, Quesada-Ocete B et al. Cavotricuspid Isthmus-Dependent Atrial Flutter. Beyond Simple Linear Ablation. Reviews in Cardiovascular Medicine 2024",
@@ -6643,16 +6776,46 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b2e5868d8c6ded5d",
+      "id": "open-95c65c1579199fc9",
       "topic": "Bronchiolitis",
       "step": "risk factors",
-      "text": "Prematurity, bronchopulmonary dysplasia (a chronic lung disease), congenital heart disease, immunodeficiency, neuromuscular disease, cystic fibrosis and Down syndrome raise the risk of severe bronchiolitis.",
+      "text": "Infants with prematurity, bronchopulmonary dysplasia (a chronic lung disease), congenital heart disease, immunodeficiency, neuromuscular disease, cystic fibrosis or Down syndrome have a significant risk of severe bronchiolitis, and should be carefully assessed.",
       "population": "",
       "numbers": "",
       "source": "Article: Manti S, Staiano A, Orfeo L et al. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Italian Journal of Pediatrics 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9912214",
       "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
+  "Burns": [
+    {
+      "id": "open-e8a5aec68e441626",
+      "topic": "Burns",
+      "step": "clinical features",
+      "text": "Suspicious signs of airway injury in burns include facial burns, hoarse voice, burned vibrissae, sputum, and sooty oral cavity; immediately after trauma, the signs and symptoms of airway burns may be minimal or non-existent.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Giurgiu R, Bordeanu-Diaconescu E, Grosu-Bularda A et al. Comprehensive review of clinical presentation, treatment, and prognostic factors of airway burns. Journal of Medicine and Life 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12207697",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ac42b23bcfe0a18d",
+      "topic": "Burns",
+      "step": "management",
+      "text": "In patients with burn wounds, systemic antibiotics should be reserved for patients with active infections only or another injury that meets indications for prophylaxis (e.g., open fractures).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Shingleton S, Folwell J, Jones I et al. Burn Wound Care Strategies for the Battlefield and Austere Settings. European Burn Journal 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11571820",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "uk": 0,
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -10006,6 +10169,19 @@ const EVIDENCE = {
       "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-207528de6ebb722b",
+      "topic": "Depression",
+      "step": "clinical features",
+      "text": "Moderate serotonin syndrome in one reported man taking sertraline alone involved hyperreflexia and ankle clonus.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Edinoff AN, Akuly HA, Hanna TA et al. Selective Serotonin Reuptake Inhibitors and Adverse Effects: A Narrative Review. Neurology International 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8395812",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -14223,6 +14399,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2fdd0ba37d514250",
+      "topic": "Giant cell arteritis",
+      "step": "clinical features",
+      "text": "The main symptoms of giant cell arteritis, which depend on the arteries affected, are frequent severe headaches, pain or tenderness at the temples or on the scalp, jaw pain on eating or talking, and vision problems such as double vision or vision loss in 1 or both eyes.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Temporal arteritis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/giant-cell-arteritis/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-64b7663e901609e1",
+      "topic": "Giant cell arteritis",
+      "step": "clinical features",
+      "text": "Vision loss in giant cell arteritis (GCA) is often due to arteritic anterior ischaemic optic neuropathy, caused by blockage of the short posterior ciliary arteries that supply the choroid and optic disc; on fundoscopic examination it appears as \"chalk white\" swelling of the optic disc, possibly with haemorrhage and cotton-wool spots.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9792614",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9aa21dad9eae2678",
       "topic": "Giant cell arteritis",
       "step": "clinical features",
@@ -14231,6 +14433,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC9927059",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9d68b35803481daa",
+      "topic": "Giant cell arteritis",
+      "step": "clinical features",
+      "text": "Vision loss in giant cell arteritis (GCA) may less commonly be due to posterior ischaemic optic neuropathy or central retinal artery occlusion.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9792614",
       "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
@@ -18973,6 +19188,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-6b3de47144d483c8",
+      "topic": "Hypothyroidism",
+      "step": "interactions",
+      "text": "Calcium and iron supplements may not mix well with levothyroxine.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Levothyroxine. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/medicines/levothyroxine/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-2c206482288c7783",
       "topic": "Hypothyroidism",
       "step": "investigations",
@@ -19062,6 +19290,19 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6745ed9201522eb4",
+      "topic": "Hypothyroidism",
+      "step": "mechanism",
+      "text": "Levothyroxine (LT4) can bind to calcium carbonate, potentially reducing how much levothyroxine is available to the body.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Caron P, Grunenwald S, Persani L et al. Factors influencing the levothyroxine dose in the hormone replacement therapy of primary hypothyroidism in adults. Reviews in Endocrine & Metabolic Disorders 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8528480",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -20456,19 +20697,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4051b4216462487f",
-      "topic": "Kidney stones",
-      "step": "mechanism",
-      "text": "A diet rich in oxalate or low in calcium leaves more free oxalate in the gut to be absorbed, because less of it is bound to calcium as calcium oxalate that cannot be absorbed.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ormanji MS, Rodrigues FG, Heilberg IP. Dietary Recommendations for Bariatric Patients to Prevent Kidney Stone Formation. Nutrients 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7284744",
-      "checked_on": "2026-12-24",
-      "jurisdiction": "unknown",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-61746f9a91b1b163",
       "topic": "Kidney stones",
       "step": "mechanism",
@@ -20517,6 +20745,19 @@ const EVIDENCE = {
       "source": "Article: Wróblewski K, Wróblewska P, Szukalska S et al. Current Perspectives on Urolithiasis: Pathogenesis, Clinical Management, and Treatment. Cureus 2026",
       "source_url": "https://europepmc.org/article/PMC/PMC12883049",
       "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-da23ed808fcf18ae",
+      "topic": "Kidney stones",
+      "step": "mechanism",
+      "text": "A diet rich in oxalate or poor in calcium lowers the amount of calcium oxalate, which dissolves poorly and cannot be absorbed, in the gut; more free oxalate is then left to be absorbed.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Ormanji MS, Rodrigues FG, Heilberg IP. Dietary Recommendations for Bariatric Patients to Prevent Kidney Stone Formation. Nutrients 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7284744",
+      "checked_on": "2026-12-24",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -21741,19 +21982,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-59b9c37ba108b2d8",
-      "topic": "Multiple sclerosis",
-      "step": "pathophysiology",
-      "text": "Relapsing remitting MS, one of 3 main types, causes flare-ups of worsening symptoms (relapses) that then go away or improve (remission), and often develops into secondary progressive MS over time.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-5a3fdc72921cb174",
       "topic": "Multiple sclerosis",
       "step": "pathophysiology",
@@ -21771,6 +21999,19 @@ const EVIDENCE = {
       "topic": "Multiple sclerosis",
       "step": "pathophysiology",
       "text": "Multiple sclerosis happens when the immune system attacks the brain and nerves, for reasons that are not clear.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+      "checked_on": "2026-12-09",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-ff30e77a4186ae47",
+      "topic": "Multiple sclerosis",
+      "step": "pathophysiology",
+      "text": "In relapsing remitting multiple sclerosis (MS), symptoms flare up and get worse (relapse) and then go away or get better (remission); over time, this type often develops into secondary progressive MS.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -22211,6 +22452,21 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 221226 (22 December 2026): Overview - Obsessive compulsive disorder (OCD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/overview/",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
+  "Obstetric cholestasis": [
+    {
+      "id": "open-5f7b6e36df3c0168",
+      "topic": "Obstetric cholestasis",
+      "step": "clinical features",
+      "text": "In pregnancy, very itchy skin (for example, it keeps you awake at night), itchy palms of the hands or soles of the feet, or itching that is worse at night could be signs of intrahepatic cholestasis of pregnancy, which needs urgent treatment: call your maternity unit if you have the phone number.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 221226 (22 December 2026): Itching in pregnancy. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/pregnancy/related-conditions/complications/itching-and-intrahepatic-cholestasis/",
       "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -28084,6 +28340,20 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-30c2dc104dd380ca",
+      "topic": "Self-harm",
+      "step": "management",
+      "text": "Emergency department practitioners treating self-harm should seek to build a human connection and validate patients' distress, which offers hope when life feels hopeless; patients consider this a therapeutic intervention in its own right.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: O'Keeffe S, Suzuki M, Ryan M et al. Experiences of care for self-harm in the emergency department: comparison of the perspectives of patients, carers and practitioners. BJPsych Open 2021",
+      "source_url": "https://europepmc.org/article/PMC/PMC8485342",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "uk": 0,
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-6a6b1a290e4bf59f",
       "topic": "Self-harm",
       "step": "management",
@@ -30761,6 +31031,21 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
+  "Toxic shock syndrome": [
+    {
+      "id": "open-1cb54e9e4386fb97",
+      "topic": "Toxic shock syndrome",
+      "step": "investigations",
+      "text": "In toxic shock syndrome (TSS) it is essential to detect the disease early to start immediate resuscitation; there are currently no routine tests to detect the presence of toxins in the blood at the bedside.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Atchade E, De Tymowski C, Grall N et al. Toxic Shock Syndrome: A Literature Review. Antibiotics 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC10812596",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    }
+  ],
   "Transient ischaemic attack": [
     {
       "id": "open-1cb532a22f371524",
@@ -31212,10 +31497,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-8064f9065e2ae50c",
+      "id": "open-e5043d2ae6d77873",
       "topic": "Urinary tract infection",
       "step": "clinical features",
-      "text": "Symptoms of a urinary tract infection may include pain or burning when passing urine (dysuria), passing urine more often than usual, including at night (nocturia), needing to pass urine more suddenly or urgently than usual, cloudy urine, and blood in the urine.",
+      "text": "Symptoms of a urinary tract infection may include pain or burning when passing urine (dysuria), needing to pass urine more often than usual, needing to pass urine more often than usual during the night (nocturia), needing to pass urine suddenly or more urgently than usual, cloudy urine, and blood in the urine.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Urinary tract infections (UTIs). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
