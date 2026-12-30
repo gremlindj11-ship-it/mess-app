@@ -3,16 +3,18 @@
 // All files share one global scope (plain scripts, no build step).
 
 const $ = (sel) => document.querySelector(sel);
+// How long a small message stays: long enough to read it, and no longer (Sofia, 30 Dec 2026, on the candle's: "does go away just lingers").
+const toastMs = (t) => Math.min(6000, Math.max(2500, 1500 + 45 * String(t || '').length));
 // A button pressed with its box empty: say so, and put the cursor in the box.
 // Always the floating message, never a page's own #note line: that can be off the screen, and it would stay after the next redraw.
 function needText(id, said) {
   let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); }
-  f.classList.remove('undo'); ui.undoFn = null; f.textContent = said; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000);
+  f.classList.remove('undo'); ui.undoFn = null; f.textContent = said; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), toastMs(f.textContent));
   const el = document.getElementById(id); if (el) try { el.focus({ preventScroll: true }); } catch (e) { }
 }
 // What's in a box, without emptying it (val() empties it).
 const peek = (id) => { const e = $('#' + id); return e ? e.value.trim() : ''; };
-function toast(t) { ui.note = t; const u = $('#ftoast'); if (u && u.classList.contains('undo')) { u.classList.remove('show', 'undo'); u.textContent = ''; } ui.undoFn = null; const el = $('#note'); if (el && el.offsetParent) { el.textContent = t; return; } let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000); }
+function toast(t) { ui.note = t; const u = $('#ftoast'); if (u && u.classList.contains('undo')) { u.classList.remove('show', 'undo'); u.textContent = ''; } ui.undoFn = null; const el = $('#note'); if (el && el.offsetParent) { el.textContent = t; return; } let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), toastMs(f.textContent)); }
 function theme() { const c = db.theme === 'custom' && db.customColour ? genTheme(db.customColour, db.customHi) : (THEMES[db.theme] || THEMES.clean).c; VARS.forEach((v, i) => document.documentElement.style.setProperty(v, c[i])); document.documentElement.style.setProperty('--mark', db.theme === 'custom' && db.customColour ? markOf(c) : c[5]); const sf = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim(), m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(sf), dark = m && (parseInt(m[1], 16) * .3 + parseInt(m[2], 16) * .59 + parseInt(m[3], 16) * .11) < 100; document.documentElement.style.colorScheme = dark ? 'dark' : 'light'; document.documentElement.dataset.rail = db.railPlain ? 'plain' : 'colour'; /* which look is on, for the few rules that belong to one look only (styles.css, Royal Mess look) */ document.documentElement.dataset.look = db.theme === 'custom' && db.customColour ? 'custom' : THEMES[db.theme] ? db.theme : 'clean'; }
 const tabs = () => ['Today', 'Practice', 'Gaps', 'Topics', 'Placement', 'Links', 'Profile'].filter(t => db.pages[t] !== false);
 // Four places and three things that never move (Sofia, 26 Dec 2026, "The whole simpler map"): Home, Learn, Practise and Placement; and at the top of
@@ -28,9 +30,9 @@ function topBar(body) {
   return `<div class="topbar"><div class="topfind">${icon('Search')}<input ${list ? 'id="tq" data-tq' : 'id="hfind" data-hfind data-enter="hfindfirst"'} type="search" autocomplete="off" aria-label="Find anything" placeholder="Find anything" value="${esc((list ? ui.tq : ui.hfindQ) || '')}">${list ? '' : `<div id="hfindout" class="hfindout" aria-live="polite">${hfindOut(ui.hfindQ)}</div>`}</div>${isPhone() && !phHome() && typeof phBuddy === 'function' ? phBuddy() : '' /* on a phone the buddy sits up here, not over a button or the opening words; further down a story it floats, to ask about what you are reading (phDock, phonehome.js) */}<button class="topi" data-a="toolbox" aria-label="Toolbox" title="Toolbox: calculators, links, focus candle">${icon('Tools')}</button><button class="topi topyou" data-a="go" data-v="Profile" aria-label="You" title="You: settings, backup, help"${you ? ' aria-current="page"' : ''}>${nm ? esc(nm.toUpperCase()) : icon('Profile')}</button></div>`;
 }
 // What was found goes away with a tap anywhere else, or Escape.
-const findShut = () => { ui.hfindQ = ''; const o = document.getElementById('hfindout'), i = document.getElementById('hfind'); if (o) o.innerHTML = ''; if (i) i.value = ''; };
-document.addEventListener('click', (e) => { if (ui.hfindQ && !(e.target.closest && e.target.closest('.topfind'))) findShut(); }, true);
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && e.target.id === 'hfind' && ui.hfindQ) { e.preventDefault(); e.stopPropagation(); findShut(); } }, true);
+const findShut = () => { ui.hfindQ = ''; ui.adFind = false; /* what they often open, shown before a word is typed (adapt.js) */ const o = document.getElementById('hfindout'), i = document.getElementById('hfind'); if (o) o.innerHTML = ''; if (i) i.value = ''; };
+document.addEventListener('click', (e) => { if ((ui.hfindQ || ui.adFind) && !(e.target.closest && e.target.closest('.topfind'))) findShut(); }, true);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && e.target.id === 'hfind' && (ui.hfindQ || ui.adFind)) { e.preventDefault(); e.stopPropagation(); findShut(); } }, true);
 // While a question set or an OSCE station is under way, a slim bar on every other page leads back to it.
 function sessBar() {
   if (ui.page === 'Practice' || ui.page === 'intro' || ui.page === 'setup') return '';

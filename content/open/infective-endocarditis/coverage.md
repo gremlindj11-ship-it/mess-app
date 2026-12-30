@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 40. **Agreed by two: 28.**
-- Checklist items: 49. **With an agreed statement: 16.** Partly: 14. Written but not agreed: 12. Nothing found in the sources: 7.
+- Statements written: 55. Checked by at least one checker: 41. **Agreed by two: 29.**
+- Checklist items: 49. **With an agreed statement: 17.** Partly: 14. Written but not agreed: 11. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7937698 | 26 | 10 |
-| nhs-endocarditis | 13 | 12 |
+| nhs-endocarditis | 14 | 13 |
 | pmc9329978 | 4 | 2 |
 | pmc12702090 | 2 | 2 |
 | pmc13514560 | 4 | 2 |
@@ -39,8 +39,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 19 | Assessment | Imaging for extracardiac complications | partly | 13, 17, 44 |
 | 20 | Lifestyle | Oral hygiene and prevention | agreed | 18 |
 | 21 | Lifestyle | Reducing injection-related risk | nothing found |  |
-| 22 | Drug treatment | Principles of antimicrobial treatment | partly | 19, 33, 37, 38, 39 |
-| 23 | Drug treatment | Antibiotic choice and duration | written, not agreed | 19, 33, 34, 35, 36 |
+| 22 | Drug treatment | Principles of antimicrobial treatment | agreed | 19, 33, 37, 38, 39, 56 |
+| 23 | Drug treatment | Antibiotic choice and duration | partly | 19, 33, 34, 35, 36, 56 |
 | 24 | Drug treatment | Monitoring response to antimicrobial treatment | agreed | 20 |
 | 25 | Valve surgery | Reasons for valve surgery | partly | 21, 45, 46, 47 |
 | 26 | Valve surgery | Timing of surgery | nothing found |  |

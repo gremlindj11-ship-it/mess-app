@@ -23,7 +23,7 @@ function opPets() {
   return `<main class="sbsetup" style="max-width:760px"><h1 class="sbh">Who’s coming in with you?</h1><p class="m sbsub">Pick a study buddy. They find things and help when you’re stuck.</p><div class="sbstage" role="group" aria-label="Study buddies">${petMine().map(q => `<button class="sbpet" data-a="sbpick" data-v="${q}" aria-pressed="${sel === q}">${petImg(q, sel === q ? 'hello' : 'idle', 2)}<b>${PETS[q].name}</b></button>`).join('')}</div><p class="sbblurb" aria-live="polite">${petCard(sel)}</p><div class="row"><button class="btn pri big" data-a="sbchoose">Choose ${PETS[sel].name}</button><button class="btn big" data-a="sbnone">No buddy, thanks</button></div></main>`;
 }
 // Finished topics first, so a new student's first story is a whole one.
-const opStart = () => { const l = OP_START.filter(n => TOPICS.has(n) && topicReady(n)); return [...l.filter(topicDone), ...l.filter(n => !topicDone(n))].slice(0, 3); };
+const opStart = () => { const l = OP_START.filter(n => TOPICS.has(n) && topicReady(n) && itemsOf(n).qs.length); return [...l.filter(topicDone), ...l.filter(n => !topicDone(n))].slice(0, 3); };
 function opList() {
   const q = OP.q.trim(), l = q.length > 1 ? homeFindHits(q).slice(0, 4).map(h => [h.t.name, h.also || '']) : opStart().map(n => [n, '']);
   return l.length ? l.map(([n, also]) => `<button data-a="oppin" data-v="${esc(n)}"><b>${esc(n)}</b>${also ? `<small>${esc(also)}</small>` : ''}</button>`).join('') : '<p>Nothing by that name. Try another word for it.</p>';

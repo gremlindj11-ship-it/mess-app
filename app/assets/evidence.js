@@ -9667,6 +9667,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-1e8c701228b72539",
+      "topic": "Deep vein thrombosis",
+      "step": "management",
+      "text": "DVT is treated with blood-thinning medicines; other treatments may also be needed if a condition has caused the DVT, and if the cause is not clear, further tests may be needed to find out what caused it.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-3fe8249ab106402b",
       "topic": "Deep vein thrombosis",
       "step": "management",
@@ -19339,6 +19352,19 @@ const EVIDENCE = {
       "topic": "Infective endocarditis",
       "step": "management",
       "text": "About half of people with endocarditis need surgery to remove or repair damaged heart tissue or valves. Depending on the site of infection, a pacemaker may need to be fitted to maintain a normal heartbeat, or an existing pacemaker may need to be removed and replaced.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/endocarditis/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-991265feb1d8999b",
+      "topic": "Infective endocarditis",
+      "step": "management",
+      "text": "Treatment for endocarditis usually involves medicine and sometimes surgery; a person who feels well enough, and whose tests show the infection is under control, may be able to finish having the IV medicine at home, and some people may need to continue taking tablets for a few more weeks after the IV treatment has finished.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",

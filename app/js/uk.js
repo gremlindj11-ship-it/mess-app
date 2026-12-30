@@ -44,6 +44,9 @@ if (typeof ITEMS === 'object') ukItems(ITEMS);
 const UK_SAY = 'UK practice not checked yet';
 const UK_OPEN = new Set(); // the rows opened on this visit, so a redraw leaves them open
 if (typeof document === 'object') document.addEventListener('toggle', (e) => { const d = e.target; if (d.dataset && d.dataset.uk) UK_OPEN[d.open ? 'add' : 'delete'](d.dataset.uk); }, true);
+// A story's only emergency wording stays on the page even with no UK source ({ t, uk: 'open' } on the point), with the same words beside it. The same line
+// on the last page gets it too, without a mark of its own.
+const ukSoft = (p, n) => { const k = ukKey(p); return !!k && STORY[n] && ((p && p.uk === 'open') || (STORY[n].steps || []).some(st => st && [...(st.pts || []), ...(st.more || [])].some(x => x && x.uk === 'open' && (ukKey(x) === k || ukKey(x.full) === k)))) ? ` <small class="uksoft">${UK_SAY}</small>` : ''; };
 const ukFold = (topic, id, n, html) => `<details class="ukw" id="${id}" data-uk="${esc(topic + '#' + id)}"${UK_OPEN.has(topic + '#' + id) ? ' open' : ''}><summary><span>${n} ${n === 1 ? 'line' : 'lines'}: ${UK_SAY}</span></summary><div class="ukin"><p class="ukwarn" role="note"><b>${UK_SAY}.</b> The source isn't about the UK, so what is done here may differ.</p>${html}</div></details>`;
 function ukStep(n, k) {
   const w = typeof STORY === 'object' && STORY[n] && (UK_KEPT.get(n) || { steps: [] }).steps[k]; if (!w) return ''; const l = [...w.pts, ...w.more], c = l.length + (w.table ? 1 : 0) + (w.flow ? 1 : 0); if (!c) return '';

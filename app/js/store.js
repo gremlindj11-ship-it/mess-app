@@ -11,7 +11,7 @@ let SAMPLE = false;
  try { SAMPLE = localStorage.getItem('mso.sample') === '1'; } catch (e) {}
 let KEY = SAMPLE ? SAMPLE_KEY : REAL_KEY;
 const FRESH = () => ({
-  v: 1, setupDone: false, pet: { on: false, kind: null }, toured: false, mapSeen: true, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
+  v: 1, setupDone: false, pet: { on: false, kind: null }, toured: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
   tasks: [], day: [], scores: [], other: [], history: [], missed: [],
   folders: [], cases: [], layout: LAYOUTS.clerking.sections, memory: [], reports: [],
   pins: {}, opens: {}, cStyle: 'Kind', instructions: '', ai: 'none',
@@ -26,7 +26,7 @@ function damagedKeep(raw) { try { if (!localStorage.getItem(KEY + '.damaged')) l
 // adds one to v above: MOVES[1] takes a version 1 save to version 2, and so on. A save from before 21 Dec 2026 has no number and counts as 1.
 const MOVES = {};
 function upToDate(o, now = FRESH().v) { let v = Number.isInteger(o.v) && o.v > 0 ? o.v : 1; for (; v < now; v++) if (MOVES[v]) o = MOVES[v](o) || o; return { ...o, v: Math.max(v, now) }; }
-const allWays = (o) => ({ mapSeen: false /* someone who knew the old tabs: Home says once what moved (movedLine, today.js) */, ...o, sections: o.sections && typeof o.sections === 'object' && !Array.isArray(o.sections) ? o.sections : {} }); // a save with no list of its own had every way to practise on
+const allWays = (o) => ({ ...o, sections: o.sections && typeof o.sections === 'object' && !Array.isArray(o.sections) ? o.sections : {} }); // a save with no list of its own had every way to practise on
 const damagedGet = () => { try { return localStorage.getItem(KEY + '.damaged') || ''; } catch (e) { return ''; } };
 { let raw = ''; try { raw = localStorage.getItem(KEY) || ''; } catch (e) { }
   if (raw) { try { const o = JSON.parse(raw); if (o && typeof o === 'object' && !Array.isArray(o)) db = { ...db, ...allWays(upToDate(o)) }; else damagedKeep(raw); } catch (e) { damagedKeep(raw); } } }

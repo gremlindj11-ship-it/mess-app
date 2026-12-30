@@ -163,7 +163,7 @@ const qTopicShows = () => { const q = ui.q; return (q.pick !== null && q.pick !=
 const MISS_LINE = .33, MISS_FAR = .55;
 function missLine(n, k, want) {
   const s = storyGet(n), top = new Set(fixWords(n)), w = [...new Set(fixWords(want))].filter(x => !top.has(x)); if (!s || !w.length) return null;
-  const all = storySteps(s).flatMap((st, i) => [...st.pts, ...(st.more || [])].map(ptT).filter(Boolean).map(t => ({ t, k: i, on: new Set(fixWords(t)) })));
+  const all = storySteps(s).flatMap((st, i) => [...st.pts, ...(st.more || [])].filter(p => p.uk !== 'open').map(ptT).filter(Boolean).map(t => ({ t, k: i, on: new Set(fixWords(t)) })));
   const best = (l) => { const wt = {}; w.forEach(x => { wt[x] = 1 / Math.sqrt(l.filter(p => p.on.has(x)).length || 1); }); const tot = w.reduce((a, x) => a + wt[x], 0); return l.map(p => ({ t: p.t, k: p.k, sc: w.reduce((a, x) => a + (p.on.has(x) ? wt[x] : 0), 0) / tot })).sort((a, b) => b.sc - a.sc)[0]; };
   const here = best(all.filter(p => p.k === k)); if (here && here.sc >= MISS_LINE) return here; const far = best(all); return far && far.sc >= MISS_FAR ? far : null;
 }

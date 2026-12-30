@@ -31,10 +31,11 @@ function routeRead(seg) {
   if (typeof sqLeave === 'function' && !(ui.page === 'Topics' && pageAt() && s === (ui.topic ? 'topic-' : 'inpractice-') + slug(pageAt()))) sqLeave();
   ui.tsym = null;
   const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s) || { home: 'Today', me: 'Profile', you: 'Profile', study: 'Topics', learn: 'Topics', practise: 'Practice', links: 'Today', more: 'Today', toolbox: 'Today' }[s]; // the tabs' names, now and before
-  if (page) { if (page === 'Today' && /^(links|more|toolbox)$/.test(s)) setTimeout(() => act.toolbox(s === 'links' ? 'links' : 'home'), 0); ui.page = page; ui.prHome = true; ui.ways = false; ui.topic = null; ui.ptopic = null; ui.citem = null; return true; }
+  if (page) { if (page === 'Today' && /^(links|more|toolbox)$/.test(s)) setTimeout(() => act.toolbox(s === 'links' ? 'links' : 'home'), 0); ui.page = page; ui.prHome = true; ui.ways = false; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.shfAt = null; return true; }
   if (s.startsWith('practice-')) { const w = s.slice(9), m = PRAC_MODES.find(x => slug(x) === (w === 'golden-hour' ? 'pharmacy' : w)); ui.page = 'Practice'; ui.prHome = !m; ui.ways = false; if (m) wayUse(m); return true; }
   if (s.startsWith('topic-')) { const t = [...TOPICS.values()].find(x => !x.mine && slug(x.name) === s.slice(6)); ui.page = 'Topics'; ui.topic = t ? t.name : null; ui.ptopic = null; ui.citem = null; return true; }
   if (s.startsWith('symptom-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tsym = s.slice(8); return true; }
+  if (s.startsWith('subject-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tq = ''; ui.tview = 'c'; ui.shfAt = ui.lpArea = s.slice(8); return true; } // one subject on Learn (shelf.js)
   if (s.startsWith('inpractice-')) { const p = [...PRACTICE.values()].find(x => slug(x.name) === s.slice(11)); ui.page = 'Topics'; ui.topic = null; ui.citem = null; ui.ptopic = p ? p.name : null; return true; }
   if (s.startsWith('map-') && typeof curNow === 'function') { const cur = curNow(); ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; if (cur) { const it = curItems(cur).find(x => slug(x.label) === s.slice(4)); ui.citem = it ? it.area + '\u0001' + it.label : null; } return true; }
   return false;

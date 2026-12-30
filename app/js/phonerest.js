@@ -85,23 +85,26 @@ function phTopics(html) {
   const end = html.indexOf('</div>', at) + 6, tabs = html.startsWith('<div class="tviews', at);
   return `${phHead('Learn', phBtn('plus', 'Add notes or cards', 'lecopen') + phBtn('dots', 'More for topics', 'phs', 'more'))}${phSay()}
 <p class="pgsub">${wroteSay(dn, n, of) || `${n} of ${of} conditions written so far.`}</p>
-${tabs ? html.slice(at, end).replace('Beyond conditions <', 'Beyond<span class="phsr"> conditions</span> <') + phUl([mine && phRow('mine', 'Your topics', mine, 'mine')]) + html.slice(end) : html.slice(at)}`;
+${!q && typeof adLately === 'function' ? adLately() : ''}${tabs ? html.slice(at, end).replace('Beyond conditions <', 'Beyond<span class="phsr"> conditions</span> <') + phUl([mine && phRow('mine', 'Your topics', mine, 'mine')]) + html.slice(end) : html.slice(at)}`;
 }
 
 // ---------- Practice: what is up next, then a row for each way you have on, and the rest one tap away (ways.js). A way is the usual page with a way back.
 const PH_PRAC = { ways: ['Ways to practise', () => waySheet()] };
 for (const k in WAY_IC) PH_IC[k] = WAY_IC[k];
+const phLead = () => typeof adLead === 'function' && !(ui.q.stage === 'session' && pool()[ui.q.i]) && !(ui.o.stage === 'live' && ui.o.st) && !examLive() ? adLead() : ''; // the way they use most takes the top, unless something is left part-way (adapt.js)
 function phNext() {
   const q = ui.q, card = (small, t, s, a, v) => `<section class="phmain phgo1 mcard" aria-label="${small}"><div><span><small>${small}</small><b>${esc(t)}</b><small>${esc(s)}</small></span></div>${phPlay(a, v, small + ': ' + t)}</section>`;
   if (q.stage === 'session' && pool()[q.i]) return card('Carry on', 'Your questions', `${q.i + 1} of ${pool().length}`, 'sessgo', 'Questions'); if (ui.o.stage === 'live' && ui.o.st) return card('Carry on', 'Your OSCE station', ui.o.st.label || '', 'sessgo', 'OSCE');
-  if (examLive()) return card('Carry on', 'Your timed paper', '', 'examback', ''); if (!wayOn('Questions')) return ''; const s = buBuild('All', buMode()); if (!s.length) return '';
+  if (examLive()) return card('Carry on', 'Your timed paper', '', 'examback', '');
+  { const k = phLead(), w = k && WAYS.find(w => w[0] === k), c = w && w[3](); if (w) return card('You usually start here', w[1], c ? c + (w[4] || '') : w[2], k === 'Games' ? 'go' : 'goto', k === 'Games' ? k : 'Practice/' + k).replace('</div><button', `</div>${adMk('order')}<button`); }
+  if (!wayOn('Questions')) return ''; const s = buBuild('All', buMode()); if (!s.length) return '';
   const m = Math.max(1, Math.round(s.length * 1.2)); return card('Up next', `${s.length} question${s.length === 1 ? '' : 's'}`, `About ${m} minute${m === 1 ? '' : 's'}. ${buOnLine(s)}`, 'waynext', '');
 }
 function phPrac() {
-  const off = wayOff(), ways = wayNow(), how = db.pages.Gaps !== false ? phUl([phLi('bars', 'How it’s going', '', 'go', 'Gaps')]) : ''; // with many ways on it goes first, or it falls off the screen
+  const off = wayOff(), lead = phLead(), ways = wayNow().filter(w => w[0] !== lead), how = db.pages.Gaps !== false ? phUl([phLi('bars', 'How it’s going', '', 'go', 'Gaps')]) : ''; // with many ways on it goes first, or it falls off the screen
   return `${phHead('Practise')}${phSay()}${phNext()}
 ${ways.length > 4 ? how : ''}${phUl(ways.map(([k, t, s, n, w]) => { const c = n(); return phLi(k, t, c ? c + (w || '') : '', k === 'Games' ? 'go' : 'goto', k === 'Games' ? k : 'Practice/' + k); }))}
-${ways.length > 4 ? '' : how}
+${ways.length > 4 ? '' : how}${typeof adTucked === 'function' ? adTucked() : ''}
 <button class="phr wayplus" data-a="phs" data-v="ways">${phIc(off ? 'ways' : 'waysset')}<span>${off ? 'More ways to practise' : 'Ways to practise'}</span><em>${off ? off + ' tucked away' : 'all on'}</em></button>`;
 }
 act.waynext = () => { ui.prHome = false; ui.mode = 'Questions'; act.qgo('All'); window.scrollTo(0, 0); };
@@ -116,7 +119,7 @@ const statsPage = gaps;
 { const m = profile; profile = function () { if (!isPhone()) return m(); PH_ON = 2; return phMe(); }; }
 { const m = games; games = function () { if (!isPhone()) return m(); PH_ON = 2; return phGames(); }; }
 { const m = gaps; gaps = function () { if (!isPhone()) return m(); PH_ON = 2; return phStats(); }; }
-{ const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Learn')) return h; PH_ON = 2; return phTopics(h); }; }
+{ const m = topics; topics = function () { const h = m(); if (!isPhone() || !h.startsWith('<div class="thead"><h1 style="margin:0">Learn')) return h; PH_ON = 2; const t = phTopics(h); return typeof shfPhone === 'function' ? shfPhone(t) : t; }; }
 // Placement: the strip goes, and the list has the page's name over it.
 { const m = placement; placement = function () { const h = m(); if (!isPhone()) return h; const one = db.cases.some(c => c.id === ui.curId); PH_ON = one ? 1 : 2; return (one ? phOff() : phHead('Placement')) + h; }; }
 // ---------- the sheet. It is drawn with the page (flow.js, shell), so every control in it works and redraws as it does on a computer.

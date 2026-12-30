@@ -52,7 +52,7 @@ const rdClean = (t) => RD_SAY.reduce((s, [re, w]) => s.replace(re, w), String(t 
 // A topic name inside a sentence is a button too (.slink) and must be read: until 24 Dec 2026 it was skipped, so a point was heard as
 // "in patients with , , obesity".
 function rdLines(root) {
-  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button:not(.slink), .sfull, .predq, .rdignore').forEach(x => x.remove()); const t = rdClean(c.textContent); if (t) out.push({ el, t }); };
+  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button:not(.slink), .sfull, .predq, .rdignore').forEach(x => x.remove()); c.querySelectorAll('.uksoft').forEach(x => x.replaceWith('. ' + x.textContent + '.')); const t = rdClean(c.textContent).replace(/([.!?])\s*\.\s/g, '$1 '); if (t) out.push({ el, t }); }; // the UK label is said too, as its own sentence
   add(root.querySelector('.sidea'));
   root.querySelectorAll('.ssteps > .sstep').forEach(st => { add(st.querySelector(':scope > h2')); st.querySelectorAll(':scope > ul.nlist > li').forEach(add); });
   (root.querySelectorAll('.sremember li') || []).forEach(add);

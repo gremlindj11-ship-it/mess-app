@@ -53,10 +53,10 @@ function lhSized(i) { for (const [w, h] of lhLim(i.k).z.filter(z => z[0] <= i.w 
 function lhHello() { const nm = (db.profile.name || '').trim(), h = new Date().getHours(); return `${h < 5 ? 'Still up' : h < 12 ? 'Morning' : h < 18 ? 'Afternoon' : 'Evening'}${nm ? ', ' + esc(nm.slice(0, 24)) : ''}${h < 5 ? '?' : '.'}`; }
 const lhExam = () => { if (!examIso()) return null; const n = lhIsoIn(db.examDate.replace(/-/g, '')); return n >= 0 ? n : null; };
 function lhHome() {
-  const n = lhExam(), slim = [movedLine(), keepNudge(), typeof petHome === 'function' ? petHome() : ''].filter(Boolean).join(''), pet = petOn();
+  const n = lhExam(), slim = [keepNudge(), typeof petHome === 'function' ? petHome() : ''].filter(Boolean).join(''), pet = petOn();
   return `<div class="lhome${LH.arr ? ' arr' : ''}" id="lhome"><header class="lhead"><div class="lhhi"><p class="ldate">${LH.arr ? 'Drag a box to move it. Click one to change its size, colour and what it shows.' : new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) + (n !== null && lhTop('days') && !lhLay().some(i => i.k === 'exam') ? ` · ${n ? `${n} ${n === 1 ? 'day' : 'days'} to exams` : 'Exam day'}` : '')}${navigator.onLine === false ? ' <span class="wiptag wipoff">Offline</span>' : ''}</p><h1${lhTop('hi') ? '' : ' class="lsr"'}><span class="hl" id="hhead">${lhHello()}</span></h1></div>
 <div class="lacts"${LH.arr ? ' hidden' : ''}>${lhSym('tune', 'Make it yours: arrange Home', 'lharr')}${pet && lhTop('pet') && !PF && !lhLay().some(i => i.k === 'desk') ? `<button class="lhwax" data-a="petfocus" aria-label="Light a candle: the focus timer" title="Light a candle: the focus timer">${LH_WAX}</button>` : ''}<span class="lhslot" id="lhslot"></span></div><div class="wbar" id="lhbar"${LH.arr ? '' : ' hidden'}></div></header>
-${slim && !LH.arr ? `<div class="lhslim">${slim}</div>` : ''}<div class="wgrid" id="lhgrid"></div><div id="lhopt"></div><p class="lsr" id="lhsay" role="status"></p></div>`;
+${LH.arr ? '' : slim ? `<div class="lhslim">${slim}</div>` : typeof adHome === 'function' ? adHome() : ''}<div class="wgrid" id="lhgrid"></div><div id="lhopt"></div><p class="lsr" id="lhsay" role="status"></p></div>`;
 }
 const lhOn = () => ui.page === 'Today' && !!document.getElementById('lhgrid'), lhInput = () => { const a = document.activeElement; return !!a && a.matches('#lhome input, #lhome textarea, #lhsheet input, #lhsheet textarea') && !!a.value; };
 // What must survive a redraw: where the keyboard is, and anything half typed.

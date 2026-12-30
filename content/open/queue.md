@@ -206,7 +206,6 @@ Saved sources that repeat a figure another topic was held for (found by script, 
 | controlled-drugs | Controlled drugs (figures) | mhra-pregabalin-resp |
 | covid-19 | COVID-19 (figures) | nhs-covid-19 |
 | cystic-fibrosis | Cystic fibrosis (figures) | nhs-cystic-fibrosis-causes |
-| deep-vein-thrombosis | Deep vein thrombosis (figures) | nhs-dvt-pregnancy |
 | diabetes-type-2 | Diabetes type 2 (figures) | pmc7356684, pmc9572242, pmc11595154 |
 | diabetic-ketoacidosis | Diabetic ketoacidosis (figures) | pmc10289692 |
 | diabetic-retinopathy | Diabetic retinopathy (figures) | gov-diabetic-eye-screening-programme-overview |

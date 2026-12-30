@@ -22,9 +22,9 @@ const TOUR = [
   { id: 'prac', go: () => go('Practice'), sel: ['.bbar [data-a=go][data-v=Practice]', '.railb[data-v=Practice]'], say: 'Practise. Questions and flashcards to start, more ways when you want them, and how it’s going.' },
   { id: 'place', go: () => go('Placement'), sel: ['.bbar [data-a=go][data-v=Placement]', '.railb[data-v=Placement]'], say: 'Placement. Ward cases go here. Each links to its topic.' },
   { id: 'find', go: () => go('Today'), sel: ['.topfind'], say: 'Find anything: topics, calculators, settings, your own notes. It’s at the top of every page.' },
-  { id: 'links', go: () => go('Today'), sel: ['.topbar [data-a=toolbox]'], say: 'The Toolbox. Calculators, the best free links and the focus candle, over whatever you’re doing.' },
-  { id: 'me', go: () => go('Today'), sel: ['.topyou'], say: 'You. Colours, AI, backups and help.' },
-  { id: 'yours', go: () => go('Today'), sel: MAKE_YOURS, say: () => 'Make it yours. Wherever you see this, you choose what shows.' + (petOn() ? ' Swap me or switch me off in You.' : '') },
+  { id: 'links', same: true, go: () => go('Today'), sel: ['.topbar [data-a=toolbox]'], say: 'The Toolbox. Calculators, the best free links and the focus candle, over whatever you’re doing.' },
+  { id: 'me', same: true, go: () => go('Today'), sel: ['.topyou'], say: 'You. Colours, AI, backups and help.' },
+  { id: 'yours', same: true, go: () => go('Today'), sel: MAKE_YOURS, say: () => 'Make it yours. Wherever you see this, you choose what shows.' + (petOn() ? ' Swap me or switch me off in You.' : '') },
   { id: 'buddy', go: () => go('Today'), sel: ['.ask', '.phask'], say: () => petOn() ? 'Stuck, {name}? Tap me. I find things and help with the page.' : 'Stuck, {name}? Tap the ?. It finds things and helps with the page.', note: 'Help with the page needs an AI. The rest works without one.' },
   { id: 'map', map: true, say: "That's everything, {name}. Tap a place to go there." }
 ];
@@ -34,7 +34,8 @@ const tourVal = (v) => typeof v === 'function' ? v() : v;
 // Where the student was, and what Home offers next, are put back after.
 const TOUR_KEEP = ['openedTopic', 'resume', 'storyAt'];
 function tourStart() { findShut(); ui.tbx = null; ui.askOpen = false; ui.tour = { i: 0, was: JSON.stringify(TOUR_KEEP.map(k => db[k])) }; tourShow(); }
-function tourShow() { const s = TOUR[ui.tour.i]; if (s.go) s.go(); else render(); }
+// The stops along the top of Home are all on a page that is already there: only the ring and the words move, so a slow phone doesn't draw it four times over.
+function tourShow() { const s = TOUR[ui.tour.i]; if (s.same && ui.page === 'Today' && document.getElementById('tour')) tourPaint(); else if (s.go) s.go(); else render(); }
 function tourEnd(to) {
   if (ui.tour && ui.tour.was) JSON.parse(ui.tour.was).forEach((v, i) => { db[TOUR_KEEP[i]] = v === null ? undefined : v; });
   ui.tour = null; db.toured = true; save(); const el = document.getElementById('tour'); if (el) el.remove();
@@ -81,12 +82,12 @@ function tourPaint() {
   const s = TOUR[ui.tour.i], pet = petOn(), name = tourName();
   if (!el) { el = document.createElement('div'); el.id = 'tour'; document.body.appendChild(el); }
   const count = s.map ? '' : `${ui.tour.i + 1} of ${TOUR.length - 1}`;
-  const mood = s.map ? 'cheer' : s.id === 'buddy' ? 'hello' : 'idle';
+  const mood = s.map ? 'cheer' : 'idle';
   const say = tourFill(tourVal(s.say)), joke = tourJoke(s.id) ? `<span class="tourjoke">${esc(tourFill(tourJoke(s.id)))}</span>` : '', note = s.note ? `<span class="tournote">${esc(s.note)}</span>` : '';
   const acts = s.map ? `<div class="tourmap">${TOUR_MAP.map(([l, d, v]) => `<button data-a="tourgo" data-v="${v}"><b>${l}</b><span>${tourVal(d)}</span></button>`).join('')}</div><button class="btn pri" data-a="tourdone">Start studying</button>`
     : `<button class="btn pri" data-a="tournext">Next</button><button class="btn" data-a="tourskip">Skip the tour</button>`;
   el.className = 'tour' + (s.sel ? '' : ' tourmid');
-  el.innerHTML = `<div class="tourspot" aria-hidden="true"></div><div class="tourbub" role="dialog" aria-modal="true" aria-labelledby="tourline">${count ? `<div class="s m tourcount">${count}</div>` : ''}<div class="tourrow">${pet ? petImg(db.pet.kind, mood, 2, 'tourpet hop') : ''}<p id="tourline">${esc(say)}${joke}${note}</p></div><div class="row tourbtns">${acts}</div></div>`;
+  el.innerHTML = `<div class="tourspot" aria-hidden="true"></div><div class="tourbub" role="dialog" aria-modal="true" aria-labelledby="tourline">${count ? `<div class="s m tourcount">${count}</div>` : ''}<div class="tourrow">${pet && s.id !== 'buddy' ? petImg(db.pet.kind, mood, 2, 'tourpet hop') : ''}<p id="tourline">${esc(say)}${joke}${note}</p></div><div class="row tourbtns">${acts}</div></div>`;
   tourPlace(); requestAnimationFrame(tourPlace); setTimeout(tourPlace, 260); // again once the ? has moved out of the way (askDodge) and settled
   const f = el.querySelector('.tourbub .btn.pri, .tourbub button'); if (f && !el.contains(document.activeElement)) f.focus({ preventScroll: true });
 }

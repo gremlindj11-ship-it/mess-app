@@ -13,7 +13,7 @@ const lsOn = () => !isPhone() && db.storyOne !== true;
 const lsAt = () => { const n = pageAt(); return ui.ls && ui.ls.n === n ? ui.ls.p : 'idea'; };
 const lsParts = () => [...document.querySelectorAll('.lps .lplist .lpi')].map(b => b.dataset.v);
 // What a block at the end of the page belongs to: links out of this topic, or the student's own things on it.
-const lsKind = (e) => e.matches('.prow') || /^(Also|Drugs|Used in|Related|Read more|Official source|Comes up)/.test((e.querySelector('h3,p') || e).textContent.trim()) ? 'links' : 'mine';
+const lsKind = (e) => e.matches('.prow') || /^(Goes with|Also|Drugs|Used in|Related|Read more|Official source|Comes up)/.test((e.querySelector('h3,p') || e).textContent.trim()) ? 'links' : 'mine';
 function lsLay() {
   const pg = document.querySelector('#app .tpage'), story = pg && pg.querySelector('.sgrid .story'), n = pageAt(); if (!story || isPhone() || !storyGet(n)) return;
   const srd = story.querySelector('.srd'), one = (t, on, ic) => `<button class="ib rdignore" data-a="lsone" aria-label="${t}" title="${t}">${lpIc(ic)}</button>`;
