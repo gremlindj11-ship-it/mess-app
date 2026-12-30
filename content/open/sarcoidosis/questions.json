@@ -1,0 +1,132 @@
+{
+ "topic": "Sarcoidosis",
+ "writer": "gpt",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "sarcoid-sba-supplements",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A 58-year-old woman has taken low-dose steroid tablets for sarcoidosis for two years. She passed a kidney stone last winter. She has read that steroids weaken bones, and she plans to buy calcium and vitamin D tablets.",
+   "task": "What is the best advice about the supplements?",
+   "options": [
+    {
+     "t": "Ask her doctor before she takes them",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Start them, as all steroid users should",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "They can help in some cases, but should be taken only if a doctor advises it."
+    },
+    {
+     "t": "Start them, as they treat sarcoidosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "They may lower the risk of osteoporosis from steroids. They do not treat the sarcoidosis itself."
+    },
+    {
+     "t": "Avoid them, as steroids protect bones",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Steroids can weaken the bones if they are taken for a long time."
+    },
+    {
+     "t": "Take them and stop the steroid tablets",
+     "role": "do not",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Supplements do not replace her steroids, and her treatment should be reviewed with her doctor."
+    }
+   ],
+   "idea": "Calcium or vitamin D can help reduce the risk of osteoporosis from long-term steroids in some cases of sarcoidosis, but only if advised by a doctor."
+  },
+  {
+   "id": "sarcoid-lung-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A clinician investigates suspected pulmonary sarcoidosis and wants to examine a small sample of lung tissue under a microscope.",
+   "task": "Which investigation can provide the sample?",
+   "options": [
+    {
+     "t": "Endoscopic examination of the lungs",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Computed tomography of the lungs",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    },
+    {
+     "t": "Plain radiography of the chest",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A chest X-ray can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    }
+   ],
+   "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
+  },
+  {
+   "id": "sarcoid-gradual-course",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the course can differ",
+   "stem": "A man has sarcoidosis. His symptoms develop gradually and worsen over time.",
+   "task": "Which course does this describe?",
+   "options": [
+    {
+     "t": "Chronic sarcoidosis with progressive symptoms",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Acute sarcoidosis with sudden symptoms",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "In acute sarcoidosis, symptoms start suddenly and usually clear within a few months or years."
+    },
+    {
+     "t": "Incidental sarcoidosis without any symptoms",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "Sarcoidosis can be found after an X-ray for another reason when the person has no symptoms. This person has progressively worse symptoms."
+    }
+   ],
+   "idea": "A few people have gradually worsening symptoms of chronic sarcoidosis. Many granulomas can form in an organ and impair its function."
+  }
+ ]
+}

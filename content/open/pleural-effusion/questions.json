@@ -1,0 +1,214 @@
+{
+ "topic": "Pleural effusion",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pl-sba-nosample",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "An 82-year-old woman with known heart failure has had two weeks of worsening breathlessness, orthopnoea and leg swelling after stopping her tablets. She has no fever, weight loss or chest pain. Chest X-ray shows a large heart, upper lobe diversion and moderate effusions of similar size on both sides.",
+   "task": "What is the most appropriate plan for investigating the effusions?",
+   "options": [
+    {
+     "t": "Do not sample the fluid at this stage",
+     "role": "key",
+     "rows": [
+      51
+     ]
+    },
+    {
+     "t": "Aspirate one side for protein and LDH",
+     "role": "elsewhere",
+     "rows": [
+      51
+     ],
+     "why": "Heart failure already explains the effusions, so sampling the fluid is not required as a first step."
+    },
+    {
+     "t": "Aspirate both sides for cytology",
+     "role": "elsewhere",
+     "rows": [
+      51,
+      14
+     ],
+     "why": "Cytology is for suspected malignant effusion; nothing here suggests cancer."
+    },
+    {
+     "t": "Arrange a CT-guided pleural biopsy",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      51
+     ],
+     "why": "Pleural biopsy is considered to confirm tuberculosis, and nothing here suggests it."
+    },
+    {
+     "t": "Arrange medical thoracoscopy",
+     "role": "elsewhere",
+     "rows": [
+      51,
+      43
+     ],
+     "why": "Thoracoscopy has a high yield for pleural cancer and tuberculosis; neither is suspected."
+    }
+   ],
+   "idea": "When heart failure clearly explains a pleural effusion, thoracocentesis is not required as a first-line investigation."
+  },
+  {
+   "id": "pl-sba-permeability",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How tuberculous effusion differs",
+   "stem": "A 36-year-old woman with right lower lobe pneumonia develops a right pleural effusion. Her heart, liver and kidneys are normal. The fluid has a high protein and many neutrophils.",
+   "task": "Which mechanism best explains why the fluid collected?",
+   "options": [
+    {
+     "t": "Increased capillary permeability",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "Raised hydrostatic pressure",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "Pressure changes, as in heart failure, usually produce a transudate, which has less protein."
+    },
+    {
+     "t": "Reduced oncotic pressure",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "A change in oncotic pressure usually produces a transudate, which has less protein."
+    },
+    {
+     "t": "Rupture of a subpleural granuloma",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      46
+     ],
+     "why": "This is how a tuberculous effusion starts. She has acute pneumonia."
+    },
+    {
+     "t": "Tumour deposits on the pleura",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "This would suggest malignancy; she has pneumonia and neutrophil-rich fluid."
+    }
+   ],
+   "idea": "Exudative pleural effusions are thought to result from increased permeability of the pleural membranes and small blood vessels."
+  },
+  {
+   "id": "pl-sba-trapped",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What affects treatment and outcomes",
+   "stem": "A 71-year-old woman has a malignant pleural effusion from breast cancer. All the fluid is drained through a chest tube, but the X-ray shows that her lung has not expanded back to the chest wall. The team decides against pleurodesis.",
+   "task": "What is the main reason why pleurodesis is likely to fail?",
+   "options": [
+    {
+     "t": "The two pleural layers cannot meet",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "The lymphatic channels are blocked",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Blocked lymphatic channels slow the return of fluid in tuberculous effusion. This is not why pleurodesis fails here."
+    },
+    {
+     "t": "The fluid holds few malignant cells",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This explains why cytology can miss cancer. It has no bearing on pleurodesis."
+    },
+    {
+     "t": "The pleural membranes leak protein",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "Increased permeability explains how an exudate forms. The problem here is a lung that stays down."
+    },
+    {
+     "t": "The fluid collected over a long time",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "The speed of build-up affects how breathless a person feels. The problem here is a lung that stays down."
+    }
+   ],
+   "idea": "A trapped lung does not re-expand to its normal position. Pleurodesis then fails because the two layers of the pleura cannot come together enough."
+  },
+  {
+   "id": "pl-sba-negative-cytology",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "A 69-year-old retired shipyard worker has a large effusion around his right lung, weight loss and a dull chest ache. The fluid is an exudate. Cytology shows no malignant cells, and adenosine deaminase is low. His lung re-expands after drainage, and he is fit for procedures.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Thoracoscopy with pleural biopsy",
+     "role": "key",
+     "rows": [
+      43,
+      35
+     ]
+    },
+    {
+     "t": "Reassurance that this is not cancer",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Cytology can miss cancer, because a tumour below the surface may shed only a few cells into the fluid."
+    },
+    {
+     "t": "A trial of tuberculosis treatment",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "A low adenosine deaminase makes tuberculosis unlikely where it is uncommon."
+    },
+    {
+     "t": "Pleurodesis at the time of drainage",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      43
+     ],
+     "why": "This is a treatment, and the cause has not been found yet."
+    },
+    {
+     "t": "A LENT score to guide his treatment",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This score estimates survival in malignant pleural effusion, and he has no diagnosis yet."
+    }
+   ],
+   "idea": "Pleural fluid cytology can miss cancer. Medical thoracoscopy gives the highest diagnostic yield for both pleural malignancy and tuberculosis."
+  }
+ ]
+}

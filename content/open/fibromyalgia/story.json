@@ -1,0 +1,220 @@
+{
+  "topic": "Fibromyalgia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers central sensitisation, risk factors, widespread pain and tiredness, clinical diagnosis, look-alike conditions, explanation, exercise, talking therapy, medicines, drugs to avoid and the long-term course.",
+  "not_covered": "The gaps list pregabalin and gabapentin, criteria scores and how common it is.",
+  "idea": "The nervous system turns the pain signals up too loud.",
+  "idea_rows": [
+    4,
+    5
+  ],
+  "steps": [
+    {
+      "h": "What do they feel?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Pain and stiffness all over, bad sleep, and always tired."
+        },
+        {
+          "row": 10,
+          "short": "Poor concentration, tingling, headaches, anxiety, low mood."
+        },
+        {
+          "row": 12,
+          "short": "Nothing to see, but they are more sensitive to pressure."
+        },
+        {
+          "row": 29,
+          "short": "Indigestion, tummy pain, constipation or diarrhoea often come too."
+        },
+        {
+          "row": 30,
+          "short": "Pain, stiffness or numbness that isn't getting better, or keeps coming back? They should see a GP."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Gut and bladder symptoms are common too."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Pain signals are amplified, so even light touch can hurt."
+        },
+        {
+          "row": 6,
+          "short": "Nobody knows why."
+        },
+        {
+          "row": 7,
+          "short": "More likely after a stressful event, some infections, or if a close relative has it."
+        },
+        {
+          "row": 8,
+          "short": "Women get it more than men."
+        }
+      ]
+    },
+    {
+      "h": "How do you diagnose it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "No test shows it."
+        },
+        {
+          "row": 15,
+          "short": "Blood tests are there to find things that look the same, such as iron deficiency or an underactive thyroid."
+        },
+        {
+          "row": 16,
+          "short": "Rheumatoid arthritis, lupus and psychiatric illness get missed if you go only by symptoms."
+        },
+        {
+          "row": 17,
+          "short": "They can have one of those and fibromyalgia."
+        }
+      ]
+    },
+    {
+      "h": "What comes first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Explain: it is real, it won't keep getting worse, and nothing is being damaged."
+        },
+        {
+          "row": 20,
+          "short": "People who feel listened to are more likely to stick with treatment."
+        },
+        {
+          "row": 21,
+          "short": "Exercise, built up slowly. It can cut pain and help sleep."
+        },
+        {
+          "row": 22,
+          "short": "CBT can help with stress and with living with pain."
+        }
+      ]
+    },
+    {
+      "h": "Do medicines help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Only for symptoms, alongside the rest."
+        },
+        {
+          "row": 23,
+          "short": "Bad sleep: amitriptyline. Low mood too: duloxetine."
+        },
+        {
+          "row": 25,
+          "short": "Codeine, fentanyl and oxycodone are contraindicated. They work badly, and can make pain worse."
+        },
+        {
+          "row": 26,
+          "short": "NSAIDs don't work for it."
+        }
+      ]
+    },
+    {
+      "h": "What happens over time?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "It is usually long-term, with flare-ups."
+        },
+        {
+          "row": 28,
+          "short": "There is no cure, but exercise and some treatments help."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Fibromyalgia",
+          "url": "https://www.nhs.uk/conditions/fibromyalgia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Codeine and other opioids are contraindicated.",
+    "Another disease doesn't rule it out.",
+    "Explaining it is the first treatment."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Pregabalin and gabapentin"
+    },
+    {
+      "t": "Criteria scores"
+    },
+    {
+      "t": "How common it is"
+    },
+    {
+      "t": "Findings that point to something else, such as swollen joints"
+    },
+    {
+      "t": "How to come off an opioid someone already takes"
+    }
+  ],
+  "predict": {
+    "q": "Someone with fibromyalgia hurts all over, and the tests are normal. What do you tell them?",
+    "opts": [
+      "There is nothing wrong",
+      "It will slowly get worse",
+      "It is real, and it isn't damaging their body"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "It is real and disabling. But it doesn't keep getting worse, and the tissues aren't being damaged.",
+    "rows": [
+      19
+    ]
+  },
+  "explain": {
+    "q": "How do you explain fibromyalgia to someone who has it?",
+    "check": [
+      "It is real and disabling",
+      "It does not keep getting worse",
+      "The tissues are not damaged"
+    ],
+    "rows": [
+      19
+    ]
+  },
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}

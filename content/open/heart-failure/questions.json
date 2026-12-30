@@ -1,0 +1,110 @@
+{
+ "topic": "Heart failure",
+ "writer": "claude",
+ "written": "2026-12-02",
+ "questions": [
+  {
+   "id": "hf-sba-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weak pump or stiff pump?",
+   "stem": "A 78-year-old woman with obesity and chronic kidney disease has had increasing breathlessness on exertion and ankle swelling for 4 months. Echocardiography shows a normal ejection fraction with diastolic dysfunction.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Heart failure with preserved ejection fraction",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Heart failure with reduced ejection fraction",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Reduced-ejection-fraction heart failure is predominantly systolic dysfunction from direct cardiac damage."
+    },
+    {
+     "t": "Normal physiological ageing",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "Reduced exercise tolerance can reflect ageing, but diastolic dysfunction with obesity and kidney disease fits preserved-ejection-fraction heart failure."
+    },
+    {
+     "t": "Chronic Chagas cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Chagas disease is endemic to continental Latin America, which nothing in her history suggests."
+    },
+    {
+     "t": "Chronic kidney disease alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "Kidney disease can worsen heart failure, but diastolic dysfunction with breathlessness and oedema is heart failure itself."
+    }
+   ],
+   "idea": "Heart failure with preserved ejection fraction is mainly diastolic dysfunction and often results from comorbidities such as obesity, chronic kidney disease or COPD."
+  },
+  {
+   "id": "hf-sba-bnp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Can you trust a low BNP?",
+   "stem": "An 81-year-old man has breathlessness and ankle swelling. Echocardiography suggests heart failure with preserved ejection fraction. His NT-proBNP comes back below the usual diagnostic threshold.",
+   "task": "How should the NT-proBNP result be interpreted?",
+   "options": [
+    {
+     "t": "It does not exclude preserved-EF heart failure",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "It excludes heart failure as the cause",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical thresholds."
+    },
+    {
+     "t": "It shows the BNP came from the atria",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "BNP is produced primarily by ventricular cardiomyocytes."
+    },
+    {
+     "t": "It suggests reduced ejection fraction instead",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "A low BNP is a known limitation in preserved-EF heart failure; reduced EF is systolic dysfunction from cardiac damage."
+    },
+    {
+     "t": "It means his heart failure is already cured",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Heart failure currently has no cure."
+    }
+   ],
+   "idea": "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical diagnostic thresholds."
+  }
+ ]
+}

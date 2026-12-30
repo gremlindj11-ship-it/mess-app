@@ -1,0 +1,314 @@
+{
+ "topic": "Aortic stenosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "as-sba-stress-echo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "No symptoms, or no stairs?",
+   "stem": "A 74-year-old man has severe aortic stenosis on echocardiography. He says he has no symptoms. His wife mentions that over the past year he has given up gardening and now rarely walks to the shops.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Exercise stress echocardiography",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Cardiac catheterisation",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Catheterisation is used in rare cases where Doppler echocardiography measurements disagree."
+    },
+    {
+     "t": "CT of the aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "CT assesses calcification and leaflet and annulus anatomy; it does not unmask symptoms."
+    },
+    {
+     "t": "Routine check-ups only",
+     "role": "do not",
+     "rows": [
+      27,
+      45
+     ],
+     "why": "People with severe aortic stenosis often limit activity to avoid symptoms, so they can be wrongly classed as having none."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      45
+     ],
+     "why": "A chest X-ray is one test for valve disease, but exercise stress echocardiography is recommended to unmask symptoms."
+    }
+   ],
+   "idea": "Severe aortic stenosis can be wrongly classed as asymptomatic when patients limit their activity, so exercise stress echocardiography is recommended to unmask symptoms."
+  },
+  {
+   "id": "as-sba-bicuspid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What stiffens the valve?",
+   "stem": "A 44-year-old man has an ejection systolic murmur. Echocardiography shows calcific aortic stenosis with fixed obstruction at the valve. There is no commissural fusion, and the left ventricular outflow tract is normal.",
+   "task": "What is the most likely underlying valve anatomy or cause?",
+   "options": [
+    {
+     "t": "A bicuspid aortic valve",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "A tricuspid valve with age-related calcification",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "Age-related calcification of a tricuspid valve is typical of older patients; bicuspid valves are much more frequent in younger patients."
+    },
+    {
+     "t": "Rheumatic heart disease",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Rheumatic aortic stenosis is suggested by commissural fusion with a triangular systolic orifice."
+    },
+    {
+     "t": "Congenital stenosis first found in adulthood",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Congenital aortic stenosis is rarely diagnosed in adults; it is usually found in newborns or young children."
+    },
+    {
+     "t": "Dynamic obstruction from hypertrophic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "Dynamic subvalvular obstruction changes during the cardiac cycle; this obstruction is fixed and at the valve."
+    }
+   ],
+   "idea": "In calcific aortic stenosis, a bicuspid valve is much more frequent in younger patients, and a tricuspid valve in older ones."
+  },
+  {
+   "id": "as-sba-tissue-valve",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Open surgery or a catheter?",
+   "stem": "A 52-year-old woman needs surgical replacement of a severely narrowed aortic valve. She works with heavy machinery and does not want to take an anticoagulant for life, so she chooses a bioprosthetic valve over a mechanical one.",
+   "task": "What is the main drawback of the valve she has chosen?",
+   "options": [
+    {
+     "t": "It often calcifies as the years pass",
+     "role": "key",
+     "rows": [
+      56
+     ]
+    },
+    {
+     "t": "It has a high risk of thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      63
+     ],
+     "why": "Thrombosis is the main risk of mechanical valves, which is why they need lifelong anticoagulants."
+    },
+    {
+     "t": "It does not improve survival",
+     "role": "do not",
+     "rows": [
+      56
+     ],
+     "why": "Surgical valve replacement improves both symptoms and survival."
+    },
+    {
+     "t": "It only works as a short-term bridge",
+     "role": "elsewhere",
+     "rows": [
+      66
+     ],
+     "why": "That describes balloon valvuloplasty, after which the native valve can narrow again."
+    },
+    {
+     "t": "It brings on acquired von Willebrand syndrome",
+     "role": "elsewhere",
+     "rows": [
+      73
+     ],
+     "why": "This comes from turbulent flow through the narrowed valve, and is often relieved by replacing it."
+    }
+   ],
+   "idea": "Mechanical valves need lifelong anticoagulants. Bioprosthetic valves often calcify over time, so how long they last is the problem."
+  },
+  {
+   "id": "as-sba-angina",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why is thick muscle a bad bargain?",
+   "stem": "A 73-year-old man has chest tightness on climbing stairs. He has an ejection systolic murmur and severe aortic stenosis on echocardiography. His left ventricular wall measures 16 mm and contracts well. Coronary angiography is normal.",
+   "task": "What best explains his chest pain?",
+   "options": [
+    {
+     "t": "Muscle growth without a matching capillary supply",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Falling contractile function of the left ventricle",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Contraction declines later, once wall stress outstrips the compensation. His ventricle still contracts well."
+    },
+    {
+     "t": "Turbulent flow breaking down von Willebrand factor",
+     "role": "elsewhere",
+     "rows": [
+      73
+     ],
+     "why": "This causes bleeding, not chest pain."
+    },
+    {
+     "t": "Thrombosis on the leaflets of the calcified valve",
+     "role": "elsewhere",
+     "rows": [
+      56
+     ],
+     "why": "Thrombosis is a risk of mechanical valves after replacement, and he still has his own valve."
+    },
+    {
+     "t": "Conduction tissue damaged by the valve",
+     "role": "elsewhere",
+     "rows": [
+      71
+     ],
+     "why": "Conduction problems can follow valve deployment in a transcatheter replacement, which he has not had."
+    }
+   ],
+   "idea": "Pressure overload thickens the left ventricle. The muscle needs more oxygen, but its capillary network does not grow to match."
+  },
+  {
+   "id": "as-sba-statin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Will a statin slow it down?",
+   "stem": "A 68-year-old woman has moderate calcific aortic stenosis and a raised LDL cholesterol. She has read that statins lower cholesterol and asks whether a statin will slow the narrowing of her valve.",
+   "task": "What is the most accurate answer?",
+   "options": [
+    {
+     "t": "No, statins do not slow its progression",
+     "role": "key",
+     "rows": [
+      52
+     ]
+    },
+    {
+     "t": "Yes, if the statin is started early",
+     "role": "elsewhere",
+     "rows": [
+      52
+     ],
+     "why": "Statins do not slow progression even when given at early stages of calcification."
+    },
+    {
+     "t": "Yes, they reverse the valve calcification",
+     "role": "elsewhere",
+     "rows": [
+      51
+     ],
+     "why": "Medicines have not been shown to reverse the calcification process."
+    },
+    {
+     "t": "Only if her lipoprotein (a) is high",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      51
+     ],
+     "why": "Lipoprotein (a) is a risk factor, but no medicine has been shown to slow progression."
+    },
+    {
+     "t": "Only with intensive LDL suppression",
+     "role": "elsewhere",
+     "rows": [
+      52
+     ],
+     "why": "LDL suppression does not slow the progression of aortic valve calcification."
+    }
+   ],
+   "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on."
+  },
+  {
+   "id": "as-sba-dynamic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tight is it?",
+   "stem": "A 34-year-old man has an episode of syncope while playing football. He has a systolic murmur. On echocardiography the aortic cusps are thin and move normally. Continuous-wave Doppler shows an outflow obstruction that varies through the cardiac cycle, with a late peak in the velocity curve in mid-to-late systole.",
+   "task": "What is the most likely cause of the obstruction?",
+   "options": [
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "role": "key",
+     "rows": [
+      50,
+      49
+     ]
+    },
+    {
+     "t": "Calcific aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Calcific aortic stenosis thickens and stiffens the cusps; here they are thin and move normally."
+    },
+    {
+     "t": "Bicuspid aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "A bicuspid valve is a valvular cause; a late-peaking, changing obstruction points to dynamic subvalvular obstruction."
+    },
+    {
+     "t": "Rheumatic aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Rheumatic disease causes calcification along cusp edges with commissural fusion and a triangular orifice."
+    },
+    {
+     "t": "Congenital aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Congenital aortic stenosis is rarely diagnosed in adults and is a valvular obstruction."
+    }
+   ],
+   "idea": "Dynamic subvalvular obstruction, often linked to hypertrophic cardiomyopathy, changes in severity during the cardiac cycle and peaks late in systole; Doppler and outflow-tract anatomy tell valvular from subvalvular obstruction."
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "topic": "Gonorrhoea",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "gon-sba-disseminated",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "If it is not treated",
+   "stem": "A 24-year-old woman has had fever for three days. Pain and swelling began in her right wrist, moved to her left knee and are now in her left ankle. The tendons on the back of her hand are tender when she moves her fingers. She has a few small pustules on her palms and forearms. She has had two new sexual partners in the past two months.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Disseminated gonococcal infection",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Reactive arthritis after chlamydia",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This can follow an STI, but pustules, tenosynovitis and pain moving between joints fit gonococcal spread."
+    },
+    {
+     "t": "Early rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This usually builds up over weeks in matching joints on both sides and does not cause pustules."
+    },
+    {
+     "t": "Staphylococcal septic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This usually affects one very painful joint, without pain that moves or tenosynovitis with pustules."
+    },
+    {
+     "t": "Secondary syphilis with joint pain",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This can cause a rash on the palms, but tenosynovitis with migrating joint swelling fits gonococcal spread."
+    }
+   ],
+   "idea": "Migrating joint pain, tenosynovitis and skin lesions are the pattern of disseminated gonococcal infection."
+  },
+  {
+   "id": "gon-sba-microscopy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 22-year-old woman attends a sexual health clinic because her partner has confirmed gonorrhoea. She has had more vaginal discharge than usual for a week. She has no fever or abdominal pain. Microscopy of a swab from her cervix shows no Gram-negative diplococci. A nucleic acid amplification test (NAAT) has been sent.",
+   "task": "Which interpretation of the microscopy result is correct?",
+   "options": [
+    {
+     "t": "Gonorrhoea is still possible, so the NAAT result is needed",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Gonorrhoea is excluded, so the NAAT can be cancelled",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Microscopy is less sensitive for infection of the cervix, so a negative result cannot exclude gonorrhoea."
+    },
+    {
+     "t": "Gonorrhoea is excluded, as she would have more severe symptoms",
+     "role": "do not",
+     "rows": [
+      3,
+      26
+     ],
+     "why": "Not everyone with gonorrhoea has symptoms, and microscopy can miss infection of the cervix."
+    },
+    {
+     "t": "Gonorrhoea is possible only if the slide is repeated and positive",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "A repeat slide would miss infection of the cervix in the same way. A molecular test can confirm it."
+    },
+    {
+     "t": "Gonorrhoea is unlikely, so the NAAT matters only if discharge persists",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Microscopy can miss infection of the cervix, so the NAAT matters now, whatever happens to her discharge."
+    }
+   ],
+   "idea": "Microscopy is less sensitive for gonorrhoea of the cervix, so a negative slide does not exclude it."
+  },
+  {
+   "id": "gon-sba-sites",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Symptoms depend on where it is",
+   "stem": "A 28-year-old man has no symptoms. A regular male partner has just been diagnosed with gonorrhoea. They have had oral sex and receptive anal sex without condoms, most recently three weeks ago. His first-catch urine nucleic acid amplification test (NAAT) is negative for gonorrhoea and chlamydia. HIV and syphilis blood tests are negative.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Send throat and rectal swabs for NAAT",
+     "role": "key",
+     "rows": [
+      6,
+      20,
+      12
+     ]
+    },
+    {
+     "t": "Reassure him, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      20,
+      3
+     ],
+     "why": "Infection of the throat and rectum is often without symptoms, and a urine test does not sample these sites."
+    },
+    {
+     "t": "Repeat the urine NAAT in two weeks",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "A second urine test would still miss infection of the throat or rectum."
+    },
+    {
+     "t": "Test other sites only if symptoms start",
+     "role": "do not",
+     "rows": [
+      20,
+      9
+     ],
+     "why": "People without symptoms can be tested, and infection at these sites often causes none."
+    },
+    {
+     "t": "Send a urethral swab for microscopy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Microscopy helps in men with symptoms; he has none, and it would not sample the throat or rectum."
+    }
+   ],
+   "idea": "Gonorrhoea outside the genital area often causes no symptoms, and people without symptoms can still be tested."
+  },
+  {
+   "id": "gon-sba-partners",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 24-year-old man has just been treated for gonorrhoea at a sexual health clinic. He has a regular girlfriend, and had sex with someone else two weeks ago. Neither has symptoms. He is embarrassed and says that he cannot face telling them.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Offer to contact both partners without naming him",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Contact both partners and tell them who he is",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "The clinic can contact partners without naming the patient."
+    },
+    {
+     "t": "Contact his girlfriend only, as she is regular",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Both current and recent sexual partners need testing."
+    },
+    {
+     "t": "Wait to see if either partner gets symptoms",
+     "role": "do not",
+     "rows": [
+      3,
+      12
+     ],
+     "why": "Not everyone with gonorrhoea gets symptoms, so partners need testing even if they feel well."
+    },
+    {
+     "t": "Wait for his repeat test before any contact",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "His repeat test checks that his own infection has gone. His partners need testing whatever it shows."
+    }
+   ],
+   "idea": "Current and recent sexual partners need testing. A sexual health clinic can help the patient contact them, or contact them itself, without naming the patient."
+  }
+ ]
+}
