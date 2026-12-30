@@ -1,0 +1,224 @@
+{
+  "topic": "Beclometasone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how beclometasone calms airway inflammation, preventer against reliever, local and systemic side effects, interactions, and why it is not stopped suddenly.",
+  "not_covered": "The gaps list doses, brand differences, the skin cream and how to step treatment up or down.",
+  "idea": "It calms inflamed airways, so attacks are less likely. It is not the inhaler for an attack.",
+  "idea_rows": [
+    4,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It switches off the genes that drive inflammation."
+        },
+        {
+          "row": 4,
+          "short": "The airways get less twitchy."
+        },
+        {
+          "row": 5,
+          "short": "Some reaches the blood: from the lungs, or swallowed from the throat."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "At high doses, more reaches the body than with budesonide."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Asthma. It is a preventer."
+        },
+        {
+          "row": 8,
+          "short": "In an attack they need a different one: the reliever."
+        },
+        {
+          "row": 9,
+          "short": "Some combination inhalers do both jobs, in asthma or COPD."
+        },
+        {
+          "row": 10,
+          "short": "As a nasal spray, for hay fever and other allergies."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Oral thrush, a hoarse voice, a sore throat."
+        },
+        {
+          "row": 13,
+          "short": "Vomiting, weight loss, faint or very tired: think adrenal insufficiency."
+        },
+        {
+          "row": 14,
+          "short": "Steroids can cut ACTH, so the adrenals make less cortisol."
+        },
+        {
+          "row": 16,
+          "short": "In COPD, inhaled steroids make pneumonia more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Rare: anaphylaxis, sudden tight airways, glaucoma or cataracts."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Tuberculosis? It may not suit them."
+        },
+        {
+          "row": 20,
+          "short": "Steroid tablets or nasal sprays, and HIV drugs such as ritonavir, may not mix well with it."
+        },
+        {
+          "row": 18,
+          "short": "Pregnant: they can usually use it. Keeping asthma under control matters for both."
+        }
+      ]
+    },
+    {
+      "h": "What do you tell them?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "They should rinse their mouth and spit after each use."
+        },
+        {
+          "row": 23,
+          "short": "A spacer, or rinsing and spitting, means less gets into the body."
+        },
+        {
+          "row": 21,
+          "short": "They should not stop it suddenly, even if they feel well. Asthma could get worse."
+        },
+        {
+          "row": 15,
+          "short": "Children have their height checked regularly."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Beclometasone inhalers",
+          "url": "https://www.nhs.uk/medicines/beclometasone-inhalers/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Possible anaphylaxis, or severe trouble breathing that the reliever has not helped: call 999."
+        },
+        {
+          "row": 28,
+          "short": "Another serious side effect, not on the 999 list: call NHS 111."
+        },
+        {
+          "row": 27,
+          "short": "Suddenly tight and wheezy after a puff: they should use their reliever."
+        },
+        {
+          "row": 26,
+          "short": "Used too much, with a sore throat or thrush: a pharmacist."
+        },
+        {
+          "row": 24,
+          "short": "Missed it, and the next is nearly due? Skip it. They should never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Preventer, not reliever.",
+    "Rinse, then spit.",
+    "They should not stop it suddenly."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which dose counts as high"
+    },
+    {
+      "t": "When a steroid card is needed"
+    },
+    {
+      "t": "What to do when the reliever doesn't work"
+    }
+  ],
+  "predict": {
+    "q": "Someone keeps getting oral thrush from their beclometasone inhaler. What should they do?",
+    "opts": [
+      "Rinse their mouth and spit after each use",
+      "Stop using it",
+      "Only use it when they feel wheezy"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Thrush is a common side effect. They should rinse with water and spit it out after each use. Stopping suddenly could make their asthma worse.",
+    "rows": [
+      22,
+      11,
+      21
+    ]
+  },
+  "explain": {
+    "q": "What should someone do after each use of a steroid inhaler, and why?",
+    "check": [
+      "Rinse their mouth with water and spit it out",
+      "Thrush is a common side effect"
+    ],
+    "rows": [
+      22,
+      11
+    ]
+  },
+  "remember_rows": [
+    [
+      7,
+      8
+    ],
+    [
+      22
+    ],
+    [
+      21
+    ]
+  ],
+  "trim": true
+}
