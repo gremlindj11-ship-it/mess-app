@@ -1,0 +1,231 @@
+{
+  "topic": "Alendronic acid",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how alendronic acid works, its use in osteoporosis, how it is taken, oesophageal and jaw problems, thigh pain, cautions, interactions and review.",
+  "not_covered": "The gaps list doses, exact timings, kidney function limits and the length of treatment.",
+  "idea": "It kills off the cells that break bone down, so fewer bones break. How they take it matters.",
+  "idea_rows": [
+    3,
+    5,
+    7
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Osteoclasts, the cells that break down bone, die off."
+        },
+        {
+          "row": 5,
+          "short": "With osteoporosis after the menopause, it cuts breaks of the spine, the hip and elsewhere."
+        }
+      ]
+    },
+    {
+      "h": "How do they take it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "On an empty stomach, before any food, other drinks or medicines. Plain tap water only."
+        },
+        {
+          "row": 31,
+          "short": "They should take it sitting or standing, and stay upright for a while after."
+        },
+        {
+          "row": 9,
+          "short": "It should not be taken at bedtime."
+        },
+        {
+          "row": 11,
+          "short": "Other medicines should not go down at the same time. They can stop it working."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "They should stay upright afterwards, so it doesn't irritate the gullet."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16,
+          "short": "New or worse heartburn, or trouble or pain swallowing: they must stop it and get medical advice straight away."
+        },
+        {
+          "row": 17,
+          "short": "A loose tooth, mouth sores or a painful jaw: call a doctor or 111 straight away, and a dentist. It is rare."
+        },
+        {
+          "row": 20,
+          "short": "Rarely, the thigh bone breaks with little or no injury, mostly after long use."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "It can cause ulcers and narrowing of the gullet."
+        },
+        {
+          "row": 23,
+          "short": "It can lower calcium."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "NSAIDs such as ibuprofen make irritation more likely."
+        },
+        {
+          "row": 12,
+          "short": "They should mention antacids, magnesium laxatives and steroids too."
+        },
+        {
+          "row": 26,
+          "short": "It is not recommended in pregnancy."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Contraindicated with a narrow gullet, or if they can't stay upright."
+        },
+        {
+          "row": 25,
+          "short": "Use caution with bad kidneys."
+        }
+      ]
+    },
+    {
+      "h": "What do you watch for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Pain in the thigh, hip or groin should be reported and checked for a cracked femur."
+        },
+        {
+          "row": 22,
+          "short": "A broken femur? The other side should be checked too."
+        },
+        {
+          "row": 18,
+          "short": "They should look after their teeth, with regular dental check-ups."
+        },
+        {
+          "row": 28,
+          "short": "Thinking of stopping? They should speak to a doctor first. Without it, a break is more likely."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "The need for it should be looked at again after long use."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Alendronic acid",
+          "url": "https://www.nhs.uk/medicines/alendronic-acid/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 35,
+          "short": "Muscle cramps, or tingling fingers or mouth, can be low calcium."
+        },
+        {
+          "row": 33,
+          "short": "Taken more than prescribed: a full glass of milk, stay upright, don't make themselves vomit, and contact NHS 111 now."
+        },
+        {
+          "row": 32,
+          "short": "Missed the once-a-week tablet: take it the morning after they remember. They should never take a double dose."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Empty stomach, plain tap water.",
+    "Thigh, hip or groin pain: think of a cracked femur.",
+    "They should have regular dental check-ups."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to stay upright after taking it"
+    },
+    {
+      "t": "When to take a break from treatment"
+    },
+    {
+      "t": "How low kidney function can be before it is avoided"
+    }
+  ],
+  "predict": {
+    "q": "Someone takes alendronic acid with breakfast and a coffee. What would you change?",
+    "opts": [
+      "Nothing, food protects the stomach",
+      "Move it to bedtime",
+      "Before any food, with plain tap water"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "It should be taken on an empty stomach, before food, any other drink or medicine, with plain tap water. It should not be taken at bedtime.",
+    "rows": [
+      7,
+      9
+    ]
+  },
+  "explain": {
+    "q": "How should someone take alendronic acid?",
+    "check": [
+      "On an empty stomach, before food, other drinks and medicines",
+      "With plain tap water",
+      "Not at bedtime"
+    ],
+    "rows": [
+      7,
+      9
+    ]
+  },
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      21
+    ],
+    [
+      18
+    ]
+  ],
+  "trim": true
+}
