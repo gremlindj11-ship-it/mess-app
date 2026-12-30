@@ -2,20 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 25. **Agreed by two: 18.**
+- Statements written: 29. Checked by at least one checker: 27. **Agreed by two: 20.**
 - Checklist items: 31. **With an agreed statement: 17.** Partly: 6. Written but not agreed: 5. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-underactive-thyroid-hypothyroidism | 15 | 13 |
 | pmc6367787 | 2 | 2 |
-| pmc8528480 | 2 | 1 |
+| pmc8528480 | 2 | 2 |
 | pmc8006441 | 1 | 0 |
 | pmc5680379 | 2 | 1 |
 | pmc13871086 | 2 | 1 |
 | pmc8600254 | 1 | 0 |
 | pmc11508259 | 3 | 0 |
-| nhs-levothyroxine | 1 | 0 |
+| nhs-levothyroxine | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

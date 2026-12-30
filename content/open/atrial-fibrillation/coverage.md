@@ -2,22 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 37. **Agreed by two: 22.**
-- Checklist items: 46. **With an agreed statement: 7.** Partly: 20. Written but not agreed: 10. Nothing found in the sources: 9.
+- Statements written: 40. Checked by at least one checker: 39. **Agreed by two: 27.**
+- Checklist items: 46. **With an agreed statement: 10.** Partly: 20. Written but not agreed: 7. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-atrial-fibrillation | 17 | 13 |
+| nhs-atrial-fibrillation | 17 | 15 |
 | pmc8744894 | 4 | 4 |
-| pmc11666470 | 5 | 1 |
+| pmc11666470 | 5 | 2 |
 | pmc8878614 | 1 | 1 |
 | pmc7218776 | 1 | 1 |
 | pmc9225082 | 2 | 0 |
 | pmc8348761 | 4 | 1 |
-| pmc6883419 | 1 | 0 |
+| pmc6883419 | 1 | 1 |
 | pmc12633848 | 3 | 1 |
 | pmc10188272 | 1 | 0 |
-| pmc9119814 | 1 | 0 |
+| pmc9119814 | 1 | 1 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Pathophysiology | Origin of abnormal atrial electrical activity | partly | 12, 17, 18, 19, 22 |
 | 10 | Pathophysiology | Effects on atrial contraction and ventricular filling | nothing found |  |
 | 11 | Pathophysiology | Formation of atrial thrombus | nothing found |  |
-| 12 | Presentation | Palpitations and fatigue | written, not agreed | 3, 25, 26 |
-| 13 | Presentation | Breathlessness dizziness and chest symptoms | written, not agreed | 3, 25, 26 |
+| 12 | Presentation | Palpitations and fatigue | agreed | 3, 25, 26 |
+| 13 | Presentation | Breathlessness dizziness and chest symptoms | agreed | 3, 25, 26 |
 | 14 | Presentation | Presentation without symptoms | agreed | 4 |
 | 15 | Assessment | Confirming the rhythm with ECG | partly | 6, 7 |
 | 16 | Assessment | Monitoring when episodes are intermittent | nothing found |  |
@@ -61,7 +61,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Elsewhere in the world | Atrial fibrillation in Chagas heart disease in endemic settings | partly | 24 |
 | 39 | Must know | Anticoagulation before cardioversion | written, not agreed | 27, 28 |
 | 40 | Must know | What to do when someone is unstable | agreed | 29, 36 |
-| 41 | Must know | Who is offered an anticoagulant | written, not agreed | 30, 31, 32, 41 |
+| 41 | Must know | Who is offered an anticoagulant | agreed | 30, 31, 32, 41 |
 | 42 | Audit | What the ECG shows | agreed | 33, 37 |
 | 43 | Audit | Rate control | written, not agreed | 34, 35 |
 | 44 | Definition | The patterns are about rhythm and not symptoms | written, not agreed | 38 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 38.**
+- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 39.**
 - Checklist items: 27. **With an agreed statement: 16.** Partly: 4. Written but not agreed: 3. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-depression-in-adults-causes | 1 | 1 |
 | nhs-depression-in-adults-symptoms | 7 | 7 |
 | nhs-depression-in-adults-treatment | 9 | 5 |
-| pmc8395812 | 12 | 10 |
+| pmc8395812 | 12 | 11 |
 | pmc12028769 | 3 | 3 |
 | pmc13186301 | 5 | 4 |
 | pmc8036742 | 3 | 1 |

@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 45. Checked by at least one checker: 42. **Agreed by two: 37.**
+- Statements written: 45. Checked by at least one checker: 44. **Agreed by two: 39.**
 - Checklist items: 19. **With an agreed statement: 17.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-giant-cell-arteritis | 15 | 15 |
 | pmc9927059 | 15 | 13 |
-| pmc9792614 | 9 | 5 |
+| pmc9792614 | 9 | 7 |
 | pmc9435397 | 1 | 1 |
 | pmc11349539 | 2 | 1 |
 | pmc12009003 | 1 | 0 |
