@@ -2,7 +2,7 @@
 
 const THEMES = {
   // 22 Dec 2026: the default look takes The Royal Mess's colours (warm paper, night indigo, lamp amber). It was cold grey and navy.
-  clean: { name: 'Ward chart', c: ['#F6EEDD','#FFFAF0','#E9DCC3','#2A2040','#66586F','#2B2152','#FFF6E2','#FFD76A','#FFCDB0','#7A1405'] },
+  clean: { name: 'Ward chart', c: ['#F7F0E1','#FFFFFF','#EDE6D8','#2A2040','#66586F','#2B2152','#FFF6E2','#FFD76A','#FFCDB0','#7A1405'] },
   mud: { name: 'Mud green', c: ['#2E3322','#3A4029','#4E5538','#F0F0E4','#C4C7AE','#D8DE9B','#23270F','#474D30','#E8B98C','#2B1705'] },
   midnight: { name: 'Midnight', c: ['#0C1512','#14221C','#26372F','#E9F2ED','#A9BDB3','#6EEDBB','#07241A','#17352A','#FFB596','#2A1109'] },
   wake: { name: 'Bright green', c: ['#C8F560','#B3E549','#94C938','#10240A','#35531F','#0F5B2A','#FFFFFF','#A6DB3F','#10240A','#C8F560'] },

@@ -11,7 +11,7 @@ let SAMPLE = false;
  try { SAMPLE = localStorage.getItem('mso.sample') === '1'; } catch (e) {}
 let KEY = SAMPLE ? SAMPLE_KEY : REAL_KEY;
 const FRESH = () => ({
-  v: 1, setupDone: false, pet: { on: false, kind: null }, toured: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
+  v: 1, setupDone: false, pet: { on: false, kind: null, fits: 1 }, toured: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
   tasks: [], day: [], scores: [], other: [], history: [], missed: [],
   folders: [], cases: [], layout: LAYOUTS.clerking.sections, memory: [], reports: [],
   pins: {}, opens: {}, cStyle: 'Kind', instructions: '', ai: 'none',
@@ -26,10 +26,12 @@ function damagedKeep(raw) { try { if (!localStorage.getItem(KEY + '.damaged')) l
 // adds one to v above: MOVES[1] takes a version 1 save to version 2, and so on. A save from before 21 Dec 2026 has no number and counts as 1.
 const MOVES = {};
 function upToDate(o, now = FRESH().v) { let v = Number.isInteger(o.v) && o.v > 0 ? o.v : 1; for (; v < now; v++) if (MOVES[v]) o = MOVES[v](o) || o; return { ...o, v: Math.max(v, now) }; }
-const allWays = (o) => ({ ...o, sections: o.sections && typeof o.sections === 'object' && !Array.isArray(o.sections) ? o.sections : {} }); // a save with no list of its own had every way to practise on
+// Two of each buddy's three outfits are found (pets.js) since 30 Dec 2026. A save from before that with a buddy in it keeps them all; `fits` says it was looked at.
+const petFits = (p) => !p || typeof p !== 'object' || Array.isArray(p) || p.fits ? p : { ...p, fits: 1, ...(p.kind ? { hats: [...new Set([...(Array.isArray(p.hats) ? p.hats : []), 'own2', 'own3'])] } : {}) };
+const allWays = (o) => ({ ...o, ...(o.pet ? { pet: petFits(o.pet) } : {}), sections: o.sections && typeof o.sections === 'object' && !Array.isArray(o.sections) ? o.sections : {} }); // a save with no list of its own had every way to practise on
 const damagedGet = () => { try { return localStorage.getItem(KEY + '.damaged') || ''; } catch (e) { return ''; } };
 { let raw = ''; try { raw = localStorage.getItem(KEY) || ''; } catch (e) { }
-  if (raw) { try { const o = JSON.parse(raw); if (o && typeof o === 'object' && !Array.isArray(o)) db = { ...db, ...allWays(upToDate(o)) }; else damagedKeep(raw); } catch (e) { damagedKeep(raw); } } }
+  if (raw) { try { const o = JSON.parse(raw); if (o && typeof o === 'object' && !Array.isArray(o)) db = { ...db, ...allWays(upToDate(o)) }; else damagedKeep(raw); } catch (e) { damagedKeep(raw); } } tabSeen(raw); }
 // Sample data saved before 28 Nov carried built-in clinical flashcards with no checked source; drop them.
 if (SAMPLE && Array.isArray(db.cards)) db.cards = db.cards.filter(c => !(c && /^(ks\d+|ka[12]|ke1)$/.test(c.id)));
 // The reference ranges box was removed on 30 Nov (it came from a revision site); forget it if it was left open.
@@ -44,8 +46,8 @@ const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'Questions',
 let SAVE_BAD = '';
 const storeOff = () => { try { if (localStorage.length) return false; localStorage.setItem('mso.try', '1'); localStorage.removeItem('mso.try'); return false; } catch (e) { return true; } };
 const save = () => {
-  const t = JSON.stringify(db); let ok = true;
-  try { localStorage.setItem(KEY, t); } catch (e) { try { localStorage.removeItem(KEY + '.before'); localStorage.setItem(KEY, t); } catch (e2) { ok = false; } }
+  let ok = true;
+  try { tabWrite(); } catch (e) { try { localStorage.removeItem(KEY + '.before'); tabWrite(); } catch (e2) { ok = false; } }
   const was = SAVE_BAD; SAVE_BAD = ok ? '' : storeOff() ? 'off' : 'full'; if (SAVE_BAD !== was && typeof saveBar === 'function') saveBar(was);
 };
 const getKey = () => { try { return localStorage.getItem(SECRET + '.' + db.ai) || (db.ai === 'groq' || db.ai === 'claude' ? localStorage.getItem(SECRET) : '') || ''; } catch (e) { return ''; } };
@@ -72,8 +74,10 @@ async function wipeAll() {
   return cleared || deleted; // false: the decks and Anki match saved in this browser may still be there
 }
 const idb = () => new Promise((ok, no) => { const r = indexedDB.open('mess', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onerror = () => no(r.error); });
-async function libSave() { try { const d = await idb(); d.transaction('kv', 'readwrite').objectStore('kv').put(LIB.cards, 'lib'); } catch (e) {} }
-async function libLoad() { try { const d = await idb(), q = d.transaction('kv').objectStore('kv').get('lib'); q.onsuccess = () => { if (Array.isArray(q.result)) { LIB.cards = q.result; render(); } }; } catch (e) {} }
+// The decks, the same way: a card another tab brought in since this one last looked stays, one it cleared goes.
+const libK = (c) => c.f + '\u0001' + c.b; let LIB_WAS = new Set();
+async function libSave() { try { const d = await idb(), s = d.transaction('kv', 'readwrite').objectStore('kv'), q = s.get('lib'); await new Promise((ok, no) => { q.onsuccess = () => { const there = L0(q.result), T = new Set(there.map(libK)), mine = new Set(LIB.cards.map(libK)); LIB.cards = [...LIB.cards.filter(c => T.has(libK(c)) || !LIB_WAS.has(libK(c))), ...there.filter(c => !mine.has(libK(c)) && !LIB_WAS.has(libK(c)))]; const w = s.put(LIB.cards, 'lib'); w.onsuccess = () => { LIB_WAS = new Set(LIB.cards.map(libK)); ok(); }; w.onerror = no; }; q.onerror = no; }); } catch (e) {} }
+async function libLoad() { try { const d = await idb(), q = d.transaction('kv').objectStore('kv').get('lib'); q.onsuccess = () => { if (Array.isArray(q.result)) { LIB.cards = q.result; LIB_WAS = new Set(LIB.cards.map(libK)); render(); } }; } catch (e) {} }
 function sampleDB() {
   const d = Object.assign(FRESH(), { startDone: true, openedTopic: true, sections: {} }), now = new Date(), day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10), k = todayKey(), has = (n) => TOPICS.has(n);
   let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
@@ -108,4 +112,4 @@ function sampleDB() {
   return d;
 }
 function sampleOn() { try { localStorage.setItem('mso.sample', '1'); } catch (e) {} SAMPLE = true; KEY = SAMPLE_KEY; db = sampleDB(); syncMyTopics(db.myTopics); save(); theme(); ui.page = 'Today'; window.scrollTo(0, 0); render(); }
-function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { const raw = localStorage.getItem(KEY); if (raw) db = { ...db, ...allWays(upToDate(JSON.parse(raw))) }; } catch (e) {} if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges')); syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }
+function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { const raw = localStorage.getItem(KEY); tabSeen(raw); if (raw) db = { ...db, ...allWays(upToDate(JSON.parse(raw))) }; } catch (e) {} if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges')); syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }

@@ -203,6 +203,8 @@ const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelector
 addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/locker.js'; document.head.append(s); });
 // Matching with the student's own Anki (ankimatch.js) is not needed to open Mess, so it comes in just after. Everything that calls it copes without it.
 addEventListener('load', () => loadScript('js/ankimatch.js', () => typeof ankixBox === 'function').then(() => { if (/^(Practice|Topics)$/.test(ui.page)) render(); }, () => {}));
+// So does the "Message Sofia" form (mailpanel.js): until it is in, an email link is a plain email link.
+addEventListener('load', () => loadScript('js/mailpanel.js', () => false).catch(() => {}));
 // So do the weekly counts, off until the student says yes (uses.js).
 addEventListener('load', () => loadScript('js/uses.js', () => typeof useRow === 'function').then(() => { if (/^(Today|Profile)$/.test(ui.page)) render(); }, () => {}));
 // So does the "Clear" or "Got lost" tap at the end of a story (felt.js).

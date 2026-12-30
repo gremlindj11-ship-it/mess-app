@@ -30,7 +30,7 @@ const TB = {
   home: ['Toolbox', () => {
     const pins = LINKS.filter(l => db.pins[l.name]), links = db.pages.Links !== false;
     return (typeof adTools === 'function' ? adTools() : '') + (pins.length ? `<div class="tbpins" aria-label="Pinned links">${pins.map(l => `<a class="tbpin" ${tbLink(l)}>${esc(l.name)} <span aria-hidden="true">↗</span></a>`).join('')}</div>` : '')
-      + tbUl([db.pages.Tools !== false && tbRow('calc', 'Calculators', '', CALCS.length, 'toolbox', 'calc'), links && tbRow('links', 'Links', 'Good sites elsewhere', LINKS.length, 'toolbox', 'links'), tbRow('files', 'Bring your work in', 'Notes, slides, flashcards', '', 'lecopen'), tbRow('ask', 'Help', inClaude() ? 'A short tour' : 'The guide, a tour, or message Sofia', '', 'toolbox', 'help')]) + tbCandle();
+      + tbUl([db.pages.Tools !== false && tbRow('calc', 'Calculators', '', CALCS.length, 'toolbox', 'calc'), links && tbRow('links', 'Links', 'Good sites elsewhere', LINKS.length, 'toolbox', 'links'), typeof npOn === 'function' && tbRow('pen', 'Your notes', 'Write one, or find one', '', 'npall'), tbRow('files', 'Bring your work in', 'Notes, slides, flashcards', '', 'lecopen'), tbRow('ask', 'Help', inClaude() ? 'A short tour' : 'The guide, a tour, or message Sofia', '', 'toolbox', 'help')]) + tbCandle();
   }],
   calc: ['Calculators', () => {
     const q = (ui.calcQ || '').trim().toLowerCase(), open = (db.wins || []).map(w => w.id), cats = [...new Set(CALCS.map(c => c.cat))].map(cat => [cat, CALCS.filter(c => c.cat === cat && (c.name + ' ' + cat).toLowerCase().includes(q))]).filter(x => x[1].length);
@@ -48,7 +48,7 @@ const TB = {
     db.pages.Topics !== false && tbRow('book', 'Topics', 'Now Learn', '', 'go', 'Topics'), db.pages.Practice !== false && tbRow('ask', 'Practice', 'Now Practise', '', 'go', 'Practice'),
     db.pages.Gaps !== false && tbRow('wax', 'Stats', 'In Practise, as How it’s going', '', 'go', 'Gaps'), gameList().length && tbRow('door', 'Games', 'In Practise', '', 'go', 'Games'),
     db.pages.Links !== false && tbRow('links', 'Links', 'In the Toolbox', '', 'toolbox', 'links'), db.pages.Tools !== false && tbRow('calc', 'Calculators', 'In the Toolbox', '', 'toolbox', 'calc'), petOn() && tbRow('candle', 'Focus candle', 'In the Toolbox', '', 'toolbox', 'home'),
-    tbRow('files', 'Bring your work in', 'In the Toolbox, or + on Learn', '', 'toolbox', 'home'), tbRow('me', 'Me and Backup', 'Now You, at the top right', '', 'go', 'Profile')])}`],
+    typeof npOn === 'function' && tbRow('pen', 'Your notes', 'Write one, or find one', '', 'npall'), tbRow('files', 'Bring your work in', 'In the Toolbox, or + on Learn', '', 'toolbox', 'home'), tbRow('me', 'Me and Backup', 'Now You, at the top right', '', 'go', 'Profile')])}`],
   why: ['Why is this here?', () => typeof adWhy === 'function' ? adWhy() : '', ''], // the small mark on what Mess moved (adapt.js)
   yours: ['Make it yours', () => `${typeof adYours === 'function' ? adYours() : ''}<h3>Ways to practise</h3>${typeof waySheet === 'function' ? waySheet() : ''}<h3>How Mess looks</h3>${tbUl([
     tbRow('home', 'Arrange Home', '', '', 'tbhome'), db.pages.Placement !== false && tbRow('pen', 'Open Mess on a quick note', 'On the days you pick', noteDays().length ? noteDays().length + (noteDays().length === 1 ? ' day' : ' days') : 'Off', 'tbnote'), tbRow('look', 'Colours', '', db.theme === 'custom' ? 'Your own mix' : (THEMES[db.theme] || THEMES.clean).name, 'goto', 'Profile/look'), tbRow('pet', 'Your buddy', '', petOn() ? petName() : 'Off', 'goto', 'Profile/pet'),

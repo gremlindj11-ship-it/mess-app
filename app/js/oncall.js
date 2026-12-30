@@ -95,7 +95,7 @@ function ocToWard() {
 // ---------- the four screens
 function ocStart() {
   const p = ocPrefs(), all = ocTopics(), size = OC_SIZES.find(s => s[0] === p.size), have = p.topics.flatMap(n => itemsOf(n).qs).length, beds = Math.min(size[2], have);
-  return `<div class="oc ocstart"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">On call</h1><p class="m" style="margin:0 0 14px">A short shift on a ward. Each bed is one decision. No score and no clock.</p>
+  return `<div class="oc ocstart"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">On call</h1><p class="m" style="margin:0 0 14px">A short shift on a ward. Each bed is one decision. No score and no clock.</p>
 <h3 class="lh" id="ocsizeh">Shift</h3><div class="row occhips" role="group" aria-labelledby="ocsizeh">${OC_SIZES.map(([k, l, , d]) => `<button class="btn sm ocsize" data-a="ocsize" data-v="${k}" aria-pressed="${p.size === k}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
 <div class="row" style="margin-top:14px"><button class="btn pri" data-a="ocgo">Start the shift</button></div>
 ${OC_PIC}${ocFixes()}
@@ -107,7 +107,7 @@ const ocTitle = (b, i) => b.call ? 'Phone · Ward 7' : `Bed ${i + 1}${b.name ? '
 function ocWard() {
   const O = ui.oc, pts = ocPts(O), left = pts.filter(b => b.state !== 'done').length, name = OC_SIZES.find(s => s[0] === O.size)[1];
   const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="40" height="24" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}${b.log.length ? `<span class="tag">${esc(b.q.n)}</span>` : ''}<span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
-  return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
+  return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
 ${ocPet(O.rang >= 0 ? 'ask' : 'idle', O.rang >= 0 ? ocLine('bell', O.rang + 1) : ocLine('start'))}
 ${O.ring ? `<div class="card ocring" id="ocring" role="status"><p style="margin:0 0 8px"><b>The phone.</b> Ward 7 would like a second opinion.</p><div class="row" style="gap:8px"><button class="btn sm pri" data-a="ocanswer">Answer it</button><button class="btn sm" data-a="ocletring">Let it ring</button></div></div>` : ''}
 ${OC_PIC}
@@ -117,7 +117,7 @@ ${OC_PIC}
 function ocBedHTML() {
   const O = ui.oc, b = O.beds[O.cur], x = b.q, ans = O.pick !== null, hide = x.first && !O.shown && !ans, k = stepOf(x.n, x.step);
   const more = ans && k >= 0 ? `<details class="dd ddinline ocmore"><summary class="tlink">Learn more about this</summary><p class="s m" style="margin:8px 0">${esc(x.n)} › ${esc(x.step)}</p>${stepBodyHTML(x.n, k)}</details>` : '';
-  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
+  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
 <div class="occard" id="occard">${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
 ${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${qxWords(x)}${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
 ${more}${ans ? `<div class="row" style="margin-top:12px"><button class="btn pri" data-a="ocback">Back to the ward</button></div>` : `<div class="row" style="margin-top:12px"><button class="btn sm" data-a="ocback">Back to the ward</button></div>`}</div>`;
@@ -126,7 +126,7 @@ function ocHandover() {
   const O = ui.oc, seen = ocPts(O).filter(b => b.log.length), calls = O.beds.filter(b => b.call && b.log.length).length, dec = O.beds.reduce((a, b) => a + b.log.length, 0), miss = O.beds.filter(b => b.log.some(l => !l.ok)), unseen = ocPts(O).length - seen.length;
   const pool = O.topics.flatMap(n => itemsOf(n).qs), notMet = pool.filter(q => !(itemLog()[itemKey(q.n, q.id)] || []).length).length;
   const recap = [...new Map(miss.map(b => [b.q.n + '|' + b.q.step, b.q])).values()].filter(q => stepOf(q.n, q.step) >= 0);
-  return `<div class="oc ochand"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">Handover</h1>
+  return `<div class="oc ochand"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">Handover</h1>
 ${ocPet('cheer', ocLine('done'))}
 <p id="ocsum" style="margin:0 0 6px">${seen.length || calls ? `${seen.length ? `You followed ${plural(seen.length, 'patient', 'patients')}${calls ? ' and took a call from Ward 7:' : ' through'}` : 'You took a call from Ward 7:'} ${plural(dec, 'decision', 'decisions')}.${miss.length ? ' ' + miss.length + ' worth a recap.' : ''}` : 'Nobody was seen on this shift.'}</p>
 <p class="s m" style="margin:0 0 12px">${unseen ? plural(unseen, 'patient', 'patients') + ' not seen: they will be on a later shift. ' : ''}Not met yet: ${notMet} of ${pool.length}.</p>

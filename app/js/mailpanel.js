@@ -105,7 +105,7 @@ textarea.mailin{min-height:120px;resize:vertical}
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
     if (open(a)) e.preventDefault();
   });
-  document.addEventListener('keydown', (e) => {
+  window.addEventListener('keydown', (e) => { // on the window, so it hears Escape before any sheet under it, whichever loaded first
     const o = $('mailov'); if (!o) return;
     if (e.key === 'Escape') { e.stopImmediatePropagation(); wantShut(); return; }
     if (e.key === 'Tab') { const f = [...o.querySelectorAll('textarea, input:not([tabindex="-1"]), button, a[href]')], first = f[0], last = f[f.length - 1], inside = f.includes(document.activeElement);

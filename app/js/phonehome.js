@@ -27,7 +27,7 @@ function phRows(low) {
   carry.slice(phMain() ? 0 : 1).filter(x => x.v !== 'Practice/Flashcards').forEach(x => rows.push(row(x.ic || 'play', x.t, x.sub, x.a, x.v)));
   const due = petDue().length; if (due && !on.cards && !(carry[0] && carry[0].v === 'Practice/Flashcards')) rows.push(row('cards', phCards(due) + ' due', '', 'goto', 'Practice/Flashcards'));
   // Someone who picked the bar or the timeline for their day keeps it, under Today; everyone else gets rows.
-  const day = on.day && !db.dayView ? db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).sort((a, b) => a.start - b.start) : [], ev = (d) => row('time', d.label, d.where || '', 'dayopen', d.i, `<time>${hhmm(d.start)}</time>`);
+  const day = on.day && !phStrip() ? db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).sort((a, b) => a.start - b.start) : [], ev = (d) => row('time', d.label, d.where || '', 'dayopen', d.i, `<time>${hhmm(d.start)}</time>`);
   day.filter(d => d.end > nm).forEach(d => rows.push(ev(d)));
   const tasks = on.plan ? db.tasks.map((t, i) => [t, i]).filter(([t]) => !taskLater(t)) : [];
   tasks.filter(([t]) => !t.done).forEach(([t, i]) => rows.push(`<li>${taskRow(t, i)}</li>`));
@@ -36,6 +36,16 @@ function phRows(low) {
   day.filter(d => d.end <= nm).forEach(d => rows.push(ev(d).replace('class="phr"', 'class="phr phpast"')));
   tasks.filter(([t]) => t.done).forEach(([t, i]) => rows.push(`<li>${taskRow(t, i)}</li>`));
   return { rows, left, done: tasks.some(([t]) => t.done) };
+}
+// A reminder on a phone: one line under Today, one thing to press and a way to send it off (30 Dec 2026, Sofia: "Home so messy still not easy to read and scroll on my phone").
+const phNudge = (say, a, label, off, offV = '', offSay = 'Later') => `<div class="nudge phnudge" role="note"><span>${say}</span><button class="btn sm" data-a="${a}">${label}</button><button class="ib" data-a="${off}" data-v="${offV}" aria-label="${offSay}" title="${offSay}">×</button></div>`;
+// The strip of hours earns its room from three things on; with fewer, they are rows in Today.
+const phStrip = () => !!(db.todayOn.day && db.dayView && db.day.map((d, i) => normDay(d, i)).filter(d => d.date === todayKey()).length > 2);
+// The boxes added to Home, folded into one row that opens them all (the sheet below). What it says is what is in there.
+let PH_SIDE = '';
+function phBoxes(side) {
+  PH_SIDE = side; const k = [...side.matchAll(/data-a="secoff" data-v="(\w+)"/g)].map(m => TILE_NAME[m[1]] || m[1]); if (!k.length) return '';
+  return `<section class="phmoreon" aria-label="More on Home"><button class="phr" data-a="phadd" data-v="more">${phIc('cards')}<span>More on Home<small>${esc(k.length > 3 ? k.slice(0, 2).join(', ') + ' and ' + (k.length - 2) + ' more' : k.join(', '))}</small></span>${phIc('go', 'phgoes')}</button></section>`;
 }
 const phMain = () => typeof adMain === 'function' ? adMain() : ''; // where they usually start, once they asked Home to do that (adapt.js); what to carry on with is then a row
 function phCarry() {
@@ -51,11 +61,11 @@ function phoneHome({ low, edays, side, games }) {
   const hi = (hr < 5 ? 'Still up' : hr < 12 ? 'Morning' : hr < 18 ? 'Afternoon' : 'Evening') + (nm ? ', ' + esc(nm) : '') + (hr < 5 ? '?' : '.');
   const pet = petOn(), asleep = pet && (ui.petTucked || ui.petAway), say = petHome(), T = phRows(low), rows = T.rows, all = ui.phAll;
   const lists = on.day || on.plan || rows.length, more = rows.length - 3;
-  const list = lists ? `<section class="phtoday" aria-label="Today"><div class="phh"><h2>Today</h2></div><div class="phtype"><label class="phsr" for="phin">Add to today: a time makes it an event, anything else is a task</label><input id="phin" type="text" autocomplete="off" enterkeyhint="done" placeholder="3pm teaching, or a task" data-enter="phtype"><button class="phi" data-a="phtype" aria-label="Add">${phIc('plus')}</button></div><p class="phsr" id="phsaid" role="status">${esc(ui.phSaid || '')}</p>${rows.length ? `<ul class="phl">${(all ? rows : rows.slice(0, 3)).join('')}</ul>` : ''}${more > 0 ? `<button class="phmore" data-a="phmore" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${more} more ▾`}</button>` : ''}${T.done && (all || more < 1) ? '<button class="phmore" data-a="taskclear">Clear done tasks</button>' : ''}<button class="phmore" data-a="phadd" data-v="fix">Got something wrong?</button></section>` : '';
-  const pinned = first && db.firstPick && firstStory(), start = first ? startHere(!pinned) : startHere(); // what they pinned on the first opening's board is the one main thing
+  const list = lists ? `<section class="phtoday" aria-label="Today"><div class="phh"><h2>Today</h2></div><div class="phtype"><label class="phsr" for="phin">Add to today: a time makes it an event, anything else is a task</label><input id="phin" type="text" autocomplete="off" enterkeyhint="done" placeholder="3pm teaching, or a task" data-enter="phtype"><button class="phi" data-a="phtype" aria-label="Add">${phIc('plus')}</button></div><p class="phsr" id="phsaid" role="status">${esc(ui.phSaid || '')}</p>${rows.length ? `<ul class="phl">${(all ? rows : rows.slice(0, 3)).join('')}</ul>` : ''}${more > 0 ? `<button class="phmore" data-a="phmore" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${more} more ▾`}</button>` : ''}${T.done && (all || more < 1) ? '<button class="phmore" data-a="taskclear">Clear done tasks</button>' : ''}<button class="phmore phfix" data-a="phadd" data-v="fix">Got something wrong?</button></section>` : '';
+  const pinned = first && db.firstPick && firstStory(), start = first ? startHere(!pinned) : startHere(), lost = typeof damagedGet === 'function' && !!damagedGet(); /* work that could not be read is said first */ // what they pinned on the first opening's board is the one main thing
   return `<div class="phtop"><p>${now.toLocaleDateString('en-GB', { weekday: 'short' })} ${now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}${edays > 0 ? ` · ${edays} ${edays === 1 ? 'day' : 'days'} to exams` : examToday() ? ' · Exam day' : ''} <span class="wiptag wipoff" id="phoff"${navigator.onLine === false ? '' : ' hidden'}>Offline</span></p><button class="phi" data-a="todayedit" aria-label="Make it yours: arrange Home">${phIc('tune')}</button></div>
 <div class="phhi">${pet ? `<button data-a="ask" aria-label="${petAskLabel(asleep)}">${petImg(db.pet.kind, asleep ? 'sleep' : 'hello', 1)}</button>` : ''}<div><h1><span class="hl" id="hhead">${hi}</span></h1>${say || first ? '' : `<p>${phLine(T.left)}</p>`}</div>${pet ? `<button class="phi phwax" data-a="petfocus" aria-label="Light a candle: the focus timer" title="Focus timer">${phIc('wax')}</button>` : ''}</div>
-${say}${first ? `${pinned ? phCarry() : ''}${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phCarry()}${typeof adHome === 'function' ? adHome() : ''}${keepNudge()}${rows.length ? list + start : start + list}${on.day && db.dayView ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${side ? `<aside class="phside">${side}</aside>` : ''}`}`;
+${say}${first ? `${pinned ? phCarry() : ''}${keepNudge()}${start}<p class="s m dayone">More shows up here as you use Mess: what to carry on with, what's due, your plan.</p>` : `${phCarry()}${typeof adHome === 'function' ? adHome() : ''}${lost ? keepNudge() : ''}${rows.length ? list + start : start + list}${lost || start ? '' : keepNudge()}${phStrip() ? `<section aria-label="Your day" class="tsec phday"><h2>Your day</h2>${dayBar()}</section>` : ''}${games}${phBoxes(side)}`}`;
 }
 
 // Typed straight into Today: "3pm teaching for 2 hours" is an event, "read chapter 3" a task. Only something that reads as a time of day
@@ -69,14 +79,15 @@ function phParse(raw) {
 let PH_SHEET = '', PH_KEY = '', PH_FROM = null;
 const PH_FORM = {
   fix: ['Got something wrong?', () => fixForm()],
-  day: ['On today', () => dayBox()]
+  day: ['On today', () => dayBox()],
+  more: ['More on Home', () => `<div class="phside">${PH_SIDE}</div>`]
 };
 function phShut(back) { const b = document.getElementById('phsheet'); PH_SHEET = PH_KEY = ''; ui.dayOpen = null; if (!b) return; b.remove(); const t = back !== false && PH_FROM && [...document.querySelectorAll(`#app [data-a="${PH_FROM[0]}"]`)].find(x => (x.dataset.v || '') === PH_FROM[1]); if (t) t.focus({ preventScroll: true }); }
 function phPaint() {
   if (!phHome()) { if (document.getElementById('phsheet')) phShut(false); PH_SHEET = ''; return; }
   if (ui.dayOpen !== undefined && ui.dayOpen !== null && db.day[ui.dayOpen]) PH_SHEET = 'day'; else if (PH_SHEET === 'day') return phShut();
-  if (!PH_SHEET) return;
-  let b = document.getElementById('phsheet'); const key = PH_SHEET + '|' + (PH_SHEET === 'fix' ? ui.fixFrom || 'q' : ui.dayOpen), [h, body] = PH_FORM[PH_SHEET];
+  if (PH_SHEET === 'more' && !PH_SIDE) return phShut(); if (!PH_SHEET) return;
+  let b = document.getElementById('phsheet'); const key = PH_SHEET + '|' + (PH_SHEET === 'more' ? PH_SIDE : PH_SHEET === 'fix' ? ui.fixFrom || 'q' : ui.dayOpen), [h, body] = PH_FORM[PH_SHEET];
   if (b && key === PH_KEY) { // the same form after a redraw: nothing typed is touched, but an end time Mess moved is shown
     if (PH_SHEET === 'day') { const t = document.createElement('template'); t.innerHTML = body(); t.content.querySelectorAll('[data-dayf]').forEach(n => { const m = document.getElementById(n.id); if (m && m !== document.activeElement) m.value = n.value; }); } return;
   }
@@ -84,7 +95,7 @@ function phPaint() {
   if (!b) { b = document.createElement('div'); b.id = 'phsheet'; b.className = 'overlay'; b.addEventListener('click', (e) => { if (e.target === b) phShut(); }); document.body.append(b); }
   b.innerHTML = `<div class="mbox phsheet" role="dialog" aria-modal="true" aria-labelledby="phsh"><div class="ihead"><h2 id="phsh" tabindex="-1">${h}</h2><button class="ib" data-a="phshut" aria-label="Close">×</button></div>${body()}</div>`;
   kept.forEach(([id, v]) => { const n = document.getElementById(id); if (n) n.value = v; });
-  (PH_SHEET === 'day' ? b.querySelector('#phsh') : b.querySelector('input')).focus({ preventScroll: true });
+  (PH_SHEET !== 'fix' ? b.querySelector('#phsh') : b.querySelector('input')).focus({ preventScroll: true });
 }
 Object.assign(act, {
   phadd: (k) => { PH_FROM = ['phadd', k]; PH_SHEET = k; phPaint(); },

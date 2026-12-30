@@ -56,6 +56,7 @@ var FEATURES=[
  {"group":"Play","name":"Beat runner","line":"Teaches nothing. Very moreish.","px":"run","in":["app/js/petgame.js","Beat runner"], "test":"beat-runner"},
  {"group":"Play","name":"A study pet","line":"Pick one on the night bus. It knows where everything is.","px":"paw","live":"2026-12-22","in":["app/js/buspick.js","busPick"], "test":"bus-pick"},
  {"group":"Yours","name":"Yours on every topic","line":"Your lectures, patients, misses and cards, on top of the story. What you open most comes first.","px":"folder","live":"2026-12-29","in":["app/js/yours.js","yoBox"], "test":"yours"},
+ {"group":"Yours","name":"Your own notes on any topic","line":"A blank page that saves itself. Tap a word in Cards and it becomes a flashcard. Search every note in one place.","px":"pen","live":"2026-12-30","in":["app/js/yours.js","yoFree"], "test":"note-pages"},
  {"group":"Yours","name":"It arranges itself","line":"What you use most moves within reach. Tap the mark to see why, or put it back.","px":"bars","live":"2026-12-29","in":["app/js/adapt.js","Let Mess arrange things for you"], "test":"adapt"},
  {"group":"Yours","name":"Find anything","line":"Topics, settings, sites, and your own cards, notes and to-dos.","px":"look","live":"2026-12-26","in":["app/js/find.js","fdMineRows"], "test":"find-all"},
  {"group":"Yours","name":"The Toolbox","line":"Calculators, links and the focus candle, over whatever you are doing.","px":"calc","live":"2026-12-26","in":["app/js/toolbox.js","Toolbox"], "test":"toolbox"},

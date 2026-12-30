@@ -67,13 +67,12 @@ function prRow() {
   if (typeof petOn !== 'function' || !petOn()) return '';
   const r = prGet(), name = esc(petName()), ready = prReady(r), mins = prMins(r.time);
   const hint = ready ? (r.mess ? `${name} says it once on Home, the first time Mess is open after ${r.time} on those days.` : 'Nothing is said in Mess. The calendar file still works.') : 'Off until you pick what and which days.';
-  return `<details class="dd ddinline prbox" id="prbox"${ui.prOpen ? ' open' : ''}><summary class="tlink">Reminders:&nbsp;<span id="prsum">${esc(prSummary(r))}</span></summary>
-<p class="s m" style="margin:6px 0 8px">No notifications: Mess cannot send any. Saved on this device.</p>
+  return petSet('prbox', ui.prOpen, 'Reminders', `<span id="prsum">${esc(prSummary(r))}</span>`, `<p class="s m">No notifications: Mess cannot send any. Saved on this device.</p>
 <div role="group" aria-label="Remind me about"><b>What</b><div class="row prchips">${PR_WHAT.map(([k, l]) => `<button class="btn sm" data-a="prwhat" data-v="${k}" aria-pressed="${r.what[k]}">${l}</button>`).join('')}</div></div>
 <div role="group" aria-label="On these days"><b>Days</b><div class="row prchips">${PR_DAYS.map(([k, l, full]) => `<button class="btn sm" data-a="prday" data-v="${k}" aria-pressed="${r.days.includes(k)}" title="${full}">${l}</button>`).join('')}</div></div>
 <div role="group" aria-label="At this time"><b>Time</b><div class="row prchips prtime"><button class="icob btn sm" data-a="prtime" data-v="-1" aria-label="Half an hour earlier"${mins <= PR_MIN ? ' aria-disabled="true"' : ''} title="Half an hour earlier">${BACK}</button><span id="prclock" aria-live="polite">${r.time}</span><button class="icob btn sm" data-a="prtime" data-v="1" aria-label="Half an hour later"${mins >= PR_MAX ? ' aria-disabled="true"' : ''} title="Half an hour later">${ON}</button></div></div>
 <div role="group" aria-label="How"><b>How</b><div class="row prchips"><button class="btn sm" data-a="prmess" aria-pressed="${r.mess}">In Mess when I open it</button><button class="btn sm" data-a="prics">Add to my calendar</button></div></div>
-<p class="s m" id="prhint" role="status" style="margin:8px 0 0">${hint}</p></details>`;
+<p class="s m" id="prhint" role="status" style="margin:8px 0 0">${hint}</p>`);
 }
 function prPaint(focus) {
   const box = document.getElementById('prbox'); if (!box) { render(); return; }

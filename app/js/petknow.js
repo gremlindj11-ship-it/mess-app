@@ -163,19 +163,23 @@ Object.assign(act, {
   },
   // ×: the buddy stops for this visit. Ten in a row with nothing taken up, and it moves itself down a level.
   petshush: () => { const m = petMem(); ui.petHeld = ''; petSceneDone(false); ui.petHush = true; m.dis = (m.dis || 0) + 1; let said = ''; if (m.dis >= 10 && m.chat !== 'quiet') { m.chat = m.chat === 'chatty' ? 'normal' : 'quiet'; m.dis = 0; said = petName() + ' will speak up less from now on. You can change that in You.'; } save(); render(); if (said) toast(said); },
-  petchat: (v) => { if (!PET_CHAT.some(c => c[0] === v)) return; const m = petMem(); m.chat = v; m.dis = 0; save(); render(); },
+  petchat: (v) => { if (!PET_CHAT.some(c => c[0] === v)) return; const m = petMem(); m.chat = v; m.dis = 0; save(); render(); const b = document.querySelector('[data-a="petchat"][aria-pressed="true"]'); if (b) b.focus({ preventScroll: true }); },
   petforget: (k) => { if (!PET_KNOWS.some(x => x[0] === k)) return; const m = petMem(), keep = k === 'habit' ? { hours: m.hours.slice(), mins: m.mins.slice() } : null; m.forgot[k] = true; if (k === 'habit') { m.hours = []; m.mins = []; } save(); ui.petKnowOpen = true; render(); undoToast(petName() + ' has forgotten that.', () => { delete m.forgot[k]; if (keep) { m.hours = keep.hours; m.mins = keep.mins; } }); },
   petrecall: (k) => { const m = petMem(); delete m.forgot[k]; save(); ui.petKnowOpen = true; render(); }
 });
 // Me › Your buddy: how chatty, and what it remembers.
+function petChatRow() {
+  const m = petMem(), c = PET_CHAT.find(c => c[0] === m.chat);
+  return petSet('petchats', ui.petChatOpen, 'How chatty', c[1], `<div class="row petchat" role="group" aria-label="How chatty">${PET_CHAT.map(([k, l]) => `<button class="btn sm" data-a="petchat" data-v="${k}" aria-pressed="${m.chat === k}">${l}</button>`).join('')}</div><p class="s m">${c[2]}. It never speaks during a question.</p>`);
+}
 function petKnowRow() {
   if (typeof petOn !== 'function' || !petOn()) return '';
   const m = petMem(), name = petName();
   const rows = PET_KNOWS.map(([k, label]) => { const gone = !!m.forgot[k], raw = petRaw(k), v = k === 'exam' && /^\d{4}-\d\d-\d\d$/.test(raw) && !isNaN(new Date(raw)) ? new Date(raw + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : raw; return `<div class="petknow"><span>${label}: ${gone ? '<i>forgotten</i>' : v ? `<b>${esc(v)}</b>` : '<span class="m">nothing yet</span>'}</span>${gone ? `<button class="btn sm" data-a="petrecall" data-v="${k}">Remember again<span class="twvh">: ${label}</span></button>` : v ? `<button class="btn sm" data-a="petforget" data-v="${k}" aria-label="Forget: ${label}">Forget</button>` : ''}</div>`; }).join('');
-  return `<div class="petchat" role="group" aria-label="How chatty"><b>How chatty?</b><div class="row" style="gap:6px;margin-top:6px">${PET_CHAT.map(([k, l]) => `<button class="btn sm" data-a="petchat" data-v="${k}" aria-pressed="${m.chat === k}">${l}</button>`).join('')}</div><p class="s m" style="margin:6px 0 0">${PET_CHAT.find(c => c[0] === m.chat)[2]}. It never speaks during a question.</p></div><details class="dd ddinline petknows" id="petknows"${ui.petKnowOpen ? ' open' : ''}><summary class="tlink">What ${esc(name)} remembers</summary><p class="s m" style="margin:6px 0 8px">Worked out from your own Mess and saved on this device. Forget anything and ${esc(name)} stops using it.</p>${rows}</details>`;
+  return petSet('petknows', ui.petKnowOpen, 'What ' + esc(name) + ' remembers', '', `<p class="s m">Worked out from your own Mess and saved on this device. Forget anything and ${esc(name)} stops using it.</p>${rows}`);
 }
 if (typeof document !== 'undefined') {
-  document.addEventListener('toggle', (e) => { const t = e.target; if (t && t.id === 'petknows') ui.petKnowOpen = t.open; }, true);
+  document.addEventListener('toggle', (e) => { const t = e.target; if (t && t.id === 'petknows') ui.petKnowOpen = t.open; if (t && t.id === 'petchats') ui.petChatOpen = t.open; }, true);
   // Left open and come back to after half an hour or more: that is a new visit (so the buddy may speak once again).
   document.addEventListener('visibilitychange', () => { try {
     const now = Date.now();

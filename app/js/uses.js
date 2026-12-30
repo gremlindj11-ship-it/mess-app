@@ -55,6 +55,7 @@ const USE_SAY = 'Once a week, Mess would send which parts you used and roughly h
 // Once, on Home, after a first story read to the end or ten questions. Both answers look the same, and either one ends it.
 function useAsk() {
   if (!useCan() || useNoTrack() || ui.todayEdit || ui.tour || useNow().on !== null) return ''; const read = db.storyRead && typeof db.storyRead === 'object' ? Object.keys(db.storyRead).length : 0; if (!read && (db.history || []).length < 10) return '';
+  if (phHome() && !ui.useWhy) return phNudge('Can Mess count what gets used?', 'usewhy', 'See what', 'useset', 'off', 'No thanks');
   return `<div class="nudge" id="useask" role="note"><span><b>Can Sofia, who makes Mess, count what gets used?</b> ${USE_SAY}</span><button class="btn sm" data-a="useset" data-v="on">Yes</button><button class="btn sm" data-a="useset" data-v="off">No thanks</button>${useSeeBtn()}${ui.useSee ? useSee() : ''}</div>`;
 }
 function useRow() {
@@ -62,6 +63,7 @@ function useRow() {
   return `<div id="userow" style="margin-top:22px"><h2>Weekly counts</h2><p class="s m">${useNoTrack() ? 'Your browser asks sites not to track you, so Mess never counts anything here.' : on ? 'On. Once a week Mess sends which parts you used and roughly how long for. No name, no topics, nothing you wrote.' : 'Off. ' + USE_SAY}</p>${useNoTrack() ? '' : `<div class="row"><button class="toggle ${on ? 'on' : ''}" role="switch" aria-checked="${on}" data-a="useset" data-v="${on ? 'off' : 'on'}">Send weekly counts</button>${useSeeBtn()}</div>${ui.useSee ? useSee() : ''}`}</div>`;
 }
 Object.assign(act, {
+  usewhy: () => { ui.useWhy = true; render(); const b = document.querySelector('#useask .btn'); if (b) b.focus({ preventScroll: true }); },
   useset: (v) => { const home = !!document.getElementById('useask'); if (!useCan() || useNoTrack()) return; db.use = v === 'on' ? { on: true, w: useNow().w } : { on: false }; ui.useSee = false; USE_OWE = 0; save(); render(); if (home) toast(v === 'on' ? 'Thank you. You can turn it off in You, by the backup.' : 'Nothing is counted.'); else { const b = document.querySelector('#userow [role="switch"]'); if (b) b.focus({ preventScroll: true }); } },
   usesee: () => { ui.useSee = !ui.useSee; render(); const b = document.querySelector('[data-a="usesee"]'); if (b) b.focus({ preventScroll: true }); }
 });

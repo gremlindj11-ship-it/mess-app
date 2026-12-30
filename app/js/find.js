@@ -44,7 +44,8 @@ function fdPlaces(q) {
     ['Look-ups', 'What you wrote down to look up', 'Look', 'look-ups, look ups, lookups, look-up, look up, to look up', on('Placement')],
     ['Show staff what I need', 'Placement: a card to hold up', 'act:fdskills', 'show staff, show staff what i need, what i need', on('Placement')],
     ['Placement', 'Your log and practical skills', 'Placement', 'placement, logbook, logs, my logs, cases, my cases, portfolio, eportfolio, e-portfolio, ward, rotation, patients, folder, folders, sign-off, sign off, reflection, reflections', on('Placement')],
-    ['Quick note', 'A blank page for the ward', 'Note', 'quick note, quick notes, ward note, ward notes, notes, my notes, jot', on('Placement')],
+    ['Your notes', 'Everything you have written, in one place', 'act:npall', 'your notes, my notes, notes, all my notes, write a note, new note, notebook', typeof npOn === 'function'],
+    ['Quick note', 'A blank page for the ward', 'Note', 'quick note, quick notes, ward note, ward notes, jot', on('Placement')],
     ['Practical skills', 'Placement: tick them off', 'act:fdskills', 'practical skills, skills, clinical skills, procedures', on('Placement')],
     ['How it’s going', 'Your scores and weak spots', 'Gaps', 'stats, statistics, scores, my scores, progress, weak spots, weak areas, weak topics, gaps, passmed, pastest, quesmed, results', on('Gaps')],
     ['Ask Mess', 'Type a question, about Mess or a topic', 'act:ask', 'ask, ask a question, ask a doctor, chat', true],
@@ -76,7 +77,7 @@ function fdMine(q) {
   const add = (kind, max, l) => l.slice(0, max).forEach(x => out.push({ kind, ...x }));
   add('To-do', 2, L0(db.tasks).filter(t => t && fdHas(S(t.t), ws)).sort((a, b) => !!a.done - !!b.done).map(t => ({ t: S(t.t), s: t.done ? 'Done' : '', a: 'fdtodo', v: S(t.t) })));
   add('Your log', 2, L0(db.cases).filter(c => c && fdHas(caseText(c) + ' ' + S(c.note), ws)).map(c => ({ t: fdHas(S(c.title), ws) ? S(c.title) : fdBit(caseText(c), ws), s: isDay(c.on) ? new Date(c.on + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '', a: 'caseopen', v: S(c.id) })));
-  add('Your note', 2, [...Object.entries(O(db.stepNotes)).flatMap(([n, m]) => Object.entries(O(m)).filter(([, t]) => fdHas(S(t), ws)).map(([h, t]) => ({ t: fdBit(t, ws), s: n, a: 'fdstep', v: n + '|' + h }))), ...Object.entries(O(db.myNotes)).flatMap(([n, m]) => Object.values(O(m)).flat().filter(t => fdHas(S(t), ws)).map(t => ({ t: fdBit(t, ws), s: n, a: 'mineopen', v: n })))]);
+  add('Your note', 2, [...Object.entries(O(db.stepNotes)).flatMap(([n, m]) => Object.entries(O(m)).filter(([, t]) => fdHas(S(t), ws)).map(([h, t]) => ({ t: fdBit(t, ws), s: n, a: 'fdstep', v: n + '|' + h }))), ...Object.entries(O(db.ownNotes)).flatMap(([n, l]) => L0(l).filter(x => x && !x.bin && fdHas(S(x.title) + ' ' + S(x.t) + ' ' + S(x.from), ws)).map(x => ({ t: fdBit([S(x.title), S(x.t)].filter(Boolean).join(': '), ws), s: n || 'Your notes', a: 'ynopen', v: n + '|' + S(x.id) }))), ...Object.entries(O(db.myNotes)).flatMap(([n, m]) => Object.values(O(m)).flat().filter(t => fdHas(S(t), ws)).map(t => ({ t: fdBit(t, ws), s: n, a: 'mineopen', v: n })))]);
   add('Your card', 2, L0(db.cards).filter(c => c && fdHas(S(c.f) + ' ' + S(c.b), ws)).map(c => ({ t: fdBit(S(c.f), ws), s: S(c.topic), back: S(c.b) })));
   add('Your question', 1, L0(db.myQs).filter(x => x && fdHas(S(x.stem), ws)).map(x => ({ t: fdBit(x.stem, ws), s: S(x.topic), a: 'mineopen', v: S(x.topic) })).filter(x => TOPICS.has(x.v)));
   return out.slice(0, 6);

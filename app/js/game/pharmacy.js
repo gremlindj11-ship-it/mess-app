@@ -232,7 +232,7 @@ function phFigure() { if (!PH_FIG) { PH_FIG = document.createElement('canvas'); 
 // ---------- the room (the Practice pane)
 function pharmRoom(el) {
   const g = phData(), n = g.pharm.shifts, sn = Math.max(0, n - (g.pharm.chart && Math.floor(Number(g.pharm.chart.shifts)) || 0)), last = g.pharm.last || [], C = gCols(), plan = SUMS.plan(g.pharm.kinds); // n: rounds worked in the room (both levels), sn: Sums rush shifts
-  el.innerHTML = `<h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 4px" tabindex="-1" id="phtop">Golden Hour</h1><p class="m" style="margin:0 0 12px">The pharmacy by the sea. Stay steady, not frantic.</p>
+  el.innerHTML = `<h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 4px" tabindex="-1" id="phtop">Golden Hour</h1><p class="m" style="margin:0 0 12px">The pharmacy by the sea. Stay steady, not frantic.</p>
 <div class="phpic ghpic"><canvas id="phcv" aria-hidden="true"></canvas>${n ? '<button class="ghcavebtn" data-a="ghcave" aria-label="The tide is out. Go into the water cave"></button>' : ''}<div class="phbtns"><button class="gico${g.sound ? ' on' : ''}" data-a="pharmsound" aria-label="Game sounds" aria-pressed="${!!g.sound}">${GICO.note}</button><button class="gico" data-a="pharmscene" aria-label="Watch the opening again">${GICO.film}</button></div></div>
 ${restoreStrip('pharm', n)}
 <section class="phlevel"><h2>Sums rush</h2><p class="m">Eight exam-level sums. Type the answer, stamp the slip. Calculator allowed. It is all Drug X, which does not exist.</p>

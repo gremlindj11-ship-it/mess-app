@@ -2996,7 +2996,7 @@ const ITEMS = {
     "id": "af-call-999",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "When to call 999",
+    "story_step": "When is it 999?",
     "stem": "A woman with atrial fibrillation has a fast, irregular heartbeat right now. Her face has drooped on one side and her speech is slurred.",
     "task": "What should happen now?",
     "options": [
@@ -3030,7 +3030,7 @@ const ITEMS = {
     "id": "af-treat-the-cause",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "What set it off?",
     "stem": "A woman develops atrial fibrillation, and tests show an overactive thyroid that is driving it.",
     "task": "What can improve her AF symptoms?",
     "options": [
@@ -3066,7 +3066,7 @@ const ITEMS = {
     "id": "af-exercise-advice",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Treatment",
+    "story_step": "What does treatment do?",
     "stem": "A keen amateur runner with atrial fibrillation asks whether he can keep exercising.",
     "task": "What is the best advice?",
     "options": [
@@ -3100,7 +3100,7 @@ const ITEMS = {
     "id": "af-sba-thyroid",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Why it happens",
+    "story_step": "What set it off?",
     "stem": "A 36-year-old woman has 3 weeks of palpitations. She has lost weight despite a good appetite, feels hot and sweaty, and has a fine tremor. An ECG shows atrial fibrillation. She is haemodynamically stable with no chest pain or breathlessness.",
     "task": "What is the most appropriate next step?",
     "options": [
@@ -3160,7 +3160,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What it is"
+    "story_step": "What set it off?"
    },
    {
     "id": "af-system",
@@ -3170,7 +3170,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "What it is"
+    "story_step": "What set it off?"
    },
    {
     "id": "af-fibrosis-how",
@@ -3180,7 +3180,7 @@ const ITEMS = {
     "rows": [
      18
     ],
-    "story_step": "What it is"
+    "story_step": "What set it off?"
    },
    {
     "id": "af-inflammation",
@@ -3190,7 +3190,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "What it is"
+    "story_step": "What set it off?"
    },
    {
     "id": "af-cause-fix",
@@ -3200,7 +3200,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "Why it happens"
+    "story_step": "What set it off?"
    },
    {
     "id": "af-silent",
@@ -3210,7 +3210,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How it shows"
+    "story_step": "The palpitations stopped: is it over?"
    },
    {
     "id": "af-symptom-trap",
@@ -3220,7 +3220,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "How it shows"
+    "story_step": "The palpitations stopped: is it over?"
    },
    {
     "id": "af-refer",
@@ -3230,7 +3230,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "Tests"
+    "story_step": "What will you check?"
    },
    {
     "id": "af-anticoag",
@@ -3240,7 +3240,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Treatment"
+    "story_step": "What does treatment do?"
    },
    {
     "id": "af-ablation",
@@ -3250,7 +3250,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "Treatment"
+    "story_step": "What does treatment do?"
    },
    {
     "id": "af-cardioversion",
@@ -3260,7 +3260,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "Treatment"
+    "story_step": "What does treatment do?"
    },
    {
     "id": "af-999",
@@ -3270,7 +3270,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "When to call 999"
+    "story_step": "When is it 999?"
    },
    {
     "id": "af-chagas",
@@ -3280,7 +3280,7 @@ const ITEMS = {
     "rows": [
      24
     ],
-    "story_step": "Elsewhere in the world"
+    "story_step": "Does it matter if they feel fine?"
    }
   ]
  },
