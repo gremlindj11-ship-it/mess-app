@@ -1,0 +1,223 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "flutter-sba-unstable",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 72-year-old woman has had palpitations for three hours. She is drowsy and clammy. Her pulse is 150 beats per minute, blood pressure 74/40 mmHg and oxygen saturation 95% on air. The ECG shows typical atrial flutter with two-to-one conduction.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Synchronised cardioversion",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Intravenous diltiazem",
+     "role": "do not",
+     "rows": [
+      34,
+      26
+     ],
+     "why": "This can slow the rate, but needs caution in hypotension. She is unstable and needs cardioversion."
+    },
+    {
+     "t": "Intravenous beta-blocker",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "She is unstable because of the rapid rate. Synchronised cardioversion is the preferred treatment when that happens."
+    },
+    {
+     "t": "Transoesophageal echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "She is in shock from the rapid rate, so cardioversion is preferred. Scanning the heart first would delay it."
+    },
+    {
+     "t": "Urgent radiofrequency ablation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      26
+     ],
+     "why": "This is the treatment of choice for longer-term rhythm control, not for restoring the circulation now."
+    }
+   ],
+   "idea": "Synchronised cardioversion is the preferred technique in atrial flutter with haemodynamic instability due to a rapid ventricular response."
+  },
+  {
+   "id": "flutter-sba-toe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A 63-year-old woman with hypertension has had fluttering in her chest and reduced exercise tolerance for three weeks. Her pulse is 98 beats per minute and blood pressure 134/80 mmHg. The ECG shows typical atrial flutter. She takes only amlodipine. The team would like to restore sinus rhythm tomorrow.",
+   "task": "What is needed before cardioversion can go ahead tomorrow?",
+   "options": [
+    {
+     "t": "Transoesophageal echocardiogram",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Transthoracic echocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "This can show atrial enlargement, but the test named for ruling out left atrial thrombus is the transoesophageal one."
+    },
+    {
+     "t": "Trial of intravenous adenosine",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "This helps when flutter waves are hard to see. Her ECG is already diagnostic."
+    },
+    {
+     "t": "Trial of rate-control medicines",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      25
+     ],
+     "why": "These slow the ventricular rate. They do not make cardioversion safe from embolism after three weeks of flutter."
+    },
+    {
+     "t": "Electrophysiological study",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      31
+     ],
+     "why": "This is relevant to ablation. It does not deal with the possibility of left atrial thrombus."
+    }
+   ],
+   "idea": "Before cardioversion of a longer-lasting episode of atrial flutter, either anticoagulate in advance or rule out left atrial thrombus with transoesophageal echocardiography."
+  },
+  {
+   "id": "flutter-sba-ablation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A 59-year-old man has had two symptomatic episodes of typical atrial flutter in six months. Each needed electrical cardioversion. He is now in sinus rhythm. Thyroid function and echocardiography are normal, he has no other illness, and he is keen to avoid further attacks.",
+   "task": "What is the most appropriate long-term rhythm treatment?",
+   "options": [
+    {
+     "t": "Cavotricuspid isthmus ablation",
+     "role": "key",
+     "rows": [
+      31,
+      6
+     ]
+    },
+    {
+     "t": "Atrioventricular node ablation",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      31
+     ],
+     "why": "With a pacemaker, this is reserved for people whose medical treatment has failed and who are not candidates for isthmus ablation."
+    },
+    {
+     "t": "Long-term bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      31
+     ],
+     "why": "Long-term rate control is for people with recurrent flutter who are not eligible for isthmus ablation."
+    },
+    {
+     "t": "Long-term flecainide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "Flecainide slows atrial conduction, which can promote typical flutter and one-to-one conduction."
+    },
+    {
+     "t": "Overdrive atrial pacing",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      31
+     ],
+     "why": "This can end an episode in people who have epicardial wires after surgery or an atrial pacing device."
+    }
+   ],
+   "idea": "Radiofrequency ablation is the treatment of choice for rhythm control in atrial flutter and should be considered after the first symptomatic episode."
+  },
+  {
+   "id": "flutter-sba-trigger",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A 41-year-old woman has a first episode of typical atrial flutter. She has lost 6 kg in two months and has a tremor and a smooth goitre. Thyroid-stimulating hormone is undetectable and free thyroxine is markedly raised. Her blood pressure is 126/70 mmHg, her ventricular rate has been controlled, and echocardiography is normal.",
+   "task": "Which approach to her longer-term rhythm control is most appropriate?",
+   "options": [
+    {
+     "t": "Treat the thyrotoxicosis first",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Refer now for isthmus ablation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Ablation is usually considered after a first symptomatic episode, but flutter triggered by a reversible condition is an exception."
+    },
+    {
+     "t": "Refer now for node ablation and pacing",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "This is strictly reserved for people whose medical treatment has failed and who cannot have isthmus ablation."
+    },
+    {
+     "t": "Start long-term flecainide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      32
+     ],
+     "why": "Flecainide can promote typical flutter and one-to-one conduction, and leaves the trigger untreated."
+    },
+    {
+     "t": "Insert an atrial pacing device",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      32
+     ],
+     "why": "Overdrive pacing is an option for people who already have a pacing device or wires after surgery."
+    }
+   ],
+   "idea": "Flutter triggered by a reversible condition such as hyperthyroidism is an exception to considering ablation after the first symptomatic episode."
+  }
+ ]
+}

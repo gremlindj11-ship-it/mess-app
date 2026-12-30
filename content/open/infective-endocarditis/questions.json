@@ -1,0 +1,115 @@
+{
+ "topic": "Infective endocarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ie-sba-abscess",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 63-year-old woman has been on appropriate antibiotics for aortic valve endocarditis for nine days. She still has a fever and her blood cultures remain positive. Transoesophageal echocardiography shows an abscess beside the valve.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Valve surgery",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "A longer course of the same antibiotics",
+     "role": "do not",
+     "rows": [
+      46
+     ],
+     "why": "An abscess and persistently positive cultures despite appropriate antibiotics mean the infection is uncontrolled, which is an indication for surgery."
+    },
+    {
+     "t": "The same antibiotics by mouth",
+     "role": "do not",
+     "rows": [
+      37,
+      46
+     ],
+     "why": "Endocarditis needs parenteral treatment, and this infection is not controlled."
+    },
+    {
+     "t": "Repeat transthoracic echocardiography",
+     "role": "do not",
+     "rows": [
+      42,
+      46
+     ],
+     "why": "This has limited sensitivity for paravalvular complications, and the abscess has already been found."
+    },
+    {
+     "t": "Dental treatment and discharge",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      46
+     ],
+     "why": "Dental care lowers the chance of endocarditis; it does not treat an uncontrolled infection."
+    }
+   ],
+   "idea": "In left-sided endocarditis, an abscess or persistently positive cultures despite appropriate antibiotics is an indication for surgery."
+  },
+  {
+   "id": "ie-sba-long-course",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A 40-year-old man with endocarditis feels better after a week of intravenous antibiotics. He asks why he needs high doses into a vein for several more weeks.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "Bacteria are protected inside the vegetations",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Bacteria usually enter through the mouth or skin",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      38
+     ],
+     "why": "This is how the infection starts; it does not explain why treatment has to be long."
+    },
+    {
+     "t": "Pieces of vegetation can break off as emboli",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      38
+     ],
+     "why": "This explains complications such as stroke, not the need for long, high-dose treatment."
+    },
+    {
+     "t": "Symptoms often develop slowly over weeks",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      38
+     ],
+     "why": "This describes how the illness can begin, not why treatment is prolonged."
+    },
+    {
+     "t": "People can get endocarditis more than once",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      38
+     ],
+     "why": "This is why he should know the symptoms; it is not the reason for the long course."
+    }
+   ],
+   "idea": "Endocarditis needs prolonged, high-dose parenteral bactericidal antibiotics because bacteria are protected within vegetations."
+  }
+ ]
+}

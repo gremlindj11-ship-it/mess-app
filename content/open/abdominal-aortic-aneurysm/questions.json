@@ -1,0 +1,170 @@
+{
+ "topic": "Abdominal aortic aneurysm",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "aaa-sba-fluids",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When rupture is suspected",
+   "stem": "A 78-year-old man with a known abdominal aortic aneurysm has sudden severe back pain. CT angiography confirms rupture and theatre will be ready in 20 minutes. He is alert and talking. His pulse is 112 beats per minute and blood pressure 86/54 mmHg. He has two wide-bore cannulae and blood has been cross-matched.",
+   "task": "Which approach to his circulation is most appropriate before repair?",
+   "options": [
+    {
+     "t": "Tolerate a low pressure while he is alert",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Give crystalloid boluses until pressure is normal",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Boluses of crystalloid are thought to cause or worsen bleeding in rupture."
+    },
+    {
+     "t": "Delay theatre until his pressure is normal",
+     "role": "do not",
+     "rows": [
+      17,
+      28
+     ],
+     "why": "Rupture needs emergency surgery. Repair should not wait for a normal blood pressure."
+    },
+    {
+     "t": "Give antihypertensives to reduce wall stress",
+     "role": "do not",
+     "rows": [
+      14,
+      26
+     ],
+     "why": "Blood pressure medicines may be used in planned care. He is already hypotensive from bleeding."
+    },
+    {
+     "t": "Withhold blood products until after repair",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Balanced transfusion is part of resuscitation. It is large volumes of crystalloid that should be limited."
+    }
+   ],
+   "idea": "Before repair of a ruptured aneurysm, controlled low blood pressure and balanced transfusion are preferred to boluses of crystalloid."
+  },
+  {
+   "id": "aaa-sba-small",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What happens during monitoring",
+   "stem": "A 71-year-old man has an abdominal aortic aneurysm found by chance on an ultrasound scan for gallstones. A vascular clinic confirms that it is small, and it has not grown in a year. He has no pain. He smokes 15 cigarettes a day. His daughter asks whether he should have keyhole repair now, before it can burst.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Surveillance and smoking cessation",
+     "role": "key",
+     "rows": [
+      20,
+      19,
+      35
+     ]
+    },
+    {
+     "t": "Early endovascular repair",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      32
+     ],
+     "why": "Early elective repair of a small aneurysm offers no advantage over surveillance."
+    },
+    {
+     "t": "Early open repair",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      31
+     ],
+     "why": "Open repair is lasting but carries early operative risks, and early repair of a small aneurysm offers no advantage."
+    },
+    {
+     "t": "Discharge unless pain develops",
+     "role": "do not",
+     "rows": [
+      16,
+      5
+     ],
+     "why": "Aneurysms often enlarge without symptoms, so regular scans are usually needed."
+    },
+    {
+     "t": "Yearly examination in place of scans",
+     "role": "do not",
+     "rows": [
+      36,
+      16
+     ],
+     "why": "Feeling the abdomen is insensitive for detecting an aneurysm. Scans are used to follow its size."
+    }
+   ],
+   "idea": "Early repair of a small aneurysm offers no advantage, and smoking is the key modifiable risk factor for growth and rupture."
+  },
+  {
+   "id": "aaa-sba-openrepair",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What happens during monitoring",
+   "stem": "A 66-year-old man with no other illness is offered elective repair of a large abdominal aortic aneurysm. His anatomy suits either open or endovascular repair. He works abroad for most of the year and says he is unlikely to attend repeated hospital appointments. He wants a lasting result.",
+   "task": "Which consideration most favours open repair for him?",
+   "options": [
+    {
+     "t": "Endovascular repair needs lifelong imaging",
+     "role": "key",
+     "rows": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "t": "Open repair has better short-term outcomes",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "Short-term outcomes are better after endovascular repair."
+    },
+    {
+     "t": "Open repair avoids major abdominal surgery",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Open repair is major surgery with early operative risks."
+    },
+    {
+     "t": "Endovascular repair is ruled out by his anatomy",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Unsuitable vessels are a reason for open repair, but his anatomy suits either method."
+    },
+    {
+     "t": "Endovascular repair is only for ruptured aneurysms",
+     "role": "do not",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "It is used for both planned and emergency repair."
+    }
+   ],
+   "idea": "Endovascular repair needs lifelong surveillance with imaging, whereas open repair is seen as definitive and needs no routine follow-up."
+  }
+ ]
+}

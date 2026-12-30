@@ -1,0 +1,112 @@
+{
+ "topic": "Aortic dissection",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ad-sba-surveillance-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A 29-year-old woman with Marfan syndrome has a chronic aortic dissection. She is well and needs regular imaging of her aorta for many years.",
+   "task": "Which imaging is most appropriate for her follow-up?",
+   "options": [
+    {
+     "t": "MR angiography",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "CT angiography",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "MR angiography is recommended over CT in chronic dissection because it avoids ionising radiation, especially in young patients."
+    },
+    {
+     "t": "Serial D-dimer instead of imaging",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      41
+     ],
+     "why": "D-dimer is raised in acute dissection; it does not show the aorta, and she needs surveillance."
+    },
+    {
+     "t": "Imaging only if her pain returns",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Follow-up and lifelong surveillance are critical, so imaging should not wait for symptoms."
+    },
+    {
+     "t": "No imaging while she is well",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "The whole aorta can be affected, so lifelong surveillance is needed even when she is well."
+    }
+   ],
+   "idea": "In chronic aortic dissection, MR angiography is preferred over CT, especially in young patients, because it involves less radiation."
+  },
+  {
+   "id": "ad-sba-after-repair",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A 55-year-old man is going home after successful open repair of a type A aortic dissection. He asks whether he can now stop his medicines and hospital visits.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue medicines, with lifelong surveillance",
+     "role": "key",
+     "rows": [
+      42,
+      41
+     ]
+    },
+    {
+     "t": "Stop his beta-blocker, as the tear is repaired",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Medicines including beta-blockers are essential to blood pressure control even after successful repair."
+    },
+    {
+     "t": "Continue medicines, but have no more scans",
+     "role": "do not",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "Dissection is a systemic condition of the whole aorta, so lifelong surveillance is critical."
+    },
+    {
+     "t": "Have scans, but stop blood pressure medicines",
+     "role": "do not",
+     "rows": [
+      42,
+      41
+     ],
+     "why": "Optimised medical management remains the foundation of treatment even after repair."
+    },
+    {
+     "t": "Return only if his chest pain comes back",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Follow-up and lifelong surveillance are critical to long-term outcomes."
+    }
+   ],
+   "idea": "After repair of an aortic dissection, blood pressure treatment and surveillance continue for life."
+  }
+ ]
+}

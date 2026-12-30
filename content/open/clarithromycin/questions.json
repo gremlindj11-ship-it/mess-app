@@ -1,0 +1,217 @@
+{
+ "topic": "Clarithromycin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "clari-sba-simva",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What does it clash with?",
+   "stem": "A 67-year-old man with a penicillin allergy is prescribed 5 days of clarithromycin for a chest infection. He takes simvastatin, ramipril, paracetamol and a thiazide-like diuretic. His ECG and potassium are normal.",
+   "task": "What should be done about his regular medicines?",
+   "options": [
+    {
+     "t": "Do not give simvastatin during the course",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Continue simvastatin at the usual dose",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The two are contraindicated together because of the risk of myopathy and rhabdomyolysis."
+    },
+    {
+     "t": "Change simvastatin to usual-dose atorvastatin",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Atorvastatin should also be avoided with clarithromycin if possible."
+    },
+    {
+     "t": "Continue simvastatin and take it with food",
+     "role": "do not",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "The problem is a blocked enzyme, so food does not help."
+    },
+    {
+     "t": "Continue simvastatin and report dark urine",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Warning about muscle damage is not enough when the combination is contraindicated."
+    }
+   ],
+   "idea": "Potent CYP3A4 inhibitors, including clarithromycin, are contraindicated with simvastatin."
+  },
+  {
+   "id": "clari-sba-qt",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why ask about the heart?",
+   "stem": "A 78-year-old woman with heart failure starts clarithromycin for pneumonia. Two days later she collapses. Her monitor shows a polymorphic broad-complex tachycardia that stops by itself. Her ECG shows a QT interval that is much longer than on admission. Her potassium is 3.0 mmol/L.",
+   "task": "Which action of clarithromycin best explains this?",
+   "options": [
+    {
+     "t": "Blockade of a delayed rectifier current",
+     "role": "key",
+     "rows": [
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Inhibition of bacterial protein synthesis",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "This is how it treats infection; it does not act on the heart."
+    },
+    {
+     "t": "Inhibition of cytochrome P450 3A4",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "This raises levels of other drugs; it does not itself lengthen the QT interval."
+    },
+    {
+     "t": "Inhibition of P-glycoprotein transport",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      11
+     ],
+     "why": "This helps to raise rivaroxaban levels; it is not the cause of torsades here."
+    },
+    {
+     "t": "Worsening of neuromuscular weakness",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This is the concern in myasthenia gravis, not a cause of arrhythmia."
+    }
+   ],
+   "idea": "Clarithromycin blocks the cardiac delayed rectifier potassium current, which explains its tendency to cause torsades de pointes."
+  },
+  {
+   "id": "clari-sba-azithro",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What does it clash with?",
+   "stem": "A 72-year-old man takes rivaroxaban for atrial fibrillation. He is given clarithromycin for a chest infection. Five days later he has nosebleeds and dark stools. His kidney function has not changed.",
+   "task": "Which effect of clarithromycin best explains the bleeding?",
+   "options": [
+    {
+     "t": "It inhibits CYP3A4 and P-glycoprotein",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "It induces CYP3A4 in the liver",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Clarithromycin inhibits this enzyme; it does not induce it."
+    },
+    {
+     "t": "It blocks vitamin K recycling",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The interaction is a raised blood level of rivaroxaban."
+    },
+    {
+     "t": "It blocks platelet ADP receptors",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Clarithromycin acts on the enzyme and transporter that handle rivaroxaban."
+    },
+    {
+     "t": "It suppresses platelet production",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The interaction is a raised level of rivaroxaban."
+    }
+   ],
+   "idea": "Erythromycin and clarithromycin inhibit CYP3A4 and P-glycoprotein, which can raise the peak blood concentration of rivaroxaban."
+  },
+  {
+   "id": "clari-sba-mg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What do you tell them?",
+   "stem": "A 44-year-old woman with myasthenia gravis, stable for two years on pyridostigmine, is given clarithromycin for cellulitis of the leg. Three days later the leg is much better, but she has drooping eyelids, double vision and arm weakness that worsens through the day. She has no sweating, diarrhoea or drooling, and has not changed her pyridostigmine dose.",
+   "task": "What is the most likely cause of her new symptoms?",
+   "options": [
+    {
+     "t": "Worsening of myasthenia by clarithromycin",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Cholinergic crisis from pyridostigmine",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "She has not changed the dose and has no sweating, diarrhoea or drooling."
+    },
+    {
+     "t": "Spread of infection to the brain",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Her infection is improving, and clarithromycin can worsen the myasthenia she already has."
+    },
+    {
+     "t": "Botulism from a wound infection",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Her wound is improving, and she has known myasthenia that clarithromycin can worsen."
+    },
+    {
+     "t": "Stroke affecting the brainstem",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Clarithromycin can worsen the myasthenia she already has, and this fits the timing."
+    }
+   ],
+   "idea": "Clarithromycin can make the symptoms of myasthenia gravis worse."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "topic": "Stroke",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "stroke-sba-cta",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "It is a clot: what opens the vessel?",
+   "stem": "A 59-year-old man developed right-sided weakness, loss of speech and gaze deviation to the left an hour ago. CT of the head shows no bleeding. The team suspects that a large artery in the brain is blocked.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "CT angiography",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "MR venography",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      45
+     ],
+     "why": "This is for suspected cerebral venous sinus thrombosis, not a blocked artery."
+    },
+    {
+     "t": "Serum troponin",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      45
+     ],
+     "why": "This blood test is part of the early work-up, but it cannot show a blocked artery in the brain."
+    },
+    {
+     "t": "Electrocardiography",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      45
+     ],
+     "why": "An ECG is recorded in stroke, but it cannot show which artery is blocked."
+    },
+    {
+     "t": "Lipid profile",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      45
+     ],
+     "why": "High cholesterol raises stroke risk, but a blood test cannot show a blocked artery."
+    }
+   ],
+   "idea": "When a large vessel occlusion is suspected in acute ischaemic stroke, do non-invasive angiography such as CT angiography."
+  },
+  {
+   "id": "stroke-sba-af-prevention",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What stops the next one?",
+   "stem": "A 73-year-old man is recovering from an ischaemic stroke. Cardiac monitoring shows paroxysmal atrial fibrillation, and he has no valve disease. He is suitable for anticoagulation, and the team is ready to start long-term prevention.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "A direct oral anticoagulant",
+     "role": "key",
+     "rows": [
+      58,
+      59
+     ]
+    },
+    {
+     "t": "Warfarin",
+     "role": "elsewhere",
+     "rows": [
+      59,
+      58
+     ],
+     "why": "Direct oral anticoagulants are preferred over vitamin K antagonists in non-valvular atrial fibrillation."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      60,
+      58
+     ],
+     "why": "Patients who are suitable for anticoagulation should not have antiplatelets for secondary stroke prevention."
+    },
+    {
+     "t": "Clopidogrel plus aspirin",
+     "role": "do not",
+     "rows": [
+      60,
+      59
+     ],
+     "why": "Antiplatelets should not be given for secondary stroke prevention when anticoagulation is suitable."
+    },
+    {
+     "t": "No drug in sinus rhythm",
+     "role": "do not",
+     "rows": [
+      58
+     ],
+     "why": "Oral anticoagulation is recommended whether atrial fibrillation is paroxysmal, persistent or permanent."
+    }
+   ],
+   "idea": "After an ischaemic stroke with non-valvular AF, even paroxysmal, give a direct oral anticoagulant without an antiplatelet."
+  }
+ ]
+}

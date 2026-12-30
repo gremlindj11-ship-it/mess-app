@@ -1,0 +1,167 @@
+{
+ "topic": "Asthma",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "asthma-sba-magnesium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you give, and when to ventilate?",
+   "stem": "A 31-year-old man is in the emergency department with acute severe asthma. After oxygen, repeated nebulised salbutamol and ipratropium, and oral prednisolone, he still has marked wheeze and cannot complete sentences. He is alert and not tiring. A senior doctor is present.",
+   "task": "Which treatment is most appropriate to add next?",
+   "options": [
+    {
+     "t": "Intravenous magnesium sulphate",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Intravenous hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "Steroids are essential, but he has had them; oral and intravenous routes work equally well."
+    },
+    {
+     "t": "Intubation and ventilation",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      40
+     ],
+     "why": "This is mainly for respiratory arrest, extreme fatigue or encephalopathy, and he is alert and not tiring."
+    },
+    {
+     "t": "Oral montelukast",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      34
+     ],
+     "why": "This may be added when inhalers do not control ongoing symptoms; magnesium is a second-line bronchodilator for acute severe asthma."
+    },
+    {
+     "t": "Maintenance and reliever inhaler",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      32
+     ],
+     "why": "This can help prevent and relieve symptoms in everyday care; he remains severely unwell despite repeated nebulisers."
+    }
+   ],
+   "idea": "Intravenous magnesium is a second-line bronchodilator that can help adults with acute severe asthma."
+  },
+  {
+   "id": "asthma-sba-intubate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you give, and when to ventilate?",
+   "stem": "A 39-year-old woman with a severe asthma attack has had maximal nebulised, oral and intravenous treatment. She is now drowsy and confused, with shallow breaths and little wheeze. Two hours ago her pH was 7.36; it is now 7.19 with a rising PaCO2. The critical care team is at the bedside.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Intubation and invasive ventilation",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Trial of non-invasive ventilation",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "The strong evidence is in COPD exacerbations; confusion with worsening acidosis in asthma is a reason for invasive ventilation."
+    },
+    {
+     "t": "Further intravenous corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "Steroids treat the airway inflammation, but she is already on them and is now failing to ventilate."
+    },
+    {
+     "t": "Further nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      38
+     ],
+     "why": "Repeated salbutamol is the cornerstone of early treatment, but she has worsened despite it."
+    },
+    {
+     "t": "Observation with a repeat blood gas",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Confusion, fatigue and worsening respiratory acidosis already call for ventilation; waiting is unsafe."
+    }
+   ],
+   "idea": "Respiratory arrest, extreme respiratory fatigue and encephalopathy are the main reasons for invasive ventilation in a severe asthma attack."
+  },
+  {
+   "id": "asthma-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Which inhaler?",
+   "stem": "A 27-year-old woman is nine weeks pregnant. Her asthma has been well controlled for years on a daily preventer inhaler. She has read that medicines can harm a baby, and she plans to stop the inhaler. Nobody caring for her pregnancy knows that she has asthma.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Keep using it, and tell her midwife",
+     "role": "key",
+     "rows": [
+      24,
+      17
+     ]
+    },
+    {
+     "t": "Stop it until after the baby is born",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Managing asthma during pregnancy is important for keeping both her and the baby well."
+    },
+    {
+     "t": "Stop it, and use a reliever if needed",
+     "role": "do not",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "The preventer is what she takes daily to keep her asthma controlled, and good control matters in pregnancy."
+    },
+    {
+     "t": "Swap it for daily montelukast tablets",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Tablets such as montelukast are added when inhalers fail to stop symptoms. Hers are well controlled."
+    },
+    {
+     "t": "Keep using it, but only during attacks",
+     "role": "do not",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "A preventer works through daily use. Keeping her asthma managed is important for her and the baby."
+    }
+   ],
+   "idea": "If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well."
+  }
+ ]
+}

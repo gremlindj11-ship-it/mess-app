@@ -1,0 +1,252 @@
+{
+  "topic": "Prematurity",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers who is at risk of preterm birth, treatment before birth, respiratory distress syndrome, early care, and the early and later complications.",
+  "not_covered": "The gaps list survival by week, correcting age and the follow-up schedule.",
+  "idea": "The organs aren't ready yet. So plan the birth near a neonatal unit, then support the breathing, warmth and feeding.",
+  "idea_rows": [
+    21,
+    23
+  ],
+  "predict": {
+    "q": "A mother is in early labour, weeks too soon. What can you give her that helps the baby breathe?",
+    "opts": [
+      "Surfactant into a vein",
+      "A steroid injection",
+      "Caffeine tablets"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Steroid injections for the mother may be offered to help the baby's lungs get ready for breathing.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why might a mother in premature labour be given steroids?",
+    "check": [
+      "The baby's lungs are immature and short of surfactant",
+      "Steroids for the mother help them get ready",
+      "They are given before the birth"
+    ],
+    "rows": [
+      17,
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Preterm means born before the pregnancy has got close enough to full term."
+        },
+        {
+          "row": 3,
+          "short": "The earlier the birth, the more vulnerable the baby."
+        },
+        {
+          "row": 6,
+          "short": "It is common with twins and triplets."
+        },
+        {
+          "row": 5,
+          "short": "Sometimes it is planned, because staying in is riskier, as in pre-eclampsia."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Preterm (premature) birth is birth before 37 weeks of gestation."
+        },
+        {
+          "row": 4,
+          "short": "Treatment may be offered after birth at less than 34 weeks, miscarriage from 16 weeks, waters breaking before 37 weeks, or a cervix injury."
+        }
+      ]
+    },
+    {
+      "h": "What do you do before the birth?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "Regular contractions, period-type pains, a gush or trickle of fluid, or unusual backache: call the midwife or maternity unit."
+        },
+        {
+          "row": 17,
+          "short": "Steroid injections for the mother may be offered, to get the baby's lungs ready."
+        },
+        {
+          "row": 19,
+          "short": "Magnesium sulphate by drip in very premature labour helps protect the baby's brain."
+        },
+        {
+          "row": 21,
+          "short": "Get her to a hospital with a neonatal unit."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "A single course of corticosteroids before preterm birth should be offered up to 34 completed weeks of gestation, ideally at least 24 hours before birth."
+        },
+        {
+          "row": 20,
+          "short": "Magnesium sulphate in premature labour should be offered at 24 to 29 weeks of pregnancy, and may be offered at 30 to 33 weeks."
+        }
+      ]
+    },
+    {
+      "h": "What helps in the first minutes?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Wait before clamping the cord, so more blood can pass from the placenta to the baby."
+        },
+        {
+          "row": 23,
+          "short": "Breathing by themselves? Support them with CPAP."
+        },
+        {
+          "row": 26,
+          "short": "Keep them warm. Cold can lead to apnoea, low sugar and poor weight gain."
+        },
+        {
+          "row": 25,
+          "short": "The most premature babies go straight into a plastic bag or wrap, under a heater."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "In infants <1,251 g with apnoea or coming off a ventilator, caffeine resulted in less need for respiratory support."
+        },
+        {
+          "row": 22,
+          "short": "Wait before clamping the cord, so blood from the placenta reaches the baby."
+        }
+      ]
+    },
+    {
+      "h": "Why do the lungs struggle?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Respiratory distress syndrome: immature lungs without enough surfactant, from soon after birth."
+        },
+        {
+          "row": 9,
+          "short": "It gets steadily worse: harder breathing, a chest that sucks in, and more and more oxygen."
+        },
+        {
+          "row": 24,
+          "short": "So give surfactant early. If they breathe for themselves on CPAP, a thin catheter is preferred."
+        },
+        {
+          "row": 13,
+          "short": "Needing a ventilator or oxygen can leave a chronic lung disease, bronchopulmonary dysplasia."
+        }
+      ]
+    },
+    {
+      "h": "What else goes wrong early?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "An open ductus arteriosus floods the lungs, and leaves less blood for the gut, kidneys and brain."
+        },
+        {
+          "row": 11,
+          "short": "Necrotising enterocolitis: the bowel wall dies quickly and can perforate."
+        },
+        {
+          "row": 29,
+          "short": "Mother's milk helps to prevent it."
+        },
+        {
+          "row": 12,
+          "short": "Bleeding into the ventricles is the most common brain complication, because the capillaries there are immature."
+        },
+        {
+          "row": 16,
+          "short": "Late sepsis: coagulase-negative staphylococcus is the most common cause."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "The main early complications of preterm birth are respiratory distress syndrome, patent ductus arteriosus, early sepsis, necrotising enterocolitis and intraventricular haemorrhage."
+        }
+      ]
+    },
+    {
+      "h": "What happens later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Retinopathy of prematurity can cause permanent loss of sight."
+        },
+        {
+          "row": 28,
+          "short": "Oxygen is a balance: aiming too low protects the eyes but costs lives."
+        },
+        {
+          "row": 15,
+          "short": "Damage to the white matter around the ventricles is linked with cerebral palsy and intellectual disability."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Premature labour and birth",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Before birth: steroids for lungs, magnesium for brain.",
+    "After birth: warm, CPAP, surfactant early.",
+    "Get them to a hospital with a neonatal unit."
+  ],
+  "remember_rows": [
+    [
+      17,
+      19
+    ],
+    [
+      23,
+      24,
+      26
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Survival at each week of gestation"
+    },
+    {
+      "t": "How to correct age for prematurity when checking growth and development"
+    },
+    {
+      "t": "Which babies are screened for retinopathy of prematurity, and when"
+    }
+  ],
+  "trim": true
+}

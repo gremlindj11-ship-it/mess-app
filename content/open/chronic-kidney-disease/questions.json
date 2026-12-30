@@ -1,0 +1,381 @@
+{
+ "topic": "Chronic kidney disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ckd-sba-iron",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A 63-year-old man on haemodialysis for CKD has become more tired. He has been treated with an erythropoiesis-stimulating agent for six months. His haemoglobin rose at first but has now fallen despite larger doses. His transferrin saturation is low and his ferritin is raised. His C-reactive protein, vitamin B12 and folate are normal. He has had no bleeding.",
+   "task": "What best explains his falling haemoglobin?",
+   "options": [
+    {
+     "t": "Functional iron deficiency",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Absolute iron deficiency",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Transferrin saturation is low in both, but his raised ferritin suggests that iron stores are present."
+    },
+    {
+     "t": "Iron overload",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Ferritin is raised, but low transferrin saturation shows that too little iron is reaching the marrow."
+    },
+    {
+     "t": "Untreated erythropoietin deficiency",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      35
+     ],
+     "why": "This contributes to anaemia in CKD, but he is already receiving treatment to replace it."
+    },
+    {
+     "t": "Folate deficiency",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "His folate is normal, and this would not explain low transferrin saturation."
+    }
+   ],
+   "idea": "In functional iron deficiency, transferrin saturation is low while ferritin is often raised, especially during erythropoiesis-stimulating treatment."
+  },
+  {
+   "id": "ckd-sba-diabetic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A 59-year-old woman has had type 2 diabetes for 14 years. Her eGFR has fallen slowly over three years. Urine albumin has been raised in three samples this year, with no blood or infection. Retinal screening shows microaneurysms and small haemorrhages. Ultrasound shows two smooth kidneys of normal size with no dilatation. She takes no regular painkillers.",
+   "task": "What is the most likely cause of her kidney disease?",
+   "options": [
+    {
+     "t": "Diabetic kidney disease",
+     "role": "key",
+     "rows": [
+      24,
+      7
+     ]
+    },
+    {
+     "t": "Polycystic kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      23
+     ],
+     "why": "This inherited condition causes cysts in the kidneys, and her ultrasound shows none."
+    },
+    {
+     "t": "Urinary tract obstruction",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      23
+     ],
+     "why": "This can cause CKD, but ultrasound shows no dilatation."
+    },
+    {
+     "t": "Recurrent kidney infection",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      24
+     ],
+     "why": "Infection is a possible cause of CKD, but she has no infection or scarring."
+    },
+    {
+     "t": "Glomerulonephritis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "This can also raise urine albumin, but retinopathy and the absence of blood favour diabetes."
+    }
+   ],
+   "idea": "Persistently raised urine albumin defines diabetic kidney disease, and retinopathy with no other kidney disease supports it."
+  },
+  {
+   "id": "ckd-sba-albumin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it is found",
+   "stem": "A 67-year-old man with high blood pressure has had a reduced eGFR on two blood tests five months apart. He feels well and passes urine normally. He has no diabetes and no family history of kidney disease. Urine dipstick shows no blood. No other kidney tests have been done.",
+   "task": "Which test should be done next to help judge his prognosis?",
+   "options": [
+    {
+     "t": "Urine albumin measurement",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Kidney biopsy",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Biopsy is for selected or severe cases, not a first test in a well person with stable results."
+    },
+    {
+     "t": "Serum ferritin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Ferritin measures iron stores. Albumin in the urine is what helps to show the type of CKD and its prognosis."
+    },
+    {
+     "t": "Parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This helps to assess mineral bone disorder, usually later in CKD."
+    },
+    {
+     "t": "CT scan of the urinary tract",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "Imaging can help to find a cause, with ultrasound the usual tool. It adds less about prognosis."
+    }
+   ],
+   "idea": "Measuring albumin in the urine helps to show the type of CKD and its prognosis."
+  },
+  {
+   "id": "ckd-sba-hepcidin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A 71-year-old woman with CKD has a chronically infected leg ulcer. Her haemoglobin has fallen to 94 g/L and she has taken iron tablets for three months with no improvement. She takes them correctly, has no bleeding and eats well. Her C-reactive protein is persistently raised.",
+   "task": "A rise in which substance best explains her poor response to iron?",
+   "options": [
+    {
+     "t": "Hepcidin",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Erythropoietin",
+     "role": "do not",
+     "rows": [
+      21,
+      34
+     ],
+     "why": "Failing kidneys make too little of this, and it does not block iron absorption."
+    },
+    {
+     "t": "Parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "This rises in CKD-mineral bone disorder. It does not explain poor iron absorption during chronic inflammation."
+    },
+    {
+     "t": "Fibroblast growth factor 23",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "This rises in CKD and inhibits production of active vitamin D, which affects calcium rather than iron."
+    },
+    {
+     "t": "Active vitamin D",
+     "role": "do not",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "This is low in CKD and helps the gut to absorb calcium."
+    }
+   ],
+   "idea": "Chronic inflammation in CKD promotes production of hepcidin, which reduces iron absorption from the gut and iron release from macrophages."
+  },
+  {
+   "id": "ckd-sba-haematuria",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A 68-year-old man with stable stage 3 CKD has passed red urine without pain on three occasions this month. He is well, with no fever, stinging or loin pain. He stopped smoking ten years ago. Urine culture is negative, his eGFR is unchanged from last year and his urine albumin is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer urgently to look for bladder cancer",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "Explain that CKD often causes red urine",
+     "role": "do not",
+     "rows": [
+      4,
+      40
+     ],
+     "why": "Blood in the urine can occur in more advanced kidney disease, but his is stable, and cancer needs to be looked for first."
+    },
+    {
+     "t": "Give a course of antibiotics for infection",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      40
+     ],
+     "why": "Kidney infection can harm the kidneys, but he has no symptoms of infection and his culture is negative."
+    },
+    {
+     "t": "Arrange a kidney biopsy to find the cause",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      40
+     ],
+     "why": "Biopsy is for selected or severe cases of CKD. His kidney function and urine albumin give no reason for one."
+    },
+    {
+     "t": "Repeat the urine albumin in three months",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      40
+     ],
+     "why": "Albumin helps to judge the type of CKD and its prognosis. It does not explain visible blood."
+    }
+   ],
+   "idea": "Blood in the urine must be checked, because it can be a sign of cancer, and it is the main symptom of bladder cancer."
+  },
+  {
+   "id": "ckd-sba-uraemia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A 58-year-old woman with advanced CKD has become drowsy and muddled over three days. She has chest pain that eases when she sits forward, and a pericardial rub. Her urea is 52 mmol/L, potassium 5.4 mmol/L and glucose normal. She has no fever, her lungs are clear and her blood pressure is 142/84 mmHg.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Start dialysis",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Start ibuprofen and colchicine",
+     "role": "do not",
+     "rows": [
+      13,
+      43
+     ],
+     "why": "NSAIDs can harm the kidneys. Confusion with pericarditis in advanced CKD points to uraemia, which this would not treat."
+    },
+    {
+     "t": "Start a potassium binder",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      43
+     ],
+     "why": "This is an option for high potassium. It would not treat confusion and pericarditis caused by uraemia."
+    },
+    {
+     "t": "Start a phosphate binder",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      43
+     ],
+     "why": "This lowers high phosphate in CKD. It does not treat severe effects of uraemia."
+    },
+    {
+     "t": "Start intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      43
+     ],
+     "why": "Infection can affect the kidneys, but she has no fever or source, and uraemia explains both problems."
+    }
+   ],
+   "idea": "Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis."
+  },
+  {
+   "id": "ckd-sba-outlook",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A 66-year-old man has CKD with an eGFR that has fallen from 48 to 39 mL/min in four years. He has high blood pressure and raised urine albumin. He asks what the condition is most likely to do to him over the next 15 years.",
+   "task": "Which outcome is he most at risk of dying from?",
+   "options": [
+    {
+     "t": "Cardiovascular disease",
+     "role": "key",
+     "rows": [
+      39,
+      14
+     ]
+    },
+    {
+     "t": "End-stage kidney failure",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Most people with progressive CKD die before they reach kidney failure."
+    },
+    {
+     "t": "Uraemic encephalopathy",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      39
+     ],
+     "why": "This is a severe effect of uraemia in very advanced disease, which most people do not reach."
+    },
+    {
+     "t": "Severe hyperkalaemia",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      39
+     ],
+     "why": "High potassium is a problem in CKD that can be managed. Cardiovascular disease causes far more deaths."
+    },
+    {
+     "t": "Bladder cancer",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      39
+     ],
+     "why": "This usually shows as blood in the urine, which he does not have."
+    }
+   ],
+   "idea": "Most people with progressive CKD die before reaching kidney failure, because cardiovascular disease causes so many deaths."
+  }
+ ]
+}
