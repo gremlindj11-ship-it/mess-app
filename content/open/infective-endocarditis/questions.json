@@ -1,0 +1,130 @@
+{
+ "topic": "Infective endocarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ie-sba-long-course",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A 40-year-old man with endocarditis feels better after a week of intravenous antibiotics. He asks why he needs high doses into a vein for several more weeks.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "Bacteria are protected inside the vegetations",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Bacteria usually enter through the mouth or skin",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      38
+     ],
+     "why": "This is how the infection starts; it does not explain why treatment has to be long."
+    },
+    {
+     "t": "Pieces of vegetation can break off as emboli",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      38
+     ],
+     "why": "This explains complications such as stroke, not the need for long, high-dose treatment."
+    },
+    {
+     "t": "Symptoms often develop slowly over weeks",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      38
+     ],
+     "why": "This describes how the illness can begin, not why treatment is prolonged."
+    },
+    {
+     "t": "People can get endocarditis more than once",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      38
+     ],
+     "why": "This is why he should know the symptoms; it is not the reason for the long course."
+    }
+   ],
+   "idea": "Endocarditis needs prolonged, high-dose parenteral bactericidal antibiotics because bacteria are protected within vegetations."
+  },
+  {
+   "id": "ie-bloodstream-entry",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the infection reaches the heart",
+   "stem": "A patient with endocarditis asks how an organism can reach the heart after dental treatment.",
+   "task": "Which route is described in endocarditis?",
+   "options": [
+    {
+     "t": "It enters the bloodstream through the mouth and travels to the heart",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "It spreads from mouth to heart without entering the bloodstream",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Organisms can enter the blood through the mouth during a dental procedure and subsequently reach the heart."
+    },
+    {
+     "t": "It begins in the heart and spreads to the mouth before entering blood",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Entry can occur through the mouth. The organism then travels in the blood to the heart."
+    }
+   ],
+   "idea": "Endocarditis usually develops when bacteria or fungi enter the bloodstream through the mouth or skin and travel to the heart."
+  },
+  {
+   "id": "ie-artificial-valve-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A person with an artificial heart valve asks what it means for their endocarditis risk.",
+   "task": "Which explanation is accurate?",
+   "options": [
+    {
+     "t": "The risk is higher in people with an artificial valve",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "The risk is lower in people with an artificial valve",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "People with an artificial heart valve are at higher risk of endocarditis."
+    },
+    {
+     "t": "The risk is the same with or without an artificial valve",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "An artificial heart valve is among the listed factors associated with a higher risk."
+    }
+   ],
+   "idea": "Endocarditis risk is higher in people with conditions such as heart valve disease and in those with an artificial valve."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "topic": "Systemic lupus erythematosus",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "sle-sba-hydroxychloroquine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A 26-year-old woman with lupus has constant fatigue, a rash on her cheeks and painful hands. She already avoids the sun and takes ibuprofen, which has not helped enough. Her urine, kidney function, chest X-ray and echocardiogram are normal.",
+   "task": "Which treatment is most appropriate to add?",
+   "options": [
+    {
+     "t": "Hydroxychloroquine tablets",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "A biological medicine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Biological medicines are sometimes used for severe lupus. She has no sign of organ damage."
+    },
+    {
+     "t": "An immunosuppressant medicine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Immunosuppressants are sometimes used for severe lupus. She has no sign of organ damage."
+    },
+    {
+     "t": "A long course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "Lupus is an autoimmune condition, in which the immune system attacks healthy tissue."
+    },
+    {
+     "t": "Steroid cream for her hands",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Steroid creams are used for lupus rashes. They are not given for joint pain or fatigue."
+    }
+   ],
+   "idea": "Hydroxychloroquine is used in lupus for fatigue and for skin and joint problems."
+  },
+  {
+   "id": "sle-sba-severe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A 27-year-old woman of Caribbean background has had lupus for four years, with joint pain and a facial rash after sun exposure. She is admitted with swollen legs and breathlessness. Tests show inflammation with severe damage to her kidneys and fluid around her heart. Her team agrees her lupus is now severe.",
+   "task": "Which additional treatment is most appropriate for her severe lupus?",
+   "options": [
+    {
+     "t": "An immunosuppressant or biological",
+     "role": "key",
+     "rows": [
+      11,
+      17
+     ]
+    },
+    {
+     "t": "Hydroxychloroquine tablets",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Hydroxychloroquine is used for fatigue and skin and joint problems, not to control severe organ inflammation."
+    },
+    {
+     "t": "Ibuprofen as needed",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Anti-inflammatory medicines like ibuprofen are a part of lupus treatment, but severe lupus is treated with medicines that calm or control the immune system."
+    },
+    {
+     "t": "A steroid cream for the rash",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Steroid creams treat lupus rashes; they do not treat severe inflammation of the kidneys or heart."
+    },
+    {
+     "t": "Sun avoidance as the only change",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Avoiding direct sunlight is advice for everyone with lupus, but on its own it does not treat severe lupus."
+    }
+   ],
+   "idea": "Immunosuppressant or biological medicines are sometimes used to treat severe lupus; they help to calm or control the body's immune system."
+  },
+  {
+   "id": "sle-autoimmune-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What lupus is",
+   "stem": "A person with lupus asks how the condition affects healthy tissue.",
+   "task": "What explanation should the clinician give?",
+   "options": [
+    {
+     "t": "The body's own immune system attacks healthy tissue",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "An infection spreads lupus directly between people",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Infection is among the possible causes being considered, but lupus itself is not contagious."
+    },
+    {
+     "t": "The body's immune system leaves healthy tissue unharmed",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Lupus is autoimmune. The immune system attacks healthy parts of the body."
+    }
+   ],
+   "idea": "Lupus is an autoimmune condition in which the body's defence system attacks healthy parts of the body."
+  }
+ ]
+}

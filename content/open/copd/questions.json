@@ -1,0 +1,452 @@
+{
+ "topic": "COPD",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "copd-sba-niv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A bad flare: mask or ventilator?",
+   "stem": "A 72-year-old man with COPD is admitted with worsening breathlessness and green sputum. He has had nebulised bronchodilators, prednisolone, antibiotics and controlled oxygen. One hour later he is tired but alert. Blood gas: pH 7.26, PaCO2 9.4 kPa (raised), oxygen saturation 90%.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start non-invasive ventilation",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "Start high-flow nasal oxygen",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "It is more comfortable, but failed more often than non-invasive ventilation as a first-line treatment for hypercapnic failure."
+    },
+    {
+     "t": "Raise the oxygen saturation target",
+     "role": "do not",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "He has raised carbon dioxide with acidosis. Non-invasive ventilation is the first-line treatment for this, and more oxygen would not correct it."
+    },
+    {
+     "t": "Give a benzodiazepine for distress",
+     "role": "do not",
+     "rows": [
+      37,
+      31
+     ],
+     "why": "Benzodiazepines do not improve breathlessness in COPD and cause drowsiness; he needs ventilatory support."
+    },
+    {
+     "t": "Refer for pulmonary rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      31
+     ],
+     "why": "Pulmonary rehabilitation is recommended for stable patients. He has acute respiratory acidosis."
+    }
+   ],
+   "idea": "In a COPD exacerbation with hypercapnia and acidosis, non-invasive ventilation is the first-line intervention."
+  },
+  {
+   "id": "copd-sba-laba",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which inhaler, and who gets a steroid?",
+   "stem": "A 66-year-old man has severe COPD and uses a long-acting muscarinic antagonist inhaler with good technique. He is still breathless on walking to the shops. He has had no flare-ups in the past two years, no asthma or allergies, and his blood eosinophil count is low.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "A long-acting beta-agonist",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "An inhaled corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This should be limited to eosinophilic COPD or coexisting asthma. He has neither."
+    },
+    {
+     "t": "Oral theophylline",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Oral theophylline is not recommended in severe COPD."
+    },
+    {
+     "t": "Nebulised morphine",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Nebulised opioids are not recommended in severe COPD."
+    },
+    {
+     "t": "A course of oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "His COPD is stable. The recommended treatment is both long-acting inhalers with pulmonary rehabilitation."
+    }
+   ],
+   "idea": "In stable severe COPD, a long-acting beta-agonist with a long-acting muscarinic antagonist is recommended."
+  },
+  {
+   "id": "copd-sba-pneumonia",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Which inhaler, and who gets a steroid?",
+   "stem": "A 71-year-old woman with COPD has been admitted with her third pneumonia in 18 months. She also has oral thrush. She uses an inhaler combining three drugs, and also takes amlodipine. She has never had asthma and her blood eosinophil count has stayed low.",
+   "task": "Which part of her treatment is most likely to be adding to her risk of pneumonia?",
+   "options": [
+    {
+     "t": "Fluticasone",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "Umeclidinium",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This is a long-acting muscarinic antagonist; pneumonia is linked with treatment that contains an inhaled corticosteroid."
+    },
+    {
+     "t": "Vilanterol",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This is a long-acting beta-agonist; pneumonia is linked with treatment that contains an inhaled corticosteroid."
+    },
+    {
+     "t": "Salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "This is a bronchodilator reliever that widens the airways; the pneumonia risk is linked with inhaled corticosteroids."
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is a blood pressure tablet; the pneumonia risk is linked with inhaled corticosteroids."
+    }
+   ],
+   "idea": "In COPD, treatment containing an inhaled corticosteroid carries a higher risk of pneumonia and oral candidiasis."
+  },
+  {
+   "id": "copd-sba-homeoxygen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which inhaler, and who gets a steroid?",
+   "stem": "A 74-year-old woman with severe but stable COPD stopped smoking five years ago. She takes a combined long-acting beta-agonist and muscarinic antagonist inhaler with good technique. Breathlessness and tiredness limit her walking, and she asks for oxygen at home. Resting blood gases on air show only mild hypoxaemia.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer for pulmonary rehabilitation",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Arrange long-term home oxygen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "Long-term oxygen is only recommended for chronic severe hypoxaemia, and hers is mild."
+    },
+    {
+     "t": "Prescribe regular diazepam",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Benzodiazepines do not improve breathlessness in COPD and cause drowsiness."
+    },
+    {
+     "t": "Prescribe long-term prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Her disease is stable. The recommended treatment is both long-acting inhalers with pulmonary rehabilitation."
+    },
+    {
+     "t": "Arrange overnight ventilation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Non-invasive ventilation treats acute hypercapnic failure in an exacerbation; she is stable without hypercapnia."
+    }
+   ],
+   "idea": "For stable severe COPD, pulmonary rehabilitation is recommended; long-term oxygen is only for chronic severe hypoxaemia."
+  },
+  {
+   "id": "copd-sba-hyperinflation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why is breathing in so hard?",
+   "stem": "A 70-year-old man with emphysema feels that he 'cannot get air in' when he walks fast. Lung function tests show airflow limitation, with a residual volume that rises further on exercise. A chest X-ray shows large, over-inflated lungs.",
+   "task": "What best explains why breathing in is so hard for him?",
+   "options": [
+    {
+     "t": "Trapped air leaves his diaphragm at a disadvantage",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Stronger elastic recoil pulls his lungs inwards",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Destroyed alveolar walls cause a loss of elastic recoil, not an increase."
+    },
+    {
+     "t": "Residual volume falls too low after each breath",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Residual volume rises with hyperinflation, and this is what makes breathing in more difficult."
+    },
+    {
+     "t": "Smaller air spaces hold less of each breath in",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "In emphysema the air spaces are permanently enlarged."
+    },
+    {
+     "t": "Faster emptying leaves his airways without air",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Emphysema limits the flow of air out, so air stays in the lungs."
+    }
+   ],
+   "idea": "In COPD, dynamic hyperinflation raises the residual volume, which makes breathing in harder and puts the diaphragm at a mechanical disadvantage."
+  },
+  {
+   "id": "copd-sba-ltot",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs oxygen at home?",
+   "stem": "A 73-year-old man has severe COPD and has been stable for four months. He gave up smoking six years ago, uses a combined long-acting beta-agonist and muscarinic antagonist inhaler well, and has finished pulmonary rehabilitation. On air, two blood gases taken weeks apart both show a PaO2 of 6.4 kPa, with normal pH and PaCO2.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "Long-term home oxygen",
+     "role": "key",
+     "rows": [
+      29,
+      17
+     ]
+    },
+    {
+     "t": "Home non-invasive ventilation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "Non-invasive ventilation is first-line in an exacerbation with hypercapnia and acidosis. He is stable with a normal PaCO2 and pH."
+    },
+    {
+     "t": "Regular low-dose diazepam",
+     "role": "do not",
+     "rows": [
+      37,
+      29
+     ],
+     "why": "Benzodiazepines do not improve breathlessness in advanced COPD and cause drowsiness."
+    },
+    {
+     "t": "Regular oral theophylline",
+     "role": "do not",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Oral theophylline is not recommended in severe COPD."
+    },
+    {
+     "t": "Regular nebulised morphine",
+     "role": "do not",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Nebulised opioids are not recommended in severe COPD."
+    }
+   ],
+   "idea": "In severe COPD, long-term oxygen therapy is only recommended for people with chronic severe hypoxaemia."
+  },
+  {
+   "id": "copd-sba-overlap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which inhaler, and who gets a steroid?",
+   "stem": "A 59-year-old woman has breathlessness that varies from day to day, and wheeze at night. She smoked for 30 years and has had hay fever and asthma since childhood. Spirometry and specialist review confirm that she has both asthma and COPD. She uses only a long-acting muscarinic antagonist inhaler, with good technique.",
+   "task": "Which treatment must be part of her regular medicines?",
+   "options": [
+    {
+     "t": "Inhaled corticosteroid",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Oral theophylline",
+     "role": "do not",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "Oral theophylline is not recommended in severe COPD, and her asthma calls for an inhaled corticosteroid."
+    },
+    {
+     "t": "Nebulised opioid",
+     "role": "do not",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "Nebulised opioids are not recommended in severe COPD, and would not treat her asthma."
+    },
+    {
+     "t": "Long-term oxygen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is only for chronic severe hypoxaemia, which nothing here suggests."
+    },
+    {
+     "t": "Long-acting beta-agonist alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "With a muscarinic antagonist this suits stable severe COPD. Her asthma means that a corticosteroid is needed too."
+    }
+   ],
+   "idea": "When COPD and asthma are confirmed to coexist, treatment should mainly follow asthma guidelines, so an inhaled corticosteroid should be prescribed."
+  },
+  {
+   "id": "copd-bronchitis-emphysema",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why is breathing in so hard?",
+   "stem": "In one person with COPD, mucus production narrows the airways. In another, the walls of the tiny air sacs are destroyed.",
+   "task": "Which pair of changes does this describe?",
+   "options": [
+    {
+     "t": "Bronchitis in the first person and emphysema in the second",
+     "role": "key",
+     "rows": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Emphysema in the first person and bronchitis in the second",
+     "role": "do not",
+     "rows": [
+      2,
+      4,
+      5
+     ],
+     "why": "Bronchitis involves mucus production that narrows the airways. Emphysema involves destruction of the alveoli."
+    },
+    {
+     "t": "The changes in both people are forms of emphysema",
+     "role": "do not",
+     "rows": [
+      2,
+      4,
+      5
+     ],
+     "why": "The air sac destruction describes emphysema. The mucus-related airway narrowing describes bronchitis."
+    }
+   ],
+   "idea": "Bronchitis can narrow the airways by increasing mucus production. Emphysema damages the air sacs and reduces lung function."
+  },
+  {
+   "id": "copd-hyperinflation-diaphragm",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why is breathing in so hard?",
+   "stem": "A patient with COPD has dynamic hyperinflation and increasing difficulty breathing in.",
+   "task": "Which effect of hyperinflation on the diaphragm can contribute?",
+   "options": [
+    {
+     "t": "It puts the diaphragm at a mechanical disadvantage",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "It improves the mechanical advantage of the diaphragm",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Dynamic hyperinflation puts the diaphragm at a mechanical disadvantage and can lead to dysfunction."
+    },
+    {
+     "t": "It leaves the diaphragm's function unchanged",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Diaphragm dysfunction results from the mechanical disadvantage created by dynamic hyperinflation."
+    }
+   ],
+   "idea": "Dynamic hyperinflation makes inspiration harder and puts the diaphragm at a mechanical disadvantage."
+  }
+ ]
+}

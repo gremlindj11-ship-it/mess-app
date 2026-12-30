@@ -1,0 +1,76 @@
+{
+ "topic": "Aortic dissection",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "aortic-dissection-01",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "A patient has an acute aortic dissection with an intimal flap.",
+   "task": "Which change produces the flap?",
+   "options": [
+    {
+     "t": "Blood enters the aortic media through a tear",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Blood stays within the original aortic lumen",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The tear allows blood to enter the media."
+    },
+    {
+     "t": "Blood collects entirely outside the aortic wall",
+     "role": "do not",
+     "rows": [
+      2,
+      19
+     ],
+     "why": "The bleeding described in a dissection is within the wall."
+    }
+   ],
+   "idea": "Blood enters the media through an intimal tear, dividing the vessel into true and false lumens."
+  },
+  {
+   "id": "aortic-dissection-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "An intimal tear allows blood to enter the media of the aorta.",
+   "task": "Which anatomical finding follows?",
+   "options": [
+    {
+     "t": "A flap separates two channels",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "The original channel stays undivided",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The intimal flap divides the vessel."
+    },
+    {
+     "t": "The flap unites two channels",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The flap divides the original vessel."
+    }
+   ],
+   "idea": "The intimal flap separates true and false lumens."
+  }
+ ]
+}

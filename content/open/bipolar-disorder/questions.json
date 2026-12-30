@@ -1,0 +1,277 @@
+{
+ "topic": "Bipolar disorder",
+ "writer": "claude",
+ "written": "2026-12-13",
+ "questions": [
+  {
+   "id": "bp-sba-ibuprofen",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 59-year-old woman has taken the same dose of lithium for bipolar disorder for eight years, with stable levels. Two weeks after starting one new medicine she is vomiting, unsteady and confused, with a coarse tremor. Her serum lithium is well above the target range.",
+   "task": "Which new medicine is most likely to have caused this?",
+   "options": [
+    {
+     "t": "Ibuprofen",
+     "role": "key",
+     "rows": [
+      26,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Aspirin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Unlike NSAIDs such as ibuprofen, aspirin does not reduce lithium clearance."
+    },
+    {
+     "t": "Nifedipine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    },
+    {
+     "t": "Theophylline",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    },
+    {
+     "t": "Acetazolamide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    }
+   ],
+   "idea": "NSAIDs reduce lithium clearance, so adding one can lead to lithium intoxication."
+  },
+  {
+   "id": "bp-sba-toxicity",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 71-year-old man on long-term lithium for bipolar disorder has had fever and diarrhoea for three days and has drunk very little. Today he is confused, falling and has a coarse tremor in both hands. A month ago he had only a slight tremor when lifting a cup.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Lithium intoxication",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Nephrogenic diabetes insipidus",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      24
+     ],
+     "why": "This causes passing a lot of urine with great thirst. He has a gross tremor, confusion and falls after dehydration."
+    },
+    {
+     "t": "Relapse of mania",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      24
+     ],
+     "why": "High mood brings energy and racing thoughts. It does not explain a gross tremor and falls after days of fever and diarrhoea."
+    },
+    {
+     "t": "Chronic lithium nephropathy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "This is a slow fall in kidney function with long-term lithium. His illness came on over three days."
+    },
+    {
+     "t": "Expected lithium side effect",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "The usual lithium tremor is fine, as his was a month ago. A gross tremor with confusion and falls is different."
+    }
+   ],
+   "idea": "Lithium intoxication causes confusion, gross tremor, ataxia and falls, and can be brought on by dehydration or infection with fever."
+  },
+  {
+   "id": "bp-sba-polyuria",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Always thirsty on lithium: why?",
+   "stem": "A 44-year-old woman with bipolar disorder has taken lithium for three years. She is passing about five litres of pale urine a day and wakes at night to drink. Her glucose, calcium and eGFR are normal, and her urine is very dilute. Her mood is stable.",
+   "task": "What is the most likely mechanism?",
+   "options": [
+    {
+     "t": "Reduced response to antidiuretic hormone",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Scarring of the kidney tubules and interstitium",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "Lithium can cause this with long-term use, but it lowers the filtration rate, and her eGFR is normal."
+    },
+    {
+     "t": "Excess release of parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Her calcium is normal. Lithium's effect on the kidney explains the dilute urine."
+    },
+    {
+     "t": "Increased thirst during a manic episode",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      30
+     ],
+     "why": "Her mood is stable, and drinking in response to losing dilute urine is typical of lithium."
+    },
+    {
+     "t": "Reduced thyroid hormone production",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This does not explain large volumes of dilute urine. Lithium's effect on the kidney does."
+    }
+   ],
+   "idea": "Lithium acts on the collecting tubules and reduces the kidney's ability to concentrate urine, which can cause nephrogenic diabetes insipidus."
+  },
+  {
+   "id": "bp-sba-planning",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 28-year-old woman has bipolar disorder and has been stable on lithium for three years. She tells her GP that she plans to stop her contraception in the spring to try for a baby. She has not mentioned it to her psychiatrist.",
+   "task": "What is the most appropriate action now?",
+   "options": [
+    {
+     "t": "Arrange specialist review before she tries",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Tell her to stop her lithium from today",
+     "role": "do not",
+     "rows": [
+      36,
+      16
+     ],
+     "why": "Lithium should never be stopped abruptly, and people should not stop their medicine unless a doctor says so."
+    },
+    {
+     "t": "Change her lithium to valproate instead",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Valproate must not be prescribed to anyone able to have children outside the Pregnancy Prevention Programme."
+    },
+    {
+     "t": "Change her lithium to an antidepressant",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      22
+     ],
+     "why": "Lithium is the first choice for preventing recurrences. Antidepressants may raise the risk of switching mood."
+    },
+    {
+     "t": "Reassure her, and review once pregnant",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Some medicines for bipolar disorder are not safe in pregnancy, so this should be discussed while she is planning."
+    }
+   ],
+   "idea": "Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
+  },
+  {
+   "id": "bp-sba-toxaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Shaky and confused on lithium: why?",
+   "stem": "A 66-year-old woman has been stable on lithium for bipolar disorder for nine years. She sees her GP after two days of nausea and diarrhoea, and her daughter says she has been muddled since this morning. She is drowsy, her speech is slurred and the muscles of her arms are twitching. Her pulse is 96 beats per minute and her blood pressure is 108/66 mmHg. Her lithium level was in range two months ago.",
+   "task": "What is the most appropriate action now?",
+   "options": [
+    {
+     "t": "Stop lithium and send her to A&E now",
+     "role": "key",
+     "rows": [
+      49,
+      50
+     ]
+    },
+    {
+     "t": "Stop lithium and see her again in two days",
+     "role": "do not",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Stopping is right, but these are signs of lithium toxicity, which is an emergency. She needs A&E today."
+    },
+    {
+     "t": "Reduce the lithium dose over several weeks",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      49
+     ],
+     "why": "Lithium should not normally be stopped abruptly, but in suspected toxicity it is stopped straight away."
+    },
+    {
+     "t": "Continue lithium and check a level this week",
+     "role": "do not",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Suspected toxicity means stopping lithium at once and getting emergency help. A level two months ago does not make her safe today."
+    },
+    {
+     "t": "Continue lithium and advise plenty of fluids",
+     "role": "do not",
+     "rows": [
+      25,
+      49
+     ],
+     "why": "Dehydration can bring on lithium poisoning, but fluids at home while she keeps taking lithium would leave an emergency untreated."
+    }
+   ],
+   "idea": "Lithium should not normally be stopped abruptly. Suspected toxicity is the exception: stop it straight away and get emergency help."
+  }
+ ]
+}

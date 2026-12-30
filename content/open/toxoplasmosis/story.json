@@ -1,0 +1,241 @@
+{
+  "topic": "Toxoplasmosis",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how toxoplasmosis is caught, who is at risk, brain and eye disease, tests, treatment, pregnancy and prevention.",
+  "not_covered": "The gaps list drug doses, preventive treatment in HIV and UK specialist advice on treatment in pregnancy.",
+  "idea": "Most people get better without treatment. It matters when immunity is weak, when it reaches the eye, and in pregnancy.",
+  "idea_rows": [
+    21,
+    26
+  ],
+  "predict": {
+    "q": "Someone with HIV has a headache, confusion and ring-shaped lesions on a brain scan. Which infection can do this?",
+    "opts": [
+      "Shingles",
+      "Glandular fever",
+      "Toxoplasmosis"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "In weak immunity, toxoplasmosis can cause encephalitis with headache, confusion and focal signs.",
+    "rows": [
+      30,
+      31
+    ]
+  },
+  "explain": {
+    "q": "Why does toxoplasmosis harm people with weak immunity?",
+    "check": [
+      "The parasite stays in tissue cysts",
+      "Weak immunity lets it reactivate",
+      "It can then cause encephalitis"
+    ],
+    "rows": [
+      4,
+      30
+    ]
+  },
+  "steps": [
+    {
+      "h": "How do you catch it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "From undercooked meat, infected cat poo, or soil contaminated by it."
+        },
+        {
+          "row": 4,
+          "short": "It stays behind in tissue cysts, and can wake up when immunity falls."
+        },
+        {
+          "row": 6,
+          "short": "Usually there are no symptoms, and most people never know."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Toxoplasma gondii, the cause of toxoplasmosis, is an obligate intracellular parasite and a globally prevalent pathogen capable of infecting a wide range of warm-blooded animals, including humans."
+        }
+      ]
+    },
+    {
+      "h": "Who gets ill?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Some people get a flu-like illness with swollen glands."
+        },
+        {
+          "row": 31,
+          "short": "With weak immunity, such as HIV, it is often more severe and widespread."
+        },
+        {
+          "row": 30,
+          "short": "In the brain: headache, drowsiness, seizures and focal signs. Untreated, it can lead to coma or death."
+        },
+        {
+          "row": 11,
+          "short": "Confusion or slurred speech: A&E or 999."
+        },
+        {
+          "row": 32,
+          "short": "Pregnant or weak immunity with any symptoms, or blurred vision or trouble walking: an urgent GP appointment or NHS 111."
+        },
+        {
+          "row": 12,
+          "short": "In the eye: retinochoroiditis, with yellowish-white patches and reduced vision."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Those most at risk are pregnant women, who can pass it to their unborn babies, and people with weakened immune systems."
+        },
+        {
+          "row": 10,
+          "short": "A brain lesion caused by toxoplasmosis can be the first sign of HIV in someone who seemed healthy."
+        },
+        {
+          "row": 13,
+          "short": "Initial eye symptoms often include floaters and visual changes, which are usually reversible."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Blood tests may show whether someone has been infected."
+        },
+        {
+          "row": 16,
+          "short": "For the brain, MRI is preferred to CT, because it is more sensitive."
+        },
+        {
+          "row": 33,
+          "short": "Typically several lesions with a bright ring and swelling around them, often deep in the brain."
+        },
+        {
+          "row": 19,
+          "short": "A brain lymphoma can look the same."
+        },
+        {
+          "row": 18,
+          "short": "A positive PCR on spinal fluid settles it. A negative one doesn't rule it out."
+        }
+      ]
+    },
+    {
+      "h": "Who needs treatment?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Most people get better without. Treat in pregnancy, weak immunity or eye disease."
+        },
+        {
+          "row": 22,
+          "short": "In the brain, pyrimethamine with sulfadiazine is one treatment, and most people improve."
+        },
+        {
+          "row": 23,
+          "short": "Keep steroids for severe swelling or mass effect."
+        }
+      ]
+    },
+    {
+      "h": "What does it do in pregnancy?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "It can cause miscarriage, or serious harm if it reaches the baby."
+        },
+        {
+          "row": 28,
+          "short": "Caught early, it is less likely to reach the baby, but does more damage if it does."
+        },
+        {
+          "row": 24,
+          "short": "Caught early: spiramycin can reduce the spread, but doesn't treat a baby already infected."
+        },
+        {
+          "row": 25,
+          "short": "Pyrimethamine can't be used early in pregnancy, because it may cause birth defects."
+        },
+        {
+          "row": 20,
+          "short": "PCR on amniotic fluid can show whether the baby is infected."
+        },
+        {
+          "row": 27,
+          "short": "The classic triad is hydrocephalus, calcium in the brain and chorioretinitis. It is now very rare."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Positive IgG and negative IgM in the first and second trimester suggest infection before the current pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "How do you avoid it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "If pregnant or with weak immunity: no raw, undercooked or cured meat or unpasteurised goats' milk, and don't touch pregnant sheep or lambs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Toxoplasmosis",
+          "url": "https://www.nhs.uk/conditions/toxoplasmosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Weak immunity, eye disease or pregnancy: treat it.",
+    "HIV, confusion and brain lesions: think toxoplasmosis.",
+    "A negative PCR doesn't rule it out."
+  ],
+  "remember_rows": [
+    [
+      21
+    ],
+    [
+      30,
+      31
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Drug doses"
+    },
+    {
+      "t": "Preventive treatment in HIV"
+    },
+    {
+      "t": "UK specialist advice on treatment in pregnancy"
+    }
+  ],
+  "trim": true
+}
