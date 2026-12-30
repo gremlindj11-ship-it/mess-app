@@ -1,0 +1,278 @@
+{
+  "topic": "Toxic megacolon",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers a dilated colon with systemic toxicity, causes including ulcerative colitis and Clostridioides difficile, X-ray and CT, medical treatment, and when to operate.",
+  "not_covered": "The gaps list the exact signs that count as systemic toxicity, antibiotic choice and doses.",
+  "idea": "An inflamed colon swells and starts to poison the whole body. It is rare, and it can be fatal, so physicians and surgeons look after it together from the start.",
+  "idea_rows": [
+    2,
+    3,
+    26
+  ],
+  "predict": {
+    "q": "Someone is admitted with acute severe ulcerative colitis and is bleeding from the bowel. Which of these should stop?",
+    "opts": [
+      "Opioids and anti-diarrhoeals",
+      "Low molecular weight heparin",
+      "Intravenous steroids"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Anticholinergic, anti-diarrhoeal and opioid drugs should be stopped, because they can precipitate colonic dilatation. Steroids are the cornerstone, and rectal bleeding is not a contraindication to heparin.",
+    "rows": [
+      10,
+      24,
+      34
+    ]
+  },
+  "explain": {
+    "q": "In acute severe ulcerative colitis, what do you stop, correct and give to keep the colon safe?",
+    "check": [
+      "Stop anticholinergic, anti-diarrhoeal and opioid drugs",
+      "Correct low potassium and magnesium",
+      "Give intravenous steroids and heparin unless contraindicated"
+    ],
+    "rows": [
+      10,
+      11,
+      24,
+      34
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10,
+          "short": "In acute severe ulcerative colitis, stop anticholinergics, anti-diarrhoeals and opioids: they can make the colon dilate."
+        },
+        {
+          "row": 11,
+          "short": "Correct low potassium and low magnesium, which can do the same."
+        },
+        {
+          "row": 25,
+          "short": "Treat hard and early, with steroids, fluids and transfusion if needed."
+        },
+        {
+          "row": 24,
+          "short": "In acute severe ulcerative colitis, start intravenous steroids promptly."
+        },
+        {
+          "row": 34,
+          "short": "In ulcerative colitis, give heparin and compression stockings unless contraindicated. Rectal bleeding isn't a reason not to."
+        },
+        {
+          "row": 26,
+          "short": "Get the surgeons involved: this needs both teams."
+        }
+      ]
+    },
+    {
+      "h": "Do you wait for the stool result?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Send stool tests early, including for C. difficile."
+        },
+        {
+          "row": 35,
+          "short": "In acute severe ulcerative colitis, exclude infection such as C. difficile before intravenous steroids."
+        },
+        {
+          "row": 38,
+          "short": "But in known or strongly suspected ulcerative colitis, steroids should not be delayed for results that may take days."
+        },
+        {
+          "row": 37,
+          "short": "Once it looks like acute severe colitis, steroids should follow promptly."
+        }
+      ]
+    },
+    {
+      "h": "How do you see it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Plain abdominal X-ray on admission, then repeat it to watch progress."
+        },
+        {
+          "row": 14,
+          "short": "Look at the transverse colon. In a simple obstruction, the worry is the caecum."
+        },
+        {
+          "row": 16,
+          "short": "Small bowel that stays distended on X-ray can be the warning before it."
+        },
+        {
+          "row": 19,
+          "short": "CT finds complications, especially perforation."
+        },
+        {
+          "row": 22,
+          "short": "Steroids can hide the signs of perforation, so image again if they aren't improving."
+        },
+        {
+          "row": 39,
+          "short": "X-ray shows a grossly widened colon, all of it or one part."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "In acute severe ulcerative colitis, abdominal X-ray is used to rule out complications such as perforation or toxic megacolon."
+        },
+        {
+          "row": 36,
+          "short": "In acute severe ulcerative colitis (ASUC), megacolon means a colon distended to more than 6 cm; plain X-rays and CT may be useful for ruling it out, along with perforation, and for assessing the extent of inflammation."
+        },
+        {
+          "row": 20,
+          "short": "In Clostridioides difficile infection with an acute abdomen, abdominal imaging is crucial to rule out toxic megacolon and splenic abscess."
+        },
+        {
+          "row": 4,
+          "short": "The colon is dilated when it is wider than 6 cm, whether the whole colon or only a segment is affected."
+        }
+      ]
+    },
+    {
+      "h": "When must they have surgery?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Perforation, massive bleeding, deterioration or shock: surgery is mandatory."
+        },
+        {
+          "row": 40,
+          "short": "No better on medical treatment and getting worse: surgery is mandatory."
+        },
+        {
+          "row": 28,
+          "short": "In someone critically ill, it should not be delayed."
+        },
+        {
+          "row": 31,
+          "short": "In severe ulcerative colitis: remove most or all of the colon, bring out an ileostomy, and leave the rectum."
+        },
+        {
+          "row": 30,
+          "short": "If they are unstable, an open operation is recommended."
+        },
+        {
+          "row": 32,
+          "short": "In C. difficile with megacolon, peritonitis or a rising lactate, call the surgeons early."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "In toxic megacolon, fever that lasts after 48-72 hours of steroids should raise the possibility of local perforation or abscess."
+        },
+        {
+          "row": 33,
+          "short": "Perforation in toxic megacolon is associated with a mortality of 27-57%, whether it is contained or free."
+        },
+        {
+          "row": 29,
+          "short": "In toxic megacolon with no clinical improvement and biological deterioration after 24-48 hours of medical treatment, surgery is mandatory."
+        }
+      ]
+    },
+    {
+      "h": "What causes it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "An inflamed or infected colon, plus a patient who is toxic."
+        },
+        {
+          "row": 5,
+          "short": "It is a severe complication of acute severe ulcerative colitis."
+        },
+        {
+          "row": 6,
+          "short": "Crohn's colitis can do it too."
+        },
+        {
+          "row": 7,
+          "short": "So can C. difficile, where it means fulminant infection."
+        },
+        {
+          "row": 8,
+          "short": "And shigellosis, particularly in young children, older adults and the immunocompromised."
+        },
+        {
+          "row": 13,
+          "short": "Severe constipation from clozapine can end this way."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "An inflamed colon can rarely lead to toxic megacolon, which is severe and can be fatal."
+        },
+        {
+          "row": 9,
+          "short": "In shigellosis, toxic megacolon occurs primarily with Shigella dysenteriae type 1, and is seen with pancolitis."
+        },
+        {
+          "row": 12,
+          "short": "In shigellosis, anti-motility drugs are not recommended because they can worsen the illness and put people at risk of toxic megacolon."
+        },
+        {
+          "row": 15,
+          "short": "In some people with Chagas disease from southern Latin America, megacolon causes constipation, often profound, and rarely volvulus."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ulcerative colitis",
+          "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Stop opioids, anticholinergics and anti-diarrhoeals in acute severe ulcerative colitis.",
+    "Rectal bleeding is not a contraindication to heparin here.",
+    "Perforation, massive bleeding, deterioration or shock means surgery is mandatory."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      34
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which signs define systemic toxicity"
+    },
+    {
+      "t": "Which antibiotics to give when the cause is not known"
+    },
+    {
+      "t": "Steroid and rescue drug doses in severe ulcerative colitis"
+    }
+  ],
+  "trim": true
+}
