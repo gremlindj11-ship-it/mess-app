@@ -39,7 +39,7 @@ body.govopen .twin{z-index:960!important}
 .gstage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.gfx{pointer-events:none}
 .gslip{position:absolute;left:calc(34*var(--u));top:0;width:calc(322*var(--u));height:calc(172*var(--u));padding:calc(12*var(--u)) calc(16*var(--u));background:#FFF9E8;color:#0E1B33;border-bottom:calc(4*var(--u)) solid #E7DCBE;box-shadow:calc(4*var(--u)) calc(6*var(--u)) 0 rgba(0,0,0,.22);transform-origin:center;will-change:transform}
 .gslip[hidden]{display:none}
-.gslip small{display:block;font-size:calc(11*var(--u));font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5A6478;padding-bottom:calc(6*var(--u));border-bottom:1px solid #E7DCBE}
+.gslip small{display:block;font-size:max(12px,calc(11*var(--u)));font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5A6478;padding-bottom:calc(6*var(--u));border-bottom:1px solid #E7DCBE}
 .gslip p{margin:calc(8*var(--u)) 0 0;font-size:calc(16*var(--u));line-height:1.32;font-weight:500}
 .gslip.told #gsq{font-size:calc(12.5*var(--u));color:#5A6478}
 .gslip .gsw{position:absolute;left:calc(10*var(--u));right:calc(10*var(--u));bottom:calc(8*var(--u));margin:0;padding:calc(7*var(--u)) calc(9*var(--u));background:#FFF27A;font-size:calc(12.5*var(--u));font-weight:600;line-height:1.25}
@@ -155,9 +155,9 @@ body.govopen .twin{z-index:960!important}
 .bssay.ev p{background:#fff4d6;color:#4a3800}.bsface{flex:none;min-width:36px;height:36px;padding:0 6px;border-radius:999px;background:#F6A5BF;color:#12264F;display:grid;place-items:center;font-size:12px;font-weight:700}.bssay.staff .bsface{background:#12264F;color:#fff}
 .bsexam{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start}
 .bsbody{width:110px;height:auto}.bsfig{fill:var(--bsn);stroke:var(--line)}
-.bsdot{cursor:pointer}.bsdot circle:first-child{fill:rgba(255,127,163,.25);stroke:#FF7FA3;stroke-width:1.2}.bsdot circle:last-child{fill:#FF7FA3}
-.bsdot.on circle:first-child{fill:#FF7FA3}.bsdot.on circle:last-child{fill:#fff}.bsdot.did circle:first-child{stroke:var(--muted);fill:var(--bsn)}.bsdot.did circle:last-child{fill:var(--muted)}
-.bsdot:focus-visible{outline:none}.bsdot:focus-visible circle:first-child{stroke-width:3}
+.bsdot{cursor:pointer}.bsdot .bshit+circle{fill:rgba(255,127,163,.25);stroke:#FF7FA3;stroke-width:1.2}.bsdot circle:last-child{fill:#FF7FA3}
+.bsdot.on .bshit+circle{fill:#FF7FA3}.bsdot.on circle:last-child{fill:#fff}.bsdot.did .bshit+circle{stroke:var(--muted);fill:var(--bsn)}.bsdot.did circle:last-child{fill:var(--muted)}
+.bsdot:focus-visible{outline:none}.bsdot:focus-visible .bshit+circle{stroke-width:3}
 .bslink{border:0;background:none;padding:0;color:var(--acc);text-decoration:underline;font:inherit;cursor:pointer}
 .bsres{list-style:none;padding:0;margin:0}.bsres li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.bsres i{color:var(--muted)}
 .bsflag{font-style:normal;font-size:12px;font-weight:700;color:var(--bad);margin-left:4px}
@@ -231,3 +231,6 @@ body.govopen .twin{z-index:960!important}
 @media(max-width:899px){.bssay{bottom:calc(68px + env(safe-area-inset-bottom,0px));padding-right:52px}}
 .bsbar.bstest{grid-template-columns:1fr auto}
 /* the cave covers the room, so the room behind it does not scroll */.pane3:has(#pharm[inert]){overflow:hidden}
+/* Easier to tap and read (30 Dec 2026): the chart's boxes, small links and folds in Bedside, the smallest words */
+.bshit{fill:transparent}.bslink{min-height:32px}.bsdeb summary{min-height:32px;padding:5px 0}
+.gov .cbox{min-height:36px}.cn{padding-top:12px}.cl{font-size:12px}.crules small{color:var(--muted)}.ghhint{font-size:12px}

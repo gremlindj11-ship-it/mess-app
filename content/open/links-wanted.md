@@ -3,14 +3,14 @@
 Built by `node tools/link-gaps.mjs` from links.csv, coverage.csv "Confused with" items, the topic web and paths-wanted.json. Do not edit by hand.
 Ranked by need: a path needs it, then a look-alike pair, then related in the topic web; count only breaks ties. Nothing here is a claim: a wanted link is something to look for in a source (content pipeline stage 1), never to write from memory.
 
-## Wanted links (469)
+## Wanted links (476)
 
 | Pair | Need | Why | In the log now |
 |---|---|---|---|
 | Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | rejected L1, one checker so far, rejected L1 |
 | Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L3, waiting for checkers, waiting for checkers |
 | Atrial fibrillation ↔ Heart failure | a path needs it | Heart path; related in the topic web | one checker so far, one checker so far, rejected L1 |
-| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1 |
+| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L3, one checker so far, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, rejected L1, rejected L1 |
 | Chronic kidney disease ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, rejected L1, waiting for checkers, rejected L3 |
 | Heart failure ↔ Hypertension | a path needs it | Heart path; related in the topic web | one checker so far, waiting for checkers, rejected L3, rejected L1 |
 | Hypertension ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L1, waiting for checkers, rejected L1 |
@@ -32,6 +32,8 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Acute stress reaction ↔ Post-traumatic stress disorder | look-alike pair | look-alike in acute-stress-reaction checklist: "Acute stress disorder and PTSD"; look-alike in post-traumatic-stress-disorder checklist: "Acute stress disorder" | no candidate |
 | ADHD ↔ Autism | look-alike pair | look-alike in adhd checklist: "Autism, Tourette's and anxiety"; look-alike in autism checklist: "ADHD, anxiety and hearing loss" | no candidate |
 | Adrenaline ↔ Anaphylaxis | look-alike pair | look-alike in adrenaline checklist: "Antihistamines and steroids in anaphylaxis"; look-alike in adrenaline checklist: "Route in anaphylaxis and in cardiac arrest" | no candidate |
+| Alcohol withdrawal ↔ Delirium | look-alike pair | look-alike in alcohol-withdrawal checklist: "Other causes of delirium"; related in the topic web | no candidate |
+| Alcohol withdrawal ↔ Epilepsy | look-alike pair | look-alike in alcohol-withdrawal checklist: "Epilepsy"; related in the topic web | no candidate |
 | Anaphylaxis ↔ Asthma | look-alike pair | look-alike in anaphylaxis checklist: "Syncope or asthma"; related in the topic web | no candidate |
 | Ankylosing spondylitis ↔ Back pain | look-alike pair | look-alike in ankylosing-spondylitis checklist: "Mechanical and degenerative back pain"; look-alike in back-pain checklist: "Axial spondyloarthritis (ankylosing spondylitis)" | no candidate |
 | Anxiety ↔ Obsessive-compulsive disorder | look-alike pair | look-alike in obsessive-compulsive-disorder checklist: "Mood and anxiety disorders"; related in the topic web | rejected L1, rejected L1, waiting for checkers |
@@ -129,8 +131,6 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Adrenaline ↔ Cardiac arrest | look-alike pair | look-alike in adrenaline checklist: "Route in anaphylaxis and in cardiac arrest" | no candidate |
 | Alcohol misuse ↔ Delirium | look-alike pair | look-alike in alcohol-misuse checklist: "Other causes of delirium" | no candidate |
 | Alcohol misuse ↔ Liver failure | look-alike pair | look-alike in alcohol-misuse checklist: "Hepatic encephalopathy" | no candidate |
-| Alcohol withdrawal ↔ Delirium | look-alike pair | look-alike in alcohol-withdrawal checklist: "Other causes of delirium" | no candidate |
-| Alcohol withdrawal ↔ Epilepsy | look-alike pair | look-alike in alcohol-withdrawal checklist: "Epilepsy" | no candidate |
 | Alcohol withdrawal ↔ Serotonin syndrome | look-alike pair | look-alike in serotonin-syndrome checklist: "Antidepressant or alcohol withdrawal" | no candidate |
 | Alteplase ↔ Stroke | look-alike pair | look-alike in alteplase checklist: "Stroke mimics" | no candidate |
 | Amiodarone ↔ Hyperthyroidism | look-alike pair | look-alike in amiodarone checklist: "The two types of amiodarone-induced thyrotoxicosis" | no candidate |
@@ -398,6 +398,8 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Acute coronary syndrome ↔ Hyperlipidaemia | related in the topic web | related in the topic web | one checker so far, waiting for checkers, rejected L3, rejected L3, waiting for checkers |
 | Acute kidney injury ↔ Sepsis | related in the topic web | related in the topic web | waiting for checkers, rejected L1, waiting for checkers, waiting for checkers, rejected L1, waiting for checkers |
 | Acute pancreatitis ↔ Gallstones | related in the topic web | related in the topic web | waiting for checkers |
+| Alcohol withdrawal ↔ Cirrhosis | related in the topic web | related in the topic web | no candidate |
+| Alcohol withdrawal ↔ Hypoglycaemia | related in the topic web | related in the topic web | no candidate |
 | Angina ↔ Hyperlipidaemia | related in the topic web | related in the topic web | no candidate |
 | Anxiety ↔ Depression | related in the topic web | related in the topic web | rejected L1 |
 | Aortic dissection ↔ Hypertension | related in the topic web | related in the topic web | rejected L1, rejected L3, rejected L1 |
@@ -411,6 +413,8 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Brain tumours ↔ Epilepsy | related in the topic web | related in the topic web | no candidate |
 | Brain tumours ↔ Migraine | related in the topic web | related in the topic web | no candidate |
 | Bronchiolitis ↔ Upper respiratory tract infection | related in the topic web | related in the topic web | rejected L1 |
+| Burns ↔ Cellulitis | related in the topic web | related in the topic web | no candidate |
+| Burns ↔ Sepsis | related in the topic web | related in the topic web | no candidate |
 | Cataracts ↔ Diabetes type 2 | related in the topic web | related in the topic web | no candidate |
 | Cellulitis ↔ Lyme disease | related in the topic web | related in the topic web | no candidate |
 | Cellulitis ↔ Sepsis | related in the topic web | related in the topic web | waiting for checkers |
@@ -447,6 +451,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Ectopic pregnancy ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers |
 | Endometriosis ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers |
 | Epilepsy ↔ Febrile seizure | related in the topic web | related in the topic web | waiting for checkers, rejected L1, waiting for checkers, rejected L1 |
+| Gallstones ↔ Obstetric cholestasis | related in the topic web | related in the topic web | no candidate |
 | Giant cell arteritis ↔ Polymyalgia rheumatica | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers, rejected L1, rejected L1, waiting for checkers, waiting for checkers, waiting for checkers |
 | Gonorrhoea ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers |
 | GORD ↔ Peptic ulcer | related in the topic web | related in the topic web | waiting for checkers |
@@ -465,6 +470,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Lyme disease ↔ Meningitis | related in the topic web | related in the topic web | rejected L1 |
 | Lyme disease ↔ Septic arthritis | related in the topic web | related in the topic web | no candidate |
 | Meningitis ↔ Subarachnoid haemorrhage | related in the topic web | related in the topic web | no candidate |
+| Obstetric cholestasis ↔ Pre-eclampsia | related in the topic web | related in the topic web | no candidate |
 | Otitis media ↔ Upper respiratory tract infection | related in the topic web | related in the topic web | no candidate |
 | Overdose ↔ Self-harm | related in the topic web | related in the topic web | no candidate |
 | Pericarditis ↔ Pulmonary embolism | related in the topic web | related in the topic web | rejected L1 |
@@ -474,6 +480,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Pneumonia ↔ Tuberculosis | related in the topic web | related in the topic web | no candidate |
 | Pneumonia ↔ Upper respiratory tract infection | related in the topic web | related in the topic web | rejected L1 |
 | Pulmonary embolism ↔ Respiratory failure | related in the topic web | related in the topic web | waiting for checkers |
+| Sepsis ↔ Toxic shock syndrome | related in the topic web | related in the topic web | no candidate |
 | Sepsis ↔ Urinary tract infection | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers |
 | Tonsillitis ↔ Upper respiratory tract infection | related in the topic web | related in the topic web | rejected L1 |
 
@@ -1014,11 +1021,13 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 |---|---|---|---|
 | Anaemia | related in the topic web | Acute coronary syndrome, Angina, Chronic kidney disease, Coeliac disease, Diverticulitis, Heart failure, Inflammatory bowel disease, Iron deficiency anaemia, Rheumatoid arthritis, Sickle cell disease, Systemic lupus erythematosus | 17 (9) |
 | Influenza | related in the topic web | Acute coronary syndrome, Addison's disease, Bronchiolitis, Meningitis, Otitis media, Pericarditis, Sickle cell disease, Tonsillitis, Upper respiratory tract infection, Vertigo | 13 (8) |
+| Shock | related in the topic web | Acute coronary syndrome, Angina, Aortic dissection, Cardiac arrest, Infective endocarditis, Kidney stones, Pericarditis, Pulmonary embolism | 9 (7) |
 | Hyperkalaemia | related in the topic web | Acute kidney injury, Addison's disease, Cardiac arrest, Chronic kidney disease, Diabetic ketoacidosis, Diabetic nephropathy, Hypertension | 13 (5) |
 | Dementia | related in the topic web | Brain tumours, Hypertension, Parkinson's disease, Peripheral arterial disease, Sepsis, Urinary tract infection | 12 (4) |
 | Falls | related in the topic web | Bipolar disorder, Diabetes type 2, Epilepsy, Parkinson's disease, Pulmonary embolism, Respiratory failure | 9 (4) |
 | Irritable bowel syndrome | related in the topic web | Appendicitis, Coeliac disease, Diverticulitis, Endometriosis, Inflammatory bowel disease | 5 (2) |
 | Sleep apnoea | related in the topic web | Atrial fibrillation, Atrial flutter, Hypertension | 4 (3) |
+| Acute respiratory distress syndrome | related in the topic web | Diabetic ketoacidosis, Respiratory failure | 5 (2) |
 | COVID-19 | related in the topic web | Sickle cell disease, Upper respiratory tract infection | 3 (0) |
 | Gastric cancer | related in the topic web | Helicobacter pylori, Iron deficiency anaemia | 6 (4) |
 | Hepatitis | related in the topic web | Cirrhosis, HIV | 2 (1) |
@@ -1033,6 +1042,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Glandular fever | related in the topic web | Tonsillitis | 3 (2) |
 | Hyperosmolar state | related in the topic web | Diabetes type 2 | 1 (1) |
 | Lung cancer | related in the topic web | COPD | 1 (0) |
+| Necrotising fasciitis | related in the topic web | Tonsillitis | 1 (1) |
 | Nephrotic syndrome | related in the topic web | Hyperlipidaemia | 1 (0) |
 | Postnatal depression | related in the topic web | Depression | 2 (1) |
 | Prostate cancer | related in the topic web | Benign prostatic hyperplasia | 2 (0) |
@@ -1041,19 +1051,17 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Constipation | linked only | Benign prostatic hyperplasia, Chronic kidney disease, Coeliac disease, Depression, Diverticulitis, Eating disorders, Haemorrhoids, Hyperlipidaemia, Hypothyroidism, Inflammatory bowel disease, Iron deficiency anaemia, Schizophrenia, Tuberculosis, Urinary tract infection | 20 (11) |
 | Contraception | linked only | Deep vein thrombosis, Ectopic pregnancy, Epilepsy, Hyperlipidaemia, Hypertension, Hyperthyroidism, Pelvic inflammatory disease, Polycystic ovary syndrome, Rheumatoid arthritis, Urinary tract infection | 12 (4) |
 | Obesity | linked only | Acute coronary syndrome, Atrial flutter, Cushing's syndrome, Diabetes type 2, Diabetic nephropathy, Heart failure, Hyperlipidaemia, Miscarriage, Respiratory failure | 15 (8) |
-| Shock | linked only | Acute coronary syndrome, Angina, Aortic dissection, Cardiac arrest, Infective endocarditis, Kidney stones, Pericarditis, Pulmonary embolism | 9 (7) |
 | Syncope | linked only | Aortic dissection, Aortic stenosis, Atrial fibrillation, Atrial flutter, Eating disorders, Ectopic pregnancy, Heart failure | 7 (1) |
 | Back pain | linked only | Abdominal aortic aneurysm, Aortic dissection, Endometriosis, Giant cell arteritis, Infective endocarditis, Osteoporosis | 6 (2) |
 | Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 11 (6) |
 | Menopause | linked only | Endometriosis, Giant cell arteritis, Gout, Osteoporosis, Systemic lupus erythematosus, Urinary tract infection | 8 (5) |
 | Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Infective endocarditis, Tonsillitis | 13 (8) |
 | Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | 7 (3) |
-| Burns | linked only | Cholecystitis, Peptic ulcer, Retinal detachment, Self-harm | 4 (1) |
 | Congenital heart disease | linked only | Atrial flutter, Bronchiolitis, Hypertension, Infective endocarditis | 4 (3) |
 | Vasculitis | linked only | Acute kidney injury, Giant cell arteritis, Pericarditis, Pulmonary embolism | 5 (3) |
 | Candidiasis | linked only | Diabetes type 1, Diabetes type 2, Gestational diabetes | 3 (0) |
 | Conjunctivitis | linked only | Chlamydia, Gonorrhoea, Tonsillitis | 3 (2) |
-| Heart block | linked only | Atrial flutter, Depression, Hypertension | 5 (1) |
+| Heart block | linked only | Atrial flutter, Depression, Hypertension | 6 (2) |
 | Malnutrition | linked only | Cirrhosis, Hypoglycaemia, Parkinson's disease | 3 (3) |
 | Metastatic cancer | linked only | Brain tumours, Pleural effusion, Pulmonary embolism | 3 (2) |
 | Myocarditis | linked only | Acute coronary syndrome, Pericarditis, Schizophrenia | 8 (3) |
@@ -1062,9 +1070,9 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Prolactinoma | linked only | Cushing's syndrome, Hyperthyroidism, Schizophrenia | 4 (2) |
 | Pulmonary hypertension | linked only | Angina, Mitral regurgitation, Pulmonary embolism | 4 (2) |
 | Acute angle-closure glaucoma | linked only | Cataracts, Retinal detachment | 2 (1) |
-| Acute respiratory distress syndrome | linked only | Diabetic ketoacidosis, Respiratory failure | 5 (2) |
 | Airway compromise and management | linked only | Asthma, Tonsillitis | 2 (1) |
 | Cystic fibrosis | linked only | Bronchiolitis, Sickle cell disease | 2 (1) |
+| Fractures | linked only | Burns, Pulmonary embolism | 2 (1) |
 | Frailty and sarcopenia | linked only | Hernia, Hyperlipidaemia | 2 (0) |
 | Gastrointestinal perforation | linked only | Diverticulitis, Peptic ulcer | 8 (1) |
 | Glomerulonephritis | linked only | Acute kidney injury, Chronic kidney disease | 3 (2) |
@@ -1075,7 +1083,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Neuroleptic malignant syndrome | linked only | Parkinson's disease, Schizophrenia | 9 (2) |
 | Ovarian cyst | linked only | Appendicitis, Endometriosis | 2 (0) |
 | Papilloedema | linked only | Brain tumours, Hypertension | 2 (1) |
-| Peripheral neuropathy | linked only | Giant cell arteritis, Multiple sclerosis | 2 (0) |
+| Peripheral neuropathy | linked only | Giant cell arteritis, Multiple sclerosis | 4 (2) |
 | Rhabdomyolysis | linked only | Acute kidney injury, Hyperlipidaemia | 3 (1) |
 | Sjögren's syndrome | linked only | Pericarditis, Pulmonary embolism | 2 (1) |
 | Syphilis | linked only | Gonorrhoea, HIV | 2 (0) |
@@ -1088,6 +1096,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Bladder cancer | linked only | Chronic kidney disease | 1 (0) |
 | Blood transfusion | linked only | Pulmonary embolism | 1 (1) |
 | Bronchopulmonary dysplasia | linked only | Bronchiolitis | 1 (1) |
+| Central retinal artery occlusion | linked only | Giant cell arteritis | 1 (1) |
 | Cerebral venous sinus thrombosis | linked only | Stroke | 1 (0) |
 | Cervical screening | linked only | Pelvic inflammatory disease | 1 (0) |
 | Chronic pancreatitis | linked only | Acute pancreatitis | 1 (0) |
@@ -1102,7 +1111,6 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Faltering growth | linked only | Coeliac disease | 1 (0) |
 | Fatty liver disease | linked only | Polycystic ovary syndrome | 1 (1) |
 | Food allergy | linked only | Asthma | 1 (1) |
-| Fractures | linked only | Pulmonary embolism | 1 (1) |
 | Gangrene | linked only | Peripheral arterial disease | 2 (1) |
 | Genital herpes | linked only | Chlamydia | 1 (1) |
 | Haemochromatosis | linked only | Heart failure | 1 (1) |
@@ -1118,7 +1126,6 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Melanoma | linked only | Hypertension | 1 (0) |
 | Meniere's disease | linked only | Vertigo | 1 (1) |
 | Metabolic syndrome | linked only | Hyperlipidaemia | 1 (1) |
-| Necrotising fasciitis | linked only | Tonsillitis | 1 (1) |
 | Occupational lung disease | linked only | Pleural effusion | 1 (0) |
 | Osteomalacia | linked only | Miscarriage | 1 (1) |
 | Osteomyelitis | linked only | Peripheral arterial disease | 1 (0) |
@@ -1136,7 +1143,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Refeeding syndrome | linked only | Eating disorders | 3 (1) |
 | Respiratory arrest | linked only | Asthma | 2 (0) |
 | Retinoblastoma | linked only | Cataracts | 2 (0) |
-| Serotonin syndrome | linked only | Depression | 2 (1) |
+| Serotonin syndrome | linked only | Depression | 3 (1) |
 | SIADH | linked only | Depression | 1 (0) |
 | Thyroid cancer | linked only | Hyperthyroidism | 1 (0) |
 | Toxic megacolon | linked only | Inflammatory bowel disease | 2 (0) |
@@ -1147,11 +1154,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (489): rejected, kept so they are not suggested again
+## Held links (491): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 368 |
+| rejected L1: the row names both but says nothing about how they relate | 370 |
 | rejected L1: no relationship words in the quote | 99 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |
 | rejected L3: The quote lists atrial fibrillation as a complication of 'heart valve disease' g | 1 |

@@ -2933,10 +2933,6 @@ const DRAFTS = {
       "src": "GOV.UK"
      },
      {
-      "t": "It usually appears after the first day, in severe dependence.",
-      "src": "GOV.UK"
-     },
-     {
       "t": "It is an emergency: inpatient care, day and night.",
       "src": "GOV.UK"
      },
@@ -11190,7 +11186,6 @@ const DRAFTS = {
  "Certifying a death": {
   "status": "unchecked",
   "written": "22 Dec 2026",
-  "idea": "A death certificate tells a story backwards: what killed the person, what led to that, and what started it all.",
   "steps": [
    {
     "h": "Can you certify it?",
@@ -11213,14 +11208,6 @@ const DRAFTS = {
     "h": "Write the chain",
     "bridge": "If the death is yours to certify, start at the end.",
     "pts": [
-     {
-      "t": "Start with the immediate cause on line a, then go back line by line to the condition that started the fatal sequence.",
-      "src": "GOV.UK"
-     },
-     {
-      "t": "Check it: if it is done properly, the condition on the lowest completed line caused all of the conditions above it.",
-      "src": "GOV.UK"
-     },
      {
       "t": "In an official example of a medical certificate of cause of death, line a is myocardial infarction, line b is ischaemic heart disease and line c is coronary artery atheroma.",
       "src": "GOV.UK"
@@ -14673,6 +14660,7 @@ const DRAFTS = {
  "Communication needs": {
   "status": "unchecked",
   "written": "22 Dec 2026",
+  "idea": "When a patient cannot follow you, care gets less safe and the diagnosis can be wrong. It is for the service to adjust, not the patient.",
   "steps": [
    {
     "h": "Why not use the family?",
@@ -24085,10 +24073,6 @@ const DRAFTS = {
      {
       "t": "Frailty is a state in older adults where less reserve makes them more vulnerable to stress.",
       "src": "Iijima 2024"
-     },
-     {
-      "t": "The Clinical Frailty Scale uses judgement about other illnesses, function and cognition to give a score, from very fit to terminally ill (numbers in the full wording).",
-      "src": "Church 2020"
      }
     ]
    },
@@ -24154,7 +24138,6 @@ const DRAFTS = {
   ],
   "sources": [
    "Iijima S, Ito A, Ito S et al. Trends in the Assessment of Social Frailty in Community-Dwelling Older Adults: A Scoping Review. Cureus. 2024. https://doi.org/10.7759/cureus.66614. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Church S, Rogers E, Rockwood K et al. A scoping review of the Clinical Frailty Scale. BMC Geriatrics. 2020. https://doi.org/10.1186/s12877-020-01801-7. Licensed under CC BY 4.0. Reworded by Mess.",
    "Zanker J, Sim M, Anderson K et al. Consensus guidelines for sarcopenia prevention, diagnosis and management in Australia and New Zealand. Journal of Cachexia, Sarcopenia and Muscle. 2022. https://doi.org/10.1002/jcsm.13115. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sirikul W, Buawangpong N, Pinyopornpanish K et al. Impact of multicomponent exercise and nutritional supplement interventions for improving physical frailty in community-dwelling older adults: a systematic review and meta-analysis. BMC Geriatrics. 2024. https://doi.org/10.1186/s12877-024-05551-8. Licensed under CC BY 4.0. Reworded by Mess.",
    "Garrard JW, Cox NJ, Dodds RM et al. Comprehensive geriatric assessment in primary care: a systematic review. Aging Clinical and Experimental Research. 2019. https://doi.org/10.1007/s40520-019-01183-w. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -40597,6 +40580,7 @@ const DRAFTS = {
  "Mental capacity": {
   "status": "unchecked",
   "written": "22 Dec 2026",
+  "idea": "Capacity is about one decision at one time. The law starts from the belief that a person can decide, and it asks for proof before anyone takes that decision away.",
   "steps": [
    {
     "h": "Start from yes",
@@ -40660,6 +40644,14 @@ const DRAFTS = {
       "src": "Mental Capacity Act 2005, section 4"
      },
      {
+      "t": "If practicable and appropriate, you must take into account the views of anyone they named, carers, those interested in their welfare, and any attorney or deputy.",
+      "src": "Mental Capacity Act 2005, section 4"
+     },
+     {
+      "t": "The decision must not rest merely on age, appearance, or a condition or behaviour that might lead to unjustified assumptions.",
+      "src": "Mental Capacity Act 2005, section 4"
+     },
+     {
       "t": "Before acting, regard must be had to whether the purpose can be as effectively achieved in a less restrictive way.",
       "src": "Mental Capacity Act 2005, section 1"
      }
@@ -40705,6 +40697,10 @@ const DRAFTS = {
      },
      {
       "t": "Start with the person's own situation: the type, duration, effects and manner of the restrictions. No single factor decides it.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Someone who lacks legal capacity to consent to their care may still be able to give valid consent in relation to a deprivation of liberty.",
       "src": "GOV.UK"
      },
      {

@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 23.**
+- Statements written: 29. Checked by at least one checker: 29. **Agreed by two: 22.**
 - Checklist items: 18. **With an agreed statement: 2.** Partly: 14. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10812596 | 17 | 12 |
+| pmc10812596 | 17 | 11 |
 | nhs-toxic-shock-syndrome | 6 | 6 |
 | pmc6141408 | 6 | 5 |
 

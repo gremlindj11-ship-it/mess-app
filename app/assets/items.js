@@ -261,17 +261,17 @@ const ITEMS = {
       "t": "Type 2 myocardial infarction",
       "role": "key",
       "rows": [
-       7,
-       9
+       7
       ]
      },
      {
-      "t": "Acute non-ischaemic myocardial injury",
+      "t": "Acute pericarditis",
       "role": "elsewhere",
       "rows": [
-       9
+       39,
+       7
       ],
-      "why": "With ischaemic symptoms and ischaemic ECG changes, acute myocardial injury counts as infarction."
+      "why": "This pain is usually sharp or stabbing and eases on leaning forward; hers is tight, and follows severe anaemia."
      },
      {
       "t": "Type 1 myocardial infarction",
@@ -282,8 +282,7 @@ const ITEMS = {
       "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
      }
     ],
-    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing.",
-    "uk": 0
+    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
    },
    {
     "id": "acs-sba-chronic",
@@ -314,22 +313,23 @@ const ITEMS = {
       "role": "elsewhere",
       "rows": [
        6,
-       9
+       8,
+       23
       ],
-      "why": "Infarction needs acute injury with a dynamic troponin change plus ischaemic symptoms, ECG signs or a new wall-motion abnormality."
+      "why": "Infarction shows a dynamic rise or fall in troponin; his repeat tests are almost the same as the first."
      },
      {
       "t": "Type 2 myocardial infarction",
       "role": "elsewhere",
       "rows": [
        7,
-       9
+       8,
+       23
       ],
-      "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
+      "why": "This comes from an acute mismatch of oxygen supply and demand, with a changing troponin; his is stable."
      }
     ],
-    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute.",
-    "uk": 0
+    "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
    },
    {
     "id": "acs-sba-scad",
@@ -503,51 +503,53 @@ const ITEMS = {
     "answer_first": true,
     "story_step": "What stops the next one?",
     "stem": "A 53-year-old man is recovering from a myocardial infarction. He smokes 20 cigarettes a day and wants to stop. He would like to use nicotine replacement and asks which form works best.",
-    "task": "What is the most appropriate advice?",
+    "task": "Which advice best answers his question?",
     "options": [
      {
-      "t": "Use willpower without any medicine",
+      "t": "Use a rapid-acting form on its own",
       "role": "do not",
       "rows": [
-       73
+       86,
+       87
       ],
-      "why": "Evidence-based medicines should be offered to every tobacco user after acute coronary syndrome."
+      "why": "This helps with immediate cravings, but a combination works better than a single product."
      },
      {
       "t": "Use a patch plus a rapid-acting form",
       "role": "key",
       "rows": [
-       73
+       86,
+       87
       ]
      },
      {
-      "t": "Use a rapid-acting form on its own",
+      "t": "Use two patches at the same time",
       "role": "do not",
       "rows": [
-       73
+       86,
+       87
       ],
-      "why": "Combination nicotine replacement improves long-term abstinence compared with a single form."
-     },
-     {
-      "t": "Use nothing until rehabilitation ends",
-      "role": "do not",
-      "rows": [
-       73,
-       72
-      ],
-      "why": "Stopping smoking is imperative after acute coronary syndrome, so treatment should be offered now."
+      "why": "Both would release nicotine slowly; the combination adds a fast-acting product for immediate cravings."
      },
      {
       "t": "Use a patch on its own",
       "role": "do not",
       "rows": [
-       73
+       86,
+       87
       ],
-      "why": "A patch plus a rapid-acting form improves long-term abstinence compared with a single form."
+      "why": "A patch releases nicotine slowly; a fast-acting product helps with immediate cravings, and combining them works better than one product."
+     },
+     {
+      "t": "Use whichever single form he prefers",
+      "role": "do not",
+      "rows": [
+       86
+      ],
+      "why": "There is good evidence that combining products is more effective than using a single one."
      }
     ],
-    "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form.",
-    "uk": 0
+    "idea": "For stopping smoking, a nicotine patch plus a fast-acting product is more effective than a single product."
    }
   ],
   "cards": [
@@ -610,6 +612,16 @@ const ITEMS = {
      7
     ],
     "story_step": "Is it always a clot?"
+   },
+   {
+    "id": "acute-coronary-syndrome-07",
+    "kind": "recall",
+    "front": "What quality of chest pain may occur during a heart attack?",
+    "back": "Crushing or squeezing pain.",
+    "rows": [
+     3
+    ],
+    "story_step": "What does it look like?"
    },
    {
     "id": "acute-coronary-syndrome-08",
@@ -720,6 +732,16 @@ const ITEMS = {
      20
     ],
     "story_step": "What stops the next one?"
+   },
+   {
+    "id": "acs-spectrum",
+    "kind": "recall",
+    "front": "Which three conditions make up acute coronary syndrome?",
+    "back": "Unstable angina, NSTEMI and STEMI.",
+    "rows": [
+     44
+    ],
+    "story_step": "Is it always a clot?"
    }
   ]
  },
@@ -730,7 +752,7 @@ const ITEMS = {
     "id": "aki-silent",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Often silent",
+    "story_step": "How would you know?",
     "stem": "A 70-year-old in hospital after surgery feels well, but routine bloods show his creatinine is well above his usual level.",
     "task": "What is the most accurate interpretation?",
     "options": [
@@ -765,7 +787,7 @@ const ITEMS = {
     "id": "aki-dialysis",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Treat the cause",
+    "story_step": "When do the kidneys need help?",
     "stem": "A woman with severe acute kidney injury needs dialysis. She asks if it will be for life.",
     "task": "Which answer is most accurate?",
     "options": [
@@ -799,7 +821,7 @@ const ITEMS = {
     "id": "aki-sba-medicines",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Treat the cause",
+    "story_step": "Before, inside or after the kidney?",
     "stem": "A 74-year-old woman with high blood pressure has had vomiting and diarrhoea for three days. She takes ramipril, furosemide, atorvastatin and paracetamol. Her mouth is dry, pulse 104 beats per minute and blood pressure 94/58 mmHg. Her creatinine is 212 µmol/L, having been 88 µmol/L. Urine dipstick is normal and ultrasound shows no obstruction. Intravenous fluid is started.",
     "task": "Which change to her medicines is most appropriate?",
     "options": [
@@ -858,7 +880,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "Kidneys that suddenly struggle"
+    "story_step": "Before, inside or after the kidney?"
    },
    {
     "id": "aki-creatinine",
@@ -868,7 +890,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Tests"
+    "story_step": "How would you know?"
    },
    {
     "id": "aki-specialist",
@@ -878,7 +900,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Tests"
+    "story_step": "When do the kidneys need help?"
    },
    {
     "id": "aki-ckd",
@@ -888,7 +910,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Recovery and prevention"
+    "story_step": "Is it over when creatinine falls?"
    }
   ]
  },
@@ -1952,7 +1974,7 @@ const ITEMS = {
     "id": "as-rheumatic-valve",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What narrows the valve",
+    "story_step": "What stiffens the valve?",
     "stem": "A woman has aortic stenosis. Calcification along the cusp edges fuses the commissures, leaving a triangular opening in systole.",
     "task": "Which cause does this pattern suggest?",
     "options": [
@@ -1988,7 +2010,7 @@ const ITEMS = {
     "id": "as-diagnostic-test",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What the echo measures",
+    "story_step": "How tight is it?",
     "stem": "A woman with a heart murmur is assessed for suspected aortic stenosis.",
     "task": "Which test is most important for assessment?",
     "options": [
@@ -2026,7 +2048,7 @@ const ITEMS = {
     "id": "as-site-of-obstruction",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "When the measurements disagree",
+    "story_step": "How tight is it?",
     "stem": "A patient with hypertrophic cardiomyopathy has outflow obstruction that varies through the cardiac cycle. It predominates in mid-to-late systole, with a late velocity peak.",
     "task": "Which pattern does this describe?",
     "options": [
@@ -2063,7 +2085,7 @@ const ITEMS = {
     "id": "as-bleeding-mechanism",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Complications and access",
+    "story_step": "No symptoms, or no stairs?",
     "stem": "A person with aortic stenosis develops gastrointestinal and skin bleeding.",
     "task": "Which mechanism can contribute to this bleeding pattern?",
     "options": [
@@ -2099,7 +2121,7 @@ const ITEMS = {
     "id": "as-conduction-mechanism",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Complications and access",
+    "story_step": "Open surgery or a catheter?",
     "stem": "A patient develops a conduction abnormality after transcatheter aortic valve replacement for aortic stenosis.",
     "task": "Which mechanism can account for this complication?",
     "options": [
@@ -2136,7 +2158,7 @@ const ITEMS = {
     "id": "as-sba-statin",
     "kind": "why",
     "answer_first": true,
-    "story_step": "When treatment changes",
+    "story_step": "Will a statin slow it down?",
     "stem": "A 68-year-old woman has moderate calcific aortic stenosis and a raised LDL cholesterol. She has read that statins lower cholesterol and asks whether a statin will slow the narrowing of her valve.",
     "task": "What is the most accurate answer?",
     "options": [
@@ -2188,7 +2210,7 @@ const ITEMS = {
     "id": "as-sba-dynamic",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "When the measurements disagree",
+    "story_step": "How tight is it?",
     "stem": "A 34-year-old man has an episode of syncope while playing football. He has a systolic murmur. On echocardiography the aortic cusps are thin and move normally. Continuous-wave Doppler shows an outflow obstruction that varies through the cardiac cycle, with a late peak in the velocity curve in mid-to-late systole.",
     "task": "What is the most likely cause of the obstruction?",
     "options": [
@@ -2239,7 +2261,7 @@ const ITEMS = {
     "id": "as-sba-rheumatic",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How the procedures differ",
+    "story_step": "Open surgery or a catheter?",
     "stem": "A 38-year-old woman who grew up in a region where rheumatic fever is common has increasing breathlessness on exertion. Echocardiography shows severe aortic stenosis with commissural fusion and a triangular systolic orifice. She has little valve calcification and no other medical problems.",
     "task": "What is the most appropriate definitive treatment?",
     "options": [
@@ -2299,7 +2321,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What narrows the valve"
+    "story_step": "What stiffens the valve?"
    },
    {
     "id": "as-calcification-obstruction",
@@ -2309,7 +2331,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "What narrows the valve"
+    "story_step": "What stiffens the valve?"
    },
    {
     "id": "as-younger-bicuspid",
@@ -2319,7 +2341,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "What narrows the valve"
+    "story_step": "What stiffens the valve?"
    },
    {
     "id": "as-lv-adaptation",
@@ -2329,7 +2351,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "What pressure overload does"
+    "story_step": "Why is thick muscle a bad bargain?"
    },
    {
     "id": "as-conservative-velocity-risk",
@@ -2339,7 +2361,7 @@ const ITEMS = {
     "rows": [
      74
     ],
-    "story_step": "What pressure overload does"
+    "story_step": "Why is thick muscle a bad bargain?"
    },
    {
     "id": "as-incidental-murmur",
@@ -2349,7 +2371,7 @@ const ITEMS = {
     "rows": [
      26
     ],
-    "story_step": "How it shows"
+    "story_step": "No symptoms, or no stairs?"
    },
    {
     "id": "as-activity-symptom-label",
@@ -2359,7 +2381,7 @@ const ITEMS = {
     "rows": [
      27
     ],
-    "story_step": "How it shows"
+    "story_step": "No symptoms, or no stairs?"
    },
    {
     "id": "as-key-diagnostic-tool",
@@ -2369,7 +2391,7 @@ const ITEMS = {
     "rows": [
      28
     ],
-    "story_step": "What the echo measures",
+    "story_step": "How tight is it?",
     "uk": 0
    },
    {
@@ -2380,7 +2402,7 @@ const ITEMS = {
     "rows": [
      32
     ],
-    "story_step": "What the echo measures",
+    "story_step": "How tight is it?",
     "uk": 0
    },
    {
@@ -2391,7 +2413,7 @@ const ITEMS = {
     "rows": [
      33
     ],
-    "story_step": "What the echo measures",
+    "story_step": "How tight is it?",
     "uk": 0
    },
    {
@@ -2402,7 +2424,7 @@ const ITEMS = {
     "rows": [
      46
     ],
-    "story_step": "When the measurements disagree"
+    "story_step": "How tight is it?"
    },
    {
     "id": "as-catheter-pressure",
@@ -2412,7 +2434,7 @@ const ITEMS = {
     "rows": [
      48
     ],
-    "story_step": "When the measurements disagree",
+    "story_step": "How tight is it?",
     "uk": 0
    },
    {
@@ -2423,7 +2445,7 @@ const ITEMS = {
     "rows": [
      50
     ],
-    "story_step": "When the measurements disagree"
+    "story_step": "How tight is it?"
    },
    {
     "id": "as-mild-monitoring",
@@ -2433,7 +2455,7 @@ const ITEMS = {
     "rows": [
      54
     ],
-    "story_step": "When treatment changes"
+    "story_step": "Will a statin slow it down?"
    },
    {
     "id": "as-late-effective-treatment",
@@ -2443,7 +2465,7 @@ const ITEMS = {
     "rows": [
      53
     ],
-    "story_step": "When treatment changes",
+    "story_step": "Open surgery or a catheter?",
     "uk": 0
    },
    {
@@ -2454,7 +2476,7 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "How the procedures differ",
+    "story_step": "Open surgery or a catheter?",
     "uk": 0
    },
    {
@@ -2465,7 +2487,7 @@ const ITEMS = {
     "rows": [
      66
     ],
-    "story_step": "How the procedures differ",
+    "story_step": "Open surgery or a catheter?",
     "uk": 0
    },
    {
@@ -2476,7 +2498,7 @@ const ITEMS = {
     "rows": [
      73
     ],
-    "story_step": "Complications and access"
+    "story_step": "No symptoms, or no stairs?"
    },
    {
     "id": "as-hypertrophy-oxygen",
@@ -2486,7 +2508,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What pressure overload does"
+    "story_step": "Why is thick muscle a bad bargain?"
    }
   ]
  },
@@ -3580,9 +3602,128 @@ const ITEMS = {
      }
     ],
     "idea": "In previous studies, adverse-event rates in atrial flutter were lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias."
+   },
+   {
+    "id": "flutter-sba-adenosine",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How it shows and how the ECG helps",
+    "stem": "A 67-year-old man has a regular narrow-complex tachycardia at 150 beats per minute. He is comfortable, with a blood pressure of 128/76 mmHg. Intravenous adenosine slows the ventricular rate for a few seconds and a sawtooth baseline appears in leads II, III and aVF. The rate then returns to 150 beats per minute.",
+    "task": "What best explains this response to adenosine?",
+    "options": [
+     {
+      "t": "Loss of the block between the venae cavae",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       27
+      ],
+      "why": "Without this line the rhythm is thought to be atrial fibrillation or sinus rhythm. His flutter waves persisted."
+     },
+     {
+      "t": "Slower conduction through atrial tissue",
+      "role": "elsewhere",
+      "rows": [
+       29,
+       27
+      ],
+      "why": "This is how flecainide and propafenone act. Adenosine made the waves visible by increasing atrioventricular block."
+     },
+     {
+      "t": "Brief block in the atrioventricular node",
+      "role": "key",
+      "rows": [
+       27,
+       6
+      ]
+     },
+     {
+      "t": "Brief block in the cavotricuspid isthmus",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       27
+      ],
+      "why": "The isthmus is the slow-conduction zone of the circuit. Block there would stop the flutter, but the sawtooth waves continued."
+     },
+     {
+      "t": "Early depolarisation of the excitable gap",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       27
+      ],
+      "why": "Rapid atrial pacing can enter the excitable gap and terminate flutter. Here the circuit carried on."
+     }
+    ],
+    "idea": "Adenosine increases atrioventricular block, which makes flutter waves easier to see on the ECG."
+   },
+   {
+    "id": "flutter-sba-classic",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "How the circuits differ",
+    "stem": "A 55-year-old man with paroxysmal atrial fibrillation and a structurally normal heart started regular flecainide two weeks ago as his only medicine. He now has sudden palpitations and nearly faints. The ECG shows a regular tachycardia at 220 beats per minute, later confirmed to be atrial flutter with one-to-one conduction.",
+    "task": "Which addition to flecainide would have lowered the risk of this event?",
+    "options": [
+     {
+      "t": "A higher maintenance dose of flecainide",
+      "role": "do not",
+      "rows": [
+       29
+      ],
+      "why": "Flecainide slows atrial conduction and is what allowed organised flutter with one-to-one conduction."
+     },
+     {
+      "t": "A second class IC antiarrhythmic drug",
+      "role": "do not",
+      "rows": [
+       29,
+       30
+      ],
+      "why": "Class IC drugs are what allow flutter to conduct one-to-one. A second one adds to that risk and does not block the atrioventricular node."
+     },
+     {
+      "t": "An atrioventricular nodal blocking drug",
+      "role": "key",
+      "rows": [
+       30
+      ]
+     },
+     {
+      "t": "A course of overdrive atrial pacing",
+      "role": "elsewhere",
+      "rows": [
+       39,
+       30
+      ],
+      "why": "This is an option for ending flutter in people who already have pacing wires or an atrial pacing device."
+     },
+     {
+      "t": "A direct oral anticoagulant drug",
+      "role": "elsewhere",
+      "rows": [
+       38,
+       30
+      ],
+      "why": "Anticoagulation prevents thromboembolism, as in atrial fibrillation. It does not slow conduction to the ventricles."
+     }
+    ],
+    "idea": "An atrioventricular nodal blocking drug is usually recommended with a class IC drug, because class IC flutter can conduct one-to-one.",
+    "uk": 0
    }
   ],
   "cards": [
+   {
+    "id": "atrial-flutter-slow-zone",
+    "kind": "why",
+    "front": "What is the role of the cavotricuspid isthmus in propagating the typical atrial flutter circuit?",
+    "back": "It is the circuit’s slow-conduction zone and is highly vulnerable to interval-dependent conduction block.",
+    "rows": [
+     13
+    ],
+    "story_step": "What keeps the rhythm going"
+   },
    {
     "id": "atrial-flutter-anterior-barrier",
     "kind": "recall",
@@ -3708,12 +3849,11 @@ const ITEMS = {
     "id": "atrial-flutter-ventricular-irregularity",
     "kind": "why",
     "front": "Why can the ventricular rate be irregular in atrial flutter?",
-    "back": "Different degrees of atrioventricular block can produce irregular ventricular rates.",
+    "back": "Different degrees of atrioventricular block may cause irregular ventricular rates.",
     "rows": [
-     22
+     44
     ],
-    "story_step": "How it shows and how the ECG helps",
-    "uk": 0
+    "story_step": "How it shows and how the ECG helps"
    },
    {
     "id": "atrial-flutter-ecg-mimic",
@@ -3724,6 +3864,16 @@ const ITEMS = {
      10
     ],
     "story_step": "How it shows and how the ECG helps"
+   },
+   {
+    "id": "atrial-flutter-embolism",
+    "kind": "recall",
+    "front": "Which serious embolic complication other than stroke can develop in atrial flutter?",
+    "back": "Systemic embolism.",
+    "rows": [
+     23
+    ],
+    "story_step": "What can follow atrial flutter"
    },
    {
     "id": "atrial-flutter-cardiomyopathy",
@@ -5696,7 +5846,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-01",
     "kind": "why",
     "answer_first": true,
-    "story_step": "How a clot can form",
+    "story_step": "Why does a clot form?",
     "stem": "A clinician considers how slowed venous flow can contribute to a clot.",
     "task": "Which part of Virchow’s triad does this illustrate?",
     "options": [
@@ -5730,7 +5880,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-02",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How a clot can form",
+    "story_step": "Why does a clot form?",
     "stem": "A patient who has previously had DVT asks which contraceptive pill is among the listed risk factors.",
     "task": "Which exposure is identified?",
     "options": [
@@ -5764,7 +5914,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-03",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How it can show",
+    "story_step": "Which leg would worry you?",
     "stem": "A clinician asks a patient with suspected leg DVT about throbbing pain.",
     "task": "Which distribution is typical?",
     "options": [
@@ -5798,7 +5948,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-04",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How it can show",
+    "story_step": "Which leg would worry you?",
     "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
     "task": "Which additional finding can be harder to see?",
     "options": [
@@ -5833,7 +5983,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-05",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How it can show",
+    "story_step": "Which leg would worry you?",
     "stem": "A patient with a confirmed DVT has erythema over the affected area.",
     "task": "Which condition can DVT occasionally resemble because of the erythema?",
     "options": [
@@ -5867,7 +6017,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-06",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "When to get help",
+    "story_step": "Which leg would worry you?",
     "stem": "A person with a painful swollen calf suspects DVT. They have neither chest pain nor shortness of breath.",
     "task": "What help does the advice recommend?",
     "options": [
@@ -5901,7 +6051,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-08",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How ultrasound looks for a clot",
+    "story_step": "Can a blood test settle it?",
     "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
     "task": "Which length of vein is compressed in this protocol?",
     "options": [
@@ -5935,7 +6085,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-09",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What can follow a DVT",
+    "story_step": "Does it matter where the clot is?",
     "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
     "task": "Which isolated site is associated with greater risk?",
     "options": [
@@ -5969,7 +6119,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-10",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What can follow a DVT",
+    "story_step": "What can follow a DVT?",
     "stem": "A patient continues to have leg swelling and pain despite anticoagulation for DVT.",
     "task": "Which later problem are they at risk of?",
     "options": [
@@ -6009,7 +6159,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "How a clot can form"
+    "story_step": "Why does a clot form?"
    },
    {
     "id": "deep-vein-thrombosis-02",
@@ -6019,7 +6169,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How a clot can form"
+    "story_step": "Why does a clot form?"
    },
    {
     "id": "deep-vein-thrombosis-03",
@@ -6029,7 +6179,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How a clot can form"
+    "story_step": "Why does a clot form?"
    },
    {
     "id": "deep-vein-thrombosis-04",
@@ -6039,7 +6189,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How a clot can form"
+    "story_step": "Why does a clot form?"
    },
    {
     "id": "deep-vein-thrombosis-05",
@@ -6049,7 +6199,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How a clot can form"
+    "story_step": "Why does a clot form?"
    },
    {
     "id": "deep-vein-thrombosis-07",
@@ -6059,7 +6209,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-08",
@@ -6069,7 +6219,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-10",
@@ -6079,7 +6229,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-11",
@@ -6089,7 +6239,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-12",
@@ -6099,7 +6249,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-13",
@@ -6109,7 +6259,7 @@ const ITEMS = {
     "rows": [
      9
     ],
-    "story_step": "How it can show"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-15",
@@ -6119,7 +6269,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "When to get help"
+    "story_step": "Which leg would worry you?"
    },
    {
     "id": "deep-vein-thrombosis-17",
@@ -6129,7 +6279,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-18",
@@ -6139,7 +6289,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-19",
@@ -6149,7 +6299,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "How ultrasound looks for a clot"
+    "story_step": "Can a blood test settle it?"
    },
    {
     "id": "deep-vein-thrombosis-21",
@@ -6159,7 +6309,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What can follow a DVT"
+    "story_step": "Does it matter where the clot is?"
    },
    {
     "id": "deep-vein-thrombosis-22",
@@ -6169,7 +6319,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What can follow a DVT"
+    "story_step": "Does it matter where the clot is?"
    },
    {
     "id": "deep-vein-thrombosis-23",
@@ -6179,7 +6329,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What can follow a DVT"
+    "story_step": "What can follow a DVT?"
    },
    {
     "id": "deep-vein-thrombosis-24",
@@ -6189,7 +6339,7 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "What can follow a DVT"
+    "story_step": "What can follow a DVT?"
    }
   ]
  },
@@ -6204,15 +6354,6 @@ const ITEMS = {
     "stem": "An 82-year-old woman is confused and unsteady two weeks after starting sertraline for depression. She looks neither dehydrated nor fluid overloaded. Her sodium is 121 mmol/L; it was normal before treatment. Blood osmolality is low, and her urine is concentrated.",
     "task": "What best explains her low sodium?",
     "options": [
-     {
-      "t": "Atrioventricular block from the drug",
-      "role": "elsewhere",
-      "rows": [
-       29,
-       20
-      ],
-      "why": "This is a concern with tricyclics, and it affects heart rhythm, not sodium."
-     },
      {
       "t": "Poor appetite caused by depression",
       "role": "elsewhere",
@@ -6232,6 +6373,15 @@ const ITEMS = {
       "why": "This describes serotonin syndrome, which does not explain concentrated urine with a low sodium."
      },
      {
+      "t": "Blocked potassium channels in the heart",
+      "role": "elsewhere",
+      "rows": [
+       22,
+       20
+      ],
+      "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
+     },
+     {
       "t": "Increased antidiuretic hormone",
       "role": "key",
       "rows": [
@@ -6241,16 +6391,128 @@ const ITEMS = {
       ]
      },
      {
-      "t": "Blocked potassium channels in the heart",
+      "t": "Fluid loss from drug-induced vomiting",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       20,
+       19
+      ],
+      "why": "Nausea and vomiting are common with SSRIs, but she is not dehydrated, and concentrated urine with a low sodium soon after starting an SSRI fits SIADH."
+     }
+    ],
+    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
+   },
+   {
+    "id": "dep-sba-clonus",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Treatment steps up",
+    "stem": "A 34-year-old woman takes sertraline for depression. Two days after a second serotonergic medicine was added, she is agitated, sweating and shivering. Her temperature is 38.4°C, her reflexes are very brisk and she has ankle clonus. Her sodium and ECG are normal.",
+    "task": "What is the most likely diagnosis?",
+    "options": [
+     {
+      "t": "Hyponatraemia from sertraline",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       24
+      ],
+      "why": "SSRIs can lower sodium, but hers is normal, and clonus after a second serotonergic drug fits serotonin syndrome."
+     },
+     {
+      "t": "Mania from bipolar disorder",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       24
+      ],
+      "why": "Mania is excessively high mood; it does not explain fever, brisk reflexes and clonus."
+     },
+     {
+      "t": "Common early SSRI side effects",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       24
+      ],
+      "why": "Agitation is a common SSRI side effect, but fever, brisk reflexes and clonus point to something more dangerous."
+     },
+     {
+      "t": "Serotonin syndrome",
+      "role": "key",
+      "rows": [
+       24,
+       25
+      ]
+     },
+     {
+      "t": "Tyramine hypertensive crisis",
+      "role": "elsewhere",
+      "rows": [
+       27,
+       24
+      ],
+      "why": "This follows eating too much tyramine with a monoamine oxidase inhibitor, and nothing here suggests that."
+     }
+    ],
+    "idea": "Serotonin syndrome is a potentially fatal excess of serotonin activity, and most cases involve a combination of serotonergic drugs.",
+    "uk": 0
+   },
+   {
+    "id": "dep-sba-tricyclic",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "Treatment steps up",
+    "stem": "A 61-year-old man with major depressive disorder has not improved on two SSRIs. His psychiatrist plans to start nortriptyline. He has treated hypertension, and his brother has an inherited arrhythmia. He feels well apart from his depression.",
+    "task": "Which investigation is most important before the first dose?",
+    "options": [
+     {
+      "t": "Electrocardiogram",
+      "role": "key",
+      "rows": [
+       30,
+       29
+      ]
+     },
+     {
+      "t": "Serum cholesterol",
+      "role": "elsewhere",
+      "rows": [
+       28,
+       30
+      ],
+      "why": "Raised cholesterol is a side effect of mirtazapine; the key hazard of a tricyclic is to heart rhythm."
+     },
+     {
+      "t": "Serum potassium",
       "role": "elsewhere",
       "rows": [
        22,
-       20
+       30
       ],
-      "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
+      "why": "SSRIs block potassium channels, but a potassium level would not show existing conduction or QT problems."
+     },
+     {
+      "t": "Serum sodium",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       30
+      ],
+      "why": "Low sodium is a particular concern with SSRIs; the key hazard of a tricyclic is to heart rhythm."
+     },
+     {
+      "t": "Serum triglycerides",
+      "role": "elsewhere",
+      "rows": [
+       28,
+       30
+      ],
+      "why": "Raised triglycerides are a side effect of mirtazapine; the key hazard of a tricyclic is to heart rhythm."
      }
     ],
-    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH.",
+    "idea": "A baseline ECG is essential with a tricyclic, especially in someone with cardiac risk factors.",
     "uk": 0
    },
    {
@@ -6289,7 +6551,6 @@ const ITEMS = {
       "t": "Paroxetine",
       "role": "elsewhere",
       "rows": [
-       16,
        28
       ],
       "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
@@ -6298,14 +6559,12 @@ const ITEMS = {
       "t": "Sertraline",
       "role": "elsewhere",
       "rows": [
-       16,
        28
       ],
       "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
      }
     ],
-    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs.",
-    "uk": 0
+    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
    }
   ],
   "cards": [
@@ -7514,6 +7773,41 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
+    "id": "gca-urgent",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "Why can't it wait?",
+    "stem": "A 72-year-old woman has new severe headaches, a tender scalp at her temples and pain in her jaw when she chews.",
+    "task": "What should she do?",
+    "options": [
+     {
+      "t": "Urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
+      "t": "Wait two weeks to see if it settles",
+      "role": "do not",
+      "rows": [
+       6
+      ],
+      "why": "Without quick treatment temporal arteritis can lead to stroke and blindness, so she needs an urgent GP appointment or NHS 111."
+     },
+     {
+      "t": "Book a routine dental check-up",
+      "role": "do not",
+      "rows": [
+       3,
+       6
+      ],
+      "why": "Jaw pain on eating with headaches and temple tenderness are main symptoms of temporal arteritis, which needs urgent help."
+     }
+    ],
+    "idea": "Temporal arteritis needs an urgent GP appointment or NHS 111, because without quick treatment it can lead to stroke and blindness."
+   },
+   {
     "id": "gca-sba-optic",
     "kind": "tell apart",
     "answer_first": true,
@@ -7525,23 +7819,25 @@ const ITEMS = {
       "t": "Oculomotor nerve palsy",
       "role": "elsewhere",
       "rows": [
-       20
+       20,
+       45
       ],
-      "why": "This causes double vision and a drooping lid, not loss of vision in one eye with full eye movements."
+      "why": "Arteritis can cause this, but his eye movements are full, and his disc is pale and swollen."
      },
      {
       "t": "Stroke of the occipital lobe",
       "role": "elsewhere",
       "rows": [
        6,
-       32
+       45
       ],
-      "why": "Arteritis can lead to stroke, but this affects the same side of vision in both eyes with normal discs."
+      "why": "Arteritis can lead to stroke, but a pale, swollen disc points to the optic nerve."
      },
      {
       "t": "Anterior ischaemic optic neuropathy",
       "role": "key",
       "rows": [
+       45,
        20
       ]
      },
@@ -7549,21 +7845,22 @@ const ITEMS = {
       "t": "Central retinal artery occlusion",
       "role": "elsewhere",
       "rows": [
-       20
+       46,
+       45
       ],
-      "why": "Arteritis can cause this too, but the retina would be pale with a cherry red spot; his retina looks normal."
+      "why": "This is a less common cause of visual loss in arteritis, and a pale, swollen disc is how the anterior optic nerve damage looks."
      },
      {
       "t": "Posterior ischaemic optic neuropathy",
       "role": "elsewhere",
       "rows": [
-       20
+       46,
+       45
       ],
-      "why": "Here the disc looks normal at first because the damage is behind the eye; his disc is pale and swollen."
+      "why": "This is a less common cause in arteritis; a pale, swollen disc is the picture of the anterior form."
      }
     ],
-    "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis.",
-    "uk": 0
+    "idea": "Vision loss in giant cell arteritis is often due to arteritic anterior ischaemic optic neuropathy, which shows as a pale, swollen optic disc."
    }
   ],
   "cards": [
@@ -7576,6 +7873,16 @@ const ITEMS = {
      2
     ],
     "story_step": "What is inflamed?"
+   },
+   {
+    "id": "gca-jaw",
+    "kind": "recall",
+    "front": "When does jaw pain typically happen in giant cell arteritis?",
+    "back": "When eating or talking.",
+    "rows": [
+     3
+    ],
+    "story_step": "How does it show?"
    },
    {
     "id": "gca-risks",
@@ -10254,17 +10561,15 @@ const ITEMS = {
       "why": "Subclinical disease has a high TSH with a normal free T4; hers is low."
      },
      {
-      "t": "Calcium carbonate effect",
+      "t": "An overactive thyroid",
       "role": "elsewhere",
       "rows": [
-       17,
        15
       ],
-      "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
+      "why": "TSH moves in the opposite direction to thyroid hormone, so a high TSH with a low free T4 means too little, not too much."
      }
     ],
-    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4.",
-    "uk": 0
+    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
    },
    {
     "id": "hypo-sba-calcium",
@@ -10277,24 +10582,26 @@ const ITEMS = {
       "t": "Too much levothyroxine",
       "role": "elsewhere",
       "rows": [
-       8,
-       17
+       15,
+       30
       ],
-      "why": "An incorrect dose causes side effects, but a rising TSH with calcium suggests reduced absorption."
+      "why": "TSH moves in the opposite direction to thyroid hormone, so too much would lower it, not raise it."
      },
      {
-      "t": "Less levothyroxine is absorbed",
+      "t": "Less levothyroxine is available",
       "role": "key",
       "rows": [
-       17
+       30,
+       29,
+       15
       ]
      },
      {
       "t": "Her thyroid has recovered",
       "role": "do not",
       "rows": [
-       17,
-       7
+       7,
+       30
       ],
       "why": "Treatment is generally lifelong; the change followed starting calcium carbonate."
      },
@@ -10303,7 +10610,7 @@ const ITEMS = {
       "role": "elsewhere",
       "rows": [
        9,
-       17
+       30
       ],
       "why": "Hashimoto disease is the main cause of hypothyroidism, but the timing points to the calcium."
      },
@@ -10312,13 +10619,12 @@ const ITEMS = {
       "role": "elsewhere",
       "rows": [
        16,
-       17
+       30
       ],
       "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
      }
     ],
-    "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability.",
-    "uk": 0
+    "idea": "Calcium supplements may not mix well with levothyroxine: it can bind to calcium carbonate, which may leave less of it available."
    }
   ],
   "cards": [
@@ -13778,8 +14084,7 @@ const ITEMS = {
       "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
      }
     ],
-    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging.",
-    "uk": 0
+    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
    },
    {
     "id": "pe-ct-right-ventricular-dysfunction",
@@ -13990,8 +14295,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "Which test comes first?",
-    "uk": 0
+    "story_step": "Which test comes first?"
    },
    {
     "id": "pe-adverse-imaging-finding",

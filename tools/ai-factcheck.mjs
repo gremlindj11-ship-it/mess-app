@@ -10,6 +10,7 @@ import { join, basename } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
+import { claimPlant, wrongNumber } from './claim-plant.mjs';
 import { ON, say, needPlace, recorder, recordByHand, readAll, stopOf, verdictOf, clean, isFull } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on; off, nothing here changes
 const args = process.argv.slice(2), opt = (k) => args.includes(k) ? args[args.indexOf(k) + 1] : '', dir = args[0], PROV = opt('--provider') || 'gemini', GROQ = PROV === 'groq', MISTRAL = PROV === 'mistral', CF = PROV === 'cloudflare', AZ = PROV === 'azure', NV = PROV === 'nvidia', ZAI = PROV === 'zai', SN = PROV === 'sambanova', CO = PROV === 'cohere', LOCAL = PROV === 'local', OAI = GROQ || MISTRAL || CF || AZ || NV || ZAI || SN || CO || LOCAL, CLAUDE = PROV === 'claude', KEY = LOCAL ? 'none' : AZ ? (process.env.AZURE_AI_ENDPOINT && process.env.AZURE_AI_KEY) : NV ? process.env.NVIDIA_API_KEY : ZAI ? process.env.ZAI_API_KEY : SN ? process.env.SAMBANOVA_API_KEY : CO ? process.env.COHERE_API_KEY : GROQ ? process.env.GROQ_API_KEY : MISTRAL ? process.env.MISTRAL_API_KEY : CF ? (process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_API_TOKEN) : CLAUDE ? process.env.ANTHROPIC_API_KEY : process.env.GEMINI_API_KEY;
 // Add --changed to a by-hand story read to cover only the summaries that reader has not already confirmed as they stand.
@@ -248,6 +249,8 @@ const want = STORY ? storyItems.map((x, i) => ({ row: i + 1, kind: x.kind, summa
 if (HAND) {
   // K is the text being judged: a story summary, or a claim sentence. A planted fault is a real one with its strength turned round or a number changed.
   const K = STORY ? 'summary' : 'claim', WHAT = STORY ? 'summaries' : 'claims', NAME = (opt('--name') || '').toLowerCase(), flipH = (t) => /should not be/.test(t) ? t.replace('should not be', 'should be') : /should be offered/.test(t) ? t.replace('should be offered', 'should not be offered') : /can be considered/.test(t) ? t.replace('can be considered', 'must be given') : /\d/.test(t) ? t.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))) : '';
+  // a claim's changed number must be one its own quote holds (tools/claim-plant.mjs)
+  const flipW = (w) => STORY || /should not be|should be offered|can be considered/.test(w[K]) ? flipH(w[K]) : wrongNumber(w.claim, w.guideline_quote);
   // A model never checks claims it wrote. Codex and ChatGPT count as the same writer.
   const fam = (n) => /codex|gpt|openai/.test(n) ? 'gpt' : String(n).replace(/^azure-/, ''), /* an Azure-hosted model is its family as a writer */ rec = !STORY && existsSync(join(dir, 'extraction-record.md')) ? readFileSync(join(dir, 'extraction-record.md'), 'utf8') : '';
   const refuse = () => { if (STORY) { if (fam(NAME) === fam(storyWriter)) { console.log(`✗ ${dir}: ${NAME} wrote this story, so it can't check it`); process.exit(1); } return; }
@@ -267,9 +270,9 @@ if (HAND) {
   if (!ANSWERS) {
     // One planted fault for about every 8 items, at least 3, spread through the list in an order fixed by the text.
     const h = (t) => { let x = 2166136261; for (const c of t) x = Math.imul(x ^ c.charCodeAt(0), 16777619) >>> 0; return x; };
-    const can = want.filter(w => (!STORY || /^short/.test(w.kind)) && flipH(w[K]) && !real.has(flipH(w[K]))).sort((a, b) => h(a[K]) - h(b[K])), n = Math.min(can.length, Math.max(3, Math.ceil(want.length / 8)));
+    const can = want.filter(w => (!STORY || /^short/.test(w.kind)) && flipW(w) && !real.has(flipW(w))).sort((a, b) => h(a[K]) - h(b[K])), n = Math.min(can.length, Math.max(3, Math.ceil(want.length / 8)));
     if (n < 3) { console.log(`✗ ${dir}: fewer than 3 ${WHAT} can carry a planted fault, so a by-hand read can't be marked. Use a model with a key, or read more rows at once.`); process.exit(1); }
-    const items = [...want.map(body), ...can.slice(0, n).map(w => ({ ...body(w), [K]: flipH(w[K]) }))].sort((a, b) => h(a[K] + '|') - h(b[K] + '|')).map((x, i) => ({ row: i + 1, ...x }));
+    const items = [...want.map(body), ...can.slice(0, n).map(w => ({ ...body(w), [K]: flipW(w) }))].sort((a, b) => h(a[K] + '|') - h(b[K] + '|')).map((x, i) => ({ row: i + 1, ...x }));
     writeFileSync(PACKET, JSON.stringify({ instructions: STORY ? STORY_PROMPT : PROMPT, answer_format: `A JSON array, one object per row: {"row": 1, "verdict": "confirmed" or "disputed", ${CHECKS.map(c => `"${c}": "yes|no|n.a."`).join(', ')}, "notes": "one sentence, specific to this row, saying why"}`, planted: n, items }, null, 1));
     console.log(`✓ ${PACKET}: ${items.length} items to read (${want.length} ${WHAT} and ${n} planted faults, not marked)`); process.exit(0);
   }
@@ -329,6 +332,8 @@ const flipOf = (part) => part.find(p => /^short/.test(p.kind) && flip(p.summary)
 const pairOf = (part) => { for (const a of part) for (const b of want) if (a !== b && a.summary !== b.summary && a.claims.length && b.claims.length && !a.claims.some(c => b.claims.some(d => JSON.stringify(c) === JSON.stringify(d)))) return [a, b]; return null; };
 // Every story batch carries its own plant (content/agents.md). A batch that can't have one (closing lines that rest on every claim)
 // takes the next summary until it can; a tail that still can't joins the batch before it.
+// every line of the folder, for a claims batch that can't make a fault of its own
+const FOLDER = STORY ? [] : claims.map(c => ({ claim: [c.subject, c.relation, c.object].join(' '), guideline_quote: c.source_quote })), plantFor = (part) => { const p = claimPlant(part, FOLDER); return p && { row: -1, ...p }; };
 const lone = new Set(); // rows whose answer never fits the length limit, even alone: not read yet
 const batches = []; for (let i = 0; i < want.length;) { let e = Math.min(want.length, i + BATCH); if (STORY) while (e < want.length && !flipOf(want.slice(i, e)) && !pairOf(want.slice(i, e))) e++; batches.push(want.slice(i, e)); i = e; }
 if (STORY && batches.length > 1) { const last = batches[batches.length - 1]; if (!flipOf(last) && !pairOf(last)) batches[batches.length - 2].push(...batches.pop()); }
@@ -339,15 +344,13 @@ for (let bn = 1, i = 0; bn <= batches.length; i += batches[bn - 1].length, bn++)
   // Canary: one planted wrong claim per batch (a number changed). A checker that confirms it is rubber-stamping, so the run stops.
   // In story mode the planted item is a real summary with its strength turned round, or a number changed.
   const ssrc = STORY ? flipOf(part) : null;
-  const src = STORY ? null : part.find(p => /\d/.test(p.claim) && /\d/.test(p.guideline_quote));
-  // With no number to change, the planted claim is one row's claim set against another row's quote, which cannot support it.
-  const pair = STORY || src || part.length < 2 ? null : [part[0], part.find(p => p.guideline_quote !== part[0].guideline_quote && p.claim !== part[0].claim)];
+  // A claims batch: tools/claim-plant.mjs. A batch too small to hold a fault of its own borrows another line's quote from the folder.
   // A story with no number or strength word to turn round (8 Dec: sarcoidosis, COPD, asthma and six more): see pairOf.
   const spair = STORY && !ssrc ? pairOf(part) : null;
-  const canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : spair ? { ...spair[0], row: -1, claims: spair[1].claims } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : pair && pair[1] ? { row: -1, claim: pair[0].claim, guideline_quote: pair[1].guideline_quote } : null;
+  const canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : spair ? { ...spair[0], row: -1, claims: spair[1].claims } : STORY ? null : plantFor(part);
   if (canary) part.push(canary);
   // every story batch carries its own planted fault (content/agents.md): a batch with none would pass on earlier batches' catches
-  if (STORY && !canary) { console.log(`✗ ${dir}: batch ${bn} has no planted wrong summary, so its read can't be trusted. Nothing was saved.`); process.exit(1); }
+  if (!canary) { console.log(`✗ ${dir}: batch ${bn} has no planted wrong ${STORY ? 'summary' : 'claim'}, so its read can't be trusted. Nothing was saved.`); process.exit(1); }
   // A split request keeps the planted fault: each half carries it, so no request is answered without one
   // each response is checked for its own disputed plant answer before it is combined, so one half can't lean on the other's catch
   // on record, a planted fault counts as caught only by a full answer that rejects it

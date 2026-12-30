@@ -88,5 +88,29 @@ const root = process.cwd(), tool = join(root, 'tools', 'check-numbers.mjs');
   { const { finderOnly } = await import('file://' + tool);
     const got = [...finderOnly('| gout | Gout | nhs-gout, pmc1 |\n| gout | Gout (figures) | pmc1, pmc2, wikipedia-x |\n| gout-x | G (figures) | pmc9 |', 'gout')].sort().join();
     if (got !== 'pmc2,wikipedia-x') throw new Error('finderOnly: ' + got); }
+  // a second source is a different document saying it for itself (rule K, 30 Dec 2026): not the same page under another address, not a page that is
+  // mostly the same text, not the sentence the statement was written from
+  { const { sameText, sameSentence, checkTopic } = await import('file://' + tool), os = require('node:os'), fs = require('node:fs');
+    const L = (n, w = 'word') => Array.from({ length: n }, (_, i) => `This is long sentence number ${i} about ${w} for the test page.`), D = (url, s) => ({ url, blocks: [{ at: 'b1', s }] });
+    if (!sameText(D('https://www.nhs.uk/a/', L(10)), D('https://www.nhs.uk/b/', [...L(6), ...L(4, 'other things')]))) throw new Error('two pages sharing 6 of 10 long sentences passed as two sources');
+    if (sameText(D('https://www.nhs.uk/a/', L(10)), D('https://www.nhs.uk/b/', [...L(5), ...L(5, 'other things')]))) throw new Error('two pages sharing half their sentences were called the same');
+    if (!sameText(D('https://www.nhs.uk/a/', L(4)), D('http://nhs.uk/a#top', L(4, 'other things')))) throw new Error('one address saved twice passed as two sources');
+    if (!sameText(D('https://www.nhs.uk/a/', L(5)), D('https://www.nhs.uk/b/', [...L(5), ...L(40, 'other things')]))) throw new Error('a short page repeated inside a long one passed as two sources');
+    if (!sameSentence('You can be fined up to £1,000 if you do not tell DVLA.', 'You can be fined up to £1,000 if you do not tell DVLA. You may be prosecuted.')) throw new Error("the quote's own sentence passed as a second source");
+    if (sameSentence('Fines of up to £1,000 are given for not telling DVLA.', 'You can be fined up to £1,000 if you do not tell DVLA.')) throw new Error('a sentence in its own words was refused');
+    const base = fs.mkdtempSync(join(os.tmpdir(), 'nums-s-')), tmp = join(base, 'fines'), srcs = join(base, 'sources'); fs.mkdirSync(tmp); fs.mkdirSync(srcs);
+    const quote = 'About 15% of people with gout have kidney stones at some point.', doc = (id, s) => writeFileSync(join(srcs, id + '.json'), JSON.stringify({ id, url: 'https://www.nhs.uk/' + id, register: 'nhs-website', blocks: [{ at: 'b1', path: 'T', s }] }));
+    writeFileSync(join(tmp, 'statements.csv'), `"topic","subject","relation","object","source_quote","source_id"\n"Gout","About 15% of people with gout","have","kidney stones at some point.","${quote}","t-first"\n`);
+    doc('t-first', [quote]); doc('t-second', [quote, ...L(5)]);
+    const got = (review = '') => { writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + review); return checkTopic(tmp, { sources: srcs, also: ['t-second'] }).out[0]; };
+    if (got().result !== 'held') throw new Error('the same sentence on another page released a figure: ' + JSON.stringify(got()));
+    if (got('2,15%,t-second b1.s1,accepted,two checkers: gemini and qwen\n').result !== 'held') throw new Error('an accepted match in the same words released a figure');
+    doc('t-second', ['Kidney stones happen to 15% of those who have gout, a national survey of clinics found.', ...L(5)]);
+    if (got().result !== 'found') throw new Error('a second page in its own words did not count: ' + JSON.stringify(got()));
+    fs.rmSync(base, { recursive: true, force: true }); }
+  // not figures: a list's numbering, a vaccine's name, a law's year, "1 or both eyes"; "day 3" is a point in time, not a bare 3
+  for (const [t, n] of [['a low platelet count (international normalised ratio (INR) of more than 1.5)', 1], ['swelling (2), a hard testis (2), nausea or vomiting (1)', 2], ['a Glasgow Coma Scale (8)', 1], ['vitamin K if raised (over 3)', 1], ['section 5(2) of the Act', 1]]) if (figures(t).length !== n) throw new Error(`"${t}" should hold ${n} figure(s): ${JSON.stringify(figures(t))}`);
+  for (const t of ['the persons specified in paragraph (4)', '1) list the tests; 2) treat; 3) review', 'three groups: (1) relapsing MS (2) other', 'the 6-in-1 vaccine', 'a 12-lead ECG', 'loss of vision in 1 or both eyes', 'the Mental Health Act 1983', 'the Sharp Instruments Regulations 2013', '1 twin is lying sideways']) if (figures(t).length) throw new Error(`"${t}" was read as a figure: ${JSON.stringify(figures(t))}`);
+  for (const [t, v, k] of [['no response by day 3', '3 day', 'time window'], ['from week 6 of pregnancy', '6 week', 'time window'], ['days 2 to 3', '2-3 day', 'time window'], ['a cohort of 40 (aged 5)', '40', null], ['in 2 days 3 patients', '2 day', 'time window']]) { const f = figures(t); if (!f.length || vals(t)[0] !== v || (k && kindOf(f[0], t) !== k)) throw new Error(`"${t}" read as ${JSON.stringify(f)} (${f[0] && kindOf(f[0], t)}), wanted ${v} ${k}`); }
   console.log(`Numbers check works: ${want.length} figure cases, ${dirs.length} numbers.csv files current`);
 })().catch(e => { console.error(e.message); process.exit(1); });

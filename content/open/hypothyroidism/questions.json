@@ -44,13 +44,12 @@
      "why": "Myxoedema coma is a very rare life-threatening state needing emergency care, not a blood test pattern in a well outpatient."
     },
     {
-     "t": "Calcium carbonate effect",
+     "t": "An overactive thyroid",
      "role": "elsewhere",
      "rows": [
-      17,
       15
      ],
-     "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
+     "why": "TSH moves in the opposite direction to thyroid hormone, so a high TSH with a low free T4 means too little, not too much."
     }
    ],
    "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
@@ -113,18 +112,20 @@
    "task": "What is the best explanation for her rising TSH?",
    "options": [
     {
-     "t": "Less levothyroxine is absorbed",
+     "t": "Less levothyroxine is available",
      "role": "key",
      "rows": [
-      17
+      30,
+      29,
+      15
      ]
     },
     {
      "t": "Her thyroid has recovered",
      "role": "do not",
      "rows": [
-      17,
-      7
+      7,
+      30
      ],
      "why": "Treatment is generally lifelong; the change followed starting calcium carbonate."
     },
@@ -133,7 +134,7 @@
      "role": "elsewhere",
      "rows": [
       16,
-      17
+      30
      ],
      "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
     },
@@ -142,7 +143,7 @@
      "role": "elsewhere",
      "rows": [
       9,
-      17
+      30
      ],
      "why": "Hashimoto disease is the main cause of hypothyroidism, but the timing points to the calcium."
     },
@@ -150,13 +151,13 @@
      "t": "Too much levothyroxine",
      "role": "elsewhere",
      "rows": [
-      8,
-      17
+      15,
+      30
      ],
-     "why": "An incorrect dose causes side effects, but a rising TSH with calcium suggests reduced absorption."
+     "why": "TSH moves in the opposite direction to thyroid hormone, so too much would lower it, not raise it."
     }
    ],
-   "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability."
+   "idea": "Calcium supplements may not mix well with levothyroxine: it can bind to calcium carbonate, which may leave less of it available."
   },
   {
    "id": "hypt-data-subclinical",

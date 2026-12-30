@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 38. **Agreed by two: 22.**
+- Statements written: 40. Checked by at least one checker: 37. **Agreed by two: 22.**
 - Checklist items: 46. **With an agreed statement: 7.** Partly: 20. Written but not agreed: 10. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
@@ -14,8 +14,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7218776 | 1 | 1 |
 | pmc9225082 | 2 | 0 |
 | pmc8348761 | 4 | 1 |
-| pmc12633848 | 4 | 1 |
+| pmc6883419 | 1 | 0 |
+| pmc12633848 | 3 | 1 |
 | pmc10188272 | 1 | 0 |
+| pmc9119814 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -59,7 +61,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Elsewhere in the world | Atrial fibrillation in Chagas heart disease in endemic settings | partly | 24 |
 | 39 | Must know | Anticoagulation before cardioversion | written, not agreed | 27, 28 |
 | 40 | Must know | What to do when someone is unstable | agreed | 29, 36 |
-| 41 | Must know | Who is offered an anticoagulant | written, not agreed | 30, 31, 32 |
+| 41 | Must know | Who is offered an anticoagulant | written, not agreed | 30, 31, 32, 41 |
 | 42 | Audit | What the ECG shows | agreed | 33, 37 |
 | 43 | Audit | Rate control | written, not agreed | 34, 35 |
 | 44 | Definition | The patterns are about rhythm and not symptoms | written, not agreed | 38 |

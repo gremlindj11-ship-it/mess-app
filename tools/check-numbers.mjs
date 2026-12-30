@@ -39,10 +39,20 @@ const NUM = String.raw`\d+(?:[.,·]\d+)?`, WORD = Object.keys(WORDS).join('|');
 // range with the unit on both ends ("70% to 80%") all read as the plain form ("2.5-7%", "70-80%")
 export const clean = (text) => String(text).replace(/[０-９．]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/％/g, '%')
   .replace(/[–—～〜]/g, '-').replace(/(\d)\s?%\s?(-|to)\s?(\d+(?:[.,·]\d+)?)\s?%/g, '$1 $2 $3%').replace(/(\d)\s?-\s?(\d)/g, '$1-$2');
-const ONE_OF = /^(side|arm|leg|eye|ear|joint|knee|hip|shoulder|elbow|wrist|ankle|lung|kidney|breast|testicle|nostril|limb|pupil)$/i; // not foot, finger or hand: those measure
+const ONE_OF = /^(side|arm|leg|eye|ear|joint|knee|hip|shoulder|elbow|wrist|ankle|lung|kidney|breast|testicle|twin|nostril|limb|pupil)$/i; // not foot, finger or hand: those measure
 // ...but not when it is a count that matters ("more than 1 joint", "1 joint or more"), a dose ("1 eye drop"), a ratio or range
 // ("1 joint in 5", "1 arm to 2"), a measure, or "1 side effect"
 const ONE_NOT_BEFORE = /(more than|at least|over|under|fewer than|less than|up to|only|exactly|[>≥<≤=])\s*$/i, ONE_NOT_AFTER = /^\s*(effects?|drops?|sprays?|puffs?|or more|or fewer|long|above|below|breadth|width|tip|length|(in|to|per|of|out of|or)\s+\d)\b|^\s*[-\/:\d]/i;
+// "1) list the tests; 2) treat" and "(1) relapsing (2) other" number a list, and "section 2(3)" numbers a law. A score's points, "swelling (2),
+// vomiting (1)", and a figure that ends a bracket, "(ratio (INR) above 1.5)", are figures
+function listNumber(t, at, num) {
+  if (!/^\d+$/.test(num)) return false;
+  const lead = t.slice(0, at);
+  if (/\(\s*$/.test(lead)) { if (/\b(sub-?sections?|sections?|paragraphs?|regulations?|articles?)\s+(\d+[A-Z]?\s?)?\(\s*$/i.test(lead)) return true;
+    const run = [...t.matchAll(/\(\s*(\d+)\)/g)].map(m => +m[1]); return run.length > 1 && run.every((n, i) => n === i + 1); }
+  let open = 0; for (const c of lead) { if (c === '(') open++; else if (c === ')' && open) open--; }
+  return !open && /(^|[;:,.]|\b(and|or))\s*$/i.test(lead);
+}
 export function figures(text) {
   const t = ' ' + clean(text) + ' ', out = [], seen = new Set();
   const push = (value, unit, raw, ordinal) => { const k = value + '|' + unit + (ordinal ? '|ord' : ''); if (!seen.has(k)) { seen.add(k); out.push({ value, unit, raw: raw.trim(), ...(ordinal ? { ordinal: true } : {}) }); } };
@@ -53,12 +63,21 @@ export function figures(text) {
     if (/(type|stage|grade|class|nyha)\s$/.test(before) && !m[3]) continue;
     if (/\b(fig\.?|figure|table|box|ref\.?|step|phase)\s$/i.test(t.slice(Math.max(0, m.index - 8), m.index))) continue; // a label such as Figure 7, not a figure
     if (/^(999|111|112|911)$/.test(m[1]) && !m[3]) continue; // phone numbers, not figures
+    // not figures (30 Dec 2026): a list's own numbering ("3) list the tests", "(2)"), a vaccine's name ("6-in-1"), the year in a law's title,
+    // and "1 or both eyes". A numbered list of learning aims once stood as the "second source" for day 2, 3 and 5 of alcohol withdrawal
+    const start = m.index, rest = t.slice(start + m[1].length), lead = t.slice(0, start);
+    if (!m[3] && /^\)/.test(rest) && listNumber(t, start, m[1])) continue;
+    if (/^-in-(1|one)\b/i.test(rest) || /^-lead\b/i.test(rest)) continue; // a vaccine's or a test's name (12-lead ECG)
+    if (!m[3] && /^(1[89]|20)\d\d$/.test(m[1]) && /\b(Act|Regulations|Order|Rules)\s\(?$/.test(lead)) continue;
+    if (m[1] === '1' && !m[3] && /^ or both\b/i.test(rest)) continue;
     // a bare "1" before a body part or "side" is ordinary English, as a bare "one" is (the NHS writes "1 arm", "1 side", "1 joint");
     // "1 mg", "1 hour", "1 in 5" and "1 to 2 joints" are still figures
     if (m[1] === '1' && !m[3] && !m[4] && m[5] && ONE_OF.test(m[5]) && t[m.index + 1] === ' ' && !ONE_NOT_BEFORE.test(t.slice(Math.max(0, m.index - 14), m.index)) && !ONE_NOT_AFTER.test(t.slice(m.index + m[0].length))) continue;
     if (m[5] && /^[a-z]/i.test(m[5]) && !unitOf(m[5]) && /^[A-Z0-9]/.test(m[5]) && t[m.index + m[1].length] !== ' ') continue; // a name like 4C
     const sep = m[2] ? (/^(-|to)$/.test(m[2]) ? '-' : '/') : '', v = m[3] ? norm(m[1]) + sep + norm(m[3]) : norm(m[1]);
     const unit = m[4] ? '%' : unitOf(m[5]);
+    // "day 2", "week 6", "days 2 to 3": the unit stands first, so it is a point in time, as "the second day" is (30 Dec 2026)
+    const lead2 = !unit && !/^\d{4}$/.test(m[1]) && /(?<!\d[\s-])\b(hour|day|week|month|year)s?\s$/i.exec(lead); if (lead2) { push(v, unitOf(lead2[1]), `${lead2[0]}${m[1]}${m[3] ? ` ${m[2]} ${m[3]}` : ''}`, true); continue; }
     push(v, unit, m[0].slice(0, unit || !m[5] ? m[0].length : m[0].length - m[5].length));
   }
   // number words: "four hours", "two to three days", "one in five", "five-fold", "twice", "a third"
@@ -145,6 +164,22 @@ const allowed = (d) => !!d && maySave(byId(d.register));
 // a source marked "second" in the register (Wikipedia): anyone can edit it, so no match from it counts until a reader accepts it
 const secondOnly = (where) => { const d = doc(String(where).split(' ')[0]); return !!d && maySecond(byId(d.register)); };
 
+// ---- a second source must be a different document saying it for itself (rule K, 30 Dec 2026) ----
+// The NHS saves one page under several addresses (a tab each), and GOV.UK repeats a sentence across a guideline's chapters. Neither is
+// a second source. Two saved sources are the same text when they have the same address, or at least 60% of the longer sentences of the
+// shorter one are in the other. And whatever the page, a sentence that is word for word in the statement's own quote is the first
+// source again.
+const plainWords = (s) => String(s).toLowerCase().replace(/[^a-z0-9%.]+/g, ' ').replace(/\.(?!\d)/g, ' ').replace(/\s+/g, ' ').trim();
+export const SAME_SHARE = 0.6, LONG = 8;
+const longOf = (d) => d.longs ||= new Set((d.blocks || []).flatMap(b => (b.s || []).map(plainWords)).filter(s => s.split(' ').length >= LONG));
+export function sameText(a, b) {
+  if (!a || !b) return false; if (a === b) return true;
+  const at = (d) => String(d.url || '').replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase(); if (at(a) && at(a) === at(b)) return true;
+  const [x, y] = [longOf(a), longOf(b)].sort((p, q) => p.size - q.size); if (x.size < 3) return false;
+  return [...x].filter(s => y.has(s)).length / x.size >= SAME_SHARE;
+}
+export const sameSentence = (sentence, quote) => { const s = plainWords(sentence), q = plainWords(quote); return s.split(' ').length >= 5 && (` ${q} `.includes(` ${s} `) || (q.split(' ').length >= 5 && ` ${s} `.includes(` ${q} `))); };
+
 // sources and also are for the tests: another folder of saved sources to look in first, and ids to add to the topic's pool.
 export function checkTopic(dir, { sources = '', also = [] } = {}) {
   if (sources || SRCS.length > 1) { docs = {}; SRCS = sources ? [sources, SRC] : [SRC]; }
@@ -158,6 +193,7 @@ export function checkTopic(dir, { sources = '', also = [] } = {}) {
   const accepted = new Set(review.filter(r => r.verdict === 'accepted').map(r => `${r.row}|${r.figure}|${r.where}`));
   const pool = [...new Set([...rows.map(r => r.source_id), ...queueSources(folder), ...also])].filter(id => allowed(doc(id)));
   const byFinder = finderIds(folder); for (const r of rows) byFinder.delete(r.source_id);
+  const seen = {}, same = (a, b) => seen[`${a}|${b}`] ??= sameText(doc(a), doc(b));
   const out = [];
   rows.forEach((r, i) => {
     const text = [r.subject, r.relation, r.object].join(' '), figs = figures(text);
@@ -167,21 +203,21 @@ export function checkTopic(dir, { sources = '', also = [] } = {}) {
       // the best sentence: most content words shared with the statement (at least two), unless a reader rejected it
       f.kind = kindOf(f, text);
       // Wikipedia and Wikidata never stand as the second source for a dose, a threshold or a time window (Sofia, 7 Dec)
-      const from = ACT.has(f.kind) ? pool.filter(id => !maySecond(byId((doc(id) || {}).register))) : pool;
+      const from = (ACT.has(f.kind) ? pool.filter(id => !maySecond(byId((doc(id) || {}).register))) : pool).filter(id => id !== r.source_id && !same(r.source_id, id)), again = (sen) => sameSentence(sen, r.source_quote);
       let where = '', best = 1;
       // a sentence a reader found and accepted counts even when the script ranked another higher (or none: a source may say
       // "BP" where the statement says "blood pressure"), as long as it is in the pool, not the row's own source, has the figure and
       // no reader rejected that same sentence (a rejection always wins)
       const named = review.find(v => v.verdict === 'accepted' && v.row === String(i + 2) && v.figure === f.raw && !rejected.has(`${v.row}|${v.figure}|${v.where}`) && (() => {
         const [id, at] = String(v.where).split(' '), m = /^(b\d+)\.s(\d+)$/.exec(at || ''), d = id !== r.source_id && from.includes(id) && doc(id);
-        const b = m && d && (d.blocks || []).find(x => x.at === m[1]); const sen = b && !ukg(b, Number(m[2]) - 1) && (b.s || [])[Number(m[2]) - 1] || ''; return !!(b && (inSentence(f, sen) || (!ACT.has(f.kind) && nearIn(f, sen)))); })());
+        const b = m && d && (d.blocks || []).find(x => x.at === m[1]); const sen = b && !ukg(b, Number(m[2]) - 1) && (b.s || [])[Number(m[2]) - 1] || ''; return !!(b && !again(sen) && (inSentence(f, sen) || (!ACT.has(f.kind) && nearIn(f, sen)))); })());
       if (named) { where = named.where; best = Infinity; }
       if (!named) for (const id of from.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
-        if (ukg(b, k) || !inSentence(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
+        if (ukg(b, k) || !inSentence(f, s) || again(s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
         // shared content words come from the sentence itself (a section heading would let unrelated sentences under it count)
         const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > best) { best = n; where = at; } });
       if (!where && !named && !ACT.has(f.kind)) { let nb = 1; for (const id of from.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
-        if (ukg(b, k) || !nearIn(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
+        if (ukg(b, k) || !nearIn(f, s) || again(s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
         const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > nb) { nb = n; f.near = at; } }); }
       if (where && (ACT.has(f.kind) || secondOnly(where) || byFinder.has(String(where).split(' ')[0])) && !accepted.has(`${i + 2}|${f.raw}|${where}`)) { f.unreviewed = where; where = ''; }
       (where ? found : missing).push(where ? `${f.raw} (${where})` : `${f.raw} [${f.kind}]${f.unreviewed ? ` (match to review: ${f.unreviewed})` : f.near ? ` (near match to review: ${f.near})` : ''}`); if (!where) f.missing = true;

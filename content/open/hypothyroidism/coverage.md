@@ -2,19 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 27. Checked by at least one checker: 25. **Agreed by two: 18.**
+- Statements written: 29. Checked by at least one checker: 25. **Agreed by two: 18.**
 - Checklist items: 31. **With an agreed statement: 17.** Partly: 6. Written but not agreed: 5. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-underactive-thyroid-hypothyroidism | 15 | 13 |
 | pmc6367787 | 2 | 2 |
-| pmc8528480 | 1 | 1 |
+| pmc8528480 | 2 | 1 |
 | pmc8006441 | 1 | 0 |
 | pmc5680379 | 2 | 1 |
 | pmc13871086 | 2 | 1 |
 | pmc8600254 | 1 | 0 |
 | pmc11508259 | 3 | 0 |
+| nhs-levothyroxine | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Investigations | Thyroid function tests | agreed | 6, 15 |
 | 9 | Investigations | Antibodies and other tests | partly | 6 |
 | 10 | Management | Thyroid hormone replacement | agreed | 7 |
-| 11 | Management | Timing and interactions | partly | 17 |
+| 11 | Management | Timing and interactions | partly | 17, 29, 30 |
 | 12 | Monitoring | Follow-up testing | agreed | 8 |
 | 13 | Management | Pregnancy considerations | agreed | 14 |
 | 14 | Complications | Severe hypothyroidism and other complications | agreed | 12, 13 |

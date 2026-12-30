@@ -15,8 +15,7 @@
      "t": "Type 2 myocardial infarction",
      "role": "key",
      "rows": [
-      7,
-      9
+      7
      ]
     },
     {
@@ -37,12 +36,13 @@
      "why": "Chronic injury shows stable troponin on serial tests; hers rose."
     },
     {
-     "t": "Acute non-ischaemic myocardial injury",
+     "t": "Acute pericarditis",
      "role": "elsewhere",
      "rows": [
-      9
+      39,
+      7
      ],
-     "why": "With ischaemic symptoms and ischaemic ECG changes, acute myocardial injury counts as infarction."
+     "why": "This pain is usually sharp or stabbing and eases on leaning forward; hers is tight, and follows severe anaemia."
     }
    ],
    "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
@@ -68,18 +68,20 @@
      "role": "elsewhere",
      "rows": [
       6,
-      9
+      8,
+      23
      ],
-     "why": "Infarction needs acute injury with a dynamic troponin change plus ischaemic symptoms, ECG signs or a new wall-motion abnormality."
+     "why": "Infarction shows a dynamic rise or fall in troponin; his repeat tests are almost the same as the first."
     },
     {
      "t": "Type 2 myocardial infarction",
      "role": "elsewhere",
      "rows": [
       7,
-      9
+      8,
+      23
      ],
-     "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
+     "why": "This comes from an acute mismatch of oxygen supply and demand, with a changing troponin; his is stable."
     },
     {
      "t": "Acute non-ischaemic myocardial injury",
@@ -470,50 +472,53 @@
    "answer_first": true,
    "story_step": "What stops the next one?",
    "stem": "A 53-year-old man is recovering from a myocardial infarction. He smokes 20 cigarettes a day and wants to stop. He would like to use nicotine replacement and asks which form works best.",
-   "task": "What is the most appropriate advice?",
+   "task": "Which advice best answers his question?",
    "options": [
     {
      "t": "Use a patch plus a rapid-acting form",
      "role": "key",
      "rows": [
-      73
+      86,
+      87
      ]
     },
     {
      "t": "Use a patch on its own",
      "role": "do not",
      "rows": [
-      73
+      86,
+      87
      ],
-     "why": "A patch plus a rapid-acting form improves long-term abstinence compared with a single form."
+     "why": "A patch releases nicotine slowly; a fast-acting product helps with immediate cravings, and combining them works better than one product."
     },
     {
      "t": "Use a rapid-acting form on its own",
      "role": "do not",
      "rows": [
-      73
+      86,
+      87
      ],
-     "why": "Combination nicotine replacement improves long-term abstinence compared with a single form."
+     "why": "This helps with immediate cravings, but a combination works better than a single product."
     },
     {
-     "t": "Use willpower without any medicine",
+     "t": "Use two patches at the same time",
      "role": "do not",
      "rows": [
-      73
+      86,
+      87
      ],
-     "why": "Evidence-based medicines should be offered to every tobacco user after acute coronary syndrome."
+     "why": "Both would release nicotine slowly; the combination adds a fast-acting product for immediate cravings."
     },
     {
-     "t": "Use nothing until rehabilitation ends",
+     "t": "Use whichever single form he prefers",
      "role": "do not",
      "rows": [
-      73,
-      72
+      86
      ],
-     "why": "Stopping smoking is imperative after acute coronary syndrome, so treatment should be offered now."
+     "why": "There is good evidence that combining products is more effective than using a single one."
     }
    ],
-   "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form."
+   "idea": "For stopping smoking, a nicotine patch plus a fast-acting product is more effective than a single product."
   },
   {
    "id": "acs-ecg-reperfusion",
