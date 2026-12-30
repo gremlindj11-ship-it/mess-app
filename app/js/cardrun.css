@@ -1,0 +1,11 @@
+/* Cards on their own (js/cardrun.js): one card, nothing round it. */
+.crun{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;max-width:none;margin:0;padding:max(8px,env(safe-area-inset-top)) 12px max(20px,env(safe-area-inset-bottom));background:var(--surface);color:var(--text)}
+.crtop{display:flex;align-items:center;gap:12px;min-height:48px}.crtop .ib{width:44px;height:44px;flex:none;display:grid;place-items:center;color:var(--text)}
+.crbar{flex:1;height:6px;border-radius:99px;background:var(--tint2);overflow:hidden}.crbar i{display:block;height:100%;border-radius:99px;background:var(--mark);transition:width .25s}
+.crn{flex:none;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}.crgone{margin:8px auto 0}
+.crmid{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:720px;margin:auto;padding:12px 4px 6vh}
+.crun .flash{border:0;padding:0;margin:0;background:none}.crun .ff{font-size:clamp(22px,2.4vw,30px);line-height:1.35;margin:14px 0 24px;overflow-wrap:anywhere}.crun .fb{font-size:clamp(18px,1.7vw,22px);line-height:1.5;padding-top:20px;overflow-wrap:anywhere}
+.crun [data-a=cardflip]{min-height:56px;font-size:17px;padding:0 26px}.crun .grades{margin-top:28px;gap:8px}.crun .grades .btn{min-height:60px}
+.crun .fb:focus{outline:0}.crend{text-align:center}.crend h1{outline:0;margin:0 0 22px}.crend .row{justify-content:center;gap:10px}.crend .btn{min-height:52px;padding:0 24px}
+@media (max-width:759px){.crmid{justify-content:flex-start;padding-top:9vh}.crun [data-a=cardflip]{width:100%}}
+@media (prefers-reduced-motion:reduce){.crbar i{transition:none}}
