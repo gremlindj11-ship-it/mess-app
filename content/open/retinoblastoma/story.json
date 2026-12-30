@@ -1,0 +1,234 @@
+{
+  "topic": "Retinoblastoma",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the RB1 gene, the white pupil and the squint, urgent referral, why no biopsy is taken, treatment to save life, eye and sight, and what a germline mutation means for the family.",
+  "not_covered": "The gaps list chemotherapy given into the eye or its artery, how long follow-up lasts, and testing in pregnancy.",
+  "idea": "Retinoblastoma is usually found late, because its first sign often goes unnoticed. The child may seem well.",
+  "idea_rows": [
+    14,
+    13
+  ],
+  "predict": {
+    "q": "A parent shows you a flash photo. One pupil is red, the other is white. The child seems well. What are you worried about?",
+    "opts": [
+      "A lazy eye",
+      "The angle of the camera",
+      "Retinoblastoma"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "A white glow in the pupil is the main symptom of retinoblastoma. It may be seen in flash photographs, and the child may otherwise seem well.",
+    "rows": [
+      9,
+      10,
+      13
+    ]
+  },
+  "explain": {
+    "q": "How does retinoblastoma show itself, and why is it often found late?",
+    "check": [
+      "A white pupil, sometimes only in flash photos",
+      "A squint is the next commonest early sign",
+      "The changed red reflex often goes unnoticed"
+    ],
+    "rows": [
+      9,
+      10,
+      11,
+      14
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 30,
+          "short": "A white glow in the pupil, a swollen or painful eye, or trouble seeing: an urgent GP or optician's appointment, or 111."
+        },
+        {
+          "row": 9,
+          "short": "The white glow is the main sign."
+        },
+        {
+          "row": 10,
+          "short": "You may see it by looking, in dim light, or in a flash photo."
+        },
+        {
+          "row": 11,
+          "short": "A squint is the next commonest early sign."
+        },
+        {
+          "row": 13,
+          "short": "The child may otherwise seem well."
+        },
+        {
+          "row": 28,
+          "short": "A cataract, Coats disease, toxocariasis or a retinal detachment can look the same."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Retinoblastoma is a rare cancer of the retina that can affect young children."
+        },
+        {
+          "row": 3,
+          "short": "Retinoblastoma is the most frequent malignant tumour inside the eye in childhood."
+        },
+        {
+          "row": 12,
+          "short": "Others include a change in iris colour, swelling, uncontrolled eye movements, vision problems and pain."
+        },
+        {
+          "row": 15,
+          "short": "A white reflection, a swollen or painful eye, vision problems or uncontrolled movements: have them checked by a health professional."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Check the red reflex. A change is the first sign, and it often goes unnoticed."
+        },
+        {
+          "row": 16,
+          "short": "Ultrasound, MRI, a vision test and a blood test for gene changes may follow."
+        },
+        {
+          "row": 17,
+          "short": "Very young children may need sedation or an anaesthetic, so the eyes can be examined closely."
+        },
+        {
+          "row": 18,
+          "short": "Don't biopsy the tumour, because that risks spreading it."
+        }
+      ]
+    },
+    {
+      "h": "What is treatment for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Life first, then the eye, then the sight."
+        },
+        {
+          "row": 20,
+          "short": "Laser, for a small tumour at the back."
+        },
+        {
+          "row": 21,
+          "short": "Freezing, for a small one at the outer edge."
+        },
+        {
+          "row": 22,
+          "short": "Chemotherapy, to shrink it, or if both eyes are affected or it has spread."
+        },
+        {
+          "row": 23,
+          "short": "Taking out the eye, if it is spreading or nothing else has worked."
+        },
+        {
+          "row": 25,
+          "short": "It can be cured if treated promptly. Untreated, it is fatal."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "It can usually be successfully treated if found early, but there is a high chance the child may lose some or all vision in the affected eye."
+        },
+        {
+          "row": 29,
+          "short": "In less developed countries, retinoblastoma is often diagnosed later, with more advanced disease and worse outcomes."
+        }
+      ]
+    },
+    {
+      "h": "What about the family?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Both eyes affected always means an inherited kind of change, one in every cell."
+        },
+        {
+          "row": 7,
+          "short": "One eye affected doesn't rule that out."
+        },
+        {
+          "row": 26,
+          "short": "A child with that change is at risk in both eyes, and of other cancers later, such as osteosarcoma."
+        },
+        {
+          "row": 27,
+          "short": "If a close relative has had it, ask early about screening, which can start from birth."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "It occurs when both copies of the RB1 tumour suppressor gene are mutated."
+        },
+        {
+          "row": 5,
+          "short": "RB1 is inactivated by either two somatic mutations, or a germline mutation followed by a somatic hit."
+        },
+        {
+          "row": 8,
+          "short": "Almost 90% of germline cases are due to a new mutation with no familial history."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Retinoblastoma",
+          "url": "https://www.nhs.uk/conditions/retinoblastoma/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A white pupil is the main sign of retinoblastoma.",
+    "A child with retinoblastoma may otherwise seem well.",
+    "A change in the red reflex often goes unnoticed."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Chemotherapy given into the eye or its artery in the UK"
+    },
+    {
+      "t": "How long follow-up should last"
+    },
+    {
+      "t": "Testing in pregnancy when a parent carries the gene change"
+    },
+    {
+      "t": "How long follow-up should last"
+    }
+  ],
+  "trim": true
+}
