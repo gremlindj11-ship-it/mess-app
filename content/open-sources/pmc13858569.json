@@ -1,0 +1,1227 @@
+{
+ "id": "pmc13858569",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13858569",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13858569/fullTextXML",
+ "doi": "10.3390/diagnostics16233931",
+ "title": "Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value",
+ "authors": "Brici AC, Murariu MO, Manole A et al",
+ "journal": "Diagnostics",
+ "year": "2026",
+ "updated": "2026-11-23",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+ "credit": "Brici AC, Murariu MO, Manole A et al. Electrolyte Disturbances in Emergency and Hospital Medicine: Clinical Recognition, Acute Management and Prognostic Value. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16233931. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "6124fc5cdd6d03d53a4cfc89a73e342c272bbdd416c2e24922401f7aa25eefea",
+ "sentences": 554,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Electrolyte disturbances are among the most frequent laboratory abnormalities in emergency department (ED) and hospitalized patients.",
+    "This narrative review summarizes current evidence on the epidemiology, pathophysiology, recognition, acute management and prognostic value of disorders of sodium, potassium, calcium and magnesium.",
+    "We discuss the diagnostic approach in the ED, including laboratory pitfalls, the role and limits of the electrocardiogram, and the selective use of point-of-care ultrasound (POCUS) when the clinical and laboratory assessment of volume status in hyponatremia remains inconclusive, and we propose an unvalidated POCUS-assisted diagnostic approach.",
+    "We outline guideline-based emergency treatment and the current debate on correction limits in hyponatremia, in which observational data link faster correction to lower mortality but also to a higher risk of osmotic demyelination and do not justify relaxing current safeguards.",
+    "Cohort studies show a graded, U-shaped association between sodium and potassium levels and mortality, extending into the borderline range, although much of this risk reflects the underlying disease.",
+    "We review emerging predictive tools, including artificial intelligence applied to the electrocardiogram and risk scores for overcorrection, which require prospective validation.",
+    "Finally, we identify knowledge gaps, notably the scarcity of prospective ED-specific data, the uncertain causal role of electrolyte disturbances and the need for trials comparing correction targets."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Electrolyte disturbances are among the most frequent laboratory abnormalities in emergency and hospital medicine.",
+    "In a cohort of 62,991 visits by 31,966 unselected emergency department (ED) patients, hyponatremia was the most common abnormality (24.6% of visits in which sodium was measured), followed by hypomagnesemia (14.4%) and hypokalemia (8.6%).",
+    "Magnesium and calcium, however, were measured only when clinically indicated .",
+    "More recent ED data report mild (130–134 mmol/L), moderate (120–129 mmol/L) and severe (<120 mmol/L) hyponatremia in 8%, 2% and 0.1% of patients , and hypo- and hyperkalemia in 5.5% and 3.6% ."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Severe or rapidly evolving abnormalities are medical emergencies.",
+    "Acute hyponatremia can cause cerebral edema and seizures , and hyperkalemia can progress to ventricular arrhythmias and cardiac arrest .",
+    "Hypokalemia was present in 35.7% of patients presenting with ventricular tachycardia or fibrillation , and hypokalemia, hypomagnesemia and hypocalcemia are recognized risk factors for torsade de pointes .",
+    "Even milder abnormalities carry prognostic weight.",
+    "In ED cohorts, increasing severity of electrolyte imbalance was associated with longer hospital stay, higher in-hospital, 30-day and 1-year mortality, and readmission .",
+    "The adjusted odds ratio for hospital mortality ranged from 2.39 in mild hyponatremia to 55.75 (95% CI 11.37–273.30) in severe hypernatremia, defined in that study as Na + > 170 mmol/L and based on only seven patients .",
+    "In hospitalized patients, hyponatremia was associated with intensive care unit (ICU) admission, prolonged stay and 30-day readmission ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Whether these associations are causal remains uncertain.",
+    "In a recent propensity-matched cohort, excess mortality in hyponatremic patients was driven mainly by underlying disease, and deaths directly attributable to hyponatremia were exceedingly rare .",
+    "Management recommendations are spread across several specialties, and some, particularly the safe rate of sodium correction, remain debated .",
+    "The clinical assessment of volume status, which is essential for the diagnosis of hyponatremia, is also unreliable.",
+    "Point-of-care ultrasound (POCUS) has been proposed as a bedside adjunct when this assessment remains uncertain, although its effect on treatment decisions and outcomes has not been established ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Many high-quality reviews and guidelines address individual disturbances, such as hyponatremia, hyperkalemia or the rate of sodium correction .",
+    "They are usually organized by disorder or by specialty, and they rarely consider the ED setting, in which several disturbances often coexist, the cause is initially unknown and decisions must be made before complete laboratory results are available.",
+    "The evidence has also changed rapidly in recent years.",
+    "Large cohorts and meta-analyses have reopened the debate on correction rates in both hyponatremia and hypernatremia, POCUS has been proposed for the assessment of volume status, and artificial intelligence (AI) applied to the electrocardiogram (ECG) has reached its first randomized implementation trial (Section 6.1, Section 5.3 and Section 8.1).",
+    "Few reviews have brought these developments together for the ED clinician or examined critically what they do and do not show."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "This narrative review aims to address this gap.",
+    "It summarizes current evidence on sodium, potassium, calcium and magnesium disturbances in emergency and hospital medicine around four questions relevant to the ED clinician: (1) how these disturbances are recognized and diagnosed, including the role and limits of the ECG and POCUS; (2) how they should be treated acutely and safely, with attention paid to the risks of correction; (3) what prognostic information they carry, and whether they are markers or mediators of risk; and (4) which predictive tools are emerging and what evidence supports their use.",
+    "Throughout, we distinguish guideline recommendations from observational associations and highlight areas in which the evidence is conflicting."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "This narrative review was prepared according to the Scale for the Assessment of Narrative Review Articles (SANRA) .",
+    "The literature search and selection were designed to address the four questions stated in the Introduction."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "The literature search was performed in PubMed/MEDLINE.",
+    "To ensure reproducibility, it was re-run and documented during revision on 9 November 2026 and covered articles published in English between 1 January 2016 and 30 September 2026.",
+    "It combined three groups of terms: electrolyte disorders (the MeSH major topic “Water–Electrolyte Imbalance” and title terms for hyponatremia, hypernatremia, hyperkalemia, hypokalemia, hypocalcemia, hypercalcemia, hypomagnesemia, hypermagnesemia and electrolyte disorders); the clinical setting (emergency department, hospitalization, admission and intensive care); and the topics of interest (mortality, prognosis, outcomes, length of stay, arrhythmia, electrocardiography, treatment and correction, point-of-care ultrasound, risk scores, machine learning and artificial intelligence).",
+    "The complete search string is provided in Supplementary Table S1.",
+    "The search identified 3859 records.",
+    "We also screened the reference lists of included articles and of recent reviews.",
+    "Guidelines were cited in their most recent version, and earlier landmark studies were cited when no more recent equivalent data were available."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "We included clinical practice guidelines, consensus statements, systematic reviews and meta-analyses, randomized controlled trials, and observational cohorts of adults in emergency, hospital or intensive care settings that reported prevalence, diagnostic performance, treatment or outcomes.",
+    "Pediatric studies, case reports, conference abstracts and studies of highly selected populations, such as exclusively neurosurgical or oncological cohorts, were excluded unless they provided mechanistic or management information not available elsewhere.",
+    "These study designs were chosen because guidelines, randomized trials and meta-analyses provide the most direct evidence for management, whereas large cohorts of unselected acute patients provide the most relevant estimates of prevalence and prognosis for the ED.",
+    "Evidence was prioritized in this order: current guidelines and consensus statements as the reference for management recommendations; recent systematic reviews, meta-analyses and randomized trials; and large, preferably multicenter, ED or hospital cohorts.",
+    "Key articles were identified from the database search and from the reference lists of guidelines and recent reviews.",
+    "Titles and abstracts were screened for relevance to the four review questions, and potentially relevant articles were assessed in full text.",
+    "For each included study, we recorded the design, setting, population, sample size and unit of analysis, the definitions used for each disturbance, and the main results with their measures of uncertainty and limitations, and checked these data against the original publication.",
+    "In total, 71 references are cited."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Materials and Methods",
+   "kind": "p",
+   "s": [
+    "When studies disagreed, we gave greater weight to randomized trials and guideline recommendations than to observational data, and, among observational studies, to larger, multicenter and adjusted analyses.",
+    "Conflicting findings are reported side by side, with their design, size and main limitations, rather than by selecting one result.",
+    "Management statements follow current guidelines unless stated otherwise.",
+    "Because this is a narrative review, we did not formally assess risk of bias or pool results quantitatively.",
+    "The evidence is summarized descriptively and organized by disorder and by clinical question.",
+    "Adherence to SANRA was ensured as follows.",
+    "The importance of the topic for ED clinicians and the gap left by existing reviews are justified in the Introduction (item 1), and the four review questions are stated at the end of the Introduction (item 2).",
+    "The literature search is described in this section and in Supplementary Table S1 (item 3).",
+    "Key statements are supported by references, with priority given to guidelines, trials and meta-analyses as described above (item 4).",
+    "The evidence is interpreted critically, distinguishing guideline recommendations, randomized evidence and observational associations, and addressing confounding, external validity and the limits of predictive models (item 5).",
+    "Quantitative data are reported with their definitions, denominators and measures of uncertainty, and areas of controversy, particularly correction targets in hyponatremia and hypernatremia, are presented explicitly (Section 6.1, Section 7.4 and Section 9) (item 6)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "3. Epidemiology of Electrolyte Disturbances in the Emergency Department",
+   "kind": "p",
+   "s": [
+    "Reported prevalence varies widely depending on definitions, the population studied and the laboratory thresholds applied.",
+    "In unselected ED populations, abnormalities of at least one electrolyte are present in a considerable proportion of patients in whom electrolytes are measured, with hyponatremia being the most prevalent disorder .",
+    "Severe dysnatremia present on admission, although less frequent, is associated with markedly higher in-hospital mortality than normonatremia; in a population of 1.9 million hospitalizations, a serum sodium above 155 mmol/L at admission carried an adjusted odds ratio for in-hospital death of approximately 34 .",
+    "Potassium disturbances are also common; in large retrospective ED analyses, both hypo- and hyperkalemia were associated with worse outcomes, and the need for acute treatment increased with the severity of the abnormality ."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "3. Epidemiology of Electrolyte Disturbances in the Emergency Department",
+   "kind": "p",
+   "s": [
+    "Several patient-level factors recur across studies as determinants of electrolyte disturbances at ED presentation: advanced age, chronic kidney disease, heart failure, liver cirrhosis, diabetes mellitus, malignancy and, notably, medication exposure .",
+    "Diuretic therapy is one of the most important modifiable contributors.",
+    "In a cohort of 22,239 ED patients, diuretic users had markedly higher rates of hyponatremia and hyperkalemia on admission than non-users .",
+    "In a population-based study, thiazides accounted for approximately one quarter of hospitalizations due to hyponatremia, with the highest risk in the first weeks after treatment initiation .",
+    "Renin–angiotensin–aldosterone system inhibitors and mineralocorticoid receptor antagonists predispose to hyperkalemia .",
+    "Antidepressants and antiepileptic drugs, particularly oxcarbazepine and carbamazepine, predispose to hyponatremia , and long-term proton pump inhibitor therapy predisposes to hypomagnesemia ."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "3. Epidemiology of Electrolyte Disturbances in the Emergency Department",
+   "kind": "p",
+   "s": [
+    "Hospital-acquired disturbances represent a distinct and partly preventable category.",
+    "Hospital-associated hyponatremia is frequently related to hypotonic fluid administration and non-osmotic vasopressin release , whereas hypernatremia acquired in the ICU is largely iatrogenic, reflecting sodium-containing infusions, diuretic use and inadequate free water provision.",
+    "For this reason it has been proposed as an indicator of quality of care ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "4. Pathophysiological Principles > 4.1. Sodium and Water Balance",
+   "kind": "p",
+   "s": [
+    "Serum sodium is a measure of water balance more than of sodium balance.",
+    "Its concentration is set by the ratio between exchangeable sodium and potassium and total body water, so a patient can be hyponatremic while carrying an excess of total body sodium, as in decompensated heart failure .",
+    "Three mechanisms keep plasma tonicity within a narrow range: thirst, arginine vasopressin (AVP) secretion and the ability of the kidney to excrete free water through the diluting segments of the nephron ."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "4. Pathophysiological Principles > 4.1. Sodium and Water Balance",
+   "kind": "p",
+   "s": [
+    "Hyponatremia develops when water intake exceeds the kidney’s capacity to excrete it.",
+    "In most hospitalized patients the underlying problem is AVP secretion that persists despite low plasma osmolality.",
+    "This non-osmotic release can be a response to a reduced effective arterial blood volume, as in true hypovolemia, heart failure or cirrhosis.",
+    "It can also occur without any hemodynamic stimulus, in the syndrome of inappropriate antidiuresis (SIAD).",
+    "The usual causes of SIAD are pulmonary and central nervous system disease, malignancy, pain, nausea, the postoperative state and drugs .",
+    "Antidepressants and antiepileptic agents are the drugs most often implicated in practice .",
+    "Thiazide diuretics act differently: they impair urinary dilution in the distal convoluted tubule.",
+    "They remain a classic cause of severe hyponatremia in older patients, typically in the first weeks after treatment is started ."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "4. Pathophysiological Principles > 4.1. Sodium and Water Balance",
+   "kind": "p",
+   "s": [
+    "The clinical picture depends less on the absolute sodium value than on how fast it falls.",
+    "In acute hyponatremia, arbitrarily defined as developing within 48 h, water moves into brain cells before they can adapt.",
+    "The result is cerebral edema, raised intracranial pressure and, in the worst cases, herniation.",
+    "When hyponatremia develops more slowly, astrocytes restore their volume by releasing electrolytes and organic osmolytes such as myo-inositol, glutamate and taurine.",
+    "This adaptation protects against edema, but it works against the patient during treatment: the brain cannot recover those osmolytes quickly, so rapid correction of serum sodium exposes it to osmotic demyelination .",
+    "Chronic hyponatremia is also not as benign as the label “asymptomatic” suggests.",
+    "Even mild hyponatremia is linked to gait instability and attention deficits.",
+    "A meta-analysis of 15 studies found that hyponatremia roughly doubled the risk of both falls and fractures ."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "4. Pathophysiological Principles > 4.1. Sodium and Water Balance",
+   "kind": "p",
+   "s": [
+    "Hypernatremia always reflects a deficit of water relative to sodium.",
+    "Because thirst is such a strong defense, sustained hypernatremia is rarely seen in an alert patient with free access to water.",
+    "It occurs mainly in older, cognitively impaired or critically ill patients, who cannot perceive thirst or act on it .",
+    "Water leaves the cells and neurons shrink, causing lethargy, confusion and, eventually, coma.",
+    "If the brain shrinks abruptly, the traction on bridging veins can cause subarachnoid or intracerebral hemorrhage ."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "4. Pathophysiological Principles > 4.2. Potassium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Almost all of the body’s potassium, about 98%, is inside cells.",
+    "Only a small fraction circulates in the extracellular fluid.",
+    "The gradient between the two compartments is maintained by the Na + /K + -ATPase and is the main determinant of the resting membrane potential in nerve and muscle .",
+    "Because the extracellular pool is so small, even minor shifts across the cell membrane can change serum potassium substantially.",
+    "Insulin and β 2 -adrenergic stimulation drive potassium into cells.",
+    "Metabolic acidosis, caused by mineral acids rather than organic acids, and hypertonicity move it out .",
+    "These internal shifts buffer potassium within minutes.",
+    "Long-term balance, by contrast, depends on the kidney, and in particular on secretion in the aldosterone-sensitive distal nephron.",
+    "That secretion rises with distal sodium delivery, tubular flow and mineralocorticoid activity .",
+    "This explains why the drugs and conditions discussed in Section 3 so often converge in the ED patient: reduced kidney function, renin–angiotensin–aldosterone system (RAAS) blockade and mineralocorticoid receptor antagonism all act on the same final pathway ."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "4. Pathophysiological Principles > 4.2. Potassium Homeostasis",
+   "kind": "p",
+   "s": [
+    "The effects of hyperkalemia follow directly from this physiology.",
+    "A higher extracellular potassium reduces the resting membrane potential.",
+    "At first this makes myocytes more excitable, but as depolarization persists, sodium channels inactivate and conduction slows.",
+    "On the ECG, the sequence typically runs from peaked T waves to PR prolongation and flattening of the P wave, then QRS widening, and finally a sine-wave pattern.",
+    "Bradyarrhythmias, ventricular fibrillation or asystole may follow .",
+    "This progression is far from orderly in practice.",
+    "ECG changes correlate poorly with the measured potassium, and some patients with severe hyperkalemia have a near-normal tracing until they deteriorate abruptly ."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "4. Pathophysiological Principles > 4.2. Potassium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Hypokalemia has the opposite effect on the resting potential: it hyperpolarizes the membrane and delays ventricular repolarization.",
+    "The result is QT prolongation, prominent U waves and ventricular ectopy.",
+    "In susceptible patients, it can lead to torsade de pointes, especially in those with structural or ischemic heart disease, those taking digoxin and those exposed to other QT-prolonging drugs .",
+    "In the LYTE-VT study, more than one third of patients presenting with ventricular tachycardia or fibrillation were hypokalemic .",
+    "A meta-analysis of observational studies confirmed that both low and high serum potassium are associated with arrhythmias and cardiovascular death .",
+    "Outside the heart, hypokalemia causes muscle weakness and, when severe, rhabdomyolysis or paralytic ileus ."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Pathophysiological Principles > 4.3. Calcium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Only the ionized fraction of plasma calcium, roughly half of the total, is biologically active.",
+    "The remainder is bound mainly to albumin or complexed with anions such as citrate and bicarbonate.",
+    "Ionized calcium is kept within a narrow range by parathyroid hormone (PTH) and 1,25-dihydroxyvitamin D, which act on bone, the intestine and the kidney.",
+    "In humans, calcitonin contributes little to this regulation ."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Pathophysiological Principles > 4.3. Calcium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Because so much calcium is protein-bound, total calcium depends mainly on the albumin concentration.",
+    "Blood pH has a different effect: it changes how much calcium is bound to albumin, and therefore the ionized fraction, without changing total calcium.",
+    "Acidosis reduces binding and raises ionized calcium, whereas alkalosis increases binding and lowers it, so a patient with alkalosis may have symptomatic ionized hypocalcemia despite a normal total calcium .",
+    "The classic albumin-corrected formulas were meant to adjust for this, but they perform poorly precisely in the patients in whom they are most often used.",
+    "In large hospital cohorts, corrected calcium agreed with measured ionized calcium less often than uncorrected total calcium did.",
+    "It tended to overestimate calcium status, especially in hypoalbuminemia and renal failure .",
+    "For this reason, ionized calcium measured directly on a blood gas analyzer is preferable in the ED and ICU whenever the result will influence treatment .",
+    "In this review, thresholds for hypocalcemia and hypercalcemia refer to albumin-adjusted total calcium unless ionized calcium is specified (see Section 5), because most guidelines and cohort studies report total calcium."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "4. Pathophysiological Principles > 4.3. Calcium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Hypocalcemia increases neuromuscular excitability.",
+    "Mild forms cause perioral and acral paresthesias.",
+    "More severe forms cause carpopedal spasm, tetany, laryngospasm and seizures.",
+    "On the ECG, hypocalcemia prolongs the ST segment and the QT interval, and profound deficits can depress myocardial contractility and cause hypotension that responds poorly to vasopressors .",
+    "In the acutely ill patient the common causes are sepsis, pancreatitis, massive transfusion with citrate load, hypomagnesemia and recent neck surgery ."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "4. Pathophysiological Principles > 4.3. Calcium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Hypercalcemia has the opposite effects on excitable tissue.",
+    "About 90% of cases are due to primary hyperparathyroidism or malignancy.",
+    "Malignancy typically produces the higher values and the more abrupt presentations seen in the ED .",
+    "High calcium impairs the renal concentrating mechanism and causes polyuria.",
+    "Combined with nausea and vomiting, this leads to volume depletion, which in turn reduces calcium excretion and perpetuates the problem.",
+    "The clinical picture ranges from constipation and fatigue to confusion, drowsiness and coma.",
+    "The typical ECG finding is a shortened QT interval ."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "4. Pathophysiological Principles > 4.4. Magnesium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Magnesium is the second most abundant intracellular cation.",
+    "It is a cofactor in several hundred enzymatic reactions, including every reaction that uses ATP.",
+    "Less than 1% of total body magnesium circulates in plasma, so serum levels can stay normal while intracellular stores are already depleted .",
+    "Magnesium is also needed for the Na + /K + -ATPase to work, and it normally restrains potassium secretion through renal outer medullary potassium (ROMK) channels in the distal nephron.",
+    "When magnesium is low, the kidney keeps losing potassium.",
+    "The resulting hypokalemia often does not correct until magnesium is replaced .",
+    "Hypomagnesemia also lowers calcium, by reducing PTH secretion and by blunting the response of target tissues to PTH ."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "4. Pathophysiological Principles > 4.4. Magnesium Homeostasis",
+   "kind": "p",
+   "s": [
+    "Hypomagnesemia is common but often missed, because magnesium is rarely part of the routine ED panel.",
+    "In the unselected ED cohort described earlier, it was the second most frequent abnormality even though it was measured only on clinical request .",
+    "In a prospective study of more than 7000 critically ill adults, almost one in five had low magnesium at ICU admission .",
+    "The usual causes are loop and thiazide diuretics, long-term proton pump inhibitor therapy, alcohol use disorder, malnutrition, diarrhea and renal tubular losses, including those induced by drugs such as calcineurin inhibitors and platinum agents ."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "4. Pathophysiological Principles > 4.4. Magnesium Homeostasis",
+   "kind": "p",
+   "s": [
+    "The most important acute consequences are cardiac and neuromuscular.",
+    "Low magnesium favors ventricular ectopy and torsade de pointes, which is why intravenous magnesium is first-line treatment for this arrhythmia regardless of the serum level .",
+    "Neuromuscular hyperexcitability ranges from tremor and positive Chvostek and Trousseau signs to tetany and seizures .",
+    "The prognostic signal is consistent: in a meta-analysis of ICU studies, hypomagnesemia was associated with higher mortality, more sepsis and a greater need for mechanical ventilation .",
+    "Hypermagnesemia is far less common and is almost always iatrogenic or related to reduced kidney function.",
+    "Even so, it was independently associated with mortality in the same ICU cohort ."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department",
+   "kind": "p",
+   "s": [
+    "The symptoms of electrolyte disturbances are rarely specific.",
+    "Fatigue, weakness, nausea, confusion and falls are common, and they overlap with the presentation of the acute illness that brought the patient in .",
+    "For this reason, many abnormalities are first identified on the routine blood tests performed at ED presentation rather than suspected clinically .",
+    "Table 1 summarizes the definitions, severity thresholds and principal causes of the main disturbances encountered in the ED."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.1. Laboratory Assessment",
+   "kind": "p",
+   "s": [
+    "Blood gas analyzers give sodium, potassium and ionized calcium values within minutes, and in many EDs these results drive the first therapeutic decisions.",
+    "Their agreement with the central laboratory is good but not perfect, and it depends on the sample type used as reference.",
+    "In a two-center analysis, blood gas potassium and sodium were interchangeable with plasma values from the central analyzer.",
+    "Compared with serum, however, the mean bias reached −0.46 mmol/L for potassium and +3.7 mmol/L for sodium, and a substantial share of paired samples fell outside accepted analytical limits .",
+    "When a decision depends on a small difference, as in the rate of sodium correction or a borderline potassium, the value should be confirmed in the central laboratory, and serial measurements should be made on the same analyzer."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.1. Laboratory Assessment",
+   "kind": "p",
+   "s": [
+    "Before any treatment, spurious results must be excluded.",
+    "Hemolysis is the most frequent cause of falsely elevated potassium in the ED.",
+    "In a prospective study of low-risk adults with an elevated potassium on a hemolyzed sample, none had true hyperkalemia on repeat testing; the median value fell from 5.8 to 3.9 mmol/L .",
+    "Pseudohyperkalemia can also result from marked thrombocytosis or leukocytosis, or from fist clenching during venipuncture .",
+    "A repeat non-hemolyzed sample is therefore reasonable in a stable patient without risk factors.",
+    "It should not delay treatment in a patient with kidney failure, potassium-raising drugs or ECG changes .",
+    "The equivalent artifact for sodium is pseudohyponatremia.",
+    "With indirect ion-selective electrodes, severe hypertriglyceridemia or hyperproteinemia lowers the measured sodium while plasma osmolality stays normal; direct ion-selective electrode measurement, as performed by blood gas analyzers, is not affected ."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.1. Laboratory Assessment",
+   "kind": "p",
+   "s": [
+    "In hyponatremia, the diagnostic pathway recommended by current guidelines starts by confirming that the hyponatremia is hypotonic, with a measured serum osmolality.",
+    "Hyperglycemia and the presence of other osmoles must be excluded .",
+    "Urine osmolality is the next step, as it shows whether AVP is acting on the kidney.",
+    "A value below 100 mOsm/kg points to excess water intake or low solute intake.",
+    "Higher values indicate impaired water excretion, and urine sodium then helps separate low effective arterial volume from SIAD and renal salt loss .",
+    "Urine samples should be collected before fluids or diuretics are given whenever possible, because both change urine composition, but sampling must never delay urgent treatment.",
+    "Urine sodium also has intrinsic limitations.",
+    "It is difficult to interpret in patients taking diuretics, in chronic kidney disease, in which the ability to conserve sodium is impaired, and when several causes coexist, as in a patient with heart failure who is also taking a thiazide .",
+    "SIAD is a diagnosis of exclusion.",
+    "Before it is assigned, adrenal insufficiency and hypothyroidism must be excluded by measuring serum cortisol and thyroid-stimulating hormone, and recent diuretic use must be considered .",
+    "The absence of sonographic congestion does not replace this work-up (Section 5.3).",
+    "The clinical estimate of extracellular volume is the weakest link in this algorithm, which is one reason for the growing interest in POCUS (Section 5.3) ."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.1. Laboratory Assessment",
+   "kind": "p",
+   "s": [
+    "For potassium disorders, laboratory assessment should cover renal function, acid–base status, glucose and a careful medication history .",
+    "In hypokalemia, urinary potassium excretion separates renal from extrarenal losses, and acid–base status narrows the differential further.",
+    "Magnesium should always be measured, because unrecognized hypomagnesemia explains many cases of hypokalemia refractory to replacement .",
+    "The workup of calcium disorders begins with ionized calcium, measured directly rather than estimated from albumin .",
+    "In hypocalcemia, the next steps are magnesium, PTH and vitamin D .",
+    "In hypercalcemia, PTH separates parathyroid-mediated from non-parathyroid causes, and PTH-related peptide and vitamin D metabolites are measured when PTH is suppressed .",
+    "Finally, a normal serum magnesium does not exclude depletion, since less than 1% of total body magnesium circulates in plasma ."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.2. The Electrocardiogram",
+   "kind": "p",
+   "s": [
+    "A 12-lead ECG should be recorded early in every patient with a significant disorder of potassium, calcium or magnesium.",
+    "It is quick and inexpensive, and it is the only bedside test that reflects the effect of the disturbance on the myocardium rather than the serum concentration itself.",
+    "Its value, however, differs between disorders.",
+    "It should be read as a marker of risk, not as a substitute for the laboratory value."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.2. The Electrocardiogram",
+   "kind": "p",
+   "s": [
+    "Hyperkalemia illustrates both the usefulness and the limits of the ECG.",
+    "The relationship between serum potassium and ECG findings is inconsistent.",
+    "Some patients with markedly elevated values have a near-normal tracing, while others deteriorate without passing through the classic sequence of changes .",
+    "In a retrospective cohort of 188 patients with potassium ≥ 6.5 mmol/L, 71% had at least one hyperkalemic ECG abnormality, and 15% of all patients had an adverse event within six hours: symptomatic bradycardia, ventricular tachycardia, cardiopulmonary resuscitation or death .",
+    "Every patient with an event had an abnormal ECG beforehand.",
+    "The changes that carried the risk were QRS prolongation, bradycardia below 50 beats/min and junctional rhythm, not peaked T waves, which showed no significant association with events .",
+    "Because events were few, the authors cautioned that a normal ECG cannot be taken as proof of safety.",
+    "In practice, a normal tracing does not exclude dangerous hyperkalemia, whereas conduction abnormalities or bradyarrhythmias identify patients who need immediate membrane stabilization and continuous monitoring ."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.2. The Electrocardiogram",
+   "kind": "p",
+   "s": [
+    "For the other disorders, the ECG mainly shows the risk of arrhythmia.",
+    "Hypokalemia flattens the T wave and produces prominent U waves and a prolonged QT (or QU) interval.",
+    "Hypomagnesemia and hypocalcemia also prolong repolarization, and the three disorders often coexist and add to the effect of QT-prolonging drugs .",
+    "A prolonged QT in a patient with hypokalemia or hypomagnesemia should therefore prompt correction of both electrolytes and a review of all medications that affect repolarization .",
+    "Hypercalcemia shortens the QT interval, mainly through a shorter ST segment ."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.2. The Electrocardiogram",
+   "kind": "p",
+   "s": [
+    "AI applied to the ECG may change how dyskalemia is detected.",
+    "A deep-learning model trained on more than 1.5 million ECGs from a single health system detected hyperkalemia in patients with chronic kidney disease using only two leads.",
+    "The areas under the curve (AUC) in three validation cohorts were 0.853–0.883, with a sensitivity of about 90% but a specificity of only 55–63% .",
+    "In two EDs, an AI-enabled ECG system computed a potassium estimate within about one minute of ECG acquisition, although the time until the result reaches the treating clinician depends on the local workflow.",
+    "Its AUC exceeded 0.95 for moderate-to-severe hyperkalemia and 0.85 for moderate-to-severe hypokalemia .",
+    "When the ECG-based estimate disagreed with the laboratory value, the ECG estimate predicted mortality and hospitalization slightly better .",
+    "Better outcome prediction, however, does not establish that the estimate measures the myocardial effect of potassium, because the ECG also reflects other cardiac and systemic abnormalities that carry prognostic weight.",
+    "These tools are still being validated, and the first randomized implementation trial is discussed in Section 8.1.",
+    "They could, however, flag at-risk patients at triage, before laboratory results are available."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances",
+   "kind": "p",
+   "s": [
+    "The classification of hypotonic hyponatremia as hypovolemic, euvolemic or hypervolemic is the basis of the etiological diagnosis, and it largely determines treatment.",
+    "Hypovolemia calls for isotonic saline, SIAD for fluid restriction or other measures that increase free water excretion, and hypervolemic states for treatment of the underlying disease, often with diuretics .",
+    "The weak point of this approach is the clinical estimate of extracellular volume.",
+    "In the studies included in a recent systematic review, clinicians misclassified volume status in about half of hyponatremic patients .",
+    "The consequences of misclassification go in both directions.",
+    "Isotonic saline given to a patient with SIAD can lower serum sodium further, while fluid restriction in a hypovolemic patient delays correction and may worsen hypoperfusion ."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances",
+   "kind": "p",
+   "s": [
+    "POCUS is a repeatable, radiation-free extension of the physical examination.",
+    "Used together, its components assess the intravascular compartment, extravascular lung water and venous congestion .",
+    "Its role, however, is selective.",
+    "In many patients, the history, medication review, physical examination and serum and urine tests already establish the likely cause and the initial treatment, as in primary polydipsia or low solute intake with maximally dilute urine (urine osmolality ≤ 100 mOsm/kg), clinically evident hypovolemia after gastrointestinal losses, or overt decompensated heart failure .",
+    "In these patients POCUS is unlikely to change management, and additional information does not by itself improve care.",
+    "POCUS is most likely to add value when a specific treatment decision remains unresolved after the initial assessment: whether a patient with hypotonic hyponatremia and an indeterminate clinical picture should receive isotonic saline or fluid restriction; whether further fluid can be given safely to a patient with heart failure, chronic kidney disease or sepsis; and how to interpret volume status when urine sodium is confounded by diuretics or kidney disease .",
+    "Table 2 summarizes these potential applications.",
+    "None of them has yet been shown to improve treatment decisions or patient outcomes in electrolyte disorders."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.1. Volume Status in Dysnatremia",
+   "kind": "p",
+   "s": [
+    "Inferior vena cava (IVC) diameter and collapsibility provide an estimate of right atrial pressure, and the IVC has been assessed in every study of POCUS in hyponatremia published so far .",
+    "On its own, however, it can mislead.",
+    "A patient with SIAD may have a small, collapsible IVC, while pulmonary hypertension or ascites can distend the vein independently of volume status .",
+    "Ultrasound findings should therefore be interpreted as supportive rather than diagnostic.",
+    "A small, collapsible IVC does not establish that hyponatremia will respond to saline, and the absence of B-lines or venous congestion does not diagnose SIAD, which remains a diagnosis of exclusion.",
+    "Congestion and reduced effective arterial filling can also coexist, as in heart failure or cirrhosis, so signs of venous congestion do not exclude a low effective arterial volume .",
+    "For this reason, a multiparametric approach is preferred.",
+    "It combines focused cardiac ultrasound, lung ultrasound (B-lines as a marker of extravascular lung water) and venous Doppler .",
+    "The venous excess ultrasound (VExUS) grading system integrates IVC diameter with hepatic, portal and intrarenal venous Doppler patterns.",
+    "It was developed in cardiac surgery patients, in whom a dilated IVC (≥2 cm) combined with severe flow abnormalities in several venous beds predicted acute kidney injury better than central venous pressure .",
+    "In a prospective diagnostic study of 26 hospitalized patients with hyponatremia, VExUS detected venous congestion in four patients (15.4%), and clinical and ultrasound assessments of volume status disagreed in two.",
+    "Because the treating physicians were blinded to the ultrasound findings, this study describes the diagnostic information provided by VExUS but cannot establish the effect of ultrasound-guided treatment .",
+    "A 2026 systematic review of 11 studies concluded that combining lung, cardiac and abdominal POCUS can complement the physical examination, but the evidence comes mainly from case reports and small single-center studies .",
+    "In one series of 19 patients with severe hyponatremia (serum sodium < 120 mmol/L), the volume assessment agreed with the final diagnosis in 16 patients (84%) with POCUS and in 12 (63%) with clinical assessment, a difference that was not statistically significant (p = 0.16) .",
+    "We did not identify a completed randomized trial of POCUS-guided management in dysnatremia."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.2. Guidance of Fluid Therapy",
+   "kind": "p",
+   "s": [
+    "Serial examinations can guide fluid administration in hypovolemic hyponatremia or hypernatremia.",
+    "They can also detect early fluid overload (new B-lines, increasing venous congestion) in patients with cardiac or kidney disease .",
+    "This matters for sodium safety as well.",
+    "Once effective circulating volume is restored, the non-osmotic stimulus for AVP release disappears.",
+    "The resulting water diuresis can raise serum sodium faster than intended ."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.3. Hyperkalemia and Acute Kidney Injury",
+   "kind": "p",
+   "s": [
+    "Kidney ultrasound in the ED can show hydronephrosis, pointing to post-renal acute kidney injury as a reversible cause of hyperkalemia.",
+    "Bladder ultrasound identifies urinary retention or a blocked catheter .",
+    "In emergency physicians’ hands, the reported sensitivity for hydronephrosis was 85.7% with a specificity of 65.9%, so equivocal findings should be confirmed .",
+    "Ultrasound cannot diagnose hyperkalemia itself, which requires measurement of potassium, for example on a blood gas analyzer, together with the ECG.",
+    "In bradyarrhythmias or cardiac arrest, focused cardiac ultrasound can help identify other reversible causes, such as pericardial effusion, but during resuscitation it must be performed during rhythm checks and must not prolong interruptions in chest compressions ."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.4. Hypercalcemia",
+   "kind": "p",
+   "s": [
+    "In the ED, hypercalcemia is managed with rehydration and calcium-lowering therapy .",
+    "Parathyroid localization, however, is not an ED task.",
+    "Once primary hyperparathyroidism has been confirmed biochemically and surgery is planned, cervical ultrasound performed by an experienced specialist is recommended to localize parathyroid disease and to assess concomitant thyroid disease, which is reported in 12–67% of patients .",
+    "This preoperative imaging is distinct from ED POCUS and has no role in acute management."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.5. Limitations",
+   "kind": "p",
+   "s": [
+    "POCUS depends on the operator and requires structured training and competency assessment.",
+    "A multiparametric examination combining cardiac, lung and venous Doppler assessment adds examination time, which in a busy ED competes with other tasks; it should therefore be reserved for patients in whom the result can change a decision, and it must not delay urine sampling or urgent treatment.",
+    "POCUS has not been tested in outcome-based studies specific to electrolyte disorders, and the available evidence does not show that routine cardiac, lung and venous Doppler assessment improves treatment or outcomes .",
+    "No single ultrasound parameter defines volume status, and ultrasound cannot detect non-sonographic causes of hyponatremia such as hypothyroidism or adrenal insufficiency ."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "5. Clinical Recognition and Diagnostic Approach in the Emergency Department > 5.3. Point-of-Care Ultrasound in the Assessment of Electrolyte Disturbances > 5.3.5. Limitations",
+   "kind": "p",
+   "s": [
+    "Figure 1 shows a proposed approach that combines the laboratory work-up with selective POCUS; it has not been validated in clinical studies.",
+    "Patients with severe or moderately severe symptoms plausibly caused by hyponatremic encephalopathy receive hypertonic saline without waiting for the etiological work-up .",
+    "In all other patients, hypotonicity is confirmed first, and urine samples are collected before fluids or diuretics are given whenever this does not delay treatment.",
+    "Urine osmolality and urine sodium then guide the etiological work-up .",
+    "POCUS is added only when volume status remains uncertain after clinical and laboratory assessment, and its findings support rather than establish the volume category.",
+    "SIAD is assigned only after adrenal insufficiency and hypothyroidism have been excluded .",
+    "Safeguards against overcorrection apply to every treated patient (Section 6.1)."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "6. Acute Management",
+   "kind": "p",
+   "s": [
+    "In the ED, the treatment of electrolyte disturbances follows the same logic for every disorder.",
+    "First, decide whether the abnormality itself is an immediate threat.",
+    "Then, correct only as much as is needed to remove that threat, and leave the rest of the correction for later, when the cause is known.",
+    "Table 3 summarizes the main emergency interventions."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "Hypertonic saline is indicated when symptoms plausibly reflect hypotonic hyponatremic encephalopathy, whatever the cause or chronicity .",
+    "Guidelines classify vomiting, seizures, somnolence or reduced consciousness and cardiorespiratory distress as severe symptoms, and nausea without vomiting, confusion and headache as moderately severe symptoms.",
+    "Severe symptoms are treated with a bolus of 3% saline that can be repeated, and moderately severe symptoms with a single bolus.",
+    "A single bolus can also be considered in patients without these symptoms when an acute fall in serum sodium of more than 10 mmol/L is documented .",
+    "The aim is a small, rapid rise in serum sodium of about 4–6 mmol/L, enough to reduce cerebral edema .",
+    "The decision rests on the clinical picture rather than on a sodium threshold or a single symptom: vomiting in a patient with mild hyponatremia and gastroenteritis, for example, does not by itself indicate hypertonic saline, because it is better explained by the underlying illness.",
+    "Guidelines differ in how the hypertonic saline should be given, and this has been tested directly.",
+    "In the SALSA trial, 178 patients with symptomatic hyponatremia were randomized to rapid intermittent boluses of 3% saline (2 mL/kg over 20 min) or to a slow continuous infusion.",
+    "Overcorrection occurred in 17.2% and 24.2% of patients, respectively, a difference that was not statistically significant.",
+    "The bolus group reached the target sodium earlier and needed relowering therapy less often .",
+    "No patient in either group developed osmotic demyelination."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "For chronic hyponatremia, the main danger is overcorrection rather than undertreatment.",
+    "Most guidelines recommend that the rise in serum sodium should not exceed 10 mmol/L in the first 24 h, and some advise a lower limit of 8 mmol/L in patients at high risk of osmotic demyelination, such as those with a very low serum sodium (≤ 105 mmol/L), alcohol use disorder, malnutrition, hypokalemia or advanced liver disease .",
+    "This consensus has been challenged in recent years.",
+    "In a cohort of 22,858 hospitalizations for hyponatremia in Toronto, correction faster than 8 mmol/L in 24 h was common (17.7%), whereas osmotic demyelination was rare (12 patients, 0.05%).",
+    "Seven of these 12 patients had not been corrected rapidly .",
+    "A meta-analysis of 16 cohort studies (11,811 patients with severe hyponatremia) found that faster correction was associated with lower in-hospital mortality than slow correction (odds ratio 0.67, 95% CI 0.55–0.82) and with a shorter hospital stay, without a significant increase in osmotic demyelination .",
+    "Another meta-analysis of 11 cohort studies (26,710 hospitalized adults), however, found that rapid correction, defined as a rise of more than 8–12 mmol/L in 24 h, was associated with a higher incidence of osmotic demyelination (0.73% vs. 0.10%; odds ratio 3.16, 95% CI 1.54–6.49) .",
+    "All these data are observational, and the achieved rate of correction is not an independent treatment variable.",
+    "It is influenced by the severity of the underlying illness, the cause of hyponatremia, spontaneous aquaresis, the intensity of treatment and the goals of care.",
+    "Patients whose sodium rises slowly may be sicker or may receive less active care, so an association between faster correction and lower mortality does not show that deliberately faster correction is beneficial .",
+    "Until randomized data are available, current limits should therefore be maintained, because osmotic demyelination, although rare, is devastating and largely preventable .",
+    "A recent propensity-matched cohort supports a related point: in hospitalized hyponatremic patients, excess mortality was driven mainly by the underlying disease rather than by the sodium value itself .",
+    "In practice, the ED clinician should avoid two errors equally: leaving severe symptoms untreated, and allowing an unmonitored rise in sodium.",
+    "The latter occurs most often after volume repletion, after a thiazide is stopped or once the cause of SIAD resolves, when an abrupt water diuresis begins ."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "Whatever limit is chosen, correction must be actively supervised .",
+    "In patients receiving hypertonic saline, the infusion is stopped once symptoms improve or serum sodium has risen by 4–6 mmol/L, and further treatment is directed at the cause.",
+    "Serum sodium should be measured every 2–4 h during active correction and urine output recorded hourly; a sudden increase in dilute urine output signals aquaresis and predicts a rapid rise in serum sodium .",
+    "The rise should not exceed 10 mmol/L in the first 24 h and 8 mmol/L in each subsequent 24 h, that is, 18 mmol/L over 48 h, and should be limited to 8 mmol/L in any 24 h in patients at high risk of osmotic demyelination .",
+    "When the limit is approached, active therapy is stopped and further free-water loss can be prevented with desmopressin (1–2 µg intravenously or subcutaneously), with or without replacement of urine output with 5% dextrose.",
+    "When the limit has already been exceeded, serum sodium can be relowered with electrolyte-free water and desmopressin .",
+    "In high-risk patients, some experts give desmopressin proactively together with hypertonic saline, to make the rate of correction more predictable .",
+    "Potassium replacement must be included in these calculations, because potassium given to a hypokalemic patient also raises serum sodium ."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "Patients without severe or moderately severe symptoms, and without a documented acute fall in serum sodium, do not usually require hypertonic saline.",
+    "Treatment depends on the volume category established in Section 5: isotonic saline for hypovolemia; fluid restriction and, when this fails, other measures for SIAD; and treatment of the underlying disease for hypervolemic states .",
+    "Offending drugs, notably thiazides and antidepressants, should be stopped ."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "The treatment of hypernatremia has three components .",
+    "Patients with hypovolemia or circulatory compromise first receive isotonic crystalloid to restore perfusion; in severe hypernatremia, isotonic saline is hypotonic relative to the patient’s plasma and does not worsen the sodium level.",
+    "Once the circulation is stable, the free-water deficit is replaced, orally or enterally when possible, otherwise with 5% dextrose or hypotonic saline.",
+    "The prescription must also cover ongoing renal, gastrointestinal and insensible losses, which are often underestimated and explain why serum sodium may fail to fall.",
+    "The underlying cause is treated at the same time, for example with desmopressin in central diabetes insipidus ."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "6. Acute Management > 6.1. Dysnatremia",
+   "kind": "p",
+   "s": [
+    "The appropriate rate of correction depends on the duration of hypernatremia.",
+    "After acute sodium loading, such as salt ingestion or the administration of hypertonic saline or sodium bicarbonate, the brain has not yet adapted, and serum sodium can be lowered rapidly; dialysis may be needed in massive salt poisoning .",
+    "In chronic hypernatremia (>48 h), or when the duration is unknown, brain cells have restored their volume by accumulating electrolytes and organic osmolytes.",
+    "Because these are lost slowly, rapid rehydration can cause cerebral edema and seizures.",
+    "This risk, rather than an analogy with chronic hyponatremia, is the basis of the traditional recommendation to lower serum sodium by no more than 0.5 mmol/L/h and about 10 mmol/L in 24 h .",
+    "The evidence for this limit in adults is limited and conflicting, and cerebral edema during correction has been documented mainly in children .",
+    "In a cohort of 4265 patients with sodium ≥ 155 mmol/L, correction slower than 0.5 mmol/L/h was associated with higher 30-day mortality (adjusted odds ratio 2.02), and neurological complications were similar with fast and slow correction .",
+    "In contrast, in a propensity-weighted cohort of 37,913 adults admitted with sodium > 145 mmol/L, slow correction (≤0.5 mmol/L/h) was associated with lower in-hospital mortality (adjusted odds ratio 0.63, 95% CI 0.59–0.67), but also with more frequent discharge to hospice or a nursing facility .",
+    "As in hyponatremia, the achieved rate reflects illness severity, treatment intensity and goals of care, so neither study establishes the optimal rate.",
+    "Until trial data are available, controlled correction of chronic hypernatremia within the traditional limits, with frequent monitoring of serum sodium, remains a reasonable approach.",
+    "In the ICU cohorts discussed in Section 3, much of the hypernatremia was acquired during the stay itself .",
+    "This makes prevention, by monitoring sodium and providing adequate free water, as important as correction."
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "6. Acute Management > 6.2. Dyskalemia",
+   "kind": "p",
+   "s": [
+    "The emergency treatment of hyperkalemia has three steps, each with a different purpose .",
+    "Hyperkalemia is usually graded as mild (5.5–5.9 mmol/L), moderate (6.0–6.4 mmol/L) or severe (≥6.5 mmol/L).",
+    "Severe hyperkalemia requires emergency treatment even when the ECG is normal, because the ECG is an insensitive marker of risk (Section 5.2) .",
+    "The first is membrane stabilization.",
+    "Intravenous calcium antagonizes the effect of potassium on the cardiac membrane within minutes, without lowering serum potassium.",
+    "It is indicated whenever ECG changes are present, and the conduction abnormalities described in Section 5.2 make this particularly urgent.",
+    "Typical doses are 30 mL of 10% calcium gluconate or 10 mL of 10% calcium chloride over 5–10 min, repeated if ECG changes persist; calcium chloride should preferably be given through a large or central vein .",
+    "The second step shifts potassium into cells, mainly with intravenous insulin (typically 10 units of short-acting insulin with 25 g of glucose), alone or combined with a nebulized β 2 -agonist such as salbutamol 10–20 mg .",
+    "Hypoglycemia is the main risk of this step.",
+    "In a systematic review of insulin regimens for emergency hyperkalemia, it occurred in 18% of patients and was most frequent when only 25 g of glucose was given .",
+    "Capillary glucose should therefore be checked regularly for at least 6 h, and an additional glucose infusion considered when pre-treatment glucose is low or kidney function is impaired .",
+    "Because insulin and β 2 -agonists only redistribute potassium, their effect wanes after 4–6 h.",
+    "Serum potassium should be measured again within 1–2 h of treatment and repeatedly over the following 24 h to detect rebound hyperkalemia .",
+    "The third step removes potassium from the body.",
+    "Options include loop diuretics in patients with preserved urine output and potassium binders.",
+    "Dialysis is indicated when severe hyperkalemia persists despite medical therapy, particularly in oligo-anuric acute kidney injury or kidney failure, and nephrology should be involved early .",
+    "In the phase II ENERGIZE trial, adding sodium zirconium cyclosilicate to insulin and glucose in ED patients with potassium ≥ 5.8 mmol/L did not significantly change the primary endpoint, the mean change in serum potassium over 4 h (difference −0.13 mmol/L, 95% CI −0.44 to 0.17).",
+    "The authors’ suggestion of an incremental benefit rests on secondary endpoints, such as a greater fall in potassium at 2 h .",
+    "In cardiac arrest, hyperkalemia is one of the reversible causes to be treated during resuscitation .",
+    "Finally, the cause must be identified, with particular attention to RAAS inhibitors and mineralocorticoid receptor antagonists.",
+    "The aim is to adjust these drugs rather than abandon them, given their benefit in heart failure and chronic kidney disease ."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "6. Acute Management > 6.2. Dyskalemia",
+   "kind": "p",
+   "s": [
+    "Hypokalemia is treated with potassium chloride, orally when possible and intravenously when it is severe, symptomatic or associated with arrhythmia.",
+    "Intravenous potassium is usually given at no more than 10 mmol/h through a peripheral vein; higher rates, up to 20 mmol/h, require a central line and continuous ECG monitoring.",
+    "Serum potassium should be rechecked during replacement, and doses reduced in kidney impairment .",
+    "Magnesium should be measured and replaced at the same time.",
+    "Otherwise, renal potassium wasting continues and replacement fails .",
+    "Transcellular shifts caused by insulin or β 2 -agonists can resolve on their own.",
+    "When they do, aggressive replacement may produce rebound hyperkalemia ."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "p",
+   "s": [
+    "Symptomatic or severe hypocalcemia is treated with intravenous calcium gluconate, typically 10–20 mL of a 10% solution over 10 min with ECG monitoring, followed by a continuous infusion if symptoms recur or hypocalcemia persists.",
+    "Calcium gluconate is preferred for peripheral administration, because calcium chloride causes tissue injury if extravasated.",
+    "Calcium, preferably ionized, should be rechecked every 4–6 h, and caution is needed in patients taking digoxin and in kidney failure with hyperphosphatemia, because of the risk of calcium–phosphate precipitation .",
+    "Hypomagnesemia must be corrected at the same time, because hypocalcemia does not respond to calcium alone while magnesium remains low .",
+    "In hypercalcemia, the first measure is restoration of extracellular volume with isotonic saline, which also increases renal calcium excretion.",
+    "Drugs that raise calcium, such as thiazides and calcium or vitamin D supplements, should be stopped .",
+    "For hypercalcemia of malignancy, the Endocrine Society suggests denosumab rather than an intravenous bisphosphonate; this is a conditional recommendation based on low-certainty evidence and applies specifically to malignancy-associated hypercalcemia .",
+    "Bisphosphonates require dose adjustment and slower infusion in kidney impairment, and zoledronic acid is generally avoided when creatinine clearance is below 30 mL/min.",
+    "Denosumab is not cleared by the kidney but carries a higher risk of hypocalcemia in these patients .",
+    "In severe cases, calcitonin is added for its rapid effect, which is lost within about 48 h because of tachyphylaxis ."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "p",
+   "s": [
+    "Intravenous magnesium, typically 2 g of magnesium sulfate over 10–15 min, is first-line treatment for torsade de pointes, regardless of the serum magnesium level .",
+    "In symptomatic or severe hypomagnesemia, intravenous replacement is preferred, usually as a loading dose followed by a slower infusion.",
+    "Because a large part of the infused magnesium is lost in the urine, oral replacement is more appropriate once the patient is stable .",
+    "In patients with reduced kidney function, the dose should be reduced and serum levels, deep tendon reflexes, blood pressure and respiration monitored, to avoid hypermagnesemia ."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "caption",
+   "s": [
+    "Table 3 Emergency management of the principal electrolyte disturbances in the emergency department."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Disorder | Immediate Measures | Monitoring and Precautions | Ref."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hyponatremia with severe or moderately severe symptoms * | 3% hypertonic saline bolus (150 mL or 2 mL/kg over 20 min); repeated up to twice if severe symptoms persist; single bolus for moderately severe symptoms or a documented acute fall > 10 mmol/L | Stop when symptoms improve or Na + has risen by 4–6 mmol/L; Na + every 2–4 h and hourly urine output; rise ≤ 10 mmol/L in 24 h and ≤18 mmol/L in 48 h (≤8 mmol/L in 24 h if high risk †); if aquaresis occurs or the limit is approached: desmopressin ±5% dextrose; relower if the limit is exceeded; include K + replacement"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hyponatremia without severe or moderately severe symptoms | Treatment by volume category: isotonic saline (hypovolemia), fluid restriction (SIAD), treatment of the cause (hypervolemia); stop offending drugs | Same limits and monitoring; risk of overcorrection after volume repletion, drug withdrawal or resolution of the cause of SIAD"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypernatremia | Isotonic crystalloid first if hypovolemic or in shock; then free water (oral/enteral, 5% dextrose or hypotonic saline), including ongoing losses; treatment of the cause | Serial Na +; acute sodium loading: rapid correction; chronic or unknown duration: ≤0.5 mmol/L/h and about 10 mmol/L in 24 h; observational data on correction rate are conflicting"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypokalemia | KCl orally if possible; IV if severe (<2.5 mmol/L), symptomatic or with arrhythmia: usually ≤10 mmol/h peripherally, up to 20 mmol/h centrally with ECG monitoring | Repeat K +; dose reduction in kidney impairment; correction of magnesium; rebound hyperkalemia after transcellular shift"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hyperkalemia (severe ≥ 6.5 mmol/L or ECG changes) | 1.",
+    "IV calcium if ECG changes (30 mL 10% calcium gluconate or 10 mL 10% calcium chloride over 5–10 min; repeated if changes persist); 2. insulin 10 U with 25 g glucose ± nebulized salbutamol 10–20 mg, also if the ECG is normal; 3. elimination: loop diuretics, potassium binders; dialysis if refractory or in kidney failure | Continuous ECG; K + at 1–2 h and repeatedly for 24 h (rebound after 4–6 h); capillary glucose for ≥6 h; review of RAAS inhibitors and MRA"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypocalcemia, symptomatic | 10–20 mL 10% calcium gluconate IV over 10 min, followed by an infusion if hypocalcemia persists | ECG monitoring; ionized Ca 2+ every 4–6 h; avoidance of extravasation (calcium chloride via a central line); caution with digoxin and hyperphosphatemia; correction of magnesium"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypercalcemia | Isotonic saline; withdrawal of calcium-raising drugs; antiresorptive therapy: IV bisphosphonate or denosumab (denosumab suggested in malignancy); calcitonin for ≤48 h in severe cases | Volume status, kidney function and serum calcium; bisphosphonate dose adjusted to kidney function; risk of hypocalcemia with denosumab in kidney impairment"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypomagnesemia/torsade de pointes | Torsade: 2 g MgSO 4 IV over 10–15 min; severe hypomagnesemia: IV loading dose and infusion, then oral replacement once stable | Dose reduction and Mg 2+ monitoring in kidney impairment; deep tendon reflexes, blood pressure and respiration"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "row",
+   "s": [
+    "Hypermagnesemia, symptomatic | Withdrawal of magnesium; IV calcium if cardiac or respiratory toxicity; isotonic fluids and loop diuretic if kidney function allows; dialysis in kidney failure | ECG, deep tendon reflexes and respiration; serial Mg 2+"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "6. Acute Management > 6.3. Management of Calcium and Magnesium Disturbance",
+   "kind": "note",
+   "s": [
+    "* Symptoms must plausibly reflect hypotonic hyponatremic encephalopathy; symptoms better explained by another cause do not by themselves indicate hypertonic saline. † Serum sodium ≤ 105 mmol/L, hypokalemia, alcohol use disorder, malnutrition or advanced liver disease.",
+    "ECG, electrocardiogram; IV, intravenous; KCl, potassium chloride; MgSO 4, magnesium sulfate; MRA, mineralocorticoid receptor antagonists; RAAS, renin–angiotensin–aldosterone system; SIAD, syndrome of inappropriate antidiuresis; U, units."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "7. Prognostic Value of Electrolyte Disturbances",
+   "kind": "p",
+   "s": [
+    "Large cohort studies consistently link electrolyte disturbances to worse outcomes in emergency and hospital medicine.",
+    "These associations follow a recognizable pattern.",
+    "Risk rises with the severity of the abnormality.",
+    "It is present at both ends of the normal range.",
+    "And it is already detectable for values only slightly outside that range.",
+    "The main studies are summarized in Table 4."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.1. Sodium",
+   "kind": "p",
+   "s": [
+    "The clearest data come from ED cohorts.",
+    "Among 57,427 ED patients with sodium measured at a single center, in-hospital mortality rose from 1% with normal sodium to 3%, 5% and 8% with mild (130–134 mmol/L), moderate (120–129 mmol/L) and severe (< 120 mmol/L) hyponatremia, the last figure corresponding to 6 deaths among 72 patients.",
+    "With hypernatremia, mortality was 5% (146–149 mmol/L), 14% (150–169 mmol/L) and 57% (> 170 mmol/L), the last corresponding to 4 deaths among only 7 patients.",
+    "After adjustment, the odds ratio for death ranged from 2.39 (95% CI 1.97–2.90) in mild hyponatremia to 55.75 (95% confidence interval [CI] 11.37–273.30) in severe hypernatremia.",
+    "These categories differ from those used in Table 1, and the very wide confidence intervals of the most severe categories reflect the small numbers involved.",
+    "Length of stay increased in parallel .",
+    "Hypernatremia carried the greater risk at every level of severity.",
+    "The same pattern appears in hospitalized populations.",
+    "In 1.9 million admissions, patients with hypernatremia on admission died in 12% of cases, compared with 2% of normonatremic patients, and the odds ratio for sodium above 155 mmol/L was 34.41 .",
+    "When hypernatremia develops in the ICU, all degrees of severity are independently associated with 30-day mortality ."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.1. Sodium",
+   "kind": "p",
+   "s": [
+    "The association begins well before conventional thresholds are reached.",
+    "In 45,834 hospitalized patients, even borderline hyponatremia was associated with higher in-hospital mortality (adjusted odds ratio 1.57), and borderline hypernatremia was also independently associated with death .",
+    "Taken together, these data describe a U-shaped curve, with the lowest risk in the middle of the normal sodium range.",
+    "In medical inpatients, hyponatremia is also associated with ICU admission (odds ratio 1.43), prolonged stay and discharge to postacute care, with readmission accounting for most of the excess in the combined outcome of death or readmission .",
+    "Its consequences extend beyond the acute admission: a meta-analysis found that hyponatremia roughly doubles the risk of falls and fractures ."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.2. Potassium",
+   "kind": "p",
+   "s": [
+    "Potassium follows the same U-shaped pattern.",
+    "In 47,089 ED patients, both low and high potassium were associated with admission and death at the index visit.",
+    "The adjusted odds ratio for death was 2.4 for hypokalemia and rose from 1.6 to 5.0 with increasing severity of hyperkalemia .",
+    "In 73,983 hospitalized patients, one-year mortality was lowest with an admission potassium of 4.0–4.4 mmol/L. Values of 3.9 mmol/L or less and of 5.0 mmol/L or more were both associated with higher mortality, including in patients with chronic kidney disease or cardiovascular disease .",
+    "These findings match the pathophysiology described in Section 4.2.",
+    "A meta-analysis of observational studies linked both low and high potassium to arrhythmias and cardiovascular death .",
+    "In patients presenting with ventricular tachycardia or fibrillation, more than one third were hypokalemic .",
+    "In an ED cohort, dysnatremia and dyskalemia were each independent risk factors for in-hospital mortality, and mortality reached 10.4% in hyperkalemic patients ."
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.3. Prognostic Value of Calcium and Magnesium Disturbances",
+   "kind": "p",
+   "s": [
+    "Data for calcium and magnesium are fewer and come mainly from critical care.",
+    "In 7042 ICU patients, hypomagnesemia at admission was present in 18.4% and was associated with acute kidney injury (odds ratio 1.25) and with mortality (hazard ratio 1.65).",
+    "Hypermagnesemia was also associated with death (hazard ratio 1.52) .",
+    "A meta-analysis of ICU studies confirmed the association of hypomagnesemia with mortality, sepsis and the need for mechanical ventilation .",
+    "In the ED, magnesium and calcium are often measured only on clinical request, which limits the available prognostic data ."
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.4. Marker or Mediator?",
+   "kind": "p",
+   "s": [
+    "Before these associations are interpreted, the limitations of the underlying studies should be recognized.",
+    "Almost all are retrospective analyses of laboratory or administrative databases, often from a single center or health system .",
+    "Their results depend on which patients had electrolytes measured, a problem that particularly affects magnesium and calcium, which are often measured only on clinical request .",
+    "Most studies use a single value at presentation or admission rather than the trajectory of the disturbance, and few record its cause, symptoms or treatment.",
+    "Adjustment for age and comorbidity cannot remove confounding by the severity of the acute illness, which is rarely measured directly.",
+    "Definitions and thresholds differ between studies, and the most extreme categories often include few patients, producing imprecise estimates (Section 7.1).",
+    "Finally, the cohorts come from a limited number of countries and health systems, and their findings may not apply to settings with different case mix or testing practices."
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "7. Prognostic Value of Electrolyte Disturbances > 7.4. Marker or Mediator?",
+   "kind": "p",
+   "s": [
+    "The main question raised by these studies is whether the electrolyte disturbance causes the poor outcome or simply reflects the severity of the underlying disease.",
+    "The evidence points mostly toward the second explanation, with important exceptions.",
+    "In a propensity-matched cohort of hospitalized patients with hyponatremia, excess mortality was driven mainly by the underlying disease, and deaths directly attributable to hyponatremia were exceedingly rare .",
+    "In medical inpatients, hyponatremia due to SIAD was even associated with lower in-hospital mortality than in matched controls (odds ratio 0.67).",
+    "This suggests that the prognostic meaning of a low sodium depends heavily on its cause .",
+    "On the other hand, the steep dose–response gradient, the risk associated with values that are only slightly abnormal, and the plausible mechanisms in the brain and the heart all argue that electrolyte disturbances may also contribute directly to harm .",
+    "Treatment studies do not settle this question.",
+    "Faster correction of severe hyponatremia and of severe hypernatremia has been associated with lower mortality , although a larger hypernatremia cohort found the opposite association .",
+    "The achieved rate of correction, however, reflects illness severity, cause, spontaneous aquaresis, treatment intensity and goals of care, so these associations cannot show that deliberately faster correction is beneficial.",
+    "In hyponatremia, rapid correction has also been associated with a higher risk of osmotic demyelination .",
+    "For the ED clinician, the practical conclusion is that an electrolyte abnormality should be treated as a marker of risk that prompts a search for its cause.",
+    "It should not be seen only as a number to be normalized."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "8. Risk Stratification and Predictive Models",
+   "kind": "p",
+   "s": [
+    "In current practice, risk assessment in electrolyte disturbances relies on fixed thresholds applied to a single laboratory value.",
+    "The cohort data in Section 7 show why this approach is limited.",
+    "Risk is continuous, U-shaped and present even for borderline values .",
+    "It also depends heavily on the cause of the disturbance and on the patient in whom it occurs .",
+    "Over the past few years, machine learning has been applied to three distinct problems in this field: detecting the disturbance before laboratory results are available, estimating prognosis, and predicting the risks of treatment."
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "8. Risk Stratification and Predictive Models > 8.1. Detection: Artificial Intelligence Applied to the ECG",
+   "kind": "p",
+   "s": [
+    "The most advanced application is the detection of dyskalemia from the ECG.",
+    "The early models discussed in Section 5.2 detected hyperkalemia with AUCs of 0.85–0.88 in patients with chronic kidney disease .",
+    "In the ED, they computed potassium estimates within one minute of ECG acquisition, with an AUC above 0.95 for moderate-to-severe hyperkalemia; computation time, however, is not the same as the time until a result is available in clinical practice .",
+    "A larger model was trained on more than 310,000 ECG–potassium pairs from two hospitals.",
+    "In the internal test set, using the full 12-lead ECG, it detected hyperkalemia (K + ≥ 5.5 mmol/L) with an AUC of 0.929 and hypokalemia (K + < 3.5 mmol/L) with an AUC of 0.925, with somewhat lower values with limb leads only or lead I alone; the model was also evaluated in a separate external cohort of 130,415 samples .",
+    "In April 2025, the publisher issued an Expression of Concern for this article because the underlying raw data were unavailable .",
+    "This does not establish that the results are incorrect, but they should be interpreted with caution until the data can be verified.",
+    "As in the earlier ED study, patients flagged by the model as hyperkalemic had lower 30-day survival, regardless of the laboratory value .",
+    "This shows that the ECG carries prognostic information, not that the model measures the cardiac effect of potassium.",
+    "The ability to work from a single lead is relevant for continuous monitoring.",
+    "In ICU patients, a model fine-tuned on each patient’s own monitor recordings raised the AUC for hyperkalemia from 0.729 to 0.945, although only 16 patients were included in the personalized analysis ."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "8. Risk Stratification and Predictive Models > 8.1. Detection: Artificial Intelligence Applied to the ECG",
+   "kind": "p",
+   "s": [
+    "The first randomized test of implementation has now been reported.",
+    "In a pragmatic trial at an academic and a community hospital, 70 emergency physicians caring for 14,989 patients were randomized to receive or not receive a real-time AI-enabled ECG (AI-ECG) alert for moderate-to-severe dyskalemia.",
+    "The alert did not change the overall proportion of patients treated for hyperkalemia or hypokalemia within 3 h, and no clinical outcome improved.",
+    "Among the 158 patients identified by the model as hyperkalemic, however, treatment was given more often and earlier with the alert (69.1% vs. 41.6% within 3 h; 42.0% vs. 15.6% within 1 h).",
+    "The trial was not powered for clinical outcomes ."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "8. Risk Stratification and Predictive Models > 8.2. Prognosis: Phenotypes Rather than Thresholds",
+   "kind": "p",
+   "s": [
+    "A second line of work groups patients by their overall clinical profile rather than by the electrolyte value alone.",
+    "Among 11,099 hospitalized patients with admission hyponatremia, unsupervised consensus clustering identified three phenotypes with very different outcomes.",
+    "Patients with a kidney disease profile had a hospital mortality of 6.0% and an adjusted odds ratio of 3.89 compared with the youngest, least comorbid group.",
+    "Older patients with cardiopulmonary disease had intermediate risk .",
+    "A recent supervised model reached a similar conclusion.",
+    "In 546 patients with serum sodium ≤ 120 mmol/L, a random forest model predicted in-hospital mortality with an AUC of 0.907.",
+    "The strongest predictors, however, reflected the severity of the underlying illness: serum albumin, C-reactive protein, comorbidity burden and metastatic malignancy.",
+    "Slower correction ranked only 14th of 59 features, below the choice of intravenous fluid and the frequency of sodium monitoring .",
+    "These rankings, based on SHapley Additive exPlanations (SHAP) values, describe how much each variable contributes to the model’s predictions.",
+    "They do not show that a variable causes the outcome or that changing it would alter mortality; the frequency of monitoring, for example, may simply reflect how ill the patient was perceived to be.",
+    "The findings are consistent with the view, discussed in Section 7.4, that the sodium value is mainly a marker of risk, but they do not establish that monitoring matters more than the correction rate.",
+    "Whether electrolytes improve general ED risk prediction remains unclear.",
+    "A gradient boosting model built on 799,522 ED visits predicted death within two days with an AUC of 0.962, using only triage information: age, arrival mode, chief complaint, vital signs and triage category.",
+    "No laboratory values were included .",
+    "Any model that adds electrolytes should therefore be compared with such strong baselines, rather than with crude associations."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "8. Risk Stratification and Predictive Models > 8.3. Treatment Safety: Predicting Overcorrection",
+   "kind": "p",
+   "s": [
+    "The third, and probably most immediately useful, application is predicting the risks of treatment.",
+    "In a post hoc analysis of the SALSA trial, overcorrection occurred in 20.8% of patients with symptomatic hyponatremia.",
+    "Four baseline variables predicted it independently: lower initial sodium, chronic alcoholism, severe symptoms and potassium below 3.0 mmol/L. Combined into the NASK score, they reached an AUC of 0.76, better than any single factor .",
+    "In a retrospective cohort of 221 patients with sodium ≤ 120 mmol/L, correction guided by a predictive formula derived from the Edelman equation, which accounts for the infusate and ongoing fluid losses, was associated with appropriate correction (adjusted odds ratio 7.84) and with lower rates of undercorrection (14.3% vs. 48.0%) and overcorrection (1.0% vs. 12.2%) .",
+    "Because use of the formula was not randomized, these differences are associations and may partly reflect differences between patients or clinicians.",
+    "The two tools also serve different purposes.",
+    "The NASK score uses only data available at admission and can identify, at ED presentation, the patients who need the closest sodium monitoring .",
+    "The formula-based approach, in contrast, requires ongoing data on the infusate and fluid losses and guides treatment once it has started ."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "8. Risk Stratification and Predictive Models > 8.4. Limitations and Requirements for Clinical Use",
+   "kind": "p",
+   "s": [
+    "Most of these models share the same weaknesses.",
+    "They are retrospective, often single-center, and built from a single admission value rather than from the trajectory of the disturbance .",
+    "External validation is the exception rather than the rule, and the most extensively validated AI-ECG model is subject to an Expression of Concern .",
+    "Only one AI-ECG tool has been tested in a randomized implementation trial, which showed earlier treatment in the subgroup flagged as hyperkalemic but no effect on overall treatment endpoints or clinical outcomes .",
+    "Before entering routine ED practice, predictive tools for electrolyte disturbances should be validated in independent ED populations.",
+    "They should incorporate repeated measurements and the cause of the disturbance, and they should be evaluated by their effect on clinical decisions, not only by their discrimination."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "9. Knowledge Gaps and Future Directions",
+   "kind": "p",
+   "s": [
+    "Despite the volume of published data, several questions that matter directly to the ED clinician remain unanswered."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "9. Knowledge Gaps and Future Directions > 9.1. Prospective ED Data",
+   "kind": "p",
+   "s": [
+    "Most of what is known about the frequency and prognosis of electrolyte disturbances in the ED comes from retrospective, often single-center analyses of laboratory databases .",
+    "These studies depend on which patients had electrolytes measured.",
+    "They rarely record symptoms, the cause of the disturbance or the treatment given, and they cannot distinguish disturbances present on arrival from those that developed later.",
+    "Prospective multicenter ED cohorts are needed, with standardized definitions and systematic measurement of all major electrolytes.",
+    "They should record the cause and the treatment, and follow patients beyond discharge."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "9. Knowledge Gaps and Future Directions > 9.2. Limited Evidence on Calcium and Magnesium Disorders",
+   "kind": "p",
+   "s": [
+    "In many EDs, magnesium and ionized calcium are measured only on clinical request.",
+    "Their true prevalence and prognostic weight in unselected ED patients are therefore unknown .",
+    "The available data come mainly from the ICU .",
+    "Whether routine measurement of magnesium in selected ED patients, for example those with hypokalemia, arrhythmia or diuretic use, would change management or outcomes has not been tested."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "9. Knowledge Gaps and Future Directions > 9.3. Causality and Correction Targets",
+   "kind": "p",
+   "s": [
+    "The central unresolved question is whether correcting the disturbance improves outcomes, or whether the abnormality is mainly a marker of the underlying disease .",
+    "For hyponatremia this question has direct practical consequences.",
+    "Observational data link faster correction to lower mortality , but also to a higher incidence of osmotic demyelination .",
+    "Because the achieved rate of correction reflects illness severity and treatment intensity as much as clinical decisions, these associations are probably confounded, and current limits should be kept until trial data are available .",
+    "The same uncertainty applies to hypernatremia, in which large cohorts have associated both faster and slower correction with lower mortality .",
+    "Even the definition of overcorrection is not standardized, which makes comparisons between studies difficult .",
+    "Only randomized trials comparing correction targets, rather than infusion methods , can resolve this question.",
+    "Such trials should use patient-centered outcomes and be large enough to detect rare neurological complications."
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "9. Knowledge Gaps and Future Directions > 9.4. Prevention of Hospital-Acquired Disturbances",
+   "kind": "p",
+   "s": [
+    "A substantial part of hyponatremia and hypernatremia develops after admission and is at least partly iatrogenic .",
+    "A national survey of ED physicians found knowledge gaps and inappropriate prescribing of hypotonic fluids .",
+    "Interventions to address this, such as structured fluid prescribing, sodium monitoring protocols and electronic alerts, have rarely been evaluated for their effect on clinical outcomes."
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "9. Knowledge Gaps and Future Directions > 9.5. Point-of-Care Ultrasound",
+   "kind": "p",
+   "s": [
+    "The evidence for POCUS in dysnatremia consists mainly of case reports and small single-center studies, and no completed randomized trial of POCUS-guided management has been identified .",
+    "In the most recent prospective study, VExUS identified unrecognized congestion, but the treating physicians were blinded to the findings, so the effect of ultrasound-guided treatment could not be assessed .",
+    "Future studies should test whether selective use of a POCUS-assisted approach, such as the one proposed in Figure 1, compared with clinical and laboratory assessment alone, changes treatment decisions, reduces inappropriate fluid therapy and leads to safer correction, and whether any benefit justifies the additional examination time and training.",
+    "They should also define the training and competency standards needed for its use in the ED."
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "9. Knowledge Gaps and Future Directions > 9.6. Artificial Intelligence and Predictive Models",
+   "kind": "p",
+   "s": [
+    "AI-ECG models for dyskalemia have reached high accuracy in large datasets, although the data underlying one of the largest studies are subject to an Expression of Concern .",
+    "Risk scores for overcorrection can be calculated from data available at presentation .",
+    "In the only randomized implementation trial to date, an AI-ECG alert led to earlier treatment of patients flagged as hyperkalemic but did not change overall treatment endpoints or clinical outcomes .",
+    "Larger trials powered for patient outcomes, and prospective evaluation of overcorrection scores, are the necessary next step.",
+    "They should also address false-positive alerts, equity across populations and integration with existing triage systems."
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "9. Knowledge Gaps and Future Directions > 9.7. Vulnerable Populations",
+   "kind": "p",
+   "s": [
+    "Older adults with multiple comorbidities and polypharmacy carry much of the burden of electrolyte disturbances.",
+    "They are at greatest risk from both the disturbances and their treatment, for example after starting a thiazide or an antidepressant .",
+    "Studies focused on this population, including deprescribing strategies and post-discharge monitoring, would address a clear clinical need."
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "10. Strengths and Limitations of This Review",
+   "kind": "p",
+   "s": [
+    "This review has several strengths.",
+    "It covers all major electrolyte disturbances, including sodium, potassium, calcium and magnesium, from a single, ED-oriented perspective, and integrates the viewpoints of emergency and hospital medicine.",
+    "It addresses emerging topics, such as POCUS and AI-assisted ECG interpretation, and includes recent evidence published up to September 2026, including the first randomized implementation trial of an AI-ECG alert.",
+    "Throughout, it distinguishes guideline recommendations from randomized evidence and observational associations, reports quantitative estimates with their definitions and measures of uncertainty, and presents conflicting findings side by side rather than selecting one result."
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "10. Strengths and Limitations of This Review",
+   "kind": "p",
+   "s": [
+    "The review also has limitations.",
+    "First, it is a narrative and not a systematic review.",
+    "Study selection was not performed according to a predefined protocol, and the choice and interpretation of studies may therefore be subject to selection bias.",
+    "Second, the formal search was limited to a single database (PubMed/MEDLINE), and terms for the electrolyte disorders were searched in titles, so some relevant studies may have been missed; screening of reference lists only partly compensates for this.",
+    "Third, only English-language articles were included, and negative or unpublished studies may be underrepresented.",
+    "Fourth, we did not perform a formal risk-of-bias assessment or a quantitative synthesis, so the strength of the evidence is described qualitatively.",
+    "Fifth, most of the available evidence on prevalence, prognosis and correction rates is observational and often single-center, and thresholds and definitions differ between studies, which limits comparisons.",
+    "Sixth, the approach proposed in Figure 1 reflects the authors’ synthesis of the evidence and has not been validated.",
+    "Finally, the evidence in this field, particularly on correction targets, POCUS and AI, is evolving rapidly, and some conclusions may need to be revised as new trials are published."
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Electrolyte disturbances are among the most frequent findings in emergency and hospital medicine, and they carry consistent prognostic weight.",
+    "Risk rises with the severity of the abnormality, it is present at both ends of the normal range, and it is detectable even for borderline values.",
+    "Much of this risk, however, reflects the underlying disease rather than the electrolyte value itself.",
+    "For the ED clinician, a disturbance is therefore best treated as a signal that prompts a search for its cause and an assessment of its immediate danger, not simply as a number to be normalized."
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Clinical recognition is limited by non-specific symptoms.",
+    "Diagnosis rests on laboratory assessment interpreted in context, with attention paid to spurious results and to samples collected before treatment.",
+    "The ECG identifies patients at immediate risk, but a normal tracing does not exclude dangerous hyperkalemia.",
+    "In hyponatremia, the bedside estimate of volume status is the weakest step of the diagnostic algorithm.",
+    "When this estimate remains uncertain, multiparametric POCUS, combining cardiac, lung and venous assessment, may provide supportive information.",
+    "It should be used selectively, does not replace clinical and laboratory evaluation, and has not been shown to improve outcomes."
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "11. Conclusions",
+   "kind": "p",
+   "s": [
+    "Acute management should remove the immediate threat while avoiding harm from the treatment itself, above all overcorrection of chronic hyponatremia and iatrogenic hypernatremia.",
+    "Recent observational data on correction rates are conflicting and probably confounded.",
+    "They do not justify relaxing current safeguards, and the question can only be settled by randomized trials comparing correction targets.",
+    "Artificial intelligence applied to the ECG and risk scores for overcorrection show that earlier detection and safer treatment are within reach.",
+    "Their value in everyday ED practice still has to be demonstrated in prospective studies.",
+    "Prospective, ED-specific research that addresses causality, prevention and the integration of new diagnostic tools is the main priority for the field."
+   ]
+  }
+ ]
+}
