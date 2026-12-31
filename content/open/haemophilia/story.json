@@ -1,0 +1,245 @@
+{
+  "trim": true,
+  "topic": "Haemophilia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the types, inheritance, joint bleeds, severity, the APTT and factor assay, factor replacement, prophylaxis, other medicines, emergencies, medicines to avoid, inhibitors and joint damage.",
+  "not_covered": "The gaps list factor level cut-offs, dosing, gene therapy and care during labour.",
+  "idea": "One clotting factor is missing. The less they have, the worse the bleeding, and repeated bleeds into a joint slowly wreck it.",
+  "idea_rows": [
+    2,
+    9,
+    24
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Bleeding that goes on after an injury, surgery or a tooth out. Easy bruises, and sore, stiff, swollen joints."
+        },
+        {
+          "row": 33,
+          "short": "Knees, ankles and elbows bleed most."
+        },
+        {
+          "row": 7,
+          "short": "It usually shows in early childhood."
+        },
+        {
+          "row": 9,
+          "short": "The less clotting factor they have, the worse it is."
+        },
+        {
+          "row": 27,
+          "short": "Von Willebrand disease can look similar."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Knees, ankles and elbows bleed most."
+        }
+      ]
+    },
+    {
+      "h": "Why does it run in families?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Type A lacks factor VIII. Type B lacks factor IX. Both are X-linked."
+        },
+        {
+          "row": 4,
+          "short": "So men with the altered gene have symptoms."
+        },
+        {
+          "row": 5,
+          "short": "Women who carry it can bleed too, but less often and less badly."
+        },
+        {
+          "row": 28,
+          "short": "Rarely it isn't inherited: antibodies attack factor VIII."
+        }
+      ]
+    },
+    {
+      "h": "Which blood test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Suspect it? Measure the clotting factor itself."
+        },
+        {
+          "row": 31,
+          "short": "A long APTT with a normal prothrombin time fits. Heparin can give the same pattern."
+        },
+        {
+          "row": 10,
+          "short": "The APTT is significantly prolonged."
+        }
+      ]
+    },
+    {
+      "h": "Put the factor back",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Usually injections of the missing factor."
+        },
+        {
+          "row": 19,
+          "short": "Treat a bleed into a joint or muscle as soon as possible, to limit pain and damage."
+        },
+        {
+          "row": 15,
+          "short": "Mild or moderate: usually only when they bleed, or before surgery and dental work."
+        },
+        {
+          "row": 34,
+          "short": "Regular preventive treatment can cut joint disease, which is more common when haemophilia is severe."
+        },
+        {
+          "row": 30,
+          "short": "Emicizumab stands in for factor VIII in type A. Tranexamic acid helps with dental bleeding."
+        },
+        {
+          "row": 26,
+          "short": "If antibodies block the factor, bypassing agents are used."
+        }
+      ],
+      "more": [
+        {
+          "row": 32,
+          "short": "Desmopressin helps in type A only if they still make some factor VIII."
+        },
+        {
+          "row": 16,
+          "short": "Regular preventive treatment can cut the risk of joint disease."
+        }
+      ]
+    },
+    {
+      "h": "Hospital now",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Head injury, a deep cut, blood in stool or vomit, coughing blood, or a sudden bad headache."
+        },
+        {
+          "row": 21,
+          "short": "If possible, they should use their own treatment first, then go."
+        }
+      ]
+    },
+    {
+      "h": "Living with it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "They should not take aspirin, ibuprofen or other NSAIDs."
+        },
+        {
+          "row": 12,
+          "short": "Everyone diagnosed is referred to their local haemophilia centre."
+        },
+        {
+          "row": 24,
+          "short": "Repeated joint bleeds keep the lining inflamed, so damage builds up."
+        },
+        {
+          "row": 25,
+          "short": "Some develop antibodies (inhibitors), and the factor stops working as well."
+        },
+        {
+          "row": 23,
+          "short": "Watch for compartment syndrome too."
+        },
+        {
+          "row": 29,
+          "short": "With treatment, life expectancy is usually normal."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemophilia",
+          "url": "https://www.nhs.uk/conditions/haemophilia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Head injury: factor if possible, then hospital.",
+    "No aspirin or NSAIDs.",
+    "Treat a joint bleed fast."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Factor level cut-offs for mild, moderate and severe disease"
+    },
+    {
+      "t": "Clotting factor doses"
+    },
+    {
+      "t": "Gene therapy"
+    },
+    {
+      "t": "Care during labour and delivery"
+    },
+    {
+      "t": "How to tell von Willebrand disease from haemophilia"
+    }
+  ],
+  "predict": {
+    "q": "Someone with severe haemophilia hits their head but feels fine. What do you do?",
+    "opts": [
+      "Emergency hospital care, factor first if possible",
+      "Watch them at home",
+      "Give ibuprofen for the headache"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "A head injury needs emergency hospital care. If possible, they should have their usual treatment straight away, before setting off.",
+    "rows": [
+      20,
+      21
+    ]
+  },
+  "explain": {
+    "q": "Someone with haemophilia has a head injury. What two things matter?",
+    "check": [
+      "Their usual treatment straight away, if possible",
+      "Emergency hospital care"
+    ],
+    "rows": [
+      20,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      20,
+      21
+    ],
+    [
+      22
+    ],
+    [
+      19
+    ]
+  ]
+}
