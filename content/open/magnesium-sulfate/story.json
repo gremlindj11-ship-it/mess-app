@@ -1,0 +1,223 @@
+{
+  "topic": "Magnesium sulfate",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how magnesium sulfate prevents seizures and opens the airways, its uses, the signs of toxicity in order, the antidote, and who needs care.",
+  "not_covered": "The gaps list its use to protect the baby's brain in preterm birth, interactions with muscle relaxants, and target levels.",
+  "idea": "Magnesium quietens things down: seizures in eclampsia, tight airways in asthma. Too much of it almost always comes from treatment or poor kidneys.",
+  "idea_rows": [
+    2,
+    7,
+    18
+  ],
+  "predict": {
+    "q": "Someone with severe pre-eclampsia is on a magnesium infusion. Their knee reflexes have gone and they are breathing slowly. What is the antidote?",
+    "opts": [
+      "Calcium gluconate",
+      "Diazepam",
+      "Potassium chloride"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Magnesium opposes calcium, so calcium is the way back. Calcium gluconate can be given if toxicity is noticed.",
+    "rows": [
+      16,
+      4
+    ]
+  },
+  "explain": {
+    "q": "Someone is on magnesium for pre-eclampsia. What do you watch, who needs extra care, and what do you have ready?",
+    "check": [
+      "The knee reflex, breathing and urine output",
+      "Reduced kidney function; avoid it in myasthenia gravis",
+      "Calcium gluconate, the antidote"
+    ],
+    "rows": [
+      23,
+      18,
+      19,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 2,
+          "short": "To prevent seizures in pre-eclampsia, and to stop more of them in eclampsia."
+        },
+        {
+          "row": 3,
+          "short": "There it works better than phenytoin or diazepam, with fewer side effects."
+        },
+        {
+          "row": 7,
+          "short": "In asthma, IV magnesium is a second-line bronchodilator."
+        },
+        {
+          "row": 24,
+          "short": "In torsades de pointes it is first-line, whatever the magnesium level."
+        },
+        {
+          "row": 10,
+          "short": "In severe low magnesium, it goes in through a vein."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "It can be beneficial in adults with acute severe asthma, including improving pulmonary function."
+        },
+        {
+          "row": 9,
+          "short": "Intravenous magnesium is first-line treatment for torsade de pointes, regardless of the serum magnesium level."
+        }
+      ]
+    },
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It opposes calcium, which may ease the vessel spasm behind eclamptic seizures."
+        },
+        {
+          "row": 5,
+          "short": "Another idea is that it blocks NMDA receptors in the brain."
+        },
+        {
+          "row": 6,
+          "short": "It is probably not by lowering blood pressure."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Watch the knee reflex, breathing and urine output. The reflex may go first, then breathing can fail."
+        },
+        {
+          "row": 16,
+          "short": "Toxicity? Calcium gluconate is the antidote."
+        },
+        {
+          "row": 18,
+          "short": "Too much magnesium is almost always from treatment or poor kidneys."
+        },
+        {
+          "row": 17,
+          "short": "In poor kidneys, lower the dose. Watch levels, reflexes, blood pressure and breathing."
+        },
+        {
+          "row": 19,
+          "short": "Avoid it in myasthenia gravis. It makes the weakness worse."
+        },
+        {
+          "row": 13,
+          "short": "Warmth, flushing, nausea and vomiting are common and minor."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Loss of the patellar reflex may be seen at 8 to 10 mEq/L; more devastating respiratory depression could result at 13 mEq/L or more."
+        },
+        {
+          "row": 15,
+          "short": "In women given magnesium for severe pre-eclampsia or eclampsia, loss of the normal patellar reflex may be seen when the serum concentration of magnesium reaches 8 to 10 mEq/L, and more devastating respiratory depression could result when it reaches or exceeds 13 mEq/L; therefore, persistent monitoring of the neurological performance such as the presence of the patellar reflex, respiratory pattern, and urine output should be implemented to avoid magnesium toxicity and severe adverse events."
+        },
+        {
+          "row": 20,
+          "short": "Prolonged use in pregnancy may be associated with low calcium and weaker bones in the fetus."
+        },
+        {
+          "row": 21,
+          "short": "After prolonged or repeated use in pregnancy, consider monitoring the newborn for abnormal calcium and magnesium and skeletal effects."
+        },
+        {
+          "row": 22,
+          "short": "Magnesium sulfate given in pregnancy for more than 5-7 days may be associated with adverse effects on the fetal skeleton."
+        }
+      ]
+    },
+    {
+      "h": "Why check it when potassium won't come up?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11,
+          "short": "When magnesium is low, the kidney keeps losing potassium, so replacing potassium often fails."
+        },
+        {
+          "row": 12,
+          "short": "Low calcium won't correct either until magnesium is replaced."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "GOV.UK: Magnesium sulfate in pregnancy",
+          "url": "https://www.gov.uk/drug-safety-update/magnesium-sulfate-risk-of-skeletal-adverse-effects-in-the-neonate-following-prolonged-or-repeated-use-in-pregnancy"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Magnesium prevents and stops eclamptic seizures.",
+    "Calcium gluconate is the antidote.",
+    "Avoid it in myasthenia gravis."
+  ],
+  "remember_rows": [
+    [
+      2
+    ],
+    [
+      16
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Its use to protect the baby's brain in preterm birth"
+    },
+    {
+      "t": "How it interacts with muscle relaxants"
+    },
+    {
+      "t": "Target blood levels"
+    },
+    {
+      "t": "Its place in children with asthma"
+    },
+    {
+      "t": "Stopping the infusion, supporting breathing and calling for help in toxicity"
+    },
+    {
+      "t": "Its use to protect the baby's brain in preterm birth"
+    },
+    {
+      "t": "How it interacts with muscle relaxants"
+    },
+    {
+      "t": "Target blood levels"
+    },
+    {
+      "t": "Its place in children with asthma"
+    }
+  ],
+  "trim": true
+}
