@@ -1,0 +1,214 @@
+{
+  "topic": "Hidradenitis suppurativa",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers blocked follicles and inflammation, risk factors, typical lesions and sites, diagnosis, staging, treatment by severity and effects on life.",
+  "not_covered": "The gaps list newer biologics, antibiotic doses and lengths, what comorbidity checks are needed, and pregnancy options.",
+  "idea": "It gets taken for acne or ingrown hairs, and no test proves it. You have to recognise it.",
+  "idea_rows": [
+    15,
+    19
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Groin, armpits, bottom or breasts."
+        },
+        {
+          "row": 11,
+          "short": "Lumps like boils, blackheads, cysts and scars."
+        },
+        {
+          "row": 13,
+          "short": "Tunnels under the skin that leak pus. It can be very painful."
+        },
+        {
+          "row": 8,
+          "short": "It usually starts around puberty."
+        },
+        {
+          "row": 19,
+          "short": "It gets mistaken for acne or ingrown hairs."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "A hair follicle blocks, bursts, and the immune system reacts."
+        },
+        {
+          "row": 9,
+          "short": "It isn't poor hygiene, and nobody can catch it."
+        },
+        {
+          "row": 6,
+          "short": "Smoking and obesity are strongly linked, and make it worse."
+        },
+        {
+          "row": 10,
+          "short": "Rarely it goes with Crohn's disease, above all around the groin and anus."
+        }
+      ]
+    },
+    {
+      "h": "How do you diagnose it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "No test proves it."
+        },
+        {
+          "row": 14,
+          "short": "The right lumps, in the right places, that keep coming back."
+        },
+        {
+          "row": 16,
+          "short": "A swab that grows none of the usual skin germs points towards it."
+        },
+        {
+          "row": 17,
+          "short": "Early stage: separate abscesses, with no tunnels or scars."
+        },
+        {
+          "row": 18,
+          "short": "Late stage: joined-up tunnels, with no normal skin between."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "They should stop smoking, lose weight if they need to, use an antiseptic wash, wear loose clothes and not shave there."
+        },
+        {
+          "row": 22,
+          "short": "Mild: treat the lump, for example with clindamycin on the skin."
+        },
+        {
+          "row": 23,
+          "short": "Antibiotics at a low dose, such as lymecycline, are there to calm inflammation."
+        },
+        {
+          "row": 25,
+          "short": "Severe: clindamycin with rifampicin can work."
+        },
+        {
+          "row": 26,
+          "short": "Adalimumab or infliximab usually come from a dermatologist, when other treatments do not work."
+        },
+        {
+          "row": 28,
+          "short": "Surgery is an option when medicine can't control it."
+        },
+        {
+          "row": 31,
+          "short": "Acitretin should be avoided in women who could get pregnant. The risk to a baby lasts for years after stopping."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "The risk to a baby goes on for years after stopping it."
+        },
+        {
+          "row": 27,
+          "short": "Acitretin helps some people, but cannot be taken in pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "What is it like to live with?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Pain and constant dressings can lead to depression."
+        },
+        {
+          "row": 32,
+          "short": "Finding it hard to cope? They should speak to a GP."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hidradenitis suppurativa",
+          "url": "https://www.nhs.uk/conditions/hidradenitis-suppurativa/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Not dirty, not catching.",
+    "They should stop smoking, and lose weight if they need to.",
+    "If medicines can't control it, surgery is an option."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which newer biologics are offered in the UK"
+    },
+    {
+      "t": "How long each antibiotic course lasts"
+    },
+    {
+      "t": "Which blood tests and checks to do for linked conditions"
+    },
+    {
+      "t": "Which treatments are suitable in pregnancy"
+    }
+  ],
+  "predict": {
+    "q": "Painful boils keep coming back in someone's armpits. Is it poor hygiene?",
+    "opts": [
+      "No, and other people can't catch it",
+      "Yes, washing more will cure it",
+      "No, but it can spread to others"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Hidradenitis suppurativa isn't linked to poor hygiene, and it isn't infectious.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "Someone with hidradenitis suppurativa feels dirty. What do you tell them?",
+    "check": [
+      "It is not linked to poor hygiene",
+      "It is not infectious"
+    ],
+    "rows": [
+      9
+    ]
+  },
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      21
+    ],
+    [
+      28
+    ]
+  ],
+  "trim": true
+}

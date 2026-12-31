@@ -1,0 +1,201 @@
+{
+  "topic": "Genitourinary syndrome of menopause",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers vaginal, sexual and urinary symptoms from low oestrogen, a clinical diagnosis, bleeding as a red flag, moisturisers and vaginal oestrogen.",
+  "not_covered": "The gaps list doses of vaginal oestrogen, how often to review it and what to use after breast cancer.",
+  "idea": "Without oestrogen, the lining gets thinner, less stretchy and easily hurt. The bladder feels it as well as the vagina.",
+  "idea_rows": [
+    8,
+    2
+  ],
+  "steps": [
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "The lining gets thinner, less stretchy and more fragile."
+        },
+        {
+          "row": 38,
+          "short": "Less oestrogen means less glycogen, fewer lactobacilli and a higher pH."
+        },
+        {
+          "row": 36,
+          "short": "Mostly after the menopause, but also in others whose oestrogen falls."
+        },
+        {
+          "row": 37,
+          "short": "Dryness can also come with breastfeeding, some contraceptives or antidepressants, or cancer treatment."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Dryness, burning, painful sex. Also urgency, stinging pee and repeated urine infections."
+        },
+        {
+          "row": 41,
+          "short": "On examination: dry, less stretchy, sore, sometimes with tiny bleeds or ulcers."
+        },
+        {
+          "row": 19,
+          "short": "Often missed, because it gets put down to age."
+        },
+        {
+          "row": 20,
+          "short": "Hot flushes tend to ease. This rarely does."
+        }
+      ]
+    },
+    {
+      "h": "What if there is bleeding?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 43,
+          "short": "Bleeding after sex, or after the menopause: they should see a GP."
+        },
+        {
+          "row": 17,
+          "short": "Even one bleed after the menopause should be investigated."
+        },
+        {
+          "row": 18,
+          "short": "Most causes are harmless, but it can be cancer of the womb."
+        },
+        {
+          "row": 40,
+          "short": "This condition can cause bleeding after sex."
+        }
+      ]
+    },
+    {
+      "h": "How do you know?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 42,
+          "short": "From the story and an examination, sometimes with tests."
+        },
+        {
+          "row": 14,
+          "short": "Looks unusual, or isn't getting better? Swabs or a biopsy could be done."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Moisturisers regularly, and lubricants mainly during sex."
+        },
+        {
+          "row": 23,
+          "short": "Vaginal oestrogen has the strongest evidence, if they haven't had breast cancer."
+        },
+        {
+          "row": 24,
+          "short": "It comes as a cream, gel, tablet, pessary or ring."
+        },
+        {
+          "row": 25,
+          "short": "If this is the only problem, they don't need HRT for the whole body."
+        },
+        {
+          "row": 31,
+          "short": "If that doesn't work or suit them: vaginal prasterone, or ospemifene tablets."
+        }
+      ]
+    },
+    {
+      "h": "Is vaginal oestrogen safe?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "It does not raise the risk of breast cancer or clots."
+        },
+        {
+          "row": 33,
+          "short": "Past breast or womb cancer? Be careful, and decide with their oncologist."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vaginal dryness",
+          "url": "https://www.nhs.uk/conditions/vaginal-dryness/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Any bleed after the menopause should be investigated.",
+    "Moisturiser regularly, lubricant for sex.",
+    "If this is the only problem, they don't need HRT for the whole body."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to carry on with vaginal oestrogen"
+    },
+    {
+      "t": "Whether they need progestogen as well"
+    },
+    {
+      "t": "How urgently to refer a bleed after the menopause"
+    }
+  ],
+  "predict": {
+    "q": "Someone bleeds once, years after the menopause. You see dry, thin skin. Blame the dryness?",
+    "opts": [
+      "Yes, thin skin bleeds",
+      "Yes, unless it happens again",
+      "No, it still needs investigating"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Dryness is a common cause, but even one bleed after the menopause should be investigated, because it can be cancer of the womb.",
+    "rows": [
+      17,
+      18
+    ]
+  },
+  "explain": {
+    "q": "Why investigate a single bleed after the menopause?",
+    "check": [
+      "Most causes are harmless",
+      "It can be endometrial cancer"
+    ],
+    "rows": [
+      17,
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      21
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

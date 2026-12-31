@@ -1,0 +1,189 @@
+{
+ "topic": "Stroke",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "stroke-sba-cta",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "It is a clot: what opens the vessel?",
+   "stem": "A 59-year-old man developed right-sided weakness, loss of speech and gaze deviation to the left an hour ago. CT of the head shows no bleeding. The team suspects that a large artery in the brain is blocked.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "CT angiography",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "MR venography",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      45
+     ],
+     "why": "This is for suspected cerebral venous sinus thrombosis, not a blocked artery."
+    },
+    {
+     "t": "Serum troponin",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      45
+     ],
+     "why": "This blood test is part of the early work-up, but it cannot show a blocked artery in the brain."
+    },
+    {
+     "t": "Electrocardiography",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      45
+     ],
+     "why": "An ECG is recorded in stroke, but it cannot show which artery is blocked."
+    },
+    {
+     "t": "Lipid profile",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      45
+     ],
+     "why": "High cholesterol raises stroke risk, but a blood test cannot show a blocked artery."
+    }
+   ],
+   "idea": "When a large vessel occlusion is suspected in acute ischaemic stroke, do non-invasive angiography such as CT angiography."
+  },
+  {
+   "id": "stroke-sba-af-prevention",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What stops the next one?",
+   "stem": "A 73-year-old man is recovering from an ischaemic stroke. Cardiac monitoring shows paroxysmal atrial fibrillation, and he has no valve disease. He is suitable for anticoagulation, and the team is ready to start long-term prevention.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "A direct oral anticoagulant",
+     "role": "key",
+     "rows": [
+      58,
+      59
+     ]
+    },
+    {
+     "t": "Warfarin",
+     "role": "elsewhere",
+     "rows": [
+      59,
+      58
+     ],
+     "why": "Direct oral anticoagulants are preferred over vitamin K antagonists in non-valvular atrial fibrillation."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      60,
+      58
+     ],
+     "why": "Patients who are suitable for anticoagulation should not have antiplatelets for secondary stroke prevention."
+    },
+    {
+     "t": "Clopidogrel plus aspirin",
+     "role": "do not",
+     "rows": [
+      60,
+      59
+     ],
+     "why": "Antiplatelets should not be given for secondary stroke prevention when anticoagulation is suitable."
+    },
+    {
+     "t": "No drug in sinus rhythm",
+     "role": "do not",
+     "rows": [
+      58
+     ],
+     "why": "Oral anticoagulation is recommended whether atrial fibrillation is paroxysmal, persistent or permanent."
+    }
+   ],
+   "idea": "After an ischaemic stroke with non-valvular AF, even paroxysmal, give a direct oral anticoagulant without an antiplatelet."
+  },
+  {
+   "id": "stroke-fast-action",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What is happening in the brain?",
+   "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
+   "task": "What should the person with him do?",
+   "options": [
+    {
+     "t": "Call 999 for urgent help",
+     "role": "key",
+     "rows": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Wait to see whether the signs pass",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "The sudden facial, arm and speech changes are FAST signs. The time to call 999 is now."
+    },
+    {
+     "t": "Arrange a routine GP assessment",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "A suspected stroke needs urgent medical help in hospital. The FAST advice is to call 999."
+    }
+   ],
+   "idea": "Sudden facial droop, arm weakness or slurred speech can indicate stroke. The T in FAST means time to call 999."
+  },
+  {
+   "id": "stroke-clot-versus-burst",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clot or bleed: why does it matter?",
+   "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
+   "task": "Which interpretation describes the two strokes?",
+   "options": [
+    {
+     "t": "The first is ischaemic and the second haemorrhagic",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "The first is haemorrhagic and the second ischaemic",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The clot causes ischaemic stroke by blocking flow. The burst blood vessel causes haemorrhagic stroke."
+    },
+    {
+     "t": "Both are ischaemic strokes",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The clot blockage is ischaemic stroke. The burst vessel is haemorrhagic stroke."
+    }
+   ],
+   "idea": "Ischaemic stroke occurs when a clot blocks blood flow to the brain. Haemorrhagic stroke occurs when a blood vessel bursts."
+  }
+ ]
+}

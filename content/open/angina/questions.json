@@ -1,0 +1,274 @@
+{
+ "topic": "Angina",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "angina-sba-addon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A 64-year-old man has had predictable central chest tightness on hills for a year. CT coronary angiography showed obstructive disease. He takes aspirin, atorvastatin and bisoprolol at the highest dose he tolerates, but still needs his glyceryl trinitrate spray most days. His pulse is 58 beats per minute and blood pressure 148/86 mmHg. The symptoms have not changed in pattern.",
+   "task": "Which class of medicine is the most appropriate addition?",
+   "options": [
+    {
+     "t": "Dihydropyridine calcium antagonist",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Long-acting nitrate",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Nitrates are third line here. His blood pressure permits a dihydropyridine calcium channel blocker with the beta-blocker first."
+    },
+    {
+     "t": "Potassium channel opener, such as nicorandil",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Nicorandil is a third-line medicine, combined with a beta-blocker or calcium channel blocker when those are not enough."
+    },
+    {
+     "t": "Sinus node inhibitor, such as ivabradine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Ivabradine is a third-line medicine. A dihydropyridine calcium channel blocker has not been tried yet."
+    },
+    {
+     "t": "Late sodium current blocker, such as ranolazine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Ranolazine is a third-line medicine. A dihydropyridine calcium channel blocker has not been tried yet."
+    }
+   ],
+   "idea": "In angina, a dihydropyridine calcium channel blocker may be added to a beta-blocker if blood pressure permits."
+  },
+  {
+   "id": "angina-sba-spasm-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A 43-year-old woman who smokes has had three months of chest tightness that wakes her at about 4 am and settles within minutes of using glyceryl trinitrate. A recording during an attack showed ST elevation that then resolved. Coronary angiography shows no stenosis. Since starting bisoprolol the attacks have become more frequent.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Swap bisoprolol for a calcium channel blocker",
+     "role": "key",
+     "rows": [
+      32,
+      30
+     ]
+    },
+    {
+     "t": "Increase the dose of bisoprolol",
+     "role": "do not",
+     "rows": [
+      30,
+      24
+     ],
+     "why": "Beta-blockers are relatively contraindicated in vasospastic angina, which this night-time, nitrate-responsive pattern suggests."
+    },
+    {
+     "t": "Continue bisoprolol and add ranolazine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Ranolazine is a third-line medicine in angina. This leaves her on a beta-blocker, which is relatively contraindicated."
+    },
+    {
+     "t": "Swap bisoprolol for ivabradine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      32
+     ],
+     "why": "Ivabradine is a third-line medicine in angina. Calcium channel blockers are the drugs of choice for spasm."
+    },
+    {
+     "t": "Refer for percutaneous coronary intervention",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      32
+     ],
+     "why": "This can be considered in non-responsive spasm with significant epicardial stenosis. She has no stenosis and has not had a calcium channel blocker."
+    }
+   ],
+   "idea": "In vasospastic angina, calcium channel blockers are the drugs of choice and beta-blockers are relatively contraindicated."
+  },
+  {
+   "id": "angina-sba-functiontest",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How suspected angina is assessed",
+   "stem": "A 56-year-old woman has had exertional chest tightness for eight months. CT coronary angiography shows no obstructive disease. Stress perfusion MRI shows reversible ischaemia. Her haemoglobin and echocardiogram are normal. Symptoms persist despite treatment and her cardiologist wants a definite diagnosis.",
+   "task": "Which investigation would best establish the cause?",
+   "options": [
+    {
+     "t": "Invasive coronary function testing",
+     "role": "key",
+     "rows": [
+      35,
+      37
+     ]
+    },
+    {
+     "t": "Repeat CT coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "This looks for narrowed arteries. It is an insensitive test for disorders of coronary vascular function."
+    },
+    {
+     "t": "Fractional flow reserve measurement",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This measures the effect of a narrowing, and she has none. Invasive function testing is the reference standard for disorders of small vessels and spasm."
+    },
+    {
+     "t": "Resting ECG between episodes",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      35
+     ],
+     "why": "An ECG can show transient changes during severe spasm, but can be unremarkable and does not measure microvascular function."
+    },
+    {
+     "t": "Repeat stress perfusion MRI",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "Reversible ischaemia is already shown. What is missing is objective evidence of coronary microvascular dysfunction."
+    }
+   ],
+   "idea": "Invasive tests of coronary artery function are the reference standard for diagnosing coronary microvascular dysfunction and vasospastic angina."
+  },
+  {
+   "id": "angina-sba-valve",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A 76-year-old man has had tight central chest pain on climbing stairs for four months, and last week he nearly fainted while walking uphill. He has a slow-rising pulse and an ejection systolic murmur that radiates to his neck. Echocardiography confirms the cause of the murmur, and this is severe. Coronary angiography shows no obstructive disease.",
+   "task": "Which treatment is most likely to relieve his angina?",
+   "options": [
+    {
+     "t": "Aortic valve replacement",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Coronary artery bypass grafting",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "His coronary arteries are not obstructed. In aortic stenosis with clear arteries, angina improves after the valve is replaced."
+    },
+    {
+     "t": "Percutaneous coronary intervention",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "His angiogram shows no obstructive disease to treat. The narrowing is at the aortic valve."
+    },
+    {
+     "t": "Diltiazem for coronary spasm",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      39
+     ],
+     "why": "This suits vasospastic angina, which tends to be non-exertional and to occur at night or early in the morning."
+    },
+    {
+     "t": "Ranolazine for refractory angina",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      39
+     ],
+     "why": "This is a third-line medicine in angina. It does not correct the valve that is causing his ischaemia."
+    }
+   ],
+   "idea": "In aortic stenosis with unobstructed coronary arteries, angina symptoms improve immediately after valve replacement."
+  },
+  {
+   "id": "angina-sba-tadalafil",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A 63-year-old man has newly diagnosed angina from coronary heart disease. He has no asthma. He takes tadalafil every day for erectile dysfunction and does not want to stop it. His GP is planning his heart medicines.",
+   "task": "Which medicine is contraindicated by his current treatment?",
+   "options": [
+    {
+     "t": "Glyceryl trinitrate",
+     "role": "key",
+     "rows": [
+      42,
+      45
+     ]
+    },
+    {
+     "t": "Daily low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This lowers the risk of heart attack and stroke. The interaction with tadalafil is with nitrates."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      44
+     ],
+     "why": "Beta blockers reduce the chance of an attack. They should usually be avoided in asthma, which he does not have."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Statins lower the risk of heart attack and stroke. The interaction with tadalafil is with nitrates."
+    },
+    {
+     "t": "Ivabradine",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is a third-line medicine that can be combined with others. It is not a nitrate."
+    }
+   ],
+   "idea": "Nitrates are contraindicated in people taking a phosphodiesterase-5 inhibitor, such as sildenafil or tadalafil."
+  }
+ ]
+}

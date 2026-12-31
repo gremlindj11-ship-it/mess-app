@@ -1,0 +1,223 @@
+{
+ "topic": "Asthma",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "asthma-sba-magnesium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you give, and when to ventilate?",
+   "stem": "A 31-year-old man is in the emergency department with acute severe asthma. After oxygen, repeated nebulised salbutamol and ipratropium, and oral prednisolone, he still has marked wheeze and cannot complete sentences. He is alert and not tiring. A senior doctor is present.",
+   "task": "Which treatment is most appropriate to add next?",
+   "options": [
+    {
+     "t": "Intravenous magnesium sulphate",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Intravenous hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "Steroids are essential, but he has had them; oral and intravenous routes work equally well."
+    },
+    {
+     "t": "Intubation and ventilation",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      40
+     ],
+     "why": "This is mainly for respiratory arrest, extreme fatigue or encephalopathy, and he is alert and not tiring."
+    },
+    {
+     "t": "Oral montelukast",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      34
+     ],
+     "why": "This may be added when inhalers do not control ongoing symptoms; magnesium is a second-line bronchodilator for acute severe asthma."
+    },
+    {
+     "t": "Maintenance and reliever inhaler",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      32
+     ],
+     "why": "This can help prevent and relieve symptoms in everyday care; he remains severely unwell despite repeated nebulisers."
+    }
+   ],
+   "idea": "Intravenous magnesium is a second-line bronchodilator that can help adults with acute severe asthma."
+  },
+  {
+   "id": "asthma-sba-intubate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you give, and when to ventilate?",
+   "stem": "A 39-year-old woman with a severe asthma attack has had maximal nebulised, oral and intravenous treatment. She is now drowsy and confused, with shallow breaths and little wheeze. Two hours ago her pH was 7.36; it is now 7.19 with a rising PaCO2. The critical care team is at the bedside.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Intubation and invasive ventilation",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Trial of non-invasive ventilation",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "The strong evidence is in COPD exacerbations; confusion with worsening acidosis in asthma is a reason for invasive ventilation."
+    },
+    {
+     "t": "Further intravenous corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "Steroids treat the airway inflammation, but she is already on them and is now failing to ventilate."
+    },
+    {
+     "t": "Further nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      38
+     ],
+     "why": "Repeated salbutamol is the cornerstone of early treatment, but she has worsened despite it."
+    },
+    {
+     "t": "Observation with a repeat blood gas",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Confusion, fatigue and worsening respiratory acidosis already call for ventilation; waiting is unsafe."
+    }
+   ],
+   "idea": "Respiratory arrest, extreme respiratory fatigue and encephalopathy are the main reasons for invasive ventilation in a severe asthma attack."
+  },
+  {
+   "id": "asthma-sba-feno",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
+   "task": "How should the normal FeNO result be interpreted?",
+   "options": [
+    {
+     "t": "Asthma remains a likely diagnosis",
+     "role": "key",
+     "rows": [
+      26,
+      14,
+      8
+     ]
+    },
+    {
+     "t": "Asthma has been reliably excluded",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "FeNO has a greater role in confirming asthma than in excluding it, because its sensitivity is lower than its specificity."
+    },
+    {
+     "t": "Fixed airway obstruction is present",
+     "role": "do not",
+     "rows": [
+      4,
+      26
+     ],
+     "why": "Fixed obstruction develops in a subset of people with asthma; FeNO reflects airway inflammation, and his spirometry is normal."
+    },
+    {
+     "t": "Neutrophilic asthma is now confirmed",
+     "role": "do not",
+     "rows": [
+      6,
+      27
+     ],
+     "why": "Neutrophilic asthma is one pattern in adults, but FeNO is a surrogate for eosinophilic inflammation and a normal result does not name the pattern."
+    },
+    {
+     "t": "The optimal steroid dose is reached",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "FeNO can help set the dose in people already treated for asthma; he has no diagnosis or treatment yet."
+    }
+   ],
+   "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity."
+  },
+  {
+   "id": "asthma-sba-cough",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 33-year-old woman has had a dry cough for three months. She has no wheeze, breathlessness or sputum. She works in an office and has never smoked. Her chest is clear and spirometry is normal. A bronchial provocation test is positive, and the cough stops when she uses a bronchodilator.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cough variant asthma",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Chronic obstructive pulmonary disease",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "Persistent airflow limitation would be expected; her spirometry is normal and a bronchodilator prevents the cough."
+    },
+    {
+     "t": "Asthma from workplace chemicals",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      28
+     ],
+     "why": "Breathing in certain chemicals at work can cause asthma, but she works in an office and nothing links the cough to it."
+    },
+    {
+     "t": "Asthma with fixed obstruction",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "This develops in a subset of people with asthma; her spirometry is normal."
+    },
+    {
+     "t": "Dynamic hyperinflation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This is air trapping during an acute exacerbation; she has no breathlessness or attack."
+    }
+   ],
+   "idea": "Cough variant asthma causes a dry cough without wheeze or breathlessness; a positive provocation test and a cough prevented by bronchodilators are the key criteria."
+  }
+ ]
+}

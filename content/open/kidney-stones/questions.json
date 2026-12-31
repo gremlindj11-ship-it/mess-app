@@ -1,0 +1,163 @@
+{
+ "topic": "Kidney stones",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ks-sba-infected",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 52-year-old woman has had right loin pain for a day and is now shivering. Her temperature is 39.2°C, pulse 122 beats per minute and blood pressure 92/56 mmHg. CT shows a stone blocking the right ureter with hydronephrosis. Blood and urine cultures have been taken. Intravenous antibiotics and fluids have been started.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent nephrostomy or ureteric stent",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Urgent ureteroscopy to remove the stone",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Definitive stone treatment should wait until the sepsis has resolved. Drainage comes first."
+    },
+    {
+     "t": "Shock wave lithotripsy once pain settles",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This can remove stones in stable people. She needs infected urine drained now."
+    },
+    {
+     "t": "Tamsulosin and observation at home",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "She has sepsis with a blocked kidney, which needs urgent drainage."
+    },
+    {
+     "t": "Antibiotics alone until cultures return",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Antibiotics should not be delayed, but the infected system is still blocked."
+    }
+   ],
+   "idea": "In sepsis from an infected system obstructed by a stone, urgent decompression comes before definitive stone treatment."
+  },
+  {
+   "id": "ks-sba-struvite",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hard lumps from urine chemicals",
+   "stem": "A 58-year-old woman with a long-term urinary catheter after a spinal injury has had four urine infections this year. The latest culture grew Proteus. She has a dull ache in her left loin. Her urine is strongly alkaline. CT shows a large branching stone filling the collecting system of the left kidney.",
+   "task": "What is the most likely type of stone?",
+   "options": [
+    {
+     "t": "Struvite",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Uric acid",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Proteus infection, alkaline urine and a branching stone fit struvite better."
+    },
+    {
+     "t": "Calcium oxalate",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Repeated infection with a large branching stone suggests struvite."
+    },
+    {
+     "t": "Cystine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Nothing here suggests an inherited cause. Proteus and alkaline urine point to struvite."
+    },
+    {
+     "t": "Indinavir",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This comes from a medicine she is not taking. Her infections point to struvite."
+    }
+   ],
+   "idea": "Struvite stones form when bacteria produce urease and make the urine alkaline, and can grow to fill the collecting system."
+  },
+  {
+   "id": "ks-sba-expectant",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 33-year-old man has a 5 mm stone in the lower part of his left ureter on CT, with minimal hydronephrosis. His pain is controlled with diclofenac. His temperature, urine culture and creatinine are normal. He has two working kidneys, no other illness, and can return quickly if things change.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Alpha-blocker and planned review",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Ureteroscopy during this admission",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Removal is warranted if the stone is unlikely to pass, pain continues or kidney function falls. None applies."
+    },
+    {
+     "t": "Percutaneous nephrolithotomy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for most large kidney stones, not a small stone low in the ureter."
+    },
+    {
+     "t": "Emergency nephrostomy",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This drains an infected, obstructed system. He has no sign of infection."
+    },
+    {
+     "t": "Discharge with no follow-up",
+     "role": "do not",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Many small stones pass, but observation needs regular review."
+    }
+   ],
+   "idea": "An uncomplicated stone in the distal ureter can be observed with regular review, with an alpha-blocker to help it pass."
+  }
+ ]
+}

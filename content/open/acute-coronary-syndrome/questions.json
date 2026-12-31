@@ -1,0 +1,387 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acs-sba-antiplatelet",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 59-year-old man has just had a stent placed for a non-ST-elevation myocardial infarction. He has no history of bleeding or stroke, takes no anticoagulant and has no drug intolerances.",
+   "task": "Which antiplatelet treatment is the usual default?",
+   "options": [
+    {
+     "t": "Aspirin and prasugrel",
+     "role": "key",
+     "rows": [
+      64
+     ]
+    },
+    {
+     "t": "Aspirin and clopidogrel",
+     "role": "elsewhere",
+     "rows": [
+      64
+     ],
+     "why": "Clopidogrel is reserved for intolerance or where prasugrel or ticagrelor is unsuitable."
+    },
+    {
+     "t": "Aspirin alone",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "The default after a stent for acute coronary syndrome is aspirin plus a potent P2Y12 inhibitor."
+    },
+    {
+     "t": "Clopidogrel alone",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "The default is two antiplatelets, and clopidogrel is reserved for when potent agents are unsuitable."
+    },
+    {
+     "t": "Prasugrel and ticagrelor",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
+    }
+   ],
+   "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
+  },
+  {
+   "id": "acs-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 78-year-old woman is going home after a stent for a myocardial infarction. She takes aspirin and ticagrelor. She has had a bleeding gastric ulcer in the past and has mild anaemia.",
+   "task": "What is the most appropriate step to reduce her risk of gastrointestinal bleeding?",
+   "options": [
+    {
+     "t": "Prescribe a proton-pump inhibitor",
+     "role": "key",
+     "rows": [
+      67
+     ]
+    },
+    {
+     "t": "Stop both antiplatelet drugs",
+     "role": "do not",
+     "rows": [
+      64,
+      67
+     ],
+     "why": "Aspirin plus a P2Y12 inhibitor is the default after a stent; a proton-pump inhibitor is recommended alongside it."
+    },
+    {
+     "t": "Swap aspirin for prasugrel",
+     "role": "do not",
+     "rows": [
+      64,
+      67
+     ],
+     "why": "This pairs two P2Y12 inhibitors; one is combined with aspirin, with a proton-pump inhibitor added."
+    },
+    {
+     "t": "Wait and treat only if she bleeds",
+     "role": "do not",
+     "rows": [
+      67
+     ],
+     "why": "Her ulcer history, anaemia and age mark high risk, so co-therapy is recommended now."
+    },
+    {
+     "t": "Prescribe a calcium-channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      67
+     ],
+     "why": "This treats coronary spasm and does not protect against gastrointestinal bleeding."
+    }
+   ],
+   "idea": "People on dual antiplatelet therapy at high risk of gastrointestinal bleeding should have a proton-pump inhibitor."
+  },
+  {
+   "id": "acs-sba-shock",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
+   "task": "What is the central part of her treatment?",
+   "options": [
+    {
+     "t": "Prompt revascularisation",
+     "role": "key",
+     "rows": [
+      76
+     ]
+    },
+    {
+     "t": "CT coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      60,
+      76
+     ],
+     "why": "This is for suspected acute coronary syndrome when the diagnosis is still uncertain; hers is established."
+    },
+    {
+     "t": "Revascularisation once shock settles",
+     "role": "do not",
+     "rows": [
+      76
+     ],
+     "why": "Prompt revascularisation is central in cardiogenic shock due to infarction, so it should not wait."
+    },
+    {
+     "t": "Conservative management",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      76
+     ],
+     "why": "This suits a stable patient with spontaneous coronary artery dissection, not infarction with shock."
+    },
+    {
+     "t": "Early cardiac rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      72,
+      76
+     ],
+     "why": "This is a high-value part of secondary prevention after recovery, not a treatment for shock."
+    }
+   ],
+   "idea": "In cardiogenic shock from acute MI, recognise low flow early and revascularise promptly."
+  },
+  {
+   "id": "acs-sba-ctca",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is a raised troponin enough?",
+   "stem": "A 45-year-old woman has had an episode of chest pain. Her ECG and serial troponins have not settled whether this is an acute coronary syndrome. She is now pain-free and stable, and her pre-test probability of coronary disease is low to intermediate.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "CT coronary angiography",
+     "role": "key",
+     "rows": [
+      60
+     ]
+    },
+    {
+     "t": "Invasive coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      60
+     ],
+     "why": "This finds and may treat a blockage after a heart attack is shown; CT can rapidly rule out obstructive disease at her level of risk."
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      60
+     ],
+     "why": "This checks for heart damage after a heart attack; it does not show whether her arteries are obstructed."
+    },
+    {
+     "t": "A single further troponin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      60
+     ],
+     "why": "Troponin levels cannot accurately tell the causes of myocardial injury apart, and serial tests have already left doubt."
+    },
+    {
+     "t": "No further investigation",
+     "role": "do not",
+     "rows": [
+      60
+     ],
+     "why": "CT coronary angiography is recommended when the diagnosis stays uncertain after biomarkers and ECG."
+    }
+   ],
+   "idea": "When ACS remains uncertain after ECG and troponin, CT coronary angiography can rapidly rule out obstructive disease."
+  },
+  {
+   "id": "acs-ecg-reperfusion",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 67-year-old woman has had crushing central chest pain for an hour, with sweating and nausea. Her blood pressure is 126/74. This is her ECG.",
+   "task": "What does she need most urgently?",
+   "options": [
+    {
+     "t": "Emergency reperfusion treatment",
+     "role": "key",
+     "rows": [
+      36,
+      35
+     ]
+    },
+    {
+     "t": "CT coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      60
+     ],
+     "why": "This is for suspected non-ST-elevation disease when the ECG and blood tests leave doubt. Her ECG shows ST elevation."
+    },
+    {
+     "t": "A second troponin before treatment",
+     "role": "do not",
+     "rows": [
+      36,
+      59
+     ],
+     "why": "The ECG is the key indicator of who needs emergency reperfusion, so treatment should not wait for a troponin."
+    },
+    {
+     "t": "A calcium-channel blocker and nitrate",
+     "role": "elsewhere",
+     "rows": [
+      58
+     ],
+     "why": "These treat coronary spasm. ST elevation with this pain needs emergency reperfusion."
+    },
+    {
+     "t": "Discharge if she is low risk",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Rapid rule-out is for people with chest pain who are at very low risk. Her ECG shows ST elevation."
+    }
+   ],
+   "idea": "The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients need emergency reperfusion treatment.",
+   "image": {
+    "file": "ecg/inferior-st-elevation.png",
+    "record": "PTB-XL 12899",
+    "label": "IMI",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 67-year-old woman has had crushing central chest pain for an hour, with sweating and nausea. Her blood pressure is 126/74. This is her ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL."
+  },
+  {
+   "id": "acs-sba-scad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+   "task": "What is the most appropriate approach?",
+   "options": [
+    {
+     "t": "Conservative management",
+     "role": "key",
+     "rows": [
+      55,
+      54
+     ]
+    },
+    {
+     "t": "Stenting of the dissected segment",
+     "role": "do not",
+     "rows": [
+      55,
+      56
+     ],
+     "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      55,
+      18
+     ],
+     "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Calcium-channel blocker and nitrate for spasm",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      55
+     ],
+     "why": "These treat coronary spasm, not a dissection."
+    },
+    {
+     "t": "Staged stenting of non-culprit lesions",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      53
+     ],
+     "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+    }
+   ],
+   "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+  },
+  {
+   "id": "acs-sba-spasm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 47-year-old man has severe chest pain at rest with a small troponin rise. Angiography shows no plaque disruption. During the test one artery narrows tightly, reproducing his pain, and then opens fully again.",
+   "task": "Which treatment is most appropriate for the cause of his pain?",
+   "options": [
+    {
+     "t": "Calcium-channel blocker and nitrate",
+     "role": "key",
+     "rows": [
+      58,
+      57
+     ]
+    },
+    {
+     "t": "Stent at the site of narrowing",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      58
+     ],
+     "why": "Stents open blocked arteries; his artery opened fully again, and spasm is treated with calcium-channel blockers and nitrates."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      58
+     ],
+     "why": "Bypass surgery takes blood around a blockage; he has spasm, not a fixed blockage."
+    },
+    {
+     "t": "Conservative care for a dissection",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      58
+     ],
+     "why": "This is the approach for a stable spontaneous dissection, not for vasospasm."
+    },
+    {
+     "t": "Combination nicotine replacement",
+     "role": "elsewhere",
+     "rows": [
+      73,
+      58
+     ],
+     "why": "This helps people who smoke to stop; it does not treat coronary spasm."
+    }
+   ],
+   "idea": "Coronary vasospasm is treated with calcium-channel blockers and nitrates, unlike atherothrombotic acute coronary syndrome."
+  }
+ ]
+}
