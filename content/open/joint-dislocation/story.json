@@ -1,0 +1,217 @@
+{
+  "topic": "Joint dislocation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how joints dislocate, what to look for at the shoulder, kneecap, knee and hip, what to check first, and how a joint is put back.",
+  "not_covered": "The gaps list posture signs at the shoulder and hip, elbow and finger dislocations, and pulled elbow in children.",
+  "idea": "The arm bone comes out of its socket. Bone, nerve or tendon is often damaged as well.",
+  "idea_rows": [
+    2,
+    21
+  ],
+  "steps": [
+    {
+      "h": "Which way did it go?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 29,
+          "short": "The shoulder, forwards, is the big joint you will see most."
+        },
+        {
+          "row": 5,
+          "short": "Both shoulders out? Mostly backwards. Think of a seizure or an electric shock."
+        },
+        {
+          "row": 12,
+          "short": "A hip takes a lot of force, such as a car crash. It is a severe emergency."
+        },
+        {
+          "row": 9,
+          "short": "In a knee, the thigh and shin bones lose contact, so more than one main ligament is torn."
+        }
+      ]
+    },
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Can't move the arm, or the shoulder looks out of place: A&E. They should call 999 if they can't get there."
+        },
+        {
+          "row": 34,
+          "short": "The knee has changed shape, or swelled a lot very quickly: A&E."
+        },
+        {
+          "row": 6,
+          "short": "They can't move the arm. It looks out of place, with pain, bruising or swelling."
+        },
+        {
+          "row": 7,
+          "short": "A kneecap often slides back by itself."
+        },
+        {
+          "row": 8,
+          "short": "It still needs checking by a doctor, usually with X-rays."
+        },
+        {
+          "row": 11,
+          "short": "A whole knee can slip back too, before they reach hospital."
+        }
+      ]
+    },
+    {
+      "h": "What do you check first?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Pulses, capillary refill, colour, warmth and light touch."
+        },
+        {
+          "row": 14,
+          "short": "It must be written down before anyone moves the joint."
+        },
+        {
+          "row": 15,
+          "short": "Shoulder: the axillary nerve. Hip, backwards: the sciatic nerve."
+        },
+        {
+          "row": 16,
+          "short": "Knee, or elbow backwards: the artery can be injured. That is an emergency."
+        },
+        {
+          "row": 31,
+          "short": "Knee: the common peroneal nerve can be stretched where it passes the fibula."
+        }
+      ]
+    },
+    {
+      "h": "Do you need an X-ray?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "A shoulder: yes, from different angles, before and after. Still not sure? CT."
+        },
+        {
+          "row": 18,
+          "short": "A knee is different: it must go back first. Then check the blood flow again and again, with a low threshold for CT angiography."
+        },
+        {
+          "row": 20,
+          "short": "It confirms the dislocation, finds other fractures, and shows if it has gone back."
+        }
+      ]
+    },
+    {
+      "h": "How do you put it back?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "It should be prompt: pressure on nerves and vessels, and muscle spasm, get worse with time."
+        },
+        {
+          "row": 24,
+          "short": "A doctor turns the arm back into place, with a local anaesthetic or a sedative."
+        },
+        {
+          "row": 25,
+          "short": "Afterwards, a sling. A physiotherapist may suggest exercises."
+        }
+      ]
+    },
+    {
+      "h": "What can it leave behind?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 21,
+          "short": "A dent in the ball of the shoulder (Hill-Sachs), a chipped socket, a fracture, or a torn rotator cuff."
+        },
+        {
+          "row": 32,
+          "short": "Rotator cuff injuries are common."
+        },
+        {
+          "row": 28,
+          "short": "Hip: the ball can die (avascular necrosis), or arthritis can follow years later."
+        },
+        {
+          "row": 26,
+          "short": "Some need surgery so the shoulder doesn't come out again."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Dislocated shoulder",
+          "url": "https://www.nhs.uk/conditions/dislocated-shoulder/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check nerves and blood flow first.",
+    "Shoulder: X-ray before and after.",
+    "A kneecap that slid back still needs checking."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which way of putting a shoulder back works best"
+    },
+    {
+      "t": "How long to stay in a sling"
+    },
+    {
+      "t": "How soon a dislocated hip must go back"
+    }
+  ],
+  "predict": {
+    "q": "A shoulder is clearly out of its socket. Do you need an X-ray before you put it back?",
+    "opts": [
+      "Yes, before and after",
+      "No, you can see it is out",
+      "Only afterwards"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "X-rays should be taken before and after. They confirm it, find fractures, and show whether it went back.",
+    "rows": [
+      19,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why X-ray a dislocated shoulder before and after?",
+    "check": [
+      "To confirm it, and find any fractures",
+      "To check that it has gone back"
+    ],
+    "rows": [
+      19,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      19
+    ],
+    [
+      8
+    ]
+  ],
+  "trim": true
+}
