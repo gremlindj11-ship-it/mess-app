@@ -1,0 +1,10 @@
+row,figure,where,verdict,why
+16,94%,wikipedia-aortic-dissection b38.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.121, below 0.15; not sent to the judge"
+18,30%,pmc12916025 b5.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.108, below 0.15; not sent to the judge"
+51,100,pmc13634295 b30.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.109, below 0.15; not sent to the judge"
+5,75-80%,wikipedia-aortic-dissection b13.s4,rejected,"gemini: The source states 72-80%, which does not support the specific range of 75-80% as an exact figure."
+11,6.4%,pmc13517984 b26.s2,rejected,"gemini: The source provides a range of 5-15% for pain-free dissections, which does not confirm the specific figure of 6.4%."
+11,21%,pmc13517984 b26.s2,rejected,gemini: The source does not mention the figure 21% or the specific symptom of left-sided neurological deficits.
+11,18%,pmc13517984 b26.s2,rejected,gemini: The source does not mention the figure 18% or the specific symptom of dyspnoea.
+18,15%,pmc13517984 b32.s3,rejected,"gemini: The source discusses mortality from spinal cord infarction, not the prevalence of syncope in dissection patients."
+51,120 mmHg,pmc13634295 b1.s2,rejected,"gemini: The source discusses the definition of severe hypertension, not the target blood pressure for aortic dissection."
