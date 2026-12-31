@@ -1,3 +1,13 @@
 row,figure,where,verdict,why
 19,7.3,pmc10289692 b50.s2,rejected,"gemini: The source describes diagnostic criteria for diabetic ketoacidosis, whereas the statement describes hyperosmolar hyperglycaemic state."
 19,15 mmol,pmc10289692 b50.s2,rejected,"gemini: The source describes diagnostic criteria for diabetic ketoacidosis, not hyperosmolar hyperglycaemic state."
+6,3 mmol,pmc5375966 b11.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.146, below 0.15; not sent to the judge"
+8,3 mmol,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.069, below 0.15; not sent to the judge"
+8,2,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.069, below 0.15; not sent to the judge"
+19,3.0 mmol,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.123, below 0.15; not sent to the judge"
+19,7.3,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.123, below 0.15; not sent to the judge"
+19,15 mmol,pmc11343900 b40.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.048, below 0.15; not sent to the judge"
+8,3 mmol,pmc5375966 b11.s2,rejected,"gemini: The source discusses bedside testing and diagnostic criteria for ketoacidosis, not NHS guidelines or specific symptoms like thirst and confusion."
+19,3.0 mmol,pmc5375966 b17.s1,rejected,gemini: The source sentence refers to a rise in bicarbonate concentration rather than a threshold for beta-hydroxybutyrate.
+53,3.0 mmol,pmc10416834 b2.s2,rejected,"gemini: While the source mentions beta-hydroxybutyrate concentrations > 3.0 mmol/L, it describes diagnostic criteria rather than sensitivity and specificity."
+54,7.3,pmc10416834 b2.s2,rejected,"gemini: The source mentions a venous pH < 7.3 based on ISPAD guidelines, not UK guidelines specifically."
