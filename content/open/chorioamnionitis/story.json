@@ -1,0 +1,224 @@
+{
+  "trim": true,
+  "topic": "Chorioamnionitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how infection reaches the membranes, who is at risk, the clinical signs, the limits of tests, antibiotics and birth, and harm to mother and baby.",
+  "not_covered": "The gaps list antibiotic choices, observation of the newborn and prevention of group B streptococcal infection.",
+  "idea": "The membranes around the baby get inflamed, most often from below. Mother and baby can both get very ill.",
+  "idea_rows": [
+    2,
+    4,
+    24,
+    27
+  ],
+  "steps": [
+    {
+      "h": "When should you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Waters broken early, now at home? They must call the maternity unit at once for fever or feeling shivery, smelly or green fluid, bleeding, pain, or if the baby moves less or stops."
+        },
+        {
+          "row": 30,
+          "short": "Not yet full term, with leaking fluid, regular contractions, period-type pains or a new backache? They should call their midwife or maternity unit."
+        },
+        {
+          "row": 10,
+          "short": "Fever, a sore womb, a fast heart in mother and baby, pus from the cervix."
+        },
+        {
+          "row": 12,
+          "short": "The mother's signs are a poor guide: they can be missing."
+        }
+      ]
+    },
+    {
+      "h": "What do you do straight away?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Suspected or confirmed, antibiotics should be started, and a decision made about inducing labour."
+        },
+        {
+          "row": 29,
+          "short": "In labour, they must start urgently. Don't wait for tests to confirm it."
+        }
+      ]
+    },
+    {
+      "h": "How does it get in?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Most often up from the vagina."
+        },
+        {
+          "row": 5,
+          "short": "Ureaplasma is the most frequent. Also group B strep and E. coli."
+        },
+        {
+          "row": 7,
+          "short": "More likely when waters break before labour, labour is long, or there are lots of vaginal examinations."
+        },
+        {
+          "row": 9,
+          "short": "Inflammation can start contractions and ripen the cervix, which raises the risk of an early birth."
+        },
+        {
+          "row": 3,
+          "short": "There aren't always bacteria in the fluid."
+        }
+      ]
+    },
+    {
+      "h": "Can you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Signs alone should not be relied on to make the diagnosis."
+        },
+        {
+          "row": 17,
+          "short": "To be accurate, you need to test the fluid around the baby."
+        },
+        {
+          "row": 15,
+          "short": "White cells go up in normal labour too, and after steroids."
+        },
+        {
+          "row": 18,
+          "short": "A fever in labour may come from an epidural or prostaglandins."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "The old rule: fever plus other signs in mother or baby."
+        }
+      ]
+    },
+    {
+      "h": "What if it is confirmed?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Delivery should be brought forward, whatever the gestational age."
+        },
+        {
+          "row": 31,
+          "short": "Antibiotics cut the risk of serious harm, but the birth is necessary to cure it. It should not wait for a full course of steroids."
+        },
+        {
+          "row": 21,
+          "short": "Vaginal birth should be considered first, unless there is another reason for a caesarean."
+        },
+        {
+          "row": 19,
+          "short": "Once the culture is back, the antibiotics should be changed to match it."
+        }
+      ]
+    },
+    {
+      "h": "Who gets hurt?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 23,
+          "short": "The mother: caesarean, transfusion, a womb that won't contract, or an abscess."
+        },
+        {
+          "row": 25,
+          "short": "An inflamed womb contracts badly, so it bleeds after birth."
+        },
+        {
+          "row": 24,
+          "short": "Rarely, septic shock and death."
+        },
+        {
+          "row": 26,
+          "short": "The baby: sepsis, bleeding in the brain, bowel and lung damage."
+        },
+        {
+          "row": 27,
+          "short": "In the long term: lung disease and cerebral palsy."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Premature labour and birth",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Suspected? Start antibiotics, and don't wait for tests.",
+    "Confirmed? The birth should be brought forward.",
+    "After waters break early, a fever means calling the maternity unit at once."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotics are used first in the UK"
+    },
+    {
+      "t": "How a well baby is observed after the mother had chorioamnionitis"
+    },
+    {
+      "t": "When antibiotics are given in labour to prevent group B streptococcal infection"
+    },
+    {
+      "t": "A mother who is very ill: see Sepsis"
+    }
+  ],
+  "predict": {
+    "q": "The waters broke weeks too early. The mother has few signs of infection. Does that rule it out?",
+    "opts": [
+      "Yes, she would have a fever",
+      "Yes, unless the fluid smells",
+      "No, her signs can miss it"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "The mother's symptoms and signs are a poor guide to infection around the baby. They can be missing.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "Can you rule out infection around the baby because the mother has few signs?",
+    "check": [
+      "No, her symptoms and signs can miss it",
+      "Signs alone should not be relied on to make the diagnosis either"
+    ],
+    "rows": [
+      12,
+      14
+    ]
+  },
+  "remember_rows": [
+    [
+      28,
+      29
+    ],
+    [
+      20
+    ],
+    [
+      13
+    ]
+  ]
+}
