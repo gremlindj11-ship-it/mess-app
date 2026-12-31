@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 86. Checked by at least one checker: 81. **Agreed by two: 56.**
+- Statements written: 88. Checked by at least one checker: 81. **Agreed by two: 56.**
 - Checklist items: 48. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 9. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-heart-valve-disease | 7 | 6 |
+| nhs-heart-valve-disease | 9 | 6 |
 | pmc8486019 | 33 | 25 |
 | pmc10417789 | 37 | 22 |
 | pmc8878614 | 3 | 3 |
@@ -35,7 +35,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Investigations | ECG, chest X-ray, CT calcium score and exercise testing in asymptomatic disease | partly | 45, 46, 47, 48 |
 | 17 | Investigations | Low-flow low-gradient aortic stenosis | written, not agreed | 41, 42, 43, 44 |
 | 18 | Grading | Mild, moderate and severe aortic stenosis | partly | 37, 38, 39, 40 |
-| 19 | Management | Watchful waiting and regular echo follow-up in asymptomatic disease | agreed | 54 |
+| 19 | Management | Watchful waiting and regular echo follow-up in asymptomatic disease | agreed | 54, 89 |
 | 20 | Management | Valve replacement for severe symptomatic aortic stenosis | agreed | 53, 61 |
 | 21 | Management | Surgical aortic valve replacement (SAVR) | agreed | 55, 56 |
 | 22 | Management | Transcatheter aortic valve implantation (TAVI) | agreed | 57 |
@@ -64,4 +64,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 45 | Clinical features | Severe but no symptoms | written, not agreed | 84 |
 | 46 | Risk factors | A bicuspid valve is congenital | written, not agreed | 85 |
 | 47 | Investigations | Look for coronary disease before replacing the valve | written, not agreed | 86 |
-| 48 | Management | Where TAVI fits now | written, not agreed | 87 |
+| 48 | Management | Where TAVI fits now | written, not agreed | 87, 88 |

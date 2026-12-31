@@ -11,7 +11,8 @@
 //      from the biggest area you haven't touched. Ties go to the topic the GMC content map names most often.
 //      Before any of that, a new topic whose questions are nearly all five-option (the finals style) goes ahead of one still on the
 //      older three-option ones, so a first session never opens on those (22 Dec 2026). They rejoin as BUILD rewrites them.
-//   5. Topics with fewer than 3 questions skip the ladder and go straight to the mix.
+//      The easier questions are a set of their own, Warm-up, on the same ladder. Cards fill gaps there, or come after a miss.
+//   5. In Warm-up, topics with fewer than 3 questions skip the ladder and go straight to the mix.
 // Only the ORDER changes. Nothing is hidden, nothing is scored differently. "Story order" walks one topic at a time;
 // "Shuffle" is the older mixed order. Picking a topic yourself always wins: the set stays inside it.
 // Pure for the same record and day: the same set comes out every time (tests/buildup.test.js).
@@ -35,11 +36,11 @@ function buLearn(st, x) {
 }
 const BU_RANK = { u: 0, l: 1, m: 2 };
 // The ladder for one topic: [{ k, h, items: [{ x, kind: 'q'|'c', learn }], done }]. Each item sits on the first step that claims it.
-function buLadder(n) {
+function buLadder(n, warm, all) { // all: with a step's cards, always so in Warm-up
   const s = typeof STORY === 'object' && STORY[n]; if (!s || typeof storySteps !== 'function' || typeof stepItems !== 'function') return [];
   const used = new Set(), out = [];
   storySteps(s).forEach((st, k) => {
-    const { qs, cards } = stepItems(n, k), q = qs.filter(x => !used.has(x.id)), c = cards.filter(x => !used.has(x.id));
+    const { qs, cards } = stepItems(n, k), q = qs.filter(x => !!x.warm === !!warm && !used.has(x.id)), c = warm || all ? cards.filter(x => !used.has(x.id)) : [];
     q.forEach(x => used.add(x.id)); c.forEach(x => used.add(x.id));
     const items = [...q.map(x => ({ x, kind: 'q', learn: buLearn(st, x) })).sort((a, b) => BU_RANK[a.learn] - BU_RANK[b.learn]), ...c.map(x => ({ x, kind: 'c', learn: buLearn(st, x) }))];
     if (items.length) out.push({ k, h: st.h, items, done: items.some(i => buRight(n, i.x)) });
@@ -47,11 +48,11 @@ function buLadder(n) {
   return out;
 }
 // The topics with Mess items, and what state each is in.
-function buTopics(area) {
+function buTopics(area, warm = qWarm(area), cards) {
   const src = typeof ITEM_SRC === 'function' ? ITEM_SRC() : {};
   return Object.keys(src).filter(n => typeof STORY === 'object' && STORY[n] && (!area || area === 'All' || (typeof areaOf === 'function' && areaOf(n) === area))).sort().map(n => {
-    const lad = buLadder(n), all = lad.flatMap(st => st.items), nq = all.filter(i => i.kind === 'q').length;
-    return { n, lad, nq, started: all.some(i => buTouched(n, i.x)), built: lad.length > 0 && lad.every(st => st.done), short: nq < BU_MIN_Q };
+    const lad = buLadder(n, warm, cards), all = lad.flatMap(st => st.items), nq = all.filter(i => i.kind === 'q').length;
+    return { n, lad, nq, started: all.some(i => buTouched(n, i.x)), built: lad.length > 0 && lad.every(st => st.done), short: warm && nq < BU_MIN_Q };
   }).filter(t => t.lad.length);
 }
 // How often the GMC content map names a topic (pick 2: "high yield" means this, nothing guessed).
@@ -65,8 +66,8 @@ const buReady = (t) => { const q = t.lad.flatMap(st => st.items).filter(i => i.k
 // A Practice question for an item (the same shape as itemQs), or a card to turn over.
 function buQ(n, i) {
   const x = i.x, area = typeof areaOf === 'function' ? areaOf(n) : '';
-  if (i.kind === 'c') return { id: 'bc-' + n + '-' + x.id, kind: 'CARD', topic: area, tp: n, stem: x.front, front: x.front, back: x.back, opts: [], a: -1, item: { n, id: x.id, step: x.step } };
-  return { id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: area, tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, ...qxMore(x), item: { n, id: x.id, step: x.step } };
+  if (i.kind === 'c') return { id: 'bc-' + n + '-' + x.id, kind: 'CARD', topic: area, tp: n, warm: true, stem: x.front, front: x.front, back: x.back, opts: [], a: -1, item: { n, id: x.id, step: x.step } };
+  return { id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: area, tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, warm: x.warm, ...qxMore(x), item: { n, id: x.id, step: x.step } };
 }
 // Pick the item to ask on a step: a question not yet met (five options before three), then one missed, then a card, then anything.
 function buPick(n, st, not) {
@@ -133,7 +134,7 @@ function buSession(area, mode, cap) {
 // (your own, a pack's, the older built-in ones) still come: all of them for an area, the two most in need for "All".
 function buBuild(area, mode) {
   mode = mode || buMode(); if (mode === 'shuffle') return [];
-  const all = !area || area === 'All', rate = {}, other = allQs().filter(x => !x.item && (all || x.topic === area));
+  const all = !area || area === 'All', rate = {}, other = ui.q.warm ? [] : allQs().filter(x => !x.item && (all || x.topic === area));
   const ord = typeof nextUp === 'function' ? nextUp(other, { need: (x) => qNeed(x, rate), topic: (x) => x.topic || '' }).map(r => r.item) : other, keep = all ? ord.slice(0, 2) : ord;
   const s = buSession(area, mode, all ? BU_N - keep.length : 1e4); if (!s.length) return [];
   return [...s, ...keep.map(x => ({ q: x, why: 'mix', n: x.tp || '', k: -1, idx: -1, of: 0, h: '', learn: 'u' }))];
@@ -152,7 +153,7 @@ function buAnswered(Q, ok) {
   if (!ok) { P[key] = { d: day, r: 0, id: Q.kind === 'CARD' ? 'card:' + it.id.replace(/^card:/, '') : it.id }; }
   else if (P[key] && buDays(P[key].d, day) > 0) { P[key].r = (P[key].r || 0) + 1; P[key].d = day; if (P[key].r >= 2) delete P[key]; }
   if (ok || !buOn()) return;
-  const t = buTopics('All').find(x => x.n === it.n), st = t && t.lad.find(s => s.k === k); if (!st) return;
+  const t = buTopics('All', !!Q.warm, true).find(x => x.n === it.n), st = t && t.lad.find(s => s.k === k); if (!st) return;
   const inSet = new Set(q.only.map(x => x.item && x.item.n === it.n ? x.item.id : null)), i = buPick(it.n, st, new Set([...inSet, it.id].filter(Boolean)));
   if (!i) return; const B = buQ(it.n, i), at = Math.min(q.only.length, q.i + 1 + BU_GAP); q.only.splice(at, 0, B); (q.bu.extra = q.bu.extra || new Set()).add(B);
   q.bu.at[qKey(B)] = { q: B, why: 'back', k, of: t.lad.length, h: st.h, idx: t.lad.indexOf(st), learn: i.learn, n: it.n }; q.bu.back = q.i;
@@ -194,7 +195,7 @@ function buStartHTML(base) {
   if (!s.length) return base.replace('<div style="max-width:720px">', `<div style="max-width:720px">${seg}`);
   const mins = Math.max(1, Math.round(s.length * 1.2)), cnt = (w) => s.filter(o => o.why === w).length, parts = [['layer', 'next layers'], ['back', 'coming back'], ['mix', 'mixed in'], ['new', 'new ground']].filter(([w]) => cnt(w)).map(([w, l]) => `<span class="bu-${w} k-u">${buIco({ why: w, learn: 'u' })}${cnt(w)} ${l}</span>`).join('');
   const strip = `<div class="bustrip bubig" aria-hidden="true">${s.map((o, j) => `<i class="bu-${o.why} k-${o.learn || 'u'}${j === 0 ? ' now' : ''}">${buIco(o)}</i>`).join('')}</div>`;
-  return `<div style="max-width:720px" class="bustart">${seg0}<h1>Up next: ${s.length} ${s.length === 1 ? 'question' : 'questions'}</h1><p class="m buabout">About ${mins} minute${mins === 1 ? '' : 's'}. ${esc(buOnLine(s))}. <button class="tlink" data-a="buwhy" aria-haspopup="dialog">Why this order</button></p>${strip}<p class="row s m bukey">${parts}</p><div class="row"><button class="btn pri big" data-a="qgo" data-v="All">Start</button><button class="btn big" data-a="qstage" data-v="topic">Pick a topic instead</button></div><p class="s m buexam"><button class="tlink" data-a="mode" data-v="Exam">Sit a timed paper</button> with the answers at the end</p><p class="s m bumine">${qN(qHave('All'))} so far. <button class="tlink" data-a="impq">+ Add your own</button> from ChatGPT, NotebookLM or a spreadsheet</p></div>`;
+  return `<div style="max-width:720px" class="bustart">${seg0}<h1>Up next: ${s.length} ${s.length === 1 ? 'question' : 'questions'}</h1><p class="m buabout">About ${mins} minute${mins === 1 ? '' : 's'}. ${esc(buOnLine(s))}. <button class="tlink" data-a="buwhy" aria-haspopup="dialog">Why this order</button></p>${strip}<p class="row s m bukey">${parts}</p><div class="row"><button class="btn pri big" data-a="qgo" data-v="All">Start</button><button class="btn big" data-a="qstage" data-v="topic">Pick a topic instead</button></div><p class="s m buexam"><button class="tlink" data-a="mode" data-v="Exam">Sit a timed paper</button> with the answers at the end</p>${qHave('All', 'All', true) && !qWarm('All') ? `<p class="s m buexam"><button class="tlink" data-a="qwarm">Warm-up</button> has ${qHave('All', 'All', true)} easier ones, to get going</p>` : ''}<p class="s m bumine">${qN(qHave('All', 'All', qWarm('All')))} so far. <button class="tlink" data-a="impq">+ Add your own</button> from ChatGPT, NotebookLM or a spreadsheet</p></div>`;
 }
 {
   const base = questions;

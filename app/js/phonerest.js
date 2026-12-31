@@ -27,8 +27,8 @@ const phUl = (rows) => { const l = rows.filter(Boolean); return l.length ? `<ul 
 // ---------- Me
 const PH_ME = {
   about: ['About you', () => pfCard().replace(/data-a="pfedit" data-v="(\w+)">Edit</g, (m, k) => `data-a="pfedit" data-v="${k}" aria-label="Edit ${k === 'curriculum' ? 'course' : k}">${phIc('fix')}<`)], pet: ['Your buddy', () => buddyRow()], look: ['Colours', () => lookRow()],
-  read: ['Reading and sound', () => rdRow()], ai: ['AI', () => { const B = pfBits(); return B.ai() + B.course() + B.inst(); }], write: ['Case write-ups', () => pfBits().write()],
-  pages: ['Pages', () => { const was = ui.pagesOpen; ui.pagesOpen = true; const h = pfBits().pages(); ui.pagesOpen = was; return h.replace(/<h2[^>]*>Your app<\/h2>/, '').replace(/<details[^>]*><summary[\s\S]*?<\/summary>/, '<div>').replace('</details>', '</div>'); }], apps: ['Your apps', () => pfBits().apps()],
+  read: ['Reading and sound', () => rdRow()], ai: ['AI', () => pfBits().ai()],
+ apps: ['Your apps', () => pfBits().apps()],
   save: ['Backup', () => pfBits().save('').replace('to your computer', 'to your phone') + (typeof lockerRow === 'function' ? lockerRow() : '')], install: ['Install Mess', () => profileInstall() + offlineLine()], help: ['Help', () => pfBits().help()]
 };
 const phAi = () => ui.sample || aiReady() ? 'On' : PROVIDERS[db.ai] ? 'Needs your key' : db.builtin && db.builtin.ok === false ? (db.ai === 'own' ? 'Your own AI' : 'Off') : 'Free AI on';
@@ -58,7 +58,7 @@ const PH_STATS = {
   range: ['Show', () => `<div class="phlens phrange" role="group" aria-label="Time period">${PH_RANGE.map(([k, l]) => `<button class="seg${(ui.sr || '30') === k ? ' on' : ''}" data-a="statrange" data-v="${k}" aria-pressed="${(ui.sr || '30') === k}">${l}</button>`).join('')}</div>`],
   area: [() => ui.statArea || '', () => ui.statArea ? `${areaRows(ui.statArea).replace('Log questions below', 'Log questions with +')}<button class="btn pri phwide" data-a="qgo2" data-v="${esc(ui.statArea)}">Practise ${esc(ui.statArea)}</button>` : ''],
   chart: ['Questions over time', () => phPart('.skey') + phPart('.statbars')],
-  missed: ['Recently missed', () => { const f = typeof fixPattern === 'function' && fixPattern(); return `${f ? `<p class="s fixpat"><b>Your commonest cause: ${esc(f.label.toLowerCase())}</b> (${f.k} of ${f.of}). ${esc(f.tip)}</p>` : ''}${db.missed.map(m => `<p class="phmiss">${esc(m)}</p>`).join('')}<button class="btn pri phwide" data-a="go" data-v="Practice">Practise</button>`; }],
+  missed: ['Recently missed', () => { const f = typeof fixPattern === 'function' && fixPattern(); return `${f ? `<p class="s fixpat"><b>Your commonest cause: ${esc(f.label.toLowerCase())}</b> (${f.k} of ${f.of}). ${esc(f.tip)}</p>` : ''}${db.missed.map(m => missRow(m, 'phmiss')).join('')}<button class="btn pri phwide" data-a="go" data-v="Practice">Practise</button>`; }],
   anki: ['Most forgotten in Anki', () => ankiPanel()],
   none: ['No scores yet', () => `<ul class="phl">${phScores().none.map(a => `<li><button class="phr" data-a="statarea" data-v="${esc(a)}"><span>${esc(a)}</span>${phIc('go', 'phgoes')}</button></li>`).join('')}</ul>`]
 };
@@ -66,9 +66,9 @@ function phStats() {
   const range = ui.sr || '30', cut = range === 'all' ? '' : new Date(Date.now() - (+range - 1) * 864e5).toISOString().slice(0, 10), hr = db.history.filter(x => x.d >= cut), right = hr.filter(x => x.ok).length;
   const { scored, none } = phScores(), top = scored[0], rest = scored.slice(1), all = ui.phStatAll, an = Object.entries(db.ankiStats || {}).filter(e => e[1].lapses).sort((a, b) => b[1].lapses - a[1].lapses)[0], play = db.pages.Practice !== false && db.sections.Questions !== false;
   const other = db.other.length ? phPart('section.card', 'Where should these go?') : '';
-  return `${db.pages.Practice !== false ? PH_UP : ''}${phHead('How it’s going', phBtn('plus', 'Add results', 'phs', 'add'))}${phSay()}
-${db.history.length ? `<p class="pgsub">${hr.length ? `${hr.length} question${hr.length === 1 ? '' : 's'}, ${Math.round(right / hr.length * 100)}% correct.` : 'No questions.'} <button class="tlink" data-a="phs" data-v="range">${PH_RANGE.find(r => r[0] === range)[1]}</button></p>` : top ? '' : '<p class="pgsub">Nothing here yet. Questions you do in Mess count by themselves.</p>'}${other}
-${top ? `<section class="phmain phgo1 mcard" aria-label="Start with"><button class="phtop1" data-a="statarea" data-v="${esc(top[0])}"><span><b>${esc(top[0])}</b><small>${rest.length ? 'Your weakest area, ' : ''}${top[1]}%</small></span></button>${phPlay('qgo2', top[0], 'Practise ' + top[0])}</section>` : `<section class="phmain mcard" aria-label="Start"><div><span><b>${db.history.length ? 'No scores yet' : 'See your weak spots'}</b><small>${db.history.length ? 'An area gets one after 5 questions. Or add results from a question bank' : 'Do a few questions, or add results from a question bank'}</small></span></div>${play ? '<button class="btn pri" data-a="goto" data-v="Practice/Questions">Do some questions</button>' : '<button class="btn pri" data-a="phs" data-v="add">Add results</button>'}</section>`}
+  return `${db.pages.Practice !== false ? PH_UP : ''}${phHead('How it’s going', db.history.length || top ? phBtn('plus', 'Add results', 'phs', 'add') : '')}${phSay()}
+${db.history.length ? `<p class="pgsub">${hr.length ? `${hr.length} question${hr.length === 1 ? '' : 's'}, ${Math.round(right / hr.length * 100)}% correct.` : 'No questions.'} <button class="tlink" data-a="phs" data-v="range">${PH_RANGE.find(r => r[0] === range)[1]}</button></p>` : top ? '' : '<p class="pgsub">Nothing here yet.</p>'}${other}
+${top ? `<section class="phmain phgo1 mcard" aria-label="Start with"><button class="phtop1" data-a="statarea" data-v="${esc(top[0])}"><span><b>${esc(top[0])}</b><small>${rest.length ? 'Your weakest area, ' : ''}${top[1]}%</small></span></button>${phPlay('qgo2', top[0], 'Practise ' + top[0])}</section>` : `<section class="phmain mcard" aria-label="Start"><div><span><b>${db.history.length ? 'No scores yet' : 'See your weak spots'}</b><small>${db.history.length ? 'An area gets one after 5 questions. Or add results from a question bank' : 'Do some questions and your areas fill in, weakest first'}</small></span></div>${play ? '<button class="btn pri" data-a="goto" data-v="Practice/Questions">Do some questions</button>' : ''}<button class="btn${play ? ' phwide' : ' pri'}" data-a="phs" data-v="add">Add results from a question bank</button></section>${db.history.length ? '' : `<div class="phh"><h2>Every area</h2></div>${ghostAreas(6)}`}`}
 ${rest.length ? `<div class="phh"><h2>Next weakest</h2></div><ul class="phl">${(all ? rest : rest.slice(0, 3)).map(([a, v]) => `<li><button class="pharea" data-a="statarea" data-v="${esc(a)}"><span>${esc(a)}</span><i aria-hidden="true"><b style="width:${Math.max(0, Math.min(100, v))}%"></b></i><em>${v}%</em></button></li>`).join('')}</ul>${rest.length > 3 ? `<button class="phmore" data-a="phstatall" aria-expanded="${!!all}">${all ? 'Show less ▴' : `Show ${rest.length - 3} more ▾`}</button>` : ''}` : ''}
 <div class="phrest">${phUl([db.history.length && phRow('bars', 'Questions over time', '', 'chart'), db.missed.length && phRow('miss', 'Recently missed', db.missed.length, 'missed'), Object.keys(db.ankiStats || {}).length && phRow('cards', 'Most forgotten in Anki', an ? an[0] : '', 'anki'), scored.length && none.length && phRow('none', 'No scores yet', none.length + (none.length === 1 ? ' area' : ' areas'), 'none')])}</div>`;
 }
@@ -107,7 +107,7 @@ ${ways.length > 4 ? how : ''}${phUl(ways.map(([k, t, s, n, w]) => { const c = n(
 ${ways.length > 4 ? '' : how}${typeof adTucked === 'function' ? adTucked() : ''}
 <button class="phr wayplus" data-a="phs" data-v="ways">${phIc(off ? 'ways' : 'waysset')}<span>${off ? 'More ways to practise' : 'Ways to practise'}</span><em>${off ? off + ' tucked away' : 'all on'}</em></button>`;
 }
-act.waynext = () => { ui.prHome = false; ui.mode = 'Questions'; act.qgo('All'); window.scrollTo(0, 0); };
+act.waynext = () => { ui.prHome = false; ui.mode = 'Questions'; ui.q.warm = false; act.qgo('All'); window.scrollTo(0, 0); };
 
 // ---------- the pages, each around its usual function
 const PH_SHEETS = { Practice: PH_PRAC, Profile: PH_ME, Games: PH_GAMES, Gaps: PH_STATS, Topics: PH_TOPICS };

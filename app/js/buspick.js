@@ -24,6 +24,15 @@ const PASS = [
 ];
 const busSeat = (i) => { const half = innerHeight < 520 && innerWidth > innerHeight, all = half ? VW * .54 : VW, g = 48; return { x: Math.round(all / 2 + (i - BM.pos) * g), g }; };
 // each rider changes the whole evening: the sky, how fast the bus goes, what the weather is doing
+// no buddy: your chips get the seat (Sofia, 30 Dec 2026: "change the wet coat nobody one")
+let chipbox = null;
+function CHIPBOX() {
+  return chipbox || (chipbox = mk(28, 30, (P) => {
+    [[5, 5, 9, 0], [9, 1, 12, 1], [13, 4, 9, 0], [16, 0, 13, 1], [20, 5, 9, 0], [7, 8, 7, 1], [18, 8, 7, 0]].forEach(([x, y, h, b]) => { P(x, y, 4, h, b ? '#ffe08a' : '#f5c24a'); P(x, y, 4, 1, '#fff3c4'); P(x + 3, y + 1, 1, h - 1, b ? '#e0a63a' : '#c98a2a'); });
+    for (let y = 0; y < 18; y++) { const q = y / 5 | 0, x = 2 + q, w = 24 - q * 2; P(x, 12 + y, w, 1, '#f7f0e1'); for (let k = 0; k < 4; k++) P(x + 1 + Math.round(k * w / 4), 12 + y, 3, 1, '#d8434f'); P(x + w - 1, 12 + y, 1, 1, '#c9bda6'); }
+    P(8, 11, 12, 2, '#a3303f'); P(2, 12, 6, 1, '#ffffff'); P(20, 12, 6, 1, '#ffffff'); P(5, 29, 18, 1, '#8a2a38');
+  }));
+}
 const BM = { w: {}, d: 0, t: 0, pick: 0, pos: 0 }, SPD = { lub: 1, zip: 3.4, nox: .4, vee: 1.3, mito: 2, pip: 4.6, none: .8, '?': .8 };
 const SKY = Object.fromEntries(Object.entries({ lub: ['#3a2464', '#5a2f72', '#8f3f74', '#d8635f', '#ffa060'], zip: ['#14285e', '#1f5a96', '#3fa0c0', '#ffd24a', '#fff2a0'], nox: ['#05061a', '#0b0e30', '#141a4c', '#202864', '#343a80'], vee: ['#2a1050', '#5a1f8a', '#a03aa8', '#ff6ac0', '#ffb0e0'], mito: ['#4a1020', '#8a2a20', '#d8502a', '#ff8a2a', '#ffd060'], pip: ['#0a2a3a', '#0f5a6a', '#1fa0a0', '#7fe0c0', '#e8fff0'], none: ['#262838', '#34384c', '#444a62', '#58647a', '#74808e'], '?': ['#262838', '#34384c', '#444a62', '#58647a', '#74808e'] }).map(([k, r]) => [k, r.map(c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)))]));
 const PCOL = { lub: '255,90,130', zip: '255,200,60', nox: '110,100,255', vee: '200,120,255', mito: '255,140,60', pip: '255,80,90', none: '90,150,170', '?': '120,110,160' };
@@ -55,7 +64,7 @@ function drawBus(sel, beat, since) {
   // four seats
   RIDERS.forEach((k, i) => { const { x, g } = busSeat(i), on = i === sel, sw = Math.min(46, g - 4), top = floorY - 40, b = still ? 0 : Math.pow(1 - beat, 3), up = on ? Math.round(b * 7) + 5 : 0;
     P(x - sw / 2, top - 6, sw, 52, on ? '#c4506e' : '#54407c'); P(x - sw / 2, top - 6, sw, 3, on ? '#f7a3b0' : '#7a62a8'); for (let j = 0; j < 4; j++) for (let q = 0; q < 4; q++) P(x - sw / 2 + 5 + q * 10 + (j % 2) * 4, top + 2 + j * 9, 3, 3, on ? '#ffd076' : '#6d5698'); P(x - sw / 2 - 1, top + 30, sw + 2, 16, on ? '#a93e5e' : '#42315f'); P(x - sw / 2 - 1, top + 30, sw + 2, 2, on ? '#f093a2' : '#6d5698');
-    if (k === 'none') { P(x - 11, top + 6 , 22, 25, '#d9b23a'); P(x - 11, top + 6, 22, 2, '#ffe08a'); P(x - 14, top + 10, 5, 17, '#b98f24'); P(x + 9, top + 10, 5, 17, '#b98f24'); P(x - 1, top + 8, 1, 22, '#8a6a18'); P(x - 5, top + 3, 10, 4, '#8a6a18'); if (!still) P(x - 8, top + 31 + (d / 40 % 14), 1, 2, '#8fd0ee'); }
+    if (k === 'none') X.drawImage(CHIPBOX(), x - 14, top + 1);
     else if (k === '?') { P(x - 12, top + 2, 24, 30, '#3a2f5c'); P(x - 9, top - 2, 18, 5, '#3a2f5c'); P(x - 15, top + 8, 3, 18, '#3a2f5c'); P(x + 12, top + 8, 3, 18, '#3a2f5c'); P(x - 2, top + 8, 5, 2, '#8f84b8'); P(x + 2, top + 10, 2, 4, '#8f84b8'); P(x - 1, top + 14, 3, 2, '#8f84b8'); P(x - 1, top + 18, 3, 3, '#8f84b8'); }
     else { if (on) return; const im = PIMG[k], sq = 0; X.globalAlpha = on ? 1 : .62; X.drawImage(im, Math.round(x - 21 - sq / 2), Math.round(top + 34 - 47 - up + sq), 42 + sq, 47 - sq); X.globalAlpha = 1; }
   });
@@ -68,7 +77,7 @@ function drawBus(sel, beat, since) {
     X.fillStyle = `rgba(20,12,40,${.86 * Math.min(1, pk / 520)})`; X.fillRect(0, 0, VW, VH);
     if (t > 0) { X.save(); X.translate(cx, cy); X.rotate(now / 2600); X.fillStyle = `rgba(${col},.2)`; for (let i = 0; i < 12; i++) { X.rotate(Math.PI / 6); X.beginPath(); X.moveTo(0, 0); X.lineTo(-22, -VH); X.lineTo(22, -VH); X.fill(); } X.restore(); X.globalCompositeOperation = 'lighter'; X.globalAlpha = .7; X.drawImage(glow(70, col), cx - 105, cy - 105, 210, 210); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over';
       const P2 = (a, b, w, h, c) => { X.fillStyle = c; X.fillRect(Math.round(a), Math.round(b), Math.round(w), Math.round(h)); }, bb = Math.pow(1 - beat, 2), up = Math.round(bb * 8);
-      if (k !== 'none') { const w = Math.round(42 * pop), h = Math.round(47 * pop); X.drawImage(PIMG[k], cx - (w >> 1), cy - (h >> 1) - up + 8, w, h); }
+      if (k === 'none') { const w = Math.round(56 * pop), h = Math.round(60 * pop); X.drawImage(CHIPBOX(), cx - (w >> 1), cy - (h >> 1) - up - 4, w, h); } else { const w = Math.round(42 * pop), h = Math.round(47 * pop); X.drawImage(PIMG[k], cx - (w >> 1), cy - (h >> 1) - up + 8, w, h); }
       const name = k === 'none' ? 'ON YOUR OWN' : RIDER[k].n.toUpperCase(), sc = k === 'none' ? 3 : name.length > 3 ? 5 : 6, sub = k === 'none' ? 'FOR NOW' : 'IS WITH YOU', ny = cy + 92, drop = Math.round((1 - Math.min(1, Math.max(0, (t - 180) / 200))) * 30);
       if (t > 180) { words(P2, name, cx - (wide(name) * sc >> 1) + 2, ny + 2 - drop, '#140c28', sc); words(P2, name, cx - (wide(name) * sc >> 1), ny - drop, `rgb(${col})`, sc); }
       if (t > 520) words(P2, sub, cx - (wide(sub) * 2 >> 1), ny + 5 * sc + 14, '#fff6dc', 2); }
@@ -81,7 +90,7 @@ const RIDER = {
   vee: { n: 'Vee', c: '#e7dcff', q: "I saved you the seat everyone avoids. More legroom.", p: 'More goes on around you.' },
   mito: { n: 'Mito', c: '#ffd2b0', q: "Forty laps of this bus so far. The driver's counting.", p: 'Longer clock on timed calls.' },
   pip: { n: 'Rollo', c: '#ff8a8a', q: "I asked him to take the hill faster. He's thinking about it.", p: 'Hints go straight to the arrow.' },
-  none: { n: 'Nobody', c: '#bfe0e4', q: 'The seat next to you has a wet coat on it. It isn\'t yours.', p: 'Just you. No witnesses.' }
+  none: { n: 'Just you', c: '#ffd76a', q: 'You and a box of chips. They won\'t ask how revision\'s going.', p: 'Just you. No witnesses.' }
 };
 // ---------- music, made here out of oscillators. One clock, a few parts; the place and the pet choose which parts play.
 const N2F = (n) => 440 * Math.pow(2, (n - 69) / 12);
@@ -145,4 +154,6 @@ window.busPick = function (o) {
   addEventListener('resize', size); size(); sit(0); S.pump = setInterval(pump, 45); S.raf = requestAnimationFrame(loop); el.querySelector('.bpoff').focus({ preventScroll: true });
 };
 window.busPickOpen = () => !!S;
+// the night itself, for the roof run hidden on the front page (roofrun.js)
+window.busKit = { mk, words, wide, glow, motes, CITY, PASS, SKY, PCOL, MU, song, sound, blip, pump, hiss: (len, v, hp) => { if (MU.on && MU.AC) hiss(MU.AC.currentTime, len, v, hp); } };
 })();

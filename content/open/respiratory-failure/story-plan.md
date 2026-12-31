@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Links students may not expect:** Guillain-Barré syndrome (35) and obesity hypoventilation syndrome (36 to 38).
 
 **Statements not used:** 3 and 11 (held by hand); 4 to 10, 12, 14, 19 and 23 (held by the figures check); 24, 32, 33, 34 and 39 (a checker disputed them); 18 and 20 (too deep for this story).
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "What does oxygen treat?" is now "How can oxygen raise carbon dioxide?". The answers to the old questions wait behind the "UK practice not checked yet" tap.

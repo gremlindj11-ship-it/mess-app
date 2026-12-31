@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 53. **Agreed by two: 44.**
-- Checklist items: 52. **With an agreed statement: 27.** Partly: 13. Written but not agreed: 6. Nothing found in the sources: 6.
+- Statements written: 57. Checked by at least one checker: 53. **Agreed by two: 44.**
+- Checklist items: 52. **With an agreed statement: 27.** Partly: 13. Written but not agreed: 7. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,13 +12,14 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6591438 | 1 | 1 |
 | pmc10649630 | 4 | 4 |
 | pmc10856115 | 11 | 9 |
-| pmc6780340 | 5 | 2 |
+| pmc6780340 | 6 | 2 |
 | pmc6787133 | 2 | 1 |
 | pmc8504309 | 4 | 3 |
 | pmc10453715 | 1 | 1 |
 | pmc10770773 | 1 | 0 |
 | pmc11376567 | 1 | 0 |
 | pmc13701895 | 1 | 1 |
+| pmc6518237 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -59,7 +60,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 35 | Often missed | Normal tests between episodes | partly | 26 |
 | 36 | Often missed | Asthma without typical wheeze | agreed | 28 |
 | 37 | Why | Why obstruction varies | agreed | 3, 30 |
-| 38 | Why | Why inflammation makes airways responsive | nothing found |  |
+| 38 | Why | Why inflammation makes airways responsive | written, not agreed | 57, 58 |
 | 39 | Elsewhere in the world | Variation in prevalence across countries | agreed | 25 |
 | 40 | Elsewhere in the world | Burden in low-income and middle-income countries | agreed | 25 |
 | 41 | Emergencies and referral | Ipratropium, magnesium and ventilation in a severe attack | agreed | 32, 33, 34, 38, 39 |

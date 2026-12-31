@@ -2121,7 +2121,7 @@ const ITEMS = {
     "id": "as-conduction-mechanism",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Open surgery or a catheter?",
+    "story_step": "Replacing the valve",
     "stem": "A patient develops a conduction abnormality after transcatheter aortic valve replacement for aortic stenosis.",
     "task": "Which mechanism can account for this complication?",
     "options": [
@@ -2158,7 +2158,7 @@ const ITEMS = {
     "id": "as-sba-statin",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Will a statin slow it down?",
+    "story_step": "Check-ups and medicines",
     "stem": "A 68-year-old woman has moderate calcific aortic stenosis and a raised LDL cholesterol. She has read that statins lower cholesterol and asks whether a statin will slow the narrowing of her valve.",
     "task": "What is the most accurate answer?",
     "options": [
@@ -2261,7 +2261,7 @@ const ITEMS = {
     "id": "as-sba-rheumatic",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Open surgery or a catheter?",
+    "story_step": "Replacing the valve",
     "stem": "A 38-year-old woman who grew up in a region where rheumatic fever is common has increasing breathlessness on exertion. Echocardiography shows severe aortic stenosis with commissural fusion and a triangular systolic orifice. She has little valve calcification and no other medical problems.",
     "task": "What is the most appropriate definitive treatment?",
     "options": [
@@ -2455,7 +2455,7 @@ const ITEMS = {
     "rows": [
      54
     ],
-    "story_step": "Will a statin slow it down?"
+    "story_step": "Check-ups and medicines"
    },
    {
     "id": "as-late-effective-treatment",
@@ -2465,7 +2465,7 @@ const ITEMS = {
     "rows": [
      53
     ],
-    "story_step": "Open surgery or a catheter?",
+    "story_step": "Replacing the valve",
     "uk": 0
    },
    {
@@ -2476,7 +2476,7 @@ const ITEMS = {
     "rows": [
      57
     ],
-    "story_step": "Open surgery or a catheter?",
+    "story_step": "Replacing the valve",
     "uk": 0
    },
    {
@@ -2487,7 +2487,7 @@ const ITEMS = {
     "rows": [
      66
     ],
-    "story_step": "Open surgery or a catheter?",
+    "story_step": "Replacing the valve",
     "uk": 0
    },
    {
@@ -2807,7 +2807,7 @@ const ITEMS = {
     "id": "asthma-sba-lactate",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What do you give, and when to ventilate?",
+    "story_step": "Treating a severe attack",
     "stem": "A 28-year-old woman with acute severe asthma has had repeated high-dose nebulised salbutamol. Her wheeze and work of breathing are improving. She has warm hands, blood pressure 124/76 mmHg and a normal urine output. She has no fever. Blood gas: pH 7.36, PaCO2 normal, lactate 4.6 mmol/L (raised).",
     "task": "What is the most likely cause of the raised lactate?",
     "options": [
@@ -5026,7 +5026,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "When does the gallbladder come out?"
+    "story_step": "Treatment and surgery"
    },
    {
     "id": "chole-where",
@@ -5036,7 +5036,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "When does the gallbladder come out?"
+    "story_step": "Treatment and surgery"
    }
   ]
  },
@@ -5542,7 +5542,7 @@ const ITEMS = {
     "id": "copd-infection-flare",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "A bad flare: mask or ventilator?",
+    "story_step": "What happens in a bad flare?",
     "stem": "A man with COPD develops a chest infection. During the infection his breathing symptoms become worse than usual.",
     "task": "How does this change fit COPD?",
     "options": [
@@ -5684,7 +5684,7 @@ const ITEMS = {
     "rows": [
      11
     ],
-    "story_step": "A bad flare: mask or ventilator?"
+    "story_step": "What happens in a bad flare?"
    },
    {
     "id": "copd-childhood-risk",
@@ -5734,7 +5734,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Which inhaler, and who gets a steroid?"
+    "story_step": "Inhalers for COPD"
    },
    {
     "id": "copd-rescue-pack",
@@ -5744,7 +5744,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Which inhaler, and who gets a steroid?"
+    "story_step": "Inhalers for COPD"
    }
   ]
  },
@@ -6051,7 +6051,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-08",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Can a blood test settle it?",
+    "story_step": "Does a raised D-dimer prove a clot?",
     "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
     "task": "Which length of vein is compressed in this protocol?",
     "options": [
@@ -6085,7 +6085,7 @@ const ITEMS = {
     "id": "deep-vein-thrombosis-09",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Does it matter where the clot is?",
+    "story_step": "Treating the clot",
     "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
     "task": "Which isolated site is associated with greater risk?",
     "options": [
@@ -6279,7 +6279,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Can a blood test settle it?"
+    "story_step": "Does a raised D-dimer prove a clot?"
    },
    {
     "id": "deep-vein-thrombosis-18",
@@ -6289,7 +6289,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Can a blood test settle it?"
+    "story_step": "Does a raised D-dimer prove a clot?"
    },
    {
     "id": "deep-vein-thrombosis-19",
@@ -6299,7 +6299,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Can a blood test settle it?"
+    "story_step": "Does a raised D-dimer prove a clot?"
    },
    {
     "id": "deep-vein-thrombosis-21",
@@ -6309,7 +6309,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "Does it matter where the clot is?"
+    "story_step": "Treating the clot"
    },
    {
     "id": "deep-vein-thrombosis-22",
@@ -6319,7 +6319,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "Does it matter where the clot is?"
+    "story_step": "Treating the clot"
    },
    {
     "id": "deep-vein-thrombosis-23",
@@ -8176,7 +8176,7 @@ const ITEMS = {
     "id": "piles-999",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Never had piles before: now what?",
+    "story_step": "Telling piles from something else",
     "stem": "A man with known piles is passing a lot of blood with large clots, and the bleeding will not stop.",
     "task": "What should he do?",
     "options": [
@@ -8211,7 +8211,7 @@ const ITEMS = {
     "id": "piles-ibuprofen",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "What suits which grade?",
+    "story_step": "The grades, and treatment",
     "stem": "A woman with bleeding piles asks which painkiller to avoid.",
     "task": "Which advice fits best?",
     "options": [
@@ -8245,7 +8245,7 @@ const ITEMS = {
     "id": "piles-urgent",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Never had piles before: now what?",
+    "story_step": "Telling piles from something else",
     "stem": "A man with piles has painless bleeding from his bottom. He has no fever and the bleeding has stopped.",
     "task": "What is the most fitting next step?",
     "options": [
@@ -8306,7 +8306,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What suits which grade?"
+    "story_step": "The grades, and treatment"
    }
   ]
  },
@@ -14090,7 +14090,7 @@ const ITEMS = {
     "id": "pe-ct-right-ventricular-dysfunction",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How dangerous is this one?",
+    "story_step": "Is the right heart struggling?",
     "stem": "A patient with pulmonary embolism has a CT pulmonary angiogram.",
     "task": "Which finding would indicate right ventricular dysfunction?",
     "options": [
@@ -14125,7 +14125,7 @@ const ITEMS = {
     "id": "pe-outpatient-selection",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How dangerous is this one?",
+    "story_step": "Is the right heart struggling?",
     "stem": "A patient with pulmonary embolism is classed as low risk using the simplified pulmonary embolism severity index. The team considers outpatient treatment.",
     "task": "Which additional finding supports this plan?",
     "options": [
@@ -14305,7 +14305,7 @@ const ITEMS = {
     "rows": [
      35
     ],
-    "story_step": "How dangerous is this one?"
+    "story_step": "Is the right heart struggling?"
    },
    {
     "id": "pe-natriuretic-peptides",
@@ -14315,7 +14315,7 @@ const ITEMS = {
     "rows": [
      39
     ],
-    "story_step": "How dangerous is this one?"
+    "story_step": "Is the right heart struggling?"
    },
    {
     "id": "pe-troponin-risk",
@@ -14325,7 +14325,7 @@ const ITEMS = {
     "rows": [
      38
     ],
-    "story_step": "How dangerous is this one?"
+    "story_step": "Is the right heart struggling?"
    },
    {
     "id": "pe-high-risk-reperfusion",
@@ -14335,7 +14335,7 @@ const ITEMS = {
     "rows": [
      42
     ],
-    "story_step": "Who needs the clot cleared fast?",
+    "story_step": "Treating the clot",
     "uk": 0
    },
    {
@@ -14346,7 +14346,7 @@ const ITEMS = {
     "rows": [
      50
     ],
-    "story_step": "Who needs the clot cleared fast?"
+    "story_step": "Treating the clot"
    },
    {
     "id": "pe-outpatient",
@@ -14356,7 +14356,7 @@ const ITEMS = {
     "rows": [
      55
     ],
-    "story_step": "Who needs the clot cleared fast?",
+    "story_step": "Treating the clot",
     "uk": 0
    },
    {
@@ -14378,7 +14378,7 @@ const ITEMS = {
     "id": "respiratory-failure-05",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What does oxygen treat?",
+    "story_step": "How can oxygen raise carbon dioxide?",
     "stem": "A breathless patient is assessed and has no hypoxaemia.",
     "task": "What effect does supplemental oxygen have on the breathlessness?",
     "options": [
@@ -14553,7 +14553,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?",
+    "story_step": "How can oxygen raise carbon dioxide?",
     "uk": 0
    },
    {
@@ -14564,7 +14564,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What does oxygen treat?",
+    "story_step": "How can oxygen raise carbon dioxide?",
     "uk": 0
    },
    {
@@ -15394,7 +15394,7 @@ const ITEMS = {
     "id": "sepsis-sba-second-pressor",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Which fluid, and what if it is not enough?",
+    "story_step": "Supporting the blood pressure",
     "stem": "A 58-year-old man is in intensive care with septic shock from a perforated bowel, which has been repaired. He has had enough fluid. Despite an increasing noradrenaline (norepinephrine) infusion, his mean arterial pressure is still too low. His pulse is 124/min.",
     "task": "What is the most appropriate addition to his treatment?",
     "options": [
@@ -15974,7 +15974,7 @@ const ITEMS = {
     "id": "stroke-clot-versus-burst",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Clot or bleed: why does it matter?",
+    "story_step": "Tests for a clot or a bleed",
     "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
     "task": "Which interpretation describes the two strokes?",
     "options": [
@@ -16116,7 +16116,7 @@ const ITEMS = {
     "id": "stroke-ecg-purpose",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Clot or bleed: why does it matter?",
+    "story_step": "Tests for a clot or a bleed",
     "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
     "task": "Which test is arranged for that purpose?",
     "options": [
@@ -16274,7 +16274,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Clot or bleed: why does it matter?"
+    "story_step": "Tests for a clot or a bleed"
    },
    {
     "id": "stroke-haemorrhagic-mechanism",
@@ -16284,7 +16284,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Clot or bleed: why does it matter?"
+    "story_step": "Tests for a clot or a bleed"
    },
    {
     "id": "stroke-time-is-brain",
@@ -16354,7 +16354,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Clot or bleed: why does it matter?"
+    "story_step": "Tests for a clot or a bleed"
    },
    {
     "id": "stroke-heart-ecg",
@@ -16364,7 +16364,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Clot or bleed: why does it matter?"
+    "story_step": "Tests for a clot or a bleed"
    },
    {
     "id": "stroke-brain-scans",
@@ -16374,7 +16374,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Clot or bleed: why does it matter?"
+    "story_step": "Tests for a clot or a bleed"
    },
    {
     "id": "stroke-recurrence-after-tia",

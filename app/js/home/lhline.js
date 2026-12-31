@@ -58,7 +58,7 @@ function lhGo(text, o = {}) {
   if (/\b(?:flash ?)?cards?\b|\banki\b/.test(l)) return to('goto', 'Practice/Flashcards', 'cards', 'Go over your cards', n ? Math.max(5, Math.round(n / 2)) : 6, 'Cards');
   if (/\bosces?\b|\bstations?\b|history[- ]taking/.test(l)) return to('goto', 'Practice/OSCE', 'osce', 'Pick a station', 10, 'Station');
   if (/\b(?:questions?|qs|mcqs?|sbas?|quiz)\b/.test(l) || /^(?:practi[sc]e|revise)\b/.test(l)) return tp && (!o.asks || o.asks(tp)) ? to('fixqs', tp, 'help', `Start ${tp} questions`, Math.max(5, Math.round((n || 10) * 1.2)), 'Questions') : to('goto', 'Practice/Questions', 'help', 'Open the questions', Math.max(5, Math.round((n || 10) * 1.2)), 'Questions');
-  if (/\b(?:sums?|prescrib\w*|psa|drug charts?|calculations?)\b/.test(l)) return to('goto', 'Practice/Prescribing', 'pill', 'Open prescribing', 10, 'Questions');
+  if (/\b(?:sums?|prescrib\w*|psa|drug charts?|calculations?)\b/.test(l)) return to('goto', 'Practice/Pharmacy', 'pill', 'Open Golden Hour', 10, 'Questions');
   if (/\bcalculators?\b/.test(l)) return to('goto', 'Tools/Calculators', 'calc', 'Open the calculators', 3, 'To-dos');
   if (/\b(?:cases?|write[- ]?ups?|log|logbook|clerk\w*|reflect\w*|portfolio|ward rounds?|clinics?|theatre|placement|bedside)\b/.test(l)) {
     const wr = /\bcases?\b|write|clerk|reflect|portfolio/.test(l), c = wr ? lhCase(l, tp, o) : null;

@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 3, 5, 12, 14, 19, 20, 25, 35, 44, 48. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What narrows the airway?; 2. How do you prove it?; 3. Which inhaler?; 4. Quiet chest, normal gas: better?; 5. What do you give, and when to ventilate?; 6. What does trapped air do?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "What do you give, and when to ventilate?" is now "Treating a severe attack". The answers to the old questions wait behind the "UK practice not checked yet" tap.

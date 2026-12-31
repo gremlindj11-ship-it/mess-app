@@ -36,6 +36,7 @@ export function build(dir) {
     for (const n of nums(text)) if (!known.has(n)) E(`${where}: the number ${n} is not in its rows`);
     items.push({ kind, summary: text, claims: rows.map(r => claims[r - 2]).filter(Boolean).map(c => ({ claim: sentence(c), guideline_quote: c.source_quote })) }); };
   const q = (rows) => rows.map(quote).join(' … ');
+  if (cd.hold) E(`held: ${cd.hold}`); // off the site until the "hold" line is taken out of card.json
   const out = { id: cd.id, status: 'checked', title: cd.title, missedInRealLife: !!cd.missedInRealLife, source: cd.source };
   if (!cd.source || !cd.source.cite || !cd.source.licence || !cd.source.via) E('"source" needs cite, licence and via (the credit the report and GTAgentClinic ask for)');
   const p = cd.patient || {}; if (!p.name || !p.initials || !p.age || !p.intro || !p.clock) E('"patient" needs name (made up), initials, age, intro and clock');

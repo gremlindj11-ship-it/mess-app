@@ -33,7 +33,7 @@ button.yorow{cursor:pointer}
 .yonote{padding:12px 14px 4px;margin:0 0 8px;border-radius:var(--r-ctl);background:var(--surface);font-size:16px;line-height:1.5}
 .yonote p{margin:0 0 6px;overflow-wrap:anywhere;white-space:pre-wrap}
 .yonote .yogap{height:8px;margin:0}
-.yonote>div:first-child{cursor:text}.yonote h3{margin:0 0 6px;font:600 18px/1.3 Outfit,sans-serif;overflow-wrap:anywhere}.yonote h4{margin:10px 0 4px;font:600 16px/1.3 Outfit,sans-serif}.yonote :is(ul,ol){margin:0 0 6px;padding-left:1.4em}.yonote li p{margin:0}.yonote .yotl{list-style:none;padding:0}.yotl li{display:flex;gap:8px}.yonote mark{background:var(--soft);color:inherit;border-radius:3px;padding:0 1px}.yotab{overflow-x:auto;scrollbar-width:thin;margin:0 0 8px}.yotab table{border-collapse:collapse;min-width:100%}.yotab :is(td,th){border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:15px;font-weight:400}.yotab th{font-weight:600;background:var(--bg)}
+.yonote>div:first-child{cursor:text}.yonote h3{margin:0 0 6px;font:600 18px/1.3 Outfit,sans-serif;overflow-wrap:anywhere}.yonote h4{margin:10px 0 4px;font:600 16px/1.3 Outfit,sans-serif}.yonote :is(ul,ol){margin:0 0 6px;padding-left:1.4em}.yonote li p{margin:0}.yonote .yotl{list-style:none;padding:0}.yotl li{display:flex;gap:8px}.yonote mark{background:var(--soft);color:inherit;border-radius:3px;padding:0 1px}.yotab{overflow-x:auto;margin:0 0 8px}.yotab table{border-collapse:collapse;min-width:100%}.yotab :is(td,th){border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:15px;font-weight:400}.yotab th{font-weight:600;background:var(--bg)}
 .yonote .yoac{display:flex;gap:10px;align-items:baseline;margin:0 0 2px}.yoac b{flex:none;width:1.1em;font-size:21px;font-weight:700;line-height:1.35}.yoac span{min-width:0}
 .yonote footer{display:flex;align-items:center;font-size:14px;color:var(--muted)}.yonote footer span{flex:1;min-width:0;overflow-wrap:anywhere}.yonote footer .ib{width:44px;height:44px;display:grid;place-items:center;color:inherit}
 .yowrite{display:grid;gap:8px;margin:4px 0 12px}.yowrite .f{width:100%;font-size:16px;background:var(--surface)}.yowrite textarea{line-height:1.5;field-sizing:content;min-height:150px;max-height:none}.yowrite .row{gap:8px}
@@ -58,7 +58,7 @@ button.yorow{cursor:pointer}
 .yomark svg{width:18px;height:18px}
 /* a column beside the story */
 .lsy .lptwo{grid-template-columns:minmax(212px,23%) minmax(0,1fr) minmax(280px,27%)}
-.lsyo{min-height:0;overflow:auto;scrollbar-width:thin;background:var(--yo);padding-bottom:16px}
+.lsyo{min-height:0;overflow:auto;background:var(--yo);padding-bottom:16px}
 .lsyo .yotile{font-size:12px}
 .lsyo .yours{margin:0;border-radius:0;padding:14px}
 .lsyo .lsyon{margin:0 18px;padding-top:4px}
@@ -70,3 +70,5 @@ button.yorow{cursor:pointer}
 @media (max-width:480px){.yoadd>button{flex-direction:column;gap:4px;padding:9px 4px}}
 
 .phsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* a drawing from a note, on a topic or a flashcard */
+mess-sk{display:block}.skcv{display:none}mess-sk svg{display:block;width:100%;height:auto;max-height:70vh}#app mess-sk svg{background:#fff;border-radius:var(--r-ctl)}.skno{margin:0;padding:16px;color:#5b5563;text-align:center;background:#fff}

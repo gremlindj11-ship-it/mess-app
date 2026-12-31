@@ -16,7 +16,7 @@ Revising for medical finals shouldn't depend on what you can afford. Mess is bui
 - **Placement:** write up your cases, which link to topics automatically.
 - **Today:** your day, your tasks and what to do next.
 - **Lectures:** drop in slides, PDFs or Word files, and Mess sorts them into topics, notes, flashcards and questions.
-- **Your way of reading:** bold key words, short lines, text size, highlighters and colours.
+- **Your way of reading:** bigger text, wider spacing and easier letters, and Mess read aloud.
 - **Anki:** download your cards for Anki, bring in your own export, or add your Anki deck file to see which topics you keep forgetting.
 - **Any AI you already have, or none:** use ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok, Mistral, DeepSeek or Meta AI on whatever plan you've got. Mess writes the prompt, and you paste the answer back. Or connect a key, including free ones, or an AI on your own computer. Topic chat can restrict answers to the source-backed notes Mess has for that topic and show the evidence used. Everything else works with no AI at all.
 
@@ -40,14 +40,14 @@ The app is plain JavaScript in `app/js/`, one file per page plus the shared part
 
 - Pages: `today.js`, `practice.js`, `stats.js`, `topics.js`, `placement.js`, `profile.js`, `intro.js`, `tools.js`
 - The core: `links.js` (what links to what), `safety.js` (escaping, cleaning, checks), `intake.js` (the one way in: file checks, zip and PDF safety, patient details out, undo), `flow.js` (moving around, the ? panel), `store.js` (saving and loading), `grounding.js` (source-aware topic answers)
-- Engines: `ai.js`, `import.js`, `packs.js`, `diagrams.js`, `apps.js`
+- Engines: `ai.js`, `import.js`, `packs.js`, `apps.js`
 - `boot.js` runs last and starts everything.
 
 Every button names an action (`data-a="..."`), and each file adds its own actions with `Object.assign(act, {...})`.
 
 ## Tests
 
-Run `npm install` once, then `npm test`. This runs every check: no errors on any page, phone layout, importing cards, questions and stations, diagrams (including a harmful SVG), lecture recordings, Why was I wrong?, the ? without AI, damaged backups and the way in (fake files, zip bombs, patient details, undo). Playwright also needs Chromium once: `npx playwright install chromium`. Run the tests before and after any change. In the public copy the browser tests are left out, because they need test files that stay private; `npm test` runs the rest.
+Run `npm install` once, then `npm test`. This runs every check: no errors on any page, phone layout, importing cards, questions and stations, old drawings and notes moving into Your notes (including a harmful SVG), lecture recordings, Why was I wrong?, the ? without AI, damaged backups and the way in (fake files, zip bombs, patient details, undo). Playwright also needs Chromium once: `npx playwright install chromium`. Run the tests before and after any change. In the public copy the browser tests are left out, because they need test files that stay private; `npm test` runs the rest.
 
 ## Your data
 
@@ -77,7 +77,6 @@ No server, no accounts, and a strict content security policy. See [SECURITY.md](
 
 Mess is built on other people's generous work.
 
-- [Rough.js](https://github.com/rough-stuff/rough) (MIT): hand-drawn graphics
 - [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (MIT): flashcard scheduling
 - [PDF.js](https://github.com/mozilla/pdf.js) (Apache-2.0): reading PDFs
 - [Mermaid](https://github.com/mermaid-js/mermaid) (MIT): diagrams

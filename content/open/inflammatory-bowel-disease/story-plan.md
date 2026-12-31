@@ -13,3 +13,5 @@ Written by Claude on 11 Dec 2026, write-first batch 1. Claude wrote the story, s
 9. **Which teaching moves, and why?** Tell apart in step 2 because "which one?" is the common exam question (3, 8, 10, 14). Illness script in step 3 for flares and urgent signs (4, 11, 12).
 
 **Statements not used:** none.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Acute severe colitis: what changes?" is now "Acute severe colitis in hospital". The answers to the old questions wait behind the "UK practice not checked yet" tap.

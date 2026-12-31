@@ -58,7 +58,7 @@ function practicePage(p) {
   const source = safe ? `<p class="s m" style="margin:0 0 2px">Official source</p><p style="margin:0"><a class="rlink" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src || p.url)} ↗</a></p>` : `<p class="s m" style="margin:0">No source is pinned for this one yet.</p>`;
   const row = typeof draftRow === 'function' ? draftRow(n) : '', drafted = !!row; // the same row, tap and warning as on a condition's page (drafts.js)
   const head = `<section class="tpage ppage"><button class="tlink s" data-a="practiceback">← ${esc(BEYOND)}</button><h1 style="margin:8px 0 2px;font-size:clamp(28px,4vw,44px)">${esc(n)}</h1><div class="s m" style="margin-bottom:12px">${esc(BEYOND)} · ${esc(p.area)}${p.al.length ? ' · also ' + esc(p.al.slice(0, 3).join(', ')) : ''}${ncTag(n)}</div>${where}`;
-  const with_ = p.rel.length ? `<h3 class="pgh">Comes up with ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : '';
+  const with_ = p.rel.length ? `<h3 class="pgh" aria-level="2">Comes up with ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : '';
   // Once Mess's story for it is live it reads as a condition's does, steps and questions included; the official source stays, under it.
   if (topicReady(n) && storyGet(n)) return `${head}<div class="tgrid sgrid">${storySide(n)}<div style="min-width:0">${storyHTML({ name: n, kind: 'p', al: p.al, rel: p.rel })}<aside class="tside tafter"><div>${source}</div><div>${with_}</div></aside></div></div></section>`;
   return `${head}${row}

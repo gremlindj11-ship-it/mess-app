@@ -1,5 +1,5 @@
 // Mess · today.js · Today: the day, plan, side cards and Start here.
-// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
+// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 
 function parseDay(input) { let mins = 0, text = input; const dur = input.match(/\b(?:for\s+)?(?:(\d+(?:\.\d+)?)\s*(?:h|hr|hrs|hour|hours)\b(?:\s*(?:and\s*)?(\d+)\s*(?:m|min|mins|minutes)\b)?|(\d+)\s*(?:m|min|mins|minutes)\b|(half an hour)|(an hour))/i); if (dur) { mins = dur[1] ? Math.round(+dur[1] * 60) + +(dur[2] || 0) : dur[3] ? +dur[3] : dur[4] ? 30 : 60; text = input.replace(dur[0], ' '); } const m = text.match(/(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?(?:\s*(?:-|–|to|until)\s*(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?)?/i); if (!m) return null; const hr = (h, ap, fb) => { h = +h; const a = (ap || fb || '').toLowerCase(); if (a === 'pm' && h < 12) h += 12; if (a === 'am' && h === 12) h = 0; if (!a && h < 7) h += 12; return h; }; const sh = hr(m[1], m[3], m[6]), start = sh * 60 + +(m[2] || 0); let end = m[4] ? hr(m[4], m[6], m[3]) * 60 + +(m[5] || 0) : start + (mins || 60); if (end <= start) end = start + 60; const label = text.replace(m[0], ' ').replace(/\b(at|from)\b/gi, ' ').replace(/\s+/g, ' ').trim(); return label && sh < 24 ? { start, end, label } : null; }
@@ -45,7 +45,6 @@ function settleTasks() {
   document.querySelectorAll('.task[data-id]').forEach(n => { const d = before[n.dataset.id] - n.getBoundingClientRect().top; if (d) n.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,.8,.2,1)' }); });
 }
 // Hand-drawn boxes and doodles, via Rough.js (MIT). Seeded so they don't wobble on each render.
-const skSeed = (k) => [...k].reduce((a, c) => a * 31 + c.charCodeAt(0) | 0, 7) % 9000 + 11;
 function drawSketches() {}
 // Browsers can clear saved data (Safari after about a week away), so once there's real work in Mess,
 // a quiet monthly reminder to download a copy. Later hides it for two weeks.
@@ -66,14 +65,14 @@ const iosDevice = () => /iPad/.test(navigator.userAgent) || navigator.platform =
 // The story a new student starts on, so the first tap is something to read and not a list of 400. The first one here that is live, complete
 // (topicDone) first, short steps, and it has its own questions. Not Acute coronary syndrome or Epilepsy until their treatment is in
 // (28 Dec 2026). Null once they have done anything.
-const FIRST_STORIES = ['Giant cell arteritis', 'Sepsis', 'Cholecystitis'];
+const FIRST_STORIES = ['Giant cell arteritis', 'Sepsis', 'Cholecystitis'], firstList = () => tpWant() ? ['Asthma', ...FIRST_STORIES] : FIRST_STORIES;
 const newHere = () => !(db.history || []).length && !(db.cards || []).length && !Object.keys(db.storyAt || {}).length;
 const firstSay = (f, then) => f.steps ? `${f.steps} short steps${then || ''}` : 'Your notes, lectures and cards go on it';
 const firstOr = (f) => f.n === db.firstPick ? 'Or pick another' : 'Or pick your own'; // they picked this one on the first opening's board
 const firstAs = (f) => f.steps ? 'Your first story' : 'Your first topic';
 // What the student pinned on the first opening's notice board comes first (db.firstPick, opening.js), whether or not Mess has written it.
 function firstStory() { const own = typeof db.firstPick === 'string' && TOPICS.has(db.firstPick) && newHere() && !(db.resume && db.resume.n) ? db.firstPick : ''; if (own) return { n: own, steps: topicReady(own) ? storySteps(storyGet(own)).length : 0 };
-  const can = newHere() && !(db.resume && db.resume.n) ? FIRST_STORIES.filter(x => TOPICS.has(x) && topicReady(x) && itemsOf(x).qs.length) : [], n = can.find(topicDone) || can[0]; // its own questions: some are held back (uk.js)
+  const can = newHere() && !(db.resume && db.resume.n) ? firstList().filter(x => TOPICS.has(x) && topicReady(x) && itemsOf(x).qs.length) : [], n = can.find(topicDone) || can[0]; // its own questions: some are held back (uk.js)
   return n ? { n, steps: storySteps(storyGet(n)).length } : null; }
 function carryList() {
   const out = [], q = ui.q || {};
@@ -81,7 +80,7 @@ function carryList() {
   { const e = typeof examLive === 'function' && examLive(); if (e) out.push({ a: 'examback', v: '', t: 'Your exam', sub: `${Object.keys(e.pick || {}).length} of ${e.ids.length} answered, clock stopped`, frac: Object.keys(e.pick || {}).length / e.ids.length }); }
   if (ui.o && ui.o.stage === 'live' && ui.o.st) out.push({ a: 'sessgo', v: 'OSCE', t: 'OSCE station', sub: 'Under way', frac: -1 });
   const r = db.resume, t = r && r.n && TOPICS.has(r.n) ? r.n : '', st = t && typeof storyGet === 'function' ? storyGet(t) : null;
-  const steps = st && (typeof storyOn !== 'function' || storyOn(t)) ? storySteps(st).length : 0, at = Math.min((r && r.step || 0) + 1, steps);
+  const steps = st ? storySteps(st).length : 0, at = Math.min((r && r.step || 0) + 1, steps);
   if (t) out.push({ a: 'pickup', v: '', t, sub: steps ? `Story, step ${at} of ${steps}` : '', frac: steps ? (at - 1) / steps : -1 });
   const back = missedBack().length; if (back) out.push({ a: 'missedback', v: '', t: `${back} ${back === 1 ? 'question' : 'questions'} to try again`, sub: `You missed ${back === 1 ? 'it' : 'them'} last time`, frac: -1, ic: 'back' });
   const due = db.todayOn.cards ? 0 : (db.cards || []).filter(cardIsDue).length;
@@ -136,7 +135,7 @@ function storyPlace(k, last) {
 }
 // Each story keeps its own place too (db.storyAt), for the "Carry on from step N" link at the top of the story.
 document.addEventListener('scroll', () => {
-  if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic) || document.querySelector('.lps')) return; // one step at a time on a computer: js/home/lpstory.js says which
+  if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic) || document.querySelector('.lps')) return; // one step at a time on a computer: js/home/lpstory.js says which.
   // Your topics → your own things is a jump the app made, not reading. On a phone that block sits under the whole story,
   // so the place stays put until the student scrolls back up into the story (over half a screen); on a computer, until
   // they scroll that far either way.
@@ -145,6 +144,7 @@ document.addEventListener('scroll', () => {
   const all = [...document.querySelectorAll('[id^="sstep"]')].map(el => [+el.id.slice(5), el]).filter(([n]) => !isNaN(n)); if (!all.length) return;
   let k = 0; all.forEach(([n, el]) => { if (el.getBoundingClientRect().top < innerHeight * 0.4) k = Math.max(k, n); });
   if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = Math.max(...all.map(([n]) => n));
+  if (!k && !isPhone() && db.storyOne !== true && typeof lsOn !== 'function') return; // a reload on a computer scrolls to the top before the page is laid out: not a step back
   storyPlace(k, k === Math.max(...all.map(([n]) => n)));
 }, { passive: true, capture: true });
 // The exam date as a student would say it. What they typed in words ("written in March") is left as it is.
@@ -194,8 +194,18 @@ function lhLoad() {
   return LH_LOAD = Promise.all([css, ...['lhgrid', 'lhopts', 'lhline', 'lhnow', 'lhfacts'].map(n => loadScript('js/home/' + n + '.js', () => false))]).then(() => loadScript('js/home/lhome.js', lhHere)).then(() => Promise.all(['lhday', 'lhbox'].map(n => loadScript('js/home/' + n + '.js', () => false)))).then(() => { LH_READY = true; if (ui.page === 'Today') render(); }, () => { l.remove(); LH_OFF = true; if (ui.page === 'Today') render(); setTimeout(() => { LH_LOAD = null; LH_OFF = false; }, 30000); });
 }
 let LH_READY = false;
+// Someone new: Home's boxes say what goes in them (js/tips.js, fetched only for them). Kept for as long as db.tips is there.
+let TP_LOAD = null, TP_OFF = false;
+function tpWant() { return !SAMPLE && !TP_OFF && (!db.setupDone || !!db.tips); }
+function tpLoad() {
+  if (TP_LOAD) return TP_LOAD; const l = document.createElement('link'), css = new Promise((ok) => { l.onload = l.onerror = ok; }); l.rel = 'stylesheet'; l.href = 'js/tips.css'; document.head.append(l);
+  return TP_LOAD = Promise.all([css, loadScript('js/tips.js', () => false)]).then(() => { if (ui.page === 'Today') render(); }, () => { TP_OFF = true; if (ui.page === 'Today') render(); });
+}
+const tpHere = () => typeof tpOn === 'function' && tpWant();
+document.addEventListener('DOMContentLoaded', () => { if (tpWant()) tpLoad(); });
 document.addEventListener('DOMContentLoaded', lhLoad); addEventListener('resize', lhLoad);
 function today() {
+  if (tpWant() && typeof tpOn !== 'function') { tpLoad(); return `<h1 class="s m" style="font:400 15px Outfit,sans-serif" role="status">Opening Home…</h1>`; }
   if (lhWant()) { if (LH_READY) return lhHome(); lhLoad(); return `<h1 class="s m" style="font:400 15px Outfit,sans-serif" role="status">Opening Home…</h1>`; }
   if (db.todayOn.fix === undefined) db.todayOn.fix = true;
   if (db.todayOn.pickup === undefined) db.todayOn.pickup = true;
@@ -261,11 +271,6 @@ document.addEventListener('keydown', (e) => {
 const SIDE_KEYS = () => { const o = db.sideOrder || []; return [...o, ...SKETCHES.map(x => x[0]).filter(k => !['day', 'plan', 'pickup', 'play'].includes(k) && !o.includes(k))]; };
 const sideRank = (k) => { const i = SIDE_KEYS().indexOf(k); return i < 0 ? 99 : i; };
 function stationsToday(low) { const all = allStations(); if (!low) return all; const hit = all.filter(st => topicsIn(st.focus + ' ' + st.teach.dx).some(n => areaOf(n) === low[0])); return hit.length ? hit : all; }
-function customPanel() {
-  const k = ui.scrap, cfg = { look: ['Anything else about the look?', 'e.g. calm, nothing too bright'], pcons: ['Who are they, how do they talk, and how hard do they push?', 'e.g. a grumpy surgeon who hates waffle but wants you to do well'], pinst: ['What should the AI always do?', 'e.g. name the guideline to check, end with a mnemonic'], playout: ['One section per line, in the order you want.', 'Presenting complaint\nHistory\nExamination\nImpression\nPlan'] }[k];
-  const seed = k === 'pinst' ? db.instructions : k === 'playout' ? db.layout.map(x => x[1]).join('\n') : '';
-  return `<div class="custompanel">${k === 'look' ? `<div class="row" style="gap:18px;margin-bottom:12px"><label class="swatch">Main colour<input type="color" id="scrapcolour" value="${/^#/.test(db.customColour) ? db.customColour : '#12264F'}"></label><label class="swatch">Highlight<input type="color" id="scraphi" value="${/^#/.test(db.customHi) ? db.customHi : '#FFF27A'}"></label></div>` : ''}<label class="l" for="scraptext">${cfg[0]}</label><textarea id="scraptext" class="f" rows="4" placeholder="${esc(cfg[1])}">${esc(seed)}</textarea><div class="row" style="margin-top:10px"><button class="btn pri" style="min-height:40px" data-a="scrapsave">Save</button><button class="btn" style="min-height:40px" data-a="scrapclose">Cancel</button></div></div>`;
-}
 Object.assign(act, {
   hfindgo: (v) => { if (!TOPICS.has(v)) { if (PRACTICE.has(v)) { ui.hfindQ = ''; act.practiceopen(v); } return; } ui.hfindQ = ''; go('Topics'); act.topicopen(v); },
   hfindfirst: () => { if (!ui.hfindQ) return; const b = document.querySelector('#hfindout .hfindhit'); if (!b) return; if ('near' in b.dataset) b.focus(); else b.click(); }, // Enter opens the first, but never a guess
@@ -276,7 +281,7 @@ Object.assign(act, {
   secon: (k) => { db.todayOn[k] = true; save(); render(); },
   secoff: (k) => { db.todayOn[k] = false; save(); render(); },
   examnew: () => { const was = db.examDate; db.examDate = ''; save(); render(); const e = $('#examin'); if (e) e.focus(); undoToast('Date cleared.', () => { db.examDate = was; }); },
-  examadd: () => { const t = val('examin'); if (!t) return; db.examDate = t; save(); render(); },
+  examadd: () => { const t = val('examin'); if (!t) return needText('examin', 'Type when it is first.'); db.examDate = t; if (PH_SHEET === 'exam') phShut(false); save(); render(); },
   dayopen: (v) => { ui.dayOpen = ui.dayOpen === +v ? null : +v; const f = document.activeElement; if (f && f.blur) f.blur(); render(); },
   dayclose: () => { ui.dayOpen = null; render(); },
   dayrm: (v) => { db.day.splice(+v, 1); ui.dayOpen = null; save(); render(); },
@@ -295,7 +300,7 @@ Object.assign(act, {
   backuplater: () => { db.backupLater = new Date().toISOString().slice(0, 10); save(); render(); },
   startdone: () => { db.startDone = true; save(); render(); },
   starttry: () => { go('Practice'); ui.mode = 'Questions'; ui.q.stage = 'start'; render(); },
-  startexam: () => { db.todayOn.exam = true; save(); render(); setTimeout(() => { const e = $('#examin'); if (e) { e.scrollIntoView({ block: 'center' }); e.focus(); } }, 50); }
+  startexam: () => { db.todayOn.exam = true; save(); render(); if (!$('#examin') && phHome()) act.phadd('exam'); setTimeout(() => { const e = $('#examin'); if (e) { e.scrollIntoView({ block: 'center' }); e.focus(); } }, 50); }
 });
 Object.assign(act, {
   dayview: (v) => { db.dayView = v; save(); render(); }

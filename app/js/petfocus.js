@@ -15,7 +15,6 @@ const pfSet = () => { const f = (db.pet && db.pet.focus) || {}; return { len: PF
 const pfSet0 = () => (db.pet && db.pet.focus) || {};
 const pfSave = (o) => { db.pet = Object.assign({}, db.pet, { focus: Object.assign(pfSet(), { log: pfSet0().log || {} }, o) }); save(); };
 const pfFmt = (sec) => { sec = Math.max(0, Math.round(sec)); return String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0'); };
-const pfLenName = (l) => l ? l + ' min' : 'Open';
 const pfFrac = () => !PF ? 1 : PF.up ? 1 - (PF.sec % 3600) / 3600 : Math.max(0, PF.sec / PF.total);
 const pfText = () => !PF ? 'Not lit. Pick a length, then light it.' : PF.up ? pfFmt(PF.sec) + ' so far' : pfFmt(PF.sec) + ' left' + (PF.away && PF.leave === 'pause' ? ' (paused)' : '');
 function pfStart(len, brk) {

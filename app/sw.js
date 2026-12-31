@@ -22,6 +22,8 @@ const F=[
 'js/tools.js',
 'js/pets.js',
 'js/intro.js',
+'js/tips.js',
+'js/tips.css',
 'js/messintro.js',
 'js/opening.js',
 'js/opening.css',
@@ -100,11 +102,10 @@ const F=[
 'js/find.js',
 'js/symptoms.js',
 'js/route.js',
-'js/diagrams.js',
 'js/placement.js',
 'js/who.js',
 'js/logs.js',
-'js/logsmart.js',
+'js/hear.js','js/osce.js','js/logsmart.js',
 'js/skills.js',
 'js/logs.css',
 'js/note.js',
@@ -115,18 +116,26 @@ const F=[
 'js/import.js',
 'js/suggest.js',
 'js/ankimatch.js',
-'js/felt.js',
+'js/felt.js','js/saved.js',
 'js/uses.js',
 'js/packs.js',
 'js/seen.js',
 'js/shelf.js',
 'js/shelf.css',
 'js/goes.js',
-'js/yours.js',
+'js/yours.js', 'js/onenote.js',
 'js/notes.js',
+'js/notetpl.js',
+'js/notedraw.js',
+'js/cardrun.js',
+'js/cardrun.css',
+'js/remote.js',
+'js/remotepad.js',
+'js/remotepad.css',
 'js/notes.css',
 'js/yours.css',
 'js/apps.js',
+'js/stay.js',
 'js/boot.js',
 'manifest.json',
 'assets/mess-icon.svg',
@@ -143,7 +152,6 @@ const F=[
 'assets/look/sg-skills.png',
 'assets/look/sg-ward.png',
 'assets/look/wall.png',
-'assets/rough.js',
 'assets/topics.js',
 'assets/notes.js',
 'assets/stories.js',
@@ -172,7 +180,7 @@ self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.al
 const SLOW=4000;let slowTill=0;
 const kept=(q)=>caches.match(q).then(m=>m||(q.mode==='navigate'?caches.match('index.html'):undefined));
 self.addEventListener('fetch',e=>{
-  const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||/\/assets\/voice\/[^/]+\.mp3$/.test(u.pathname))return;
+  const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||/\/remote(\.html)?$/.test(u.pathname)||/\/assets\/voice\/[^/]+\.mp3$/.test(u.pathname))return;
   let gaveUp=false;const net=()=>fetch(q).then(r=>{if(r.ok&&r.type==='basic'&&!gaveUp){const c=r.clone();caches.open(TOOL.test(u.pathname)?T:C).then(x=>x.put(q,c))}return r});
   if(q.mode==='navigate'){const n=net();e.respondWith(Promise.race([n,new Promise(ok=>setTimeout(ok,SLOW)).then(()=>kept(q)).then(m=>{if(!m)return n;gaveUp=true;slowTill=Date.now()+30000;return m})]).catch(()=>kept(q)));n.catch(()=>{});return}
   if(Date.now()<slowTill){e.respondWith(kept(q).then(m=>m||net()));return}

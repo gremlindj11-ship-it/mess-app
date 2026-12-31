@@ -36,7 +36,8 @@ function lqStart(pane) {
 }
 // Flashcards: the card on its own, then making one and Anki beside it.
 function lqCards(pane) {
-  const s = pane.firstElementChild; if (!s) return; s.removeAttribute('style'); s.classList.add('lqcards'); const side = document.createElement('div'); side.className = 'lqside'; for (const c of [...s.children].filter(e => e.matches('.card'))) side.append(c); const main = document.createElement('div'); main.append(...s.childNodes); s.append(main, side);
+  const s = pane.firstElementChild; if (!s) return; s.removeAttribute('style'); if (!(db.cards || []).length) { s.classList.add('lqnew'); return; } // none yet: making one is the page
+  s.classList.add('lqcards'); const side = document.createElement('div'); side.className = 'lqside'; for (const c of [...s.children].filter(e => e.matches('.card'))) side.append(c); const main = document.createElement('div'); main.append(...s.childNodes); s.append(main, side);
 }
 // One question.
 function lqOne(pg, pane) {
@@ -51,5 +52,5 @@ function lqOne(pg, pane) {
 document.addEventListener('keydown', (e) => {
   if (!document.querySelector('.lp-q') || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented || (e.target.closest && e.target.closest('input,textarea,select,[contenteditable],[role=dialog]')) || ui.askOpen || ui.buWhy || document.querySelector('.overlay,#stepbox,[aria-modal="true"]')) return;
   const q = ui.q, Q = pool()[q.i], card = Q && Q.kind === 'CARD', k = e.key.toLowerCase(), i = k.length === 1 ? Math.max('abcde'.indexOf(k), '12345'.indexOf(k)) : -1, next = document.querySelector('.lp-q [data-a="qnext"]');
-  if (i >= 0 && !card && q.pick === null && i < Q.opts.length) { e.preventDefault(); act.qpick(String(i)); const n = document.querySelector('.lp-q [data-a="qnext"]'); if (n) n.focus({ preventScroll: true }); } else if (e.key === 'ArrowRight' && next) { e.preventDefault(); act.qnext(); }
+  if (i >= 0 && !card && q.pick === null && i < Q.opts.length) { e.preventDefault(); act.qpick(String(i)); const n = document.querySelector('.lp-q [data-a="qnext"]'); if (n) { n.setAttribute('aria-describedby', 'qsay'); n.focus({ preventScroll: true }); } } else if (e.key === 'ArrowRight' && next) { e.preventDefault(); act.qnext(); }
 });

@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 12, 17, 18, 19, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why is breathing in so hard?; 2. Never smoked: can it be COPD?; 3. How do you check?; 4. Which inhaler, and who gets a steroid?; 5. Who needs oxygen at home?; 6. A bad flare: mask or ventilator?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Which inhaler, and who gets a steroid?" is now "Inhalers for COPD"; "Who needs oxygen at home?" is now "Oxygen at home"; "A bad flare: mask or ventilator?" is now "What happens in a bad flare?". The answers to the old questions wait behind the "UK practice not checked yet" tap.

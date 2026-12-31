@@ -1,6 +1,6 @@
 // Mess · route.js · Each screen gets its own web address (e.g. /app/topic-copd), so the back button works,
 // links can be shared, and visit counts (Cloudflare Web Analytics) show which pages and topics are used.
-// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
+// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 //
 // Privacy: only Mess's own page, topic and curriculum names ever appear in an address. A student's own
@@ -9,7 +9,7 @@
 
 const slug = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ROUTE_PAGES = { Today: 'today', Practice: 'practice', Gaps: 'stats', Topics: 'topics', Placement: 'placement', Profile: 'profile', Note: 'note', Look: 'look-ups', Games: 'games' };
-const PRAC_MODES = ['OSCE', 'Questions', 'Exam', 'Prescribing', 'Flashcards', 'Consultant', 'On call', 'Bedside', 'Pharmacy']; // every way to practise has an address: add a new one here
+const PRAC_MODES = ['OSCE', 'Questions', 'Exam', 'Flashcards', 'On call', 'Bedside', 'Pharmacy']; // every way to practise has an address: add a new one here
 const routeOn = () => !window.claude && /^https?:$/.test(location.protocol) && history.pushState;
 const routeDir = () => location.pathname.replace(/[^/]*$/, '');
 function routeNow() {
@@ -32,7 +32,7 @@ function routeRead(seg) {
   ui.tsym = null;
   const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s) || { home: 'Today', me: 'Profile', you: 'Profile', study: 'Topics', learn: 'Topics', practise: 'Practice', links: 'Today', more: 'Today', toolbox: 'Today' }[s]; // the tabs' names, now and before
   if (page) { if (page === 'Today' && /^(links|more|toolbox)$/.test(s)) setTimeout(() => act.toolbox(s === 'links' ? 'links' : 'home'), 0); ui.page = page; ui.prHome = true; ui.ways = false; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.shfAt = null; return true; }
-  if (s.startsWith('practice-')) { const w = s.slice(9), m = PRAC_MODES.find(x => slug(x) === (w === 'golden-hour' ? 'pharmacy' : w)); ui.page = 'Practice'; ui.prHome = !m; ui.ways = false; if (m) wayUse(m); return true; }
+  if (s.startsWith('practice-')) { const w = s.slice(9), m = PRAC_MODES.find(x => slug(x) === (w === 'golden-hour' || w === 'prescribing' ? 'pharmacy' : w) && (x !== 'Bedside' || bsOn())); /* no cases up: its address opens Practise, not another way */ ui.page = 'Practice'; ui.prHome = !m; ui.ways = false; if (m) wayUse(m); return true; }
   if (s.startsWith('topic-')) { const t = [...TOPICS.values()].find(x => !x.mine && slug(x.name) === s.slice(6)); ui.page = 'Topics'; ui.topic = t ? t.name : null; ui.ptopic = null; ui.citem = null; return true; }
   if (s.startsWith('symptom-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tsym = s.slice(8); return true; }
   if (s.startsWith('subject-')) { ui.page = 'Topics'; ui.topic = null; ui.ptopic = null; ui.citem = null; ui.tq = ''; ui.tview = 'c'; ui.shfAt = ui.lpArea = s.slice(8); return true; } // one subject on Learn (shelf.js)
@@ -47,13 +47,13 @@ const SHEET = {
   on: () => !!(history.state && history.state.sheet), going: false, t: 0, y: 0,
   top: () => [...document.querySelectorAll('[aria-modal="true"]')].filter(e => !e.closest('[hidden],[inert]') && e.getClientRects().length).pop() || (ui.askOpen && isPhone() && document.getElementById('app')) || null,
   check: () => {
-    if (SHEET.going || document.querySelector('.ecgv,.skcard')) return; // those two keep their own step
+    if (SHEET.going || document.querySelector('.ecgv')) return; // that one keeps its own step
     clearTimeout(SHEET.t); if (SHEET.top()) { if (!SHEET.on()) try { history.pushState({ mess: 1, sheet: 1 }, ''); } catch (e) { } return; }
     if (SHEET.on()) SHEET.t = setTimeout(() => { if (SHEET.on() && !SHEET.top()) { SHEET.going = true; SHEET.y = scrollY; history.back(); setTimeout(() => { SHEET.going = false; }, 500); } }, 60); // one sheet may be about to open another
   },
   back: (e) => {
     if (SHEET.going) { SHEET.going = false; e.stopImmediatePropagation(); const y = SHEET.y, put = () => { if (Math.abs(scrollY - y) > 1) scrollTo({ top: y, behavior: 'instant' }); }; put(); requestAnimationFrame(put); SHEET.check(); return; } // the browser puts back where the page was when the sheet opened, and it may have moved since
-    const m = !SHEET.on() && !document.querySelector('.ecgv,.skcard') && SHEET.top(); if (!m) return;
+    const m = !SHEET.on() && !document.querySelector('.ecgv') && SHEET.top(); if (!m) return;
     e.stopImmediatePropagation(); (m.contains(document.activeElement) ? document.activeElement : m).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
     if (SHEET.top() === m && m.id !== 'app' && !m.closest('#lecbox,.exsheet')) { const x = m.querySelector('[aria-label^="Close"]'); if (x) x.click(); }
     setTimeout(SHEET.check, 0);
@@ -77,7 +77,7 @@ Object.assign(act, {
     toast(await copyText(url) ? 'Link copied. Paste it to a friend.' : 'Couldn’t copy. The link is ' + url);
   }
 });
-function routeSync() { const says = titleNow(); if (document.title !== says) document.title = says; if (!routeOn()) return; const want = routeDir() + routeNow(); if (location.pathname === want || ROUTE_LAST === want) return; ROUTE_LAST = want; try { history[SHEET.on() ? 'replaceState' : 'pushState']({ mess: 1 }, '', want); } catch (e) { } }
+function routeSync() { const says = titleNow(); if (document.title !== says) document.title = says; if (!routeOn() || ui.run) return; /* cards on their own keep the address they were opened from (cardrun.js) */ const want = routeDir() + routeNow(); if (location.pathname === want || ROUTE_LAST === want) return; ROUTE_LAST = want; try { history[SHEET.on() ? 'replaceState' : 'pushState']({ mess: 1 }, '', want); } catch (e) { } }
 if (routeOn()) {
   const seg = location.pathname.split('/').pop();
   // A shared link (like /app/topic-copd) opens that screen even on a first visit, instead of the welcome page.

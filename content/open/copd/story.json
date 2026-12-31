@@ -3,7 +3,7 @@
   "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
-  "covers": "It covers how air gets trapped, who gets COPD, testing, which inhaler suits whom, long-term oxygen, and flare-ups that need ventilation.",
+  "covers": "It covers how air gets trapped, who gets COPD, testing, which inhaler suits whom, long-term oxygen and flare-ups that need ventilation.",
   "not_covered": "The gaps list what the agreed statements leave out.",
   "idea": "COPD brings progressive airflow limitation that is not fully reversible. It is caused by damage to the airways and lungs.",
   "idea_rows": [
@@ -25,16 +25,22 @@
     ]
   },
   "explain": {
-    "q": "Who with COPD should have an inhaled corticosteroid?",
+    "q": "Why does COPD make someone breathless?",
     "check": [
-      "People with eosinophilic COPD",
-      "People who also have asthma",
-      "Not everyone with COPD"
+      "Air is hard to push out: airway resistance is raised, and in emphysema the lungs have lost elastic recoil",
+      "There is not enough time to empty before the next breath, so air is trapped (hyperinflation)",
+      "With more air left in the lungs, each breath in takes more effort",
+      "Hyperinflation also puts the diaphragm at a mechanical disadvantage"
     ],
     "rows": [
-      26,
-      27
-    ]
+      6,
+      7,
+      43,
+      44,
+      45
+    ],
+    "full": "In COPD it is hard to push air out, so the lungs have not emptied before the next breath starts. Trapped air builds up. Breathing in from already full lungs takes more effort, with the diaphragm at a mechanical disadvantage.",
+    "step": 0
   },
   "steps": [
     {
@@ -46,7 +52,16 @@
           "short": "Airflow limitation is the hallmark, but breathlessness is the main symptom. Dynamic hyperinflation progressively raises the volume left after breathing out, making it harder to breathe in."
         },
         {
-          "row": 5
+          "row": 43,
+          "short": "Air is hard to push out. Airway resistance is raised, and in emphysema the lungs have also lost the elastic recoil that helps drive air out."
+        },
+        {
+          "row": 44,
+          "short": "The next breath starts before the lungs have emptied, so gas is trapped and more air is left behind each time (dynamic hyperinflation). Breathing faster on exercise makes it worse."
+        },
+        {
+          "row": 45,
+          "short": "With the lungs already this full, each breath in takes more effort."
         },
         {
           "row": 7
@@ -75,7 +90,12 @@
           4
         ],
         "rule": "Emphysema destroys alveoli, and bronchitis increases mucus."
-      }
+      },
+      "more": [
+        {
+          "row": 5
+        }
+      ]
     },
     {
       "h": "Never smoked: can it be COPD?",
@@ -122,7 +142,7 @@
       ]
     },
     {
-      "h": "Which inhaler, and who gets a steroid?",
+      "h": "Inhalers for COPD",
       "section": "Management",
       "pts": [
         {
@@ -168,7 +188,7 @@
       ]
     },
     {
-      "h": "Who needs oxygen at home?",
+      "h": "Oxygen at home",
       "section": "Management",
       "pts": [
         {
@@ -180,7 +200,8 @@
       ]
     },
     {
-      "h": "A bad flare: mask or ventilator?",
+      "h": "What happens in a bad flare?",
+      "answers": [32],
       "section": "Management",
       "pts": [
         {

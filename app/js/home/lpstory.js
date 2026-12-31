@@ -10,7 +10,7 @@ Object.assign(LP_IC, {
   mine: '<rect x="4" y="7" width="12" height="13" rx="2"/><path d="M8 7V5a1.500 1.500 0 0 1 1.500-1.500h9A1.500 1.500 0 0 1 20 5v10a1.500 1.500 0 0 1-1.500 1.500H16"/>', links: LP_IC.link, src: '<path d="M6 4h12v16H7.500A1.500 1.500 0 0 1 6 18.500zM6 17h12"/>', one: '<path d="M5 6h14M5 10h14M5 14h14M5 18h9"/>', back: '<path d="m15 5-7 7 7 7"/>'
 });
 const lsOn = () => !isPhone() && db.storyOne !== true;
-const lsAt = () => { const n = pageAt(); return ui.ls && ui.ls.n === n ? ui.ls.p : 'idea'; };
+const lsAt = () => { const n = pageAt(); return ui.ls && ui.ls.n === n ? ui.ls.p : ui.ls === undefined && db.resume && db.resume.n === n && db.resume.step > 0 ? String(db.resume.step) : 'idea'; }; // reloaded with a story open: the step it was on
 const lsParts = () => [...document.querySelectorAll('.lps .lplist .lpi')].map(b => b.dataset.v);
 // What a block at the end of the page belongs to: links out of this topic, or the student's own things on it.
 const lsKind = (e) => e.matches('.prow') || /^(Goes with|Also|Drugs|Used in|Related|Read more|Official source|Comes up)/.test((e.querySelector('h3,p') || e).textContent.trim()) ? 'links' : 'mine';
@@ -59,7 +59,7 @@ function lsShow(p, quiet) {
   const pg = document.querySelector('.lps'); if (!pg || !lsParts().includes(String(p))) return; ui.ls = { n: pageAt(), p: String(p) }; lsPaint(); const pane = pg.querySelector('.lppane'); pane.scrollTop = 0;
   const on = pg.querySelector('.lplist .on'); if (on) { const box = on.parentElement; if (on.offsetTop < box.scrollTop || on.offsetTop + on.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = on.offsetTop - box.clientHeight / 2; }
   if (/^\d+$/.test(p) && !SAMPLE && ui.topic && TOPICS.has(ui.topic)) { ui.noPlace = null; ui.resumeHold = false; storyPlace(+p, +p === storySteps(storyGet(ui.topic)).length - 1); }
-  if (quiet) return; const h = [...pane.querySelectorAll('h2,h3,.sidea')].find(e => e.getClientRects().length); if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) { } }
+  const h = [...pane.querySelectorAll('h2,h3,.sidea')].find(e => e.getClientRects().length); if (quiet) { if (on && on === document.activeElement) sayNow((on.querySelector('.lpt') || on).textContent.trim() + ' is open.'); return; } if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) { } }
 }
 Object.assign(act, {
   lspart: (v) => { lsShow(v, true); }, lsstep: (v) => { const l = lsParts(), i = l.indexOf(String(lsAt())); lsShow(l[Math.max(0, Math.min(l.length - 1, (i < 0 ? 0 : i) + (+v)))]); },

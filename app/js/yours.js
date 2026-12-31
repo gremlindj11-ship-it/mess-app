@@ -14,19 +14,17 @@ const YO_IC = Object.fromEntries(Object.entries({ note: '<path d="M5 4h14v11l-5 
 const yoS = (x) => typeof x === 'string' ? x : '', yoL = (x) => Array.isArray(x) ? x : [];
 // Everything of theirs on one topic. Read defensively: it may come from an old or altered backup.
 function yoOf(n, cases = casesFor(n), cards = cardsFor(n)) {
-  const t = TOPICS.get(n), heads = t && t.kind === 'd' ? TEACH_D : TEACH_C, m = (db.myNotes || {})[n];
   const lecs = yoL(db.lectures).filter(l => l && yoS(l.title) && yoL(l.topics).includes(n));
-  const notes = m && typeof m === 'object' ? Object.keys(m).filter(k => Array.isArray(m[k]) && m[k].length && heads[+k]).map(k => [heads[+k][0], m[k].filter(x => yoS(x))]) : [];
-  const steps = typeof storyGet === 'function' && storyHas(n) && storyOn(n) ? storySteps(storyGet(n)) : [], at = new Map();
+  const steps = typeof storyGet === 'function' && storyHas(n) ? storySteps(storyGet(n)) : [], at = new Map();
   if (typeof STORY === 'object' && STORY[n]) steps.forEach((_, k) => stepWrong(n, k).forEach(x => { if (!at.has(x.id)) at.set(x.id, k); }));
   const own = itemsOf(n), miss = [...own.qs, ...own.cards].map(x => ({ id: x.id, q: x.type === 'q', t: x.type === 'q' ? x.task || x.stem : x.front, l: itemLast(n, x.id), k: at.has(x.id) ? at.get(x.id) : -1 })).filter(x => x.l && !x.l.ok).sort((a, b) => a.l.d < b.l.d ? 1 : a.l.d > b.l.d ? -1 : a.k - b.k);
   const past = yoL(db.history).filter(h => h && h.src === 'paste' && !h.ok && yoL(h.ts).includes(n)).map(h => yoS(h.d)).sort().reverse(); // questions from another bank they logged as wrong
-  return { n, lecs, notes, free: yoFree(n), lines: notes.reduce((a, x) => a + x[1].length, 0), cases: cases.slice().sort((a, b) => yoS(a.on) < yoS(b.on) ? 1 : -1), looks: lookAny() ? lookEnd(n) : '', miss, past, cards, due: cards.filter(cardIsDue).length };
+  return { n, lecs, free: yoFree(n), cases: cases.slice().sort((a, b) => yoS(a.on) < yoS(b.on) ? 1 : -1), looks: lookAny() ? lookEnd(n) : '', miss, past, cards, due: cards.filter(cardIsDue).length };
 }
 const yoKind = (c) => ({ skill: 'Skill', went: 'Went to', assess: 'Assessment', reflect: 'Reflection', note: 'Note' })[c.kind] || ''; // what a log counts as, when it isn't a patient (KINDS, logs.js, which comes in later)
 // The tiles: [name, number, word]. Nothing in it, no tile.
 const yoTiles = (y) => [
-  ['note', y.free.length + y.lines, y.free.length + y.lines === 1 ? 'note' : 'notes'], ['lec', y.lecs.length, y.lecs.length === 1 ? 'lecture' : 'lectures'],
+  ['note', y.free.length, y.free.length === 1 ? 'note' : 'notes'], ['lec', y.lecs.length, y.lecs.length === 1 ? 'lecture' : 'lectures'],
   y.cases.length ? ['pat', y.cases.length, (y.cases.every(c => !yoKind(c)) ? 'patient' : 'log') + (y.cases.length === 1 ? '' : 's')] : ['pat', y.looks ? 1 : 0, 'looked up'],
   ['miss', y.miss.length + y.past.length, 'missed'], y.due ? ['card', y.due, y.due === 1 ? 'card due' : 'cards due'] : ['card', y.cards.length, y.cards.length === 1 ? 'card' : 'cards']
 ].filter(x => x[1]);
@@ -34,9 +32,9 @@ const YO_HEAD = { note: 'Your notes', lec: 'From lectures', pat: 'From placement
 const yoRow = (ic, b, s, a, v, end = 'go') => a ? `<button class="yorow" data-a="${a}" data-v="${esc(v)}">${ic ? YO_IC[ic] : ''}<span><b>${b}</b>${s ? `<small>${s}</small>` : ''}</span><i class="yo${end}">${YO_IC[end]}</i></button>` : `<div class="yorow">${ic ? YO_IC[ic] : ''}<span><b>${b}</b>${s ? `<small>${s}</small>` : ''}</span></div>`;
 const yoFew = (k, l, f) => { const all = ui.yoAll === k, s = all ? l : l.slice(0, YO_FEW); return s.map(f).join('') + (l.length > YO_FEW ? `<button class="tlink yoall" data-a="yoall" data-v="${k}">${all ? 'Show fewer' : 'Show all ' + l.length}</button>` : ''); };
 const yoCut = (t, k = 110) => { t = yoS(t).trim(); return esc(t.length > k ? t.slice(0, k).replace(/\s+\S*$/, '') + '…' : t); };
-const yoAI = (n) => aiCan() ? IB('tcardsai', '', ui.tbusy === 'c' ? 'Writing...' : 'Have the AI write 5 ' + (tNotesText(n, TOPICS.get(n)) ? 'from your notes' : 'on this topic'), SPARK, ui.tbusy === 'c' ? 'on' : '') : '';
+const yoAI = (n) => aiCan() ? IB('tcardsai', '', ui.tbusy === 'c' ? 'Writing...' : 'Have the AI write 5 on this topic', SPARK, ui.tbusy === 'c' ? 'on' : '') : '';
 const yoIn = {
-  note: (y) => yoFreeHTML(y.n) + (y.notes.length ? `<div class="yonotes">${y.notes.map(([h, l]) => `<h3>${esc(h)}</h3><ul>${l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</div>` : ''),
+  note: (y) => yoFreeHTML(y.n),
   lec: (y) => y.lecs.map(l => yoRow('lec', esc(l.title), [yoS(l.date), yoS(l.summary)].filter(Boolean).map(esc).join('. '))).join(''),
   pat: (y) => yoFew('pat', y.cases, c => yoRow('pat', yoCut(c.title), [lookDay(c.on), yoKind(c)].filter(Boolean).join(' · '), 'caseopen', c.id)) + (y.looks ? `<div class="yolook">${y.looks}</div>` : ''),
   miss: (y) => { const qs = y.miss.filter(x => x.q).length, a = areaOf(y.n), s = y.past.length && yoL(db.scores).find(x => Array.isArray(x) && x[0] === a);
@@ -50,12 +48,15 @@ const yoIn = {
 const yoAdd = (y, full) => `<div class="yoadd">${full ? '' : `<button data-a="ynew">${YO_IC.note}Note</button><button data-a="lecopen">${YO_IC.lec}Lecture</button>`}<button data-a="yolog">${YO_IC.pat}Patient</button>${full === 2 ? '' : `<button data-a="tcardnew">${YO_IC.card}Card</button>`}${y.cards.length || !aiCan() ? '' : `<span>${yoAI(y.n)}</span>`}</div>`;
 // Their own notes on a topic, on any topic, with no heading to choose (Sofia, 30 Dec 2026: "I can't just add my own notes so own section"). Kept as typed in
 // db.ownNotes = { topic: [{ id, at, t, ed?, title?, from? }] }; at and ed are when it was written and last changed, doc is the same note with its shape (notes.js), fine the names they said aren't a patient's, bin when it was deleted; half-typed ones in db.noteDrafts, so closing Mess loses nothing. On this device, never sent to an AI, never shown to others.
-const YO_NOTE_MAX = 20000, YO_LINES = 8, yoO = (x) => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
+const YO_NOTE_MAX = 500000, YO_LINES = 8, yoO = (x) => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const yoFree = (n) => yoL(yoO(db.ownNotes)[n]).filter(x => x && !x.bin && yoS(x.id) && (yoS(x.t).trim() || yoS(x.title)));
 const yoDraft = (n) => { const d = yoO(db.noteDrafts)[n]; return d && typeof d === 'object' ? { id: yoS(d.id), t: yoS(d.t), from: yoS(d.from), fine: yoL(d.fine).filter(yoS), ...(yoS(d.title) ? { title: d.title } : {}), ...(d.doc ? { doc: d.doc } : {}) } : null; };
 const yoSay = (d) => [d.title, d.t, d.from, d.ask].filter(Boolean).join('\n'), yoFine = (d, f) => { let k = d.fine; for (let h = f; h && f.it.includes(h.it) && !k.includes(h.it); h = flagIn(yoSay(d), k)) k = [...k, h.it]; return k; }; // "Mr John Smith" said once covers the "John Smith" in it
 const yoDraftSet = (n, d) => { const m = { ...yoO(db.noteDrafts) }; if (d) m[n] = d; else delete m[n]; if (Object.keys(m).length) db.noteDrafts = m; else delete db.noteDrafts; save(); };
 const yoFreeSet = (n, l) => { const m = { ...yoO(db.ownNotes) }; if (l.length) m[n] = l; else delete m[n]; db.ownNotes = m; save(); };
+const yoFrom = (f) => /^(Written|Drawn) by AI/.test(f) ? f : 'From ' + f;
+// A note put there for them (the chat, a lecture they brought in): in one place, so every note has the same shape.
+const yoAddNote = (n, x) => { const l = yoL(yoO(db.ownNotes)[n]), id = 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); yoFreeSet(n, [{ id, at: Date.now(), ...x }, ...l]); return id; };
 // Their own topic is going: its notes, and any half-typed ones, stay in All your notes with no topic.
 const yoLoose = (n) => {
   const m = { ...yoO(db.ownNotes) }, l = yoL(m[n]), r = { ...yoO(db.noteDrafts) }; if (l.length) { m[''] = [...l, ...yoL(m[''])]; delete m[n]; db.ownNotes = m; }
@@ -77,26 +78,32 @@ function yoLines(t) {
 // A note with a shape of its own (notes.js), drawn to read. Plain lines go through yoLines, so an acronym looks the same here.
 function yoDocHTML(doc, most) {
   const K = (n) => yoL(n && n.content), IN = (n) => K(n).map(c => c.type === 'hardBreak' ? '<br>' : yoL(c.marks).reduce((s, m) => m.type === 'bold' ? `<b>${s}</b>` : m.type === 'italic' ? `<i>${s}</i>` : m.type === 'highlight' ? `<mark>${s}</mark>` : s, esc(yoS(c.text)))).join(''), L = (n) => K(n).map(x => `<li>${n.type === 'taskList' ? `<span class="yotk">${x.attrs && x.attrs.checked ? '☑' : '☐'}<span class="phsr">${x.attrs && x.attrs.checked ? ' done' : ' to do'}</span></span> ` : ''}${K(x).map(B).join('')}</li>`).join('');
-  const B = (n) => n.type === 'heading' ? `<h4>${IN(n)}</h4>` : n.type === 'orderedList' ? `<ol start="${+(n.attrs && n.attrs.start) || 1}">${L(n)}</ol>` : /List$/.test(n.type) ? `<ul${n.type === 'taskList' ? ' class="yotl"' : ''}>${L(n)}</ul>` : n.type === 'table' ? `<div class="yotab" tabindex="0" role="group" aria-label="Table"><table>${K(n).map(r => `<tr>${K(r).map(c => { const t = c.type === 'tableHeader' ? 'th' : 'td'; return `<${t}>${K(c).map(IN).join('<br>')}</${t}>`; }).join('')}</tr>`).join('')}</table></div>` : `<p>${IN(n)}</p>`;
+  const B = (n) => n.type === 'sketch' ? cardPic({ k: yoS(n.attrs && n.attrs.k) }) : n.type === 'heading' ? `<h4>${IN(n)}</h4>` : n.type === 'orderedList' ? `<ol start="${+(n.attrs && n.attrs.start) || 1}">${L(n)}</ol>` : /List$/.test(n.type) ? `<ul${n.type === 'taskList' ? ' class="yotl"' : ''}>${L(n)}</ul>` : n.type === 'table' ? `<div class="yotab" tabindex="0" role="group" aria-label="Table"><table>${K(n).map(r => `<tr>${K(r).map(c => { const t = c.type === 'tableHeader' ? 'th' : 'td'; return `<${t}>${K(c).map(IN).join('<br>')}</${t}>`; }).join('')}</tr>`).join('')}</table></div>` : `<p>${IN(n)}</p>`;
   const l = K(doc).slice(0, most), ac = yoAcr(l.map(n => n.type === 'paragraph' && K(n).every(c => c.type === 'text' && yoL(c.marks).every(m => m.type === 'hide')) ? K(n).map(c => c.text).join('') : '')); return l.map((n, i) => ac[i] ? `<p class="yoac"><b>${ac[i].b}</b><span>${esc(ac[i].s)}</span></p>` : B(n)).join('');
 }
 function yoFreeHTML(n) {
   const open = yoDraft(n);
   return yoFree(n).filter(x => !open || open.id !== x.id).map(x => {
     let t = yoS(x.t), all = ui.ynAll === x.id; const D = x.doc && yoL(x.doc.content).length ? x.doc : null, long = D ? D.content.length > YO_LINES + 2 || t.length > 1500 : t.split('\n').length > YO_LINES + 2 || t.length > 900; if (long && !all) t = t.split('\n').slice(0, YO_LINES).join('\n').slice(0, 800);
-    const day = new Date(+x.at || 0), sub = [yoS(x.from) && 'From ' + esc(x.from), +x.at ? day.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : ''].filter(Boolean).join(' · ');
+    const day = new Date(+x.at || 0), sub = [yoS(x.from) && esc(yoFrom(x.from)), +x.at ? day.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : ''].filter(Boolean).join(' · ');
     return `<article class="yonote"><div data-a="ynedit" data-v="${esc(x.id)}">${yoS(x.title) ? `<h3>${esc(x.title)}</h3>` : ''}${D ? yoDocHTML(D, long && !all ? YO_LINES : 1e4) : yoLines(t).join('')}</div>${long ? `<button class="tlink yoall" data-a="ynall" data-v="${esc(x.id)}">${all ? 'Show less' : 'Show all'}</button>` : ''}<footer><span>${sub}</span><button class="ib" data-a="ynedit" data-v="${esc(x.id)}" aria-label="Edit this note" title="Edit">${YO_IC.edit}</button><button class="ib" data-a="yndel" data-v="${esc(x.id)}" aria-label="Delete this note" title="Delete">${YO_IC.bin}</button></footer></article>`;
   }).join('');
 }
 const yoWarn = (d) => { const f = d && whoOn() && flagIn(yoSay(d), d.fine); return f ? `<p>${esc(f.what)} <b>${esc(f.it)}</b></p><button class="btn sm" data-a="ynfine">It isn’t a patient</button>` : ''; };
 function yoWrite(n) {
   const left = (k, d) => yoRow('note', 'Not saved yet', yoCut(d.title || d.t, 60), 'ynopen', k), more = Object.keys(yoO(db.noteDrafts)).filter(k => k.startsWith(n + '\u0001')).map(k => left(k.replace('\u0001', '|'), yoDraft(k))).join(''), d = yoDraft(n); if (!d) return more; if (d.doc) return left(n + '|', d) + more; // those two were left in the page itself (notes.js), so they open there
-  return `<div class="yowrite" role="group" aria-label="${d.id ? 'Change your note' : 'A new note'}"><textarea class="f" id="yntext" rows="6" maxlength="${YO_NOTE_MAX}" aria-label="Your note" placeholder="Type or paste anything: your own words, an acronym, a line from a lecture">${esc(d.t)}</textarea><input class="f" id="ynfrom" maxlength="200" aria-label="Where it’s from, if you like" placeholder="Where it’s from, if you like" value="${esc(d.from)}"><div class="yowarn" id="ynwarn" role="alert"></div><div class="row"><button class="btn pri" data-a="ynsave">Save</button><button class="btn" data-a="yncancel">Cancel</button>${!topicReady(n) && !d.id ? '<button class="tlink" data-a="ynhead">Write under headings</button>' : ''}</div></div>`;
+  return `<div class="yowrite" role="group" aria-label="${d.id ? 'Change your note' : 'A new note'}"><textarea class="f" id="yntext" rows="6" maxlength="${YO_NOTE_MAX}" aria-label="Your note" placeholder="Type or paste anything: your own words, an acronym, a line from a lecture">${esc(d.t)}</textarea><input class="f" id="ynfrom" maxlength="200" aria-label="Where it’s from, if you like" placeholder="Where it’s from, if you like" value="${esc(d.from)}"><div class="yowarn" id="ynwarn" role="alert"></div><div class="row"><button class="btn pri" data-a="ynsave">Save</button><button class="btn" data-a="yncancel">Cancel</button></div></div>`;
 }
+let SK_LOAD = null; const skOn = () => SK_LOAD = SK_LOAD || loadScript('js/notedraw.js', () => typeof SK === 'object').catch(e => { SK_LOAD = null; throw e; }); // drawings: on a note, a topic and a flashcard
 let NP_LOAD = null; const npOn = () => { // the page they write on, fetched the first time a note is opened
   if (typeof npOpen === 'function') return Promise.resolve(true); if (NP_LOAD) return NP_LOAD; const slow = setTimeout(() => toast('Opening…'), 600), l = document.createElement('link'), css = new Promise((ok, no) => { l.onload = ok; l.onerror = no; }); l.rel = 'stylesheet'; l.href = 'js/notes.css'; document.head.append(l);
-  return NP_LOAD = Promise.all([css, whoLoad(), loadScript('assets/note-editor.min.js', () => typeof TIP === 'object')]).then(() => loadScript('js/notes.js', () => typeof npOpen === 'function')).then(() => true, () => { NP_LOAD = null; l.remove(); return false; }).finally(() => clearTimeout(slow));
+  return NP_LOAD = Promise.all([css, whoLoad(), loadScript('assets/note-editor.min.js', () => typeof TIP === 'object')]).then(() => loadScript('js/notes.js', () => typeof npOpen === 'function')).then(() => loadScript('js/notetpl.js', () => typeof ntGuess === 'function')).then(skOn).then(() => { SK.tidy(); return true; }, () => { NP_LOAD = null; l.remove(); return false; }).finally(() => clearTimeout(slow));
 };
+// Notes from before there was one kind (under headings, on steps, by an AI, diagrams) move into Your notes: onenote.js, fetched only when some are there.
+let omT = 0, omStuck = 0, omWait = 250; const omDrawn = () => Object.values(yoO(db.myDiagrams)).reduce((k, m) => k + Object.values(yoO(m)).reduce((a, l) => a + (Array.isArray(l) ? l.length : 1), 0), 0);
+const omText = () => ['myNotes', 'aiNotes', 'deepNotes', 'stepNotes'].some(f => Object.keys(yoO(db[f])).length), omWant = () => !SAMPLE && (omText() || omDrawn() > omStuck);
+const omSoon = () => { if (omT || !omWant()) return; omT = setTimeout(() => { loadScript('js/onenote.js', () => typeof omMove === 'function').then(() => omMove()).then(() => { omStuck = omDrawn(); }, () => { }).then(() => { omT = 0; if (omWant()) setTimeout(omSoon, omText() ? omWait = Math.min(omWait * 2, 60000) /* no signal, or it could not: ask less and less often */ : 5000); else omWait = 250; }); }, 0); };
+omSoon();
 let yoDraftT = 0;
 const yoDraftRead = () => { const e = document.getElementById('yntext'), n = ui.topic, d = e && yoDraft(n); if (!d) return null; d.t = e.value.slice(0, YO_NOTE_MAX); d.from = document.getElementById('ynfrom').value.slice(0, 200); return d; };
 document.addEventListener('input', (e) => { if (!e.target || !/^yn(text|from)$/.test(e.target.id)) return; clearTimeout(yoDraftT); const n = ui.topic, keep = () => { const d = ui.topic === n && yoDraftRead(); if (d) yoDraftSet(n, d); }; yoDraftT = setTimeout(keep, 300); const w = document.getElementById('ynwarn'); if (w && w.innerHTML && !yoWarn(yoDraftRead())) w.innerHTML = ''; });
@@ -105,7 +112,7 @@ addEventListener('pagehide', () => { const d = yoDraftRead(); if (d) yoDraftSet(
 let yoDraw = false;
 { const base = topicAdd; topicAdd = function (n) { return !yoDraw && ui.tform && ui.tform.k === 'card' && ui.page === 'Topics' && TOPICS.has(n) ? '' : base(n); }; }
 const yoForm = (n) => { if (!ui.tform || ui.tform.k !== 'card') return ''; yoDraw = true; try { return topicAdd(n); } finally { yoDraw = false; } };
-const yoCol = (n) => !isPhone() && innerWidth >= YO_WIDE && typeof lsOn === 'function' && lsOn() && storyHas(n) && storyOn(n); // a column of its own
+const yoCol = (n) => !isPhone() && innerWidth >= YO_WIDE && typeof lsOn === 'function' && lsOn() && storyHas(n); // a column of its own
 // How they use it. Decided once when a topic is opened and kept until they leave it, so nothing moves under a finger.
 const YO_SKIP = 8, YO_LEAD = 3; // topics in a row without opening it before it shrinks · opens before a tile takes the lead
 const yoUse = () => { const u = db.yoUse && typeof db.yoUse === 'object' ? db.yoUse : {}, n = (x) => Number.isInteger(x) && x > 0 ? Math.min(x, 99) : 0; return { note: n(u.note), lec: n(u.lec), pat: n(u.pat), miss: n(u.miss), card: n(u.card), skip: n(u.skip) }; };
@@ -158,7 +165,6 @@ Object.assign(act, {
   yndel: (v) => { const n = ui.topic; if (!yoFree(n).some(x => x.id === v)) return; yoBin(n, v, true); yoHold(); undoToast('Note deleted.', () => { yoBin(n, v, false); render(); }); }, // kept for 30 days under Deleted in All your notes
   ynopen: async (v) => { const i = v.lastIndexOf('|'), n = v.slice(0, i); if (await npOn()) npOpen(n, v.slice(i + 1), null); else if (n) act.ynfind(n); else toast('That needs a signal the first time.'); },
   npall: async () => { ui.tbx = null; if (!await npOn()) { toast('That needs a signal the first time.'); return; } render(); npList(); },
-  ynhead: () => { const d = yoDraftRead(); clearTimeout(yoDraftT); yoDraftSet(ui.topic, d && d.t.trim() ? d : null); act.twrite(); },
   ynall: (v) => { ui.ynAll = ui.ynAll === v ? null : v; yoHold(); const b = document.querySelector(`#yours [data-a="ynall"][data-v="${v}"]`); if (b) b.focus({ preventScroll: true }); },
   ynfind: (v) => { act.mineopen(v); if (!TOPICS.has(v)) return; ui.yo = { n: v, o: 'note' }; render(); const e = document.getElementById('yours'); if (e) e.scrollIntoView({ block: 'start' }); },
   // The placement box, started with the topic's name so the log comes back to this page. A log they had half typed is left as it is.

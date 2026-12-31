@@ -101,7 +101,7 @@ const lookMine = (n) => db.cases.flatMap(c => (Array.isArray(c.looked) ? c.looke
 const lookCard = (e) => `<button class="lkmine" data-a="lookopen" data-v="${esc(e.id + '\u0001' + e.was)}"><b>${esc(e.q)}</b>${e.a ? `<span>${esc(e.a)}</span>` : ''}<small>You${lookDay(e.on) ? ', ' + lookDay(e.on) : ''}</small></button>`;
 const lookAt = (n, h) => lookMine(n).filter(e => e.step === h).map(lookCard).join('');
 function lookEnd(n) {
-  const shown = typeof storyOn === 'function' && storyHas(n) && storyOn(n) ? sideSteps(n).map(s => s.h) : [], l = lookMine(n).filter(e => !e.step || !shown.includes(e.step)), todo = lookTodo().filter(x => lookGuess(x.id, x.q)[0] === n);
+  const shown = storyHas(n) ? sideSteps(n).map(s => s.h) : [], l = lookMine(n).filter(e => !e.step || !shown.includes(e.step)), todo = lookTodo().filter(x => lookGuess(x.id, x.q)[0] === n);
   return (l.length ? `<div><h3>You looked up</h3>${l.map(lookCard).join('')}</div>` : '') + (todo.length ? `<div><h3>You wanted to look this up</h3>${todo.slice(0, 3).map(x => `<button class="lp" data-a="lookopen" data-v="${esc(x.id + '\u0001' + x.q)}">${esc(x.q)}</button>`).join('')}</div>` : '');
 }
 // ---- on the log it came from

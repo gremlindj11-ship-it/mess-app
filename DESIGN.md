@@ -79,7 +79,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 - **No sideways scrolling,** neither of the page nor of boxes inside it. ✓ Use a dropdown or a vertical layout instead (e.g. the day timeline goes vertical on phones).
 - **No small scroll boxes inside the page** unless they're meant to scroll (chat, menus). ✓ (flagged to look at)
 - **Leave room for the bottom bar:** pages pad the bottom; floating things sit above the bar and the iPhone home indicator.
-- **No customising toolbars** (highlighters, reading style) on phones. Customise on a computer; the results still show.
+- **No customising toolbars** on phones. Customise on a computer; the results still show.
 
 ## Words
 - UK spelling. Short sentences. Say what something does and what happens next.

@@ -51,16 +51,17 @@ function useSee() {
   return `<div class="usesee" id="usesee" style="flex:1 1 100%;margin-top:6px"><p class="s m">${eg ? 'An example of the whole message:' : 'What it says so far this week:'}</p><ul class="s" style="margin:4px 0;padding-left:20px"><li>On a ${esc(m.on)}, ${USE_DAYS[m.days]}</li>${Object.entries(m.parts).map(([n, b]) => `<li>${esc(n)}: ${USE_TIME[b]}</li>`).join('')}</ul><p class="s m">That’s all of it. It’s added to everyone’s totals and not kept.</p></div>`;
 }
 const useSeeBtn = () => `<button class="tlink s" data-a="usesee" aria-expanded="${!!ui.useSee}">${ui.useSee ? 'Hide it' : 'See what’s sent'}</button>`;
-const USE_SAY = 'Once a week, Mess would send which parts you used and roughly how long for. No name, no topics, nothing you wrote.';
+const USE_SAY = 'Once a week, Mess would send us which parts you used and roughly how long for. No name, no topics, nothing you wrote.';
 // Once, on Home, after a first story read to the end or ten questions. Both answers look the same, and either one ends it.
 function useAsk() {
   if (!useCan() || useNoTrack() || ui.todayEdit || ui.tour || useNow().on !== null) return ''; const read = db.storyRead && typeof db.storyRead === 'object' ? Object.keys(db.storyRead).length : 0; if (!read && (db.history || []).length < 10) return '';
+  if (!phHome() && typeof petHome === 'function' && petHome()) return ''; // one thing asked at a time: this one can wait until the buddy's is answered
   if (phHome() && !ui.useWhy) return phNudge('Can Mess count what gets used?', 'usewhy', 'See what', 'useset', 'off', 'No thanks');
-  return `<div class="nudge" id="useask" role="note"><span><b>Can Sofia, who makes Mess, count what gets used?</b> ${USE_SAY}</span><button class="btn sm" data-a="useset" data-v="on">Yes</button><button class="btn sm" data-a="useset" data-v="off">No thanks</button>${useSeeBtn()}${ui.useSee ? useSee() : ''}</div>`;
+  return `<div class="nudge" id="useask" role="note"><span><b>Can Mess count what gets used?</b> ${USE_SAY}</span><button class="btn sm" data-a="useset" data-v="on">Yes</button><button class="btn sm" data-a="useset" data-v="off">No thanks</button>${useSeeBtn()}${ui.useSee ? useSee() : ''}</div>`;
 }
 function useRow() {
   if (!useCan()) return ''; const on = useOn();
-  return `<div id="userow" style="margin-top:22px"><h2>Weekly counts</h2><p class="s m">${useNoTrack() ? 'Your browser asks sites not to track you, so Mess never counts anything here.' : on ? 'On. Once a week Mess sends which parts you used and roughly how long for. No name, no topics, nothing you wrote.' : 'Off. ' + USE_SAY}</p>${useNoTrack() ? '' : `<div class="row"><button class="toggle ${on ? 'on' : ''}" role="switch" aria-checked="${on}" data-a="useset" data-v="${on ? 'off' : 'on'}">Send weekly counts</button>${useSeeBtn()}</div>${ui.useSee ? useSee() : ''}`}</div>`;
+  return `<div id="userow" style="margin-top:22px"><h2>Weekly counts</h2><p class="s m">${useNoTrack() ? 'Your browser asks sites not to track you, so Mess never counts anything here.' : on ? 'On. Once a week Mess sends us which parts you used and roughly how long for. No name, no topics, nothing you wrote.' : 'Off. ' + USE_SAY}</p>${useNoTrack() ? '' : `<div class="row"><button class="toggle ${on ? 'on' : ''}" role="switch" aria-checked="${on}" data-a="useset" data-v="${on ? 'off' : 'on'}">Send weekly counts</button>${useSeeBtn()}</div>${ui.useSee ? useSee() : ''}`}</div>`;
 }
 Object.assign(act, {
   usewhy: () => { ui.useWhy = true; render(); const b = document.querySelector('#useask .btn'); if (b) b.focus({ preventScroll: true }); },

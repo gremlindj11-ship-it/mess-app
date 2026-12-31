@@ -115,8 +115,9 @@ function build(dir) {
       if (!y.more.length) delete y.more; map[k] = y.pts.length > 0 || !(x.pts || []).length; return y; }); // a step that had no points to begin with stays, so the usual check reports it
     const idx = []; let n = 0; st.steps.forEach((y, k) => { idx[k] = map[k] ? n++ : -1; }); st.steps = st.steps.filter((y, k) => map[k]);
     if (st.steps[0]) delete st.steps[0].bridge;
-    for (const v of ['predict', 'explain']) if (st[v] && ((st[v].rows || []).some(isHeld) || (v === 'predict' && idx[st[v].step] < 0))) { heldUsed.push(...(st[v].rows || []).filter(isHeld)); delete st[v]; }
+    for (const v of ['predict', 'explain', 'explain2']) if (st[v] && ((st[v].rows || []).some(isHeld) || (v === 'predict' && idx[st[v].step] < 0))) { heldUsed.push(...(st[v].rows || []).filter(isHeld)); delete st[v]; }
     if (st.predict) st.predict = { ...st.predict, step: idx[st.predict.step] };
+    for (const v of ['explain', 'explain2']) if (st[v] && Number.isInteger(st[v].step) && idx[st[v].step] !== undefined) { const { step, ...rest } = st[v]; st[v] = idx[step] >= 0 ? { ...rest, step: idx[step] } : rest; }
     // teaching moves follow their step through the renumbering; a move whose step was dropped goes with it (#265 review)
     if (Array.isArray(st.moves)) st.moves = st.moves.filter(m => !(m && Number.isInteger(m.step) && idx[m.step - 1] < 0)).map(m => m && Number.isInteger(m.step) && idx[m.step - 1] >= 0 ? { ...m, step: idx[m.step - 1] + 1 } : m);
     // without its rows a closing line can carry a held fact and nothing notices (two did, 23 Dec)
@@ -246,8 +247,16 @@ function build(dir) {
   if (st.predict) { const p = st.predict, ok = p.q && Array.isArray(p.opts) && p.opts.length >= 2 && p.opts.length <= 4 && Number.isInteger(p.a) && p.opts[p.a] && Number.isInteger(p.step) && steps[p.step] && Array.isArray(p.rows) && p.rows.length;
     if (!ok) E('"predict" needs "q", 2 to 4 "opts", "a" (the right option\'s index), "step" (where the story answers it) and "rows"');
     else { cellCheck([p.opts[p.a], p.why || ''], p.rows, 'the guess-first answer'); item('the guess-first question and its right answer', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim(), p.rows); story_extra.predict = { q: p.q, opts: p.opts, a: p.a, step: p.step, ...(p.why ? { why: p.why } : {}), rows: p.rows, ...(ukx(p.rows) ? { uk: 0 } : {}) }; } }
-  if (st.explain) { const e = st.explain; if (!e.q || !Array.isArray(e.check) || e.check.length < 2 || e.check.length > 4 || !Array.isArray(e.rows) || !e.rows.length) E('"explain" needs "q", 2 to 4 "check" lines and "rows"');
-    else { cellCheck(e.check, e.rows, 'the explain checklist'); item('the explain-later question and the points a good answer covers', `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows); story_extra.explain = { q: e.q, check: e.check, rows: e.rows, ...(ukx(e.rows) ? { uk: 0 } : {}) }; } }
+  // One card, one question: "explain2" is a second explain card, for a story with two things worth explaining. It is only
+  // written out when none of its rows waits for a UK check, so the app never has to hold it back.
+  for (const key of ['explain', 'explain2']) if (st[key]) { const e = st[key], n = key === 'explain2' ? 'second ' : ''; if (!e.q || !Array.isArray(e.check) || e.check.length < 2 || e.check.length > 4 || !Array.isArray(e.rows) || !e.rows.length) E(`"${key}" needs "q", 2 to 4 "check" lines and "rows"`);
+    else { cellCheck(e.check, e.rows, `the ${n}explain checklist`); item(`the ${n}explain-later question and the points a good answer covers`, `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows);
+      if (e.step !== undefined && !(Number.isInteger(e.step) && steps[e.step])) E(`"${key}": "step" must be the step that teaches it, counting from 0`);
+      if (e.full) { cellCheck([e.full], e.rows, `the ${n}explain card's whole answer`); item(`the whole answer shown after the ${n}explain-later question`, e.full, e.rows); }
+      const extra = { ...(e.full ? { full: e.full } : {}), ...(Number.isInteger(e.step) ? { step: e.step } : {}) };
+      if (twoAsks(e.q)) L(`the ${n}explain question asks two things: make it two cards, or ask one`);
+      if (key === 'explain2') { if (!st.explain) L('"explain2" without "explain": it is left out until the first card is ready'); else if (!ukx(e.rows)) story_extra.explain2 = { q: e.q, check: e.check, rows: e.rows, ...extra }; }
+      else story_extra.explain = { q: e.q, check: e.check, rows: e.rows, ...extra, ...(ukx(e.rows) ? { uk: 0 } : {}) }; } }
   const mainRows = st.steps.flatMap(s => (s.pts || []).map(p => p.row)).filter(r => claims[r - 2]);
   if (st.idea) item('the big idea of the whole story', st.idea, st.idea_rows || []);
   (st.remember || []).forEach((r, i) => item('one of the closing lines to remember', r, (st.remember_rows || [])[i] || mainRows));
@@ -267,12 +276,13 @@ function build(dir) {
   for (const o of steps) { if (o.table && o.table.uk !== 0 && [o.table.rule, ...o.table.rows.flat()].some(x => says(x))) o.table.uk = 0;
     if (o.flow && o.flow.uk !== 0 && o.flow.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then])]).some(x => says(x))) o.flow.uk = 0;
     for (const x of [...(o.pts || []), ...(o.more || [])]) if (x && typeof x === 'object' && x.learn && x.learn.uk !== 0 && (says(x.learn.why) || says(x.learn.hook))) x.learn = { ...x.learn, uk: 0 }; }
-  for (const k of ['predict', 'explain']) { const x = story_extra[k]; if (x && x.uk !== 0 && (k === 'predict' ? [x.opts[x.a], x.why] : x.check).some(y => says(y))) x.uk = 0; }
+  if (story_extra.explain2 && [...story_extra.explain2.check, story_extra.explain2.full].some(y => y && says(y))) delete story_extra.explain2;
+  for (const k of ['predict', 'explain']) { const x = story_extra[k]; if (x && x.uk !== 0 && (k === 'predict' ? [x.opts[x.a], x.why] : [...x.check, x.full]).some(y => y && says(y))) x.uk = 0; }
   const story = { shape: st.shape, status, idea: st.idea, ...(ukx(st.idea_rows) || says(st.idea) ? { idea_uk: 0 } : {}), steps, remember, ...story_extra };
   // An unchecked row's words must not show openly anywhere else in the same story: the big idea, a closing or linking line, a table, a flow,
   // the guess-first answer, the explain list, or another point's reason or hook. (A point's own text is tied to its own row, so it is marked exactly.)
   { const openText = [story.idea_uk === 0 ? '' : story.idea, ...remember.filter(x => typeof x === 'string'), ...steps.flatMap(o => [o.bridge_uk === 0 ? '' : o.bridge, ...[...(o.pts || []), ...(o.more || [])].filter(x => x && typeof x === 'object').flatMap(x => [x.uk === 0 ? '' : x.why, x.learn && x.learn.uk !== 0 ? x.learn.why : '', x.learn && x.learn.uk !== 0 ? x.learn.hook : '']), ...(o.table && o.table.uk !== 0 ? [o.table.rule, ...o.table.rows.map(r => r.join(' '))] : []), ...(o.flow && o.flow.uk !== 0 ? o.flow.steps.map(x => x.t || [x.ask, ...x.paths.flatMap(p => [p.if, p.then])].join(' ')) : [])]),
-      ...(story.predict && story.predict.uk !== 0 ? [[story.predict.opts[story.predict.a], story.predict.why].join(' ')] : []), ...(story.explain && story.explain.uk !== 0 ? story.explain.check : [])].filter(Boolean);
+      ...(story.predict && story.predict.uk !== 0 ? [[story.predict.opts[story.predict.a], story.predict.why].join(' ')] : []), ...(story.explain && story.explain.uk !== 0 ? [...story.explain.check, story.explain.full] : []), ...(story.explain2 ? [...story.explain2.check, story.explain2.full] : [])].filter(Boolean);
     for (const r of ukUsed) { const full = sentence(claims[r - 2]), hit = openText.find(t => repeatsRow(String(t).replace(/\s*\[[^\]]*\]\s*$/, ''), full)); if (hit) E(`row ${r} is not checked against UK practice, but its words show openly elsewhere in the story: "${String(hit).slice(0, 80)}". Name the row there (remember_rows, idea_rows, rows, claims) or reword the line`); } }
   if (open) {
     // Every source a point rests on, with the credit its licence asks for (CC BY and the Open Government Licence both do).
@@ -302,13 +312,17 @@ const q = (s) => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'").rep
 const at = (a) => a && a.length ? `, at: [${a.map(x => `{ n: ${q(x.n)}, row: ${x.row} }`).join(', ')}]` : '';
 const lq = (l) => `{ k: ${q(l.k)}${l.why ? `, why: ${q(l.why)}` : ''}${l.hook ? `, hook: ${q(l.hook)}` : ''}${at(l.at)}${l.trick ? `, trick: { text: ${q(l.trick.text)}, words: [${l.trick.words.map(q).join(', ')}] }` : ''}${l.uk === 0 ? ', uk: 0' : ''} }`;
 const pt = (p) => typeof p === 'string' ? q(p) : `{ t: ${q(p.t)}${p.full ? `, full: ${q(p.full)}` : ''}${p.why ? `, why: ${q(p.why)}` : ''}${p.learn ? `, learn: ${lq(p.learn)}` : ''}${p.r ? `, r: ${p.r}` : ''}${p.uk === 0 ? ', uk: 0' : p.uk === 'open' ? ', uk: "open"' : ''} }`;
+// Two asks in one explain question ("why X, and what do you do?"): the COPD card Sofia said felt "like 2 flashcards worth".
+export const twoAsks = (q) => /\S.*(, |\? |\band )(what|why|when|who|which|should)\b|(\band |\? )how\b/i.test(String(q || ''));
+const exX = (e) => `${e.full ? `, full: ${q(e.full)}` : ''}${Number.isInteger(e.step) ? `, step: ${e.step}` : ''}`;
 const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)}${t.rule ? `, rule: ${q(t.rule)}` : ''}${t.uk === 0 ? ', uk: 0' : ''} }`;
 const fl = (f) => `{ cap: ${q(f.cap)}, steps: [\n          ${f.steps.map(x => x.t ? `{ t: ${q(x.t)} }` : `{ ask: ${q(x.ask)}, paths: [${x.paths.map(p => `{ if: ${q(p.if)}${p.then ? `, then: ${q(p.then)}` : ''} }`).join(', ')}] }`).join(',\n          ')}], src: ${q(f.src)}${f.uk === 0 ? ', uk: 0' : ''} }`;
 export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)\n  ${q(topic)}: {\n    shape: ${q(s.shape)},\n    status: ${q(s.status)},\n    idea: ${q(s.idea)},${s.idea_uk === 0 ? '\n    idea_uk: 0,' : ''}\n    steps: [\n` +
   s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''}${st.bridge_uk === 0 ? ' bridge_uk: 0,' : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''}${st.read_more ? `,\n        read_more: [${st.read_more.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(', ')}]` : ''} }`).join(',\n') +
   `\n    ],\n    remember: [\n      ${s.remember.map(r => typeof r === 'string' ? q(r) : `{ t: ${q(r.t)}, uk: 0 }`).join(',\n      ')}\n    ]` +
   (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''}${s.predict.uk === 0 ? ', uk: 0' : ''} }` : '') +
-  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''}${s.explain.uk === 0 ? ', uk: 0' : ''} }` : '') +
+  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''}${exX(s.explain)}${s.explain.uk === 0 ? ', uk: 0' : ''} }` : '') +
+  (s.explain2 ? `,\n    explain2: { q: ${q(s.explain2.q)}, check: [${s.explain2.check.map(q).join(', ')}], rows: [${s.explain2.rows.join(', ')}]${exX(s.explain2)} }` : '') +
   (s.sources ? `,\n    sources: [\n      ${s.sources.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(',\n      ')}\n    ]` : '') +
   (s.must ? `,\n    must: [${s.must.map(q).join(', ')}]` : '') +
   (s.gaps ? `,\n    gaps: [\n      ${s.gaps.map(x => `{ t: ${q(x.t)}${x.url ? `, url: ${q(x.url)}` : ''} }`).join(',\n      ')}\n    ]` : '') +

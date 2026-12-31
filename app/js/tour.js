@@ -50,14 +50,13 @@ Object.assign(act, {
   tourskip: () => tourEnd(),
   tourgo: (v) => tourEnd(v),
   tourdone: () => tourEnd('Today'),
-  // "Where is…?": a fixed list of places, and anything typed next is matched by words on this device (no AI needed).
   askhelp: () => act.toolbox('help'),
-  whereis: () => { ui.whereMode = true; ui.askLog.push({ me: false, text: 'Where to? Tap a place, or type what you\'re after, like "lecture slides" or "backups".', go: [['Learn', 'Topics'], ['Practise', 'Practice'], ['How it’s going', 'Gaps'], ['Placement', 'Placement'], ['Toolbox', 'Tools'], ['You', 'Profile']].map(([label, v]) => ({ a: 'go', v, label })).concat([{ a: 'lecopen', label: '+ Add notes or cards' }]) }); render(); const i = $('#askin'); if (i) { i.placeholder = 'Where is…'; i.focus(); } }
 });
 // The buddy chat's top: who you're talking to, then the three things it does without an AI. Help with the page is the panel below.
 // The chat head's menu is icons with one word each (Sofia, 8 Dec: icons over text buttons; the word stays because every
 // button has a word). The full name is the button's label for screen readers and its tooltip. Read aloud is not built, so it is not offered.
 const BH_ICON = {
+  bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.8 10.6c-.5.5-.8 1-.8 1.9H9c0-.9-.3-1.4-.8-1.9A6 6 0 0 1 12 3z"/>',
   tour: '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
   find: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
   timer: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
@@ -70,10 +69,9 @@ const bhIcon = (n, size) => `<svg viewBox="0 0 24 24" width="${size || 22}" heig
 const bhBtn = (a, ic, word, full) => `<button class="bicon" data-a="${a}" aria-label="${word}: ${full}" title="${full}">${bhIcon(ic)}<span>${word}</span></button>`;
 function buddyHead() {
   const pet = petOn(), done = !!db.toured;
-  return `<div class="bhead">${pet ? petImg(db.pet.kind, ui.askBusy ? 'ask' : 'hello', 1, 'bheadpet') : ''}<b style="font-weight:600">${pet ? esc(petName()) : 'Ask or search'}</b><button class="bclose" data-a="askshut" aria-label="Close" title="Close">${bhIcon('x', 20)}</button></div><div class="bicons bstart" role="group" aria-label="${pet ? esc(petName()) + ' can' : 'Shortcuts'}">${bhBtn('tourstart', 'tour', 'Tour', 'Show me around' + (done ? ' again' : ''))}${bhBtn('whereis', 'find', 'Find', 'Where is…?')}${pet && typeof pfOpen === 'function' ? bhBtn('petfocus', 'timer', 'Timer', 'Focus timer') : ''}${bhBtn('askhelp', 'help', 'Help', 'The guide, or message Sofia')}${pet ? bhBtn('pettuck', 'hide', 'Hide', 'Hide me for now') : ''}${pet ? bhBtn('petme', 'pet', 'My pet', 'Change or turn off my buddy') : ''}</div>`;
+  return `<div class="bhead">${pet ? petImg(db.pet.kind, ui.askBusy ? 'ask' : 'hello', 1, 'bheadpet') : ''}<b style="font-weight:600">${pet ? esc(petName()) : 'Ask or search'}</b><button class="bclose" data-a="askshut" aria-label="Close" title="Close">${bhIcon('x', 20)}</button></div><div class="bicons bstart" role="group" aria-label="${pet ? esc(petName()) + ' can' : 'Shortcuts'}">${bhBtn('tourstart', 'tour', 'Tour', 'Show me around' + (done ? ' again' : ''))}${typeof tpBack === 'function' ? tpBack() : ''}${bhBtn('askhelp', 'help', 'Help', 'The guide, or message us')}${pet && typeof PF !== 'undefined' && PF ? bhBtn('petfocus', 'timer', 'Timer', 'Focus timer') : '' /* while its candle burns */}${pet ? bhBtn('pettuck', 'hide', 'Hide', 'Hide me for now') : ''}${pet ? bhBtn('petme', 'pet', 'My pet', 'Change or turn off my buddy') : ''}</div>`;
 }
 // Answer a "Where is…?" question from the routes list, on this device.
-function whereAnswer(text) { const d = routeFor(text); ui.askLog.push({ me: true, text }, d ? { me: false, text: "That's here:", go: [d] } : { me: false, text: "I'm not sure where that is. Try one of the places above, or ask about the page itself." }); render(); }
 
 // ---------- drawing the tour over the real app: a spotlight on the thing, and a bubble that says what it is
 function tourPaint() {

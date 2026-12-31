@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 6, 9, 15, 17, 27, 28, 29, 35. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Weak pump or stiff pump?; 2. Why does the body make it worse?; 3. Who gets missed?; 4. Can you trust a low BNP?; 5. What does each treatment do?; 6. When is it an emergency?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Which drugs help people live longer?" is now "Medicines and living longer". The answers to the old questions wait behind the "UK practice not checked yet" tap.

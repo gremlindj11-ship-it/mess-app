@@ -25,3 +25,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Changed 27 Dec.** Added rows 37, 38, 39, 40, 82, 83, 84, 85, 86, 87. Some still wait for a checker or a second source, and the build leaves those out until then. They no longer count as statements not used.
 
 **Changed 30 Dec, before shipping.** Rows 36, 45 and 63 came out because they failed the UK check or the audit, and rows 37 to 39, 82 to 87 and 55 because they are held or one checker short. The opening question now rests on row 27 alone. Rows 5, 25, 29, 30, 33, 49, 50, 65 and 74 from the live story are kept. The valve table rests on rows 56, 57, 58, 70 and 78.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Will a statin slow it down?" is now "Check-ups and medicines"; "Open surgery or a catheter?" is now "Replacing the valve". The answers to the old questions wait behind the "UK practice not checked yet" tap.

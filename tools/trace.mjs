@@ -73,7 +73,7 @@ export function trace({ stories = load('app/assets/stories.js', 'STORIES'), evid
       if (s.table) { const t = s.table; summary(P + '.table', `${t.cap}. Columns: ${t.head.join(' | ')}. ` + t.rows.map(r => r.join(' | ')).join('. ')); if (t.rule) summary(P + '.table.rule', t.rule); }
       if (s.flow) { const f = s.flow; summary(P + '.flow', `${f.cap}. ` + f.steps.map(x => x.t ? `Box: ${x.t}` : `Question: ${x.ask} ` + x.paths.map(p => `If ${p.if}: ${p.then || 'carry on to the next step'}`).join('; ')).join('. ')); } });
     if (st.predict) { const p = st.predict; summary('predict', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim()); p.opts.forEach((o, i) => { if (i !== p.a) label(`predict.opts[${i}]`, o); }); }
-    if (st.explain) summary('explain', `${st.explain.q} A good answer covers: ${st.explain.check.join('; ')}.`);
+    for (const k of ['explain', 'explain2']) if (st[k]) { summary(k, `${st[k].q} A good answer covers: ${st[k].check.join('; ')}.`); if (st[k].full) summary(k + '.full', st[k].full); }
     (st.gaps || []).forEach((g, i) => label(`gaps[${i}]`, g.t || g));
   }
   return { lines, bad, labels };

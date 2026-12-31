@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 5, 6, 11, 17, 18, 19, 22, 24, 25, 26, 28, 30, 33, 34, 44. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Added 24 Dec, evening.** New finals facts were worked in, so the steps are now: 1. What is happening in the brain?; 2. Would you recognise it?; 3. The symptoms have gone. Is it over?; 4. Clot or bleed: why does it matter?; 5. It is a clot: what opens the vessel?; 6. It is a bleed: what do you reverse?; 7. What can go wrong on the ward?; 8. Who is at higher risk?; 9. What stops the next one?. The gaps list in story.json replaces line 8 above.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Clot or bleed: why does it matter?" is now "Tests for a clot or a bleed"; "It is a bleed: what do you reverse?" is now "When the stroke is a bleed". The answers to the old questions wait behind the "UK practice not checked yet" tap.

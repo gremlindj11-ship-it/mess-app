@@ -16,6 +16,10 @@ def key(t):  # same as rdKey in app/js/readaloud.js: djb2 over UTF-16 code units
         h = ((h * 33) ^ (b[i] | (b[i + 1] << 8))) & 0xffffffff
     return np.base_repr(h, 36).lower()
 
+def says(l): return key(l['s'])  # the words the voice is given; a cue keeps this name too when they differ from the line shown
+def cue(l, a, z): return [l['k'], a, z] + ([says(l)] if l['s'] != l['t'] else [])
+def fits(l, c): return c[0] == l['k'] and (c[3] if len(c) > 3 else c[0]) == says(l)
+
 def slug(n): return re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')[:60] or 'story'
 
 def trim(a, th=0.004):
@@ -57,7 +61,7 @@ def cut(fr, a, z, lead=7, tail=4):
 
 def patch(k, L, old, path):
     """The recording again with only its new lines rendered, or None when there is too little to keep."""
-    had = {c[0]: c for c in old['c']}; new = [l for l in L if l['k'] not in had]
+    had = {l['k']: c for l in L for c in old['c'] if fits(l, c)}; new = [l for l in L if l['k'] not in had]
     if len(new) > len(L) * .5: return None
     pad = np.zeros(int(.3 * SR), dtype=np.float32)
     try:
@@ -66,12 +70,12 @@ def patch(k, L, old, path):
         for l in L:
             if l['k'] in had: fr, a, z = src, had[l['k']][1], had[l['k']][2]
             else:
-                x, _ = k.create(l['t'], voice=VOICE, speed=1.0, lang='en-gb'); x = trim(np.asarray(x, dtype=np.float32))
+                x, _ = k.create(l['s'], voice=VOICE, speed=1.0, lang='en-gb'); x = trim(np.asarray(x, dtype=np.float32))
                 fr, a, z = frames(encode(np.concatenate([pad, x, pad]), False))[1], .3, .3 + len(x) / SR
             seg, at = cut(fr, a, z); t = (len(out) * F + at - LATE) / SR
             if cues:  # the same quiet between lines as a whole recording has
                 more = max(0, round((cues[-1][2] + gap - t) * SR / F)); out += [quiet] * more; t += more * F / SR
-            out += seg; cues.append([l['k'], round(max(0, t), 2), round(t + z - a, 2)]); gap = GAP_H if l['h'] else GAP
+            out += seg; cues.append(cue(l, round(max(0, t), 2), round(t + z - a, 2))); gap = GAP_H if l['h'] else GAP
         out += [quiet] * 12; n = len(out) * F - LATE
         for _ in range(6):  # a header that gives this length: from quiet of the same length
             head, same = frames(encode(np.zeros(n, dtype=np.float32)))
@@ -92,15 +96,15 @@ def main(lines_path, model_dir, *only):
         if not L: continue
         for l in L:
             if l['k'] != key(l['t']): sys.exit(f'key mismatch in {n}: {l["t"][:60]}')
-        h = key(VOICE + '\n' + '\n'.join(l['t'] for l in L))
+        h = key(VOICE + '\n' + '\n'.join(l['s'] for l in L))
         f = f'{slug(n)}-{h}.mp3'
         if old['s'].get(n, {}).get('f') == f and os.path.exists(os.path.join(ROOT, f)):
             out['s'][n] = old['s'][n]; continue
-        had = [c[0] for c in old['s'].get(n, {}).get('c', [])]; it = iter(had)
-        if had and all(l['k'] in it for l in L) and os.path.exists(os.path.join(ROOT, old['s'][n]['f'])):
+        had = old['s'].get(n, {}).get('c', []); it = iter(had)
+        if had and all(any(fits(l, c) for c in it) for l in L) and os.path.exists(os.path.join(ROOT, old['s'][n]['f'])):
             out['s'][n] = old['s'][n]; continue  # lines were only taken away: the app plays line by line, so the recording still fits
         if drop or (only and n not in only):
-            if n in old['s'] and not (drop and {l['k'] for l in L} - {c[0] for c in old['s'][n]['c']}): out['s'][n] = old['s'][n]
+            if n in old['s'] and not (drop and any(not any(fits(l, c) for c in old['s'][n]['c']) for l in L)): out['s'][n] = old['s'][n]
             elif n in old['s']: print(f'{n}: recording taken away')
             continue
         if not k:
@@ -114,10 +118,10 @@ def main(lines_path, model_dir, *only):
             json.dump(out | {'s': {**old['s'], **out['s']}}, open(mp, 'w'), separators=(',', ':')); continue
         parts, cues, t = [], [], 0.0
         for l in L:
-            a, sr = k.create(l['t'], voice=VOICE, speed=1.0, lang='en-gb')
+            a, sr = k.create(l['s'], voice=VOICE, speed=1.0, lang='en-gb')
             a = trim(np.asarray(a, dtype=np.float32))
             d = len(a) / SR
-            cues.append([l['k'], round(t, 2), round(t + d, 2)])
+            cues.append(cue(l, round(t, 2), round(t + d, 2)))
             gap = np.zeros(int((GAP_H if l['h'] else GAP) * SR), dtype=np.float32)
             parts += [a, gap]; t += d + len(gap) / SR
         audio = np.concatenate(parts)

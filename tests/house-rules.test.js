@@ -7,6 +7,8 @@
 //    on purpose means freeing a place first, then changing CLASSES here in the same pull request.
 // 4. With reduced motion asked for, nothing moves: the app stops every CSS animation, the site stops each one that loops, and every script
 //    that draws frames asks first. In the games an animation plays once: only the two loops named in LOOPS may repeat.
+// 5. Sofia's name is shown in three places only (30 Dec 2026: "dont use my name rly", "maybe on the why its free part"): Help's "Why it's free",
+//    Help's "Your data", which must say who runs Mess, and the licences. Everywhere else it is Mess, or us.
 // Each rule is first tried on made-up mistakes, so a rule that stops noticing fails too.
 const { readdirSync, readFileSync, statSync } = require('fs'), { join } = require('path');
 const root = join(__dirname, '..'), errs = [], read = (f) => readFileSync(join(root, f), 'utf8');
@@ -40,6 +42,13 @@ if (!/Groq/.test(data) || !/Cloudflare/.test(data)) errs.push('Help\'s "Your dat
 for (const f of files.filter(f => !/^worker\//.test(f) && !CONTENT.test(f))) for (const s of named(said(f, f === 'help.html' ? help.replace(data, '') : read(f)))) errs.push(`${f} names the company behind Mess's free AI: "${s}"`);
 const own = said('x.js', read('app/js/builtin.js')).replace(/https:\/\/challenges\.cloudflare\.com\S*/g, ''), slip = own.match(/['"`>][^'"`<>\n]*\b(Groq|Llama|Workers AI|Cloudflare)\b[^'"`<>\n]*/);
 if (slip) errs.push('app/js/builtin.js (Mess\'s free AI) shows a company name: ' + slip[0].slice(0, 120));
+
+// ---- 5. her name. Search words nobody sees, the names Mess takes out of text, and other people's papers are left alone.
+const NAME = /\bSofia\b/, KEPT = [/<details class="hsec" id="free">[\s\S]*?<\/details>/, /<b>Who runs Mess:<\/b> Sofia Vidal\./, /© 2026 Sofia Vidal\. All rights reserved\./g];
+const bare = (f, t) => { t = KEPT.reduce((x, k) => x.replace(k, ''), t); return said(f, t).split('\n').filter(l => NAME.test(l.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s\/\/ .*$/, ''))); };
+if (!bare('x.js', "const a = '<b>Can Sofia, who makes Mess, count what gets used?</b>';").length || !bare('x.html', '<a href="mailto:x">Message Sofia</a>').length) errs.push('rule 5 no longer notices her name');
+for (const f of files.filter(f => !/^worker\//.test(f) && !CONTENT.test(f) && !['app/js/who.js', 'third-party-licences.txt'].includes(f))) for (const l of bare(f, read(f))) errs.push(f + " shows Sofia's name: " + l.trim().slice(0, 160));
+if (!/Who runs Mess:<\/b> Sofia Vidal/.test(help)) errs.push('Help no longer says who runs Mess');
 
 // ---- 3. no new Durable Object
 const CLASSES = ['AskGate'];

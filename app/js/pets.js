@@ -20,7 +20,7 @@ function petFindCheck() {
   if (!petOn()) return; const cap = petGradCheck(), have = petFound(), got = PET_ORDER.slice(PET_FIRST).filter(k => !have.includes(k) && PET_FIND[k] && (() => { try { return PET_FIND[k](); } catch (e) { return false; } })());
   if (got.length) { db.pet = Object.assign({}, db.pet, { found: [...have, ...got] }); save(); }
   const fits = petFitCheck(), k = db.pet.kind;
-  const said = [got.length ? got.map(k => PETS[k].name).join(' and ') + (got.length > 1 ? ' have' : ' has') + ' turned up. In Me, if you fancy a change.' : '', fits.length ? petName() + ' has ' + (fits.length > 1 ? 'two new outfits: ' : 'a new outfit: ') + fits.map(h => petArt.own(k)[+h[3] - 1]).join(' and ') + '. On the You page.' : '', cap].filter(Boolean).join(' '); // found together: one note, so neither wipes the other
+  const said = [got.length ? got.map(k => PETS[k].name).join(' and ') + (got.length > 1 ? ' have' : ' has') + ' turned up. In You, if you fancy a change.' : '', fits.length ? petName() + ' has ' + (fits.length > 1 ? 'two new outfits: ' : 'a new outfit: ') + fits.map(h => petArt.own(k)[+h[3] - 1]).join(' and ') + '. On the You page.' : '', cap].filter(Boolean).join(' '); // found together: one note, so neither wipes the other
   if (said) setTimeout(() => toast(said), 0);
 }
 const petMine = () => [...PET_ORDER.slice(0, PET_FIRST), ...petFound()];
@@ -43,7 +43,6 @@ const PET_CARD = {
   mito: { likes: 'Reps. More reps.', dislikes: 'Skipping warm-ups.' },
   pip: { likes: 'Downhills. Tight corners.', dislikes: 'Traffic jams.' }
 };
-const PET_TINT = { lub: '#FFC2D3', zip: '#FFF0B0', vee: '#E7DCFF', nox: '#D9D4F0', mito: '#FFD2B0', pip: '#FF8A8A' };
 // The pet's card: who it is, likes and dislikes, in the same words as the pets page.
 const petCard = (k) => PETS[k] ? `<b>${PETS[k].name}, ${PETS[k].what}.</b> ${esc(PETS[k].blurb)}${PET_CARD[k] ? `<span class="pcl">Likes: ${esc(PET_CARD[k].likes)}</span><span class="pcl">Dislikes: ${esc(PET_CARD[k].dislikes)}</span>` : ''}` : '';
 const petOn = () => !!(db.pet && db.pet.on && petMine().includes(db.pet.kind)); // a saved buddy that left the roster, or one not found yet, is off until picked again
@@ -329,7 +328,7 @@ let petDrag = null;
 if (typeof document !== 'undefined') {
   const corner = (b) => { const t = b.style.transform, tr = b.style.transition; b.style.transition = 'none'; b.style.transform = ''; const r = b.getBoundingClientRect(); b.style.transform = t; b.offsetWidth; b.style.transition = tr; return r; }; // where it sits with nothing moving it
   const onStop = () => ui.tour && typeof TOUR !== 'undefined' && TOUR[ui.tour.i] && TOUR[ui.tour.i].id === 'buddy'; // the tour's own buddy stop says "Drag me anywhere", so there it works
-  const settle = () => { if (typeof askDodge === 'function') askDodge(); if (ui.tour && typeof tourPlace === 'function') { tourPlace(); setTimeout(tourPlace, 260); } }; // the tour's ring follows the buddy
+  const settle = () => { if (typeof askDodge === 'function') askDodge(); if (typeof lhWax === 'function') lhWax(); if (ui.tour && typeof tourPlace === 'function') { tourPlace(); setTimeout(tourPlace, 260); } }; // the tour's ring follows the buddy
   const may = () => petOn() && !ui.askOpen && !ui.petAway && !ui.petTucked && (!ui.tour || onStop());
   document.addEventListener('pointerdown', (e) => { if (petDrag && petDrag.on) return; /* a second finger does not end the drag */ petDrag = null; let b = e.target && e.target.closest ? e.target.closest('.ask.askpet') : null, tour = false; if (!b && onStop() && e.target && e.target.id === 'tour') { const k = document.querySelector('.ask.askpet'), q = k && k.getBoundingClientRect(); if (q && e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top && e.clientY <= q.bottom) { b = k; tour = true; } } /* the tour's sheet lies over the buddy: a press on the buddy through it still picks it up */ if (!b || !may() || (e.pointerType === 'mouse' && e.button)) return; const r = b.getBoundingClientRect(); petDrag = { id: e.pointerId, x: e.clientX, y: e.clientY, ox: e.clientX - r.left, oy: e.clientY - r.top, on: false, tour }; });
   document.addEventListener('pointermove', (e) => {

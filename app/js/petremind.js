@@ -31,7 +31,7 @@ function prDue() {
   const r = prGet(), now = prNow(); if (!r.mess || !prReady(r) || r.said === prDayKey(now)) return [];
   if (!r.days.includes(PR_JS[now.getDay()]) || now.getHours() * 60 + now.getMinutes() < prMins(r.time)) return [];
   const out = [], due = typeof petDue === 'function' ? petDue().length : 0;
-  if (r.what.cards && due) out.push([due + (due === 1 ? ' card due' : ' cards due'), 'prdo', 'cards']);
+  if (r.what.cards && due) out.push([due > 20 ? '20 of your cards' : due + (due === 1 ? ' card due' : ' cards due'), 'prdo', 'cards']) /* what it opens, never more */;
   if (r.what.study) out.push(['Study: open Learn', 'prdo', 'study']);
   if (r.what.backup) out.push(['Save a copy of my work', 'prdo', 'backup']);
   return out;
@@ -88,7 +88,7 @@ Object.assign(act, {
   // A button on the Home card: the reminder is said for today, then the thing itself.
   prdo: (v) => {
     prSaid(); if (typeof petSceneDone === 'function') { ui.petScene = 'remind'; petSceneDone(v !== 'no'); }
-    if (v === 'cards') { const ids = petDue().sort((a, b) => ((b.fs && b.fs.stability) || 0) - ((a.fs && a.fs.stability) || 0)).slice(0, 20).map(c => c.id); if (ids.length) { ui.kids = ids; ui.kt = ''; ui.flip = false; ui.mode = 'Flashcards'; go('Practice'); return; } }
+    if (v === 'cards') { const ids = petFirst(20); if (ids.length) { cardRun(ids); return; } }
     if (v === 'study') { act.go('Topics'); return; }
     if (v === 'backup' && typeof backup === 'function') { backup(); }
     render();

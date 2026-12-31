@@ -318,7 +318,7 @@ body.lhdark .wtray{background:var(--surface)}
 :where(.lhpage) [data-shape=small] .wcarry{padding-block:13px!important}
 :where(.lhpage) [data-shape=small] .wcarry .lseg{margin-top:0}
 :where(.lhpage) [data-shape=small] .wcarry .lplay{width:46px;height:46px}
-:where(.lhpage) .wdg.w-cards{background:color-mix(in srgb,var(--surface) 72%,#fff);box-shadow:var(--lift)}
+:where(.lhpage) .wdg.w-cards{background:color-mix(in srgb,var(--surface) 72%,#fff);box-shadow:inset 0 0 0 1.5px var(--line)}
 body.lhdark .wdg.w-cards{background:var(--surface)}
 :where(.lhpage) .wdg.w-cards{box-shadow:0 7px 0 -3px color-mix(in srgb,var(--surface) 60%,var(--line)),var(--lift)}
 :where(.lhpage) .wcd{width:100%;height:100%;display:flex;flex-direction:column;gap:6px;padding:14px 20px;border:0;border-radius:inherit;background:none;color:var(--text);font:inherit;text-align:left}
@@ -494,7 +494,7 @@ body.lhdark .wdg.w-cards{background:var(--surface)}
 :where(.lhpage) .wwr{grid-template-columns:repeat(var(--n,7),minmax(0,1fr))}
 :where(.lhpage) .wwk{grid-template-columns:repeat(var(--n,7),minmax(0,1fr))!important}
 :where(.lhpage) .wdg[data-tone=plain]{background:var(--bg);box-shadow:none}
-:where(.lhpage) .wdg[data-tone=white],:where(.lhpage) i[data-tone=white]{background:color-mix(in srgb,var(--surface) 72%,#fff);box-shadow:var(--lift)}
+:where(.lhpage) .wdg[data-tone=white],:where(.lhpage) i[data-tone=white]{background:color-mix(in srgb,var(--surface) 72%,#fff);box-shadow:inset 0 0 0 1.5px var(--line)} /* the page is white too, so a white box needs an edge or its words float (Sofia, 30 Dec 2026) */
 body.lhdark .wdg[data-tone=white]{background:var(--surface)}
 :where(.lhpage) .wdg[data-tone=gold],:where(.lhpage) i[data-tone=gold]{background:color-mix(in srgb,var(--soft) 42%,var(--surface));box-shadow:none}
 :where(.lhpage) .wdg[data-tone=tint],:where(.lhpage) i[data-tone=tint]{background:color-mix(in srgb,var(--acc) 13%,var(--surface));box-shadow:none}
@@ -803,7 +803,7 @@ body.lharr .ask{display:none}
 .lhsheet{width:min(560px,calc(100vw - 32px));max-height:min(84vh,760px);overflow:auto}.lhsheet .ihead{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}.lhsheet .lhbody>.ltype{margin:12px 0 0}.lhsheet .ltype input{background:var(--bg)}.lhsheet .card{border:0;padding:0;margin:0;box-shadow:none;background:none}
 .lhsheet h2:focus{outline:0}
 @media(prefers-reduced-motion:reduce){.wdg,.wdg *,.wdg ::before,.wdg ::after{animation:none!important;transition:none!important}}
-.lhslim{position:relative;z-index:11;min-height:50px;margin:-2px 0 12px}.lhslim>*{position:relative;max-width:none;min-height:50px;box-sizing:border-box;border:0}.lhslim>*+*{display:none}
+.lhslim{position:relative;z-index:11;min-height:50px;margin:-2px 0 12px}.lhslim>*{position:relative;max-width:none;min-height:50px;box-sizing:border-box;border:0}.lhslim>*+*{display:none}.lhslim>*{background:var(--bg);border-radius:var(--r-card)}
 .lhslim .petcard{display:flex;align-items:center;gap:12px;padding:5px 46px 5px 14px}.lhslim .petcardmain{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;margin:0;padding:0}.lhslim .petcardmain p{margin:0;font-size:15.5px}.lhslim .petcardmain .row{margin:0}
 .wdg .ltk li>.ltkb,.lhsheet .ltk li>.ltkb{margin-right:0}
 .wfoc img{width:60px;height:60px;margin:-11px}
@@ -818,6 +818,7 @@ body.lhtopask .lhslot{position:relative;z-index:20}
 .wbigrow{display:flex;align-items:flex-start;gap:8px}.wbigrow>.wday2{flex:1;min-width:0}
 /* The candle beside the buddy: pointing at it lights it, with no box behind it */
 .lhwax{width:40px;height:56px;display:grid;place-items:center;padding:0;border:0;border-radius:12px;background:none;cursor:pointer}
+:where(.lhpage) .lhome .lacts{align-self:flex-start;min-height:56px}@media(max-width:999px){:where(.lhpage) .lhome .lacts{align-self:flex-end}}.lhwax.by{position:fixed;z-index:19}.lhwax[hidden]{display:none}.dragging+.lhwax.by{visibility:hidden}
 .lhcan{filter:drop-shadow(0 0 .6px color-mix(in srgb,var(--text) 70%,transparent));transition:filter .2s,transform .2s;transform-origin:50% 100%}.lhcan .fl{visibility:hidden}
 .lhwax:focus-visible .lhcan,.lhwax:active .lhcan{filter:drop-shadow(0 0 .6px color-mix(in srgb,var(--text) 70%,transparent)) drop-shadow(0 -3px 7px #ffb03a)}.lhwax:focus-visible .fl,.lhwax:active .fl{visibility:visible}
 @media(hover:hover){.lhwax:hover .lhcan{filter:drop-shadow(0 0 .6px color-mix(in srgb,var(--text) 70%,transparent)) drop-shadow(0 -3px 7px #ffb03a);transform:scale(1.12)}.lhwax:hover .fl{visibility:visible}}

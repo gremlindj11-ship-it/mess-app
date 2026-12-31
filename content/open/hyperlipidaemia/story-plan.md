@@ -2,7 +2,7 @@
 
 Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-**The question that runs through it:** Someone on a statin is prescribed clarithromycin for a chest infection. Is that a problem? Asked first (predict), answered in step 6 (60, 64) and asked again a week later (explain: 64). Row 64 rules out both wrong options. No source shows that students pick the wrong options.
+**The question that runs through it:** Someone on a statin is prescribed clarithromycin for a chest infection. Is that a problem? Asked first (predict), answered in step 5 (60, 64) and asked again a week later (explain: 60, 64). Row 64 rules out both wrong options. No source shows that students pick the wrong options.
 
 1. **What kind of thing is this?** Too much cholesterol, or other lipid changes, in the blood (2, 3).
 2. **The one idea.** LDL damages arteries silently for years, so treat the risk and not a feeling (8, 9, 11, 27).

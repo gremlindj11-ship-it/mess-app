@@ -4,8 +4,12 @@
 // into db first, then this tab writes. Things with an id are matched by it. Changed in one tab: that change. Deleted in one and left alone in the other: gone.
 // Deleted in one and changed in the other: kept. The same words changed in both: both are kept, as two things. db is changed in place, because the page
 // showing may be holding on to parts of it. A tab nobody is typing in also catches up by itself when it is looked at.
-const TAB = { k: '', t: '' };
-const tabSeen = (t) => { TAB.k = KEY; TAB.t = t || ''; };
+// Two tabs can also save in the same instant, before either has heard of the other. So each save carries a number and the few before it (tabn, only in what is stored, never in db), and a tab keeps
+// the last few saves it read or wrote (TAB.had): the newest one they share is what both started from, and what this tab wrote since is not taken for old news.
+const TAB = { k: '', t: '', a: [], had: new Map() };
+const tabLine = (t) => Array.isArray(t && t.tabn) ? t.tabn.filter(x => typeof x === 'string').slice(0, 12) : [];
+const tabSeen = (t, a) => { delete db.tabn; if (KEY !== TAB.k) TAB.had.clear(); TAB.k = KEY; TAB.t = t || ''; if (!a) try { a = t ? tabLine(JSON.parse(t)) : []; } catch (e) { a = []; } TAB.a = a.slice(); if (a[0]) { TAB.had.delete(a[0]); TAB.had.set(a[0], TAB.t); if (TAB.had.size > 5) TAB.had.delete(TAB.had.keys().next().value); } };
+const tabNew = () => [Date.now().toString(36) + Math.random().toString(36).slice(2, 7), ...TAB.a].slice(0, 12);
 const tabObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x), tabSame = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
 const TAB_WHOLE = /^(doc|resume|obs|cur)$/, TAB_JOIN = /^(stepNotes|noteDrafts|instructions)$/; // one thing, taken whole from one side · free text with no id, where both versions go one after the other
 const tabWords = (x) => typeof x === 'string' && /\S\s+\S/.test(x);
@@ -54,12 +58,12 @@ function tabList(b, m, t, top) {
 // Bring in what another tab saved. True when something came.
 function tabPull() {
   if (KEY !== TAB.k) return false; const now = localStorage.getItem(KEY); if (!now || now === TAB.t) return false;
-  let b, t; try { t = JSON.parse(now); b = TAB.t ? JSON.parse(TAB.t) : FRESH(); } catch (e) { return false; } if (!tabObj(t) || !tabObj(b)) return false;
-  tabMix(b, db, allWays(upToDate(t))); TAB.t = now; syncMyTopics(db.myTopics); return true;
+  let b, t, a; try { t = JSON.parse(now); a = tabLine(t); const was = TAB.had.get(a.find(x => TAB.had.has(x))) || TAB.t; b = was ? JSON.parse(was) : FRESH(); delete t.tabn; delete b.tabn; } catch (e) { return false; } if (!tabObj(t) || !tabObj(b)) return false;
+  tabMix(b, db, allWays(upToDate(t))); if (TAB.a[0] && a[0] && !a.includes(TAB.a[0])) { TAB.owe = true; setTimeout(() => { if (TAB.owe) save(); }, 0); } // it never saw what this tab saved last, so the two together still have to be written
+  tabSeen(now, a); syncMyTopics(db.myTopics); return true;
 }
 // Everything that writes the student's work goes through here. Throws when there is no room.
-function tabWrite() { try { tabPull(); } catch (e) { } const t = JSON.stringify(db); localStorage.setItem(KEY, t); tabSeen(t); }
-const tabKeep = (write) => { tabPull(); write(); tabSeen(localStorage.getItem(KEY)); }; // the same, round something that writes for itself (tdKeep, diagrams.js)
+function tabWrite() { try { tabPull(); } catch (e) { } const a = tabNew(), t = JSON.stringify({ ...db, tabn: a }); localStorage.setItem(KEY, t); TAB.owe = false; tabSeen(t, a); }
 // Not while something is half typed or a box or game is open: then it waits, and the next save sorts it out.
 const tabBusy = () => { const a = document.activeElement; return !!(a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable)) || !!document.querySelector('[aria-modal=true],.overlay,#gov,#exam') || [...document.querySelectorAll('#app textarea,#app input:not([type=checkbox]):not([type=radio]):not([type=file])')].some(e => e.value !== e.defaultValue); };
 let tabT; const tabSoon = (ms) => { clearTimeout(tabT); tabT = setTimeout(() => { if (document.hidden) return; let now = ''; try { now = localStorage.getItem(KEY); } catch (e) { return; } if (!now || now === TAB.t || KEY !== TAB.k) return; if (tabBusy()) return tabSoon(3000); try { if (tabPull()) { theme(); render(); } } catch (e) { oops(e, 'another tab'); } }, ms); };

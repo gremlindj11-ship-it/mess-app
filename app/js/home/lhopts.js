@@ -2,7 +2,7 @@
 // Every panel has the same three parts in the same order: Size, Colour, What it shows. A setting is only here if the app has real data for it.
 // db.lh = { lay, mine, saved: [{ n, l }], opts, top, fill, auto, back, learn, skip, note, old }. A backup can hold anything, so everything is read
 // strictly here and nothing else reads db.lh: a value that is not one of the choices is the first value again.
-const LH_TONES = [['plain', 'Plain'], ['white', 'White'], ['gold', 'Gold'], ['tint', 'Tinted']], LH_WHITE = ['next', 'carry', 'cards'];
+const LH_TONES = [['plain', 'Plain'], ['white', 'White'], ['gold', 'Gold'], ['tint', 'Tinted']], LH_WHITE = ['cards'];
 // [type, id, label, choices or first value, first value]. on: yes or no. one: pick one. many: pick any, at least one.
 const LH_DEF = {
   next: [['on', 'smart', 'Change with the time of day', true], ['on', 'learn', 'Learn from what I skip and start', true], ['many', 'show', 'What it can suggest', ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read'], ['Story', 'Cards', 'Questions', 'Try again', 'Station', 'Placement', 'To-dos', 'Read']], ['on', 'others', 'Other ideas under it', true], ['on', 'slot', 'How long you’re free', true]],

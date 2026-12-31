@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 53. Checked by at least one checker: 52. **Agreed by two: 41.**
+- Statements written: 54. Checked by at least one checker: 52. **Agreed by two: 41.**
 - Checklist items: 49. **With an agreed statement: 18.** Partly: 24. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -20,10 +20,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13094103 | 3 | 1 |
 | pmc10167155 | 1 | 1 |
 | pmc11943497 | 1 | 1 |
+| pmc10014679 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition and measurement | Meaning of heart failure | agreed | 2, 46, 53 |
+| 1 | Definition and measurement | Meaning of heart failure | agreed | 2, 46, 53, 55 |
 | 2 | Definition and measurement | Systolic and diastolic dysfunction | partly | 9, 19, 20 |
 | 3 | Definition and measurement | Classification by ejection fraction | partly | 19, 20 |
 | 4 | Definition and measurement | Chronic heart failure and acute deterioration | partly | 4, 9 |

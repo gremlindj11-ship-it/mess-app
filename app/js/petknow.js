@@ -14,10 +14,16 @@ function petMem() { let m = db.petMem; if (!m || typeof m !== 'object' || Array.
 const petChat = () => petMem().chat;
 // Flashcards can be switched off in You: then the buddy never offers cards.
 const petCardsOn = () => !(db.sections && db.sections.Flashcards === false);
+// The cards a buddy's button opens, worked out once for the words on it and again for the tap: same list, so the promise holds.
+// Easy = you turn it over (no typing) and you had it right last time. With none of those, quick = you turn it over.
+const petBest = (l) => l.sort((a, b) => ((b.fs && b.fs.stability) || 0) - ((a.fs && a.fs.stability) || 0)).map(c => c.id);
+const petFirst = (n) => petBest(petDue()).slice(0, n);
+const petMore = () => { const q0 = ui.q, base = qBase(); return (base.length >= 5 ? base : pool()).slice().sort(() => Math.random() - .5).slice(0, 5); }; // after a rough set: five more, or as many as there are
+const petEasy = () => { const turn = petDue().filter(c => !isExplain(c)), easy = turn.filter(c => c.fs && c.fs.state === 2); return easy.length ? { ids: petBest(easy).slice(0, 5), say: 'easy' } : { ids: petBest(turn).slice(0, 5), say: 'quick' }; };
 const petDue = () => petCardsOn() ? (db.cards || []).filter(cardIsDue) : [];
 // The exam date as a local day (a date typed as 2027-01-16 means that day here, not midnight UTC); the plan runs through exam day.
 function petExamDay() { const e = petKnow('exam'), m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(e), d = m ? new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59) : e ? new Date(e) : null; if (m && d && (d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3])) return null; return d && !isNaN(d) ? d : null; }
-const petStory = (n) => typeof storyGet === 'function' && !!storyGet(n) && (typeof storyOn !== 'function' || storyOn(n));
+const petStory = (n) => typeof storyGet === 'function' && !!storyGet(n);
 
 // ---------- what it remembers
 // The topic the student's own answers go worst on: at least 4 answers, under 60% right.
@@ -126,7 +132,7 @@ function petHome() {
   if (!scene || !petOn() || (petChat() === 'quiet' && scene !== 'remind')) return '';
   ui.petScene = scene; ui.petSpoke = true;
   if (scene === 'remind') return prCard();
-  if (scene === 'back') { const due = petDue().length > 0; return petBubble('back', 'hello', petLine('back', !due), [due ? ['5 easy cards', 'petdo', 'cards5'] : ['Open Topics', 'petdo', 'topics'], ['Just looking around', 'petdo', 'none']]); }
+  if (scene === 'back') { const e = petEasy(), k = e.ids.length; return petBubble('back', 'hello', petLine('back', !(k === 5 && e.say === 'easy')), [k ? [`${k} ${e.say} ${k === 1 ? 'card' : 'cards'}`, 'petdo', 'cards5'] : ['Open Topics', 'petdo', 'topics'], ['Just looking around', 'petdo', 'none']]); }
   const p = petPlan();
   const took = ui.petTook || {};
   if (ui.petPlanOpen) return petBubble('exam', 'hello', took.cards || took.story ? 'One down. Still on the list:' : 'Today, and only today:', [...(p.cards && !took.cards ? [[p.cards + (p.cards === 1 ? ' card' : ' cards'), 'petdo', 'cards20']] : []), ...(p.story && !took.story ? [['One story: ' + p.story, 'petdo', 'story|' + p.story]] : []), ['Not today', 'petdo', 'notoday']]);
@@ -137,7 +143,7 @@ function petSetEnd(score, n) {
   if (typeof petOn !== 'function' || !petOn() || petChat() === 'quiet' || !n) return '';
   const pct = score / n, qs = typeof pool === 'function' ? pool() : [];
   if (pct < .5) { const count = {}; qs.forEach(q => (typeof qTags === 'function' ? qTags(q) : []).forEach(t => { if (TOPICS.has(t) && petStory(t)) count[t] = (count[t] || 0) + 1; })); const recap = (Object.entries(count).sort((a, b) => b[1] - a[1])[0] || [''])[0];
-    return petBubble('set', 'ask', petLine('rough', !recap), [...(recap ? [['Recap first', 'petdo', 'recap|' + recap]] : []), ['5 more', 'petdo', 'more5']]); }
+    return petBubble('set', 'ask', petLine('rough', !recap), [...(recap ? [['Recap first', 'petdo', 'recap|' + recap]] : []), [petMore().length + ' more', 'petdo', 'more5']]); }
   if (pct >= .9) { const low = typeof lowest === 'function' ? lowest() : null, area = low && low[0] !== ui.q.topic && allQs().some(q => q.topic === low[0]) ? low[0] : '';
     return petBubble('set', 'cheer', petLine('good', !area), [...(area ? [['Try ' + area, 'petdo', 'area|' + area]] : []), ["I'm good", 'petdo', 'setdone']]); }
   return '';
@@ -150,15 +156,14 @@ Object.assign(act, {
     if (what === 'notoday') { petMem().examNo = todayKey(); save(); ui.petScene = ''; ui.petPlanOpen = false; ui.petTook = {}; render(); return; }
     if (what === 'none') { petSceneDone(true); render(); return; }
     if (what === 'setdone') { ui.petSetDone = true; render(); return; }
-    const easiest = (n) => petDue().sort((a, b) => ((b.fs && b.fs.stability) || 0) - ((a.fs && a.fs.stability) || 0)).slice(0, n).map(c => c.id);
     const plan = petPlan().cards || 20;
     // The plan has two halves: doing one leaves the other on Home until it is done too (or Not today).
     if (what === 'cards20' || what === 'story') { const p = petPlan(), t = ui.petTook = ui.petTook || {}; t[what === 'story' ? 'story' : 'cards'] = true; if ((!p.cards || t.cards) && (!p.story || t.story)) petSceneDone(true); else if (petMem().dis) { petMem().dis = 0; save(); } }
     else if (!/^(exam|remind)$/.test(ui.petScene) || !/^(more5|recap|area)$/.test(what)) petSceneDone(true); // a set's own offers leave an unfinished Home plan, or a Home reminder, alone
-    if (what === 'cards5' || what === 'cards20') { ui.kids = easiest(what === 'cards5' ? 5 : plan); ui.kt = ''; ui.flip = false; ui.mode = 'Flashcards'; go('Practice'); return; }
+    if (what === 'cards5' || what === 'cards20') { cardRun(what === 'cards5' ? petEasy().ids : petFirst(plan)); return; }
     if (what === 'topics') { act.go('Topics'); return; }
-    if (what === 'story' || what === 'recap') { const n = arg || petPlan().story; if (!n || !TOPICS.has(n)) { render(); return; } if (db.topicView === 'ref') { db.topicView = 'story'; save(); } act.topicopen(n); return; }
-    if (what === 'more5') { const q0 = ui.q, base = allQs().filter(x => (q0.topic === 'All' || x.topic === q0.topic) && (q0.kind === 'All' || x.kind === q0.kind)), qs = (base.length >= 5 ? base : pool()).slice().sort(() => Math.random() - .5).slice(0, 5); if (!qs.length) return; Object.assign(ui.q, { only: qs, extra: [], i: 0, pick: null, score: 0, stage: 'session' }); render(); return; }
+    if (what === 'story' || what === 'recap') { const n = arg || petPlan().story; if (!n || !TOPICS.has(n)) { render(); return; } act.topicopen(n); return; }
+    if (what === 'more5') { const qs = petMore(); if (!qs.length) return; Object.assign(ui.q, { only: qs, extra: [], i: 0, pick: null, score: 0, stage: 'session' }); render(); return; }
     if (what === 'area') { if (arg) act.qgo2(arg); return; }
   },
   // ×: the buddy stops for this visit. Ten in a row with nothing taken up, and it moves itself down a level.

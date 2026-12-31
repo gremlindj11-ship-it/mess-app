@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 2, 3, 6, 7, 8, 9, 10, 11, 12, 31. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. Why do they slip down?; 2. Do they hurt?; 3. Sudden severe pain: what now?; 4. Never had piles before: now what?; 5. What suits which grade?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Never had piles before: now what?" is now "Telling piles from something else"; "What suits which grade?" is now "The grades, and treatment". The answers to the old questions wait behind the "UK practice not checked yet" tap.

@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 5, 6, 7, 11, 12. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What does the stone do?; 2. Can it happen without a stone?; 3. How would you spot it?; 4. Why is this patient yellow?; 5. When does the gallbladder come out?; 6. What if it is missed?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "When does the gallbladder come out?" is now "Treatment and surgery". The answers to the old questions wait behind the "UK practice not checked yet" tap.

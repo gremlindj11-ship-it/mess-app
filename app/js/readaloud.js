@@ -51,8 +51,10 @@ const rdKey = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h 
 const rdClean = (t) => RD_SAY.reduce((s, [re, w]) => s.replace(re, w), String(t || '')).replace(/\s+/g, ' ').trim();
 // A topic name inside a sentence is a button too (.slink) and must be read: until 24 Dec 2026 it was skipped, so a point was heard as
 // "in patients with , , obesity".
+// t is the line as shown, which names its recording; what a voice is given is rdOut (reading.js: 999 as "nine nine nine", a step's number as "Step 1").
+const rdOut = (l) => l.r !== undefined && typeof rdSay === 'function' ? rdSay(l.r, l.h) : l.t;
 function rdLines(root) {
-  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button:not(.slink), .sfull, .predq, .rdignore').forEach(x => x.remove()); c.querySelectorAll('.uksoft').forEach(x => x.replaceWith('. ' + x.textContent + '.')); const t = rdClean(c.textContent).replace(/([.!?])\s*\.\s/g, '$1 '); if (t) out.push({ el, t }); }; // the UK label is said too, as its own sentence
+  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button:not(.slink), .sfull, .predq, .rdignore').forEach(x => x.remove()); c.querySelectorAll('.uksoft').forEach(x => x.replaceWith('. ' + x.textContent + '.')); const r = c.textContent, t = rdClean(r).replace(/([.!?])\s*\.\s/g, '$1 '); if (t) out.push({ el, t, r, h: /^H\d$/.test(el.tagName) }); }; // the UK label is said too, as its own sentence
   add(root.querySelector('.sidea'));
   root.querySelectorAll('.ssteps > .sstep').forEach(st => { add(st.querySelector(':scope > h2')); st.querySelectorAll(':scope > ul.nlist > li').forEach(add); });
   (root.querySelectorAll('.sremember li') || []).forEach(add);
@@ -94,8 +96,8 @@ function rdPlay() {
   rdMark(); rdBarPaint();
   if (rd.rec && l.c) { const a = rd.rec.a; a.playbackRate = rate; if (a.currentTime < l.c[0] - 0.35 || a.currentTime > l.c[1] - 0.05) a.currentTime = l.c[0]; const p = a.play(); if (p && p.catch) p.catch(() => { if (rd && rd.gen === g) { rd.on = false; rdBarPaint(); } }); return; }
   if (rd.rec) rd.rec.a.pause();
-  if (rdNatural()) { rdKK(l.t, rate, g).then(done, () => { if (!rd || rd.gen !== g) return; kkState = 'failed'; toast('The natural voice stopped working here, so this is the device voice.'); rdSpeak(l.t, rate, done); }); return; }
-  rdSpeak(l.t, rate, done);
+  if (rdNatural()) { rdKK(rdOut(l), rate, g).then(done, () => { if (!rd || rd.gen !== g) return; kkState = 'failed'; toast('The natural voice stopped working here, so this is the device voice.'); rdSpeak(rdOut(l), rate, done); }); return; }
+  rdSpeak(rdOut(l), rate, done);
 }
 // The device's own voice. It can fail without a word: end the moment it starts, never start, or answer with an error, and reading then ran
 // through every line in silence (Sofia, 23 Dec 2026: "voice i dont htink works"). So a line only counts as read if the voice really
@@ -117,7 +119,7 @@ function rdDumb() { rdStop(); toast("This device's voice didn't start, so Mess c
 async function rdKKMake(t, rate) { const tts = await kkLoad(); const a = await tts.generate(t, { voice: db.rdKKVoice || 'bf_emma', speed: rate }); return a; }
 async function rdKK(t, rate, g) {
   const a = rd.next && rd.next.t === t ? await rd.next.p : await rdKKMake(t, rate); if (!rd || rd.gen !== g) return;
-  const nx = rd.lines[rd.i + 1]; if (nx) rd.next = { t: nx.t, p: rdKKMake(nx.t, rate).catch(() => null) }; // the next line is made while this one plays
+  const nx = rd.lines[rd.i + 1]; if (nx) rd.next = { t: rdOut(nx), p: rdKKMake(rdOut(nx), rate).catch(() => null) }; // the next line is made while this one plays
   const ac = rd.ac = rd.ac || new (window.AudioContext || window.webkitAudioContext)(), buf = ac.createBuffer(1, a.audio.length, a.sampling_rate); buf.copyToChannel(a.audio, 0);
   const src = ac.createBufferSource(); src.buffer = buf; src.connect(ac.destination); rd.audio = src;
   await new Promise(ok => { src.onended = ok; src.start(); });

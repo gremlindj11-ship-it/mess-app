@@ -426,7 +426,7 @@ ${k && finished && !s.left ? `<p class="gpet">${petImg(k, 'cheer', 1)}<span>${es
   const bc = bg.getContext('2d'), fc = fx.getContext('2d');
   G.frame = (now) => {
     if (PHG !== G) return; const dt = G.last ? Math.min(50, now - G.last) : 16; if (G.last) { G.frames.push(now - G.last); if (G.frames.length > 3000) G.frames.shift(); } G.last = now; f.step(dt);
-    const r = G.round; if (r.phase !== 'over' && !window.MESS_PHARM_HOLD) { r.tick(dt); if (r.clock) show(); }
+    const r = G.round; if (r.phase !== 'over' && !window.MESS_PHARM_HOLD && !document.getElementById('mailov') /* the clock waits while they suggest a fix */) { r.tick(dt); if (r.clock) show(); }
     if (!G.bg) G.bg = paint();
     bc.setTransform(1, 0, 0, 1, 0, 0); bc.drawImage(G.bg, 0, 0); bc.setTransform(G.k, 0, 0, G.k, 0, 0); bc.imageSmoothingEnabled = false;
     G.pile.forEach((p, i) => phSlip(bc, C, PILE.x + 26, PILE.y - 9 - i * 3, p.rot, p.kind, p.pop));
