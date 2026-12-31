@@ -1,0 +1,384 @@
+{
+ "topic": "Neutropenic sepsis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neut-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What goes in first?",
+   "stem": "A 61-year-old man with acute myeloid leukaemia feels shivery 11 days after intensive chemotherapy. His temperature is 38.6 °C, blood pressure 124/76 mmHg and neutrophil count 0.1 × 10⁹/L. Examination shows no source of infection. Blood cultures have just been taken. He has no allergies.",
+   "task": "What is the most appropriate treatment to start?",
+   "options": [
+    {
+     "t": "Intravenous piperacillin-tazobactam",
+     "role": "key",
+     "rows": [
+      32,
+      29,
+      40
+     ]
+    },
+    {
+     "t": "Piperacillin-tazobactam plus gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      35
+     ],
+     "why": "A fair guess, but one drug works as well as a combination. An aminoglycoside is added if resistance is suspected or complications arise."
+    },
+    {
+     "t": "Intravenous vancomycin",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "This covers MRSA, which is added for a suspected line, skin or lung infection or septic shock. He has none of these."
+    },
+    {
+     "t": "Oral antibiotics at home",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      40
+     ],
+     "why": "This can suit low-risk patients. His neutrophils are almost absent after intensive chemotherapy for leukaemia, so he needs intravenous treatment."
+    },
+    {
+     "t": "Antibiotics once a source is found",
+     "role": "do not",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "The infection often never gets a microbiological diagnosis, and each hour of delay in giving an effective antibiotic raises the risk of death."
+    }
+   ],
+   "idea": "He has a fever and almost no neutrophils 11 days after chemotherapy. That alone is enough to treat, even with no source. The usual start is one anti-pseudomonal beta-lactam, such as piperacillin-tazobactam. His cultures have been taken, so it should go in now."
+  },
+  {
+   "id": "neut-sba-gut",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why are they so exposed?",
+   "stem": "A 54-year-old woman is in hospital after induction chemotherapy for acute leukaemia. She has a very sore mouth and diarrhoea, and then develops a temperature of 38.9 °C. Her neutrophil count is 0.05 × 10⁹/L. Blood cultures grow Escherichia coli. Her chest and urine are clear and her catheter site looks normal.",
+   "task": "What best explains how the bacteria reached her blood?",
+   "options": [
+    {
+     "t": "Movement across a damaged gut lining",
+     "role": "key",
+     "rows": [
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Spread along the catheter from the skin",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "A fair guess, as she has a catheter. But catheters are linked with Gram-positive infections, and Escherichia coli comes from the gut."
+    },
+    {
+     "t": "Spread from the respiratory tract",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Streptococcus is the typical organism from there. Escherichia coli comes from the gut."
+    },
+    {
+     "t": "Contamination of the sample by skin",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Staphylococcus and Streptococcus are the typical skin organisms. Escherichia coli comes from the gut."
+    },
+    {
+     "t": "Inflammation from the chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "Chemotherapy can cause fever by itself, but she has a gut organism growing in her blood."
+    }
+   ],
+   "idea": "She has a sore mouth and diarrhoea after chemotherapy, and her blood grows Escherichia coli, a gut organism. Neutropenic fever involves damage to mucosal barriers, which lets bacteria cross into the body. Her own gut is the likely source."
+  },
+  {
+   "id": "neut-sba-shock",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What if the blood pressure falls?",
+   "stem": "A 66-year-old man with lymphoma is admitted with neutropenic sepsis. Two hours after piperacillin-tazobactam and adequate intravenous fluids he is confused, with cold, mottled hands. His blood pressure is 76/40 mmHg and he has passed very little urine. Blood culture results are awaited.",
+   "task": "What is the most appropriate treatment to add now?",
+   "options": [
+    {
+     "t": "Noradrenaline infusion",
+     "role": "key",
+     "rows": [
+      38,
+      18
+     ]
+    },
+    {
+     "t": "More fluid, then review in an hour",
+     "role": "do not",
+     "rows": [
+      38,
+      18
+     ],
+     "why": "Fluid does come first, but he has had adequate fluids and is still in shock. The next step is a vasopressor."
+    },
+    {
+     "t": "A carbapenem in place of his antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      38
+     ],
+     "why": "This is another first choice of the same kind. It would not treat his low blood pressure."
+    },
+    {
+     "t": "An empirical antifungal drug",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is for fever or instability after several days with negative cultures. He is two hours in, and his cultures are awaited."
+    },
+    {
+     "t": "A glucocorticoid to lower his fever",
+     "role": "do not",
+     "rows": [
+      17,
+      38
+     ],
+     "why": "Glucocorticoids can hide a fever and confuse the picture. His problem now is low blood pressure despite fluids."
+    }
+   ],
+   "idea": "He has had adequate fluids, but his blood pressure is still 76/40, with confusion, cold mottled hands and little urine. That is septic shock. If low blood pressure persists after fluids, a vasopressor is started, typically noradrenaline."
+  },
+  {
+   "id": "neut-sba-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Home or hospital, and what next?",
+   "stem": "A 45-year-old woman having chemotherapy has a temperature of 38.7 °C and a neutrophil count of 0.2 × 10⁹/L. The skin around her tunnelled central line is red, tender and discharging pus. Her blood pressure is 118/72 mmHg. Piperacillin-tazobactam has been started.",
+   "task": "What is the most appropriate addition to her treatment?",
+   "options": [
+    {
+     "t": "Vancomycin",
+     "role": "key",
+     "rows": [
+      36,
+      46
+     ]
+    },
+    {
+     "t": "Gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "An aminoglycoside can be added if resistance is suspected or complications arise. With an infected line, the gap to fill is MRSA cover."
+    },
+    {
+     "t": "A carbapenem",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      36
+     ],
+     "why": "This is another drug used on its own as a first choice, like the one she is on. The gap to fill is MRSA cover."
+    },
+    {
+     "t": "An antifungal drug",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "This is added if fever lasts several days with negative cultures. Hers has only just started."
+    },
+    {
+     "t": "Nothing until cultures are back",
+     "role": "do not",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Cover for MRSA is recommended as soon as a catheter infection is suspected, and delay raises the risk of death."
+    }
+   ],
+   "idea": "Her line site is red, tender and discharging pus, so this looks like a catheter infection. The usual first antibiotic does not cover MRSA, but cover is recommended when a catheter or skin infection is suspected. Vancomycin is the standard drug for MRSA."
+  },
+  {
+   "id": "neut-sba-risk",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Home or hospital, and what next?",
+   "stem": "A 47-year-old woman has a temperature of 38.4 °C nine days after chemotherapy. Her neutrophil count is 0.4 × 10⁹/L. She looks well, her blood pressure is normal and she has no other medical conditions. The team is deciding between oral antibiotics at home and intravenous treatment in hospital.",
+   "task": "Which further finding would most strongly support intravenous treatment?",
+   "options": [
+    {
+     "t": "Profound neutropenia expected to be prolonged",
+     "role": "key",
+     "rows": [
+      40,
+      12
+     ]
+    },
+    {
+     "t": "Fever without any focal sign of infection",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This is common in neutropenic fever and does not separate high from low risk."
+    },
+    {
+     "t": "A solid tumour as the underlying cancer",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Solid tumours carry a lower risk of febrile neutropenia than haematological tumours."
+    },
+    {
+     "t": "Blood cultures with no growth so far",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "The infection often remains without a microbiological diagnosis, whatever the risk."
+    },
+    {
+     "t": "A raised C-reactive protein on its own",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "C-reactive protein should not be used alone to decide on bacterial infection."
+    }
+   ],
+   "idea": "She looks well and has no other illnesses, so oral treatment is a fair question. What would change that is a very low count expected to last. The risk of infection rises with the depth and length of neutropenia, and these high-risk patients should have intravenous antibiotics."
+  },
+  {
+   "id": "neut-sba-cultures",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which tests do you send?",
+   "stem": "A 58-year-old man with lymphoma has a temperature of 38.5 °C a week after chemotherapy. His neutrophil count is 0.3 × 10⁹/L. He has a central venous catheter with two lumens. Its exit site looks normal.",
+   "task": "Where should blood cultures be taken from?",
+   "options": [
+    {
+     "t": "Both catheter lumens and a peripheral vein",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Both catheter lumens without a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "A peripheral set is also needed."
+    },
+    {
+     "t": "A peripheral vein without the catheter",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The catheter lumens are also sampled when one is present."
+    },
+    {
+     "t": "One catheter lumen and a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Each lumen should be sampled, not just one."
+    },
+    {
+     "t": "The catheter exit site and a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The samples come from each lumen, not the skin around the catheter."
+    }
+   ],
+   "idea": "He has a central line with two lumens. In neutropenic fever, blood is taken from each lumen of a central line and from a peripheral vein, so his blood is taken from three places."
+  },
+  {
+   "id": "neut-sba-crp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Only a fever: is that enough to act?",
+   "stem": "A 52-year-old man has a temperature of 38.6 °C ten days after chemotherapy for lymphoma. He feels well and wants to go home. His neutrophil count is 0.2 × 10⁹/L. His chest is clear, his line site and skin look normal, and his C-reactive protein is 4 mg/L.",
+   "task": "What is the best interpretation of these findings?",
+   "options": [
+    {
+     "t": "A serious infection is still possible",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      26
+     ]
+    },
+    {
+     "t": "A normal CRP makes infection unlikely",
+     "role": "do not",
+     "rows": [
+      26,
+      15
+     ],
+     "why": "The trap. C-reactive protein should not be used alone to decide on bacterial infection."
+    },
+    {
+     "t": "A clear examination makes infection unlikely",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Patients with neutropenic fever may lack the usual signs of a local infection and often have a fever alone."
+    },
+    {
+     "t": "A reaction to chemotherapy can be assumed",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      15
+     ],
+     "why": "Chemotherapy can cause a fever, so this is a fair guess. But fever may be the only sign of a bloodstream infection."
+    },
+    {
+     "t": "A positive culture is needed to call it infection",
+     "role": "do not",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "In neutropenic fever the infection often never gets a microbiological diagnosis."
+    }
+   ],
+   "idea": "He looks well with a CRP of 4, but he has a fever and very few neutrophils. In neutropenia after chemotherapy, fever may be the only sign of a bloodstream infection that can lead to septic shock. CRP should not be used alone to decide."
+  }
+ ]
+}
