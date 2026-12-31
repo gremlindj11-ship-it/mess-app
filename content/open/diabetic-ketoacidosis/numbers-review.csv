@@ -1,0 +1,18 @@
+row,figure,where,verdict,why
+19,7.3,pmc10289692 b50.s2,rejected,"gemini: The source describes diagnostic criteria for diabetic ketoacidosis, whereas the statement describes hyperosmolar hyperglycaemic state."
+19,15 mmol,pmc10289692 b50.s2,rejected,"gemini: The source describes diagnostic criteria for diabetic ketoacidosis, not hyperosmolar hyperglycaemic state."
+6,3 mmol,pmc5375966 b11.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.146, below 0.15; not sent to the judge"
+8,3 mmol,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.069, below 0.15; not sent to the judge"
+8,2,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.069, below 0.15; not sent to the judge"
+19,3.0 mmol,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.123, below 0.15; not sent to the judge"
+19,7.3,pmc11343900 b63.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.123, below 0.15; not sent to the judge"
+19,15 mmol,pmc11343900 b40.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.048, below 0.15; not sent to the judge"
+53,3.0 mmol,pmc10416834 b2.s2,rejected,"gemini: The source mentions beta-hydroxybutyrate > 3.0 mmol/L as part of the biochemical triad for DKA, but it does not state that this value has >90% sensitivity and specificity."
+54,7.3,pmc10416834 b2.s2,rejected,"gemini: The source mentions venous pH < 7.3 based on ISPAD guidelines, whereas the statement specifically attributes this to UK guidelines."
+61,first hour,pmc10416834 b19.s3,rejected,"gemini: The source mentions insulin administration 'at least 1 h after', which does not match 'in the first hour'."
+8,3 mmol,pmc5375966 b11.s2,rejected,"gemini and llama: The source discusses bedside testing and diagnostic criteria for ketoacidosis, whereas the statement attributes specific NHS advice about calling 999 and lists various symptoms not found in the source"
+19,320,pmc5375966 b23.s1,accepted,two checkers: gemini and llama
+19,3.0 mmol,pmc5375966 b17.s1,rejected,"gemini and llama: The source refers to the rate of fall of bicarbonate, whereas the statement uses the figure as a threshold for beta-hydroxybutyrate."
+19,7.3,pmc5375966 b11.s3,rejected,"llama: The source sentence mentions pH <7.3, which is the opposite of what is stated in the review."
+44,first hour,pmc10416834 b19.s3,rejected,"llama: The source sentence mentions 'at least 1 h' after the initiation of fluid administration, which implies a range of time, whereas the statement specifies 'the first hour'."
+52,13.9 mmol,pmc10289692 b28.s1,accepted,two checkers: gemini and llama
