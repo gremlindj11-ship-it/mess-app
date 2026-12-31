@@ -108,7 +108,7 @@ row,figure,where,verdict,why
 58,135/85 mmHg,bihs-2025-resistant b7.s1,rejected,"qwen: The source sentence defines the criteria for 'resistant hypertension' (requiring 3+ drugs), whereas the statement claims this threshold is for starting treatment in general, which is a different clini"
 60,160,pmc13634295 b33.s1,rejected,qwen: The source sentence describes dosing and pharmacodynamics of Esmolol and does not mention the blood pressure threshold of 160 mmHg or the treatment guidelines for young-onset hypertension.
 74,140/90 mmHg,bihs-2024-young-onset b92.s2,rejected,"qwen: The source sentence uses 140/90 mmHg to define the 'white coat effect' in young-onset hypertension, whereas the statement uses it as the threshold for defining 'resistant hypertension' in a general po"
-74,135/85 mmHg,bihs-2024-young-onset b153.s1,rejected,"qwen: The source sentence cites 135/85 mmHg as a treatment target for ambulatory blood pressure, whereas the statement uses it as the diagnostic threshold for 'confirmed raised out-of-office values' in the "
+74,135/85 mmHg,bihs-2024-young-onset b153.s1,rejected,"qwen: The source sentence cites 135/85 mmHg as a treatment target for ambulatory blood pressure, whereas the statement uses it as the diagnostic threshold for 'confirmed raised out-of-office values' in the"
 87,20 to 25%,pmc11389756 b30.s3,rejected,"qwen: The source specifies a time frame of 'first minutes to an hour' for the 20-25% reduction, whereas the statement claims this aim applies to the 'first 6 to 24 hours', making the time frames inconsisten"
 96,0.82,pmc13714811 b98.s1,rejected,"qwen: The source sentence discusses CPAP effects on blood pressure in resistant hypertension, whereas the statement cites a hazard ratio for cardiovascular events from a different trial collaboration."
 96,0.76 to 0.88,pmc13714811 b98.s1,rejected,"qwen: The source sentence discusses CPAP blood pressure effects in resistant hypertension (citing a BP reduction of -3.1 mm Hg), whereas the statement cites hazard ratios for cardiovascular events from a di"
@@ -122,3 +122,20 @@ row,figure,where,verdict,why
 83,180/120 mmHg,pmc11389756 b1.s2,rejected,"qwen: The source sentence only defines a blood pressure reading threshold (180/120 mmHg or higher) without mentioning the need for urgent assessment or specific guidance recommendations, so it does not supp"
 86,120 mmHg,pmc13634295 b64.s1,accepted,two checkers: gemini and qwen
 2,140/90,nhs-blood-pressure-test b42.s1,accepted,two checkers: gemini and qwen
+32,24-hour,pmc11881908 b108.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.005, below 0.15; not sent to the judge"
+58,135/85 mmHg,pmc11881908 b46.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.015, below 0.15; not sent to the judge"
+74,140/90 mmHg,pmc7825668 b85.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.020, below 0.15; not sent to the judge"
+74,135/85 mmHg,pmc11881908 b7.s6,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.003, below 0.15; not sent to the judge"
+87,100 mmHg,pmc11881908 b35.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.078, below 0.15; not sent to the judge"
+91,140/90 mmHg,pmc11881908 b1.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.023, below 0.15; not sent to the judge"
+55,14 units,nhs-alcohol-risks b8.s1,accepted,two checkers: gemini and qwen
+58,135/85 mmHg,pmc11881908 b110.s1,rejected,"gemini: The source refers to a treatment target for pregnancy, not a diagnostic threshold for starting treatment in the general population."
+60,160,pmc11881908 b21.s1,rejected,"gemini: The source refers to hypertension in pregnancy, whereas the statement refers to young-onset hypertension in general."
+74,140/90 mmHg,pmc11881908 b1.s2,rejected,"gemini: The source refers to a diagnostic threshold for hypertension in pregnancy, not the definition of resistant hypertension in the general population."
+74,135/85 mmHg,pmc11881908 b46.s2,rejected,"gemini: The source refers to a treatment target for pregnancy, whereas the statement refers to a diagnostic threshold for resistant hypertension in the general population."
+74,3,pmc11533979 b21.s3,accepted,two checkers: gemini and qwen
+96,0.82,pmc11881908 b48.s2,rejected,"gemini: The source refers to a relative risk for severe hypertension in pregnancy, not the hazard ratio for cardiovascular events in the general population."
+96,0.76 to 0.88,pmc11881908 b48.s2,rejected,"gemini: The source refers to a study on pregnancy and beta-blockers, whereas the statement refers to the Blood Pressure Lowering Treatment Trialists' Collaboration."
+96,0.91,pmc13714811 b165.s2,rejected,gemini: The source sentence discusses a trial on obstructive sleep apnoea and does not contain the hazard ratio data mentioned in the statement.
+96,0.87 to 0.96,pmc13714811 b165.s2,rejected,gemini: The source sentence is completely unrelated to the hazard ratio data provided in the statement.
+113,80,pmc13634295 b62.s2,rejected,"gemini: The source refers to a general BP target range for critically ill patients, not the definition of resistant hypertension."
